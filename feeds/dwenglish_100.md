@@ -1,3 +1,33 @@
+### Trump opens G20 summit, urges peace deals in Iran, Ukraine
+
+*2026-12-14 16:51*
+
+As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin is expected to join the talks remotely. DW has the latest.
+
+標籤：News
+
+
+---
+### EU sanctions bar Russia's flag and anthem at sports events
+
+*2026-12-14 16:31*
+
+​​​​​​New EU sanctions don't rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. But a Russian team couldn't compete under its flag or other national symbols.
+
+標籤：Sports
+
+
+---
+### Russia confirms three Christmas and New Year ceasefires in Ukraine
+
+*2026-12-14 16:26*
+
+Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.
+
+標籤：News
+
+
+---
 ### When dialogue takes courage: DW in Tanzania
 
 *2026-12-14 15:12*
@@ -128,16 +158,6 @@ Paul Martin, who was one of Canada's most important finance ministers, has died 
 
 
 ---
-### G20: World leaders double down on diplomacy before summit begins
-
-*2026-12-14 01:51*
-
-US President Donald Trump is hosting world leaders for the G20 summit in Miami. It's intended as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.
-
-標籤：News
-
-
----
 ### Somali Airlines back in the sky after 35-year break
 
 *2026-12-13 23:29*
@@ -178,26 +198,6 @@ Atiku Abubakar's ADC party said there was a "calculated assassination" attempt p
 
 
 ---
-### Israeli PM Eisenkot to launch independent probe into October 7 attacks
-
-*2026-12-13 15:57*
-
-New Israeli Prime Minister Gadi Eisenkot has promised to set up an independent state inquiry into the Hamas attack. His predecessor, Benjamin Netanyahu, long opposed such demands.
-
-標籤：News
-
-
----
-### Can India's rare earth industry challenge China's dominance?
-
-*2026-12-13 14:33*
-
-India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.
-
-標籤：World
-
-
----
 ### Germany news: Anti-AfD protests take place nationwide
 
 *2026-12-13 08:27*
@@ -222,7 +222,7 @@ The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his ren
 
 *2026-12-13 07:24*
 
-Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, the economist Stefan Kolev says.
+Germany's once-powerful economy has lost some of its edge. It should look to Poland, Bulgaria and Romania for inspiration, says economist Stefan Kolev.
 
 標籤：Germany
 

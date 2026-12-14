@@ -340,29 +340,27 @@
 
 
 ---
-### 甘肅地震局：會寧地震規模5.8　破壞力大有3原因
+### CNN：川習G20峰會後另行會晤　15日共進晚餐
 
-*2026-12-14 22:42｜更新：2026-12-14 22:44｜馮昭*
+*2026-12-14 23:52｜陳正健*
 
-（中央社台北14日電）中國甘肅會寧今天清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力如此大，甘肅地震局分析，與地震淺層、震源機制為逆衝型、發生時民眾多在熟睡共3個特徵有關。
+CNN：川習G20峰會後另行會晤 15日共進晚餐
 
-綜合央視新聞報導，中國地震台網測定，甘肅省白銀市會寧縣（北緯35.79度，東經105.38度）於清晨5時13分發生規模5.8地震，震源深度10公里。
+（中央社華盛頓14日綜合外電報導）美國有線電視新聞網（CNN）報導，在20國集團（G20）峰會後，美國總統川普與中國國家主席習近平將於15日共進晚餐，另外舉行雙邊會晤，地點是川普位於多羅（Doral）的度假村。
 
-甘肅省新聞發布會上表示，經甘肅省地震局初步分析認為，會寧地震有3個特點：
+川普本週與習近平的會晤，將是兩人今年最後一次碰面。雙方此前已展開一段密集的面對面外交接觸。川普一向重視與中國領袖的人際關係，認為這有助於緩和全球兩大經濟體之間的關係。
 
-一是屬淺層地震，同等地震規模（Magnitude，中國稱震級）下，破壞更明顯。二是震源機制（Focal Mechanism）為逆衝型，地殼縮短釋放能量，破壞力更大。三是地震發生時間在清晨5時餘，多數居民處熟睡中，難以及時避險，加重人員傷亡。
+一名美國高層官員形容，這場會晤將是一場「社交性」晚宴，也是對兩人上月在中國深圳共進午餐的回請。這名官員還說，這將是一場「相當不受事先安排限制的會晤」。（編譯：）1151214
 
-中國地震台網中心召集專家分析，此次地震位於青藏高原東北緣，距離最近的斷層是「會寧－義崗斷裂」，距離約28公里。震源機制解結果顯示，此次地震為一次逆衝型破裂，與區域構造特徵基本一致。
+俄媒：俄外長赴美G20峰會為避「不友善國家」 飛了21小時多
 
-中國地震台網中心表示，會寧地震震央附近100公里內，1900年以來共發生規模5以上地震11次，多為孤立型或主震－餘震型地震。（編輯： 馮昭 /陳慧萍）1151214
+2越南航空公司與美企簽260億美元訂單 為貿易協議打頭陣
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -372,301 +370,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：中國地震台網中心、甘肅地震
-
-
----
-### 市場關注G20峰會　美股早盤走高那指勁揚1.2%
-
-*2026-12-14 23:13｜陳正健*
-
-市場關注G20峰會 美股早盤走高那指勁揚1.2%
-
-（中央社紐約14日綜合外電報導）市場等待美國經濟數據出爐，同時關注在佛州舉行的20國集團（G20）峰會，美股主要指數今天早盤走高。
-
-法新社報導，美股開盤約15分鐘，道瓊工業指數小漲0.1%，報49028.61點。
-
-標準普爾500指數上漲0.7%，報7116.23點。
-
-那斯達克綜合指數勁揚1.2%，報23870.80點。（編譯：）1151214
-
-9大投行看旺美股 標普500指數2027年底有望大漲20%
-
-那指100成分股調整 Anthropic等5公司21日入列
-
-AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點
-
-美股盤中重挫 道瓊跌近1200點、標普那指下滑約2%
-
-美國通膨數據再引發升息預期 華爾街股市開低
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：那斯達克綜合指數、道瓊工業指數、美股、佛州、早盤
-
-
----
-### HBL廣承翰決勝節砍17分　能仁逆轉松山奪複賽首勝
-
-*2026-12-14 22:30｜更新：2026-12-14 22:41｜陳容琛*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1248x900_wmkn_0_C20261214000117.jpg&q=75" alt="高中籃球聯賽HBL男子組12強複賽14日在新竹縣立體育館登場，傳統勁旅能仁家商靠著廣承翰（中）決勝節獨攬17分，克服一度落後達21分的劣勢，終場以69比66擊敗尋求3連霸的松山高中，順利摘下複賽首勝。（高中體總提供）中央社記者陳容琛傳真 115年12月14日"></div><p align="center"><em>高中籃球聯賽HBL男子組12強複賽14日在新竹縣立體育館登場，傳統勁旅能仁家商靠著廣承翰（中）決勝節獨攬17分，克服一度落後達21分的劣勢，終場以69比66擊敗尋求3連霸的松山高中，順利摘下複賽首勝。（高中體總提供）中央社記者陳容琛傳真 115年12月14日</em></p>
-
-（中央社記者 陳容琛 台北14日電）高中籃球聯賽HBL傳統勁旅能仁家商今天在12強複賽首戰面對衛冕軍松山高中，即便一度落後21分，不過靠著廣承翰關鍵時刻挺身而出，終場以69比66帶走勝利。
-
-HBL男子組12強複賽今天正式在新竹縣立體育館登場，上季如願重返4強之列的能仁，驚險通過預賽考驗後，首戰面對尋求3連霸的松山，沒想到上半場最多落後達21分，所幸廣承翰在決勝節獨攬17分，幫助球隊上演逆轉勝。
-
-此役首節開打後，能仁團隊在上半場投籃命中率不佳，尤其第2節僅攻下個位數的9分，帶著19分落後進入中場休息，然而易籃後能仁表現如「脫胎換骨」，而且有效限制對手進攻的情況下，大幅縮小分差，搭配廣承翰第4節展現火燙手感，最後順利在複賽首戰開出紅盤。
-
-能仁教練李正豪賽後受訪時表示，下半場從防守端開始施壓，透過更多包夾防守與對持球者的壓迫，創造出由守轉攻的機會，成為逆轉戰局的關鍵，並提到剛好抓到對手領先過多、心態可能有點鬆懈的時機，「這1勝對我們而言確實相當珍貴。」
-
-另外，新竹縣「主場」亮相的東泰高中，首場迎戰北市成功打出氣勢，團隊命中率高達54.7%，其中混血前鋒能得勝進帳「雙10」19分、12籃板，搭配朱昊恩投進4記三分球、貢獻18分，終場以107比55獲得複賽首勝。（編輯：李亨山）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：能仁家商、松山高中、東泰高中、李正豪、HBL
-
-
----
-### 歐盟發布打擊外國資訊操弄藍圖　強調國際合作反制
-
-*2026-12-14 22:18｜更新：2026-12-14 22:27｜吳柏緯*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F2000x1334_wmkn_725428273358_0.jpg&q=75" alt="歐盟執委會總部的歐盟旗幟。（圖取自Unsplash圖庫）"></div><p align="center"><em>歐盟執委會總部的歐盟旗幟。（圖取自Unsplash圖庫）</em></p>
-
-（中央社記者 吳柏緯 布魯塞爾14日專電）歐盟今天發布「打擊外國資訊操弄干擾藍圖」，旨在支持歐盟機構和成員國加強自身能力，並採取韌性建構、干擾反制與國際合作等方針，應對這些威脅。
-
-「打擊外國資訊操弄干擾藍圖」以歐盟執委會與歐盟外交與安全政策高級代表的名義共同發布。
-
-這份藍圖開宗明義指出，外國資訊操弄與干擾（FIMI）對歐盟的社會、經濟與安全構成威脅。威脅者正將FIMI作為地緣政治的工具，目的是製造兩極化、侵蝕信任、削弱民主制度，並最終瓦解集體防衛意願。
-
-同時，外國資訊操弄與干擾本質上是跨國性的，威脅者大多在單一國家的管轄範圍之外運作，且通常利用跨越多個國家及存在於當地資訊環境中的基礎設施與代理人，同時鎖定多個國家的受眾。
-
-藍圖強調，歐盟層級及國際合作能使各國政府分享資訊與經驗教訓、對威脅態勢建立全面的認知並協調，在適當時採取聯合應對行動，以提高FIMI活動的成本並降低其成效。
-
-根據這份藍圖，反制FIMI與強化資訊完整性的國際合作分為3個層面，包含與其他歐盟成員國及歐盟機構的合作與協調、與理念相近的國際夥伴進行雙邊或多邊合作，以及與公民社會合作在內的外交拓展與全球倡議。
-
-在交換反制FIMI的資訊與方針方面，這份藍圖指出，歐盟成員國可透過「快速預警系統」、「歐洲民主韌性中心」進行交流互動，或在特定情況下使用「整合性政治危機因應」機制。針對涉及FIMI的跨境調查，可透過歐洲刑警組織與歐洲司法組織進行合作。
-
-在與理念相近的國際夥伴合作方面，藍圖指出，反制FIMI的合作與協調並不止步於歐盟邊界，因此與歐盟候選國和潛在候選國、歐盟安全與防衛夥伴、北大西洋公約組織（NATO）、經濟合作暨發展組織（OECD）、聯合國相關機構，以及七大工業國集團（G7）快速反應機制等夥伴接觸是相當重要的。
-
-這份藍圖也強調由歐盟執委會與歐盟成員國、歐盟駐外代表團協調與合作，執行「歐洲團隊民主倡議」，包含支持媒體自由與資訊完整性，動員歐盟執委會駐各成員國代表處、歐盟駐外代表團網絡及歐盟共同安全與防衛政策（CSDP）任務行動，展開外交拓展與全球倡議。（編輯：張芷瑄）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：歐盟、北大西洋公約組織、歐盟執委會
-
-
----
-### 隔海策劃暴力搶劫案　日本犯罪集團首腦遭判死刑
-
-*2026-12-14 22:13｜劉淑琴*
-
-（中央社東京14日綜合外電報導）日本法院今天判處一名犯罪集團首腦死刑。這名首腦從遠端策劃一連串暴力搶劫案，造成1人死亡。法院痛批他的罪行「極為卑劣」。
-
-日本放送協會（NHK）指出，這是日本首度針對造成1人死亡、而非多人死亡的強盜殺人案判處死刑。
-
-法新社報導，42歲的犯罪集團首腦渡邊優樹（Yuki Watanabe）面臨的指控包括強盜、詐欺、竊盜及侵入住宅。
-
-東京地方法院表示，渡邊被控從海外「安全的據點」籌劃犯案，並透過社群媒體招募「棋子」，再從遠端指揮他們執行犯罪。
-
-日本近年來出現透過網路招募貧困人士，甚至未成年人從事犯罪活動的「暗黑打工」（yami baito）現象。
-
-2023年東京一戶民宅發生一起90歲婦人慘遭殺害的強盜殺人案，犯罪集團依當時身在菲律賓的渡邊指示，將90歲老婦捆綁並毆打致死，隨後搶走貴重物品。
-
-法院表示，渡邊等人利用Telegram等加密通訊軟體，策劃指揮一連串犯罪行為，估計不法所得達1億300萬日圓（約63萬6000美元），共有13名受害者，其中1人死亡。
-
-審判長石田壽一（Toshikazu Ishida）表示，被告的犯行「極為卑劣且情節重大，非傳統搶劫案所能比擬」，顯示他「極度漠視人命」。（編譯： 劉淑琴 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：東京地方法院、日本放送協會、Telegram
-
-
----
-### 高雄2替代役男涉搶劫司機　內政部：絕不寬貸
-
-*2026-12-14 22:11｜游凱翔*
-
-（中央社記者 游凱翔 台北14日電）高雄消防局2名替代役男涉搶白牌車司機，1人聲押獲准。內政部今天表示，役男涉及重大刑案已嚴重損及替代役整體形象，內政部尊重司法偵審，將全力配合檢警調查，對役男違法行為絕不寬貸。
-
-高雄市政府消防局張姓、葛姓替代役男等人，5日凌晨在高雄仁武區搭乘「白牌車」，期間涉嫌搶奪林姓白牌車駕駛新台幣10多萬元後逃逸。張男訊後聲押獲准，葛男以2萬元交保。
-
-內政部晚間發布新聞稿表示，該2名役男涉重大刑案，嚴重損及替代役整體形象，內政部尊重司法偵審，將全力配合檢警調查，對役男違法行為絕不寬貸。
-
-內政部說明，涉案的張姓、葛姓役男均為第274梯次替代役男，均於地方政府消防局服勤。其中，張姓役男經法院裁定羈押，內政部將依「替代役實施條例」第10條規定辦理因案停役，停役期間不計入役期；已交保的葛姓役男，內政部責成服勤單位依規定從嚴懲處，並加強列管輔導。
-
-內政部強調，替代役男在服役期間，無論服勤或休假，均應嚴守法令、自我約束。內政部將督促各需用機關及服勤單位，強化役男法紀教育及守法宣導，落實平時考核與生活管理，維護替代役紀律，避免類似事件再度發生。（編輯：張良知）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：白牌車、高雄市政府消防局、高雄市、替代役、內政部、仁武區
-
-
----
-### 今彩539第115301期　頭獎3注中獎
-
-*2026-12-14 22:10*
-
-今彩539第115301期 頭獎3注中獎
-
-（中央社台北14日電）今彩539第115301期開獎，中獎號碼39、25、02、05、10；派彩結果，頭獎3注中獎，每注獎金新台幣800萬元。
-
-3星彩中獎號碼659，壹獎64注中獎，每注獎金5000元。
-
-4星彩中獎號碼0624，壹獎50注中獎，每注獎金5萬元。
-
-實際中獎獎號及派彩內容，以台彩公司公布為準。1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台彩公司、今彩539、4星彩、3星彩
-
-
----
-### CNN：美國難以複製台灣晶片製造文化
-
-*2026-12-14 22:09｜更新：2026-12-14 22:24｜洪啓原*
-
-（中央社華盛頓13日綜合外電報導）美國總統川普屢稱台灣「竊取」美國晶片產業，不過， 美國有線電視新聞網（CNN）報導，台灣晶片製造從晶圓廠設廠的行政流程、人才培育到工作文化，美國難以複製。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F2000x1125_wmky_246129337327_0.jpg&q=75" alt="台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）"></div><p align="center"><em>台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）</em></p>
-
-CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Donald Trump）執著於奪回晶片產業，但事實是美國正設法追趕台灣。他舉新竹科學工業園區為例表示，台灣晶片供應鏈高度集中於這片約6.5平方公里的區域，從設計、製造到封裝三階段，各環節業者彼此僅相距幾分鐘車程，合作快速又方便。他指出，這個產業聚落的核心就是台積電。
-
-曾在台積電任職近20年的前研發處長楊光磊表示：「一旦主生產線設備出現問題，台積電設備工程師只需致電供應商，他們10分鐘內就會趕到。」
-
-黎普利說，台灣還有另外17座像竹科一樣的科學園區，有助吸引科技業最頂尖的巨頭。這個生態系不只供應晶片，還供應全球絕大多數的硬體、AI伺服器及資料中心。
-
-台灣於1979年立法加快高科技製造業發展，科學園區提供一站式服務，包括土地租賃、水電供應與申請許可證，甚至對業者所需設備提供租稅減免，這使台積電可在全台興建近24座晶圓廠。
-
-然而，台積電赴亞利桑那州建新廠遭遇重大挑戰，正好凸顯為何美國無法直接複製台灣模式。
-
-在台積電宣布亞利桑那州擴廠時擔任美國商務部高階官員的威爾森（Patrick Wilson）表示：「我必須向亞利桑那州郡政府、州政府以及聯邦環境保護署（EPA）分別申請環評和許可證，每一項都是依序進行，並非同步執行。」
-
-展開設廠作業包含必須勘查沙漠陸龜、重新移植受保護的本地植物，以及應對當地屋主的反對聲浪。威爾森指出，在台灣只需幾個月就能完成非常徹底的環境評估，在亞利桑那州得耗時多達2年半。
-
-儘管如此，台積電已允諾投入2650億美元，計劃在亞利桑那州興建合計10座晶圓廠。威爾森強調，亞利桑那州打算直接複製竹科的成功模式，但5年內恐怕仍難以匹敵竹科，因為新竹不會停下腳步，會持續提升對投資人的吸引力。
-
-要填滿所有這些晶圓廠需要人才，尤其是工程師。新竹有2所世界級大學與這些晶圓廠相距不遠，正源源不絕培育相關人才。2024年，台灣每100萬人口約有6000人從事半導體製造業，相較下美國僅約600人。
-
-黎普利詢問：「台灣晶片製造文化幾乎就像軍隊一樣，對吧？」威爾森回答說：「這是一種使命，力拚世界第一是全國上下的抱負。」
-
-楊光磊表示：「我看見很多工程師犧牲自己的生活。」黎普利追問說這是否指工時極長，楊光磊說：「工時極長，有時甚至對健康造成傷害。」
-
-美國過去選擇淡出半導體製造業，學生轉往華爾街、社群媒體或石油業公司。然而，半導體製造必須從非常初期的階段就開始發展。
-
-威爾森坦言，要消除這種文化鴻溝是最困難之處。他曾多次建議白宮設立「川普獎學金」加速培育人才，在數年內培育一批畢業生投入工作並建立美國生態系，同時須做好所有這些事，美國的表現才能從他認為目前的「B減」水準提升到「A」。
-
-美國晶片製造商早年的營運模式，如今成為他們最頭痛的問題之一。他們過去採用整合元件製造（IDM）模式，自行設計與製造晶片。台積電則採用專業晶圓代工模式，製造其他公司設計的晶片。
-
-隨著晶片尺寸日益縮小和益發先進，建廠與製造成本急遽攀升，台積電得以將龐大製造成本分攤給眾多客戶。
-
-然而，美國晶片業者英特爾（Intel）不僅要研發技術和摸索製造方式，還得負擔相關成本，台積電只需製造和負擔生產成本。
-
-美國商務部長盧特尼克（Howard Lutnick）曾提出遠大目標，在川普任內將台灣整個半導體供應鏈產能的40%轉移至美國，但根據估算，美國市占率在2030年底前僅會增加至22%，台灣仍將主導這個市場。（編譯： 洪啓原 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：晶片、英特爾、美國、台積電、川普
+標籤：習近平、深圳、美國有線電視新聞網、川普、中國、20國集團
 
 
 ---
@@ -703,6 +407,40 @@ CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Don
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：總統大選、鄭麗文、許宇甄、國民黨、立法院、民眾黨、黃國昌
+
+
+---
+### 高雄2替代役男涉搶劫司機　內政部：絕不寬貸
+
+*2026-12-14 22:11｜游凱翔*
+
+（中央社記者 游凱翔 台北14日電）高雄消防局2名替代役男涉搶白牌車司機，1人聲押獲准。內政部今天表示，役男涉及重大刑案已嚴重損及替代役整體形象，內政部尊重司法偵審，將全力配合檢警調查，對役男違法行為絕不寬貸。
+
+高雄市政府消防局張姓、葛姓替代役男等人，5日凌晨在高雄仁武區搭乘「白牌車」，期間涉嫌搶奪林姓白牌車駕駛新台幣10多萬元後逃逸。張男訊後聲押獲准，葛男以2萬元交保。
+
+內政部晚間發布新聞稿表示，該2名役男涉重大刑案，嚴重損及替代役整體形象，內政部尊重司法偵審，將全力配合檢警調查，對役男違法行為絕不寬貸。
+
+內政部說明，涉案的張姓、葛姓役男均為第274梯次替代役男，均於地方政府消防局服勤。其中，張姓役男經法院裁定羈押，內政部將依「替代役實施條例」第10條規定辦理因案停役，停役期間不計入役期；已交保的葛姓役男，內政部責成服勤單位依規定從嚴懲處，並加強列管輔導。
+
+內政部強調，替代役男在服役期間，無論服勤或休假，均應嚴守法令、自我約束。內政部將督促各需用機關及服勤單位，強化役男法紀教育及守法宣導，落實平時考核與生活管理，維護替代役紀律，避免類似事件再度發生。（編輯：張良知）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：白牌車、高雄市政府消防局、高雄市、替代役、內政部、仁武區
 
 
 ---
@@ -962,6 +700,90 @@ CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Don
 
 
 ---
+### 歐盟發布打擊外國資訊操弄藍圖　強調國際合作反制
+
+*2026-12-14 22:18｜更新：2026-12-14 22:27｜吳柏緯*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F2000x1334_wmkn_725428273358_0.jpg&q=75" alt="歐盟執委會總部的歐盟旗幟。（圖取自Unsplash圖庫）"></div><p align="center"><em>歐盟執委會總部的歐盟旗幟。（圖取自Unsplash圖庫）</em></p>
+
+（中央社記者 吳柏緯 布魯塞爾14日專電）歐盟今天發布「打擊外國資訊操弄干擾藍圖」，旨在支持歐盟機構和成員國加強自身能力，並採取韌性建構、干擾反制與國際合作等方針，應對這些威脅。
+
+「打擊外國資訊操弄干擾藍圖」以歐盟執委會與歐盟外交與安全政策高級代表的名義共同發布。
+
+這份藍圖開宗明義指出，外國資訊操弄與干擾（FIMI）對歐盟的社會、經濟與安全構成威脅。威脅者正將FIMI作為地緣政治的工具，目的是製造兩極化、侵蝕信任、削弱民主制度，並最終瓦解集體防衛意願。
+
+同時，外國資訊操弄與干擾本質上是跨國性的，威脅者大多在單一國家的管轄範圍之外運作，且通常利用跨越多個國家及存在於當地資訊環境中的基礎設施與代理人，同時鎖定多個國家的受眾。
+
+藍圖強調，歐盟層級及國際合作能使各國政府分享資訊與經驗教訓、對威脅態勢建立全面的認知並協調，在適當時採取聯合應對行動，以提高FIMI活動的成本並降低其成效。
+
+根據這份藍圖，反制FIMI與強化資訊完整性的國際合作分為3個層面，包含與其他歐盟成員國及歐盟機構的合作與協調、與理念相近的國際夥伴進行雙邊或多邊合作，以及與公民社會合作在內的外交拓展與全球倡議。
+
+在交換反制FIMI的資訊與方針方面，這份藍圖指出，歐盟成員國可透過「快速預警系統」、「歐洲民主韌性中心」進行交流互動，或在特定情況下使用「整合性政治危機因應」機制。針對涉及FIMI的跨境調查，可透過歐洲刑警組織與歐洲司法組織進行合作。
+
+在與理念相近的國際夥伴合作方面，藍圖指出，反制FIMI的合作與協調並不止步於歐盟邊界，因此與歐盟候選國和潛在候選國、歐盟安全與防衛夥伴、北大西洋公約組織（NATO）、經濟合作暨發展組織（OECD）、聯合國相關機構，以及七大工業國集團（G7）快速反應機制等夥伴接觸是相當重要的。
+
+這份藍圖也強調由歐盟執委會與歐盟成員國、歐盟駐外代表團協調與合作，執行「歐洲團隊民主倡議」，包含支持媒體自由與資訊完整性，動員歐盟執委會駐各成員國代表處、歐盟駐外代表團網絡及歐盟共同安全與防衛政策（CSDP）任務行動，展開外交拓展與全球倡議。（編輯：張芷瑄）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：歐盟、北大西洋公約組織、歐盟執委會
+
+
+---
+### 隔海策劃暴力搶劫案　日本犯罪集團首腦遭判死刑
+
+*2026-12-14 22:13｜劉淑琴*
+
+（中央社東京14日綜合外電報導）日本法院今天判處一名犯罪集團首腦死刑。這名首腦從遠端策劃一連串暴力搶劫案，造成1人死亡。法院痛批他的罪行「極為卑劣」。
+
+日本放送協會（NHK）指出，這是日本首度針對造成1人死亡、而非多人死亡的強盜殺人案判處死刑。
+
+法新社報導，42歲的犯罪集團首腦渡邊優樹（Yuki Watanabe）面臨的指控包括強盜、詐欺、竊盜及侵入住宅。
+
+東京地方法院表示，渡邊被控從海外「安全的據點」籌劃犯案，並透過社群媒體招募「棋子」，再從遠端指揮他們執行犯罪。
+
+日本近年來出現透過網路招募貧困人士，甚至未成年人從事犯罪活動的「暗黑打工」（yami baito）現象。
+
+2023年東京一戶民宅發生一起90歲婦人慘遭殺害的強盜殺人案，犯罪集團依當時身在菲律賓的渡邊指示，將90歲老婦捆綁並毆打致死，隨後搶走貴重物品。
+
+法院表示，渡邊等人利用Telegram等加密通訊軟體，策劃指揮一連串犯罪行為，估計不法所得達1億300萬日圓（約63萬6000美元），共有13名受害者，其中1人死亡。
+
+審判長石田壽一（Toshikazu Ishida）表示，被告的犯行「極為卑劣且情節重大，非傳統搶劫案所能比擬」，顯示他「極度漠視人命」。（編譯： 劉淑琴 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：東京地方法院、日本放送協會、Telegram
+
+
+---
 ### 俄媒：俄外長赴美G20峰會為避「不友善國家」　飛了21小時多
 
 *2026-12-14 22:04｜張正芊*
@@ -1186,21 +1008,21 @@ CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Don
 
 
 ---
-### 華郵：美參議員擬要求商務部長　撤銷輝達對中出口許可
+### 甘肅地震局：會寧地震規模5.8　破壞力大有3原因
 
-*2026-12-14 19:48｜更新：2026-12-14 20:00｜陳正健*
+*2026-12-14 22:42｜更新：2026-12-14 22:44｜馮昭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F899x600_wmkn_567013411395_0.jpg&q=75" alt="華盛頓郵報報導，美國跨黨派參議員團體計劃要求商務部長盧特尼克，立即嚴格整頓輝達的高效能AI晶片出口。（示意圖／路透社）"></div><p align="center"><em>華盛頓郵報報導，美國跨黨派參議員團體計劃要求商務部長盧特尼克，立即嚴格整頓輝達的高效能AI晶片出口。（示意圖／路透社）</em></p>
+（中央社台北14日電）中國甘肅會寧今天清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力如此大，甘肅地震局分析，與地震淺層、震源機制為逆衝型、發生時民眾多在熟睡共3個特徵有關。
 
-（中央社華盛頓14日綜合外電報導）華盛頓郵報報導，美國跨黨派參議員團體計劃要求商務部長盧特尼克，立即嚴格整頓輝達的高效能AI晶片出口，包括撤銷輝達向中國及東南亞國家銷售相關硬體的許可。
+綜合央視新聞報導，中國地震台網測定，甘肅省白銀市會寧縣（北緯35.79度，東經105.38度）於清晨5時13分發生規模5.8地震，震源深度10公里。
 
-根據華盛頓郵報（The Washington Post）檢視過的一封信函草稿，由麻州民主黨籍聯邦參議員華倫（Elizabeth Warren）領銜的參議員預計將於今天致函盧特尼克（Howard Lutnick），要求他在17日赴聯邦參議院銀行委員會作證前採取一系列措施。
+甘肅省新聞發布會上表示，經甘肅省地震局初步分析認為，會寧地震有3個特點：
 
-這些參議員在信中寫道：「商務部持續拖延處理已記錄在案的國家安全風險，引發嚴重疑慮。」
+一是屬淺層地震，同等地震規模（Magnitude，中國稱震級）下，破壞更明顯。二是震源機制（Focal Mechanism）為逆衝型，地殼縮短釋放能量，破壞力更大。三是地震發生時間在清晨5時餘，多數居民處熟睡中，難以及時避險，加重人員傷亡。
 
-上述信函使盧特尼克承受的壓力更加沉重。隨著輝達（Nvidia）晶片走私至中國的情事曝光，盧特尼克正受到外界檢視。
+中國地震台網中心召集專家分析，此次地震位於青藏高原東北緣，距離最近的斷層是「會寧－義崗斷裂」，距離約28公里。震源機制解結果顯示，此次地震為一次逆衝型破裂，與區域構造特徵基本一致。
 
-外界也質疑，美國商務部是否未能運用其廣泛職權管制人工智慧（AI）晶片出口，以確保輝達產品未不當流入中國軍方及AI開發業者手中。（編譯： 陳正健 ）1151214
+中國地震台網中心表示，會寧地震震央附近100公里內，1900年以來共發生規模5以上地震11次，多為孤立型或主震－餘震型地震。（編輯： 馮昭 /陳慧萍）1151214
 
 ---
 
@@ -1208,7 +1030,7 @@ CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Don
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1218,7 +1040,7 @@ CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Don
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：參議員、盧特尼克、人工智慧、華倫、美國商務部、輝達、華盛頓郵報、東南亞、中國
+標籤：中國地震台網中心、甘肅地震
 
 
 ---
@@ -1543,6 +1365,68 @@ CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Don
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：敏辛、人工智慧、美國、習近平、川普、中國
+
+
+---
+### CNN：美國難以複製台灣晶片製造文化
+
+*2026-12-14 22:09｜更新：2026-12-14 22:24｜洪啓原*
+
+（中央社華盛頓13日綜合外電報導）美國總統川普屢稱台灣「竊取」美國晶片產業，不過， 美國有線電視新聞網（CNN）報導，台灣晶片製造從晶圓廠設廠的行政流程、人才培育到工作文化，美國難以複製。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F2000x1125_wmky_246129337327_0.jpg&q=75" alt="台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）"></div><p align="center"><em>台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）</em></p>
+
+CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Donald Trump）執著於奪回晶片產業，但事實是美國正設法追趕台灣。他舉新竹科學工業園區為例表示，台灣晶片供應鏈高度集中於這片約6.5平方公里的區域，從設計、製造到封裝三階段，各環節業者彼此僅相距幾分鐘車程，合作快速又方便。他指出，這個產業聚落的核心就是台積電。
+
+曾在台積電任職近20年的前研發處長楊光磊表示：「一旦主生產線設備出現問題，台積電設備工程師只需致電供應商，他們10分鐘內就會趕到。」
+
+黎普利說，台灣還有另外17座像竹科一樣的科學園區，有助吸引科技業最頂尖的巨頭。這個生態系不只供應晶片，還供應全球絕大多數的硬體、AI伺服器及資料中心。
+
+台灣於1979年立法加快高科技製造業發展，科學園區提供一站式服務，包括土地租賃、水電供應與申請許可證，甚至對業者所需設備提供租稅減免，這使台積電可在全台興建近24座晶圓廠。
+
+然而，台積電赴亞利桑那州建新廠遭遇重大挑戰，正好凸顯為何美國無法直接複製台灣模式。
+
+在台積電宣布亞利桑那州擴廠時擔任美國商務部高階官員的威爾森（Patrick Wilson）表示：「我必須向亞利桑那州郡政府、州政府以及聯邦環境保護署（EPA）分別申請環評和許可證，每一項都是依序進行，並非同步執行。」
+
+展開設廠作業包含必須勘查沙漠陸龜、重新移植受保護的本地植物，以及應對當地屋主的反對聲浪。威爾森指出，在台灣只需幾個月就能完成非常徹底的環境評估，在亞利桑那州得耗時多達2年半。
+
+儘管如此，台積電已允諾投入2650億美元，計劃在亞利桑那州興建合計10座晶圓廠。威爾森強調，亞利桑那州打算直接複製竹科的成功模式，但5年內恐怕仍難以匹敵竹科，因為新竹不會停下腳步，會持續提升對投資人的吸引力。
+
+要填滿所有這些晶圓廠需要人才，尤其是工程師。新竹有2所世界級大學與這些晶圓廠相距不遠，正源源不絕培育相關人才。2024年，台灣每100萬人口約有6000人從事半導體製造業，相較下美國僅約600人。
+
+黎普利詢問：「台灣晶片製造文化幾乎就像軍隊一樣，對吧？」威爾森回答說：「這是一種使命，力拚世界第一是全國上下的抱負。」
+
+楊光磊表示：「我看見很多工程師犧牲自己的生活。」黎普利追問說這是否指工時極長，楊光磊說：「工時極長，有時甚至對健康造成傷害。」
+
+美國過去選擇淡出半導體製造業，學生轉往華爾街、社群媒體或石油業公司。然而，半導體製造必須從非常初期的階段就開始發展。
+
+威爾森坦言，要消除這種文化鴻溝是最困難之處。他曾多次建議白宮設立「川普獎學金」加速培育人才，在數年內培育一批畢業生投入工作並建立美國生態系，同時須做好所有這些事，美國的表現才能從他認為目前的「B減」水準提升到「A」。
+
+美國晶片製造商早年的營運模式，如今成為他們最頭痛的問題之一。他們過去採用整合元件製造（IDM）模式，自行設計與製造晶片。台積電則採用專業晶圓代工模式，製造其他公司設計的晶片。
+
+隨著晶片尺寸日益縮小和益發先進，建廠與製造成本急遽攀升，台積電得以將龐大製造成本分攤給眾多客戶。
+
+然而，美國晶片業者英特爾（Intel）不僅要研發技術和摸索製造方式，還得負擔相關成本，台積電只需製造和負擔生產成本。
+
+美國商務部長盧特尼克（Howard Lutnick）曾提出遠大目標，在川普任內將台灣整個半導體供應鏈產能的40%轉移至美國，但根據估算，美國市占率在2030年底前僅會增加至22%，台灣仍將主導這個市場。（編譯： 洪啓原 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：晶片、英特爾、美國、台積電、川普
 
 
 ---
@@ -1918,6 +1802,44 @@ AI技術帶來的威脅，也讓資安產業同樣受惠，帕羅奧圖網路公
 
 
 ---
+### 市場關注G20峰會　美股早盤走高那指勁揚1.2%
+
+*2026-12-14 23:13｜陳正健*
+
+市場關注G20峰會 美股早盤走高那指勁揚1.2%
+
+（中央社紐約14日綜合外電報導）市場等待美國經濟數據出爐，同時關注在佛州舉行的20國集團（G20）峰會，美股主要指數今天早盤走高。
+
+法新社報導，美股開盤約15分鐘，道瓊工業指數小漲0.1%，報49028.61點。
+
+標準普爾500指數上漲0.7%，報7116.23點。
+
+那斯達克綜合指數勁揚1.2%，報23870.80點。（編譯：）1151214
+
+9大投行看旺美股 標普500指數2027年底有望大漲20%
+
+那指100成分股調整 Anthropic等5公司21日入列
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：那斯達克綜合指數、道瓊工業指數、美股、佛州、早盤
+
+
+---
 ### 東協財經／臻鼎泰國子公司土建工程發包　交易金額22億元
 
 *2026-12-14 21:25*
@@ -2011,3 +1933,87 @@ AI技術帶來的威脅，也讓資安產業同樣受惠，帕羅奧圖網路公
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：主動中信台灣收益、外資及陸資、台新新光金、台積電、台股
+
+
+---
+### 亞洲股市多收漲　科技股帶動反彈
+
+*2026-12-14 17:18｜陳正健*
+
+（中央社香港14日綜合外電報導）亞洲科技股今天反彈，帶動區域股市多收漲，投資人在經歷上週市場震盪後逢低買進，但市場對人工智慧（AI）熱潮疑慮仍揮之不去，使漲勢受到抑制。
+
+法新社報導，投資人受到美股上週五強勁表現激勵，加上油價大幅下挫帶來支撐，市場對中東危機再次升溫的疑慮隨之減弱。
+
+今年下半年，與AI投資熱潮相關的企業股價經歷大起大落，市場憂心估值過高，並且擔心投入AI產業的龐大資金何時才能獲得回報。
+
+通膨飆升迫使各國央行升息，進一步加深市場疑慮，美國聯邦準備理事會（Fed）上週更釋出訊號，明年可能進一步升息。
+
+科技股上週五領跌亞洲股市，但本週初卻反過來帶動區域股市走高。東京與首爾股市今天均上漲，日韓兩國是亞洲一些大型AI相關企業的所在地。
+
+台北、香港、上海、新加坡、曼谷、威靈頓及馬尼拉股市也上揚。雪梨與孟買股市則下跌。（編譯： 陳正健 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國聯邦準備理事會、人工智慧、首爾、東京
+
+
+---
+### 台股收漲逾200點　投顧：呈弱勢反彈、市場追價意願低
+
+*2026-12-14 15:13｜江明晏*
+
+（中央社記者 江明晏 台北14日電）美股反彈激勵，台股今天開高，但AI前景不明，早盤漲近千點後收斂，終場上漲213.78點，收在37028.17點，櫃買指數翻黑，終場跌逾1%；台積電、鴻海收紅，資安族群走勢搶眼。投顧分析，台股今天呈弱勢反彈，市場追價意願仍低。
+
+美股上週五勁揚，費半指數漲逾4%，激勵亞股走勢，日、韓股均漲超過1%；台股今天以37321點開高，早盤攻上37811點附近，漲近千點，不過隨後漲勢收斂，回測37000點關卡。
+
+加權指數終場收在37028.17點，上漲213.78點，漲幅0.58%，成交值新台幣6153.7億元，電子指數漲1%，金融指數跌0.01%；代表中小型股的櫃買OTC指數跌1.28%。
+
+權值股漲跌互見，台積電撐盤，終場上漲40元，收2050元，漲幅1.99%，鴻海漲1.46%；聯發科下跌1%、台達電下跌1.57%，國巨下跌逾2%。
+
+觀察AI指標股走勢，南亞收盤重挫逾9%，南亞科、南電跌逾5%。PCB股漲跌互見，欣興、台光電收紅；臻鼎-KY跌逾7.5%，華通以跌停183.5元作收。
+
+AI快速發展使全球資安風險升級，各國政府也持續強化包含身分管理、後量子密碼（PQC）等布局，資安股今天走勢搶眼，中華資安、資通、訊連、叡揚、東捷資訊、普鴻，分別以457.5元、83.6元、62.9元、126.5元、58.1元、186元同步收漲停。
+
+受惠油價走低，航空股高飛，華航漲7.51%、虎航漲8.5%，長榮航漲逾5%，星宇航空漲逾3%。
+
+高價股漲跌互見，股王信驊漲2.8%，健策漲逾6%，世芯-KY漲逾7%，力旺收漲停3400元，智邦漲近8%，致茂跌破千元，台股收盤退守31檔千金股。
+
+兆豐國際投顧副總經理黃國偉接受中央社記者訪問表示，台股今天呈現弱勢反彈，儘管盤中一度上漲近千點，但隨漲勢逐步收斂，顯示市場追價意願仍低；由於上週大跌留下長黑K棒，投資人對後市仍偏保守，反彈過程中賣壓持續出籠，市場觀望氣氛濃厚。
+
+黃國偉指出，本週三台指期將結算，不過外資接著進入耶誕假期，預期賣壓有機會減輕，盤勢可望轉由內資主導年終作帳行情。近期AI相關利空已逐步反映，但GPU出貨成長放緩的趨勢已逐漸確立，加上AI基礎建設業者Nscale接連傳出融資及投資計畫受阻，進一步加深市場疑慮。
+
+他分析，AI產業基本面並未出現根本性改變，但明年業績究竟會下修多少，目前仍存在高度不確定性，市場尚未確認利空是否出盡，因此買盤態度相對保守；不過，考量近期融資已大幅減少，籌碼經過一定程度沉澱，台股再度大幅下跌的機率不高。
+
+展望年底行情，黃國偉預估，台股將以區間震盪為主，並在過程中醞釀反彈，指數高點有機會上看4萬2000點。不過，關鍵仍在明年1月初外資歸隊後，能否重新回到買方、帶動指數站穩高檔，若外資歸隊後仍持續賣超，代表市場信心尚未恢復，明年台股行情恐須審慎看待。（編輯：林家嫻）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：費半指數、黃國偉、台積電、台股

@@ -126,6 +126,32 @@
 
 
 ---
+### 76 petugas BSM IPD Padawan terima penghargaan
+
+*2026-12-14 02:39｜TVS*
+
+KUCHING, 14 Dis: Seramai 76 pegawai dan anggota Bantuan Sumber Manusia (BSM) menerima penghargaan atas sumbangan dan khidmat bakti sepanjang pelaksanaan penugasan Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13 di bawah pentadbiran Ibu Pejabat Polis Daerah (IPD) Padawan. Penghargaan itu disampaikan menerusi Majlis Apresiasi Petugas BSM Peringkat IPD Padawan yang berlangsung di Dewan SLAK, IPD Padawan, semalam.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-14T102513.018.png&q=75"></div>
+
+Penghargaan itu disampaikan menerusi Majlis Apresiasi Petugas BSM Peringkat IPD Padawan yang berlangsung di Dewan SLAK, IPD Padawan, semalam.
+
+Majlis berkenaan dihadiri Ketua Polis Daerah Padawan, Supt Barry William.
+
+Daripada jumlah itu, enam merupakan pegawai kanan polis manakala 70 lagi anggota polis terdiri daripada petugas Ibu Pejabat Polis Kontinjen (IPK) Sarawak, Pancaragam PDRM Kontinjen Sarawak dan Pusat Latihan Polis (PULAPOL) Kuching.
+
+Majoriti anggota BSM dari PULAPOL Kuching merupakan pelatih konstabel yang telah menamatkan latihan asas kepolisan dan sedang menunggu penempatan ke formasi baharu.
+
+Pada majlis itu, Barry bersama Timbalan Ketua Polis Daerah Padawan, DSP Dr Daram Ruer menyempurnakan penyampaian sijil penghargaan kepada wakil setiap pasukan BSM.
+
+Barry berkata, pengiktirafan itu merupakan tanda penghargaan pihak pengurusan IPD Padawan terhadap komitmen, kerjasama, disiplin serta pengorbanan masa dan tenaga yang dicurahkan petugas sepanjang membantu pelaksanaan penugasan PRU DUN Sarawak Ke-13.
+
+“Sumbangan mereka turut memainkan peranan penting dalam memastikan kelancaran pelaksanaan tugas kepolisan sepanjang tempoh pilihan raya.
+
+“Majlis ini diharap dapat menjadi kenangan bermakna kepada semua petugas, selain mengeratkan hubungan silaturahim dan menyemai semangat kerja berpasukan dalam kalangan warga PDRM,” katanya.-TVS
+
+
+---
 ### PYFCL bantu lahir bakat baharu bola sepak Sarawak
 
 *2026-12-14 02:17｜TVS*
@@ -153,32 +179,6 @@ Senada dengan beliau, Penolong Jurulatih Warrior for Legacy (WFL) Bawah 16, Mohd
 Beliau turut menjelaskan bahawa penggunaan platform alternatif seperti media sosial dan YouTube dapat membantu jurulatih serta pemain menambah pengetahuan berkaitan teknik, strategi dan perkembangan semasa bola sepak.
 
 Menurutnya, kejohanan seumpama itu turut memberi nilai tambah kepada pembangunan sukan berkenaan apabila membolehkan jurulatih mengenal pasti pemain berpotensi, termasuk bakat yang sebelum ini kurang mendapat pendedahan di peringkat lebih luas.-TVS
-
-
----
-### 76 petugas BSM IPD Padawan terima penghargaan
-
-*2026-12-14 02:39｜TVS*
-
-KUCHING, 14 Dis: Seramai 76 pegawai dan anggota Bantuan Sumber Manusia (BSM) menerima penghargaan atas sumbangan dan khidmat bakti sepanjang pelaksanaan penugasan Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13 di bawah pentadbiran Ibu Pejabat Polis Daerah (IPD) Padawan. Penghargaan itu disampaikan menerusi Majlis Apresiasi Petugas BSM Peringkat IPD Padawan yang berlangsung di Dewan SLAK, IPD Padawan, semalam.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-14T102513.018.png&q=75"></div>
-
-Penghargaan itu disampaikan menerusi Majlis Apresiasi Petugas BSM Peringkat IPD Padawan yang berlangsung di Dewan SLAK, IPD Padawan, semalam.
-
-Majlis berkenaan dihadiri Ketua Polis Daerah Padawan, Supt Barry William.
-
-Daripada jumlah itu, enam merupakan pegawai kanan polis manakala 70 lagi anggota polis terdiri daripada petugas Ibu Pejabat Polis Kontinjen (IPK) Sarawak, Pancaragam PDRM Kontinjen Sarawak dan Pusat Latihan Polis (PULAPOL) Kuching.
-
-Majoriti anggota BSM dari PULAPOL Kuching merupakan pelatih konstabel yang telah menamatkan latihan asas kepolisan dan sedang menunggu penempatan ke formasi baharu.
-
-Pada majlis itu, Barry bersama Timbalan Ketua Polis Daerah Padawan, DSP Dr Daram Ruer menyempurnakan penyampaian sijil penghargaan kepada wakil setiap pasukan BSM.
-
-Barry berkata, pengiktirafan itu merupakan tanda penghargaan pihak pengurusan IPD Padawan terhadap komitmen, kerjasama, disiplin serta pengorbanan masa dan tenaga yang dicurahkan petugas sepanjang membantu pelaksanaan penugasan PRU DUN Sarawak Ke-13.
-
-“Sumbangan mereka turut memainkan peranan penting dalam memastikan kelancaran pelaksanaan tugas kepolisan sepanjang tempoh pilihan raya.
-
-“Majlis ini diharap dapat menjadi kenangan bermakna kepada semua petugas, selain mengeratkan hubungan silaturahim dan menyemai semangat kerja berpasukan dalam kalangan warga PDRM,” katanya.-TVS
 
 
 ---

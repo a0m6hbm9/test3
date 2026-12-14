@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-14T15:12:00+00:00</updated>
+  <updated>2026-12-14T16:51:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Trump opens G20 summit, urges peace deals in Iran, Ukraine]]></title>
+    <updated>2026-12-14T16:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin is expected to join the talks remotely. DW has the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin is expected to join the talks remotely. DW has the latest.]]></summary>
+    <category term="News"/>
+    <published>2026-12-14T16:51:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[EU sanctions bar Russia's flag and anthem at sports events]]></title>
+    <updated>2026-12-14T16:31:00+00:00</updated>
+    <content type="html"><![CDATA[<p>​​​​​​New EU sanctions don't rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. But a Russian team couldn't compete under its flag or other national symbols.
+</p>]]></content>
+    <link href="https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[​​​​​​New EU sanctions don't rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. But a Russian team couldn't compete under its flag or other national symbols.]]></summary>
+    <category term="Sports"/>
+    <published>2026-12-14T16:31:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Russia confirms three Christmas and New Year ceasefires in Ukraine]]></title>
+    <updated>2026-12-14T16:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.
+</p>]]></content>
+    <link href="https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.]]></summary>
+    <category term="News"/>
+    <published>2026-12-14T16:26:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[When dialogue takes courage: DW in Tanzania]]></title>
@@ -154,17 +187,6 @@
     <published>2026-12-14T02:54:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[G20: World leaders double down on diplomacy before summit begins]]></title>
-    <updated>2026-12-14T01:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>US President Donald Trump is hosting world leaders for the G20 summit in Miami. It's intended as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.
-</p>]]></content>
-    <link href="https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[US President Donald Trump is hosting world leaders for the G20 summit in Miami. It's intended as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T01:51:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Somali Airlines back in the sky after 35-year break]]></title>
     <updated>2026-12-13T23:29:00+00:00</updated>
@@ -209,28 +231,6 @@
     <published>2026-12-13T17:22:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Israeli PM Eisenkot to launch independent probe into October 7 attacks]]></title>
-    <updated>2026-12-13T15:57:00+00:00</updated>
-    <content type="html"><![CDATA[<p>New Israeli Prime Minister Gadi Eisenkot has promised to set up an independent state inquiry into the Hamas attack. His predecessor, Benjamin Netanyahu, long opposed such demands.
-</p>]]></content>
-    <link href="https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[New Israeli Prime Minister Gadi Eisenkot has promised to set up an independent state inquiry into the Hamas attack. His predecessor, Benjamin Netanyahu, long opposed such demands.]]></summary>
-    <category term="News"/>
-    <published>2026-12-13T15:57:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Can India's rare earth industry challenge China's dominance?]]></title>
-    <updated>2026-12-13T14:33:00+00:00</updated>
-    <content type="html"><![CDATA[<p>India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.
-</p>]]></content>
-    <link href="https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.]]></summary>
-    <category term="World"/>
-    <published>2026-12-13T14:33:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Germany news: Anti-AfD protests take place nationwide]]></title>
     <updated>2026-12-13T08:27:00+00:00</updated>
@@ -256,10 +256,10 @@
     <id>https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Eastern Europe can teach Germany to adapt in times of crisis]]></title>
     <updated>2026-12-13T07:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, the economist Stefan Kolev says.
+    <content type="html"><![CDATA[<p>Germany's once-powerful economy has lost some of its edge. It should look to Poland, Bulgaria and Romania for inspiration, says economist Stefan Kolev.
 </p>]]></content>
     <link href="https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, the economist Stefan Kolev says.]]></summary>
+    <summary><![CDATA[Germany's once-powerful economy has lost some of its edge. It should look to Poland, Bulgaria and Romania for inspiration, says economist Stefan Kolev.]]></summary>
     <category term="Germany"/>
     <published>2026-12-13T07:24:00+00:00</published>
   </entry>

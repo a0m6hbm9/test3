@@ -24,6 +24,8 @@
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa61f%2Flive%2Ff17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="穿著紅色上衣的喬安妮（Joanne Young），背景為深色。"></div><p align="center"><em>穿著紅色上衣的喬安妮（Joanne Young），背景為深色。</em></p>
+
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
 新加坡國立大學政治學副教授莊嘉穎也認為，接機與否雖然具有象徵意義，但不應將其等同於實際外交成果。
@@ -231,6 +233,8 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fad9a%2Flive%2Fe00bc640-f76d-11f1-a11e-7d1d67700488.png.webp&q=75" alt="顯示甘肅省及會寧縣在中國地圖上位置的地圖"></div><p align="center"><em>顯示甘肅省及會寧縣在中國地圖上位置的地圖</em></p>
 
 正在美國出席二十國集團（G20）領導人峰會的中國國家主席習近平作出指示，要求「全力開展搜救」，「最大限度減少人員傷亡」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa61f%2Flive%2Ff17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="穿著紅色上衣的喬安妮（Joanne Young），背景為深色。"></div><p align="center"><em>穿著紅色上衣的喬安妮（Joanne Young），背景為深色。</em></p>
 
 救災隊伍正運送活動板房、帳篷、取暖爐及衣物，協助倖存者抵禦嚴寒氣溫。
 
@@ -768,6 +772,8 @@
 
 被視為代表全球法輪功組織發言的團體「法輪大法信息中心」（FDIC）於週五就事件 發出新聞稿 ，表示據現場多名目擊者說法，聯邦探員「突襲」校園及數處私人住所蒐集文件，稱而這類目的可以透過傳票輕易達成。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa61f%2Flive%2Ff17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="穿著紅色上衣的喬安妮（Joanne Young），背景為深色。"></div><p align="center"><em>穿著紅色上衣的喬安妮（Joanne Young），背景為深色。</em></p>
+
 新聞稿稱，搜查行動令很多在校園內的學生「感到害怕」。
 
 團體又暗示搜查行動的時機，與目前神韻在曼哈頓聯邦法院應對的兩宗民事訴訟有關，兩宗起訴由六名前演員及學生提起。
@@ -996,7 +1002,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 那年夏天，她是約1,200萬名爭取理想工作的應屆畢業生之一。截至8月，16至24歲青年失業率達到18.9%，創下自2023年調整統計方法、將全日制大學生排除在外以來的新高。網上隨處可見畢業生求職無果的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06a1%2Flive%2Fd4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp&q=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa61f%2Flive%2Ff17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="穿著紅色上衣的喬安妮（Joanne Young），背景為深色。"></div><p align="center"><em>穿著紅色上衣的喬安妮（Joanne Young），背景為深色。</em></p>
 
 小張也感受到這種挫折：「很多同齡人都會有同感就是生不逢時，好像自己的努力再也難以撼動，已經既定成事實的，比如說貧富差距、階級差距這些。」
 
@@ -2298,6 +2304,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
+
 圖像加註文字， Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。
 
 美國科技公司Meta近日於香港、台灣推出名為「Muse」的人工智能代理（AI agent），迅速登上兩地的蘋果App Store免費應用程式排行榜首位。
@@ -2319,8 +2327,6 @@ Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目
 Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27國在12月7日開放使用。
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06a1%2Flive%2Fd4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp&q=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 

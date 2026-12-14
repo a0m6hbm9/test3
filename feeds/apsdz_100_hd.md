@@ -1,14 +1,28 @@
-### 共和国总统纪念1960年12月11日示威游行66周年致辞
+### 共和国总统就中国西北部发生强烈地震，向中国国家主席习近平致以慰问
 
-*2026-12-10*
+*2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F00a44ef34002aab8b21f1a885e72999c.webp&q=75"></div>
 
-共和国总统纪念1960年12月11日示威游行66周年致辞
+共和国总统就中国西北部发生强烈地震，向中国国家主席习近平致以慰问
 
-2026年十二月10日 周四 15:49
+2026年十二月14日 周一 17:04
 
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本周四发表了纪念1960年12月11日示威游行66周年的致辞，以下为阿尔及利亚新闻社（APS）译文：
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生向中华人民共和国主席习近平先生致信，就中国西北部发生的强烈地震表达诚挚的哀悼、深切的慰问和声援。此次地震造成多人遇难和受伤。
+
+
+---
+### 共和国总统会见中国全国人民代表大会常务委员会委员长
+
+*2026-12-14*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff476eac35e8a003eaa7f2ef16c5cff53.webp&q=75"></div>
+
+共和国总统会见中国全国人民代表大会常务委员会委员长
+
+2026年十二月14日 周一 16:42
+
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生于本周一会见了中国全国人民代表大会常务委员会委员长赵乐际先生及其随行代表团。
 
 
 ---
@@ -23,18 +37,6 @@
 2026年十二月10日 周四 16:20
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本周四强调，1960年12月11日示威游行是对殖民者荒谬论调的有力回击，当时殖民者已预感到“法属阿尔及利亚”美梦的不可避免的终结。
-
-
----
-### 共和国总统会见美国“西方石油公司”首席执行官
-
-*2026-12-09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0de69fceeeb3d1c488f7efa38eb3b716.webp&q=75"></div>
-
-共和国总统会见美国“西方石油公司”首席执行官
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生今日（周三）会见了美国“西方石油公司”（Oxy Petroleum）首席执行官理查德·杰克逊（Richard Jackson）及其随行代表团。
 
 
 ---
@@ -69,6 +71,8 @@
 ### 作为共和国总统特使，阿塔夫部长前往尼亚美，对尼日尔进行正式访问
 
 *2026-12-14*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2faceab4e555c8cd097f73ee3283f784.webp&q=75"></div>
 
 作为共和国总统特使，阿塔夫部长前往尼亚美，对尼日尔进行正式访问
 
@@ -144,6 +148,32 @@
 
 
 ---
+### 共和国总统纪念1960年12月11日示威游行66周年致辞
+
+*2026-12-10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&q=75"></div>
+
+共和国总统纪念1960年12月11日示威游行66周年致辞
+
+2026年十二月10日 周四 15:49
+
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本周四发表了纪念1960年12月11日示威游行66周年的致辞，以下为阿尔及利亚新闻社（APS）译文：
+
+
+---
+### 共和国总统会见美国“西方石油公司”首席执行官
+
+*2026-12-09*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0de69fceeeb3d1c488f7efa38eb3b716.webp&q=75"></div>
+
+共和国总统会见美国“西方石油公司”首席执行官
+
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生今日（周三）会见了美国“西方石油公司”（Oxy Petroleum）首席执行官理查德·杰克逊（Richard Jackson）及其随行代表团。
+
+
+---
 ### 共和国总统会见意大利埃尼集团首席执行官
 
 *2026-12-09*
@@ -209,25 +239,3 @@
 共和国总统委托文化艺术部长，向所有为泽利吉以阿尔及利亚名义成功列入联合国教科文组织名录作出贡献的人员转达感谢
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在其于星期日主持召开的部长会议上，祝贺文化艺术部长马利卡·本杜达（Malika Bendouda）女士，祝贺阿尔及利亚以国家名义成功将泽利吉（Zellidje）建筑装饰艺术，即釉面陶瓷装饰艺术，列入联合国教育、科学及文化组织（UNESCO）人类非物质文化遗产代表作名录。
-
-
----
-### 共和国总统下令提出一种新的地方财政模式
-
-*2026-12-07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F88bdc260cf359c14f6dfeecf851025f7.webp&q=75"></div>
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在其于星期日主持召开的部长会议上，下令提出一种新的地方财政模式，其中包括地方政府的税收收入及各类地方税费。
-
-
----
-### 共和国总统向当选人员表示祝贺，并呼吁他们在履行职责时，始终将国家和公民置于核心位置
-
-*2026-12-07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F60332dce3bb340e6d084500d7924af1d.webp&q=75"></div>
-
-共和国总统向当选人员表示祝贺，并呼吁他们在履行职责时，始终将国家和公民置于核心位置
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在其于星期日主持召开的部长会议上，向在去年11月28日地方选举中胜出的新当选人员表示祝贺，并呼吁他们在履行职责和开展工作时，始终将国家和公民置于核心位置。

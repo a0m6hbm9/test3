@@ -24,17 +24,9 @@ The mother tells BBC Newsnight she never suspected her husband's sexual abuse, a
 ---
 ### Israel's new cabinet approves inquiry into 7 October 2023 attack
 
-*2026-12-14 14:14*
+*2026-12-14 16:03*
 
 It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
-
-
----
-### Investment firm AJ Bell latest to be hit by suspected cyber-attack
-
-*2026-12-14 13:31*
-
-The firm says it has "identified a security incident" and is contacting affected customers.
 
 
 ---
@@ -46,11 +38,27 @@ The 67-year-old Belfast-born broadcaster died last week, months after having suf
 
 
 ---
-### Tommy Robinson denies failing to give phone Pin code to police
+### Russia confirms Christmas and New Year ceasefires in Ukraine
 
-*2026-12-14 12:53*
+*2026-12-14 16:23*
 
-The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June.
+If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
+
+
+---
+### Investment firm AJ Bell latest to be hit by suspected cyber-attack
+
+*2026-12-14 15:57*
+
+The firm says it has "identified a security incident" and is contacting affected customers.
+
+
+---
+### Two men guilty of killing teenage girl in row over boy
+
+*2026-12-14 16:46*
+
+Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
 
 
 ---
@@ -62,19 +70,11 @@ The move is likely to trigger fresh debate about Britain's energy strategy and t
 
 
 ---
-### Scores killed as earthquake strikes mountainous Chinese region
+### UK must build more data centres to support AI, says ex-PM Blair
 
-*2026-12-14 09:19*
+*2026-12-14 15:57*
 
-Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.
-
-
----
-### MPs urge home secretary to 'urgently review' Prince Harry's family security
-
-*2026-12-14 01:44*
-
-The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
+Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.
 
 
 ---
@@ -94,11 +94,11 @@ Some Europeans dream of not relying on the US to reach the stars - but that come
 
 
 ---
-### US dictionary picks 'agency' as word of year, inspired by AI anxiety
+### Trade wars, real wars and the economics of the G20
 
-*2026-12-14 14:20*
+*2026-12-14 15:44*
 
-As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say.
+From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.
 
 
 ---
@@ -118,35 +118,27 @@ Find out who was honoured at the BBC Sports Personality of the Year 2026 awards 
 
 
 ---
-### Anthropic boss says 'we don't know how' AI models work
+### Scores killed as earthquake strikes mountainous Chinese region
 
-*2026-12-14 04:45*
+*2026-12-14 09:19*
 
-"It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.
-
-
----
-### Defensive shambles and missed chances - Man Utd survival in serious doubt
-
-*2026-12-13 23:23*
-
-Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.
+Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.
 
 
 ---
-### Man City lawyer Pannick 'confident' as appeal begins
+### MPs urge home secretary to 'urgently review' Prince Harry's family security
 
-*2026-12-14 12:46*
+*2026-12-14 01:44*
 
-Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.
+The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
 
 
 ---
-### Man guilty of raping woman on Brighton beach
+### Tommy Robinson denies failing to give phone Pin code to police
 
-*2026-12-14 14:56*
+*2026-12-14 12:53*
 
-Bilal Alkadour is found guilty of raping a 21-year-old woman on Brighton seafront on 3 May.
+The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June.
 
 
 ---
@@ -158,11 +150,19 @@ Temperatures could reach 17C this week with exceptionally mild air from the sub-
 
 
 ---
-### Meta resolves outage after Instagram, Facebook and WhatsApp go down
+### No court action over Ann Widdecombe death comments
 
-*2026-12-14 12:53*
+*2026-12-14 15:27*
 
-A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.
+The University of Aberdeen employee was charged over social media comments about the death of the former MP.
+
+
+---
+### Ukrainian man jailed for Islamophobic attacks on east London mosques
+
+*2026-12-14 16:49*
+
+Illia Bilyk told police a Russian speaker recruited him on Telegram and paid him for spraying graffiti.
 
 
 ---
@@ -182,19 +182,19 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Deadly Drinks: Who Killed Greta & Arno?
+
+*2026-12-05 06:00*
+
+How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
+
+
+---
 ### A Richard Curtis rom-com played out in the animal kingdom
 
 *2026-11-27 06:00*
 
 Richard Curtis brings the romcom to the natural world.
-
-
----
-### Vasseur resigns as team boss - what next for Ferrari?
-
-*2026-12-14 10:08*
-
-Frederic Vasseur resigns as Ferrari team principal with immediate effect.
 
 
 ---
@@ -206,6 +206,22 @@ Manchester United can't stop conceding goals and it risks costing them their pla
 
 
 ---
+### Vasseur resigns as Ferrari team boss after difficult season
+
+*2026-12-14 10:08*
+
+Frederic Vasseur resigns as Ferrari team principal with immediate effect.
+
+
+---
+### Man City lawyer Pannick 'confident' as appeal begins
+
+*2026-12-14 12:46*
+
+Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.
+
+
+---
 ### Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79
 
 *2026-12-14 13:07*
@@ -214,11 +230,11 @@ Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has di
 
 
 ---
-### Itauma to fight Makhmudov in February in London
+### Six-game ban is sad and weird - Springboks' Erasmus
 
-*2026-12-14 10:01*
+*2026-12-14 16:25*
 
-British heavyweight Moses Itauma will look to bounce back from defeat last time out when he faces Arslanbek Makhmudov in February in London.
+South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is "sad".
 
 
 ---

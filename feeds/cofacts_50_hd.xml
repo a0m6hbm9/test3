@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-14T15:18:47.440000+00:00</updated>
+  <updated>2026-12-14T15:31:00.049000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,25 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2t8bybi5rs3qw</id>
+    <title><![CDATA[盡量用香皂洗澡]]></title>
+    <updated>2026-12-14T15:31:00.049000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>盡量用香皂洗澡
+</p>
+<p>沐浴乳，洗髮精很多都添加了那些防腐劑，甲醛 ...違禁藥品
+</p>
+<p>我們台灣的容許值非常高
+</p>
+<p>感覺很危險。😱
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2t8bybi5rs3qw"/>
+    <summary><![CDATA[盡量用香皂洗澡]]></summary>
+    <published>2026-12-14T15:31:00.049000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1wnqb5lm57hau</id>
     <title><![CDATA[【國泰投信】ETF投資人您好，謹通知國泰投信已寄送本次ETF紙本配息帳單。另為響應無紙化、帳單不漏接，歡迎您申辦「ETF數位配息通知單」服務，立即點選 http…]]></title>
@@ -1328,18 +1347,5 @@
     <link href="https://cofacts.tw/article/1e5xnco2xain9"/>
     <summary><![CDATA[https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr]]></summary>
     <published>2026-12-14T02:54:05.599000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/ys9l6i1ikm2f</id>
-    <title><![CDATA[https://www.threads.com/@310mnzuo]]></title>
-    <updated>2026-12-14T02:40:58.609000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.threads.com/@310mnzuo
-</p>]]></content>
-    <link href="https://cofacts.tw/article/ys9l6i1ikm2f"/>
-    <summary><![CDATA[https://www.threads.com/@310mnzuo]]></summary>
-    <published>2026-12-14T02:40:58.609000+00:00</published>
   </entry>
 </feed>

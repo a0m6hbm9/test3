@@ -4,11 +4,7 @@
 
 元朗錦綉花園失水問題出現多年，水務署早前發布獨立專家小組調查報告，指屋苑水管老化及滲漏，每日流失約 1.5 個標準泳池水量，每月涉近 120 萬公帑，建議分階段更換水管。錦綉花園小業主權益聯會今（14 日）召開記招回應，質疑水務署數據不準確，又強調業主願意出資更換水管，惟根據地契應由水務署負責工程。
 
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0712-1024x683.jpeg"></div>
-
 聯會由約 1,000 戶組成，佔屋苑住戶約兩成。主席黃楚銘表示，居民一直希望及早解決失水問題，過去亦有出資維修，包括 2001 至 2005 年，曾主動以數千萬元，更換近 70 公里鍍鋅鐵食水管。黃指，居民一直以為已更換所有水管，惟至近日報告公布後，始知當中有 200 米接駁位未有更換，認為管理公司有責任解釋。
-
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0497-1024x683.jpeg"></div>
 
 他又指，屋苑 2024 至 2025 年，在水務署要求下，曾斥資 1200 萬元，更換 B 段 4 至 7 街所有食水及廁水管作試點工程，惟本應半年的工程拖至一年半，嚴重影響居民生活，路面凹凸不平，漏水情況亦無改善，令居民失去信心。
 
@@ -16,11 +12,7 @@
 
 報告指，屋苑 2025 年每日平均供水量 7,800 立方米，扣除每日平均用水量 3,900 立方米後，每日平均失水量約為 3,900 立方米，相當於 1.5 個標準游泳池；又指漏水遍佈整個錦綉花園及最少 202 個疑似漏水點，失水主因為水管老化及滲漏，並排除外圍設施非法取水的可能性。
 
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0651-1024x683.jpeg"></div>
-
 聯會顧問潘焯鴻質疑相關數據不準確，他指每日 7,800 立方米的供水量，是根據距離錦綉花園 550 米外的新田公路迴旋處水務設施作評估得出，但該段錦綉花園大道涵蓋其他不屬屋苑範圍的食肆及住宅；又指水務署今年二月曾承諾在錦綉花園門口裝設總水錶，以實時記錄供水數據，但至今仍未動工。
-
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0724-1024x683.jpeg"></div>
 
 潘又質疑，報告以住戶水錶讀數評估用水量，但屋苑水錶用上 40 多年已老化，署方亦沒有派人抄錄所有水錶、僅以水費紀錄估計，水錶與實際用水量未必吻合；又批評水務署於 2025 年 9 月已為屋苑招標購買 1.2 萬個智慧型水錶，以確保用水量準確，惟至今仍未安裝。
 
@@ -31,8 +23,6 @@
 <div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0788-1024x683.jpeg"></div>
 
 潘強調，地契列明由水務署興建水管、業主出資，以保證水管符合政府標準，認為署方應根據地契行事；又指由政府招標，會比早前五億元的報價便宜、能「一勞永逸」，居民亦甘心付款。他又質疑，當局曾承諾報告將於今年四月公布，最終卻拖延了十個月，與署方稱漏水情況嚴重有矛盾。
-
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0876-1024x683.jpeg"></div>
 
 聯會要求，水務署應立即在屋苑入口安裝供水總水錶，及更換屋苑所有水標，以獲得準確用水數據；並建議分四區進行招標，目標 9 至 12 個月內完成同步維修 202 個漏水點；如失水率未達全港平均水平，則再研究及選擇滲漏嚴重區域維修。
 
@@ -142,7 +132,7 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="http://web.archive.org/web/20261213162046im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237-1-500x237.png?v=1793237070"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261213162046im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237-1.png%3Fv%3D1793237070&q=75"></div>
 
 標籤：MLA、演唱會、西九文化區
 
@@ -154,18 +144,6 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 
 每十年一屆的衙前圍七約太平清醮，昨天及今日（12、13日）一連兩日舉行，每十年一屆，今年已是第 31 屆。昨先有盆齋宴、恭請天后娘娘到位，再有揚旙、淨壇、啟壇迎佛及進行法事；今日再有醒獅、放生文雀，黃昏及晚上，有大士出遊，祭大幽，及進行化大士法事。衙前圍村的天后宮，在 1726年建成，衙前圍的民居已人去樓空，多被清拆，現已是地盤，天后宮也在地盤附近位置，儀式在天后宮及附近的德公立學校進行。昔日的衙前圍七約太平清醮，由七約村落，包括衙前圍村、沙埔村、大磡村、隔坑村、打鼓嶺村、石鼓壟村及衙前塱村合辦，其後隨城市發展，對上一次的衙前圍七約太平清醮，由衙前圍村吳氏族人負責籌辦。
 
-<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_4516-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_4552-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_4635-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_4796-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_5668-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_5992-1024x683.jpeg"></div>
-
 <div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_6597-1024x683.jpeg"></div>
 
 <div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_6733-1024x683.jpeg"></div>
@@ -173,8 +151,6 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 <div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_6936-1024x698.jpeg"></div>
 
 <div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_4982-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_5219-1024x683.jpeg"></div>
 
 ---
 
@@ -186,31 +162,139 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 
 
 ---
+### 資料外洩｜豐澤網購客戶資料失守　直擊騙徒如何「精準行騙」
+
+*2026-12-13 09:57｜更新：2026-12-13 13:38｜集誌社記者*
+
+最近一個月，香港頻頻爆出資料外洩事件，近 40 機構的個人資料外洩。騙徒取得客戶資料後，會如何「精準行騙」？記者近日在豐澤網購取貨後，接到懷疑騙徒來電，聲稱自己訂購的iPad 「有輻射」，需要回收到廣州檢測，騙徒將電話轉駁至另一「機構」，以 120 元「質量保險金」賠償，「利誘」記者提供戶口號碼。 當記者要求索取更多文件證明，對方說出：「你係 2026 年 12 月 9 日 10 點 06 分 05 秒提交個名單」，又說自己好忙：「我哋冇可能因為你 120 蚊，你打亂我哋內部計劃，你明唔明呀？」豐澤向客戶發放電郵則確認，不法份子冒充豐澤職員，對此予以強烈譴責。
+
+記者於本月九日於豐澤網上訂購 iPad 後實體取貨，翌日收到到貨通知後，一小時內，已收到懷疑騙徒來電。
+
+該名騙徒自稱是豐澤員工，能準確說出訂單編號、訂購貨品、日期、買家姓名等資料。他聲稱因為貨品批次有問題，產品「有幅射」，要回收到廣州重新檢測；並向記者指，豐澤有購買「運輸保險」，可向另一個保險公司 WhatsApp電話作網上索償。騙徒企圖索取記者的戶口號碼。
+
+其後記者電話聯絡到一名聲稱是「中國人民保險（香港）公司」的職員，對方以普通話稱，接獲豐澤「內部通知」，因出現「運送質量」問題，需要跟進理賠。對方在電話中向記者提出：「你的送貨地點是新城市廣場六樓對不對？」「你的物品延遲發貨，你買了一個 ipad mini 對不對？」「有時後時海關檢查，都無法控制，我們這邊是做理賠」。當記者向他索要更多資料時，騙徒表示，「查詢不到你買了甚麼東西，但能查詢到你下單編號」，又指香港同事可以跟進。
+
+緊接自稱為「豐澤」職員再致電，該人以廣東話聲稱，因為物流問題，所有貨品均要回收，又稱公司「忙緊通知緊」、「管理層開緊會」，稱等六小時後會在各大商場、網站刊登通告。
+
+記者要求對方提供更多文件證明，對方說：「先生呀，我哋呢邊真係好忙」，「你咁都唔信我，我呢面建議你放棄辦理啦，好唔好呀？我哋呢面好多功夫要做」。「我哋冇可能因為你 120 蚊，你打亂我哋內部計劃，你明唔明呀？有時有啲嘢，大家互相配合」。
+
+「我呢面同你對，確認為買咗呢個商品，確認係質量問題，你係 2026 年 12 月 9 日 10 點 06 分 05 秒提交個名單，你去實體店擺貨，係咪呀，先生？你選擇懷疑唔相信嘅，我真係建議放棄領錢 120 蚊，唔使傾啦，我𠵱家幫你取消，你以後有問題，去告我哋啦，你唔使打畀我啦，你咁多問題，我直接幫你取消咗佢啦，你以後有何問題，你去告我哋「豐澤」得㗎啦，我冇時間同你去諗呀」
+
+豐澤向客戶發放電郵則確認，不法份子冒充豐澤職員、送貨員，或自稱物流公司及支付機構，以電話或 WhatsApp 聯絡客戶。公司已即時展開調查及加強保安措施，但未有表明是否有資料外洩。豐澤對不法份子行為予以強烈譴責。
+
+中國人民保險（香港）公司刊登公告，指不法分子通過仿冒網站、虛假鏈接，或欺詐信息誘導提供個人資料或進行資金交易，呼籲切勿市民經非官方網站辦理業務、進行交易。
+
+上月初，個人資料私隱專員公署指截至 10 月 30 日，公署在多間機構通報資料外洩後，共接獲 51 宗投訴和 48 宗查詢，涉及的損失金額由約港幣一萬元至超過 150 萬元不等。有關騙案手法是利用外洩個人資料製作逼真的釣魚訊息或電郵，或冒充相關機構職員或客服，向受外洩事故影響客戶進行「精準詐騙」，包括購物或航班資料，訛稱可安排退貨退款，誘使消費者提供銀行戶口號碼、信用卡號碼及密碼或轉帳。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213192419im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203-YIK_0808.jpeg&q=75"></div>
+
+私隱專員鍾麗玲月初於電台節目《千禧年代》表示，黑客透過人工智能盜取個人資料，令今次範圍範圍牽涉更廣，相信情況會持續一段時間，且在日本、南韓、新加坡等地都有同類情況。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213192419im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F03%2F4K7A5133-1-e1741152034208-1024x538.jpeg&q=75"></div>
+
+翻查資料，自 10 月 26 日起至 12 月 12 日，香港已有最少有 40 個機構出現個人資料外洩事故，涉及政府部門、大學、醫院、保險公司、珠寶、百貨公司等。本周香港再新增至少五間機構資料外洩，累計至少 34 間機構，新增機構包括教育大學、「位元堂」、「菲臘牙科醫院」、「實惠」、「AXA（安盛保險）」。
+
+相關報道： 這一個月，香港有什麼私隱被外洩？ 最少 28 機構「失守」 累計逾 400 萬人次受影響
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213192419im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+標籤：個人資料外洩
+
+
+---
+### 同路舍｜首個無家者運動日　他們如何從野宿走到鍛鍊自強？
+
+*2026-12-13 07:51｜更新：2026-12-13 14:38｜集誌社記者*
+
+在馬鞍山啟新書院，上周六（4日）的運動日，競技項目別樹一格，除了近年流行的匹克球，竟有地壺、射籃球機，甚至䟴腳比賽。這是主辦單位「同路舍」根據無家者身體狀況和能力而精選的項目，是首個無家者運動日，讓約 60 名無家者與約 60 義工，透過運動交流，建立夥伴關係與對社會的歸屬感，亦期展現人權涵蓋參與運動、照顧身心及平等參與社區生活的權利。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-ESO_9511-1024x592.jpeg"></div>
+
+「同路舍」舉行首個無家者運動日，讓約 60 名無家者與約 60 義工，透過運動交流，建立夥伴關係。
+
+「同路最強・熱血運動祭」由啟新書院協辦和借出場地，並由書院學生協助策劃、籌備、擔任啦啦隊及安排物流，與無家者並肩比賽。同路舍早前曾舉行預賽，藉以了解無家者的能力，以調整比賽項目。
+
+阿華在街頭流落約一星期後，獲善導會轉介入住同路舍宿舍，並在社區廚房任職助理。
+
+61 歲的阿華，在預賽時初試推地壺，在運動祭再玩，自覺有進步：「都唔係好難玩嗰隻，呢次發力順啲，賽道都平滑啲」。他數月前離開懲教設施，無瓦遮頭，在街頭流落約一星期後，獲善導會轉介入住同路舍宿舍，並在社區廚房任職助理。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5756-1024x683.jpeg"></div>
+
+射籃球機，地壺、甚至䟴腳比賽，都是「同路最強・熱血運動祭」的運動項目。
+
+阿華這日無需上班，主動報名參加運動祭，目的只有一個：「希望喺度識多啲同事，大家溝通吓，各方面都好啲嘅。」他指同路舍的氣氛如家庭融洽，同事互相包容，社工不吝協助，因此想趁運動祭積極擴闊圈子。玩了一個上午，他已跟其他同事約好去運動中心健身。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5637-1024x770.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5704-1024x660.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5593-1024x764.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5658-1024x756.jpeg"></div>
+
+協助阿華的個案工作員 Jacky 表示，阿華的身體狀況較佳，但普遍無家者生活環境衛生欠佳、長期營養不良，加上邁入中老年，身體出現大小毛病，若是行動不便或患長期病，更難改善求職機會和生活環境。「你冇穩定嘅居所，心緒未安寧，你好難關注自己嘅身體健康。」因此，他指出當無家者健康好轉，方有能力改善財政、就業等情況。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5767-1024x683.jpeg"></div>
+
+協助阿華的個案工作員 Jacky 表示，當無家者健康好轉，方有能力改善財政、就業等情況。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5792-1024x766.jpeg"></div>
+
+Vicky 曾在一間賓館後樓梯露宿長達兩個月。
+
+Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約兩年前，失業已久的她，終於找到工作，外出買工衣時，在住所的樓梯滑倒，從廿多級樓梯跌落，跌斷慣用的左手。手術後，她手部傷勢無法用力，到處求職不果，狼狽中更遺失身份證和回鄉卡。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5664-1024x766.jpeg"></div>
+
+她用盡積蓄，申請入住政府短期宿舍沒有回音，惟有在一間賓館後樓梯露宿長達兩個月。她後來經楊震社會服務處介紹往同路舍領取飯盒，職員得知其狀況，即時安排她入住宿舍。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5841-1024x797.jpeg"></div>
+
+負責跟進其個案的個案工作員 KK 記得，Vicky 在中心足球比賽觀賽時，非常落力為同路舍的隊員打氣。「真係好落力、好落力為我哋打氣，咁有活力嘅佢令我印象深刻。」她表示，無家者即使能自立，不少人亦會因不同挫折需要重返宿舍暫住，Vicky 亦曾經如此，「我見過最好嘅佢係點，我就希望可以見返嗰個佢。」
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5815-1024x750.jpeg"></div>
+
+現時 Vicky 已覓得新工作，雖然工資比受傷前少三成，但她表示已經很滿足，亦無需再住宿舍。她依然會不時回同路舍跟街坊食飯聊天，「有感情嘛」。這次運動祭，她奮力挑戰射籃機，爭取最高分數，KK 看在眼裡也為她高興：「佢經歷咗好多嘢，睇住佢由無心機，到願意花精神嚟玩，好多嘢都漸漸上軌道。」
+
+作為倡議型慈善組織，同路舍項目總監吳兆康認為，現時政府的無家者服務成效指標，只量度無家者有沒有住所，而同路舍所量度的，是他們有沒有重新生活。他引述聯合國教科文組織《體育教育、體育活動和體育運動國際憲章》指出，參與體育活動是每個人的基本權利，並應為長者及殘疾人士提供共融、合適及安全的參與機會。
+
+吳兆康強調，每個人都應有參與運動、建立夥伴關係和被社區需要的機會，期望政策與服務在安置之外，為無家者的身心健康和社區連結留出空間。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5549-1024x641.jpeg"></div>
+
+擔任義工的啟新書院參與運動祭後，亦有新想法。12 年級學生領袖 Audrey Wong 認為，「無家」不只是缺少一個住所，也可能是缺乏歸屬感，因此希望活動能加深人與人的連繫，「因為每個人的完整，都離不開塑造我們的社群」。另一位 12 年級學生領袖 Luciana Guo 表示，體驗到運動有凝聚社群的獨特力量，能跨越世代距離，超越不同背景。
+
+相關報道： 無家者｜「微就業」是什麼？ 同路舍倡結合住宿等服務助脫困 終覓工作過來人哽咽：畀啲時間我哋改過 圖輯｜凍！寒冬送暖 派衫煮羊腩煲 義工入夜落區關愛無家者
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213192419im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+標籤：同路舍、無家者
+
+
+---
 ### 打擊圍標｜特遣隊列席荃威花園業主大會　出席人數不足「流會」
 
 *2026-12-12 17:36｜更新：2026-12-13 06:12｜集誌社記者*
 
 荃灣荃威花園大維修工程顧問「樑建築顧問有限公司」早前被「打擊樓宇維修工程圍標聯合特遣隊」搜查，據了解特遺隊會列席荃威花園今（12 日）舉行特別業主大會。不過，業主出席人數未乎要求，最終流會。
 
-<div align="center"><img src="http://web.archive.org/web/20261213192418im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0221-1024x683.jpeg"></div>
-
 兩名身穿競委會風褸的人士到場，列席荃威花園的業主大會。
-
-<div align="center"><img src="http://web.archive.org/web/20261213192418im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0320-1024x683.jpeg"></div>
 
 據了解，反圍標聯合特遣隊總共派七人到場，包括最少三名警方代表、兩名競委會代表、兩名廉政公署代表。截至下午 2 時 50 分，記者目測超過 100 人參與會議。大會公布截至下午 3 時 01 分，有 5.71% 業權的業戶出席會議。不過，最終因未達法定人數而流會。
 
-<div align="center"><img src="http://web.archive.org/web/20261213192418im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0179-1024x683.jpeg"></div>
-
 法團秘書趙恩來在會議開始前解釋會議目的，是跟進周年業主大會通過的電動車充電基礎設施工程，指接獲中標承建商「YSL Consultants Ltd」通知，公司內部出現問題，包括有人「穿櫃桶底」，要求延遲簽約。
-
-<div align="center"><img src="http://web.archive.org/web/20261213192418im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0138-1024x683.jpeg"></div>
 
 趙恩來續指，該公司未能提供履約保險金，而該公司提供的工程保險，保險公司指未有繳付保費。且承建商列明的分判商一再更改，法團認為屬違反標書條款。趙指承建商有出信反駁，但缺乏文件證實。他表示，如今日大會通過繼續合約，但若承建商仍有違反標書條款的情況，法團仍不會簽署合約。
 
 <div align="center"><img src="http://web.archive.org/web/20261213192418im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0085-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261213192418im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0238-1024x683.jpeg"></div>
 
 趙補充 8 月曾諮詢環保署，得到建議不要簽約；另曾諮詢市建局招標妥，獲悉若與現有承建商解約，而其他承建商的價錢與招標時一致，仍可揀選該次入標的其他承建商。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-14T15:08:00+00:00</updated>
+  <updated>2026-12-14T16:49:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -43,22 +43,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Israel's new cabinet approves inquiry into 7 October 2023 attack]]></title>
-    <updated>2026-12-14T14:14:09+00:00</updated>
+    <updated>2026-12-14T16:03:02+00:00</updated>
     <content type="html"><![CDATA[<p>It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.]]></summary>
-    <published>2026-12-14T14:14:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
-    <updated>2026-12-14T13:31:30+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
-    <published>2026-12-14T13:31:30+00:00</published>
+    <published>2026-12-14T16:03:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -71,14 +61,34 @@
     <published>2026-12-14T15:08:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Tommy Robinson denies failing to give phone Pin code to police]]></title>
-    <updated>2026-12-14T12:53:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June.
+    <id>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Russia confirms Christmas and New Year ceasefires in Ukraine]]></title>
+    <updated>2026-12-14T16:23:19+00:00</updated>
+    <content type="html"><![CDATA[<p>If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June.]]></summary>
-    <published>2026-12-14T12:53:39+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.]]></summary>
+    <published>2026-12-14T16:23:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
+    <updated>2026-12-14T15:57:33+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
+    <published>2026-12-14T15:57:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Two men guilty of killing teenage girl in row over boy]]></title>
+    <updated>2026-12-14T16:46:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.]]></summary>
+    <published>2026-12-14T16:46:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -91,24 +101,14 @@
     <published>2026-12-14T12:31:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Scores killed as earthquake strikes mountainous Chinese region]]></title>
-    <updated>2026-12-14T09:19:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.
+    <id>https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[UK must build more data centres to support AI, says ex-PM Blair]]></title>
+    <updated>2026-12-14T15:57:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.]]></summary>
-    <published>2026-12-14T09:19:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[MPs urge home secretary to 'urgently review' Prince Harry's family security]]></title>
-    <updated>2026-12-14T01:44:41+00:00</updated>
-    <content type="html"><![CDATA[<p>The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".]]></summary>
-    <published>2026-12-14T01:44:41+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.]]></summary>
+    <published>2026-12-14T15:57:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -131,14 +131,14 @@
     <published>2026-12-14T01:09:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[US dictionary picks 'agency' as word of year, inspired by AI anxiety]]></title>
-    <updated>2026-12-14T14:20:27+00:00</updated>
-    <content type="html"><![CDATA[<p>As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say.
+    <id>https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Trade wars, real wars and the economics of the G20]]></title>
+    <updated>2026-12-14T15:44:55+00:00</updated>
+    <content type="html"><![CDATA[<p>From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say.]]></summary>
-    <published>2026-12-14T14:20:27+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.]]></summary>
+    <published>2026-12-14T15:44:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -161,44 +161,34 @@
     <published>2026-12-13T19:44:51+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Anthropic boss says 'we don't know how' AI models work]]></title>
-    <updated>2026-12-14T04:45:19+00:00</updated>
-    <content type="html"><![CDATA[<p>"It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.
+    <id>https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Scores killed as earthquake strikes mountainous Chinese region]]></title>
+    <updated>2026-12-14T09:19:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA["It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.]]></summary>
-    <published>2026-12-14T04:45:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.]]></summary>
+    <published>2026-12-14T09:19:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Defensive shambles and missed chances - Man Utd survival in serious doubt]]></title>
-    <updated>2026-12-13T23:23:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.
+    <id>https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[MPs urge home secretary to 'urgently review' Prince Harry's family security]]></title>
+    <updated>2026-12-14T01:44:41+00:00</updated>
+    <content type="html"><![CDATA[<p>The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.]]></summary>
-    <published>2026-12-13T23:23:53+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".]]></summary>
+    <published>2026-12-14T01:44:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Man City lawyer Pannick 'confident' as appeal begins]]></title>
-    <updated>2026-12-14T12:46:18+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.
+    <id>https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Tommy Robinson denies failing to give phone Pin code to police]]></title>
+    <updated>2026-12-14T12:53:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.]]></summary>
-    <published>2026-12-14T12:46:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqzjrz1mn8r0o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Man guilty of raping woman on Brighton beach]]></title>
-    <updated>2026-12-14T14:56:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Bilal Alkadour is found guilty of raping a 21-year-old woman on Brighton seafront on 3 May.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqzjrz1mn8r0o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Bilal Alkadour is found guilty of raping a 21-year-old woman on Brighton seafront on 3 May.]]></summary>
-    <published>2026-12-14T14:56:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June.]]></summary>
+    <published>2026-12-14T12:53:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -211,14 +201,24 @@
     <published>2026-12-14T01:31:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Meta resolves outage after Instagram, Facebook and WhatsApp go down]]></title>
-    <updated>2026-12-14T12:53:07+00:00</updated>
-    <content type="html"><![CDATA[<p>A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.
+    <id>https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[No court action over Ann Widdecombe death comments]]></title>
+    <updated>2026-12-14T15:27:14+00:00</updated>
+    <content type="html"><![CDATA[<p>The University of Aberdeen employee was charged over social media comments about the death of the former MP.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.]]></summary>
-    <published>2026-12-14T12:53:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The University of Aberdeen employee was charged over social media comments about the death of the former MP.]]></summary>
+    <published>2026-12-14T15:27:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Ukrainian man jailed for Islamophobic attacks on east London mosques]]></title>
+    <updated>2026-12-14T16:49:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Illia Bilyk told police a Russian speaker recruited him on Telegram and paid him for spraying graffiti.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Illia Bilyk told police a Russian speaker recruited him on Telegram and paid him for spraying graffiti.]]></summary>
+    <published>2026-12-14T16:49:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -241,6 +241,16 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=DJQwCeiYSg&amp;at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0032v2h&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&amp;at_bbc_team=BBC&amp;at_creation=News</id>
+    <title><![CDATA[Deadly Drinks: Who Killed Greta & Arno?]]></title>
+    <updated>2026-12-05T06:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=DJQwCeiYSg&amp;at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0032v2h&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&amp;at_bbc_team=BBC&amp;at_creation=News"/>
+    <summary><![CDATA[How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.]]></summary>
+    <published>2026-12-05T06:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&amp;at_campaign=Love_Naturally&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0033h1s&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Love_Naturally&amp;at_bbc_team=BBC</id>
     <title><![CDATA[A Richard Curtis rom-com played out in the animal kingdom]]></title>
     <updated>2026-11-27T06:00:00+00:00</updated>
@@ -249,16 +259,6 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&amp;at_campaign=Love_Naturally&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0033h1s&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Love_Naturally&amp;at_bbc_team=BBC"/>
     <summary><![CDATA[Richard Curtis brings the romcom to the natural world.]]></summary>
     <published>2026-11-27T06:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Vasseur resigns as team boss - what next for Ferrari?]]></title>
-    <updated>2026-12-14T10:08:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Frederic Vasseur resigns as Ferrari team principal with immediate effect.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Frederic Vasseur resigns as Ferrari team principal with immediate effect.]]></summary>
-    <published>2026-12-14T10:08:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -271,6 +271,26 @@
     <published>2026-12-14T13:07:01+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Vasseur resigns as Ferrari team boss after difficult season]]></title>
+    <updated>2026-12-14T10:08:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Frederic Vasseur resigns as Ferrari team principal with immediate effect.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Frederic Vasseur resigns as Ferrari team principal with immediate effect.]]></summary>
+    <published>2026-12-14T10:08:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Man City lawyer Pannick 'confident' as appeal begins]]></title>
+    <updated>2026-12-14T12:46:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.]]></summary>
+    <published>2026-12-14T12:46:18+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79]]></title>
     <updated>2026-12-14T13:07:47+00:00</updated>
@@ -281,14 +301,14 @@
     <published>2026-12-14T13:07:47+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Itauma to fight Makhmudov in February in London]]></title>
-    <updated>2026-12-14T10:01:17+00:00</updated>
-    <content type="html"><![CDATA[<p>British heavyweight Moses Itauma will look to bounce back from defeat last time out when he faces Arslanbek Makhmudov in February in London.
+    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Six-game ban is sad and weird - Springboks' Erasmus]]></title>
+    <updated>2026-12-14T16:25:43+00:00</updated>
+    <content type="html"><![CDATA[<p>South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is "sad".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[British heavyweight Moses Itauma will look to bounce back from defeat last time out when he faces Arslanbek Makhmudov in February in London.]]></summary>
-    <published>2026-12-14T10:01:17+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is "sad".]]></summary>
+    <published>2026-12-14T16:25:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&amp;at_campaign=rss</id>

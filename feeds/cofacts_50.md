@@ -1,3 +1,17 @@
+### 盡量用香皂洗澡
+
+*2026-12-14 15:31｜Cofacts 真的假的（社群查核資料）*
+
+盡量用香皂洗澡
+
+沐浴乳，洗髮精很多都添加了那些防腐劑，甲醛 ...違禁藥品
+
+我們台灣的容許值非常高
+
+感覺很危險。😱
+
+
+---
 ### 【國泰投信】ETF投資人您好，謹通知國泰投信已寄送本次ETF紙本配息帳單。另為響應無紙化、帳單不漏接，歡迎您申辦「ETF數位配息通知單」服務，立即點選 http…
 
 *2026-12-14 15:18｜Cofacts 真的假的（社群查核資料）*
@@ -1069,11 +1083,3 @@ https://www.nippon.com/hk/behind/l00130/
 *2026-12-14 02:54｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr
-
-
----
-### https://www.threads.com/@310mnzuo
-
-*2026-12-14 02:40｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/@310mnzuo

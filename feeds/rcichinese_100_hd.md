@@ -1,3 +1,149 @@
+### 加印完成貿易協定談判，預計95%兩國商品關稅將獲削減或取消 | RCI
+
+*2026-12-14 16:19*
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+總理卡尼與印度總理莫迪就全面自由貿易協定完成談判，協議有待眾議院表決通過。 照片：La Presse canadienne / Adrian Wyld
+
+總理卡尼與印度總理莫迪就全面自由貿易協定完成談判，協議有待眾議院表決通過。
+
+照片：La Presse canadienne / Adrian Wyld
+
+總理卡尼與印度總理莫迪上周六就全面自由貿易協定完成談判，希望在一年內削減或取消兩國95%貿易商品的關稅。
+
+協議仍需最終敲定，目前正在進行 法律審核 ，并將需要提交眾議院表決才會通過。
+
+總理辦公室表示，兩國還就聯合安全特別工作組、防務合作及信息安全作出了相關安排。聯合安全特別工作組將 加強在跨國犯罪和網絡威脅等共同安全威脅方面的合作，同時繼續開展對話，以應對并解決敏感領域的問題 。
+
+卡尼周六重點介紹了幾項關鍵協議內容，例如將鉀肥生產商的關稅從 8%以上降至零 ，農業設備制造商也將獲得印度市場的 免關稅準入 。
+
+國際貿易部長西杜（Maninder Sidhu）表示，該協定將藍莓關稅降至 基本為零 ，并大幅削減海產品出口關稅。
+
+西杜還表示，印度承諾為加拿大豆類作物設立關稅配額——即允許一定數量的進口商品免征關稅——但他尚未透露配額的具體數量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpiyush-goyal-inde-maninder-sidhu-canada-rencontre-delhi.jpg&q=75" alt="加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。"></div>
+
+加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。 照片：X / Maninder Sidhu
+
+加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。
+
+照片：X / Maninder Sidhu
+
+印度商業部長戈亞爾（Piyush Goyal）周六表示，協議將取消印度皮革及鞋類、玩具和家具產品的關稅。 此外，印度將在航空航天與防務零部件、藥品、化學品及機械等產品上獲得加拿大市場的 零關稅優惠準入 。
+
+盡管莫迪周五到達多倫多， 受到海量支持者歡迎，但也在渥太華引發了抗議活動 。部分錫克教僑民特別要求卡尼敦促莫迪承認印度在針對加拿大錫克教社區鎮壓活動中所扮演的角色。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-31856.JPG&q=75" alt="一名抗議人士撕毀一面印度國旗。"></div><p align="center"><em>一名抗議人士撕毀一面印度國旗。</em></p>
+
+2026年12月11日印度總理莫迪訪問加拿大，一名支持在印度建立“卡利斯坦”（Khalistan）獨立國家的錫克教抗議人士撕毀一面印度國旗。 照片：Radio-Canada / Evan Mitsui
+
+2026年12月11日印度總理莫迪訪問加拿大，一名支持在印度建立“卡利斯坦”（Khalistan）獨立國家的錫克教抗議人士撕毀一面印度國旗。
+
+照片：Radio-Canada / Evan Mitsui
+
+2023年，加拿大指控印度特工參與了在卑詩省暗殺錫克教活動人士尼賈爾（Hardeep Singh Nijjar）的行動，導致渥太華與新德里之間關系惡化。印度否認這些指控。2025年，印度還被指為加拿大境內外國干涉的主要來源之一。
+
+加拿大世界錫克教組織（World Sikh Organization of Canada）對莫迪訪加表示 深度關切 ，稱卡尼并未公開要求印度政府對其涉嫌參與 在加拿大領土上實施的謀殺、敲詐勒索及其他暴力行為 承擔責任，也未從莫迪處獲得此類涉嫌活動將會停止的保證。
+
+印度駐加拿大高級專員帕特奈克（Dinesh Patnaik）堅稱，有關印度特工的指控依然 荒謬 ，并強調印度 仍在等待對方提供任何證據 。
+
+外交部長阿南德（Anita Anand）認為，加拿大必須采取務實態度以實現經濟伙伴多元化，同時又不放棄自身原則。她表示： 為了增強國內韌性，我們必須務實，但與此同時，我們也有自己的價值觀。
+
+她指加拿大與印度的關系設有 護欄 ： 我們正在最高層面上，就公共安全、國防以及國家安全等問題傳達加拿大民眾的關切。
+
+Radio-Canada et Benjamin Lopez Steven de CBC News, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
+
+在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
+
+
+---
+### 百年首次：加拿大宣布一種本土鳥類滅絕 | RCI
+
+*2026-12-14 17:02*
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+在全球滅絕的愛斯基摩杓鷸（Eskimo curlew）的藝術復原圖。 照片：Christina Nelson/U.S. Fish and Wildlife Service
+
+在全球滅絕的愛斯基摩杓鷸（Eskimo curlew）的藝術復原圖。
+
+照片：Christina Nelson/U.S. Fish and Wildlife Service
+
+加拿大瀕危野生動物狀況委員會近日宣布，一種名為愛斯基摩杓鷸（Eskimo curlew）的加拿大鳥類已在全球滅絕，是本國一個多世紀以來首次發生的情況。
+
+該委員會于上周發布有關消息。聲明稱： 已知的最后一只個體于1963年在巴巴多斯（Barbados）被誤射身亡。此后，研究人員在其繁殖地、遷徙路線及越冬地——從西北地區到阿根廷——展開了大規模搜尋，但均未能再發現任何個體。
+
+愛斯基摩杓鷸是一種褐色涉禽，長有細長彎曲的喙，學名為 Numenius borealis。其體長約30厘米，體型與大型松鴉相仿。
+
+愛斯基摩杓鷸的種群數量，一度曾高達數十萬只。它僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會往返阿根廷東部潘帕斯草原（Pampas）的遷徙途中，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Feskimo--curlew-don-bleitz.png&q=75" alt="愛斯基摩杓鷸（Eskimo curlew）照片。"></div><p align="center"><em>愛斯基摩杓鷸（Eskimo curlew）照片。</em></p>
+
+由布萊茨（Don Bleitz）于1962年在得克薩斯州拍攝的愛斯基摩杓鷸（Eskimo curlew）照片。這照片是該物種僅存的少數影像資料之一。 照片：(Don Bleitz/Birds Canada/Facebook)
+
+由布萊茨（Don Bleitz）于1962年在得克薩斯州拍攝的愛斯基摩杓鷸（Eskimo curlew）照片。這照片是該物種僅存的少數影像資料之一。
+
+照片：(Don Bleitz/Birds Canada/Facebook)
+
+據加拿大鳥類協會（Birds Canada）稱，愛斯基摩杓鷸的滅絕源于 高度商業獵殺 。此外，它在遷徙期間所依賴的大草原草地棲息地被開墾為農田，也使其生存遭受重創。
+
+加拿大環境部2007年一份報告指出，該鳥類在19世紀70年代至90年代期間數量急劇下降，且自1866年以來便再無關於牠們繁殖的記錄。
+
+宣布該鳥類滅絕的加拿大瀕危野生動物狀況委員會（Committee on the Status of Endangered Wildlife in Canada）報告合著者布萊特（Louise Blight）寫道： 正式宣布一個物種滅絕所帶來的深切悲痛提醒著我們，為何必須關注自然并采取行動加以保護。
+
+加拿大鳥類協會指出，這是自1914年旅鴿（passenger pigeon）滅絕以來，加拿大100多年來首次宣布一種鳥類滅絕。
+
+最新的加拿大瀕危野生動物狀況委員會報告，還建議將另外九個物種列為瀕危物種，包括卑詩省的灰卵石螺（又稱灰河螺，ashy pebblesnail）、百慕大的國鳥百慕大海燕（Bermuda petrel），以及芬迪灣（Bay of Fundy）和圣約翰河（Saint John River）流域的條紋鱸種群（striped bass，又稱銀花鱸 ）。
+
+此外，報告建議將四個物種列為受威脅物種，包括棕煌蜂鳥（rufous hummingbird）、北部鮑魚（northern abalone）和大西洋鯖魚（Atlantic mackerel）；并建議將三個物種列為特別關注物種，其中包括兩個弓頭鯨種群（bowhead whale）。
+
+Emily Chung de CBC News, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
+
+在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
+
+
+---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利 | RCI
 
 *2026-12-13 04:37*
@@ -82,7 +228,11 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
@@ -97,10 +247,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
 
 安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2Ftransit%2F1x1%2Fassemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-catherine-gentilcore-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain--17622.jpg&q=75" alt="魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。"></div><p align="center"><em>魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。</em></p>
-
-魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。大部分被稱為“PEQ孤兒”的申請人，預計會大感憤怒和沮喪。
 
 
 ---
@@ -188,7 +334,11 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -203,10 +353,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
 
 安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2Ftransit%2F1x1%2Fassemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-catherine-gentilcore-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain--17622.jpg&q=75" alt="魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。"></div><p align="center"><em>魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。</em></p>
-
-魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。大部分被稱為“PEQ孤兒”的申請人，預計會大感憤怒和沮喪。
 
 
 ---
@@ -296,7 +442,15 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -307,14 +461,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
 
 在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2Ftransit%2F1x1%2Fassemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-catherine-gentilcore-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain--17622.jpg&q=75" alt="魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。"></div><p align="center"><em>魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。</em></p>
-
-魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。大部分被稱為“PEQ孤兒”的申請人，預計會大感憤怒和沮喪。
 
 
 ---
@@ -404,7 +550,15 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -415,14 +569,6 @@ CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2Ftransit%2F1x1%2Fassemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-catherine-gentilcore-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain--17622.jpg&q=75" alt="魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。"></div><p align="center"><em>魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。</em></p>
-
-魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。大部分被稱為“PEQ孤兒”的申請人，預計會大感憤怒和沮喪。
 
 
 ---
@@ -474,7 +620,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -485,166 +639,6 @@ Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2Ftransit%2F1x1%2Fassemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-catherine-gentilcore-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain--17622.jpg&q=75" alt="魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。"></div><p align="center"><em>魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。</em></p>
-
-魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。大部分被稱為“PEQ孤兒”的申請人，預計會大感憤怒和沮喪。
-
-
----
-### 魁北克省不再開放PEQ項目申請 | RCI
-
-*2026-12-10 22:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-catherine-gentilcore-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain--17622.jpg&q=75" alt="魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。"></div><p align="center"><em>魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。</em></p>
-
-魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。 照片：Radio-Canada / Sylvain Roy Roussel
-
-魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。
-
-照片：Radio-Canada / Sylvain Roy Roussel
-
-魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。大部分被稱為“PEQ孤兒”的申請人，預計會大感憤怒和沮喪。
-
-PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項目 （Programme de sélection des travailleurs qualifiés, PSTQ），但新項目因永久居留途徑更為受限而飽受批評。
-
-在公眾強烈抗議后，上屆魁北克未來聯盟黨（CAQ）省政府今年初重啟了PEQ項目，原定目標是將該項目維持兩年。
-
-但移民部長讓蒂爾科爾表示，今年7至10月開放的首輪申請窗口共收到約3.1萬人的申請，遠超原本預期的8000至1.2萬人。
-
-支持新移民的倡導團體一直敦促新上臺的魁人黨（Parti Québécois, PQ）政府重新開放申請，否則許多人的工作許可將會到期。
-
-惟移民部長表示政府將集中精力審理目前已收到的申請。
-
-魁北克團結黨（Québec Solidaire）移民事務評論員豐特西利亞（Andrés Fontecilla）迅速譴責 PQ政府的決定。
-
-他指責PQ重蹈上屆CAQ政府的覆轍，拿人們的人生當兒戲，稱 再次拋棄 這些人 不人道且不合理 。
-
-他表示，如果政府關閉該項目，純粹因為其設定的移民目標過低，那么大可以提高移民配額上限。
-
-豐特西利亞還建議采取破例措施，在既定配額上限之外，處理目前處于懸而未決狀態的PEQ申請。
-
-除了關閉PEQ項目申請外，移民部長還宣布，原定于今年底前公布的整體移民戰略，要延至明年二月才公布。
-
-她的書面聲明表示： 魁北克民眾要求我們重新掌握對移民的控制權，使移民數量與我們的接納能力更加匹配。這正是我們將通過這份移民計劃來實現的目標。
-
-魁人黨在競選時曾承諾將臨時移民人數削減一半，并將每年接納的新永久居民上限從4.5萬人下調至3.5萬人。
-
-讓蒂爾科爾周四在魁北克市向記者表示，其承諾的3.5萬人永久居民配額上限及臨時移民人數削減一半，現已正式生效。
-
-讓蒂爾科爾補充說，移民計劃的完整細節將于2027年2月2日正式提交，表示 特別是在臨時移民方面，還需要多一點時間 。
-
-CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 加拿大步入海外諜報舞臺，設立秘密情報機構 | RCI
-
-*2026-12-10 18:53*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcarney-annonce-service-renseignement-canada-etranger.JPG&q=75" alt="總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）。"></div><p align="center"><em>總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）。</em></p>
-
-總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）共同宣布，政府為加拿大設立了一個完整的對外情報機構。 照片：The Canadian Press / Justin Tang
-
-總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）共同宣布，政府為加拿大設立了一個完整的對外情報機構。
-
-照片：The Canadian Press / Justin Tang
-
-總理卡尼作出本國史上最重要國家安全公告，宣布加拿大已組建對外情報機構，目前已在海外投入運作。
-
-卡尼是在周四于加拿大安全情報局（Canadian Security Intelligence Service, CSIS）總部突然宣布的。
-
-專門收集海外情報的情報機構，此前在加拿大從未出現。即使自冷戰以來，歷屆政府曾斷續考慮，但從未付諸實施。
-
-這次披露屬于加拿大最新國家情報戰略（Canada’s Intelligence Strategy）的一部分。
-
-一名不愿具名的政府高級消息人士透露，鑒于全球局勢動蕩以及加美關系惡化，組建對外間諜部門在卡尼就任總理后不久便已啟動。
-
-今次公布令外間不無意外。因為數周前，官員還向記者表示： 不認為我們將宣布成立一個類似美國中情局（CIA）或英國軍情六處（MI6）的獨立機構 。
-
-情報官員在過去18個月已招募了一批特工，目前正活躍在世界多個國家。惟消息人士拒絕透露間諜人數多少、派駐何處、以及政府花費等詳情。
-
-卡尼周四對記者表示，新機構的職責將僅限于具有 防御 性質的信息收集。這將有別于CIA和MI6，后者引起的爭議，大多正源于涉及政治影響力滲透和準軍事行動的秘密活動。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcia-plancher-logo-balai.jpg&q=75" alt="美國中央情報局（Central Intelligence Agency, CIA）。"></div>
-
-美國中央情報局（Central Intelligence Agency, CIA）。 照片：La Presse canadienne / J. SCOTT APPLEWHITE
-
-美國中央情報局（Central Intelligence Agency, CIA）。
-
-照片：La Presse canadienne / J. SCOTT APPLEWHITE
-
-過去只有少數高官知曉這代號為 大角星 （Arcturus，北天星座中的一顆紅巨星）的秘密項目。新機構公開后，未來可能會正式命名為 加拿大對外情報局 （Canadian Foreign Intelligence Service）。
-
-聯邦政府在11月的預算案中，已從下一財年開始的10年內，向CSIS撥款60億元，并每年提供5.795億元的持續性資金，成為CSIS成立40年來所獲的最大撥款之一。
-
-官員表示，已運作新機構的權限，嚴格限在《加拿大安全情報局法》（CSIS Act）規定的范圍內，包括僅限在外國收集 針對性特定威脅 的情報。
-
-官員表示政府計劃在新年提出新立法，允許機構在海外收集 與外交事務、經濟議題以及地緣政治相關的人力情報 。
-
-目前部門在CSIS的框架下運作，但政府計劃最終將其分拆為一個獨立實體。卡尼表示，政府將在18個月后進行評估，屆時再作出決定。
-
-情報收集工作分為三個不同領域：人力情報、信號情報和情報分析。
-
-消息人士稱，新機構主要側重于人力情報，同時具備一定的分析能力。聯邦政府內部的信號情報工作仍將由通信安全局（Communications Security Establishment）負責。
-
-除CSIS外，聯邦政府還運營多個獨立情報部門，包括軍方旗下的情報機構，以及規模較小的全球事務部（Global Affairs Canada）和邊境服務局（Canada Border Services Agency）情報能力。
-
-所有這些機構均受國家安全與情報審查局（National Security and Intelligence Review Agency）、情報專員辦公室（Office of the Intelligence Commissioner）以及議會國家安全與情報委員會（National Security and Intelligence Committee of Parliamentarians）的監督。
-
-現有的監督機構也將對新的對外情報部門擁有管轄權。
-
-事實上成立情報部門并非加拿大獨有。瑞典和日本近期也已著手建立全新對外情報機構。
-
-約15年前，加拿大在結束阿富汗軍事行動后，前總理哈珀領導的保守黨政府，亦曾認真考慮過設立同類機構，并得到華盛頓和美國情報界的廣泛支持，美方甚至主動提出，協助加拿大建立情報機構并培訓特工。
-
-然而，計劃最終被擱置，部分原因是成本過高，當時保守黨政府正致力平衡聯邦預算。
-
-Murray Brewster & Catharine Tunney de CBC News. Adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -788,7 +782,15 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -799,14 +801,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -1120,7 +1114,15 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -1131,14 +1133,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -2506,7 +2500,15 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -2517,14 +2519,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -2936,7 +2930,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -2947,14 +2949,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -3342,7 +3336,15 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -3353,14 +3355,6 @@ Le navire Concience (Photo d'archives)
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -3438,7 +3432,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -3449,14 +3451,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -3580,7 +3574,15 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -3591,14 +3593,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -3690,7 +3684,15 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -3701,14 +3703,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -3822,7 +3816,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -3833,14 +3835,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -3922,7 +3916,15 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -3933,74 +3935,78 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
-### 加拿大最新外交政策：與美建立新型伙伴關系，指印度值得信賴 | RCI
+### 加拿大步入海外諜報舞臺，設立秘密情報機構 | RCI
 
-*2026-12-09 22:32*
+*2026-12-10 18:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanita-anand-ministre-affaires-etrangeres-85775.JPG&q=75" alt="外交部長阿南德（Anita Anand）。"></div><p align="center"><em>外交部長阿南德（Anita Anand）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcarney-annonce-service-renseignement-canada-etranger.JPG&q=75" alt="總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）。"></div><p align="center"><em>總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）。</em></p>
 
-外交部長阿南德（Anita Anand）公布了政府的新外交政策《北極星》（North Star），她表示該文件將被用作“加拿大參與世界事務的指路明燈”。 照片：La Presse canadienne / Justin Tang
+總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）共同宣布，政府為加拿大設立了一個完整的對外情報機構。 照片：The Canadian Press / Justin Tang
 
-外交部長阿南德（Anita Anand）公布了政府的新外交政策《北極星》（North Star），她表示該文件將被用作“加拿大參與世界事務的指路明燈”。
+總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）共同宣布，政府為加拿大設立了一個完整的對外情報機構。
 
-照片：La Presse canadienne / Justin Tang
+照片：The Canadian Press / Justin Tang
 
-加拿大外交部長阿南德（Anita Anand）周三公布了政府的新外交政策《北極星》（North Star），表示文件將被用作“加拿大參與世界事務的指路明燈”。
+總理卡尼作出本國史上最重要國家安全公告，宣布加拿大已組建對外情報機構，目前已在海外投入運作。
 
-這份最新外交指引將總理卡尼自2025年春季參選以來的多個主張，正式以文本形式確立下來。
+卡尼是在周四于加拿大安全情報局（Canadian Security Intelligence Service, CSIS）總部突然宣布的。
 
-阿南德在政策發布會上表示，過去憑藉地理位置和規則為本的國際秩序來保證國家安全，已不管用： 我們絕不能理所當然地認為，我們的生活方式會自行延續下去。
+專門收集海外情報的情報機構，此前在加拿大從未出現。即使自冷戰以來，歷屆政府曾斷續考慮，但從未付諸實施。
 
-《北極星：加拿大外交政策》篇幅不足20頁，闡述了 加拿大參與世界事務指路明燈 的三大支柱，即推進國際關系多元化、深化合作以建設戰略能力、及在中等強國中發揮引領作用，共同應對挑戰。
+這次披露屬于加拿大最新國家情報戰略（Canada’s Intelligence Strategy）的一部分。
 
-文件將加美關系定位為加拿大最重要的雙邊關系，指出加美關系之所以穩固持久，是因為其 植根于深厚的經濟、安全和防務合作 。
+一名不愿具名的政府高級消息人士透露，鑒于全球局勢動蕩以及加美關系惡化，組建對外間諜部門在卡尼就任總理后不久便已啟動。
 
-政策文件指出，兩國關系涵蓋范圍之廣，加拿大絕對可以在某些領域實現伙伴多元化，同時在另一些領域深化與美國的合作，例如海地問題、打擊跨國組織犯罪，以及地區與能源安全，與美國建立 互相尊重的新型伙伴關系 。
+今次公布令外間不無意外。因為數周前，官員還向記者表示： 不認為我們將宣布成立一個類似美國中情局（CIA）或英國軍情六處（MI6）的獨立機構 。
 
-而在利益存分歧的領域上，加拿大將堅定推進本國的優先事項和價值觀。”
+情報官員在過去18個月已招募了一批特工，目前正活躍在世界多個國家。惟消息人士拒絕透露間諜人數多少、派駐何處、以及政府花費等詳情。
 
-阿南德說： 我們將與擁有共同價值觀和利益的國家建立最廣泛、最深厚的伙伴關系，尤其是我們在歐洲的伙伴，他們與我們一樣致力于維護民主與法治。
+卡尼周四對記者表示，新機構的職責將僅限于具有 防御 性質的信息收集。這將有別于CIA和MI6，后者引起的爭議，大多正源于涉及政治影響力滲透和準軍事行動的秘密活動。
 
-她表示，加拿大也將擴大與中國這存在分歧的國家的關系，但前提是 設定明確護欄來管控風險 。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcia-plancher-logo-balai.jpg&q=75" alt="美國中央情報局（Central Intelligence Agency, CIA）。"></div>
 
-她隨后指出，拒絕在人工智能和國家安全領域與中國合作，正是落實這些護欄的具體體現。
+美國中央情報局（Central Intelligence Agency, CIA）。 照片：La Presse canadienne / J. SCOTT APPLEWHITE
 
-政策指出，加拿大將與印太地區致力于維護區域開放與自由的伙伴展開合作，并將印度描述為 值得信賴的伙伴 。
+美國中央情報局（Central Intelligence Agency, CIA）。
 
-政策文件稱： 加拿大將深化與印度等值得信賴伙伴的關系，以推進貿易、技術、韌性供應鏈以及地區穩定。
+照片：La Presse canadienne / J. SCOTT APPLEWHITE
 
-加印關系多年來一直處于緊張狀態。皇家騎警指 新德里與加拿大境內發生的一系列兇殺、勒索和威脅事件有關 。
+過去只有少數高官知曉這代號為 大角星 （Arcturus，北天星座中的一顆紅巨星）的秘密項目。新機構公開后，未來可能會正式命名為 加拿大對外情報局 （Canadian Foreign Intelligence Service）。
 
-阿南德表示，重建戰略互信需要時間。兩國在 過去幾個月均明確表示 ，希望在年底前簽署一項貿易協議。
+聯邦政府在11月的預算案中，已從下一財年開始的10年內，向CSIS撥款60億元，并每年提供5.795億元的持續性資金，成為CSIS成立40年來所獲的最大撥款之一。
 
-加拿大又將尋求擴大與非洲、拉丁美洲、加勒比地區以及海灣國家的貿易，而這需要進一步拓展國際外交布局。
+官員表示，已運作新機構的權限，嚴格限在《加拿大安全情報局法》（CSIS Act）規定的范圍內，包括僅限在外國收集 針對性特定威脅 的情報。
 
-文件明確指出，渥太華將根據加拿大的戰略優先事項，對駐外使團的數量、布局和能力進行調整。
+官員表示政府計劃在新年提出新立法，允許機構在海外收集 與外交事務、經濟議題以及地緣政治相關的人力情報 。
 
-第二大支柱將推動加拿大加強與相關地區或國家的協作，以建設以下八項戰略能力：
+目前部門在CSIS的框架下運作，但政府計劃最終將其分拆為一個獨立實體。卡尼表示，政府將在18個月后進行評估，屆時再作出決定。
 
-這些能力在今年十月發布的《國家安全戰略》已有概述，這些能力在確保國家主權并抵御外部威脅時至關重要。
+情報收集工作分為三個不同領域：人力情報、信號情報和情報分析。
 
-阿南德說： 我們絕不允許這些關鍵領域淪為他人脅迫我們的工具，相反，它們必須成為我們自主建設的優勢領域，從而讓我們能夠掌握自己的命運。
+消息人士稱，新機構主要側重于人力情報，同時具備一定的分析能力。聯邦政府內部的信號情報工作仍將由通信安全局（Communications Security Establishment）負責。
 
-第三大支柱呼吁加拿大通過組建 議題導向型聯盟 ，在中等強國中發揮引領作用，以應對共同挑戰并發展資源、專業知識及上述八項關鍵能力。
+除CSIS外，聯邦政府還運營多個獨立情報部門，包括軍方旗下的情報機構，以及規模較小的全球事務部（Global Affairs Canada）和邊境服務局（Canada Border Services Agency）情報能力。
 
-戰略呼吁政府在國際援助問題上秉持務實坦誠的態度，應好好評估資金投入何處才能發揮最大效用，停止將援助視為慈善，轉而建立互利共贏的伙伴關系，以促進經濟增長并應對加國公民面臨的威脅。
+所有這些機構均受國家安全與情報審查局（National Security and Intelligence Review Agency）、情報專員辦公室（Office of the Intelligence Commissioner）以及議會國家安全與情報委員會（National Security and Intelligence Committee of Parliamentarians）的監督。
 
-Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Donna Chan.
+現有的監督機構也將對新的對外情報部門擁有管轄權。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+事實上成立情報部門并非加拿大獨有。瑞典和日本近期也已著手建立全新對外情報機構。
+
+約15年前，加拿大在結束阿富汗軍事行動后，前總理哈珀領導的保守黨政府，亦曾認真考慮過設立同類機構，并得到華盛頓和美國情報界的廣泛支持，美方甚至主動提出，協助加拿大建立情報機構并培訓特工。
+
+然而，計劃最終被擱置，部分原因是成本過高，當時保守黨政府正致力平衡聯邦預算。
+
+Murray Brewster & Catharine Tunney de CBC News. Adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -4015,10 +4021,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
 
 在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -4066,7 +4068,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -4077,14 +4087,6 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -4152,7 +4154,11 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -4167,10 +4173,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
 
 在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -4264,7 +4266,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Natalie Stechyson de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -4276,13 +4286,71 @@ Natalie Stechyson de CBC News, adaptation en chinois par Donna Chan.
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
 
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
+---
+### 魁北克省不再開放PEQ項目申請 | RCI
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
+*2026-12-10 22:00*
 
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-catherine-gentilcore-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain--17622.jpg&q=75" alt="魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。"></div><p align="center"><em>魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。</em></p>
+
+魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。 照片：Radio-Canada / Sylvain Roy Roussel
+
+魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。
+
+照片：Radio-Canada / Sylvain Roy Roussel
+
+魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。大部分被稱為“PEQ孤兒”的申請人，預計會大感憤怒和沮喪。
+
+PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項目 （Programme de sélection des travailleurs qualifiés, PSTQ），但新項目因永久居留途徑更為受限而飽受批評。
+
+在公眾強烈抗議后，上屆魁北克未來聯盟黨（CAQ）省政府今年初重啟了PEQ項目，原定目標是將該項目維持兩年。
+
+但移民部長讓蒂爾科爾表示，今年7至10月開放的首輪申請窗口共收到約3.1萬人的申請，遠超原本預期的8000至1.2萬人。
+
+支持新移民的倡導團體一直敦促新上臺的魁人黨（Parti Québécois, PQ）政府重新開放申請，否則許多人的工作許可將會到期。
+
+惟移民部長表示政府將集中精力審理目前已收到的申請。
+
+魁北克團結黨（Québec Solidaire）移民事務評論員豐特西利亞（Andrés Fontecilla）迅速譴責 PQ政府的決定。
+
+他指責PQ重蹈上屆CAQ政府的覆轍，拿人們的人生當兒戲，稱 再次拋棄 這些人 不人道且不合理 。
+
+他表示，如果政府關閉該項目，純粹因為其設定的移民目標過低，那么大可以提高移民配額上限。
+
+豐特西利亞還建議采取破例措施，在既定配額上限之外，處理目前處于懸而未決狀態的PEQ申請。
+
+除了關閉PEQ項目申請外，移民部長還宣布，原定于今年底前公布的整體移民戰略，要延至明年二月才公布。
+
+她的書面聲明表示： 魁北克民眾要求我們重新掌握對移民的控制權，使移民數量與我們的接納能力更加匹配。這正是我們將通過這份移民計劃來實現的目標。
+
+魁人黨在競選時曾承諾將臨時移民人數削減一半，并將每年接納的新永久居民上限從4.5萬人下調至3.5萬人。
+
+讓蒂爾科爾周四在魁北克市向記者表示，其承諾的3.5萬人永久居民配額上限及臨時移民人數削減一半，現已正式生效。
+
+讓蒂爾科爾補充說，移民計劃的完整細節將于2027年2月2日正式提交，表示 特別是在臨時移民方面，還需要多一點時間 。
+
+CBC News, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -4400,7 +4468,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -4411,14 +4487,6 @@ Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -4488,7 +4556,15 @@ PEQ項目早前曾讓上任政府傷透腦筋。2025年11月宣布關閉該項�
 
 Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -4499,14 +4575,6 @@ Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -4602,7 +4670,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -4613,14 +4689,6 @@ Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -4688,7 +4756,11 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Avec les informations de CBC News et The Canadian Press.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -4704,9 +4776,1285 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
 
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
+---
+### 美國中期選舉中，原住民女性創造歷史 | RCI
+
+*2026-11-05 20:45*
+
+她們創造了歷史：黛布·哈蘭（Deb Haaland）當選新墨西哥州州長，佩吉·弗拉納根（Peggy Flanagan）當選明尼蘇達聯邦參議員。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjoe-biden-excuses-pensionnats-autochtones-deb-haaland.jpg&q=75" alt="Deb Haaland prononce un discours avant les excuses officielles de Joe Biden, le 25 octobre 2024."></div><p align="center"><em>Deb Haaland prononce un discours avant les excuses officielles de Joe Biden, le 25 octobre 2024.</em></p>
+
+2024年10月，在前總統拜登政府擔任內閣部長時期的哈蘭。 照片：AFP / ANDREW CABALLERO-REYNOLDS
+
+2024年10月，在前總統拜登政府擔任內閣部長時期的哈蘭。
+
+照片：AFP / ANDREW CABALLERO-REYNOLDS
+
+星期二（11月3日）舉行的美國中期選舉，原住民女性取得了里程碑式的勝利，提升了原住民在美國政壇的代表性。
+
+來自拉古納普韋布洛（Laguna Pueblo）部落的黛布·哈蘭（Deb Haaland）成為首位當選州長的原住民女性；而來自奧吉布瓦（Ojibway）族的佩吉·弗拉納根（Peggy Flanagan），則成為首位當選美國聯邦參議員的原住民女性。
+
+此外，在阿拉斯加，具有尤皮克（Yup'ik） 血統的民主黨參議員候選人瑪麗·佩爾托拉 (Mary Peltola）僅以幾百票領先共和黨對手，因為得票接近，至今無法分出勝負。
+
+這三人都屬于民主黨。在本次中期選舉中，民主黨贏得了美國國會參眾兩院的控制權。
+
+2018年的美國中期選舉中，有兩名原住民女性歷史性當選聯邦眾議員，哈蘭是其中之一。
+
+2021年，她被總統拜登任命為美國內政部長，成為首位擔任美國內閣部長級職務的美洲原住民。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjoe-biden-autochtones-deb-haaland.jpg&q=75" alt="Une personne parle devant un micro devant une autre personne se tenant debout en arrière-plan."></div><p align="center"><em>Une personne parle devant un micro devant une autre personne se tenant debout en arrière-plan.</em></p>
+
+時任內政部長的哈蘭在發言，身旁是前總統拜登。 照片：Getty Images / Chip Somodevilla
+
+時任內政部長的哈蘭在發言，身旁是前總統拜登。
+
+照片：Getty Images / Chip Somodevilla
+
+在本次競選州長期間，哈蘭重點關注生活成本、經濟保障和環境保護等議題，其中包括提議暫停建設大型數據中心，并加強對新墨西哥州自然資源的保護。
+
+周二晚間，在阿爾伯克基（Albuquerque）郊外、位于拉古納普韋布洛部落土地上的一家賭場酒店里，哈蘭在慶祝勝選時，回顧了她家族在新墨西哥州的歷史。
+
+她表示，就在這條路不遠處，她的祖母小時候曾被帶走送往寄宿學校。在那個聯邦政府試圖剝奪原住民語言、傳統和身份的時代，她的祖父母頑強地生存了下來。現在，我們依然屹立于此。
+
+她還向關注這一歷史性選舉結果的年輕人——包括那些在農村社區和原住民保留地長大的年輕人——發表了寄語：
+
+星期二，佩吉.弗拉納根成為首位當選美國參議員的原住民女性。
+
+在2019年出任明尼蘇達州副州長之前，弗拉納根曾擔任明尼蘇達州眾議院議員。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpeggy-flanagan-mi-mandat-etats-unis-autochtones.jpg&q=75" alt="Peggy Flanagan"></div><p align="center"><em>Peggy Flanagan</em></p>
+
+11 月 3 日（星期二），佩吉·弗拉納根在明尼蘇達州圣保羅市發表勝選講話。 照片：Associated Press / Abbie Parr
+
+11 月 3 日（星期二），佩吉·弗拉納根在明尼蘇達州圣保羅市發表勝選講話。
+
+照片：Associated Press / Abbie Parr
+
+今年整個參議員競選期間，弗拉納根重點關注部落主權、聯邦政府對部落民族應盡的條約義務與責任，以及日益上漲的生活成本。
+
+她的勝選將為美國國會參議院帶來一位原住民女性的視角。
+
+美國的參議院負責制定聯邦法律、代表各州利益，并負責確認聯邦法官及政府高級官員的任命。
+
+周三上午，在接受原住民媒體采訪時，弗拉納根表示，她深知此次勝選的重大意義。
+
+她表示，作為一名阿尼什納貝（Anishinaabe）女性、作為美國參議院的一員，自己深知自己肩負的責任 — 那就是確保聯邦政府切實履行其條約權利和責任。
+
+星期三，與明尼蘇達州接壤的加拿大曼尼托巴省省長、同樣是原住民的瓦布·基紐（Wab Kinew）在社交媒體上向弗拉納根表示祝賀。
+
+他在聲明中寫道，祝賀當選參議員的佩吉·弗拉納根，也祝賀所有民主黨人在中期選舉中以絕對優勢戰勝了特朗普！
+
+弗拉納根也表達了與加拿大增強跨境關系的意愿，并表示期待與基紐合作，進一步鞏固曼尼托巴省與明尼蘇達州之間的紐帶。
+
+目前，阿拉斯加民主黨參議員候選人瑪麗·佩爾托拉得票小幅領先于她的共和黨競爭對手丹.蘇利文（Dan S. Sullivan），但因為票數太過接近，點票還在進行中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmary-peltola.jpg&q=75" alt="Mary Peltola tente de remporter un mandat complet de deux ans après avoir gagné une élection spéciale au Congrès en août dernier."></div><p align="center"><em>Mary Peltola tente de remporter un mandat complet de deux ans après avoir gagné une élection spéciale au Congrès en août dernier.</em></p>
+
+阿拉斯加民主黨參議員候選人瑪麗·佩爾托拉 (Mary Peltola）。 照片：Associated Press / Amanda Andrade-Rhoades
+
+阿拉斯加民主黨參議員候選人瑪麗·佩爾托拉 (Mary Peltola）。
+
+照片：Associated Press / Amanda Andrade-Rhoades
+
+今年參選的原住民候選人人數創下了歷史紀錄。
+
+由 原住民政治領導力促進組織 （Advanced Native Political Leadership，簡稱 ANPL）收集并提供給加拿大廣播公司新聞部（CBC News）的數據顯示，2026 年，至少有 359 名美洲原住民、阿拉斯加原住民和夏威夷原住民候選人在美國 36 個州競選公職。
+
+相比之下，此前在 25 個州共有 268 名原住民候選人參選。
+
+Sis'moqon · CBC News， adaptation en chinois par Yan Liang
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 卡尼指《印第安人法》是種族主義，對廢除持開放態度 | RCI
+
+*2026-10-26 21:49*
+
+他直指《印第安人法》是種族主義，是"我們過去的時代錯置"。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-cindy-woodhouse-nepinak-7486.JPG&q=75" alt="總理卡尼和第一民族大會全國總酋長伍德豪斯·內皮納克（Cindy Woodhouse Nepinak）。"></div><p align="center"><em>總理卡尼和第一民族大會全國總酋長伍德豪斯·內皮納克（Cindy Woodhouse Nepinak）。</em></p>
+
+總理卡尼和第一民族大會全國總酋長伍德豪斯·內皮納克（Cindy Woodhouse Nepinak）及各省及地區領導人會面。 照片：La Presse canadienne / Justin Tang
+
+總理卡尼和第一民族大會全國總酋長伍德豪斯·內皮納克（Cindy Woodhouse Nepinak）及各省及地區領導人會面。
+
+照片：La Presse canadienne / Justin Tang
+
+總理卡尼周一在渥太華與第一民族舉行高峰會后，為改革甚至廢除《印第安人法》敞開了大門。
+
+在曼尼托巴省省長基紐（Wab Kinew）同一天呼吁聯邦政府廢除《印第安人法》后，卡尼回應指： 基紐省長提出了這一思考中的一個重要方面：改革、甚至是廢除《印第安人法》，令我們的關系現代化，并與原住民共同開創更美好的未來；我贊同他的觀點。
+
+他直指《印第安人法》是種族主義，是 我們過去的時代錯置 ： 法律本身的名稱就已經難以啟齒了，但這至今仍然是國家的一部法律。
+
+卡尼又重申，自己并非在玩文字把戲，他切實對廢除《印第安人法》持開放態度。
+
+基紐在出席原住民領袖與聯邦政府及省長舉行的會議后向記者展示他的身份卡：
+
+我不知道加拿大有多少人以前見過這東西，但這就是一張身份卡，上面寫著你們的朋友基紐是《印第安人法》所界定的印第安人 。
+
+他批評加拿大依然存在基于種族的身份證明形式： 廢除《印第安人法》是時候了，而且這項工作必須與第一民族人民及第一民族政府攜手完成。
+
+這部充滿爭議的法律于1876年生效，150年來一直主導著第一民族人民的生活，規定了諸如社區管理方式以及何人可被視為 印第安人 等事項。
+
+盡管該法案經歷了多次修訂，但它仍然是統轄加拿大第一民族的核心法律文件。
+
+周一的高峰會，與會者包括總理卡尼、多名省長及第一民族各酋長，以共同商討原住民權利議題。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fautochtone-ottawa-carney-rencontre-nations-ministre.jpeg&q=75" alt="第一民族酋長們在渥太華和總理卡尼及多位省長舉行會面。"></div>
+
+第一民族酋長們在渥太華和總理卡尼及多位省長舉行會面。 照片：Radio-Canada / Dominique Degré
+
+第一民族酋長們在渥太華和總理卡尼及多位省長舉行會面。
+
+照片：Radio-Canada / Dominique Degré
+
+對上一次同類會議已要追溯至21年前，因此今次會議被視為歷史性時刻。
+
+卡尼去年當選后不久，渥太華與第一民族之間的 關系緊張 ，當時自由黨政府立法成立重大項目辦公室（MPO） ，以求加快發展項目審批，令原住民有感權利不獲尊重。
+
+這是120年來首次所有議題均由第一民族自主決定的同類會議，議題以第一民族自身權利、條約和確立管轄范圍等優先事項為核心，然后是經濟議題。
+
+卡尼贊揚各界促成這場 歷史性 會面的協商能力，又指這重要契機必須好好把握。
+
+第一民族大會（Assembly of First Nations ）全國總酋長伍德豪斯·內皮納克（Cindy Woodhouse Nepinak） 表示，會議旨在幫助子孫后代建立繁榮，稱還有很多滯后的工作需要彌補，希望 大門不會就此重新關閉 。
+
+卡尼直言，加拿大正面臨對其經濟、安全及主權的威脅，會晤恰逢關鍵時刻，： 為了應對這些挑戰，需要一個強大的國家。惟有團結一致時，加拿大才最為強大。
+
+他演講的其余部分多次提及某些重大項目，尤其是第一民族參與其中的項目。自卡尼政府上臺以來，其對這些重大項目的重視恰恰是渥太華與第一民族之間最主要的分歧焦點。
+
+全國總酋長伍德豪斯·內皮納克指出，最重要的是，不能只管全速強推重大項目。但她亦重申，第一民族并非必然反對國家的發展： 加拿大處于最佳狀態。即便討論充滿挑戰，我們依然站在一起。
+
+然而，卑詩省、魁北克省及艾伯塔省省長并未有出席會議。
+
+對于選擇不出席的魁省新任省長圣皮埃爾· 普拉蒙東（Paul St-Pierre Plamondon），卡尼間接指： 依我的經驗，如果想要執政，就必須出席。必須到場，必須參與，必須傾聽。
+
+Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 曼省省長反對寄宿學校否認主義刑事化，原住民組織指極度失望 | RCI
+
+*2026-10-13 17:31*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fwab-kinew-62908.png&q=75" alt="曼尼托巴省省長基紐（Wab Kinew）。"></div><p align="center"><em>曼尼托巴省省長基紐（Wab Kinew）。</em></p>
+
+曼尼托巴省省長基紐（Wab Kinew）今年9月30日全國真相與和解日出席寄宿學校舊址舉行的紀念活動。 照片：(John Woods/The Canadian Press)
+
+曼尼托巴省省長基紐（Wab Kinew）今年9月30日全國真相與和解日出席寄宿學校舊址舉行的紀念活動。
+
+照片：(John Woods/The Canadian Press)
+
+曼尼托巴省省長基紐（Wab Kinew）最近表示否認原住民寄宿學校歷史，不應構成刑事罪行，被原住民組織領袖譴責他的主張，是使受害人的情況“進一步惡化”。
+
+基紐周五作出有關言論，以回應聯邦國會議員加贊（Leah Gazan）提出的私人法案。法案旨在修改《刑法典》中關于煽動對原住民仇恨的條款。
+
+基紐又指： 我非常尊重加贊議員，但我認為我們不能將其列為刑事罪行。 他認為必須繼續教育公眾，并試圖打擊虛假信息的工作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fleah-gazan-62764.JPG&q=75" alt="聯邦國會議員加贊（Leah Gazan）。"></div><p align="center"><em>聯邦國會議員加贊（Leah Gazan）。</em></p>
+
+聯邦國會議員加贊（Leah Gazan）提出的私人法案，要求刑事化否認寄宿學校的言論。 照片：La Presse canadienne / Patrick Doyle
+
+聯邦國會議員加贊（Leah Gazan）提出的私人法案，要求刑事化否認寄宿學校的言論。
+
+照片：La Presse canadienne / Patrick Doyle
+
+新民主黨的加贊代表溫尼伯中選區，她提議在私人交談范圍以外，禁止對寄宿學校制度提出容忍、否認、為其辯護或弱化的聲明。
+
+法案特別希望將否認行為刑事化，與目前否認猶太集中營大屠殺的行為刑事化看齊。
+
+提交給眾議院的所有法案，都必須經過三讀，當中包括委員會審查和最終辯論，然后才能獲得御準并頒布。加贊議員的法案尚未進入二讀階段。
+
+國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）周一說，省長的言論使原住民寄宿學校幸存者以及所有受這歷史影響的人的情況 進一步惡化 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fhilda-anderson-pyrz-71429.png&q=75" alt="國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）。"></div>
+
+國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）。 照片：Radio-Canada / Jaison Empson
+
+國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）。
+
+照片：Radio-Canada / Jaison Empson
+
+她表示，教育很重要，但也需要問責機制，以防止原住民社區遭受更多傷害。
+
+在社交媒體上，曼尼托巴酋長議會（Assembly of Manitoba Chiefs）表示對反刑事化的言論感到 極度失望 。
+
+在1870至1997年間，超過15萬名第一民族、梅蒂人或因紐特人兒童被強迫進入由教會管理、政府資助的學校就讀。
+
+1894年，國會修訂《印第安人法案》，使入讀寄宿學校成為強制性要求。孩子從家人和文化中被拉走，被迫學習英或法語，接納基督教，并順應白人多數群體的習俗。
+
+國家真相與和解中心已確認有超過4100名在就讀這些學校期間死亡的兒童姓名或信息，其中大多數是因為營養不良或疾病。
+
+Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 加拿大真相與和解日：總督阿爾布稱“直面令人不安的過去至關重要” | RCI
+
+*2026-09-30 16:15*
+
+今天是加拿大第六個“全國真相與和解日”，總督阿爾布表示，直面過去“可能是痛苦和令人不安的”，但“理解真相對于建設一個更加公正的未來至關重要”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fnational-day-for-truth-and-reconciliation.png&q=75" alt="The Survivors' Flag was on Parliament Hill in Ottawa."></div><p align="center"><em>The Survivors&#x27; Flag was on Parliament Hill in Ottawa.</em></p>
+
+今天是加拿大第六個真相與和解日。議會山再次升起幸存者之旗，總督阿爾布等參與了升旗儀式。 照片：(Adrian Wyld/The Canadian Press)
+
+今天是加拿大第六個真相與和解日。議會山再次升起幸存者之旗，總督阿爾布等參與了升旗儀式。
+
+照片：(Adrian Wyld/The Canadian Press)
+
+今天（9月30日）是加拿大的第六個全國真相與和解日（National Day for Truth and Reconciliation）。
+
+總督路易絲·阿爾布（Louise Arbour）表示，為了建設一個更好的國家，直面令人不安的過去至關重要。
+
+全加拿大各地都有紀念活動， 加拿大廣播公司（CBC）的 CBC Gem （新窗口） , CBC News Network （新窗口） , 以及 CBC News YouTube channel （新窗口） 有活動直播，歡迎收看。
+
+這是阿爾布首次以總督身份參與這一天的活動。她在今年夏天宣誓就任總督，接替第一位擔任該職務的原住民瑪麗·西蒙（Mary Simon).
+
+周三，渥太華國會山的紀念儀式開始前，阿爾布發表了一份聲明。她承認，直面過去 可能是痛苦和令人不安的 ，但 理解真相對于建設一個更加公正的未來至關重要 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Flouise-arbour-journee-verite-reconciliation.JPG&q=75" alt="La gouverneure générale Louise Arbour aide à stabiliser un mât pendant que Bernard Andreason, survivant des pensionnats pour Autochtones, attache les cordes."></div><p align="center"><em>La gouverneure générale Louise Arbour aide à stabiliser un mât pendant que Bernard Andreason, survivant des pensionnats pour Autochtones, attache les cordes.</em></p>
+
+在渥太華議會山幸存者之旗升旗儀式上，總督路易絲·阿爾布幫助穩固旗桿，而寄宿學校幸存者伯納德·安德烈亞森（Bernard Andreason）則把繩索系好。 照片：La Presse canadienne / Justin Tang
+
+在渥太華議會山幸存者之旗升旗儀式上，總督路易絲·阿爾布幫助穩固旗桿，而寄宿學校幸存者伯納德·安德烈亞森（Bernard Andreason）則把繩索系好。
+
+照片：La Presse canadienne / Justin Tang
+
+阿爾布隨后在議會山再次升起 幸存者之旗 時發表了講話。
+
+她稱，雖然 承認事實并不能改變過去，但它提醒人們，記憶承載著責任——承載著承認這些不公、從中吸取教訓并確保悲劇不再重演的責任 。
+
+她提醒加拿大人，幸存者之旗 既是警示的象征，也是希望的象征 。
+
+阿爾布還敦促加拿大人利用這第六個全國真相與和解日， 敞開心扉傾聽，并反思幸存者及其家人分享的經歷 。
+
+兒童被迫離開家庭 總理馬克·卡尼（Mark Carney）將在埃德蒙頓出席紀念活動，并將發表演講。
+
+在就新一年真相與和解日發表的聲明中，卡尼表示，寄宿學校制度 建立在同化政策之上，旨在切斷兒童與其語言、文化、身份和生活方式的聯系 。
+
+加拿大的原住民寄宿學校制度從1857年延續至1996年。約有15萬名原住民兒童被迫離開家庭，前往政府或教會管理的機構就讀。
+
+真相與和解委員會（TRC）對寄宿學校進行了長達數年的詳盡調查研究，其報告揭示了這些學校對原住民造成的破壞性影響。
+
+委員會發現，這些機構旨在將原住民兒童同化到主導的歐洲裔加拿大文化中，造成了深遠的跨代創傷和傷害。這些學校普遍存在虐待和疏忽現象，并導致多達6,000人死亡，死因多為營養不良或疾病。
+
+在真解委報告發布11年后的今天，其提出的94項 行動呼吁 中，僅有15項得到了落實。
+
+卡尼也在聲明中表示，他的政府欠幸存者的 不僅是緬懷 。
+
+CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 2死2傷：BC原住民保留地發生汽車沖撞行人，真相與和解紀念活動取消 | RCI
+
+*2026-09-30 20:13*
+
+警方稱，司機”可能發生緊急醫療狀況“，呼吁民眾避開相關區域。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmorts-accident-journee-verite-tsawwassen-mills.JPG&q=75" alt="Des premiers répondants sortent des civières sur un stationnement."></div><p align="center"><em>Des premiers répondants sortent des civières sur un stationnement.</em></p>
+
+真相與和解日，BC查瓦森原住民部落發生汽車撞死撞傷行人事故，紀念活動立即取消。 照片：La Presse canadienne / Rich Lam
+
+真相與和解日，BC查瓦森原住民部落發生汽車撞死撞傷行人事故，紀念活動立即取消。
+
+照片：La Presse canadienne / Rich Lam
+
+BC省一則警報顯示，察瓦森原住民部族（Tsawwassen First Nation）發生突發事件，提前結束了紀念 全國真相與和解日 的活動。
+
+警方表示，有四名行人遭汽車沖撞，并將該事件描述為一起 醫療緊急事件 ，導致2死2傷；
+
+三角洲（City of Delta）呼吁公眾避開位于溫哥華以南的察瓦森米爾斯購物中心周邊區域。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fambulances-tsawwassen-mills.png&q=75" alt="Deux ambulances sont garées dans un parc de stationnement."></div><p align="center"><em>Deux ambulances sont garées dans un parc de stationnement.</em></p>
+
+Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mills. 照片：Radio-Canada / Johna Baylon
+
+Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mills.
+
+照片：Radio-Canada / Johna Baylon
+
+加拿大廣播公司三位記者一早趕赴現場，發回最新動態
+
+記者Stephanie Hungerford在東部時間下午三點寫道：十多輛救護車已趕赴現場
+
+太平洋時間上午10點45分，我駕車駛離察瓦森渡輪碼頭，看到察瓦森米爾斯購物中心南側停著約15到20輛救護車，另外約15輛應急車輛（包括警車和消防車）。頭頂上還有兩架直升機在盤旋。購物中心南端也拉起了黃色警戒線。
+
+約100名察瓦森部族成員聚集在購物中心東側，有人正躺在地上。
+
+警方要求公眾避開的區域包括通往卑詩渡輪（B.C. Ferries）察瓦森碼頭道路；該碼頭是連接大陸與溫哥華島的兩個主要樞紐之一。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftsawwassen-mills-map.JPG&q=75" alt="map"></div><p align="center"><em>map</em></p>
+
+察瓦森（Tsawwassen Mills)原住民社區位置。 照片：Radio-Canada / cbc
+
+察瓦森（Tsawwassen Mills)原住民社區位置。
+
+照片：Radio-Canada / cbc
+
+另一位記者Lauren Vanderdeen在東部時間下午兩點報道稱，據察瓦森原住民部族（TFN）的臉書頁面顯示，該部族正在 全國真相與和解日 當天舉辦一場社區徒步活動，起點設在TFN娛樂中心。
+
+臉書帖文中寫道： 這一天是我們社區齊聚一堂、緬懷并紀念那些孩子們的時刻。
+
+原定于太平洋時間上午10點15分在附近的察瓦森米爾斯購物中心入口處舉行 房屋柱 （house post，一種傳統原住民木雕柱）的揭幕儀式。
+
+活動方鼓勵來賓身穿橙色服裝，以表達對和解的支持并作出相關承諾。
+
+聯邦能源與自然資源部長蒂姆·霍奇森​​（Tim Hodgson）也參加了此次活動。其發言人夏洛特·鮑爾（Charlotte Power）表示，部長及其團隊成員均未受傷，且當時并不知曉發生了什么事。
+
+她說他們當時正在參加一場徒步活動，活動突然中止，且事發地點并不在他們所在群體的附近。
+
+記者Michelle Gomez最早報道此事，三角洲（Delta）警察局表示，察瓦森原住民（Tsawwassen First Nation）領地發生的一起碰撞事故中，有四名行人被撞。
+
+一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 美起訴書指控中國商人助Megaspeed購英偉達芯片 | RCI
+
+*2026-12-08 23:09*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fnvidia-jensen-huang-entreprise-scandale-ia.JPG&q=75" alt="英偉達（Nvidia）芯片"></div><p align="center"><em>英偉達（Nvidia）芯片</em></p>
+
+美國司法部的起訴書中，英偉達（Nvidia）是受害目標。但國會議員預計仍將繼續向黃仁勛施壓，質詢其公司是否有盡力防止中國獲取尖端芯片。 照片：Reuters / Dado Ruvic
+
+美國司法部的起訴書中，英偉達（Nvidia）是受害目標。但國會議員預計仍將繼續向黃仁勛施壓，質詢其公司是否有盡力防止中國獲取尖端芯片。
+
+照片：Reuters / Dado Ruvic
+
+美國司法部周二公開起訴書，指控一名代表Megaspeed行事的中國商人，與他人合謀將總值逾25億美元、裝有英偉達（Nvidia，亦稱輝達）人工智能芯片的計算機服務器走私至中國。
+
+這份更新后的起訴書，是特朗普政府迄今為止對新加坡云計算公司Megaspeed最明確的指控。
+
+但這份起訴書未有直接提及與黃仁勛發展婚外情的 Megaspeed前高層黃樂 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmegaspeed-singapour-scandale-nvidia.jpg&q=75" alt="新加坡云計算公司Megaspeed。"></div><p align="center"><em>新加坡云計算公司Megaspeed。</em></p>
+
+檢方正就涉嫌違反出口管制法規一事對新加坡云計算公司Megaspeed展開刑事調查。 照片：AFP / TARYN NG
+
+檢方正就涉嫌違反出口管制法規一事對新加坡云計算公司Megaspeed展開刑事調查。
+
+自上月黃仁勛與疑為中國間諜的黃樂的婚外情曝光、并因此辭去首席執行官一職以來，本案成為首起涉及英偉達的芯片非法轉運起訴案。惟英偉達董事會于不到兩周后恢復了黃仁勛的職務。
+
+檢方正就涉嫌違反出口管制法規一事對Megaspeed展開刑事調查。
+
+美國司法部長布蘭奇（Todd Blanche）周日在電視采訪中表示，司法部沒有任何證據表明黃仁勛違法。
+
+英偉達在起訴書中是受害目標。盡管如此， 國會議員預計仍將繼續向黃仁勛施壓 ，質詢其公司是否有盡力防止中國獲取尖端芯片。
+
+美國司法部的起訴書，把Megaspeed定性為一家 表面上提供合法云計算服務，實則協助將英偉達技術走私 至中國公司。
+
+起訴書指控中國一家與Megaspeed及中國軍方有關聯的電子公司，稱該公司的首席執行官兼東主邵樹偉（譯自Shao Shuwei Sam）與Megaspeed合作，隱瞞買家身份，并為Megaspeed采購計算機服務器提供資金，并協調將服務器運往中國。
+
+與邵一同被起訴的，還有廖益賢（譯自Liaw Yih-Shyan Wally ）和張瑞滄（譯自Chang Ruei-Tsang Steven ）。兩人均曾任職于加州AI服務器制造商美超微電腦（Super Micro Computer Inc.）。
+
+臺灣籍的張瑞滄目前仍在逃，廖義賢則否認控罪。
+
+另一名被起訴的承包商孫庭偉（譯自 Sun Ting-Wei Willy）已于十月在紐約市聯邦法院認罪。
+
+盡管起訴書未提及黃樂，也未指控她存在任何不當行為，但文中多次提到一位 東主一號 （Owner-1），描述與她相符。
+
+起訴書稱，2025年4月，廖益賢給邵樹偉發短信說： 我想要一張美女老板的照片！
+
+起訴書指出，邵樹偉隨后回復了一張合影，廖益賢回復道： 哇……這就是Megaspeed美女老板的家嗎？ 邵樹偉回答： 嗯哼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-alice-taipei-taiwan-nvidia.JPG&q=75" alt="英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛與Megaspeed前高管黃樂"></div><p align="center"><em>英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛與Megaspeed前高管黃樂</em></p>
+
+英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛在參議院聽證會作證期間，并未否認與Megaspeed前高管黃樂存在性關系，但他在宣誓后稱“我們并沒有墮入愛河”。 照片：Reuters / Ann Wang
+
+英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛在參議院聽證會作證期間，并未否認與Megaspeed前高管黃樂存在性關系，但他在宣誓后稱“我們并沒有墮入愛河”。
+
+照片：Reuters / Ann Wang
+
+幾個月后，廖益賢向邵樹偉發送了《紐約時報》2025年10月一篇關于黃樂的文章截圖，標題為：《神秘首席執行官與數十億美元銷售額：中國是否正在購買被禁的英偉達芯片？》
+
+該報道描述了黃仁勛與黃樂之間的密切關系，并詳細介紹了美國官員如何開始調查Megaspeed是否正在協助中國企業獲取英偉達芯片。邵樹偉對此回復了一個哭泣的表情符號。
+
+美國商務部于2024年就Megaspeed展開調查，公司在2025年6月被列入禁售名單。
+
+Megaspeed稱公司是 合法合規經營業務 ，正在進行內部調查。又稱黃樂已于去年離職。
+
+中國方面否認曾企圖拉攏或設局陷害黃仁勛，稱 所謂中國間諜的指控毫無根據 ， 完全是對中國的抹黑 。
+
+The Associated Press, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### AI網絡攻擊：加拿大全球事務部至少12.5萬份文件被盜 | RCI
+
+*2026-12-02 14:55*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanita-anand-83547.jpg&q=75" alt="外交部長阿南德（Anita Anand）。"></div><p align="center"><em>外交部長阿南德（Anita Anand）。</em></p>
+
+外交部長阿南德（Anita Anand）表示，全球事務部已直接聯系所有受影響的個人和機構。 照片：Associated Press / Maxim Shemetov
+
+外交部長阿南德（Anita Anand）表示，全球事務部已直接聯系所有受影響的個人和機構。
+
+照片：Associated Press / Maxim Shemetov
+
+關于黑客以人工智能（AI）對聯邦政府發動網絡攻擊事件，政府證實黑客從加拿大全球事務部（Global Affairs Canada）的出口管制系統中竊取了至少12.5萬份文件，約4600名個人或機構受影響。
+
+聯邦政府 周一晚發出通報 ，表示過去幾周發現 未經授權的活動 ，懷疑由人工智能輔助、針對政府網絡發動的網絡攻擊，事件正在進行調查。
+
+外交部長阿南德（Anita Anand）周二晚透露，被盜的12.5萬份文件，來自全球事務部用于管理出口許可證和證書的NEXCOL系統。
+
+阿南德表示： 加拿大全球事務部已直接聯系所有受影響的個人和機構，通知他們此次數據泄露事件。
+
+國防部長麥堅迪也證實，攻擊亦影響了渥太華的軍事招募網站，該網站目前已被下線。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmilitaire-forces-recruitment-entretien-site-web-attacque-ia.JPG&q=75" alt="加拿大的軍事招募網站。"></div><p align="center"><em>加拿大的軍事招募網站。</em></p>
+
+12月2日周三早上，加拿大的軍事招募網站仍然關閉。 照片：Capture d'ecran de site web de https://forces.ca/
+
+12月2日周三早上，加拿大的軍事招募網站仍然關閉。
+
+照片：Capture d'ecran de site web de https://forces.ca/
+
+但政府并未提供任何有關此次泄露事件幕后黑手或攻擊來源的信息。
+
+專家表示，人工智能輔助的網絡攻擊正變得越來越普遍，美國及其他國家當局近月來均已針對這一威脅發出警告。
+
+總理卡尼告訴記者，政府正在采取 額外措施以加強防御 ，但也承認此類攻擊只會變得 更加普遍 。
+
+圭爾夫大學（University of Guelph）教授兼加拿大網絡安全與威脅情報首席研究員德漢坦哈（Ali Dehghantanha）表示，出口許可證文件可能會泄露重要信息，如由誰制造加拿大軍事技術、出口了什么物品以及運往何處。
+
+他補充稱，這些信息在實施 網絡釣魚 時也極具說服力——即詐騙分子利用個人信息誘騙目標交出更敏感的數據，例如信用卡或銀行賬戶信息。
+
+盡管攻擊的細節仍然有限，卡爾頓大學（Carleton University）教授卡文表示，事件凸顯了保持安全工具更新的重要性。
+
+專攻國家安全領域的國際關系副教授卡文說： 你的手機、你的電腦——如果你定期更新、及時安裝（安全）補丁、使用高強度密碼和多重身份驗證，黑客入侵的難度就會大大增加。
+
+因此，傳統的保護系統方法將比以往任何時候都更加重要。
+
+Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 聯邦政府讓步，宣布向加拿大公園局追加4000萬元 | RCI
+
+*2026-12-09 16:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fparcs-canada.png&q=75" alt="一件帶有加拿大公園局（Parks Canada）徽章的制服。"></div><p align="center"><em>一件帶有加拿大公園局（Parks Canada）徽章的制服。</em></p>
+
+加拿大公園局（Parks Canada）近3000名員工早前獲告知其崗位面臨裁減風險。 照片：La Presse canadienne
+
+加拿大公園局（Parks Canada）近3000名員工早前獲告知其崗位面臨裁減風險。
+
+照片：La Presse canadienne
+
+在早前宣布削減開支、令加拿大公園局（Parks Canada）考慮削減近崗位引來外界批評后，聯邦政府作出讓步，宣布將每年向公園局追加4000萬元投資。
+
+加拿大環境、氣候變化及自然部長達布魯辛（Julie Dabrusin）周一宣布，將每年向加拿大公園局（Parks Canada）追加4000萬元投資，以留住所有公園巡護員。
+
+今年秋季，在渥太華要求公園局于未來三年削減1.45億元開支的背景下，公園局宣布進行內部重組，考慮削減近500個工作崗位。
+
+十一月加拿大廣播公司法語部（Radio-Canada）獲悉，至少有13個公園巡護員分隊站將被關閉。
+
+受影響的分隊分布在新不倫瑞克省的芬迪國家公園（Fundy National Park）、卑詩省的海灣群島國家公園保護區（Gulf Islands National Park Reserve），以及艾伯塔省（Alberta）的麋鹿島國家公園（Elk Island National Park）等地。
+
+大規模裁員消息此前在全國各發強烈反響。加拿大公共服務聯盟（Public Service Alliance of Canada, AFPC）草原地區副主席托馬斯（Kristy Thomas）曾強烈譴責即將到來的削減措施，并表示對此深感憂慮。
+
+班夫國家公園（Banff National Park）前園長范蒂格姆（Kevin Van Tighem）周一指出，裁員不僅可能令數百名員工失去工作，還可能危及眾多游客的安全。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Flac-morraine-banff.jpg&q=75" alt="位于班夫國家公園（Banff National Park）的夢蓮湖（Moraine Lake）。"></div><p align="center"><em>位于班夫國家公園（Banff National Park）的夢蓮湖（Moraine Lake）。</em></p>
+
+位于班夫國家公園（Banff National Park）的夢蓮湖（Moraine Lake），是最受歡迎的景點之一。 照片：Radio-Canada / Emilio Avalos
+
+位于班夫國家公園（Banff National Park）的夢蓮湖（Moraine Lake），是最受歡迎的景點之一。
+
+照片：Radio-Canada / Emilio Avalos
+
+麥克弗森表示： 露易絲湖（Lake Louise）和賈斯珀（Jasper）所承受的壓力正呈指數級增長。我們需要增聘人手來應對這一局面，而不是在游客人數持續增加的同時削減人員編制、減少能夠應對的工作人員。
+
+范蒂格姆還提到，自國家公園推行免費入園政策以來，收入下降也給公園局帶來了另一重預算壓力。
+
+他表示： 加拿大公園局擁有一批極其敬業且訓練有素的公園巡護員，盡管面臨重重困難，他們依然表現出色，但他們已經不堪重負。
+
+環境部長達布魯辛保證，這筆新增撥款，將進一步加強一線服務。
+
+Simon Bérubé et Maggie Wilcox de de Radio-Canada, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 加拿大殿堂級藝術家科恩逝世十周年：兒子與孫子等攜手致敬 | RCI
+
+*2026-11-03 23:59*
+
+由科恩家族策劃的致敬演出“人人都知道萊昂納德·科恩，Everybody Knows Leonard Cohen”本月在加拿大各地舞臺上出現，還計劃在2027年初前往歐洲巡演。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcohen.jpg&q=75" alt="Leonard Cohen sits for a portrait in Toronto on February 4, 2006. When it comes to getting permission to use Leonard Cohen's music, Ubisoft's bloody Assassin's Creed trailer gets an enthusiastic green light, while ads, pornography and even the Montreal Symphony Orchestra don't fare as well. Since his death in 2016, the late Canadian singer's gravelly baritone has been popping up everywhere from highbrow Montreal art exhibits to the end credits of the hit American TV shows &quot;Billions&quot; and &quot;The Am"></div><p align="center"><em>Leonard Cohen sits for a portrait in Toronto on February 4, 2006. When it comes to getting permission to use Leonard Cohen&#x27;s music, Ubisoft&#x27;s bloody Assassin&#x27;s Creed trailer gets an enthusiastic green light, while ads, pornography and even the Montreal Symphony Orchestra don&#x27;t fare as well. Since his death in 2016, the late Canadian singer&#x27;s gravelly baritone has been popping up everywhere from highbrow Montreal art exhibits to the end credits of the hit American TV shows &quot;Billions&quot; and &quot;The Am</em></p>
+
+2007年，萊納德.科恩。 照片：The Canadian Press / Aaron Harris
+
+照片：The Canadian Press / Aaron Harris
+
+在父親萊昂納德去世十年后，亞當·科恩（Adam Cohen）發現父親的身影無處不在。
+
+今年54歲的亞當表示，我恰好繼承了他的體格和嗓音，每當我照鏡子時，仿佛又看到了他。
+
+周圍的世界也總是在提醒他想起父親：出租車和餐館里播放著他的歌，街頭藝人在路角吟唱著他的作品，甚至在婚禮和葬禮的視頻里，也常能聽到他父親的音樂。
+
+如今，他希望建立一種更具儀式感的聯結，于是召集了自己的兒子以及其他藝術家，共同舉辦一場音樂會，以紀念父親逝世十周年。
+
+萊納德.科恩于2016年11月7日在睡夢中離世，享年82歲。
+
+由科恩家族策劃的致敬演出 每個人都知道萊昂納德·科恩 （Everybody Knows Leonard Cohen）本月在加拿大各地的舞臺上上演，希望重現了這位蒙特利爾詩人的音樂。他們還計劃在2027年初前往歐洲巡演。
+
+這場演出由亞當·科恩策劃并執導，將現場表演與珍貴的檔案影像巧妙融合。
+
+周三，于蒙特利爾圣丹尼斯劇院（Théâtre Saint-Denis）舉行的演出中，瑪莎·溫萊特（Martha Wainwright）、魯弗斯·溫萊特（Rufus Wainwright）和阿里爾·波森（Ariel Posen）等藝人將登臺獻藝；周四，萊夫·沃勒貝克（Leif Vollebekk）也將加入演出陣容；周六，即萊昂納德·科恩逝世整整十年之際，亞當·科恩將與菲斯特（Feist）、魯弗斯·溫萊特以及塞雷娜·萊德（Serena Ryder）一同在多倫多的梅里迪安音樂廳（Meridian Hall）登臺。
+
+在長達五十年的職業生涯中，萊昂納德·科恩一直是加拿大最受推崇的藝術家之一。他以詩意的敏銳觸覺和獨特的男中音，創作出了《哈利路亞》（Hallelujah）和《蘇珊》（Suzanne）等傳世經典之作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fadam-cassius-leonard-cohen.jpg&q=75" alt="Un jeune garçon et son père sur scène pendant un gala."></div><p align="center"><em>Un jeune garçon et son père sur scène pendant un gala.</em></p>
+
+2017 年，亞當·科恩和他的兒子卡修斯在渥太華舉行的朱諾獎頒獎典禮上，萊昂納德·科恩的專輯《You Want It Darker》被評為年度最佳專輯。 照片：afp via getty images / LARS HAGBERG
+
+2017 年，亞當·科恩和他的兒子卡修斯在渥太華舉行的朱諾獎頒獎典禮上，萊昂納德·科恩的專輯《You Want It Darker》被評為年度最佳專輯。
+
+照片：afp via getty images / LARS HAGBERG
+
+父子間的音樂傳承 亞當·科恩（Adam Cohen）與他19歲的兒子卡修斯（Cassius）正在蒙特利爾的家中潛心鉆研萊昂納德·科恩（Leonard Cohen）的歌曲。
+
+對于亞當而言，這既是一種重溫與這位已故歌手情感聯結的方式，也伴隨著苦澀的思念。
+
+亞當在接受采訪時表示，彈奏他的歌，逐字逐句、逐個和弦地去鉆研，這讓我能最真切地觸碰到失去他時的那種悲慟。
+
+采訪地點就在他們曾共同享用過無數頓餐食的廚房里。
+
+與此同時，這種鉆研也帶來了一種愉悅感，以及對萊昂納德·科恩深深的敬仰——這種情感，唯有在演繹他人的作品時方能體會。
+
+這一創作過程也解決了一個更為現實的 家長式 擔憂：如何讓兒子有事可做。
+
+卡修斯·科恩去年夏天從大學退學，并表達了投身音樂事業的愿望。于是，父親聘請他擔任貝斯手，參與在德國和希臘舉辦的音樂會。
+
+亞當解釋說，既然不去上大學，那就得在音樂領域展現出學校所要求的進取心與自律精神。
+
+如今，聽著兒子演繹祖父的歌曲，不禁讓人回想起祖孫三代圍坐在餐桌旁的時光。
+
+他稱，這一切既美好又動人，令人感慨萬千，雖然這種情境很容易流于感傷。
+
+但亞當也表示，卡修斯的音樂天賦讓他有更多理由感到自豪。 在技術層面，他比我出色得多。
+
+You Want It Darker：父子間的最后一次合作
+
+亞當·科恩深知，通過音樂尋求父親的認可意味著什么。
+
+他記得這位詩人曾說，希望兒子將來能成為社會上有分量的人物。
+
+亞當.科恩回憶說，父親常開玩笑，希望我能當上加拿大總理，還把音樂圈形容成一團‘亂麻’、一個‘泥潭’，對于我追隨他腳步進入這一行，他流露出過一絲失望。
+
+然而，當亞當受邀擔任萊昂納德·科恩生前最后一張專輯——2016年發行的《You Want It Darker》——的制作人時，他終于有了證明自己的機會。
+
+他表示，在父親生命的最后階段，我陪伴在他身邊，在如此親密的氛圍中度過了漫長的時光——當時我正在負責他專輯的創作與制作。這對我而言是一種榮幸，因為我得以向他展示并傳遞我畢生經驗的結晶。
+
+如今重溫這些作品，亞當·科恩感嘆于其中所蘊含的精益求精——每一個和弦、每一個用詞，還有每一處韻律，都經過了極其審慎的考量。
+
+他認為，人們常說，如今我們做事的方式已與過去大不相同，父親的作品之所以能經久不衰，是因為其中傾注了極其專注的心血。它所追求的那種卓越，足以超越‘人為設定的所謂 過時 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fadam-cohen-3.jpg&q=75" alt="Le chanteur Adam Cohen"></div><p align="center"><em>Le chanteur Adam Cohen</em></p>
+
+藝術家亞當.科恩。 照片：Radio-Canada / Charles Contant
+
+照片：Radio-Canada / Charles Contant
+
+這場向萊昂納德·科恩致敬的演出，希望能重現他的風采，包括他那伴隨著智慧的幽默感。
+
+亞當·科恩解釋說，這并非為了揭示他父親鮮為人知的一面，而是為了喚起人們心中本就珍視的那些特質。
+
+他解釋道，即便是在他表現得極其風趣、俏皮或歡快的時候，其本質也始終如一。
+
+最后，他表示，我們將竭盡所能，全方位地呈現出這個人。
+
+La Presse canadienne，adaptation en chinois par Yan Liang
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 加拿大最新外交政策：與美建立新型伙伴關系，指印度值得信賴 | RCI
+
+*2026-12-09 22:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanita-anand-ministre-affaires-etrangeres-85775.JPG&q=75" alt="外交部長阿南德（Anita Anand）。"></div><p align="center"><em>外交部長阿南德（Anita Anand）。</em></p>
+
+外交部長阿南德（Anita Anand）公布了政府的新外交政策《北極星》（North Star），她表示該文件將被用作“加拿大參與世界事務的指路明燈”。 照片：La Presse canadienne / Justin Tang
+
+外交部長阿南德（Anita Anand）公布了政府的新外交政策《北極星》（North Star），她表示該文件將被用作“加拿大參與世界事務的指路明燈”。
+
+照片：La Presse canadienne / Justin Tang
+
+加拿大外交部長阿南德（Anita Anand）周三公布了政府的新外交政策《北極星》（North Star），表示文件將被用作“加拿大參與世界事務的指路明燈”。
+
+這份最新外交指引將總理卡尼自2025年春季參選以來的多個主張，正式以文本形式確立下來。
+
+阿南德在政策發布會上表示，過去憑藉地理位置和規則為本的國際秩序來保證國家安全，已不管用： 我們絕不能理所當然地認為，我們的生活方式會自行延續下去。
+
+《北極星：加拿大外交政策》篇幅不足20頁，闡述了 加拿大參與世界事務指路明燈 的三大支柱，即推進國際關系多元化、深化合作以建設戰略能力、及在中等強國中發揮引領作用，共同應對挑戰。
+
+文件將加美關系定位為加拿大最重要的雙邊關系，指出加美關系之所以穩固持久，是因為其 植根于深厚的經濟、安全和防務合作 。
+
+政策文件指出，兩國關系涵蓋范圍之廣，加拿大絕對可以在某些領域實現伙伴多元化，同時在另一些領域深化與美國的合作，例如海地問題、打擊跨國組織犯罪，以及地區與能源安全，與美國建立 互相尊重的新型伙伴關系 。
+
+而在利益存分歧的領域上，加拿大將堅定推進本國的優先事項和價值觀。”
+
+阿南德說： 我們將與擁有共同價值觀和利益的國家建立最廣泛、最深厚的伙伴關系，尤其是我們在歐洲的伙伴，他們與我們一樣致力于維護民主與法治。
+
+她表示，加拿大也將擴大與中國這存在分歧的國家的關系，但前提是 設定明確護欄來管控風險 。
+
+她隨后指出，拒絕在人工智能和國家安全領域與中國合作，正是落實這些護欄的具體體現。
+
+政策指出，加拿大將與印太地區致力于維護區域開放與自由的伙伴展開合作，并將印度描述為 值得信賴的伙伴 。
+
+政策文件稱： 加拿大將深化與印度等值得信賴伙伴的關系，以推進貿易、技術、韌性供應鏈以及地區穩定。
+
+加印關系多年來一直處于緊張狀態。皇家騎警指 新德里與加拿大境內發生的一系列兇殺、勒索和威脅事件有關 。
+
+阿南德表示，重建戰略互信需要時間。兩國在 過去幾個月均明確表示 ，希望在年底前簽署一項貿易協議。
+
+加拿大又將尋求擴大與非洲、拉丁美洲、加勒比地區以及海灣國家的貿易，而這需要進一步拓展國際外交布局。
+
+文件明確指出，渥太華將根據加拿大的戰略優先事項，對駐外使團的數量、布局和能力進行調整。
+
+第二大支柱將推動加拿大加強與相關地區或國家的協作，以建設以下八項戰略能力：
+
+這些能力在今年十月發布的《國家安全戰略》已有概述，這些能力在確保國家主權并抵御外部威脅時至關重要。
+
+阿南德說： 我們絕不允許這些關鍵領域淪為他人脅迫我們的工具，相反，它們必須成為我們自主建設的優勢領域，從而讓我們能夠掌握自己的命運。
+
+第三大支柱呼吁加拿大通過組建 議題導向型聯盟 ，在中等強國中發揮引領作用，以應對共同挑戰并發展資源、專業知識及上述八項關鍵能力。
+
+戰略呼吁政府在國際援助問題上秉持務實坦誠的態度，應好好評估資金投入何處才能發揮最大效用，停止將援助視為慈善，轉而建立互利共贏的伙伴關系，以促進經濟增長并應對加國公民面臨的威脅。
+
+Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 加拿大央行連續第二次加息，基準利率上調至2.75% | RCI
+
+*2026-12-09 15:34*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fepargne-atm-retrait-banque-finances-argent.jpg&q=75" alt="一位女士將卡插入自動取款機。"></div><p align="center"><em>一位女士將卡插入自動取款機。</em></p>
+
+加息對借款人而言將立即推高浮動利率按揭貸款及信用額度的借貸成本。 照片：Getty Images / zamrznutitonovi
+
+加息對借款人而言將立即推高浮動利率按揭貸款及信用額度的借貸成本。
+
+照片：Getty Images / zamrznutitonovi
+
+一如市場預期，加拿大央行（Bank of Canada）今日加息25個基點，將利率上調至2.75%。
+
+央行 十月將基準借貸利率上調25個基點 ，是自2023年年中以來的首次，今日是第二度加息。
+
+央行表示，2026年前三個季度加拿大經濟增長率為2.4%，遠高于此前預期。預計2026年最后三個月，經濟有所放緩。
+
+央行行長麥克勒姆（Tiff Macklem）表示，今日的加息使的基準利率進入了 中性區間 ，即既不會刺激經濟，也不會抑制經濟增長的水平。卻使貨幣政策處于有利位置應對未來的風險。
+
+十月初次加息時，他曾表示，主要擔憂全球局勢動蕩導致能源價格高企，推高各類商品與服務的整體價格，造成通脹。
+
+對借款人而言，加息將立即推高浮動利率按揭貸款及信用額度的借貸成本；對于固定還款額的浮動利率按揭貸款，每月還款中用于支付利息的比例將進一步上升，償還本金的比例則相應減少。
+
+對儲戶而言，加息將略微提高高息儲蓄賬戶和短期擔保投資證（Guaranteed Investment Certificates, GIC）的利息回報。
+
+這是加拿大央行2026年的最后一次利率決議。下一次利率決議定于1月27日公布。
+
+盡管外界普遍預計央行今日將上調借貸成本，且2027年仍可能繼續加息，但按揭貸款經紀人表示，消費者在做出選擇時，不應只盯著最低利率。即將續約的房主及潛在購房者，在鎖定多年期按揭合約前，應對家庭預算進行壓力測試。
+
+持牌按揭貸款經紀人兼LowestRates.ca專家茲拉特金（Leah Zlatkin）指出，雖然眼下的利率折扣頗具誘惑力，但浮動利率按揭貸款的賬目可以急速改變。
+
+她表示，對采用浮動利率按揭貸款的房主而言，利率每上調25個基點，每10萬元按揭貸款的月供就會增加約14至15元。以80萬加元的按揭貸款計算，這意味著每月多支出約112至120元，每年增加約1340至1440元。
+
+茲拉特金說： 起初每月多付100加元左右似乎還能承受，但如果利率持續上升，按時還貸的壓力就會越來越大。
+
+Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 北約間諜案疑犯張碧薇電子監控令被推翻，須返回羈押所 | RCI
+
+*2026-12-08 20:42*
+
+張碧薇是北約歐洲盟軍最高司令部（Supreme Headquarters Allied Powers Europe，簡稱SHAPE）的實習生。她被控代表第三國從事間諜活動以及身為犯罪組織成員。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fchaines-specialisees%2F16x9%2Fconservatives-bloc-want-probe-into-canadian-nato-intern-spying-allegations.JPG&q=75" alt="疑犯張碧薇（譯自 Biwei Zhang）。"></div><p align="center"><em>疑犯張碧薇（譯自 Biwei Zhang）。</em></p>
+
+法準下令疑犯張碧薇（譯自 Biwei Zhang）在候審期間須重新被關押在監獄中。 照片：Reuters / Catina Zhang/Facebook
+
+法準下令疑犯張碧薇（譯自 Biwei Zhang）在候審期間須重新被關押在監獄中。
+
+照片：Reuters / Catina Zhang/Facebook
+
+比利時法院周二裁定，今年七月因涉嫌對北約（NATO）軍事總部從事間諜活動而被捕的加拿大籍疑犯，在候審期間將繼續被關押在監獄中。
+
+比利時聯邦檢察官辦公室發新聞稿表示，另一家法院兩周前曾 裁定疑犯張碧薇（譯自 Biwei Zhang）在審前羈押期間可改受電子監控 ，但聯邦檢察官辦公室就此提出上訴并獲判勝訴。
+
+張碧薇是位于比利時蒙斯（Mons）的北約歐洲盟軍最高司令部（Supreme Headquarters Allied Powers Europe，簡稱SHAPE）的實習生。今年七月，她被控 代表第三國從事間諜活動以及身為犯罪組織成員 。
+
+消息人士稱涉嫌所指的第三國為中國，而中國駐加拿大大使館已駁斥該說法為 毫無根據的猜測 。
+
+張碧薇擁有計算機科學和經濟學背景，此前曾在加拿大統計局（Statistics Canada）和加拿大航天局（Canadian Space Agency）等加拿大聯邦機構工作。
+
+比利時刑法學教授韋布魯根（Frank Verbruggen）此前表示，鑒于指控的嚴重性及其潛逃風險，張碧薇在審判前獲釋 可能性相當低 。
+
+目前，張碧薇須每兩個月出庭一次，由法官裁定繼續審前羈押是否仍然適當。
+
+張的案件尚待審理。她及其律師均未有作出回應。
+
+Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
+
+在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
+
+
+---
+### 補選結果：自由黨奪保守黨和魁人黨團席位，但失一席予新民主黨 | RCI
+
+*2026-12-08 20:08*
+
+然而，自由黨亦非大獲全勝。新民主黨在蒙特利爾的 Laurier—Sainte-Marie 選區，拿下上次大選中由前內閣部長吉爾博（Steven Guilbeault）以壓倒性優勢為自由黨贏取的席位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjoy-odonnell-brantford-brant-sud-mark-carney-70989.jpg&q=75" alt="自由黨在安省西南部 Brantford—Brant South 選區的Joy O'Donnell，擊敗保守黨連續執掌近二十年的席位。"></div><p align="center"><em>自由黨在安省西南部 Brantford—Brant South 選區的Joy O&#x27;Donnell，擊敗保守黨連續執掌近二十年的席位。</em></p>
+
+自由黨的Joy O'Donnell，在安省西南部 Brantford—Brant South 選區擊敗保守黨，奪去其連續執掌近二十年的席位。 照片：La Presse canadienne / Nick Iwanyshyn
+
+自由黨的Joy O'Donnell，在安省西南部 Brantford—Brant South 選區擊敗保守黨，奪去其連續執掌近二十年的席位。
+
+照片：La Presse canadienne / Nick Iwanyshyn
+
+執政自由黨在周一聯邦補選中，從反對黨手中奪得兩個席位，包括保守黨在安大略省的一個票倉，令保守黨黨領博勵治（Pierre Poilievre）的執掌前景備受質疑。
+
+自由黨在安省西南部 Brantford—Brant South 選區擊敗保守黨連續執掌近二十年的席位；同時又在蒙特利爾以東約45分鐘車程、歷史上支持分離主義的 Saint-Hyacinthe—Bagot—Acton 選區戰勝了魁人黨團候選人。這是魁人政團連續第三次在法裔占絕對多數的選區補選中敗陣。
+
+保守黨除了痛失票倉，在其他五個角逐選區中得票率均低于上次大選，博勵治或須反思，其他同被視為穩操勝券的席位，日后會否在自由黨面前變得岌岌可危。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fscarborough-nord-james-li-depute-federal.jpeg&q=75" alt="自由黨候選人李忻洲 (James Li）。"></div><p align="center"><em>自由黨候選人李忻洲 (James Li）。</em></p>
+
+自由黨候選人李忻洲 (James Li）在士嘉堡北（Scarborough North）聯邦補選中勝出，為自由黨守住了該選區原屬陳圣源（Shaun Chen）的席位。 照片：Radio-Canada / Raphaëlle Simonnet
+
+自由黨候選人李忻洲 (James Li）在士嘉堡北（Scarborough North）聯邦補選中勝出，為自由黨守住了該選區原屬陳圣源（Shaun Chen）的席位。
+
+照片：Radio-Canada / Raphaëlle Simonnet
+
+自由黨在其票倉多倫多士嘉堡北選區（Scarborough North）的補選中同樣獲勝，進一步鞏固其議席。
+
+保守黨博勵治周二向記者表示，他對該黨在安省前傳統票倉的失利承擔責任，同時誓言將繼續留任黨魁一職，帶領該黨繼續抗衡執政的自由黨。
+
+新民主黨在蒙特利爾的 Rosemont—La Petite Patrie 選區輕松獲勝，保住其在魁北克省的立足點。
+
+鄰近的 Laurier—Sainte-Marie 選區，新民主黨也拿下上次大選中由 前內閣部長吉爾博（Steven Guilbeault） 以壓倒性優勢為自由黨贏取的席位。
+
+流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）以約6%的優勢，擊敗了自由黨候選人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnima-machouf-93216.png&q=75" alt="新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）。"></div><p align="center"><em>新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）。</em></p>
+
+在蒙特利爾Laurier—Sainte-Marie 選區，新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）以約6%的優勢，擊敗了自由黨候選人。 照片：Radio-Canada
+
+在蒙特利爾Laurier—Sainte-Marie 選區，新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）以約6%的優勢，擊敗了自由黨候選人。
+
+蒙特利爾的結果表明，隨著卡尼向中間路線靠攏，自由黨在這些偏左翼的城市核心選區中的支持率有所下滑。
+
+在被問及自由黨吉爾博的席位被新民主黨取下時，總理卡尼表示，加拿大人在投票時 總有其智慧所在 ，并指出政府在推動國家主權與減低生活成本的過程中，得作出 艱難決定 以作平衡。
+
+Brantford-Brant South（安省）
+
+Laurier-Sainte-Marie（魁省）
+
+Rosemont-La Petite-Patrie （魁省）
+
+Saint-Hyacinthe-Bagot-Acton（魁省）
+
+Scarborough North （安省）
+
+Yorkton-Melville（薩省）
+
+面對與美國的貿易戰，本屆政府淡化了以往的氣候政策，轉而大力推動自然資源開發以促進經濟增長。
+
+政府近期推出的C-39號法案，為加快大型項目審批速度，賦予部長限制勞工罷工的新權力，這可能令自由黨失去了一部分左翼選民的支持。
+
+與此同時，保守黨保住了薩斯喀徹溫省農村選區 Yorkton-Melville ，但勝選優勢較上次大選有所縮小。
+
+這表明，盡管保守黨在草原省份的根基依然深厚，但在卡尼的領導下，自由黨品牌對部分草原省份選民的吸引力已高于前總理特魯多執政時期。
+
+今年迄今為止共舉行了12場聯邦補選，保守黨輸掉了其中的11場。
+
+在所有這些補選中，保守黨候選人的得票率均低于2025年大選時的水平——其中部分選區跌幅巨大，在魁北克省部分選區甚至出現了得票率近乎崩盤的情況。
+
+John Paul Tasker de CBC News, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 【評論】臺北市長選舉吸睛堪比總統大選，專家：鹿死誰手難以預料 | RCI
+
+*2026-11-27 03:07*
+
+自1996年的陳水扁，民進黨已經有近三十年沒有主政臺北。“臺北市長選舉結果可能影響臺灣未來政治生態而格外引人注目”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fshen-and-jiang.JPG&q=75" alt="Shen and chiang"></div><p align="center"><em>Shen and chiang</em></p>
+
+2026年臺北市長選舉兩位候選人，國民黨候選人蔣萬安（右）以及民進黨候選人沈伯洋在造勢現場。 照片：Radio-Canada / Yan Liang/RCI/AP Photo/Chiang Ying-ying
+
+2026年臺北市長選舉兩位候選人，國民黨候選人蔣萬安（右）以及民進黨候選人沈伯洋在造勢現場。
+
+照片：Radio-Canada / Yan Liang/RCI/AP Photo/Chiang Ying-ying
+
+居住臺北超過二十年的學者、加拿大治國戰略中心高級研究員寇謐將（ J. Michael Cole）通過電話告訴加廣記者，今年的臺北市長選舉造勢的激烈程度遠遠超過往屆。
+
+他描述說，如果看現在大街上造勢活動、演唱會，還有在城里巡游的宣傳車，你會以為我們正處于一場總統大選之中，這種情況已經持續了好幾周。同時，也有很多人感到緊張。
+
+臺灣四年一度的 九合一選舉 將在本周六（11月28日）投票，傳統上，這是一場地方選舉，選出市長、市議員、縣長以及里長，更多關注的是民生問題。
+
+而今年，臺北市長兩位候選人，現任市長、國民黨籍蔣萬安（Chiang Wan-an）以及民進黨立法委員沈伯洋（Puma Shen)之間的精彩選戰，意外引發熱烈關注。
+
+雙方最新的交鋒是，周四晚間，沈伯洋宣布取消在臺北仁愛路的 選舉之夜 現場造勢活動 改為線上進行 —— 自從臺灣民主選舉以來，發生這樣的情況非常罕見。
+
+沈伯洋陣營給出的理由是，臺北幾個大的集會場地，凱達格蘭大道（凱道） 、市政府前的市府路、甚至連民進黨競選總部前的北平東路部分場地都已經被訂走。
+
+沈伯洋的支持者隨即質疑蔣萬安陣營故意阻撓。
+
+蔣萬安方面表示否認，還表示，愿意借出市府路的路權，讓沈伯洋陣營舉辦選前之夜。
+
+渥太華大學歷史學教授、長期關注臺灣事務的史國良（Scott Simon）介紹說，臺北一向是深藍（國民黨）區，自從1996年陳水扁當選市長后，民進黨已經有近三十年沒有主政臺北。
+
+在上周發布的最后一批民調中，蔣萬安與沈伯洋之間支持率已經不相伯仲，沈伯洋還有反超的態勢。
+
+不過，史國良分析說，盡管如此，也不能認為蔣萬安真的落后了。
+
+寇謐將的分析也是如此。他稱，好幾個民調雙方差距都在誤差范圍之內，最終結果會非常接近。但最近一段時間，能感覺到藍營開始有點緊張了，因為選情越來越膠著。
+
+而即便沈伯洋輸掉了這場選舉，他也是打了一場非常漂亮的選中，他給蔣萬安和國民黨帶來了強勁的挑戰，
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpuma-shen-taiwan-taipei-mayor-maire-election.JPG&q=75" alt="Campaign billboards for Puma Shen, the ruling Democratic Progressive Party's candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang"></div><p align="center"><em>Campaign billboards for Puma Shen, the ruling Democratic Progressive Party&#x27;s candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang</em></p>
+
+臺北市長選舉，民眾從巨型沈伯洋競選廣告牌下走過。 照片：Reuters / Ann Wang
+
+臺北市長選舉，民眾從巨型沈伯洋競選廣告牌下走過。
+
+照片：Reuters / Ann Wang
+
+這場選舉為何引發如此關注？ 史國良表示，過往的臺灣地區選舉，聚焦的多是民生、治安、交通、垃圾回收等問題。不過，今年的九合一選舉，因為臺北市兩位候選人戲劇性的選戰，以及他們有可能代表的未來，而格外受到關注。 寇謐將分析說，如果沈伯洋因表現出色并成為臺北市長，顯然會進一步使兩岸關系復雜化。如果民進黨在這次地方選舉整體表現良好，這也可能會讓總統賴清德認為臺灣民眾賦予了他更強有力的民意授權，去推動某些事務，或者至少抵制北京對臺灣的企圖。
+
+他還認為，蔣萬安在未來某個時候有意競選總統，這已經不是什么秘密了。如果他這次選舉表現出色，或許將為他在2032年競選總統鋪平道路；如果他表現不佳，這可能會影響他在黨內獲得支持的能力，從而影響他角逐總統大位。
+
+他認為，同樣的道理也適用于沈伯洋，他已經是黨內相當耀眼的政治新星。
+
+看點滿滿的競選 反觀這場選戰，劇情峰回路轉，看點滿滿。
+
+在2022年，蔣萬安擊敗了疫情時期臺灣衛生福利部長、民進黨人陳時中，當選臺北市長。
+
+今年市長競選初期，蔣萬安有勝券在握之感，他的民調數字一度領先沈伯洋近30個百分點。
+
+44歲的沈伯洋和比他大四歲的蔣萬安都是法學專業出身，也都曾留學美國。
+
+2024年，沈伯洋以不分區立委身份進入立法院。此前，他參與創辦了臺灣民主實驗室，也是黑熊學院院長，重點研究中國對臺信息戰，以及如何迎戰，如何建立國民韌性。
+
+2024年十月，他被中國列入 臺獨 頑固分子清單。
+
+今年五月，在總統賴清德親自背書下，沈伯洋成為民進黨臺北市長候選人。
+
+選戰初期，沈伯洋一度左沖右突，希望找到出破口。
+
+直到十月份，他連續出現在藍營媒體上，接受現場專訪，就個人、臺北、和兩岸關系等給出答案 —— 這讓他接觸到了之前無法到達的選民群體。
+
+蔻謐將表示，沈伯洋有自己獨特的個人魅力，口才非常好。我發現，他非常愿意接受提問并回答即興問題，這一點讓人耳目一新。他連續好幾周都以 肥皂箱 （soapbox）街頭演講的形式，接受路人訪問，用聽眾容易理解的方式解釋復雜的議題。
+
+他表示，在很多方面，沈伯洋的性格、從政的方式，在某種程度上讓人聯想到前總統蔡英文。他不是傳統政客，也許更專注于政策本身，他重新激活了臺灣近年來高度兩極分化的政治生態。很多臺北選民，尤其年輕一代，或者厭倦了國民黨長期執政，想著不如換做民進黨試試看。
+
+史國良同意，沈伯洋這場選戰的打得非常精彩，他很善于利用網絡，吸引了大批支持者，自稱為 洋流 。
+
+而他也稱贊蔣萬安， 英文很好，舉止得體、專業，他看起來就是一個非常有能力的人 。總體，蔣萬安更像一位傳統的政客，說話中規中矩，吸引的是主流的國民黨人。
+
+兩位專家一致認為，無論哪位勝出，他們都在臺灣政壇留下了印記，會對臺灣未來產生影響。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftaipei-mayor-chiang-wan-an-taiwan-election-maire.JPG&q=75" alt="Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang"></div><p align="center"><em>Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang</em></p>
+
+國民黨候選人蔣萬安與民眾互動。 照片：Reuters / Ann Wang
+
+照片：Reuters / Ann Wang
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
+### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？ | RCI
+
+*2026-11-24 22:33*
+
+專家：我們需要留意，隨著黃仁勛的回歸，他支持的受控的對華芯片銷售是否會繼續；特朗普或許只是借用黃仁勛復職，股市上升，來掩蓋他的政府忽視國家安全的丑聞。
+
+專家：我們需要留意，隨著黃仁勛的回歸，他支持的對華芯片銷售是否會繼續；特朗普或許只是借用黃仁勛復職，股市上升，來掩蓋他的政府忽視國家安全的丑聞。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump-55021.jpg&q=75" alt="President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
+
+2026年10月8日，美國總統特朗普向黃仁勛等頒發“國家科學獎章”。 照片：ap photo/julia demaree nikhinson / Julia Demaree Nikhinson
+
+2026年10月8日，美國總統特朗普向黃仁勛等頒發“國家科學獎章”。
+
+照片：ap photo/julia demaree nikhinson / Julia Demaree Nikhinson
+
+昨天（周一），科技巨頭英偉達（Nvidia）的首席執行官黃仁勛（Jensen Huang)在離職12天后，高調回歸。
+
+消息在股市開鑼前由美國總統特朗普親自在社交媒體宣布，過去一個多星期持續走低的納斯達克指數應聲上揚，尤其是英偉達公司的股份，一天上漲了近32%，達到每股165美元 。
+
+但到了周二，英偉達股票收盤時價格跌至155美元。
+
+分析稱，黃仁勛回歸的刺激性后果令股票上揚，有股民獲利了結。而市場很快意識到，黃仁勛回歸并未自動解除所有風險 — 12月3日，黃仁勛將出席參議院 監督美國出口管制 聽證會上作證。同時，美國將如何執行收緊出口芯片新政策 — 這些都可能影響股市信心。
+
+昨天，特朗普還特別告訴媒體，是他介入了英偉達董事會的決定，向其 保證 黃仁勛的做法沒有國家安全風險，并稱，這得到了美國司法部的背書。
+
+挪威特羅姆瑟大學（Université de Tromsø）政治學教授 馬克·蘭泰恩（Marc Lanteigne）接受加廣中文采訪時表示，特朗普希望把股市飆升的功勞攬過來，在美利堅公眾面前樹立一個形象，比如，他拯救了股市。
+
+他表示，特朗普認為，英偉達太過于龐大，不能倒，黃仁勛太重要，也不能倒。同時，他希望，隨著黃仁勛復職，事情就這樣被輕易掩蓋過去，一段時間之后，大家不再提起了。
+
+紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75" alt="Alice Huang regarde Jensen Huang dans un lieu public."></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+
+2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
+
+2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。
+
+媒體報道稱，黃仁勛出軌對象黃樂在新加坡創辦的計算與數據中心Megaspeed 因 涉嫌協助中國企業獲取受華盛頓出口限制的英偉達高端芯片 ，而引起了美國當局的關注。
+
+美國財政部和國防部早就要求將這間公司列為出口管制 實體清單 ，但文件顯示，商務部直拖到11月23日才這么做。
+
+新加坡政府早就開始懷疑這間公司，曾在去年扣押黃樂的護照八個月，并通知了美國政府，尋求協助調查，但美國政府同樣沒有回應。
+
+夏明認為，黃仁勛復出對他個人也未必是好事，因為接下來，掌控參眾兩院的民主黨人肯定會徹查相關的問題。一方面黃仁勛和特朗普深度的綁定，另一方面，作為一個現任CEO，國會對他的檢視會更嚴厲。
+
+他表示，事情遠遠沒有結束，因為調查才剛剛開始，這次復職只能說是整個事件中的一環。
+
+實際上，特朗普的做法已經引發美國政壇參眾兩院跨黨派更加激烈的公開批評，指責他沒有意識到國家安全的重要性，并公開干預一家上市公司，涉嫌股市操縱。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-nvidia-espionnage-chine-relation-extraconjugale.JPG&q=75" alt="Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner"></div><p align="center"><em>Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner</em></p>
+
+一手創辦英偉達公司并擔任CEO三十多年的黃仁勛，過去半個月，經歷離職又復職的戲劇性遭遇。 照片：Reuters / Lisi Niesner
+
+一手創辦英偉達公司并擔任CEO三十多年的黃仁勛，過去半個月，經歷離職又復職的戲劇性遭遇。
+
+照片：Reuters / Lisi Niesner
+
+誰是贏家？ 在國際AI競爭中，美國和中國投入人力物力，被視為未來掌控世界之爭。
+
+但中國在高端芯片和核心制造設備上依然高度依賴進口。
+
+報道稱，中國得到高端芯片以及算力的一個途徑就是繞過美國的監管，利用類似MegaSpeed這樣的公司來獲得芯片或者租用算力。
+
+馬克·蘭泰恩表示，黃仁勛之所以在華盛頓成為一個有爭議的人物，原因之一在于，他與許多美國政策制定者（包括特朗普核心圈子里的一些成員）不同，他非常強烈地主張，英偉達應該對華進行受控的半導體銷售。而且曾成功說服特朗普放寬了對華芯片出口，對特朗普很有影響力。
+
+黃仁勛其中的一個理由是，如果我們不賣芯片給中國，華為將控制中國市場。有意思的是，特朗普在支持黃仁勛復職的時表示，如果美國對黃仁勛不好、逼走了他，中國可能會把黃仁勛挖過去“執掌華為。
+
+蘭泰恩稱，有報道指出，英偉達芯片存在灰色市場，甚至在某些情況下存在黑市，一些芯片已經流入了與中國軍方有直接聯系的中國高校或者政府相關機構。
+
+他進一步分析說，對北京兩個潛在的利好消息是，首先，現在有可能有更多的英偉達芯片出口到中國。第二個利好是，許多中國公司極度依賴英偉達的產品，他們此前非常擔心會失去獲取芯片的渠道，一直在四處奔走尋找替代方案。現在，這些中國公司有了喘息的空間。
+
+夏明對此表示，短期看，黃仁勛的回歸令中國忽然面臨的芯片短缺和算力影響可能有所緩解。但長期看，美國政府更嚴格的管控措施已經開始實施。
+
+在11月19日，美國商務部出臺的新規，核心目的是封堵受限國家通過第三國數據中心 云端租用 美國 AI 芯片的漏洞。
+
+華裔應警惕 輿論引導 在針對黃仁勛是否應該辭職、回歸，美國輿論和中國輿論顯示出截然不同的態度。
+
+主流媒體中，包括《紐約時報》《華爾街日報》《華盛頓郵報》一直是調查黃仁勛和英偉達的主力，發表多篇報道，引述情報機構信息，認為事件涉及國家安全，對總統特朗普的做法也多有批評。
+
+但中國官方媒體和媒體人近期多次為黃仁勛辯護，主要是從黃仁勛作為一個華人成功人士，是否受到了種族歧視？美國媒體是否對他的個人私德吹毛求疵，雙重標準？
+
+夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
+
+他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -4820,7 +6168,15 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -4831,1216 +6187,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 美國中期選舉中，原住民女性創造歷史 | RCI
-
-*2026-11-05 20:45*
-
-她們創造了歷史：黛布·哈蘭（Deb Haaland）當選新墨西哥州州長，佩吉·弗拉納根（Peggy Flanagan）當選明尼蘇達聯邦參議員。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjoe-biden-excuses-pensionnats-autochtones-deb-haaland.jpg&q=75" alt="Deb Haaland prononce un discours avant les excuses officielles de Joe Biden, le 25 octobre 2024."></div><p align="center"><em>Deb Haaland prononce un discours avant les excuses officielles de Joe Biden, le 25 octobre 2024.</em></p>
-
-2024年10月，在前總統拜登政府擔任內閣部長時期的哈蘭。 照片：AFP / ANDREW CABALLERO-REYNOLDS
-
-2024年10月，在前總統拜登政府擔任內閣部長時期的哈蘭。
-
-照片：AFP / ANDREW CABALLERO-REYNOLDS
-
-星期二（11月3日）舉行的美國中期選舉，原住民女性取得了里程碑式的勝利，提升了原住民在美國政壇的代表性。
-
-來自拉古納普韋布洛（Laguna Pueblo）部落的黛布·哈蘭（Deb Haaland）成為首位當選州長的原住民女性；而來自奧吉布瓦（Ojibway）族的佩吉·弗拉納根（Peggy Flanagan），則成為首位當選美國聯邦參議員的原住民女性。
-
-此外，在阿拉斯加，具有尤皮克（Yup'ik） 血統的民主黨參議員候選人瑪麗·佩爾托拉 (Mary Peltola）僅以幾百票領先共和黨對手，因為得票接近，至今無法分出勝負。
-
-這三人都屬于民主黨。在本次中期選舉中，民主黨贏得了美國國會參眾兩院的控制權。
-
-2018年的美國中期選舉中，有兩名原住民女性歷史性當選聯邦眾議員，哈蘭是其中之一。
-
-2021年，她被總統拜登任命為美國內政部長，成為首位擔任美國內閣部長級職務的美洲原住民。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjoe-biden-autochtones-deb-haaland.jpg&q=75" alt="Une personne parle devant un micro devant une autre personne se tenant debout en arrière-plan."></div><p align="center"><em>Une personne parle devant un micro devant une autre personne se tenant debout en arrière-plan.</em></p>
-
-時任內政部長的哈蘭在發言，身旁是前總統拜登。 照片：Getty Images / Chip Somodevilla
-
-時任內政部長的哈蘭在發言，身旁是前總統拜登。
-
-照片：Getty Images / Chip Somodevilla
-
-在本次競選州長期間，哈蘭重點關注生活成本、經濟保障和環境保護等議題，其中包括提議暫停建設大型數據中心，并加強對新墨西哥州自然資源的保護。
-
-周二晚間，在阿爾伯克基（Albuquerque）郊外、位于拉古納普韋布洛部落土地上的一家賭場酒店里，哈蘭在慶祝勝選時，回顧了她家族在新墨西哥州的歷史。
-
-她表示，就在這條路不遠處，她的祖母小時候曾被帶走送往寄宿學校。在那個聯邦政府試圖剝奪原住民語言、傳統和身份的時代，她的祖父母頑強地生存了下來。現在，我們依然屹立于此。
-
-她還向關注這一歷史性選舉結果的年輕人——包括那些在農村社區和原住民保留地長大的年輕人——發表了寄語：
-
-星期二，佩吉.弗拉納根成為首位當選美國參議員的原住民女性。
-
-在2019年出任明尼蘇達州副州長之前，弗拉納根曾擔任明尼蘇達州眾議院議員。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpeggy-flanagan-mi-mandat-etats-unis-autochtones.jpg&q=75" alt="Peggy Flanagan"></div><p align="center"><em>Peggy Flanagan</em></p>
-
-11 月 3 日（星期二），佩吉·弗拉納根在明尼蘇達州圣保羅市發表勝選講話。 照片：Associated Press / Abbie Parr
-
-11 月 3 日（星期二），佩吉·弗拉納根在明尼蘇達州圣保羅市發表勝選講話。
-
-照片：Associated Press / Abbie Parr
-
-今年整個參議員競選期間，弗拉納根重點關注部落主權、聯邦政府對部落民族應盡的條約義務與責任，以及日益上漲的生活成本。
-
-她的勝選將為美國國會參議院帶來一位原住民女性的視角。
-
-美國的參議院負責制定聯邦法律、代表各州利益，并負責確認聯邦法官及政府高級官員的任命。
-
-周三上午，在接受原住民媒體采訪時，弗拉納根表示，她深知此次勝選的重大意義。
-
-她表示，作為一名阿尼什納貝（Anishinaabe）女性、作為美國參議院的一員，自己深知自己肩負的責任 — 那就是確保聯邦政府切實履行其條約權利和責任。
-
-星期三，與明尼蘇達州接壤的加拿大曼尼托巴省省長、同樣是原住民的瓦布·基紐（Wab Kinew）在社交媒體上向弗拉納根表示祝賀。
-
-他在聲明中寫道，祝賀當選參議員的佩吉·弗拉納根，也祝賀所有民主黨人在中期選舉中以絕對優勢戰勝了特朗普！
-
-弗拉納根也表達了與加拿大增強跨境關系的意愿，并表示期待與基紐合作，進一步鞏固曼尼托巴省與明尼蘇達州之間的紐帶。
-
-目前，阿拉斯加民主黨參議員候選人瑪麗·佩爾托拉得票小幅領先于她的共和黨競爭對手丹.蘇利文（Dan S. Sullivan），但因為票數太過接近，點票還在進行中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmary-peltola.jpg&q=75" alt="Mary Peltola tente de remporter un mandat complet de deux ans après avoir gagné une élection spéciale au Congrès en août dernier."></div><p align="center"><em>Mary Peltola tente de remporter un mandat complet de deux ans après avoir gagné une élection spéciale au Congrès en août dernier.</em></p>
-
-阿拉斯加民主黨參議員候選人瑪麗·佩爾托拉 (Mary Peltola）。 照片：Associated Press / Amanda Andrade-Rhoades
-
-阿拉斯加民主黨參議員候選人瑪麗·佩爾托拉 (Mary Peltola）。
-
-照片：Associated Press / Amanda Andrade-Rhoades
-
-今年參選的原住民候選人人數創下了歷史紀錄。
-
-由 原住民政治領導力促進組織 （Advanced Native Political Leadership，簡稱 ANPL）收集并提供給加拿大廣播公司新聞部（CBC News）的數據顯示，2026 年，至少有 359 名美洲原住民、阿拉斯加原住民和夏威夷原住民候選人在美國 36 個州競選公職。
-
-相比之下，此前在 25 個州共有 268 名原住民候選人參選。
-
-Sis'moqon · CBC News， adaptation en chinois par Yan Liang
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 卡尼指《印第安人法》是種族主義，對廢除持開放態度 | RCI
-
-*2026-10-26 21:49*
-
-他直指《印第安人法》是種族主義，是"我們過去的時代錯置"。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-cindy-woodhouse-nepinak-7486.JPG&q=75" alt="總理卡尼和第一民族大會全國總酋長伍德豪斯·內皮納克（Cindy Woodhouse Nepinak）。"></div><p align="center"><em>總理卡尼和第一民族大會全國總酋長伍德豪斯·內皮納克（Cindy Woodhouse Nepinak）。</em></p>
-
-總理卡尼和第一民族大會全國總酋長伍德豪斯·內皮納克（Cindy Woodhouse Nepinak）及各省及地區領導人會面。 照片：La Presse canadienne / Justin Tang
-
-總理卡尼和第一民族大會全國總酋長伍德豪斯·內皮納克（Cindy Woodhouse Nepinak）及各省及地區領導人會面。
-
-照片：La Presse canadienne / Justin Tang
-
-總理卡尼周一在渥太華與第一民族舉行高峰會后，為改革甚至廢除《印第安人法》敞開了大門。
-
-在曼尼托巴省省長基紐（Wab Kinew）同一天呼吁聯邦政府廢除《印第安人法》后，卡尼回應指： 基紐省長提出了這一思考中的一個重要方面：改革、甚至是廢除《印第安人法》，令我們的關系現代化，并與原住民共同開創更美好的未來；我贊同他的觀點。
-
-他直指《印第安人法》是種族主義，是 我們過去的時代錯置 ： 法律本身的名稱就已經難以啟齒了，但這至今仍然是國家的一部法律。
-
-卡尼又重申，自己并非在玩文字把戲，他切實對廢除《印第安人法》持開放態度。
-
-基紐在出席原住民領袖與聯邦政府及省長舉行的會議后向記者展示他的身份卡：
-
-我不知道加拿大有多少人以前見過這東西，但這就是一張身份卡，上面寫著你們的朋友基紐是《印第安人法》所界定的印第安人 。
-
-他批評加拿大依然存在基于種族的身份證明形式： 廢除《印第安人法》是時候了，而且這項工作必須與第一民族人民及第一民族政府攜手完成。
-
-這部充滿爭議的法律于1876年生效，150年來一直主導著第一民族人民的生活，規定了諸如社區管理方式以及何人可被視為 印第安人 等事項。
-
-盡管該法案經歷了多次修訂，但它仍然是統轄加拿大第一民族的核心法律文件。
-
-周一的高峰會，與會者包括總理卡尼、多名省長及第一民族各酋長，以共同商討原住民權利議題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fautochtone-ottawa-carney-rencontre-nations-ministre.jpeg&q=75" alt="第一民族酋長們在渥太華和總理卡尼及多位省長舉行會面。"></div>
-
-第一民族酋長們在渥太華和總理卡尼及多位省長舉行會面。 照片：Radio-Canada / Dominique Degré
-
-第一民族酋長們在渥太華和總理卡尼及多位省長舉行會面。
-
-照片：Radio-Canada / Dominique Degré
-
-對上一次同類會議已要追溯至21年前，因此今次會議被視為歷史性時刻。
-
-卡尼去年當選后不久，渥太華與第一民族之間的 關系緊張 ，當時自由黨政府立法成立重大項目辦公室（MPO） ，以求加快發展項目審批，令原住民有感權利不獲尊重。
-
-這是120年來首次所有議題均由第一民族自主決定的同類會議，議題以第一民族自身權利、條約和確立管轄范圍等優先事項為核心，然后是經濟議題。
-
-卡尼贊揚各界促成這場 歷史性 會面的協商能力，又指這重要契機必須好好把握。
-
-第一民族大會（Assembly of First Nations ）全國總酋長伍德豪斯·內皮納克（Cindy Woodhouse Nepinak） 表示，會議旨在幫助子孫后代建立繁榮，稱還有很多滯后的工作需要彌補，希望 大門不會就此重新關閉 。
-
-卡尼直言，加拿大正面臨對其經濟、安全及主權的威脅，會晤恰逢關鍵時刻，： 為了應對這些挑戰，需要一個強大的國家。惟有團結一致時，加拿大才最為強大。
-
-他演講的其余部分多次提及某些重大項目，尤其是第一民族參與其中的項目。自卡尼政府上臺以來，其對這些重大項目的重視恰恰是渥太華與第一民族之間最主要的分歧焦點。
-
-全國總酋長伍德豪斯·內皮納克指出，最重要的是，不能只管全速強推重大項目。但她亦重申，第一民族并非必然反對國家的發展： 加拿大處于最佳狀態。即便討論充滿挑戰，我們依然站在一起。
-
-然而，卑詩省、魁北克省及艾伯塔省省長并未有出席會議。
-
-對于選擇不出席的魁省新任省長圣皮埃爾· 普拉蒙東（Paul St-Pierre Plamondon），卡尼間接指： 依我的經驗，如果想要執政，就必須出席。必須到場，必須參與，必須傾聽。
-
-Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 曼省省長反對寄宿學校否認主義刑事化，原住民組織指極度失望 | RCI
-
-*2026-10-13 17:31*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fwab-kinew-62908.png&q=75" alt="曼尼托巴省省長基紐（Wab Kinew）。"></div><p align="center"><em>曼尼托巴省省長基紐（Wab Kinew）。</em></p>
-
-曼尼托巴省省長基紐（Wab Kinew）今年9月30日全國真相與和解日出席寄宿學校舊址舉行的紀念活動。 照片：(John Woods/The Canadian Press)
-
-曼尼托巴省省長基紐（Wab Kinew）今年9月30日全國真相與和解日出席寄宿學校舊址舉行的紀念活動。
-
-照片：(John Woods/The Canadian Press)
-
-曼尼托巴省省長基紐（Wab Kinew）最近表示否認原住民寄宿學校歷史，不應構成刑事罪行，被原住民組織領袖譴責他的主張，是使受害人的情況“進一步惡化”。
-
-基紐周五作出有關言論，以回應聯邦國會議員加贊（Leah Gazan）提出的私人法案。法案旨在修改《刑法典》中關于煽動對原住民仇恨的條款。
-
-基紐又指： 我非常尊重加贊議員，但我認為我們不能將其列為刑事罪行。 他認為必須繼續教育公眾，并試圖打擊虛假信息的工作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fleah-gazan-62764.JPG&q=75" alt="聯邦國會議員加贊（Leah Gazan）。"></div><p align="center"><em>聯邦國會議員加贊（Leah Gazan）。</em></p>
-
-聯邦國會議員加贊（Leah Gazan）提出的私人法案，要求刑事化否認寄宿學校的言論。 照片：La Presse canadienne / Patrick Doyle
-
-聯邦國會議員加贊（Leah Gazan）提出的私人法案，要求刑事化否認寄宿學校的言論。
-
-照片：La Presse canadienne / Patrick Doyle
-
-新民主黨的加贊代表溫尼伯中選區，她提議在私人交談范圍以外，禁止對寄宿學校制度提出容忍、否認、為其辯護或弱化的聲明。
-
-法案特別希望將否認行為刑事化，與目前否認猶太集中營大屠殺的行為刑事化看齊。
-
-提交給眾議院的所有法案，都必須經過三讀，當中包括委員會審查和最終辯論，然后才能獲得御準并頒布。加贊議員的法案尚未進入二讀階段。
-
-國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）周一說，省長的言論使原住民寄宿學校幸存者以及所有受這歷史影響的人的情況 進一步惡化 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fhilda-anderson-pyrz-71429.png&q=75" alt="國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）。"></div>
-
-國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）。 照片：Radio-Canada / Jaison Empson
-
-國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）。
-
-照片：Radio-Canada / Jaison Empson
-
-她表示，教育很重要，但也需要問責機制，以防止原住民社區遭受更多傷害。
-
-在社交媒體上，曼尼托巴酋長議會（Assembly of Manitoba Chiefs）表示對反刑事化的言論感到 極度失望 。
-
-在1870至1997年間，超過15萬名第一民族、梅蒂人或因紐特人兒童被強迫進入由教會管理、政府資助的學校就讀。
-
-1894年，國會修訂《印第安人法案》，使入讀寄宿學校成為強制性要求。孩子從家人和文化中被拉走，被迫學習英或法語，接納基督教，并順應白人多數群體的習俗。
-
-國家真相與和解中心已確認有超過4100名在就讀這些學校期間死亡的兒童姓名或信息，其中大多數是因為營養不良或疾病。
-
-Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 加拿大真相與和解日：總督阿爾布稱“直面令人不安的過去至關重要” | RCI
-
-*2026-09-30 16:15*
-
-今天是加拿大第六個“全國真相與和解日”，總督阿爾布表示，直面過去“可能是痛苦和令人不安的”，但“理解真相對于建設一個更加公正的未來至關重要”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fnational-day-for-truth-and-reconciliation.png&q=75" alt="The Survivors' Flag was on Parliament Hill in Ottawa."></div><p align="center"><em>The Survivors&#x27; Flag was on Parliament Hill in Ottawa.</em></p>
-
-今天是加拿大第六個真相與和解日。議會山再次升起幸存者之旗，總督阿爾布等參與了升旗儀式。 照片：(Adrian Wyld/The Canadian Press)
-
-今天是加拿大第六個真相與和解日。議會山再次升起幸存者之旗，總督阿爾布等參與了升旗儀式。
-
-照片：(Adrian Wyld/The Canadian Press)
-
-今天（9月30日）是加拿大的第六個全國真相與和解日（National Day for Truth and Reconciliation）。
-
-總督路易絲·阿爾布（Louise Arbour）表示，為了建設一個更好的國家，直面令人不安的過去至關重要。
-
-全加拿大各地都有紀念活動， 加拿大廣播公司（CBC）的 CBC Gem （新窗口） , CBC News Network （新窗口） , 以及 CBC News YouTube channel （新窗口） 有活動直播，歡迎收看。
-
-這是阿爾布首次以總督身份參與這一天的活動。她在今年夏天宣誓就任總督，接替第一位擔任該職務的原住民瑪麗·西蒙（Mary Simon).
-
-周三，渥太華國會山的紀念儀式開始前，阿爾布發表了一份聲明。她承認，直面過去 可能是痛苦和令人不安的 ，但 理解真相對于建設一個更加公正的未來至關重要 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Flouise-arbour-journee-verite-reconciliation.JPG&q=75" alt="La gouverneure générale Louise Arbour aide à stabiliser un mât pendant que Bernard Andreason, survivant des pensionnats pour Autochtones, attache les cordes."></div><p align="center"><em>La gouverneure générale Louise Arbour aide à stabiliser un mât pendant que Bernard Andreason, survivant des pensionnats pour Autochtones, attache les cordes.</em></p>
-
-在渥太華議會山幸存者之旗升旗儀式上，總督路易絲·阿爾布幫助穩固旗桿，而寄宿學校幸存者伯納德·安德烈亞森（Bernard Andreason）則把繩索系好。 照片：La Presse canadienne / Justin Tang
-
-在渥太華議會山幸存者之旗升旗儀式上，總督路易絲·阿爾布幫助穩固旗桿，而寄宿學校幸存者伯納德·安德烈亞森（Bernard Andreason）則把繩索系好。
-
-照片：La Presse canadienne / Justin Tang
-
-阿爾布隨后在議會山再次升起 幸存者之旗 時發表了講話。
-
-她稱，雖然 承認事實并不能改變過去，但它提醒人們，記憶承載著責任——承載著承認這些不公、從中吸取教訓并確保悲劇不再重演的責任 。
-
-她提醒加拿大人，幸存者之旗 既是警示的象征，也是希望的象征 。
-
-阿爾布還敦促加拿大人利用這第六個全國真相與和解日， 敞開心扉傾聽，并反思幸存者及其家人分享的經歷 。
-
-兒童被迫離開家庭 總理馬克·卡尼（Mark Carney）將在埃德蒙頓出席紀念活動，并將發表演講。
-
-在就新一年真相與和解日發表的聲明中，卡尼表示，寄宿學校制度 建立在同化政策之上，旨在切斷兒童與其語言、文化、身份和生活方式的聯系 。
-
-加拿大的原住民寄宿學校制度從1857年延續至1996年。約有15萬名原住民兒童被迫離開家庭，前往政府或教會管理的機構就讀。
-
-真相與和解委員會（TRC）對寄宿學校進行了長達數年的詳盡調查研究，其報告揭示了這些學校對原住民造成的破壞性影響。
-
-委員會發現，這些機構旨在將原住民兒童同化到主導的歐洲裔加拿大文化中，造成了深遠的跨代創傷和傷害。這些學校普遍存在虐待和疏忽現象，并導致多達6,000人死亡，死因多為營養不良或疾病。
-
-在真解委報告發布11年后的今天，其提出的94項 行動呼吁 中，僅有15項得到了落實。
-
-卡尼也在聲明中表示，他的政府欠幸存者的 不僅是緬懷 。
-
-CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 2死2傷：BC原住民保留地發生汽車沖撞行人，真相與和解紀念活動取消 | RCI
-
-*2026-09-30 20:13*
-
-警方稱，司機”可能發生緊急醫療狀況“，呼吁民眾避開相關區域。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmorts-accident-journee-verite-tsawwassen-mills.JPG&q=75" alt="Des premiers répondants sortent des civières sur un stationnement."></div><p align="center"><em>Des premiers répondants sortent des civières sur un stationnement.</em></p>
-
-真相與和解日，BC查瓦森原住民部落發生汽車撞死撞傷行人事故，紀念活動立即取消。 照片：La Presse canadienne / Rich Lam
-
-真相與和解日，BC查瓦森原住民部落發生汽車撞死撞傷行人事故，紀念活動立即取消。
-
-照片：La Presse canadienne / Rich Lam
-
-BC省一則警報顯示，察瓦森原住民部族（Tsawwassen First Nation）發生突發事件，提前結束了紀念 全國真相與和解日 的活動。
-
-警方表示，有四名行人遭汽車沖撞，并將該事件描述為一起 醫療緊急事件 ，導致2死2傷；
-
-三角洲（City of Delta）呼吁公眾避開位于溫哥華以南的察瓦森米爾斯購物中心周邊區域。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fambulances-tsawwassen-mills.png&q=75" alt="Deux ambulances sont garées dans un parc de stationnement."></div><p align="center"><em>Deux ambulances sont garées dans un parc de stationnement.</em></p>
-
-Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mills. 照片：Radio-Canada / Johna Baylon
-
-Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mills.
-
-照片：Radio-Canada / Johna Baylon
-
-加拿大廣播公司三位記者一早趕赴現場，發回最新動態
-
-記者Stephanie Hungerford在東部時間下午三點寫道：十多輛救護車已趕赴現場
-
-太平洋時間上午10點45分，我駕車駛離察瓦森渡輪碼頭，看到察瓦森米爾斯購物中心南側停著約15到20輛救護車，另外約15輛應急車輛（包括警車和消防車）。頭頂上還有兩架直升機在盤旋。購物中心南端也拉起了黃色警戒線。
-
-約100名察瓦森部族成員聚集在購物中心東側，有人正躺在地上。
-
-警方要求公眾避開的區域包括通往卑詩渡輪（B.C. Ferries）察瓦森碼頭道路；該碼頭是連接大陸與溫哥華島的兩個主要樞紐之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftsawwassen-mills-map.JPG&q=75" alt="map"></div><p align="center"><em>map</em></p>
-
-察瓦森（Tsawwassen Mills)原住民社區位置。 照片：Radio-Canada / cbc
-
-察瓦森（Tsawwassen Mills)原住民社區位置。
-
-照片：Radio-Canada / cbc
-
-另一位記者Lauren Vanderdeen在東部時間下午兩點報道稱，據察瓦森原住民部族（TFN）的臉書頁面顯示，該部族正在 全國真相與和解日 當天舉辦一場社區徒步活動，起點設在TFN娛樂中心。
-
-臉書帖文中寫道： 這一天是我們社區齊聚一堂、緬懷并紀念那些孩子們的時刻。
-
-原定于太平洋時間上午10點15分在附近的察瓦森米爾斯購物中心入口處舉行 房屋柱 （house post，一種傳統原住民木雕柱）的揭幕儀式。
-
-活動方鼓勵來賓身穿橙色服裝，以表達對和解的支持并作出相關承諾。
-
-聯邦能源與自然資源部長蒂姆·霍奇森​​（Tim Hodgson）也參加了此次活動。其發言人夏洛特·鮑爾（Charlotte Power）表示，部長及其團隊成員均未受傷，且當時并不知曉發生了什么事。
-
-她說他們當時正在參加一場徒步活動，活動突然中止，且事發地點并不在他們所在群體的附近。
-
-記者Michelle Gomez最早報道此事，三角洲（Delta）警察局表示，察瓦森原住民（Tsawwassen First Nation）領地發生的一起碰撞事故中，有四名行人被撞。
-
-一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 美起訴書指控中國商人助Megaspeed購英偉達芯片 | RCI
-
-*2026-12-08 23:09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fnvidia-jensen-huang-entreprise-scandale-ia.JPG&q=75" alt="英偉達（Nvidia）芯片"></div><p align="center"><em>英偉達（Nvidia）芯片</em></p>
-
-美國司法部的起訴書中，英偉達（Nvidia）是受害目標。但國會議員預計仍將繼續向黃仁勛施壓，質詢其公司是否有盡力防止中國獲取尖端芯片。 照片：Reuters / Dado Ruvic
-
-美國司法部的起訴書中，英偉達（Nvidia）是受害目標。但國會議員預計仍將繼續向黃仁勛施壓，質詢其公司是否有盡力防止中國獲取尖端芯片。
-
-照片：Reuters / Dado Ruvic
-
-美國司法部周二公開起訴書，指控一名代表Megaspeed行事的中國商人，與他人合謀將總值逾25億美元、裝有英偉達（Nvidia，亦稱輝達）人工智能芯片的計算機服務器走私至中國。
-
-這份更新后的起訴書，是特朗普政府迄今為止對新加坡云計算公司Megaspeed最明確的指控。
-
-但這份起訴書未有直接提及與黃仁勛發展婚外情的 Megaspeed前高層黃樂 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmegaspeed-singapour-scandale-nvidia.jpg&q=75" alt="新加坡云計算公司Megaspeed。"></div><p align="center"><em>新加坡云計算公司Megaspeed。</em></p>
-
-檢方正就涉嫌違反出口管制法規一事對新加坡云計算公司Megaspeed展開刑事調查。 照片：AFP / TARYN NG
-
-檢方正就涉嫌違反出口管制法規一事對新加坡云計算公司Megaspeed展開刑事調查。
-
-自上月黃仁勛與疑為中國間諜的黃樂的婚外情曝光、并因此辭去首席執行官一職以來，本案成為首起涉及英偉達的芯片非法轉運起訴案。惟英偉達董事會于不到兩周后恢復了黃仁勛的職務。
-
-檢方正就涉嫌違反出口管制法規一事對Megaspeed展開刑事調查。
-
-美國司法部長布蘭奇（Todd Blanche）周日在電視采訪中表示，司法部沒有任何證據表明黃仁勛違法。
-
-英偉達在起訴書中是受害目標。盡管如此， 國會議員預計仍將繼續向黃仁勛施壓 ，質詢其公司是否有盡力防止中國獲取尖端芯片。
-
-美國司法部的起訴書，把Megaspeed定性為一家 表面上提供合法云計算服務，實則協助將英偉達技術走私 至中國公司。
-
-起訴書指控中國一家與Megaspeed及中國軍方有關聯的電子公司，稱該公司的首席執行官兼東主邵樹偉（譯自Shao Shuwei Sam）與Megaspeed合作，隱瞞買家身份，并為Megaspeed采購計算機服務器提供資金，并協調將服務器運往中國。
-
-與邵一同被起訴的，還有廖益賢（譯自Liaw Yih-Shyan Wally ）和張瑞滄（譯自Chang Ruei-Tsang Steven ）。兩人均曾任職于加州AI服務器制造商美超微電腦（Super Micro Computer Inc.）。
-
-臺灣籍的張瑞滄目前仍在逃，廖義賢則否認控罪。
-
-另一名被起訴的承包商孫庭偉（譯自 Sun Ting-Wei Willy）已于十月在紐約市聯邦法院認罪。
-
-盡管起訴書未提及黃樂，也未指控她存在任何不當行為，但文中多次提到一位 東主一號 （Owner-1），描述與她相符。
-
-起訴書稱，2025年4月，廖益賢給邵樹偉發短信說： 我想要一張美女老板的照片！
-
-起訴書指出，邵樹偉隨后回復了一張合影，廖益賢回復道： 哇……這就是Megaspeed美女老板的家嗎？ 邵樹偉回答： 嗯哼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-alice-taipei-taiwan-nvidia.JPG&q=75" alt="英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛與Megaspeed前高管黃樂"></div><p align="center"><em>英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛與Megaspeed前高管黃樂</em></p>
-
-英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛在參議院聽證會作證期間，并未否認與Megaspeed前高管黃樂存在性關系，但他在宣誓后稱“我們并沒有墮入愛河”。 照片：Reuters / Ann Wang
-
-英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛在參議院聽證會作證期間，并未否認與Megaspeed前高管黃樂存在性關系，但他在宣誓后稱“我們并沒有墮入愛河”。
-
-照片：Reuters / Ann Wang
-
-幾個月后，廖益賢向邵樹偉發送了《紐約時報》2025年10月一篇關于黃樂的文章截圖，標題為：《神秘首席執行官與數十億美元銷售額：中國是否正在購買被禁的英偉達芯片？》
-
-該報道描述了黃仁勛與黃樂之間的密切關系，并詳細介紹了美國官員如何開始調查Megaspeed是否正在協助中國企業獲取英偉達芯片。邵樹偉對此回復了一個哭泣的表情符號。
-
-美國商務部于2024年就Megaspeed展開調查，公司在2025年6月被列入禁售名單。
-
-Megaspeed稱公司是 合法合規經營業務 ，正在進行內部調查。又稱黃樂已于去年離職。
-
-中國方面否認曾企圖拉攏或設局陷害黃仁勛，稱 所謂中國間諜的指控毫無根據 ， 完全是對中國的抹黑 。
-
-The Associated Press, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### AI網絡攻擊：加拿大全球事務部至少12.5萬份文件被盜 | RCI
-
-*2026-12-02 14:55*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanita-anand-83547.jpg&q=75" alt="外交部長阿南德（Anita Anand）。"></div><p align="center"><em>外交部長阿南德（Anita Anand）。</em></p>
-
-外交部長阿南德（Anita Anand）表示，全球事務部已直接聯系所有受影響的個人和機構。 照片：Associated Press / Maxim Shemetov
-
-外交部長阿南德（Anita Anand）表示，全球事務部已直接聯系所有受影響的個人和機構。
-
-照片：Associated Press / Maxim Shemetov
-
-關于黑客以人工智能（AI）對聯邦政府發動網絡攻擊事件，政府證實黑客從加拿大全球事務部（Global Affairs Canada）的出口管制系統中竊取了至少12.5萬份文件，約4600名個人或機構受影響。
-
-聯邦政府 周一晚發出通報 ，表示過去幾周發現 未經授權的活動 ，懷疑由人工智能輔助、針對政府網絡發動的網絡攻擊，事件正在進行調查。
-
-外交部長阿南德（Anita Anand）周二晚透露，被盜的12.5萬份文件，來自全球事務部用于管理出口許可證和證書的NEXCOL系統。
-
-阿南德表示： 加拿大全球事務部已直接聯系所有受影響的個人和機構，通知他們此次數據泄露事件。
-
-國防部長麥堅迪也證實，攻擊亦影響了渥太華的軍事招募網站，該網站目前已被下線。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmilitaire-forces-recruitment-entretien-site-web-attacque-ia.JPG&q=75" alt="加拿大的軍事招募網站。"></div><p align="center"><em>加拿大的軍事招募網站。</em></p>
-
-12月2日周三早上，加拿大的軍事招募網站仍然關閉。 照片：Capture d'ecran de site web de https://forces.ca/
-
-12月2日周三早上，加拿大的軍事招募網站仍然關閉。
-
-照片：Capture d'ecran de site web de https://forces.ca/
-
-但政府并未提供任何有關此次泄露事件幕后黑手或攻擊來源的信息。
-
-專家表示，人工智能輔助的網絡攻擊正變得越來越普遍，美國及其他國家當局近月來均已針對這一威脅發出警告。
-
-總理卡尼告訴記者，政府正在采取 額外措施以加強防御 ，但也承認此類攻擊只會變得 更加普遍 。
-
-圭爾夫大學（University of Guelph）教授兼加拿大網絡安全與威脅情報首席研究員德漢坦哈（Ali Dehghantanha）表示，出口許可證文件可能會泄露重要信息，如由誰制造加拿大軍事技術、出口了什么物品以及運往何處。
-
-他補充稱，這些信息在實施 網絡釣魚 時也極具說服力——即詐騙分子利用個人信息誘騙目標交出更敏感的數據，例如信用卡或銀行賬戶信息。
-
-盡管攻擊的細節仍然有限，卡爾頓大學（Carleton University）教授卡文表示，事件凸顯了保持安全工具更新的重要性。
-
-專攻國家安全領域的國際關系副教授卡文說： 你的手機、你的電腦——如果你定期更新、及時安裝（安全）補丁、使用高強度密碼和多重身份驗證，黑客入侵的難度就會大大增加。
-
-因此，傳統的保護系統方法將比以往任何時候都更加重要。
-
-Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 聯邦政府讓步，宣布向加拿大公園局追加4000萬元 | RCI
-
-*2026-12-09 16:32*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fparcs-canada.png&q=75" alt="一件帶有加拿大公園局（Parks Canada）徽章的制服。"></div><p align="center"><em>一件帶有加拿大公園局（Parks Canada）徽章的制服。</em></p>
-
-加拿大公園局（Parks Canada）近3000名員工早前獲告知其崗位面臨裁減風險。 照片：La Presse canadienne
-
-加拿大公園局（Parks Canada）近3000名員工早前獲告知其崗位面臨裁減風險。
-
-照片：La Presse canadienne
-
-在早前宣布削減開支、令加拿大公園局（Parks Canada）考慮削減近崗位引來外界批評后，聯邦政府作出讓步，宣布將每年向公園局追加4000萬元投資。
-
-加拿大環境、氣候變化及自然部長達布魯辛（Julie Dabrusin）周一宣布，將每年向加拿大公園局（Parks Canada）追加4000萬元投資，以留住所有公園巡護員。
-
-今年秋季，在渥太華要求公園局于未來三年削減1.45億元開支的背景下，公園局宣布進行內部重組，考慮削減近500個工作崗位。
-
-十一月加拿大廣播公司法語部（Radio-Canada）獲悉，至少有13個公園巡護員分隊站將被關閉。
-
-受影響的分隊分布在新不倫瑞克省的芬迪國家公園（Fundy National Park）、卑詩省的海灣群島國家公園保護區（Gulf Islands National Park Reserve），以及艾伯塔省（Alberta）的麋鹿島國家公園（Elk Island National Park）等地。
-
-大規模裁員消息此前在全國各發強烈反響。加拿大公共服務聯盟（Public Service Alliance of Canada, AFPC）草原地區副主席托馬斯（Kristy Thomas）曾強烈譴責即將到來的削減措施，并表示對此深感憂慮。
-
-班夫國家公園（Banff National Park）前園長范蒂格姆（Kevin Van Tighem）周一指出，裁員不僅可能令數百名員工失去工作，還可能危及眾多游客的安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Flac-morraine-banff.jpg&q=75" alt="位于班夫國家公園（Banff National Park）的夢蓮湖（Moraine Lake）。"></div><p align="center"><em>位于班夫國家公園（Banff National Park）的夢蓮湖（Moraine Lake）。</em></p>
-
-位于班夫國家公園（Banff National Park）的夢蓮湖（Moraine Lake），是最受歡迎的景點之一。 照片：Radio-Canada / Emilio Avalos
-
-位于班夫國家公園（Banff National Park）的夢蓮湖（Moraine Lake），是最受歡迎的景點之一。
-
-照片：Radio-Canada / Emilio Avalos
-
-麥克弗森表示： 露易絲湖（Lake Louise）和賈斯珀（Jasper）所承受的壓力正呈指數級增長。我們需要增聘人手來應對這一局面，而不是在游客人數持續增加的同時削減人員編制、減少能夠應對的工作人員。
-
-范蒂格姆還提到，自國家公園推行免費入園政策以來，收入下降也給公園局帶來了另一重預算壓力。
-
-他表示： 加拿大公園局擁有一批極其敬業且訓練有素的公園巡護員，盡管面臨重重困難，他們依然表現出色，但他們已經不堪重負。
-
-環境部長達布魯辛保證，這筆新增撥款，將進一步加強一線服務。
-
-Simon Bérubé et Maggie Wilcox de de Radio-Canada, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 加拿大殿堂級藝術家科恩逝世十周年：兒子與孫子等攜手致敬 | RCI
-
-*2026-11-03 23:59*
-
-由科恩家族策劃的致敬演出“人人都知道萊昂納德·科恩，Everybody Knows Leonard Cohen”本月在加拿大各地舞臺上出現，還計劃在2027年初前往歐洲巡演。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcohen.jpg&q=75" alt="Leonard Cohen sits for a portrait in Toronto on February 4, 2006. When it comes to getting permission to use Leonard Cohen's music, Ubisoft's bloody Assassin's Creed trailer gets an enthusiastic green light, while ads, pornography and even the Montreal Symphony Orchestra don't fare as well. Since his death in 2016, the late Canadian singer's gravelly baritone has been popping up everywhere from highbrow Montreal art exhibits to the end credits of the hit American TV shows &quot;Billions&quot; and &quot;The Am"></div><p align="center"><em>Leonard Cohen sits for a portrait in Toronto on February 4, 2006. When it comes to getting permission to use Leonard Cohen&#x27;s music, Ubisoft&#x27;s bloody Assassin&#x27;s Creed trailer gets an enthusiastic green light, while ads, pornography and even the Montreal Symphony Orchestra don&#x27;t fare as well. Since his death in 2016, the late Canadian singer&#x27;s gravelly baritone has been popping up everywhere from highbrow Montreal art exhibits to the end credits of the hit American TV shows &quot;Billions&quot; and &quot;The Am</em></p>
-
-2007年，萊納德.科恩。 照片：The Canadian Press / Aaron Harris
-
-照片：The Canadian Press / Aaron Harris
-
-在父親萊昂納德去世十年后，亞當·科恩（Adam Cohen）發現父親的身影無處不在。
-
-今年54歲的亞當表示，我恰好繼承了他的體格和嗓音，每當我照鏡子時，仿佛又看到了他。
-
-周圍的世界也總是在提醒他想起父親：出租車和餐館里播放著他的歌，街頭藝人在路角吟唱著他的作品，甚至在婚禮和葬禮的視頻里，也常能聽到他父親的音樂。
-
-如今，他希望建立一種更具儀式感的聯結，于是召集了自己的兒子以及其他藝術家，共同舉辦一場音樂會，以紀念父親逝世十周年。
-
-萊納德.科恩于2016年11月7日在睡夢中離世，享年82歲。
-
-由科恩家族策劃的致敬演出 每個人都知道萊昂納德·科恩 （Everybody Knows Leonard Cohen）本月在加拿大各地的舞臺上上演，希望重現了這位蒙特利爾詩人的音樂。他們還計劃在2027年初前往歐洲巡演。
-
-這場演出由亞當·科恩策劃并執導，將現場表演與珍貴的檔案影像巧妙融合。
-
-周三，于蒙特利爾圣丹尼斯劇院（Théâtre Saint-Denis）舉行的演出中，瑪莎·溫萊特（Martha Wainwright）、魯弗斯·溫萊特（Rufus Wainwright）和阿里爾·波森（Ariel Posen）等藝人將登臺獻藝；周四，萊夫·沃勒貝克（Leif Vollebekk）也將加入演出陣容；周六，即萊昂納德·科恩逝世整整十年之際，亞當·科恩將與菲斯特（Feist）、魯弗斯·溫萊特以及塞雷娜·萊德（Serena Ryder）一同在多倫多的梅里迪安音樂廳（Meridian Hall）登臺。
-
-在長達五十年的職業生涯中，萊昂納德·科恩一直是加拿大最受推崇的藝術家之一。他以詩意的敏銳觸覺和獨特的男中音，創作出了《哈利路亞》（Hallelujah）和《蘇珊》（Suzanne）等傳世經典之作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fadam-cassius-leonard-cohen.jpg&q=75" alt="Un jeune garçon et son père sur scène pendant un gala."></div><p align="center"><em>Un jeune garçon et son père sur scène pendant un gala.</em></p>
-
-2017 年，亞當·科恩和他的兒子卡修斯在渥太華舉行的朱諾獎頒獎典禮上，萊昂納德·科恩的專輯《You Want It Darker》被評為年度最佳專輯。 照片：afp via getty images / LARS HAGBERG
-
-2017 年，亞當·科恩和他的兒子卡修斯在渥太華舉行的朱諾獎頒獎典禮上，萊昂納德·科恩的專輯《You Want It Darker》被評為年度最佳專輯。
-
-照片：afp via getty images / LARS HAGBERG
-
-父子間的音樂傳承 亞當·科恩（Adam Cohen）與他19歲的兒子卡修斯（Cassius）正在蒙特利爾的家中潛心鉆研萊昂納德·科恩（Leonard Cohen）的歌曲。
-
-對于亞當而言，這既是一種重溫與這位已故歌手情感聯結的方式，也伴隨著苦澀的思念。
-
-亞當在接受采訪時表示，彈奏他的歌，逐字逐句、逐個和弦地去鉆研，這讓我能最真切地觸碰到失去他時的那種悲慟。
-
-采訪地點就在他們曾共同享用過無數頓餐食的廚房里。
-
-與此同時，這種鉆研也帶來了一種愉悅感，以及對萊昂納德·科恩深深的敬仰——這種情感，唯有在演繹他人的作品時方能體會。
-
-這一創作過程也解決了一個更為現實的 家長式 擔憂：如何讓兒子有事可做。
-
-卡修斯·科恩去年夏天從大學退學，并表達了投身音樂事業的愿望。于是，父親聘請他擔任貝斯手，參與在德國和希臘舉辦的音樂會。
-
-亞當解釋說，既然不去上大學，那就得在音樂領域展現出學校所要求的進取心與自律精神。
-
-如今，聽著兒子演繹祖父的歌曲，不禁讓人回想起祖孫三代圍坐在餐桌旁的時光。
-
-他稱，這一切既美好又動人，令人感慨萬千，雖然這種情境很容易流于感傷。
-
-但亞當也表示，卡修斯的音樂天賦讓他有更多理由感到自豪。 在技術層面，他比我出色得多。
-
-You Want It Darker：父子間的最后一次合作
-
-亞當·科恩深知，通過音樂尋求父親的認可意味著什么。
-
-他記得這位詩人曾說，希望兒子將來能成為社會上有分量的人物。
-
-亞當.科恩回憶說，父親常開玩笑，希望我能當上加拿大總理，還把音樂圈形容成一團‘亂麻’、一個‘泥潭’，對于我追隨他腳步進入這一行，他流露出過一絲失望。
-
-然而，當亞當受邀擔任萊昂納德·科恩生前最后一張專輯——2016年發行的《You Want It Darker》——的制作人時，他終于有了證明自己的機會。
-
-他表示，在父親生命的最后階段，我陪伴在他身邊，在如此親密的氛圍中度過了漫長的時光——當時我正在負責他專輯的創作與制作。這對我而言是一種榮幸，因為我得以向他展示并傳遞我畢生經驗的結晶。
-
-如今重溫這些作品，亞當·科恩感嘆于其中所蘊含的精益求精——每一個和弦、每一個用詞，還有每一處韻律，都經過了極其審慎的考量。
-
-他認為，人們常說，如今我們做事的方式已與過去大不相同，父親的作品之所以能經久不衰，是因為其中傾注了極其專注的心血。它所追求的那種卓越，足以超越‘人為設定的所謂 過時 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fadam-cohen-3.jpg&q=75" alt="Le chanteur Adam Cohen"></div><p align="center"><em>Le chanteur Adam Cohen</em></p>
-
-藝術家亞當.科恩。 照片：Radio-Canada / Charles Contant
-
-照片：Radio-Canada / Charles Contant
-
-這場向萊昂納德·科恩致敬的演出，希望能重現他的風采，包括他那伴隨著智慧的幽默感。
-
-亞當·科恩解釋說，這并非為了揭示他父親鮮為人知的一面，而是為了喚起人們心中本就珍視的那些特質。
-
-他解釋道，即便是在他表現得極其風趣、俏皮或歡快的時候，其本質也始終如一。
-
-最后，他表示，我們將竭盡所能，全方位地呈現出這個人。
-
-La Presse canadienne，adaptation en chinois par Yan Liang
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 加拿大央行連續第二次加息，基準利率上調至2.75% | RCI
-
-*2026-12-09 15:34*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fepargne-atm-retrait-banque-finances-argent.jpg&q=75" alt="一位女士將卡插入自動取款機。"></div><p align="center"><em>一位女士將卡插入自動取款機。</em></p>
-
-加息對借款人而言將立即推高浮動利率按揭貸款及信用額度的借貸成本。 照片：Getty Images / zamrznutitonovi
-
-加息對借款人而言將立即推高浮動利率按揭貸款及信用額度的借貸成本。
-
-照片：Getty Images / zamrznutitonovi
-
-一如市場預期，加拿大央行（Bank of Canada）今日加息25個基點，將利率上調至2.75%。
-
-央行 十月將基準借貸利率上調25個基點 ，是自2023年年中以來的首次，今日是第二度加息。
-
-央行表示，2026年前三個季度加拿大經濟增長率為2.4%，遠高于此前預期。預計2026年最后三個月，經濟有所放緩。
-
-央行行長麥克勒姆（Tiff Macklem）表示，今日的加息使的基準利率進入了 中性區間 ，即既不會刺激經濟，也不會抑制經濟增長的水平。卻使貨幣政策處于有利位置應對未來的風險。
-
-十月初次加息時，他曾表示，主要擔憂全球局勢動蕩導致能源價格高企，推高各類商品與服務的整體價格，造成通脹。
-
-對借款人而言，加息將立即推高浮動利率按揭貸款及信用額度的借貸成本；對于固定還款額的浮動利率按揭貸款，每月還款中用于支付利息的比例將進一步上升，償還本金的比例則相應減少。
-
-對儲戶而言，加息將略微提高高息儲蓄賬戶和短期擔保投資證（Guaranteed Investment Certificates, GIC）的利息回報。
-
-這是加拿大央行2026年的最后一次利率決議。下一次利率決議定于1月27日公布。
-
-盡管外界普遍預計央行今日將上調借貸成本，且2027年仍可能繼續加息，但按揭貸款經紀人表示，消費者在做出選擇時，不應只盯著最低利率。即將續約的房主及潛在購房者，在鎖定多年期按揭合約前，應對家庭預算進行壓力測試。
-
-持牌按揭貸款經紀人兼LowestRates.ca專家茲拉特金（Leah Zlatkin）指出，雖然眼下的利率折扣頗具誘惑力，但浮動利率按揭貸款的賬目可以急速改變。
-
-她表示，對采用浮動利率按揭貸款的房主而言，利率每上調25個基點，每10萬元按揭貸款的月供就會增加約14至15元。以80萬加元的按揭貸款計算，這意味著每月多支出約112至120元，每年增加約1340至1440元。
-
-茲拉特金說： 起初每月多付100加元左右似乎還能承受，但如果利率持續上升，按時還貸的壓力就會越來越大。
-
-Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 北約間諜案疑犯張碧薇電子監控令被推翻，須返回羈押所 | RCI
-
-*2026-12-08 20:42*
-
-張碧薇是北約歐洲盟軍最高司令部（Supreme Headquarters Allied Powers Europe，簡稱SHAPE）的實習生。她被控代表第三國從事間諜活動以及身為犯罪組織成員。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fchaines-specialisees%2F16x9%2Fconservatives-bloc-want-probe-into-canadian-nato-intern-spying-allegations.JPG&q=75" alt="疑犯張碧薇（譯自 Biwei Zhang）。"></div><p align="center"><em>疑犯張碧薇（譯自 Biwei Zhang）。</em></p>
-
-法準下令疑犯張碧薇（譯自 Biwei Zhang）在候審期間須重新被關押在監獄中。 照片：Reuters / Catina Zhang/Facebook
-
-法準下令疑犯張碧薇（譯自 Biwei Zhang）在候審期間須重新被關押在監獄中。
-
-照片：Reuters / Catina Zhang/Facebook
-
-比利時法院周二裁定，今年七月因涉嫌對北約（NATO）軍事總部從事間諜活動而被捕的加拿大籍疑犯，在候審期間將繼續被關押在監獄中。
-
-比利時聯邦檢察官辦公室發新聞稿表示，另一家法院兩周前曾 裁定疑犯張碧薇（譯自 Biwei Zhang）在審前羈押期間可改受電子監控 ，但聯邦檢察官辦公室就此提出上訴并獲判勝訴。
-
-張碧薇是位于比利時蒙斯（Mons）的北約歐洲盟軍最高司令部（Supreme Headquarters Allied Powers Europe，簡稱SHAPE）的實習生。今年七月，她被控 代表第三國從事間諜活動以及身為犯罪組織成員 。
-
-消息人士稱涉嫌所指的第三國為中國，而中國駐加拿大大使館已駁斥該說法為 毫無根據的猜測 。
-
-張碧薇擁有計算機科學和經濟學背景，此前曾在加拿大統計局（Statistics Canada）和加拿大航天局（Canadian Space Agency）等加拿大聯邦機構工作。
-
-比利時刑法學教授韋布魯根（Frank Verbruggen）此前表示，鑒于指控的嚴重性及其潛逃風險，張碧薇在審判前獲釋 可能性相當低 。
-
-目前，張碧薇須每兩個月出庭一次，由法官裁定繼續審前羈押是否仍然適當。
-
-張的案件尚待審理。她及其律師均未有作出回應。
-
-Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 補選結果：自由黨奪保守黨和魁人黨團席位，但失一席予新民主黨 | RCI
-
-*2026-12-08 20:08*
-
-然而，自由黨亦非大獲全勝。新民主黨在蒙特利爾的 Laurier—Sainte-Marie 選區，拿下上次大選中由前內閣部長吉爾博（Steven Guilbeault）以壓倒性優勢為自由黨贏取的席位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjoy-odonnell-brantford-brant-sud-mark-carney-70989.jpg&q=75" alt="自由黨在安省西南部 Brantford—Brant South 選區的Joy O'Donnell，擊敗保守黨連續執掌近二十年的席位。"></div><p align="center"><em>自由黨在安省西南部 Brantford—Brant South 選區的Joy O&#x27;Donnell，擊敗保守黨連續執掌近二十年的席位。</em></p>
-
-自由黨的Joy O'Donnell，在安省西南部 Brantford—Brant South 選區擊敗保守黨，奪去其連續執掌近二十年的席位。 照片：La Presse canadienne / Nick Iwanyshyn
-
-自由黨的Joy O'Donnell，在安省西南部 Brantford—Brant South 選區擊敗保守黨，奪去其連續執掌近二十年的席位。
-
-照片：La Presse canadienne / Nick Iwanyshyn
-
-執政自由黨在周一聯邦補選中，從反對黨手中奪得兩個席位，包括保守黨在安大略省的一個票倉，令保守黨黨領博勵治（Pierre Poilievre）的執掌前景備受質疑。
-
-自由黨在安省西南部 Brantford—Brant South 選區擊敗保守黨連續執掌近二十年的席位；同時又在蒙特利爾以東約45分鐘車程、歷史上支持分離主義的 Saint-Hyacinthe—Bagot—Acton 選區戰勝了魁人黨團候選人。這是魁人政團連續第三次在法裔占絕對多數的選區補選中敗陣。
-
-保守黨除了痛失票倉，在其他五個角逐選區中得票率均低于上次大選，博勵治或須反思，其他同被視為穩操勝券的席位，日后會否在自由黨面前變得岌岌可危。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fscarborough-nord-james-li-depute-federal.jpeg&q=75" alt="自由黨候選人李忻洲 (James Li）。"></div><p align="center"><em>自由黨候選人李忻洲 (James Li）。</em></p>
-
-自由黨候選人李忻洲 (James Li）在士嘉堡北（Scarborough North）聯邦補選中勝出，為自由黨守住了該選區原屬陳圣源（Shaun Chen）的席位。 照片：Radio-Canada / Raphaëlle Simonnet
-
-自由黨候選人李忻洲 (James Li）在士嘉堡北（Scarborough North）聯邦補選中勝出，為自由黨守住了該選區原屬陳圣源（Shaun Chen）的席位。
-
-照片：Radio-Canada / Raphaëlle Simonnet
-
-自由黨在其票倉多倫多士嘉堡北選區（Scarborough North）的補選中同樣獲勝，進一步鞏固其議席。
-
-保守黨博勵治周二向記者表示，他對該黨在安省前傳統票倉的失利承擔責任，同時誓言將繼續留任黨魁一職，帶領該黨繼續抗衡執政的自由黨。
-
-新民主黨在蒙特利爾的 Rosemont—La Petite Patrie 選區輕松獲勝，保住其在魁北克省的立足點。
-
-鄰近的 Laurier—Sainte-Marie 選區，新民主黨也拿下上次大選中由 前內閣部長吉爾博（Steven Guilbeault） 以壓倒性優勢為自由黨贏取的席位。
-
-流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）以約6%的優勢，擊敗了自由黨候選人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnima-machouf-93216.png&q=75" alt="新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）。"></div><p align="center"><em>新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）。</em></p>
-
-在蒙特利爾Laurier—Sainte-Marie 選區，新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）以約6%的優勢，擊敗了自由黨候選人。 照片：Radio-Canada
-
-在蒙特利爾Laurier—Sainte-Marie 選區，新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）以約6%的優勢，擊敗了自由黨候選人。
-
-蒙特利爾的結果表明，隨著卡尼向中間路線靠攏，自由黨在這些偏左翼的城市核心選區中的支持率有所下滑。
-
-在被問及自由黨吉爾博的席位被新民主黨取下時，總理卡尼表示，加拿大人在投票時 總有其智慧所在 ，并指出政府在推動國家主權與減低生活成本的過程中，得作出 艱難決定 以作平衡。
-
-Brantford-Brant South（安省）
-
-Laurier-Sainte-Marie（魁省）
-
-Rosemont-La Petite-Patrie （魁省）
-
-Saint-Hyacinthe-Bagot-Acton（魁省）
-
-Scarborough North （安省）
-
-Yorkton-Melville（薩省）
-
-面對與美國的貿易戰，本屆政府淡化了以往的氣候政策，轉而大力推動自然資源開發以促進經濟增長。
-
-政府近期推出的C-39號法案，為加快大型項目審批速度，賦予部長限制勞工罷工的新權力，這可能令自由黨失去了一部分左翼選民的支持。
-
-與此同時，保守黨保住了薩斯喀徹溫省農村選區 Yorkton-Melville ，但勝選優勢較上次大選有所縮小。
-
-這表明，盡管保守黨在草原省份的根基依然深厚，但在卡尼的領導下，自由黨品牌對部分草原省份選民的吸引力已高于前總理特魯多執政時期。
-
-今年迄今為止共舉行了12場聯邦補選，保守黨輸掉了其中的11場。
-
-在所有這些補選中，保守黨候選人的得票率均低于2025年大選時的水平——其中部分選區跌幅巨大，在魁北克省部分選區甚至出現了得票率近乎崩盤的情況。
-
-John Paul Tasker de CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 【評論】臺北市長選舉吸睛堪比總統大選，專家：鹿死誰手難以預料 | RCI
-
-*2026-11-27 03:07*
-
-自1996年的陳水扁，民進黨已經有近三十年沒有主政臺北。“臺北市長選舉結果可能影響臺灣未來政治生態而格外引人注目”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fshen-and-jiang.JPG&q=75" alt="Shen and chiang"></div><p align="center"><em>Shen and chiang</em></p>
-
-2026年臺北市長選舉兩位候選人，國民黨候選人蔣萬安（右）以及民進黨候選人沈伯洋在造勢現場。 照片：Radio-Canada / Yan Liang/RCI/AP Photo/Chiang Ying-ying
-
-2026年臺北市長選舉兩位候選人，國民黨候選人蔣萬安（右）以及民進黨候選人沈伯洋在造勢現場。
-
-照片：Radio-Canada / Yan Liang/RCI/AP Photo/Chiang Ying-ying
-
-居住臺北超過二十年的學者、加拿大治國戰略中心高級研究員寇謐將（ J. Michael Cole）通過電話告訴加廣記者，今年的臺北市長選舉造勢的激烈程度遠遠超過往屆。
-
-他描述說，如果看現在大街上造勢活動、演唱會，還有在城里巡游的宣傳車，你會以為我們正處于一場總統大選之中，這種情況已經持續了好幾周。同時，也有很多人感到緊張。
-
-臺灣四年一度的 九合一選舉 將在本周六（11月28日）投票，傳統上，這是一場地方選舉，選出市長、市議員、縣長以及里長，更多關注的是民生問題。
-
-而今年，臺北市長兩位候選人，現任市長、國民黨籍蔣萬安（Chiang Wan-an）以及民進黨立法委員沈伯洋（Puma Shen)之間的精彩選戰，意外引發熱烈關注。
-
-雙方最新的交鋒是，周四晚間，沈伯洋宣布取消在臺北仁愛路的 選舉之夜 現場造勢活動 改為線上進行 —— 自從臺灣民主選舉以來，發生這樣的情況非常罕見。
-
-沈伯洋陣營給出的理由是，臺北幾個大的集會場地，凱達格蘭大道（凱道） 、市政府前的市府路、甚至連民進黨競選總部前的北平東路部分場地都已經被訂走。
-
-沈伯洋的支持者隨即質疑蔣萬安陣營故意阻撓。
-
-蔣萬安方面表示否認，還表示，愿意借出市府路的路權，讓沈伯洋陣營舉辦選前之夜。
-
-渥太華大學歷史學教授、長期關注臺灣事務的史國良（Scott Simon）介紹說，臺北一向是深藍（國民黨）區，自從1996年陳水扁當選市長后，民進黨已經有近三十年沒有主政臺北。
-
-在上周發布的最后一批民調中，蔣萬安與沈伯洋之間支持率已經不相伯仲，沈伯洋還有反超的態勢。
-
-不過，史國良分析說，盡管如此，也不能認為蔣萬安真的落后了。
-
-寇謐將的分析也是如此。他稱，好幾個民調雙方差距都在誤差范圍之內，最終結果會非常接近。但最近一段時間，能感覺到藍營開始有點緊張了，因為選情越來越膠著。
-
-而即便沈伯洋輸掉了這場選舉，他也是打了一場非常漂亮的選中，他給蔣萬安和國民黨帶來了強勁的挑戰，
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpuma-shen-taiwan-taipei-mayor-maire-election.JPG&q=75" alt="Campaign billboards for Puma Shen, the ruling Democratic Progressive Party's candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang"></div><p align="center"><em>Campaign billboards for Puma Shen, the ruling Democratic Progressive Party&#x27;s candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang</em></p>
-
-臺北市長選舉，民眾從巨型沈伯洋競選廣告牌下走過。 照片：Reuters / Ann Wang
-
-臺北市長選舉，民眾從巨型沈伯洋競選廣告牌下走過。
-
-照片：Reuters / Ann Wang
-
-這場選舉為何引發如此關注？ 史國良表示，過往的臺灣地區選舉，聚焦的多是民生、治安、交通、垃圾回收等問題。不過，今年的九合一選舉，因為臺北市兩位候選人戲劇性的選戰，以及他們有可能代表的未來，而格外受到關注。 寇謐將分析說，如果沈伯洋因表現出色并成為臺北市長，顯然會進一步使兩岸關系復雜化。如果民進黨在這次地方選舉整體表現良好，這也可能會讓總統賴清德認為臺灣民眾賦予了他更強有力的民意授權，去推動某些事務，或者至少抵制北京對臺灣的企圖。
-
-他還認為，蔣萬安在未來某個時候有意競選總統，這已經不是什么秘密了。如果他這次選舉表現出色，或許將為他在2032年競選總統鋪平道路；如果他表現不佳，這可能會影響他在黨內獲得支持的能力，從而影響他角逐總統大位。
-
-他認為，同樣的道理也適用于沈伯洋，他已經是黨內相當耀眼的政治新星。
-
-看點滿滿的競選 反觀這場選戰，劇情峰回路轉，看點滿滿。
-
-在2022年，蔣萬安擊敗了疫情時期臺灣衛生福利部長、民進黨人陳時中，當選臺北市長。
-
-今年市長競選初期，蔣萬安有勝券在握之感，他的民調數字一度領先沈伯洋近30個百分點。
-
-44歲的沈伯洋和比他大四歲的蔣萬安都是法學專業出身，也都曾留學美國。
-
-2024年，沈伯洋以不分區立委身份進入立法院。此前，他參與創辦了臺灣民主實驗室，也是黑熊學院院長，重點研究中國對臺信息戰，以及如何迎戰，如何建立國民韌性。
-
-2024年十月，他被中國列入 臺獨 頑固分子清單。
-
-今年五月，在總統賴清德親自背書下，沈伯洋成為民進黨臺北市長候選人。
-
-選戰初期，沈伯洋一度左沖右突，希望找到出破口。
-
-直到十月份，他連續出現在藍營媒體上，接受現場專訪，就個人、臺北、和兩岸關系等給出答案 —— 這讓他接觸到了之前無法到達的選民群體。
-
-蔻謐將表示，沈伯洋有自己獨特的個人魅力，口才非常好。我發現，他非常愿意接受提問并回答即興問題，這一點讓人耳目一新。他連續好幾周都以 肥皂箱 （soapbox）街頭演講的形式，接受路人訪問，用聽眾容易理解的方式解釋復雜的議題。
-
-他表示，在很多方面，沈伯洋的性格、從政的方式，在某種程度上讓人聯想到前總統蔡英文。他不是傳統政客，也許更專注于政策本身，他重新激活了臺灣近年來高度兩極分化的政治生態。很多臺北選民，尤其年輕一代，或者厭倦了國民黨長期執政，想著不如換做民進黨試試看。
-
-史國良同意，沈伯洋這場選戰的打得非常精彩，他很善于利用網絡，吸引了大批支持者，自稱為 洋流 。
-
-而他也稱贊蔣萬安， 英文很好，舉止得體、專業，他看起來就是一個非常有能力的人 。總體，蔣萬安更像一位傳統的政客，說話中規中矩，吸引的是主流的國民黨人。
-
-兩位專家一致認為，無論哪位勝出，他們都在臺灣政壇留下了印記，會對臺灣未來產生影響。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftaipei-mayor-chiang-wan-an-taiwan-election-maire.JPG&q=75" alt="Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang"></div><p align="center"><em>Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang</em></p>
-
-國民黨候選人蔣萬安與民眾互動。 照片：Reuters / Ann Wang
-
-照片：Reuters / Ann Wang
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
-
----
-### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？ | RCI
-
-*2026-11-24 22:33*
-
-專家：我們需要留意，隨著黃仁勛的回歸，他支持的受控的對華芯片銷售是否會繼續；特朗普或許只是借用黃仁勛復職，股市上升，來掩蓋他的政府忽視國家安全的丑聞。
-
-專家：我們需要留意，隨著黃仁勛的回歸，他支持的對華芯片銷售是否會繼續；特朗普或許只是借用黃仁勛復職，股市上升，來掩蓋他的政府忽視國家安全的丑聞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump-55021.jpg&q=75" alt="President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
-
-2026年10月8日，美國總統特朗普向黃仁勛等頒發“國家科學獎章”。 照片：ap photo/julia demaree nikhinson / Julia Demaree Nikhinson
-
-2026年10月8日，美國總統特朗普向黃仁勛等頒發“國家科學獎章”。
-
-照片：ap photo/julia demaree nikhinson / Julia Demaree Nikhinson
-
-昨天（周一），科技巨頭英偉達（Nvidia）的首席執行官黃仁勛（Jensen Huang)在離職12天后，高調回歸。
-
-消息在股市開鑼前由美國總統特朗普親自在社交媒體宣布，過去一個多星期持續走低的納斯達克指數應聲上揚，尤其是英偉達公司的股份，一天上漲了近32%，達到每股165美元 。
-
-但到了周二，英偉達股票收盤時價格跌至155美元。
-
-分析稱，黃仁勛回歸的刺激性后果令股票上揚，有股民獲利了結。而市場很快意識到，黃仁勛回歸并未自動解除所有風險 — 12月3日，黃仁勛將出席參議院 監督美國出口管制 聽證會上作證。同時，美國將如何執行收緊出口芯片新政策 — 這些都可能影響股市信心。
-
-昨天，特朗普還特別告訴媒體，是他介入了英偉達董事會的決定，向其 保證 黃仁勛的做法沒有國家安全風險，并稱，這得到了美國司法部的背書。
-
-挪威特羅姆瑟大學（Université de Tromsø）政治學教授 馬克·蘭泰恩（Marc Lanteigne）接受加廣中文采訪時表示，特朗普希望把股市飆升的功勞攬過來，在美利堅公眾面前樹立一個形象，比如，他拯救了股市。
-
-他表示，特朗普認為，英偉達太過于龐大，不能倒，黃仁勛太重要，也不能倒。同時，他希望，隨著黃仁勛復職，事情就這樣被輕易掩蓋過去，一段時間之后，大家不再提起了。
-
-紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75" alt="Alice Huang regarde Jensen Huang dans un lieu public."></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
-
-2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
-
-2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。
-
-媒體報道稱，黃仁勛出軌對象黃樂在新加坡創辦的計算與數據中心Megaspeed 因 涉嫌協助中國企業獲取受華盛頓出口限制的英偉達高端芯片 ，而引起了美國當局的關注。
-
-美國財政部和國防部早就要求將這間公司列為出口管制 實體清單 ，但文件顯示，商務部直拖到11月23日才這么做。
-
-新加坡政府早就開始懷疑這間公司，曾在去年扣押黃樂的護照八個月，并通知了美國政府，尋求協助調查，但美國政府同樣沒有回應。
-
-夏明認為，黃仁勛復出對他個人也未必是好事，因為接下來，掌控參眾兩院的民主黨人肯定會徹查相關的問題。一方面黃仁勛和特朗普深度的綁定，另一方面，作為一個現任CEO，國會對他的檢視會更嚴厲。
-
-他表示，事情遠遠沒有結束，因為調查才剛剛開始，這次復職只能說是整個事件中的一環。
-
-實際上，特朗普的做法已經引發美國政壇參眾兩院跨黨派更加激烈的公開批評，指責他沒有意識到國家安全的重要性，并公開干預一家上市公司，涉嫌股市操縱。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-nvidia-espionnage-chine-relation-extraconjugale.JPG&q=75" alt="Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner"></div><p align="center"><em>Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner</em></p>
-
-一手創辦英偉達公司并擔任CEO三十多年的黃仁勛，過去半個月，經歷離職又復職的戲劇性遭遇。 照片：Reuters / Lisi Niesner
-
-一手創辦英偉達公司并擔任CEO三十多年的黃仁勛，過去半個月，經歷離職又復職的戲劇性遭遇。
-
-照片：Reuters / Lisi Niesner
-
-誰是贏家？ 在國際AI競爭中，美國和中國投入人力物力，被視為未來掌控世界之爭。
-
-但中國在高端芯片和核心制造設備上依然高度依賴進口。
-
-報道稱，中國得到高端芯片以及算力的一個途徑就是繞過美國的監管，利用類似MegaSpeed這樣的公司來獲得芯片或者租用算力。
-
-馬克·蘭泰恩表示，黃仁勛之所以在華盛頓成為一個有爭議的人物，原因之一在于，他與許多美國政策制定者（包括特朗普核心圈子里的一些成員）不同，他非常強烈地主張，英偉達應該對華進行受控的半導體銷售。而且曾成功說服特朗普放寬了對華芯片出口，對特朗普很有影響力。
-
-黃仁勛其中的一個理由是，如果我們不賣芯片給中國，華為將控制中國市場。有意思的是，特朗普在支持黃仁勛復職的時表示，如果美國對黃仁勛不好、逼走了他，中國可能會把黃仁勛挖過去“執掌華為。
-
-蘭泰恩稱，有報道指出，英偉達芯片存在灰色市場，甚至在某些情況下存在黑市，一些芯片已經流入了與中國軍方有直接聯系的中國高校或者政府相關機構。
-
-他進一步分析說，對北京兩個潛在的利好消息是，首先，現在有可能有更多的英偉達芯片出口到中國。第二個利好是，許多中國公司極度依賴英偉達的產品，他們此前非常擔心會失去獲取芯片的渠道，一直在四處奔走尋找替代方案。現在，這些中國公司有了喘息的空間。
-
-夏明對此表示，短期看，黃仁勛的回歸令中國忽然面臨的芯片短缺和算力影響可能有所緩解。但長期看，美國政府更嚴格的管控措施已經開始實施。
-
-在11月19日，美國商務部出臺的新規，核心目的是封堵受限國家通過第三國數據中心 云端租用 美國 AI 芯片的漏洞。
-
-華裔應警惕 輿論引導 在針對黃仁勛是否應該辭職、回歸，美國輿論和中國輿論顯示出截然不同的態度。
-
-主流媒體中，包括《紐約時報》《華爾街日報》《華盛頓郵報》一直是調查黃仁勛和英偉達的主力，發表多篇報道，引述情報機構信息，認為事件涉及國家安全，對總統特朗普的做法也多有批評。
-
-但中國官方媒體和媒體人近期多次為黃仁勛辯護，主要是從黃仁勛作為一個華人成功人士，是否受到了種族歧視？美國媒體是否對他的個人私德吹毛求疵，雙重標準？
-
-夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
-
-他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -6136,7 +6282,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -6147,14 +6301,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -6392,7 +6538,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -6403,14 +6557,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -6494,7 +6640,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -6505,14 +6659,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -6596,7 +6742,15 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -6607,14 +6761,6 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -6738,7 +6884,15 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -6749,14 +6903,6 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -6860,7 +7006,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -6871,14 +7025,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -6988,7 +7134,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 照片：The Canadian Press / Jack Farrell
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -6999,14 +7153,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
 
 
 ---
@@ -7128,7 +7274,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 照片：The Canadian Press / Jack Farrell
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
@@ -7139,11 +7293,3 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
