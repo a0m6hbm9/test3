@@ -1,3 +1,31 @@
+### 乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
+
+*2026-12-14 06:13｜Sherzod Isayev*
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在迈阿密市与美国商务部长霍华德·卢特尼克举行了会谈。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F03%2F19%2F30%2Fco58LEnIfhARbhlR5y9hn9DQOZbKGS1H_low.jpg&q=75" alt="乌兹别克斯坦总统与美国参议员讨论进一步加强战略伙伴关系的问题"></div>
+
+乌兹别克斯坦总统与美国参议员讨论进一步加强战略伙伴关系的问题
+
+> 原文出處：[乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题](https://uza.uz/cn/posts/post_958527)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 国家元首与“Aspect Holdings”公司讨论了合作前景
+
+*2026-12-14 03:20｜Sherzod Isayev*
+
+在对美国进行工作访问的商业日程框架内，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫接见了“Aspect Holdings”公司创始人兼董事长亚历克斯·克兰伯格。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F20346279fd5499da90afafdde567d6eb_low.jpg&q=75" alt="乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题"></div>
+
+乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
+
+> 原文出處：[国家元首与“Aspect Holdings”公司讨论了合作前景](https://uza.uz/cn/posts/aspect-holdings_958525)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 乌兹别克斯坦总统接见了“Honeywell”公司负责人
 
 *2026-12-14 02:57｜Sherzod Isayev*
@@ -54,29 +82,31 @@
 
 
 ---
-### 乌兹别克斯坦总统抵达美国
+### “大运会—2026”：乒乓球项目冠军已揭晓
 
-*2026-12-12 06:00｜Sherzod Isayev*
+*2026-12-14 09:00｜Sherzod Isayev*
 
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
+在塔什干州举行了全国学生锦标赛决赛阶段比赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75" alt="乌兹别克斯坦共和国总统到达华盛顿"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F18%2F10%2F05%2FZPKBIXQxDbZJTXHPKS6DigC4MoXEO8v9_low.jpg&q=75" alt="乒乓球：乌兹别克斯坦将成为国际大型赛事举办中心"></div>
 
-> 原文出處：[乌兹别克斯坦总统抵达美国](https://uza.uz/cn/posts/post_957782)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+乒乓球：乌兹别克斯坦将成为国际大型赛事举办中心
+
+> 原文出處：[“大运会—2026”：乒乓球项目冠军已揭晓](https://uza.uz/cn/posts/2026_958542)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 哈萨克斯坦总统祝贺乌兹别克斯坦领导人
+### 朝鲜是否将美国和韩国视为核打击目标？
 
-*2026-12-11 13:23｜Sherzod Isayev*
+*2026-12-13 22:45｜Sherzod Isayev*
 
-12月11日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与哈萨克斯坦共和国总统卡西姆-若马尔特·托卡耶夫进行了电话交谈。
+据朝鲜中央通讯社报道，朝鲜外务省宣布将美国和韩国列为其核力量的目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F24%2F17%2F18%2F78zNS8orZQhWvoRPcuCf1Vk1ee2vuoRd_low.jpg&q=75" alt="哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F08%2F24%2F04%2F57%2FkoFLSwptEMv4XZA8LX5kJ5Oq8K1AjNfN_low.jpeg&q=75" alt="日本、韩国和美国外长将讨论朝鲜发射导弹问题"></div>
 
-哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐
+日本、韩国和美国外长将讨论朝鲜发射导弹问题
 
-> 原文出處：[哈萨克斯坦总统祝贺乌兹别克斯坦领导人](https://uza.uz/cn/posts/post_957193)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[朝鲜是否将美国和韩国视为核打击目标？](https://uza.uz/cn/posts/post_958529)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -202,43 +232,15 @@
 
 
 ---
-### 自2026年初以来，特朗普家族的财富减少了7亿美元
+### 乌兹别克斯坦总统抵达美国
 
-*2026-12-11 22:00｜Sherzod Isayev*
+*2026-12-12 06:00｜Sherzod Isayev*
 
-美国总统唐纳德·特朗普家族的财富自2026年初以来减少近7亿美元，降至61亿美元。据“彭博亿万富翁指数”数据，这主要与媒体公司股价及与该家族相关的加密货币项目价值下跌有关。
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F11%2F15%2F13%2FFzSml2OJSx32UV4ZvrEHx9Q7BiMpRKsT_low.jpg&q=75" alt="特朗普网页的首次曝光费用为每月10万美元"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75" alt="乌兹别克斯坦共和国总统到达华盛顿"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
 
-特朗普网页的首次曝光费用为每月10万美元
-
-> 原文出處：[自2026年初以来，特朗普家族的财富减少了7亿美元](https://uza.uz/cn/posts/20267_957812)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 拿破仑的剑以315万欧元售出
-
-*2026-12-11 20:03｜Sherzod Isayev*
-
-在波拿巴家族保存了两个多世纪的历史名剑在巴黎拍卖会上以数百万欧元成交。就这样，在拿破仑军事生涯中占有重要地位的这件武器转归新主人所有。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F04%2F21%2F44%2F4cfGGCXJaawBJF8IkELJ93vjUwq84Kb6_low.jpg&q=75" alt="伦敦历史上最贵的房子以3.5亿美元的价格售出"></div>
-
-伦敦历史上最贵的房子以3.5亿美元的价格售出
-
-> 原文出處：[拿破仑的剑以315万欧元售出](https://uza.uz/cn/posts/315_957823)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 马克龙：人工智能开启了战争的新阶段，即第五代战争
-
-*2026-12-11 17:05｜Sherzod Isayev*
-
-法国总统埃马纽埃尔·马克龙指出，已演变为技术革命的人工智能开启了战争的第五阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F18%2F19%2F18%2FM1vYTaiw5sahCZCnsOh1qnBbzpJK400c_low.jpg&q=75" alt="人工智能的未来将在塔什干峰会上进行讨论"></div><p align="center"><em>人工智能的未来将在塔什干峰会上进行讨论</em></p>
-
-> 原文出處：[马克龙：人工智能开启了战争的新阶段，即第五代战争](https://uza.uz/cn/posts/post_957392)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[乌兹别克斯坦总统抵达美国](https://uza.uz/cn/posts/post_957782)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -498,6 +500,20 @@
 
 
 ---
+### 哈萨克斯坦总统祝贺乌兹别克斯坦领导人
+
+*2026-12-11 13:23｜Sherzod Isayev*
+
+12月11日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与哈萨克斯坦共和国总统卡西姆-若马尔特·托卡耶夫进行了电话交谈。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F24%2F17%2F18%2F78zNS8orZQhWvoRPcuCf1Vk1ee2vuoRd_low.jpg&q=75" alt="哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐"></div>
+
+哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐
+
+> 原文出處：[哈萨克斯坦总统祝贺乌兹别克斯坦领导人](https://uza.uz/cn/posts/post_957193)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 乌兹别克斯坦总统授予苏曼特拉·查克拉巴蒂“劳动光荣”勋章
 
 *2026-12-11 11:55｜Sherzod Isayev*
@@ -606,34 +622,6 @@
 
 
 ---
-### 审议了提高畜牧业生产率和改善饲料保障的措施
-
-*2026-11-25 20:35｜Sherzod Isayev*
-
-总统沙夫卡特·米尔济约耶夫听取了关于综合发展畜牧业饲料基地措施的介绍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F08%2F20%2F57%2FZ75lqxQajv045RxbfQhbi4aa4kZkZRxx_low.jpg&q=75" alt="在塔什干地区，与会者讨论了改革的有效性和优先事项"></div>
-
-在塔什干地区，与会者讨论了改革的有效性和优先事项
-
-> 原文出處：[审议了提高畜牧业生产率和改善饲料保障的措施](https://uza.uz/cn/posts/_944653)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 确定了发展创业和提高居民收入的优先任务
-
-*2026-11-25 19:55｜Sherzod Isayev*
-
-总统沙夫卡特·米尔济约耶夫听取了关于深化创业发展和保障居民就业领域改革的介绍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F26%2F23%2F38%2F2siJWMZghmetVvNt8ywqM5otB3FCTOvX_low.jpg&q=75" alt="审议了“乌兹国家银行”支持经济行业和创业的融资计划"></div>
-
-审议了“乌兹国家银行”支持经济行业和创业的融资计划
-
-> 原文出處：[确定了发展创业和提高居民收入的优先任务](https://uza.uz/cn/posts/_944661)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 将扩大欧洲和中亚国家在保障性别平等方面的工作
 
 *2026-12-02 12:11｜Sherzod Isayev*
@@ -671,3 +659,17 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75" alt="宪法加强了对保护家庭、儿童权利的保障"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
 
 > 原文出處：[“宪法之旅”：为儿童创作了首部互动法律书籍和动画片](https://uza.uz/cn/posts/_940529)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 在塔什干举行了约旦国王著作的推介会
+
+*2026-11-17 15:12｜Sherzod Isayev*
+
+在塔什干中亚国际研究所举行了约旦国王阿卜杜拉二世著作《我们最后的最佳机会：危险时期对和平的追求》的推介会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F24%2F17%2F23%2F8SxFIngLChZEk4OlqHm0V7qq7HxWgg35_low.jpg&q=75" alt="乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章"></div>
+
+乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章
+
+> 原文出處：[在塔什干举行了约旦国王著作的推介会](https://uza.uz/cn/posts/_939344)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準

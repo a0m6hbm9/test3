@@ -1,3 +1,85 @@
+### Fifth Plenary Session of great significance: official
+
+*2026-12-14 12:35｜Wallis Wang*
+
+A member of the central government’s publicity delegation on Monday said the key to maintaining the long-term pros...
+
+Fifth Plenary Session of great significance: official
+
+2026-12-14 HKT 12:35
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881438_1_20261214115501.jpg&q=75" alt="Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK"></div>
+
+Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK
+
+A member of the central government’s publicity delegation on Monday said the key to maintaining the long-term prosperity and stability of Hong Kong and Macao lies with the Communist Party of China. Xie Chuntao, the executive vice president of the Party School of the CPC Central Committee (National Academy of Governance), made the remarks at a seminar held by the SAR government on promoting the spirit of the Fifth Plenary Session of 20th CPC Central Committee. “The Communist Party of China is the founder, leader, practitioner and defender of the cause of ‘One Country, Two Systems’,” he said. “The stronger, more progressive and purer the Party becomes, the steadier and further ‘One Country, Two Systems’ will go, and the more secure the prosperity and stability of Hong Kong and Macao will become. “Next year, the Party will convene its 21st National Congress, which is a major event for the Party and the nation. We believe that with the strong backing of the motherland, compatriots in Hong Kong and Macao, through joint efforts with people of the motherland, will create greater success, and the path of developing and prospering with the nation will grow broader.” Xie noted that the Fifth Plenary Session was a highly significant meeting held during a critical period for basically realising socialist modernisation. He said the most significant outcome of the session was the adoption of a resolution on persevering with full and rigorous Party self-governance. The resolution, he said, reviewed the Party’s major achievements since the 18th National Congress in 2012, while analysing the new conditions and tasks of the Party’s self-governance. Xie said the implementation of the resolution would have a long-term positive impact on the Party’s self-building and its mission to lead the great rejuvenation of the Chinese nation. The official went on to say that the Party faced a number of problems in 2012, such as the weakening of its leadership, a political faith crisis among some Party members, and corruption issues, which would damage the Party’s image. He said President Xi Jinping pointed out these problems after he was elected general secretary of the CPC Central Committee and pledged efforts to address these issues. The Party had since adopted effective measures and improved the situation, he said. Xie also highlighted the importance and urgency of full and rigorous Party self-governance. Despite the achievements that had been made, the Party should still enhance its awareness of potential risks, he said. Xie noted that the world was seeing continuous geopolitical conflicts, while the boost of artificial intelligence was reshaping economic and social development, bringing challenges to employment. He said such a situation had placed higher demands on the Party to coordinate development and security, as well as economic development and social governance.
+
+Edited by Tony Sabine
+
+> 原文出處：[Fifth Plenary Session of great significance: official](https://news.rthk.hk/rthk/en/component/k2/1881438-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Nancy Ip reappointed as HKUST president
+
+*2026-12-14 12:20*
+
+Nancy Ip reappointed as HKUST president
+
+2026-12-14 HKT 12:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881431_1_20261214111516.jpg&q=75" alt="Nancy IP will continue to lead HKUST as president for a further five-year term. Photo courtesy of HKUST"></div>
+
+Nancy IP will continue to lead HKUST as president for a further five-year term. Photo courtesy of HKUST
+
+The Hong Kong University of Science and Technology (HKUST) Council announced on Monday that Nancy Ip has been reappointed to lead the institution for a further five-year term, effective from October 19, 2027, to October 18, 2032. In announcing the decision, council chairman Harry Shum highlighted Ip's exceptional leadership and forward-looking strategic vision, noting the significant progress the university had made during her tenure. "Since becoming HKUST's fifth president in 2022, professor Nancy Ip has led the university through a period of significant strategic growth, reinforcing HKUST's position as a world-leading research university and strengthening its standing across teaching, research, and innovation," Shum said. Under her leadership the university had achieved a major milestone by securing the government's approval to set up a school of medicine, turning an ambitious vision into reality, he said, adding that she had also advanced key priorities, including faculty recruitment, interdisciplinary education and research, campus expansion, global partnerships and philanthropic support. Ip said she was "deeply humbled by the trust and support of the council and the entire university community", as well as honoured to continue serving the institution. "Since joining HKUST in 1993, I have had the privilege of witnessing the university's extraordinary rise from a young institution in its formative years to a globally respected university." "HKUST is not just my academic home, but also the place where I have pursued my lifelong passion for education, research and innovation," she said. The world is entering a period of profound change, opportunity and challenge, Ip said, adding that the Northern Metropolis development, the new medical school and rapid advances in frontier technologies such as artificial intelligence are opening up fresh horizons for the university. The university said Ip's second term will begin at a pivotal moment, when she will not only bring the school of medicine into full operation but also spearhead HKUST's contributions to the Northern Metropolis, helping realise the vision of integrated university towns connecting education, technology and industry.
+
+Edited by Tony Sabine
+
+> 原文出處：[Nancy Ip reappointed as HKUST president](https://news.rthk.hk/rthk/en/component/k2/1881431-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Death spurs call for stricter checks at LCSD venues
+
+*2026-12-14 11:55*
+
+Death spurs call for stricter checks at LCSD venues
+
+2026-12-14 HKT 11:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881432_1_20261214111649.jpg&q=75" alt="Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK"></div>
+
+Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK
+
+Lawmaker Vincent Cheng called on Monday for a thorough review of how Leisure and Cultural Services Department (LCSD) venues are checked before they are closed to the public every day after a man was found dead in a locked toilet cubicle at Sham Shui Po Sports Ground, apparently only after about three days. He said the handling of the case was "not satisfactory". The LCSD said the cleaner who found the body, and was responsible for taking care of the toilet, may not have reported the case to the venue manager, hence the delay in reporting the case to authorities. However, Cheng said the public might worry that the issue wasn't just about the frontline worker, but also about whether the venue needed better overall management. "Shouldn't there actually be an overall procedure, where the LCSD venue managers also carry out checks, a procedure to make sure that when the venue closes, there's no one left inside," he said. The fact that personal belongings had been found inside the sports ground days before the body was found, Cheng said, should have raised reasonable suspicion that someone might still be on the premises. The whole process should be reviewed, he said, including whether outsourcing contracts clearly state that contractors must check all areas and confirm no one has been left behind, as well as whether staff should double-check before locking up. In a statement issued on Sunday, the LCSD said it would introduce immediate enhancement measures, including requiring venue staff to conduct second checks before they close up for the day and to verify immediately if items such as wallets or phones have been left behind. It has also concurrently commenced a broader review of venue management guidelines, including a thorough examination of the reporting mechanism for ensuring effective communication between the LCSD's venue staff and contract security and cleansing staff. Cheng said these were short-term fixes but should be basic practices, adding that what he wanted to know was whether these steps were being adhered to before. Venue managers who are responsible for the whole site should shoulder some of the responsibility, he added, and that it should not be left to frontline workers alone.
+
+Edited by Tony Sabine
+
+> 原文出處：[Death spurs call for stricter checks at LCSD venues](https://news.rthk.hk/rthk/en/component/k2/1881432-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Xi calls for dialogue in solving China-EU trade issues
+
+*2026-12-14 11:48｜Tony Sabine*
+
+Xi calls for dialogue in solving China-EU trade issues
+
+2026-12-14 HKT 11:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881435_2_20261214114850.jpg&q=75" alt="President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua"></div>
+
+President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua
+
+President Xi Jinping on Sunday said China would always see the European Union as a partner and supported its strategic autonomy, noting that China-EU cooperation outweighs competition, and the two sides share more common ground than differences. Xi made the remarks while meeting with European Council President Antonio Costa and European Commission President Ursula von der Leyen in Miami, ahead of the G20 leaders' summit in Florida. He said that temporary difficulties and contradictions would not hinder the general trend of China-EU relations moving forward. Xi said the two sides should strengthen strategic communication, enhance political mutual trust, expand practical cooperation, properly handle differences and frictions, and work toward developing a more constructive China-EU comprehensive strategic partnership. The president noted that economic and trade cooperation is the ballast and propeller of China-EU relations, and that trade imbalances between the two sides is a problem that has emerged in the course of development, and the right way to address it is through upward balance and further development. He said China and the EU should treat trade and economic frictions in a proper way and seek mutually beneficial solutions through dialogue and consultation, adding Beijing was willing to share development opportunities with Europe and achieve dynamic balance of trade. The trade gap between the two sides grew to around one billion euros a day last year on the back of a strong wave of Chinese imports. Costa and von der Leyen welcomed progress in EU-China trade and investment talks, according to a joint statement. But "they stressed the urgent need to translate this progress into tangible and lasting results, notably on market access, a level playing field and reliable supply chains," it added. The pair also reaffirmed the EU's commitment to a "constructive" relationship with Beijing. Xi also met German Chancellor Friedrich Merz in Florida, where he called for Berlin's support in managing EU-China relations, CCTV reported. "It is hoped that the German side will promote the EU to move in the same direction as China (and) help the economic and trade cooperation between China and the EU to move upward and forward to balance," Xi told Merz. (Xinhua/AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Xi calls for dialogue in solving China-EU trade issues](https://news.rthk.hk/rthk/en/component/k2/1881435-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Gansu quake death toll rises to 39
 
 *2026-12-14 11:14｜Cecil Wong*
@@ -1941,83 +2023,3 @@ Ocean Park will keep Water World open this winter after heavy rain in the summer
 Edited by Raymond Yeung
 
 > 原文出處：[Ocean Park to keep Water World open this winter](https://news.rthk.hk/rthk/en/component/k2/1881000-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### HKMA raises base rate by 0.25pc, in line with US Fed
-
-*2026-12-10 11:19*
-
-HKMA raises base rate by 0.25pc, in line with US Fed
-
-2026-12-10 HKT 11:19
-
-The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 percent with immediate effect on Thursday, tracking a hike by the US Federal Reserve. HKMA Chief Executive Eddie Yue said Hong Kong's monetary and financial markets continue to operate in an orderly manner. He told reporters that if the interest rate differential between the Hong Kong dollar and the US dollar widens, carry trade activity may gradually push the local currency towards the weak side of the band. He added that the near-term direction of the Hong Kong dollar and interbank rates can vary because of local factors. "On Hong Kong dollar deposits and lending rates, banks will normally take into account factors such as the funding supply and demand, the level of interest rates, and their own funding cost structure to assess the merit and extent of adjustment," Yue said. "US interest rate adjustments are subject to considerable uncertainty and may influence the interest rate environment in Hong Kong. The public should carefully manage interest rate risk when making financial decisions."
-
-Edited by Raymond Yeung
-
-> 原文出處：[HKMA raises base rate by 0.25pc, in line with US Fed](https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Hang Seng Index falls as Fed boss eases market jitters
-
-*2026-12-10 10:49*
-
-Hang Seng Index falls as Fed boss eases market jitters
-
-2026-12-10 HKT 10:49
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880999_1_20261210104537.jpg&q=75" alt="The Hang Seng Index opened down 94 points, or 0.42 percent, at 22,348 in Hong Kong on Thursday. File photo: Reuters"></div>
-
-The Hang Seng Index opened down 94 points, or 0.42 percent, at 22,348 in Hong Kong on Thursday. File photo: Reuters
-
-Stocks gained at the start of Asian trading on Thursday after the US Federal Reserve hiked interest rates as expected and Nvidia released a delayed quarterly report, with bullish forecasts from AI chip designer Broadcom lifting investor confidence. In Hong Kong, the benchmark Hang Seng Index opened down 94 points, or 0.42 percent, at 22,348. The tech index slipped six points, or 0.19 percent, to 3,516 while the China enterprises index fell 22 points, or 0.3 percent, to 7,496. Up north, the Shanghai Composite Index opened up 11 points, or 0.32 percent, at 3,646. The Shenzhen Component Index was 59 points, or 0.55 percent, higher at 10,726 while the ChiNext Index rose 21 points, or 0.95 percent, to 2,326. In Tokyo, the Nikkei opened 367 points, or 0.62 percent, at 59,722 and lost ground to be 188 points up at one stage before noon. In Seoul, the Kospi opened 163 points, or 3.1 percent, higher at 5,424 and paralleled the Nikkei's downward trajectory to be 79 points lower at one stage before lunch. Overnight, the US central bank lifted its policy rate by 25 basis points to a four percent to 4.25 percent range in a unanimous decision and signalled more increases next year, brushing off calls from President Donald Trump for a rate cut. "The relatively contained market reaction suggests that investors were already positioned for a hawkish Fed," said James Ooi, chief market strategist at Tiger Brokers in Singapore. "Resilient US demand could help cushion the impact of tighter monetary policy on Asia’s export-oriented economies." Lindsey Bell, chief investment strategist at 248 Ventures, in North Carolina said of Fed chairman Kevin Warsh's press conference: "The market's initial reaction was that the statement was more hawkish than was expected... But after Warsh started talking, which is kind of surprising, he was able to calm markets. "Warsh did a really good job of easing concerns about inflation. Clearly his focus is inflation, but he made it very clear that he doesn't think inflation is getting out of hand," she said. "His stance is that inflation, while it remains elevated, it's not getting worse. Markets and investors gave a little sigh of relief when he said that." Nvidia's shares rose 2.7 percent in after-hours trading after the AI chip designer released its delayed 10-Q report on Wednesday. The filing laid bare how far the scandal around chief executive Jensen Huang has spread, from federal and state investigations and a grand jury subpoena to shareholder lawsuits and possible export-control penalties. Broadcom shares rose 3.8 percent in after-hours trading after the company forecast first-quarter revenue above Wall Street estimates, a sign that custom chip demand from Alphabet's Google and other cloud firms is still holding up. The US dollar index, which measures the greenback's strength against a basket of six currencies, rose 0.1 percent to 104.70 as US lawmakers rushed to avert a federal government shutdown. With funding for federal agencies due to expire after midnight on Friday, the House of Representatives overwhelmingly approved a spending bill to avert a weekend shutdown, while the Senate failed to advance its own competing package. (Agencies)
-
-Edited by Wendy Wong
-
-> 原文出處：[Hang Seng Index falls as Fed boss eases market jitters](https://news.rthk.hk/rthk/en/component/k2/1880999-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Fury, Joshua trade insults ahead of heavyweight clash
-
-*2026-12-10 07:57*
-
-Fury, Joshua trade insults ahead of heavyweight clash
-
-2026-12-10 HKT 07:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880972_1_20261210072210.jpg&q=75" alt="The two former heavyweight world champions traded verbal blows over past fight credentials ahead of their long-awaited bout at Cardiff&#x27;s Principality Stadium. Photo: Reuters"></div>
-
-The two former heavyweight world champions traded verbal blows over past fight credentials ahead of their long-awaited bout at Cardiff's Principality Stadium. Photo: Reuters
-
-Tyson Fury and Anthony Joshua traded insults on Wednesday as the British heavyweight rivals lit the fuse on their long-awaited bout this weekend. The pair, both two-time former world heavyweight champions, will finally meet in the ring at Cardiff's Principality Stadium after more than a decade of wrangling and delays. The bout will be staged in the early hours of Saturday morning for the benefit of a US television audience, with the fight being broadcast on Netflix. The boxers met in Newport, near the Welsh capital of Cardiff, for a promotional event on Wednesday, where Fury won a coin toss that means he will walk into the ring second. Fury said Joshua was a "dosser" during the chaotic event, while his rival accused him of being a "pantomime freak". "We're here for a fight," said Joshua. "It is all going to get answered on Saturday morning. I know he is not taking me light and I am not taking him light either." Joshua, 37, and Fury, 38, have both been beaten twice by Ukraine's former undisputed world champion Oleksandr Usyk, but that has not dampened interest in the showdown. "Let this be something that goes down in history," Joshua said. It was a feisty precursor to the fight, with both boxers interrupting each other and promoters Frank Warren and Eddie Hearn also involved in a more antagonistic press conference than the previous events to hype the bout. "I'm on a roll here. I've just won the coin toss for the ring walk, I've got top billing and I'm definitely knocking him spark out," Fury said. "A man like you can never beat a man like me." Joshua replied: "Poor guy. This guy is a clown, trust me. Look at him. A pantomime freak. He belongs in a circus." He also forecast he would knock Fury out – something that has never happened to the 'Gypsy King' in 39 fights as a professional. "I'm going to set it up and wait for him to make his little mistakes and ice him out," said Joshua. Fury said all his previous opponents had failed to knock him out and insisted he was the prime drawcard that had attracted Netflix, before accusing 2012 Olympic champion Joshua of lacking patriotism. "I brought Netflix to here," insisted Fury. "Welcome to the Tyson Fury show. You represent Britain? Why do you live in Dubai? Why have you moved to Dubai? The poster boy has moved out of the country. I live in the British Isles. For all the hype, there is a feeling among many that the duo's best days are behind them. Joshua survived a pair of first-round knockdowns to beat the unheralded Kristian Prenga in his last fight in July – his first bout since being involved in a car crash in Nigeria last December which killed two of his close friends. And there were few definitive conclusions to be drawn from Fury's defeat of 46-year-old Mariusz Wach in Thailand in his most recent bout in July. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Fury, Joshua trade insults ahead of heavyweight clash](https://news.rthk.hk/rthk/en/component/k2/1880972-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Real down Arsenal to reach Champions League last 16
-
-*2026-12-10 07:53*
-
-Real down Arsenal to reach Champions League last 16
-
-2026-12-10 HKT 07:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880975_1_20261210074612.jpg&q=75" alt="Two goals from Kylian Mbappe powered Real Madrid&#x27;s first half scoring blitz against Arsenal. Photo: Reuters"></div>
-
-Two goals from Kylian Mbappe powered Real Madrid's first half scoring blitz against Arsenal. Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880975_2_20261210074612.jpg&q=75" alt="Liverpool were left to rue missed chances during their 2-1 loss to Porto at Anfield. Photo: Reuters"></div>
-
-Liverpool were left to rue missed chances during their 2-1 loss to Porto at Anfield. Photo: Reuters
-
-Kylian Mbappe scored twice as Real Madrid beat Arsenal 4-2 away on Wednesday to become the first team through to the last 16 of this season's Champions League, while Liverpool were stunned at home by Porto. Elsewhere on the last night of action in Europe's elite club competition before the winter break, Borussia Dortmund struck late to defeat Inter Milan while high-flying duo Real Betis and Como cancelled each other out. Mbappé was in irresistible form as Real never looked back after racing into a two-goal lead inside four minutes at the Emirates Stadium. The France captain opened the scoring with a brilliant finish and Yan Diomande doubled their advantage. Martin Odegaard hit back for the Gunners but Mbappé broke away before producing a lethal strike for his second of the night in the 19th minute. Mbappé is the top scorer in this season's Champions League with eight goals and has 22 in all competitions. Viktor Gyokeres reduced the deficit again, but Jude Bellingham made it 4-2 for the record 15-time European champions in first-half stoppage time, and there was no further scoring. "Crazy. I told him 'no comment' because you cannot comment on what he did. It was special," Real coach Jose Mourinho told broadcaster TNT Sports of Mbappé's second goal. Madrid are the only team with six wins from six in this season's league phase and, with 18 points, they are three points clear of Barcelona atop the standings. They are also seven points ahead of last season's runners-up Arsenal in ninth, meaning they are the first team through to the last 16. After drawing their previous five matches, Arsenal now find themselves winless in six in all competitions. Reigning champions Paris Saint-Germain, the only unbeaten team other than Real, are third on 14 points, followed by Como, Betis and Dortmund all on 13 points. Betis and Como played out a 0-0 draw in Seville, with the home side hitting the woodwork three times including once from Isco direct from a corner. Dortmund, beaten finalists in 2024, edged out 2023 and 2025 runners-up Inter with a 2-1 victory in Germany, despite Federico Dimarco giving the Italians the lead just before half-time with a superb team goal. Serhou Guirassy equalised with a penalty, his fifth Champions League goal this season, on 63 minutes. Maximilian Beier then grabbed a 95th-minute winner for the Bundesliga leaders. Liverpool remain in the top eight but their hopes of finishing there and qualifying directly for the last 16 were dealt a blow as they threw away a lead to go down 2-1 to Porto at Anfield. Florian Wirtz continued his good recent goal-scoring form by putting the hosts ahead on the hour, but Pepe equalised and Borja Sainz grabbed an 89th-minute winner for the Portuguese champions. It is their first win in 11 meetings with Liverpool in European competition and they lie in the play-off places. "It's a difficult one, because I think we definitely didn't deserve it," Liverpool coach Andoni Iraola told TNT Sports. Liverpool's defeat also means none of the English Premier League's five representatives won in the Champions League this week. In other games, American forward Ricardo Pepi's late equaliser earned PSV Eindhoven a 1-1 draw at home to Atletico Madrid. The visitors had taken the lead through an Alejandro Grimaldo penalty. Fenerbahce twice led away to LASK with goals by Matteo Guendouzi and Mason Greenwood, but the Austrian hosts hit back both times, through American forward Samuel Adeniran and then Christoph Lang as they earned a 2-2 draw. Shakhtar Donetsk remain in the running after a 3-0 win away to Slovan Bratislava in Slovakia. Brazilian trio Alisson Santana, Marlon Gomes and Luca Meirelles got their goals. Slovan are the only team with no points after six games. They lost all eight games in their last Champions League campaign two seasons ago. Japan's Ayase Ueda scored early as Lille won 1-0 away to Stuttgart, while their northern French neighbours Lens thrashed Bodo/Glimt 4-0. Florian Thauvin scored twice and Franjo Ivanovic and Andrija Bulatovic also netted for Lens, who lost 9-1 to Como in their last Champions League home game. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Real down Arsenal to reach Champions League last 16](https://news.rthk.hk/rthk/en/component/k2/1880975-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

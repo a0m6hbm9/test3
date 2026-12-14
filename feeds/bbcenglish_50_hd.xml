@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-14T02:32:54+00:00</updated>
+  <updated>2026-12-14T03:42:45+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -37,6 +37,19 @@
     <published>2026-12-14T02:09:48+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[BP agrees $3.6bn deal to exit North Sea after 60 years]]></title>
+    <updated>2026-12-14T03:42:45+00:00</updated>
+    <content type="html"><![CDATA[<p>The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.]]></summary>
+    <published>2026-12-14T03:42:45+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[MPs urge home secretary to 'urgently review' Prince Harry's family security]]></title>
     <updated>2026-12-14T01:44:41+00:00</updated>
@@ -61,19 +74,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.]]></summary>
     <published>2026-12-14T01:09:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Serbia explosion death toll rises to 14 as thousands still displaced]]></title>
-    <updated>2026-12-13T20:59:41+00:00</updated>
-    <content type="html"><![CDATA[<p>The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.]]></summary>
-    <published>2026-12-13T20:59:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -258,6 +258,19 @@
     <published>2026-12-14T01:07:44+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Serbia explosion death toll rises to 14 as thousands still displaced]]></title>
+    <updated>2026-12-13T20:59:41+00:00</updated>
+    <content type="html"><![CDATA[<p>The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.]]></summary>
+    <published>2026-12-13T20:59:41+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Canada's former Prime Minister Paul Martin dies aged 88]]></title>
     <updated>2026-12-14T01:08:02+00:00</updated>
@@ -295,19 +308,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqj6l420jlxko?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The police investigation relates to a video posted on social media platform TikTok.]]></summary>
     <published>2026-12-13T13:19:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm1j64l3z60yo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Police warning after stuck lorry blocks famous pass]]></title>
-    <updated>2026-12-13T17:32:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Winnats Pass, which has a weight restriction, is known for its steep incline.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cm1j64l3z60yo?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm1j64l3z60yo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Winnats Pass, which has a weight restriction, is known for its steep incline.]]></summary>
-    <published>2026-12-13T17:32:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>

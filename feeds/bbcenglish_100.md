@@ -18,6 +18,16 @@ The national inquiry is beginning a week of hearings - but continues to face sce
 
 
 ---
+### BP agrees $3.6bn deal to exit North Sea after 60 years
+
+*2026-12-14 03:42*
+
+The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
+
+> 原文出處：[BP agrees $3.6bn deal to exit North Sea after 60 years](https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### MPs urge home secretary to 'urgently review' Prince Harry's family security
 
 *2026-12-14 01:44*
@@ -35,16 +45,6 @@ The group argue the Duke of Sussex's protection should be considered as he is "o
 Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.
 
 > 原文出處：[What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma](https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Serbia explosion death toll rises to 14 as thousands still displaced
-
-*2026-12-13 20:59*
-
-The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
-
-> 原文出處：[Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -188,6 +188,16 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 
 
 ---
+### Serbia explosion death toll rises to 14 as thousands still displaced
+
+*2026-12-13 20:59*
+
+The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
+
+> 原文出處：[Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Canada's former Prime Minister Paul Martin dies aged 88
 
 *2026-12-14 01:08*
@@ -215,16 +225,6 @@ Richard Moth will be one of seven new cardinals spanning Europe, Africa and the 
 The police investigation relates to a video posted on social media platform TikTok.
 
 > 原文出處：[Man charged after allegedly spitting at statue of murdered MP, Sir David Amess](https://www.bbc.co.uk/news/articles/cqj6l420jlxko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Police warning after stuck lorry blocks famous pass
-
-*2026-12-13 17:32*
-
-Winnats Pass, which has a weight restriction, is known for its steep incline.
-
-> 原文出處：[Police warning after stuck lorry blocks famous pass](https://www.bbc.co.uk/news/articles/cm1j64l3z60yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

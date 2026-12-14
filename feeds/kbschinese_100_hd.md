@@ -229,3 +229,57 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 > 原文出處：[李在明定于13日至19日出访 出席G20峰会并对秘鲁进行正式访问](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91512)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 韩国盖洛普：李在明支持率降至35% 执政党支持率同步触底
+
+*2026-12-11 15:04*
+
+韩国国际广播电台报道：韩国盖洛普11日公布的民调结果显示，韩国总统李在明的施政支持率创下就任以来的最低纪录。据韩国盖洛普8日至10日对全国1003名18岁以上成年人进行的调查，对李在明施政表示肯定的受访者占35%，较上次调查下降5个百分点，为盖洛普调查中其就任以来的最低值。 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[韩国盖洛普：李在明支持率降至35% 执政党支持率同步触底](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91527)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 姜由桢：“无论何种缘由均深表歉意” 校园区超速与政治赞助金问题成听证会焦点
+
+*2026-12-11 14:45*
+
+韩国国际广播电台报道：韩国国会11日举行文化体育观光部长官提名人姜由桢的人事听证会。包括在校园保护区违规在内的交通违法记录，成为听证会上的首个争议焦点。国民力量党指出，提名人名下车辆的交通违规多达26次，且在住所附近同一地点反复发生超速，并就此质疑提名人的守法意识。 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[姜由桢：“无论何种缘由均深表歉意” 校园区超速与政治赞助金问题成听证会焦点](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91526)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 国情院院长候选人康锦实：韩半岛无核化是不能放弃的目标
+
+*2026-12-11 14:31*
+
+韩国国际广播电台报道： 韩国国会11日举行国家情报院院长提名人康锦实的人事听证会。康锦实在听证会上表示，韩半岛无核化是不能放弃的目标。她指出，北韩以核武器和导弹威胁韩国安全，但同时也是需要对话与合作的对象，这一点不可否认。康锦实表示，在准备听证会的过程中，我最为重视的就是 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[国情院院长候选人康锦实：韩半岛无核化是不能放弃的目标](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91525)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準

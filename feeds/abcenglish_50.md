@@ -46,7 +46,7 @@ Beverage company Nippy's says it could lose tens of thousands of dollars a week 
 
 
 ---
-### Breaking: At least 37 people killed by magnitude-5.8 earthquake in China
+### At least 39 people killed by magnitude-5.8 earthquake in China
 
 *2026-12-14 03:05*
 
@@ -54,7 +54,7 @@ A rescue team of more than 900 people has been mobilised to help unblock roads a
 
 標籤：Earthquakes
 
-> 原文出處：[Breaking: At least 37 people killed by magnitude-5.8 earthquake in China](https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[At least 39 people killed by magnitude-5.8 earthquake in China](https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -208,7 +208,7 @@ The stolen Australia Post database of more than 5 million customer records is be
 
 The Aston Martin Formula 1 team has ended a partnership with Florida-based Ondas, a company that announced in August it would build Israel's next-generation military tactical attack drones.
 
-標籤：Formula 1、Motor Sports、Sport
+標籤：Formula 1、Motor Racing、Sport
 
 > 原文出處：[F1 team ends deal with military drone maker after staff walkout](https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -218,7 +218,7 @@ The Aston Martin Formula 1 team has ended a partnership with Florida-based Ondas
 
 *2026-12-13 22:59｜Rachel Jackson*
 
-Prepayment is the default way of paying for electricity in many Kimberley communities. Families say automatic disconnections are leaving them without cooling or a running fridge in heatwave conditions.
+Families on prepaid power systems say automatic disconnections are leaving them without cooling or the ability to run a fridge on days above 40 degrees.
 
 標籤：Heating and Cooling、Regional Communities、Indigenous Australians
 

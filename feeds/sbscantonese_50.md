@@ -1,3 +1,13 @@
+### 【宏福苑大火一周年】遺屬創傷未平：賠償換不回至親
+
+*2026-12-14 15:27*
+
+香港大埔宏福苑發生五級大火事隔一周年，一名身在澳洲的死難者家屬憶述失去親人的創傷與挑戰，以及事態發展的無奈。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【宏福苑大火一周年】遺屬創傷未平：賠償換不回至親](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-year-after-the-tai-po-inferno-hong-kong-australian-family-member-reflects-on-grief-and-unanswered-questions/0qpdooezs)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Woolworths遭網絡攻擊 聖誕前多州貨架缺貨
 
 *2026-12-14 11:42*
@@ -162,7 +172,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 *2026-12-11 12:26*
 
-被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖（Vanuatu），對獨遊女生李越芙（Mavis）卻暗藏不少旅遊考驗。 #sbsaudiopodcast #sbscantonese #cantonese
+被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖 (Vanuatu)，對獨遊女生李越芙 (Mavis) 暗藏不少旅遊考驗。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【旅程一波三折】瓦努阿圖有何魅力令Mavis想重遊？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-bumpy-journey-yet-worth-a-return-why-vanuatu-won-over-solo-traveller-mavis/nzn0xaft3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -485,13 +495,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 白內障是常見的眼睛疾病，患者因眼睛內的晶狀體逐漸混濁，導致視力模糊，影響日常生活。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【醫家等你Call】白內障手術應該何時做？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/talkback-cataract/4vou7bsz2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩
-
-*2026-12-08 12:00*
-
-財長將公布年中經濟及財政展望。面對外界要求政府削減開支、紓緩通脹壓力，查默斯承諾推出 100 項節省開支措施，其中 6 項預計每項可節省至少 10 億元。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/myefo-grim-picture-unemployment-climbs-economic-growth-slow/wue7bjiua)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

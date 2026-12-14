@@ -1,3 +1,13 @@
+### 【宏福苑大火一周年】遺屬創傷未平：賠償換不回至親
+
+*2026-12-14 15:27*
+
+香港大埔宏福苑發生五級大火事隔一周年，一名身在澳洲的死難者家屬憶述失去親人的創傷與挑戰，以及事態發展的無奈。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【宏福苑大火一周年】遺屬創傷未平：賠償換不回至親](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-year-after-the-tai-po-inferno-hong-kong-australian-family-member-reflects-on-grief-and-unanswered-questions/0qpdooezs)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Woolworths遭網絡攻擊 聖誕前多州貨架缺貨
 
 *2026-12-14 11:42*
@@ -162,7 +172,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 *2026-12-11 12:26*
 
-被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖（Vanuatu），對獨遊女生李越芙（Mavis）卻暗藏不少旅遊考驗。 #sbsaudiopodcast #sbscantonese #cantonese
+被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖 (Vanuatu)，對獨遊女生李越芙 (Mavis) 暗藏不少旅遊考驗。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【旅程一波三折】瓦努阿圖有何魅力令Mavis想重遊？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-bumpy-journey-yet-worth-a-return-why-vanuatu-won-over-solo-traveller-mavis/nzn0xaft3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -985,13 +995,3 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 2026 年 12 月 2 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS九點半新聞 (2026 年 12 月 2 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-02122026/46pjf923o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【維州政權變天】「信心蜜月期」能否持續？投資、營商與樓市迎轉機？
-
-*2026-12-02 09:08*
-
-維州政權更替帶來「信心蜜月期」，能否持續及改善營商環境？州債、數據中心與樓市，如何考驗新政府的經濟政策？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【維州政權變天】「信心蜜月期」能否持續？投資、營商與樓市迎轉機？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-02122026/tkfv8jr14)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

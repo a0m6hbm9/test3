@@ -1,3 +1,13 @@
+### https://www.facebook.com/share/v/192RMLjzES/
+
+*2026-12-14 03:49｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/192RMLjzES/
+
+> 原文出處：[https://www.facebook.com/share/v/192RMLjzES/](https://cofacts.tw/article/2697xy94lfclj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://www.nippon.com/hk/behind/l00130/
 
 *2026-12-14 03:43｜Cofacts 真的假的（社群查核資料）*
@@ -1153,17 +1163,3 @@ $357,783
 https://www.facebook.com/share/v/1A1ygG6PJi/
 
 > 原文出處：[https://www.facebook.com/share/v/1A1ygG6PJi/](https://cofacts.tw/article/2k3s11rszb3gn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 尊敬陳啟航您好：您的跨境匯款已出境，收款方境內未能聯繫，請確認是否被騙，如否，請收款人聯繫我們：http://line.me/ti/p/~135889 中華民國…
-
-*2026-12-13 10:31｜Cofacts 真的假的（社群查核資料）*
-
-尊敬陳啟航您好：您的跨境匯款已出境，收款方境內未能聯繫，請確認是否被騙，如否，請收款人聯繫我們：http://line.me/ti/p/~135889 中華民國中央銀行外匯部朱專員
-
-台灣中華民國中央銀行
-
-（溫馨提示：匯款需謹慎，防止詐騙）
-
-> 原文出處：[尊敬陳啟航您好：您的跨境匯款已出境，收款方境內未能聯繫，請確認是否被騙，如否，請收款人聯繫我們：http://line.me/ti/p/~135889 中華民國…](https://cofacts.tw/article/27mas6s30t2dm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

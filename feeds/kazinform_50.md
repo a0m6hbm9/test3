@@ -222,7 +222,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -284,7 +284,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fyujiufacheng-7050f788%2F%3Bh%25u54C8%25u8428%25u514B%25u65AF%25u5766%25u4E0E%25u4E9A%25u9A6C%25u900A%25u5C31%25u53D1%25u5C55%25u6DF7%25u5408%25u4E91%25u57FA%25u7840%25u8BBE%25u65BD%25u8FBE%25u6210%25u5171%25u8BC6%3B0.5108598459078707&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -374,7 +374,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fzaig20deji-ac7abf93%2F%3Bh%25u97E6%25u5C14%25u4F2F%25B7%25u5DF4%25u62C9%25u5C14%25u8BC4%25u4F30%25u54C8%25u8428%25u514B%25u65AF%25u5766%25u5728G20%25u6846%25u67B6%25u5185%25u7684%25u673A%25u9047%3B0.9009137434492976&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fchengweidi79gedingdeguojia-12af64a7%2F%3Bh%25u767D%25u5BAB%25uFF1A%25u54C8%25u8428%25u514B%25u65AF%25u5766%25u6210%25u4E3A%25u7B2C79%25u4E2A%25u7B7E%25u7F72%25u300A%25u963F%25u5C14%25u5FD2%25u5F25%25u65AF%25u534F%25u5B9A%25u300B%25u7684%25u56FD%25u5BB6%3B0.9581708933171724&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -486,7 +486,7 @@ NASA的主要业务领域包括：
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fzaig20deji-ac7abf93%2F%3Bh%25u97E6%25u5C14%25u4F2F%25B7%25u5DF4%25u62C9%25u5C14%25u8BC4%25u4F30%25u54C8%25u8428%25u514B%25u65AF%25u5766%25u5728G20%25u6846%25u67B6%25u5185%25u7684%25u673A%25u9047%3B0.9009137434492976&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -522,7 +522,7 @@ NASA的主要业务领域包括：
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -606,7 +606,7 @@ NASA的主要业务领域包括：
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 12: LiveInternet"></div><p align="center"><em>Image 12: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.27450005345222517&q=75" alt="Image 12: LiveInternet"></div><p align="center"><em>Image 12: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -688,7 +688,7 @@ NASA的主要业务领域包括：
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fzaig20deji-ac7abf93%2F%3Bh%25u97E6%25u5C14%25u4F2F%25B7%25u5DF4%25u62C9%25u5C14%25u8BC4%25u4F30%25u54C8%25u8428%25u514B%25u65AF%25u5766%25u5728G20%25u6846%25u67B6%25u5185%25u7684%25u673A%25u9047%3B0.9009137434492976&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -732,7 +732,7 @@ NASA的主要业务领域包括：
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fyidajiakezaig20dangfangyuzhijiande-4a701255%2F%3Bh%25u610F%25u5927%25u5229%25u4E13%25u5BB6%25uFF1A%25u54C8%25u8428%25u514B%25u65AF%25u5766%25u53EF%25u5728G20%25u6846%25u67B6%25u5185%25u5145%25u5F53%25u897F%25u65B9%25u4E0E%25u4E9A%25u6D32%25u4E4B%25u95F4%25u7684%25u6865%25u6881%3B0.15092304351651487&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1350,7 +1350,7 @@ Photo credit: Olympic.kz
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1388,7 +1388,7 @@ Photo credit: Olympic.kz
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1548,7 +1548,7 @@ G20峰会能为哈萨克斯坦带来什么？
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1585,6 +1585,40 @@ G20峰会能为哈萨克斯坦带来什么？
 目前，越南国会主席对哈萨克斯坦的正式访问仍在继续。访问期间，越南代表团还将参观国际人工智能中心“Alem.ai”、阿斯塔纳国际科技创新园（Astana Hub）、阿斯塔纳国际金融中心（AIFC）等首都重点机构与项目。
 
 > 原文出處：[库鲁尔泰主席阿伊别克·达德拜会见越南国会主席陈青敏](https://cn.inform.kz/news/zhuhuiguohuizhu-f89d37d0/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 英国《i报》将阿克套推介为夏日度假优选目的地
+
+*2026-12-11 21:58*
+
+21:58, 11 12月 2026
+
+（ 哈萨克国际通讯社讯 ）英国《i报》（The i Paper）近日刊文，将阿克套市介绍为里海沿岸新兴的夏日度假和美食旅游目的地。文章重点介绍了当地的海滩、海滨风光以及独具特色的地方美食。
+
+畅游里海、沿海滨步道漫步、在临水而建的咖啡馆小憩，欣赏壮丽的海上日落——英国《i报》在报道中向读者介绍了将阿克套列入明年旅行计划的理由。
+
+在题为《你未曾想到却不容错过的丝路海滨胜地》的文章中，作者带领读者领略了阿克套的城市风貌及其滨海生活。长期以来，许多游客主要将阿克套视为前往曼吉斯套州各地旅行的出发地，而这篇报道则从新的视角出发，将其介绍为一处独立的里海度假目的地。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F5b3d3fa0-0d13-4373-afc9-ecc684c50f6b.webp&q=75" alt="Image 1: 英国《i报》将阿克套推介为夏日度假优选目的地"></div><p align="center"><em>Image 1: 英国《i报》将阿克套推介为夏日度假优选目的地</em></p>
+
+Фото: Яндекс
+
+作者分享了沿海滨步道散步、在海滩游玩以及畅游里海的体验。文章还特别关注阿克套的美食文化。记者写道，自己曾探访当地的“萨热巴扎”（黄色集市），见识了那里种类丰富的新鲜捕捞鱼类和当地农产品。此外，作者还品尝了多道具有地方特色的美食，其中包括用鲟鱼烹制的鱼抓肉（фишбармақ）。作者将这道菜描述为哈萨克传统美食“手抓肉”（бешбармақ）的地方版本。此外，文章还介绍了几家可以欣赏里海海景的咖啡馆和餐厅，食客在那里能够品尝到当地海产品，包括里海虾，以及哈萨克传统奶疙瘩。
+
+阿克套给作者留下了鲜明而深刻的印象。启程前，他原本没有想到，在这个没有大洋出海口、外国游客通常以天山和辽阔草原为主要印象的内陆国家，竟能看到细软的沙滩和清澈湛蓝的海水。然而，阿克套展现了这座城市出乎意料的另一面：惬意的海滨漫步、沙滩上的度假人群、适合游泳的温暖海水，以及在里海夕阳映照下度过的美好夜晚。作者表示，在中亚典型的干旱地貌映衬下，这样充满活力的海滨生活对他而言是一次真正的惊喜。文章最后指出，阿克套是一处颇具吸引力的夏日旅游目的地，游客可以在这里将品尝地方美食、探索新的味觉体验与里海沿岸休闲度假结合起来。
+
+近年来，外国媒体对曼吉斯套州的关注不断增加。今年，《Travel + Leisure India & South Asia》《Architectural Digest》以及《CNA Lifestyle》等媒体也相继介绍了该地区的旅游潜力。这些报道向国际读者展示了曼吉斯套州丰富多样的旅游资源，从奇特壮观的自然地貌和文化圣地，到里海沿岸的休闲度假体验及地方特色美食。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2Faa16dcf3-fbe8-4668-93f4-20cb62b3fa14.webp&q=75" alt="Image 2: 英国《i报》将阿克套推介为夏日度假优选目的地"></div><p align="center"><em>Image 2: 英国《i报》将阿克套推介为夏日度假优选目的地</em></p>
+
+Фото: Виктор Федюнин / Kazinform
+
+此类国际媒体报道有助于展现哈萨克斯坦更加多元的旅游形象，向海外游客介绍该国丰富的旅游资源和发展潜力。
+
+据悉，《i报》（The i Paper）创刊于2010年，是英国全国性日报，报道内容涵盖国际和国内新闻、政治、经济、文化、旅游及生活方式等领域。该报月均数字读者规模约为710万人。
+
+> 原文出處：[英国《i报》将阿克套推介为夏日度假优选目的地](https://cn.inform.kz/news/guoijiangweiridedi-298db8e4/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1632,11 +1666,77 @@ G20峰会能为哈萨克斯坦带来什么？
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 12: LiveInternet"></div><p align="center"><em>Image 12: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 12: LiveInternet"></div><p align="center"><em>Image 12: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[卫生部：来哈就医的外国人数量增加近八倍](https://cn.inform.kz/news/shengbulaijiudewaiguoren-52e3de89/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 哈萨克斯坦还计划在哪些城市建设轻轨？
+
+*2026-12-11 20:14*
+
+20:14, 11 12月 2026
+
+（ 哈萨克国际通讯社讯 ）哈萨克斯坦计划进一步发展轻轨交通（LRT）和快速公交系统（BRT），扩大相关线路网络，并新建一批乘客换乘枢纽。
+
+相关项目已纳入经政府决议批准的《哈萨克斯坦国土空间组织总体规划纲要》基本条款。文件列出了阿拉木图、阿斯塔纳、奇姆肯特和阿克托别四座城市正在实施的项目，以及未来交通基础设施的发展方向。
+
+阿拉木图：快速公交、地铁与首条轻轨线路
+
+目前，阿拉木图“奥尔毕塔”住宅区至杰勒托克桑街之间的快速公交一期工程已建成，全长8.7公里的线路正式投入运营。连接东部客运站、全长11.6公里的二期工程，以及快速公交车辆段目前正在建设中。
+
+规划建议，到2030年前新建12个乘客换乘服务站，方便来自周边郊区居民点的乘客进入阿拉木图后换乘城市公共交通。
+
+下一步，阿拉木图计划完成地铁1号线从“拉伊穆别克”站至3号站的建设。双向线路总长约20.5公里。
+
+另一项重点工程是建设全长32.5公里的首条轻轨线路。根据规划，该线路将覆盖市中心，并向城市北部和西部延伸，未来还预留了再延长22公里的空间。
+
+总体而言，为提高公共交通出行效率，阿拉木图拟统筹发展LRT和BRT网络，并为大容量和超大容量公交车、无轨电车设置专用车道。通过各类交通系统的衔接，进一步加强城市偏远片区之间的公共交通联系。
+
+阿斯塔纳：轻轨线路将延伸至阔什市
+
+2026年5月16日，阿斯塔纳轻轨系统（Astana LRT）正式投入运营。该系统包括18座车站和一座现代化车辆段，每列列车可搭载600多名乘客。
+
+目前，轻轨二期工程正在建设中。新线路建成后，将把首都与阔什市直接连接起来。
+
+在城市群发展方面，总体规划纲要特别重视市郊铁路交通。文件指出，市郊铁路是连接中心城市与周边毗邻居民点的重要交通方式。
+
+奇姆肯特：城郊快速公交与两条轻轨线路
+
+规划建议，到2030年前在奇姆肯特城市群建设快速公交网络。线路将以规划中的“奇姆肯特”客运站为起点，沿四个方向连接城市群中心与周边县市的居民点。
+
+具体包括开通往返卡兹古尔特与萨热阿尕什、赛拉姆与卡拉姆热特、阿克苏肯特与卡拉布拉克，以及兰干方向的快速公交线路。
+
+此外，规划建议到2040年前在奇姆肯特建设两条轻轨线路。
+
+第一条线路从机场附近规划中的客运站出发，途经铁穆尔兰公路、热斯库洛夫街和丝绸之路大街，延伸至通往塔拉兹方向的客运站。
+
+第二条线路计划连接新建火车站与通往塔什干方向的规划客运站，沿拜德别克毕街、库纳耶夫大街和共和国大街敷设。
+
+与此同时，奇姆肯特还计划在机场、新建火车站及市内各客运站周边建设乘客换乘枢纽，并配套修建新的立交桥和人行通道。
+
+阿克托别：115公里快速公交及设18座车站的轻轨线路
+
+在阿克托别城市群，规划建议到2030年前先建设两条快速公交线路，后续再逐步升级为轻轨系统。两条线路总长115公里。其中，第一条长56公里，连接别斯塔玛克、阿克托别和库莱勒；第二条长59公里，沿“马尔詹布拉克—阿克托别—沃勒克”方向运行。
+
+为方便乘客换乘，规划拟在城市群主要交通干线上新建四个综合换乘枢纽，分别设在别斯塔玛克、沃勒克、马尔詹布拉克和库莱勒居民点附近。
+
+此外，根据哈萨克斯坦政府2024年6月12日第461号决议批准的阿克托别市总体规划，当地还将建设一条轻轨线路。
+
+该线路起点设在城市西部的库拉莎塞住宅区，依次途经叶德盖巴特尔大街、阿丽娅·莫勒达古洛娃大街、凯恩斯·诺金大街、库纳耶夫街、巴巴詹诺夫街和包尔詹·莫穆舍吾勒大街，随后穿过劳安住宅区，接入M-32公路，并越过阿克托别北环路交叉口继续延伸。
+
+全线计划设置18座车站，平均站间距约为1.5至2公里。双向线路总长101公里。轻轨车辆段拟建在别克库勒·巴巴住宅区附近，具体位于M-32与Р-50公路交叉口东南侧。
+
+除LRT和BRT线路外，阿克托别还计划发展综合换乘枢纽、完善城市道路网，并新建一批立交桥和快速干道。
+
+根据规划文件，上述项目旨在缩短居民通勤时间，提高出行安全性和舒适度，并推动公共交通成为私家车出行的替代选择。
+
+据悉，《哈萨克斯坦国土空间组织总体规划纲要》分三个阶段实施：中期阶段至2030年，规划计算期至2040年，远景预测期至2050年。文件预测，到2050年，哈萨克斯坦全国人口有望达到2770万人。
+
+> 原文出處：[哈萨克斯坦还计划在哪些城市建设轻轨？](https://cn.inform.kz/news/haizaixie-5a4af37f/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1720,6 +1820,48 @@ G20峰会能为哈萨克斯坦带来什么？
 
 
 ---
+### 卡拉干达—阿斯塔纳公路345辆汽车滞留，交通已开始分批恢复
+
+*2026-12-11 16:39*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+16:39, 11 12月 2026
+
+（ 哈萨克国际通讯社讯 ）受道路结冰影响，卡拉干达州一条主要公路通行受阻。道路养护部门对危险路段铺撒防滑沙后，滞留车辆已在警方护送下分批通行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F383ee948-98d0-43ce-b567-00d88bfd8f87.avif&q=75" alt="Image 8: 卡拉干达—阿斯塔纳公路345辆汽车滞留，交通已开始分批恢复"></div><p align="center"><em>Image 8: 卡拉干达—阿斯塔纳公路345辆汽车滞留，交通已开始分批恢复</em></p>
+
+Фото: Kazinform / ЖИ
+
+12月11日，受天气骤变、路面结冰影响，卡拉干达—阿斯塔纳公路铁米尔套终点站附近路段实施临时交通管制。据当日15时统计，共有345辆汽车聚集在现场，等待道路重新开放。
+
+卡拉干达州警察局巡逻警察营执勤人员对该路段交通状况进行管控。警员沿公路危险路段巡查，检查道路是否具备安全通行条件。
+
+根据检查结果，道路养护部门随即对结冰路段开展撒沙防滑作业。作业完成后，交通逐步恢复。车辆在保持安全距离的前提下，按照每批5至20辆的规模有序放行。
+
+卡拉干达州警察局巡逻警察营营长梅德特·努尔穆汗诺夫提醒广大驾驶员，冬季行车务必提高警惕，不要急于赶路。
+
+> “目前，我们正分批放行车辆，每批5至20辆。驾驶员必须保持安全车距，不要超速，严格遵守交通规则，并随时留意路况。不要急于赶路，最重要的是平安抵达目的地。”努尔穆汗诺夫表示。
+
+警方同时提醒，路面结冰时，驾驶员应避免急打方向盘和急刹车，保持安全跟车距离，并根据实际路况合理控制车速。此外，警方建议驾驶员出行前关注天气预报，不要为了赶时间而将自身生命安全置于险境。
+
+叶尔兰 马赞 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.27450005345222517&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[卡拉干达—阿斯塔纳公路345辆汽车滞留，交通已开始分批恢复](https://cn.inform.kz/news/gong345yikaifen-8d3afeee/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 聚焦投资合作与合规经营 哈中企业交流研讨会在阿拉木图举行
 
 *2026-12-11 10:43*
@@ -1792,11 +1934,75 @@ G20峰会能为哈萨克斯坦带来什么？
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fliyiji-13ren-e67ec170%2F%3Bh%25u7D22%25u9A6C%25u91CC%25u4E00%25u67B6%25u76F4%25u5347%25u673A%25u5760%25u6BC1%2520%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.8662491915982636&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[欧亚经济联盟批准农业产业领域联合项目融资规则](https://cn.inform.kz/news/jingyeye-74c5f3cf/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 体育摄影师：我很荣幸能见证奥运冠军的历史性时刻
+
+*2026-12-12 15:55*
+
+15:55, 12 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦体育摄影师萨里·萨毕若夫是国内这一领域的领先者之一。他在亚运会、奥运会等大型国际赛事中，持续记录下我国运动员的历史性夺冠瞬间。在接受《哈通社》记者采访时，这位摄影师讲述了体育摄影的特点、巴黎奥运会叶尔多斯·斯梅托夫的决赛，以及该行业在国内的发展前景。
+
+- 萨里，你是怎么进入这一行的？从小就梦想成为体育摄影师吗？
+
+- 说实话，以前并没有那样的梦想。我刚买第一台相机时，还在纠结是买苹果手机还是买相机。最后选了相机，直到现在也一点不后悔。一开始我拍婚礼和各种活动。有一天朋友们说，“阿斯塔纳”篮球俱乐部比赛缺个摄影师，我就过去拍了。后来俄罗斯 VTB 联赛的人联系我，提出合作。他们的要求非常严格：比赛走势、明星球员、传球瞬间都得抓拍。为此我研究了 NBA 和欧洲摄影师的作品，试着去理解比赛的逻辑。就这样，一个机会为我打开了走进大体育世界的大门。
+
+- 你的第一次国际赛事经验是从哪项比赛开始的？
+
+- 2016 至 2017 年间，阿斯塔纳“可汗之帐”购物中心前举办 18 岁以下青少年三对三篮球赛。我主动给国际篮联（FIBA）写信，提出想去积累经验、一起合作。他们同意了，还说会支付报酬。那是我第一次参加国际赛事。在和外国同行共事的过程中，我摸清了国际联合会对照片的具体要求以及内部规矩。后来我入职国家奥委会（НОК），开始常态化参与全国锦标赛和大型国际比赛。我第一次大型海外出差是 2018 年在印尼雅加达举办的亚运会。当时我们大约 600 名运动员，只有两名摄影师——我和达尼亚尔。从早上六点忙到深夜，我在那里彻底明白了真正的体育摄影师应该是什么样的。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2Fe662162e-171d-49f5-998c-fda9ead8971d.webp&q=75" alt="Image 1: о"></div><p align="center"><em>Image 1: о</em></p>
+
+Фото: Сали Сабировтың жеке архивінен
+
+- 你拍过不少运动项目。对你来说，最难拍和最美的是哪一项？
+
+- 最难的是竞技体操和艺术体操，门道太多了。我第一次拍艺术体操时，甲方说我拍的照片 99% 都不行。因为体操运动员的手脚姿态、跳跃动作的最高点等都有严格的技术标准。后来我研究了德国和美国顶尖摄影师的作品以及比赛录像，才慢慢学会。
+
+我自己最喜欢、也觉得最美的是击剑。击剑决赛充满了强烈的情绪张力。灯光只打在剑道上，周围一片漆黑，运动员穿着一身白衣。动作极快、极凌厉，要把刺击或反击的瞬间定格在画面里很难，但拍出好照片时的那种震撼感非常棒。
+
+- 体育摄影和婚礼、棚拍最大的区别是什么？
+
+- 体育里没有重来的瞬间。哪怕晚了一秒、错过了关键动作，那就没了——它成了历史，没人会给你重演一遍。而且我们不仅和自己比，还和时间赛跑。现在社交媒体这么发达，看台上观众拿手机拍，哪怕画质很差也会立刻发出去。而专业摄影师在运动员夺冠的那一刻、在颁奖和奏国歌的时候，就得抓紧把高质量照片发回编辑部。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F534a4d84-fa5a-417c-8ae4-a61e63ece9c6.webp&q=75" alt="Image 2: п"></div><p align="center"><em>Image 2: п</em></p>
+
+- 国际赛场上，来自世界各地的摄影师既是同行也是竞争者。你和他们相处得怎么样？有没有特别难忘的经历？
+
+- 赛场上肯定有竞争，但专业圈子里更多的是互相尊重和扶持。各国摄影师在自家选手登场时，都会互相让出好位置，轮流工作。
+
+最难忘的一次是在巴黎奥运会。柔道是日本的传统强项，日本来了很多实力极强的专业摄影师。叶勒多斯·斯梅托夫进决赛那天，我坐到自己的位置上，发现看不太清垫子。这时，原本坐在不同位置的三个日本摄影师走过来对我说：“兄弟，你的选手要打决赛了。这是最好的位置，你坐这儿，我们往后挪。”正是靠着这份让座与支持，我拍下了叶勒多斯历史性夺冠最精彩的一组画面。
+
+- 比赛时看到我国运动员拼搏，你会忍不住替他们加油、情绪激动吗？
+
+- 按国际规定，比赛期间严禁记者和摄影师大声加油助威。我们必须保持中立，去记录历史。如果你拍手或者欢呼出声，摄影主管马上就会来警告你。像叶勒多斯·斯梅托夫、米哈伊尔·沙伊多夫这样的运动员赢下来时，心里其实翻江倒海、激动得快要炸开。但一旦情绪失控，就可能漏掉关键镜头。所以只能把所有感情憋在心里，等到了新闻中心，才能长舒一口气，和同行们一起分享喜悦。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F07e79b20-0edd-4fca-bb34-e709b0c13814.webp&q=75" alt="Image 3: в"></div><p align="center"><em>Image 3: в</em></p>
+
+- 跟着运动员跑了这么多大赛，看到他们的幕后训练，你对运动员的看法改变了吗？
+
+- 彻底改变了。刚入行时，我还会像观众一样在旁边评头论足：“怎么不打这拳？”“怎么没赢？”后来我走进训练馆看他们的日常，甚至自己也去试了速滑、自行车、滑雪这些项目，才真切体会到职业运动员是拥有非凡力量的人。他们每天从早上六点练到晚上，流汗流血。像普通年轻人那样参加毕业舞会、和朋友逛街，对他们来说几乎没有。就算出国比赛，他们也不去逛城市，生活轨迹就在酒店和赛场之间。他们把整个人生都献给了体育，我对他们无比敬佩。
+
+- 我国体育摄影的发展水平如何？年轻人对这行感兴趣吗？
+
+- 遗憾的是，我们还没有专门培养体育摄影师的院校。很多人觉得“只要是摄影师，婚礼、影楼、体育都能拍”。其实每个细分领域都有自己的门道。再就是很多年轻人觉得拍婚礼来钱快，就去做婚礼摄影了。而体育摄影是新闻工作的一部分，需要付出巨大的辛苦、速度和耐力。
+
+不过，我现在也在带一个徒弟。是个非常有天赋的小伙子，跟着我一起去过亚运会、青奥会，正在积累经验。总的来说，要想让行业形成良性竞争，就得吸引更多年轻人进来。如果我们本土的专业摄影师多起来，国际体育联合会也会更多地向我们约稿，这也能让我们的国家在世界舞台上更有影响力。
+
+- 感谢你接受采访！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F7ac9d920-ae51-426f-bd8f-4b2ab3449010.webp&q=75" alt="Image 4: р"></div><p align="center"><em>Image 4: р</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F75b7f33d-7b9a-4ae3-8bc8-fccfcb9d0774.webp&q=45" alt="Image 5: а"></div><p align="center"><em>Image 5: а</em></p>
+
+> 原文出處：[体育摄影师：我很荣幸能见证奥运冠军的历史性时刻](https://cn.inform.kz/news/tiwonengjundexingshi-7516c3af/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1934,7 +2140,7 @@ G20峰会能为哈萨克斯坦带来什么？
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 14: LiveInternet"></div><p align="center"><em>Image 14: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.27450005345222517&q=75" alt="Image 14: LiveInternet"></div><p align="center"><em>Image 14: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2056,7 +2262,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.27450005345222517&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2095,6 +2301,44 @@ ACM 专注于风险投资管理，致力于发展哈萨克斯坦的投资生态�
 其中包括专注于投资国际及区域性风险投资基金、并对科技公司进行直接联合投资的“Alem Ventures”基金，以及专门投资数字资产的“Alem Crypto”基金。
 
 > 原文出處：[哈萨克斯坦和丝路创新枢纽将设立一支规模为5000万美元的风险投资基金](https://cn.inform.kz/news/hejiangyiwei5000de-38f5c1c7/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 哈萨克斯坦与Fortinet公司签署网络安全领域合作备忘录
+
+*2026-12-13 17:38*
+
+17:38, 13 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦人工智能与数字发展部与美国Fortinet公司签署了旨在发展双边网络安全领域合作的谅解备忘录。
+
+据人工智能与数字发展部消息，该文件旨在为双方在网络安全、基于人工智能的系统以及关键数字基础设施保护等领域的知识交流与潜在合作探讨奠定基础。
+
+哈萨克斯坦人工智能与数字发展部副部长马里克·沃勒扎别科夫（Malik Olzhabekov）与Fortinet公司企业事务副总裁休·P·卡罗尔（Hugh P. Carroll）在迈阿密举行的二十国集团（G20）峰会期间签署了该备忘录。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-13%2F6f8234b5-80a3-4e10-8053-3318c7e2dd4c.webp&q=75" alt="Image 1: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық"></div><p align="center"><em>Image 1: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық</em></p>
+
+Фото: ҚР Жасанды интеллект және цияфрлық даму министрлігі
+
+Fortinet 是网络安全领域的全球领导者，致力于开发将网络技术与安全工具相融合的解决方案。
+
+据了解，该文件旨在促进信息安全领域的知识与经验交流。潜在的合作领域包括：探索新型网络防御解决方案、分享各类方法与最佳实践，以及探讨各类新兴威胁——例如由人工智能广泛应用所引发的威胁。
+
+双方还计划研究保护人工智能环境及数据处理中心基础设施的方法，这些设施对哈萨克斯坦的数字经济、技术创新以及核心公共服务的持续稳定运行具有重要意义。
+
+此外，该备忘录还探讨了网络安全和人工智能领域的研究计划，并研究了支持哈萨克斯坦相关初创企业的机遇。双方计划探讨开展各类培训项目、研讨会、网络演习及事件响应演练的可能性。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-13%2F7a012022-a5a6-48dc-9a8d-959c2c6bf902.webp&q=75" alt="Image 2: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық"></div><p align="center"><em>Image 2: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық</em></p>
+
+Фото: ҚР Жасанды интеллект және цифрлық даму министрлігі
+
+重点关注领域包括保护关键信息与通信基础设施，涵盖工业控制系统及运营技术。其他潜在的合作领域还包括打击网络诈骗、网络钓鱼、针对移动设备的攻击，以及防范社会工程学手段。
+
+值得一提的是，该备忘录不涉及任何财务义务。双方可另行就具体的合作举措与形式进行细化。
+
+> - 在 Fortinet，我们坚信，安全的数字环境是实现经济增长与国家稳定的必要前提。我们致力于支持哈萨克斯坦的数字化转型，通过分享我们在网络安全领域的国际专业经验，增强该国的网络韧性，并协助保护公民和企业所依赖的关键基础设施及数字服务。此次合作体现了双方共同的承诺，即携手为哈萨克斯坦构建一个安全且可持续的数字未来。- Fortinet代表说。
+
+> 原文出處：[哈萨克斯坦与Fortinet公司签署网络安全领域合作备忘录](https://cn.inform.kz/news/yufortinetgongquanzuo-9652a8d4/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2224,7 +2468,7 @@ ACM 专注于风险投资管理，致力于发展哈萨克斯坦的投资生态�
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.27450005345222517&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2278,7 +2522,7 @@ ACM 专注于风险投资管理，致力于发展哈萨克斯坦的投资生态�
 
 （哈萨克国际通讯社讯）美国与巴西之间的贸易争端进一步升级。自7月22日起，美国开始对部分巴西进口商品加征25%的关税。新关税措施预计将影响巴西每年约70亿至110亿美元的对美出口额，占巴西对美国出口总额的18%至26%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261007125055im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp&q=75" alt="АҚШ Бразилия тауарларына 25% баж салығын енгізді"></div><p align="center"><em>АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007125055im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp&q=75" alt="АҚШ Бразилия тауарларына 25% баж салығын енгізді"></div><p align="center"><em>АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
 
 Фото: Kazinform
 
@@ -2304,7 +2548,7 @@ ACM 专注于风险投资管理，致力于发展哈萨克斯坦的投资生态�
 
 （哈萨克国际通讯社讯）委内瑞拉卫生部21日证实，该国东北部安索阿特吉州已有3人因感染汉坦病毒死亡，目前相关部门已就事件展开全面调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261010023527im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-22%2Ffb54241b-abec-4337-b5b7-9b731eaaf5d8.webp&q=75" alt="委内瑞拉发生3例汉坦病毒死亡病例"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010023527im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-22%2Ffb54241b-abec-4337-b5b7-9b731eaaf5d8.webp&q=75" alt="委内瑞拉发生3例汉坦病毒死亡病例"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
 
 Фото: Anadolu
 
@@ -2330,7 +2574,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （哈萨克国际通讯社讯）据塔斯社报道，伊朗伊斯兰革命卫队称，美军位于巴林和科威特的多处军事基础设施已被摧毁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261007145644im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-21%2F983d2926-2fb2-4f64-a477-234df7352dc0.webp&q=75" alt="伊朗称美军在巴林和科威特的军事设施被摧毁"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007145644im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-21%2F983d2926-2fb2-4f64-a477-234df7352dc0.webp&q=75" alt="伊朗称美军在巴林和科威特的军事设施被摧毁"></div>
 
 Фото: Fars News
 
@@ -2347,139 +2591,3 @@ Legacy multi-author rendering via news.Authors removed
 Legacy multi-author rendering via news.Authors removed
 
 > 原文出處：[伊朗称美军在巴林和科威特的军事设施被摧毁](https://cn.inform.kz/news/junzaihedejunshi-0fe99380/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 委内瑞拉地震死亡人数升至5208人
-
-*2026-07-20 15:21｜达娜 努尔巴克提*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260810141912im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-17%2F2a374dbc-db4f-412f-8fc8-20db9089dde8.webp&q=75"></div>
-
-（哈萨克国际通讯社讯）据塔斯社报道，委内瑞拉国民议会议长豪尔赫·罗德里格斯表示，该国强烈地震造成的死亡人数已升至5208人。
-
-罗德里格斯在社交平台Telegram发布声明称，地震还造成16740人受伤，17907人无家可归。
-
-根据政府发布的最新灾情通报，已有190栋建筑完全倒塌，另有856栋建筑严重受损。搜救人员已救出6462人，另有39935人接受医疗救助。
-
-目前，政府已向128324个家庭提供援助，并将23820人安置在107处临时避难所。受灾地区已累计发放10964.97吨食品。
-
-Legacy multi-author rendering via news.Authors removed
-
-> 原文出處：[委内瑞拉地震死亡人数升至5208人](https://cn.inform.kz/news/diren5208ren-81e199b6/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美国连续第九晚对伊朗发动打击
-
-*2026-07-20 07:45｜达娜 努尔巴克提*
-
-（哈萨克国际通讯社讯）美国军方已开始对伊朗境内目标实施新一轮打击。美国中央司令部7月19日发布了相关消息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261007171016im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-13%2Fc9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp&q=75" alt="США и Иран обменялись новыми ударами"></div><p align="center"><em>США и Иран обменялись новыми ударами</em></p>
-
-Фото: CENTCOM
-
-美国中央司令部在社交平台X上发表声明称：“美国东部时间今天19时，中央司令部开始对伊朗发动新一轮打击，这已是连续第九个夜晚。”
-
-声明称，美方希望通过此次行动进一步削弱伊朗用于袭击霍尔木兹海峡商船的军事能力。
-
-Legacy multi-author rendering via news.Authors removed
-
-> 原文出處：[美国连续第九晚对伊朗发动打击](https://cn.inform.kz/news/guodiduifadong-5eebe9ac/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 欧洲高温天气致逾1.2万人死亡
-
-*2026-07-17 09:55｜更新：2026-07-17 10:10｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）6月底席卷西欧的极端高温天气已造成超过1.2万人死亡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261010050804im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-16%2Fc44f5ca9-3c10-441b-9b7e-ed58e34c3a58.webp&q=75" alt="аптап ыстық"></div><p align="center"><em>аптап ыстық</em></p>
-
-Фото: Magnific
-
-据德国之声报道，法新社在分析比利时、德国、西班牙、卢森堡、荷兰、法国和瑞士等7国数据后得出上述结论。
-
-报告显示，在高温达到峰值的6月22日至28日期间，上述7国死亡人数较往年同期平均水平多出约1万人。此外，据英国气象局数据，6月18日至28日期间，英格兰和威尔士还记录到约2200例超额死亡。此次研究未纳入东欧国家。
-
-世界卫生组织欧洲区域办事处主任汉斯·克鲁格表示，此类死亡事件中的大部分原本可以避免。
-
-“许多国家政府仍将高温视为普通天气现象，而非公共卫生紧急事件。今年夏天已经清楚表明，这种认识可能带来怎样的后果。”他说。
-
-6月22日至28日期间，德国部分地区气温超过41摄氏度。同期，德国约有2.39万人死亡，较两周前增加7100人。
-
-研究显示，高温天气相关死亡者中，大多数为65岁以上老年人。持续高温可能引发中暑，并加重心血管系统和呼吸系统疾病。
-
-专家指出，随着气候变化加剧，极端高温天气可能更加频繁且持续时间更长。提前做好医疗卫生系统准备，并及时向公众发布预警，是减少人员伤亡的重要措施。
-
-> 原文出處：[欧洲高温天气致逾1.2万人死亡](https://cn.inform.kz/news/gaotian12ren-13c2a570/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级
-
-*2026-07-16 11:05｜更新：2026-07-16 11:06｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）随着美国与伊朗之间的军事冲突持续升级，紧张局势正向波斯湾地区其他国家蔓延。伊朗方面表示，已向驻扎有美军的科威特和约旦境内军事目标发射导弹和无人机。
-
-据报道，此次行动是对美国近期对伊朗境内目标实施新一轮空袭的回应。美国中央司令部表示，此次军事行动旨在削弱伊朗威胁霍尔木兹海峡商业航运安全的军事能力。
-
-根据科威特官方消息，该国防空系统成功拦截了4枚导弹和21架无人机。约旦军方则表示，已击落8枚飞向本国境内的伊朗导弹。
-
-截至目前，伊朗有关袭击已对美军基地造成损害的说法，尚未获得独立消息源的完全证实。
-
-分析人士指出，冲突范围的扩大正在加剧外界对霍尔木兹海峡能源运输安全的担忧。霍尔木兹海峡是全球最重要的石油运输通道之一，一旦局势进一步恶化，不仅将影响地区安全形势，也可能对国际原油市场和全球航运体系产生重要影响。
-
-受中东局势升级影响，国际油价已连续第四个交易日上涨。市场普遍担忧，美国与伊朗之间的军事对抗可能导致霍尔木兹海峡的石油运输受到冲击。
-
-截至昨日收盘，布伦特原油（Brent）价格报每桶84.95美元，美国西得克萨斯中质原油（WTI）价格报每桶79.60美元。
-
-> 原文出處：[伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级](https://cn.inform.kz/news/hejundi-zhongjinyi-df2f53df/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 突厥斯坦州工业增长：哪些工厂目前正在运营，未来又有哪些项目即将启动
-
-*2026-12-11 16:11*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-16:11, 11 12月 2026
-
-（哈萨克国际通讯社讯）突厥斯坦州的工业生产正在蓬勃发展。该地区正在涌现出棉花加工、摄像机制造、制冷设备制造和专用机械制造等企业。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2Fb9c72029-4d45-45de-80d2-fd2de273579e.avif&q=75" alt="Image 8: Түркістан облысындағы өнеркәсіптік өсім: қандай зауыттар жұмыс істеп тұр және алдағы уақытта не іске қосылады"></div><p align="center"><em>Image 8: Түркістан облысындағы өнеркәсіптік өсім: қандай зауыттар жұмыс істеп тұр және алдағы уақытта не іске қосылады</em></p>
-
-Фото: Түркістан облысы әкімдігі
-
-根据国家元首的指示，一批新项目正在助力本国工业发展，并推动降低对进口的依赖。该地区已建立了20个工业区和29个小型工业园，此外，“图兰”（TURAN）经济特区也已投入运营。突厥斯坦州州长努尔阿勒汗·阔谢若夫11日在国家新闻中心举行的新闻发布会上，介绍了这些正在推进的项目情况。
-
-据他介绍，该地区计划实施120个投资项目，总价值达1.2万亿坚戈。目前，其中57个项目已全面启动。
-
-小型工业园区在创建新的生产设施方面发挥着重要作用。州长指出，迄今为止，这些园区内已有147个项目投入运营。其生产的产品种类涵盖摄像机、家具、喷灌系统、制冷设备以及建筑材料等。
-
-> - 他们的产品不仅面向国内市场，也用于出口。-他说。
-
-州长还重点介绍了若干重大工业项目。具体而言，在沃特拉尔（Otyrar）区，“哈萨克斯坦利华”（Kazakhstan Lihua）公司旗下的工厂已投入运营。这些工厂每年可加工多达10万吨棉花。
-
-在沃尔达巴斯（Ordabasy）区，“华廷生物科技（HUATING BIOTECHNOLOGY Co., LTD）”公司启动了一家工厂的一期项目，该工厂利用牛骨生产脂肪和蛋白胨。该项目总投资额为90亿坚戈，创造了30个就业岗位。蛋白胨是一种关键成分，广泛应用于生物技术、微生物学和制药领域。建立此类生产设施，不仅实现了对农业原材料的高效利用，还推动了加工业中一个新兴工业领域的发展。
-
-位于赛拉姆区的“库佐夫·卡拉布拉克”有限责任合伙企业（KUZOV KARABULAK LLP）的专用机械组装厂已开始投产。该公司计划每年生产多达500台卡车专用设备。
-
-今年，突厥斯坦州在工业领域共实施了46个项目，总投资额达1390亿坚戈，创造了超过2250个新的就业岗位。
-
-木合塔尔 哈力木拉 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjungongyi13ren-0959a517%2F%3Bh%25u585E%25u5C14%25u7EF4%25u4E9A%25u519B%25u5DE5%25u5382%25u7206%25u70B8%25u5DF2%25u81F413%25u4EBA%25u6B7B%25u4EA1%3B0.00013967007354487304&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[突厥斯坦州工业增长：哪些工厂目前正在运营，未来又有哪些项目即将启动](https://cn.inform.kz/news/gongyechangxiegongqianzhengzailaiyouyouxiejiangdong-da0b690f/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準

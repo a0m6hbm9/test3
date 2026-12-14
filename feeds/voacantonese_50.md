@@ -426,7 +426,7 @@ This item is part of
 
 ????????????????????·??(David Perdue)????????????????????????(AIT)????????(Anny Vu)????????????????1300??????????????????
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045457im_%2Fhttps%3A%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="???(Anny Vu)"></div><p align="center"><em>???(Anny Vu)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045457im_%2Fhttps%3A%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="???(Anny Vu)"></div><p align="center"><em>???(Anny Vu)</em></p>
 
 武安妮(Anny Vu)
 
@@ -520,9 +520,57 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 ---
 ### 克里姆林宮：有理由對停火協議感到樂觀
 
-*2025-03-15 13:00｜美國之音*
+*2025-03-15 13:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045452im_%2Fhttps%3A%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75" alt="烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+克里姆林宮：有理由對停火協議感到樂觀
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
+
+烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
 克里姆林宮發言人德米特里·佩斯科夫(Dmitry Peskov)星期五(3月14日)說，有理由對有關烏克蘭與俄羅斯之間的停火協議建議感到 “謹慎樂觀”，在此之前，美國特使與俄羅斯總統弗拉基米爾·普京(Vladimir Putin)在莫斯科舉行了會談。
 
@@ -550,7 +598,45 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 英國國防部說，俄羅斯在烏克蘭戰爭中遭受的50萬人傷亡幾乎可以肯定會繼續對俄羅斯軍事醫療系統所有層級的醫療照護造成壓力。
 
-標籤：國際、烏克蘭何去何從、編輯推薦、克里姆林宮、烏克蘭、烏克蘭停火協議、烏戰停火協議
+Follow us
+
+打印
+
+This item is part of
+
+* #### G7促俄國接受停火協議 否則面臨進一步制裁 * #### 特朗普稱美方與普京談得“非常好” 但莫斯科對停火“審慎樂觀” * #### 歐盟外交政策主管卡拉斯稱歐盟今年對烏軍援將會翻倍至四百億歐元 * #### 七國集團外長會議聚焦烏克蘭和平與全球安全 * #### 美國總統特使抵達莫斯科 俄高官放話對30天停火方案非常不滿 * #### 法國防長：約15國有意討論烏克蘭“安全架構”方案
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[克里姆林宮：有理由對停火協議感到樂觀](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -612,7 +698,7 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 ????(3?14?)????????????????????·????(Rodrigo Duterte)???????????(ICC)????????????????????????????? “??”???????????????
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045451im_%2Fhttps%3A%2Fgdb.voanews.com%2F6f3be9b7-9439-4575-b99b-9a0cdf484122_w250_r1_s.jpg&q=75" alt="??????????????????????????????????? “????” ??? “????”?(????2025?3?14?)"></div><p align="center"><em>??????????????????????????????????? “????” ??? “????”?(????2025?3?14?)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045451im_%2Fhttps%3A%2Fgdb.voanews.com%2F6f3be9b7-9439-4575-b99b-9a0cdf484122_w250_r1_s.jpg&q=75" alt="??????????????????????????????????? “????” ??? “????”?(????2025?3?14?)"></div><p align="center"><em>??????????????????????????????????? “????” ??? “????”?(????2025?3?14?)</em></p>
 
 菲律賓前總統杜特爾特以視訊方式現身國際刑事法院舉行的聽證會。杜特爾特的 “反毒戰爭” 遭指控 “反人類罪”。(路透社：2025年3月14日)
 
@@ -856,7 +942,7 @@ No media source currently available
 
 *2021-12-27 10:35｜古爾*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261205232727im_%2Fhttps%3A%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w250_r1_s.jpg&q=75" alt="2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。"></div><p align="center"><em>2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261205232727im_%2Fhttps%3A%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w250_r1_s.jpg&q=75" alt="2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。"></div><p align="center"><em>2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。</em></p>
 
 No media source currently available
 
@@ -1846,7 +1932,7 @@ LG
 
 *2025-03-12 10:04｜美國之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2Fbad9d7cb-3007-41b2-a020-eba5277444cf_w250_r1_s.jpg&q=75" alt="共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)"></div><p align="center"><em>共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2Fbad9d7cb-3007-41b2-a020-eba5277444cf_w250_r1_s.jpg&q=75" alt="共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)"></div><p align="center"><em>共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)</em></p>
 
 共和黨佔多數的美國眾議院星期二(3月11日)通過重要舉措，為3月14日聯邦政府停擺期限後繼續提供營運資金，邁出了關鍵一步。
 
@@ -1854,7 +1940,7 @@ No media source currently available
 
 這項短期支出法案(也稱為“持續決議Continuing Resolution”)以217票對213票獲得通過，其中一名共和黨眾議員投了反對票，一名民主黨眾議員投了贊成票。該案仍需在共和黨佔多數的美國參議院獲得通過，才能由總統簽署成為法律。 “投票反對‘持續決議’將傷害美國人民，扼殺特朗普(Donald Trump)總統在過去51天裡建立起來的極佳勢頭，”白宮新聞秘書卡洛琳·萊維特(Karoline Leavitt)星期二下午對記者表示。 撥款法案在參議院必須獲得60票門檻以上的讚成，才能通過。這意味著共和黨需要獲得民主黨的贊成票。眾議院本週從星期二下午開始休會，向參議員施壓通過眾院版本的“持續決議”。 “我們準備在參議院討論該案，並確保星期五(3月14日)政府繼續運作。但從現在到那時，此情況實現與否，將由民主黨人決定，”參議院多數黨領袖約翰·圖恩(John Thune)星期二對記者說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2F4b366ecb-9241-4c36-892d-5888e2c04e42_cx0_cy10_cw100_w250_r1_s.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2F4b366ecb-9241-4c36-892d-5888e2c04e42_cx0_cy10_cw100_w250_r1_s.jpg&q=75"></div>
 
 眾議院議長麥克·約翰遜(Mike Johnson)平息了黨內的反對聲音，通過了這項支出法案。他週二對記者表示，這項為期七個月的“持續決議”是落實特朗普議程的重要一步，旨在透過政府效率部(DOGE)根除政府浪費和濫用現象。 “這使我們能夠繼續推進調整聯邦政府規模和職能的進程。華盛頓現在正進行一場劇烈變革，這是我們前所未有的時刻。政府效率部正找出大量欺詐、浪費和濫用行為，”約翰遜說。 “我們有一個確實致力於讓我們重回財政負責軌道的白宮。” 不過，獨立監督機構和一些分析人士表示，政府效率部的詐欺指控過於寬泛，以為其大規模削減聯邦計畫和機構經費提供支持。 週二較早時候，美國副總統JD·萬斯(JD Vance)在國會山莊與立法者交談，爭取對該支出法案的支持。眾議員湯米斯·馬西(Thomas Massie)是唯一一位未投票支持的共和黨人，即使特朗普星期一晚間在真相社交(Truth Social)平台的一篇貼文中說，如果馬西投票反對該支出法案，他將會失去其議席。 這項持續決議為國會議員爭取了時間，就參議院和眾議院的政府支出版本達成妥協，這對推動特朗普國內政策議程至關重要。 問題在於如何以及何時實施擬議的2017年減稅延長措施，以及如何在不削減有助於美國選民的關鍵社會安全網計畫的情況下，償還美國財政赤字。 “特朗普、馬斯克(Elon Musk)和參議院共和黨人都知道，如果不削減這些至關重要的福利，他們對億萬富翁的減稅方案在數學上就行不通，”參議院少數黨領袖查克·舒默(Chuck Schumer)星期二對記者表示。 參議院領導層已提議，將減稅政策另立法案，計劃於今年稍後通過。 (美國之音駐白宮記者阿妮塔‧鮑威爾對本文有所貢獻。)
 
@@ -2191,6 +2277,8 @@ This item is part of
 “我認為展現對台灣民主的支持非常重要。我曾經在台灣見證了他們舉行的第二次選舉，我看到人們不再生活在國民黨專制統治下所帶來的興奮感。他們成功地維持了這場民主進程，這個共和國在時間的考驗下延續下來。我希望給予他們更多的支持。”他說。
 
 至於他是否擔心這個立法會引起中國的憤怒，默克利說：“我們與中國的協議一直都是建立在一個前提上，那就是通過和平方式去協商未來的一個中國。只要中國威脅要採取軍事行動，我們就必須確保我們支持台灣的人民。”
+
+> New: Senators John Curtis and Jeff Merkley introduced legislation this week renaming Taiwan’s de facto embassy to include the country’s name, from the current one that appeases the Chinese government’s sensitivities. @NRO https://t.co/qxUuQExRJF > > — Jimmy Quinn (@james_t_quinn) March 12, 2025
 
 兩位參議員前一天在一個聲明中說，此一法案“強調了美國對台灣民主的承諾並強化美台關係的清晰度。”
 
@@ -2622,11 +2710,109 @@ This item is part of
 ---
 ### 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系
 
-*2025-03-14 10:16｜美國之音*
+*2025-03-14 10:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251121231616im_%2Fhttps%3A%2Fgdb.voanews.com%2F2800f4e6-7c1f-4069-08c4-08dd5c8b1668_w250_r1_s.jpg&q=75" alt="中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)"></div><p align="center"><em>中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)</em></p>
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/th-anniversary-of-anti-secession-law-20250314/8010533.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音
+
+2025年3月14日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2800f4e6-7c1f-4069-08c4-08dd5c8b1668_w1023_r1_s.jpg&q=75" alt="Image 8: 中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)"></div><p align="center"><em>Image 8: 中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)</em></p>
+
+中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2800f4e6-7c1f-4069-08c4-08dd5c8b1668_w250_r1.jpg&q=75" alt="Image 9: 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系"></div><p align="center"><em>Image 9: 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入 分享
+
+by 美國之音
+
+代碼已複製到剪貼板。
+
+The URL has been copied to your clipboard
+
+* * *
+
+* * *
 
 No media source currently available
+
+下載
+
+* 64 kbps | MP3
+
+彈出播放器
 
 中共領導層第三號人物、中國全國人大常委會委員長趙樂際星期五(3月14日)表示，中國實施《反分裂國家法》20年以來，進一步豐富完善“以法懲獨”的製度體系，持續豐富打擊台獨法律工具箱。前一天，台灣總統賴清德明確定義中國為“境外敵對勢力”，並推出多項措施反制北京的滲透。
 
@@ -2656,9 +2842,45 @@ No media source currently available
 
 美國國防部主管政策的副部長提名人埃爾布里奇·科爾比(Elbridge Colby)在3月4日參議院聽證會上表示，台灣安全攸關美國利益，失去台灣對美國而言將是“災難性的”，美國國防部必須加速各項準備，集中軍事能力阻止台海衝突的發生，確保有能力因應中國犯台的可能性。
 
-2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
+Follow us
 
-標籤：中國、編輯推薦、台灣、賴清德、反分裂法、反滲透法、趙樂際
+打印
+
+This item is part of
+
+* #### 賴清德發表國安演說全面闡述應對中共併吞統戰滲透威脅 * #### 中國“兩會”加大對台文攻武嚇 台灣陸委會罕見強勢回應 * #### 國安新規生效 入境中國恐遭查驗手機電腦 * #### 中國為何發佈懲治台獨規定？專家：因害怕國際社會逐漸以獨立國家對待台灣
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系](https://www.voacantonese.com/a/th-anniversary-of-anti-secession-law-20250314/8010533.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 

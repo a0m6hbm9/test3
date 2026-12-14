@@ -154,7 +154,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 13 December 2026 10:33 am
 
-Updated 48 min ago, 2:04 pm
+Updated 2 hrs ago, 2:04 pm
 
 保持全球最長壽在世人士紀錄的英國人瑞卡特姆 (Ethel Caterham) 離世，享年 117 歲。
 
@@ -212,7 +212,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 13 December 2026 9:33 am
 
-Updated 43 min ago, 2:09 pm
+Updated 2 hrs ago, 2:09 pm
 
 澳洲大陸大部份地區正受熱浪侵襲，部份地區周末氣溫預料升至攝氏 45 度。
 
@@ -395,58 +395,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[總理赴美出席G20峰會 將與科技巨頭商討網絡安全](https://www.sbs.com.au/language/chinese/zh-hant/article/the-pm-will-travel-to-the-us-attending-the-g20-summit-and-discuss-cybersecurity-with-major-technology-companies/m6w0wnpps)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Nvidia晶片流向中國再受關注 美起訴涉案中國商人
-
-*2026-12-09 09:31*
-
-美國司法部指控一名中國籍人士，涉嫌透過多間空殼公司，協助將受出口管制的 Nvidia 人工智能晶片非法運往中國，再次引起外界關注中國取得美國高端人工智能 AI 晶片的途徑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2Fbc%2F7f9546044753b45f502e32d1764e%2F20261109168639324952-original.jpg&q=75" alt="The top of a building with a logo for Nvidia"></div><p align="center"><em>The top of a building with a logo for Nvidia</em></p>
-
-全球主要晶片設計商 Nvidia，是美國在全球人工智能競賽中維持領先地位的重要企業。 Source: AAP / Ritchie B Tongo
-
-Published 9 December 2026 9:31 am
-
-美國司法部宣布，已向中國公民邵樹偉 (Shuwei "Sam" Shao) 提出起訴，指他涉嫌透過 Megaspeed 及其他中國公司，協調將 Nvidia 晶片非法出口到中國。
-
-被告邵樹偉被列入一宗今年 3 月已提出的案件更新起訴書。案件涉及美國電腦伺服器製造商「超微電腦」(Super Micro Computer) 員工，涉嫌合謀將最先進人工智能晶片轉運中國，包括供中國軍方使用。
-
-起訴書指，涉案人士利用「假伺服器」蒙混美國當局的檢查，並以仿製伺服器作掩飾，將內藏高價值晶片的真正伺服器預先運往中國。
-
-檢控方表示，被告邵樹偉有時被稱為 Megaspeed 財務總監。2025 年 2 月，「超微電腦」因合規問題暫停與 Megaspeed 交易後，被告涉嫌與其他同謀人士合作，向供應商提供虛假的伺服器安裝地址，繼續安排有關交易，並逃避監管。
-
-最新起訴文件聚焦新加坡公司 Megaspeed 的角色。公司在 2025 年前，由黃樂 (Alice Huang) 領導。黃樂早前被指涉嫌從事中國間諜活動，與 Nvidia 行政總裁黃仁勳 (Jensen Huang) 有婚外情，事件曾引起外界關注。
-
-司法部形容被告邵樹偉目前在逃。指他涉嫌協調將 Nvidia 圖像處理器 (GPU) 運往中國，利用自己控制的公司作掩護，隱瞞相關伺服器訂單實際是為 Megaspeed 及中國客戶下達。
-
-當局又指，被告邵樹偉擁有及經營多間公司，其中一間負責為中國導彈及雷達系統研發零部件。
-
-今次修訂起訴書亦點名另外兩名人士，分別是廖益賢 (Yih-Shyan "Wally" Liaw) 及張瑞倉 (Ruei-Tsang "Steven" Chang)。兩人早前已被起訴，涉嫌合謀在未獲出口許可下，將價值約 25 億美元、即約 38 億澳元、配備 Nvidia 晶片的伺服器轉運到中國。據悉，廖益賢為美國「超微電腦」共同創辦人，張瑞倉為「超微電腦」台灣總經理。
-
-其中美國公民廖益賢正等候審訊；台灣公民張瑞倉目前仍然在逃。
-
-起訴書沒有提及黃樂名字，但文件披露，廖益賢在 2025 年 4 月曾以短訊要求邵樹偉，提供「漂亮女老闆」照片。邵樹偉其後傳送一張多人合照。
-
-起訴書引述，廖益賢收到照片後回覆：「嘩…… 這就是 Megaspeed 那位漂亮女老闆的家嗎？」邵樹偉回答：「嗯。」
-
-美國檢察官占美麥當勞 (Jamie McDonald) 表示，被告涉嫌取得整合敏感 Nvidia 技術的伺服器，並代表 Megaspeed 及客戶將產品轉運中國，部份客戶更與中國軍方有聯繫。
-
-他強調這些非法轉運計劃，對美國國家安全構成重大威脅，必須予以制止。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[Nvidia晶片流向中國再受關注 美起訴涉案中國商人](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-ceo-helped-import-nvidia-tech-us-doj-claims/jynrgzpyx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -807,6 +755,58 @@ Published 12 December 2026 8:27 am
 Share this with family and friends
 
 > 原文出處：[阿尔巴尼斯赴美出席G20峰会 网络安全与AI成重点议题](https://www.sbs.com.au/language/chinese/zh-hans/article/the-prime-minister-to-raise-cyber-security-and-artificial-intelligence-concerns-at-g20-summit-in-america/zuj6g5oqq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Nvidia晶片流向中國再受關注 美起訴涉案中國商人
+
+*2026-12-09 09:31*
+
+美國司法部指控一名中國籍人士，涉嫌透過多間空殼公司，協助將受出口管制的 Nvidia 人工智能晶片非法運往中國，再次引起外界關注中國取得美國高端人工智能 AI 晶片的途徑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2Fbc%2F7f9546044753b45f502e32d1764e%2F20261109168639324952-original.jpg&q=75" alt="The top of a building with a logo for Nvidia"></div><p align="center"><em>The top of a building with a logo for Nvidia</em></p>
+
+全球主要晶片設計商 Nvidia，是美國在全球人工智能競賽中維持領先地位的重要企業。 Source: AAP / Ritchie B Tongo
+
+Published 9 December 2026 9:31 am
+
+美國司法部宣布，已向中國公民邵樹偉 (Shuwei "Sam" Shao) 提出起訴，指他涉嫌透過 Megaspeed 及其他中國公司，協調將 Nvidia 晶片非法出口到中國。
+
+被告邵樹偉被列入一宗今年 3 月已提出的案件更新起訴書。案件涉及美國電腦伺服器製造商「超微電腦」(Super Micro Computer) 員工，涉嫌合謀將最先進人工智能晶片轉運中國，包括供中國軍方使用。
+
+起訴書指，涉案人士利用「假伺服器」蒙混美國當局的檢查，並以仿製伺服器作掩飾，將內藏高價值晶片的真正伺服器預先運往中國。
+
+檢控方表示，被告邵樹偉有時被稱為 Megaspeed 財務總監。2025 年 2 月，「超微電腦」因合規問題暫停與 Megaspeed 交易後，被告涉嫌與其他同謀人士合作，向供應商提供虛假的伺服器安裝地址，繼續安排有關交易，並逃避監管。
+
+最新起訴文件聚焦新加坡公司 Megaspeed 的角色。公司在 2025 年前，由黃樂 (Alice Huang) 領導。黃樂早前被指涉嫌從事中國間諜活動，與 Nvidia 行政總裁黃仁勳 (Jensen Huang) 有婚外情，事件曾引起外界關注。
+
+司法部形容被告邵樹偉目前在逃。指他涉嫌協調將 Nvidia 圖像處理器 (GPU) 運往中國，利用自己控制的公司作掩護，隱瞞相關伺服器訂單實際是為 Megaspeed 及中國客戶下達。
+
+當局又指，被告邵樹偉擁有及經營多間公司，其中一間負責為中國導彈及雷達系統研發零部件。
+
+今次修訂起訴書亦點名另外兩名人士，分別是廖益賢 (Yih-Shyan "Wally" Liaw) 及張瑞倉 (Ruei-Tsang "Steven" Chang)。兩人早前已被起訴，涉嫌合謀在未獲出口許可下，將價值約 25 億美元、即約 38 億澳元、配備 Nvidia 晶片的伺服器轉運到中國。據悉，廖益賢為美國「超微電腦」共同創辦人，張瑞倉為「超微電腦」台灣總經理。
+
+其中美國公民廖益賢正等候審訊；台灣公民張瑞倉目前仍然在逃。
+
+起訴書沒有提及黃樂名字，但文件披露，廖益賢在 2025 年 4 月曾以短訊要求邵樹偉，提供「漂亮女老闆」照片。邵樹偉其後傳送一張多人合照。
+
+起訴書引述，廖益賢收到照片後回覆：「嘩…… 這就是 Megaspeed 那位漂亮女老闆的家嗎？」邵樹偉回答：「嗯。」
+
+美國檢察官占美麥當勞 (Jamie McDonald) 表示，被告涉嫌取得整合敏感 Nvidia 技術的伺服器，並代表 Megaspeed 及客戶將產品轉運中國，部份客戶更與中國軍方有聯繫。
+
+他強調這些非法轉運計劃，對美國國家安全構成重大威脅，必須予以制止。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[Nvidia晶片流向中國再受關注 美起訴涉案中國商人](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-ceo-helped-import-nvidia-tech-us-doj-claims/jynrgzpyx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

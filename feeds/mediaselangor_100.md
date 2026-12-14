@@ -1,3 +1,147 @@
+### 卫生部：放眼医疗机构数码化 提前5年达标
+
+*2026-12-14 04:58｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1bb1bd14c389fbb82e43aa5c3a553102.jpg&q=75" alt="卫生部：放眼医疗机构数码化 提前5年达标"></div><p align="center"><em>卫生部：放眼医疗机构数码化 提前5年达标</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F5a2cd46c33a26f631cc27660d92956b6.webp&q=75" alt="卫生部：放眼医疗机构数码化 提前5年达标"></div>
+
+（布城14日讯）卫生部放眼所有初级医疗与牙科诊所，以及医院分别在2028年和2030年之前全面数码化，比在《卫生白皮书》所作出的承诺提前5年实现。
+
+卫生部长拿督斯里祖基菲里阿末博士说，卫生部将强化大马电子健康记录（MyEHR）及大马数码健康认证网络（MDHCN），以支持这项举措，从而实现政府和私人医疗机构之间无缝及安全分享病患健康记录。
+
+他说：“今天，我们通过两项全国性的突破性举措一劳永逸地消除该隔阂，其中一个是MyEHR，它将通过一个整合的电子健康记录系统，连接政府医疗机构。
+
+“至于MDHCN，则将让病患能在政府和私人医疗服务提供者之间，安全地分享本身的健康记录。”
+
+他今天推介“推进一人一健康记录”（Advancing 1 Person, 1 Record）倡议，在致词时这么说。
+
+祖基菲里说，这两项举措旨在解决医疗体系长期以来缺乏整合的问题，病患在不同医疗机构求诊时，经常必须重复提供病史及接受相同的检查。
+
+他指出，34个医疗保健平台包括MySejahtera、药剂服务、化验室及血库，如今已通过MyEHR相互连接，无需大规模更换医院现有的系统。
+
+他说：“通过MDHCN，人民可前往任何参与此计划的诊所，出示手机上安全且设有时限的二维码，并让医生在数秒内查阅重要健康资料摘要。
+
+“这将使人民无需重复接受检查，同时仍可完全掌控本身的资料。”
+
+他提到，私人界也积极响应，目前已有超过3000间私人家庭诊所及8家大型医院集团加入。
+
+“事实上，我们甚至已在国外验证这突破性成果。在去年朝圣季节期间，沙地阿拉伯的医院能安全地读取超过3万4000名大马朝觐者的健康记录，为跨境医疗服务建立新标杆。
+
+“在国内，‘一人一健康记录’已在数百万大马人民的掌中逐步成为现实。如今，人民已可直接通过MySejahtera查阅本身的疫苗接种、处方、免疫接种、牙科、健康筛查及初级医疗记录。”
+
+祖基菲里说，卫生部正与通讯及多媒体委员会，放眼在2028年之前把让2488家初级医疗诊所接入网络。
+
+他指出，医疗及牙科诊所采用电子病历（EMR）的规模也已扩大至4倍以上，其中玻璃市和纳闽的初级医疗服务已全面数码化。
+
+“这些改进也进一步提升服务传递，如今向数码诊所求诊的病患中，87%能在60分钟内见到医生，超过60%病患则能在30分钟内获得医疗服务。”
+
+祖基菲里提到，更广泛的数码化议程也将加强精准执行公共卫生工作，让卫生部可从应对疾病转向鉴定新出现的健康风险，并对最有需要的社区采取介入措施。
+
+他解释，卫生部无需再根据上个月的报告作出应对，而是能近乎实时地鉴定新出现的疾病集群及医院运作瓶颈，并在危机爆发之前，精准地为有需要的社区调派医生、安排病床及提供预防性医疗服务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F6b465a60bfa8e4f8f3c768a6d3a086c9.jpg&q=75" alt="保证全国医疗机构不关闭 卫长驳斥昔加末医院关闭传言"></div><p align="center"><em>保证全国医疗机构不关闭 卫长驳斥昔加末医院关闭传言</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2Fb86b3271d8f22c71a372e2e68efa345b.png&q=75" alt="49医疗机构受水灾影响 卫长：19家暂关闭并转移运作"></div><p align="center"><em>49医疗机构受水灾影响 卫长：19家暂关闭并转移运作</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Faa5281a6f3f7e84224f60bae35cd9ef3.jpg&q=75" alt="雪州高教机构59人染风疹 卫长：线上教学延至明年1月13日"></div><p align="center"><em>雪州高教机构59人染风疹 卫长：线上教学延至明年1月13日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e73aa6643d649baa9a77b549ba72369.jpg&q=75" alt="大马迄今仅发现1宗Perijove冠病例 祖基菲里：暂无证据显示更具危险性"></div><p align="center"><em>大马迄今仅发现1宗Perijove冠病例 祖基菲里：暂无证据显示更具危险性</em></p>
+
+標籤：卫生部、数码化、医疗机构
+
+> 原文出處：[卫生部：放眼医疗机构数码化 提前5年达标](https://mediaselangor.com/zh/2026/12/412734)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 政府推“由大马制造” 议程 冀本地企业拥自主IP品牌
+
+*2026-12-14 04:42｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F860326f4fd040de071b7e293553ea020.jpg&q=75" alt="政府推“由大马制造” 议程 冀本地企业拥自主IP品牌"></div><p align="center"><em>政府推“由大马制造” 议程 冀本地企业拥自主IP品牌</em></p>
+
+（吉隆坡14日讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
+
+投资、贸易及工业部副部长沈志勤指出，相较于我国过去侧重组装和生产活动的“在大马制造”（Made in Malaysia），“由大马制造”则放眼推动本地工业转型，迈向由大马企业自主研发并拥有产品、技术和品牌。
+
+他说，前者一般是采用外国投入要素，辅以少量本地投入要素，最终在大马完成组装，而后者则具有更高层次的目标。
+
+“‘由大马制造’的愿景，是让本地企业迈向更高层次，拥有自主知识产权、自有品牌和自主研发能力，最终让产品真正归大马所有，并具备更高的复杂程度，而不只是引进外国技术。
+
+“目前，这些跨国企业被视为外国投资，虽然确实涉及技术转移，产品也是在大马制造，但知识产权还是归这些通常立基于海外的企业所有。”
+
+他今天在国会上议院会议问答环节，回答拿督斯里诺依娜雅上议员的附加提问，即政府是否有意为跨国企业提供税务奖掖，以鼓励这些企业承诺协助大马强化“由大马制造”议程。
+
+较早前，沈志勤回答丹斯里卢成全上议员有关如何评估“由大马制造”成效的附加提问时说，实现这个愿景是持续推进的过程，目前尚未达到预期目标，政府正致力于提升本地企业在设计、生产投入、原材料、研发和品牌建设方面的能力。
+
+他以棕油、橡胶手套和家具业为例，指出这些领域具备依托本地能力研发产品的潜力。
+
+“以橡胶手套为例，我们在大马进行研发，拥有大马品牌，生产投入和原材料等也在本地生产。
+
+“这是我们可以推动这类产品迈向‘由大马制造’的一个例子。”
+
+他谈及家具业指出，若该领域的企业能够强化研发和设计能力，并提高本地成分的使用比例，就有潜力转向“由大马制造”模式。
+
+沈志勤说，这项议程符合2030年新工业大蓝图（NIMP 2030）的第一项使命，即提高经济复杂度，鼓励工业从低附加值的组装和生产活动，转向研发、设计和知识产权开发等上游活动，以及品牌建设和市场营销等下游活动。
+
+为加强开拓国际市场的能力，大马对外贸易发展局（MATRADE）通过出口商发展计划、贸易咨询服务、贸易便利化措施和目标式奖掖支持这项议程。
+
+沈志勤说，企业在参与投贸部和旗下机构举办的出口推广计划之前，也须接受出口准备度评估工具（ERAT）的评估，以鉴定企业开拓国际市场的准备程度。
+
+此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F5e340dff18c40f9c06acf63fe183d99a.jpg&q=75" alt="大马自主研发6款半导体芯片 潜在销售额达3亿令吉"></div><p align="center"><em>大马自主研发6款半导体芯片 潜在销售额达3亿令吉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F097cdb62cb48a6f2532aa3b8ffcb7639.jpg&q=75" alt="政府拟检讨加强外资本地化要求 刘镇东：助中小企摆脱辅助角色"></div><p align="center"><em>政府拟检讨加强外资本地化要求 刘镇东：助中小企摆脱辅助角色</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F0df6310da214fac3838724898576fb7e.jpg&q=75" alt="购波音客机属马航扩张计划 扎夫鲁：保障客机安全和永续"></div><p align="center"><em>购波音客机属马航扩张计划 扎夫鲁：保障客机安全和永续</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fd3e8f493b721957ac675dfa8807e2132.jpg&q=75" alt="泰柬选在大马举行和平谈判 安华归因政治稳定经济发展"></div><p align="center"><em>泰柬选在大马举行和平谈判 安华归因政治稳定经济发展</em></p>
+
+標籤：大马制造、沈志勤、研发、品牌
+
+> 原文出處：[政府推“由大马制造” 议程 冀本地企业拥自主IP品牌](https://mediaselangor.com/zh/2026/12/412731)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 陆兆福兑现承诺 捐10万部长薪金助拉曼学生
+
+*2026-12-14 04:31｜雪兰莪媒体团队*
+
+陆兆福兑现承诺，率先捐出10万令吉部长薪金及津贴予拉曼理工大学学生贷学金基金。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F19724e8901dd1190040c6aa1fc88487f.jpg&q=75" alt="陆兆福兑现承诺 捐10万部长薪金助拉曼学生"></div><p align="center"><em>陆兆福兑现承诺 捐10万部长薪金助拉曼学生</em></p>
+
+（吉隆坡14日讯）交通部长陆兆福兑现早前承诺，率先从个人储蓄中拨出10万令吉，作为未来3个月部长薪金及津贴的捐款，并全数捐予拉曼理工大学学生贷学金基金，以协助有经济困难的学生完成学业。
+
+陆兆福今日到访拉曼理工大学吉隆坡总校，出席学生贷学金基金捐款移交仪式时表示，在扣除相关款项后，他每月可领取的部长薪金及津贴约为3万3400令吉，因此今日移交的10万令吉，属于预先支付的首3个月捐款。
+
+谈及选择拉曼理工大学作为首个捐助对象的原因时，他指出，该校设有完善的学生援助机制，并会定期向捐赠者提供受惠学生的资料，让捐赠者更了解学生的家庭背景及实际需求，确保援助能够精准发挥作用。
+
+至于是否会将部长薪金捐助其他高等教育学府，陆兆福坦言，个人财力始终有限，不可能兼顾所有院校，因此必须有所取舍。
+
+不过，他强调，这并不代表不会向其他学府提供协助，包括其母校马来西亚国立大学在内。他未来将通过不同渠道继续支持教育发展，而非仅作一次性的捐助。
+
+根据校方资料，拉曼理工大学学生贷学金基金成立于1979年，主要通过提供免息贷款，协助经济条件较差的学生完成高等教育。基金的运作长期依赖校友、企业、基金会及社会热心人士的捐款支持。
+
+身兼行动党秘书长的陆兆福，早前因贯彻该党反对前首相拿督斯里纳吉居家服刑的立场而辞去交通部长职务。不过，国家元首苏丹依布拉欣于本月2日谕令他恢复履行部长职责。
+
+行动党中央执行委员会随后于本月7日召开会议，并议决由陆兆福恢复担任交通部长。陆兆福也承诺，在本届国会任期届满前，将其领取的部长薪金及津贴全部捐作教育用途。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F27ab3d1405b28a6cb6a3fdc20327a406.jpg&q=75" alt="陆兆福祝贺阿邦佐哈里续掌砂政 感谢选民支持火箭3人当选"></div><p align="center"><em>陆兆福祝贺阿邦佐哈里续掌砂政 感谢选民支持火箭3人当选</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fbe586240b42cc438b475bb04893e6dc5.jpg&q=75" alt="联邦火箭代表续加强与砂政府合作 陆兆福：维护民利推动砂州发展"></div><p align="center"><em>联邦火箭代表续加强与砂政府合作 陆兆福：维护民利推动砂州发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbb4eda552a30736bc90de95cdd442980.jpg&q=75" alt="东铁有望衔接泰国铁路网络 陆兆福：巩固物流枢纽地位"></div><p align="center"><em>东铁有望衔接泰国铁路网络 陆兆福：巩固物流枢纽地位</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F04%2Ff0039cfaa19385d581fb26d1abd7e07c.jpg&q=75" alt="2027年独中拨款获批准 明年1月芙蓉举行移交仪式"></div><p align="center"><em>2027年独中拨款获批准 明年1月芙蓉举行移交仪式</em></p>
+
+標籤：陆兆福、拉曼、学生、捐款
+
+> 原文出處：[陆兆福兑现承诺 捐10万部长薪金助拉曼学生](https://mediaselangor.com/zh/2026/12/412730)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 巴生百年旧墓地疑遭侵占 黄思汉：LIMAS将展开核查
 
 *2026-12-14 04:08｜Suhaila Shahrul Annuar*
@@ -692,44 +836,6 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 
 ---
-### 锡米山新村更换老旧水管 王俊伟：5公里工程完成37%
-
-*2026-12-14 00:00｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fddf271b867525db74ac4322eeeaf8f8c.jpg&q=75" alt="锡米山新村更换老旧水管 王俊伟：5公里工程完成37%"></div><p align="center"><em>锡米山新村更换老旧水管 王俊伟：5公里工程完成37%</em></p>
-
-（莎阿南14日讯）锡米山新村老旧水管更换工程持续推进，目前已完成约1.8公里新水管铺设，占全长5公里工程的约37%，以改善当地供水系统，减少水供中断问题。
-
-无拉港州议员王俊伟日前与团队前往工程现场巡视，了解施工进度及工程落实情况。
-
-他在脸书发文指出，这项工程获得今年度拨款，并由雪州水供管理公司（Air Selangor）负责执行，主要针对村内已使用约40年的老旧供水管进行全面更换。
-
-他说，希望工程能够按计划顺利竣工，通过更换老旧水管，减少水管爆裂事故，避免村民频频面对水供中断的问题。
-
-“一个运动一个地方政府”兼顾各运动 王俊伟：设施应公平分配
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fe9f14eab921bbb516447444a55e8e3ac.jpg&q=75" alt="“一个运动一个地方政府”兼顾各运动 王俊伟：设施应公平分配"></div>
-
-加影无拉港昌明杯篮球赛登场 发掘篮球新秀为雪州储备人才
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F298f10becaeb55db62be1423b8c20978.jpg&q=75" alt="加影无拉港昌明杯篮球赛登场 发掘篮球新秀为雪州储备人才"></div>
-
-【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资
-
-Siti Rohaizah Zainal
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F2b55381cb54b40ce211a93a7670ce073.jpg&q=75" alt="【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资"></div>
-
-资讯传播快更须独立思考 王俊伟：年轻人应辨别真伪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa0755125212de64d4a94b90b595b83f9.jpg&q=75" alt="资讯传播快更须独立思考 王俊伟：年轻人应辨别真伪"></div>
-
-標籤：锡米山新村、水管更换、王俊伟
-
-> 原文出處：[锡米山新村更换老旧水管 王俊伟：5公里工程完成37%](https://mediaselangor.com/zh/2026/12/412637)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 《A Night of Soul》演唱会临时取消 沙登警方接获7宗投报
 
 *2026-12-13 11:50｜雪兰莪媒体团队*
@@ -1024,117 +1130,41 @@ Siti Rohaizah Zainal
 
 
 ---
-### 购买SPM泄题试卷 内长：家长也难逃法律制裁
+### 锡米山新村更换老旧水管 王俊伟：5公里工程完成37%
 
-*2026-12-13 09:20｜雪兰莪媒体团队*
+*2026-12-14 00:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe8bb91a2b68133ef1768e520c277ad39.jpg&q=75" alt="购买SPM泄题试卷 内长：家长也难逃法律制裁"></div><p align="center"><em>购买SPM泄题试卷 内长：家长也难逃法律制裁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fddf271b867525db74ac4322eeeaf8f8c.jpg&q=75" alt="锡米山新村更换老旧水管 王俊伟：5公里工程完成37%"></div><p align="center"><em>锡米山新村更换老旧水管 王俊伟：5公里工程完成37%</em></p>
 
-（莎阿南13日讯）内政部长拿督斯里赛夫丁纳苏申指出，购买2026年马来西亚教育文凭（SPM）考试泄露试卷的家长，同样可能面对法律制裁，不会逃过法律追究。
+（莎阿南14日讯）锡米山新村老旧水管更换工程持续推进，目前已完成约1.8公里新水管铺设，占全长5公里工程的约37%，以改善当地供水系统，减少水供中断问题。
 
-不过，他说，警方现阶段的调查重点，是加强早前 被控上庭的3名教师 所涉及案件的提控证据。
+无拉港州议员王俊伟日前与团队前往工程现场巡视，了解施工进度及工程落实情况。
 
-“目前我们还未调查到那个阶段，我们要先专注于已被逮捕及提控的3名人士。”
+他在脸书发文指出，这项工程获得今年度拨款，并由雪州水供管理公司（Air Selangor）负责执行，主要针对村内已使用约40年的老旧供水管进行全面更换。
 
-赛夫丁今日在霹雳州打巴美罗路甘榜巴西，为昌明领养乡村计划主持推介仪式后，向媒体这么表示。
+他说，希望工程能够按计划顺利竣工，通过更换老旧水管，减少水管爆裂事故，避免村民频频面对水供中断的问题。
 
-他说，警方必须完成调查工作，包括进行法证检验，以取得足够的辅助证据。
+“一个运动一个地方政府”兼顾各运动 王俊伟：设施应公平分配
 
-他强调，调查工作的质量至关重要，以确保控方拥有充分证据，巩固案件的提控基础。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fe9f14eab921bbb516447444a55e8e3ac.jpg&q=75" alt="“一个运动一个地方政府”兼顾各运动 王俊伟：设施应公平分配"></div>
 
-“虽然我们看到试卷被取走，但能否加强提控案件，仍取决于调查质量及辅助证据。”
+加影无拉港昌明杯篮球赛登场 发掘篮球新秀为雪州储备人才
 
-此前，3名年龄介于47至59岁的男教师，于本月7日在怡保地庭，针对涉及2026年 SPM考试试卷泄露 事件，在1972年官方机密法令下所面对的共24项控状，皆否认有罪。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F298f10becaeb55db62be1423b8c20978.jpg&q=75" alt="加影无拉港昌明杯篮球赛登场 发掘篮球新秀为雪州储备人才"></div>
 
-这起泄题事件影响6个科目的8份试卷，包括数学、历史、生物、商业、科学及物理。
+【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资
 
-其中5份试卷必须重新应考，另外3份则被迫展延，新的考试日期定于2027年1月11日至18日。
+Siti Rohaizah Zainal
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F01%2F4890bca179c87ae0561db77864d32a1a.jpg&q=75" alt="内长：SPM泄题仍在调查中 锁定保管库管理及外传方式"></div><p align="center"><em>内长：SPM泄题仍在调查中 锁定保管库管理及外传方式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F2b55381cb54b40ce211a93a7670ce073.jpg&q=75" alt="【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F979a42de1086091e3661f6bd0639785f.png&q=75" alt="【SPM泄题】 赛夫丁：警方援引官方机密法令查 配合教育部交代来龙去脉"></div><p align="center"><em>【SPM泄题】 赛夫丁：警方援引官方机密法令查 配合教育部交代来龙去脉</em></p>
+资讯传播快更须独立思考 王俊伟：年轻人应辨别真伪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd9feb25d27f2cc9860f537ff894b72ec.jpg&q=75" alt="【SPM泄题】安华指重考照原定安排 以预考成绩替代不可行"></div><p align="center"><em>【SPM泄题】安华指重考照原定安排 以预考成绩替代不可行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa0755125212de64d4a94b90b595b83f9.jpg&q=75" alt="资讯传播快更须独立思考 王俊伟：年轻人应辨别真伪"></div>
 
-標籤：赛夫丁纳苏申、SPM、泄题
+標籤：锡米山新村、水管更换、王俊伟
 
-> 原文出處：[购买SPM泄题试卷 内长：家长也难逃法律制裁](https://mediaselangor.com/zh/2026/12/412636)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 45岁华裔女工过马路遭撞毙 警追查肇祸车辆下落
-
-*2026-12-13 09:10｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff749fd79de8cead4fe2b625c1c50197a.webp&q=75" alt="45岁华裔女工过马路遭撞毙 警追查肇祸车辆下落"></div><p align="center"><em>45岁华裔女工过马路遭撞毙 警追查肇祸车辆下落</em></p>
-
-（亚罗牙也13日讯）一名45岁华裔女工今早准备过马路时，遭一辆交通工具撞倒，导致头部及腿部严重受伤，当场毙命，惟涉事车辆在警方抵达现场时已不见踪影。
-
-这起事故于今早约7时，在榴梿洞葛加令路（Jalan Garing）发生。
-
-马六甲交通调查及执法组主任莫哈末扎基警今日发文告指出，死者为45岁的刘秀珍（Lew Siew Thian，译音），生前在距离事发地点仅数公尺的一家工厂工作。
-
-他说，初步调查发现，涉事车辆相信是从Kesang Pajak方向驶往榴梿洞葛市区途中，撞上正在过马路的女死者。
-
-“警方到场调查时，发现涉嫌撞人的车辆已不在现场，目前正积极追查涉事车辆及相关人士的下落。”
-
-他指出，警方目前尚未掌握涉事车辆的类型及车牌号码，并援引1987年陆路交通法令第41（1）条文调查此案。
-
-警方呼吁任何掌握事故线索的民众，包括持有行车记录仪画面者，主动提供资料协助调查。
-
-知情者可拨打019-5382353，联系查案官罗嘉豪警长（Loh Gia Xao，译音），或前往邻近警局提供情报。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F908c25103f71686a422b9fb0fd8fb5ae.webp&q=75" alt="2连6摩托车连环撞 6骑士受伤2司机无恙"></div><p align="center"><em>2连6摩托车连环撞 6骑士受伤2司机无恙</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fbf48dc84a56b4817748f6ec68b9a3fab.jpg&q=75" alt="孟籍男疑横越马路遭撞死 轿车司机肇事后逃逸"></div><p align="center"><em>孟籍男疑横越马路遭撞死 轿车司机肇事后逃逸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fa517d5aed778491f9e4815fb5d42e326.jpg&q=75" alt="祖父倒车酿悲剧 2岁孙女遭罗里撞死"></div><p align="center"><em>祖父倒车酿悲剧 2岁孙女遭罗里撞死</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F2d29c5c266fd3b0b71c950f1e0b44723.jpg&q=75" alt="为朋友送燃油惨遭车撞击 青年重伤送院不治身亡！"></div><p align="center"><em>为朋友送燃油惨遭车撞击 青年重伤送院不治身亡！</em></p>
-
-標籤：马六甲交通调查及执法组、撞死
-
-> 原文出處：[45岁华裔女工过马路遭撞毙 警追查肇祸车辆下落](https://mediaselangor.com/zh/2026/12/412629)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 雪州高教机构59人染风疹 卫长：线上教学延至明年1月13日
-
-*2026-12-13 08:22｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Faa5281a6f3f7e84224f60bae35cd9ef3.jpg&q=75" alt="雪州高教机构59人染风疹 卫长：线上教学延至明年1月13日"></div><p align="center"><em>雪州高教机构59人染风疹 卫长：线上教学延至明年1月13日</em></p>
-
-（瓜拉雪兰莪13日讯）卫生部长拿督斯里祖基菲里指出，雪兰莪州一所高等教育机构爆发的风疹（Rubella）疫情，截至本月10日累计确诊病例维持在59宗。
-
-他说，初步怀疑病毒是通过宿舍内的社交活动、密切接触及日常活动传播，惟。
-
-“为了尽快切断感染链，有关高等教育机构已改为，直至明年1月13日。”
-
-他指出，卫生部及雪州卫生局正积极展开密切接触者追踪、消毒工作，并在有关校园提供额外疫苗接种。
-
-祖基菲里今日在八丁燕带育智华小，出席由首相夫人拿督斯里旺阿兹莎主持开幕的“为妇女与儿童挺身而出，团结推动改变”计划后，向媒体这么表示。
-
-他促请出现发烧及皮疹症状的学生或民众，立即前往诊所接受检查，并避免与他人接触。
-
-祖基菲里特别提醒，曾与风疹患者密切接触的孕妇，即使没有出现任何症状，也必须立即接受检查，因为风疹可能危害胎儿健康。
-
-大马迄今仅发现1宗Perijove冠病例 祖基菲里：暂无证据显示更具危险性
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e73aa6643d649baa9a77b549ba72369.jpg&q=75" alt="大马迄今仅发现1宗Perijove冠病例 祖基菲里：暂无证据显示更具危险性"></div>
-
-雪州风疹病例再报2宗增至59宗 卫生部：感染源头尚未查明
-
-马俄加强医疗器材领域合作 卫长：开拓新市场准入机会
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F6b465a60bfa8e4f8f3c768a6d3a086c9.jpg&q=75" alt="马俄加强医疗器材领域合作 卫长：开拓新市场准入机会"></div>
-
-我国现新冠新亚变种PJ.2.1 卫生部：非主流毒株
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2Fff1df3a7e292480bded97086d913a16a.jpg&q=75" alt="我国现新冠新亚变种PJ.2.1 卫生部：非主流毒株"></div>
-
-標籤：卫生部、祖基菲里、风疹
-
-> 原文出處：[雪州高教机构59人染风疹 卫长：线上教学延至明年1月13日](https://mediaselangor.com/zh/2026/12/412616)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[锡米山新村更换老旧水管 王俊伟：5公里工程完成37%](https://mediaselangor.com/zh/2026/12/412637)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

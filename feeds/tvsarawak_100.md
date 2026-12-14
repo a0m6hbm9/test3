@@ -1,3 +1,29 @@
+### JN.1变种现踪大马 卫长：全国仅录一病例
+
+*2026-12-14 04:24｜更新：2026-12-14 04:24｜Dawson*
+
+（瓜拉雪兰莪）卫生部证实马来西亚迄今仅发现一宗冠病奥密克戎亚型变异株JN.1的亚分支。卫生部长拿督斯里祖基菲里指出，该变种目前并非我国主流毒株，所带来风险也相对较低。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F02%2FPIXX-20232702-KUCHING-ENVATO-KES-COVID-19-MENURUN.jpg&q=75"></div>
+
+（瓜拉雪兰莪14日讯）卫生部证实我国迄今仅发现一宗冠病奥密克戎亚型变异株JN.1的亚分支。卫生部长拿督斯里祖基菲里指出，该变种目前并非我国主流毒株，所带来风险也相对较低。
+
+祖基菲里表示，此源自奥密克戎JN.1分支亚变种，是卫生部在第44个流行病学周监测工作里发现的。
+
+“截至目前，没有证据显示，这个亚变种会导致比过去的冠病感染更严重，或更危险的病情。”
+
+祖基菲里是在育智华小出席“为妇女及儿童挺身而出，团结推动改变”活动后接受媒体访问时，如此表示。
+
+他补充，目前暂无必要实施旅游限制，或在我国入境关卡增设额外筛查措施。
+
+不过，他提醒民众，特别是高风险群体，依然须保持警惕，若出现症状，应尽快接受检查。
+
+另外，雪兰莪一所高等教育学府的风疹病例维持在59宗。校方将继续落实线上教学，直至明年1月13日，以切断感染链。
+
+> 原文出處：[JN.1变种现踪大马 卫长：全国仅录一病例](https://www.tvsarawak.my/2026/12/14/jn-1%e5%8f%98%e7%a7%8d%e7%8e%b0%e8%b8%aa%e5%a4%a7%e9%a9%ac-%e5%8d%ab%e9%95%bf%ef%bc%9a%e5%85%a8%e5%9b%bd%e4%bb%85%e5%bd%95%e4%b8%80%e7%97%85%e4%be%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 经济部明年聚焦薪资 力破中等收入陷阱
 
 *2026-12-14 03:20｜Siaw Yan*
@@ -100,28 +126,6 @@
 
 
 ---
-### 砂盟选举取大胜 安华祝贺阿邦佐
-
-*2026-12-13 09:39｜Dawson*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-15-3.png&q=75"></div>
-
-（吉隆坡13日讯）首相拿督斯里安华恭贺砂总理拿督巴丁宜丹斯里阿邦佐哈里，在昨日举行的第13届砂选举中，率领砂盟取得重大胜利。
-
-他表示，砂人民给予强有力委托，将有助于砂领导层进一步强化施政效能，加快落实发展议程，并切实保障人民福祉。
-
-安华通过官方脸书发文，对阿邦佐哈里的领导能力表示肯定，并赞扬他在推动砂发展方面提出多项创新理念与施政方针，同时致力维持砂政府与联邦政府之间的紧密合作关系。
-
-他也透露，将于近期与阿邦佐哈里会面，预料双方将进一步加强发展政策的协调与合作，确保联邦与砂政府的合作成果能切实惠及砂人民。
-
-在昨日举行的第13届砂选举中，砂盟延续执政优势，在全砂82个议席中赢得77席，取得超过三分之二多数议席，成功获得人民新一届执政委托。
-
-其中，砂盟有29个议席是在提名日当天，因没有对手竞逐而不战而胜。
-
-> 原文出處：[砂盟选举取大胜 安华祝贺阿邦佐](https://www.tvsarawak.my/2026/12/13/%e7%a0%82%e7%9b%9f%e9%80%89%e4%b8%be%e5%8f%96%e5%a4%a7%e8%83%9c-%e5%ae%89%e5%8d%8e%e7%a5%9d%e8%b4%ba%e9%98%bf%e9%82%a6%e4%bd%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Peti undi terakhir selamat tiba, DUN Belaga dimenangi Liwan Lagang
 
 *2026-12-13 04:51｜Connie Grace*
@@ -173,34 +177,6 @@ PRN Sarawak ke-13 turut menyaksikan 14 calon wanita bertanding, dengan enam dari
 Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majoriti lebih dua pertiga sekali gus mengekalkan kedudukannya sebagai gabungan membentuk kerajaan negeri. – Bernama
 
 > 原文出處：[NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia](https://www.tvsarawak.my/2026/12/13/nurfatin-syafawani-calon-termuda-menang-prn-sarawak-william-mawan-paling-berusia/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Wanita ditemukan rentung dalam kebakaran rumah di Lundu
-
-*2026-12-13 04:03｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-47.jpg&q=75"></div>
-
-LUNDU, 13 Dis: Seorang wanita ditemukan rentung dalam kebakaran sebuah rumah di Kampung Jangkar, Jalan Biawak di sini, pagi tadi.
-
-Mangsa, Noramsiah Marai, 47, ditemukan anggota bomba ketika operasi pemadaman kebakaran sedang dijalankan.
-
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 8 pagi sebelum jentera dari Balai Bomba dan Penyelamat (BBP) Lundu tiba di lokasi 22 minit kemudian.
-
-“Kebakaran melibatkan sebuah rumah kediaman satu tingkat berstruktur kekal dengan kira-kira 50 peratus daripada keseluruhan struktur rumah musnah.
-
-“Rumah berkenaan dihuni empat individu, namun tiga penghuni lain berjaya menyelamatkan diri manakala Noramsiah ditemukan dalam keadaan rentung,” kata kenyataan itu.
-
-Operasi pemadaman diketuai Komander Operasi, PBK I Nelson Phang Siaw Mang, dengan menggunakan satu aliran salur bantu mula dan dua aliran salur sepanjang 200 kaki sehingga kebakaran berjaya dipadamkan sepenuhnya.
-
-Kebakaran berjaya dikawal pada jam 8.45 pagi sebelum operasi ditamatkan sepenuhnya pada jam 9.45 pagi.
-
-Mangsa kemudian diserahkan kepada pihak polis dan Kementerian Kesihatan Malaysia (KKM) untuk tindakan selanjutnya.
-
-Operasi melibatkan seramai 11 anggota BBP Lundu dengan bantuan sebuah jentera CFRT, LFRT dan EMRS, selain enam anggota polis serta dua anggota KKM.-TVS
-
-> 原文出處：[Wanita ditemukan rentung dalam kebakaran rumah di Lundu](https://www.tvsarawak.my/2026/12/13/wanita-ditemukan-rentung-dalam-kebakaran-rumah-di-lundu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -283,6 +259,58 @@ Pada masa sama, beliau turut berharap Kennedy memberi perhatian kepada isu kos s
 Terdahulu, Kennedy berjaya mempertahankan kerusi DUN N.66 Murum buat penggal ketiga pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 dengan memperoleh 7,019 undi dengan majoriti 4,034 undi. – TVS
 
 > 原文出處：[Rekod pembangunan Kennedy terus raih kepercayaan penduduk Murum](https://www.tvsarawak.my/2026/12/13/rekod-pembangunan-kennedy-terus-raih-kepercayaan-penduduk-murum/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri
+
+*2026-12-13 09:35｜更新：2026-12-13 09:35｜Vivie Emirza*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-51-1.jpg&q=75"></div>
+
+KUALA LUMPUR, 13 Dis: Selepas sekian lama menjadi teka-teki dalam kalangan peminat, tanda tanya mengenai hubungan dua penyanyi popular tanah air, Dayang Nurfaizah dan Hael Husaini akhirnya terjawab apabila kedua-duanya mengesahkan sudah sah mendirikan rumah tangga.
+
+Pengesahan itu dibuat Hael menerusi satu majlis minum petang bersama barisan wartawan hiburan kanan serta penggiat industri muzik tempatan di sebuah hotel di ibu negara, hari ini.
+
+Dalam pengumuman penuh bermakna itu, Hael secara terbuka memperkenalkan Dayang sebagai suri hatinya, sekali gus menamatkan pelbagai spekulasi mengenai hubungan istimewa mereka sebelum ini.
+
+“Saya, Hael Husaini berbesar hati ingin mengesahkan bahawa saya telah pun berkahwin. Memperkenalkan isteri saya, Dayang Nurfaizah,” katanya.
+
+Tidak terhenti di situ, pelantun lagu Jampi itu turut berkongsi empat keping foto eksklusif bersama Dayang menerusi akaun Instagram rasminya, @haelhusaini, yang memaparkan detik indah pasangan berkenaan dalam persalinan raja sehari.
+
+Hantaran yang turut menandakan akaun Instagram Dayang, @dayangsayangkamu itu disertakan kapsyen ringkas “Alhamdulillah” bersama emoji hati berwarna putih.
+
+Lebih manis, perkongsian tersebut turut diiringi lagu H.E.A.L (Happy Ever After Love) nyanyian Hael sendiri sebagai latar muzik, sekali gus menyuntik elemen romantis pada pengumuman berkenaan.
+
+Perkongsian itu pantas mencuri tumpuan warga maya apabila ruangan komen dibanjiri ribuan ucapan tahniah daripada rakan artis serta peminat yang tumpang gembira meraikan penyatuan dua bintang tersohor itu.
+
+Berita perkahwinan tersebut pastinya menjadi antara detik paling manis dalam industri hiburan tempatan, apatah lagi kedua-dua penyanyi berkenaan memiliki kelompok peminat setia yang sekian lama mengikuti perjalanan seni mereka.
+
+Bagaimanapun, butiran lanjut mengenai tarikh dan lokasi majlis pernikahan pasangan berkenaan masih belum diperincikan-TVS.
+
+> 原文出處：[Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri](https://www.tvsarawak.my/2026/12/13/tiada-lagi-rahsia-hael-husainidayang-nurfaizah-bergelar-suami-isteri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 砂盟选举取大胜 安华祝贺阿邦佐
+
+*2026-12-13 09:39｜Dawson*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-15-3.png&q=75"></div>
+
+（吉隆坡13日讯）首相拿督斯里安华恭贺砂总理拿督巴丁宜丹斯里阿邦佐哈里，在昨日举行的第13届砂选举中，率领砂盟取得重大胜利。
+
+他表示，砂人民给予强有力委托，将有助于砂领导层进一步强化施政效能，加快落实发展议程，并切实保障人民福祉。
+
+安华通过官方脸书发文，对阿邦佐哈里的领导能力表示肯定，并赞扬他在推动砂发展方面提出多项创新理念与施政方针，同时致力维持砂政府与联邦政府之间的紧密合作关系。
+
+他也透露，将于近期与阿邦佐哈里会面，预料双方将进一步加强发展政策的协调与合作，确保联邦与砂政府的合作成果能切实惠及砂人民。
+
+在昨日举行的第13届砂选举中，砂盟延续执政优势，在全砂82个议席中赢得77席，取得超过三分之二多数议席，成功获得人民新一届执政委托。
+
+其中，砂盟有29个议席是在提名日当天，因没有对手竞逐而不战而胜。
+
+> 原文出處：[砂盟选举取大胜 安华祝贺阿邦佐](https://www.tvsarawak.my/2026/12/13/%e7%a0%82%e7%9b%9f%e9%80%89%e4%b8%be%e5%8f%96%e5%a4%a7%e8%83%9c-%e5%ae%89%e5%8d%8e%e7%a5%9d%e8%b4%ba%e9%98%bf%e9%82%a6%e4%bd%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -555,27 +583,3 @@ Terdahulu, Kennedy berjaya mempertahankan kerusi DUN N.66 Murum buat penggal ket
 在本届砂选举中，李景胜共获得2万零451张选票，得票率达65.74%，其胜选多数票也从2021年砂选举的7591张，增加至本届的1万1274张，增幅达48.52%。
 
 > 原文出處：[李景胜高票实现七连任 美里史纳汀续谋发展](https://www.tvsarawak.my/2026/12/13/%e6%9d%8e%e6%99%af%e8%83%9c%e9%ab%98%e7%a5%a8%e5%ae%9e%e7%8e%b0%e4%b8%83%e8%bf%9e%e4%bb%bb-%e7%be%8e%e9%87%8c%e5%8f%b2%e7%ba%b3%e6%b1%80%e7%bb%ad%e8%b0%8b%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 法迪拉：凝聚联砂合作力量 加快落实MA63权益
-
-*2026-12-13 04:34｜Kah Joo*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T075253.178.png&q=75"></div>
-
-（古晋13日讯）副首相拿督阿玛法迪拉尤索夫指出，砂政府与联邦政府保持紧密合作，是推动《1963年大马建国契约》所赋予砂权益得以归还及落实的关键。
-
-他表示，凡是原本属于砂、理应享有却至今尚未落实的权益，都应归还砂。不过，争取权益并非最终目标，如何有效落实相关权益，同样是双方必须深入探讨的重要课题。
-
-法迪拉昨晚在古晋婆罗洲会展中心，与砂盟领袖观看砂选举官方成绩后，接受媒体访问时，如是指出。
-
-他续称，即使相关权益成功归还，砂政府与联邦政府仍须保持密切沟通与协调，进一步完善执行机制，尤其是部分课题涉及国际法律层面，需要双方共同研究并寻求可行的解决方案。
-
-“目前部分权益诉求已陆续获得落实，双方将继续通过协商与合作，推动其余尚未解决的权益课题取得实质性进展。”
-
-另一方面，法迪拉表示，取回砂应有权益，也是砂人民的共同期盼。
-
-他指出，砂人民意识到，砂在部分领域发展相对落后，一些原有权益也逐渐被削弱，因此希望通过落实《1963年大马建国契约》，缩小发展差距，保障砂长远利益。
-
-> 原文出處：[法迪拉：凝聚联砂合作力量 加快落实MA63权益](https://www.tvsarawak.my/2026/12/13/%e6%b3%95%e8%bf%aa%e6%8b%89%ef%bc%9a%e5%87%9d%e8%81%9a%e8%81%94%e7%a0%82%e5%90%88%e4%bd%9c%e5%8a%9b%e9%87%8f-%e5%8a%a0%e5%bf%ab%e8%90%bd%e5%ae%9ema63%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準

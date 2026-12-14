@@ -1,3 +1,85 @@
+### Fifth Plenary Session of great significance: official
+
+*2026-12-14 12:35｜Wallis Wang*
+
+A member of the central government’s publicity delegation on Monday said the key to maintaining the long-term pros...
+
+Fifth Plenary Session of great significance: official
+
+2026-12-14 HKT 12:35
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881438_1_20261214115501.jpg&q=75" alt="Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK"></div>
+
+Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK
+
+A member of the central government’s publicity delegation on Monday said the key to maintaining the long-term prosperity and stability of Hong Kong and Macao lies with the Communist Party of China. Xie Chuntao, the executive vice president of the Party School of the CPC Central Committee (National Academy of Governance), made the remarks at a seminar held by the SAR government on promoting the spirit of the Fifth Plenary Session of 20th CPC Central Committee. “The Communist Party of China is the founder, leader, practitioner and defender of the cause of ‘One Country, Two Systems’,” he said. “The stronger, more progressive and purer the Party becomes, the steadier and further ‘One Country, Two Systems’ will go, and the more secure the prosperity and stability of Hong Kong and Macao will become. “Next year, the Party will convene its 21st National Congress, which is a major event for the Party and the nation. We believe that with the strong backing of the motherland, compatriots in Hong Kong and Macao, through joint efforts with people of the motherland, will create greater success, and the path of developing and prospering with the nation will grow broader.” Xie noted that the Fifth Plenary Session was a highly significant meeting held during a critical period for basically realising socialist modernisation. He said the most significant outcome of the session was the adoption of a resolution on persevering with full and rigorous Party self-governance. The resolution, he said, reviewed the Party’s major achievements since the 18th National Congress in 2012, while analysing the new conditions and tasks of the Party’s self-governance. Xie said the implementation of the resolution would have a long-term positive impact on the Party’s self-building and its mission to lead the great rejuvenation of the Chinese nation. The official went on to say that the Party faced a number of problems in 2012, such as the weakening of its leadership, a political faith crisis among some Party members, and corruption issues, which would damage the Party’s image. He said President Xi Jinping pointed out these problems after he was elected general secretary of the CPC Central Committee and pledged efforts to address these issues. The Party had since adopted effective measures and improved the situation, he said. Xie also highlighted the importance and urgency of full and rigorous Party self-governance. Despite the achievements that had been made, the Party should still enhance its awareness of potential risks, he said. Xie noted that the world was seeing continuous geopolitical conflicts, while the boost of artificial intelligence was reshaping economic and social development, bringing challenges to employment. He said such a situation had placed higher demands on the Party to coordinate development and security, as well as economic development and social governance.
+
+Edited by Tony Sabine
+
+> 原文出處：[Fifth Plenary Session of great significance: official](https://news.rthk.hk/rthk/en/component/k2/1881438-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Nancy Ip reappointed as HKUST president
+
+*2026-12-14 12:20*
+
+Nancy Ip reappointed as HKUST president
+
+2026-12-14 HKT 12:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881431_1_20261214111516.jpg&q=75" alt="Nancy IP will continue to lead HKUST as president for a further five-year term. Photo courtesy of HKUST"></div>
+
+Nancy IP will continue to lead HKUST as president for a further five-year term. Photo courtesy of HKUST
+
+The Hong Kong University of Science and Technology (HKUST) Council announced on Monday that Nancy Ip has been reappointed to lead the institution for a further five-year term, effective from October 19, 2027, to October 18, 2032. In announcing the decision, council chairman Harry Shum highlighted Ip's exceptional leadership and forward-looking strategic vision, noting the significant progress the university had made during her tenure. "Since becoming HKUST's fifth president in 2022, professor Nancy Ip has led the university through a period of significant strategic growth, reinforcing HKUST's position as a world-leading research university and strengthening its standing across teaching, research, and innovation," Shum said. Under her leadership the university had achieved a major milestone by securing the government's approval to set up a school of medicine, turning an ambitious vision into reality, he said, adding that she had also advanced key priorities, including faculty recruitment, interdisciplinary education and research, campus expansion, global partnerships and philanthropic support. Ip said she was "deeply humbled by the trust and support of the council and the entire university community", as well as honoured to continue serving the institution. "Since joining HKUST in 1993, I have had the privilege of witnessing the university's extraordinary rise from a young institution in its formative years to a globally respected university." "HKUST is not just my academic home, but also the place where I have pursued my lifelong passion for education, research and innovation," she said. The world is entering a period of profound change, opportunity and challenge, Ip said, adding that the Northern Metropolis development, the new medical school and rapid advances in frontier technologies such as artificial intelligence are opening up fresh horizons for the university. The university said Ip's second term will begin at a pivotal moment, when she will not only bring the school of medicine into full operation but also spearhead HKUST's contributions to the Northern Metropolis, helping realise the vision of integrated university towns connecting education, technology and industry.
+
+Edited by Tony Sabine
+
+> 原文出處：[Nancy Ip reappointed as HKUST president](https://news.rthk.hk/rthk/en/component/k2/1881431-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Death spurs call for stricter checks at LCSD venues
+
+*2026-12-14 11:55*
+
+Death spurs call for stricter checks at LCSD venues
+
+2026-12-14 HKT 11:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881432_1_20261214111649.jpg&q=75" alt="Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK"></div>
+
+Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK
+
+Lawmaker Vincent Cheng called on Monday for a thorough review of how Leisure and Cultural Services Department (LCSD) venues are checked before they are closed to the public every day after a man was found dead in a locked toilet cubicle at Sham Shui Po Sports Ground, apparently only after about three days. He said the handling of the case was "not satisfactory". The LCSD said the cleaner who found the body, and was responsible for taking care of the toilet, may not have reported the case to the venue manager, hence the delay in reporting the case to authorities. However, Cheng said the public might worry that the issue wasn't just about the frontline worker, but also about whether the venue needed better overall management. "Shouldn't there actually be an overall procedure, where the LCSD venue managers also carry out checks, a procedure to make sure that when the venue closes, there's no one left inside," he said. The fact that personal belongings had been found inside the sports ground days before the body was found, Cheng said, should have raised reasonable suspicion that someone might still be on the premises. The whole process should be reviewed, he said, including whether outsourcing contracts clearly state that contractors must check all areas and confirm no one has been left behind, as well as whether staff should double-check before locking up. In a statement issued on Sunday, the LCSD said it would introduce immediate enhancement measures, including requiring venue staff to conduct second checks before they close up for the day and to verify immediately if items such as wallets or phones have been left behind. It has also concurrently commenced a broader review of venue management guidelines, including a thorough examination of the reporting mechanism for ensuring effective communication between the LCSD's venue staff and contract security and cleansing staff. Cheng said these were short-term fixes but should be basic practices, adding that what he wanted to know was whether these steps were being adhered to before. Venue managers who are responsible for the whole site should shoulder some of the responsibility, he added, and that it should not be left to frontline workers alone.
+
+Edited by Tony Sabine
+
+> 原文出處：[Death spurs call for stricter checks at LCSD venues](https://news.rthk.hk/rthk/en/component/k2/1881432-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Xi calls for dialogue in solving China-EU trade issues
+
+*2026-12-14 11:48｜Tony Sabine*
+
+Xi calls for dialogue in solving China-EU trade issues
+
+2026-12-14 HKT 11:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881435_2_20261214114850.jpg&q=75" alt="President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua"></div>
+
+President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua
+
+President Xi Jinping on Sunday said China would always see the European Union as a partner and supported its strategic autonomy, noting that China-EU cooperation outweighs competition, and the two sides share more common ground than differences. Xi made the remarks while meeting with European Council President Antonio Costa and European Commission President Ursula von der Leyen in Miami, ahead of the G20 leaders' summit in Florida. He said that temporary difficulties and contradictions would not hinder the general trend of China-EU relations moving forward. Xi said the two sides should strengthen strategic communication, enhance political mutual trust, expand practical cooperation, properly handle differences and frictions, and work toward developing a more constructive China-EU comprehensive strategic partnership. The president noted that economic and trade cooperation is the ballast and propeller of China-EU relations, and that trade imbalances between the two sides is a problem that has emerged in the course of development, and the right way to address it is through upward balance and further development. He said China and the EU should treat trade and economic frictions in a proper way and seek mutually beneficial solutions through dialogue and consultation, adding Beijing was willing to share development opportunities with Europe and achieve dynamic balance of trade. The trade gap between the two sides grew to around one billion euros a day last year on the back of a strong wave of Chinese imports. Costa and von der Leyen welcomed progress in EU-China trade and investment talks, according to a joint statement. But "they stressed the urgent need to translate this progress into tangible and lasting results, notably on market access, a level playing field and reliable supply chains," it added. The pair also reaffirmed the EU's commitment to a "constructive" relationship with Beijing. Xi also met German Chancellor Friedrich Merz in Florida, where he called for Berlin's support in managing EU-China relations, CCTV reported. "It is hoped that the German side will promote the EU to move in the same direction as China (and) help the economic and trade cooperation between China and the EU to move upward and forward to balance," Xi told Merz. (Xinhua/AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Xi calls for dialogue in solving China-EU trade issues](https://news.rthk.hk/rthk/en/component/k2/1881435-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Gansu quake death toll rises to 39
 
 *2026-12-14 11:14｜Cecil Wong*
@@ -879,83 +961,3 @@ Iran said that Saturday - the first day of the working week, will be a public ho
 Edited by Robert Kemp
 
 > 原文出處：[Iran to have fresh public holiday to save energy](https://news.rthk.hk/rthk/en/component/k2/1881235-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Wai Yuen Tong database hit by unauthorised access
-
-*2026-12-11 22:19*
-
-Wai Yuen Tong database hit by unauthorised access
-
-2026-12-11 HKT 22:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881217_1_20261211212019.jpg&q=75" alt="The incident was identified through an internal security review. Image courtesy of Wai Yuen Tong&#x27;s Facebook"></div>
-
-The incident was identified through an internal security review. Image courtesy of Wai Yuen Tong's Facebook
-
-Wai Yuen Tong Medicine Holdings said on Friday that its subsidiary identified unauthorised access by an external party to information in its membership database. Wai Yuen Tong Medicine Company (WYT) found out about the cyberattack on Wednesday through an internal security review. The database contained information relating to those belonging to the WYT membership programme, including names, gender, age, telephone numbers, email address and address. But the company said patient health records, credit card details or payment information were not compromised. “While the investigation remains ongoing, the extent of any unauthorised access to or extraction of such information remains subject to further verification,” a statement read. The parent company said it initiated the internal incident response right away following the incident, and took immediate steps to contain it and step up information security controls. It has reported the case to the police as well as the Office of the Privacy Commissioner for Personal Data, and is assessing the need to notify those who are potentially affected.
-
-Edited by Edmond Fong
-
-> 原文出處：[Wai Yuen Tong database hit by unauthorised access](https://news.rthk.hk/rthk/en/component/k2/1881217-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Farm minister Amran chosen as Indonesia vice president
-
-*2026-12-11 21:23*
-
-Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Fri...
-
-Farm minister Amran chosen as Indonesia vice president
-
-2026-12-11 HKT 21:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881196_1_20261211173737.jpg&q=75" alt="Observers say Andi Amran Sulaiman&#x27;s appointment could bring stability to the government. Photo: Reuters"></div>
-
-Observers say Andi Amran Sulaiman's appointment could bring stability to the government. Photo: Reuters
-
-Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Friday, at a time of plummeting public support for the government and investigations into an alleged treason plot. Lawmakers chose Agriculture Minister Andi Amran Sulaiman between two candidates nominated by the president himself, whose term since 2024 has been marked by societal grumbling and widespread protests over the economy, graft and deadly wildfires. The former vice president, Gibran Rakabuming Raka, was forced to resign last month following a scandal over his high school diploma. Lower house speaker Ahmad Muzani announced to the chamber that "Andi Amran Sulaiman has been appointed by consensus as vice president of Indonesia for the remainder of the 2026-2029 term." Amran promised in a speech to the legislature "to be of service to others, to do my work to the best of my ability and to live up to every responsibility entrusted to me". The 58-year-old, who is not a member of any political party, pipped longtime Prabowo loyalist Sugiono, a former foreign minister who was moved in October to the human development and culture portfolio. Gibran, the former vice president, is the son of former president Joko Widodo, popularly known as Jokowi – a former political rival whose support was seen as crucial to Prabowo's 2024 election victory. The vice president's departure came days after the arrest of Prabowo's chief of staff Listyo Sigit Prabowo – a former national police chief seen as close to Jokowi – on treason and illegal wiretapping charges, adding to the president's mounting woes. Prabowo claimed Listyo "wanted to kill me". Gibran's resignation sparked speculation of a possible rift between Prabowo and Jokowi, the two strongmen of Indonesian politics. Arya Fernandes of the Centre for Strategic and International Studies think tank said Amran's appointment could help bring some stability. "The vice president is crucial to prevent a power vacuum and assist the president in running the government," he said. Amran was an agribusiness entrepreneur before serving as agriculture minister under Jokowi between 2014 and 2019. He returned to the post following a corruption scandal involving his successor, and kept his job when Prabowo came to power in 2024. With a doctorate in agricultural science and several patents to his name, Amran headed the Tiran Group mining, energy and trading conglomerate before becoming the "wealthiest minister" in cabinet, according to a government resume of his career. "With his professional background and service as agriculture minister, he can help Prabowo achieve the food self-sufficiency programme and manage national strategic programmes," Arya said. "He can take policy initiatives without relying heavily on Prabowo's decisions." (AFP)
-
-Edited by Edmond Fong
-
-> 原文出處：[Farm minister Amran chosen as Indonesia vice president](https://news.rthk.hk/rthk/en/component/k2/1881196-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Evening News on TV32 - Dec 11
-
-*2026-12-11 20:34*
-
-Top stories for Friday, Dec 11, 2026 &l...
-
-Evening News on TV32 - Dec 11
-
-2026-12-11 HKT 20:34
-
-- 14 people are arrested in connection with construction defects at Tung Chung West MTR station. - China confirms President Xi Jinping's attendance at the G20 summit in Miami next week. - Gadi Eisenkot has been sworn in as Israel's new prime minister.
-
-Top stories for Friday, Dec 11, 2026
-
-> 原文出處：[Evening News on TV32 - Dec 11](https://news.rthk.hk/rthk/en/component/k2/1881213-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Punch, a Japan zoo crowd favourite, dies
-
-*2026-12-11 19:56*
-
-Punch, a Japan zoo crowd favourite, dies
-
-2026-12-11 HKT 19:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881210_1_20261211195653.jpg&q=75" alt="The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters"></div>
-
-The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters
-
-Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said. The macaque developed a loss of appetite two days ago and died on Friday, the Ichikawa Zoological and Botanical Gardens said. In a solemn video message posted on the zoo's official X, Ichikawa Mayor Koh Tanaka said Punch was diagnosed with balantidiasis, a rare intestinal infection, though the exact cause of his death is still being investigated. He said Punch was treated with intravenous drips twice on Thursday. The monkey died after his heartbeat weakened and veterinarians gave him heart massage and cardiotonic, Tanaka said. Punch was abandoned by his mother after his birth in July 2025. Zookeepers nursed him and gave him the soft toy to develop his gripping ability, something newborn macaques need to survive. Images of baby Punch clinging to his toy posted by the zoo on social media became a global sensation and drove tens of thousands of visitors to the zoo, half of them from overseas. When other monkeys shooed the baby away, Punch rushed back to the toy orangutan, hugging it for comfort. Fans cheered him with a #HangInTherePunch tag on social media. Fans said his lone struggle to be gradually accepted by others struck a chord. In July, when Punch turned one, the zoo said he received some 2,500 birthday cards from well-wishers in Japan and beyond. (AP)
-
-Edited by Edmond Fong
-
-> 原文出處：[Punch, a Japan zoo crowd favourite, dies](https://news.rthk.hk/rthk/en/component/k2/1881210-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

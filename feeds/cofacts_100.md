@@ -1,3 +1,13 @@
+### https://www.facebook.com/share/v/192RMLjzES/
+
+*2026-12-14 03:49｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/192RMLjzES/
+
+> 原文出處：[https://www.facebook.com/share/v/192RMLjzES/](https://cofacts.tw/article/2697xy94lfclj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://www.nippon.com/hk/behind/l00130/
 
 *2026-12-14 03:43｜Cofacts 真的假的（社群查核資料）*
@@ -1863,13 +1873,3 @@ https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ
 https://youtube.com/shorts/GH_GGKFgl0Y?si=rI8luON3ffuHnaCa
 
 > 原文出處：[https://youtube.com/shorts/GH_GGKFgl0Y?si=rI8luON3ffuHnaCa](https://cofacts.tw/article/pwrxy68fh56y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/6mjGdUneWzg?si=Xq0JqPA6XSTAhsXQ
-
-*2026-12-13 01:20｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/6mjGdUneWzg?si=Xq0JqPA6XSTAhsXQ
-
-> 原文出處：[https://youtube.com/shorts/6mjGdUneWzg?si=Xq0JqPA6XSTAhsXQ](https://cofacts.tw/article/349ey7bbz7zed)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
