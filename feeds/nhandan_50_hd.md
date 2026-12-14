@@ -574,9 +574,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75"></div>
 
-2026年12月10日星期四 21:16
+2026年12月14日星期一 16:39
 
-在海外传承弘扬民族文化过程中，越南语不仅是交流工具，更是连接海外越南人与祖国、维系世代情感的纽带。在中国台湾彰化师范大学语言中心任教的越南语讲师范氏玲正努力创新教学方法，使越南语成为在多元文化背景下成长的年轻一代的一种骄傲。
+2026年越南国际防务展：合同总额较2024年激增逾2.6倍
+
+12月14日，据越南人民军总政治局宣训局消息，2026年越南国际防务展组委会表示，在展会举办期间，各参展单位共签署23份商业合同，总金额逾10.4亿美元和4492.5亿越盾，同时达成18项合作协议与合作项目。
 
 標籤：广义省、IUU、黄牌、eCDT应用程序、'广义省、eCDT应用程序'
 
@@ -626,11 +628,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75"></div>
 
-2026年12月08日星期二 14:17
+2026年12月14日星期一 12:14
 
-国际合作在顺化遗产保护工作中发挥重要作用
+《至2035年、展望2045年文化外交战略》获批
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
 
@@ -662,11 +664,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75"></div>
 
-2026年12月11日星期五 14:51
+2026年06月01日星期一 22:21
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+大群海豚现身广宁省盖旃岛近岸海域【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -680,11 +682,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75"></div>
 
-2026年12月11日星期五 14:51
+2026年06月01日星期一 22:21
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+大群海豚现身广宁省盖旃岛近岸海域【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -820,11 +822,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw7f1TWWvF4YSjFjuzx_MzjQAnM5iVnjmktZkS0Ju5JXTw%2Faction-dung-30.jpg.webp&q=75"></div>
 
-2026年12月13日星期日 23:45
+2026年10月21日星期三 22:56
 
-2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
+越南文化体育与旅游部领导致信祝贺越南残疾人体育代表团赢得首枚金牌
 
-2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
+据越南文化、体育与旅游部消息，在游泳运动员杜青海为越南残疾人体育代表团在第五届亚残运会上出色夺得首枚金牌后，越共中央委员、文化体育与旅游部部长林氏芳清向他致信表示祝贺。
 
 標籤：第十届全国运动会、运动员、比赛、'第十届全国运动会、比赛'
 

@@ -1,3 +1,41 @@
+### 拉夫罗夫抵达迈阿密将出席G20峰会
+
+*2026-12-14 19:31*
+
+当地时间12月13日上午，俄罗斯外交部长拉夫罗夫乘专机抵达美国迈阿密，将出席二十国集团（G20）领导人峰会。
+
+[if IE 9]> [if IE 9]>
+
+[if IE 9]>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd38520c520419809fbf3.jpg&q=75" alt="拉夫罗夫抵达迈阿密将出席G20峰会"></div><p align="center"><em>拉夫罗夫抵达迈阿密将出席G20峰会</em></p>
+
+G20峰会将于12月14日至15日在迈阿密举行，将结束美国2026年担任G20主席国的任期。俄罗斯代表团由拉夫罗夫率领。
+
+
+---
+### 媒体：欧洲议会推演欧盟2040年解体情景
+
+*2026-12-14 19:45*
+
+欧洲议会正在推演欧盟可能到2040年解体的情景，其中包括解散欧盟共同机构、将权力归还各成员国政府，以及单一市场瓦解等内容。12月14日，POLITICO欧洲版援引一份内部报告报道了这一消息。
+
+[if IE 9]> [if IE 9]>
+
+[if IE 9]>
+
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1fd6973f9772535c087d24.jpg?w=1200&ssl=1&quality=75" alt="媒体：欧洲议会推演欧盟2040年解体情景"></div><p align="center"><em>媒体：欧洲议会推演欧盟2040年解体情景</em></p>
+
+据报道，欧洲议会一份31页的内部报告列出了欧盟未来发展的四种可能情景。负责协调报告编写工作的欧洲议会副议长维克托·内格雷斯表示：“这些情景并非预测，现实情况可能是多种情景要素的结合。”此次报告是应欧洲议会议长罗伯塔·梅措拉的要求编写的。
+
+报告提出的四种情景之一是，欧盟成员国将越来越多地质疑欧盟的作用，原因包括欧盟过度干涉成员国内政，以及无力解决经济问题。为防止个别国家退出欧盟，欧盟可能不得不重新审议基础性条约。与此同时，各成员国将逐渐放弃欧盟共同政策，转而自行签订贸易协定，欧盟共同预算也可能缩减约一半。
+
+报告作者还将一些可能引发地缘政治动荡的事件纳入考量，包括“美国退出北约，以及乌克兰约一半领土转由俄罗斯控制”。
+
+其他几种情景则包括：欧盟进一步加强中央集权，设立欧盟统一总统职位；陷入长期危机，同时继续依赖中国的技术；以及英国于2037年重新加入欧盟。
+
+
+---
 ### 特朗普将会见以色列新总理 伊朗与加沙问题成焦点
 
 *2026-12-14 19:43*
@@ -8,7 +46,7 @@
 
 [if IE 9]>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd617435b35a46f0a0e42.jpg&q=75" alt="特朗普将会见以色列新总理 伊朗与加沙问题成焦点"></div><p align="center"><em>特朗普将会见以色列新总理 伊朗与加沙问题成焦点</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1fd617435b35a46f0a0e42.jpg?w=1200&ssl=1&quality=75" alt="特朗普将会见以色列新总理 伊朗与加沙问题成焦点"></div><p align="center"><em>特朗普将会见以色列新总理 伊朗与加沙问题成焦点</em></p>
 
 伊朗问题将是核心议题。特朗普在通话中追问艾森科特是否认同内塔尼亚胡关于“伊朗威胁紧迫、需立即攻击”的立场，艾森科特则强调最紧迫的是伊朗的高浓缩铀库存。加沙局势同样在议程上，以色列新外长拉皮德已表示致力于美国斡旋的停火计划。
 
@@ -26,7 +64,7 @@
 
 [if IE 9]>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd589d4001b386f01b162.jpg&q=75" alt="习近平称中国不是欧洲面临问题的制造者"></div><p align="center"><em>习近平称中国不是欧洲面临问题的制造者</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1fd589d4001b386f01b162.jpg?w=1200&ssl=1&quality=75" alt="习近平称中国不是欧洲面临问题的制造者"></div><p align="center"><em>习近平称中国不是欧洲面临问题的制造者</em></p>
 
 新华社援引习近平的话报道称：“中国一贯高度重视中欧关系，对欧政策保持连续性，始终视欧盟为伙伴，支持欧盟战略自主。”
 
@@ -48,47 +86,9 @@
 
 [if IE 9]>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd4775130381b040634d7.jpg&q=75" alt="英首相说要在G20会场当面对峙普京 特朗普回应"></div><p align="center"><em>英首相说要在G20会场当面对峙普京 特朗普回应</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1fd4775130381b040634d7.jpg?w=1200&ssl=1&quality=75" alt="英首相说要在G20会场当面对峙普京 特朗普回应"></div><p align="center"><em>英首相说要在G20会场当面对峙普京 特朗普回应</em></p>
 
 伯纳姆说：“我对此进行了认真考虑。正确的做法是留在会场……呼吁立即停火。我会这么做。我认为，直接指出问题比做出某种可能……的姿态更有力量。与其离场，不如直接当面提出批评。”
-
-
----
-### 中国商务部将德企移出出口管制名单
-
-*2026-12-14 19:34*
-
-中国商务部官网当地时间12月14日发布公告称，根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，对德国辛德豪瑟材料有限公司关于移出出口管制管控名单的申请，经审查评估，决定将其移出出口管制管控名单。
-
-[if IE 9]> [if IE 9]>
-
-[if IE 9]>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd41609c9bf9e59077d24.jpg&q=75" alt="中国商务部将德企移出出口管制名单"></div><p align="center"><em>中国商务部将德企移出出口管制名单</em></p>
-
-12月14日，中国商务部新闻发言人就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问。
-
-发言人表示，辛德豪瑟材料有限公司在被列单后，主动采取措施，消除危害后果，按要求作出并履行承诺，在此基础上，向中方提出了移出出口管制管控名单的申请。
-
-根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，中方经审查评估后，决定将辛德豪瑟材料有限公司移出出口管制管控名单。后续出口经营者向该实体出口两用物项，可根据出口管制相关法律法规，依法向商务部提出申请。
-
-中方坚持履行防扩散等国际义务，反对将两用物项用于非和平用途，同时始终致力于维护全球产业链供应链安全稳定，积极促进、便利合规贸易。
-
-
----
-### 拉夫罗夫抵达迈阿密将出席G20峰会
-
-*2026-12-14 19:31*
-
-当地时间12月13日上午，俄罗斯外交部长拉夫罗夫乘专机抵达美国迈阿密，将出席二十国集团（G20）领导人峰会。
-
-[if IE 9]> [if IE 9]>
-
-[if IE 9]>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd38520c520419809fbf3.jpg&q=75" alt="拉夫罗夫抵达迈阿密将出席G20峰会"></div><p align="center"><em>拉夫罗夫抵达迈阿密将出席G20峰会</em></p>
-
-G20峰会将于12月14日至15日在迈阿密举行，将结束美国2026年担任G20主席国的任期。俄罗斯代表团由拉夫罗夫率领。
 
 
 ---
@@ -294,13 +294,35 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 
 ---
+### 中国商务部将德企移出出口管制名单
+
+*2026-12-14 19:34*
+
+中国商务部官网当地时间12月14日发布公告称，根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，对德国辛德豪瑟材料有限公司关于移出出口管制管控名单的申请，经审查评估，决定将其移出出口管制管控名单。
+
+[if IE 9]> [if IE 9]>
+
+[if IE 9]>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd41609c9bf9e59077d24.jpg&q=75" alt="中国商务部将德企移出出口管制名单"></div><p align="center"><em>中国商务部将德企移出出口管制名单</em></p>
+
+12月14日，中国商务部新闻发言人就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问。
+
+发言人表示，辛德豪瑟材料有限公司在被列单后，主动采取措施，消除危害后果，按要求作出并履行承诺，在此基础上，向中方提出了移出出口管制管控名单的申请。
+
+根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，中方经审查评估后，决定将辛德豪瑟材料有限公司移出出口管制管控名单。后续出口经营者向该实体出口两用物项，可根据出口管制相关法律法规，依法向商务部提出申请。
+
+中方坚持履行防扩散等国际义务，反对将两用物项用于非和平用途，同时始终致力于维护全球产业链供应链安全稳定，积极促进、便利合规贸易。
+
+
+---
 ### 欧洲民众日益厌倦战争，他们的领导人却背道而驰
 
 *2026-12-11 23:38*
 
 欧洲民众日益强烈地反对战争，这既带来了希望，也蕴藏着危险：欧洲精英可能试图利用他们仅存的推动战争的势头。德国历史学家塔里克·西里尔·阿马尔发表了上述看法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1c0aa78dd5a396fb06ece2.png&q=75" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=1200&ssl=1&quality=75" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
 
 如今，只有愚蠢、腐败或者心怀恶意的人，才会继续否认乌克兰冲突本来就不应该爆发，而且早就可以结束。然而，西方主流媒体和政治阶层，至少在北约和欧盟所涵盖的欧洲，其最大的愿望却是让这场冲突持续更长时间。他们最担心的，是有人出面干预，迫使他们结束这场冲突。
 
@@ -394,7 +416,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 制裁已成为国际政治中使用最频繁的手段之一。各国政府往往以维护安全、民主、国际法以及捍卫国家利益之名实施制裁。制裁常被标榜为军事力量的替代方案：一种不开一枪即可施加压力的方式。但纵观制裁发展史，它们是否始终实现了其政治目标？还是说，它们有时制造的敌意、苦难与分裂，反而多于其原本想要实现的解决方案？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1bfd27da57c3279008ad65.png&q=75" alt="制裁的代价：政治压力止于何处，人道责任始于何方？"></div><p align="center"><em>制裁的代价：政治压力止于何处，人道责任始于何方？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1bfd27da57c3279008ad65.png?w=1200&ssl=1&quality=75" alt="制裁的代价：政治压力止于何处，人道责任始于何方？"></div><p align="center"><em>制裁的代价：政治压力止于何处，人道责任始于何方？</em></p>
 
 想要理解当下的这场争论，不妨回顾一下制裁的起源。
 
@@ -410,7 +432,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 然而，历史暴露了这套办法的局限。1935年国际联盟针对意大利入侵阿比西尼亚（注：即埃塞俄比亚）的应对表明，政治分歧、参与国不完整，以及大国不愿自行承担经济代价，都可能使制裁大打折扣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c12aed27423ed9504b106.jpg&q=75" alt="联合国大楼 Gettyimages.ru"></div><p align="center"><em>联合国大楼 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c12aed27423ed9504b106.jpg?w=1200&ssl=1&quality=75" alt="联合国大楼 Gettyimages.ru"></div><p align="center"><em>联合国大楼 Gettyimages.ru</em></p>
 
 二战后，联合国建立了一套新框架。依据《联合国宪章》第七章，联合国安理会有权采取包括经济制裁在内的各项措施，以维护或恢复国际和平与安全。
 
@@ -422,7 +444,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 其初衷是让制裁更加精准。但在法律上的精准，并不总是意味着制裁后果能仅仅局限于名单上的那些个人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c1200e86a693caf07a87a.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c1200e86a693caf07a87a.jpg?w=1200&ssl=1&quality=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 有时，制裁确实有助于实现外交目标，特别是当它们得到广泛的国际联盟支持，并与明确界定的要求挂钩时。
 
@@ -440,7 +462,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 随着欧盟在2026年11月决定对爱尔兰裔记者谢伊·鲍斯实施制裁，这场由来已久的争论增添了爱尔兰这一当代视角。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c131ee3c4cefcca0b68e4.jpg&q=75" alt="谢伊·鲍斯 Gettyimages.ru"></div><p align="center"><em>谢伊·鲍斯 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c131ee3c4cefcca0b68e4.jpg?w=1200&ssl=1&quality=75" alt="谢伊·鲍斯 Gettyimages.ru"></div><p align="center"><em>谢伊·鲍斯 Gettyimages.ru</em></p>
 
 欧盟的官方决定指控他参与相关活动，涉嫌配合俄罗斯开展信息操纵与干预。相关指控涉及他在RT的工作、与《岛民新闻》（The Islander News）的往来，以及转发被认定为影响力行动产出的内容。
 
@@ -466,7 +488,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 在莫斯科生活期间，作者曾联系爱尔兰大使馆，因为他需要协助获取MyGovID号码，以便申请爱尔兰的缴费型养老金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c1371e2af51b52a0680a7.jpg&q=75" alt="Gettyimages.ru"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c1371e2af51b52a0680a7.jpg?w=1200&ssl=1&quality=75" alt="Gettyimages.ru"></div>
 
 作者向他们说明，身在俄罗斯，他难以接入爱尔兰政府的邮件和电话服务。使馆工作人员给予了协助并推荐了另一个网站。
 
@@ -500,7 +522,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 欧盟理事会和欧洲议会初步商定简化军队在欧洲境内的调动。将建立统一的部队和装备调动机制，把运送时间缩短至五天。此外，布鲁塞尔称，该条例的关键优势之一是建立新的军事机动数字信息系统，该系统应不晚于2029年底投入运行。据明确，欧盟国家可将简化规则延伸至北约非欧盟盟国，在一定条件下还可延伸至乌克兰和摩尔多瓦。专家指出，欧盟特别关注解决自身军事机动性问题并非偶然：它在北约遏制俄罗斯的战略中发挥关键作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1c0c292d237433ba062536.png&q=75" alt="“为与俄罗斯冲突做准备”：欧盟将建立欧洲军队快速调动系统"></div><p align="center"><em>“为与俄罗斯冲突做准备”：欧盟将建立欧洲军队快速调动系统</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0c292d237433ba062536.png?w=1200&ssl=1&quality=75" alt="“为与俄罗斯冲突做准备”：欧盟将建立欧洲军队快速调动系统"></div><p align="center"><em>“为与俄罗斯冲突做准备”：欧盟将建立欧洲军队快速调动系统</em></p>
 
 欧盟理事会和欧洲议会就军队和军事装备在欧洲境内快速调动的规则达成一致。目前该协议被称为初步协议。
 
@@ -518,7 +540,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 “得益于今天达成的协议，军事运输的某些许可发放将不超过五个日历日，依据是所有欧盟成员国交换的信息和它们共同使用的表格。”欧盟理事会网站消息称。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c0c751404550fe2033e97.jpg&q=75" alt="德国军人 Gettyimages.ru"></div><p align="center"><em>德国军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c0c751404550fe2033e97.jpg?w=1200&ssl=1&quality=75" alt="德国军人 Gettyimages.ru"></div><p align="center"><em>德国军人 Gettyimages.ru</em></p>
 
 而且，无论军方自行运输装备还是雇用民用运营商，这些规则都将统一适用。
 
@@ -540,7 +562,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 需要回顾，2025年11月，欧盟委员会提交了军事机动性“路线图”。它规定建立EMERS系统，允许在紧急情况下暂时中止常规的货物和人员运输规则。据媒体数据，目前从西方港口向与乌克兰或俄罗斯接壤的国家调动部队约需45天，而欧盟的目标是将这一期限缩短至五天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c0c9b5b142b125d0183d9.jpg&q=75" alt="欧盟委员会大楼 Gettyimages.ru"></div><p align="center"><em>欧盟委员会大楼 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c0c9b5b142b125d0183d9.jpg?w=1200&ssl=1&quality=75" alt="欧盟委员会大楼 Gettyimages.ru"></div><p align="center"><em>欧盟委员会大楼 Gettyimages.ru</em></p>
 
 欧盟理事会表示，EMMERS系统“补充北约的规划”。欧盟国家可将简化规则延伸至北约非欧盟盟国，并在一定条件下延伸至乌克兰和摩尔多瓦。
 
@@ -556,7 +578,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 “它们旨在加快并实际上取消检查和查验程序，这确实会在很大程度上缩短军队和军事装备的调动时间。此类项目表明，欧盟和北约正在严肃地为与俄罗斯的军事冲突做准备。而且不是口头说说，而是实际行动。这里还涉及改进铁路、桥梁、公路的项目，以便例如能在平台上运输坦克和其他重型军事装备。”克努托夫在接受RT采访时解释道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c0d13a188eb21230f4236.jpg&q=75" alt="欧洲议会会议 Gettyimages.ru"></div><p align="center"><em>欧洲议会会议 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c0d13a188eb21230f4236.jpg?w=1200&ssl=1&quality=75" alt="欧洲议会会议 Gettyimages.ru"></div><p align="center"><em>欧洲议会会议 Gettyimages.ru</em></p>
 
 专家认为，在此背景下，欧盟正越来越成为一个军事政治组织。
 
@@ -570,7 +592,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 西班牙大选震动欧洲政治中间派：佩德罗·桑切斯下台，呼声党强势崛起，布鲁塞尔越来越担忧基督教民主主义与社会民主主义共同主导的时代即将结束。右翼人民党与呼声党合计拥有186个议会席位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1c09ce0d978f8ee0014265.png&q=75" alt="西班牙大选对欧盟的影响"></div><p align="center"><em>西班牙大选对欧盟的影响</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c09ce0d978f8ee0014265.png?w=1200&ssl=1&quality=75" alt="西班牙大选对欧盟的影响"></div><p align="center"><em>西班牙大选对欧盟的影响</em></p>
 
 即将卸任的西班牙首相、社会党人佩德罗·桑切斯过去以能够在民调对自己不利时打破预测而闻名。然而这一次，参加11月29日选举的选民并没有为他创造奇迹。
 
@@ -634,7 +656,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 *2026-12-11 22:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1c074dda57c3279008ad67.png&q=75" alt="卢拉转变立场，揭开南方共同市场的真实面貌"></div><p align="center"><em>卢拉转变立场，揭开南方共同市场的真实面貌</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c074dda57c3279008ad67.png?w=1200&ssl=1&quality=75" alt="卢拉转变立场，揭开南方共同市场的真实面貌"></div><p align="center"><em>卢拉转变立场，揭开南方共同市场的真实面貌</em></p>
 
 上周五在乌拉圭蒙得维的亚举行的第69届南方共同市场总统峰会落下帷幕。有关这一地区集团健康状况的最悲观预测不仅得到了证实，而且现实比预想的更加严峻，也更加具有决定性。
 
@@ -682,7 +704,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 俄乌冲突前线看似静止的态势具有欺骗性。战斗往往围绕农业区和小居民点展开，这些地名对公众来说鲜为人知。但如果不是按几天、而是按整整一年来评估地图上的变化，画面就完全不同了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1bf1055b142b125d0183d4.jpg&q=75" alt="不显眼的重要胜利"></div><p align="center"><em>不显眼的重要胜利</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1bf1055b142b125d0183d4.jpg?w=1200&ssl=1&quality=75" alt="不显眼的重要胜利"></div><p align="center"><em>不显眼的重要胜利</em></p>
 
 俄罗斯军队继续成功推进。普京总统在年度记者会上谈到了这一点。一年内，他们解放了超过8000平方公里土地。
 
@@ -705,24 +727,6 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 侦察无人机和拦截无人机在空中持续交锋。进攻前，空中侦察会发现敌方无人机机组驻扎的房屋和地下掩体，并用高精度炸弹和导弹对其打击。只有在这之后，才能派人发起进攻。
 
 因此，即使是在地图上看起来微不足道的几公里推进，也可能是多个军兵种众多分队长时间复杂工作的结果。
-
-
----
-### 立陶宛部长称允许设立台湾代表处是严重错误
-
-*2026-12-11 19:53*
-
-据立陶宛国家广播电视台当地时间12月10日报道，立陶宛经济部长埃德维纳斯·格里克沙斯当天表示，立陶宛在允许设立“台湾代表处”一事上犯下了错误，并强调有关台当局在立陶宛投资的经济承诺并未兑现。
-
-[if IE 9]> [if IE 9]>
-
-[if IE 9]>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1be41b2d237433ba062532.jpg&q=75" alt="立陶宛部长称允许设立台湾代表处是严重错误"></div><p align="center"><em>立陶宛部长称允许设立台湾代表处是严重错误</em></p>
-
-格里克沙斯接受采访时称：“我们在设立‘台湾代表处’一事上犯下了严重的、确实是非常严重的错误。另一个重点是，我们或许应该评估一下台湾（地区）当初作出的经济承诺，以及最终实际落实了多少。这就是我的回答。”
-
-2021年8月，立陶宛不顾中方严正抗议和反复交涉，允许台当局在立陶宛首都维尔纽斯设立所谓“台湾代表处”，触碰中国红线，导致两国关系降至冰点。
 
 
 ---

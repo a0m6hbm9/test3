@@ -1,3 +1,41 @@
+### 以军再袭卡萨致七人死亡 以新总理誓言一年半内摧毁哈马斯作战能力
+
+*2026-12-14 19:00｜8world*
+
+摘要：以军再次袭击卡萨，造成7人死亡。
+
+以军称袭击目标是在当地活动的多名武装分子；卡萨民防机构指死者分布在代尔巴拉赫南部和卡萨北部难民营地区。
+
+8国外长敦促以色列遵守停火、保护平民并确保人道物资进入卡萨；新总理艾森科特誓言一年半内摧毁哈马斯能力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+以军再次向卡萨发动袭击，造成七人死亡。以色列新总理艾森科特在首个内阁会议上誓言，将在一年半内摧毁哈马斯的能力。
+
+卡萨民防机构表示，以色列袭击代尔巴拉赫南部靠近联合国设施的区域，导致三人死亡，另外在卡萨北部难民营地区也有三名巴勒斯坦人丧命。
+
+以军表示袭击是针对在当地活动的多名武装分子。印尼、埃及、巴基斯坦、卡塔尔和沙特等八个国家的外交部长发表联合声明，敦促以色列尊重停火协议，停止展开袭击，同时呼吁以色列根据国际人道法保护平民，确保人道物资能进入卡萨。
+
+以色列新任总理艾森科特早前承诺，将重塑以色列的国际形象，并将对哈马斯袭击事件所暴露的安全漏洞展开调查。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
+標籤：以色列、卡萨、Israel、Gaza
+
+
+---
 ### 不满女友十岁儿朝亲儿丢球 男子虐打男童判监两周
 
 *2026-12-14 17:59｜8world*
@@ -12,7 +50,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_175624.png%3Fitok%3Dz5KoNHVP&q=75" alt="男子握紧拳头。（图：iStock）"></div><p align="center"><em>男子握紧拳头。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_175624.png?w=1200&ssl=1&quality=75" alt="男子握紧拳头。（图：iStock）"></div><p align="center"><em>男子握紧拳头。（图：iStock）</em></p>
 
 42岁男子外出工作时，通过家中闭路电视看到女友十岁的儿子朝自己的亲儿子丢球，一怒之下赶回家，揪住男童的头发施暴长达约45秒。男子今天（14日）被判坐牢两个星期。
 
@@ -44,6 +82,18 @@
 
 根据我国法律，蓄意伤人罪一旦成立，可被判坐牢长达三年，或罚款高达5000元，或两者兼施。如果受害者是未成年人，刑罚可加倍。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：施暴、蓄意伤人、voluntarily causing hurt、家庭暴力、domestic violence、判监、jailed
 
 
@@ -62,13 +112,25 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412car.jpg%3Fitok%3DXzi-kVb_&q=75" alt="两岁幼童在路口处跌出车外后，不幸遭母亲开车辗毙。（图：People）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412car.jpg?w=1200&ssl=1&quality=75" alt="两岁幼童在路口处跌出车外后，不幸遭母亲开车辗毙。（图：People）"></div>
 
 两岁幼童在路口处跌出车外后，不幸遭母亲开车辗毙。（图：People）
 
 美国田纳西州（Tennessee）一名两岁幼童疑未系安全带，自行打开汽车后座车门跌出车外，随后遭不知情的母亲开车辗过，当场身亡。 美国杂志《人物》（People）报道，这起令人痛心的悲剧于上周二（8日）在田纳西州汉考克县（Hancock County），靠近凯尼谷路（Caney Valley Road）与波特约翰斯路（Porter Johns Road）的交界处发生。 据报道，幼童的36岁母亲当时正在校车站接送另外三名分别为七岁、六岁及四岁的孩子，车内的幼童疑自行打开后座车门，跌出车外后遭汽车辗过，当场丧命。 当地媒体援引田纳西州公路巡警（Tennessee Highway Patrol）的消息指出，事发时幼童没有系上安全带。 涉案母亲目前尚未面对任何刑事指控，警方仍在调查，调查结果将交予地方检察官办公室处理。
 
 事故发生数小时后，汉考克县中学/高中（Hancock County Middle/High School）宣布，将为可能目睹或受到这起事故影响的学生及家长提供辅导服务，协助他们应对情绪创伤。 校方在社媒Facebook发文指出，目睹创伤事件可能对孩子造成影响，因此希望确保学生能在安全、受支持的环境中表达情绪，并获得适当的关怀与协助。 校方两天后进一步透露，共有四名学生及一名校车司机目睹这起意外。 校方负责人夏洛特·穆林斯（Charlotte Mullins）说，学区辅导员已于事发当晚联系有关学生及校车司机，并于隔天到两所学校提供进一步支援。 校方也呼吁社区人士尊重所有受影响者的隐私。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：辗毙、安全带、开车、幼童、美国田纳西州、Tennessee
 
@@ -88,7 +150,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_at_6.36.52_pm.png%3Fitok%3D_fbvtTUw&q=75" alt="渡边由纪被判死刑。（图：《日本时报》）"></div><p align="center"><em>渡边由纪被判死刑。（图：《日本时报》）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_at_6.36.52_pm.png?w=1200&ssl=1&quality=75" alt="渡边由纪被判死刑。（图：《日本时报》）"></div><p align="center"><em>渡边由纪被判死刑。（图：《日本时报》）</em></p>
 
 日本东京法院判处一名犯罪团伙的首领死刑，他从菲律宾遥控策划在日本境内的七起抢劫案，其中一起导致一名90岁的老妇死亡。这是日本首宗在法庭未认定被告具有杀人意图的情况下，仅以抢劫致人死亡罪判处死刑的案件。
 
@@ -110,6 +172,18 @@
 
 法官指出，鉴于罪行性质及渡边由纪的涉案程度，此案不能与过往案件相提并论。 “ 路飞” 犯罪团伙另两名首领已分别被判 20 年监禁和无期徒刑。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：盗窃、死刑、日本、殴打致死
 
 
@@ -128,7 +202,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_1PA5IQ.jpg%3Fitok%3DpoaPJYm7&q=75" alt="科威特。（图：法新社）"></div><p align="center"><em>科威特。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/000_1PA5IQ.jpg?w=1200&ssl=1&quality=75" alt="科威特。（图：法新社）"></div><p align="center"><em>科威特。（图：法新社）</em></p>
 
 伊朗打击科威特空军基地内一个用于引导美国无人机的通讯中心，这也是伊朗自上个月来，再次袭击科威特。
 
@@ -137,6 +211,18 @@
 科威特外交部说，伊朗是在黎明时分展开袭击，并强烈谴责伊朗一再发动的犯罪性袭击。
 
 声明说，伊朗的袭击行动导致局势危险升级，威胁到地区安全和稳定，并破坏了旨在缓和局势、缓解紧张的外交努力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：伊朗、科威特、Iran、Kuwait
 
@@ -156,7 +242,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_183555.png%3Fitok%3Dz-z5RQZI&q=75" alt="万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_183555.png?w=1200&ssl=1&quality=75" alt="万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）"></div>
 
 万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）
 
@@ -169,6 +255,18 @@
 他也提醒公众妥善保管随身物品，避免动物误食异物。他透露，万态野生动物世界近期还发生另外两起类似事件，分别有 毛绒玩具被科莫多巨蜥吞下 ，以及玩具被海狮吞食，兽医团队之后都需要介入取出异物。
 
 他说，兽医团队近期越来越擅长为动物取出异物，但并不希望再发生这类事件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：新加坡、Singapore、万态野生动物集团、鳄鱼
 
@@ -187,10 +285,6 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fgfx_smf.jpeg%3Fitok%3DJDfyBaI3&q=75" alt="制造商总会调查：逾八成受访企业料明年营运成本上涨。（档案照）"></div>
-
-制造商总会调查：逾八成受访企业料明年营运成本上涨。（档案照）
 
 新加坡制造商总会的一项调查显示，83%的受访企业预计明年营运成本将继续上涨。尽管近七成企业对业务前景有信心，但成本压力和人手短缺仍影响部分企业的招聘及投资计划。
 
@@ -224,6 +318,18 @@
 
 制造商总会在今年10月20日至11月1日期间，针对来自旗下十大行业组别的超过100家会员企业展开调查，以了解企业对2027年经济前景的看法，以及对财政预算案的期望。受访企业中，56%是员工少于50人的小型企业。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：新加坡制造商总会、营运成本、招聘、投资、业务前景
 
 
@@ -242,11 +348,23 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Funtitled_design_13.png%3Fitok%3DiaIlOWIS&q=75" alt="一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/untitled_design_13.png?w=1200&ssl=1&quality=75" alt="一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）"></div>
 
 一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）
 
 一名88岁老翁过世，警方正在寻找死者的亲属。警方今天（14日）发文告表示，Lee Men Wat生前住在武吉巴督老人院，于本月7日去世，警方希望找到他的亲属。如果有任何相关信息，公众可拨打警方热线1800-255-0000，或上网www.police.gov.sg/iwitness提供资料给警方。所有资料将保密。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：寻人启事、新加坡警察部队
 
@@ -266,7 +384,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fhero_image_-_2026-12-14t180721.810.jpg%3Fitok%3DAUkZZVfS&q=75" alt="十包软糖和十个电子烟烟弹在一个包裹中被查获，两者均疑似含有大麻成分。（图：中央肃毒局）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="十包软糖和十个电子烟烟弹在一个包裹中被查获，两者均疑似含有大麻成分。（图：中央肃毒局）"></div>
 
 十包软糖和十个电子烟烟弹在一个包裹中被查获，两者均疑似含有大麻成分。（图：中央肃毒局）
 
@@ -304,6 +422,16 @@
 
 掌握毒品相关线索的公众，则可拨打肃毒局热线1800-325-6666举报。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
 標籤：中央肃毒局、包裹、毒品、移民与关卡局、网购、大麻
 
 
@@ -322,7 +450,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XWLXPmGy--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F29%2Fw_1.jpg%3Fitok%3DWZzMkgww&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--XWLXPmGy--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/29/w_1.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 英国指责俄罗斯在今年6月对英国能源领域发动网络攻击，并宣布对俄罗斯联邦安全局旗下一个部门实施制裁。
 
@@ -335,6 +463,18 @@
 伯纳姆表示，俄罗斯的侵略行为并不局限于乌克兰境内，英国绝不会容忍有国家撑腰、针对英国关键基础设施或盟友发动的攻击。
 
 与此同时，英国国防参谋长奈顿（Richard Knighton）预计将在今天（14日）较迟时候发表演讲，警告俄罗斯明年可能加大对北大西公约洋组织成员国发动混合式攻击的力度，以削弱和分化北约。这类攻击包括网络攻击、破坏活动、纵火和操纵信息等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：网络攻击、制裁、英国、俄罗斯
 
@@ -354,7 +494,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fhero_image_-_2026-12-14t164647.875.jpg%3Fitok%3D6QQ7b8ha&q=75" alt="卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t164647.875.jpg?w=1200&ssl=1&quality=75" alt="卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）"></div>
 
 卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）
 
@@ -394,7 +534,19 @@
 
 鉴于犯罪行动规模庞大，加上被告是幕后主谋，法官认为，被告不应因认罪而获得最高30%的减刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F09%2Fistock-1415564652.jpg%3Fitok%3D6N-y2-o8&q=75" alt="数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物"></div><p align="center"><em>数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/09/istock-1415564652.jpg?w=1200&ssl=1&quality=75" alt="数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物"></div><p align="center"><em>数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：走私电子烟、坐牢、卫生科学局、HSA、电子烟
 
@@ -414,13 +566,31 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412ny.jpg%3Fitok%3DmbJ6TuN2&q=75" alt="华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412ny.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）"></div>
 
 华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）
 
 华裔厨师梁杰财在美国纽约地铁遇袭身亡事件引起关注，高端茶叶品牌“皇家国泰“（Royal Cathay）宣布，将美国总部、仓储设施及主要营运部门迁离纽约，以声援死者及其家属，并对当地治安状况表达不满。 美国福克斯商业新闻网（Fox Business）报道，皇家国泰星期六（12日）发表声明，对梁杰财的不幸离世表达深切哀悼。 公司宣布，从2027年2月1日起，将把美国总部、仓储、物流设施及主要营运部门迁往加利福尼亚州尔湾市（Irvine）。
 
 皇家国泰指出，公司对纽约市目前的公共安全状况深感失望，认为每个人都应该享有安全的生活与工作环境，而不是每天对人身安全感到担忧。 公司声明，此次搬迁是为了声援梁杰财及其家属，并体现企业价值观，公司希望把投资、就业机会及经济贡献转向重视居民安全与福祉的美国城市。 不过，皇家国泰强调，迁移主要营运部门不会影响纽约市的业务及顾客服务，公司仍会继续为当地消费者提供产品及服务。 公司也表示，当纽约成为安全的城市时，公司就会回来。 梁杰财遇害事件引起社区领袖及民选官员关注，呼吁加强保护措施及追究责任，尤其是针对纽约亚裔居民的安全问题。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/jacky.jpg?w=1200&ssl=1&quality=75" alt="11岁儿子赴美送别梁杰财 “爸爸去了很远的地方”"></div><p align="center"><em>11岁儿子赴美送别梁杰财 “爸爸去了很远的地方”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/d9ea9d95-a8bc-4d73-8f89-16fa1f1b8f15.png?w=1200&ssl=1&quality=75" alt="纽约华裔厨师遇袭身亡 市长称暂无证据显示涉仇恨犯罪"></div><p align="center"><em>纽约华裔厨师遇袭身亡 市长称暂无证据显示涉仇恨犯罪</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_181708.png?w=1200&ssl=1&quality=75" alt="梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停"></div><p align="center"><em>梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、皇家国泰、Royal Cathay、纽约
 
@@ -442,9 +612,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DNWGpKyV4&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08b3bf66-dd21-4a92-b803-b52000ae233a%2Fimage.jpg%3Ft%3D1797244511%26size%3DMedium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/08b3bf66-dd21-4a92-b803-b52000ae233a/image.jpg?w=1200&ssl=1&quality=75"></div>
 
 本地近来频频发生网络安全事件，个人资料接连外泄。受访专家预计，随着佳节来临，未来三个星期可能发生更多网络安全事件。（图：iStock）
 
@@ -486,6 +654,26 @@
 
 他说，企业应加强系统访问权限管理、及时更新系统，并制定明确的客户资料收集、储存和使用政策。企业也可通过网络韧性中心的网络安全事件求助热线，免费获取初步应对建议和专业支援转介。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75" alt="樟宜机场发生网安事故 约170万乘客护照资料外泄"></div><p align="center"><em>樟宜机场发生网安事故 约170万乘客护照资料外泄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/05/08/capture_0_6.png?w=1200&ssl=1&quality=75" alt="餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄"></div><p align="center"><em>餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/10/16/000_b51s6.jpg?w=1200&ssl=1&quality=75" alt="大华继显和Azalea客户资料外泄 金管局：客户资产安全"></div><p align="center"><em>大华继显和Azalea客户资料外泄 金管局：客户资产安全</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/31/2025-10-31_19h26_59.png?w=1200&ssl=1&quality=75" alt="企业用AI“先上车后补票” 网络安全措施落实不到四成"></div><p align="center"><em>企业用AI“先上车后补票” 网络安全措施落实不到四成</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：资料外泄、data breach、personal data、CSA、新加坡网络安全局、个人资料保护委员会 PDPC、cyber attack、phishing email、Changi Airport Group、樟宜机场集团
 
 
@@ -504,10 +692,6 @@ Meta在下午3点后表示，导致WhatsApp简讯发送严重受阻的问题已�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F6125176401724904717.jpg%3Fitok%3DcqS29mUK&q=75" alt="Facebook标志。（图：美联社/Michael Dwyer）"></div>
-
-Facebook标志。（图：美联社/Michael Dwyer）
-
 WhatsApp和Facebook今天（14日）中午发生故障约三小时后，已在下午3点左右，全面恢复正常运作。
 
 《8视界新闻网》早前报道，Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。
@@ -519,6 +703,26 @@ WhatsApp和Facebook今天（14日）中午发生故障约三小时后，已在�
 Meta在下午3点零7分时表示，已针对导致WhatsApp简讯发送严重受阻的问题部署了修复措施，问题目前已获得解决。
 
 Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复正常。
+
+Meta旗下多个社媒平台疑服务中断 部分本地WhatsApp用户无法发送照片和视频
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/2026-10-22_13h29_50.png?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒平台疑服务中断 部分本地WhatsApp用户无法发送照片和视频"></div>
+
+Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：Meta、故障、当机、outage、Facebook、Instagram、WhatsApp
 
@@ -540,7 +744,7 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_15.17.17.jpeg%3Fitok%3DOMPrbtnW&q=75" alt="一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_15.17.17.jpeg?w=1200&ssl=1&quality=75" alt="一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）"></div>
 
 一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）
 
@@ -556,9 +760,21 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 《8视界新闻网》已联系新捷运了解更多详情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_10.28.04.jpeg%3Fitok%3DUTy0fK3t&q=75" alt="警方和民防部队都抵达事故现场。（图：Telegram/SgRoad）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_10.28.04.jpeg?w=1200&ssl=1&quality=75" alt="警方和民防部队都抵达事故现场。（图：Telegram/SgRoad）"></div>
 
 警方和民防部队都抵达事故现场。（图：Telegram/SgRoad）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：新加坡、Singapore、新捷运、自行打滑
 
@@ -578,13 +794,25 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2FDSC_7572.jpg%3Fitok%3D25iWKME4&q=75" alt="被告Neo Sea Koon今天（14日）在国家法院两项偷窃罪。（图：亚洲新闻台CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/DSC_7572.jpg?w=1200&ssl=1&quality=75" alt="被告Neo Sea Koon今天（14日）在国家法院两项偷窃罪。（图：亚洲新闻台CNA/Syamil Sapari）"></div>
 
 被告Neo Sea Koon今天（14日）在国家法院两项偷窃罪。（图：亚洲新闻台CNA/Syamil Sapari）
 
 一名67岁男子趁送餐员送餐时，三度偷走他们留在组屋底层电梯口的外卖餐点，被判坐牢十个月。男子再庭上称自己当时“肚子饿”，法官则提醒他，寻求温饱还有其它方式。 据亚洲新闻台CNA报道，被告是67岁的新加坡籍男子Neo Sea Koon。他面对三项偷窃控状，承认其中两项，另一项交由法官量刑时一并考虑。 他自1990年代起已有40多项定罪记录，大部分涉及偷窃，最近一次被定罪是在去年。 庭上揭露，被告在今年10月和11月间的三个夜晚，趁送餐员送餐时，从他们留在组屋底层电梯口的电动脚踏车或脚踏车上的保温袋偷走餐点。 其中一晚，被告在裕廊西71街第711座组屋楼下偷取一份价值43.20元的餐点，内有八块双层芝士鸡肉韩式饭团，以及一份18块装的鸡腿和鸡翅。 另一次，被告在裕廊西81街第825座组屋底层的电梯口，偷走价值25元的两杯星巴克饮料。 三名送餐员发现餐点不翼而飞后报警，被告随后被逮捕。至今未作出任何赔偿。 检控官指出，被告从1990年代起犯下40多项罪行，其中大多为偷窃罪案。他曾被罚款、监禁，也曾被判接受强制治疗。
 
 没有聘请代表律师的被告今天（14日）在国家法院自行应讯。他用华语通过法庭通译员向法官表示，自己患有关节炎，腿部经常疼痛。 他求情说，自己已经有七、八年没有工作，自己也曾在心理卫生学院（IMH）求医，但不清楚自己患上什么疾病。 被告说，他育有四名孩子，希望出狱后能找到工作，供最年幼的一对双胞胎孩子上大学。他的孩子并不知道他涉及这起案件。 法官提醒被告，不能随意拿走不属于自己的东西。 被告回应说：“法官大人，我当时肚子饿。” 法官则回说：“寻求温饱还有其他方式。” 法官指出，被告多次被定罪，显示有必要通过刑法起到阻吓作用。法官也安排男子接受辅导，了解他是否面对经济困难。 每项偷窃罪一旦定罪，可被判监禁最长三年、罚款，或两者兼施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：偷窃、送餐、偷外卖、food delivery、Theft、court case、国家法院、state courts
 
@@ -603,10 +831,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fedb_photo_3.jpg%3Fitok%3DPXHLV-TQ&q=75" alt="新加坡经济发展局和亚马逊云科技签署合作备忘录，拟增100兆瓦数据中心容量。（图：经济发展局）"></div>
-
-新加坡经济发展局和亚马逊云科技签署合作备忘录，拟增100兆瓦数据中心容量。（图：经济发展局）
 
 我国拟向亚马逊云科技（Amazon Web Services，简称AWS）分配额外100兆瓦的数据中心容量，以满足日益增长的云端和人工智能服务需求，进一步巩固我国作为先进人工智能和晶片科技应用枢纽的地位。
 
@@ -644,6 +868,18 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 文告指出，我国将继续投资和推动数码基础设施的发展，以满足全球对云端和人工智能技术日益增长的需求。这包括扩大数据中心容量和人工智能算力、加强国际数码互联互通，以及培养科技人才等。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：亚马逊云科技、Amazon Web Services、新加坡经济发展局、economic development board、数据中心、data centre、合作备忘录、MOU
 
 
@@ -661,8 +897,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fgfx_singpost.jpeg%3Fitok%3DbzL3Uo5c&q=75"></div>
 
 我国全岛街头邮筒将在接下来的三到六个月内进行升级，未来不仅能接收信件，也能接收鞋盒般大小的包裹。
 
@@ -686,33 +920,19 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 若要登记包裹并为符合条件的寄件启用追踪功能，客户可在投递包裹前，使用新邮政应用程序扫描邮筒上的二维码，随后扫描包裹上的寄件条形码。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：新加坡邮政、SingPost、邮筒、posting box
-
-
----
-### 本地胃癌治疗新方案 免疫疗法结合化疗提高存活率
-
-*2026-12-14 13:44｜曾琬瑜*
-
-摘要：本地符合条件的胃癌患者有了新的治疗选择。在手术前后结合免疫疗法和化疗，可将患者的三年存活率从62%提高到69%。国立健保集团癌症中心至今已有不到十名患者接受治疗。
-
-一名51岁第三期胃癌患者接受联合治疗后，肿瘤明显缩小，无须接受更复杂的手术，并通过机器人辅助微创手术切除整个胃部。
-
-新疗法的药物治疗历时约14个月，但并不适合所有患者。相关免疫治疗药物目前不获政府药物津贴，也不能通过终身健保索偿。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-本地符合条件的胃癌患者有了新的治疗选择。在手术前后结合免疫疗法和化疗，有助于缩小肿瘤、降低复发风险。国际临床试验显示，同单用化疗相比，新疗法能将患者的三年存活率从62%提高到69%。 卫生科学局今年4月批准相关免疫治疗药物的新用途。国立健保集团癌症中心是本地首批采用新疗法的公共医疗机构之一，至今已有不到十名患者接受治疗。 免疫疗法过去主要用于治疗癌细胞已扩散到其他器官的晚期胃癌患者。新疗法则让仍有机会通过手术治愈的患者也能受惠。 免疫治疗药物Durvalumab通过静脉点滴给药，帮助人体免疫系统更有效地识别和攻击癌细胞。
-
-51岁的资讯科技顾问许伟勤今年3月因贫血引发头晕和呼吸急促而求医，确诊第三期胃癌，肿瘤从胃部上端延伸到食道。 医疗团队建议他在手术前后结合化疗和免疫治疗，以提高存活率，改善治疗成效。 经过约两个月的联合治疗，他的肿瘤明显缩小。 国立健保集团癌症中心外科高级顾问医生杨学伟说，医疗团队原本需要在患者的腹腔和胸腔内进行手术。肿瘤缩小后，医生无须进入胸腔，而是通过机器人辅助微创手术切除整个胃部，并接合食道和小肠。 许伟勤术后第六天恢复进食，第十天出院。他目前已完成化疗，并继续接受免疫治疗。上个月5日的扫描结果未发现活跃癌症的迹象。 他表示，接受化疗后的两三天会感到疲累、恶心和身体疼痛，但目前单独接受免疫治疗，没有感受到明显副作用。
-
-国立健保集团癌症中心肿瘤内科顾问医生袁洁怡指出，一些微小的癌细胞可能隐藏在身体其他部位，无法通过扫描检测出来，并在多年后引发癌症复发。 结合化疗和免疫疗法有助于消灭这些癌细胞，降低复发和扩散风险。不过，即使患者对新疗法反应良好，仍须接受手术和后续治疗。 患者在术前一般接受四次化疗和两次免疫治疗，为期约两个月。术后再接受约两个月的联合治疗，之后单独接受十次免疫治疗，为期约十个月。
-
-新疗法主要适用于肿瘤较大或癌细胞已扩散到附近淋巴结，但尚未扩散到远处器官的患者。 化疗可能导致免疫力减弱，增加感染风险，也可能引发恶心、呕吐、腹泻和贫血等副作用。 患有某些自身免疫性疾病的患者，例如系统性红斑狼疮或重症肌无力患者，也可能因免疫治疗导致原有病情加重，而不适合接受新疗法。 医疗团队会根据患者的年龄、健康状况和原有疾病，制定合适的治疗方案。 此外，用于这项新疗法的免疫治疗药物目前不获政府药物津贴，也不能通过终身健保索偿。
-
-標籤：胃癌、Gastric Cancer、immunotherapy、chemotherapy、免疫疗程、化疗
 
 
 ---
@@ -750,6 +970,18 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 环境与自然资源部表示，将继续与科研机构、海龟专家、相关政府机构和地方政府部门合作，展开全面的科学调查，并确定适当的应对措施。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：海龟、死亡、菲律宾、sea turtle
 
 
@@ -777,6 +1009,18 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 在谈到昌明政府秉持的公正原则时，安华强调，执法行动不分种族、官职或社会地位，并驳斥这类执法行动专门针对由马来人领导机构的指控。
 
 他也指出，必须维护司法独立，避免行政机关干预，让法官能够根据事实和法律作出裁决。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：安华、马来西亚、廉洁、贪污
 
@@ -814,6 +1058,18 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 海事局也须持续汇报事故调查、码头维修及伤者援助工作的进展，以保障水上交通安全，维持公众对水上交通的信心，并维护泰国的国家形象。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：泰国、渡轮、Thailand、ferry、ICONSIAM、码头
 
 
@@ -846,6 +1102,18 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 他说，这只是受人瞩目的三大案件，还有成百上千的小型贪腐案正在发生。年轻人必须明白这无关政治，这是关于救国理念的政治选择。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：安华、一马公司、1MDB、债务
 
 
@@ -869,6 +1137,18 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 泰国表示，从去年到今年以来，在同柬埔寨接壤的边境地区发现并清除822枚PMN-2型杀伤人员地雷。（图：民族报）
 
 泰国表示，从去年到今年以来，在同柬埔寨接壤的边境地区发现并清除822枚PMN-2型杀伤人员地雷。有15名泰国士兵被地雷炸伤，导致永久性伤残。 《民族报》报道，泰国皇家武装部队总部属下的国防学院顾问万差那中将指出，其中13人是被PMN-2型地雷炸伤，另外两人则被其他类型的地雷炸伤。 他也指责柬埔寨多次阻挠泰方人员展开人道主义扫雷行动，并在两国边境埋设更多杀伤人员地雷。 泰国外交部坚称，泰国并没有这种型号的杀伤人员地雷。泰国也已请求联合国秘书长协助成立独立调查团，对地雷事件展开调查及核实。 根据万差那，泰国和柬埔寨此前已确定13个地区，作为双方开展联合人道主义扫雷行动的地点。 不过，柬埔寨至今未回应泰国提出的扫雷行动建议，因此泰国当局自行在边境泰国一侧的五个地区展开扫雷工作，整体扫雷进度已超过95%。 万差那声称，以柬埔寨需要清理的地区面积来看，柬方扫雷工作的进展相对缓慢。他呼吁柬埔寨当局以实际行动，展现对人道主义扫雷的承诺。 柬埔寨此前已否认泰国有关埋设新杀伤人员地雷，以及阻挠人道主义扫雷行动的指控。 柬埔寨也呼吁双方展开透明的联合调查，以取得能够核实的证据，厘清存在争议的地雷事件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：泰国、柬埔寨、Thailand、Cambodia、泰柬边境、地雷、mines
 
@@ -901,6 +1181,26 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 他说，他每月的薪酬，扣除税务后约有3万令吉（约9000新元），因此这次相当于提前捐出三个月的薪酬。
 
 陆兆福也强调，这次前往移交捐款，与政治合作问题无关。
+
+近一个月辞职风波落幕 陆兆福恢复交通部长职务
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_13.png%3Fitok%3DTbUxuncu&q=75" alt="近一个月辞职风波落幕 陆兆福恢复交通部长职务"></div>
+
+马国民行党中委会议决 陆兆福复任交通部长
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F24%2F366945752_843410623816519_3669991399789015739_n.jpg%3Fitok%3D5WR9ybJf&q=75" alt="马国民行党中委会议决 陆兆福复任交通部长"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：马来西亚交通部长陆兆福、拉曼理工大学、个人存款、捐款
 
@@ -948,6 +1248,18 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 陈旭年文化街委员会节目策划主任林添喜则表示，文化街每逢星期六都会举办活动，并设有手作及美食摊位，相信接驳巴士服务能吸引更多民众和游客到访。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：新山、jb johor bahru、接驳巴士、免费、反应
 
 
@@ -981,6 +1293,18 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 孙文忠说，他和妻子都没有任何禁忌，只希望能为儿子积阴德，让他以另一种方式延续生命。
 
 报道说，经过检验和评估后，孙国峻适合捐献的器官包括肝脏、两颗肾脏、心脏瓣膜及皮肤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：马来西亚槟城、咖啡师、致命车祸、重伤不治、捐献器官、遗爱人间
 
@@ -1064,6 +1388,18 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 “经营两年下来，我们积累了一些经验，如果有合适的地点，我们会考虑在胡志明或其他城市开设更多分店，把潮州卤味带给更多食客。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：老字号、馨香园、老滷馆、越南、胡志明市、滨城市场、Ben Thanh Market、潮州卤味、传统文化
 
 
@@ -1142,6 +1478,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 东铁预计将吸引投资者到沿线地区设厂，同时方便游客往返东海岸各城镇，带动当地经济发展。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：马来西亚、East Coast Railway Link、东铁、体验、网络覆盖率
 
 
@@ -1166,6 +1514,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 泰国首都曼谷发生渡轮撞码头事故，造成24人受伤，包括五名新加坡人。泰国媒体警方的话说，事故发生在昨天（13日）。涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。初步调查显示，渡轮的变速系统突然发生故障，导致船只失控，在早上11点35分左右，撞上四号码头。伤者包括五名新加坡人、五名日本人、五名泰国人、四名韩国人、两名马来西亚人，以及法国、缅甸和中国公民各一人。警方已向伤者和其他涉事人员问话，并查看闭路电视画面，以查明事发原因和厘清责任。警方说，渡轮所属的苏帕特拉船运公司（Supatra Boat Co）已承诺赔偿受伤乘客的损失。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：泰国、渡轮、Thailand、ferry、ICONSIAM、码头
 
 
@@ -1189,6 +1549,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。这些赌场被指涉及网络诈骗活动。（图：柬华日报）
 
 截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。执法检查发现，涉事赌场涉及网络诈骗活动，且未在规定期限内完成整改。《柬华日报》报道，柬埔寨商业博彩管理委员会（CGMC）根据《商业博彩管理法》及相关法律法规展开整治行动。执法检查发现，涉事赌场严重违反牌照管理规定，除了涉及参与网络诈骗活动，也在规定期限内未按要求落实整改。委员会表示，此次行动体现柬埔寨政府加强商业博彩业监管、预防和打击相关犯罪的决心，以维护国家安全、社会秩序及国家声誉。委员会提醒商业博彩场所业者，必须严格遵守当地法律法规及牌照运营条件。当局重申，严禁在场所内从事或涉及网络诈骗、非法拘禁、人口贩运、非法持有及使用武器，以及毒品相关犯罪等违法活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：赌场、吊销执照、网络诈骗、柬埔寨
 
@@ -1223,6 +1595,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 随着《减税法案》获得通过，零售商预计将加快调整收银系统等准备工作。
 
 有意见质疑减税能否有效降低物价。对此，日本政府将密切关注价格走势，并为可能面临收入减少的中小型农户，以及客流量可能下滑的餐饮业者提供支援。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：日本、消费税
 
@@ -1261,6 +1645,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 厄尔尼诺是一种导致热带太平洋海水温度上升的气候现象，可造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。
 
 联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代观测记录以来最强的一次。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：厄瓜多尔、厄尔尼诺、Ecuador、El Niño
 
@@ -1314,6 +1710,24 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 吴继明在文末再次写下“我们都是梁杰财“（We Are Jacky），并表示自己会更加坚强，大家也会更加坚强。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/d9ea9d95-a8bc-4d73-8f89-16fa1f1b8f15.png?w=1200&ssl=1&quality=75" alt="纽约华裔厨师遇袭身亡 市长称暂无证据显示涉仇恨犯罪"></div><p align="center"><em>纽约华裔厨师遇袭身亡 市长称暂无证据显示涉仇恨犯罪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797161147-image.jpg%3Fitok%3D9oFJ9M5N&q=75" alt="全美多地悼念遇袭身亡华裔厨师 民众要求加强公共安全"></div><p align="center"><em>全美多地悼念遇袭身亡华裔厨师 民众要求加强公共安全</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DdeidMdPS&q=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：华裔厨师遇袭、纽约、Jacky Liang Jie Cai、梁杰财、儿子、表弟
 
 
@@ -1348,6 +1762,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 路透社暂时无法独立核实这些消息。俄罗斯和乌克兰都否认蓄意以平民为攻击目标。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：俄罗斯、黑海
 
 
@@ -1371,6 +1797,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 一对中国籍母子涉嫌在韩国济州国际机场非法拍摄约100张飞机照片，包括韩国空军军机，遭警方逮捕。警方目前正调查案件是否涉及间谍活动。韩国《中央日报》报道，济州特别自治道警察厅星期天（13日）透露，警方于11月6日逮捕这对母子。这对母子于11月5日以免签游客身份入境济州岛，有目击者发现他们疑似在济州国际机场偷拍飞机，随后通过韩国警方紧急报案热线举报他们，警方随即采取行动。警方调查发现，涉案妇女与其儿子拍摄了约100张飞机照片，当中包括韩国空军军机及民用飞机。据报道，这对母子否认有关指控。一名警官说，当局目前正在分析起获的相机及手机等物品，同时已禁止两人离境，并调查案件是否涉及间谍活动。
 
 据报道，济州国际机场除了供民航飞机使用，也供韩国空军使用，因此被列为国家重要设施及最高级别的国家保安设施。根据韩国《军事基地及设施保护法》，未经授权的拍摄、描绘、记录及测量军事基地或设施均被禁止。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：济州岛、偷拍、军机、被逮捕、济州国际机场
 
@@ -1404,6 +1842,30 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 现年52岁的韩俊镐上任后，将负责监督支援外籍居民的相关政策，以及一个新成立、负责调查贪污和金融犯罪等严重罪案的机构。
 
+曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F0912koreahan.jpg%3Fitok%3DarGOFIth&q=75" alt="曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴"></div>
+
+韩部长提名人就贬低新加坡人言论致函道歉 我国大使接受
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fpyh2026120705180001300_p4.jpg%3Fitok%3DRVitHsZZ&q=75" alt="韩部长提名人就贬低新加坡人言论致函道歉 我国大使接受"></div>
+
+韩部长提名人公开为贬低新加坡人道歉 承诺听证会回应争议
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_152633.png%3Fitok%3DU697spY7&q=75" alt="韩部长提名人公开为贬低新加坡人道歉 承诺听证会回应争议"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：South korea、李在明、任命、部长、韩俊镐
 
 
@@ -1436,6 +1898,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 特朗普上个月访华之前曾多次向金正恩发出橄榄枝，但都没有得到回应。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：李在明、朝鲜、美国、韩国
 
 
@@ -1467,6 +1941,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 法院审理后认为，毛某中风瘫痪，无法自理，并获评肢体二级残疾，属于缺乏劳动能力、生活困难的情况，有权依法要求成年子女赡养。
 
 法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：中国男子、入狱、离婚、中风瘫痪、赡养费、起诉、抗辩
 
@@ -1512,6 +1998,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 报道指出，中国奢侈品市场第三季整体销售额估计下跌约一成。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：欧洲奢侈品牌、Gucci、路易威登、迪奥、财富管理、销售下跌
 
 
@@ -1543,6 +2041,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 《日本放送协会NHK》报道，日本驻华大使金杉宪治（Kenji Kanasugi）对这名日本公民被长期置于“严酷的环境”中表示遗憾。
 
 《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：中国、日本、spy 间谍、中日关系
 
@@ -1592,6 +2102,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 张女士则称，由于无力支付剩余住院费用，截至今天（14日）仍未出院。她希望店家结清医疗费，并赔偿误工费，但双方尚未达成共识。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：中国、Guangdong、女子、野菌菇、幻觉
 
 
@@ -1610,11 +2132,19 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F936173074_3502660273240081_1973695950093093616_n.jpeg%3Fitok%3Dm-wIlLuT&q=75" alt="中国甘肃省发生5.8级地震。（图：新华社）"></div>
-
-中国甘肃省发生5.8级地震。（图：新华社）
-
 中国甘肃省发生5.8级地震，死亡人数增加到61人。其中59人来自甘肃；两人来自宁夏。此外，甘肃有116人在地震中受伤。搜救工作仍在持续。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为10公里，属于浅层地震。正在美国出席二十集团领导人峰会的国家主席习近平在地震发生后立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：中国、甘肃、China、earthquake、地震
 
@@ -1640,6 +2170,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 中国甘肃发生5.8级地震、造成死伤，正在美国出席二十集团领导人峰会的国家主席习近平立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。《新华社》报道，习近平也要求各方密切检测震情和天气变化，防范发生次生灾害，同时尽快调拨救灾物资，安置灾民，确保群众温暖过冬。与此同时，国务院总理李强也作出类似批示。报道说，国务院副总理刘国中已率领有关部门负责人赶赴地震灾区，指导救援工作。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：中国、甘肃、地震、习近平、China、earthquake、Xi Jinping
 
 
@@ -1659,6 +2201,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 ---
 
 中国甘肃省发生5.8级地震，造成37人死亡，88人受伤，41人被困。搜救工作正在持续展开。地震也导致宁夏两人遇难。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为十公里，属于浅层地震。报道说，地震导致几所房屋倒塌，有人受困瓦砾下。地震也引发土崩，导致一些通往乡镇的道路受阻。甘肃省抗震救灾指挥部立即启动三级应急响应。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：中国、China、甘肃、地震、earthquake
 
@@ -1684,6 +2238,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 中国国家主席习近平表示，中国不是欧洲所面临问题的制造者，而是协助欧洲解决问题、应对挑战的伙伴。 习近平在美国迈阿密出席二十国集团峰会期间，分别同欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩，以及德国总理默茨会晤。 习近平同科斯塔和冯德莱恩会晤时强调，欧洲联盟不应以降低风险为由减少同中国的合作，推动多元化也不应意味着“去中国化”。 目前，欧盟对中国的贸易逆差平均每天约达10亿欧元。习近平认为，中欧经贸关系的本质是优势互补、互利共赢，贸易失衡是发展过程中出现的问题，双方应通过对话和协商，在更高水平上实现贸易平衡。 习近平在同默茨会晤时也指出，中国和德国都是制造业大国，合作潜力巨大，双方应加强互利合作，取得更多实际成果。 他也希望德国推动欧盟同中国解决经贸分歧，深化中欧战略伙伴关系。 默茨则表示，当前世界冲突频发，德国及欧盟都应该加强同中国的合作，维护多边主义和自由贸易，共同应对全球性挑战。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：中国、习近平、Xi Jinping、China、二十国集团峰会、欧洲
 
 
@@ -1708,6 +2274,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 中国甘肃省发生5.8级地震，造成10多人死亡。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为十公里，属于浅层地震。根据县政府，截至早上8点半，已有14人遇难。地震发生后，甘肃省抗震救灾指挥部立即启动三级应急响应。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：中国、甘肃、地震、China、earthquake
 
 
@@ -1731,6 +2309,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 中国国家主席习近平抵达美国迈阿密，准备出席二十国集团峰会。（图：新华社）
 
 中国国家主席习近平抵达美国迈阿密，准备出席二十国集团峰会。中国官方媒体《新华社》报道，习近平搭乘的专机在当地时间昨天（13日）早上抵达迈阿密时，礼兵分列红毯两侧，美国政府高级官员热情欢迎。中国驻美国大使谢锋也到场迎接。和习近平同机抵达的包括：中共政治局常委、中央书记处书记蔡奇；中国外交部长王毅和国务院副总理何立峰。预料，习近平将在场边，同美国总统特朗普举行双边会谈。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：中国、习近平、美国、二十国集团峰会、China、Xi Jinping
 
@@ -1758,6 +2348,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 检方调查时，女宫主否认诈骗指控，辩称自己负责联系无形世界及冤亲债主，收取的款项是用于宗教仪式，包括制作旗帜、准备供品及酥油灯等。 她声称，单是制作旗帜就需要耗资100万新台币（约3万8960新元），并向检方提供一些法会照片。 不过，检方指出，女宫主向事主母女索取的款项总额高达543万人民币，直到案件侦查结束，她仍无法提供任何消费单据，也无法交代相关商品卖家的资料。 检方认为，女宫主的说法不合逻辑，侦查结束后依诈骗取财等罪嫌提控她。 检方也指出，女宫主涉嫌犯案后始终否认指控，且据信利用宗教信仰作为诈骗手段，不仅破坏宗教的神圣性，也严重损害信众之间的信任关系，危害社会善良风俗及宗教秩序，建议法院判处女宫主有期徒刑六年。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
+
 標籤：诈骗、神佛、保平安、台湾桃园市、提控
 
 
@@ -1781,6 +2383,18 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 中共中央政治局委员，国务院副总理刘国中在南京大屠杀89周年的公祭仪式上，直指日本军国主义余毒未清，提出要坚决防止和遏制新型军国主义。
 
 近8000人出席了这场公祭仪式。北京、上海等多个城市也举行悼念活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：中国南京市、防空警报、南京大屠杀、国家公祭仪式
 
@@ -1829,5 +2443,17 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 经济研究机构凯投宏观（Capital Economics）亚太区高级经济师苏里亚（Abhijit Surya）认为，随着澳洲经济增长放缓及劳动力市场明显转弱，澳洲央行的加息周期可能已经结束。
 
 他预计，澳洲央行将在较长一段时间内维持利率不变，直到明年第四季才会启动降息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1017_-_jacky_liang_family_came_new_york_subway_stationto_hold_memorial_rites_141226_ver_1.1.00_00_02_19.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 New york"></div><p align="center"><em>20261214 New york</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_1_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01"></div><p align="center"><em>20261214_news_看见主播_86岁作家罗伊菲从《他乡女子》到《心之安放》vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t180721.810.jpg?w=1200&ssl=1&quality=75" alt="涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕"></div><p align="center"><em>涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕</em></p>
 
 標籤：新元、澳元、澳大利亚、SGD、AUD、Australia

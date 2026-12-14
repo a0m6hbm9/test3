@@ -1726,7 +1726,7 @@ View this post on Instagram
 
 安东内利在视频中说：“向在马克西穆斯竞技场的所有年轻人问好，也向梅洛尼总理问好。我目前身在上海出席颁奖礼，即使只是通过视频，我也很高兴能够参与其中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfe21312e3e175741772eae09a16998b180b3f7a1e435104129255c1051e1e39&q=75" alt="国际汽联推统一规格 卡丁车价格减逾半 参赛门槛降低"></div><p align="center"><em>国际汽联推统一规格 卡丁车价格减逾半 参赛门槛降低</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfe21312e3e175741772eae09a16998b180b3f7a1e435104129255c1051e1e39?w=800&ssl=1&quality=75" alt="国际汽联推统一规格 卡丁车价格减逾半 参赛门槛降低"></div><p align="center"><em>国际汽联推统一规格 卡丁车价格减逾半 参赛门槛降低</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F693abf2c4e3c7eac17d56e316f848acc9ca3012af70b99778ea31232cc2072b9&q=75" alt="欢迎安东内利加入纽博格林24小时耐力赛 维斯塔潘：须先考参赛执照"></div><p align="center"><em>欢迎安东内利加入纽博格林24小时耐力赛 维斯塔潘：须先考参赛执照</em></p>
 

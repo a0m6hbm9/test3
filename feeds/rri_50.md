@@ -4,6 +4,8 @@
 
 据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/eveniment-promovare-ciie-iuliu-stocklosa.jpg" alt="罗首都工商会推介中国提供的商机"></div><p align="center"><em>罗首都工商会推介中国提供的商机</em></p>
+
 Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆、上海的国家会展中心、罗马尼亚出口理事会、中国-罗马尼亚国际贸易经济促进会（AFPICE）以及布加勒斯特工商会联合举办的，并且获得了中国银行（布加勒斯特 – 中东欧分行）的支持。
@@ -27,6 +29,8 @@ Serban Toader (谢芦宾) , 30.05.2023, 17:29
 *2021-02-11 13:01｜România Internațional*
 
 春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
+
+România Internațional
 
 
 ---
@@ -121,6 +125,8 @@ Su Yan (苏燕) , 28.11.2019, 10:59
 *2019-11-14 10:42｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg" alt="2019年11月14日：罗中关系，历史一瞥（第十部）"></div><p align="center"><em>2019年11月14日：罗中关系，历史一瞥（第十部）</em></p>
 
 Serban Toader (谢芦宾) , 14.11.2019, 12:42
 
@@ -234,6 +240,8 @@ ASTRA电影节是1993年成立的，以民族学纪录片为主题。目前为�
 
 很高兴有机会于10月9日在罗马尼亚中部的布拉索夫市《特兰西瓦尼亚》大学聆听中东欧研究中心主任丁超教授的讲演。感谢丁超老师为促进罗马尼亚和中国两国人民的友谊作出的贡献！
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ding-chao.jpg" alt="丁超教授在《特兰西瓦尼亚》大学礼堂发表了演讲"></div>
+
 
 ---
 ### 中国艺术家参加《艺术漫游》 - 罗马尼亚国际广播电台
@@ -282,6 +290,8 @@ Su Yan (苏燕) , 21.09.2019, 11:00
 
 今年 10月份罗马尼亚与中国庆祝建交 70周年。罗马尼亚国际广播电台的汉语编辑部也庆贺成立 20周年，我们是 1999年10月1日成立的。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg" alt="罗中关系"></div><p align="center"><em>罗中关系</em></p>
+
 Serban Toader (谢芦宾) , 19.09.2019, 13:19
 
 罗马尼亚华侨华人社团为庆祝新中国成立及中-罗建交70周年发表了以罗马尼亚古老建筑跟风光为主题的一套明信片，共包括10张。
@@ -297,6 +307,8 @@ Serban Toader (谢芦宾) , 19.09.2019, 13:19
 *2019-09-16 08:40｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg" alt="罗中关系，历史一瞥（第二部)"></div><p align="center"><em>罗中关系，历史一瞥（第二部)</em></p>
 
 Serban Toader (谢芦宾) , 16.09.2019, 11:40
 

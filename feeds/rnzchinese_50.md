@@ -46,6 +46,8 @@ Wright说："这些珍贵的物品并不是我们与华人社区联系所留下�
 
 由于位于Rolleston Avenue的坎特伯雷博物馆主楼正在重建，博物馆在Gloucester Street设立了临时展馆。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3211893
@@ -156,6 +158,10 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 "这些优势既不是排他的，也不是一成不变的，"她说。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3207427
@@ -212,6 +218,10 @@ Etū工会总监Amy Hansen呼吁下届政府妥善处理RNZ的预算问题。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3210301%2Frnz
@@ -253,6 +263,8 @@ Supplied / Police
 警方呼吁任何知情人士拨打105报警电话，向警方提供包括监控录像或车辆目击信息在内的各类线索。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
@@ -406,6 +418,8 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114284%2Fellerslie-26
@@ -449,6 +463,8 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 不过正如此前新西兰情报部门NZSIS发布的年度国家安全报告中所强调的一样，发言人再次提醒，新西兰人有可能成为外国干预行动的目标，并且"如果不加以防范，可能会瓦解我们的民主制度"。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
 
@@ -511,6 +527,8 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 "所谓'一周'指的是你正常工作的一周。比如你每周工作3天，那么4周年假就相当于12个工作日。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
@@ -604,6 +622,10 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=800&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
 
@@ -649,6 +671,10 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 2018年，亚裔占新西兰总人口的15%。其中最大两个族裔群体为新西兰华人社区和印度社区，分别拥有约 25 万人口。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
 
@@ -702,6 +728,10 @@ Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
 
 
@@ -729,6 +759,10 @@ Caption: 本周四，消防员在南岛Swannanoa进行灭火作业，86户居民
 RNZ是新西兰法定的民防应急广播电台，当紧急情况发生时，RNZ会提供重要信息和最新动态。
 
 国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3160651
 
@@ -916,6 +950,8 @@ For online shopping fraud, a hacker might have accessed a retailer's online cust
 
 Consumers were encouraged to check the association's website for more tips on banking safety, Beaumont said.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
@@ -961,6 +997,10 @@ Luxon和资深议员Simeon Brown昨天（周三）上午抵达惠灵顿进行会
 Seymour昨天（周三）证实，自谈判开始以来，他只与国家党和新西兰优先党进行过交谈。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
 
@@ -1039,6 +1079,10 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 代表联邦政府出庭的检察官玛拉·多兹森（Mara Dodson）表示，澳大利亚联邦警察局长和外交贸易部将申请对案件部分信息发布保密令（suppression orders），限制相关信息公开。
 
 案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
 
@@ -1120,6 +1164,8 @@ Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than o
 
 * This article first appeared in the ABC .
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=800&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
@@ -1169,6 +1215,10 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 "我们以前经历过这种情况。"理事会主席Sandra Grey说，"央行在2023年和2024年时把OCR维持在过高的水平，付出代价的是那些失业的工薪阶层。今天再次加息还会产生同样的后果。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=800&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
 
@@ -1384,6 +1434,8 @@ Lim is a former member of Auckland’s Ōtara-Papatoetoe Local Board, serving fr
 
 He unsuccessfully contested the Papatoetoe subdivision election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket in April.
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=800&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
@@ -1578,6 +1630,10 @@ Caption: 行动党党魁David Seymour与国家党党魁Christopher Luxon进行�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=800&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
 
 
@@ -1607,6 +1663,10 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 内阁在12月7日没有会议，而行动党和国家党在本周也都没有线下党团会议安排。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=800&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
@@ -1669,6 +1729,10 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 这种对未来的不确定性可能会持续到下一年。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=800&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
@@ -1739,6 +1803,10 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 招聘公司Kerridge & Partners负责此次招聘，申请截止日期为 12 月 23 日下午 5 点。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=800&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 

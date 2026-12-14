@@ -1,148 +1,8 @@
-### 以色列内阁通过成立调查委员会 追查哈玛斯恐攻维安疏失
-
-*2026-12-14 10:20｜更新：2026-12-14 10:36｜SWI swissinfo.ch*
-
-以色列内阁通过成立调查委员会 追查哈玛斯恐攻维安疏失
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92537729.jpg%3Fver%3Dfd578a53&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷14日电） 以色列新政府今天一致通过成立国家调查委员会，调查2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）对以色列发动攻击事件背后的维安疏失。
-
-法新社报导，以色列总理艾森科特（Gadi Eisenkot）表示：「依法成立独立且专业的国家调查委员会，是开始提供解答的最佳方式。」
-
-他的前任尼坦雅胡（Benjamin Netanyahu）先前曾拒绝进行相关调查。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 瑞士年轻人度假更青睐熟悉的目的地
-
-*2026-12-14 09:44｜SWI swissinfo.ch*
-
-是追逐热门景点，留下“人生照片”，还是换个城市逛老街小巷、体验当地人的日常？瑞士 年轻人眼中的假期究竟是什么样？旅游运营商Dertour Suisse近日的一项调查显示，他们更愿意故地重游。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fa6bf1906a63be218b3e1965a93bb63f96d05904f-92517531.jpg%3Fver%3D8fe446ba&q=75" alt="调查：瑞士年轻人更倾向于选择熟悉的度假目的地"></div><p align="center"><em>调查：瑞士年轻人更倾向于选择熟悉的度假目的地</em></p>
-
-调查表明，瑞士年轻人更愿意在熟悉的旅游地度过假期。 Keystone-SDA
-
-相比之下，这种现象在年长群体中并不常见。
-
-旅游运营商Dertour Suisse于12月10日发布的相关调查显示，20-29岁受访群体中，经常重返熟悉的旅行目的地度假的人群占比为48%；30-39岁人群中，该比例为45%；而60-69岁群体中，这一比例仅为27%。
-
-整体来看，39%的瑞士人经常重返到访过的旅游目的地，另有46%偶尔会故地重游。只有4%的人表示，通常不会选择去过的地方度假。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F09%2F60d13156b197d8e3c3221523f3bdfc7fc0e208e0-92134959.jpg%3Fver%3De39bee12&q=75" alt="假期预算往往会被超支。"></div><p align="center"><em>假期预算往往会被超支。</em></p>
-
-此内容发布于 2026年10月06日 很多人度假时的花费都会超出原先计划。根据瑞士Cler银行的一项调查，接近一半的受访者在假期中的实际开销超过了自己事先设定的预算。
-
-良好的旅行体验是人们选择故地重游的主要原因。超过半数的受访者表示，曾经留下的美好回忆或旅途中获得的愉悦感受是促使他们再次前往的重要因素。略低于三分之一的受访者则提到，在熟悉的地方度假，行程规划也会更加轻松。
-
-不过，人们对新鲜体验的追求依然存在。约三分之一的故地重游者虽然会再次前往同一个国家，但会选择探索不同的地区或景点。
-
-此次调研由市场调研机构Marketagent受Dertour Suisse委托开展，于10月底-11月初以线上问卷的形式进行，共计1000名年龄在14-75岁之间的瑞士居民参与。该调查具有代表性。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-
----
-### 以色列新总理重申竞选承诺　一年半内消灭哈玛斯
-
-*2026-12-14 08:50｜更新：2026-12-14 09:05｜SWI swissinfo.ch*
-
-以色列新总理重申竞选承诺 一年半内消灭哈玛斯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92537035.jpg%3Fver%3Dd28b32f3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷14日电） 以色列新总理艾森科特今天重申竞选承诺，誓言将在一年半内消灭巴勒斯坦武装组织哈玛斯（Hamas）或使其解除武装。
-
-法新社报导，艾森科特（Gadi Eisenkot）于10日晚间就任以色列总理，取代前总理尼坦雅胡（Benjamin Netanyahu）。
-
-艾森科特在内阁会议上表示：「我们曾承诺在一年半内消灭哈玛斯或使其解除武装，现在我们有责任履行这项承诺。」
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 楚格州不打算设立弃婴窗
-
-*2026-12-14 08:30｜SWI swissinfo.ch*
-
-瑞士 楚格州 政府认为不必设立 弃婴窗 ，因陷入困境的母亲已有其他选择。目前瑞士共有八个弃婴窗，自2001年首个启用以来已接收逾30名 新生儿 。弃婴窗的法律地位及设立成本也是当地政府考虑的因素。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fc9eaae52a5ddd167bb2ea1f1acfa4648fe39a63a-92498304.jpg%3Fver%3D23b5858a&q=75" alt="楚格州政府认为没有必要在该州设立弃婴窗。"></div><p align="center"><em>楚格州政府认为没有必要在该州设立弃婴窗。</em></p>
-
-楚格州政府认为没有必要在该州设立弃婴窗。 Keystone-SDA
-
-12月7日，楚格州政府在回应州议会瑞士人民党(SVP/UDC)议员提出的一项动议时阐明了这一立场。州政府表示，迄今为止，“无论是州卫生部门还是楚格州立医院”，都未就设立弃婴窗开展过任何调查研究。
-
-州政府在回复中特别强调了“保密分娩”这一选择。弃婴窗处于法律灰色地带，婴儿被放入时没有医护人员在场，而保密分娩则允许女性使用化名，在医疗人员的照护下分娩。楚格州立医院和卢塞恩州立医院均提供这项服务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F05%2F6539fa686fae05c3042d92ee4bb6891d7a021dcc-91391285.jpg%3Fver%3D825f7233&q=75" alt="瑞士首个弃婴窗口于2001年5月9日，在艾因西德伦(Einsiedeln)地区医院启用。"></div><p align="center"><em>瑞士首个弃婴窗口于2001年5月9日，在艾因西德伦(Einsiedeln)地区医院启用。</em></p>
-
-此内容发布于 2026年05月11日 正是在25年前的一个周六，瑞士的首个弃婴窗口在施维茨州(Schwyz)的艾因西德伦(Einsiedeln)地区医院启用。瑞士母婴组织(Swiss Organisation for Mother and Child)表示，开设至今，瑞士境内的八个弃婴窗内共接收31名被匿名遗弃的新生儿。
-
-据报道，自2001年瑞士首个弃婴窗投入使用以来，全国共有32名新生儿被放入此类设施。在瑞士中部地区，最近一次弃婴事件发生在艾因西德伦医院的弃婴窗，该设施已于2024年夏季关闭。自去年年底这项服务转移至施维茨医院后，至今尚未有婴儿被放入该院的弃婴窗。
-
-安装一个弃婴窗的费用预计超过10万瑞郎(约合78.27万元人民币)。
-
-目前，瑞士各地医院共设有八个弃婴窗，分别位于巴塞尔、贝林佐纳、伯尔尼、达沃斯、奥尔滕、施维茨、锡永和措利克伯格。
-
-自2011年起，中国多地陆续设立“婴儿安全岛”。截至2014年6月，全国已设立32个，累计接收约1400名弃婴。然而，这一措施也引发争议。2014年，广州的“婴儿安全岛”开放不到两个月便接收了262名弃婴，远超当地儿童福利机构的接收能力，不得不暂停试点。此后，多地的“婴儿安全岛”也因接收能力不足等问题关闭或暂停运行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-
----
-### 韩俊镐获总统任命为内政部长　韩国54%民众认为不适任
-
-*2026-12-14 08:05｜更新：2026-12-14 08:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536816.jpg%3Fver%3D78014415&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社首尔14日电） 南韩总统李在明（Lee Jae Myung）今天任命新任内政部长韩俊镐（Han Jun-ho），尽管他过去曾称新加坡是全球「最肮脏种族居住地」，且他的个人履历也被质疑有不实之处。
-
-法新社报导，曾任电视新闻主播的韩俊镐，因2011年发表涉及新加坡的争议言论，获提名后面临舆论反弹，并为此公开道歉。
-
-韩俊镐2011年接受韩国文化广播公司（MBC）旗下部落格访问时表示，「新加坡住着华裔、马来裔和印度裔人士，是世界上最肮脏种族共同生活的国家，但那里却很干净，不是吗？」
-
-此外，他也被指控捏造或夸大学经历及个人成就，并在国会人事任命听证会上承认部分指控属实。举例来说，他过去曾宣称自己捐过骨髓，实际上只是捐血。
-
-尽管争议未歇，总统办公室今天仍发布声明表示，李在明已正式「批准任命韩俊镐」。
-
-韩俊镐上周出席国会人事听证会时，为过去涉及新加坡的言论道歉。他表示，「我要向马来裔、印度裔及华裔人士致上诚挚歉意。」
-
-然而，外界仍强烈反对他出任内政部长。根据韩国盖洛普（Gallup Korea）上周公布的调查，54%受访者认为韩俊镐不适任。
-
-现年52岁的韩俊镐出任内政部长后，将负责外籍居民支持政策，并监督新成立的犯罪调查机构，该机构负责调查贪腐、金融犯罪等重大犯罪案件。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### G20峰会登场 川普将在佛州自家俱乐部迎各国领袖
 
 *2026-12-14 07:20｜更新：2026-12-14 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536431.jpg%3Fver%3D334f222e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536431.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州多罗14日电） 美国总统川普今天将在迈阿密自家高尔夫俱乐部接待20国集团（G20）领袖，中国国家主席习近平将出席，俄罗斯总统普丁则预计透过视讯连线与会，引发部份欧洲国家不安。
 
@@ -192,7 +52,7 @@
 
 *2026-12-14 07:20｜更新：2026-12-14 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536459.jpg%3Fver%3D3efc9cab&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536459.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基多14日电） 厄瓜多政府今天宣布进入为期90天的全国紧急状态，让总统诺波亚（Daniel Noboa）可调度约9亿8000万美元资金，因应圣婴现象引发的豪雨及洪灾。
 
@@ -220,7 +80,7 @@
 
 *2026-12-14 07:20｜更新：2026-12-14 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536445.jpg%3Fver%3De191da3e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536445.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密13日电） 英国首相柏南今天表示，不会对串流影音服务用户课徵所谓的「Netflix税」来资助英国广播公司（BBC）；英国政府正面临严峻成本压力，必须为BBC决定未来的财源模式。
 
@@ -252,7 +112,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 日药厂员工在中国涉间谍案服刑 刑满获释返日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536473.jpg%3Fver%3Dc45734cb&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536473.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京14日电） 日本外务省今天表示，一名自2023年遭中国拘押的日本公民已获释。媒体报导指出，这名男子是一家制药公司的员工，因间谍罪名入狱。
 
@@ -276,7 +136,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 06:50｜更新：2026-12-14 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536336.jpg%3Fver%3D7ab1133e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536336.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京14日电） 中国甘肃省白银市会宁县今早发生规模5.8地震，根据甘肃省会宁县、宁夏回族自治区西吉县官方消息，目前这场强震已导致甘肃境内59人罹难、116人受伤，现场搜救基本结束；宁夏境内也有2人遇难、5人受伤。总计61人遇难、121人受伤。
 
@@ -294,7 +154,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 06:50｜更新：2026-12-14 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536350.jpg%3Fver%3D5c10c1a8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536350.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔14日电） 南韩大法院（最高法院）今天维持前行政安全部长官（内政部长）李祥敏的9年有期徒刑判决。李祥敏因参与前总统尹锡悦2024年12月实施的紧急戒严行动，被控涉及内乱。
 
@@ -320,7 +180,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 06:35｜更新：2026-12-14 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536378.jpg%3Fver%3D18e53d81&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536378.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社美国多罗13日电） 美国总统川普抛出由女儿伊凡卡（Ivanka Trump）出任下一任驻联合国大使的构想，但伊凡卡今天迅速透过社群媒体婉拒这项提议。
 
@@ -348,7 +208,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 06:20｜更新：2026-12-14 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536228.jpg%3Fver%3D2e166ad7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536228.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社新德里14日电） 印度最大的靛蓝航空（IndiGo），今天因微软全球服务中断被迫取消逾250个航班。靛蓝在几个小时后表示，系统已逐步恢复正常。
 
@@ -378,7 +238,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 甘肃会宁规模5.8地震波及宁夏 已知39死90伤
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536101.jpg%3Fver%3D179e9afa&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536101.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京14日电） 中国甘肃白银市会宁县今晨发生规模5.8地震，造成至少39人丧生、90人受伤。
 
@@ -398,7 +258,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 05:50｜更新：2026-12-14 06:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536115.jpg%3Fver%3D9b08afbc&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536115.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨14日电） 澳洲代理总理今天表示，澳洲必须「根除」反犹太主义。去年光明节庆祝活动发生枪击案，成为澳洲数十年来最严重的大规模枪击事件。 现场降半旗致哀，救援人员齐聚知名景点邦代海滩（Bondi Beach），在黎明时分向这起攻击事件罹难者致意。这是自2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）在以色列发动攻击、造成多人丧生以来，全球犹太人遭遇的最严重攻击事件之一。
 
@@ -426,7 +286,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 04:35｜更新：2026-12-14 05:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536024.jpg%3Fver%3D1f2c94d8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536024.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社多罗13日综合外电报导）欧盟领袖范德赖恩与柯斯塔今天在20国集团（G20）峰会前夕会晤中国国家主席习近平时，强调双方在贸易关切议题上，必须取得「具体且持久的成果」。
 
@@ -458,7 +318,7 @@ G20主要经济体领袖目前齐聚迈阿密，参加美国总统川普于周�
 
 *2026-12-14 04:05｜更新：2026-12-14 04:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535994.jpg%3Fver%3D5c19a575&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535994.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔14日电） 今天公布的民调显示，南韩总统李在明（Lee Jae Myung）支持率创下就任以来的新低。此前他所属政党推动弹劾大法院（最高法院）院长曹喜大（Jo Hee-dae），创韩国宪政史上首例。联合国专家形容这项行动「带有政治色彩」。
 
@@ -484,7 +344,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-14 03:50｜更新：2026-12-14 04:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535922.jpg%3Fver%3D0b18d0ed&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535922.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔14日电） 南韩总统李在明表示，北韩与美国领导人都「觉得有必要」再度会面；他同时呼吁平壤当局暂停核活动。
 
@@ -512,7 +372,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-14 03:05｜更新：2026-12-14 03:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535860.jpg%3Fver%3Dcad9c104&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535860.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京14日电） 中国甘肃省白银市会宁县今天清晨5时13分发生规模5.8强震，震源深度10公里。白银市及会宁县官方表示，截至上午8时30分，强震已造成14人丧生。
 
@@ -532,7 +392,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-14 02:50｜更新：2026-12-14 03:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535830.jpg%3Fver%3Db30b6c4d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535830.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社渥太华13日电） 加拿大政府今天宣布，前总理马丁（Paul Martin）辞世，享寿88岁。马丁曾任总理约2年，期间受到前任政府留下的政治酬庸丑闻拖累，并于2006年大选失利后卸任。
 
@@ -568,7 +428,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-14 02:35｜更新：2026-12-14 03:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535844.jpg%3Fver%3D89c76617&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535844.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦13日电） 英国武装部队最高将领预定明天发布演说，指出俄罗斯2027年「可能」加强对欧洲的混合攻击，但几乎可以确定，俄方不希望与北大西洋公约组织（NATO）开战。
 
@@ -612,7 +472,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-14 00:05｜更新：2026-12-14 00:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535737.jpg%3Fver%3D86998952&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535737.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴格达13日电） 伊拉克石油部长今天表示，巴格达当局无意退出石油输出国组织（OPEC），并指出，伊拉克正持续协商提高石油产量，以因应中东战争对该国造成的重大冲击。
 
@@ -640,7 +500,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 欧盟执委会主席：准备好与以色列重启双边关系
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535668.jpg%3Fver%3Da6ad3254&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535668.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布鲁塞尔13日电） 欧盟执行委员会主席范德赖恩今天向以色列新任总理艾森科特（Gadi Eisenkot）表示，欧洲已准备好「重启」双边关系，并赞扬以色列新政府正着手采取的措施。
 
@@ -660,7 +520,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 22:05｜更新：2026-12-13 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535636.jpg%3Fver%3Dd583d97a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535636.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密13日电） 中国中央电视台报导，中国国家主席习近平今天已抵达美国佛罗里达州，准备出席明后天将在迈阿密举行的20国集团（G20）领袖峰会，并与美国总统川普（Donald Trump）会晤。
 
@@ -676,7 +536,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 22:05｜更新：2026-12-13 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535622.jpg%3Fver%3Df9184e5a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535622.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷13日电） 一名知情人士今天透露，以色列新任总理艾森科特正计划下周前往佛罗里达州，与美国总统川普举行首次会晤。同时，以色列新任外交部长宣布，将与爱尔兰和西班牙恢复全面外交关系。
 
@@ -696,7 +556,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 22:05｜更新：2026-12-13 22:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535650.jpg%3Fver%3D40524abe&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535650.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿13日电） 美国贸易代表葛里尔今天宣布，根据一项美国与越南预计在20国集团（G20）峰会场边签署的协议，越南将取消对美国多项工业与农产品的关税。
 
@@ -718,7 +578,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 以色列新政府将成立调查委员会 追究3年前哈玛斯恐攻维安疏失
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92534537.jpg%3Fver%3D2660c392&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534537.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷13日电） 以色列总理艾森科特（Gadi Eisenkot）表示，新政府将于明天启动调查，查明2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）对以色列发动攻击事件背后的维安疏失。
 
@@ -738,7 +598,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 印度杀人公老虎逃脱数日 挨了镇静剂后最终被捕获
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92534400.jpg%3Fver%3Dc16adeca&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534400.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社清奈13日电） 印度官员表示，一只从动物园脱逃的老虎，今天凌晨已被捕获。这只老虎脱逃后，当局出动突击队、无人机及大象，展开大规模搜索。
 
@@ -762,7 +622,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 10:20｜更新：2026-12-13 10:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92534162.jpg%3Fver%3Dfd65f72e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534162.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社日内瓦12日电） 联合国（UN）所有成员国今天开会通过赞成成立1个新的工作小组，来查核1975年生效的「禁止生物武器公约」各缔约国遵守情况，为加强把关生物武器开启大门。
 
@@ -788,7 +648,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 08:35｜更新：2026-12-13 09:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533784.jpg%3Fver%3D9675b16e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533784.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿13日综合外电报导）美国11月期中选举最后两场决选均由共和党籍候选人胜出，仍难以扭转美国总统川普所属的共和党遭遇的败局。
 
@@ -818,11 +678,11 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 世界经济论坛 预测，到2032年全球就业岗位将净增8900万个。人工智能将成为创造和淘汰岗位最重要的驱动力，科技、能源转型等领域增长最快，而收银员、行政助理等职业则面临萎缩。机遇与挑战并存，技能升级已刻不容缓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F478bd59bcb3f143c00fceef46cfcb95ce3cc8fa6-92479649.jpg%3Fver%3D4a14e627&q=75" alt="到2032年，64%的劳动者将需要接受再培训或提升技能。"></div><p align="center"><em>到2032年，64%的劳动者将需要接受再培训或提升技能。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/478bd59bcb3f143c00fceef46cfcb95ce3cc8fa6-92479649.jpg?w=1200&ssl=1&quality=75" alt="到2032年，64%的劳动者将需要接受再培训或提升技能。"></div><p align="center"><em>到2032年，64%的劳动者将需要接受再培训或提升技能。</em></p>
 
 到2032年，64%的劳动者将需要接受再培训或提升技能。 Keystone-SDA
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2024%2F11%2Fnewsletter_teaser_press_review_p.jpg%3Fver%3D427c3a6a&q=75" alt="電子報：瑞士媒體裡的中國"></div><p align="center"><em>電子報：瑞士媒體裡的中國</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2024/11/newsletter_teaser_press_review_p.jpg?w=1200&ssl=1&quality=75" alt="電子報：瑞士媒體裡的中國"></div><p align="center"><em>電子報：瑞士媒體裡的中國</em></p>
 
 如果你订阅了我们的《瑞士媒体里的中国》时事通讯，每周四你会在你注册的信箱中收到一封免费电子邮件，内容是过去一周瑞士主要媒体关于中国报道的摘要。如果你想了解瑞士媒体对中国大事件的解读，现在就点击订阅。
 
@@ -842,7 +702,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -856,7 +716,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 06:35｜更新：2026-12-13 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533534.jpg%3Fver%3D9e893990&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533534.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社多罗12日电） 美国总统川普准备明天在迈阿密自家的高尔夫俱乐部接待20国集团（G20）领袖出席峰会，乌克兰问题、贸易紧张情势以及与中国领导人习近平共进晚餐，皆列在这位美国总统的议程上。
 
@@ -884,7 +744,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 06:35｜更新：2026-12-13 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533520.jpg%3Fver%3D5baf134a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533520.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷12日电）以色列新任外交部长拉皮德（Yair Lapid）表示，他今天与英国外相米勒班（Ed Miliband）通话，并补充说，近几个月来陷入紧张的两国必须修复关系。
 
@@ -916,7 +776,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 06:20｜更新：2026-12-13 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533506.jpg%3Fver%3D5467bbae&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533506.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社多罗12日电） 随着各国领袖齐聚迈阿密出席下周的20国集团（G20）峰会，美国副总统范斯（JD Vance）今天宣示「全球主义时代已经结束」，并敦促美国企业高层优先考量本国劳工而非外籍劳工。
 
@@ -936,7 +796,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 04:50｜更新：2026-12-13 05:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533433.jpg%3Fver%3Dd1f7386c&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533433.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社特拉维夫12日电） 数以千计以色列民众今天在特拉维夫（Tel Aviv）举行立场相左的集会，分别表达对新任总理艾森科特（Gadi Eisenkot）政府的支持与反对。前总理尼坦雅胡（Benjamin Netanyahu）则呼吁支持者站出来，「让你们的声音被听见」。
 
@@ -964,7 +824,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 04:05｜更新：2026-12-13 04:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533377.jpg%3Fver%3D39c88ace&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533377.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社西棕榈滩12日电） 美国总统川普今天表示，华府并未计划对古巴采取迫在眉睫的军事行动。媒体先前报导，川普政府已敦促古巴共产党领导人在可能发生的军事入侵前流亡海外。
 
@@ -988,7 +848,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 04:05｜更新：2026-12-13 04:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533391.jpg%3Fver%3Dd6a575f6&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533391.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社圣荷西12日电） 尼加拉瓜总统奥蒂嘉（Daniel Ortega）从2007年掌权至今。根据消息人士与流亡尼加拉瓜人所经营的媒体披露，这名81岁强人正面临健康危机。
 
@@ -1018,7 +878,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 03:50｜更新：2026-12-13 04:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533362.jpg%3Fver%3D26018e8d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533362.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社多罗12日电） 美国总统川普准备在20国集团（G20）会谈期间，与中国国家主席习近平举行场边会晤之际，双方正寻求在明年局势可能更趋动荡之前，延长贸易休战。
 
@@ -1050,7 +910,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 03:20｜更新：2026-12-13 03:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533333.jpg%3Fver%3D9830d855&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533333.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社多罗12日电） 美国总统川普今天表示，俄罗斯总统普丁（Vladimir Putin）将透过视讯方式，参与下周举行的20国集团（G20）峰会。
 
@@ -1078,7 +938,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 03:20｜更新：2026-12-13 03:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533347.jpg%3Fver%3Dcbd9e1e2&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533347.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨13日电） 澳洲警方今天表示，有2名男子在雪梨参加音乐节后丧命，另有3人仍在医院接受治疗，情况危急。
 
@@ -1104,7 +964,7 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 
 *2026-12-13 02:50｜更新：2026-12-13 03:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533286.jpg%3Fver%3D9f75bd7e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533286.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社柏林13日电） 在德国极右翼另类选择党（AfD）取得邦级政权后，全德16个邦首府出现反极右示威，约13万人上街呼吁联手推动极右翼政党违宪审查。
 
@@ -1136,7 +996,7 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 
 *2026-12-13 00:05｜更新：2026-12-13 00:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533233.jpg%3Fver%3D40324edf&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533233.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社渥太华12日电） 加拿大总理卡尼今天接待印度总理莫迪时表示，加拿大与印度已达成协议，将调降或取消超过95%贸易项目的关税，这也是加拿大推动降低对美国经济依赖的一环。
 
@@ -1164,7 +1024,7 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 
 *2026-12-12 22:05｜更新：2026-12-12 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533122.jpg%3Fver%3D9f299cd9&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533122.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约12日电） 中国移民厨师梁杰财在美国纽约地铁遭暴力杀害，引发抗议并激起国际社会愤慨。为梁杰财家属发起的网路募款，金额今天达1220万美元。
 
@@ -1190,7 +1050,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 18:20｜更新：2026-12-12 18:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532801.jpg%3Fver%3D090f80ee&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532801.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社加萨市12日电） 加萨（Gaza）一名孕妇与丈夫在以色列空袭中丧生后，医师团队今天成功从一名已故孕妇腹中救出男婴。
 
@@ -1220,7 +1080,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 日本部署长程武器 北韩拟列为主要军事目标
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532687.jpg%3Fver%3D121c4336&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532687.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔12日电） 北韩今天表示，将把日本长程武器部署地点列为主要军事目标，并指控日方寻求扩大先制打击能力。
 
@@ -1244,7 +1104,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 14:20｜更新：2026-12-12 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532305.jpg%3Fver%3D9cdb1140&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532305.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴瑞克12日电） 塞尔维亚首都贝尔格勒（Belgrade）近郊一座炸药制造厂今天凌晨发生连环爆炸，政府初步估计造成11人丧生、逾1600人受伤，工厂周围住宅与建物受到大规模损毁。
 
@@ -1270,7 +1130,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 14:05｜更新：2026-12-12 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532319.jpg%3Fver%3Df3d51af1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532319.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社札波罗热12日电） 俄军袭击乌克兰两辆巴士，造成25名平民丧命；基辅另发生汽车炸弹爆炸案，造成数名乌克兰高阶军官身亡。另一方面，乌克兰总统泽伦斯基表态支持在年末假期期间实施停火。
 
@@ -1294,7 +1154,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 13:05｜更新：2026-12-12 13:45｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532192.jpg%3Fver%3D3a8dc7dd&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532192.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎12日电） 塞尔维亚首都贝尔格勒近郊一座炸药厂今天凌晨发生爆炸，造成逾1000人受伤、数人丧生后，法国总统马克宏表示准备好提供援助，保加利亚总理拉德夫则提议收治爆炸案伤患。
 
@@ -1307,3 +1167,175 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 近1500名缅甸移民遭马来西亚遣返　已抵达母国
+
+*2026-12-12 11:05｜更新：2026-12-12 11:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531898.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社丹林12日电） 法新社记者目击，遭马来西亚经海路遣返的第2批近1500名缅甸移民已抵达母国。外界忧心，他们回到饱受战火蹂躏的缅甸后恐遭遇危险。
+
+马来西亚政府表示，这支遣送移民船队本月7日晚间从大马西部红土坎海军基地（Lumut Naval Base）启航，船上载有1265名男子、152名女子，以及年龄介于13至17岁的26名男孩与7名女孩。
+
+一位不愿具名的海军军官透露，3艘载有1450名移民的缅甸海军船舰，已停泊在缅甸旧都仰光（Yangon）以南的丹林（Thanlyin）。
+
+数十个家庭从黎明前就开始聚集等待，准备迎接从马来西亚返乡的亲属。大马长期向流亡的缅甸人提供庇护，但今年陆续将数千人送回缅甸。
+
+马来西亚政府未说明本周末遭遣返者的族裔，但坚称其中并无登记在案的难民或寻求庇护者。
+
+然而，人权观察人士指出，无论族裔为何，将缅甸公民遣返至饱受内战蹂躏的母国，都侵犯了他们应享有的受保护权利。
+
+国际法院（ICJ）3周前才裁定，缅甸对国内穆斯林少数族裔洛兴雅人（Rohingya）犯下种族灭绝罪；洛兴雅人是在马来西亚栖身的最大难民群体。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 塞尔维亚炸药厂爆炸案　增至约700伤
+
+*2026-12-12 10:50｜更新：2026-12-12 11:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531754.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社贝尔格勒12日电） 塞尔维亚首都贝尔格勒（Belgrade）近郊一座炸药厂夜间发生强烈爆炸、造成大范围破坏，紧急救援部门今天通报「约700人受伤、数人丧生」，罹难者包含1名消防员。 塞尔维亚内政部紧急救援部门负责人乔西奇（Luka Causic）表示：「我可以证实有人员丧生，包含1名消防队员殉职。截至目前约700人受伤。」 乔西奇指出，这起爆炸案对炸药厂和周边住宅建筑造成严重损毁，但未说明具体爆炸原因。
+
+距离贝尔格勒西南方约28公里的炸药工厂在今天凌晨3时30分左右发生巨大爆炸。贝尔格勒紧急医疗中心医师阿尔塞尼耶维奇（Vladimir Arsenijevic）告诉国营的塞尔维亚广播电视台（RTS），该院迄今已收治至少300名伤患。
+
+贝尔格勒市政经理丘奇科维奇（Miroslav Cuckovic）表示，爆炸发生在塞尔维亚首都西南郊城镇巴瑞克（Baric）。他说，爆炸引发的大火吞噬另一座工厂和一处停放卡车的停车场。
+
+欧布瑞诺瓦奇市（Obrenovac）宣布紧急状态，呼吁位于「第一火花」（Prva Iskra）炸药工厂附近的巴瑞克城镇居民立即撤离。根据官网资料，这座工厂专门生产威力强大的炸药。
+
+丘奇科维奇在社群媒体X平台发文说：「我已调度所有可用的紧急医疗救援与消防单位…民宅陷入火海…伤患陆续救出。所有可用的紧急医疗团队都必须前来支援。」
+
+消防人员正全力阻止火势蔓延至厂区内存放大量炸药的另一区域。乔西奇说：「若火势波及炸药存放区，可能引发更严重后果，我们正竭力防止这种情况发生。」
+
+当局已启动巴瑞克及邻近聚落的疏散行动，将民众安置于学校内，并建议民众待在室内紧闭门窗，避免接触到烟雾和燃烧残留物，同持指挥市立公共卫生研究所监测空气品质。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 塞尔维亚炸药厂爆炸案　欧盟执委会主席称愿提供必要协助
+
+*2026-12-12 10:50｜更新：2026-12-12 11:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531768.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社贝尔格勒12日电） 塞尔维亚首都贝尔格勒近郊一座炸药厂夜间发生强烈爆炸、造成大范围破坏，紧急救援部门今天通报「约700人受伤、数人丧生」。欧盟执委会主席范德赖恩表示愿向塞尔维亚提供「任何必要的协助」。
+
+法新社报导，塞尔维亚内政部紧急救援部门负责人乔西奇（Luka Causic）表示：「我可以证实有人员丧生，包含1名消防队员殉职。截至目前约700人受伤。」
+
+乔西奇指出，这起爆炸案对炸药厂和周边住宅建筑造成严重损毁，但未说明具体爆炸原因。
+
+距离贝尔格勒（Belgrade）西南方约28公里的炸药工厂在今天凌晨3时30分左右发生巨大爆炸。贝尔格勒紧急医疗中心医师阿尔塞尼耶维奇（Vladimir Arsenijevic）告诉国营的塞尔维亚广播电视台（RTS），该院迄今已收治至少300名伤患。
+
+范德赖恩（Ursula von der Leyen）今天表示愿向塞尔维亚提供「任何必要的协助」。
+
+范德赖恩表示：「对于今晨发生在巴瑞克的毁灭性爆炸，我深感震惊与难过。我的心与罹难者、他们的家属以及所有受影响的人同在。欧洲与塞尔维亚人民完全站在一起，我们随时准备提供任何必要的协助。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 法新：加泰隆尼亚独立运动流亡领袖返抵西班牙
+
+*2026-12-12 10:20｜更新：2026-12-12 10:35｜SWI swissinfo.ch*
+
+法新：加泰隆尼亚独立运动流亡领袖返抵西班牙
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531665.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社巴塞隆纳12日电） 获得西班牙法院特赦后，加泰隆尼亚分离主义领袖普伊格蒙特今天搭机返抵巴塞隆纳。他在领导加泰隆尼亚独立行动失败后流亡，离开西班牙9年多后终于重返故土。
+
+普伊格蒙特（Carles Puigdemont）2017年为避免被逮捕而逃往比利时，他今天上午约10时（台湾时间12日下午5时）抵达加泰隆尼亚首府巴塞隆纳，随后前往加泰隆尼亚自治区议会，预计在那里接受支持者的正式欢迎。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 美再延长塞尔维亚俄资石油公司制裁豁免
+
+*2026-12-12 10:20｜更新：2026-12-12 10:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531679.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社贝尔格勒12日电） 塞尔维亚石油公司NIS表示，美国再次核发制裁豁免许可证，允许该公司继续营运。
+
+尽管NIS因多数股权由俄罗斯持有而遭美国制裁，但美国延长制裁豁免，允许该公司继续进口原油，并营运塞尔维亚唯一的炼油厂。
+
+美国财政部外国资产管制办公室（OFAC）核发的许可证原定昨天午夜到期，现已延长至明年1月15日。
+
+NIS在官网声明中指出：「新许可证允许维持涉及NIS或其营运子公司的业务运作、合约及其他协议，包括炼油加工与原油进口。」
+
+这是今年10月大选以来第2次获得豁免。当时，学生主导的运动击败长期执政的右翼政党「塞尔维亚进步党」（Serbian Progressive Party），并在国会取得明显多数。
+
+俄罗斯持有的NIS 56%股权出售给匈牙利能源集团MOL的谈判，已拖延数月。
+
+MOL集团策略长巴克萨（Gyorgy Bacsa）本周稍早向中欧媒体「维西格勒洞见」（Visegrad Insight）表示，该集团与塞尔维亚及俄罗斯卖方的谈判已经结束，但这项交易仍须获得美国监管机构批准。
+
+美国于2025年1月宣布实施制裁，但为了留出时间进行股权出售，制裁执行日期一再延后。
+
+塞尔维亚于2008年以4亿欧元（约4亿5400万美元）将NIS多数股权出售给俄罗斯天然气工业公司（Gazprom），目前仍保留约30%股权。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 日本爆红猕猴宝宝Panchi猝逝　粉丝含泪哀悼
+
+*2026-12-12 09:05｜更新：2026-12-12 09:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531472.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社市川12日电） 数以百计粉丝今天齐聚日本千叶县市川市动植物园，悼念突然离世的日本猕猴宝宝Panchi君。它生前紧抱绒毛玩偶寻求陪伴、试图融入猴群的故事，感动全球无数人的心。
+
+Panchi君年仅16个月便离世。动物园昨天公布它的死讯，消息传出后，社群媒体涌现大量震惊与惋惜的留言。
+
+Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安慰，它紧紧抱着一个来自宜家家居（IKEA）的红毛猩猩绒毛玩偶，并因此在网路上爆红。
+
+来自横滨的60多岁柴崎女士（Shibazaki，音译）表示：「我一直希望Panchi君能平安长大…这真的令人心碎。」
+
+她说，尽管Panchi君屡遭挫折，仍努力尝试融入猴群，让她「深受鼓舞」。
+
+动植物园内排起长长人龙，许多啜泣的民众在Panchi君的围栏前摆放鲜花及供品，包括苹果和香蕉。
+
+55岁台湾游客张雅惠（Chang Yahui，音译）当场落泪说：「它还只是个宝宝…我原本希望Panchi君能康复，但它还是过世了。我无法相信这是真的。」
+
+动植物园目前仍在调查Panchi君的死因。
+
+园方指出，它从本月9日开始出现食欲不振情况，粪便检查发现它疑似罹患大肠纤毛虫病，园方随即开始用药，但它最终未能康复。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### AI技术助长网攻风险　川普要求联邦机关盘点资安漏洞
+
+*2026-12-12 08:05｜更新：2026-12-12 08:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531320.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿12日电） 根据美国白宫11日公布的备忘录，总统川普要求各个联邦政府非军事机关在90天内评估连网系统面临的资安风险。
+
+法新社报导，川普在备忘录中指出，美国关键基础设施的许多数位系统已经老旧，愈来愈容易遭受网路攻击。随着人工智慧（AI）技术快速发展，近几个月来网路威胁也日益升高。
+
+这份备忘录延续川普6月发布、要求运用AI强化资安的行政命令，但未提及自12月初以来，导致数个州失业保险服务中断的网攻事件。
+
+根据纽泽西州当局说法，全美已有过12个负责发放地方失业救济金的劳工机关沦为攻击目标。
+
+马里兰州失业民众11日仍无法透过网路申请失业救济金。州长摩尔（Wes Moore）因此宣布进入紧急状态，并动员国民兵的网路安全专家协助应对。
+
+摩尔发布声明称，数个州发生「利用AI协调发动的资安事件」。
+
+美国劳工部（Department of Labor）表示，针对失业保险系统网攻事件，该部督察长正进行刑事调查，但联邦政府的网路基础设施并未遭到入侵，也未因此暴露于网攻风险之下。
+
+川普在备忘录中要求各机关，在「获得授权、适当且有效的情况下」运用AI找出自身系统的漏洞。
+
+此外各机关必须拟定计画，以在1年内停用或汰换过时系统，但「须视可取得的预算而定」。备忘录并未要求额外编列经费以支应这项工作。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

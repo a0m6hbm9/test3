@@ -2794,7 +2794,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 据央视新闻报道，、中国财政部、应急管理部星期一紧急拨付1.4亿元人民币（2700万新元）中央自然灾害救灾资金，支持甘肃、宁夏重点做好人员搜救、受灾群众转移安置、排危除险等应急处置以及倒损民房修复等工作，最大限度减少灾害损失和人员伤亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc7f9fae1518a4bc2b1c6af77178a7ac86c88487bb5d7dd52899b117a0f5617f&q=75" alt="【视频】甘肃5.8级地震死亡人数增至61人"></div><p align="center"><em>【视频】甘肃5.8级地震死亡人数增至61人</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc7f9fae1518a4bc2b1c6af77178a7ac86c88487bb5d7dd52899b117a0f5617f?w=1200&ssl=1&quality=75" alt="【视频】甘肃5.8级地震死亡人数增至61人"></div><p align="center"><em>【视频】甘肃5.8级地震死亡人数增至61人</em></p>
 
 财政部要求甘肃省、宁夏回族自治区财政厅抓紧将资金拨付灾区，加强救灾资金监管，确保救灾资金全部用于灾区和受灾群众。
 

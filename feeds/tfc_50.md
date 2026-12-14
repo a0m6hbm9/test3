@@ -38,7 +38,7 @@
 ---
 ### 台灣隊包辦國際賽冠亞軍！台日泰蒙1131人挑戰數位解謎，AI識讀成關鍵能力
 
-*2026-12-14 06:35｜更新：2026-12-14 07:59｜zhangyuteng*
+*2026-12-14 06:35｜更新：2026-12-14 11:25｜zhangyuteng*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157587-1.jpg&q=75" alt="第6屆青年查證挑戰賽國際賽成績揭曉，代表台灣出賽的中央大學、跨校高中生聯隊分別奪下第一、第二名。"></div><p align="center"><em>第6屆青年查證挑戰賽國際賽成績揭曉，代表台灣出賽的中央大學、跨校高中生聯隊分別奪下第一、第二名。</em></p>
 

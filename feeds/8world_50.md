@@ -1,3 +1,29 @@
+### 以军再袭卡萨致七人死亡 以新总理誓言一年半内摧毁哈马斯作战能力
+
+*2026-12-14 19:00｜8world*
+
+摘要：以军再次袭击卡萨，造成7人死亡。
+
+以军称袭击目标是在当地活动的多名武装分子；卡萨民防机构指死者分布在代尔巴拉赫南部和卡萨北部难民营地区。
+
+8国外长敦促以色列遵守停火、保护平民并确保人道物资进入卡萨；新总理艾森科特誓言一年半内摧毁哈马斯能力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+以军再次向卡萨发动袭击，造成七人死亡。以色列新总理艾森科特在首个内阁会议上誓言，将在一年半内摧毁哈马斯的能力。
+
+卡萨民防机构表示，以色列袭击代尔巴拉赫南部靠近联合国设施的区域，导致三人死亡，另外在卡萨北部难民营地区也有三名巴勒斯坦人丧命。
+
+以军表示袭击是针对在当地活动的多名武装分子。印尼、埃及、巴基斯坦、卡塔尔和沙特等八个国家的外交部长发表联合声明，敦促以色列尊重停火协议，停止展开袭击，同时呼吁以色列根据国际人道法保护平民，确保人道物资能进入卡萨。
+
+以色列新任总理艾森科特早前承诺，将重塑以色列的国际形象，并将对哈马斯袭击事件所暴露的安全漏洞展开调查。
+
+標籤：以色列、卡萨、Israel、Gaza
+
+
+---
 ### 不满女友十岁儿朝亲儿丢球 男子虐打男童判监两周
 
 *2026-12-14 17:59｜8world*
@@ -12,7 +38,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_175624.png%3Fitok%3Dz5KoNHVP&q=75" alt="男子握紧拳头。（图：iStock）"></div><p align="center"><em>男子握紧拳头。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_175624.png?w=800&ssl=1&quality=75" alt="男子握紧拳头。（图：iStock）"></div><p align="center"><em>男子握紧拳头。（图：iStock）</em></p>
 
 42岁男子外出工作时，通过家中闭路电视看到女友十岁的儿子朝自己的亲儿子丢球，一怒之下赶回家，揪住男童的头发施暴长达约45秒。男子今天（14日）被判坐牢两个星期。
 
@@ -44,6 +70,10 @@
 
 根据我国法律，蓄意伤人罪一旦成立，可被判坐牢长达三年，或罚款高达5000元，或两者兼施。如果受害者是未成年人，刑罚可加倍。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 標籤：施暴、蓄意伤人、voluntarily causing hurt、家庭暴力、domestic violence、判监、jailed
 
 
@@ -62,13 +92,19 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412car.jpg%3Fitok%3DXzi-kVb_&q=75" alt="两岁幼童在路口处跌出车外后，不幸遭母亲开车辗毙。（图：People）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412car.jpg?w=800&ssl=1&quality=75" alt="两岁幼童在路口处跌出车外后，不幸遭母亲开车辗毙。（图：People）"></div>
 
 两岁幼童在路口处跌出车外后，不幸遭母亲开车辗毙。（图：People）
 
 美国田纳西州（Tennessee）一名两岁幼童疑未系安全带，自行打开汽车后座车门跌出车外，随后遭不知情的母亲开车辗过，当场身亡。 美国杂志《人物》（People）报道，这起令人痛心的悲剧于上周二（8日）在田纳西州汉考克县（Hancock County），靠近凯尼谷路（Caney Valley Road）与波特约翰斯路（Porter Johns Road）的交界处发生。 据报道，幼童的36岁母亲当时正在校车站接送另外三名分别为七岁、六岁及四岁的孩子，车内的幼童疑自行打开后座车门，跌出车外后遭汽车辗过，当场丧命。 当地媒体援引田纳西州公路巡警（Tennessee Highway Patrol）的消息指出，事发时幼童没有系上安全带。 涉案母亲目前尚未面对任何刑事指控，警方仍在调查，调查结果将交予地方检察官办公室处理。
 
 事故发生数小时后，汉考克县中学/高中（Hancock County Middle/High School）宣布，将为可能目睹或受到这起事故影响的学生及家长提供辅导服务，协助他们应对情绪创伤。 校方在社媒Facebook发文指出，目睹创伤事件可能对孩子造成影响，因此希望确保学生能在安全、受支持的环境中表达情绪，并获得适当的关怀与协助。 校方两天后进一步透露，共有四名学生及一名校车司机目睹这起意外。 校方负责人夏洛特·穆林斯（Charlotte Mullins）说，学区辅导员已于事发当晚联系有关学生及校车司机，并于隔天到两所学校提供进一步支援。 校方也呼吁社区人士尊重所有受影响者的隐私。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：辗毙、安全带、开车、幼童、美国田纳西州、Tennessee
 
@@ -88,7 +124,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_at_6.36.52_pm.png%3Fitok%3D_fbvtTUw&q=75" alt="渡边由纪被判死刑。（图：《日本时报》）"></div><p align="center"><em>渡边由纪被判死刑。（图：《日本时报》）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_at_6.36.52_pm.png?w=800&ssl=1&quality=75" alt="渡边由纪被判死刑。（图：《日本时报》）"></div><p align="center"><em>渡边由纪被判死刑。（图：《日本时报》）</em></p>
 
 日本东京法院判处一名犯罪团伙的首领死刑，他从菲律宾遥控策划在日本境内的七起抢劫案，其中一起导致一名90岁的老妇死亡。这是日本首宗在法庭未认定被告具有杀人意图的情况下，仅以抢劫致人死亡罪判处死刑的案件。
 
@@ -110,6 +146,12 @@
 
 法官指出，鉴于罪行性质及渡边由纪的涉案程度，此案不能与过往案件相提并论。 “ 路飞” 犯罪团伙另两名首领已分别被判 20 年监禁和无期徒刑。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 標籤：盗窃、死刑、日本、殴打致死
 
 
@@ -128,7 +170,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_1PA5IQ.jpg%3Fitok%3DpoaPJYm7&q=75" alt="科威特。（图：法新社）"></div><p align="center"><em>科威特。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/000_1PA5IQ.jpg?w=800&ssl=1&quality=75" alt="科威特。（图：法新社）"></div><p align="center"><em>科威特。（图：法新社）</em></p>
 
 伊朗打击科威特空军基地内一个用于引导美国无人机的通讯中心，这也是伊朗自上个月来，再次袭击科威特。
 
@@ -137,6 +179,12 @@
 科威特外交部说，伊朗是在黎明时分展开袭击，并强烈谴责伊朗一再发动的犯罪性袭击。
 
 声明说，伊朗的袭击行动导致局势危险升级，威胁到地区安全和稳定，并破坏了旨在缓和局势、缓解紧张的外交努力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：伊朗、科威特、Iran、Kuwait
 
@@ -156,7 +204,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_183555.png%3Fitok%3Dz-z5RQZI&q=75" alt="万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_183555.png?w=800&ssl=1&quality=75" alt="万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）"></div>
 
 万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）
 
@@ -169,6 +217,12 @@
 他也提醒公众妥善保管随身物品，避免动物误食异物。他透露，万态野生动物世界近期还发生另外两起类似事件，分别有 毛绒玩具被科莫多巨蜥吞下 ，以及玩具被海狮吞食，兽医团队之后都需要介入取出异物。
 
 他说，兽医团队近期越来越擅长为动物取出异物，但并不希望再发生这类事件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：新加坡、Singapore、万态野生动物集团、鳄鱼
 
@@ -187,10 +241,6 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fgfx_smf.jpeg%3Fitok%3DJDfyBaI3&q=75" alt="制造商总会调查：逾八成受访企业料明年营运成本上涨。（档案照）"></div>
-
-制造商总会调查：逾八成受访企业料明年营运成本上涨。（档案照）
 
 新加坡制造商总会的一项调查显示，83%的受访企业预计明年营运成本将继续上涨。尽管近七成企业对业务前景有信心，但成本压力和人手短缺仍影响部分企业的招聘及投资计划。
 
@@ -224,6 +274,10 @@
 
 制造商总会在今年10月20日至11月1日期间，针对来自旗下十大行业组别的超过100家会员企业展开调查，以了解企业对2027年经济前景的看法，以及对财政预算案的期望。受访企业中，56%是员工少于50人的小型企业。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 標籤：新加坡制造商总会、营运成本、招聘、投资、业务前景
 
 
@@ -242,11 +296,17 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Funtitled_design_13.png%3Fitok%3DiaIlOWIS&q=75" alt="一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/untitled_design_13.png?w=800&ssl=1&quality=75" alt="一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）"></div>
 
 一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）
 
 一名88岁老翁过世，警方正在寻找死者的亲属。警方今天（14日）发文告表示，Lee Men Wat生前住在武吉巴督老人院，于本月7日去世，警方希望找到他的亲属。如果有任何相关信息，公众可拨打警方热线1800-255-0000，或上网www.police.gov.sg/iwitness提供资料给警方。所有资料将保密。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：寻人启事、新加坡警察部队
 
@@ -265,8 +325,6 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fhero_image_-_2026-12-14t180721.810.jpg%3Fitok%3DAUkZZVfS&q=75" alt="十包软糖和十个电子烟烟弹在一个包裹中被查获，两者均疑似含有大麻成分。（图：中央肃毒局）"></div>
 
 十包软糖和十个电子烟烟弹在一个包裹中被查获，两者均疑似含有大麻成分。（图：中央肃毒局）
 
@@ -304,6 +362,12 @@
 
 掌握毒品相关线索的公众，则可拨打肃毒局热线1800-325-6666举报。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 標籤：中央肃毒局、包裹、毒品、移民与关卡局、网购、大麻
 
 
@@ -322,7 +386,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XWLXPmGy--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F29%2Fw_1.jpg%3Fitok%3DWZzMkgww&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--XWLXPmGy--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/29/w_1.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 英国指责俄罗斯在今年6月对英国能源领域发动网络攻击，并宣布对俄罗斯联邦安全局旗下一个部门实施制裁。
 
@@ -335,6 +399,10 @@
 伯纳姆表示，俄罗斯的侵略行为并不局限于乌克兰境内，英国绝不会容忍有国家撑腰、针对英国关键基础设施或盟友发动的攻击。
 
 与此同时，英国国防参谋长奈顿（Richard Knighton）预计将在今天（14日）较迟时候发表演讲，警告俄罗斯明年可能加大对北大西公约洋组织成员国发动混合式攻击的力度，以削弱和分化北约。这类攻击包括网络攻击、破坏活动、纵火和操纵信息等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：网络攻击、制裁、英国、俄罗斯
 
@@ -354,7 +422,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fhero_image_-_2026-12-14t164647.875.jpg%3Fitok%3D6QQ7b8ha&q=75" alt="卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t164647.875.jpg?w=800&ssl=1&quality=75" alt="卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）"></div>
 
 卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）
 
@@ -394,7 +462,13 @@
 
 鉴于犯罪行动规模庞大，加上被告是幕后主谋，法官认为，被告不应因认罪而获得最高30%的减刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F09%2Fistock-1415564652.jpg%3Fitok%3D6N-y2-o8&q=75" alt="数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物"></div><p align="center"><em>数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/09/istock-1415564652.jpg?w=800&ssl=1&quality=75" alt="数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物"></div><p align="center"><em>数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：走私电子烟、坐牢、卫生科学局、HSA、电子烟
 
@@ -414,13 +488,15 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412ny.jpg%3Fitok%3DmbJ6TuN2&q=75" alt="华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412ny.jpg?w=800&ssl=1&quality=75" alt="华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）"></div>
 
 华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）
 
 华裔厨师梁杰财在美国纽约地铁遇袭身亡事件引起关注，高端茶叶品牌“皇家国泰“（Royal Cathay）宣布，将美国总部、仓储设施及主要营运部门迁离纽约，以声援死者及其家属，并对当地治安状况表达不满。 美国福克斯商业新闻网（Fox Business）报道，皇家国泰星期六（12日）发表声明，对梁杰财的不幸离世表达深切哀悼。 公司宣布，从2027年2月1日起，将把美国总部、仓储、物流设施及主要营运部门迁往加利福尼亚州尔湾市（Irvine）。
 
 皇家国泰指出，公司对纽约市目前的公共安全状况深感失望，认为每个人都应该享有安全的生活与工作环境，而不是每天对人身安全感到担忧。 公司声明，此次搬迁是为了声援梁杰财及其家属，并体现企业价值观，公司希望把投资、就业机会及经济贡献转向重视居民安全与福祉的美国城市。 不过，皇家国泰强调，迁移主要营运部门不会影响纽约市的业务及顾客服务，公司仍会继续为当地消费者提供产品及服务。 公司也表示，当纽约成为安全的城市时，公司就会回来。 梁杰财遇害事件引起社区领袖及民选官员关注，呼吁加强保护措施及追究责任，尤其是针对纽约亚裔居民的安全问题。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
 標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、皇家国泰、Royal Cathay、纽约
 
@@ -442,9 +518,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DNWGpKyV4&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08b3bf66-dd21-4a92-b803-b52000ae233a%2Fimage.jpg%3Ft%3D1797244511%26size%3DMedium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/08b3bf66-dd21-4a92-b803-b52000ae233a/image.jpg?w=800&ssl=1&quality=75"></div>
 
 本地近来频频发生网络安全事件，个人资料接连外泄。受访专家预计，随着佳节来临，未来三个星期可能发生更多网络安全事件。（图：iStock）
 
@@ -504,10 +578,6 @@ Meta在下午3点后表示，导致WhatsApp简讯发送严重受阻的问题已�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F6125176401724904717.jpg%3Fitok%3DcqS29mUK&q=75" alt="Facebook标志。（图：美联社/Michael Dwyer）"></div>
-
-Facebook标志。（图：美联社/Michael Dwyer）
-
 WhatsApp和Facebook今天（14日）中午发生故障约三小时后，已在下午3点左右，全面恢复正常运作。
 
 《8视界新闻网》早前报道，Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。
@@ -540,7 +610,7 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_15.17.17.jpeg%3Fitok%3DOMPrbtnW&q=75" alt="一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_15.17.17.jpeg?w=800&ssl=1&quality=70" alt="一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）"></div>
 
 一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）
 
@@ -555,10 +625,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 民防部队受询时表示，一人在事故中受到轻伤，但拒绝送院。
 
 《8视界新闻网》已联系新捷运了解更多详情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_10.28.04.jpeg%3Fitok%3DUTy0fK3t&q=75" alt="警方和民防部队都抵达事故现场。（图：Telegram/SgRoad）"></div>
-
-警方和民防部队都抵达事故现场。（图：Telegram/SgRoad）
 
 標籤：新加坡、Singapore、新捷运、自行打滑
 
@@ -578,13 +644,17 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2FDSC_7572.jpg%3Fitok%3D25iWKME4&q=75" alt="被告Neo Sea Koon今天（14日）在国家法院两项偷窃罪。（图：亚洲新闻台CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/DSC_7572.jpg?w=800&ssl=1&quality=75" alt="被告Neo Sea Koon今天（14日）在国家法院两项偷窃罪。（图：亚洲新闻台CNA/Syamil Sapari）"></div>
 
 被告Neo Sea Koon今天（14日）在国家法院两项偷窃罪。（图：亚洲新闻台CNA/Syamil Sapari）
 
 一名67岁男子趁送餐员送餐时，三度偷走他们留在组屋底层电梯口的外卖餐点，被判坐牢十个月。男子再庭上称自己当时“肚子饿”，法官则提醒他，寻求温饱还有其它方式。 据亚洲新闻台CNA报道，被告是67岁的新加坡籍男子Neo Sea Koon。他面对三项偷窃控状，承认其中两项，另一项交由法官量刑时一并考虑。 他自1990年代起已有40多项定罪记录，大部分涉及偷窃，最近一次被定罪是在去年。 庭上揭露，被告在今年10月和11月间的三个夜晚，趁送餐员送餐时，从他们留在组屋底层电梯口的电动脚踏车或脚踏车上的保温袋偷走餐点。 其中一晚，被告在裕廊西71街第711座组屋楼下偷取一份价值43.20元的餐点，内有八块双层芝士鸡肉韩式饭团，以及一份18块装的鸡腿和鸡翅。 另一次，被告在裕廊西81街第825座组屋底层的电梯口，偷走价值25元的两杯星巴克饮料。 三名送餐员发现餐点不翼而飞后报警，被告随后被逮捕。至今未作出任何赔偿。 检控官指出，被告从1990年代起犯下40多项罪行，其中大多为偷窃罪案。他曾被罚款、监禁，也曾被判接受强制治疗。
 
 没有聘请代表律师的被告今天（14日）在国家法院自行应讯。他用华语通过法庭通译员向法官表示，自己患有关节炎，腿部经常疼痛。 他求情说，自己已经有七、八年没有工作，自己也曾在心理卫生学院（IMH）求医，但不清楚自己患上什么疾病。 被告说，他育有四名孩子，希望出狱后能找到工作，供最年幼的一对双胞胎孩子上大学。他的孩子并不知道他涉及这起案件。 法官提醒被告，不能随意拿走不属于自己的东西。 被告回应说：“法官大人，我当时肚子饿。” 法官则回说：“寻求温饱还有其他方式。” 法官指出，被告多次被定罪，显示有必要通过刑法起到阻吓作用。法官也安排男子接受辅导，了解他是否面对经济困难。 每项偷窃罪一旦定罪，可被判监禁最长三年、罚款，或两者兼施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：偷窃、送餐、偷外卖、food delivery、Theft、court case、国家法院、state courts
 
@@ -603,10 +673,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fedb_photo_3.jpg%3Fitok%3DPXHLV-TQ&q=75" alt="新加坡经济发展局和亚马逊云科技签署合作备忘录，拟增100兆瓦数据中心容量。（图：经济发展局）"></div>
-
-新加坡经济发展局和亚马逊云科技签署合作备忘录，拟增100兆瓦数据中心容量。（图：经济发展局）
 
 我国拟向亚马逊云科技（Amazon Web Services，简称AWS）分配额外100兆瓦的数据中心容量，以满足日益增长的云端和人工智能服务需求，进一步巩固我国作为先进人工智能和晶片科技应用枢纽的地位。
 
@@ -662,8 +728,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fgfx_singpost.jpeg%3Fitok%3DbzL3Uo5c&q=75"></div>
-
 我国全岛街头邮筒将在接下来的三到六个月内进行升级，未来不仅能接收信件，也能接收鞋盒般大小的包裹。
 
 新加坡邮政今天（14日）发文告表示，我国全岛有超过700个邮筒。在这个月展开的首阶段计划中，约300个街头邮筒将加装更宽的包裹投寄口。
@@ -687,32 +751,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 若要登记包裹并为符合条件的寄件启用追踪功能，客户可在投递包裹前，使用新邮政应用程序扫描邮筒上的二维码，随后扫描包裹上的寄件条形码。
 
 標籤：新加坡邮政、SingPost、邮筒、posting box
-
-
----
-### 本地胃癌治疗新方案 免疫疗法结合化疗提高存活率
-
-*2026-12-14 13:44｜曾琬瑜*
-
-摘要：本地符合条件的胃癌患者有了新的治疗选择。在手术前后结合免疫疗法和化疗，可将患者的三年存活率从62%提高到69%。国立健保集团癌症中心至今已有不到十名患者接受治疗。
-
-一名51岁第三期胃癌患者接受联合治疗后，肿瘤明显缩小，无须接受更复杂的手术，并通过机器人辅助微创手术切除整个胃部。
-
-新疗法的药物治疗历时约14个月，但并不适合所有患者。相关免疫治疗药物目前不获政府药物津贴，也不能通过终身健保索偿。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-本地符合条件的胃癌患者有了新的治疗选择。在手术前后结合免疫疗法和化疗，有助于缩小肿瘤、降低复发风险。国际临床试验显示，同单用化疗相比，新疗法能将患者的三年存活率从62%提高到69%。 卫生科学局今年4月批准相关免疫治疗药物的新用途。国立健保集团癌症中心是本地首批采用新疗法的公共医疗机构之一，至今已有不到十名患者接受治疗。 免疫疗法过去主要用于治疗癌细胞已扩散到其他器官的晚期胃癌患者。新疗法则让仍有机会通过手术治愈的患者也能受惠。 免疫治疗药物Durvalumab通过静脉点滴给药，帮助人体免疫系统更有效地识别和攻击癌细胞。
-
-51岁的资讯科技顾问许伟勤今年3月因贫血引发头晕和呼吸急促而求医，确诊第三期胃癌，肿瘤从胃部上端延伸到食道。 医疗团队建议他在手术前后结合化疗和免疫治疗，以提高存活率，改善治疗成效。 经过约两个月的联合治疗，他的肿瘤明显缩小。 国立健保集团癌症中心外科高级顾问医生杨学伟说，医疗团队原本需要在患者的腹腔和胸腔内进行手术。肿瘤缩小后，医生无须进入胸腔，而是通过机器人辅助微创手术切除整个胃部，并接合食道和小肠。 许伟勤术后第六天恢复进食，第十天出院。他目前已完成化疗，并继续接受免疫治疗。上个月5日的扫描结果未发现活跃癌症的迹象。 他表示，接受化疗后的两三天会感到疲累、恶心和身体疼痛，但目前单独接受免疫治疗，没有感受到明显副作用。
-
-国立健保集团癌症中心肿瘤内科顾问医生袁洁怡指出，一些微小的癌细胞可能隐藏在身体其他部位，无法通过扫描检测出来，并在多年后引发癌症复发。 结合化疗和免疫疗法有助于消灭这些癌细胞，降低复发和扩散风险。不过，即使患者对新疗法反应良好，仍须接受手术和后续治疗。 患者在术前一般接受四次化疗和两次免疫治疗，为期约两个月。术后再接受约两个月的联合治疗，之后单独接受十次免疫治疗，为期约十个月。
-
-新疗法主要适用于肿瘤较大或癌细胞已扩散到附近淋巴结，但尚未扩散到远处器官的患者。 化疗可能导致免疫力减弱，增加感染风险，也可能引发恶心、呕吐、腹泻和贫血等副作用。 患有某些自身免疫性疾病的患者，例如系统性红斑狼疮或重症肌无力患者，也可能因免疫治疗导致原有病情加重，而不适合接受新疗法。 医疗团队会根据患者的年龄、健康状况和原有疾病，制定合适的治疗方案。 此外，用于这项新疗法的免疫治疗药物目前不获政府药物津贴，也不能通过终身健保索偿。
-
-標籤：胃癌、Gastric Cancer、immunotherapy、chemotherapy、免疫疗程、化疗
 
 
 ---
@@ -1609,10 +1647,6 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F936173074_3502660273240081_1973695950093093616_n.jpeg%3Fitok%3Dm-wIlLuT&q=75" alt="中国甘肃省发生5.8级地震。（图：新华社）"></div>
-
-中国甘肃省发生5.8级地震。（图：新华社）
 
 中国甘肃省发生5.8级地震，死亡人数增加到61人。其中59人来自甘肃；两人来自宁夏。此外，甘肃有116人在地震中受伤。搜救工作仍在持续。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为10公里，属于浅层地震。正在美国出席二十集团领导人峰会的国家主席习近平在地震发生后立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
 

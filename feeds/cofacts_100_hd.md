@@ -274,6 +274,12 @@ https://www.facebook.com/share/v/1CsSE28XBb/
 
 我帶來的 徒子徒孫
 
+個個背叛我
+
+只剩民進黨在反共
+
+PHOTOGRID
+
 
 ---
 ### https://www.tkww.hk/a/202506/05/AP684120ace4b0fbda9a202e95.html
@@ -560,6 +566,8 @@ https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
 
 OMG. 是真的還是AI？
 
+https://youtube.com/shorts/TwUYbneuN1k?si=yLJDz6OBWG5RJSRQ
+
 
 ---
 ### 137
@@ -699,6 +707,10 @@ https://www.facebook.com/share/r/1AEKgTYP21/
 *2026-12-14 05:09｜Cofacts 真的假的（社群查核資料）*
 
 焦點
+
+屋頂恐成共軍導航基地 全
+
+台已47處
 
 
 ---
@@ -1074,6 +1086,12 @@ https://liff.line.me/1454987169-1WAXAP3K/v3/article/2DJ2RLP?utm_source=lineshare
 
 通 知:本 群 即 將 要 刪 除
 
+請 大 家 加 入 新 群
+
+謝 謝 配 合！！
+
+b12.pse.is/v09
+
 
 ---
 ### https://tw.news.yahoo.com/%E8%B7%9F%E9%A2%A8%E7%8E%A9muse%E8%A2%AB%E7%9B%9C-%E8%…
@@ -1395,6 +1413,8 @@ https://line.me/ti/p/~@973nvncf
 *2026-12-13 13:54｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/0eF_zXYj8y8?si=xCo5cu2nViRRKahj
+
+真? 假?
 
 
 ---
@@ -1779,6 +1799,10 @@ $357,783
 *2026-12-13 11:22｜Cofacts 真的假的（社群查核資料）*
 
 維您好(Cony hug)
+
+加入我們是想利用空閒時間增加額外收入嗎？
+
+加入官方 LINE 後，請務必先回覆訊息，以利後續訊息正常接收，謝謝。
 
 
 ---

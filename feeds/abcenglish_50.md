@@ -1,4 +1,4 @@
-### Breaking: Ferrari F1 boss Fred Vasseur quits with immediate effect
+### Ferrari F1 boss Fred Vasseur quits with immediate effect
 
 *2026-12-14 10:13｜Michael Doyle*
 

@@ -274,6 +274,12 @@ https://www.facebook.com/share/v/1CsSE28XBb/
 
 我帶來的 徒子徒孫
 
+個個背叛我
+
+只剩民進黨在反共
+
+PHOTOGRID
+
 
 ---
 ### https://www.tkww.hk/a/202506/05/AP684120ace4b0fbda9a202e95.html
@@ -560,6 +566,8 @@ https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
 
 OMG. 是真的還是AI？
 
+https://youtube.com/shorts/TwUYbneuN1k?si=yLJDz6OBWG5RJSRQ
+
 
 ---
 ### 137
@@ -699,6 +707,10 @@ https://www.facebook.com/share/r/1AEKgTYP21/
 *2026-12-14 05:09｜Cofacts 真的假的（社群查核資料）*
 
 焦點
+
+屋頂恐成共軍導航基地 全
+
+台已47處
 
 
 ---

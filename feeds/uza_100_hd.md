@@ -354,7 +354,7 @@
 
 *2026-11-19 14:55｜Sherzod Isayev*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F17%2F14%2F22%2FaHdc7YADD6Tbe8IwinNjFW3APZam21Gw_low.jpg&q=75" alt="足球界新闻"></div><p align="center"><em>足球界新闻</em></p>
+足球界重要事件简述。
 
 
 ---
@@ -780,7 +780,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 *2026-09-22 09:44｜Sherzod Isayev*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F07%2F30%2F20%2F24%2FXdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg&q=75" alt="Oltiariq 葡萄征服世界市场"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
+照片报道
 
 
 ---

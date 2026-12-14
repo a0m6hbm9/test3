@@ -1,312 +1,116 @@
-### 苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-*2026-12-14*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_14.12_am_9_anh_1.jpg&q=75"></div>
-
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-星期一, 14:13, 14/12/2026
-
-[VOVWORLD] - 出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，苏林总书记、国家主席和越南高级代表团在迈阿密市见证越美伙伴交换多份双边合作文本。
-
-此次交换的双方合作文本包括：越南科技部与美国Meta Platforms, Inc集团关于人工智能和数字技术合作的谅解备忘录；河内市人民委员会与特朗普国际越南股份公司关于批准特朗普塔河内建设投资项目投资主张的决定；太阳集团（Sun Group）旗下航空公司太阳富国航空与波音集团签署关于最多购买20架波音777X飞机的协议；越南航空公司与CFM国际公司签订的价值 28.56 亿美元合同，涵盖 LEAP-1B 发动机支持、备用发动机采购以及波音 737 MAX 机队的初始运营支持。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、苏林、总书记、国家、主席、见证、越美、双方、交换
-
-> 原文出處：[苏林总书记、国家主席见证越美双方交换多份双边合作文本](https://vovworld.vn/zh-CN/xinwen/sulinzongshujiguojiazhuxijianzhengyuemeishuangfangjiaohuanduofenshuangbianhezuowenben-2487819.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 加强越南与美国领先企业的经济合作
-
-*2026-12-14*
-
-[VOVWORLD] - 当地时间12月13日上午，苏林总书记、国家主席在美国迈阿密会见了美国企业和集团代表。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/og_image/public/2026-12/bq_14.12_fms_2_anh_2.jpg"></div>
-
-会见美国莫德纳（Moderna）生物技术公司首席执行官斯特凡·邦塞尔（Stephane Jean Noel Bancel）、公司领导层以及越南疫苗股份公司（VNVC）代表时，苏林对莫德纳与越南疫苗股份公司签署合作谅解备忘录表示欢迎，认为这为莫德纳在越南的长期发展奠定了重要基础，同时也为美越两国工商界在医疗卫生和生物技术领域开辟了具体务实的合作方向。苏林希望莫德纳公司不仅将越南视为极具潜力的疫苗消费市场，更将越南看作有能力参与研发、临床试验以及逐步接收和掌握先进生物技术的合作伙伴。
-
-会见波音公司高级副总裁兼波音全球集团总裁布兰登·纳尔逊（Brendan Nelson）时，苏林强调，越南正在大力推进航空基础设施体系现代化建设，推动国际旅游与物流业发展，希望成为有能力深度参与国际航空工业及服务活动的合作伙伴。波音与越南合作伙伴应尽早确定若干优先合作内容，当前重点关注与越南各家航空公司实际需求以及波音技术、服务优势直接挂钩的合作项目。
-
-会见CFM国际公司总裁兼首席执行官盖尔·梅厄斯特（Gaël Méheust）以及与该公司有合作关系的越南各家航空公司领导时，苏林希望双方继续推动相关合作走深走实，为企业和越南航空业带来长远利益。苏林希望CFM公司继续将越南视为长期合作伙伴，不仅视为发动机销售及售后服务市场，更视为有潜力发展航空技术能力以服务国内和区域市场的地区。
-
-標籤：VOV、VOVWORLD、加强、越南、美国、领先、企业、经济、合作
-
-> 原文出處：[加强越南与美国领先企业的经济合作](https://vovworld.vn/zh-CN/xinwen/jiaqiangyuenanyumeiguolingxianqiyedejingjihezuo-2487791.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南拥有约4000家创新型初创企业
-
-*2026-12-14*
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_14.12_fms_4_0.jpg?w=1200&ssl=1&quality=75"></div>
-
-星期一, 10:34, 14/12/2026
-
-[VOVWORLD] - 2026年越南国家创新创业节（TECHFEST Vietnam 2026）期间，越南科技部创业与科技企业局于12月13日与国家创新研究院联合举办会议，并发布《2026年越南创新创业生态系统报告》。
-
-该报告旨在评估生态系统发展的现状，找出优势、局限性和瓶颈，从而为政策规划和资源对接提供企业数据方面的支持。根据截至2026年12月的最新数据，越南拥有993家科技企业，创新型初创企业数量约4000家。科技企业主要集中在河内、胡志明市和海防等主要经济、科技中心。仅河内和胡志明市就占全国科技企业总数约40%。
-
-以“突破行动——创造价值”为主题的2026年国家创新创业节汇聚了来自企业、科研院所、高校和创业扶持机构的约400个展位。值得一提的是，34个省市的参展为解决当地实际问题与对接技术方案创造了机会，有助于拓展创新型初创产品的市场。（完）
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、越南、拥有、4000家、创新型、初创、企业
-
-> 原文出處：[越南拥有约4000家创新型初创企业](https://vovworld.vn/zh-CN/xinwen/yuenanyongyouyue4000jiachuangxinxingchuchuangqiye-2487780.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2027年亚太经合组织峰会：越南融入进程的新里程碑
-
-*2026-12-14*
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/14.12%20fms%203.jpg?w=1200&ssl=1&quality=75"></div>
-
-2027年亚太经合组织峰会：越南融入进程的新里程碑
-
-星期一, 10:31, 14/12/2026
-
-[VOVWORLD] - 承办2027年亚太经合组织峰会是越南继续巩固国际地位、发挥桥梁作用、促进对话、建立信任并增进亚太经合组织成员经济体共识的重要契机。
-
-这是太平洋研究中心高级专家吴逸顺（Ei Sun OH）博士在马来西亚接受越通社记者采访时所作的评估。
-
-吴逸顺博士认为，与2006年首次承办亚太经合组织（APEC）会议相比，越南的地位和作用得到了巩固和显著提升。2006年和2017年两次成功举办APEC会议，让越南积累了宝贵的组织、协调和构建外交网络经验，同时也加深了对21个成员经济体期待的理解。越南已从一个主要寻求通过国际一体化获得机遇的国家，转变为一个能贡献倡议并塑造区域合作进程的国家。
-
-吴逸顺博士认为，鉴于越南目前的地位和成就，其承办2027年亚太经合组织（APEC）峰会的目标不再仅是展现举办大型国际活动的能力，而是要发挥领导作用，提出倡议，促进共识，并为应对共同的区域挑战贡献解决方案。因此，2027年APEC峰会将标志着越南国际融入进程中又一个规模更大、目标更高的重要里程碑。（完）
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、2027年、亚太、经合、组织、峰会、越南、融入、进程
-
-> 原文出處：[2027年亚太经合组织峰会：越南融入进程的新里程碑](https://vovworld.vn/zh-CN/xinwen/2027nianyataijinghezuzhifenghuiyuenanrongrujinchengdexinlichengbei-2487779.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市——可信赖的伙伴
-
-*2026-12-13*
-
-[VOVWORLD] - 长期视野和主动扩大合作正助力胡志明市巩固其作为企业和国际伙伴可信赖目的地的地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_8_anh_1.jpg&q=75"></div>
-
-《胡志明市公布百年愿景规划，迈向全球城市》
-
-胡志明市11月23日公布2025—2050年总体规划及百年愿景，明确提出合并后168个坊、乡和特区的发展方向，面向建成全球城市。在公布仪式上，胡志明市人民委员会主席黎国峰表示，规划是指导今后数十年决策的“发展地图”；同时强调，将胡志明市建设成为全球、智慧、现代城市是历史使命。
-
-“市领导呼吁各级、各部门、企业界和人民继续发扬团结、活跃、创新精神，将战略规划转化为实践中的发展成果。” - 黎国峰说。
-
-值此之际，胡志明市国际金融中心（VIFC-HCMC）也介绍了7名新成员。据预测，2027—2030年阶段，这些新成员将筹资50亿美元，使到2030年中心预计筹资总额提升至77亿美元，以实施规划。咖啡交易所技术总监高青富表示：“总体规划将助力形成良好的物流系统，同时将胡志明市定位为技术、制造、深度研究中心；从而帮助本交易所利用城市基础设施、金融资源实现发展。”
-
-据湄公资本公司（Mekong Capital）总经理查德·奥维尔（Chad Ovel）表示，若想吸引国际资本，胡志明市国际金融中心就要制定投资者保护规定、独立争端解决机制和支持资金流转的银行系统。
-
-“外国投资者需要看到国际金融中心有完善的权益保护规定。核心是必须建立争端解决机制和现代、独立法院系统，以处理可能发生的纠纷。此外，还需要在中心内设立专门银行系统，使资金直接流入市场。” - 查德·奥维尔表示。
-
-太阳集团（Sun Group）董事会常务副主席陈明山表示，企业承诺对城市轨道交通、西贡河滨大道和码头等基础设施进行投资。
-
-陈明山说：“太阳集团乃至企业界希望为胡志明市的发展作出贡献，但也希望国家领导、各部门领导特别是市政府关心和了解我们企业，使我们能够全心全意投入资源服务城市发展。”
-
-英特尔越南公司政府关系总监杜氏秋香表示，在高科技园区运营20年以及投资41亿美元的承诺是英特尔扩大在胡志明市投资的基础。
-
-“规划确定东部创新极聚焦发展高科技、人工智能、半导体和研发。这也正是英特尔希望继续与越南携手推进的领域。20年前，英特尔就对胡志明市寄予信任。今天，面对宏大愿景，这份信任更加牢固。英特尔承诺做胡志明市的长期可信赖伙伴。” - 杜氏秋香表示。
-
-胡志明市将规划落实到168个坊、乡、特区，作为吸引投资和发挥合并后优势的法理依据。胡志明市财政局局长黄武盛表示：“我们将规划相关内容进行数字化，方便民众和企业了解和处理，同时也促进行政手续更快、更准确、更有效办理。胡志明市的投资手续将在本规划发布后缩短。就以投资证书为例，可在17天内办结，这让投资者感到安心。此外，征求各部门、地方、企业协会意见的工作也因此加快。”
-
-领导班子、管理机构和企业之间的同心协力将是带领胡志明市迈入新时代的关键因素。
-
-《胡志明市将地方对外交往打造成为创新和可持续增长动力》
-
-从与88个外国地方和近20个国际组织、伙伴建立关系出发，胡志明市正从单纯扩大对外关系强力转向创建具体计划、项目和发展价值。9月11日在头顿坊举行，为主题为“地方外交——创新和可持续增长动力”的2026年第三届胡志明市友好对话拉开帷幕的市长会议上，胡志明市人民委员会常务副主席阮禄河强调，外交和国际融入是重要发展方式，在合并后扩大的空间和规模基础上，有助于将战略机会转化为具体项目和价值，汇聚于胡志明市中心、平阳和头顿三个增长区。他还表示，《城市发展法》将提供最高法律框架以有效调动资源。
-
-“与88个外国地方和近20个国际组织、伙伴的友好合作网络正是胡志明市继续扩大对话空间、加强与战略伙伴连接并深入参与全球创新发展网络的重要基础。然而，新阶段提出的要求不仅是扩大关系，更重要的是提高合作质量，将国际合作转化为服务发展的具体价值。” - 阮禄河说。
-
-在此次会议上，越南外交部副部长阮黄龙认为，对话主题体现胡志明市的先锋精神，强调推进外交和国际融入是重要、经常性任务，本着越共十四大精神，以实际效果为衡量标准并扩大各地方专题合作：“在友好合作关系基础上，我建议各地方、国内外企业发挥先锋作用和创新创意精神，革新思维和合作方式，从合作转向共同创造，从转让转向共同研发。我相信本次对话将有助于形成更多具体倡议、合作对接，为继续推动胡志明市与越南各地乃至世界各地、国际组织和伙伴之间关系走向深入和可持续作出贡献。”
-
-凭借与88个地方和近20个国际组织、伙伴的关系网络，胡志明市将继续获得更多资源，共同推动新阶段务实合作。
-
-从百年愿景到地方对外交往中的共同创造精神，胡志明市正在巩固作为可信赖、充满活力和富有潜力伙伴的形象。
-
-標籤：VOV、VOVWORLD、胡志明市、可信赖、伙伴、规划、愿景
-
-> 原文出處：[胡志明市——可信赖的伙伴](https://vovworld.vn/zh-CN/doushishenghuojiezou/huzhimingshi-kexinlaidehuoban-2486575.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南七次荣膺“世界领先遗产目的地”称号
-
-*2026-12-14*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_14.12_am_10.jpg&q=75"></div>
-
-星期一, 14:17, 14/12/2026
-
-[VOVWORLD] - 越南超越众多知名旅游目的地，第七次荣膺“世界领先遗产目的地”称号。
-
-据越南国家旅游局消息，在近期于坦桑尼亚塞伦盖蒂举行的2026年“世界领先遗产目的地”最终评选中，越南第七次获此殊荣。
-
-此前，越南旅游业曾于2019年、2020年、2022年、2023年、2024年和2025年荣获此项殊荣。今年是越南连续第五年获此殊荣。据联合国教科文组织（UNESCO）统计，越南目前拥有九处世界遗产，其中包括六处文化遗产、两处自然遗产和一处文化与自然混合遗产。六处文化遗产包括顺化皇城、会安古城、美山圣地、升龙皇城（河内）、胡朝皇城以及安子-永严-昆山-劫泊遗迹群。两处自然遗产分别是下龙湾-吉婆岛和风芽葛庞国家公园。长安风景名胜区是一处兼具文化和自然价值的文化与自然混合遗产。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、越南、七次、荣膺、世界、领先、遗产、目的地、称号
-
-> 原文出處：[越南七次荣膺“世界领先遗产目的地”称号](https://vovworld.vn/zh-CN/xinwen/yuenanqicirongyingshijielingxianyichanmudedechenghao-2487822.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 以色列否认近期建立巴勒斯坦国的可能性
-
-*2026-12-14*
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/og_image/public/2026-12/14.12_fms_9_0.jpg"></div>
-
-星期一, 10:37, 14/12/2026
-
-[VOVWORLD] - 12月13日，以色列新任外交部长重申，今后几年内建立独立的巴勒斯坦国是不可能的。
-
-这是以色列新政府高级官员首次就建立独立巴勒斯坦国的前景发表评论，而此前的以色列政府一直否认这一可能性。以外长亚伊尔·拉皮德强调，今后几年内不可能建立一个独立的巴勒斯坦国。
-
-尽管如此，这位新任以色列外交部长仍呼吁各方真诚努力改善西岸巴勒斯坦人的处境，并落实美国总统特朗普提出的加沙地带20点计划。亚伊尔·拉皮德特别强调，必须解除哈马斯的武装。但140万加沙居民生活在没有电力、自来水或污水处理基础设施的临时帐篷中，这是一个人道主义悲剧。（完）
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、以色列、否认、近期、建立、巴勒斯坦国、可能性
-
-> 原文出處：[以色列否认近期建立巴勒斯坦国的可能性](https://vovworld.vn/zh-CN/xinwen/yiseliefourenjinqijianlibaleisitanguodekenengxing-2487781.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 周日看越南：2026年12月13日
-
-*2026-12-13*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Ftri%25E1%25BB%2583n%2520l%25C3%25A3m%2520qu%25E1%25BB%2591c%2520ph%25C3%25B2ng.jpg&q=75"></div>
-
-星期日, 11:30, 13/12/2026
-
-[VOVWORLD] - 本周，2026年越南国际防务展在河内正式开幕，来自44个国家的约80个代表团出席。越南私营企业获准投资海底光缆，胡志明市计划明年继续实行公交免费政策，近1.5万剂免费流感疫苗将惠及老年人。与此同时，国际游客数量持续增长，世界最大洞穴山冬洞也将推出新的探险线路。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、越南、播客、新闻、越南之声
-
-> 原文出處：[周日看越南：2026年12月13日](https://vovworld.vn/zh-CN/podcast/zhourikanyuenan2026nian12yue13ri-2487450.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 体验“云屯橙香”的独特文化空间
-
-*2026-12-14*
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/og_image/public/2026-12/bq_14.12_fms_5_anh_1.jpg"></div>
-
-星期一, 11:42, 14/12/2026
-
-[VOVWORLD] - 12月13日，在广宁市云屯特区，以“云屯橙香”为主题的2026年云屯橙子节吸引了众多当地居民和游客前来体验当地独特的农产品、文化遗产和少数民族美食。
-
-活动现场设25个展位，展示和介绍云屯橙、一乡一品产品、特色农产品和海鲜产品，以及手工艺品和传统美食，其中一个展位专门展示山泽族传统糕点制作工艺。
-
-展位老板黎氏七表示：“今年游客众多，节日气氛十分热闹。这对果农来说无疑是件喜事。除了出售橙子，果园还出售橙汁和橙酒。”
-
-节日期间举办了许多精彩纷呈的活动，例如体育比赛、民间游戏、文化表演、民间舞蹈交流以及橙子造型比赛。当地居民和游客可以品尝万安橙特有的香甜清爽，参观并购买当地的绿色农产品和“一乡一品”（OCOP）产品。期间，果园也对外开放，欢迎游客前来参观，了解橙子的种植过程，自己采摘，并购买产品。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、体验、云屯、橙香、独特、文化、空间
-
-> 原文出處：[体验“云屯橙香”的独特文化空间](https://vovworld.vn/zh-CN/xinwen/tiyanyuntunchengxiangdedutewenhuakongjian-2487793.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南出席G20协调人会议
-
-*2026-12-13*
-
-[VOVWORLD] - 12月10日至12日，越南外交部副部长阮明姮率领由外交部和财政部官员组成的跨部门工作代表团出席在美国佛罗里达州迈阿密市举行的二十国集团（G20）峰会第四次协调人会议（Sherpa）。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/1000308595.jpg?w=1200&ssl=1&quality=75"></div>
-
-这是2026年最后一次协调人会议，目的是完成将于12月14日至15日在迈阿密举行的二十国集团峰会的筹备工作。二十国集团成员国和受邀国家高级官员参加会议，其中包括越南。
-
-在美国主持下，会议审视了二十国集团合作成果，集中讨论预计将在二十国集团峰会上提交各国领导人审议的文件内容。与此同时，各国高级官员还考察了峰会举办地——特朗普国家多拉尔迈阿密度假村。
-
-阮明姮和工作代表团积极参加协调人会议框架内各项活动并为会议讨论内容作出贡献。值此出席会议之际，阮明姮还与美国、印度、巴西、韩国、新加坡、乌兹别克斯坦等国高级官员举行双边会晤和接触，就二十国集团峰会筹备工作和越南与各伙伴双边合作关系交换意见。
-
-[VOVWORLD] - 当地时间12月12日下午，越共中央总书记、国家主席苏林和越南高级代表团抵达美国佛罗里达州迈阿密市迈阿密国际机场，出席2026年二十国集团（G20）峰会并在美国开展双边活动。
-
-[VOVWORLD] - G20为越美合作迈出新步伐提供机会
-
-[VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
-
-標籤：VOV、VOVWORLD、越南、出席、G20、协调人、会议
-
-> 原文出處：[越南出席G20协调人会议](https://vovworld.vn/zh-CN/xinwen/yuenanchuxig20xiediaorenhuiyi-2487614.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南国际防务展：拓展全球交流与合作
-
-*2026-12-12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_am_20_anh_2.png&q=75"></div>
-
-2026年越南国际防务展：拓展全球交流与合作
-
-星期六, 16:36, 12/12/2026
-
-[VOVWORLD] - 2026年越南国际防务展：拓展全球交流与合作
-
-2026年越南国际防务展汇聚来自37个国家的370多家企业和组织，其中包括约280家国际公司。这不仅是各国防务机构和组织分享愿景的战略论坛，也是企业推广产品、建立合作伙伴网络及拓展国际合作空间的重要契机。
-
-在产品展示区，多家国际企业和集团的代表现场了解并听取有关越南自主研发生产的先进防务产品的介绍。通过这些接触，许多对接与双边合作机遇得到开启。国防工业经济技术总公司（GAET）副总经理阮英俊大校说：“我们带来涵盖不同细分领域的众多产品和多种型号，如：越南国防工业自主生产的各类步兵武器、无人机、巡逻艇以及反潜艇等。我们也已经与国内外合作伙伴及客户进行了接洽、交流并签署多项合同。”
-
-越南和世界领先的国防工业公司与集团在此次展会上带来了多元化的军民两用技术产品、现代化装备及前沿技术。这些技术解决方案经过了深入研究与标准调整，以进一步拓展其在民用领域的应用潜力。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、2026年、越南、国际、防务展、拓展、全球、交流、合作
-
-> 原文出處：[2026年越南国际防务展：拓展全球交流与合作](https://vovworld.vn/zh-CN/xinwen/2026nianyuenanguojifangwuzhantazhanquanqiujiaoliuyuhezuo-2487488.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 2026/12/13
 
 *2026-12-13*
 
-星期日, 18:32, 13/12/2026
+\## Đa phương tiện tiếng Trung
 
-Latest Tab Most Popular Tab
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 21: VOV5 World"></div><p align="center"><em>Image 21: VOV5 World</em></p>
 
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
-2027年亚太经合组织峰会：越南融入进程的新里程碑
+Listen on
 
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
-2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
+Chinese
 
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+English
 
-2026年概览：世界仍在努力应对气候变化
+Vietnamese
 
-2026年越南国际防务展开幕式第二次彩排
+Chinese
 
-APEC 2027：共同构建共同繁荣的新合作阶段
+French
 
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
+German
 
-价值300万美元的2026年全球科技奖授予6位海洋研究科学家
+Indonesian
 
-標籤：VOV、VOVWORLD
+Japanese
 
-> 原文出處：[2026/12/13](https://vovworld.vn/zh-CN/yizhouyinpin/20261213-2487700.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 40"></div><p align="center"><em>Image 40</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 41"></div><p align="center"><em>Image 41</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 42"></div><p align="center"><em>Image 42</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 44: Close"></div><p align="center"><em>Image 44: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 58"></div><p align="center"><em>Image 58</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+Chinese Chinese)
+
+1. 一周音频
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 75: Facebook Share"></div><p align="center"><em>Image 75: Facebook Share</em></p>
+
+Tag:VOV VOVWORLD
+
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/send-01.svg" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+
+●
+
+查看全部
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/arrow-right.svg" alt="Image 77: Arrow Right"></div><p align="center"><em>Image 77: Arrow Right</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 92"></div><p align="center"><em>Image 92</em></p>
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+45 Ba Trieu, Hanoi, Vietnam
+
+关注 VOVworld:
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 97: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 97: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
+
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -314,13 +118,87 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 *2026-12-12*
 
-星期六, 21:51, 12/12/2026
+\## Đa phương tiện tiếng Trung
 
-Latest Tab Most Popular Tab
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 21: VOV5 World"></div><p align="center"><em>Image 21: VOV5 World</em></p>
 
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
-2027年亚太经合组织峰会：越南融入进程的新里程碑
+Listen on
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+
+English
+
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 40"></div><p align="center"><em>Image 40</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 41"></div><p align="center"><em>Image 41</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 42"></div><p align="center"><em>Image 42</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 44: Close"></div><p align="center"><em>Image 44: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 58"></div><p align="center"><em>Image 58</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+English English)
+
+1. 一周音频
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 75: Facebook Share"></div><p align="center"><em>Image 75: Facebook Share</em></p>
+
+Tag:VOV VOVWORLD
+
+●
+
+查看全部
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/arrow-right.svg" alt="Image 76: Arrow Right"></div><p align="center"><em>Image 76: Arrow Right</em></p>
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
@@ -328,19 +206,31 @@ Latest Tab Most Popular Tab
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
-2026年概览：世界仍在努力应对气候变化
-
-2026年越南国际防务展开幕式第二次彩排
-
-APEC 2027：共同构建共同繁荣的新合作阶段
-
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
-
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-標籤：VOV、VOVWORLD
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
 
-> 原文出處：[2026/12/12](https://vovworld.vn/zh-CN/yizhouyinpin/20261212-2487566.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 91"></div><p align="center"><em>Image 91</em></p>
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+45 Ba Trieu, Hanoi, Vietnam
+
+关注 VOVworld:
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 96: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 96: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
+
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -348,13 +238,91 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 *2026-12-11*
 
-星期五, 19:44, 11/12/2026
+\## Đa phương tiện tiếng Trung
 
-Latest Tab Most Popular Tab
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 21: VOV5 World"></div><p align="center"><em>Image 21: VOV5 World</em></p>
 
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
-2027年亚太经合组织峰会：越南融入进程的新里程碑
+Listen on
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 40"></div><p align="center"><em>Image 40</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 41"></div><p align="center"><em>Image 41</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 42"></div><p align="center"><em>Image 42</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 44: Close"></div><p align="center"><em>Image 44: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 58"></div><p align="center"><em>Image 58</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+Chinese Chinese)
+
+1. 一周音频
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 75: Facebook Share"></div><p align="center"><em>Image 75: Facebook Share</em></p>
+
+Tag:VOV VOVWORLD
+
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/send-01.svg" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+
+●
+
+查看全部
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/arrow-right.svg" alt="Image 77: Arrow Right"></div><p align="center"><em>Image 77: Arrow Right</em></p>
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
@@ -362,67 +330,31 @@ Latest Tab Most Popular Tab
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
-2026年概览：世界仍在努力应对气候变化
-
-2026年越南国际防务展开幕式第二次彩排
-
-APEC 2027：共同构建共同繁荣的新合作阶段
-
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
-
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-標籤：VOV、VOVWORLD
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
 
-> 原文出處：[2026/12/11](https://vovworld.vn/zh-CN/yizhouyinpin/20261211-2487300.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 92"></div><p align="center"><em>Image 92</em></p>
 
+越南之声对外部
 
----
-### 越南西宁省第11区人民法院通知书
+Director: Pho Cam Hoa
 
-*2026-12-14*
+Deputy Director: Nguyen Thu Hoa
 
-星期一, 16:17, 14/12/2026
+Deputy Director: Bui Manh Hung
 
-[VOVWORLD] - 越南西宁省第11区人民法院通知书
+Deputy Director: Cao Dinh Trung
 
-越南西宁省第11区人民法院特此通知Chiu, Kuo - Feng先生（1974年出生；国籍：中国台湾；住址：台湾台中市西屯区第5邻福瑞街27巷11号3楼14室），本院正在审理原告为阮氏翠恒（Nguyen Thi Thuy Hang）女士（1994年出生；住址越南西宁省盛平乡盛富村）与被告Chiu, Kuo - Feng先生的离婚案。
+(084) 38266707 38266707)
 
-首次庭审定于2027年1月27日07:30（越南时间）进行。如庭审延期，第二次庭审将于2027年2月3日07:30（越南时间）进行。庭审地点为越南西宁省第11区人民法院，地址：越南西宁省新周乡塔拉村黎笋街140号。
+45 Ba Trieu, Hanoi, Vietnam
 
-Chiu, Kuo - Feng先生须在上述时间和地点亲自到庭参加审理。Chiu, Kuo - Feng峰先生届时未到庭，本院将根据越南法律继续审理此案。
+关注 VOVworld:
 
-Audio Player Latest Section Popular Section
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 97: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 97: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
 
-標籤：VOV、VOVWORLD、越南、西宁省、第11区、人民、法院、通知书
-
-> 原文出處：[越南西宁省第11区人民法院通知书](https://vovworld.vn/zh-CN/yuenanfayuantongzhishu/yuenanxiningshengdi11qurenminfayuantongzhishu-2487878.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 郎炮台——全国抗战爆发时刻的记忆
-
-*2026-12-14*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_tsct_fm_anh_2.jpg&q=75"></div>
-
-星期一, 14:45, 14/12/2026
-
-[VOVWORLD] - 如今在河内郎炮台街上，1946 年 12 月全国抗战的历史遗迹仍然完好无损，承载着首都人民在争取民族独立和保卫祖国的斗争中展现出的英勇不屈精神。
-
-郎炮台已成为一个“红色地址”，讲述着80年前那个冬夜越南民族，特别是河内人民的英雄故事。
-
-郎炮台在河内防御体系中有着至关重要的地位。凭借优越的地理位置、较大的观察范围以及对内城集中火力的能力，它被选为进攻发起点，打响全国抵抗运动的第一枪。在1946年12月那个历史性的日子，当保卫首都的战斗迫在眉睫时，郎炮台的居民也经历了一段特殊的时刻。一些人被迫离开家园撤离，而另一些人则留守当地，为炮兵阵地提供支持。
-
-经过紧张而周密的准备，1946年12月19日晚8点03分，按照总司令部的命令，安富发电厂的工人们引爆炸药炸毁发电机，河内全城的电力供应瞬间中断。就在此时，郎炮台开火，打响了夜幕下的第一枪，标志着全国抗法战争的开始。
-
-如今，郎炮台遗址已得到修复，但遗留的痕迹不仅让我们铭记炮兵的英勇事迹，也让我们看到了人民在抗战初期所发挥的作用。（完）
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、郎炮台、全国、抗战、爆发、时刻、记忆
-
-> 原文出處：[郎炮台——全国抗战爆发时刻的记忆](https://vovworld.vn/zh-CN/xinwen/langpaotai-quanguokangzhanbaofashikedejiyi-2487831.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -430,37 +362,209 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_am_12_0.jpg&q=75"></div>
+\## Đa phương tiện tiếng Trung
 
-星期一, 14:24, 14/12/2026
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 14: VOV5 World"></div><p align="center"><em>Image 14: VOV5 World</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+Listen on
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 36"></div><p align="center"><em>Image 36</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 37: Close"></div><p align="center"><em>Image 37: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 51"></div><p align="center"><em>Image 51</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 53"></div><p align="center"><em>Image 53</em></p>
+
+Chinese Chinese)
+
+1. 新闻
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 68: Facebook Share"></div><p align="center"><em>Image 68: Facebook Share</em></p>
 
 [VOVWORLD] - 据中国官方媒体报道，12月14日清晨，中国西北部甘肃省白银市会宁县发生5.8级地震，造成至少39人死亡，88人受伤。地震发生后，当局立即启动应急响应。
 
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/14.12_am_12_0.jpg?w=1200&ssl=1&quality=75" alt="Image 69: 2026年12月14日，中国甘肃省白银市发生地震，救援人员在废墟中工作"></div><p align="center"><em>Image 69: 2026年12月14日，中国甘肃省白银市发生地震，救援人员在废墟中工作</em></p>
+
+2026年12月14日，中国甘肃省白银市发生地震，救援人员在废墟中工作
+
 新华社报道称，中国国家主席习近平指示有关部门全力开展搜救工作，最大限度减少人员伤亡，密切监测地震活动，防止二次灾害发生。他还要求确保受灾居民在寒冷天气中保暖。习近平主席目前正在美国出席二十国集团峰会。（完）
 
-Audio Player Latest Section Popular Section
+Tag:VOV /VOVWORLD /中国 /甘肃 /地震 /造成 /至少 /39人 /死亡
 
-標籤：VOV、VOVWORLD、中国、甘肃、地震、造成、至少、39人、死亡
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
-> 原文出處：[中国甘肃地震造成至少39人死亡](https://vovworld.vn/zh-CN/xinwen/zhongguogansudezhenzaochengzhishao39rensiwang-2487825.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+您的评论将在发布前经过审核 提交评论
 
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/send-01.svg" alt="Image 70"></div><p align="center"><em>Image 70</em></p>
 
----
-### 苏林将赴美出席G20峰会
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 71"></div><p align="center"><em>Image 71</em></p>
 
-*2026-12-07*
+Video Player is loading.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F07.12_amc_15.jpg&q=75"></div>
+Play Video
 
-星期一, 19:26, 07/12/2026
+Play Skip Backward Skip Forward
 
-[VOVWORLD] - 越南外交部12月7日发布新闻公报，越共中央总书记、国家主席苏林将率领越南高级代表团于12月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。
+Mute
 
-Audio Player Latest Section Popular Section
+Current Time 0:00
 
-標籤：VOV、VOVWORLD、苏林、出席、G20、峰会、美国、二十国、集团
+/
 
-> 原文出處：[苏林将赴美出席G20峰会](https://vovworld.vn/zh-CN/xinwen/sulinjiangfumeichuxig20fenghui-2486117.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+Duration-:-:-
+
+Loaded: 0%
+
+0:00:00
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time--:-:-
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* default, selected
+
+Picture-in-Picture Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+最新推荐
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/arrow-right.svg" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
+
+● 越南领导人就甘肃地震向中国领导人致慰问电
+
+● 将越南美术中的胡志明主席形象介绍给国际友人
+
+● 2026年越南国际防务展：签署合同超10亿美元
+
+● 黎明兴要求提高人民保健质量
+
+● 苏林会见美国一些集团、投资基金领导
+
+● 越南参加二十国集团峰会：扩大合作，争取发展资源
+
+● 中国甘肃地震：死亡人数升至61人
+
+● 越南西宁省第11区人民法院通知书
+
+● 郎炮台——全国抗战爆发时刻的记忆
+
+● 中国甘肃地震造成至少39人死亡
+
+热点新闻
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
+联合国水资源大会：保障全球水安全需要超过430亿美元
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 88"></div><p align="center"><em>Image 88</em></p>
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+45 Ba Trieu, Hanoi, Vietnam
+
+关注 VOVworld:
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 93: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 93: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
+
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -468,13 +572,87 @@ Audio Player Latest Section Popular Section
 
 *2026-12-04*
 
-星期五, 20:23, 04/12/2026
+\## Đa phương tiện tiếng Trung
 
-Latest Tab Most Popular Tab
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 21: VOV5 World"></div><p align="center"><em>Image 21: VOV5 World</em></p>
 
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
-2027年亚太经合组织峰会：越南融入进程的新里程碑
+Listen on
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+
+English
+
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 40"></div><p align="center"><em>Image 40</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 41"></div><p align="center"><em>Image 41</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 42"></div><p align="center"><em>Image 42</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 44: Close"></div><p align="center"><em>Image 44: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 58"></div><p align="center"><em>Image 58</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+English English)
+
+1. 一周音频
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 75: Facebook Share"></div><p align="center"><em>Image 75: Facebook Share</em></p>
+
+Tag:VOV VOVWORLD
+
+●
+
+查看全部
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/arrow-right.svg" alt="Image 76: Arrow Right"></div><p align="center"><em>Image 76: Arrow Right</em></p>
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
@@ -482,83 +660,31 @@ Latest Tab Most Popular Tab
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
-2026年概览：世界仍在努力应对气候变化
-
-2026年越南国际防务展开幕式第二次彩排
-
-APEC 2027：共同构建共同繁荣的新合作阶段
-
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
-
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-標籤：VOV、VOVWORLD
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
 
-> 原文出處：[2026/12/04](https://vovworld.vn/zh-CN/yizhouyinpin/20261204-2485417.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 91"></div><p align="center"><em>Image 91</em></p>
 
+越南之声对外部
 
----
-### 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+Director: Pho Cam Hoa
 
-*2026-12-08*
+Deputy Director: Nguyen Thu Hoa
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_ams_12.jpeg&q=75"></div>
+Deputy Director: Bui Manh Hung
 
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+Deputy Director: Cao Dinh Trung
 
-星期二, 15:54, 08/12/2026
+(084) 38266707 38266707)
 
-[VOVWORLD] - 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+45 Ba Trieu, Hanoi, Vietnam
 
-美国专家认为，定于12月14日至15日在佛罗里达州迈阿密举行的二十国集团峰会将为越南和美国推进经贸合作提供重要契机，面向最终达成一项对等贸易协定。
+关注 VOVworld:
 
-战略与国际问题研究中心东南亚项目主任格雷戈里·波林12月7日在华盛顿战略与国际问题研究中心举行的新闻发布会上指出，近期双边贸易谈判取得的进展，已为两国达成关税协定奠定了基础。此外，越共中央总书记、国家主席苏林出席在美国举行的20国集团峰会，将开启高层接触的契机，并为谈判进程注入新的动力。
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 96: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 96: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
 
-美国战略与国际问题研究中心的专家指出，两年来越南对美出口的强劲增长，凸显了越美两国经贸关系日益重要的地位。随着美国调整贸易政策并推动供应链重组，及时达成一项对等贸易协定，对于维护稳定的商业环境及确保越南的竞争力至关重要。专家们强调，在迈阿密举行的20国集团峰会，不仅为越南参与促进国际经济增长与合作提供了平台，也是进一步加强与包括美国在内的大伙伴关系的良机。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、美国、战略、国际、问题、研究、中心、评估、G20
-
-> 原文出處：[美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景](https://vovworld.vn/zh-CN/xinwen/meiguozhaneyuguojiwentiyanjiuzhongxinpingguzaig20kuangjiaxiatuijinmeiyuemaoyiguanxideqianjing-2486269.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 伊朗愿重新开放霍尔木兹海峡
-
-*2026-12-08*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_fms_10.jpg&q=75"></div>
-
-星期二, 11:38, 08/12/2026
-
-[VOVWORLD] - 伊朗愿重新开放霍尔木兹海峡
-
-12月7日，伊朗外长阿巴斯·阿拉格奇在接受美国媒体人士塔克·卡尔森采访时表示，如果美国采取双方在6月份达成的一项初步协议中所商定的步骤，伊朗将立即重新开放霍尔木兹海峡，并恢复旨在达成最终协议的谈判。此外，德黑兰方面还可能考虑恢复与负责监督伊朗核活动的机构——国际原子能机构合作。 然而，伊朗原子能组织负责人穆罕默德·埃斯拉米在当天发表的另一项重要声明中指出，伊朗最高领袖阿亚图拉阿里·哈梅内伊尚未授权就核问题与美国进行谈判；而华盛顿方面则坚决主张，核问题必须被纳入任何谈判议程之中。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、伊朗、重新、开放、霍尔木兹、海峡
-
-> 原文出處：[伊朗愿重新开放霍尔木兹海峡](https://vovworld.vn/zh-CN/xinwen/yilangyuanzhongxinkaifanghuoermuzihaixia-2486201.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
-
-*2026-12-05*
-
-[VOVWORLD] - 2027年亚太经合组织（APEC）非正式高官会（ISOM）于12月7日至9日在归仁坊举行。作为2027APEC年系列活动的揭幕，此次会议不仅启动21个成员经济体的合作进程，也是越南展现主动、负责任作用以及为亚太合作未来贡献方向的契机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F05.12_tsct_am_anh1.jpg&q=75"></div>
-
-这是越南继2006年和2017年后第三次主办APEC会议。在国家进入新发展阶段，以快速可持续发展为要求，以科学技术、创新创意和数字化转型为动力的背景下，主办2027年APEC不仅是提升国际地位的机会，还能帮助越南通过区域合作推动发展优先事项。 ISOM塑造合作优先方向 预计有近400名代表参加，包括21个成员经济体高官、APEC秘书处代表、企业界、国际组织和专家，本次会议是越南就东道主年的主题、优先方向和合作方向与各伙伴进行磋商、交流的论坛。 越南为2027APEC年提出的三大合作优先方向包括：提升经济生产率；促进区域贸易和投资；增强经济自主性和活力，并与改善人民生活相结合。 通过这些优先方向，越南希望推动合作进入具体领域，为成员经济体创造长期价值。外交部常务副部长阮明武强调： “通过这三大优先方向，越南作为2027年APEC东道主希望与APEC成员深入探讨切实的合作问题和内容、具体倡议和合作，创造长期价值。从而，为实现《2040年亚太经合组织布特拉加亚愿景》作出直接贡献。” 越南不仅着眼于具有方向性的议程，还注重推动有能力实施并产生实际效果的倡议。
-
-从地方推广越南形象 除议程外，选择嘉莱省，以归仁坊会议中心为开幕活动举办地，也具有特别意义。这是越南拓展国家形象推广空间的方式，将大型对外活动带到更具有潜力、文化特色和发展优势的地方。 通过这种方式，越南形象不仅通过大型经济中心得到推广，还通过各地的多样性和丰富特色得到展现。嘉莱省人民委员会副主席阮氏青历说： “通过本次活动，越南和嘉莱介绍和推广国家与人民、文化、经济、潜力和优势，以服务文化外交、经济外交、民间外交和政治外交。我省希望传递的是越南人民和嘉莱人民的好客与重情，让来到嘉莱的游客和代表感到惬意、舒适、非常愉快。” 为使这些推广活动转化为国际友人的美好印象，地方的筹备工作发挥着重要作用。嘉莱省文化中心主任黄协安说：“省领导经常关心、检查、监督，以确保工作进度和质量，用最好的条件服务本次会议，确保会议在嘉莱成功举办。” 本次非正式高官会是首场活动，对地区全年合作具有方向性意义。凭借主动准备、明确合作优先方向和负责任精神，越南正在为成功举办2027APEC年奠定基础，同时再次展现一个积极、可信赖、随时准备为构建自强、创新和共同繁荣的亚太作出贡献的成员形象。
-
-標籤：VOV、VOVWORLD、2027年、APEC、非正式、高官会、（ISOM）.印记
-
-> 原文出處：[2027年APEC非正式高官会（ISOM）：从首场活动便留下印记](https://vovworld.vn/zh-CN/shishipinglun/2027nianapecfeizhengshigaoguanhuiisomcongshouchanghuodongbianliuxiayinji-2485457.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -566,13 +692,89 @@ Audio Player Latest Section Popular Section
 
 *2026-12-08*
 
-星期二, 20:54, 08/12/2026
+\## Đa phương tiện tiếng Trung
 
-Latest Tab Most Popular Tab
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 21: VOV5 World"></div><p align="center"><em>Image 21: VOV5 World</em></p>
 
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
-2027年亚太经合组织峰会：越南融入进程的新里程碑
+Listen on
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+
+English
+
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 40"></div><p align="center"><em>Image 40</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 41"></div><p align="center"><em>Image 41</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 42"></div><p align="center"><em>Image 42</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 44: Close"></div><p align="center"><em>Image 44: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 58"></div><p align="center"><em>Image 58</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+English English)
+
+1. 一周音频
+
+[VOVWORLD] -
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 75: Facebook Share"></div><p align="center"><em>Image 75: Facebook Share</em></p>
+
+Tag:VOV VOVWORLD
+
+●
+
+查看全部
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/arrow-right.svg" alt="Image 76: Arrow Right"></div><p align="center"><em>Image 76: Arrow Right</em></p>
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
@@ -580,19 +782,31 @@ Latest Tab Most Popular Tab
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
-2026年概览：世界仍在努力应对气候变化
-
-2026年越南国际防务展开幕式第二次彩排
-
-APEC 2027：共同构建共同繁荣的新合作阶段
-
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
-
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-標籤：VOV、VOVWORLD
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
 
-> 原文出處：[2026/12/08](https://vovworld.vn/zh-CN/yizhouyinpin/20261208-2486422.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 91"></div><p align="center"><em>Image 91</em></p>
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+45 Ba Trieu, Hanoi, Vietnam
+
+关注 VOVworld:
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 96: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 96: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
+
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -600,13 +814,87 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 *2026-12-05*
 
-星期六, 21:25, 05/12/2026
+\## Đa phương tiện tiếng Trung
 
-Latest Tab Most Popular Tab
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 21: VOV5 World"></div><p align="center"><em>Image 21: VOV5 World</em></p>
 
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
-2027年亚太经合组织峰会：越南融入进程的新里程碑
+Listen on
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+
+English
+
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 40"></div><p align="center"><em>Image 40</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 41"></div><p align="center"><em>Image 41</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 42"></div><p align="center"><em>Image 42</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 44: Close"></div><p align="center"><em>Image 44: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 58"></div><p align="center"><em>Image 58</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+English English)
+
+1. 一周音频
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 75: Facebook Share"></div><p align="center"><em>Image 75: Facebook Share</em></p>
+
+Tag:VOV VOVWORLD
+
+●
+
+查看全部
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/arrow-right.svg" alt="Image 76: Arrow Right"></div><p align="center"><em>Image 76: Arrow Right</em></p>
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
@@ -614,19 +902,31 @@ Latest Tab Most Popular Tab
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
-2026年概览：世界仍在努力应对气候变化
-
-2026年越南国际防务展开幕式第二次彩排
-
-APEC 2027：共同构建共同繁荣的新合作阶段
-
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
-
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-標籤：VOV、VOVWORLD
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
 
-> 原文出處：[2026/12/05](https://vovworld.vn/zh-CN/yizhouyinpin/20261205-2485647.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 91"></div><p align="center"><em>Image 91</em></p>
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+45 Ba Trieu, Hanoi, Vietnam
+
+关注 VOVworld:
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 96: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 96: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
+
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -634,13 +934,93 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 *2026-12-10*
 
+\## Đa phương tiện tiếng Trung
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 17: VOV5 World"></div><p align="center"><em>Image 17: VOV5 World</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+Listen on
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 36"></div><p align="center"><em>Image 36</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 37"></div><p align="center"><em>Image 37</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 38"></div><p align="center"><em>Image 38</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 39"></div><p align="center"><em>Image 39</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 40: Close"></div><p align="center"><em>Image 40: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 54"></div><p align="center"><em>Image 54</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 56"></div><p align="center"><em>Image 56</em></p>
+
+Chinese Chinese)
+
+1. 新闻
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 71: Facebook Share"></div><p align="center"><em>Image 71: Facebook Share</em></p>
+
+2026/12/10, Thứ năm, 18:38
+
 [VOVWORLD] - 越共中央总书记、国家主席苏林同党、国家领导人以及来自44个国家的约80个代表团出席开幕式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_tin_tieu_diem_anh_1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_tin_tieu_diem_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
+
+以“和平·友好·合作共促发展”为主题的2026年越南国际防务展12月10日上午在河内嘉林机场开幕。
 
 苏林在开幕式上致辞表示，和平、稳定与发展日益成为每个国家的迫切需求。这要求国际社会巩固战略信任、加强对话与合作；依据规则、准则、机制和国际法及《联合国宪章》共同协商、解决共同问题。
 
 苏林说：“越南以战略自主、自立自强和民族自豪姿态迈入新发展阶段。我们坚定奉行独立、自主、和平、友好、合作与发展的对外路线；推动国际关系全方位、多样化；做国际社会的好朋友、可信赖伙伴和负责任成员。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_tin_tieu_diem_anh_2.jpg" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
+
+苏林总书记、国家主席在开幕式上致辞。
 
 越南一贯奉行具有和平、自卫性质的‘四不’政策；坚持在国际法基础上以和平方式解决一切争端和分歧。越南集中建设革命、正规、精锐、现代化的越南人民军；坚决捍卫独立、主权、国家统一和领土完整，保卫人民和革命成果；同时积极有效开展与伙伴的国防合作，参加联合国维和行动、国际人道救援和搜救、应对非传统安全挑战，为地区和世界的和平、稳定作出积极贡献。
 
@@ -648,43 +1028,143 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 “防务展不是为了炫耀军事力量或推动军备竞赛，相反，我们将其视为实现正当自卫能力透明化的空间；是各国对话、表达想法、分享信息和控制分歧的机会；是建设信任的重要论坛；是及早识别风险并维持合作沟通渠道的切实机制。这是越南扩大对外关系，继续融入国际；接收技术、转让技术并逐步使越南国防工业更深入、更广泛参与全球价值链的宝贵机会。” - 苏林表示。
 
+当天上午，苏林与各位代表参观了展览。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_tin_tieu_diem_anh_3.jpg" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+
+开幕致辞后，苏林同党和国家领导人、各国国防部长按下展览会开幕按钮。
+
 2026年越南国际防务展是迄今最大规模的防务展。其中，室内展区共2万3500平方米，展示先进国防产品和技术。室外展区2万4600平方米，布置大型军事装备和车辆，介绍已编入越南人民军序列的武器技术装备和越南研发的产品。组委会也首次布置面积约14000平方米的国防、军事游戏体验区。
+
+Tag:VOV /VOVWORLD /2026年 /越南 /国际 /防务展 /开幕 /和平 /友谊 /合作 /共同 /发展 /防务 /国防
+
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/send-01.svg" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
 
 [VOVWORLD] - 12月10日至13日在首都河内嘉林机场举行的第三届越南国际防务展吸引数百家国防工业企业和国际代表团参加。展会不仅介绍越南国防工业成就，还为越南扩大合作关系，推介国内研发生产能力，重申对地区和世界和平、稳定的责任创造机会。
 
+<div align="center"><img src="https://vovworld.vn/zh-CN/xinwen/2026nianyuenanguojifangwuzhankaimuhepingyouyihezuogongtongfazhan-2486970.vov5" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_fms_1_anh_2.jpg?w=1200&ssl=1&quality=75" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
+
 [VOVWORLD] - 2026年越南国际防务展揭幕
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_tsct_am_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 80"></div><p align="center"><em>Image 80</em></p>
 
 [VOVWORLD] - 2026年12月，越南将全力以赴实现既定目标，其中核心任务是加快公共投资资金到位，刺激国内消费。在时间紧迫的情况下，各部委、行业和各地方政府正竭尽所能，挖掘一切机遇和发展潜力，以实现既定的增长目标。
 
-標籤：VOV、VOVWORLD、2026年、越南、国际、防务展、开幕、和平、友谊、合作
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 82"></div><p align="center"><em>Image 82</em></p>
 
-> 原文出處：[2026年越南国际防务展开幕：和平、友谊、合作、共同发展](https://vovworld.vn/zh-CN/xinwen/2026nianyuenanguojifangwuzhankaimuhepingyouyihezuogongtongfazhan-2486970.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+Video Player is loading.
 
+Play Video
 
----
-### 声入人心•唱响中越情
+Play Skip Backward Skip Forward
 
-*2026-12-09*
+Mute
 
-[VOVWORLD] - 越南音乐家协会与河内中国文化中心12月8日晚在河内妪姬剧院联合举办“声入人心•唱响中越情”的2026年中文歌曲大赛越南全国总决赛暨颁奖典礼。
+Current Time 0:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_fms_7.jpg&q=75"></div>
+/
 
-越南文学艺术联合会主席杜红军在决赛致辞中强调，越中两国是“山连山，水连水”的近邻，拥有悠久的传统文化。两国在历史和文化上的深度相似有利于两国人民、青年和学生的交流与相互了解。
+Duration 0:00
 
-中国驻越南大使何炜表示，近年来，许多越南流行歌曲在中国社交媒体上引起轰动，越南歌手，如芝芙、庄法，也通过中国电视节目吸引了大量粉丝。
+Loaded: 0%
 
-2026年中文歌曲大赛吸引350多名选手参加。评委们从中选出17名选手进入总决赛。2026年比赛圆满落幕，为两国文化交流搭建了平台。从这个舞台脱颖而出的选手将继续成为“文化大使”，用歌声进一步加强越中友谊。
+0:00
 
-[VOVWORLD] - 2027年，越南将主办2027年APEC峰会。越南一直在积极推进各项筹备工作，为峰会做好充分准备。目前，越南已获得地区众多国家和地区的关注与合作。作为人工智能发展强劲的国家，中国越来越多的企业希望与越南合作，共同建设数据中心、计算基础设施，并开发基于人工智能的应用场景。他们对越南市场以及2027年APEC峰会和人工智能带来的机遇充满信心。
+Stream Type LIVE
 
-[VOVWORLD] - 音乐是一种独特的语言，它能够跨越语言的藩篱，通过共同的旋律与情感，将人们紧密地联结在一起。当越南与中国的艺术家同台献艺，传统的音韵相互交织，熟悉的旋律在新的演绎下焕发出别样的神采；在这一刻，两国之间的友谊通过“音乐”这一独特的纽带，愈发深厚与蓬勃。
+Seek to live, currently behind live LIVE
 
-[VOVWORLD] - 应中共中央委员会的邀请，由越共中央政治局委员、中央书记处书记、中央政策与战略部部长阮青毅率领的越南共产党代表团自11月1日至5日对中国进行工作访问。2日，阮青毅在中国分别会见了中共中央政治局常委、全国政协主席王沪宁；与中共中央政治局委员、国务院副总理、财经委员会办公室主任何立峰举行会谈；并与中共中央委员、国务院发展研究中心主任陆昊举行工作会晤。
+Remaining Time-0:00
 
-標籤：VOV、VOVWORLD、声入人心、唱响、中越情”、中文、歌曲、大赛、越南、全国
+1x
 
-> 原文出處：[声入人心•唱响中越情](https://vovworld.vn/zh-CN/xinwen/shengrurenxinchangxiangzhongyueqing-2486476.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+Picture-in-Picture Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+最新推荐
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/arrow-right.svg" alt="Image 83"></div><p align="center"><em>Image 83</em></p>
+
+● 越南领导人就甘肃地震向中国领导人致慰问电
+
+● 将越南美术中的胡志明主席形象介绍给国际友人
+
+● 2026年越南国际防务展：签署合同超10亿美元
+
+● 黎明兴要求提高人民保健质量
+
+● 苏林会见美国一些集团、投资基金领导
+
+● 越南参加二十国集团峰会：扩大合作，争取发展资源
+
+● 中国甘肃地震：死亡人数升至61人
+
+● 越南西宁省第11区人民法院通知书
+
+● 郎炮台——全国抗战爆发时刻的记忆
+
+● 中国甘肃地震造成至少39人死亡
+
+热点新闻
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 85"></div><p align="center"><em>Image 85</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 99"></div><p align="center"><em>Image 99</em></p>
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+45 Ba Trieu, Hanoi, Vietnam
+
+关注 VOVworld:
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 104: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 104: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
+
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -692,49 +1172,203 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 *2026-12-10*
 
+\## Đa phương tiện tiếng Trung
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 16: VOV5 World"></div><p align="center"><em>Image 16: VOV5 World</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+Listen on
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 36"></div><p align="center"><em>Image 36</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 37"></div><p align="center"><em>Image 37</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 38"></div><p align="center"><em>Image 38</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 39: Close"></div><p align="center"><em>Image 39: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 53"></div><p align="center"><em>Image 53</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
+
+Chinese Chinese)
+
+1. 新闻
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 70: Facebook Share"></div><p align="center"><em>Image 70: Facebook Share</em></p>
+
+2026/12/10, Thứ năm, 10:43
+
 [VOVWORLD] - 2026年越南国际防务展揭幕
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_fms_1_anh_2.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_10.12_fms_2.jpg" alt="Image 71"></div><p align="center"><em>Image 71</em></p>
 
 12月10日上午，2026年越南国际防务展在河内嘉林机场开幕。以“和平、友谊、合作促发展”为主题的本届展会是重要的防务外交活动，旨在彰显越南和平、以自卫为导向的国防政策，同时增进与国际伙伴之间的相互了解和信任。 2026年越南国际防务展总占地面积近12.4万平方米，较2024年增加约2.4万平方米。来自44个国家的80个国际代表团报名参会，其中包括9个由部长级官员率领的代表团。这是越南第三次举办国际防务展。越南人民军总政治局宣训局副局长阮春水少将表示：“本届展会在规模、内容及组织形式上均有诸多创新。除了展示越南及其他国家先进的国防技术与装备外，展会还将举办丰富多彩的活动，包括研讨会、专题讨论、实地演练、现场演示以及企业商务交流对接会。从而促进专业经验交流、深化合作、推动技术交流，并为国内外国防机构、相关单位及企业拓展合作伙伴关系创造机遇”。 2026年越南国际防务展于12月10日至13日在河内嘉林机场举行。其中，12月12日和13日将向公众开放。
 
-標籤：VOV、VOVWORLD、2026年、越南、国际、防务展、揭幕
+Tag:VOV /VOVWORLD /2026年 /越南 /国际 /防务展 /揭幕
 
-> 原文出處：[2026年越南国际防务展揭幕](https://vovworld.vn/zh-CN/xinwen/2026nianyuenanguojifangwuzhanjiemu-2486756.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
+您的评论将在发布前经过审核 提交评论
 
----
-### 2026年概览：世界仍在努力应对气候变化
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/send-01.svg" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
 
-*2026-12-08*
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
 
-[VOVWORLD] - 2026年，全球气候和环境指标持续恶化，屡创新低，人类也日益遭受极端天气现象带来的严重后果。
+Video Player is loading.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_tsqt_am_anh_1_0.jpg&q=75"></div>
+Play Video
 
-2026年，世界多地出现创纪录的高温；尼泊尔遭受严重的自然灾害；数十年来最强的超级厄尔尼诺现象将再次出现；而《联合国气候变化框架公约》第31届缔约方大会（COP31）也以令人失望的失败告终。
+Play Skip Backward Skip Forward
 
-世界气象组织（WMO） 在11 月 9 日发布的一份报告中表示，2026 年有望成为历史上有记录以来最热的四年之一。具体是，今年1月至9月，全球平均气温比工业化前高1.47摄氏度。欧盟哥白尼气候研究中心（C3S）的另一份报告也几乎肯定地确认，2026年成为继2024年之后第二个与工业化前水平相比气温上升超过1.5摄氏度阈值的一年。
+Mute
 
-世界气象组织秘书长塞莱斯特·萨乌洛表示，全世界正在目睹的景象，正是科学家们最近经常引用的一句话的最清晰的证据：“突破所有图表”。随这些负面变化而来的，是给各个社区带来的严重后果，例如欧洲热浪造成的死亡人数（超过3万人，超出预期）以及2026年最严重的自然灾害：2026年8月尼泊尔冰川崩塌引发的山体滑坡，预计将造成5000多人死亡和失踪。
+Current Time 0:00
 
-塞莱斯特·萨乌洛进一步指出：“我们正在使天气现象变得比以往任何时候都更加激烈。热浪、热带台风和暴雨的强度正在以远远超出历史数据预测的速度增加。人力和经济成本高得令人难以接受。2026年，数百万人遭受难以忍受的高温，仅在欧洲就导致数万人死亡，超过了正常水平。尼泊尔的灾难向下游社区展示了高山地区自然灾害的危险。”
+/
 
-从科学角度来看，2026 年的关键性物理变化将发生在海洋表面和深处，海洋将吸收温室气体滞留的 90% 以上的过剩热量。具体是，6月21日，全球海面温度图打破了此前的所有历史记录。当海洋变得太热时，所有其他天气模式都会受到影响。
+Duration-:-:-
 
-伦敦帝国理工学院环境政策中心气候科学教授弗里德里克·奥托表示：“2026 年，北半球经历了异常炎热的夏季，由于人类活动导致的气候变化，热浪的发生次数远远超过了预期。这包括海洋热浪，它会对生态系统以及工业和渔业活动造成严重后果。”
+Loaded: 0%
 
-《联合国气候变化框架公约》第31届缔约方大会与厄尔尼诺现象
+0:00:00
 
-在气候变化持续令人担忧的背景下，国际社会在2026年却遭遇了另一件令人失望的事情：2026年11月在土耳其安塔利亚举行的《联合国气候变化框架公约》第31届缔约方大会（COP31）的失败。尽管第31届缔约方大会是历史上持续时间最长的大会，但由于各缔约方在逐步淘汰化石燃料和气候金融承诺方面存在严重分歧，最终未能达成共识。第31届缔约方大会（COP31）的失败对世界雄心勃勃的气候行动计划构成重大挫折，并有可能在持不同观点的国家之间造成无法弥合的分裂。
+Stream Type LIVE
 
-联合国秘书长安东尼奥·古特雷斯警告说： “我们正面临严峻的生存威胁。气候变化正在失控。2025年，我们达到温室气体排放峰值。科学证据表明，今后几年我们无法承受1.5摄氏度的升温幅度。气温将会超过这个限度；我们将看到气温上升超过1.5摄氏度。我们可以想象，洪水、干旱和风暴将会带来多么严重的破坏，因为情况将会比现在糟糕得多。”
+Seek to live, currently behind live LIVE
 
-尽管气候变化前景相对黯淡，但仍有一些值得关注的亮点，尤其是在绿色能源领域。据国际能源研究机构（Ember）称，去年可再生能源发电量在一个多世纪以来首次超过了煤炭发电量。具体而言，2025年，可再生能源提供了全球近34%的电力，而煤炭占33%。这一数字在2026年肯定会继续增长。此外，尽管《联合国气候变化框架公约》第31届缔约方大会（COP31）未能取得预期成果，但在会议上，约80个国家支持了一项旨在促进电气化的自愿协议，目标是到2035年将电力在全球能源消费中的占比从目前的约21%提高到35%。（完）
+Remaining Time--:-:-
 
-標籤：VOV、VOVWORLD、2026年、概览、世界、努力、应对、气候、变化
+1x
 
-> 原文出處：[2026年概览：世界仍在努力应对气候变化](https://vovworld.vn/zh-CN/shishipinglun/2026niangailanshijierengzainuliyingduiqihoubianhua-2486240.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* default, selected
+
+Picture-in-Picture Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+最新推荐
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/arrow-right.svg" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+
+● 越南领导人就甘肃地震向中国领导人致慰问电
+
+● 将越南美术中的胡志明主席形象介绍给国际友人
+
+● 2026年越南国际防务展：签署合同超10亿美元
+
+● 黎明兴要求提高人民保健质量
+
+● 苏林会见美国一些集团、投资基金领导
+
+● 越南参加二十国集团峰会：扩大合作，争取发展资源
+
+● 中国甘肃地震：死亡人数升至61人
+
+● 越南西宁省第11区人民法院通知书
+
+● 郎炮台——全国抗战爆发时刻的记忆
+
+● 中国甘肃地震造成至少39人死亡
+
+热点新闻
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 90"></div><p align="center"><em>Image 90</em></p>
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+45 Ba Trieu, Hanoi, Vietnam
+
+关注 VOVworld:
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 95: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 95: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
+
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -742,97 +1376,87 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 *2026-12-07*
 
-星期一, 21:18, 07/12/2026
+\## Đa phương tiện tiếng Trung
 
-Latest Tab Most Popular Tab
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 21: VOV5 World"></div><p align="center"><em>Image 21: VOV5 World</em></p>
 
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
-2027年亚太经合组织峰会：越南融入进程的新里程碑
+Listen on
 
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
-2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
+English
 
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
 
-2026年概览：世界仍在努力应对气候变化
+English
 
-2026年越南国际防务展开幕式第二次彩排
+Vietnamese
 
-APEC 2027：共同构建共同繁荣的新合作阶段
+Chinese
 
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
+French
 
-价值300万美元的2026年全球科技奖授予6位海洋研究科学家
+German
 
-標籤：VOV、VOVWORLD
+Indonesian
 
-> 原文出處：[2026/12/07](https://vovworld.vn/zh-CN/yizhouyinpin/20261207-2486153.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+Japanese
 
+Khmer
 
----
-### 2026年越南国际防务展开幕式第二次彩排
+Korean
 
-*2026-12-08*
+Lao
 
-[VOVWORLD] - “决心与自豪”。这是演员和战士们12月8日上午在河内嘉林机场举行的2026年第三届越南国际防务展开幕式第二次彩排中所展现出的精神。
+Russian
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_8.12_am_20_anh_2_0.jpg?w=1200&ssl=1&quality=75"></div>
+Spanish
 
-每个人都决心为观众和国际友人带来一场精彩绝伦的艺术盛宴，并对能为展会的成功举办贡献力量而感到自豪。
+Thai
 
-在近三个月的筹备过程中，各单位、艺术家和官兵们认真开会、排练、调整队形，并确保音响系统在开幕当天准备就绪。来自军事技术学院的潘氏玉儿上士表示：“我很荣幸也很自豪能够成为2026年越南国际防务展艺术演出的礼仪队员。我们竭尽全力，不畏风吹雨打，刻苦训练。能向国际友人展现我国传统文化的魅力和风采，尤其是女兵的风采，我感到非常荣幸。”
+关注 VOVworld
 
-除了艺术表演，彩排还包括直升机和无人机飞行表演。其中，特种部队的武术表演尤为精彩，充分展现了越南人民军精锐的实力。来自特种部队军官学校的阮清峰中士说：“我们经历了三个月极其艰苦的训练。有时，我们要在37摄氏度的烈日下赤膊训练八小时；有时，我们又要在14摄氏度的严寒中练习武术。我们还要进行长距离跑步训练，每天凌晨4点起床跑5公里，有时甚至10公里。距离收获成果只剩一天了，我非常荣幸和自豪能参与到2026年越南国际防务展的成功举办中。”
+(084) 24 38266809 24 38266809)
 
-以“和平、友好、合作共赢”为主题的2026年第三届越南国际防务展于12月10日至13日在河内嘉林机场举行。开幕式于12月10日上午举行，演出将十分精彩。（完）
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 40"></div><p align="center"><em>Image 40</em></p>
 
-標籤：VOV、VOVWORLD、2026年、越南、国际、防务展、开幕式、第二次、彩排
+(084) 38266707 38266707)
 
-> 原文出處：[2026年越南国际防务展开幕式第二次彩排](https://vovworld.vn/zh-CN/jinrijiaodian/2026nianyuenanguojifangwuzhankaimushidiercicaipai-2486375.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 41"></div><p align="center"><em>Image 41</em></p>
 
+45 Ba Trieu, Hanoi, Vietnam
 
----
-### APEC 2027：共同构建共同繁荣的新合作阶段
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 42"></div><p align="center"><em>Image 42</em></p>
 
-*2026-12-07*
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
 
-[VOVWORLD] - 越南政府常务副总理、2027年亚太经合组织（APEC）国家委员会主席范家足12月7日在嘉莱省归仁坊出席2027 APEC年优先事项国际会议并致开幕辞。这是2027 APEC越南年的开幕活动，在APEC非正式高官会（ISOM）框架内举行。
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F07.12_amc_17.jpg&q=75"></div>
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
 
-范家足在开幕致辞中强调，第三次担任APEC东道主是越南的荣誉、责任和机会，有助于越南为巩固该论坛的作用与生命力作出更切实贡献。
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 44: Close"></div><p align="center"><em>Image 44: Close</em></p>
 
-范家足说：“越共中央总书记、国家主席苏林曾强调，越南承诺做尽心尽力的东道主，倾听以巩固共识；促进连接以扩大合作；与各成员经济体共同创造具有长期价值的成果。越南愿吸收各成员经济体、国际组织、企业界和专家的意见建议，继续完善2027 APEC年的优先事项和议程。”
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 58"></div><p align="center"><em>Image 58</em></p>
 
-范家足表示，越南提议2027 APEC年的主题为“共建自立自强、创新创意与共同繁荣的新纪元”，并提出三大重点优先方向：提高经济生产率；促进区域贸易和投资；提升经济自强性、活力以及人民生活水平。
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
 
-这些优先方向紧密关联、相互补充、相互促进，面向一个生产率更高、连接更深入广泛、抵御能力更好、增长更包容的地区，为实现2040愿景作出贡献。范家足表示，相信2027 APEC年将成为具有重要意义的合作里程碑，为建设开放、活跃、自强与和平的亚太共同体作出切实贡献。
+English English)
 
-[VOVWORLD] - 越南政府副总理范氏清茶12月7日上午在河内举行的2026年文化旅游发展评估暨2027年任务部署会议上表示，2027年文化产业增长12%以上，同时以2027 APEC年和2027年本身为文化产业发展和旅游突破的动力，使两个领域成为国家新增长资源和动力。
+1. 一周音频
 
-[VOVWORLD] - 在近期于中国深圳举行的第33届亚太经合组织领导人非正式会议上，越南正式从中国手中接任2027年亚太经合组织轮值主席国，并同时宣布本届会议的主题为“携手共建自强自力、创新创意、共同繁荣的新时代”。
+Facebook
 
-[VOVWORLD] - 11月19日，越南正式从中国手中接任2027年亚太经合组织（APEC）会议的东道主。这标志着越南在与国际社会携手应对共同挑战的征程中，开启了新的篇章。第三次主办这一重要多边活动，对越南的协调能力、促进互联互通的能力，以及提出具有实际价值的倡议等，都提出了更高的要求。
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 75: Facebook Share"></div><p align="center"><em>Image 75: Facebook Share</em></p>
 
-標籤：VOV、VOVWORLD、APEC、2027、共同、构建、繁荣、新合作、阶段
+Tag:VOV VOVWORLD
 
-> 原文出處：[APEC 2027：共同构建共同繁荣的新合作阶段](https://vovworld.vn/zh-CN/jinrijiaodian/apec-2027gongtonggoujiangongtongfanrongdexinhezuojieduan-2486042.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+●
 
+查看全部
 
----
-### 2026/12/10
-
-*2026-12-10*
-
-Thứ năm, 20:30, 10/12/2026
-
-Latest Tab Most Popular Tab
-
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-2027年亚太经合组织峰会：越南融入进程的新里程碑
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/arrow-right.svg" alt="Image 76: Arrow Right"></div><p align="center"><em>Image 76: Arrow Right</em></p>
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
@@ -840,443 +1464,31 @@ Latest Tab Most Popular Tab
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
-2026年概览：世界仍在努力应对气候变化
-
-2026年越南国际防务展开幕式第二次彩排
-
-APEC 2027：共同构建共同繁荣的新合作阶段
-
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
-
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-標籤：VOV、VOVWORLD
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
 
-> 原文出處：[2026/12/10](https://vovworld.vn/zh-CN/yizhouyinpin/20261210-2487012.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 91"></div><p align="center"><em>Image 91</em></p>
 
+越南之声对外部
 
----
-### 奠边省一千多名工人参加“拒绝毒品”运动响应活动
+Director: Pho Cam Hoa
 
-*2026-12-05*
+Deputy Director: Nguyen Thu Hoa
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F05.12_ams_14.jpg&q=75"></div>
+Deputy Director: Bui Manh Hung
 
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
+Deputy Director: Cao Dinh Trung
 
-星期六, 15:55, 05/12/2026
+(084) 38266707 38266707)
 
-[VOVWORLD] - 越南劳动总联合会与奠边省劳动联合会于12月5日上午在奠边府七·五广场联合启动了“越南工人拒绝毒品：百万颗心，一个决心”运动。活动吸引当地1000名工会会员、共青团员和劳动者参加。
+45 Ba Trieu, Hanoi, Vietnam
 
-奠边省拥有455公里边境线，是跨境毒品走私的目标之一。在这种情况下，远离家乡的年轻工人很容易成为犯罪分子的目标。
+关注 VOVworld:
 
-越南劳动总联合会副主席泰秋昌在启动仪式上发言时强调：“禁毒并不仅仅是某个组织或个人的责任，而是整个政治体系的共同任务。每个公民、每个企业都是共同体的一部分，肩负着共同的责任。企业若想蓬勃发展，就必须与工会有效合作，采取禁毒措施，尤其要构建无毒的商业模式。保护劳动者就是保护企业的资产。”
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 96: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 96: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
 
-奠边与西宁省和义安省一起，被选为该运动的试点地区。目标是吸引3000名直接参与者，并向30万名工人普及禁毒知识；力争使工业园区和出口加工区超过10%的工人掌握禁毒技能。（完）
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、奠边省、一千多名、工人、参加、拒绝、毒品、运动、响应
-
-> 原文出處：[奠边省一千多名工人参加“拒绝毒品”运动响应活动](https://vovworld.vn/zh-CN/xinwen/dianbianshengyiqianduominggongrencanjiajujuedupinyundongxiangyinghuodong-2485540.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
-
-*2026-12-05*
-
-[VOVWORLD] -以“启迪科学，创造繁荣”为主题的2026年全球科技奖（VinFuture）颁奖典礼4日在河内举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_05.12_fms_1.jpg&q=75"></div>
-
-价值300万美元的主奖授予6位海洋研究科学家。3个特别奖各价值50万美元，分别授予来自发展中国家的科学家以及研究新领域的女科学家。 越共中央总书记、国家主席苏林在颁奖典礼上发表讲话时强调，经过6个评奖季，由越南人发起的全球科技奖倡议连接了多国科学家，为他们与越南同行会面、交流并共同寻找世界共同挑战的解决方案创造了机会。 苏林强调：“越南将科学、技术和创新确定为实现到2045年成为发达、高收入国家目标的动力。我们郑重邀请国际科学家来越南工作，与越南研究院所、大学和企业共同开展项目。越南面对的切实问题，从保障水安全、适应气候变化到照顾人民健康，也是许多国家关心的问题。越南有价值的解决方案可以帮助世界许多地方的人民。我特别希望各位花时间指导越南青年科学家，为他们参与研究并贡献自己的想法创造机会。” 2026年，该奖项收到来自世界各地的1800多项提名，比上一年增加近100项。申报成果涵盖医学、医疗保健、环境、地球科学到能源、交通、农业以及许多先进技术领域。
-
-標籤：VOV、VOVWORLD、300万美元、2026年、全球、科技奖、6位、海洋、研究、科学家
-
-> 原文出處：[价值300万美元的2026年全球科技奖授予6位海洋研究科学家](https://vovworld.vn/zh-CN/jinrijiaodian/jiazhi300wanmeiyuande2026nianquanqiukejijiangshouyu6weihaiyangyanjiukexuejia-2485482.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南国际防务展：夯实地位，促进和平
-
-*2026-12-10*
-
-[VOVWORLD] - 12月10日至13日在首都河内嘉林机场举行的第三届越南国际防务展吸引数百家国防工业企业和国际代表团参加。展会不仅介绍越南国防工业成就，还为越南扩大合作关系，推介国内研发生产能力，重申对地区和世界和平、稳定的责任创造机会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75"></div>
-
-以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
-
-第四次工业革命、人工智能和新技术发展等因素正在深刻改变国防安全领域。与此同时，大国战略竞争以及传统和非传统安全挑战继续复杂变化，要求各国加强对话与合作。
-
-在12月10日上午举行的防务展开幕式上，越共中央总书记、国家主席、中央军委书记苏林强调，越南坚持独立、自主、和平、友好、合作与发展的对外路线。“关于国防，越南一贯奉行具有和平、自卫性质的‘四不’政策；坚持在国际法基础上以和平方式解决一切争端和分歧。我们集中建设革命、正规、精锐、现代化的越南人民军；坚决捍卫独立、主权、国家统一和领土完整，保卫人民和革命成果。”
-
-这一方向也是越南举办防务展的理念：不炫耀军事力量，而是着眼于加强国家间的透明、对话和理解。
-
-今年防务展有约370家企业报名参加，设707个标准展位，吸引44个国家的约80个国际代表团前来参观。展览规模比2024年有所扩大。这些数字凸显了越南国际防务展日益增强的吸引力和国际威望。这首先源于越南日益提高的国际地位、威望，越南对外路线、国防政策的一贯性，以及越南对各伙伴的战略信任程度。
-
-越南人民军副总参谋长、2026年越南国际防务展指导委员会副主任兼组织委员会主任黎光道上将强调：“展览会最大的价值不在于规模、参加企业数量和展示的现代化武器、装备，而是越南希望向世界朋友传递的和平、合作、信任和国际责任信息。”
-
-经过三届举办，越南国际防务展逐步成为富有意义的国防对外活动，为越南在平等、互相尊重独立、主权和正当利益基础上扩大与各伙伴的关系并推动合作作出贡献。
-
-今年防务展的一大亮点是由越南自主研发、设计、制造的产品种类日益丰富。在室外展区，越南展示约80种123件武器、技术装备，其中48种是新产品。越南国防工业总局和越南军队电信工业集团（Viettel）展示579件越南研发、制造、生产的产品，其中263件为新产品。展会不仅是介绍产品，也是展示越南科技水平和自主掌控国防工业领域能力的契机。
-
-与此同时，约280家外国企业带来许多先进国防技术和装备参展，有助于越南企业接触新技术，交流经验，寻找研究、技术转让和生产合作伙伴。黎光道上将表示：“展览旨在通过接触和了解世界先进军事科技成就，推动越南国防工业朝着自立自强、两用和现代化方向发展；扩大合作，推动研究、转让技术、联合经营、联合生产。我们有更多条件提高研究、设计、制造、修理、技术保障能力，逐步掌握基础技术、核心技术，提高武器技术装备自主能力。”
-
-从介绍产品到对接、合作，防务展为越南国防工业提高能力，接触新知识和新技术增添机会。由此，展会不仅有助于推广国家形象，还能扩大国际合作空间，为实现建设自主、现代化国防工业的目标，也为保卫祖国和维护和平、稳定环境作出切实贡献。
-
-[VOVWORLD] - 2026年，越南在国防外交领域开展诸多卓有成效的活动，包括加强与邻国的关系、扩大与战略伙伴的合作、积极参与多边机制和联合国维和行动。专家认为，这些活动不仅有助于增强互信、提升国家地位，也体现了越南国防外交理念和做法的进步。
-
-[VOVWORLD] - 11月25日，越共中央总书记、中央军委书记、国家主席苏林在河内与国防部和中央机构召开工作会议，讨论发展越南国防方针理论和越南军事艺术的政策。
-
-[VOVWORLD] - 2026年越南国际防务展揭幕
-
-標籤：VOV、VOVWORLD、越南、国际、防务、夯实、地位、促进、和平、防务展
-
-> 原文出處：[越南国际防务展：夯实地位，促进和平](https://vovworld.vn/zh-CN/shishipinglun/yuenanguojifangwuzhanhangshideweicujinheping-2486812.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026/12/09
-
-*2026-12-09*
-
-星期三, 19:47, 09/12/2026
-
-Latest Tab Most Popular Tab
-
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-2027年亚太经合组织峰会：越南融入进程的新里程碑
-
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
-
-2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-2026年概览：世界仍在努力应对气候变化
-
-2026年越南国际防务展开幕式第二次彩排
-
-APEC 2027：共同构建共同繁荣的新合作阶段
-
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
-
-价值300万美元的2026年全球科技奖授予6位海洋研究科学家
-
-標籤：VOV、VOVWORLD
-
-> 原文出處：[2026/12/09](https://vovworld.vn/zh-CN/yizhouyinpin/20261209-2486709.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 从G20出发，为越南拓展合作与发展空间
-
-*2026-12-12*
-
-[VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75"></div>
-
-这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
-
-在世界经济继续面临诸多变动的背景下，二十国集团在协调经贸、金融政策和全球治理中的作用日益重要。
-
-对于越南来说，出席这一论坛不仅是与主要经济体交流的机会，也是分享发展经验、就影响世界经济未来的问题贡献观点和倡议的机会。越南的重点方向是推动国际经济和金融体系改革朝着公平、透明、增强代表性并更好满足发展中国家需求的方向发展。
-
-外交部副部长阮明恒表示： “越南希望与二十国集团成员共同贡献声音，推动国际经济和金融体系改革，使其更好适应和有效治理不断涌现的新问题，增强代表性和透明度，更符合发展中国家需求，特别是在获取资金、技术和创新成果方面。越南将以主动、积极和负责任的精神参会，分享发展经验，提出符合国家利益和条件的倡议，并推动与各伙伴的务实合作。”
-
-值得注意的是，出席本次峰会还与越南为2027年APEC东道国角色所做的准备相关联。阮明恒强调： “作为2027年APEC东道国，出席本次峰会也是越南加强交流、争取二十国集团成员和合作伙伴支持2027年APEC倡议和优先方向的重要机会，从而为2027越南APEC年的成功作出贡献。元首外交有助于继续拓展发展空间、提升战略自主能力、吸引国际资源服务国家增长和发展目标。”
-
-因此，出席本次峰会不仅拓展全球合作机会，还为越南准备和发挥2027年APEC东道主作用创造更多条件。 越南—美国：巩固信任，挖掘合作新动力
-
-除多边活动外，在美国的双边接触和工作会谈也对推动两国关系具有重要意义。
-
-越南驻美国大使阮国勇表示： “美国担任二十国集团峰会主席国并邀请越南出席峰会，是两国加强高层接触、巩固信任并在全面战略伙伴关系基础上推动双边合作的机会。值得注意的是，美国在本次峰会主席年内的优先方向与越南的发展方向有许多相似之处，特别是在体制改革、保障能源安全、科学技术和创新创意方面。”
-
-与美国在半导体、人工智能、数字经济和人力资源培训方面的合作，不仅帮助越南接触先进技术成果，还为提升生产能力、人力资源质量和在全球价值链中的地位创造条件。
-
-从二十国集团峰会到APEC 2027，从多边合作到双边关系，苏林总书记、国家主席此访表明，提升国际地位的目标与为国家发展调动资源的要求正日益紧密结合。
-
-標籤：VOV、VOVWORLD、G2、0出发、越南、拓展、合作、发展、空间
-
-> 原文出處：[从G20出发，为越南拓展合作与发展空间](https://vovworld.vn/zh-CN/shishipinglun/congg20chufaweiyuenantazhanhezuoyufazhankongjian-2487373.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 全球经济努力应对各种冲击
-
-*2026-12-11*
-
-[VOVWORLD] - 中东冲突引发的能源冲击，以及人工智能（AI）技术投资浪潮是2026年主导全球经济的主要因素，与此同时，主要经济体之间的贸易冲突和关税问题得到了一定程度的控制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75"></div>
-
-在2026年全球经济展望年终报告中，主要经济和金融机构预测2026年全球经济增长率为3.1%至3.2%，低于2025年，但可以避免衰退风险。
-
-经济合作与发展组织（OECD）于12月4日发布了最新的经济展望报告，预测今年全球经济将增长3.2%，高于今年9月预测的2.9%。此前，在泰国曼谷举行的国际货币基金组织（IMF）和世界银行（WB）秋季会议上，IMF预测今年全球经济增长率为3.1%。尽管OECD和IMF的预测数据均低于2025年3.5%的增长，但在全球地缘政治局势持续动荡的背景下，维持目前的增长率已被视为一项重大成就。
-
-2026年2月底，美国、以色列和伊朗之间爆发的冲突造成了历史上最大的能源冲击。战略要道霍尔木兹海峡被封锁，该海峡是全球约20%原油和液化天然气出口的通道，此次冲突对许多经济体造成了重大影响，尤其是亚太地区。
-
-国际货币基金组织总裁克里斯塔利娜·格奥尔基耶娃警告称，能源供应冲击、地缘政治不稳定以及人工智能投资浪潮带来的短期通胀压力，在中短期内仍然是全球经济面临的重大风险因素。
-
-与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
-
-除了“人工智能变数”之外，其他一些传统因素也可能对2027年全球经济增长前景产生重大影响，其中包括创纪录的公共债务水平。世界银行的研究表明，新兴和发展中经济体（EMDEs）的借贷成本正呈指数级增长，严重削弱了它们应对新风险的能力。此外，尽管波动性低于2025年，但贸易碎片化和关税对抗的风险依然很高，因为美国、中国和欧盟等主要经济体之间的经贸关系仍不稳固。（完）
-
-[VOVWORLD] - 12月10日至13日在首都河内嘉林机场举行的第三届越南国际防务展吸引数百家国防工业企业和国际代表团参加。展会不仅介绍越南国防工业成就，还为越南扩大合作关系，推介国内研发生产能力，重申对地区和世界和平、稳定的责任创造机会。
-
-[VOVWORLD] - 2026年，全球气候和环境指标持续恶化，屡创新低，人类也日益遭受极端天气现象带来的严重后果。
-
-[VOVWORLD] - 2026年12月，越南将全力以赴实现既定目标，其中核心任务是加快公共投资资金到位，刺激国内消费。在时间紧迫的情况下，各部委、行业和各地方政府正竭尽所能，挖掘一切机遇和发展潜力，以实现既定的增长目标。
-
-[VOVWORLD] - 捷克总理安德烈·巴比什（Andrej Babiš）12月6日至9日对越南进行正式访问。此访在两国关系积极发展，尤其是在2025年1月提升为战略伙伴关系的背景下进行，不仅巩固两国76年的友好基础，还提供机会以挖掘新合作潜力，推动双边关系走向深入、务实和有效。
-
-標籤：VOV、VOVWORLD、全球、经济、努力、应对、各种、冲击
-
-> 原文出處：[全球经济努力应对各种冲击](https://vovworld.vn/zh-CN/shishipinglun/quanqiujingjinuliyingduigezhongchongji-2487101.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 全力以赴争取实现2026年目标
-
-*2026-12-09*
-
-[VOVWORLD] - 2026年12月，越南将全力以赴实现既定目标，其中核心任务是加快公共投资资金到位，刺激国内消费。在时间紧迫的情况下，各部委、行业和各地方政府正竭尽所能，挖掘一切机遇和发展潜力，以实现既定的增长目标。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_tsct_am_anh_1.jpg&q=75"></div>
-
-政府总理黎明兴要求重点促进那些仍有发展潜能或增长未达标的行业、领域和地区的增长；并具体化与资源有效调动、配置和利用相关的增长目标。
-
-公共投资是经济增长的关键驱动力。截至今年11月底，公共投资资金到位达年度计划的83.5%。在此背景下，政府要求各部委行业和地方政府努力实现公共投资资金100%到位，并坚决将资金从拨付缓慢的项目重新分配到拨付良好的项目。财政部副部长阮德芝就此表示：“我们向政府汇报，指示各部委行业和各地方政府努力在2026年实现公共投资按计划100%到位；消除项目实施中的一切障碍；对于无法充分利用已拨付资金的项目，考虑将这些资金转移到其他有能力在五年计划内利用投资资金的地方政府、部委、行业或项目。”
-
-为加速实现两位数增长目标，政府总理颁布了第40号指令，指示在2026年最后几个月和2027年春节期间实施刺激消费需求和发展国内市场的措施。据此，工贸部将指导和支持企业实施发展国内市场、对接供需、拓展市场和支持商品消费的各项计划；组织大规模的促销、展会、展览和贸易促进活动；并促进越南商品和“一乡一品”产品消费，尤其是在年末和春节期间。为降低生活成本，提高家庭消费能力，政府总理责成财政部合理管理税收和收费政策。
-
-关于货币政策管理，越南国家银行行长范德印表示：“越南国家银行将平衡并确定生产经营活动的需求，确保优先领域的信贷供应。在利率方面，国家银行将要求信贷机构降低成本，尤其是在资金筹集方面，避免竞争，从而创造有利的贷款利率条件。”
-
-这一终段突破的故事不仅在于实现2026年计划，更在于为2027年做好准备。黎明兴总理指示，必须积极主动制定2027年的关键任务和解决方案；重点在于提出重要且紧迫的任务、机制、政策和突破性解决方案，并将其纳入2027年政府第01号决议。关于2027年的重点工作，河内市人民委员会主席武大胜表示：“2027年，河内将致力于保持高增长率，同时提升增长质量和竞争力。其中集中于三大因素驱动：发展战略基础设施，特别是城市轨道交通；推进科技创新和数字化转型；改善投资和营商环境，有效调动社会资源。”
-
-胡志明市人民委员会主席黎国峰表示：“胡志明市将着重制定早期发展规划，明确各行业的能力，分配具体职责，集中精力吸引私人资本和外国直接投资，筹备清洁工业用地基金，并实现公共投资100%到位。此外，还将重点制定刺激消费需求的政策，增加国际游客的消费，并组织各种活动和赛事来促进文化产业的发展。”
-
-12月——一场与时间赛跑、充满压力但也被寄予厚望的赛程。随着公共投资的释放、国内购买力的提升以及突破性机制的准备就绪，越南展现出积极主动的态度和实现增长目标的坚定决心。这为越南经济在2026年稳步实现既定目标奠定了至关重要的基础，并使其能够以更加强劲的增长势头自信地迈入2027年。（完）
-
-[VOVWORLD] - 2026年，全球气候和环境指标持续恶化，屡创新低，人类也日益遭受极端天气现象带来的严重后果。
-
-[VOVWORLD] - 捷克总理安德烈·巴比什（Andrej Babiš）12月6日至9日对越南进行正式访问。此访在两国关系积极发展，尤其是在2025年1月提升为战略伙伴关系的背景下进行，不仅巩固两国76年的友好基础，还提供机会以挖掘新合作潜力，推动双边关系走向深入、务实和有效。
-
-[VOVWORLD] - 2027年亚太经合组织（APEC）非正式高官会（ISOM）于12月7日至9日在归仁坊举行。作为2027APEC年系列活动的揭幕，此次会议不仅启动21个成员经济体的合作进程，也是越南展现主动、负责任作用以及为亚太合作未来贡献方向的契机。
-
-[VOVWORLD] - 2026年是中东地区数十年来地缘政治最动荡的一年。美国和以色列与伊朗之间的冲突于2026年2月底爆发，给该地区造成严重后果，并对全球能源安全产生了重大影响。
-
-標籤：VOV、VOVWORLD、全力以赴、争取、实现、2026年、目标
-
-> 原文出處：[全力以赴争取实现2026年目标](https://vovworld.vn/zh-CN/shishipinglun/quanliyifuzhengqushixian2026nianmubiao-2486585.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 开辟越捷合作新空间
-
-*2026-12-07*
-
-[VOVWORLD] - 捷克总理安德烈·巴比什（Andrej Babiš）12月6日至9日对越南进行正式访问。此访在两国关系积极发展，尤其是在2025年1月提升为战略伙伴关系的背景下进行，不仅巩固两国76年的友好基础，还提供机会以挖掘新合作潜力，推动双边关系走向深入、务实和有效。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_07.12_tsct_anh1.jpg&q=75"></div>
-
-巴比什总理的访问不仅旨在加强政治关系，还着眼于通过具体计划和项目扩大经济合作。
-
-在访问框架内，推动经济、贸易和投资合作是重点内容之一。陪同巴比什总理访问越南的有约50家企业代表，从事国防工业、航空、采矿、医疗、交通和能源等领域。在河内和胡志明市举行的企业论坛为对接伙伴、寻找项目和具体化合作协议创造机会。
-
-访问前夕接受本台记者采访时，巴比什总理强调：“捷克在制造业、机械、能源、技术和制药方面具有优势；越南拥有广阔市场、充足劳动力和日益改善的投资环境以及东南亚重要地理位置。两国经济的互补性为两国企业扩大合作、更深入参与彼此供应链和市场创造条件。在亚洲市场中，越南目前是一个极其重要的市场，对我们来说也许是最重要的。”
-
-此外，有效利用《越欧自由贸易协定》（EVFTA）并推动《越欧投资保护协定》（EVIPA）生效将为双向贸易、投资增添便利。越南可以利用捷克的技术优势、管理经验和工业水平服务自身工业化、现代化、数字化转型和绿色转型进程。
-
-捷克驻越南大使卢卡什·考茨基（Lukáš Kaucký）认为：“除了工业领域的优势外，捷克还有领先的医疗机构和制药产业。在这些领域，双方合作潜力巨大。在农业和食品工业领域，两国仍有扩大贸易交流的空间，因为双方商品具有互补性，而不是直接竞争。在科学技术领域，越南正逐步成为软件开发的重要中心和信息技术外包服务提供方。这是捷克企业加强合作、提供网络安全、人工智能和智慧城市发展先进解决方案的机会。”
-
-双边合作还扩展到教育、职业培训、科学技术和创新等领域。访问期间，巴比什总理预计参观兴安高科技园区和胡志明市孙德胜大学。这些都是双方可以加强知识交流、技术转让和高质量人力资源培训的领域。
-
-巴比什总理强调：“我们非常关心这些领域合作，其中包括学生交流。旅居捷克越南人是一个大社群，据我估计约7万至8万人。这个社群为越南作出了非常积极的贡献。越南人非常勤劳，许多人从事零售领域，这也是我们能保持紧密联系、合作的原因之一。”
-
-近10万旅捷越南人也是两国之间的重要桥梁。被承认为捷克第14个少数民族肯定了越南人社群的融入和积极贡献，同时有助于推动双方经济、文化合作和民间交流。
-
-在越南推动国际融入和对外关系多样化的背景下，加强与在欧洲有一定话语权的伙伴——捷克的合作将带来更多接触技术、资源和市场的机会。反过来，凭借在东盟日益提升的地位，越南也是捷克扩大与东南亚合作的桥梁。
-
-因此，捷克总理巴比什此访不仅巩固政治关系，还为推动具体合作计划、项目的达成和落实创造动力。在传统友谊、政治互信和两国经济互补性的基础上，越南和捷克有条件在传统领域和新技术产业扩大合作，从而推动战略伙伴关系更加务实、有效和可持续发展。
-
-[VOVWORLD] - 在12月6日至9日对越南进行正式访问前夕，捷克总理安德烈·巴比什强调，越南是捷克在亚洲最重要的市场之一，并表示希望在多个领域扩大双边合作。
-
-[VOVWORLD] - 捷克驻越南大使考茨基表示，目前越南是捷克在东南亚地区最重要的伙伴。
-
-[VOVWORLD] - 越南外交部12月3日发布公告，捷克总理安德烈·巴比什（Andrej Babis）将于12月6日至9日对越南进行正式访问。
-
-標籤：VOV、VOVWORLD、开辟、越捷、合作、空间、捷克、总理、访问
-
-> 原文出處：[开辟越捷合作新空间](https://vovworld.vn/zh-CN/shishipinglun/kaipiyuejiehezuoxinkongjian-2485946.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中国女副教授和她的越南河粉店
-
-*2026-12-09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fpho-viet-nam-tai-trung-quoc-nguoi-trung-quoc-nau-pho-viet-.vov_.jpg&q=75"></div>
-
-星期三, 09:22, 09/12/2026
-
-[VOVWORLD] - 如果有机会在云南省昆明市中心著名的旅游景点翠湖附近漫步，你可能会不经意间看到路边一家小小的越南河粉店。店面设计独具特色，每到晚高峰总是客流爆满。这家越南牛肉河粉店的主人，不是越南人，而是一位曾在新加坡获得博士学位的中国副教授韦庚男。在接受越南之声驻中国记者碧顺采访时，她表示开这家店完全是出于对越南这道国民级美食的热爱和向往。
-
-[VOVWORLD] - 2026年11月24日标志着越南文化日在全国范围内的首次举办。从大城市到各地方、各地区，多种文化、艺术、体育和展览活动纷纷举行，营造热烈气氛，吸引广大民众参加。这不仅是弘扬民族文化价值的契机，也是人们在当今生活中共同守护、创造和传播文化价值的机会。
-
-(VOVWORLD) - 受蒸玉米粉的启发，宣光省同文岩石高原的厨师们创造出玉米河粉。手工擀制的粉条，金黄的色泽和独特的风味等使玉米河粉成为当地饮食文化的载体，有着这片土地的独特印记。
-
-中国专家：各方对2027 APEC 越南年寄予厚望
-
-[VOVWORLD] - 作为一位有着大约20年研究经验并经常往返于越中两国之间的中国资深专家，复旦大学中国与周边国家关系研究中心主任赵卫华教授对2027 APEC越南年充满期待。他强调，再次成为APEC东道主凸显了越南日益提升的国际地位。越南之声驻中国记者就此话题对他进行了采访。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、中国、女副教授、越南、河粉、韦庚男
-
-> 原文出處：[中国女副教授和她的越南河粉店](https://vovworld.vn/zh-CN/xinwen/zhongguonufujiaoshouhetadeyuenanhefendian-2486457.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### VOV5荣获第十二届全国对外新闻奖广播类别一等奖
-
-*2026-12-04*
-
-[VOVWORLD] - 第十二届全国对外新闻奖颁奖典礼12月2日晚在河内举行。越南之声广播电台对外部（VOV5）记者组荣获广播类别一等奖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75"></div>
-
-今年全国对外新闻奖由中央对外工作与融入国际事务指导委员会、中央宣教部主办，有关机构协办。出席颁奖典礼的有政治局委员、中央书记处书记、中央宣教部部长郑文决，政治局委员、中央书记处书记、越南人民军总政治局局长阮仲义大将。
-
-2026年第十二届全国对外新闻奖继续受到广泛关注和响应，共有2355件作品、产品、倡议参加8个类别的角逐，包括：越南语报纸杂志；外语报纸杂志；电视；广播；图书；图片；数字、多媒体作品；具有对外信息价值的倡议和产品。参赛者成分日益丰富多样，有中央和地方新闻媒体机构、各部门、武装力量、文艺工作者、研究者、教师、学生、大学生、企业、越南驻外代表机构、海外越南人和广大国际友人等。
-
-在民族发展新纪元，对外新闻是一个阵地，是国家软实力的重要组成部分，为从早、从远保卫祖国和营造有利于国家发展的和平友好环境作出贡献。
-
-阮仲义认为，2026年，在世界快速、复杂变动的背景下，对外新闻工作已有效协助高层对外和经济外交，有力传播一个稳定、充满活力、创新创意、负责任、真诚、富有特色的越南形象，为连接海外越南人和及时反驳错误信息、保持信息战线主动作出贡献。
-
-奖项不仅是对从事对外新闻工作的集体、个人努力和贡献的认可，也是对国内外人士继续发扬创新、责任精神，共同传播稳定、充满活力、负责任、真诚、可靠、友好和富有文化特色的越南形象的鼓励。
-
-[VOVWORLD] - 对外新闻工作必须提升至与国家地位相匹配的水平
-
-[VOVWORLD] - 10月26日在主席府，中央对外工作与融入国际事务指导委员会在越共中央总书记、国家主席、指导委员会主任苏林主持下举行第一次会议。国会主席陈青敏、中央书记处常务书记陈锦秀出席。
-
-[VOVWORLD] - 9月29日，岘港市文化体育旅游局在岘港市举办了一项关于海洋主权对外关系信息与沟通技巧的培训课程，培训对象为该市干部、公职人员和记者。
-
-標籤：VOV、VOVWORLD、VOV5、荣获、第十二届、全国、对外、新闻、奖、广播
-
-> 原文出處：[VOV5荣获第十二届全国对外新闻奖广播类别一等奖](https://vovworld.vn/zh-CN/tujiheshipin/vov5ronghuodishierjiequanguoduiwaixinwenjiangguangboleibieyidengjiang-2485220.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南文化日——文化活在当代
-
-*2026-11-26*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-ngay_vh_1.jpg&q=75"></div>
-
-Thứ năm, 19:02, 26/11/2026
-
-[VOVWORLD] - 2026年11月24日标志着越南文化日在全国范围内的首次举办。从大城市到各地方、各地区，多种文化、艺术、体育和展览活动纷纷举行，营造热烈气氛，吸引广大民众参加。这不仅是弘扬民族文化价值的契机，也是人们在当今生活中共同守护、创造和传播文化价值的机会。
-
-“越南万彩：文化照亮道路——山河同频”：连接百万颗心
-
-[VOVWORLD] - 特别艺术节目“越南万彩：文化照亮道路——山河同频”11月24日晚在河内美亭国家体育场举行，约5万名观众到场观看。节目恰逢越南文化日（11月24日），纪念首次全国文化会议80周年（1946至2026年）。
-
-国家音乐会“越南万彩：文化照亮道路——山河同频”24日晚在美亭体育场举行
-
-[VOVWORLD] - 11月24日20时，特别艺术节目“越南万彩：文化照亮道路——山河同频”将在河内市美亭国家体育场举行，以庆祝越南文化日，同时纪念首次全国文化会议召开80周年（1946年11月24日至2026年11月24日）。
-
-[VOVWORLD] - 2026年11月24日，是一个特殊的里程碑：首次在全国范围内，人民按照越共中央政治局第80号决议精神庆祝越南文化日。越南文化日有力地肯定了文化在国家发展战略中的中心地位。文化是精神基础，内生力量，也是越南自信步入新纪元的重要资源。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、越南、文化日、文化、活在当代
-
-> 原文出處：[越南文化日——文化活在当代](https://vovworld.vn/zh-CN/tujiheshipin/yuenanwenhuari-wenhuahuozaidangdai-2483457.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 与鼓行画对话：让遗产更贴近年轻人
-
-*2026-11-21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=75"></div>
-
-星期六, 17:00, 21/11/2026
-
-[VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
-
-[VOVWORLD] - 在谅山省奇驴坊合新区，有一个手工艺村，连当地居民也不知它建于何时，只知道自己出生时祖父母、父母就从事刺绣行业了。它就是侬潘斯岭族传统手工刺绣村。
-
-文庙—国子监950年：继承越南民族好学传统
-
-[VOVWORLD] - 文庙—国子监保存着独特的文化、建筑和传统价值，也是越南人精神生活中核心价值的典型代表，即：好学传统、尊师重道和重视人才。
-
-[VOVWORLD] - 肿柄菊绽放在诸登亚（Chư Đăng Ya）火山山坡上，嘉莱族少女在花边温柔微笑，为嘉莱绚丽的花季增添色彩。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、鼓行画、对话、遗产、贴近、年轻人
-
-> 原文出處：[与鼓行画对话：让遗产更贴近年轻人](https://vovworld.vn/zh-CN/tujiheshipin/yuguxinghuaduihuarangyichangengtiejinnianqingren-2482268.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 到谅山感受侬潘斯岭族传统服饰精华
-
-*2026-11-18*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F05.6%2520-%2520ANH%2520THEU_LANG%2520SON.png&q=75"></div>
-
-星期三, 12:14, 18/11/2026
-
-[VOVWORLD] - 在谅山省奇驴坊合新区，有一个手工艺村，连当地居民也不知它建于何时，只知道自己出生时祖父母、父母就从事刺绣行业了。它就是侬潘斯岭族传统手工刺绣村。
-
-文庙—国子监950年：继承越南民族好学传统
-
-[VOVWORLD] - 文庙—国子监保存着独特的文化、建筑和传统价值，也是越南人精神生活中核心价值的典型代表，即：好学传统、尊师重道和重视人才。
-
-[VOVWORLD] - 肿柄菊绽放在诸登亚（Chư Đăng Ya）火山山坡上，嘉莱族少女在花边温柔微笑，为嘉莱绚丽的花季增添色彩。
-
-[VOVWORLD] - 9月底的雨过后，嘉莱省吉进乡数千棵野生大花紫薇同时绽放，把一片沿海山坡染成紫色。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、谅山、感受、侬潘斯岭、传统、服饰、精华、少数民族
-
-> 原文出處：[到谅山感受侬潘斯岭族传统服饰精华](https://vovworld.vn/zh-CN/tujiheshipin/daoliangshanganshounongpansilingzuchuantongfushijinghua-2481376.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 文庙—国子监950年：继承越南民族好学传统
-
-*2026-11-15*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75"></div>
-
-文庙—国子监950年：继承越南民族好学传统
-
-星期日, 19:54, 15/11/2026
-
-[VOVWORLD] - 文庙—国子监保存着独特的文化、建筑和传统价值，也是越南人精神生活中核心价值的典型代表，即：好学传统、尊师重道和重视人才。
-
-[VOVWORLD] - 肿柄菊绽放在诸登亚（Chư Đăng Ya）火山山坡上，嘉莱族少女在花边温柔微笑，为嘉莱绚丽的花季增添色彩。
-
-[VOVWORLD] - 9月底的雨过后，嘉莱省吉进乡数千棵野生大花紫薇同时绽放，把一片沿海山坡染成紫色。
-
-VOV Sonata - FM89：拓展高质量音乐欣赏空间
-
-[VOVWORLD] - 致力于传播“精英音乐连接情感”的音乐频道VOV Sonata - FM89被期待拓展生活中高质量音乐欣赏空间。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、文庙、国子监、950年、继承、越南、民族、好学、传统
-
-> 原文出處：[文庙—国子监950年：继承越南民族好学传统](https://vovworld.vn/zh-CN/tujiheshipin/wenmiao-guozijian950nianjichengyuenanminzuhaoxuechuantong-2480640.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -1284,7 +1496,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261110154008im_/https:/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=1200&quality=75"></div>
 
 星期六, 22:37, 07/11/2026
 
@@ -1294,71 +1506,13 @@ Audio Player Latest Section Popular Section
 
 標籤：VOV、VOVWORLD、诸登亚、进入、金色、花季、嘉莱、少女、展现、风情
 
-> 原文出處：[嘉莱省诸登亚火山进入金色花季](https://vovworld.vn/zh-CN/tujiheshipin/jialaishengzhudengyahuoshanjinrujinsehuaji-2478766.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 紫薇盛放，为嘉莱沿海山坡披上新装
-
-*2026-11-01*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75"></div>
-
-星期日, 11:00, 01/11/2026
-
-[VOVWORLD] - 9月底的雨过后，嘉莱省吉进乡数千棵野生大花紫薇同时绽放，把一片沿海山坡染成紫色。
-
-VOV Sonata - FM89：拓展高质量音乐欣赏空间
-
-[VOVWORLD] - 致力于传播“精英音乐连接情感”的音乐频道VOV Sonata - FM89被期待拓展生活中高质量音乐欣赏空间。
-
-[VOVWORLD] - 提起战争，人们便联想到残酷、血与火。但在战火之中，那些富有人情味的故事、那些承载着前线与后方情感的书信，也成为了历史的一部分。那是十八、十九、二十来岁的青年离开校园，搁置青春，奔赴战场的故事；是后方的姑娘们，以一封封信、一条条手帕、一句句约定寄托思念，而有些约定再无可能实现。
-
-各地隆重举行烈士吊唁、追悼和遗骸安葬仪式
-
-[VOVWORLD] - 10月14日和15日两天，全国各地隆重举行烈士吊唁、追悼和遗骸安葬仪式。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、紫薇、盛放、嘉莱、沿海、山坡、新装
-
-> 原文出處：[紫薇盛放，为嘉莱沿海山坡披上新装](https://vovworld.vn/zh-CN/tujiheshipin/ziweishengfangweijialaiyanhaishanpopishangxinzhuang-2477080.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### VOV Sonata - FM89：拓展高质量音乐欣赏空间
-
-*2026-10-24*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F20.10_psa_10_0.jpg&q=75"></div>
-
-VOV Sonata - FM89：拓展高质量音乐欣赏空间
-
-星期六, 21:21, 24/10/2026
-
-[VOVWORLD] - 致力于传播“精英音乐连接情感”的音乐频道VOV Sonata - FM89被期待拓展生活中高质量音乐欣赏空间。
-
-[VOVWORLD] - 提起战争，人们便联想到残酷、血与火。但在战火之中，那些富有人情味的故事、那些承载着前线与后方情感的书信，也成为了历史的一部分。那是十八、十九、二十来岁的青年离开校园，搁置青春，奔赴战场的故事；是后方的姑娘们，以一封封信、一条条手帕、一句句约定寄托思念，而有些约定再无可能实现。
-
-各地隆重举行烈士吊唁、追悼和遗骸安葬仪式
-
-[VOVWORLD] - 10月14日和15日两天，全国各地隆重举行烈士吊唁、追悼和遗骸安葬仪式。
-
-[VOVWORLD] - 富国岛刚刚被美国旅游杂志《康泰纳仕旅行者》（Condé Nast Traveler）读者评选为2026年亚洲最受欢迎岛屿，得分95.26。这是这座岛连续第二年位居榜首。从白色沙滩、碧绿海水到独特建筑、精致美食和绚烂晚会，富国岛正在彰显其作为国际旅游目的地的吸引力。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、VOV Sonata、FM89、拓展、质量、音乐、欣赏、空间
-
-> 原文出處：[VOV Sonata - FM89：拓展高质量音乐欣赏空间](https://vovworld.vn/zh-CN/tujiheshipin/vov-sonata-fm89tazhangaozhiliangyinlexinshangkongjian-2475391.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 有一段青春化作了祖国
 
 *2026-10-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2FCLIP%2520THANG%2520-%2520ANH.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261110153956im_/https:/vovworld.vn/sites/default/files/2026-10/CLIP%20THANG%20-%20ANH.jpg?w=1200&quality=75"></div>
 
 星期三, 10:05, 21/10/2026
 
@@ -1376,119 +1530,95 @@ Audio Player Latest Section Popular Section
 
 標籤：VOV、VOVWORLD、青春、约定、恋人、入伍、战斗、抗战、解放、斗争
 
-> 原文出處：[有一段青春化作了祖国](https://vovworld.vn/zh-CN/tujiheshipin/youyiduanqingchunhuazuolezuguo-2474391.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式
-
-*2026-10-17*
-
-[VOVWORLD] - 10月14日和15日两天，全国各地隆重举行烈士吊唁、追悼和遗骸安葬仪式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10_psa_09.jpg&q=75"></div>
-
-在胡志明市黎氏莲公园搜寻、归集到的731具烈士遗骸14日上午迁移到市烈士陵园安葬。
-
-在芹苴市，市烈士遗骸搜寻、归集与身份确认指导委员会（515指导委员会）10月15日上午在烈士陵园举行吊唁、追悼和安葬仪式，安葬由市军事指挥部烈士遗骸搜寻归集队和第九军区政治部K90队归集的120具烈士遗骸。
-
-据芹苴市515指导委员会称，落实国家515指导委员会发起的“500昼夜战役”，采样队已完成17个烈士陵园的烈士遗骸采样工作：挖掘5038座墓穴，采集4122份烈士遗骸生物样本。
-
-10月15日上午，在渭川国家烈士陵园，宣光省委、省人民议会、省人民委员会、省祖国阵线委员会隆重举行在保卫祖国战斗中牺牲的93名烈士吊唁、追悼和遗骸安葬仪式。
-
-仪式上的悼词强调，在保卫祖国北方边境的战斗中，“世纪石灰窑”、“绞肉机”、“死亡三岔口”等地名深深铭刻在民族历史中，与无数干部、战士的艰苦战斗和英勇牺牲相连。4000多名干部、战士英勇牺牲，9000多名干部、战士伤残归来。
-
-每一具被找到的遗骸都是一份感动、一份被点燃的希望；每一名归来的战士都让一个家庭得到抚慰，让战友在多年阻隔后重逢。因此，搜寻、归集和确定烈士遗骸身份的征程将以更高的责任和决心继续实施，不让任何一个为祖国牺牲的战士被遗忘。
-
-追悼仪式后，在庄严、恭敬、感人的气氛中，各位代表与武装力量干部、战士和民众送别93名烈士前往渭川国家烈士陵园安息。
-
-10月15日上午，本台东北记者站记者青娥在海防市永保乡梅山村现场报道：从清晨起，众多民众、烈士家属、武装力量干部战士、青年团员和学生就已到场，参加抗法战争期间牺牲、遇难的56名烈士和平民吊唁、追悼和遗骸安葬仪式。
-
-长眠70多年后，烈士和遇难同胞今天在海防市党委、政府和人民的无尽思念和深切感恩中庄严安葬。
-
-在全国范围内举行的烈士吊唁、追悼和遗骸安葬仪式是极其神圣的活动，具有深刻的政治和人文意义，有助于传播感恩精神，对广大人民群众尤其是年轻一代进行革命传统教育。
-
-[VOVWORLD] - 宣光省委、省人民议会 、省人民委员会 及省祖国阵线委员会 15日在位川国家烈士陵园举行仪式，瞻仰、追悼并安葬93具烈士遗骸。
-
-[VOVWORLD] - 仪式集中体现了党、国家、军队和人民对为民族解放、国家统一事业英勇献身的英雄烈士的深切感恩与崇高敬意。
-
-[VOVWORLD] - 10月14日上午，胡志明市委、市人民议会、市人民委员会、越南祖国阵线胡志明市委员会和第七军区司令部，隆重举行在黎氏莲公园搜寻归集的烈士遗骸瞻仰、追悼和安葬仪式。
-
-標籤：VOV、VOVWORLD、隆重、烈士、吊唁、追悼、遗骸、安葬、仪式
-
-> 原文出處：[各地隆重举行烈士吊唁、追悼和遗骸安葬仪式](https://vovworld.vn/zh-CN/tujiheshipin/gedelongzhongjuxinglieshidiaoyanzhuidaoheyihaianzangyishi-2473481.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南国际防务展开幕
-
-*2026-12-10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_psa_qp_anh13.jpg&q=75"></div>
-
-Thứ năm, 20:50, 10/12/2026
-
-[VOVWORLD] - 2026年越南国际防务展于12月10日至14日在河内嘉林机场举行，主题为“和平·友好·合作共促发展”。
-
-今年，越南国际防务展规模大于前两届，吸引44个国家的约80个国际代表团前来参观。
-
-这不仅是展示现代国防工业成就和产品的平台，更为越南与各国、国际伙伴交流、对接和推动合作提供机会。
-
-[VOVWORLD] - 12月10日上午在河内嘉林机场，2026年越南国际防务展以“飞向越南”为主题的开幕式，不仅刻画越南人民军战士有胆略、精锐的形象，还有助于传播越南国家和人民的美好形象，在国内民众和国际友人心中留下深刻印记。
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-[VOVWORLD] - 越共中央总书记、国家主席苏林同党、国家领导人以及来自44个国家的约80个代表团出席开幕式。
-
-[VOVWORLD] - 12月10日至13日在首都河内嘉林机场举行的第三届越南国际防务展吸引数百家国防工业企业和国际代表团参加。展会不仅介绍越南国防工业成就，还为越南扩大合作关系，推介国内研发生产能力，重申对地区和世界和平、稳定的责任创造机会。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、2026年、越南、国际、防务展、开幕、国防
-
-> 原文出處：[2026年越南国际防务展开幕](https://vovworld.vn/zh-CN/tujiheshipin/2026nianyuenanguojifangwuzhankaimu-2487019.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 从双边关系到共同创造愿景
-
-*2026-11-12*
-
-[VOVWORLD] - 越共中央总书记、国家主席苏林刚刚圆满结束对日本的正式访问。访问成果标志着两国关系进入新阶段：成为同行伙伴，共同创造，互利共赢，致力于高质量增长、战略自主和自强。此访是落实越共十四大对外路线的重要举措，有助于汇聚国家综合力量，为越南在新发展阶段实现快速、可持续发展奠定基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F12.11-tsct_am-anh_2.jpg&q=75"></div>
-
-在越南和日本均步入新发展阶段、国际和地区形势快速复杂演变的背景下，苏林总书记、国家主席此次对日本的正式访问取得了许多重要成果。
-
-苏林总书记、国家主席此次对日本的正式访问，延续了2026年初以来对各战略伙伴和重要伙伴的一系列高层对外活动。访问不仅巩固了政治互信，还确立了新的合作思路：从传统伙伴关系转向以“同行、共同创造”为支柱的合作。 访问期间，双方签署了一系列重大协议，包括11份部级文件、60份企业间协议，并确定了聚焦科技、创新、数字化转型、半导体、绿色能源和高质量教育培训等核心领域的优先合作方向，为越南工业化、现代化直接创造资源。这正是越南当前合作愿景的不同之处：越南不仅寻求更多投资，还着眼于吸收知识、技术、管理经验和研究能力。重要的是，合作要产生实质性的转移，帮助越南企业提升能力，逐步参与更高附加值的环节。
-
-外交部长黎怀忠评价说：“双方高度一致，并在关于越日关系未来愿景的联合声明中明确体现出来。这些协议非常重要，突出表明双边关系转入了新阶段：成为伙伴，同行，共同创造。目标是实现快速、高质量和可持续的增长。实际上，所签署的协议也为越南新发展阶段直接创造了资源，尤其是在我们关心的领域。
-
-具体落实独立自主的对外路线 越南共产党第十四次全国代表大会确定并提升了对外工作的先锋作用，明确其为重要且经常性的任务，有效服务发展和保卫祖国的目标。 苏林总书记、国家主席此次访问日本，被视为落实党的十四大对外路线的重要举措，有助于为国家发展和增强国家实力创造资源和动力，对越南和伙伴双方都具有切实成效。越南驻日本大使范光校表示，此次访问的成果正如人们所期待的那样：
-
-“此次访问贯穿始终的信息是共同定位，确立更高水平的合作框架；在每一个战略领域都以长远眼光开辟发展空间；共同创造价值，让人民享受这些成果。”范光校大使表示。 从地区角度看，越南最高领导人此次访问的意义超出了双边关系框架。从会见日本天皇和皇后、与高市早苗首相会谈，到在日本国会发表演讲，苏林总书记、国家主席在日本的一系列高层外交活动，传递了关于越南发展方向的更广泛信息：越南有决心扩大对外空间，使合作关系多样化，接触新技术和知识资源，同时提升自身在地区和国际事务中的作用。 苏林总书记、国家主席此次对日本的正式访问，不仅是双边关系的新里程碑，也证明了越南坚定追求的方向：主动扩大伙伴关系，争取国际资源，巩固战略自主，提升发展能力。越南不仅希望参与地区变局，还日益朝着更主动塑造合作议程和经济未来的角色迈进，这符合世界发展趋势。
-
-[VOVWORLD] - 11月11日，在对日本进行正式访问期间，苏林总书记、国家主席及夫人会见了日本德仁天皇和雅子皇后。
-
-[VOVWORLD] - 对日本进行正式访问期间，当地时间11日上午，苏林总书记、国家主席在东京会见了日本部分企业代表。苏林在发表讲话时表示，希望日本银行、证券公司、投资基金、保险机构和金融机构在发展市场基础设施、现代金融工具、长期投资产品和提升风险管理能力等方面加强与越南的合作。
-
-[VOVWORLD] - 在对日本进行正式访问期间，当地时间昨天（11月10日）下午，越共中央总书记、国家主席苏林率越南高级代表团访问了日本领先的电子集团之一——名幸集团（Meiko）。
-
-標籤：VOV、VOVWORLD、双边、关系、共同、创造、愿景、苏林、日本
-
-> 原文出處：[从双边关系到共同创造愿景](https://vovworld.vn/zh-CN/yuenanxinjiyuan/congshuangbianguanxidaogongtongchuangzaoyuanjing-2480012.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 弘扬宗教价值，在新纪元巩固大团结阵线
 
 *2026-11-05*
 
+\## Đa phương tiện tiếng Trung
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 16: VOV5 World"></div><p align="center"><em>Image 16: VOV5 World</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+Listen on
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 36"></div><p align="center"><em>Image 36</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 37"></div><p align="center"><em>Image 37</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 38"></div><p align="center"><em>Image 38</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 39: Close"></div><p align="center"><em>Image 39: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 53"></div><p align="center"><em>Image 53</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
+
+Chinese Chinese)
+
+1. 越南新纪元
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 70: Facebook Share"></div><p align="center"><em>Image 70: Facebook Share</em></p>
+
+2026/11/05, Thứ năm, 15:01
+
 [VOVWORLD] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F5.11-tsct_am-anh_1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/5.11-tsct_am-anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 71: 释明忍上座"></div><p align="center"><em>Image 71: 释明忍上座</em></p>
+
+释明忍上座
 
 越南有16种宗教和数千万信众，宗教生活日益丰富多彩。各宗教组织不仅满足人民的精神需求，还积极参与社会、人道、教育等活动，为巩固全民族大团结阵线贡献力量。
+
+宗教与民族同行，为国家发展作出贡献
 
 秉持与民族紧密相连的方针，越南各宗教组织不仅满足人民的信仰和精神需求，还日益积极地参与社会、慈善、人道和社区建设活动。这些贡献既体现在大量实实在在的活动中，也体现在神职人员和信众积极参与国家政治社会生活中。
 
@@ -1498,1119 +1628,145 @@ Audio Player Latest Section Popular Section
 
 除佛教外，越南其他合法宗教组织也积极参与社会活动，关心社区生活，与地方政府携手开展经济社会发展各项运动，帮扶困难群众，关心群众精神生活。由此，宗教的人文价值和社区责任精神在国家生活中继续得到弘扬。
 
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/5.11-tsct_am-anh_2.jpg" alt="Image 72: 释善仁长老"></div><p align="center"><em>Image 72: 释善仁长老</em></p>
+
+释善仁长老
+
+保障信仰自由，各宗教平等
+
 宗教组织的发展，与越南党和国家尊重、保障宗教信仰自由的一贯政策紧密相连。据政府宗教委员会数据，截至2026年初，全国超过95%的人口信仰宗教。16种宗教的43个组织已获承认并颁发活动登记证书，信众近2800万。各宗教各有特点、活动形式和传统，但活动权利均依法得到保障。越南福音教会副会长阮友莫牧师表示：“教会为各活动点和小组办理了宗教活动登记，地方政府为我们创造条件、颁发许可证，使我们能够邀请外国讲员。在宗教场所以外举行的共同活动，办理许可证也很便利。”
 
 除在实践中保障宗教信仰自由外，越南还不断完善法律体系，以适应新形势下的发展要求。2026年4月23日，越南第十六届国会通过了《信仰宗教法》修正案，共9章61条，自2027年1月1日起生效。该法简化行政审批手续，为个人和组织开展信仰宗教活动创造条件，同时对个人和组织在网络空间开展信仰宗教活动作出了具体规定。
 
 完善法律框架，不仅为组织和个人的信仰宗教活动创造更便利的条件，也有助于提高国家管理效果，保障人民的合法权益。其中，宗教平等、尊重差异、保障信仰自由、弘扬宗教人文价值的原则，是巩固全民族大团结阵线，为实现建设和平、繁荣、文明、幸福国家的目标作出贡献的基础。
 
-[VOVWORLD] - 土地既是经济发展的重要资源，也与每个公民的资产、生计和生活息息相关。因此，修改补充《土地法》不仅要解决土地管理和使用中的障碍，更要协调好经济发展、国家管理和保障土地使用者合法权益之间的关系。这也是第十六届国会第二次会议讨论《土地法》修正草案时提出的问题。
+Tag:VOV /VOVWORLD /弘扬 /宗教 /价值 /新纪元 /巩固 /大团结 /阵线
 
-[VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
-標籤：VOV、VOVWORLD、弘扬、宗教、价值、新纪元、巩固、大团结、阵线
+您的评论将在发布前经过审核 提交评论
 
-> 原文出處：[弘扬宗教价值，在新纪元巩固大团结阵线](https://vovworld.vn/zh-CN/yuenanxinjiyuan/hongyangzongjiaojiazhizaixinjiyuangonggudatuanjiezhenxian-2478095.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/send-01.svg" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
 
-
----
-### 政策同步 保障人民权益
-
-*2026-10-22*
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=1200&ssl=1&quality=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
 
 [VOVWORLD] - 土地既是经济发展的重要资源，也与每个公民的资产、生计和生活息息相关。因此，修改补充《土地法》不仅要解决土地管理和使用中的障碍，更要协调好经济发展、国家管理和保障土地使用者合法权益之间的关系。这也是第十六届国会第二次会议讨论《土地法》修正草案时提出的问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F22.10-tsct_am-anh_3.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/zh-CN/yuenanxinjiyuan/hongyangzongjiaojiazhizaixinjiyuangonggudatuanjiezhenxian-2478095.vov5" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
 
-2024年《土地法》的实施实际表明，从土地估价机制、土地征收、补偿、扶持和安置到投资项目实施程序等诸多方面，仍有许多问题需要进一步完善。土地与规划、投资、建设、住房和房地产经营等诸多领域密切相关。因此，如果法律法规缺乏一致性，实施过程中遇到的障碍不仅会影响项目进度和经营成本，还可能直接损害公民的权益。
-
-《土地法》的修改补充必须与相关法律法规的审查和完善相衔接，确保原则与执行机制的一致性。土地估价至关重要，因为地价直接影响土地使用者的经济义务、投资成本、财政收入以及国家征地时的补偿水平。
-
-国会主席陈青敏在10月22日的会议上强调，必须平衡国家、土地使用者和投资者的利益，并改进土地估价机制，使其更加透明，要建立数据库并采用适当的方法。陈青敏表示：“应补充平衡国家、土地使用者和投资者利益这条原则；应建立明确的标准地块价值调整系数。地价表应采用五年周期，或者更灵活地，在价格出现显著波动时尽早公布调整方案。必须有独立、透明的核查方法，核实输入数据。应明确地价表的应用以及补偿、土地使用费和土地租赁费的系数，以避免价格博弈。应建立互联互通、实时更新的全国地价数据库。长远目标是减轻企业和公民的负担。”
-
-政策同步不仅应体现在统一地价法规上，还应确保土地征收、补偿、扶持和安置等相关法规得到一致、透明的执行。如果说政策同步是法律顺利实施的前提条件，那么保障公民权利必须贯穿整个实施过程。从实施角度来看，简化程序、合理分级分权、提高管理过程的透明度也是至关重要的要求。西宁省国会代表阮廷春表示：“首先，简化土地审批程序。其次是分级分权。第三，确保透明度，并尽可能减少土地过度划分，特别是同一类别内的土地划分，例如一年生耕地、多年生作物用地和其他价值相当的农业用地，以利于更好地管理。”
-
-即使是精心设计的政策，如果没有具体的指导、各部门间的协调以及各级政府明确的责任，也难以有效实施。因此，在完善法律的同时，必须确保政策实施的条件，加强监督检查，并及时解决出现的问题。
-
-更重要的是，规划、土地价格、补偿和安置计划等信息的公开必须与接收和处理公民建议意见的机制相辅相成。当土地相关决策得到清晰解释、贯彻执行并落实问责时，社会共识才能得到加强。国会主席陈青敏强调完善法律草案的重要性，并指出：“土地法必须精心、全面地起草、讨论。鉴于《土地法》关系到整体经济和人民生活，我们必须在本次会议上优先完成并通过《土地法》。”
-
-《土地法》的修改补充是释放发展资源、提高国家管理效率的关键一步。然而，要使这些资源真正成为发展的驱动力，政策的实施必须全面同步、透明、公平；其中，必须通过具体的法规和有效的执行机制来保障人民的合法权益。
-
-政策同步是消除瓶颈的先决条件；保障人民权利是凝聚共识的基础。将这两项要求结合起来，有助于更有效地利用土地，协调国家、人民和企业的利益，并有助于促进可持续的社会经济发展。（完）
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=1200&ssl=1&quality=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
 
 [VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
 
-[VOVWORLD] - 越南共产党第十四届中央委员会第四次全体会议于10月8日在河内闭幕。会议讨论的内容之一，是干部队伍建设以及根本、全面革新干部工作。一切决策，只有由品质、能力、责任感都过硬的干部队伍来执行，才能真正落地见效。
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
 
-[VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
+Video Player is loading.
 
-[VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
+Play Video
 
-標籤：VOV、VOVWORLD、政策、同步、保障、人民、权益
+Play Skip Backward Skip Forward
 
-> 原文出處：[政策同步 保障人民权益](https://vovworld.vn/zh-CN/yuenanxinjiyuan/zhengcetongbu-baozhangrenminquanyi-2474785.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+Mute
 
+Current Time 0:00
 
----
-### 构建多层次、现代化、覆盖全民的社会保障体系
+/
 
-*2026-10-15*
+Duration-:-:-
 
-[VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
+Loaded: 0%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10-tsct-am-anh2.jpg&q=75"></div>
+0:00:00
 
-享有社会保障是人民的基本权利，是国家和全社会的责任，是对人民和国家未来的直接投资。政策的有效性必须通过社会稳定和人民信任得到充分肯定。
+Stream Type LIVE
 
-在岘港昆江山区乡，戈都族占人口的90%以上。通过有效整合国家目标资金和其他综合资金，扶贫工作取得了许多积极成果。岘港市昆江山区乡人委会主席杜友松表示：“昆江乡受益于三大国家重点项目政策，包括基础设施建设、经济发展和经济模式开发。贫困率年均下降超过5%，体现了党和国家对少数民族的关怀。”
+Seek to live, currently behind live LIVE
 
-作为纯农边境乡，西宁省宣平乡将减贫列为重点任务。该乡全面落实了对生计、住房和基本生活条件的扶持政策。仅在卡荣村，大多数村民就拥有稳定的住房。村委会副主任陈伯维表示：“目前，村里有5个贫困户，主要从事农业。今年，政府资助为一个贫困户盖了新房，村民们非常高兴。现在大多数贫困户都有了稳定的住所。至于另外2个近贫困户，地方政府正在寻求其他途径提供帮助。”
+Remaining Time--:-:-
 
-越南的社会保障工作取得了显著成就。减贫、信贷、住房、医疗、教育、就业和灾害救助等方面的政策已成为数百万家庭的坚实依靠。根据越南多维贫困标准，2025年，越南的贫困户率降至1.3%左右，比2024年下降1个百分点。目前，越南有超过9900万人参加了医疗保险（覆盖96.9%的人口），约有250万人领取社会退休福利。
+1x
 
-然而，越南拥有超过1700万老年人口，预计到2036年，60岁及以上人口将占总人口的20%以上，这将使越南进入人口老龄化阶段，并对收入、医疗保健和长期护理产生迫切需求。自然灾害、流行病、自动化和劳动力市场波动也带来了新的脆弱性。为了保护民众免受上述风险的影响，国家必须制定正确的政策，并且社会保障体系必须具备预测、应对和及时提供支持的能力。
+Playback Rate
 
-8月25日下午，在与政府党委会就社会保障政策落实情况举行的工作会议上，苏林总书记、国家主席强调，落实“不让任何人掉队”精神的成果必须是可验证的。苏林强调：“我们必须建立社会保障档案和中央服务联络点。政府必须抓紧建立国家社会保障数据库，将人口、保险、税收、就业、健康、教育、住房和自然灾害等数据纳入，做好安全和隐私保护。每个公民都应拥有伴其一生的社会保障档案，同时全面评估每个家庭的情况和救助需求。我们必须守好社会保障底线，革新社会救助政策。我们必须审查和整合重叠项目，减少服务点数量，规范核心标准，同时保留地方处理具体问题的空间。救助程度必须根据最低生活水平、物价波动和预算能力进行调整，为遭遇突发状况的人提供及时的额外救助。”
+Chapters
 
-落实该指示，越南政府近日发布了实施计划。该计划概述了具体的行动路线图，并设定了两个战略性时间节点：到2030年，基本建立起多层次、包容性和数字化的社会保障体系，确保所有公民享有最低社会保障；到2045年，该体系将达到高收入发达国家的标准，具备优质服务、可持续的财政资源、透明的实施以及快速应对风险的能力。
+* Chapters
 
-社会保障并非短期救助政策，而是可持续的社会基础，巩固减贫目标成果，为越南增强自身能力、实现繁荣发展的愿景注入动力。（完）
+Descriptions
 
-[VOVWORLD] - 10月9日，美国政府与俄罗斯达成协议，将从俄罗斯购买柴油，以缓解燃油价格压力。该协议不仅对能源市场产生重大影响，也被视为俄乌冲突中一个至关重要的地缘政治动向。
+* descriptions off, selected
 
-[VOVWORLD] - 10月13日是越南企业家日。越南企业家队伍正发挥决定性作用，成为推动国家向两位数增长目标冲刺突破的核心力量。新的使命不仅要求企业扩大规模，更要求企业家群体革新发展模式，自信地为独立自主的国内经济打造强大的竞争力。
+Subtitles
 
-[VOVWORLD] - 10月11日至15日，越南国会主席陈青敏对中国进行正式访问并共同主持越南国会与中国全国人大联合委员会第二次会议。此访延续两党、两国密切的高层交往，将高层共识化为具体计划、项目和切实合作成果。
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
 
-[VOVWORLD] - 欧盟（EU）和中国正努力通过对话为贸易紧张降温，其背景是欧洲急于设法解决对华贸易逆差日益扩大问题，同时希望北京在市场开放或出口限制方面作出更具体的承诺。
+Audio Track
 
-標籤：VOV、VOVWORLD、构建、多层次、现代化、覆盖、全民、社会、保障、体系
+* default, selected
 
-> 原文出處：[构建多层次、现代化、覆盖全民的社会保障体系](https://vovworld.vn/zh-CN/yuenanxinjiyuan/goujianduocengcixiandaihuafugaiquanmindeshehuibaozhangtixi-2472968.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+Picture-in-Picture Fullscreen
 
+This is a modal window.
 
----
-### 越共十四届四中全会：干部工作从“选人”到“用人”
+Beginning of dialog window. Escape will cancel and close the window.
 
-*2026-10-09*
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
 
-[VOVWORLD] - 越南共产党第十四届中央委员会第四次全体会议于10月8日在河内闭幕。会议讨论的内容之一，是干部队伍建设以及根本、全面革新干部工作。一切决策，只有由品质、能力、责任感都过硬的干部队伍来执行，才能真正落地见效。
+Font Size Text Edge Style Font Family
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F08.10-tsct-anh1.jpg&q=75"></div>
+Reset restore all settings to the default values Done
 
-做好干部工作、重用人才，是党的各项工作一以贯之的方针，而在当前，这一要求比以往任何时候都更加紧迫：要实现宏大的发展目标，就必须有与之相适应的干部队伍；要疏通并用好社会资源，就必须善于发现、使用和重用真正有能力的人。
+Close Modal Dialog End of dialog window.
 
-胡志明主席生前曾指出：“干部是一切工作的根基”，“一切事情的成功或失败，都在于干部的好与差”。 在每个革命阶段，党对干部工作的要求都不断得到补充和完善，并与国家的发展任务紧密相连。从建设满足工业化、现代化要求的干部队伍，到注重品质、能力、威望和战略级干部队伍建设，党对干部工作的认识日益全面。
+最新推荐
 
-在当前背景下，这一要求提到了更高的水平，特别是要求干部具备正确安排人、正确安排事的能力，以及解决新问题、攻克难题并创造实际成果的能力。
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/arrow-right.svg" alt="Image 79"></div><p align="center"><em>Image 79</em></p>
 
-越共十四届四中全会继续讨论全面革新干部工作，表明这一要求正被置于更长远的视野中。会议将总结评估已取得的成果，找出存在的不足，探索合适的做法，继续完善人才发现、选拔、培养、安排和使用的方式，以更好地满足新阶段国家发展的要求。
+● 越南领导人就甘肃地震向中国领导人致慰问电
 
-由此可见，干部工作不能只停留在把合适的人放到合适的位置上，更重要的是建立相应机制，让真正有能力的人被委以重任、得到授权，并拥有足够的资源，把想法变为成果。
+● 将越南美术中的胡志明主席形象介绍给国际友人
 
-国防部国防战略与历史研究院副院长阮文六少将认为：“我非常期待干部工作能从对人的管理，强有力地转向对人的培养和使用；从按任期准备干部，全面转向为国家长期战略任务储备领导人才。最重要的是形成这样一种机制：让有能力的人被委以重任，让能做事的人被授予权力，让创造价值的人得到应有的认可。同时，不符合要求的人必须及时被替换。”
+● 2026年越南国际防务展：签署合同超10亿美元
 
-党的十四大选出了200名中央委员，这些都是党信任的、将为创造国家发展新动力、实现新突破作出贡献的干部。因此，战略级干部队伍必须被委以重任、交付难事，并要求具备全局思维、宏观视野和全国视野。 胡志明国家政治学院党建研究院副院长黎文强副教授、博士认为，当前干部工作的一个要求，就是注重建设战略级干部队伍。这支队伍是“建筑师”，是发挥规划、引领、建设作用，并为国家发展创造动力的重要力量。
+● 黎明兴要求提高人民保健质量
 
-“每一位干部，包括战略级干部，也包括基层干部，都要深刻领会胡伯伯的教导：“凡有利于人民的事就尽力去做，凡有害于人民的事就尽力避免。”做到这一点，四中全会的成果就会产生辐射效应，深入到每一位干部、党员的言行中，进而形成一场运动：党员走在前，群众跟着来。”黎文强副教授、博士表示。
+● 苏林会见美国一些集团、投资基金领导
 
-此外，还需适当关注基层干部队伍。在实行两级地方政府模式的背景下，许多原先属于县级的任务，以及一些从省级下放的任务，如今都转移到了乡级。乡级是最直接、最贴近民众的政府层级。
+● 越南参加二十国集团峰会：扩大合作，争取发展资源
 
-从正确评价干部、正确用人、交付与其能力相称的任务，到建立发现、吸引和重用人才的机制，一切都是为了建设一支品质、能力、威望和奉献精神兼备的干部队伍。这也是提升执行力、把党的主张和决策变为实践成果、满足新阶段国家发展要求的重要条件。
+● 中国甘肃地震：死亡人数升至61人
 
-[VOVWORLD] - 10月8日下午在河内，越南共产党第十四届中央委员会第四次全体会议历经4天后（10月5日至8日）举行闭幕会议。越共中央总书记、国家主席苏林在闭幕会上发表讲话，强调中央已通过的许多重要问题。
+● 越南西宁省第11区人民法院通知书
 
-[VOVWORLD] - 越南共产党第十四届中央委员会第四次全体会议10月5日上午在首都河内开幕。会议在国家面临加快发展的要求，而国际形势迅速变化、难以预料的背景下举行。会议提出重大要求，即必须提高战略自主能力、抵御能力、适应能力和行动决心。
+● 郎炮台——全国抗战爆发时刻的记忆
 
-標籤：VOV、VOVWORLD、越共、四中、全会、干部、工作、选人、用人
+● 中国甘肃地震造成至少39人死亡
 
-> 原文出處：[越共十四届四中全会：干部工作从“选人”到“用人”](https://vovworld.vn/zh-CN/yuenanxinjiyuan/yuegongshisijiesizhongquanhuiganbugongzuocongxuanrendaoyongren-2471367.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+热点新闻
 
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 81"></div><p align="center"><em>Image 81</em></p>
 
----
-### 百年领导与引领未来的胆略
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 95"></div><p align="center"><em>Image 95</em></p>
 
-*2026-09-17*
+越南之声对外部
 
-[VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
+Director: Pho Cam Hoa
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F17.9-tsct%2520am-anh%25201.jpg&q=75"></div>
+Deputy Director: Nguyen Thu Hoa
 
-回顾20世纪初的越南历史，可以看到争取独立的渴望始终强烈存在，然而救国路线的危机仍未得到解决。在此背景下，1930年2月3日越南共产党的诞生成为一个重要转折点。
+Deputy Director: Bui Manh Hung
 
-从一个刚刚诞生、在严酷镇压条件下活动的组织，党逐步建设组织、发展力量。这一历程与阮爱国—胡志明的名字紧密相连，他为越南一个革命政党的诞生进行了长期的政治、思想和组织准备。
+Deputy Director: Cao Dinh Trung
 
-胡志明国家政治学院的阮文当博士认为："总结党领导越南革命运动以及革新时期国家发展的100年历程，胡志明主席以及党的作用是不可替代的。党对维护国家、民族利益的作用，就是实现民族独立、国家统一，以及作为一个拥有主权、在世界上有话语权的国家进行革新。这些是越南共产党在近一个世纪领导革命斗争、实现国家统一和国家发展进程中贯穿始终的问题。"
+(084) 38266707 38266707)
 
-纵观这一进程，可以看到突出的特点之一是民族独立目标与社会主义定向相结合，革命路线与集合人民群众力量相结合。
+45 Ba Trieu, Hanoi, Vietnam
 
-中央理论委员会副秘书长裴文石评价说："党在领导革命100年中取得的成就是具有历史意义的奇迹。党领导一个半封建半殖民地国家成长为今天这样的现代化、富强、收入水平达到中等偏上的国家，可以说是一个奇迹，使越南人民从奴隶、被殖民者的身份成为发展中国家的公民，享有日益温饱、幸福的生活。"
+关注 VOVworld:
 
-美国共产党员阿米亚德·霍罗威茨认为："经济增长有助于创造政治稳定，从而为国际融入开辟机会。这三个因素始终相伴而行，越南共产党作为领导国家的力量，引领确保满足这三个方面，使三者共同发展、相互支持，共同为国家发展作出贡献。"
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 100: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 100: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
 
-在党领导、掌舵革命航船近100年的历程中，许多规律性经验得到总结，成为新革命阶段的宝贵财富，其中之一就是坚定民族独立与社会主义相结合目标的经验。这是贯穿始终的红线，是确保发展的指南针。党的一切方针政策都旨在保障人民的合法、正当权益，发挥人民在发展进程和一切决策中的主体作用。 进入新的发展阶段，100年发展愿景要求越南集中同步实施核心战略支柱：建设来自人民、属于人民和为了人民的现代、精简、有效运行的社会主义法治国家；继续破除障碍，疏通并最大限度发挥发展资源作用；大力推进数字化转型、绿色转型，应用人工智能和基础技术，同时最大限度地发挥人的因素的作用。这些支柱需要同步推进、紧密衔接。
-
-河内国家大学原副校长武明江教授期望："为实现如此高远的目标，必须巩固党的组织领导的一切方面。首先必须创造性地坚定政治路线，革新事业必须更加强劲。党组织的所有成员都必须深刻领会，将建设强大国家、带领民族走向繁荣的渴望作为实现人生价值的最大动力。"
-
-越南共产党领导国家的近一个世纪，是一段足够漫长的历程，可以看到转折、成就、挑战以及在实践中积累的经验教训。对这一历程的总结，将成为继续识别新问题、寻找适应国家新阶段发展动力的基础。
-
-[VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
-
-[VOVWORLD] - 由越共中央政治局、书记处于2026年9月3日上午组织的政治局若干决议、指示全国贯彻落实会议，不仅是一次广泛深入的政治活动，更传递了具有分量的信息，体现了越南国家治理思维中的战略眼光，也将提升党在新纪元的领导能力。
-
-[VOVWORLD] - 越南人民正沉浸在纪念八月革命胜利81周年的热烈气氛中。八月革命不仅结束了殖民封建统治，更是一场为了人民的革命——为了人民的生存权、自由权和追求幸福权利的革命。自这场伟大胜利以来，人民的幸福已成为国家各个发展阶段的最优先目标。
-
-標籤：VOV、VOVWORLD、百年、领导、引领、未来、胆略
-
-> 原文出處：[百年领导与引领未来的胆略](https://vovworld.vn/zh-CN/yuenan-tengfeixinjiyuan/bainianlingdaoyuyinlingweilaidedane-2466268.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 将海外侨胞资源引入国家发展的正确轨道
-
-*2026-09-10*
-
-[VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=1200&ssl=1&quality=75"></div>
-
-在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
-
-中央关于海外越南人工作的第36号决议颁布二十多年后，近期出台的第23号决议也正引发世界各地越南人社区的关注和积极响应。旅俄越南人协会副主席兼秘书长陈富顺表示："第23号决议有重要变化。第一，其核心是确定海外侨胞的地位和资源。以前是重要资源，现在是重要的战略资源。以前我们只将海外侨胞定义为民族大团结不可分割的一部分，如今第23号决议确定海外侨胞是助力国家发展的非常重要的资源之一。"
-
-从对地位认识的变化出发，第23号决议也提出了更大力发挥海外越南人资源作用的要求，不仅是资金，还包括智慧、专业、管理经验和国际人脉。从这一实际出发，广大海外侨胞正以新的心态准备为国家作出贡献。
-
-关注苏林总书记、国家主席对法国进行国事访问的越法全球对接协会（GCVF）主席陈辉煌期望："最重要的是如何将宏观战略层面的承诺转化为具体的合作计划，为两国人民和企业带来切实利益。总体而言，法国拥有许多与越南当前发展需求相契合的优势，特别是在科技、创新、高素质人才培养、绿色转型、能源和金融等领域。"
-
-与此同时，法国Bullion医院功能康复科主任武全忠医生表示："我们有大量在法国生活和工作的越南科技人才。推动越法关系将有助于更好地开发这一知识资源，比如加强各院所、大学之间的培训合作，以及推动由海外侨胞专家发挥核心作用的科技项目。"
-
-发挥每一位海外越南人作为越南与世界桥梁的作用，是新形势下一个合适的方向。在近期的出访中，党和国家领导人一直特别关注，并举行与海外越南人社区的会面和接触，强调，海外侨胞不仅是越南民族共同体不可分割的一部分，更是国家发展进程中的重要资源，特别是在知识、技术、治理经验和国际人脉方面。
-
-这一信息得到了日益积极的响应，正如旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维所分享：
-
-"每一位海外侨胞背后都有一个知识生态系统和资源，可以与越南对接，为国家的教育、科技和经济发展作出贡献。越南日益开放，海外侨胞希望合作并与越南共同发展。"
-
-"法律和支持企业的机制日益明确，为海外侨胞回国投资创造了有利条件。我愿继续联系更多海外伙伴和企业，共同回到家乡开展长期合作与发展。"
-
-越来越多的海外越南专家、科学家和企业家回国，带来知识、技术、经验和国际人脉，直接为国家发展作出贡献。特别是，年轻一代海外越南人正成为连接越南与全球知识、技术、市场和机遇的"节点"，为家乡增添更多资源。
-
-[VOVWORLD] - 由越共中央政治局、书记处于2026年9月3日上午组织的政治局若干决议、指示全国贯彻落实会议，不仅是一次广泛深入的政治活动，更传递了具有分量的信息，体现了越南国家治理思维中的战略眼光，也将提升党在新纪元的领导能力。
-
-[VOVWORLD] - 从2004年3月26日的第36号决议到2026年8月2日的第23号决议，中央政治局关于海外越南人工作的思维已有了重要发展。如果说第36号决议为巩固民族大团结、关心、支持和创造条件让海外同胞心系祖国奠定了基础，那么第23号决议则进一步提升了思维高度——不仅建立联系，更要主动发挥资源作用，创造空间让海外越南人共同参与国家建设与发展。
-
-[VOVWORLD] - 越南人民正沉浸在纪念八月革命胜利81周年的热烈气氛中。八月革命不仅结束了殖民封建统治，更是一场为了人民的革命——为了人民的生存权、自由权和追求幸福权利的革命。自这场伟大胜利以来，人民的幸福已成为国家各个发展阶段的最优先目标。
-
-標籤：VOV、VOVWORLD、海外、侨胞、资源、引入、国家、发展、正确、轨道
-
-> 原文出處：[将海外侨胞资源引入国家发展的正确轨道](https://vovworld.vn/zh-CN/yuenan-tengfeixinjiyuan/jianghaiwaiqiaobaoziyuanyinruguojiafazhandezhengqueguidao-2464348.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 广宁省重塑工业空间，提升产业水平
-
-*2026-12-01*
-
-[VOVWORLD] - 广宁省近期启动了一系列总投资达数万亿越盾的工业园区和产业集群基础设施项目。值得注意的是，这些项目不仅投资额巨大，更着眼于构建一个全新的产业生态系统——绿色高科技产业，以此作为推动广宁省迈向新发展阶段的驱动力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fqn1.jpg&q=75"></div>
-
-2026年8月底，位于广安沿海经济区的白藤二期工业园区基础设施投资商业项目正式开工建设。该项目占地420多公顷，总投资达4.8万亿越盾（约合1.85亿美元）。
-
-白藤二期工业园区股份公司总经理阮氏花表示：“我们决心将白藤二期工业园打造成为广安沿海经济区的模范工业园，重点瞄准可持续发展，智能解决方案，为新广宁市注入新的活力。”
-
-同样位于广安沿海经济区的VB广安工业园基础设施建设及商业投资项目也已动工兴建，其53%的面积用于开发和仓储；超过21%的面积用于港口运营、港口服务和物流。这在目前的工业园中实属罕见，可停靠3万吨级船舶。这将形成从工厂到仓库、港口和市场的闭环运营链。
-
-项目投资方VB控股股份公司首席执行官杜文平表示：“这是我们首次在广宁省投资。鉴于目前越南全国正迎来投资热潮，而广宁省热度尤其高，作为投资者，我们也希望充分利用这一契机，加快项目实施。我们的项目实施期为48个月。”
-
-近期启动和落成的一系列工业园区和产业集群基础设施项目，符合调整后的广宁市2021-2030年规划和2050年愿景的方向。该规划旨在推动产业结构向现代化转型，优先发展基础产业、新兴产业、绿色清洁加工制造和高科技产业；目标是到2030年，加工制造产业占地区生产总值（GRDP）的比重达到18%左右。
-
-在广宁市西南部，毗邻海防市，一个以汽车零部件、电动汽车和可再生能源设备为核心的产业生态系统正在形成。越兴配套产业集群已经启动，重点发展汽车零部件和精密机械，以支持已在越兴工业园运营的成功集团汽车工厂。
-
-在东北地区，银光棉纺厂和花茂纺织厂项目相继落成，进一步完善了泰鸿海河工业园的纺织服装产业生态系统。这些项目按照功能空间安排，在现有生产链中构建了更多环节，而非建设独立的工业园区。
-
-升格为市后，广宁市进入了对经济空间组织和区域间联系要求更高的发展阶段。当地的解决方案是从基于行政边界的发展模式转向基于功能空间的发展模式，根据各区域的特色产业进行定位，从而形成与各区域优势相衔接的生产、物流、贸易和服务链。
-
-2020年，广宁市发布了关于发展加工制造业的第01号决议。过去五年，该行业年均增长率达22.6%，吸引了超过346万亿越盾（约合133亿美元）的投资。 2026年前八个月，加工制造业继续发挥主导作用，增长近32%。随着规模的扩大，对工业项目的要求也随之提高。
-
-广宁市经济区管理委员会副主任张孟雄表示：“今后，广宁省所有工业园区在招商时，必须是数字工业园区、绿色工业、生态工业，符合环保标准，循环利用自然资源，特别是要求使用一定比例的可再生能源。”
-
-因此，一系列新项目不仅扩大了工业用地储备，还为广宁省的生产、物流和供应链创造了额外的联系。这是当地发展模式从粗放型工业转向现代、绿色、高科技产业的基础。（完）
-
-標籤：VOV、VOVWORLD、广宁省、重塑、工业、空间、提升、产业、水平
-
-> 原文出處：[广宁省重塑工业空间，提升产业水平](https://vovworld.vn/zh-CN/yuenanjingji/guangningshengzhongsugongyekongjiantishengchanyeshuiping-2484478.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 兴安省新规划——未来蓝图
-
-*2026-11-28*
-
-[VOVWORLD] - 兴安省正开启发展新篇章，经济空间更加广阔，潜力无限，增长动力也焕然一新。调整后的《2021—2030年兴安省规划及展望至2050年》不仅调整了行政边界，更体现了在规划发展空间、提升竞争力以及巩固兴安省在红河平原乃至越南经济中的地位方面的战略思维。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F23-29.11-kinh_te-anh_1.jpg&q=75"></div>
-
-兴安省自然面积约2638平方公里，海域面积近487平方公里，具备发展多元化经济的条件。
-
-该规划的一个显著新特点是将空间划分为三个区域：北部动态区、中部区和沿海区。其中，北部区重点发展工业、城市、服务和物流；中部区在发展中发挥连接和协调作用；沿海区正成为海洋经济、能源产业、加工制造和港口服务业的新驱动力。与此同时，经济走廊和战略交通干线的开发方向也随之调整，将工业区、城区、服务中心与港口系统和贸易枢纽连接起来。
-
-兴安省委书记范光玉强调：“着力建设交通基础设施，优先发展以三大交通干线为核心的战略性交通基础设施。通过这些基础设施，我们连接各地，创造新的发展动力，使兴安省所有地区都有机会和条件参与发展。”
-
-交通基础设施被视为一项突破，它将拓展与河内、海防以及区域内其他经济中心的联系。结合公路、水路、港口和物流系统，区域间交通将有助于缩短市场距离，降低运输成本，提高货物流通效率，并增强企业的竞争力。
-
-基于此，兴安省有选择的引进投资，优先发展高科技产业、配套产业、加工制造业以及高附加值行业。特别是，沿海经济区为发展可再生能源、海洋产业、港口服务、物流和生态旅游提供了机遇。这些行业具有吸引国内外投资的潜力，同时也有助于兴安省更深入地融入区域供应链和贸易网络。
-
-大越集团副总经理阮楚军表示：“在调整后的兴安省规划中，红河被确定为一条重要的经济走廊，从生态公园延伸至巴乐海滩。这是体现兴安省海洋导向型发展战略的项目之一。特别是，战略基础设施的建设以及与区域内其他省份的互联互通，为未来的发展奠定了基础。”
-
-该规划的愿景通过雄心勃勃的增长目标得以具体化。2026年至2030年期间，兴安省的目标是地区生产总值（GRDP）年均增长10%至11%，力争超过11%。到2030年，预计经济规模将达到约686万亿越盾（约合266亿美元），年人均地区生产总值将超过2.09亿越盾（约合8100美元），城镇化率将超过55%。展望未来，到2050年，兴安省的目标是建成现代经济、数字经济、循环经济，实现净零排放。建成同步、智能、多向互联的基础设施系统。
-
-兴安省人民委员会主席阮孟权表示：“我们对这项规划充满信心。它不仅明确了增长极，还通过从现在到2030年保持两位数的增长，为全省发展注入动力。这意味着在未来(8-5-10)年，我们仍有发展空间和方向。”
-
-值得注意的是，该规划不仅着眼于经济增长，还设定了提高人民生活质量的目标。城市体系、交通、医疗、教育和社会基础设施都朝着更加协调发展的方向迈进。人们将拥有更多就业机会、更优质的服务和更高的收入。在农村地区，发展清洁农业和高科技农业，并将其与加工和市场相结合，将为产品创造更多价值，并实现生计可持续。对于企业而言，清晰的长期规划是选择投资地点、扩大生产和寻找合作伙伴的重要基础。
-
-新亚责任有限公司经理阮廷疆表示：“我为本省的发展感到非常自豪。省内企业，尤其是新亚集团，将拥有与众多国内外伙伴拓展合作的机会。”
-
-一项有远见的规划不仅开辟新的空间和增长动力，也创造合作机遇，吸引投资资源，并提升人民的生活质量。从规划愿景到具体项目和发展理念，兴安省正朝着一个经济规模不断扩大，质量不断提升，持续绿色发展，并积极融入区域和世界的未来迈进。（完）
-
-標籤：VOV、VOVWORLD、兴安省、新规划、未来、蓝图
-
-> 原文出處：[兴安省新规划——未来蓝图](https://vovworld.vn/zh-CN/yuenanjingji/xinganshengxinguihua-weilailantu-2486490.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 兴安省向海洋拓展经济发展空间
-
-*2026-11-27*
-
-[VOVWORLD] - 兴安省地处红河平原中心地带，正逐步向海洋拓展发展空间，逐步形成产业、物流、城区、港口和供应链一体化的新型经济结构。兴安省不仅在地理边界上不断扩张，也利用海洋开辟新的发展机遇，为经济增长注入动力，并加强与区域和国际经济的联系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F9-15.11-kinh_te-anh_1_1.jpg&q=75"></div>
-
-合并后，兴安省拥有54公里海岸线，以及广阔的潮滩和沿海地区，这为其重新规划发展空间提供了更多优势。兴安省充分利用这一优势，将海洋经济确定为重要的发展驱动力之一，将产业、城区、服务业和物流业的发展与加强区域联系和国际互联互通相结合。到2030年，兴安省的目标是成为北部地区强大的海洋经济中心。
-
-经济学家武廷映说：“越南海岸线全长3200多公里，而兴安省有54公里，这使其具备显著的地理优势。这54公里海岸线如同一扇通往大海的门户。”
-
-为了将地理优势转化为发展的驱动力，兴安省正通过基础设施项目和新的经济区逐步落实其规划方向。根据《2021~2030年及远期展望至2050年兴安省规划》以及已获批准的兴安自由经济区项目，该省的目标是发展高科技产业、物流、能源和沿海服务业。这将构建一个连接内陆地区和沿海地区的网络，将生产中心与交通运输系统和消费市场连接起来。
-
-在此过程中，交通基础设施在促进投资和货物流动方面发挥着至关重要的作用。2025年10月通车的兴安省沿海公路是一项重大举措，有助于加强区域间互联互通，并为沿线地区开辟新的发展机遇。
-
-兴安省人民委员会副主席阮光兴表示：“沿海公路建设项目旨在助力兴安省及周边地区全面完善关键交通基础设施，开辟新的发展机遇，连接河内、海防、广宁等经济增长引擎区域，并与宁平省及其他南部省份相连。该项目将促进沿线工业区、服务区和旅游区的形成，并有效吸引投资资源。这是兴安省走向海洋、发展海洋经济、建设经济区的战略要道。”
-
-除了交通基础设施建设，功能区规划和吸引投资也被视为构建海洋经济生态系统的关键步骤。兴安省正着力完善沿海经济区、工业园区、城市服务度假区、物流中心、海港及相关基础设施项目规划。
-
-太平经济区管理委员会副主任范玉计表示：“目前，我们正集中精力完成沿海经济区总体规划的制定和调整。同时，我们也在着力完善经济区和工业园区内的分区规划和功能规划，以及沿海度假区、服务型城区、物流中心、机场和港口的功能规划。此外，我们还与相关部门、机构和地方政府协调合作，加快建设连接各区域的交通线路，积极招商引资，秉持主动出击的精神，而不是被动等待。”
-
-该省正从一个主要依靠内陆空间发展的地方，转变为一个能够按照越南共产党第十四届中央委员会第20号决议的精神，协调管理和开发陆地和海洋空间的地方。兴安省正逐步加强陆海联系、生产与商品流通联系以及本地资源与区域和国际经济流动联系。这一发展方向也要求同步发展、高效利用海洋资源、保护环境并提升增长质量，从而使沿海优势真正转化为长期经济价值。
-
-在这一新的发展空间内，兴安省正逐步构建具有广泛连通性的经济结构，提升竞争力，并在整个区域产生涟漪效应。当交通基础设施、规划和经济部门同步衔接时，海洋不仅开辟了新的发展机遇，也成为兴安省加强区域联系、连接国际市场、巩固其在北部海洋经济空间地位的驱动力。（完）
-
-標籤：VOV、VOVWORLD、兴安省、海洋、拓展、经济、发展、空间
-
-> 原文出處：[兴安省向海洋拓展经济发展空间](https://vovworld.vn/zh-CN/yuenanjingji/xinganshengxianghaiyangtazhanjingjifazhankongjian-2481076.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 兴安省：工业基础设施突破发展，推动经济实现两位数增长
-
-*2026-11-24*
-
-[VOVWORLD] - 保持两位数的经济增长需要强劲且可持续的发展动力。对于兴安省来说，工业是增长的支柱之一。因此，该省正着力推进工业园区和工业集群基础设施的突破性建设，为引进投资和拓展发展空间奠定基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F16-22.11-kinh_te-anh_2.jpg&q=75"></div>
-
-2026年前九个月，兴安省工业生产指数增长超过15%。目前，该省约有1000个外国直接投资项目，注册资本总额达到180多亿美元。这一成果表明，兴安省的吸引力不仅在于其优越的地理位置和区域连通性，更在于其土地和生产基础设施的完善。
-
-和发兴安工业园区基础设施发展有限公司经理陈建强表示：“我们与兴安省合作发展工业基础设施已有20年，目前已在兴安省建成两个工业园区，并计划开发更多园区。在此过程中，我们始终得到各部门、机构和省政府在项目实施方面给予的支持与合作。”
-
-除了土地和交通设施外，配套完善的电力、供水、污水处理和通信系统也为企业提供了长期投资的保障。兴安省的吸引力还在于其不断发展的工业生态系统，吸引了众多国际投资者。
-
-越南SLP公司对外关系总监阮黎姮说：“我们认为兴安省的基础设施建设得到了全面而系统的投入。目前，工业园区网络以及电力、污水处理和电信等配套基础设施均已到位。我们决定在兴安省投资的关键因素是其完善的工业生态系统。众多大型投资者正在兴安省投资，尤其是来自中国、日本和韩国等东北亚市场的投资者，投资领域广泛。”
-
-2026年至2030年期间，兴安省的目标是工业产值年均增长12.5%至13%。为实现这一目标，兴安省正着力加快土地清理、解决障碍并加强各相关部门之间的协调。
-
-兴安省总监察长武国议表示：“向本地区投资的企业将立即获得土地，以便开展项目。为加快土地移交，我省成立了重点项目指导委员会，负责包括工业园区建设在内的各项工作。该委员会作为信息接收和汇总的枢纽，向省政府汇报工作，指导相关部门及时推进项目实施。”
-
-除了改善基础设施和革新行政程序外，该省也在积极促进投资，宣传自身潜力，并拓展与国内外合作伙伴的联系，从而吸引符合其长期发展方向的项目。
-
-兴安省人民委员会常务副主席阮黎辉表示：“除了投资基础设施建设和改革行政程序外，兴安省还与工业园区基础设施投资者定期审视招商引资活动，并向国内外市场推广兴安省的形象。这使得投资者能获取信息并了解兴安省的投资机会。同时，兴安省也有机会甄选优质投资者。”
-
-工业基础设施的突破发展不仅是兴安省保持当前增长势头的重要一步，也为更高质量的发展阶段做好准备。在此背景下，基础设施将提供基础，行政改革将铺平道路，投资资本的质量将决定竞争力。当这些因素协同作用时，工业将继续是兴安省实现两位数增长目标的关键驱动力，使其逐步成为全国领先的现代化工业省份之一。（完）
-
-標籤：VOV、VOVWORLD、兴安省、工业、基础、设施、突破、发展、推动、经济
-
-> 原文出處：[兴安省：工业基础设施突破发展，推动经济实现两位数增长](https://vovworld.vn/zh-CN/yuenanjingji/xinganshenggongyejichusheshitupofazhantuidongjingjishixianliangweishuzengzhang-2486225.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市：汇聚全球新兴增长极
-
-*2026-10-31*
-
-[VOVWORLD] - 2026年秋季经济论坛（AEF 2026）近日在胡志明市举行（10月26日至29日）。论坛以“汇聚全球新兴增长极”为定位，所设对话和会议促进了资源对接，扩大了科学、技术、创新、金融和可持续发展领域的国际合作，不仅有利于越南经济，也有利于把胡志明市建设成为连接新增长极的枢纽。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fnguyen_van_duoc.jpg&q=75"></div>
-
-胡志明市拥有良好的发展环境，能够加强各经济部门之间的联系，吸引基于科技创新的外国直接投资、物流和金融流动，同时拓展获取资本、知识和国际合作网络的渠道。作为越南领先的经济和创新中心，胡志明市具备成为这些资源汇聚点的基础。2026年秋季经济论坛正是在这一背景下，为国际层面的对话与交流提供了平台。胡志明市人民委员会主席阮文得表示，胡志明市正在打造新的发展基础，包括国际金融中心、自由贸易区、科技生态系统、创新和数字化转型，高素质的人力资源，以及对接国际金融流动的战略基础设施、物流、海港和城市交通。胡志明市的目标是成为一个汇聚点，一个连接区域乃至全球增长极的枢纽，连接越南与区域、区域与世界主要经济中心，连接国内资源与国际资源、资本与技术、知识与人力资源、市场与生产能力。
-
-阮文得说：“如果说‘融合’是全球趋势，那么对胡志明市而言，它也正成为新发展空间的必然要求。这座城市正面临着更为广阔的发展空间，城市区域、工业、海港、物流、贸易、服务、金融、科技和创新等领域之间的联系日益紧密，同时也在不断拓展与东南部地区、全国、东南亚乃至全球经济网络的联系。”
-
-2026年秋季经济论坛提出了新的发展方向，旨在帮助胡志明市促进科技、创新和高素质人才发展，加强国际合作，吸引与技术合作和金融联通相关的投资，并增强大型企业与中小企业、配套产业以及创业生态系统之间的联系。世界经济论坛（WEF）执行董事斯特凡·默根塔勒认为，胡志明市具备连接创意、资本和市场的潜力，这里创新生态系统蓬勃发展，企业和企业家汇聚一堂，全球机遇在这里转化为本地经济活动，是理想之地。胡志明市的商业活力、产业实力和国际视野，为吸引越南企业、全球投资者和技术合作伙伴奠定了坚实的基础。
-
-与此同时，胡志明市国际金融中心（VIFC-HCMC）顾问马克·纳珀认为，全球投资者的心态已从考虑是否投资越南，转变为寻求最快捷、最高效的投资方式。国际资本正积极关注制造业、半导体、清洁能源和基础设施等领域，投资者也纷纷寻求投资越南胡志明市国际金融中心。这为胡志明市进一步巩固其作为区域和全球重要投资目的地的地位，提供了契机。
-
-马克·纳珀说：“胡志明市正全面打造国际金融服务体系，其中包括贸易融资、风险对冲和跨境支付。同时，胡志明市需要及时公布绿色基础设施项目优先清单，以吸引外资，并鼓励通过越南国际金融中心（VIFC）发行基础设施债券。”
-
-在新时代，对胡志明市而言，合作不再仅仅是一种选择，而是创造新的发展动力、实现突破性发展的关键条件。（完）
-
-標籤：VOV、VOVWORLD、胡志明市、汇聚、全球、新兴、增长极
-
-> 原文出處：[胡志明市：汇聚全球新兴增长极](https://vovworld.vn/zh-CN/yuenanjingji/huzhimingshihuijuquanqiuxinxingzengzhangji-2479316.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市利用多种驱动因素力争实现两位数增长
-
-*2026-10-28*
-
-[VOVWORLD] - 胡志明市正努力实现2026年经济增长超过10%的目标。尽管今年前9个月出现诸多积极迹象，但第四季度实现增长目标的压力依然巨大。为此，该市正着力发挥传统增长动力，释放投资资源，消除土地和信贷瓶颈，促进消费。这些措施能否见效，对实现年度增长目标、巩固胡志明市作为经济引擎的地位至关重要。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fho_1.jpg&q=75"></div>
-
-据已公布的数据显示，2026年前9个月，胡志明市地区生产总值（GRDP）同比增长9.06%，其中第三季度增长9.86%，为近十年来最高。公共投资资金到位率达75%，引进外国直接投资（FDI）178亿美元，超出年度计划62%。这些结果表明，经济活动保持了增长势头，为该市今年最后阶段奠定了基础。
-
-但要实现两位数增长，胡志明市经济在第四季度至少要增长13.23%，这仍是一个巨大的挑战，尽管年底通常会受益于生产、消费、旅游的增长以及节日商品的采购备货。
-
-胡志明市统计局局长阮克黄说：“第四季度经济增长通常比第三季度高出约1.5个百分点。这反映了经济活动的季节性特征，因为第四季度是生产、消费、旅游以及农历新年商品备货的旺季。这 对胡志明市来说是一个有利因素，可以充分利用，促进今年剩余月份的经济增长。
-
-为发挥这一潜力，胡志明市已把加快公共投资资金拨付和消除项目障碍，列为关键任务之一。该市计划2026年投入近147.6万亿越南盾的公共投资资金，因此不仅需要快速拨付资金，还需要把资金引导到能产生显著经济效益的项目上。基础设施项目按计划实施后，既能为建筑、材料和服务行业创造更多动力，又能改善互联互通，增强吸引私人投资的能力。要加快投资进程，消除障碍至关重要，其中程序性障碍、土地相关障碍和实施机制障碍尤为关键。
-
-胡志明市建设局局长陈光林表示：“从10月1日起，我们有了《城市发展法》，任何剩余的障碍都将通过实施该法来解决。这些解决方案是根据城市的愿景实施的，涉及公共投资，但由私营机构管理。我们决心这么做。”
-
-除消除与机制相关的障碍外，该市还致力于解决停滞不前的项目，逐步把这些项目占用的资源转化为生产和经营能力。在推动前9个月经济两位数增长的初步总结会议上，胡志明市人民委员会主席阮文德强调：“从现在到年底，我们的目标是100%解决所有项目的问题，也就是说，部分项目将竣工，其他项目将克服障碍，其中超过50%的项目将真正投入运营。这意味着这些项目将投入运营并可供开发利用，从而把土地和产品推向市场。”
-
-如果说公共投资能推动基础设施建设、释放资源，那么国内消费和出口将有助于促进生产、拓展市场。第四季度，胡志明市将继续实施刺激需求的计划，力争批发零售营业额增长17%，同时支持企业克服困难，加快项目进度，尽快投入运营。一个积极的信号是，前9个月生产用电量增长了7.9%，达到五年来的最高水平，表明生产活动正在好转。
-
-作为经济引擎，胡志明市正致力于同时发挥投资、消费、生产和出口等增长动力的作用。今年剩余几个月各项解决方案的有效实施，不仅将决定能否实现2026年目标，还将有助于提升竞争力、拓展发展机遇，并在南部经济区乃至全国经济中产生连锁效应。（完）
-
-標籤：VOV、VOVWORLD、胡志明市、利用、驱动、因素、力争、实现、两位数、增长
-
-> 原文出處：[胡志明市利用多种驱动因素力争实现两位数增长](https://vovworld.vn/zh-CN/yuenanjingji/huzhimingshiliyongduozhongqudongyinsulizhengshixianliangweishuzengzhang-2477567.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 山罗咖啡：从扶贫作物到出口产业
-
-*2026-10-27*
-
-[VOVWORLD] - 三十多年来，咖啡在山罗省扎根发展，从扶贫作物转型为重要的出口农产品。山罗省不仅扩大了咖啡种植面积，还逐步提升咖啡品质，发展精品咖啡、深加工工艺，并打造阿拉比卡咖啡品牌，持续开拓全球市场。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fson_la_3.jpg&q=75"></div>
-
-山罗省咖啡种植面积约4.4万公顷，其中3万公顷处于初产丰产期，预计生咖啡豆产量达到5.5万吨。从原材料来源、生产方式、加工工艺到品牌故事，咖啡豆的价值都在不断提升。
-
-目前，山罗省有5款咖啡产品获得了“一乡一品”（OCOP）认证，其中一款产品荣获“一乡一品”五星级认证。这些产品正逐步占领国内市场，并出口到美国、澳大利亚和新西兰等国家和地区。
-
-越南咖啡-茶叶进出口股份公司总经理邓廷河说：“我认为山罗咖啡的品质越来越高，也越来越受客户欢迎，尤其是在河内和海外。今后，我们还会向市场推出更多山罗阿拉比卡咖啡产品。”
-
-为了获得市场认可，从原材料采购阶段就将质量放在首位。在芒正乡，阿拉泰咖啡合作社专注于精品咖啡，拥有约70公顷的咖啡种植园，采用有机、清洁、安全的种植方式。当地居民正逐步从传统方法转向标准化的精品咖啡种植、采摘和加工流程。得益于严格的质量控制，阿拉泰咖啡产品不仅在国内市场畅销，每年还出口到韩国和日本。扣除各项开支后，公司年营收额超过20亿越盾。
-
-阿拉泰咖啡合作社社员河氏平表示：“除了提升产品质量和丰富产品种类以增加收入外，我们还希望投资原材料产区，并通过认证发展可持续原材料产区，从而保障当地居民的稳定生计。”
-
-与阿拉泰咖啡合作社类似，山罗福生股份公司也从种植到加工环节全面推行绿色转型。公司已与2000多个咖啡种植户合作，种植面积约3000公顷。合作农户在指导下按照国际可持续咖啡标准进行种植，并满足可追溯性要求。福生公司在受控的原材料产区，专注于开发优质阿拉比卡咖啡品种和深度加工产品。目前，约90%的产品销往海外，其中美国和欧盟是主要市场。
-
-山罗福生股份公司总经理武越胜表示： “原料专产区和加工区以及山罗咖啡的区域品牌一向是确保山罗咖啡豆被市场接受的关键因素。我们始终将质量放在首位。”
-
-咖啡不仅为成千上万的家庭提供了生计，而且正日益成为该省重要的出口农产品之一。2025年，山罗省的生咖啡豆产量超过3.7万吨，出口量达近2.8万吨，产值超过1.12亿美元。咖啡不再仅仅是帮助人们增加收入的作物，它已成为山罗省农业结构转型、出口以及提升农产品价值过程中不可或缺的重要组成部分。
-
-山罗省投资、贸易和旅游促进中心主任陈春越表示：“中心将积极向省人民委员会提出建议，以持续有效开展推广和营销活动并征求意见。同时，中心还将寻求管理者、专家、科学家和咖啡企业的支持，以提升山罗咖啡的品质，并创造更大的经济效益。”
-
-三十多年来，咖啡种植为山罗的扶贫减贫事业做出了贡献。如今，咖啡树遍布山罗的山丘，阿拉比卡咖啡豆被加工成高价值产品，逐步走向世界主要市场。随着咖啡豆价值的提升，种植者获得了更可持续的收入，企业拥有了更多发展机遇，山罗也获得了一种特色农产品，从而拓展了市场范围，为山罗农业创造了新的价值和发展动力。（完）
-
-標籤：VOV、VOVWORLD、山罗、咖啡、扶贫、作物、出口、产业
-
-> 原文出處：[山罗咖啡：从扶贫作物到出口产业](https://vovworld.vn/zh-CN/yuenanjingji/shanluokafeicongfupinzuowudaochukouchanye-2475937.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明主席纪念活动在中国举行
-
-*2026-11-30*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11%2520am%252018.png&q=75"></div>
-
-星期一, 21:04, 30/11/2026
-
-[VOVWORLD] - 值此联合国教科文组织（UNESCO）通过决议表彰“胡志明主席——民族解放英雄、杰出文化家”40周年（1987—2027）之际，11月29日，越南驻广州总领事馆、驻南宁总领事馆和驻昆明总领事馆在中国广东省广州市越南青年革命同志会旧址联合举行“胡志明：民族解放英雄、—杰出文化家”纪念活动。
-
-这也是落实越共中央政治局关于“在新发展阶段推动学习、践行胡志明思想、道德、方法、作风”的第07号指示的活动之一。
-
-广东革命历史博物馆党总支书记李岚在活动上强调，在这一历史地点举行纪念胡志明主席活动具有深远意义。这里是两党、两国和两国人民“同志加兄弟”传统友谊的见证。广州不仅是中国民主革命的摇篮和中心，也是越南革命在胡志明主席领导下寻求救国道路的重要起点。
-
-值此之际，代表们参观了越南青年革命同志会旧址关于胡志明主席生平与革命活动的图片展。此前，代表们前往黄花岗公园向范鸿泰烈士墓敬香、献花。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、胡志明、主席、中国、系列、纪念、活动
-
-> 原文出處：[胡志明主席纪念活动在中国举行](https://vovworld.vn/zh-CN/xinwen/huzhimingzhuxijinianhuodongzaizhongguojuxing-2484280.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越中国际贸易旅游博览会开幕
-
-*2026-11-29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-5-khai_mac_hoi_cho.jpg&q=75"></div>
-
-星期日, 18:06, 29/11/2026
-
-[VOVWORLD] - 越中国际贸易旅游博览会开幕
-
-越中国际商品、旅游交易会11月28日晚在谅山开幕。交易会每两年举办一次，由越南谅山省与中国广西凭祥市轮流承办。
-
-主题为“谅山——越南、东盟与中国之间的贸易门户”的本届交易会于11月27日至12月3日在谅山贸易博览中心举行。交易会为企业和贸易商提供了交流对接、展示推广产品、进行商品交易及建立商业联系的平台。此外，它还旨在促进合资与合作，以拓展产品市场，并推动谅山省与国内外各类企业及地区在旅游领域的协同发展。
-
-谅山省与中国广西壮族自治区接壤，边界线长达231多公里。该省设有2个国际口岸、4条通关通道，其中包括友谊国际口岸的一条专用通道、1个国家级口岸以及5个辅助口岸。其中，友谊国际口岸是越中边境规模最大、最繁忙的口岸之一。2026年前11个月，经由友谊国际口岸进行的越中进出口贸易总额超过1165亿美元，较2025年同期增长39%。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、越中、国际、贸易、旅游、博览会、开幕
-
-> 原文出處：[越中国际贸易旅游博览会开幕](https://vovworld.vn/zh-CN/xinwen/yuezhongguojimaoyiluyoubolanhuikaimu-2484071.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南和中国共同构建和平、稳定、尊重法律的海域
-
-*2026-11-27*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F27.11-amc_21.jpg&q=75"></div>
-
-越南和中国共同构建和平、稳定、尊重法律的海域
-
-星期五, 19:37, 27/11/2026
-
-[VOVWORLD] - 越南和中国共同构建和平、稳定、尊重法律的海域
-
-11月24日至26日，越南海警与中国海警在北部湾分界线附近海域开展2026年第二次联合巡逻。越南海警派出由CSB 8004号和CSB 8002号舰船组成的巡逻编队，由越南海警第一海区司令陈文诗少将担任越方指挥长。中国海警派出由4305号和4203号舰船组成的巡逻编队，由中国海警局南海分局副局长刘天荣大校担任中方指挥长。 期间，两国海警力量进行直接磋商，就海上行动计划进行交流与协调；开展联合搜救演练；对在海上分界线附近作业的双方渔船进行检查与监控；向渔民宣传相关信息，并就海上守法的重要性开展教育引导；此外，还通过无线电通信进行了总结交流。此次联合巡逻取得了圆满成功，为建设和平、稳定且遵纪守法的海上环境做出了贡献。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、越南、中国、共同、构建、和平、稳定、尊重、法律
-
-> 原文出處：[越南和中国共同构建和平、稳定、尊重法律的海域](https://vovworld.vn/zh-CN/xinwen/yuenanhezhongguogongtonggoujianhepingwendingzunzhongfaludehaiyu-2483680.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越方在北京开展推广活动 吸引中国游客
-
-*2026-11-26*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-26.11-fm%2520sang-5-viet%2520nam-anh%25203.jpg&q=75"></div>
-
-Thứ năm, 10:24, 26/11/2026
-
-[VOVWORLD] - 越方在北京开展推广活动 吸引中国游客
-
-11月25日，越南国家旅游局在中国北京举办越南旅游推介与商务对接活动。活动旨在介绍越南旅游目的地、产品及服务，同时在2026-2027越中旅游合作年框架下，促进两国企业合作。
-
-活动吸引30家越南旅游企业及约160名中国业界代表参与商务对接。会上重点推介了针对中国市场打造的越南旅游资源与产品及签证政策、专项优惠措施以及越南航空的航线网络。
-
-谈及发展方向，越南国家旅游局副局长阮氏花梅强调：“2026年8月22日，越南共产党中央政治局发布决议，旨在将越南旅游业发展成为新时代的重点经济产业。这是意义深远的战略导向，体现了越南对于旅游业在国家发展中所扮演角色的全新视角与愿景”。
-
-越南驻华大使范青平在活动上发言时指出，文化与旅游领域的合作是促进贸易与投资的重要桥梁，也是两国关系的一大亮点。他表示，本次活动有助于增进两国人民的相互了解与友好情谊，进而为构建具有战略意义的“越中命运共同体”提供助力。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、越方、北京、开展、推广、活动、吸引、中国、游客
-
-> 原文出處：[越方在北京开展推广活动 吸引中国游客](https://vovworld.vn/zh-CN/xinwen/yuefangzaibeijingkaizhantuiguanghuodong-xiyinzhongguoyouke-2483254.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中国企业寻求APEC 2027及人工智能带来的机遇，扩大在越投资
-
-*2026-11-23*
-
-[VOVWORLD] - 2027年，越南将主办2027年APEC峰会。越南一直在积极推进各项筹备工作，为峰会做好充分准备。目前，越南已获得地区众多国家和地区的关注与合作。作为人工智能发展强劲的国家，中国越来越多的企业希望与越南合作，共同建设数据中心、计算基础设施，并开发基于人工智能的应用场景。他们对越南市场以及2027年APEC峰会和人工智能带来的机遇充满信心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F%25C3%2594ng%2520Lang%2520Nh%25E1%25BA%25A5t%2520%25C4%2590inh%2520tr%25E1%25BA%25A3%2520l%25E1%25BB%259Di%2520ph%25E1%25BB%258Fng%2520v%25E1%25BA%25A5n%2520c%25E1%25BB%25A7a%2520VOV.jpg&q=75"></div>
-
-总部位于中国东部浙江省的宁波富佳实业股份有限公司自2019年起入驻越南同奈省云河（Sông Mây）工业园区。迄今，该公司已为当地创造了3000多个就业岗位，出口总额超过2亿美元，目前正进入第五期发展和工厂扩建阶段。
-
-宁波富佳实业股份有限公司董事、总经理郎一丁高度赞赏越南近年来良好的投资环境和政府的改革举措。郎一丁表示：“我觉得越南是一个非常安全的国家，这个对海外投资者来说非常重要。这一点我觉得非常好。越南政府在过去的一两年里面也是进行了大刀阔斧的改革，给我们企业带来实实在在的便利。从我的角度来讲，我觉得我们选对了，我们也对越南的发展非常有信心。”
-
-专注于家用清洁设备的富佳公司计划扩大投资，在越南建设一个人工智能计算中心。郎一丁认为，随着越南承办2027年亚太经合组织峰会，越南经济将蓬勃发展，为企业创造更多机遇，尤其是在人工智能领域。郎一丁表示：“明年越南即将迎来APEC盛会，作为东道国，越南举行这样一场大型的会议，我们觉得对越南的未来经济非常的看好。在这个人工智能的浪潮之下，越南政府能不能迎头赶上？基础设施非常重要。我们作为民营企业，也愿意参与到这个建设当中，为越南的人工智能添砖加瓦。”
-
-此外，郎一丁还希望，在当前的全球形势下，越南能够按照工业用电价格而非商业用电价格对人工智能中心收取电费，从而为人工智能基础设施投资者提供更好的体验和认知。此举，加上放宽外汇管理政策，将有助于简化流程，缩短企业清关和审批时间。
-
-富佳并非唯一一家有意投资越南人工智能领域的中国企业。此前，在8月底于河内举行的越中人工智能与数字经济对话论坛上，一些中国企业提出了一项合作方案：越南方面提供土地、电力和许可，资金可来自中国香港，而中国内地方面则提供设备、能源解决方案和GPU计算系统。双方还可以共同开发本地化的开源人工智能模型和人工智能代理，应用于制造业、跨境物流、智慧边境口岸和农产品溯源等领域。
-
-郎一丁希望，抓住APEC 2027峰会和人工智能发展带来的机遇，他的公司能够为弥合东南亚人工智能基础设施的差距做出贡献，使越南的人工智能企业能够以更低的成本利用本地算力，减少对跨境数据问题的担忧，促进本地技术人才的就业和培训，并推动国内人工智能供应链的发展。这将有助于越南构建算力产业集群，进而使该公司的人工智能项目成为越中数字合作的典范。
-
-[VOVWORLD] - 音乐是一种独特的语言，它能够跨越语言的藩篱，通过共同的旋律与情感，将人们紧密地联结在一起。当越南与中国的艺术家同台献艺，传统的音韵相互交织，熟悉的旋律在新的演绎下焕发出别样的神采；在这一刻，两国之间的友谊通过“音乐”这一独特的纽带，愈发深厚与蓬勃。
-
-[VOVWORLD] - 应中共中央委员会的邀请，由越共中央政治局委员、中央书记处书记、中央政策与战略部部长阮青毅率领的越南共产党代表团自11月1日至5日对中国进行工作访问。2日，阮青毅在中国分别会见了中共中央政治局常委、全国政协主席王沪宁；与中共中央政治局委员、国务院副总理、财经委员会办公室主任何立峰举行会谈；并与中共中央委员、国务院发展研究中心主任陆昊举行工作会晤。
-
-[VOVWORLD] - 越南政府副总理范氏青茶8月20日下午在河内会见中国驻越南大使何炜。
-
-[VOVWORLD] - 越南人民军总参谋长、国防部副部长阮新疆大将7月13日在河内会见了由中国人民解放军国防大学政治工作部主任刘凯少将率领、正对越南进行工作访问的中国国防大学代表团。
-
-標籤：VOV、VOVWORLD、中国、企业、寻求、APEC 2027、人工智能、带来、机遇、扩大
-
-> 原文出處：[中国企业寻求APEC 2027及人工智能带来的机遇，扩大在越投资](https://vovworld.vn/zh-CN/yuezhongguanxi/zhongguoqiyexunqiuapec-2027jirengongzhinengdailaidejiyukuodazaiyuetouzi-2482582.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越中两国青年将开启友谊新征程
-
-*2026-11-20*
-
-[VOVWORLD] - 越中两国青年将开启友谊新征程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq%252020.11%2520am%252016%2520anh%25201.jpg&q=75"></div>
-
-11月20日上午，在中国昆明，越共中央总书记、国家主席苏林会见正在中国云南省参加“青年红色研学之旅”活动的越中两国青年。此次活动是在苏林总书记、国家主席赴华出席亚太经合组织（APEC）第三十三次领导人非正式会议并开展一系列双边活动期间举行的。 “青年红色研学之旅”是一项重要活动，由习近平总书记、国家主席与苏林总书记、国家主席于2025年4月共同宣布启动。该活动旨在让两国年轻一代共同探寻双方共有的革命渊源，并传承两国之间深厚的友谊。 苏林在活动上致辞时强调，越南党、国家和人民一向将巩固和发展同中国的友好合作关系视为客观要求和战略选择，切合越南独立、自主、自强、全方位、多样化外交路线的头等优先方向。随着“红色之旅”活动在云南省圆满结束，苏林表示相信，参与活动的青年们将由此开启一段新的友谊之旅。 苏林还建议越南友好组织联合会与中国人民对外友好协会将工作重点从纯粹交流转向务实合作，形成具体产品和结果。
-
-標籤：VOV、VOVWORLD、越中、两国、青年、开启、友谊、新征程
-
-> 原文出處：[越中两国青年将开启友谊新征程](https://vovworld.vn/zh-CN/xinwen/yuezhongliangguoqingnianjiangkaiqiyouyixinzhengcheng-2482132.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市5大发展极规划——国际投资者新机遇
-
-*2026-12-13*
-
-[VOVWORLD] - 来自新加坡的投资者大卫·米勒（David Miller）先生发来邮件表示，他正在了解越南市场。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_4_anh_1.jpg&q=75"></div>
-
-在邮件中，大卫·米勒分享说：“我对胡志明市的增长速度印象深刻，正考虑在这里扩大长期投资。得知胡志明市刚刚公布总体规划及百年愿景，其中布局与城市轨道交通网络相连的5大发展极。你们能否更详细介绍每个发展极的功能分区，以及交通基础设施发展路线图，以便像我们这样的外国投资者把握机会？”
-
-感谢大卫·米勒先生对胡志明市投资环境的关注。你正在寻找的信息也正是11月28日举行的“胡志明市百年愿景——为了人民的城市”研讨会的重点内容。据胡志明市规划建设局副局长黄范俊英表示，胡志明市总体规划确定了5大发展极，以重构空间并集中投资资源：北部是与城市服务相连的工业区；东部是科学技术重点区；西部集中发展教育培训；南部发挥港口、旅游和生态优势，与现有中心城区紧密连接。
-
-提及这一战略的核心愿景，黄范俊英强调：“顺应大趋势，胡志明市不再深度发展公路，而是发展铁路，特别是城市轨道交通系统。目的是降低人口密度，使民众有更好的生活条件。我们的目标是使各个发展极具有同等或更好的生活条件。”
-
-大卫·米勒先生和各位听众朋友！按照路线图，胡志明市的 目标是到2030年建成8条城市轨道线路，总长255公里；到2050年增至18条，总长450公里。与此同时，在2026—2030年阶段，胡志明市将在城市轻轨站和就业区附近新建约20万套社会保障性住房，向“15分钟圈城市”和“30分钟圈多中心城市”模式迈进。这些正是国际投资者在基础设施、城市房地产、技术和服务领域富有潜力的合作空间和机会。
-
-標籤：VOV、VOVWORLD、胡志明市、发展、规划、国际、投资者、机遇
-
-> 原文出處：[胡志明市5大发展极规划——国际投资者新机遇](https://vovworld.vn/zh-CN/tingyouluntan/huzhimingshi5dafazhanjiguihua-guojitouzizhexinjiyu-2486561.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市拟建300公顷影视城，让电影走入1500多所学校：国际合作机会
-
-*2026-12-13*
-
-[VOVWORLD] - 越南之声对外部（VOV5）最近收到来自韩国首尔投资者朴智勋（Park Ji-hoon）的提问：“我正在了解越南文化产业投资合作机会。得知胡志明市有发展电影产业的宏大计划，如建设数百公顷的影视城和让电影走入校园。请帮我寻找更多相关信息！”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_3_anh_1.jpg&q=75"></div>
-
-感谢朴智勋先生关注并给我们来信！确实如此，在11月19日举行的韩越经济合作论坛上，胡志明市文化体育局副局长阮氏清翠介绍了多项战略举措，以建设规范的城市电影产业。据此，胡志明市主张研究建设达到国际标准的影视城，预计占地面积250至300公顷，对标印度著名影城罗摩吉（Ramoji），同时成立文化产业风险投资基金。
-
-关于国际合作，胡志明市也在推进越韩制片人对接，以推动联合制作、专家交流和扩大发行市场。从一线从业者角度，导演陈勇清辉分享说：“我认为，电影是向世界推广越南文化、人民、青年以及精华价值传播最快、最有力的手段之一。电影越发展，文化走的越远。要发展电影产业，就要明确投资电影就要投资刀尖，重点是投资人、创意和脑力。这些因素对越南电影发展具有特别重要的意义。”
-
-朴智勋先生和各位听众朋友！凭借活跃的生态系统、开放的投资促进政策，以及从基础设施到人的同步战略，胡志明市正逐步实现成为东南亚和亚洲电影中心的目标，为越南及国际电影人、企业和投资者开辟众多宝贵合作机会。
-
-標籤：VOV、VOVWORLD、胡志明市、拟建、影视城、电影、学校、国际、合作、机会
-
-> 原文出處：[胡志明市拟建300公顷影视城，让电影走入1500多所学校：国际合作机会](https://vovworld.vn/zh-CN/tingyouluntan/huzhimingshinijian300gongqingyingshichengrangdianyingzouru1500duosuoxuexiaoguojihezuojihui-2486556.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市是创新科技产品的“首位客户”
-
-*2026-12-12*
-
-[VOVWORLD] - 有听众提问：“作为一名在科技创业领域工作的年轻人，我非常关心胡志明市支持产品输出的政策。关注2026年胡志明市创新、科技和创业周，我得知胡志明市面向成为科技产品的‘首位客户’。你们能否更具体介绍这一发展方向？”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_2_anh_1.jpg&q=75"></div>
-
-这是一个具有时事性的问题。正如大家所知，在12月2日举行的2026年胡志明市创新、科技和创业周（WISE HCMC+ 2026）开幕式上，胡志明市人民委员会副主席张明辉武介绍了一个非常值得注意的发展方向：胡志明市将做科技、创新产品的首位客户和大客户。这一主张旨在为企业创造实质产出，同时通过各个论坛、展会加强与科技产品出品单位的连接。
-
-胡志明市创新局副局长周叔达也表示，胡志明市不仅为自身建设生态系统，还发挥先锋引领作用，向全国各地方传播知识、技术，同时是连接越南与全球技术中心和投资者的门户。
-
-从国际合作角度，瑞士驻胡志明市总领事维尔纳·巴尔迪尔（Werner Bardill）认为：“胡志明市正在巩固其作为推动创新、创业精神和国际合作动力的地位。我期待创新、科技和创业周将成为将想法转化为伙伴关系、将伙伴关系转化为具体项目的平台，从而将创新转化为经济和社会的切实利益。”
-
-2026年胡志明市创新、科技和创业周于12月2日至4日举行，共设近300个展位，吸引6000多名代表，以及来自25个国家和地区的300名投资者参加。凭借胡志明市政府与创业企业同行并成为其“首位客户”的承诺，这必将成为创业企业、科技企业今后实现突破发展的坚实跳板。
-
-標籤：VOV、VOVWORLD、胡志明市、创新、科技、产品、首位、客户
-
-> 原文出處：[胡志明市是创新科技产品的“首位客户”](https://vovworld.vn/zh-CN/tingyouluntan/huzhimingshishichuangxinkejichanpindeshouweikehu-2486547.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市被游客评为世界最佳购物目的地
-
-*2026-12-12*
-
-[VOVWORLD] - 越南之声对外部最近收到一位听众的来信提问，说：“我近日看到胡志明市被评为2026年世界最佳购物目的地之一的信息。你们能否更详细分享相关信息，以及国际游客在这座越南南部最大城市购物时的实际感受？”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_1_anh_1.jpg&q=75"></div>
-
-感谢这位朋友有趣的问题。正如你所说，据国际旅游媒体《旅行与旅游世界》（Travel and Tour world）称，胡志明市在2026年世界50个最佳旅游购物目的地中排名第16。
-
-据此，《旅行与旅游世界》将胡志明市描述为东南亚最活跃的购物目的地之一。在这座城市里，传统市场、本地店铺和现代购物中心和谐共存。商品的多样、本土的文化之美以及民众的友好，正是给游客留下难忘印记的原因所在。
-
-首次来到越南的新加坡游客 Archon Wong 花了不少时间，把滨城市场、西贡广场到大型购物中心都逛了一遍。他说：“我买了不少东西，其中包括越南咖啡、零食、给家人的纪念品、衣服和一些手工艺品。我特别喜欢富有越南特色的产品，因为它们比普通纪念品更个性化，也更有意义。”
-
-来自以色列的游客埃利·杜科尔斯基（Eli Dukorski）也是首次踏足胡志明市。他表达了自己特别的印象：“我在胡志明市购物，体验非常好。我去了几个购物中心，很喜欢这里的服务。气氛舒适，人们热情。我感到自在并享受每一刻。这是我第一次来亚洲，所以对我来说是一次新鲜的，但也是非常好的体验。”
-
-可以看出，传统与现代的交融，每件物品都与文化和人民生活相连，这些因素让胡志明市散发出强大吸引力，在国际购物地图上夯实了自身地位。
-
-[VOVWORLD] - 浙江省听众范红杰最近发来电子邮件说，前段时间，他在阅读中国《人民日报》时，看到一篇介绍越南推广绿色建筑提升城市品质的文章，让他对越南在城市建设方面的探索和成就有了新的认识。那么接下来，我们就和大家分享这篇文章的内容。
-
-[VOVWORLD] - 这里是《听友信箱》节目，是我们一起阅读和分享各地朋友来信的地方。
-
-[VOVWORLD] - 下面，我们一起阅读和分享各地朋友的来信。
-
-標籤：VOV、VOVWORLD、胡志明市、游客、评为、世界、最佳、购物、目的地
-
-> 原文出處：[胡志明市被游客评为世界最佳购物目的地](https://vovworld.vn/zh-CN/tingyouluntan/huzhimingshibeiyoukepingweishijiezuijiagouwumudede-2486543.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 听众来信摘录：谈越南文化日
-
-*2026-11-28*
-
-[VOVWORLD] - 很高兴在《听友信箱》节目里和听众朋友相见，一起阅读和分享各地朋友的来信。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fttg_1.jpg&q=75"></div>
-
-最近，我们收到了江苏省听众李坤荣对11月14日和21日北京时间二十点到二十点半的节目收听报告。李坤荣，谢谢你告知收听效果，我们也将给你寄收听证明卡。
-
-黑龙江省听众韩春宇11月23日也发来电子邮件说，他刚刚收到了我们寄给他的明信片，是越南咖啡的明信片和相关介绍，他特别喜欢。
-
-韩春宇，我们很高兴你喜欢那张明信片。关于你说的寄给我们的明信片，我们还没收到，但我们一定会耐心等待，到了后会发邮件告诉你。再次谢谢你的馈赠！
-
-除此之外，本周二越南文化日也是多位听友在信件中提及的事件。朋友们来信主要询问越南文化日的起源、目的、有哪些活动等问题。那么接下来，我们就回答这个问题吧！
-
-听众朋友，今年1月7日，越共中央政治局颁布关于发展越南文化的第80号决议，明确文化要真正成为国家快速可持续发展的坚实基础。决议也统一确定每年11月24日为“越南文化日”。
-
-信件中，我们注意到很多朋友都知晓这个消息，但他们不明白的是为什么是11月24日？回答这个问题，就要回到1946年11月24日。那一天，越南首次全国文化会议在河内大剧院举行。胡志明主席出席并致辞，明确指出“文化必须为国民照亮前行之路。”
-
-80年来，1946年全国文化会议的精神始终伴随越南民族革命征程。文化也为宣传富于传统、热爱和平、对世界开放的越南形象作出了贡献。正因为这样，11月24日才被选为越南文化日。
-
-此外，第80号决议还提出将11月24日越南文化日设为法定休息日，以便人民参与文化活动、提升文化享有水平；激励文艺工作者开展创作；推动全社会崇尚并践行富于文化、文明健康的生活方式。
-
-截止今年11月21日，越南第十六届国会第二次会议投票通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充案》。其中，新增两个劳动者带薪休假日，即7月27日荣军烈士节和11月24日越南文化日。
-
-11月21日获批后，24日，越南全国人民放假庆祝文化日。文化日活动首次在全国范围内举行。据悉，全国34个省市期间共举行了406项文化、体育、展览活动。这些活动旨在弘扬民族文化特色，并为公众提供直接参与、创造及享受体验文化的机会。
-
-这些献礼活动中，最引人注目的是24日晚在河内美亭国家体育场举行的特别艺术节目“越南万彩：文化照亮道路——山河同频”，吸引约5万名观众到场观看。节目不仅为观众带来一场大型艺术晚会，也进一步肯定了文化不仅是记忆，是民族本色的根源，更是凝聚社区的力量和推动发展的动力。
-
-听众朋友，希望以上的介绍能增进大家对越南文化日的了解。我们很高兴今天能和大家一起聊聊这个非常有趣的话题；也希望大家继续给我们写信，写电子邮件，想了解越南哪些方面的事情或者有什么问题，都不妨提出，我们一起探讨和解答。期待大家的来信！
-
-[VOVWORLD] - 浙江省听众范红杰最近发来电子邮件说，前段时间，他在阅读中国《人民日报》时，看到一篇介绍越南推广绿色建筑提升城市品质的文章，让他对越南在城市建设方面的探索和成就有了新的认识。那么接下来，我们就和大家分享这篇文章的内容。
-
-[VOVWORLD] - 这里是《听友信箱》节目，是我们一起阅读和分享各地朋友来信的地方。
-
-[VOVWORLD] - 下面，我们一起阅读和分享各地朋友的来信。
-
-標籤：VOV、VOVWORLD、听友、信箱、节目、来信、摘录
-
-> 原文出處：[听众来信摘录：谈越南文化日](https://vovworld.vn/zh-CN/tingyouluntan/tingzhonglaixinzhailutanyuenanwenhuari-2483238.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 听众来信摘录
-
-*2026-11-14*
-
-[VOVWORLD] - 浙江省听众范红杰最近发来电子邮件说，前段时间，他在阅读中国《人民日报》时，看到一篇介绍越南推广绿色建筑提升城市品质的文章，让他对越南在城市建设方面的探索和成就有了新的认识。那么接下来，我们就和大家分享这篇文章的内容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbk%2520ttg.jpg&q=75"></div>
-
-文章说：“10月31日是世界城市日。今年的主题为“更新赋能、宜居筑梦”，重点探讨城市更新与宜居建设如何助力实现联合国2030年可持续发展目标。建筑是城市的基本单元，也是能源消耗和温室气体排放的重点领域。”
-
-文章接着说：“近年来，越南因地制宜制定行业标准、完善激励政策、打造示范项目，建成一批各具特色的绿色建筑，为城市可持续发展提供了有益借鉴。当前，越南提出到2050年实现净零排放的目标，并将发展绿色建筑作为推动碳减排的重要举措。”
-
-“为此，建筑行业需减少温室气体排放约7430万吨二氧化碳当量。截至目前，越南已多次更新绿色建筑认证体系，为绿色建筑建设主体提供明确参考。最新的认证标准涵盖绿色建筑从设计、施工到运营的全生命周期，在管理、土地与环境、能源以及应对气候变化能力等9个方面制定具体标准。”
-
-“越南建设部的数据显示，截至目前，越南绿色建筑数量已超过500个，总建筑面积逾1200万平方米。近日，越南建设部发布行动计划，力争在2030年前将获得认证的绿色建筑增加至1200个。越南建设部官员表示，政府正持续完善政策体系，提升建筑业能源利用效率，推动资源节约与环境保护，绿色建筑是重要的绿色解决方案，既能减少温室气体排放，也能推动建筑业绿色转型。”
-
-邮件结尾，范红杰表示：“希望今后中越两国在城市建设方面进一步加强联系和合作。中国在城市建设方面比越南起步早，发展快，成效显著，越南完全可以有选择地学习、借鉴中国发达城市的建设、发展理念和措施，结合越南当地实际，因地制宜加快城市发展，提高城市生活质量。”
-
-谢谢范红杰听众分享有益的文章。越南城镇化速度目前确实快，同时也对绿色建筑提出要求；反过来，这也是巨大动力，促进绿色建筑建设提速。跟你一样，我们也希望加强两国在这个领域的合作。双方互相学习、互相借鉴，给人民带来切实利益。
-
-此外，我们最近还收到江苏省听众李坤荣对10月31日和11月7日北京时间二十点到二十点半的节目收听报告；以及江苏省另一位听众丁路对11月1日北京时间八点半到十九点的节目收听报告。
-
-黑龙江省听众韩春宇也发来电子邮件说：虽然还没收到你们寄给我的明信片，但我刚刚给你们寄了一张明信片，作为回礼！祝愿越南之声的工作人员身体健康，平安喜乐。
-
-谢谢李坤荣、丁路给我们发来收听报告，我们已经安排给你们寄收听证明卡了，请注意查收。也谢谢韩春宇馈赠明信片，我们会留意，收到了就马上告诉你。再次感谢各地朋友来信，希望我们保持经常联系。
-
-[VOVWORLD] - 这里是《听友信箱》节目，是我们一起阅读和分享各地朋友来信的地方。
-
-[VOVWORLD] - 下面，我们一起阅读和分享各地朋友的来信。
-
-[VOVWORLD] - 我们最近收到浙江省听众范红杰的电子邮件。他说，前段时间，他看到一篇中国游客去越南旅游观光后写的感受文章。文章从一名中国游客的角度，对越南社会、人文、经济、科技等诸多方面，进行了直观叙说。下面，我们就一起阅读这篇文章，看看中国游客如何看越南的。
-
-標籤：VOV、VOVWORLD、听众、来信、摘录
-
-> 原文出處：[听众来信摘录](https://vovworld.vn/zh-CN/tingyouluntan/tingzhonglaixinzhailu-2479765.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 听众来信摘录
-
-*2026-10-31*
-
-[VOVWORLD] - 这里是《听友信箱》节目，是我们一起阅读和分享各地朋友来信的地方。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbk_ttg_2.jpg&q=75"></div>
-
-今天和大家分享的第一封信有点特别。这封信不是寄给我们华语广播小组，而是寄给本台驻北京记者的。发信人是陕西省忠实听众郭惠民。
-
-信的开头，郭惠民写道：“越南之声驻北京记者吴主任，您好！我是来自中国陕西的贵台听众郭惠民。时间过得真快！眨眼间2026年已经正式步入第四季度了。多年来，作为贵台一位忠实听众的我一直在默默的坚守越南之声广播电台，感谢多年来贵台全体编播人员的辛勤耕耘和陪伴，愿我们共同携起手来共同努力前进。”
-
-接下来，郭惠民讲了一段旧闻：“吴主任，难忘几年前我们在西安的相遇，记得我给越南之声制作了一面锦旗转交您的手中；难忘的西安那次聚餐，您长途跋涉来到西安还让您请客。牢牢的记忆在我们的心中。有机会我会报答您。”
-
-说到这件事，我也记得，那好像是2019年，吴主任到西安出差时，还见了听众。郭惠民送锦旗的时候，两人还合过影。锦旗上面写着八个字：“空中彩虹、友好使者。”
-
-确实是一件非常有意义的赠品。听众朋友应该也有印象吧！因为，我们曾在《听友信箱》节目里分享过这件事。这次信中，郭惠民还说，为了表达对越南之声的热爱，且临近年末，他特意赠送吴主任和我们华语小组两本由陕西美术馆制作的陕西民间剪纸艺术杂志，希望我们喜欢。
-
-郭惠民听友，谢谢你的惠赠！我们都喜欢你这份礼物，特别是它还承载着你的家乡的文化。吴主任已经拍了照片发给我们，并说有机会带回国给我们。
-
-郭惠民听友，在这里，我们也转达吴主任对你的来信和礼物的感谢。我们祝你身体健康、阖家幸福；希望继续保持联系，继续做越南之声的忠实听众，做我们的坚强后盾。
-
-除此之外，我们还收到江苏省听众李坤荣关于10月24日北京时间晚上八点到八点半节目的收听报告；以及湖南省听众邓旭的电子邮件。
-
-电子邮件中，邓旭说，10月17日晚上八点，他收听《听友信箱》节目，听到我们播出他的来信摘要了，并向我们表示感谢。
-
-感谢各位朋友来信通报收听情况，也欢迎大家收听《听友信箱》节目，本节目永远是越南之声采编播人员与各地忠实听众沟通的桥梁，从而增进我们之间的互相了解和友谊。
-
-最后，我们想和大家商量一下。我们最近有个想法，为了增进听众朋友和我们之间的互动，我们希望大家每周收听广播、浏览网页，特别是新播客节目《周日看越南》后，把自己印象最深的一条信息告诉我们，并请说明理由。信息的范围没有限制，政治、经济、社会都行。
-
-或者，如果大家发现越南有什么是与你的家乡或与中国相似的，也可以来信和我们分享。这样的话，可以大大增进我们之间的互相了解。
-
-大家觉得这个想法如何，希望能给点意见，也非常希望大家来信和我们分享。
-
-[VOVWORLD] - 下面，我们一起阅读和分享各地朋友的来信。
-
-[VOVWORLD] - 我们最近收到浙江省听众范红杰的电子邮件。他说，前段时间，他看到一篇中国游客去越南旅游观光后写的感受文章。文章从一名中国游客的角度，对越南社会、人文、经济、科技等诸多方面，进行了直观叙说。下面，我们就一起阅读这篇文章，看看中国游客如何看越南的。
-
-[VOVWORLD] - 为了评估新闻报道效果，制定提高听众服务效果的方案，越南之声希望通过以下调查问卷征集各地听众的评估意见。问卷里的每个问题都已经列出回答选项，您可选择符合自己的答案。
-
-標籤：VOV、VOVWORLD、听众、来信、摘录
-
-> 原文出處：[听众来信摘录](https://vovworld.vn/zh-CN/tingyouluntan/tingzhonglaixinzhailu-2476432.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 截至目前，老街省共归集114具烈士遗骸
-
-*2026-12-01*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_7.jpg&q=75"></div>
-
-星期二, 11:39, 01/12/2026
-
-[VOVWORLD] - 截至目前，老街省共归集114具烈士遗骸
-
-老街省烈士遗骸搜寻、归集与鉴定工作指导委员会表示，自今年3月中旬开展搜寻行动以来，已累计发现并归集114具烈士遗骸。由于老街省山高、林密、坡陡，加之降雨频繁，常引发山洪和山体滑坡，搜寻工作面临着巨大挑战。省军事指挥部副政委、省指导委员会副主任黄文全大校表示：“参与此次搜寻任务的每一位成员都深知，这不仅是一项职责，更是一份沉甸甸的责任，是发自内心的命令”。 在开展搜寻与归集工作的同时，该省已完成了对16处烈士陵园内遗骸的样本采集工作，共计820份。此外，老街省警方还采集了3655份烈士亲属的DNA样本，为逐步还原英烈的身份奠定了基础。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、截至目前、老街省、归集、114具、烈士、遗骸
-
-> 原文出處：[截至目前，老街省共归集114具烈士遗骸](https://vovworld.vn/zh-CN/xinwen/jiezhimuqianlaojieshenggongguiji114julieshiyihai-2484436.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市为近7000名烈士家属采集DNA样本
-
-*2026-11-12*
-
-[VOVWORLD] - 11月12日上午，胡志明市公安局与相关部门协调，启动2026年 DNA 样本采集活动的第二阶段，预计将为该市6920多名烈士的亲属采样。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-16-thanh_pho-anh_1.jpeg&q=75"></div>
-
-在这一阶段，胡志明市公安局在土龙木坊、巴地坊和富润坊设立了三个 DNA 样本采集点。此外，流动采集队已做好准备，将上门为年老体弱或残疾的烈士家属采集样本。
-
-胡志明市公安局副局长陈鸿明大校在活动上致辞时说：“每一座无名烈士墓都是其家人永难磨灭的伤痛。这也代表着我们对前辈的责任和感恩。我们必须努力奋斗，全身心投入，竭尽全力履行这项责任。”
-
-预计，胡志明市为烈士亲属采集 DNA 样本的高峰期将持续到11月17日。（完）
-
-[VOVWORLD] - K90队在干丹省归集了8具烈士遗骸，在磅清扬省归集了2具烈士遗骸。
-
-[VOVWORLD] - 国会副主席阮氏红同中央工作代表团及莱州省领导走访慰问优抚家庭，并向平流乡50户政策家庭、革命有功人员、橙剂受害者和特困家庭赠送慰问品。
-
-[VOVWORLD] - 安江省省军事指挥部政治处K93队8月8日在安江省知尊乡苏顺村搜寻并归集了4具烈士遗骸。至此，自8月初至今，K93队已在安江省搜寻和归集了11具烈士遗骸。
-
-標籤：VOV、VOVWORLD、胡志明市、烈士、家属、采集、DNA、样本
-
-> 原文出處：[胡志明市为近7000名烈士家属采集DNA样本](https://vovworld.vn/zh-CN/xinwen/huzhimingshiweijin7000minglieshijiashucaijidnayangben-2479934.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 在黎氏莲公园又归集17具烈士遗骸
-
-*2026-11-06*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F06.11_fm_04.jpg&q=75"></div>
-
-星期五, 10:10, 06/11/2026
-
-[VOVWORLD] - 胡志明市司令部烈士遗骸归集队11月5日表示，职能力量近日在黎氏莲公园B区和C区又发现、归集17具烈士遗骸，使这里发现的遗骸总数增至959具。
-
-当天，归集队挖掘、处理630多土方，同时继续扩大搜寻范围。在新归集的17具遗骸中，有2具带有遗物。从10月15日至11月5日，在第二轮搜寻中，各力量已归集228具烈士遗骸，其中47具带有遗物。此前，第一轮搜寻已归集731具遗骸，并按规定举行追悼和安葬仪式。
-
-到目前为止，在黎氏莲公园共发现、归集959具烈士遗骸，其中354具带有遗物。搜寻、归集工作仍在进行。
-
-[VOVWORLD] - K90队在干丹省归集了8具烈士遗骸，在磅清扬省归集了2具烈士遗骸。
-
-国会副主席阮氏红出席1951年牺牲的47具烈士遗骸追悼安葬仪式
-
-[VOVWORLD] - 国会副主席阮氏红同中央工作代表团及莱州省领导走访慰问优抚家庭，并向平流乡50户政策家庭、革命有功人员、橙剂受害者和特困家庭赠送慰问品。
-
-[VOVWORLD] - 安江省省军事指挥部政治处K93队8月8日在安江省知尊乡苏顺村搜寻并归集了4具烈士遗骸。至此，自8月初至今，K93队已在安江省搜寻和归集了11具烈士遗骸。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、黎氏莲、公园、归集、烈士、遗骸
-
-> 原文出處：[在黎氏莲公园又归集17具烈士遗骸](https://vovworld.vn/zh-CN/xinwen/zailishiliangongyuanyouguiji17julieshiyihai-2478326.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 各地加快实施“500昼夜战役”第二阶段
-
-*2026-10-30*
-
-[VOVWORLD] - “加快推进烈士遗骸搜寻、归集与身份确认500昼夜战役”第一阶段于10月完成。目前，各地正加快实施第二阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbq-30.10-tsct_fm-anh_3.jpg&q=75"></div>
-
-预计，500昼夜战役初步总结会议将于11月举行。迄今为止，全国已搜寻、归集约4000具烈士遗骸，达到既定目标的55%以上，其中在老挝归集242具、在柬埔寨归集1070具。
-
-在500昼夜战役第一阶段，嘉莱省归集85具烈士遗骸，在省内各处陵园对1.2万多座墓穴进行勘察、挖掘和采样。嘉莱省军事指挥部政委武晋才大校表示：“今后，各个乡、坊将更加坚决执行任务，发挥居民、见证者的作用，以及在搜寻、确定烈士遗骸身份中积累的经验。”
-
-安江省也取得突出成果，特别是比国家指导委员会计划提前6个半月、比本省计划提前22天完成任务。关于今后任务，安江省人民委员会副主席黎文福强调：“搜寻、归集和确认烈士遗骸身份不仅是政治责任，还深刻体现民族‘饮水思源’、‘报恩答义’道理。因此，每个机关、单位、地方继续发挥责任感，更加主动、坚决执行任务。”
-
-在500昼夜战役第一阶段，林同省职能力量归集26具信息不明的烈士遗骸，对26座墓中的17座采集DNA样本。第二阶段，林同省提出归集100具烈士遗骸的目标。
-
-第七军区副政委、军区烈士遗骸搜寻、归集和身份确认指导委员会主任陈志心少将表示：“指挥部是协调中心，向各厅局、部门、团体、基层政府提出协同作战参谋意见。必须深入人民群众，尤其是参加抗战者、见证者，掌握信息。”
-
-500昼夜战役于今年3月15日启动，期限到明年7月27日。战役目标是在国内外搜寻、归集约7000具烈士遗骸；采集和鉴定约1.8万份DNA样本；完善烈士亲属基因库并推进重点地区排雷。
-
-[VOVWORLD] - K90队在干丹省归集了8具烈士遗骸，在磅清扬省归集了2具烈士遗骸。
-
-[VOVWORLD] - 国会副主席阮氏红同中央工作代表团及莱州省领导走访慰问优抚家庭，并向平流乡50户政策家庭、革命有功人员、橙剂受害者和特困家庭赠送慰问品。
-
-[VOVWORLD] - 安江省省军事指挥部政治处K93队8月8日在安江省知尊乡苏顺村搜寻并归集了4具烈士遗骸。至此，自8月初至今，K93队已在安江省搜寻和归集了11具烈士遗骸。
-
-標籤：VOV、VOVWORLD、加快、实施、500昼夜、战役、第二阶段、烈士遗骸、身份、确认
-
-> 原文出處：[各地加快实施“500昼夜战役”第二阶段](https://vovworld.vn/zh-CN/xinwen/gedejiakuaishishi500zhouyezhanyidierjieduan-2476720.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市致力于打造越南及区域的“电影之城”
-
-*2026-12-13*
-
-[VOVWORLD] - 随着城市脉搏的跳动，胡志明市，这座持续转型、活力十足的都市，正逐步确立其在国际电影版图上的地位。凭借丰富的文化历史底蕴和不断创新的精神，该市正致力于打造越南及区域的“电影之城”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11-6.12-nsdt-anh_3.jpg&q=75"></div>
-
-胡志明市不仅是全国最活跃的经济中心，也是热爱艺术的心灵汇聚之地。在这里，电影不仅是一个产业，更是反映生活、传播文化价值、讲述越南故事的舞台。正因如此，在2030年文化产业发展战略中，电影被确定为八大重点领域之一。该市已提出战略性举措，以推动电影产业全面发展。
-
-首批方向之一是让电影走入校园，帮助年轻一代尽早接触并培养对“第七艺术”的热爱。据此，电影将走进全市1500多所学校。学生有机会了解电影语言、参与短片项目，并探索如何通过银幕呈现文化价值。该市还出台了支持在学校成立和运行电影俱乐部的资助政策。
-
-不仅在学校挖掘人才，胡志明市还致力于建设影视制作基础设施。该市主张研究建设达到国际标准的影视基地，预计占地250至300公顷。影视基地不仅服务于电影制作，还被期待为技术发展、人才培养、旅游和经济创造更多机会。
-
-在近日胡志明市举行的以“电影领域合作与发展战略”为主题的韩越经济合作论坛上，胡志明市人民委员会副主席阮孟强表示：“通过本次论坛，越南与韩国在电影领域的合作关系将继续从交流、经验分享扩大到实质合作和长期发展。我们承诺为各组织、企业和国际电影人提供最有利的条件。”
-
-发展战略中的另一个重要因素是建设电影支持中心，提供现代化设施、先进拍摄设备以及摄制团队后勤服务。该中心不仅是国内电影人的目的地，还致力于支持国际团队到胡志明市拍摄，使该市成为全球电影制作版图上有吸引力的目的地。
-
-“胡志明市是国际电影人选择实施电影项目的潜力之地。”
-
-“越南非常美丽：有海、有山，有许多质朴的自然景观和民族文化，可以挖掘并融入国际电影作品中。”
-
-除了连接电影业界，该市还举办胡志明市国际电影节（HIFF），汇聚来自世界各地的优秀作品。导演陈勇清辉认为：“我认为电影是向世界推广越南文化、人民、青年以及精华价值传播最快、最强有力的手段之一。电影越发展，文化走的越远。因此，如果想发展电影产业，就要确定投资电影是刀尖，其重点是投资于人、创意和智慧。这些因素对越南电影的发展具有特别重要的意义。”
-
-凭借不断扩展的发展空间、多样的景观以及企业生态系统和创意人力资源等优势，胡志明市致力于成为东南亚和亚洲的电影中心。为实现这一目标，该市不仅要吸引国际摄制组，还必须为越南电影人创造环境，使其能够不断创新并将越南电影作品推向世界。
-
-[VOVWORLD] - 胡志明市不仅以充满活力的生活节奏著称，更凭借深厚的文化底蕴和引人入胜的体验，深深吸引每一位游客。
-
-[VOVWORLD] - 越南之声对外部最近收到一位听众的来信提问，说：“我近日看到胡志明市被评为2026年世界最佳购物目的地之一的信息。你们能否更详细分享相关信息，以及国际游客在这座越南南部最大城市购物时的实际感受？”
-
-[VOVWORLD] - 胡志明市以长远战略视野迈入发展新时代，为国内外投资者、企业和专家创造了巨大的机遇。在今天主题为“胡志明市——机遇之城”广播节目里，我们一起深入了解这座城市的整体情况，从释放并促进资本流动、推进体制改革，到发展智慧海港和做强海洋经济。
-
-標籤：VOV、VOVWORLD、胡志明市、打造、越南、区域、电影
-
-> 原文出處：[胡志明市致力于打造越南及区域的“电影之城”](https://vovworld.vn/zh-CN/doushishenghuojiezou/huzhimingshizhiliyudazaoyuenanjiquyudedianyingzhicheng-2487506.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市——人民之城
-
-*2026-12-13*
-
-[VOVWORLD] - 赋予一座城市灵魂的，不仅是高楼大厦，更是居住其中的人，是那些默默守护记忆、将技艺精髓代代相传的艺人们。在今天的“胡志明市——人民之城”广播节目中，我们将带您探访拥有数百年历史的手工艺村，感受越南南部人民对行业的热爱和奉献精神。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbq-ccl-19.10-25.10-anh_4.jpg&q=75"></div>
-
-在胡志明市富林坊觉海寺附近，翁邦桥旁一条僻静的小巷里，坐落着一个拥有近百年历史的佛像雕刻村，它静静地掩藏在繁华的西贡城中。在这个宁静的角落里，工匠们一丝不苟地雕刻、塑形、雕琢、上色，制作出栩栩如生的水泥和石膏雕像，并远销世界各地。村里年头最久作坊的老板，70多岁的巴进伯伯，悠闲地讲述着自己的故事。巴进伯伯表示： “我从事这行已经六十多年了。以前，我跟着父亲学艺。这间作坊是他的。那时候，佛像不像现在用水泥做，而是用木头做的。后来，父亲改用黏土，再后来才开始用水泥。”
-
-对这里的人来说，雕塑佛像不仅是谋生的手段，更是一段传承善良与信仰的旅程。创作一尊完整的佛像需要数周甚至数月的时间，包括搭建钢架或木架、涂抹水泥、打磨，最后绘制细节，其中，眼睛被视为“佛像的灵魂”。巴进伯伯分享道：“当我制作这尊阿弥陀佛像时，我必须念诵三遍‘南无阿弥陀佛’。愿佛陀加持我，赐予我强大的精神力量来雕刻他。制作佛像时，我必须确保佛教徒进入佛堂时，能够看到并感受到佛陀的喜悦。”
-
-据拥有四十余年经验的艺人八杰所说，工匠的心境直接影响着作品的灵魂。艺人八杰表示：“如果当天心情不好，就很难做出如意的作品。而如果工匠心情愉快、充满热情，那么即使是最难的描画也会充满乐趣。”
-
-这个手工艺村曾有过一段黄金时期，出口量巨大，每个作坊都雇佣了四五十名工匠。技艺代代相传，凿刻和打磨的声音如同城市中心传承的气息。然而，现代生活也带来了诸多烦恼。虽然年轻一代对这门手艺兴趣不大，但工匠们仍然在坚守，将其视为对祖先的责任。艺人八杰表示：“佛像要尽力做美，这样日后会得到庇佑。首先，它能为我们的生活提供收入；其次，它能传承我们的民族传统。但我们必须虔诚地信佛；如果我们做出了精美的佛像，就会赢得口碑，这样我们就有机会做更多的佛像。”
-
-外面，城市街道依旧熙熙攘攘，但在翁邦桥旁的小巷里，佛像雕刻村的老工匠们静静地将平和的心融入每一下凿刻，咔咔的声音日复一日地回荡在巷中。
-
-《相平协手工艺村在城市中心留住漆器的气息》
-
-离开翁邦桥附近的小巷，和那些蕴含着工匠奉献精神的雕像，继续我们的旅程，通过报道《相平协手工艺村在城市中心留住漆器的气息》，认识那些坚持不懈传承文化遗产的人们。
-
-位于胡志明市正协坊的相平协村，始建于18世纪，被誉为越南南部漆艺的摇篮，拥有超过三个世纪的历史。制作一件标准的相平协漆器，工匠需要花费3到6个月的时间，经过25道工序。其技术秘诀在于将富寿漆树脂与南旺（Nam Vang）漆完美融合，并结合金箔、银箔、贝壳、蛋壳等材料，以及精湛的漆雕、凹雕和凸雕技法。优秀艺人黎伯灵（四灵）分享道：“向高端客户销售高端产品确实很难。很多作品我觉得很漂亮，但它们未必符合客户的品味或家居装饰风格。因此，我们想将重点转向推广实用漆器，例如：装饰品、礼品，或咖啡、燕窝、月饼等高端产品的包装材料。”
-
-相平协村生产装饰漆器、实用漆器和艺术画等三种产品。优秀艺人张光静自己出钱，利用家族土地，建造了一座私人漆器保护中心。优秀艺人张光静表示：“我保管并收藏了几乎所有与西贡和平阳漆器艺术相关的文献和物品。创建一个空间来保存漆器艺术，并帮助后代了解其真正的价值，是我最大的快乐。通过向年轻人推广这门艺术，我们不仅能激发灵感、引领潮流，还能促进消费，这对于维护和发展传统工艺村至关重要。”
-
-这个空间同时也是一个工作室，并为年轻人提供免费的职业培训课程。河内游客刘芳梅表示：“这是我第一次有机会亲眼见到那些我之前只闻其名或仅从文献中了解的作品。从艺术家维廉的素描到成礼漆器公司的故事——这家公司是时代的先驱，拥有敏锐的市场洞察力。虽然我之前听说过很多关于它的事，但只有亲眼看到原始素描并听了详细的介绍，我才真正惊叹和感到震撼。”
-
-成礼漆器公司曾经历两个黄金时期（1945年至1975年，成礼漆器出口欧洲；1980年至1990年，超过700户人家从事漆器制作），如今这个村庄只剩下几十家作坊。艺人陈成名回忆说： “大约在1985年至1989年、1990年以及1999年底，漆器非常流行。几乎家家户户、每个人都参与其中。但后来，从2010年到2011年，漆器开始衰落。目前尚不清楚这是由于市场因素还是消费者口味的变化，但产量确实大幅下降，许多人放弃了这门手艺，转而从事其他职业。”
-
-2020年，当地政府批准了一个将工艺村与旅游业相结合的保护项目。正协坊人民委员会副主席杨泰庆表示： “当我有机会与相平协漆器村的艺人们交流时，他们最担心的并非生计，而是漆器产品灵魂的消逝，因为无人传承这项传统技艺。这不仅是单个生产者的问题，也是当地政府需要与艺人们携手合作，共同建设和保护这个漆器手工艺村的问题。”
-
-历经无数风雨，相平协漆器的多层漆面依然静静地装点着每一件产品，在现代生活中讲述着越南文化的故事。
-
-从翁邦桥边拥有百年历史的雕塑村，到传承了三百年的相平协漆器村，正是艺人们的巧手和赤诚之心，塑造了一座充满人文气息、拥有鲜活文化遗产的城市——胡志明市的独特风貌。（完）
-
-[VOVWORLD] - 从拓展生活空间到强化社会保障政策，胡志明市正逐步完善作为宜居城市的基础条件。通过大规模健康筛查计划，该市致力于提升每位市民的生活质量和生活感受。
-
-[VOVWORLD] - 阮福元街位于饶禄坊，是胡志明市陶瓷商品的经营之地。近日，胡志明市正式将阮福元街打造成为陶瓷专营街。这是重要开端，将引导各商铺共生在同一商业空间内，提升每家商铺乃至整个区域的品牌价值。
-
-標籤：VOV、VOVWORLD、胡志、明市、人民、之城
-
-> 原文出處：[胡志明市——人民之城](https://vovworld.vn/zh-CN/doushishenghuojiezou/huzhimingshi-renminzhicheng-2487107.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市——机遇之城
-
-*2026-12-11*
-
-[VOVWORLD] - 胡志明市以长远战略视野迈入发展新时代，为国内外投资者、企业和专家创造了巨大的机遇。在今天主题为“胡志明市——机遇之城”广播节目里，我们一起深入了解这座城市的整体情况，从释放并促进资本流动、推进体制改革，到发展智慧海港和做强海洋经济。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11-6.12-kinh_te-anh_1.jpg&q=75"></div>
-
-作为越南经济的领头羊，胡志明市正实施一系列综合解决方案，以释放并促进资本流动，为经济增长创造动力，并提升长期竞争力。今年前 11 个月，胡志明市社会投资总额达 510多万亿越盾（约合 197亿美元），比去年同期增长 10.2%。值得注意的是，国有投资增长了 22%，截至 10 月底，公共投资拨付率达到计划的 80.1%，充分展现了其在基础设施和区域互联互通方面的领先地位。
-
-与此同时，胡志明市还制定了百年发展规划，重点吸引高质量资本进入科技、创新、半导体、物流和绿色制造等领域。英特尔越南公司政府关系总监杜氏秋香表示：“规划确定东部创新极聚焦发展高科技、人工智能、半导体和研发。这也正是英特尔希望继续与越南携手推进的领域。20年前，英特尔就对胡志明市寄予信任。今天，面对宏大愿景，这份信任更加牢固。英特尔承诺做胡志明市的长期可信赖伙伴。”
-
-为了将这份信任转化为具体的项目，胡志明市正着力消除流程和土地利用方面的瓶颈，并推进数字化进程。胡志明市财政局局长黄武盛表示：“我们将规划相关内容进行数字化，方便民众和企业了解和处理，同时也促进行政手续更快、更准确、更有效办理。胡志明市的投资手续将在本规划发布后缩短。就以投资证书为例，可在17天内办结，这让投资者感到安心。”
-
-与此同时，胡志明市正在创新投资促进方式，为整个项目提供持续支持。胡志明市贸易投资促进中心主任范光日表示：“中心将革新招商引资阶段结束后，对投资者的支持与合作模式，建立一套从机会调研到项目实施各个阶段的监测与支持机制，及时发现并在职权范围内协调解决遇到的困难和障碍。项目实施的成效将作为衡量质量的标准。”
-
-另一个重点是发展公私合作（PPP）模式、资本市场，并建立国际金融中心。据湄公资本公司（Mekong Capital）总经理查德•奥维尔（Chad Ovel）表示：“国际金融中心需要完善权益保护相关规定。核心是必须建立争端解决机制和现代、独立法院系统，以处理可能发生的纠纷。此外，还需要在中心内设立专门银行系统，使资金直接流入市场。”
-
-在公共投资的引领、私营部门的蓬勃发展以及与高科技相关的国际资本流动的推动下，胡志明市将继续巩固其作为越南经济引擎的地位。
-
-《胡志明市：发展智慧港口，拓展海洋经济空间》
-
-凭借从吉莱（Cát Lái）、协福（Hiệp Phước）到盖梅-氏威（Cái Mép – Thị Vải） 和芹时（Cần Giờ）的港口系统优势，胡志明市有机会拓展海洋经济发展空间，成为区域物流和国际贸易中心。
-
-在扩大行政地界后，胡志明市以高度联动为方向重组港口生态系统：盖梅-氏威是国际进出口门户；吉莱和协福是货物流通枢纽；芹时则定向发展为国际中转港，与数字化转型和绿色转型紧密结合。在吉莱港，数字化转型已从集装箱管理到货物交接全面应用。
-
-西贡新港总公司副总经理阮能全大校表示：“技术，特别是信息技术，已经创造了强有力的转变，并确立了新港的地位。在今后几年的路线图中，我们将继续大力推进科学技术应用，特别是在管理、组织和港口开发中应用信息技术。港口将部署港口社区系统，数字化流程、手续和内部交易实现电子化。”
-
-数字化转型为船公司带来直接利益。RCL越南船务公司总经理潘氏秋霞说：“许多客户和船公司都高度评价吉莱港的开发能力和对先进技术的投资。电子港口服务平台（ePort）、航运与外贸电子提货单系统（eDO）等系统及其应用为客户带来了许多好处。船舶进出调度管理严格，加上清晰的流程和尽心尽力的员工队伍，使开发活动得以高效进行。”
-
-除了通过公路、水路和铁路将港口群与隆城国际机场连接外，胡志明市还根据今年7月23日的决定，形成与盖梅下港相连、占地4174公顷的自由贸易区，从而留下鲜明印记。
-
-胡志明市物流与港口协会主席邓明芳说：“胡志明市发挥区域物流门户作用，不仅有效连接国内市场，还主动深入参与国际供应链和海运网络。我市正集中落实三大国际对接方向：数字数据、学习绿色港口和智慧港口模式，以及推动友好合作、签署战略合作谅解备忘录，使我市港口系统加入国际港口联盟网络；主动合作，与欧洲、北美和东北亚的战略伙伴建立绿色运输走廊。”
-
-凭借数字化转型、绿色转型和同步发展基础设施的结合，胡志明市正逐步更有效地挖掘海洋经济潜力，同时提升越南在全球海运贸易网络中的地位。
-
-从体制突破、高科技投资资金流入，到依托智慧港口系统迈向大海的愿景，胡志明市正夯实基础，力争成为能把握突破性机遇的目的地。
-
-標籤：VOV、VOVWORLD、胡志明市、机遇、发展、规划、海港
-
-> 原文出處：[胡志明市——机遇之城](https://vovworld.vn/zh-CN/doushishenghuojiezou/huzhimingshi-jiyuzhicheng-2486771.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市-值得体验的城市
-
-*2026-12-12*
-
-[VOVWORLD] - 胡志明市不仅以充满活力的生活节奏著称，更凭借深厚的文化底蕴和引人入胜的体验，深深吸引每一位游客。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_6_anh_1.jpg&q=75"></div>
-
-唤醒文化遗产，转化为智力资产：为胡志明市塑造文化产业特色
-
-在现代化的浪潮中，如何让遗迹、才子弹唱、南方生活方式既得到保护又能创造经济价值？胡志明市的答案是将遗产转化为充满活力的知识产权。作为多种文化思潮与多元社群的交汇点，胡志明市的特色恰恰植根于这种多样性。
-
-据越南科学技术与教育发展研究院副院长黄氏清恒介绍，胡志明市拥有极其丰富的文化底蕴，从中央邮局、滨城市场、堤岸市场，到纵横交错的运河网络，以及关于西贡-嘉定的记忆，碎米饭、面包、咖啡等日常饮食到才子弹唱等都是珍贵的原生元素。通过电影、动画、互动展览或体验式旅游等方式，这些元素能够被开发成具有城市鲜明印记的独特文化知识产权。随着城市空间的不断扩张，胡志明市有机会对接从城市、传统手工艺村到沿海地带及自然生态系统等各类资源，以丰富知识产权体系。
-
-“我认为，胡志明市不应仅仅将自身定位为一座可供观光遗迹丰富的城市。相反，它需要打造知识产权，让游客想看、想听、想体验、想购买，想再次造访。”
-
-胡志明市拥有从史前时代一直延续至1945年的丰富文化遗产，并辅以独具特色的建筑。在此背景下，博物馆发挥着基础纽带的作用——它们如同“情境数据源”，为创意产业提供源源不断的素材。在胡志明市历史博物馆，遗产不再仅仅是文物的简单陈列，而是被转化为互动式的叙事内容。
-
-胡志明市历史博物馆馆长阮克春诗说：“通常，从博物馆的角度，我们侧重于展示文物、相关内容及其背后的故事。然而，若要打造创意知识产权，则需充分利用这些文物及其纹样等元素，与创作者携手开发新产品，基于技术应用，为公众创造价值。”
-
-为了让遗产在市场中保持活力，电影、音乐、时尚、旅游和科技等领域应整合为紧密衔接的价值链。世英28娱乐公司胡志明市办公室总监银江说：“文化产业产品应满足两项要求。一是持续性，即能够维持三到五年，而非仅仅昙花一现，只存在一两个季度。二是，各种表现形式，如图像、视频等应有机整合为统一的整体，共同助力文化知识产权的构建，而不是作为互不关联、孤立存在的元素。例如，一段历史叙事应通过多种形式的组合，涵盖图像、视频、电视剧，乃至由创意社群创作的内容变得鲜活生动，而非仅仅局限于一张发布后便很快被遗忘的精美图片”。
-
-平阳新城世界贸易中心执行董事黄丁泰玲表示：“从遗产到知识产权的转化过程中，首要任务是甄别出哪些遗产资源具备转化为知识产权的潜力。这一过程需要审慎筛选，并非所有遗产都适合转化为知识产权。我们应采取战略性的方法，每年精选特定的遗产元素，将其转化为战略性文化产品，进而进行开发、商业化运作，并提升至国际层面。唯有如此，才能打造出真正具有价值的知识产权”。
-
-随着文化故事走出博物馆的围墙，迈向影视与数字空间，遗产将成为胡志明市未来发展中可持续的创意资源。
-
-岁末造访胡志明市的游客，都在寻求什么样的体验？
-
-临近年底，来到胡志明市的游客往往热衷于寻求地道的本地体验——比如在堤岸品尝滤袋冲泡咖啡，在滨城市场搜罗街头美食，或是亲手尝试制作越南煎饼。来自美国的游客乔什在其首次越南之行中，花了不少时间探索当地美食，并在滨城市场尽情购物。他说：“这是我们第一次来越南。在滨城市场，我们买了一些运动鞋，尝了各种各样的美食，还打算去逛逛更多的摊位。这里的食物非常美味新鲜；这与我们在美国习惯的口味有所不同，所以我们需要一点时间来适应。这里的果汁也棒极了——比起美国许多地方，这里果汁的普及程度要高得多。”
-
-同样兴致勃勃的还有来自英国的威尔逊和朋友们，他们对当地的香料以及服务质量印象尤为深刻：“这里的美食非常美味，与我们在家乡习惯吃的完全不同，风味和香料丰富多样。我们喜欢辣味，各种汤粉面也非常好吃，而且肉类选择很丰富。”
-
-据各旅行社介绍，在堤岸品尝华人美食、体验街头咖啡，或者学做春卷等正形成吸引游客的独特本土文化魅力。滨城旅游公司市场与信息技术总监陈芳灵说：“企业不一定非要改变行程，因为胡志明市各景点在步入年末节日季时本身就会焕然一新。例如，年末或临近春节的堤岸，总是呈现出与平日截然不同的氛围，从街道的装饰布置、购物活动，到华人社区的生活节奏与日常起居。”
-
-越南旅游传媒股份公司副总经理范英武说：“游客在胡志明市的体验方式正发生明显转变。除了参观著名地标外，游客越来越倾向于深入探索当地美食、文化、街头艺术、购物以及年末的各类活动与节庆。旅游企业可以将这些活动纳入市区游览行程中，从而丰富游客体验并提升其消费水平。”
-
-除散客外，年末也是会奖旅游的旺季，为城市旅游业的增长注入强劲动力。
-
-从将文化遗产提升为创意资产，到年末独具特色的本土体验，胡志明市正不断彰显其作为一座富有文化底蕴城市的独特魅力。今天的节目到这里就结束了。感谢大家的关注与收听。
-
-標籤：VOV、VOVWORLD、胡志明市、值得、体验、城市
-
-> 原文出處：[胡志明市-值得体验的城市](https://vovworld.vn/zh-CN/tansuoyuenan/huzhimingshi-zhidetiyandechengshi-2487500.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 当西贡人学会“数字化生活”
-
-*2026-12-10*
-
-[VOVWORLD] - 一系列与日常生活紧密相关的创新模式，例如：数字咖啡馆、数字公民站、市场4.0、移动社区数字技术团队以及儿童数字大使和数字女性陪伴项目正在胡志明市大力推广。数字化转型正在蓬勃推进，帮助每位市民成为积极主动的数字公民。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_7-13.12_vncds_anh_1_0.jpg&q=75"></div>
-
-在胡志明市劳动联合会，武氏雪鸾说，她以前花费大量时间收集新闻和进行规划。参加“数字前线——数字普及教育”培训课程，并使用Gemini和笔记本（NotebookLM）等人工智能（AI）平台后，她的工作效率显著提高。
-
-她说：“一起事件发生期间，往往会有大量信息涌现，过去，收集整理这些信息非常困难。但现在，借助人工智能工具，我可以在最短的时间内完成信息收集整理。”
-
-“数字平民学务”运动目前已覆盖胡志明市全部168个乡、坊、镇。在龙山乡，社区数字技术团队不是开班讲授枯燥的理论，而是灵活采用“走遍每条巷、敲开每扇门、排查每座养殖排”的做法。
-
-龙山乡社区数字技术团队成员、第五村村长兼村委会秘书陈文信表示：“我们优先考虑为每户家庭提供1至2人的数字平民学务名额。村里还明确提出数字化转型目标，即努力促进和鼓励村民在整个过程中在线获取信息和提交申请。”
-
-数字技术和人工智能（AI）不仅在办公和日常生活中应用，也在开发全新的教学方式。13岁的李太祖中学学生武氏庆蓝积极使用Canva和ChatGPT来辅助学习，同时保持独立思考。
-
-他说：“过度使用人工智能可能会导致过度依赖，但对我而言，如果我拥有扎实的知识，我会将人工智能作为寻求帮助的工具。”
-
-贯彻落实中央政治局关于科技、创新和数字化转型突破发展的第57号决议，及政府“第6号提案”的精神，公安部社会秩序行政管理局和胡志明市公安局联合部署了“数字市民服务站”系统。这是将现代科技便利直接带给民众的具体举措，该系统整合了六大类服务，包括：公共管理、数字医疗、安全保障、社会服务、交通违章查询以及银行金融。
-
-胡志明市公安局“6号提案”实施负责人吴春寿大校说：“胡市公安局正与合作单位共同开发和扩建数字市民服务站，以更好地服务市民，将市民置于行政改革的核心。数字市民服务站提供诸多便利，即使没有智能手机或手机应用程序也能使用，从而获得各种服务。”
-
-胡志明市正逐步将每位居民打造成为自信、充满活力的“数字市民”，成为建设智慧、文明、可持续发展城市的核心力量。（完）
-
-標籤：VOV、VOVWORLD、西贡人、学会、数字化、生活
-
-> 原文出處：[当西贡人学会“数字化生活”](https://vovworld.vn/zh-CN/yuenanshuzizhuanxing/dangxigongrenxuehuishuzihuashenghuo-2486959.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011
 
 
 ---
@@ -2618,15 +1774,95 @@ Audio Player Latest Section Popular Section
 
 *2026-12-03*
 
+\## Đa phương tiện tiếng Trung
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-04/logovov5.png" alt="Image 17: VOV5 World"></div><p align="center"><em>Image 17: VOV5 World</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/Search-group.svg" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+Listen on
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/spotify.svg" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/phone-gray.svg" alt="Image 36"></div><p align="center"><em>Image 36</em></p>
+
+(084) 38266707 38266707)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/printer-gray.svg" alt="Image 37"></div><p align="center"><em>Image 37</em></p>
+
+45 Ba Trieu, Hanoi, Vietnam
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/pin-gray.svg" alt="Image 38"></div><p align="center"><em>Image 38</em></p>
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/mail-03.svg" alt="Image 39"></div><p align="center"><em>Image 39</em></p>
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/x-close.svg" alt="Image 40: Close"></div><p align="center"><em>Image 40: Close</em></p>
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/menu.svg" alt="Image 54"></div><p align="center"><em>Image 54</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 56"></div><p align="center"><em>Image 56</em></p>
+
+Chinese Chinese)
+
+1. 越南数字转型
+
+Facebook
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/Facebook.svg" alt="Image 71: Facebook Share"></div><p align="center"><em>Image 71: Facebook Share</em></p>
+
+2026/12/03, Thứ năm, 13:55
+
 [VOVWORLD] - 从管理数字化到利用现代数字学习资源创新教学方法，数字化转型正逐步给奠边省教育部门带来显著变化。这一变化不仅提升了教育质量，也为所有领域的学生打开了知识之门。以上是本台常驻西北地区记者武利在奠边省芒青中小学的报道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-30.11-6.12-vncds-anh_3.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq-30.11-6.12-vncds-anh_1.jpg" alt="Image 72: 科技已成为强大的“延伸臂”，为教师提供更广阔的创作空间，也为学生提供更多主动探索知识的机会"></div><p align="center"><em>Image 72: 科技已成为强大的“延伸臂”，为教师提供更广阔的创作空间，也为学生提供更多主动探索知识的机会</em></p>
+
+科技已成为强大的“延伸臂”，为教师提供更广阔的创作空间，也为学生提供更多主动探索知识的机会
 
 教室大屏的生动画面、有趣音效和互动游戏，让芒青中小学 1A3 班的越南语课变得更加生动有趣。学生们不再只是被动地听讲和看书，而是可以自由地观看、聆听，并通过点击选项直接参与到课堂中。
 
 阮氏来老师表示：“得益于科技，我们的教师拥有了更多工具来设计视觉效果引人入胜、生动有趣、通俗易懂的课程。老师们不再局限于使用课本上的图片，而是可以主动为每节课和每类学生创建适合的学习材料。对于学生而言，科技让他们能看、能听并参与互动游戏，从而使知识更容易获取、理解和运用。”
 
 在数学课上，学生们观察几何图形并通过视觉练习进行练习；在科学、历史和地理课上，纪录片、视频和数字地图帮助他们轻松地将自然世界或历史事件形象化。通过互动游戏和丰富的在线学习资源，学生们不仅可以被动接受知识，还可以主动探索和体验。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq-30.11-6.12-vncds-anh_2.jpg" alt="Image 73: 数字化转型正逐步为奠边省的教育领域带来重大变革"></div><p align="center"><em>Image 73: 数字化转型正逐步为奠边省的教育领域带来重大变革</em></p>
+
+数字化转型正逐步为奠边省的教育领域带来重大变革
 
 芒青中小学校五年级A1班的学生郑英武说：“我最喜欢学习的一点就是能借助图片、视频和科技设备。课本上的知识变得更加生动，也更容易记住。以前有些东西我只能阅读和想象，现在我可以亲眼看到、亲身体验，并自己去发现它们。”
 
@@ -2636,360 +1872,128 @@ Audio Player Latest Section Popular Section
 
 芒青中小学校副校长杜氏寿表示，该校共有44个班级，1660多名学生，目前所有教师都已开始使用电子教案进行教学。此外，学校还在行政管理领域大力应用技术，为各项教学活动带来变革。
 
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-30.11-6.12-vncds-anh_3.jpg?w=1200&ssl=1&quality=75" alt="Image 74: 目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。"></div><p align="center"><em>Image 74: 目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。</em></p>
+
+目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。
+
 她说：“在教学方面，教师将越来越多地使用电子讲义、数字化学习材料和辅助软件，并逐步将人工智能应用于每一堂课。在管理方面，学校正在推进档案、数据、文档处理和工作交流的数字化。我们最明显看到的是教与学方式的转变。教师拥有更多工具来设计灵活生动的课程，学生也更加投入学习，积极参与学习过程。”
 
 当技术成为强大的“延伸臂膀”时，教师便拥有了更大的创作空间，学生也拥有了无数积极探索知识的机会。从管理到课堂，这些同步的创新正为奠边的教育部门奠定坚实的基础，提升教育质量，帮助学生更全面地获取知识。（完）
 
-標籤：VOV、VOVWORLD、奠边省、课堂、数字化、转型
+Tag:VOV /VOVWORLD /奠边省 /课堂 /数字化 /转型
 
-> 原文出處：[奠边省课堂的数字化转型](https://vovworld.vn/zh-CN/yuenanshuzizhuanxing/dianbianshengketangdeshuzihuazhuanxing-2484956.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
+您的评论将在发布前经过审核 提交评论
 
----
-### 胡志明市三大服务民众的数字技术应用模式
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/send-01.svg" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
 
-*2026-07-11*
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
 
-[VOVWORLD] - 胡志明市近期推出了三大数字技术应用模式，涵盖公共交通互联、医疗数据整合以及居家死亡登记等多个方面，体现了以民为本的理念。这不仅是技术应用领域的一大进步，也体现了治理理念的转变，即建设更贴近民众、更好服务民众的现代政府。
+Video Player is loading.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F23-29.11-vncds-anh_1_0.jpg&q=75"></div>
+Play Video
 
-数字化转型正成为全球社会经济发展的重要驱动力。但数字化转型的价值不仅在于现代化技术平台或在线服务的数量，更重要的是其解决实际问题的能力，帮助人们节省时间、降低成本，并更便捷地获取公共服务。
+Play Skip Backward Skip Forward
 
-第一个模式是将公共交通系统接入“VNeID”电子身份识别平台。通过整合地铁和公交系统，人们可以在一个平台上查询路线、管理多式联运行程并使用电子票务服务。这是胡志明市为促进公共交通发展、缓解交通拥堵、限制私车数量、建设绿色可持续发展城市而采取的一项切实举措。
+Mute
 
-GoTrust公司董事长范俊英表示：“该模式旨在实现每次出行都使用单一身份。据此，通过“VNeID”电子身份识别平台，公民可以在一个全国统一的平台上安全、透明、便捷地访问和使用所有交通服务和公共设施。未来，我们将继续拓展交通服务和出行方式，例如火车、网约车、自行车、公共自行车、轮渡等。”
+Current Time 0:00
 
-数字技术有助于改变人们的出行习惯，并提升公民满意度。
+/
 
-“我经常去西贡，以前都是通过联网售票机买票。现在可以直接通过银行转账买票了。我觉得把这个功能整合到VNeID里方便多了：我只要打开手机就能买票，不用再去找售票机了。”
+Duration-:-:-
 
-“我平时出行主要乘坐公交车和地铁，所以将地铁和公交服务整合到一个应用程序中非常方便。我可以在同一个应用程序中使用VNeID，无需下载多个应用。”
+Loaded: 0%
 
-第二个模式是连接出生和死亡证明数据库。胡志明市正在试点将四家主要医院——大水镬医院、慈育医院、雄王医院和肿瘤医院——的数据链接到一个共享数据库。这使得司法和民事登记机构可以直接访问信息，减少市民在办理行政手续时提交纸质文件的需要。
+0:00:00
 
-第三个模式是爱心快速反应小组与1022总机连接，支持民众在家办理死亡登记，具有深刻的人道意义。热线接到死亡信息后，会协调当地力量协助家属办理死亡证明、办理永久居留权注销登记，并在需要时提供丧葬援助。
+Stream Type LIVE
 
-胡志明市公安局社会秩序行政管理警察处处长吴春寿表示：“胡市警察建议市人民委员会采用数字技术模式，为人民服务。这三种模式的推出，力求给市民带来最大的便利，以人民为中心，以服务为根本。市民不再需要亲自前往政府机构领取文件；出生证明或死亡证明在办理完结后将以电子方式签发，无需携带原件进行认证。”
+Seek to live, currently behind live LIVE
 
-作为越南主要的经济、科技中心，胡志明市的做法可以供其他地方在数字政府和智慧城市建设过程中借鉴。（完）
+Remaining Time--:-:-
 
-標籤：VOV、VOVWORLD、胡志明市、三大、服务、民众、数字、技术、应用、模式
+1x
 
-> 原文出處：[胡志明市三大服务民众的数字技术应用模式](https://vovworld.vn/zh-CN/yuenanshuzizhuanxing/huzhimingshisandafuwuminzhongdeshuzijishuyingyongmoshi-2483325.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+Playback Rate
 
+Chapters
 
----
-### 兴安将科技应用于农业生产
+* Chapters
 
-*2026-11-23*
+Descriptions
 
-[VOVWORLD] - 科技应用正在为兴安省农业开辟新的发展方向，有助于提高农产品价值和市场竞争力。从种子研究和生产组织到质量控制和市场拓展，这些创新正在逐步塑造现代、高效和可持续的农业。
+* descriptions off, selected
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F9-15.11--VNCDS--Anh%25201.jpg&q=75"></div>
+Subtitles
 
-兴安省农业产业从种子研究、生产组织到产品质量控制等多个环节都应用了科学技术。生产者不再主要依靠经验，而是采用技术来逐步提高生产力、质量和资源效率。
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
 
-在作物种植领域，高产优质品种的研发和培育至关重要。位于兴安省的太平种子研究所已将生物技术和基因工程应用于植物品种的研发。据其提供的数据，该研究所拥有33个获得保护证书的植物品种，28个被认定为国家品种，并牵头开展了50项研究项目，总预算超过1400亿越盾。
+Audio Track
 
-太平种子集团股份公司董事长、革新时期劳动英雄陈孟宝认为：“在我看来，高科技应该理解为将科学技术应用于农业生产，以创造最大价值和最佳品质，同时最大限度减少资源消耗，并以最佳方式保护环境。”
+* default, selected
 
-在水产养殖领域，数字技术正在帮助养殖户控制环境并主动预防风险。兴安省的一些水产养殖场正在应用物联网（IoT）传感器系统来监测水的盐度、温度、pH值和溶解氧水平。收集和分析的数据有助于及早发现不利波动，并相应地调整养殖流程。
+Picture-in-Picture Fullscreen
 
-兴安省明富国际股份公司的陈文云表示：“目前，越南北部水产养殖业普遍面临诸多问题，涉及环境管理、饲料供应以及牲畜投入产出管理等方面。这些问题唯有借助技术手段才能解决。我们决定应用新技术，提供预测数据并确定最精准的环境指标，从而在养殖过程中严格管控风险。”
+This is a modal window.
 
-技术的应用不仅在生产环节，也在种植区域的规划和农产品质量控制上。兴安龙眼便是这一转变的典型代表之一。全省龙眼种植面积达近5800公顷，其中19个种植区已获得认证，符合出口中国、美国、日本、澳大利亚等市场的要求。种植区域的管理、生产流程的控制以及可追溯性，为兴安龙眼进入高标准市场奠定了基础。消费者也可以通过实地参观农场来亲身感受产品的品质。
+Beginning of dialog window. Escape will cancel and close the window.
 
-“这里的龙眼真好吃。亲眼见到之后，我才知道农民们是100%有机种植的。我决定以后长期在这里购买龙眼。”
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
 
-“我早就听说过兴安龙眼，但这是我第一次在兴安的龙眼园亲口品尝。这里的龙眼更甜，个头也很大。刚才在园里尝到的龙眼非常漂亮，和其他产地的龙眼感觉完全不同。这次体验也很有趣。”
+Font Size Text Edge Style Font Family
 
-但农产品要进入国际市场，生产者需要满足严格的质量、设计、包装规格和食品安全要求。 Ameii Vietnam股份公司董事长阮克进认为，向日本等高端市场供应产品需要思维方式和生产方法的根本改变。“当我们从传统生产模式转向为日本高端市场供应产品时，经营方式和生产理念都必须随之改变。首先，我们要生产出设计、包装、尺寸和质量均符合要求的高品质产品。农药残留水平尤其重要。我们应该从改变习惯和生产理念中汲取经验。”
+Reset restore all settings to the default values Done
 
-对兴安省而言，发展高科技农业不仅是将机械设备摆到田间地头，更重要的是提高产品质量、高效利用资源并加强生产环节的衔接。当科技成为这一转型的基础时，兴安省农业将拥有更多提升农产品价值、拓展市场并实现可持续发展的机会。（完）
+Close Modal Dialog End of dialog window.
 
-標籤：VOV、VOVWORLD、兴安、科技、应用于、农业、生产
+最新推荐
 
-> 原文出處：[兴安将科技应用于农业生产](https://vovworld.vn/zh-CN/yuenanshuzizhuanxing/xinganjiangkejiyingyongyunongyeshengchan-2479852.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/arrow-right.svg" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
 
+● 越南领导人就甘肃地震向中国领导人致慰问电
 
----
-### 从训练场到国家舞台
+● 将越南美术中的胡志明主席形象介绍给国际友人
 
-*2026-12-04*
+● 2026年越南国际防务展：签署合同超10亿美元
 
-[VOVWORLD] - 连日来，在河内春梅乡的一处训练场上，战士们正热气腾腾的进行训练。每一个武术动作、每一套编排好的战术动作，以及每一项集体表演，都在精益求精的打磨。特种作战部队的干部战士正倾注全力，为将于12月10日至13日在河内嘉林机场举办的2026年越南国际防务展做准备。
+● 黎明兴要求提高人民保健质量
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-28.11-pst7-anh_3.jpg&q=75"></div>
+● 苏林会见美国一些集团、投资基金领导
 
-晚上8点，尽管河内气温仅有17摄氏度，特种作战军官学校的训练场上依然回荡着清脆响亮的口令声。经过艰苦的白天，夜间的训练热情依然高昂。平日里习惯操纵枪械的战士们，此刻挥舞着旗帜，动作优雅自如；而女军人则比划着刚劲有力的武术招式。与日常的战备训练不同，大家正全力以赴，力求打造一场既深植于民族特色，又能给国际宾客留下深刻印象的开幕式表演。
+● 越南参加二十国集团峰会：扩大合作，争取发展资源
 
-特种作战军官学校考核部门的阮氏秋霞表示：“训练期间，我们单位的所有人都竭尽全力，力求各场排练圆满完成。我们的目标是向国内外朋友分享并推广越南文化，包括传统武术和民间表演。”
+● 中国甘肃地震：死亡人数升至61人
 
-开幕式，特种部队司令部投入超过2300名官兵，并以高度决心承担多项关键环节的任务。除了时长42分钟的欢迎演出外，战士们还将进行武术实战操练。
+● 越南西宁省第11区人民法院通知书
 
-越南传统武术的精髓通过多种形式展现出来，包括跨越障碍的特技动作、徒手拳术、器械技法、实战对抗，以及集体操练，如短刀格斗和长棍对战。每一项技艺都凝聚着坚韧不拔的意志，彰显特种部队的勇气与力量。
+● 郎炮台——全国抗战爆发时刻的记忆
 
-特种作战军官学校一营营长范玉俊中校表示：“越南传统武术的精神跟特种部队的‘以小胜大’作战理念是一样的。我们单位确保全体干部和学员都能深刻领会自身使命，有强烈的责任感，并磨练出坚定不移的决心。通过这些展示，向国际友人彰显我们高度的承诺，同时也展现越南人民军队在新时代的实力。”
+● 中国甘肃地震造成至少39人死亡
 
-6月5日以来，特种部队的官兵们进行了系统化的训练。训练以增强体能持久度、单兵战术技能以及确保各环节无缝衔接为核心原则，并通过每日的演练与考核，对战士们的训练进展进行严格评估。除了为开幕式做准备外，这支部队还肩负着保障全面安全，以及为展会公众和访客组织一系列互动式体验活动的任务。
+热点新闻
 
-特种作战军官学校武术与体能训练系主任阮文尹上校表示：“我们将此视为今年的重要政治任务。我们的选拔过程极为严格；入选的干部战士不仅要有坚定的政治信念、严守纪律，最重要的是，还必须拥有卓越的身体素质和极强的耐力。此外，他们还需具备武术天赋。”
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/message-chat-circle.svg" alt="Image 79"></div><p align="center"><em>Image 79</em></p>
 
-以“腾飞越南”为主题的2026年越南国际防务展开幕式将呈现融合艺术与军事元素、蕴含浓郁民族特色的精彩盛会。宣训局副局长、本次展会宣传与传媒小组组长阮春水少将表示：“整场活动旨在传递一个信号：越南国防工业正朝着自主、自立、自强、军民通用以及现代化的方向不断演进。目前，各军区、各军兵种及各军团的特种部队、政治工作干部以及专业文艺团体，正积极投入到联合排练之中。我们对此深感自豪，并将全力以赴，确保开幕式及整个展会圆满成功。”
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_2/images/icons/src/VOV5%20-%20logo.svg" alt="Image 93"></div><p align="center"><em>Image 93</em></p>
 
-特种部队的每一位干部、战士都全身心地投入到准备工作中，决心在2026年越南国际防务展上，向世界展示精锐、富有特色、不断发展壮大的越南人民军队形象。
+越南之声对外部
 
-標籤：VOV、VOVWORLD、训练场、国家、舞台
+Director: Pho Cam Hoa
 
-> 原文出處：[从训练场到国家舞台](https://vovworld.vn/zh-CN/yuenanzhichuang/congxunlianchangdaoguojiawutai-2484937.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+Deputy Director: Nguyen Thu Hoa
 
+Deputy Director: Bui Manh Hung
 
----
-### “士兵咖啡”走在征服国际市场的征程上
+Deputy Director: Cao Dinh Trung
 
-*2026-11-27*
+(084) 38266707 38266707)
 
-[VOVWORLD] - 提到越南咖啡，许多人会立刻想到西原地区那一片片连绵的咖啡山、浓郁的香气和特有的醇厚味道。而正是在这片土地上，一个咖啡品牌正在讲述自己的故事——关于越南士兵不仅能在训练场上、风浪中屹立不倒，也能在劳动、生产和经济发展中坚韧不拔的故事。这就是“士兵咖啡”，一个与第五军区第15咖啡一个成员有限公司紧密相连的品牌。
+45 Ba Trieu, Hanoi, Vietnam
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F31.10-pst7-anh_2_0.jpg&q=75"></div>
+关注 VOVworld:
 
-近日在柬埔寨首都金边举办的2026年越南—柬埔寨贸易对接与产品推广博览会（VIDEX Cambodia 2026）上，第15咖啡一个成员有限公司旗下“士兵咖啡”品牌接待了超过1000人次前来参观、了解产品，并有数十家企业希望对接合作。
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/icons/src/logo-vovvn.svg" alt="Image 98: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM"></div><p align="center"><em>Image 98: BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM</em></p>
 
-取得这一成绩，是30多年来第15咖啡公司的士兵们不懈努力、把军人精神融入西原地区越南咖啡生产、加工和品牌建设征程的结果。“士兵咖啡”不仅仅是产品的商标，其品牌背后是士兵们扎根地方、承担经济发展任务、为红土地上的千千万万户居民创造生计。
-
-居民陈文重说： “我们做咖啡也将近30年了。得到15公司的关心，生产取得了良好成果，非常振奋。我们始终遵守公司的流程，按流程进行管护。希望这个产品品牌能走得更远。”
-
-如果说在军队中，纪律、责任和克服困难的精神是重要的品质，那么在生产中，这也是打造产品质量和信誉的基础。从原料区管护到加工、完善产品并推向市场，所要求的不仅是做出一杯好味道的咖啡，还要逐步建立消费者对品牌的信任。因此，企业不断改进，推动深加工，投资现代化生产线和包装设备。
-
-第五军区第15咖啡一个成员有限公司董事长兼总经理黎忠成大校说： “当前阶段的企业治理有一种必然趋势，就是必须做深加工，重新定位所有价值链，有效开发每一条价值链。因为在每一条价值链中，都必须创造就业、为劳动者创造生计、为社会创造价值。”
-
-不仅满足原料投入的各项标准，公司产品还要经过多道控制工序，以保持质量和风味稳定。生产流程严格实施，以确保产品投放市场时的质量稳定。
-
-目前，公司的“士兵咖啡”品牌已获得四星级OCOP认证。此外，公司产品还同时获得了美国和欧盟的有机认证。
-
-这些认证以及区域贸易对接，正在为“士兵咖啡”品牌进入国际市场开辟更多机会。黎忠成大校说： “公司确定在这个阶段必须面向绿色经济、循环经济。这些认证就像是‘士兵咖啡’走向区域和国际市场的通行证。‘士兵咖啡’必须与西原战略地区的土地、种植区和人民紧密相连。因此，我们认为公司必须朝着生产清洁、高质量产品的方向发展。质量必须由士兵的纪律性创造，产品必须在区域层面确立品牌定位，并逐步走向世界。”
-
-一个品牌想要可持续发展，不能只依靠传统优势，重要的是把这种优势转化为具体的经济价值，从产品质量到客户信任以及立足市场的能力。对军队企业而言，这一征程还具有超越经营活动的更广泛意义。高效生产、创造就业、扎根地方并助力改善劳动者生活，这些价值需要与品牌发展任务并行。
-
-从西原土地出发，“士兵咖啡”正有机会讲述一个充满活力的越南的故事——懂得发扬传统，在市场经济中创造有价值的产品。这也是军人形象在和平时期得以延续的方式：不仅保卫祖国，还为经济建设出力、与民众同行，为国家发展作出贡献。
-
-標籤：VOV、VOVWORLD、士兵、咖啡、征服、国际、市场、征程
-
-> 原文出處：[“士兵咖啡”走在征服国际市场的征程上](https://vovworld.vn/zh-CN/yuenanzhichuang/shibingkafeizouzaizhengfuguojishichangdezhengchengshang-2483252.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 升龙皇城内的重要宫殿——敬天殿
-
-*2026-11-20*
-
-[VOVWORLD] - 经过对历史、考古、建筑和艺术领域长达15年的研究，并辅以国际咨询，位于升龙皇城内的敬天殿正作为体现昔日升龙禁城核心地位的空间得到复原。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fkpvn-12.10-18.10-anh_3.jpeg&q=75"></div>
-
-敬天殿坐落于河内市中心，是升龙皇城内最重要的宫殿遗迹之一。它建在李朝和陈朝宫殿的地基之上，黎朝在此建造了一座新的主殿，命名为“敬天”。这里曾是皇帝的居所，也是举行国家最重要典礼的场所，包括皇帝登基大典、盛大的朝会，以及正式接待外国使节的场地等。
-
-越南历史科学协会副主席阮光玉表示： “1428年，黎太祖在围困东关城并促使守军投降后，进入了这座堡垒。正是在此地，他下令建造敬天殿。该殿作为王朝的主要礼仪大殿，直接承袭了自李太祖时代便矗立于此的核心宫殿。敬天殿位于天地交汇的中心点，既是国家的枢纽，也是越南历史与文化的最高象征”。
-
-宫殿前方为大朝园，文武百官在此按品轶列队，参加朝廷大典。从端门出发，御道直通敬天殿，构成整个升龙皇城的中轴线。
-
-历经历史沧桑，敬天正殿如今仅存残迹，包括一座近3米高的石台基，以及被正式列为国宝的两组饰有精美龙纹雕刻的黎朝石阶。按联合国教科文组织的建议，考古学家曾于2011年、2023年、2025年及2026年对该遗址进行考古发掘，出土了大量重要的遗迹与文物。
-
-越南考古学协会主席宋忠信副教授、博士说：“敬天正殿的地基呈明显的长方形。其内划分为多间，以支撑整体建筑结构。根据所发现的柱础推断，该建筑采用九间设计，由10排构架组成，每排有6根立柱。这是越南建筑史上体量最大的建筑结构”。
-
-敬天殿的基座体现了越南传统皇家建筑的规范，也反映了儒家思想在建筑营造中的运用。其木构框架采用铁木建造，整套柱列结构均立于石质柱础之上。
-
-原京城研究院院长裴明智副教授指出：“我们对越南黎初时期的屋瓦类型与中国明朝初期的屋瓦进行了详尽的对比研究。证据清晰且令人信服：这些瓦片独一无二，仅见于越南，在东亚其他地区均未发现。这凸显了黎初升龙皇城内敬天殿屋顶结构的独特风貌与鲜明特征；它为越南宫殿建筑注入新的活力，使其达到了独树一帜的高度。”
-
-经过15年的研究与努力，并成功争取到联合国教科文组织的支持，敬天殿的保护、修复与复原投资项目已正式启动。升龙-河内遗产保护中心主任阮青光表示：“我们的策略是采取循序渐进的考古方式，逐步进行龙墀和丹墀庭院区域的功能性重建，其中包括恢复前人的传统仪式。此外，我们还在原有地基之上，逐步重现敬天殿本体的空间格局。目前，各项必要阶段的工作正在推进中；我们的目标是到2030年，在升龙皇城内全面建成敬天殿及其周边核心区域。这将成为向皇城访客解读该遗址最重要、最有效的方式。”
-
-通过现存的地基与遗迹，昔日升龙的历史得以与当下相连，并留存给后世。对敬天殿的保护、修复与复原，不仅是建筑结构的重建，更是基于河内首都总体规划百年愿景，实现到2035年重建升龙皇城中轴线愿景的第一步。
-
-標籤：VOV、VOVWORLD、升龙、皇城内、重要、敬天殿
-
-> 原文出處：[升龙皇城内的重要宫殿——敬天殿](https://vovworld.vn/zh-CN/yuenanzhichuang/shenglonghuangchengneidezhongyaogongdian-jingtiandian-2482140.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 高平：南当安置区的新生活
-
-*2026-11-13*
-
-[VOVWORLD] - 过去分散居住在易发生山体滑坡和山洪地区的高平省明开乡南当村的许多瑶族家庭，如今已搬迁至配套完善的安置区，这里不仅通了电、有了生活用水，交通也更加便利。这一转变的实现，得益于国家投入与当地居民共识的共同促成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbq-17.10-pst7-anh_2_1.jpg&q=75"></div>
-
-“过去生活非常艰苦；我们一家住在偏僻的山沟里，没有电，没有水，出趟门还得翻山越岭、跨过溪流。但这两年，我们开始种植肉桂，生活变得稳定多了。用电用水都有了。” 这是南当村居民赵文冯谈起新居时所说的话。 建安置区前，南当村的许多瑶族家庭散居在溪流沿岸和山坡上。复杂的地形，加上电力和生活用水的匮乏，给当地儿童上学、居民就医以及农产品运输带来巨大困难。每逢雨季，居住在山体滑坡和山洪高危地带的居民便终日忧心忡忡。2021年，为南当和波朗灾害高发区居民提供稳定住所的项目获得批准。该项目由中央政府预算及多项国家专项计划资助，旨在将居民从高风险地带迁出，帮助他们建立稳定的生活。
-
-南当村原党委书记、原村长赵文山表示：“我们开展调查，征求当地居民的意见。我亲自请大家找空间充裕的区域，并鼓励大家捐出土地。大家一致认可了目前的选址，因为这是国家为造福居民而开展的项目。” 已有10多户人家自愿捐出土地，用于建设安置区。其中，赵文勇一家捐出了7000平方米此前一直用于耕种的土地。他说：“当时，村长向大家解释说，项目由国家支持、旨在造福社区。我跟妻子商量，决定捐出我们的一部分土地，让乡亲们也能从中受益。捐出土地能让村子变得更好、更安宁、更美丽。这是在支持我们自己的乡亲——确保他们能够安居乐业，出行更便利，生计更有保障，销售农产品也更加顺畅。” 2023年起，居民们开始入住南当安置区。该安置区划分为三个居住点，共46个地块。区内基础设施包括道路、电力和生活供水已建成完善，居民们现在也能使用电话和互联网服务。南当村村长赵文林表示：“与过去相比，居民们现在的生活更加便利。有了像样的道路，无论是经商、出行还是接送孩子上学，都顺顺当当，大家对此感到非常高兴。安置区内的各项基础设施,如电力、供水、移动通信和互联网都十分稳定、顺畅。”
-
-除了获得新居外，长期以来主要依靠山林资源维持生计的当地农户，还得到了明开乡政府在种苗、牲畜、化肥及技术指导等方面的支持。明开乡人民委员会副主席农海雄表示：“以前，通过各类生产发展扶持项目，当地居民种植了超过80公顷的相思树和肉桂，并由此获得了稳定的收入。许多家庭的生活水平显著提高，不仅建起坚固耐用的房屋，还添置了各类生活设备，改善了日常生活条件。” 新的安置点不仅使这些家庭免受自然灾害的威胁，也为他们稳定生活创造了有利条件。通过居民自愿献地加上国家投资建设基础设施，该安置区正逐步满足当地社区在居住及长期可持续生活方面的需求。
-
-標籤：VOV、VOVWORLD、高平、南当、安置区、新生活
-
-> 原文出處：[高平：南当安置区的新生活](https://vovworld.vn/zh-CN/yuenanzhichuang/gaopingnandanganzhiqudexinshenghuo-2480236.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 溪体村保护和弘扬塔克辛舞
-
-*2026-12-09*
-
-[VOVWORLD] - 鼓声、喇叭声以及竹筒的敲击声，共同构成了山泽族传统舞蹈-塔克辛舞独特的节奏。在太原省清盛乡溪体村，老人们正在向年轻一代传授舞步。通过传统艺术俱乐部的活动，这种一度濒临消失的舞蹈正在社区中逐渐恢复生机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_7-13.12_smdt_anh_2.jpg&q=75"></div>
-
-对于山泽族人来说，塔克辛舞（múa Tắc Xình），又称丰收祈福舞，是他们文化和宗教生活中不可或缺的一部分。通过这种舞蹈，人们表达对祖先和神灵的感恩之情，并祈求来年风调雨顺、五谷丰登、村庄繁荣昌盛。
-
-塔克辛舞由九个基本动作组成，模拟山泽族人的劳动和日常生活，从“探路”、“建村”、“磨刀”、“开垦”到“播种”、“采摘”、“庆丰收”。塔克辛舞的名字来源于其独特的节奏。“塔克”声起，舞者抬起脚；“辛”声一响，舞者放下脚。这些动作，配以民间乐器的演奏，生动地再现了山泽族人的劳动和生活场景。
-
-溪体村塔克辛舞蹈俱乐部成员黄明书表示：“我从13岁起就和比我大的学哥学姐一起练习，14岁，我就能唱交友歌和对歌了。这种活动以前非常盛行，但从1965年开始就逐渐衰落了。现在，年轻一代没有机会体验它，不了解它的意义，也不知道它是好还是不好，所以我希望能够传授给他们。”
-
-黄明书的愿望也是溪体村许多老人的心愿。2025年，村里成立了一个传统艺术俱乐部。这样，了解民族文化的人们将有更多机会相聚、练习，并将传统舞蹈和民歌传授给年轻一代。
-
-俱乐部最初只有11名成员。维持排练颇具挑战性。成员们需要安排好工作时间，准备服装和道具，并抽出时间练习。老人们耐心地指导每一个动作，并讲解每支舞蹈的含义。渐渐地，这些活动吸引了村里越来越多的年轻人参与。
-
-太原省溪体村塔克辛舞蹈俱乐部负责人武氏原表示：“2025年的时候，俱乐部只有11名成员，现在已经发展到24名。他们大多是年轻人，从长辈那里学习了塔克辛舞和山泽族的民歌。俱乐部现在非常活跃”。
-
-溪体村塔克辛舞蹈俱乐部新成员赵氏雪表示：“加入舞蹈队以来，我已经掌握了舞蹈动作和节奏。我热爱我们民族的塔克辛舞，希望能够传承和传播我们的民族文化。”
-
-从在村里练习开始，俱乐部成员们已经将塔克辛舞带到了当地的节日、演出和文化活动中。清盛乡文化社会事务局局长陈氏丽英表示：“未来，清盛乡将继续为艺术团队提供支持，提供资金和道具，让塔克辛舞走进本地学校，特别是少数民族寄宿学校。此外，地方上还将关注演艺活动，将其与社区旅游发展相结合，既能为当地居民创造额外收入，又能为文化遗产的可持续发展做出贡献。”
-
-塔克辛舞走进学校，能让山泽族儿童尽早接触传统文化。同时，发展社区旅游也能让人们有更多机会展示本民族的风俗、传统和文化生活之美。
-
-在溪体村，一代又一代的山泽族人通过每一个舞步和竹管的每一次敲击，共同守护着本民族的记忆。祖先传下来的塔克辛韵律，今天依然在回荡，承载着山泽族人对和平繁荣生活的期盼。（完）
-
-[VOVWORLD] - 得益于“少数民族地区和山区社会经济发展国家目标计划”所提供的资源，顺化市山区居民获得了发展生产、改善生活的新机遇。通过技术支持的养殖和种植模式，顺化市的戈都族人得以充分利用当地优势，逐步增加收入，稳定生活。
-
-[VOVWORLD] - 宣光省松瓦乡是一个山区边境乡，居住着17个民族，其中大部分是少数民族。为了提高当地居民的法律意识，预防毒品滥用，并增强保卫边境的责任感，边防部队、公安和地方政府采取了有效的宣传措施，帮助他们稳定生活，发展事业。
-
-[VOVWORLD] - 奠边省三门乡纳悟边境村的21名少数民族妇女，曾因不识字而胆怯、自卑，如今在老师和地方政府的坚持陪伴下，已经能读会写。这一成果不仅帮助她们逐步改变命运，也点亮了边境高山地区的文化之光。
-
-[VOVWORLD] - 在西宁省高棉族同胞的民间文化宝库中，柴扬鼓（Chhay-dăm）舞是一种独特的艺术形式，融合了欢快的鼓声、刚劲的舞蹈动作和精湛的表演技艺。如今，热心的艺人们仍在守护这门艺术，并将其传给年轻一代，使传统文化价值不因时光流逝而湮没。
-
-標籤：VOV、VOVWORLD、溪体村、保护、弘扬、塔克辛舞
-
-> 原文出處：[溪体村保护和弘扬塔克辛舞](https://vovworld.vn/zh-CN/yuenan54geminzu/xiticunbaohuhehongyangtakexinwu-2486603.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 创造生计 助力顺化戈都族同胞摆脱贫困
-
-*2026-12-02*
-
-[VOVWORLD] - 得益于“少数民族地区和山区社会经济发展国家目标计划”所提供的资源，顺化市山区居民获得了发展生产、改善生活的新机遇。通过技术支持的养殖和种植模式，顺化市的戈都族人得以充分利用当地优势，逐步增加收入，稳定生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-9-15.11-ccl-anh_1.jpg&q=75"></div>
-
-居住在顺化市龙广乡（原属南东县）阿容村的戈都族居民胡士黄一家，因得到两头种牛资助而获得了新的经济发展机遇。这份支持使他得以开启新生计，逐步改善了家庭生活。胡士黄主动学习畜牧养殖技术，精心照料牛只，确保它们健康并顺利繁育，从而为家庭创造了额外的收入来源。
-
-胡士黄表示：“我家曾经历许多艰难困苦，但在扶贫项目的支持下，我们得到了帮助。这体现了党和国家的关怀；我们也努力奋斗，争取早日摆脱贫困。”
-
-在龙广乡，数十户贫困家庭获得了种牛的支持。此外，当地政府还组织各类培训，提供牲畜饲养和疫病防治技术指导，帮助农户发展畜牧养殖。除了养牛，当地还根据各户的土地条件和劳动力状况，鼓励他们因地制宜开展其他生产活动，例如养猪、养走地鸡，或是种植橡胶和槟榔等。通过这些举措，农户们获得了更多的经济发展途径，能够充分利用现有资源，逐步实现收入来源的多元化。
-
-龙广乡目前约有9000名居民，其中超过85%是少数民族，主要是戈都族。当地大多数居民的生计依赖于农业生产。得益于各项旨在促进生产发展的扶持计划和政策，该乡的贫困率已降至4.43%。龙广乡人民委员会副主席武友俊表示，当地目前正在推广多种生产发展模式。他表示：“我们制定了一项减贫计划，目标是到2030年彻底消除贫困户。各类国家目标计划——例如支持有机生猪、散养鸡以及能繁母牛养殖的项目——正在帮助当地居民发展经济、改善生计。对于已经脱贫的家庭，地方政府仍持续提供支持，帮助他们实现可持续发展。”
-
-顺化市目前居住着超过1.67万名戈都族同胞，主要分布在龙广乡、溪竹乡和南东乡以及阿雷山区乡。在这些地方，地形条件和生产环境仍受到很大制约，许多居民依靠农林业维持生计。因此，除了直接援助外，将当地生产与企业对接、推销各类产品并拓展市场渠道，对于减贫工作而言已变得愈发重要。
-
-《2026年至2030年阶段少数民族地区和山区社会经济发展国家目标计划》所提供的资源，将为当地居民发展生产、改善生活创造更多机遇。顺化市已设定目标，力争到2030年底基本消除贫困户；同时，在少数民族聚居区，努力保持年均6%的减贫率。顺化市内务局副局长黎春海表示，减贫工作必须全面推进，并通过整合各项计划与政策资源来实现。黎春海表示：“少数民族聚居区如今不仅受益于专门为少数民族地区和山区制定的各项政策，还能通过其他各类项目（如新农村建设、可持续减贫、医疗卫生、教育和文化事业等）获得优先配置资源。过去，我们在提供生计支持时，对“基于有企业参与的价值链的发展模式”重视不足，在产品推广和数字化转型方面也投入不够。因此，当前的解决方案侧重于帮助当地居民接入电子商务平台，并为他们的产品拓展市场。”
-
-通过将扶持政策与生产技术指导、适宜发展模式的选择以及产品销售渠道的构建相结合，顺化市山区戈都族民众能够更好地发挥自身优势，从而逐步提高收入，改善整体生活质量。（完）
-
-標籤：VOV、VOVWORLD、创造、生计、助力、顺化、戈都族、同胞、摆脱、贫困
-
-> 原文出處：[创造生计 助力顺化戈都族同胞摆脱贫困](https://vovworld.vn/zh-CN/yuenan54geminzu/chuangzaoshengji-zhulishunhuagedouzutongbaobaituopinkun-2484864.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 纳悟边境村寨的识字之光
-
-*2026-11-25*
-
-[VOVWORLD] - 奠边省三门乡纳悟边境村的21名少数民族妇女，曾因不识字而胆怯、自卑，如今在老师和地方政府的坚持陪伴下，已经能读会写。这一成果不仅帮助她们逐步改变命运，也点亮了边境高山地区的文化之光。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-21.11-pst7-anh_2_0.jpg&q=75"></div>
-
-每天夜幕降临，奠边省纳悟边境村家家户户亮起灯光时，也是妇女们放下生计重担、走进特殊课堂的时刻。不再有最初的胆怯和磕磕巴巴的拼读，如今笔记本上已呈现出工整、认真、排列整齐的字迹。
-
-悟村村民麻氏李说：“以前不识字，去哪里做什么都得问这个人、问那个人，自己为难自己，所以我才下决心上学识字。现在我去哪里都会写自己的名字了，不再为难自己了。”
-
-扫盲班学到的不只是文字，知识之光还点燃了人们对温暖幸福未来的信心。对于只习惯拿锄头、铁锹种地的人来说，会读会写是一个神奇的里程碑，改变了她们的生活。
-
-三门乡纳悟村的熊氏奏高兴地说： “以前不识字，手机里有信息也看不懂，什么信息都不知道，觉得很难。所以我下定决心，老了也要去上学。后来我觉得，不识字的话，生病住院时办住院手续都很困难。所以我想，虽然老了，也要努力上学识字，学会读、学会写。”
-
-讲台下的学员有的已过二十岁，有的甚至已当上了奶奶。三门民族半寄宿小学的老师农氏茂明白，这里的识字教学不仅要传授知识，还需要耐心和共情。她从最基础的内容教起，用关心和鼓励驱散学员的胆怯和自卑，耐心地为那些只习惯握锄头、拿砍刀进山的手，纠正每一个字母、每一个数字：
-
-“起初姐妹们都很生疏、胆怯，像孩子一样。但经过教学，并采用适合这里学员的多种方法后，现在我的学员可以说已经能读会写、会算数了，特别是还能非常自信地用普通话与班上其他学员交流。”
-
-由于以前三门乡民众生活困难，妇女大多没有条件上学，文盲率较高。针对这一实际，学校副校长阮氏娟挑选、指派有经验、热心、情怀的教师参与授课，并根据居民作息习惯安排上课时间：
-
-“学校也努力安排合适、灵活的上课时间，不影响学员的生活和劳动。我们安排有情怀、有责任心、在村民中有威望的教师授课。同时，在物质方面创造条件，提供充足的教科书、笔记本和笔，确保学员100%到校。”
-
-纳悟地处边境，扫盲意义重大，不仅让乡亲们能读会写，更是帮助同胞脱贫致富、守护边疆的历程。三门乡人民委员会副主席黎玉环表示，将加强宣传动员，鼓励民众积极参加扫盲班：
-
-“我们已核查并部署，让有需求、想更新知识的民众能够参加，特别是扫盲工作，让乡亲们接触知识、学会普通话、识字，并在经济社会发展中相互交流、相互帮助。因此，边境地区的扫盲班也有很多叔叔伯伯报名参加。”
-
-从最初怯生生地走进教室，到亲手写下自己名字时眼中闪耀着光芒，这些母亲、姐妹们用文字书写了改变命运的美丽故事。这段旅程虽然起步较晚，但高山课堂的光芒已点燃信心，为祖国边疆的妇女们开启了自主的未来。
-
-[VOVWORLD] - 宣光省松瓦乡是一个山区边境乡，居住着17个民族，其中大部分是少数民族。为了提高当地居民的法律意识，预防毒品滥用，并增强保卫边境的责任感，边防部队、公安和地方政府采取了有效的宣传措施，帮助他们稳定生活，发展事业。
-
-[VOVWORLD] - 在西宁省高棉族同胞的民间文化宝库中，柴扬鼓（Chhay-dăm）舞是一种独特的艺术形式，融合了欢快的鼓声、刚劲的舞蹈动作和精湛的表演技艺。如今，热心的艺人们仍在守护这门艺术，并将其传给年轻一代，使传统文化价值不因时光流逝而湮没。
-
-[VOVWORLD] - 在奠边的群山和森林之中，贡族（Cống）少数民族社区至今仍保留着许多独特的传统文化特色。伴随着铿锵的鼓声和锣声，田间劳作、播种、脱粒、舂米等场景被演绎成优美而生动的民间舞蹈。这些舞蹈不仅展现了他们的劳动生活，更体现了越南人口最少的一个少数民族的信仰、抱负和社群团结精神。请大家跟随我们到奠边，一同探索贡族舞蹈艺术——国家级非物质文化遗产。
-
-標籤：VOV、VOVWORLD、纳悟、边境、村寨、识字、之光、民族
-
-> 原文出處：[纳悟边境村寨的识字之光](https://vovworld.vn/zh-CN/yuenan54geminzu/nawubianjingcunzhaideshizizhiguang-2483070.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 松瓦边境乡村的安宁
-
-*2026-11-18*
-
-[VOVWORLD] - 宣光省松瓦乡是一个山区边境乡，居住着17个民族，其中大部分是少数民族。为了提高当地居民的法律意识，预防毒品滥用，并增强保卫边境的责任感，边防部队、公安和地方政府采取了有效的宣传措施，帮助他们稳定生活，发展事业。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/7.11-pst7-anh_2_3.jpeg?w=1200&ssl=1&quality=75"></div>
-
-从早上7点开始，松瓦乡和斯盘村文化馆就热闹非凡。今天，宣光省边防部队联合松瓦边防哨所、松瓦乡公安局以及乡团体组织开展了一场宣传活动，旨在教育和提醒居民不要种植或复种罂粟及其他含有毒品成分的植物，并向民众普及相关法律知识。
-
-在近两个小时的时间里，近200名居民听取了乡公安局和边防部队干部关于禁毒法律法规的讲解，并了解了毒品对健康、家庭生活和社会经济发展的危害。他们接受了如何识别罂粟和其他含麻醉物质植物特征的指导，知晓了种植、培育、收割、储存、购买、出售和运输任何含麻醉物质的植物和产品属于非法行为。
-
-松瓦乡和斯盘村村民宋美帕表示：“感谢警方和边防人员开展的宣传活动，我也清楚认识到了滥用毒品的危害。多年来，村民也认识到了种植鸦片的负面影响，他们现在不再种植或贩卖鸦片了。”
-
-在边境山区，宣传效果好不好很大程度上取决于沟通方式。法律法规需要具体解释，并与人们在日常生活、工作和人际关系中可能遇到的场景联系起来。松瓦乡公安局副局长黄巴维中校表示，通过具体案例，有关部门解释了违法行为的后果和法律责任……由此，人们就能明白，预防毒品滥用也关乎保护他们的劳动成果、维护子女的学习环境以及保障每个家庭的安宁。黄巴维中校表示：“松瓦乡公安建议乡人民委员会在当地设立国家禁毒计划乡级指导委员会。该委员会组织开展宣传动员工作，劝阻少数民族同胞种植罂粟。此外，指导民众识别不同类型的毒品植物和物质，以便发现后能及时向有关部门举报，进行预防和根除。”
-
-除了宣传法律知识外，边防部队和乡公安人员还使用图文并茂的宣传材料和视频，并结合当地民族语言，使民众更容易理解。对于任何不清楚的地方，都会立即进行讨论和解释，帮助民众理解相关规定，了解如何在日常生活中落实。他们还介绍毒品的危害，包括对健康、经济和家庭幸福的影响。
-
-除了开展禁毒工作外，各职能力量还宣传越中陆地边境管理文件的相关实用信息；提醒民众防范网络诈骗；提高村民安全意识，保护财产安全，维护乡村治安；并确保《道路交通安全法》得到有效执行。
-
-通过这些宣传活动，松瓦乡的少数民族同胞认识到自身在生活、发展经济、保护年轻一代以及维护边境地区和平方面所扮演的关键角色。松瓦边防站、乡公安、各协会和团体组织之间的协调配合，以及民众的积极参与，为当地持续防范毒品渗透风险奠定了基础。当民众了解法律、信任并积极配合执法部门时，守护边境的责任便融入到他们的日常生活中。松瓦这个高海拔边境乡的和平也得益于每个家庭的意识觉醒和集体努力。（完）
-
-[VOVWORLD] - 在西宁省高棉族同胞的民间文化宝库中，柴扬鼓（Chhay-dăm）舞是一种独特的艺术形式，融合了欢快的鼓声、刚劲的舞蹈动作和精湛的表演技艺。如今，热心的艺人们仍在守护这门艺术，并将其传给年轻一代，使传统文化价值不因时光流逝而湮没。
-
-[VOVWORLD] - 在奠边的群山和森林之中，贡族（Cống）少数民族社区至今仍保留着许多独特的传统文化特色。伴随着铿锵的鼓声和锣声，田间劳作、播种、脱粒、舂米等场景被演绎成优美而生动的民间舞蹈。这些舞蹈不仅展现了他们的劳动生活，更体现了越南人口最少的一个少数民族的信仰、抱负和社群团结精神。请大家跟随我们到奠边，一同探索贡族舞蹈艺术——国家级非物质文化遗产。
-
-[VOVWORLD] - 放钵会（Lễ đặt bát hội）是南宗佛教高棉族同胞重要的传统供养仪式。在永隆省月华坊的松荣埃寺，放钵会持续15天，既表达孝道，也有助于增进社区团结。
-
-[VOVWORLD] - 每年农历七月或八月中旬，越南南部高棉族同胞都会一起准备祭品、饭团、糕点和鲜花，带到寺庙供奉。这是高棉族三大节日之一祭祖节（Sene Dolta）的传统仪式。“供饭团”仪式不仅表达了对祖先的孝敬，也反映了丰富的精神生活，有助于维护民族文化特色。
-
-標籤：VOV、VOVWORLD、松瓦、边境、乡村、安宁
-
-> 原文出處：[松瓦边境乡村的安宁](https://vovworld.vn/zh-CN/yuenan54geminzu/songwabianjingxiangcundeanning-2481480.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 一组歌颂劳动者的时代金曲
-
-*2026-05-03*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fworld%2FUploaded%2Fbichthuan%2F2022_05_04%2Fquoctelaodong_XXMJ.jpg&q=75"></div>
-
-星期日, 21:04, 03/05/2026
-
-(VOVWORLD) - 劳动创造人类，劳动更创造未来。劳动者伟大、光荣，劳动者最值得歌颂。“五一”劳动节又到了，在今天的音乐节目里，请欣赏一组歌颂劳动者的不朽之歌。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[一组歌颂劳动者的时代金曲](https://vovworld.vn/zh-CN/zhoumoyinle/yizugesonglaodongzhedeshidaijinqu-1953002.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+版权所有 © VOV5。保留所有权利。由 SolidTech 开发和运营。Online service permit: 2113/GP-BTTTT issued on December 6, 2011

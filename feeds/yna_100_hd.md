@@ -1,3 +1,25 @@
+### 韩最高院院长弹劾案首次庭前会议定于29日 | 韩联社
+
+*2026-12-14 20:30｜更新：2026-12-14 20:59｜张黎莉*
+
+韩联社首尔12月14日电 韩国大法院（最高法院）院长曹喜大弹劾案的首次庭前会议定于本月29日下午3时举行。负责梳理弹劾案审理争点的两名“ 受命法官 ”已确定为郑亨植和郑桂先。
+
+宪法法院14日下午3时召开会议，首次就曹喜大弹劾案进行讨论，9名宪院法官全员到会。宪院公报官千才玹会后表示，曹喜大弹劾案已被提交至审前准备程序。宪院组建了弹劾案专门研究小组，共约10人组成。每周一将召开法官会议及评议，必要时将随时开会，迅速、公正地审理案件。
+
+对于宪院是否会优先审理曹喜大弹劾案的提问，千才玹未作明确答复。对于有意见指出曹喜大的任期将于明年6月5日届满，千才玹表示，审判庭充分了解这一情况，但同时指出，目前尚未对比以往弹劾案就本案的具体审理方式制定明确方针。
+
+据悉，郑桂先还担任此次弹劾案的主审。主审由电子系统随机指定，按原则不对外公开。郑亨植和郑桂先曾参加前总统尹锡悦弹劾案的审理。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/14/32/PCM20261214000032990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：郑亨植（左）和郑桂先 韩联社"></div><p align="center"><em>资料图片：郑亨植（左）和郑桂先 韩联社</em></p>
+
+zhanglili456@yna.co.kr
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+
+
+---
 ### 韩国央行史上首次购入350公斤国产黄金 | 韩联社
 
 *2026-12-14 20:05｜朴慧润*
@@ -8,7 +30,7 @@
 
 央行表示，除通过既有国际黄金市场收购黄金之外，此次措施有效实现了黄金收购渠道多元化，持续购入国产黄金是央行的基本方针。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F12%2F24%2F17%2FPCM20211224000017990_P4.jpg&q=75" alt="资料图片：韩国银行办公楼 韩联社"></div><p align="center"><em>资料图片：韩国银行办公楼 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2021/12/24/17/PCM20211224000017990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：韩国银行办公楼 韩联社"></div><p align="center"><em>资料图片：韩国银行办公楼 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -22,7 +44,7 @@
 
 韩11月外储4492.6亿美元 创近4年7个月新高
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -36,7 +58,7 @@
 
 《可能的爱》是李沧东时隔8年推出的新片，由全度妍、薛景求、曹汝贞、赵寅成主演，讲述被解雇工人夫妇和用镜头记录他们生活的纪录片导演夫妇之间的故事。该影片此前在第83届威尼斯国际电影节上荣获评审团大奖（银狮奖）。之后接连斩获美国哥谭奖、纽约影评人协会奖及洛杉矶影评人协会奖，在国际影坛备受关注。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214003300881_01_i_P4.jpg&q=75" alt="《可能的爱》海报 奈飞供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214003300881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="《可能的爱》海报 奈飞供图（图片严禁转载复制）"></div>
 
 《可能的爱》海报 奈飞供图（图片严禁转载复制）
 
@@ -44,7 +66,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -56,7 +78,7 @@ zhanglili456@yna.co.kr
 
 这是继《Who》《Like Crazy》后，智旻第三首在Spotify上累计播放量破5亿次的个人曲。《Set Me Free Pt.2》是智旻首张个人专辑《FACE》的先行曲，传递将自己从痛苦、悲哀和空虚等内心中的种种情绪中摆脱出来，并自由前行的信息。该歌曲曾分别在美国公告牌百强单曲榜和英国官方排行榜百强单曲榜上排名第30位。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214003200881_01_i_P4.jpg&q=75" alt="资料图片：智旻 BIGHIT MUSIC供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214003200881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：智旻 BIGHIT MUSIC供图（图片严禁转载复制）"></div>
 
 资料图片：智旻 BIGHIT MUSIC供图（图片严禁转载复制）
 
@@ -66,7 +88,7 @@ zhanglili456@yna.co.kr
 
 防弹少年团成为2026年Melon音乐奖六冠王
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
@@ -90,13 +112,13 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 韩国政府和民企携手推出的全民人工智能（AI）服务“大家的AI”正式上线。从15日起，用户可通过手机应用程序、电话、短信、电视等多种方式使用AI服务，无论是搜索信息，还是预约、申办公共服务等，都可得到AI的帮助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002500881_01_i_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214002500881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -106,7 +128,7 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 韩联社济州12月14日电 韩国济州国际自由城市开发中心（JDC）14日表示，该中心11日在上海与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录（MOU），推动长期停滞的项目重回正轨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2022%2F01%2F20%2FPYH2022012013040005600_P4.jpg&q=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2022/01/20/PYH2022012013040005600_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
 
 资料图片：济州国际自由城市开发中心医疗服务中心 韩联社
 
@@ -116,7 +138,7 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 济州医疗城位于济州道西归浦市，占地约154万平方米，是集医疗、休养等功能于一体的综合医疗园区。绿地济州自2017年起推动开设外资营利性医院，在韩国引发广泛争议。2019年，济州道撤销医院开设许可，项目此后长期陷入停滞。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002400881_01_i_P4.jpg&q=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
 
 12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）
 
@@ -124,7 +146,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -140,7 +162,7 @@ lizhengyun@yna.co.kr
 
 弹劾案需在180天的期限内，即明年6月8日之前完成审理，而曹喜大的任期则原本于明年6月5日结束。宪院公报官千才玹此前曾表示，宪院将迅速、公正地审理此案。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121403270001300_P4.jpg&q=75" alt="12月14日，宪法法院院长金尚焕正准备上班。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121403270001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月14日，宪法法院院长金尚焕正准备上班。 韩联社"></div>
 
 12月14日，宪法法院院长金尚焕正准备上班。 韩联社
 
@@ -148,7 +170,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -172,7 +194,7 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -202,7 +224,7 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 以此次AI服务上线为契机，科技信息通信部还将与有关部门合作，开设“AI国民教室”，帮助老年人和残障人士体验和使用AI服务。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F04%2FPYH2026090407160001300_P4.jpg&q=75" alt="资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090407160001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社"></div>
 
 资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社
 
@@ -210,7 +232,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -220,7 +242,7 @@ zhanglili456@yna.co.kr
 
 韩联社首尔12月14日电 “12·3紧急戒严”事件发生741天后，韩国迎来首例内乱案终审有罪判决。大法院（最高法院）14日对前行政安全部长官李祥敏参与内乱案作出终审判决，判处其有期徒刑9年，维持原审判决。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F12%2FPYH2026051218190001300_P4.jpg&q=75" alt="资料图片：5月12日，在位于首尔瑞草区的首尔高等法院，韩国前行政安全部长官李祥敏（居中）出席二审宣判庭审。 韩联社/首尔高等法院（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/05/12/PYH2026051218190001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：5月12日，在位于首尔瑞草区的首尔高等法院，韩国前行政安全部长官李祥敏（居中）出席二审宣判庭审。 韩联社/首尔高等法院（图片严禁转载复制）"></div>
 
 资料图片：5月12日，在位于首尔瑞草区的首尔高等法院，韩国前行政安全部长官李祥敏（居中）出席二审宣判庭审。 韩联社/首尔高等法院（图片严禁转载复制）
 
@@ -228,7 +250,7 @@ zhanglili456@yna.co.kr
 
 大法院指出，对媒体断水断电意在通过控制媒体掩盖紧急戒严的违宪、违法实质，从而维持戒严状态。由于内乱罪具有集团性犯罪特征，“被告人是否在内乱中执行重要任务”的判断依据为其行为在整体内乱中的分量，而非相关措施是否真正落实。基于该判断标准，即便断水断电最终未能付诸实施，也依然不影响对李祥敏相关罪名的认定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121407720001300_P4.jpg&q=75" alt="12月14日，大法院（最高法院）对前行政安全部长官李祥敏内乱案作出终审判决。 韩联社/大法院官方直播截图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121407720001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月14日，大法院（最高法院）对前行政安全部长官李祥敏内乱案作出终审判决。 韩联社/大法院官方直播截图（图片严禁转载复制）"></div>
 
 12月14日，大法院（最高法院）对前行政安全部长官李祥敏内乱案作出终审判决。 韩联社/大法院官方直播截图（图片严禁转载复制）
 
@@ -236,7 +258,7 @@ zhanglili456@yna.co.kr
 
 负责内乱案的独检组针对终审结果表示，此次判决的重大意义在于从司法终审层面正式确立了“12·3紧急戒严”构成内乱的历史定性。李祥敏的辩护律师则对判决表示遗憾，认为在主案被告人尹锡悦尚未终审定罪的情况下，共犯却先被裁定有罪，令人难以接受。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Fgraphic%2FYH%2F2026%2F12%2F14%2FGYH2026121400040004400_P4.jpg&q=75" alt="左起依次是前防长金龙显、李祥敏、韩惪洙和前法务部长官朴性载 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/graphic/YH/2026/12/14/GYH2026121400040004400_P4.jpg?w=1200&ssl=1&quality=75" alt="左起依次是前防长金龙显、李祥敏、韩惪洙和前法务部长官朴性载 韩联社"></div>
 
 左起依次是前防长金龙显、李祥敏、韩惪洙和前法务部长官朴性载 韩联社
 
@@ -244,7 +266,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -284,13 +306,13 @@ lizhengyun@yna.co.kr
 
 威神V正展开第三次巡演，足迹遍及首尔、杭州、成都、长沙、厦门、广州、北京、上海、日本横滨及美国洛杉矶等地。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214001600881_01_i_P4.jpg&q=75" alt="威神V SM娱乐（图片严禁转载复制）"></div><p align="center"><em>威神V SM娱乐（图片严禁转载复制）</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214001600881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="威神V SM娱乐（图片严禁转载复制）"></div><p align="center"><em>威神V SM娱乐（图片严禁转载复制）</em></p>
 
 lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -304,7 +326,7 @@ lizhengyun@yna.co.kr
 
 李祥敏于2024年12月3日向时任消防厅厅长传达时任总统尹锡悦有关协助封锁国会的主要机构、切断个别媒体水电供应等指示。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F01%2F12%2F03%2FPCM20260112000003990_P4.jpg&q=75" alt="资料图片：李祥敏 韩联社"></div><p align="center"><em>资料图片：李祥敏 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/01/12/03/PCM20260112000003990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：李祥敏 韩联社"></div><p align="center"><em>资料图片：李祥敏 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -316,7 +338,7 @@ lizhengyun@yna.co.kr
 
 韩前行安部长官涉执行内乱重任案一审被判7年
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -330,7 +352,7 @@ lizhengyun@yna.co.kr
 
 在韩国，长官级（部长级）官员被提名人须经国会人事听证会，但获得任命并不需要国会同意，听证会被认为是“走形式”。须获国会同意的内阁成员只有国务总理一职。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121405110001300_P4.jpg&q=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121405110001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
 
 12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社
 
@@ -344,7 +366,7 @@ lizhengyun@yna.co.kr
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 韩行安、文体两部部长人选听证报告获国会通过
 
@@ -368,7 +390,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -378,7 +400,7 @@ lizhengyun@yna.co.kr
 
 韩联社洛杉矶12月13日电 美国波士顿影评人协会13日公布获奖名单，韩国导演李沧东执导的新片《可能的爱》斩获年度最佳外语片奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214000800881_01_i_P4.jpg&q=75" alt="《可能的爱》剧照 奈飞（Netflix）供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214000800881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="《可能的爱》剧照 奈飞（Netflix）供图（图片严禁转载复制）"></div>
 
 《可能的爱》剧照 奈飞（Netflix）供图（图片严禁转载复制）
 
@@ -388,11 +410,11 @@ lizhengyun@yna.co.kr
 
 美国《滚石》杂志、英国广播公司（BBC）及美国前总统奥巴马也将该片列为年度佳片。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F21%2FPYH2026092115250088100_P4.jpg&q=75" alt="资料图片：9月21日，在首尔龙山区的CGV星聚汇龙山爱宝客商场店，演员赵寅成（左起）、曹汝贞、导演李沧东和演员薛景求出席《可能的爱》试映会暨记者座谈会。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/21/PYH2026092115250088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：9月21日，在首尔龙山区的CGV星聚汇龙山爱宝客商场店，演员赵寅成（左起）、曹汝贞、导演李沧东和演员薛景求出席《可能的爱》试映会暨记者座谈会。 韩联社"></div>
 
 资料图片：9月21日，在首尔龙山区的CGV星聚汇龙山爱宝客商场店，演员赵寅成（左起）、曹汝贞、导演李沧东和演员薛景求出席《可能的爱》试映会暨记者座谈会。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F25%2FPYH2026082514590088100_P4.jpg&q=75" alt="资料图片：8月25日，新片《可能的爱》发布会在首尔麻浦区举行。图为主演赵寅成（左起）、曹汝贞、全度妍和薛景求在活动上摆出比心手势接受记者拍照。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/25/PYH2026082514590088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：8月25日，新片《可能的爱》发布会在首尔麻浦区举行。图为主演赵寅成（左起）、曹汝贞、全度妍和薛景求在活动上摆出比心手势接受记者拍照。 韩联社"></div>
 
 资料图片：8月25日，新片《可能的爱》发布会在首尔麻浦区举行。图为主演赵寅成（左起）、曹汝贞、全度妍和薛景求在活动上摆出比心手势接受记者拍照。 韩联社
 
@@ -400,7 +422,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -416,11 +438,11 @@ lizhengyun@yna.co.kr
 
 分析认为，中东战事持续不断，导致油价大涨、汇率下跌，更多游客选择短程旅游，这也带动韩中民航客运量大增。加上在中日关系持续恶化的背景下，中国赴日游需求下降，在一定程度上拉动韩中民航客运量增长。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F12%2F23%2FPYH2025122302790001300_P4.jpg&q=75" alt="资料图片：仁川国际机场 韩联社"></div><p align="center"><em>资料图片：仁川国际机场 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2025/12/23/PYH2025122302790001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：仁川国际机场 韩联社"></div><p align="center"><em>资料图片：仁川国际机场 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -432,19 +454,7 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
-
-
----
-### 股市开盘：KOSDAQ▲14.42 | 韩联社
-
-*2026-12-14 09:01｜中文新闻组*
-
-KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/14/MYH20261214003400038_P1.jpg?w=1200&ssl=1&quality=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 
 ---
@@ -472,6 +482,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 韩政府或不在今年圣诞和元旦实施特赦 | 韩联社
@@ -492,6 +508,12 @@ lizhengyun@yna.co.kr
 
 详讯：韩国光复节特赦84万人 含革新党前党首曹国
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 李在明启程赴美 将出席G20领导人峰会 | 韩联社
@@ -511,6 +533,12 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 李在明13日起出访美国和秘鲁 将出席G20峰会
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -534,6 +562,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 李在明接见捷克副总理共商核电合作 | 韩联社
@@ -553,6 +587,12 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -576,6 +616,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 韩总统府就国会通过最高院院长弹劾案表态 | 韩联社
@@ -595,6 +641,12 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -617,6 +669,12 @@ lizhengyun@yna.co.kr
 资料图片：11月4日，在首尔站候车室，电视播放有关朝鲜射弹的新闻节目。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -648,6 +706,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 韩最高院院长曹喜大对弹劾案主张予以驳斥 | 韩联社
@@ -670,6 +734,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 详讯：朝鲜连续两天向东发射多枚短程弹道导弹 | 韩联社
@@ -691,6 +761,12 @@ lizhengyun@yna.co.kr
 资料图片：11月4日，在首尔站候车室，电视播放有关朝鲜射弹的新闻节目。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -722,6 +798,12 @@ lizhengyun@yna.co.kr
 
 韩最高法院长：国会和总统无法干预大法院长提请权
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 简讯：韩国国会通过最高院院长曹喜大弹劾案
 
 
@@ -734,6 +816,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 快讯：韩国国会通过最高院院长曹喜大弹劾案
 
 
@@ -745,6 +833,12 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2023%2F08%2F24%2F18%2FPCM20230824000118990_P4.jpg&q=75" alt="韩联社快讯"></div><p align="center"><em>韩联社快讯</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 快讯：韩军称朝鲜从平壤一带发射多枚短程弹道导弹
 
@@ -769,6 +863,12 @@ lizhengyun@yna.co.kr
 资料图片：2026年11月19日，在中国深圳宝安国际机场，李在明（右）和夫人金惠景启程回国。图为李在明和金惠景在总统专机“空军一号”舷梯上向前来送行的人士挥手致意。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -798,6 +898,12 @@ lizhengyun@yna.co.kr
 
 韩国驻美大使：情报合作是韩美关系当前最大难题
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 韩总统府：韩美就涉朝情报共享问题保持沟通
 
 
@@ -819,6 +925,12 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 详讯：朝鲜发射数枚短程弹道导弹 飞行距离超800公里
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -846,6 +958,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 朝媒尚未报道朝军连日射弹消息引关注 | 韩联社
@@ -866,6 +984,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 金与正批韩美核咨商小组会议：拥核地位不可侵犯 | 韩联社
@@ -883,6 +1007,12 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F08%2F20%2F02%2FPCM20250820000002990_P4.jpg&q=75" alt="资料图片：金与正 韩联社"></div><p align="center"><em>资料图片：金与正 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -903,6 +1033,28 @@ lizhengyun@yna.co.kr
 在全体工作岗位中，在同一岗位连续工作一年以上的占比78.6%，因退休、离职而出现人员更替的工作岗位占比11%，因企业业务拓展等新增的就业岗位占比10.4%，因企业倒闭或业务缩减等消失的岗位有256万个。（完）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
+
+---
+### 股市开盘：KOSDAQ▲14.42 | 韩联社
+
+*2026-12-14 09:01｜中文新闻组*
+
+KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -926,6 +1078,12 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 韩贫富差距加剧 上游两成家庭拥有超六成净资产 | 韩联社
@@ -943,6 +1101,12 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2019%2F08%2F22%2F77%2FPCM20190822000177990_P4.jpg&q=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -962,6 +1126,12 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 韩中数字广告数据可信度提升研讨会在首尔举行 | 韩联社
@@ -979,6 +1149,12 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 韩中数字广告数据可信度提升研讨会在首尔举行
 
@@ -1000,6 +1176,12 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 韩文体部长官人选：将了解旅游业界对华业务需求
 
 
@@ -1012,6 +1194,12 @@ KOSDAQ收盘报707.88点，较前一交易日下跌25.90点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▼286.77 | 韩联社
@@ -1022,6 +1210,12 @@ KOSPI收盘报5064.32点，较前一交易日下跌286.77点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1327.7韩元 | 韩联社
@@ -1031,6 +1225,12 @@ KOSPI收盘报5064.32点，较前一交易日下跌286.77点。
 韩元对美元汇率报1327.7，较前一交易日下跌6.5韩元。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 15：30外汇汇率:1美元=1327.7韩元
 
@@ -1054,6 +1254,12 @@ KOSPI收盘报5064.32点，较前一交易日下跌286.77点。
 
 韩国仁川机场上半年国际线旅客吞吐量全球居首
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 韩仁川机场今年国际线旅客吞吐量有望创新高
 
 
@@ -1066,6 +1272,12 @@ KOSPI开盘报5139.76点，较前一交易日下跌211.33点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▼24.56 | 韩联社
@@ -1076,6 +1288,12 @@ KOSDAQ开盘报709.22点，较前一交易日下跌24.56点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲90.21 | 韩联社
@@ -1085,6 +1303,12 @@ KOSDAQ开盘报709.22点，较前一交易日下跌24.56点。
 KOSPI收盘报5351.09点，较前一交易日上升90.21点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -1098,7 +1322,7 @@ KOSPI收盘报5351.09点，较前一交易日上升90.21点。
 
 警方对两人采取禁止出境措施，并扣押他们持有的相机和手机，正进行相关调查。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F11%2FPYH2026011101240005600_P4.jpg&q=75" alt="资料图片：济州国际机场 韩联社"></div><p align="center"><em>资料图片：济州国际机场 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/01/11/PYH2026011101240005600_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：济州国际机场 韩联社"></div><p align="center"><em>资料图片：济州国际机场 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -1107,6 +1331,12 @@ KOSPI收盘报5351.09点，较前一交易日上升90.21点。
 两名涉嫌擅拍韩军设施和美航母中国人一审被判有罪
 
 涉嫌擅拍韩战机两名中国高中生被求判有期徒刑
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -1139,6 +1369,12 @@ KOSPI收盘报5351.09点，较前一交易日上升90.21点。
 2026年12月8日韩国主要报纸头条新闻
 
 2026年12月7日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 2026年12月14日韩国主要报纸头条新闻
 
@@ -1184,6 +1420,12 @@ KOSPI收盘报5351.09点，较前一交易日上升90.21点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 韩联社主办河南国际越野跑嘉年华圆满落幕 | 韩联社
@@ -1192,11 +1434,11 @@ KOSPI收盘报5351.09点，较前一交易日上升90.21点。
 
 韩联社河南12月13日电 由韩国联合通讯社（韩联社）、京畿道河南市政府、韩国体育大学共同主办的2026年韩联社河南国际越野跑嘉年华（YHITF）13日圆满落幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F13%2FPYH2026121301660006100_P4.jpg&q=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正冲出跑道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301660006100_P4.jpg?w=1200&ssl=1&quality=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正冲出跑道。 韩联社"></div>
 
 12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正冲出跑道。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F13%2FPYH2026121301720006100_P4.jpg&q=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301720006100_P4.jpg?w=1200&ssl=1&quality=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
 
 12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社
 
@@ -1206,13 +1448,19 @@ KOSPI收盘报5351.09点，较前一交易日上升90.21点。
 
 为保护自然环境并推动环保型越野跑文化的深入发展，主办方还开展了“生态跑”（Eco-Run）活动，来自河南市、国民体育振兴公团、河南市企业家协会等单位的相关人士对比赛路线进行了清理维护，并开展垃圾清理等环保活动。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F13%2FPYH2026121301800001300_P4.jpg&q=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301800001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F13%2FPYH2026121301860001300_P4.jpg&q=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301860001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
 
 zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -1222,7 +1470,7 @@ zhanglili456@yna.co.kr
 
 韩联社河南12月13日电 由韩国联合通讯社（韩联社）、京畿道河南市政府、韩国体育大学共同主办的2026年韩联社河南国际越野跑嘉年华（YHITF）12日隆重开幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121201920006100_P4.jpg&q=75" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121201920006100_P4.jpg?w=1200&ssl=1&quality=75" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
 
 12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社
 
@@ -1230,23 +1478,29 @@ zhanglili456@yna.co.kr
 
 韩联社社长黄大一、河南市市长李贤在、文化体育观光部第二次官（副部长）金大显等人士出席开幕式。黄大一在开幕致辞中表示，此次活动是超越竞争，将文化和社区融为一体、实现团结和互惠共赢的全球性庆典，希望今日的参赛者都能收获完成比赛的成就感，并留下难忘而珍贵的回忆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121202130001300_P4.jpg&q=75" alt="12月12日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，韩联社社长黄大一致开幕词。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121202130001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月12日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，韩联社社长黄大一致开幕词。 韩联社"></div>
 
 12月12日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，韩联社社长黄大一致开幕词。 韩联社
 
 河南传统艺术团、国家代表啦啦队、女团ROSE QUEEN等在开幕式上献上了精彩表演。著名歌手仁顺伊也为大赛登台献艺。赛后，为保护自然环境并推动环保型越野跑文化的深入发展，主办方还开展了“生态跑”（Eco-Run）活动，来自河南市、国民体育振兴公团、河南市企业家协会等单位的相关人士对比赛路线进行了清理维护，并开展垃圾清理等环保活动。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121202020006100_P4.jpg&q=75" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121202020006100_P4.jpg?w=1200&ssl=1&quality=75" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121201970006100_P4.jpg&q=75" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121201970006100_P4.jpg?w=1200&ssl=1&quality=75" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121201930006100_P4.jpg&q=75" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121201930006100_P4.jpg?w=1200&ssl=1&quality=75" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社"></div>
 
 12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社
 
 zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -1260,13 +1514,19 @@ zhanglili456@yna.co.kr
 
 下周一线法院法官们将也先后召开会议。首尔中央地方法院部长法官将于14日开会，就弹劾案进行讨论。同一日下午，首尔高等法院也将召开全体法官会议，讨论审判独立相关事宜。其间，全国法官代表会议、全国法院院长会议、首尔中央地方法院法官会议等对推进弹劾表示反对或忧虑，因此首尔高等法院法官们将在会上作何表态令人关注。大邱地方法院、大邱高等法院将于同一日召开全体法官会议，首尔南部、北部、西部地方法院将于18日召开全体法官会议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024600001300_P4.jpg&q=75" alt="资料图片：12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024600001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
 
 资料图片：12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团
 
 zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -1303,6 +1563,12 @@ zhanglili456@yna.co.kr
 2017年 韩国总统文在寅抵达北京，开始对中国进行为期四天的国事访问。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -1352,6 +1618,12 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 
 ---
 ### 韩法官代表21日开会就最高院院长弹劾案表态 | 韩联社
@@ -1364,13 +1636,19 @@ zhanglili456@yna.co.kr
 
 此前，法官代表们曾在上月30日举行的例会上发表联合声明，强烈谴责执政阵营推动弹劾大法院院长。声明指出，法官代表反对借不当弹劾等政治手段动摇审判独立，并对弹劾制度恐沦为威胁法治与三权分立的工具深表忧虑。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113008480001300_P4.jpg&q=75" alt="资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113008480001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团"></div>
 
 资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 韩国法官代表发表联合声明反对弹劾最高法院院长
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 韩法官代表21日开会就最高院院长弹劾案表态
 
@@ -1391,6 +1669,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121103560001300_P4.jpg&q=75" alt="资料图片：韩国宪法裁判所 韩联社"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -1414,11 +1698,17 @@ zhanglili456@yna.co.kr
 
 据朝中社11日报道，朝鲜外务省当天发表声明，抗议韩美核咨商小组（NCG）第七次会议重申“以朝鲜无核化为共同目标”，并谴责称谋求朝鲜无核化属于违宪之举，朝鲜将坚决应对敌国的违宪行为。声明称，此次会议公然侵犯朝鲜宪法地位，美韩在言辞和行动上都明显暴露出与朝鲜进行核对抗的企图，构成严重挑衅，朝鲜就此予以最强烈谴责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211002300881_02_i_P4.jpg&q=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/11/ACK20261211002300881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
 
 12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
 
 
 ---
@@ -1440,34 +1730,10 @@ zhanglili456@yna.co.kr
 
 韩执政党前党员在国会前自焚反对弹劾最高院院长
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414660088100_P2.jpg?w=1200&ssl=1&quality=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414120088100_P2.jpg&q=75" alt="全民AI服务上线"></div><p align="center"><em>全民AI服务上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121413650088100_P2.jpg&q=75" alt="景福宫游客人山人海"></div><p align="center"><em>景福宫游客人山人海</em></p>
+
 韩宪院召开法官会议讨论最高法院长弹劾案审理
-
-
----
-### 2026年12月11日韩国主要报纸头条新闻 | 韩联社
-
-*2026-12-11 08:23｜张黎莉*
-
-《朝鲜日报》民主党主导处理最高院院长弹劾案 践踏民主主义 《中央日报》最高院院长曹喜大弹劾案获国会通过《东亚日报》大法院院长弹劾案获国会通过 宪政史上首次《韩民族日报》国会通过最高...
-
-《朝鲜日报》民主党主导处理最高院院长弹劾案 践踏民主主义
-
-《中央日报》最高院院长曹喜大弹劾案获国会通过
-
-《东亚日报》大法院院长弹劾案获国会通过 宪政史上首次
-
-《韩民族日报》国会通过最高院院长弹劾案 宪政史上首例
-
-《京乡新闻》大法院院长弹劾案获国会通过 曹喜大称有侵害司法独立之虞
-
-《每日经济》美国三星晶圆厂面临人才流失风险 高薪挖人现象加剧
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-2026年12月10日韩国主要报纸头条新闻
-
-2026年12月9日韩国主要报纸头条新闻
-
-2026年12月8日韩国主要报纸头条新闻
-
-2026年12月11日韩国主要报纸头条新闻
