@@ -2134,6 +2134,49 @@ class AuthorExtractTests(unittest.TestCase):
             '</body></html>', "lxml")
         self.assertEqual(_engine.extract_author(self._ctx(), soup), "陳小明")
 
+    def test_reporter_dateline_author_from_body(self):
+        # 馬祖日報：冇結構化作者，署名喺正文電頭「（圖／文：馮紹夫）【記者馮紹夫報導】」
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><body><article><p>活動今日舉行，共有223人報名考試。（圖／文：馮紹夫）【記者馮紹夫報導】馬祖閩東語傳承邁入重要里程碑，文化部首次舉辦認證考試，昨（13）日上午同步登場。</p></article></body></html>', "lxml")
+        self.assertEqual(_engine.extract_author(self._ctx(), soup), "馮紹夫")
+
+    def test_jina_dateline_author(self):
+        # Hakka TV 經 Jina：冇 Author 標頭，正文首行「【 曾宏智 高雄美濃 】 2026-12-13」
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, text):
+                self.text = text
+                self.content = text.encode()
+                self.status_code = 200
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        jina_text = ("Title: 標題\nPublished Time: 2026-12-13 10:00:00\n\n"
+                     "Markdown Content:\n【 曾宏智 高雄美濃 】 2026-12-13\n"
+                     "高雄市客委會今日在美濃文物館舉辦繪本新書發表會，內容強調人與自然共榮的生活，繼續寫多啲字。\n")
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                return Resp(jina_text)
+
+        ctx = self._ctx()
+        ctx.max_retries, ctx.retry_backoff = 1, 0.01
+        item = asyncio.run(_engine._fetch_article_via_jina(ctx, FakeC(), "https://e.com/a/1"))
+        self.assertEqual(item["author"], "曾宏智")
+
     def test_jina_author_header(self):
         try:
             import _engine

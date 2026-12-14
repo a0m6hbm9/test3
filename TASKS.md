@@ -165,3 +165,12 @@
   - `nhkenglish`：podcast RSS 變 1 篇 → 改 list 模式（/en/news/ 轉址 /nhkworld/news/，pattern `\d{8}[a-z]{2}\d+`），煙霧經 Jina 出 40 條連結、日期到今日。
 - 全源 list_urls 直接抓取掃描（311 條 URL）：除已知沙盒封鎖／JS 空殼（Jina 後備，CI feed 新鮮實證）外，揪到 8world 4 條 404（/malaysia /asia /china /business）→ 換成現行 /greater-china /finance /news /In-Depth，煙霧逐頁有連結；剔走兩個實證零命中 URL（ptstaigi /latest-news、thainguyennews /chinh-tri 同 /thai-nguyen-hom-nay，兩者直連＋Jina 都係 0）。
 - 作者覆蓋 _50 版 58.9%（1943/3299）；8world 相關新聞集群 0。
+
+## 第三輪複驗結果（2026-12-14 fact-checking + fixing）
+
+- 全樹：328 XML、blob: 圖片 0、U+FFFD 0、README 328 條 XML 連結 0 斷裂、圖說 XML/MD 數量抽查 6 源全一致。
+- 作者漏抽修復（142 → 144 測試）：
+  - `extract_author` 加正文署名行後備「記者XXX報導／报道」（頭 2500 字，2–4 中文字名）：馬祖日報由 0/50 變有署名（煙霧實證「馮紹夫」「蔡夢玲」入 MD meta）。金門／北寧查證正文真係無記者署名，維持留空。
+  - `_fetch_article_via_jina` 加電頭署名：正文首行「【 曾宏智 高雄美濃 】 2026-12-13」格式（Hakka TV 兩篇樣本實證）：客家電視台由 0/17 變有署名（煙霧實證「楊以諾」「曾宏智」）。RCI 文末英文名署名太脆弱，唔做。
+- 排除站覆探結論不變：SPA 中文 Jina 只回 tenders/contact 連結、WAM Jina 空、Shinmin Jina 無文章連結、VNA Jina 500。
+- TV BRICS 有 1 篇日期 2026-12-16（來源端未來日期，validator 門檻內，保留）。

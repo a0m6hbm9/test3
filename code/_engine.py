@@ -500,6 +500,15 @@ def extract_author(ctx, soup):
         _nm = _clean_author(_nm_el.get_text(" ", strip=True) if _nm_el is not None else el.get_text(" ", strip=True))
         if _nm:
             return _nm
+    # 正文署名行（馬祖日報實證，2026-12-14）：「（圖／文：馮紹夫）【記者馮紹夫報導】…」
+    # 呢類台灣地方報冇結構化作者資料，署名淨係正文電頭。淨搜尋頁面文字頭 2500 字
+    # （避開文末其他媒體引述），2–4 個中文字名跟「報導／报道」先認
+    _m_rep = re.search(r"記者\s*([一-鿿]{2,4})\s*(?:報導|报道)",
+                       soup.get_text(" ", strip=True)[:2500])
+    if _m_rep:
+        _nm = _clean_author(_m_rep.group(1))
+        if _nm and _nm not in ("現場", "本報"):
+            return _nm
     return ""
 
 
@@ -787,6 +796,17 @@ async def _fetch_article_via_jina(ctx, client, url):
     body_md = re.sub(r"^((Title|URL Source|Final URL|Published Time):[^\n]*\n)+", "", body_md)
     m_auth = re.search(r"^Author:\s*(.+)$", head, re.M)
     author = _clean_author(m_auth.group(1)) if m_auth else ""
+    if not author:
+        # Jina 正文電頭署名（Hakka TV 實證，2026-12-14）：首行「【 曾宏智 高雄美濃 】 2026-12-13」
+        # 淨認正文第一個非空行、短行（<40 字）嘅【姓名 地點】格式，避開正文引號誤判
+        for _ln in body_md.splitlines():
+            _ln = _ln.strip()
+            if not _ln:
+                continue
+            _dm = re.match(r"^【\s*([^\s】]{2,5})\s+", _ln) if len(_ln) < 40 else None
+            if _dm and _dm.group(1) not in ("現場", "記者", "本報", "編輯"):
+                author = _clean_author(_dm.group(1))
+            break
     m_title = re.search(r"^Title:\s*(.+)$", head, re.M)
     m_pub = re.search(r"^Published Time:\s*(.+)$", head, re.M)
     m_mod = re.search(r"^(?:Modified Time|Last Modified|Updated Time):\s*(.+)$", head, re.M)
