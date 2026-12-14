@@ -2382,7 +2382,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D23d0b2b7-8479-4fbf-8446-7799c3f654fa%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Deba4c5f4-b89f-4940-9665-79cd215f0b52%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fvoatoday-20261211%252F8234078.html%26tw_engaged_ms%3D29%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220079257-801117590%26tw_session_start%3D1%26twpid%3Dtw.1797220079257.562329728236588537%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
@@ -2392,7 +2392,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D23d0b2b7-8479-4fbf-8446-7799c3f654fa%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Deba4c5f4-b89f-4940-9665-79cd215f0b52%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fvoatoday-20261211%252F8234078.html%26tw_engaged_ms%3D29%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220079257-801117590%26tw_session_start%3D1%26twpid%3Dtw.1797220079257.562329728236588537%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 > 原文出處：[VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤](https://www.voachinese.com/a/8234078.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4700,7 +4700,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 10:19 2026年12月14日 星期一
+中国时间 13:04 2026年12月14日 星期一
 
 * 美国之音
 
@@ -4778,15 +4778,15 @@ LG
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战](https://www.voachinese.com/a/world-leaders-warn-human-rights-are-under-pressure-on-human-rights-day-20261210/8233434.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -6312,7 +6312,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 10:19 2026年12月14日 星期一
+中国时间 13:23 2026年12月14日 星期一
 
 * 美国之音
 
@@ -6370,15 +6370,15 @@ LG
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[卡岗、硖合宪三以镜像分子研究获诺贝尔化学奖](https://www.voachinese.com/a/kagan-soai-win-nobel-chemistry-prize-for-work-on-mirror-image-molecules-20261007/8208765.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -7705,8 +7705,6 @@ Your feedback will be used to help improve Google Translate
 美驻华大使：中国未遵守规则 掏空美国和全球企业
 
 美国驻华大使庞德伟(David Perdue)周五在社群平台X发文表示：“中国加入世贸组织至今25年，创造了经济奇迹，但中国并未遵守规则。其市场限制、强制性技术转让和国家补贴，掏空了美国和全球的企业。”
-
-> 25 years in the WTO fueled China’s economic miracle, but China didn't play by the rules. Its market restrictions, forced tech transfers, and state subsidies hollowed out 🇺🇸& global industries. Thanks to @POTUS, we’re working to ensure fair, reciprocal trade https://t.co/SgIte77sPn > > — U.S. Ambassador to China David Perdue (@USAmbChina) December 11, 2026
 
 中国自加入WTO之后，北京当局在经济中的角色显著扩张，尤其产业补贴及其他形式支援上的规模与范围，对其贸易伙伴而言尤为棘手，这也使得世界各国屡屡质疑中国背弃当初“入世”的承诺。
 

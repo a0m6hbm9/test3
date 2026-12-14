@@ -1,3 +1,19 @@
+### 越南党中央总书记、国家主席苏林在2026年全球技术论坛上的讲话（全文）
+
+*2026-12-14 11:10｜更新：2026-12-14 11:10*
+
+据越通社报道，当地时间12月13日中午，出席二十国集团（G20）峰会并对美国开展双边活动期间，越南党中央总书记、国家主席苏林在2026年全球技术论坛上发表重要讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：苏林、技术论坛、迈阿密、G20峰会、越美关系、人工智能、半导体、数字经济、数字基建、科技创新
+
+> 原文出處：[越南党中央总书记、国家主席苏林在2026年全球技术论坛上的讲话（全文）](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%9C%A82026%E5%B9%B4%E5%85%A8%E7%90%83%E6%8A%80%E6%9C%AF%E8%AE%BA%E5%9D%9B%E4%B8%8A%E7%9A%84%E8%AE%B2%E8%AF%9D%E5%85%A8%E6%96%87-post147676.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 越南党中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
 *2026-12-13 08:10*
@@ -27,38 +43,6 @@
 標籤：越南、党中央总书记、国家主席、苏林、河內、2026年越南国际防务展、阿尔及利亚、国防部、赛义德·谢赫里亚（Said Chanegriha）大将、越阿战略伙伴关系
 
 > 原文出處：[党中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E8%B6%8A%E5%8D%97%E4%B8%8E%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A%E7%BB%A7%E7%BB%AD%E6%9C%89%E6%95%88%E8%90%BD%E5%AE%9E%E5%B7%B2%E8%BE%BE%E6%88%90%E7%9A%84%E5%8D%8F%E8%AE%AE-post147540.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 胡志明市人委会主席黎国峰提出2027年实现突破的五项任务
-
-*2026-12-09 14:31｜更新：2026-12-10 09:05｜记者组*
-
-12月9日上午，胡志明市人委会主席黎国峰在第十一届胡志明市人民议会第八次会议上发表讲话时表示，本市确定提高管理和调度能力，发挥体制优势，在可持续增长方面实现突破，并加快科技发展和数字化转型。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：重点任务、管理能力、体制优势、可持续增长、数字化转型、机制政策、公共投资、中小企业、战略基础设施、社会住房
-
-> 原文出處：[胡志明市人委会主席黎国峰提出2027年实现突破的五项任务](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BA%BA%E5%A7%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%BB%8E%E5%9B%BD%E5%B3%B0%E6%8F%90%E5%87%BA2027%E5%B9%B4%E5%AE%9E%E7%8E%B0%E7%AA%81%E7%A0%B4%E7%9A%84%E4%BA%94%E9%A1%B9%E4%BB%BB%E5%8A%A1-post147464.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南党中央总书记、国家主席苏林在2026年全球技术论坛上的讲话（全文）
-
-*2026-12-14 11:10｜更新：2026-12-14 11:10*
-
-据越通社报道，当地时间12月13日中午，出席二十国集团（G20）峰会并对美国开展双边活动期间，越南党中央总书记、国家主席苏林在2026年全球技术论坛上发表重要讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：苏林、技术论坛、迈阿密、G20峰会、越美关系、人工智能、半导体、数字经济、数字基建、科技创新
-
-> 原文出處：[越南党中央总书记、国家主席苏林在2026年全球技术论坛上的讲话（全文）](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%9C%A82026%E5%B9%B4%E5%85%A8%E7%90%83%E6%8A%80%E6%9C%AF%E8%AE%BA%E5%9D%9B%E4%B8%8A%E7%9A%84%E8%AE%B2%E8%AF%9D%E5%85%A8%E6%96%87-post147676.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -139,6 +123,38 @@
 標籤：黄馆联勇堂、国术龙狮团、龙狮点睛开光、黄馆联勇堂国术龙狮团、联勇堂
 
 > 原文出處：[胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E9%BB%84%E9%A6%86%E8%81%94%E5%8B%87%E5%A0%82%E5%9B%BD%E6%9C%AF%E9%BE%99%E7%8B%AE%E5%9B%A2%E7%AC%AC%E4%BA%94%E5%8D%81%E5%B1%8A%E7%90%86%E4%BA%8B%E4%BC%9A%E5%B0%B1%E8%81%8C%E6%9A%A8%E9%BE%99%E7%8B%AE%E7%82%B9%E7%9D%9B%E5%BC%80%E5%85%89%E7%A4%BC-post147653.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 高空经济迎来加速腾飞新机遇
+
+*2026-12-14 12:16*
+
+2026年机队扩充竞赛、多条新航线密集开通以及航空港基础设施投资提速，正为越南航空业带来前所未有的发展机遇。高空经济有望为2027年国内生产总值（GDP）增长注入强劲动力，并在未来数十年间开辟全新的发展空间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：高空经济、越南航空业、机队、隆城国际航空港、嘉平国际航空港、富国国际航空港、金瓯航空港、国际航空运输协会、空中客车集团、西贡解放日报
+
+> 原文出處：[高空经济迎来加速腾飞新机遇](https://cn.sggp.org.vn/%E9%AB%98%E7%A9%BA%E7%BB%8F%E6%B5%8E%E8%BF%8E%E6%9D%A5%E5%8A%A0%E9%80%9F%E8%85%BE%E9%A3%9E%E6%96%B0%E6%9C%BA%E9%81%87-post147679.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 2026年越南国际国防展签署逾10亿美元合同
+
+*2026-12-14 11:55｜陈留*
+
+据国防部12月14日上午更新的信息，越南国际国防展期间共签署23份商业合同，总额逾10亿美元及4490亿元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：2026年越南国际国防展、越南国防部、越南国防工业、商业合同、国际国防合作、国防技术、国防装备、航空技术、海军装备、陆军装备
+
+> 原文出處：[2026年越南国际国防展签署逾10亿美元合同](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E5%9B%BD%E9%98%B2%E5%B1%95%E7%AD%BE%E7%BD%B2%E9%80%BE10%E4%BA%BF%E7%BE%8E%E5%85%83%E5%90%88%E5%90%8C-post147682.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -233,36 +249,6 @@
 標籤：南部地区、胡志明市、南部东区、南部气象水文台、国家气象水文预报中心、高温天气、强烈阳光、空气湿度、反季节雷雨、冷空气
 
 > 原文出處：[南部地区持续高温，局部气温超过35摄氏度](https://cn.sggp.org.vn/%E5%8D%97%E9%83%A8%E5%9C%B0%E5%8C%BA%E6%8C%81%E7%BB%AD%E9%AB%98%E6%B8%A9%E5%B1%80%E9%83%A8%E6%B0%94%E6%B8%A9%E8%B6%85%E8%BF%8735%E6%91%84%E6%B0%8F%E5%BA%A6-post147671.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南上周经济亮点事件（2026年12月14日）
-
-*2026-12-14 09:22｜《越通社》*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：越南经济、Viettel、空客直升机、国防展、HNX、HOSE、金瓯机场、河内停车、磷灰石、清安工业区
-
-> 原文出處：[越南上周经济亮点事件（2026年12月14日）](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%8A%E5%91%A8%E7%BB%8F%E6%B5%8E%E4%BA%AE%E7%82%B9%E4%BA%8B%E4%BB%B62026%E5%B9%B412%E6%9C%8814%E6%97%A5-post147667.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南国际防务展：越南科学技术及军事装备研发生产能力取得新进展
-
-*2026-12-14 08:45*
-
-据越通社报道，老挝媒体在报道2026年越南国际防务展时称，本届防务展集中展示了越南在自主研发、设计和制造武器及技术装备方面的诸多丰硕成果，其中多款新产品充分折射出越南在科学技术以及军事装备研发、生产能力上的长足进步。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：越南、老挝、党中央总书记、国家主席、苏林、2026年越南国际防务展、嘉林机场、河內、越南人民军建军82周年、全民国防日37周年
-
-> 原文出處：[越南国际防务展：越南科学技术及军事装备研发生产能力取得新进展](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B6%8A%E5%8D%97%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%8F%8A%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87%E7%A0%94%E5%8F%91%E7%94%9F%E4%BA%A7%E8%83%BD%E5%8A%9B%E5%8F%96%E5%BE%97%E6%96%B0%E8%BF%9B%E5%B1%95-post147659.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -378,6 +364,36 @@
 
 
 ---
+### 越南上周经济亮点事件（2026年12月14日）
+
+*2026-12-14 09:22｜《越通社》*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：越南经济、Viettel、空客直升机、国防展、HNX、HOSE、金瓯机场、河内停车、磷灰石、清安工业区
+
+> 原文出處：[越南上周经济亮点事件（2026年12月14日）](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%8A%E5%91%A8%E7%BB%8F%E6%B5%8E%E4%BA%AE%E7%82%B9%E4%BA%8B%E4%BB%B62026%E5%B9%B412%E6%9C%8814%E6%97%A5-post147667.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越南国际防务展：越南科学技术及军事装备研发生产能力取得新进展
+
+*2026-12-14 08:45*
+
+据越通社报道，老挝媒体在报道2026年越南国际防务展时称，本届防务展集中展示了越南在自主研发、设计和制造武器及技术装备方面的诸多丰硕成果，其中多款新产品充分折射出越南在科学技术以及军事装备研发、生产能力上的长足进步。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：越南、老挝、党中央总书记、国家主席、苏林、2026年越南国际防务展、嘉林机场、河內、越南人民军建军82周年、全民国防日37周年
+
+> 原文出處：[越南国际防务展：越南科学技术及军事装备研发生产能力取得新进展](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B6%8A%E5%8D%97%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%8F%8A%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87%E7%A0%94%E5%8F%91%E7%94%9F%E4%BA%A7%E8%83%BD%E5%8A%9B%E5%8F%96%E5%BE%97%E6%96%B0%E8%BF%9B%E5%B1%95-post147659.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 边境旅游的独特魅力
 
 *2026-12-14 07:50*
@@ -455,38 +471,6 @@
 標籤：越南、韩国、加拿大、日本、2026年越南国际防务展、英国、美国、越美全面战略伙伴关系、越英全面战略伙伴关系、越加全面战略伙伴关系
 
 > 原文出處：[2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E7%B3%BB%E5%88%97%E7%A0%94%E8%AE%A8%E4%BC%9A%E6%90%AD%E5%BB%BA%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E6%96%B0%E6%A1%A5%E6%A2%81-post147658.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 新马戏成为全球新趋势
-
-*2026-12-13 20:45*
-
-据越通社报道，当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div><p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
-
-贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
-
-標籤：越南、胡志明市、艺术企业Lune Production、《我的村庄》、新马戏、演唱会、音乐剧、马戏艺术、传统民族乐器演奏、德国
-
-> 原文出處：[新马戏成为全球新趋势](https://cn.sggp.org.vn/%E6%96%B0%E9%A9%AC%E6%88%8F%E6%88%90%E4%B8%BA%E5%85%A8%E7%90%83%E6%96%B0%E8%B6%8B%E5%8A%BF-post147661.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 菲律宾坎拉翁火山连续发生两次喷发
-
-*2026-12-13 19:43*
-
-据中新网报道， 菲律宾火山地震研究所12月13日表示，坎拉翁火山当天清晨连续发生两次中等强度爆发式喷发，前后历时17分钟。西内格罗斯省两地出现火山灰飘落。目前，该火山维持2级警戒。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-標籤：菲律宾、火山、内格罗斯岛、坎拉翁火山、菲火山地震研究所、火山灰柱、阿尔拜省、马荣火山、八打雁省、塔阿尔火山
-
-> 原文出處：[菲律宾坎拉翁火山连续发生两次喷发](https://cn.sggp.org.vn/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%9D%8E%E6%8B%89%E7%BF%81%E7%81%AB%E5%B1%B1%E8%BF%9E%E7%BB%AD%E5%8F%91%E7%94%9F%E4%B8%A4%E6%AC%A1%E5%96%B7%E5%8F%91-post147660.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -615,6 +599,22 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 標籤：TWOSIX COFFEE、纸袋滤泡咖啡、便携式咖啡、Robusta咖啡、西原咖啡、越式咖啡、咖啡滤袋、免滤壶咖啡、纯咖啡豆、咖啡冲泡方法
 
 > 原文出處：[TWOSIX COFFEE 推出纸袋咖啡 便捷冲泡新选择](https://cn.sggp.org.vn/twosix-coffee-%E6%8E%A8%E5%87%BA%E7%BA%B8%E8%A2%8B%E5%92%96%E5%95%A1-%E4%BE%BF%E6%8D%B7%E5%86%B2%E6%B3%A1%E6%96%B0%E9%80%89%E6%8B%A9-post146939.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 菲律宾坎拉翁火山连续发生两次喷发
+
+*2026-12-13 19:43*
+
+据中新网报道， 菲律宾火山地震研究所12月13日表示，坎拉翁火山当天清晨连续发生两次中等强度爆发式喷发，前后历时17分钟。西内格罗斯省两地出现火山灰飘落。目前，该火山维持2级警戒。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+標籤：菲律宾、火山、内格罗斯岛、坎拉翁火山、菲火山地震研究所、火山灰柱、阿尔拜省、马荣火山、八打雁省、塔阿尔火山
+
+> 原文出處：[菲律宾坎拉翁火山连续发生两次喷发](https://cn.sggp.org.vn/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%9D%8E%E6%8B%89%E7%BF%81%E7%81%AB%E5%B1%B1%E8%BF%9E%E7%BB%AD%E5%8F%91%E7%94%9F%E4%B8%A4%E6%AC%A1%E5%96%B7%E5%8F%91-post147660.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

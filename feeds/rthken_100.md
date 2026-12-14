@@ -80,11 +80,11 @@ Edited by Cecil Wong
 
 
 ---
-### Gansu quake death toll rises to 39
+### Gansu quake death toll rises to 61
 
 *2026-12-14 11:14｜Cecil Wong*
 
-Gansu quake death toll rises to 39
+Gansu quake death toll rises to 61
 
 2026-12-14 HKT 11:14
 
@@ -92,11 +92,11 @@ Gansu quake death toll rises to 39
 
 Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua
 
-The death toll from a 5.8-magnitude earthquake that struck northwest China on Monday morning has risen to 39, local authorities reported, with 37 fatalities in Gansu province and two in the Ningxia Hui Autonomous Region. Rescue workers are racing to extricate people from collapsed buildings. President Xi Jinping, who is in the United States for the G20 summit, has ordered all-out rescue and disaster relief efforts to minimise casualties. He also said authorities should closely monitor seismic activity for signs of aftershocks and keep a close eye on weather conditions. The China Earthquake Networks Centre (CENC) said the 5.8-magnitude quake jolted Huining County of Baiyin City in Gansu at 5.13am. The quake was felt across several cities in Gansu, including Baiyin, Lanzhou and Dingxi. Residents said they witnesses houses collapsing or sustaining damage, as indoor lights swayed visibly. Some 900 firefighters have been deployed to the disaster area, working through heavy snow to reach the victims. Xinhua News Agency reports that several people who were trapped have been rescued. State broadcaster CCTV showed rescuers lifting one person from a pile of rubble in a village in Huining, covered by a blanket. In other footage, snow partly covers the rubble as rescuers walk through one of the areas hit by the quake. Four power lines had failed as an apparent result of the earthquake, but authorities had restored power to three lines within around half an hour, while one remains offline due to snow. The China Earthquake Administration (CEA) has activated a Level III emergency response. It ordered tighter seismic monitoring and analysis, plus timely gathering and sharing of disaster updates. (Agencies)
+The death toll from a 5.8-magnitude earthquake that struck northwest China on Monday morning has risen to 61, local authorities reported, with 59 fatalities in Gansu province and two in the Ningxia Hui Autonomous Region. Rescue workers are racing to extricate people from collapsed buildings. President Xi Jinping, who is in the United States for the G20 summit, has ordered all-out rescue and disaster relief efforts to minimise casualties. He also said authorities should closely monitor seismic activity for signs of aftershocks and keep a close eye on weather conditions. The China Earthquake Networks Centre (CENC) said the 5.8-magnitude quake jolted Huining County of Baiyin City in Gansu at 5.13am. The quake was felt across several cities in Gansu, including Baiyin, Lanzhou and Dingxi. Residents said they witnesses houses collapsing or sustaining damage, as indoor lights swayed visibly. Some 900 firefighters have been deployed to the disaster area, working through heavy snow to reach the victims. Xinhua News Agency reports that several people who were trapped have been rescued. State broadcaster CCTV showed rescuers lifting one person from a pile of rubble in a village in Huining, covered by a blanket. In other footage, snow partly covers the rubble as rescuers walk through one of the areas hit by the quake. Four power lines had failed as an apparent result of the earthquake, but authorities had restored power to three lines within around half an hour, while one remains offline due to snow. The China Earthquake Administration (CEA) has activated a Level III emergency response. It ordered tighter seismic monitoring and analysis, plus timely gathering and sharing of disaster updates. (Agencies)
 
 Edited by Cecil Wong
 
-> 原文出處：[Gansu quake death toll rises to 39](https://news.rthk.hk/rthk/en/component/k2/1881430-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Gansu quake death toll rises to 61](https://news.rthk.hk/rthk/en/component/k2/1881430-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

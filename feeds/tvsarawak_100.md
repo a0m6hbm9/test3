@@ -1,3 +1,51 @@
+### 3名上议员宣誓就职 阿旺比米吁恪守廉正
+
+*2026-12-14 04:49｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fmicheal.jpg-e1797219921998.jpeg&q=75"></div>
+
+（吉隆坡14日讯）首相署（宗教事务）部长祖基菲里哈山和砂土保党姆伦区部主席迈克慕扎今天宣誓续任上议员。
+
+根据马新社报道，两名上议员是在上议员主席拿督阿旺比米面前宣誓就职，正式进入第二届任期。
+
+阿旺比米在致词时说，国家元首再度委任祖基菲里为上议员的任期，是从今年12月12日起至2029年12月11日；至于迈克慕扎的任期，则从今年12月11日起至2029年12月10日。
+
+另外，巫统士基央区部主席拿督巴哈伦宣誓出任上议员，任期从今年11月27日起至2029年11月26日。
+
+阿旺比米说，上议员必须秉持廉正、思维敏锐、独立判断及思想成熟，以维护人民和国家的利益。
+
+他也鼓励三名上议员积极参与遴选委员会的工作，以强化监督与制衡的角色，以及贯彻议会民主。
+
+现年64岁的迈克慕扎持有玛拉工艺大学（UiTM）公共行政文凭，拥有丰富的行政及政治经验。他曾于2016年至2023年担任砂总理政治秘书，并于2023年12月首次受委为上议员。
+
+> 原文出處：[3名上议员宣誓就职 阿旺比米吁恪守廉正](https://www.tvsarawak.my/2026/12/14/3%e5%90%8d%e4%b8%8a%e8%ae%ae%e5%91%98%e5%ae%a3%e8%aa%93%e5%b0%b1%e8%81%8c-%e9%98%bf%e6%97%ba%e6%af%94%e7%b1%b3%e5%90%81%e6%81%aa%e5%ae%88%e5%bb%89%e6%ad%a3/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 习特料维持共识 中美贸易求稳
+
+*2026-12-14 04:34｜Dawson*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F05%2FAFP__20250918__74ZC9G3__v1__HighRes__ComboUsChinaPoliticsDiplomacyTrumpXi.jpg&q=75"></div>
+
+（美国14日讯）美国总统特朗普与中国国家主席习近平，预计将在迈向2027年之际，努力维持两国贸易关系稳定。本次在二十国集团峰会期间举行会晤，是两国领导人今年以来第4次会面。
+
+据悉，延续贸易的休战协议，预计将成为特朗普与习近平会谈主要议程。
+
+有关协议预料将在明年1月10日届满，不过，特朗普表示，希望有关协议能够获得延长。
+
+除了贸易课题，预计两国领导人也将讨论人工智能（AI）风险、军备管制以及科技限制等议题。
+
+然而，随着美国继续限制先进半导体出口到中国，以及北京对稀土元素落实出口管制，两国之间紧张局势依然继续。
+
+分析人士认为，在受到美国国内政治压力，以及中国为迎接2027年中国共产党全国代表大会所展开筹备工作影响，两国关系明年将面临更加严峻考验。
+
+对北京而言，维持和华盛顿较为稳定关系相当重要，因为这将让习近平有更多空间专注于国内议程。尽管贸易休战协议有望延长，但全球两大强国之间竞争，预料将继续下去。
+
+> 原文出處：[习特料维持共识 中美贸易求稳](https://www.tvsarawak.my/2026/12/14/%e4%b9%a0%e7%89%b9%e6%96%99%e7%bb%b4%e6%8c%81%e5%85%b1%e8%af%86-%e4%b8%ad%e7%be%8e%e8%b4%b8%e6%98%93%e6%b1%82%e7%a8%b3/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### JN.1变种现踪大马 卫长：全国仅录一病例
 
 *2026-12-14 04:24｜更新：2026-12-14 04:24｜Dawson*
@@ -71,88 +119,6 @@
 艾力森也提醒道路使用者时刻保持警惕，谨慎驾驶，并秉持礼让精神，以避免交通事故发生。
 
 > 原文出處：[轿车失控坠达闽河 渔民及时援救两女子](https://www.tvsarawak.my/2026/12/14/%e8%bd%bf%e8%bd%a6%e5%a4%b1%e6%8e%a7%e5%9d%a0%e8%be%be%e9%97%bd%e6%b2%b3-%e6%b8%94%e6%b0%91%e5%8f%8a%e6%97%b6%e6%8f%b4%e6%95%91%e4%b8%a4%e5%a5%b3%e5%ad%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 4岁男童遭虐致死 继父延扣7天助查
-
-*2026-12-13 11:15｜Dawson*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T101504.334.png&q=75"></div>
-
-（登嘉楼13日讯）乌鲁登嘉楼一名4岁男童疑遭继父虐待，导致肠道破裂，不幸身亡。警方已逮捕涉案的32岁男子，并从今日起将其延扣7天，以协助调查。
-
-乌鲁登嘉楼警区主任沙鲁丁阿都瓦哈警监表示，根据初步调查，男童于周六上午7时由姐姐送往医院，并于上午9时被医务人员证实死亡。
-
-医护人员在检查过程中，发现男童身体多处有受伤痕迹，怀疑涉及刑事成分，随后展开进一步调查。
-
-剖验结果显示，男童死于腹部遭受钝力创伤，导致肠道破裂。
-
-沙鲁丁指出，根据证人提供的证词，嫌犯涉嫌于上周五晚对男童施暴，导致其头部、腹部及背部等多个部位受伤。
-
-警方进一步调查发现，来自霹雳州的嫌犯曾涉及多宗毒品相关案件，其尿液检测结果也对冰毒呈阳性反应。
-
-嫌犯今早已被延扣7天，警方目前援引《刑事法典》第302条文（谋杀）调查此案。
-
-> 原文出處：[4岁男童遭虐致死 继父延扣7天助查](https://www.tvsarawak.my/2026/12/13/4%e5%b2%81%e7%94%b7%e7%ab%a5%e9%81%ad%e8%99%90%e8%87%b4%e6%ad%bb-%e7%bb%a7%e7%88%b6%e5%bb%b6%e6%89%a37%e5%a4%a9%e5%8a%a9%e6%9f%a5/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 法米：砂盟胜选稳定联邦政局
-
-*2026-12-13 09:58｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-04T215153.383.jpg&q=75"></div>
-
-（吉隆坡13日讯）砂盟在第13届砂选举中取得压倒性胜利，通讯部长拿督斯里法米认为，这有助于增强联邦政治稳定的信心，让现有政府能稳定执政至本届任期结束。
-
-法米指出，他非常欢迎并高度赞赏砂政府延续与联邦政府良好合作关系的坚定立场，正如阿邦佐哈里昨晚在胜选后所发表的谈话。
-
-“我非常欢迎，也由衷感谢砂政府所采取的立场。正如阿邦佐哈里昨晚（12日）所表达，并希望砂政府与联邦之间的良好关系能继续维持下去。”
-
-也是砂盟主席的阿邦佐哈里昨晚在开票成绩汇报会上表示，砂盟在82个议席中横扫77席。
-
-这份辉煌战绩意味着肩负更重大责任，必须全力兑现向人民许下的各项政策承诺，包括继续争取及落实 《1963年大马建国契约》下尚未解决的砂权益。
-
-法米补充，首相拿督斯里安华也是推动解决MA63悬而未决课题的关键领袖之一，而这点也获得砂沙领导层的公开肯定。
-
-也是希盟通讯主任的法米今日在班底谷国会选区出席一项割礼活动后，向记者这么说。
-
-他也祝贺砂总理阿邦佐哈里及砂盟在选举中取得压倒性胜利。
-
-他相信，双方长期建立的承诺、支持与共识，将有助于进一步化解更多未解事宜，同时为国家营造更有利经商与投资环境，吸引国内外资金涌入，全面带动国家发展与经济增长。
-
-> 原文出處：[法米：砂盟胜选稳定联邦政局](https://www.tvsarawak.my/2026/12/13/%e6%b3%95%e7%b1%b3%ef%bc%9a%e7%a0%82%e7%9b%9f%e8%83%9c%e9%80%89%e7%a8%b3%e5%ae%9a%e8%81%94%e9%82%a6%e6%94%bf%e5%b1%80/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Peti undi terakhir selamat tiba, DUN Belaga dimenangi Liwan Lagang
-
-*2026-12-13 04:51｜Connie Grace*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T123304.226.png&q=75"></div>
-
-BELAGA, 13 Dis: Keputusan Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak bagi kawasan DUN Belaga yang ditangguhkan malam tadi akhirnya berjaya diisytiharkan hari ini selepas peti undi terakhir yang sebelum ini terkandas akibat faktor lokasi dan keselamatan petugas Suruhanjaya Pilihan Raya (SPR) selamat tiba di Belaga.
-
-Pegawai Pengurus Pilihan Raya DUN Belaga, Bidah Lujah berkata, ketibaan peti undi berkenaan membolehkan proses pengisytiharan keputusan dilaksanakan selepas tidak dapat diselesaikan pada hari sebelumnya.
-
-Menurut beliau, faktor muka bumi, lokasi geografi serta jarak antara pusat mengundi menjadi antara cabaran utama dalam menguruskan proses pilihan raya di kawasan berkenaan.
-
-“Belaga menjadi DUN yang terakhir mengumumkan atau mengisytiharkan keputusannya memandangkan kita tidak dapat mengumumkan semalam disebabkan satu daripada peti undi kita tidak dapat dibawa keluar dari pusat mengundi disebabkan bentuk muka bumi dan geografi yang berbeza serta faktir keselamatan petugas SPR.
-
-“Bagaimanapun, pagi ini pasukan kita telah berjaya sampai di sini dengan selamat dan kita telah memperoleh keputusannya,” katanya ketika ditemui media selepas mengumumkan keputusan PRU DUN Belaga, pada Ahad.
-
-Datuk Liwan Lagang dari Gabungan Parti Sarawak (GPS) berjaya mempertahankan kerusi DUN Belaga selepas memperoleh kemenangan dengan majoriti 3,413 undi.
-
-Liwan memperoleh sebanyak 4,724 undi, manakala pencabarnya, Richard Saging daripada Parti Bansa Dayak Sarawak (PBDS) meraih 1,311 undi, sebanyak 93 undi ditolak, manakala peratusan keluar mengundi direkodkan sebanyak 47.31 peratus.
-
-Pada masa sama, Bidah menzahirkan penghargaan kepada petugas Polis Diraja Malaysia (PDRM), petugas Suruhanjaya Pilihan Raya (SPR) dalam membantu memastikan kelancaran pengurusan pilihan raya di Belaga.
-
-“Dari segi kerja berpasukan, Belaga sangat bagus. Semua pihak agensi yang terlibat dengan kita, Pejabat Daerah, PDRM, SPR dan juga agensi-agensi lain memberikan kerjasama yang sangat baik.
-
-“Ini sangat memudahkan kita dalam pelaksanaan tugas,” katanya.-TVS
-
-> 原文出處：[Peti undi terakhir selamat tiba, DUN Belaga dimenangi Liwan Lagang](https://www.tvsarawak.my/2026/12/13/peti-undi-terakhir-selamat-tiba-dun-belaga-dimenangi-liwan-lagang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -262,6 +228,30 @@ Terdahulu, Kennedy berjaya mempertahankan kerusi DUN N.66 Murum buat penggal ket
 
 
 ---
+### Kebakaran panel solar surau berjaya dipadamkan penduduk
+
+*2026-12-13 13:58｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-53-1.jpg&q=75"></div>
+
+SIMUNJAN, 13 Dis: Kebakaran melibatkan bateri panel solar di Surau Sabal Jaya di sini, berjaya dipadamkan penduduk kampung sebelum ketibaan pasukan bomba, petang tadi.
+
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada 5.53 petang.
+
+“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian dengan kekuatan lapan anggota bersama sebuah jentera FRT dan sebuah kenderaan Hilux tiba di lokasi pada 6.37 petang.
+
+“Setibanya di lokasi, pasukan bomba mendapati kebakaran melibatkan bahagian bateri panel solar surau, manakala dinding bangunan turut mengalami kesan bahangan api,” kata kenyataan itu.
+
+Kebakaran bagaimanapun berjaya dipadamkan penduduk menggunakan dua unit alat pemadam api jenis debu kering sebelum ketibaan pasukan bomba.
+
+Pasukan bomba kemudian menjalankan pemeriksaan bagi memastikan keadaan selamat serta tiada tanda-tanda kebakaran berulang.
+
+Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 petang.-TVS
+
+> 原文出處：[Kebakaran panel solar surau berjaya dipadamkan penduduk](https://www.tvsarawak.my/2026/12/13/kebakaran-panel-solar-surau-berjaya-dipadamkan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri
 
 *2026-12-13 09:35｜更新：2026-12-13 09:35｜Vivie Emirza*
@@ -289,6 +279,58 @@ Berita perkahwinan tersebut pastinya menjadi antara detik paling manis dalam ind
 Bagaimanapun, butiran lanjut mengenai tarikh dan lokasi majlis pernikahan pasangan berkenaan masih belum diperincikan-TVS.
 
 > 原文出處：[Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri](https://www.tvsarawak.my/2026/12/13/tiada-lagi-rahsia-hael-husainidayang-nurfaizah-bergelar-suami-isteri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 4岁男童遭虐致死 继父延扣7天助查
+
+*2026-12-13 11:15｜Dawson*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T101504.334.png&q=75"></div>
+
+（登嘉楼13日讯）乌鲁登嘉楼一名4岁男童疑遭继父虐待，导致肠道破裂，不幸身亡。警方已逮捕涉案的32岁男子，并从今日起将其延扣7天，以协助调查。
+
+乌鲁登嘉楼警区主任沙鲁丁阿都瓦哈警监表示，根据初步调查，男童于周六上午7时由姐姐送往医院，并于上午9时被医务人员证实死亡。
+
+医护人员在检查过程中，发现男童身体多处有受伤痕迹，怀疑涉及刑事成分，随后展开进一步调查。
+
+剖验结果显示，男童死于腹部遭受钝力创伤，导致肠道破裂。
+
+沙鲁丁指出，根据证人提供的证词，嫌犯涉嫌于上周五晚对男童施暴，导致其头部、腹部及背部等多个部位受伤。
+
+警方进一步调查发现，来自霹雳州的嫌犯曾涉及多宗毒品相关案件，其尿液检测结果也对冰毒呈阳性反应。
+
+嫌犯今早已被延扣7天，警方目前援引《刑事法典》第302条文（谋杀）调查此案。
+
+> 原文出處：[4岁男童遭虐致死 继父延扣7天助查](https://www.tvsarawak.my/2026/12/13/4%e5%b2%81%e7%94%b7%e7%ab%a5%e9%81%ad%e8%99%90%e8%87%b4%e6%ad%bb-%e7%bb%a7%e7%88%b6%e5%bb%b6%e6%89%a37%e5%a4%a9%e5%8a%a9%e6%9f%a5/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 法米：砂盟胜选稳定联邦政局
+
+*2026-12-13 09:58｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-04T215153.383.jpg&q=75"></div>
+
+（吉隆坡13日讯）砂盟在第13届砂选举中取得压倒性胜利，通讯部长拿督斯里法米认为，这有助于增强联邦政治稳定的信心，让现有政府能稳定执政至本届任期结束。
+
+法米指出，他非常欢迎并高度赞赏砂政府延续与联邦政府良好合作关系的坚定立场，正如阿邦佐哈里昨晚在胜选后所发表的谈话。
+
+“我非常欢迎，也由衷感谢砂政府所采取的立场。正如阿邦佐哈里昨晚（12日）所表达，并希望砂政府与联邦之间的良好关系能继续维持下去。”
+
+也是砂盟主席的阿邦佐哈里昨晚在开票成绩汇报会上表示，砂盟在82个议席中横扫77席。
+
+这份辉煌战绩意味着肩负更重大责任，必须全力兑现向人民许下的各项政策承诺，包括继续争取及落实 《1963年大马建国契约》下尚未解决的砂权益。
+
+法米补充，首相拿督斯里安华也是推动解决MA63悬而未决课题的关键领袖之一，而这点也获得砂沙领导层的公开肯定。
+
+也是希盟通讯主任的法米今日在班底谷国会选区出席一项割礼活动后，向记者这么说。
+
+他也祝贺砂总理阿邦佐哈里及砂盟在选举中取得压倒性胜利。
+
+他相信，双方长期建立的承诺、支持与共识，将有助于进一步化解更多未解事宜，同时为国家营造更有利经商与投资环境，吸引国内外资金涌入，全面带动国家发展与经济增长。
+
+> 原文出處：[法米：砂盟胜选稳定联邦政局](https://www.tvsarawak.my/2026/12/13/%e6%b3%95%e7%b1%b3%ef%bc%9a%e7%a0%82%e7%9b%9f%e8%83%9c%e9%80%89%e7%a8%b3%e5%ae%9a%e8%81%94%e9%82%a6%e6%94%bf%e5%b1%80/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -537,49 +579,3 @@ Bagaimanapun, butiran lanjut mengenai tarikh dan lokasi majlis pernikahan pasang
 随着砂盟在本届选举中大获全胜，该盟已获得人民赋予的新委托，将继续掌舵砂政权。
 
 > 原文出處：[阿邦佐：砂依法争取权益 携联邦寻求共赢](https://www.tvsarawak.my/2026/12/13/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e7%a0%82%e4%be%9d%e6%b3%95%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a-%e6%90%ba%e8%81%94%e9%82%a6%e5%af%bb%e6%b1%82%e5%85%b1%e8%b5%a2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 阿邦佐宣誓就任砂总理 开启第三执政任期
-
-*2026-12-13 04:51｜Dawson*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-45.jpg&q=75"></div>
-
-（古晋13日讯）砂盟主席拿督巴丁宜丹斯里阿邦佐哈里今日在砂元首敦旺朱乃迪见证下，正式宣誓就任砂总理，开启其第三个领导任期。
-
-现年76岁的阿邦佐哈里身穿黑色传统马来服装，头戴宋谷帽，于上午约10时40分宣誓就职，随后签署相关委任文件，完成就职程序。
-
-阿邦佐哈里在宣读誓词时，承诺将忠诚、公正地履行砂总理职务，竭尽所能为砂服务，并效忠砂及马来西亚。
-
-随着砂盟在第13届砂选举中赢得人民委托，阿邦佐哈里再次受委出任砂总理，继续领导砂政府，开启新一届执政任期。
-
-也是日廊区候任议员的阿邦佐哈里，于2017年1月13日，在时任砂首长已故丕显斯里阿德南逝世后接掌砂领导权，正式出任砂首长。
-
-此次宣誓就职，也标志着阿邦佐哈里正式迈入第三个领导任期。
-
-> 原文出處：[阿邦佐宣誓就任砂总理 开启第三执政任期](https://www.tvsarawak.my/2026/12/13/%e9%98%bf%e9%82%a6%e4%bd%90%e5%ae%a3%e8%aa%93%e5%b0%b1%e4%bb%bb%e7%a0%82%e6%80%bb%e7%90%86-%e5%bc%80%e5%90%af%e7%ac%ac%e4%b8%89%e6%89%a7%e6%94%bf%e4%bb%bb%e6%9c%9f/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 李景胜高票实现七连任 美里史纳汀续谋发展
-
-*2026-12-13 04:45｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-12.17.55-PM.jpeg&q=75"></div>
-
-（美里13日讯）砂盟史纳汀区候任议员拿督斯里李景胜在第13届砂选举中，以1万1274张多数票击败三名对手，成功捍卫史纳汀议席，迎来第七届议员任期。
-
-李景胜今日透过文告，向全体选民、选举工作人员、志愿者、支持者及各界人士表达谢意，感谢大家一路以来的支持、付出与鼓励。
-
-“再次获得人民信任与委托，不仅是一份荣誉，更意味着肩负着更重大责任与使命。”
-
-他承诺，未来五年将继续秉持尽责、廉洁、诚信及谦逊为民服务理念，全力兑现竞选承诺，推动史纳汀与美里各项发展议程，致力建设一个更加进步、繁荣与包容社会。
-
-李景胜指出，多年来，他与人民携手并肩，共同见证史纳汀与美里发展及蜕变。
-
-他期盼，未来五年能继续凝聚各界力量，携手推动地方发展，为史纳汀与美里开创新局面，不负人民所赋予的执政委托。
-
-在本届砂选举中，李景胜共获得2万零451张选票，得票率达65.74%，其胜选多数票也从2021年砂选举的7591张，增加至本届的1万1274张，增幅达48.52%。
-
-> 原文出處：[李景胜高票实现七连任 美里史纳汀续谋发展](https://www.tvsarawak.my/2026/12/13/%e6%9d%8e%e6%99%af%e8%83%9c%e9%ab%98%e7%a5%a8%e5%ae%9e%e7%8e%b0%e4%b8%83%e8%bf%9e%e4%bb%bb-%e7%be%8e%e9%87%8c%e5%8f%b2%e7%ba%b3%e6%b1%80%e7%bb%ad%e8%b0%8b%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準

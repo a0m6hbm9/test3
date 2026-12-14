@@ -1,8 +1,8 @@
-### 中國官方媒體報道：甘肅省發生地震 39人死亡
+### 中國甘肅地震致61人死亡 應急人員在嚴寒下搜救
 
-*2026-12-14 02:49｜碧嘉蘭（Laura Bicker）*
+*2026-12-14 02:49｜更新：2026-12-14 05:18｜碧嘉蘭（Laura Bicker）*
 
-中國西北部甘肅省發生5.8級地震，另有數十人受傷。
+中國西北部甘肅省發生5.8級地震，另有上百人受傷。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0c69%2Flive%2F792a4350-f760-11f1-8606-dbcf1cda6cae.jpg.webp&q=75" alt="救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。"></div><p align="center"><em>救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。</em></p>
 
@@ -10,17 +10,23 @@
 
 圖像來源， China's Ministry of Emergency Management
 
-中國官方媒體報道，中國西北部甘肅省發生5.8級地震，造成至少39人死亡，數十人受傷。
+中國官方媒體報道，中國西北部甘肅省發生5.8級地震，造成至少61人死亡，超過120人受傷。
 
-中國當局表示，地震發生在當地時間週一05:13（格林尼治標準時間21:13），震央位於白銀市會寧縣，震源深度10公里。
+中國當局表示，地震發生在當地時間週一（12月14日）05:13（格林尼治標準時間21:13），震央位於白銀市會寧縣，震源深度10公里。
 
 官方媒體報道，當局已派出數百名應急救援人員，但降雪天氣及路面結冰令搜救行動變得複雜。
 
 報道指，部分民眾被困家中，另有一些人已從廢墟中獲救。
 
-在遇難者當中，37人來自震央所在的會寧縣，另有兩人在37公里外的西吉縣身亡。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt35s8.jpg.webp&q=75" alt="音頻加註文字， 地震發生一刻。"></div><p align="center"><em>音頻加註文字， 地震發生一刻。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt389j.jpg.webp&q=75" alt="音頻加註文字， 甘肅多處樓房在地震中受損。"></div><p align="center"><em>音頻加註文字， 甘肅多處樓房在地震中受損。</em></p>
+
+在遇難者當中，59人來自甘肅，另兩人在寧夏。
 
 地震發生在地形崎嶇多山、氣候乾旱的地區。週一當地氣溫低於零度，閉路電視畫面顯示，地震發生時屋頂和地面均被積雪覆蓋。
+
+官方新華社報導，超過6100間房屋在地震中受損。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fad9a%2Flive%2Fe00bc640-f76d-11f1-a11e-7d1d67700488.png.webp&q=75" alt="顯示甘肅省及會寧縣在中國地圖上位置的地圖"></div><p align="center"><em>顯示甘肅省及會寧縣在中國地圖上位置的地圖</em></p>
 
@@ -34,7 +40,7 @@
 
 標籤：亞洲、中國、地震、習近平
 
-> 原文出處：[中國官方媒體報道：甘肅省發生地震 39人死亡](https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[中國甘肅地震致61人死亡 應急人員在嚴寒下搜救](https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -530,7 +536,7 @@ MH370原本是一班從吉隆坡飛往北京的定期航班。這架波音777客
 
 那年夏天，她是約1,200萬名爭取理想工作的應屆畢業生之一。截至8月，16至24歲青年失業率達到18.9%，創下自2023年調整統計方法、將全日制大學生排除在外以來的新高。網上隨處可見畢業生求職無果的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 小張也感受到這種挫折：「很多同齡人都會有同感就是生不逢時，好像自己的努力再也難以撼動，已經既定成事實的，比如說貧富差距、階級差距這些。」
 
@@ -722,7 +728,7 @@ MH370原本是一班從吉隆坡飛往北京的定期航班。這架波音777客
 
 中國乘聯會數據顯示，9月日系品牌在華零售17.2萬輛，同比下跌33.5%。產量的收縮更為劇烈：《日經中文網》統計，今年4至9月，日本四大車企在華產量約102萬輛，較2020年巔峰時期萎縮超過六成。到11月，日系零售份額進一步滑落至9.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
 
 東南亞是中國車滲透最快的區域。Mobility Global的數據顯示，在泰國，日系份額一年內下降8個百分點至56%，中國品牌上升11個百分點至32%；泰國的電動車市場，七成以上已被中國品牌佔據。印尼和菲律賓的中日份額差距，也分別收窄了16和7個百分點。
 
@@ -924,7 +930,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 

@@ -1,20 +1,20 @@
-### 中国甘肃5.8级地震已致甘肃37人遇难、宁夏2人遇难
+### 中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤
 
-*2026-12-14 10:38｜更新：2026-12-14 11:18｜俄罗斯卫星通讯社*
+*2026-12-14 10:38｜更新：2026-12-14 13:36｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
 https://sputniknews.cn/20261214/1074642451.html
 
-中国甘肃5.8级地震已致甘肃37人遇难、宁夏2人遇难
+中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤
 
-据中国媒体援引甘肃省会宁县、宁夏回族自治区西吉县相关部门消息，截至14日10时，甘肃会宁5.8级地震已至甘肃37人遇难、宁夏2人遇难，另有88人受伤，41人被困。抢险救援工作正在紧张进行中。 2026年12月14日, 俄罗斯卫星通讯社
+据中国媒体援引甘肃省会宁县、宁夏回族自治区西吉县相关部门消息，甘肃会宁5.8级地震已至甘肃59人遇难、116人受伤，宁夏2人遇难、5人受伤。抢险救援工作正在紧张进行中。 2026年12月14日, 俄罗斯卫星通讯社
 
 2026-12-14T10:38+0800
 
-2026-12-14T11:18+0800
+2026-12-14T13:36+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074642283_0:120:1280:840_1920x0_80_0_0_30c1787a3372d5b13528e08b8205ee95.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074646884_6:0:637:355_1920x0_80_0_0_a37ac5bf683bb3f90c8cd09194a21bcb.jpg
 
 早些时候报道称，会宁5.8级地震已造成14人遇难，66人受伤。地震发生后，正在美国出席二十国集团领导人第二十一次峰会的中共中央总书记、国家主席、中央军委主席习近平立即作出重要指示指出，要全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。密切监测震情和天气变化，防范发生次生灾害。抓紧调拨抢险救援物资，妥善安置受灾群众，确保群众温暖过冬。中共中央政治局常委、国务院总理李强作出批示指出，要抓紧全面排查受灾情况，组织协调力量全力开展人员搜救和伤员救治，尽最大努力减少伤亡，并注意加强监测预警和科学施救，严防余震等次生灾害。当前正值冬季，要妥善做好受灾群众转移安置，千方百计保障灾区群众基本生活和温暖过冬。另据中国红十字会微信公号，中国红十字会总会启动三级响应，紧急向受灾地区调拨赈济家庭包、取暖炉、棉帐篷、折叠床、棉被、卫生包、应急厕所等救灾物资3500件（套），并派出工作组赴灾区指导受灾地区红十字会协助做好群众转移安置和生活保障工作。12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10千米。多位目击者称，地震已造成房屋倒塌、受损，部分人员被困。地震发生后，甘肃省抗震救灾指挥部立即启动抗震救灾三级应急响应。
 
@@ -24,11 +24,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074642283_0:0:1280:960_1920x0_80_0_0_d69d909897ee5cf8d5a5cbc999c3204d.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074646884_85:0:558:355_1920x0_80_0_0_7445698cc0cc7f2e023a15100b16afa6.jpg
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074642283_0%3A120%3A1280%3A840_1920x0_80_0_0_30c1787a3372d5b13528e08b8205ee95.jpg&q=75" alt="中国甘肃5.8级地震已致甘肃37人遇难、宁夏2人遇难 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃5.8级地震已致甘肃37人遇难、宁夏2人遇难 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074646884_6%3A0%3A637%3A355_1920x0_80_0_0_a37ac5bf683bb3f90c8cd09194a21bcb.jpg&q=75" alt="中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
-据中国媒体援引甘肃省会宁县、宁夏回族自治区西吉县相关部门消息，截至14日10时，甘肃会宁5.8级地震已至甘肃37人遇难、宁夏2人遇难，另有88人受伤，41人被困。抢险救援工作正在紧张进行中。
+据中国媒体援引甘肃省会宁县、宁夏回族自治区西吉县相关部门消息，甘肃会宁5.8级地震已至甘肃59人遇难、116人受伤，宁夏2人遇难、5人受伤。抢险救援工作正在紧张进行中。
 
 早些时候报道称，会宁5.8级地震已造成14人遇难，66人受伤。
 
@@ -56,7 +56,69 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074642283_0:0:1280:960_1920x0_80_0_0_
 
 標籤：中国、地震、遇难、自然灾害
 
-> 原文出處：[中国甘肃5.8级地震已致甘肃37人遇难、宁夏2人遇难](https://sputniknews.cn/20261214/1074642451.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤](https://sputniknews.cn/20261214/1074642451.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 日政府安保三文件草案曝光，写明坚持日中四个文件
+
+*2026-12-14 12:39｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074643318.html
+
+日政府安保三文件草案曝光，写明坚持日中四个文件
+
+据共同社报道，日本政府拟于本月内修改的三份安全保障相关文件草案12月14日曝光。其中关于“无核三原则”仅表示“将其作为政策方针予以坚持”。 关于对华外交方针，草案写明坚持包括《日中联合声明》在内的“四个基本文件各项原则和共识”。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T12:39+0800
+
+https://cdn.sputniknews.cn/img/102912/17/1029121774_0:60:1600:960_1920x0_80_0_0_8e8acc11d32fa9f8f809892657cb468b.jpg
+
+报道称，有关四个基本文件，中国一直要求日本予以恪守。草案还写入“将全面推进战略互惠关系”，指出中国的对外姿态和军事动向仍为日本和国际社会的关切事项，并维持了现行三份文件中“最大战略性挑战”的表述。日本政府已着手探讨在三份安保相关文件中，不明确写入紧急时允许运进核武器的例外情况。为强化反击能力（对敌基地攻击能力），草案中写明作为搭载导弹垂直发射系统（VLS）潜艇的下一代动力，“在研究核动力的基础上将迅速得出结论”。 在下一期《防卫力整备计划》中，作为包括建造1艘在内的经费，计划列入逾1万亿日元（约合人民币413亿元）。多名相关人士14日透露了上述内容。此外，草案沿用了将俄罗斯动向列为“安全上的严重关切”、将朝鲜列为“更加严重且紧迫的威胁”的表述。此外，草案中新增关于中国、俄罗斯、朝鲜三国“关系深化”的内容，强调“日本周边的安全环境正变得日益严峻”。关于防卫力变革，草案提及“拒绝凭借力量单方面改变现状来达到目的”。关于应对新型作战方式的措施，草案将以下5项列为核心：（1）人工智能（AI）；（2）无人装备；（3）太空、网络及电磁波领域的举措；（4）防空能力的构建；（5）进一步强化反击能力。
+
+https://sputniknews.cn/20261112/1074079047.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/102912/17/1029121774_0:0:1280:960_1920x0_80_0_0_432ac418a92833a13569d441cef81dec.jpg
+
+Ministry of Defense (Japan)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102912%2F17%2F1029121774_0%3A60%3A1600%3A960_1920x0_80_0_0_8e8acc11d32fa9f8f809892657cb468b.jpg&q=75" alt="日本防卫省 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>日本防卫省 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+据共同社报道，日本政府拟于本月内修改的三份安全保障相关文件草案12月14日曝光。其中关于“无核三原则”仅表示“将其作为政策方针予以坚持”。 关于对华外交方针，草案写明坚持包括《日中联合声明》在内的“四个基本文件各项原则和共识”。
+
+报道称，有关四个基本文件，中国一直要求日本予以恪守。草案还写入“将全面推进战略互惠关系”，指出中国的对外姿态和军事动向仍为日本和国际社会的关切事项，并维持了现行三份文件中“最大战略性挑战”的表述。
+
+日本政府已着手探讨在三份安保相关文件中，不明确写入紧急时允许运进核武器的例外情况。为强化反击能力（对敌基地攻击能力），草案中写明作为搭载导弹垂直发射系统（VLS）潜艇的下一代动力，“在研究核动力的基础上将迅速得出结论”。 在下一期《防卫力整备计划》中，作为包括建造1艘在内的，计划列入逾1万亿日元（约合人民币413亿元）。多名相关人士14日透露了上述内容。
+
+此外，草案沿用了将俄罗斯动向列为“安全上的严重关切”、将朝鲜列为“更加严重且紧迫的威胁”的表述。此外，草案中新增关于中国、俄罗斯、朝鲜三国“关系深化”的内容，强调“日本周边的安全环境正变得日益严峻”。
+
+关于防卫力变革，草案提及“拒绝凭借力量单方面改变现状来达到目的”。关于应对新型作战方式的措施，草案将以下5项列为核心：（1）人工智能（AI）；（2）无人装备；（3）太空、网络及电磁波领域的举措；（4）防空能力的构建；（5）进一步强化反击能力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F15%2F1059986633_0%3A410%3A3072%3A1639_1920x0_80_0_0_d583abd1bbd64e1ba0f3aeaa765754bf.jpg&q=75" alt="日本自民党讨论安保三文件修改，有议员要求研究核潜艇与核共享 - 俄罗斯卫星通讯社, 1920, 12.11.2026"></div><p align="center"><em>日本自民党讨论安保三文件修改，有议员要求研究核潜艇与核共享 - 俄罗斯卫星通讯社, 1920, 12.11.2026</em></p>
+
+日本自民党讨论安保三文件修改，有议员要求研究核潜艇与核共享
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：日本、安保、文件、中国
+
+> 原文出處：[日政府安保三文件草案曝光，写明坚持日中四个文件](https://sputniknews.cn/20261214/1074643318.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -123,64 +185,6 @@ G20峰会将于12月14日至15日在迈阿密举行，这将为美国2026年担�
 標籤：俄罗斯、g20峰会、合作、开放、G20峰会
 
 > 原文出處：[俄总统特别代表：俄罗斯对与主权国家合作持开放态度](https://sputniknews.cn/20261214/1074643151.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
-
-*2026-12-14 08:26｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074640413.html
-
-特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
-
-美国总统唐纳德·特朗普抵达迈阿密后表示，G20峰会期间将讨论包括贸易、战争与和平在内的一系列议题。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T08:26+0800
-
-https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_0:0:1351:761_1920x0_80_0_0_ae5383f83534785b2ed7f13cba9db0d5.jpg
-
-白宫用于即时发布消息的社交账号"Rapid Response 47"在X平台（原推特）上公布了他与媒体互动的视频。G20峰会于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
-
-https://sputniknews.cn/20261214/1074639461.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_151:0:1351:900_1920x0_80_0_0_ada358167e000cdab2def104142ba0dc.jpg
-
-© AP Photo / Evan Vucci
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A761_1920x0_80_0_0_ae5383f83534785b2ed7f13cba9db0d5.jpg&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-美国总统唐纳德·特朗普抵达迈阿密后表示，G20峰会期间将讨论包括贸易、战争与和平在内的一系列议题。
-
-特朗普在迈阿密机场对记者说："这将是非常有意思的两天。我想我们会讨论很多不同的事情，特别是贸易，还有战争与和平——我们将聚焦于和平，而非战争。"
-
-白宫用于即时发布消息的社交账号"Rapid Response 47"在X平台（原推特）上公布了他与媒体互动的视频。
-
-于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F03%2F1073054597_0%3A64%3A1024%3A474_1920x0_80_0_0_c2f6a3a41c024b4ef1f1193a2c66808c.jpg&q=75" alt="俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：国际、迈阿密、g20峰会、G20峰会
-
-> 原文出處：[特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题](https://sputniknews.cn/20261214/1074640413.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -386,7 +390,7 @@ https://sputniknews.cn/20261214/1074642752.html
 
 2026-12-14T10:48+0800
 
-https://cdn.sputniknews.cn/img/103074/81/1030748165_0:160:3073:1888_1920x0_80_0_0_f10354d4c6fd27dd237ea33dfc655419.jpg.webp
+https://cdn.sputniknews.cn/img/103074/81/1030748165_0:160:3073:1888_1920x0_80_0_0_6789ad6e26b3d7ad92fbbb7b2eb91a6d.jpg
 
 公告称，根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，对德国辛德豪瑟材料有限公司关于移出出口管制管控名单的申请，经审查评估，决定将其移出出口管制管控名单。本公告自公布之日起正式实施。 据中国商务部发言人称，2026年7月24日，中方将德国辛德豪瑟材料有限公司等14家欧盟实体列入出口管制管控名单，并采取相应管制措施。之后，该公司主动采取措施，消除危害后果，按要求作出并履行承诺，在此基础上，向中方提出了移出出口管制管控名单的申请。 发言人强调，中方坚持履行防扩散等国际义务，反对将两用物项用于非和平用途，同时始终致力于维护全球产业链供应链安全稳定，积极促进、便利合规贸易。
 
@@ -396,13 +400,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/103074/81/1030748165_170:0:2901:2048_1920x0_80_0_0_5c501a6cb325fa61f97d15077082aae8.jpg.webp
+https://cdn.sputniknews.cn/img/103074/81/1030748165_170:0:2901:2048_1920x0_80_0_0_c2153721de067db396195f33ad1b737e.jpg
 
 中国, 德国, 中国商务部, 欧盟, 管制
 
 © AP Photo / Oliver Zhang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103074%2F81%2F1030748165_0%3A160%3A3073%3A1888_1920x0_80_0_0_f10354d4c6fd27dd237ea33dfc655419.jpg.webp&q=75" alt="中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103074%2F81%2F1030748165_0%3A160%3A3073%3A1888_1920x0_80_0_0_6789ad6e26b3d7ad92fbbb7b2eb91a6d.jpg&q=75" alt="中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月14日电 中国商务部12月14日发布公告，决定将德国辛德豪瑟材料有限公司移出出口管制管控名单。
 
@@ -412,7 +416,7 @@ https://cdn.sputniknews.cn/img/103074/81/1030748165_170:0:2901:2048_1920x0_80_0_
 
 发言人强调，中方坚持履行防扩散等国际义务，反对将两用物项用于非和平用途，同时始终致力于维护全球产业链供应链安全稳定，积极促进、便利合规贸易。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F0d%2F1066838593_0%3A478%3A2730%3A1570_1920x0_80_0_0_be483d0aa9cf1b27e301ab09da87d456.jpg.webp&q=75" alt="中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F0d%2F1066838593_0%3A478%3A2730%3A1570_1920x0_80_0_0_83f0f0d7f62c04ad9a9c1f622fe3a407.jpg&q=75" alt="中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
 
 中国商务部：将14家欧盟实体列入出口管制管控名单
 
@@ -2072,68 +2076,6 @@ https://cdn.sputniknews.cn/img/07ea/0c/0b/1074616648_161:0:1121:720_1920x0_80_0_
 
 
 ---
-### 日政府安保三文件草案曝光，写明坚持日中四个文件
-
-*2026-12-14 12:39｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074643318.html
-
-日政府安保三文件草案曝光，写明坚持日中四个文件
-
-据共同社报道，日本政府拟于本月内修改的三份安全保障相关文件草案12月14日曝光。其中关于“无核三原则”仅表示“将其作为政策方针予以坚持”。 关于对华外交方针，草案写明坚持包括《日中联合声明》在内的“四个基本文件各项原则和共识”。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T12:39+0800
-
-https://cdn.sputniknews.cn/img/102912/17/1029121774_0:60:1600:960_1920x0_80_0_0_8e8acc11d32fa9f8f809892657cb468b.jpg
-
-报道称，有关四个基本文件，中国一直要求日本予以恪守。草案还写入“将全面推进战略互惠关系”，指出中国的对外姿态和军事动向仍为日本和国际社会的关切事项，并维持了现行三份文件中“最大战略性挑战”的表述。日本政府已着手探讨在三份安保相关文件中，不明确写入紧急时允许运进核武器的例外情况。为强化反击能力（对敌基地攻击能力），草案中写明作为搭载导弹垂直发射系统（VLS）潜艇的下一代动力，“在研究核动力的基础上将迅速得出结论”。 在下一期《防卫力整备计划》中，作为包括建造1艘在内的经费，计划列入逾1万亿日元（约合人民币413亿元）。多名相关人士14日透露了上述内容。此外，草案沿用了将俄罗斯动向列为“安全上的严重关切”、将朝鲜列为“更加严重且紧迫的威胁”的表述。此外，草案中新增关于中国、俄罗斯、朝鲜三国“关系深化”的内容，强调“日本周边的安全环境正变得日益严峻”。关于防卫力变革，草案提及“拒绝凭借力量单方面改变现状来达到目的”。关于应对新型作战方式的措施，草案将以下5项列为核心：（1）人工智能（AI）；（2）无人装备；（3）太空、网络及电磁波领域的举措；（4）防空能力的构建；（5）进一步强化反击能力。
-
-https://sputniknews.cn/20261112/1074079047.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/102912/17/1029121774_0:0:1280:960_1920x0_80_0_0_432ac418a92833a13569d441cef81dec.jpg
-
-Ministry of Defense (Japan)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102912%2F17%2F1029121774_0%3A60%3A1600%3A960_1920x0_80_0_0_8e8acc11d32fa9f8f809892657cb468b.jpg&q=75" alt="日本防卫省 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>日本防卫省 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-据共同社报道，日本政府拟于本月内修改的三份安全保障相关文件草案12月14日曝光。其中关于“无核三原则”仅表示“将其作为政策方针予以坚持”。 关于对华外交方针，草案写明坚持包括《日中联合声明》在内的“四个基本文件各项原则和共识”。
-
-报道称，有关四个基本文件，中国一直要求日本予以恪守。草案还写入“将全面推进战略互惠关系”，指出中国的对外姿态和军事动向仍为日本和国际社会的关切事项，并维持了现行三份文件中“最大战略性挑战”的表述。
-
-日本政府已着手探讨在三份安保相关文件中，不明确写入紧急时允许运进核武器的例外情况。为强化反击能力（对敌基地攻击能力），草案中写明作为搭载导弹垂直发射系统（VLS）潜艇的下一代动力，“在研究核动力的基础上将迅速得出结论”。 在下一期《防卫力整备计划》中，作为包括建造1艘在内的，计划列入逾1万亿日元（约合人民币413亿元）。多名相关人士14日透露了上述内容。
-
-此外，草案沿用了将俄罗斯动向列为“安全上的严重关切”、将朝鲜列为“更加严重且紧迫的威胁”的表述。此外，草案中新增关于中国、俄罗斯、朝鲜三国“关系深化”的内容，强调“日本周边的安全环境正变得日益严峻”。
-
-关于防卫力变革，草案提及“拒绝凭借力量单方面改变现状来达到目的”。关于应对新型作战方式的措施，草案将以下5项列为核心：（1）人工智能（AI）；（2）无人装备；（3）太空、网络及电磁波领域的举措；（4）防空能力的构建；（5）进一步强化反击能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F15%2F1059986633_0%3A410%3A3072%3A1639_1920x0_80_0_0_d583abd1bbd64e1ba0f3aeaa765754bf.jpg&q=75" alt="日本自民党讨论安保三文件修改，有议员要求研究核潜艇与核共享 - 俄罗斯卫星通讯社, 1920, 12.11.2026"></div><p align="center"><em>日本自民党讨论安保三文件修改，有议员要求研究核潜艇与核共享 - 俄罗斯卫星通讯社, 1920, 12.11.2026</em></p>
-
-日本自民党讨论安保三文件修改，有议员要求研究核潜艇与核共享
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：日本、安保、文件、中国
-
-> 原文出處：[日政府安保三文件草案曝光，写明坚持日中四个文件](https://sputniknews.cn/20261214/1074643318.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 习近平：望德方推动欧盟同中方相向而行
 
 *2026-12-14 10:27｜俄罗斯卫星通讯社*
@@ -3042,7 +2984,7 @@ https://sputniknews.cn/20261214/1074643044.html
 
 2026-12-14T11:53+0800
 
-https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:3072:1728_1920x0_80_0_0_55d6ec33eb83fe660637cff6b9d3f244.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:3072:1728_1920x0_80_0_0_630ee47079b8495969a8bfc9320855e6.jpg
 
 此前，互联网上出现马克龙与英国首相伯纳姆的通话记录，两人讨论了拖延谈判进程、将乌克兰冲突延长至2029年的意图，以及夺取加里宁格勒和克里米亚、剥夺俄罗斯通往地中海出海口等问题。 俄罗斯联邦安全会议副主席梅德韦杰夫在评论该通话记录时，将马克龙和伯纳姆的立场称为“动物性的纳粹主义”。俄罗斯外交部发言人扎哈罗娃则将通话记录内容称为“极端的沙文主义”。
 
@@ -3052,11 +2994,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0_883cddffe1a53df17b058d9bd9e0eac3.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0_36285c9884097b1603ab69677bba1627.jpg
 
 国际, 欧洲, 法国, 双边关系, 俄罗斯
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F04%2F1070048516_0%3A0%3A3072%3A1728_1920x0_80_0_0_55d6ec33eb83fe660637cff6b9d3f244.jpg.webp&q=75" alt="欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F04%2F1070048516_0%3A0%3A3072%3A1728_1920x0_80_0_0_630ee47079b8495969a8bfc9320855e6.jpg&q=75" alt="欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社巴黎12月14日电 法国欧洲议会议员蒂埃里·马里亚尼向卫星通讯社表示，加剧俄法紧张关系的正是法国总统马克龙，其言论日益前后矛盾。
 
@@ -3066,7 +3008,7 @@ https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0
 
 俄罗斯联邦安全会议副主席梅德韦杰夫在评论该通话记录时，将马克龙和伯纳姆的立场称为“动物性的纳粹主义”。俄罗斯外交部发言人扎哈罗娃则将通话记录内容称为“极端的沙文主义”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074451611_0%3A32%3A3072%3A1261_1920x0_80_0_0_7d02cfd0b92137e8fa01af5cbf2e9807.jpg.webp&q=75" alt="俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074451611_0%3A32%3A3072%3A1261_1920x0_80_0_0_8654c7f55c37d2bcf87820d6f31c709b.jpg&q=75" alt="俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
 
 俄媒曝光马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖延至2029年
 
@@ -3398,7 +3340,7 @@ https://sputniknews.cn/20261214/1074638856.html
 
 2026-12-14T05:45+0800
 
-https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_0:83:2990:1765_1920x0_80_0_0_574c59e38bdc3f8360fd677b6eab1094.jpg
+https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_0:83:2990:1765_1920x0_80_0_0_78d20e324df36e28093ec5a0b4989694.jpg.webp
 
 克里沃鲁奇科在接受俄罗斯红星电视台采访时说：“可以说是70%—80%，这正是被无人装备摧毁的比例，但现在也不是什么秘密了，大多数任务正是由无人系统执行的。” 克里沃鲁奇科指出，这一比例不单单是“卢比孔”先进无人技术中心和最高统帅部无人系统第50旅的战果，而是整个无人系统——地面机器人系统、防空系统、无人攻击机和普通无人机的战果。 克里沃鲁奇科明确说：“当然，炮兵和航空兵也作出了贡献，但无人系统当然居首位。”
 
@@ -3408,9 +3350,9 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_41:0:2772:2048_1920x0_80_0_0_668104d7f6075e87d60743b08cb2f9cc.jpg
+https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_41:0:2772:2048_1920x0_80_0_0_74c0f877addcc46c5106e94605daf7ea.jpg.webp
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F12%2F1069823271_0%3A83%3A2990%3A1765_1920x0_80_0_0_574c59e38bdc3f8360fd677b6eab1094.jpg&q=75" alt="俄罗斯国防部副部长克里沃鲁奇科 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯国防部副部长克里沃鲁奇科 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F12%2F1069823271_0%3A83%3A2990%3A1765_1920x0_80_0_0_78d20e324df36e28093ec5a0b4989694.jpg.webp&q=75" alt="俄罗斯国防部副部长克里沃鲁奇科 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯国防部副部长克里沃鲁奇科 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 俄罗斯国防部副部长克里沃鲁奇科表示，被摧毁的乌军武器装备中近80%是无人系统部队的战果。
 
@@ -3420,7 +3362,7 @@ https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_41:0:2772:2048_1920x0_80_0_
 
 克里沃鲁奇科明确说：“当然，炮兵和航空兵也作出了贡献，但无人系统当然居首位。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F06%2F1072669602_0%3A137%3A1024%3A547_1920x0_80_0_0_c109dbf4e35008c11c3e7e985493e1e5.jpg&q=75" alt="专家：乌克兰正遭受对俄系统性失败 - 俄罗斯卫星通讯社, 1920, 06.08.2026"></div><p align="center"><em>专家：乌克兰正遭受对俄系统性失败 - 俄罗斯卫星通讯社, 1920, 06.08.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F06%2F1072669602_0%3A137%3A1024%3A547_1920x0_80_0_0_b7c788637d2609dea9d505047e3abd94.jpg.webp&q=75" alt="专家：乌克兰正遭受对俄系统性失败 - 俄罗斯卫星通讯社, 1920, 06.08.2026"></div><p align="center"><em>专家：乌克兰正遭受对俄系统性失败 - 俄罗斯卫星通讯社, 1920, 06.08.2026</em></p>
 
 俄专家：乌克兰正遭受对俄作战的系统性失败
 
@@ -3454,7 +3396,7 @@ https://sputniknews.cn/20261214/1074638531.html
 
 2026-12-14T05:10+0800
 
-https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_906:349:3137:1604_1920x0_80_0_0_6bdad807ce2ee1e274fcf442da68ad12.jpg
+https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_906:349:3137:1604_1920x0_80_0_0_a15126b9baf58fb0222eaf0016af183a.jpg.webp
 
 正如俄罗斯外交部此前所言，莫斯科希望借此强调承认全球经济多极现实的必要性，并增强南方国家的发言权。俄罗斯希望峰会成果有助于恢复全球经济体系的完整性，并为重返平等互利的合作模式提供动力。 拉夫罗夫于周日抵达迈阿密。 二十国集团（G20）是一个高级别论坛，主要经济体在此制定应对全球关键金融和经济挑战的共同方案。二十国集团成员国包括俄罗斯、澳大利亚、阿根廷、巴西、英国、德国、印度、印度尼西亚、意大利、加拿大、中国、墨西哥、沙特阿拉伯、美国、土耳其、法国、韩国、南非、日本、欧盟和非洲联盟。
 
@@ -3464,13 +3406,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_890:328:3183:2048_1920x0_80_0_0_96151dfda85f6e573d092c9f99b0d9ce.jpg
+https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_890:328:3183:2048_1920x0_80_0_0_0710206f1f5f733ec3651909eca5d94c.jpg.webp
 
 国际, 俄罗斯, 谢尔盖•拉夫罗夫, 峰会
 
 © Sputnik / Asatur Yesayants
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F05%2F1059566410_906%3A349%3A3137%3A1604_1920x0_80_0_0_6bdad807ce2ee1e274fcf442da68ad12.jpg&q=75" alt="俄罗斯外长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F05%2F1059566410_906%3A349%3A3137%3A1604_1920x0_80_0_0_a15126b9baf58fb0222eaf0016af183a.jpg.webp&q=75" alt="俄罗斯外长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密电 俄罗斯外长谢尔盖·拉夫罗夫已抵达迈阿密，出席将于12月14日至15日举行的二十国集团（G20）峰会。
 
@@ -3478,7 +3420,7 @@ https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_890:328:3183:2048_1920x0_80
 
 二十国集团（G20）是一个高级别论坛，主要经济体在此制定应对全球关键金融和经济挑战的共同方案。二十国集团成员国包括俄罗斯、澳大利亚、阿根廷、巴西、英国、德国、印度、印度尼西亚、意大利、加拿大、中国、墨西哥、沙特阿拉伯、美国、土耳其、法国、韩国、南非、日本、欧盟和非洲联盟。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg&q=75" alt="俄外交部 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_d5cc0932f6359e586110c4b269b9b815.jpg.webp&q=75" alt="俄外交部 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄外交部：二十国集团峰会或为恢复公平合作提供驱动力
 
@@ -3870,7 +3812,7 @@ https://sputniknews.cn/20261213/1074635741.html
 
 2026-12-13T21:48+0800
 
-https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_0:0:3302:1858_1920x0_80_0_0_d2aa803a637f561f9f542aea5691d227.jpg.webp
+https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_0:0:3302:1858_1920x0_80_0_0_47ee14897ddaa49cc83fe7482d0bae50.jpg
 
 切梅佐夫指出，俄罗斯工业顶住了制裁压力，这些制裁使与外国伙伴和供应商的合作变得复杂。与西方公司在飞机制造、发动机制造和汽车生产领域的联合项目在2022年后相继破裂。 第十六届中国国际航空航天博览会于2026年12月7日至13日在广东省珠海市举办。
 
@@ -3880,13 +3822,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_340:0:3071:2048_1920x0_80_0_0_0e3ea5061cd8d088f1cc68f29e139921.jpg.webp
+https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_340:0:3071:2048_1920x0_80_0_0_fd0ac64acc04415ef0975883f089301a.jpg
 
 俄罗斯, 俄国家技术集团, 切梅佐夫, 航空发动机, 生产
 
 © Sputnik / Nina Padalko
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F1c%2F1044328217_0%3A0%3A3302%3A1858_1920x0_80_0_0_d2aa803a637f561f9f542aea5691d227.jpg.webp&q=75" alt="俄罗斯自主生产航空发动机 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄罗斯自主生产航空发动机 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F1c%2F1044328217_0%3A0%3A3302%3A1858_1920x0_80_0_0_47ee14897ddaa49cc83fe7482d0bae50.jpg&q=75" alt="俄罗斯自主生产航空发动机 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄罗斯自主生产航空发动机 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯卫星通讯社珠海12月13日电 俄罗斯国家技术集团总裁切梅佐夫在接受卫星通讯社采访时表示，俄罗斯工业今天已经在自主生产航空发动机、航空装备配套件、汽车和无人机组件。
 
@@ -3898,7 +3840,7 @@ https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_340:0:3071:2048_1920x0_80_0
 
 第十六届中国国际航空航天博览会于2026年12月7日至13日在广东省珠海市举办。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102870%2F35%2F1028703582_0%3A129%3A1000%3A529_1920x0_80_0_0_550cbc48460f2982fcb8aba40b27edb2.jpg.webp&q=75" alt="俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102870%2F35%2F1028703582_0%3A129%3A1000%3A529_1920x0_80_0_0_eca0931c23a440ed7b880bd3f178a7d3.jpg&q=75" alt="俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄技总裁：公司生产数十种无人机并不断扩大生产范围
 
@@ -3934,7 +3876,7 @@ https://sputniknews.cn/20261213/1074634927.html
 
 2026-12-13T19:30+0800
 
-https://cdn.sputniknews.cn/img/102832/94/1028329491_0:100:1067:700_1920x0_80_0_0_57bc4f218d03afcd7b51db4a330166a8.jpg.webp
+https://cdn.sputniknews.cn/img/102832/94/1028329491_0:100:1067:700_1920x0_80_0_0_794c1559954a7417156a1ae4dc2f5d40.jpg
 
 普京补充称：“现在‘闪电-防空’已经亮相，我记得，它正在通过最后测试。所有这些都在推进当中。”
 
@@ -3944,17 +3886,17 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/102832/94/1028329491_0:0:1067:800_1920x0_80_0_0_388a5b4ad8dfbcd77e89b1e29da08c7e.jpg.webp
+https://cdn.sputniknews.cn/img/102832/94/1028329491_0:0:1067:800_1920x0_80_0_0_c3175bbfd7bd761039278c2558fcd679.jpg
 
 © 照片 : JSC "NPO" Alloy
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102832%2F94%2F1028329491_0%3A100%3A1067%3A700_1920x0_80_0_0_57bc4f218d03afcd7b51db4a330166a8.jpg.webp&q=75" alt="旋风多管火箭炮 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>旋风多管火箭炮 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102832%2F94%2F1028329491_0%3A100%3A1067%3A700_1920x0_80_0_0_794c1559954a7417156a1ae4dc2f5d40.jpg&q=75" alt="旋风多管火箭炮 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>旋风多管火箭炮 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月13日电 俄罗斯总统普京表示，俄罗斯正在对投入到战场中使用的武器进行改进。
 
 普京对俄罗斯电视台记者扎鲁宾说：“我们也在改进其他武器，特别是那些投入到战场中使用的武器。我们有新的巡航导弹-‘班杰罗尔’以及其他‘巡飞弹’。有‘龙卷风-S’多管火箭炮用新火箭弹，新的‘锦葵’火炮，新型无人机，而且是装有‘蜂群’人工智能的无人攻击机。还有同样名为‘蜂群’的无人拦截器。还有一整套‘闪电’系列。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103109%2F93%2F1031099310_0%3A380%3A3655%3A1842_1920x0_80_0_0_b3a005cc639741949c0855e2b4dd32b7.jpg.webp&q=75" alt="普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103109%2F93%2F1031099310_0%3A380%3A3655%3A1842_1920x0_80_0_0_d6e6fcf3a450b443a90fe5fb1135caf6.jpg&q=75" alt="普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -3988,7 +3930,7 @@ https://sputniknews.cn/20261211/1074614028.html
 
 2026-12-11T22:40+0800
 
-https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_0:80:3130:1842_1920x0_80_0_0_28979350efbc601f62756e6483ac1655.jpg
+https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_0:80:3130:1842_1920x0_80_0_0_892c9473720d77b114b9448dc442db7d.jpg.webp
 
 乘坐该索道仅需2.5分钟即可抵达中国。此外，俄方正在建设一座总面积达2.6万平方米的四层旅客候乘大楼。 该航站楼内将设有索道站、站台、边境检查站、免税店、餐厅以及商业和娱乐设施。
 
@@ -3998,11 +3940,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0_0_d452b8e112efb806a75405e5ffddc588.jpg
+https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0_0_0e9dd98ce200a3bb33f53ffb712f5f61.jpg.webp
 
 © Sputnik / Vladimir Astapkovich
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061554928_0%3A80%3A3130%3A1842_1920x0_80_0_0_28979350efbc601f62756e6483ac1655.jpg&q=75" alt="俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061554928_0%3A80%3A3130%3A1842_1920x0_80_0_0_892c9473720d77b114b9448dc442db7d.jpg.webp&q=75" alt="俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 俄罗斯副总理安德烈·尼基京在口岸建设工作会议上表示，俄中跨境索道项目中的布拉戈维申斯克口岸计划于2027年开放。
 
@@ -4010,7 +3952,7 @@ https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0
 
 此外，正在建设一座总面积达2.6万平方米的四层旅客候乘大楼。 该航站楼内将设有索道站、站台、边境检查站、免税店、餐厅以及商业和娱乐设施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061556094_0%3A413%3A3055%3A1635_1920x0_80_0_0_2654a11d61818b0b81c9cadc3cf64d72.jpg&q=75" alt="中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026"></div><p align="center"><em>中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061556094_0%3A413%3A3055%3A1635_1920x0_80_0_0_33ca303def5fec3d4d472d618fe854dd.jpg.webp&q=75" alt="中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026"></div><p align="center"><em>中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026</em></p>
 
 中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工
 
@@ -4538,7 +4480,7 @@ https://sputniknews.cn/20261210/1074593514.html
 
 2026-12-11T01:00+0800
 
-https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_0:0:3075:1731_1920x0_80_0_0_60ea3cadae28e6b341874e8cba427dab.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_0:0:3075:1731_1920x0_80_0_0_4eaf01bb69580caaf210f762f21074ea.jpg
 
 他在中俄友好、和平与发展委员会例会上，介绍了“圣彼得堡政治”基金会的一项研究，其中包括对中国游客吸引力最强的俄罗斯十大地区。前十名如下：莫斯科、圣彼得堡、滨海边疆区、伊尔库茨克州、摩尔曼斯克州、鞑靼斯坦共和国、阿穆尔州、布里亚特共和国、斯维尔德洛夫斯克州、哈巴罗夫斯克边疆区。他最后说，2027年4月，首届俄中旅游论坛将在西安举行，中俄友好、和平与发展委员会参与筹备，上述问题将成为论坛的关键议题之一。
 
@@ -4548,11 +4490,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_229:0:2960:2048_1920x0_80_0_0_ed47397daf054aa1e7525b8c4f5b6371.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_229:0:2960:2048_1920x0_80_0_0_cc22390e998c61dc2a060326d2dcb906.jpg
 
 © Sputnik / Vladimir Vyatkin
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0b%2F1e%2F1062913755_0%3A0%3A3075%3A1731_1920x0_80_0_0_60ea3cadae28e6b341874e8cba427dab.jpg.webp&q=75" alt="中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0b%2F1e%2F1062913755_0%3A0%3A3075%3A1731_1920x0_80_0_0_4eaf01bb69580caaf210f762f21074ea.jpg&q=75" alt="中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 中俄友好、和平与发展委员会俄方主席鲍里斯·季托夫在委员会例会上表示，中国赴俄罗斯旅游客流的增长有望为俄罗斯本土旅游业带来更广阔的发展机遇。
 
@@ -4566,7 +4508,7 @@ https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_229:0:2960:2048_1920x0_80_0
 
 他最后说，2027年4月，首届论坛将在西安举行，中俄友好、和平与发展委员会参与筹备，上述问题将成为论坛的关键议题之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102987%2F86%2F1029878621_0%3A347%3A3388%3A1702_1920x0_80_0_0_34c55be5df2b646ce7c32bd570a5d416.jpg.webp&q=75" alt="莫斯科是最受中国游客欢迎的俄罗斯城市 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>莫斯科是最受中国游客欢迎的俄罗斯城市 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102987%2F86%2F1029878621_0%3A347%3A3388%3A1702_1920x0_80_0_0_e87f2b52227702fa98fdaf410162bde7.jpg&q=75" alt="莫斯科是最受中国游客欢迎的俄罗斯城市 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>莫斯科是最受中国游客欢迎的俄罗斯城市 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -4672,7 +4614,7 @@ https://sputniknews.cn/20261210/1074593883.html
 
 2026-12-10T22:16+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_0:0:1920:1080_1920x0_80_0_0_92f331e47f146d34e5b8e9c6c411bed8.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_0:0:1920:1080_1920x0_80_0_0_b45c4bf020090fda51a83a66b30b5558.jpg
 
 2026年11月，在深圳举行亚太经合组织领导人非正式会议期间，俄罗斯、中国、美国三国领导人举行了首次会晤。在长达一个半小时的会谈中，三国元首就全球大国开展合作的前景交换了意见。会晤结束后，三方发表了《和平宣言》，强调三国致力于维护战略稳定和国际安全。
 
@@ -4684,7 +4626,7 @@ MIA „Rossiya Segodnya“
 
 普京高度评价俄中美会晤倡议，称可能再次举行
 
-https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_240:0:1680:1080_1920x0_80_0_0_8f3a315c883662439e9c1b6519dba7aa.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_240:0:1680:1080_1920x0_80_0_0_1f626134598fff5448cb239cb292b0bc.jpg
 
 俄中关系, 美国, 普京, 国际, 视频
 
@@ -4696,7 +4638,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_240:0:1680:1080_1920x0_80_0
 
 2026年11月，在深圳举行亚太经合组织领导人非正式会议期间，俄罗斯、中国、美国三国领导人举行了首次。在长达一个半小时的会谈中，三国元首就全球大国开展合作的前景交换了意见。会晤结束后，三方发表了《和平宣言》，强调三国致力于维护战略稳定和国际安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074276893_0%3A46%3A3072%3A1275_1920x0_80_0_0_94838e595114ee109c6e890b267abdc9.jpg.webp&q=75" alt="2026年亚太经合组织峰会 - 俄罗斯卫星通讯社, 1920, 27.11.2026"></div><p align="center"><em>2026年亚太经合组织峰会 - 俄罗斯卫星通讯社, 1920, 27.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074276893_0%3A46%3A3072%3A1275_1920x0_80_0_0_a1e928dea7bf7cd9e75dbc337080332f.jpg&q=75" alt="2026年亚太经合组织峰会 - 俄罗斯卫星通讯社, 1920, 27.11.2026"></div><p align="center"><em>2026年亚太经合组织峰会 - 俄罗斯卫星通讯社, 1920, 27.11.2026</em></p>
 
 俄总统特别代表：俄美中三国首脑举行三方会晤意义重大
 
@@ -5014,7 +4956,7 @@ https://sputniknews.cn/20261210/1074568623.html
 
 2026-12-10T11:07+0800
 
-https://cdn.sputniknews.cn/img/07ea/02/12/1069824256_0:0:1000:563_1920x0_80_0_0_576436252bd17413d4269be1626f6d7e.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/02/12/1069824256_0:0:1000:563_1920x0_80_0_0_1943f90e084bdf072dcd7ed0a964d279.jpg
 
 消息说：“俄罗斯汽车品牌Jeland，由AGR集团与中国德菲图公司通过战略合作共同创立，Jeland宣布旗下全新掀背式跨界车Jeland C5正式开启销售。” 新车共推出三个配置等级，分别为：Active版，售价220万卢布起；Drive版，售价240万卢布起；Style版，售价260万卢布起。 消息显示，新车搭载1.5升涡轮增压汽油发动机，最大输出功率为147马力，并向消费者提供前驱和四驱两种车型选择。前驱车型配备6速自动变速箱，四驱车型则配备7速自动变速箱。 Jeland是俄罗斯AGR汽车集团与中国德菲图（Defetoo）公司于2025年合作创立的俄罗斯汽车品牌。
 
@@ -5024,9 +4966,9 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/02/12/1069824256_125:0:876:563_1920x0_80_0_0_f8098ea3d6fda69d5458b2529a3021bd.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/02/12/1069824256_125:0:876:563_1920x0_80_0_0_224b150b8940cf2406ec375bed4a6f65.jpg
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F12%2F1069824256_0%3A0%3A1000%3A563_1920x0_80_0_0_576436252bd17413d4269be1626f6d7e.jpg.webp&q=75" alt="俄罗斯Jeland C5跨界车启售 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>俄罗斯Jeland C5跨界车启售 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F12%2F1069824256_0%3A0%3A1000%3A563_1920x0_80_0_0_1943f90e084bdf072dcd7ed0a964d279.jpg&q=75" alt="俄罗斯Jeland C5跨界车启售 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>俄罗斯Jeland C5跨界车启售 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 俄罗斯Jeland汽车公司新闻处表示，掀背式跨界车Jeland C5正式启售。
 
@@ -5038,7 +4980,7 @@ https://cdn.sputniknews.cn/img/07ea/02/12/1069824256_125:0:876:563_1920x0_80_0_0
 
 Jeland是俄罗斯AGR汽车集团与中国德菲图（Defetoo）公司于2025年合作创立的俄罗斯汽车品牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F1f%2F1062381511_0%3A18%3A777%3A329_1920x0_80_0_0_9070e50a3b97217e2b42dfb27c267a01.jpg.webp&q=75" alt="Кроссовер Jetour X50 - 俄罗斯卫星通讯社, 1920, 09.07.2026"></div><p align="center"><em>Кроссовер Jetour X50 - 俄罗斯卫星通讯社, 1920, 09.07.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F1f%2F1062381511_0%3A18%3A777%3A329_1920x0_80_0_0_f59579f394301d5a80b243c113beb621.jpg&q=75" alt="Кроссовер Jetour X50 - 俄罗斯卫星通讯社, 1920, 09.07.2026"></div><p align="center"><em>Кроссовер Jetour X50 - 俄罗斯卫星通讯社, 1920, 09.07.2026</em></p>
 
 俄罗斯出租车用车名单新增Jetour、Tenet、Omoda、Jeland四个品牌
 
@@ -5140,7 +5082,7 @@ https://sputniknews.cn/20261214/1074641381.html
 
 2026-12-14T09:46+0800
 
-https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:131:3072:1859_1920x0_80_0_0_975f70c7fccfd52cce41fbf9c04b5aa9.jpg
+https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:131:3072:1859_1920x0_80_0_0_7b65031c676924a022047cd1b7e2eb0c.jpg.webp
 
 此前特朗普曾提醒，俄罗斯是G20成员，而乌克兰不是，以此解释弗拉基米尔·泽连斯基为何缺席这场在迈阿密举行的全球主要经济体"G20"峰会。G20峰会将于12月14日至15日在迈阿密举行。
 
@@ -5150,11 +5092,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0_e53cb876e5444350b59710c14fb176e3.jpg
+https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0_f2f65aeea5060e8fabc1aebfe72b60ea.jpg.webp
 
 © AP Photo / Alex Brandon
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A131%3A3072%3A1859_1920x0_80_0_0_975f70c7fccfd52cce41fbf9c04b5aa9.jpg&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A131%3A3072%3A1859_1920x0_80_0_0_7b65031c676924a022047cd1b7e2eb0c.jpg.webp&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 美国总统唐纳德·特朗普表示，不排除乌克兰议题在即将于迈阿密举行的G20峰会上被提及。
 
@@ -5164,7 +5106,7 @@ https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0
 
 G20峰会将于12月14日至15日在迈阿密举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A541_1920x0_80_0_0_83b5838c8725505e122e711af65b2a87.jpg&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A541_1920x0_80_0_0_1a65c355c4acacad5da5f41f2e3eb764.jpg.webp&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
 
@@ -5200,7 +5142,7 @@ https://sputniknews.cn/20261214/1074641008.html
 
 2026-12-14T09:26+0800
 
-https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:160:3072:1888_1920x0_80_0_0_496daa04271a786167f283c830e72a16.jpg
+https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:160:3072:1888_1920x0_80_0_0_8e4943e3fa3d197f00bebf7f41698268.jpg.webp
 
 文件显示，2023至2024财年用于该平台创建与发展的资金为4130万美元，2025年为2830万美元；2026财年列支3360万美元，2027财年另申请2170万美元。该云平台用于战车的设计及其软件开发，融合了人工智能、机器学习与"数字孪生"技术——即为装备建立虚拟副本，从而在研发早期阶段就发现技术问题。项目还资助了一所虚拟实验室，可在实体原型车造出之前就对战车软件开展测试。XM30步兵战车旨在取代现役"布雷德利"战车。其原型车测试已推迟半年，延至2026财年第四季度启动，量产计划定于2029年。12月初，五角大楼高超声速技术负责人詹姆斯·韦伯曾表示，应用人工智能能够缩短高超声速武器的研发周期、降低成本，其中一点便是加速计算机仿真建模。
 
@@ -5210,9 +5152,9 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_171:0:2902:2048_1920x0_80_0_0_f4f5f02a737a3930b6e99e0dd47b22b7.jpg
+https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_171:0:2902:2048_1920x0_80_0_0_f5d4af9fb091d6ff70427df04ba16126.jpg.webp
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F11%2F1058451712_0%3A160%3A3072%3A1888_1920x0_80_0_0_496daa04271a786167f283c830e72a16.jpg&q=75" alt="五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F11%2F1058451712_0%3A160%3A3072%3A1888_1920x0_80_0_0_8e4943e3fa3d197f00bebf7f41698268.jpg.webp&q=75" alt="五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据俄罗斯卫星通讯社查阅的预算文件显示，五角大楼将总计投入1.249亿美元，用于搭建一套人工智能（AI）数字平台，以研发新型步兵战车XM30。
 
@@ -5226,7 +5168,7 @@ XM30步兵战车旨在取代现役"布雷德利"战车。其原型车测试已�
 
 12月初，五角大楼高超声速技术负责人詹姆斯·韦伯曾表示，应用人工智能能够缩短高超声速武器的研发周期、降低成本，其中一点便是加速计算机仿真建模。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063739592_0%3A142%3A1066%3A568_1920x0_80_0_0_35b4ffdcc73b2c3cfe953f3b62566853.jpg&q=75" alt="美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063739592_0%3A142%3A1066%3A568_1920x0_80_0_0_10a463898835d91f7fe0634a2a56e239.jpg.webp&q=75" alt="美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 美国国债利息的支出已经超过五角大楼的预算
 
@@ -5371,6 +5313,64 @@ https://cdn.sputniknews.cn/img/102452/52/1024525238_34:0:921:665_1920x0_80_0_0_9
 標籤：国际、欧盟、能源、俄欧关系、花费
 
 > 原文出處：[研究：欧盟对俄能源支出一年增近两倍](https://sputniknews.cn/20261214/1074640588.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
+
+*2026-12-14 08:26｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074640413.html
+
+特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
+
+美国总统唐纳德·特朗普抵达迈阿密后表示，G20峰会期间将讨论包括贸易、战争与和平在内的一系列议题。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T08:26+0800
+
+https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_0:0:1351:761_1920x0_80_0_0_ae5383f83534785b2ed7f13cba9db0d5.jpg
+
+白宫用于即时发布消息的社交账号"Rapid Response 47"在X平台（原推特）上公布了他与媒体互动的视频。G20峰会于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
+
+https://sputniknews.cn/20261214/1074639461.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_151:0:1351:900_1920x0_80_0_0_ada358167e000cdab2def104142ba0dc.jpg
+
+© AP Photo / Evan Vucci
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A761_1920x0_80_0_0_ae5383f83534785b2ed7f13cba9db0d5.jpg&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+美国总统唐纳德·特朗普抵达迈阿密后表示，G20峰会期间将讨论包括贸易、战争与和平在内的一系列议题。
+
+特朗普在迈阿密机场对记者说："这将是非常有意思的两天。我想我们会讨论很多不同的事情，特别是贸易，还有战争与和平——我们将聚焦于和平，而非战争。"
+
+白宫用于即时发布消息的社交账号"Rapid Response 47"在X平台（原推特）上公布了他与媒体互动的视频。
+
+于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F03%2F1073054597_0%3A64%3A1024%3A474_1920x0_80_0_0_c2f6a3a41c024b4ef1f1193a2c66808c.jpg&q=75" alt="俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：国际、迈阿密、g20峰会、G20峰会
+
+> 原文出處：[特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题](https://sputniknews.cn/20261214/1074640413.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

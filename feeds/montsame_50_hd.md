@@ -1,30 +1,10 @@
-### 蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
-
-*2026-12-11 10:53｜Myagmardulam S*
-
-蒙通社乌兰巴托12月11日电，12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FLLlhT7Xwr4Wia2elo66uw932201609_1601485602025440_8266085832246035777_n.jpg&q=75"></div>
-
-蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
-
-12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
-
-蒙古国第11学校派出两支队伍参加该赛事的Invention Trail / 5S及Skyline Adventure等两个项目，与来自世界各地的优秀选手同场竞技，充分展现了速度、实力与创新思维。其中，该校8年级学生巴·奥云在Skyline Adventure项目中脱颖而出，勇夺了金牌，并在世界舞台上提升了蒙古国和学校的声誉。
-
-此外，参加本届赛事的其他学生也在国际舞台上积累了宝贵的比赛经验，拓展了全球视野，学习了先进知识与创新理念，为迎接下一次胜利迈出了坚实的一步。
-
-> 原文出處：[蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌](https://montsame.mn/cn/article/cRK7xI7DLekMg-c2wYkzt)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 蒙古国信息开放度和可及性排名升至全球第九
 
 *2026-12-11 06:45｜Munkhtuul Banzragch*
 
 蒙通社乌兰巴托12月11日电，国际组织“开放数据观察”（Open Data Watch）每两年对全球197个国家统计机构的信息开放度和可及性进行评估。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWQE1k8GrlVGS5LiniP3PSimage-e3ec30c6-f15d-438f-8a19-69935a76e665.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWXEBtQUD9aNNqO2uZ1uSQmedia.jpg&q=75"></div>
 
 蒙古国信息开放度和可及性排名升至全球第九
 
@@ -38,63 +18,43 @@
 
 
 ---
-### 蒙古国本周活动目录
+### 首届蒙中地方合作协商会议举行
 
-*2026-12-14 02:35｜Myagmardulam S*
+*2026-12-10 03:18｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FNmSevwOzh1X7P7b2JG5Y2Untitled.png&q=75"></div>
+蒙通社乌兰巴托12月10日电，首届蒙中地方合作协商会议日前在乌兰巴托举行。
 
-蒙通社乌兰巴托12月14日电， 将于2026年12月14日至12月20日举行的活动目录：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FSkZarRkYpj8rPEbVhMzuJ%E5%90%83%E9%82%A3.png&q=75"></div>
 
-12月14日： 蒙古国国家大呼拉尔各党组召开会议。
+首届蒙中地方合作协商会议日前在乌兰巴托举行。
 
-12月15日： 国家大呼拉尔国家机构常委会将在国家宫伊赫扎萨克厅举行选举总委员会委员候选人听证会。
+双方对首次召开蒙中地方合作协商会议表示满意，并就进一步拓展两国地方间合作与交流、推动各项合作共识落地落实深入交换意见。双方还就今后定期举行两国外交部门间协商会议达成共识，以进一步提升边境地区及地方间合作的实效。
 
-12月15日：“编辑政策对公民健康信息素养的影响”专题交流与研讨会将在乌兰巴托酒店举行。
+会议由蒙古国外交部周边国家局局长特·扎那巴扎尔和中国外交部外事管理司司长肖晗‌分别主持。
 
-12月15日至16日：国家大呼拉尔各常委会召开会议。
+蒙方参会人员包括戈壁阿尔泰省省长办公厅主任米·那顺巴特、南戈壁省边境地区行政局局长欧·巴彦孟和、首都行政办公厅对外事务局高级专家巴·杜格尔玛等。中方参会人员包括中国驻蒙古国大使馆临时代办曹利、内蒙古自治区人民政府外事办公室主任刘玉彪、甘肃省人民政府外事办公室主任‌徐妍丽、上海市人民政府外事办公室主任马颖慧等。
 
-12月15日：国家统计局将在其办公楼举行新闻发布会，介绍2026年前11个月蒙古国社会经济统计数据。
-
-12月15日至16日： 以“2006-2026年国家及地方国有财产资金采购货物、工程和服务活动的法律法规合规情况”为主题的综合监督听证会举行。
-
-12月16日： 蒙古国政府将在国家宫召开例行会议。
-
-12月17日至18日： 蒙古国国家大呼拉尔召开全体会议。
-
-12月18日：为庆祝第64个演出季的新年之际， 国家歌剧与芭蕾舞剧院艺术家在Corporate Convention Centre演出柴可夫斯基的芭蕾舞剧《胡桃夹子》。
-
-12月18日： 自2013年起每年举办的“银色之夜”新年晚会将在“Zaisan Hill”举行。
-
-12月18日： “古典音乐世界”音乐会将在文化中心大厦举行，届时将演奏《胡桃夹子》《天鹅湖》《四季》等古典音乐精华作品。
-
-12月19日： 举办2026年冬季蒙古语文考试。
-
-12月19日： 旅游业年度优秀企业及个人颁奖典礼将在CROCUS Event Hall举行。
-
-- 10月21日在德国柏林詹姆斯·西蒙画廊开幕的“成吉思汗与蒙古人的世界” 国际特展持续至2027年4月18日。
-
-> 原文出處：[蒙古国本周活动目录](https://montsame.mn/cn/article/I9yHWs2hBxC3QCfgiKEE3)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[首届蒙中地方合作协商会议举行](https://montsame.mn/cn/article/o-H5Ody3xC4WA5kk-M6Kz)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 蒙古国将自2027年1月1日起对含糖饮料等征收特别税
+### 蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
 
-*2026-12-14 03:27｜Munkhtuul Banzragch*
+*2026-12-11 10:53｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+蒙通社乌兰巴托12月11日电，12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
-蒙通社乌兰巴托12月14日电， 为确保自2027年1月1日起对含糖饮料、含代糖饮料及饮用水征收特别税的相关措施顺利实施，蒙古国近日召开跨部门协调会议，重点评估各项准备工作的落实情况，加强部门间协调配合，并研究解决政策实施过程中可能出现的问题。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
-此次会议由蒙古国卫生部、国家税务总局、循证卫生研究所及世界卫生组织联合举办。
+蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
 
-蒙古国约80%的死亡病例与非传染性疾病有关。非传染性疾病负担持续加重，以及肥胖问题日益受到关注、含糖饮料消费量增加等现象，凸显了加快落实相关预防政策的必要性。据有关专家介绍，目前国内市场上大部分含糖饮料及相关饮品每100克约含10克糖。
+12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
-2024年6月5日，蒙古国修订相关特别税法，将含糖饮料、含代糖饮料及饮用水纳入特别税征收范围。其中，用作工业生产原料的天然浓缩汁及粉末浓缩物免征特别税。对于每100毫升含糖量达到5克及以上的含糖饮料和含代糖饮料，将依法征收特别税。
+蒙古国第11学校派出两支队伍参加该赛事的Invention Trail / 5S及Skyline Adventure等两个项目，与来自世界各地的优秀选手同场竞技，充分展现了速度、实力与创新思维。其中，该校8年级学生巴·奥云在Skyline Adventure项目中脱颖而出，勇夺了金牌，并在世界舞台上提升了蒙古国和学校的声誉。
 
-按照相关规定，特别税税额将分阶段调整：2027年每升征收500图格里克，2028年提高至525图格里克，2029年提高至550图格里克。
+此外，参加本届赛事的其他学生也在国际舞台上积累了宝贵的比赛经验，拓展了全球视野，学习了先进知识与创新理念，为迎接下一次胜利迈出了坚实的一步。
 
-> 原文出處：[蒙古国将自2027年1月1日起对含糖饮料等征收特别税](https://montsame.mn/cn/article/wqYNs59faHaDoeUlqAkm1)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌](https://montsame.mn/cn/article/cRK7xI7DLekMg-c2wYkzt)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -104,7 +64,7 @@
 
 蒙通社乌兰巴托12月13日电，首都行政长官兼乌兰巴托市市长必·普日布达格瓦于本月12日考察了丹巴达尔扎热电站建筑工程施工现场。他向相关部门下达了指示，全力加快工程进度，并及时解决所面临的问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FSkZarRkYpj8rPEbVhMzuJ%E5%90%83%E9%82%A3.png&q=75"></div>
 
 首都行政长官兼乌兰巴托市市长必·普日布达格瓦于本月12日考察了丹巴达尔扎热电站建筑工程施工现场。他向相关部门下达了指示，全力加快工程进度，并及时解决所面临的问题。
 
@@ -160,7 +120,7 @@
 
 *2026-12-11 06:20｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWQE1k8GrlVGS5LiniP3PSimage-e3ec30c6-f15d-438f-8a19-69935a76e665.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWXEBtQUD9aNNqO2uZ1uSQmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月11日电， 截至11月，房价同比上涨6%，环比上涨0.8%。新房每平方米平均价格较上月上涨4万图格里克，达到487万图格里克。
 
@@ -180,7 +140,7 @@
 
 *2026-12-11 05:25｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fl6HThxZDSKEfcI5UBTHSbmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月11日电， 在12月10日召开的国家大呼拉尔会议上，蒙古国总理尼·乌其日勒介绍《关于批准国有企业所有权政策》国家大呼拉尔决议案并发表讲话。
 
@@ -252,7 +212,7 @@
 
 蒙通社乌兰巴托12月11日电，据塔斯社报道，俄罗斯联邦安全会议秘书长谢尔盖·绍伊古日前表示，发展对蒙关系是俄罗斯亚洲外交政策的优先方向，俄方愿意接受蒙古国提出的以优惠价格购买燃料的提议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fag2ObJvEhMEsWlOyamfri%E9%A6%96%E5%8F%A4.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 绍伊古：俄方愿接受蒙古国以优惠价格购买燃料的提议
 
@@ -272,7 +232,7 @@
 
 *2026-12-10 09:47｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FyD7AXU6I1a6M0LfLmOvvf348894-09122026-1796809537-492179272-933884086_1621133666446664_5020306083585665059_n1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWXEBtQUD9aNNqO2uZ1uSQmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月10日电， 蒙古国政府于12月9日召开的例会上批准了《2027年旅游活动综合日历》及《冬季旅游业发展计划》。
 
@@ -296,7 +256,7 @@
 
 *2026-12-10 09:38｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FPsHrSzA5C6K0ievihY259media.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWXEBtQUD9aNNqO2uZ1uSQmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月10日电， 据国家统计总局消息， 蒙古国今年前11个月与169个国家开展贸易，外贸进出口总额达到323亿美元。其中，出口额为200亿美元，进口额为123亿美元，实现贸易顺差77亿美元。
 
@@ -356,11 +316,51 @@
 
 
 ---
+### 蒙古国议员就扩大蒙古羊肉出口交换意见
+
+*2026-12-10 08:04｜Munkhtuul Banzragch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FSkZarRkYpj8rPEbVhMzuJ%E5%90%83%E9%82%A3.png&q=75"></div>
+
+蒙通社乌兰巴托12月10日电 ，据国家大呼拉尔对外合作办公室消息，正在阿拉伯联合酋长国阿布扎比出席2026年联合国水事会议的蒙古国国家大呼拉尔议员会见了Al Tayeb公司总经理曼祖尔·J.B.和LuLu Retail公司阿布扎比分区经理阿姆尔·穆罕默德·尼扎尔。
+
+蒙古国国家大呼拉尔议员日·赛德道尔吉指出，国家大呼拉尔已通过多项旨在推动经济多元化、鼓励外国投资的法律，并持续关注相关法律的落实情况。
+
+此外，他建议进一步向消费者宣传蒙古羊肉的特色及其独特优势，并希望有关方面研究利用羊肉专机返程航班运输其他商品和产品的可行性，以实现双向货物运输。
+
+会谈期间，双方就蒙古羊肉的供应情况、消费者评价以及扩大出口的潜力等交换了意见。企业代表介绍，上个月已从蒙古国进口60吨羊肉，本月计划继续进口60吨。
+
+企业代表表示，购买蒙古羊肉的消费者满意度较高，并指出，如果能够妥善解决货物运输问题，未来有望进一步扩大进口规模。
+
+> 原文出處：[蒙古国议员就扩大蒙古羊肉出口交换意见](https://montsame.mn/cn/article/VNKXc24ebeQ35zmQc47Ki)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 蒙古国出席“战时人道主义”国际高级别会议
+
+*2026-12-10 05:09｜Munkhtuul Banzragch*
+
+蒙通社乌兰巴托12月9日电，12月7日，“战时人道主义”国际高级别会议在约旦哈希姆王国举行。蒙古国驻阿拉伯联合酋长国大使、兼驻约旦哈希姆王国大使丹·比扬巴道尔日代表蒙古国出席会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
+
+蒙古国出席“战时人道主义”国际高级别会议
+
+12月7日，“战时人道主义”国际高级别会议在约旦哈希姆王国举行。蒙古国驻阿拉伯联合酋长国大使、兼驻约旦哈希姆王国大使丹·比扬巴道尔日代表蒙古国出席会议。
+
+会议围绕落实国际人道主义法、凝聚各国在这一领域的政治意愿以及加强国际合作等议题进行了讨论，并通过了《关于维护战时人道主义的政治宣言》。
+
+蒙古国外交部表示，基于奉行和平、开放、独立和多支柱外交政策的原则，以及履行1949年《日内瓦公约》所规定的义务和承诺，蒙古国决定加入上述政治宣言。
+
+> 原文出處：[蒙古国出席“战时人道主义”国际高级别会议](https://montsame.mn/cn/article/WdhcBu70prfMblzJ06ysQ)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 蒙古国迎来第100万名外国游客
 
 *2026-12-09 07:20｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fag2ObJvEhMEsWlOyamfri%E9%A6%96%E5%8F%A4.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
 
@@ -382,7 +382,7 @@
 
 *2026-12-01 12:12｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FhN6Q8XwdlsS4TIMSBuqOWUntitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月1日电， 蒙古国科学院中国研究中心揭牌仪式今日在该科学院所属研究机构新综合大楼举行。
 
@@ -414,7 +414,7 @@
 
 *2026-11-30 03:47｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托11月30日电， 据成吉思汗国家博物馆消息，在“散落世界各地的蒙古文化遗产”项目框架下，蒙方对俄罗斯国立东方艺术博物馆收藏的蒙古艺术品进行了系统研究，并出版了《俄罗斯国立东方艺术博物馆藏蒙古艺术品》一书。
 
@@ -434,7 +434,7 @@
 
 蒙通社乌兰巴托12月7日电，据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FS4Zn0H9poWXvJlB2gaFqn1_0O7A4335.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
@@ -452,7 +452,7 @@
 
 *2026-12-05 06:21｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 
@@ -470,7 +470,7 @@
 
 *2026-12-03 09:58｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月3日电， 蒙古国与阿塞拜疆、吉尔吉斯斯坦、哈萨克斯坦、伊朗、塔吉克斯坦、土耳其和乌兹别克斯坦等国家共同申报的“传统擀毡技艺”被列入联合国教科文组织《人类非物质文化遗产代表作名录》。
 
@@ -494,7 +494,7 @@
 
 蒙通社乌兰巴托12月2日电，蒙古国功勋运动员额·索德诺木皮勒杰在巴林首都麦纳麦举行的世界残疾人力量举锦标赛中夺得了冠军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙古国功勋运动员额·索德诺木皮勒杰成为两届世界冠军
 
@@ -516,7 +516,7 @@
 
 蒙通社乌兰巴托12月1日电，亚洲成人组及大师组力量举锦标赛将于12月2日至10日在乌兰巴托市举行。目前，已有来自21个国家的370余名运动员报名参赛。蒙古国将派出约70名运动员参加比赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fag2ObJvEhMEsWlOyamfri%E9%A6%96%E5%8F%A4.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 亚洲成人组及大师组力量举锦标赛将于12月2日至10日在乌兰巴托市举行。
 
@@ -534,7 +534,7 @@
 
 蒙通社乌兰巴托11月24日电，世界残疾人跆拳道锦标赛于11月20日至22日在韩国茂朱市举行，蒙古国劳动英雄乌·苏仁扎布获得铜牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙古国劳动英雄乌·苏仁扎布斩获世锦赛铜牌
 
@@ -664,7 +664,7 @@
 
 *2026-12-03 02:35｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月3日电， 我是一名护士。2019年春天，为了远离城市的空气污染和喧嚣，我们家搬到了布尔干省杭嘎勒县生活。我的丈夫是一名蒙古语言文学教师。我们决定搬到草原生活，最主要的原因是为了孩子们的健康。
 
@@ -688,7 +688,7 @@
 
 *2026-12-01 07:11｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月1日电， 有时候，人们会对自己选择的道路产生怀疑。我也曾一度怀疑，自己是否选择了正确的职业。然而，在世界热点地区——南苏丹执行联合国维和行动期间，担任维和部队新闻代表这一职务时，我重新意识到了自己所选择职业的价值，也再次明白了自己当初为何想成为一名记者。
 
@@ -710,7 +710,7 @@
 
 *2026-11-30 10:55｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托11月30日电， 蒙古国冒险摩托车俱乐部的五名成员近日结束了一场为期一个月的中国骑行之旅，累计行驶约14,500公里。以下为本社对该俱乐部成员、旅行家兼数学家达·乌勒吉额尔登的专访。
 
@@ -978,7 +978,7 @@
 
 *2026-12-03 02:18｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月3日电， 蒙古国科学院考古研究所12月2日在“成吉思汗”国家博物馆举办了一场特别展览。展览以首次根据被列入联合国教科文组织《世界遗产名录》的诺彦乌拉山匈奴贵族墓葬群中出土的120余件纺织品样本为基础，向公众展示了距今约2000年的珍贵纺织文物。
 
@@ -1004,7 +1004,7 @@
 
 *2026-12-02 02:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月2日电， 联合国教科文组织保护非物质文化遗产政府间委员会第21届常会于11月30日在中国厦门开幕。
 
@@ -1026,7 +1026,7 @@
 
 蒙通社乌兰巴托11月29日电，“Ji Yu”舞蹈俱乐部“草原之少女”舞蹈团在国际舞蹈赛事中再创佳绩，夺得世界冠军金牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 **“草原之少女”舞蹈团第三次夺得世界冠军**
 
@@ -1050,7 +1050,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托11月29日电，蒙古国“Royal Dance”舞团在2026年世界拉丁编排舞锦标赛中夺冠，再次荣获冠军奖杯。此次夺冠巩固了去年的优异成绩，成为两届世界冠军，提升了蒙古国在国际舞蹈体育舞台上的声誉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 “Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠
 
@@ -1068,7 +1068,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-11-27 08:38｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75"></div>
 
 蒙通社讯乌兰巴托11月27日电， 代表蒙古国参加在马来西亚举办的“2026年马来西亚世界舞蹈节”（World Dance Festival Malaysia 2026）的“鹤舞工作室”“翅膀-1”舞蹈团荣获亚军，并获得银奖（Silver Award）。
 
@@ -1261,25 +1261,3 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffd472a3e12b646a158c89e7270ab49a2.png&q=75"></div>
 
 > 原文出處：[来自各国的牧民在蒙古国欢聚一堂](https://montsame.mn/cn/article/mpost-406970)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 就“白金-2025”全国运动的实施、目标和解决方案进行讨论
-
-*2025-11-03 19:07*
-
-蒙通社乌兰巴托11月3日电，在蒙古国总统的赞助下实施的全国运动框架内，举办了以“白金-2025”为主题的学术会议。
-
-就“白金-2025”全国运动的实施、目标和解决方案进行讨论
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F69088ceeae69e.jpeg&q=75"></div>
-
-在蒙古国总统的赞助下实施的全国运动框架内，举办了以
-
-蒙古国总统项目与规划协调及公民社会政策顾问巴·扎布呼兰和蒙古国立技术大学轻工业学院院长那·钢佐日格副教授在开幕词中强调了加强该领域科学、研究、产业和政策协调的重要性。
-
-全国运动的实施情况、融资结构、生产扩建、对产品种类的影响、该领域的人力资源政策、当前面临的问题以及未来的目标和解决方案。
-
-来自后杭盖省、戈壁宋贝省、布尔干省、肯特省、东戈壁省、达尔汗乌拉省、东戈壁省、色楞格省、鄂尔浑省和东戈壁省的
-
-> 原文出處：[就“白金-2025”全国运动的实施、目标和解决方案进行讨论](https://montsame.mn/cn/article/mpost-382217)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有｜自動轉載整理，如有出入以原文為準

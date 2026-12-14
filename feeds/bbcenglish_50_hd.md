@@ -58,6 +58,16 @@ England captain Harry Kane is named BBC Sports Personality of the Year and Men's
 
 
 ---
+### Anthropic boss says 'we don't know how' AI models work
+
+*2026-12-14 04:45*
+
+"It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.
+
+> 原文出處：[Anthropic boss says 'we don't know how' AI models work](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Temperatures could touch 17C in unseasonably mild spell
 
 *2026-12-14 01:31*
@@ -75,16 +85,6 @@ Temperatures could reach 17C this week with exceptionally mild air from the sub-
 In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
 
 > 原文出處：[Israel's new foreign minister says suffering of Gazans is 'human tragedy'](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### TV actor Lee Majors dies aged 87
-
-*2026-12-13 16:43*
-
-Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.
-
-> 原文出處：[TV actor Lee Majors dies aged 87](https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -218,13 +218,13 @@ Richard Moth will be one of seven new cardinals spanning Europe, Africa and the 
 
 
 ---
-### Man charged after allegedly spitting at statue of murdered MP, Sir David Amess
+### TV actor Lee Majors dies aged 87
 
-*2026-12-13 13:19*
+*2026-12-13 16:43*
 
-The police investigation relates to a video posted on social media platform TikTok.
+Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.
 
-> 原文出處：[Man charged after allegedly spitting at statue of murdered MP, Sir David Amess](https://www.bbc.co.uk/news/articles/cqj6l420jlxko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[TV actor Lee Majors dies aged 87](https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

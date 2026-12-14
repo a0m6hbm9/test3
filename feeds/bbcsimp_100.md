@@ -1,8 +1,8 @@
-### 中國官方媒體報道：甘肅省發生地震 39人死亡
+### 中國甘肅地震致61人死亡 應急人員在嚴寒下搜救
 
-*2026-12-14 02:49｜碧嘉蘭（Laura Bicker）*
+*2026-12-14 02:49｜更新：2026-12-14 05:18｜碧嘉蘭（Laura Bicker）*
 
-中國西北部甘肅省發生5.8級地震，另有數十人受傷。
+中國西北部甘肅省發生5.8級地震，另有上百人受傷。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0c69%2Flive%2F792a4350-f760-11f1-8606-dbcf1cda6cae.jpg.webp&q=75" alt="救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。"></div><p align="center"><em>救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。</em></p>
 
@@ -10,17 +10,23 @@
 
 圖像來源， China's Ministry of Emergency Management
 
-中國官方媒體報道，中國西北部甘肅省發生5.8級地震，造成至少39人死亡，數十人受傷。
+中國官方媒體報道，中國西北部甘肅省發生5.8級地震，造成至少61人死亡，超過120人受傷。
 
-中國當局表示，地震發生在當地時間週一05:13（格林尼治標準時間21:13），震央位於白銀市會寧縣，震源深度10公里。
+中國當局表示，地震發生在當地時間週一（12月14日）05:13（格林尼治標準時間21:13），震央位於白銀市會寧縣，震源深度10公里。
 
 官方媒體報道，當局已派出數百名應急救援人員，但降雪天氣及路面結冰令搜救行動變得複雜。
 
 報道指，部分民眾被困家中，另有一些人已從廢墟中獲救。
 
-在遇難者當中，37人來自震央所在的會寧縣，另有兩人在37公里外的西吉縣身亡。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt35s8.jpg.webp&q=75" alt="音頻加註文字， 地震發生一刻。"></div><p align="center"><em>音頻加註文字， 地震發生一刻。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt389j.jpg.webp&q=75" alt="音頻加註文字， 甘肅多處樓房在地震中受損。"></div><p align="center"><em>音頻加註文字， 甘肅多處樓房在地震中受損。</em></p>
+
+在遇難者當中，59人來自甘肅，另兩人在寧夏。
 
 地震發生在地形崎嶇多山、氣候乾旱的地區。週一當地氣溫低於零度，閉路電視畫面顯示，地震發生時屋頂和地面均被積雪覆蓋。
+
+官方新華社報導，超過6100間房屋在地震中受損。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fad9a%2Flive%2Fe00bc640-f76d-11f1-a11e-7d1d67700488.png.webp&q=75" alt="顯示甘肅省及會寧縣在中國地圖上位置的地圖"></div><p align="center"><em>顯示甘肅省及會寧縣在中國地圖上位置的地圖</em></p>
 
@@ -34,7 +40,7 @@
 
 標籤：亞洲、中國、地震、習近平
 
-> 原文出處：[中國官方媒體報道：甘肅省發生地震 39人死亡](https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[中國甘肅地震致61人死亡 應急人員在嚴寒下搜救](https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

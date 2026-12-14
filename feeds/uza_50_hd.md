@@ -410,15 +410,13 @@
 
 
 ---
-### 乌兹别克斯坦国家银行推出人民币兑换服务
+### 乌兹别克斯坦和世界足球中的重要事件
 
-*2025-06-02 14:28｜Sherzod Isayev*
+*2026-11-19 14:55｜Sherzod Isayev*
 
-自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F17%2F14%2F22%2FaHdc7YADD6Tbe8IwinNjFW3APZam21Gw_low.jpg&q=75" alt="足球界新闻"></div><p align="center"><em>足球界新闻</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F09%2F51%2FSdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg&q=75" alt="企业家可能被允许开展货币兑换服务"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
-
-> 原文出處：[乌兹别克斯坦国家银行推出人民币兑换服务](https://uza.uz/cn/posts/_726499)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[乌兹别克斯坦和世界足球中的重要事件](https://uza.uz/cn/posts/_940877)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

@@ -56,19 +56,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 突發新聞
 
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -642,15 +642,9 @@ LG
 
 
 ---
-### ??????? ??????????“??”??
+### 擔憂研發核武器 美國能源部將南韓列為“敏感”國家
 
-*2025-03-15 13:18｜美國之音*
-
-????????????????????????????????????????????(3?14?)????????????????? “??” ??????
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045508im_%2Fhttps%3A%2Fgdb.voanews.com%2F09320000-0a00-0242-17fe-08db0503190b_w250_r1_s.jpg&q=75" alt="2023?2?1???????????????B-1B??????????????????????"></div><p align="center"><em>2023?2?1???????????????B-1B??????????????????????</em></p>
-
-2023年2月1日，美國派出包括能攜帶核武器的B-1B型戰略轟炸機參與美韓軍演。（韓國國防部照片）
+*2025-03-15 13:18*
 
 在南韓總統尹錫悅短暫實施戒嚴和首爾可能研發核武器的說法傳出後，根據美國能源部發言人星期五(3月14日)的說法，美國能源部已將盟友南韓列為 “敏感” 國家名單中。
 
@@ -686,9 +680,9 @@ LG
 
 “將南韓列為核擴散敏感國家，應該可以排除南韓向美國請求濃縮鈾和再處理乏燃料……以生產核武器的可能性，” 金博爾說。
 
-標籤：國際、美國、朝鮮半島局勢、編輯推薦、美韓關係、美國能源部、美國能源部將南韓列為“敏感”國家、美國擔憂南韓研發核武器、南韓研發核武器
+(本文主要依據了路透社的報道。)
 
-> 原文出處：[??????? ??????????“??”??](https://www.voacantonese.com/a/us-designated-south-korea-a-sensitive-country-amid-nuclear-concern-20250315/8011628.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[擔憂研發核武器 美國能源部將南韓列為“敏感”國家](https://www.voacantonese.com/a/us-designated-south-korea-a-sensitive-country-amid-nuclear-concern-20250315/8011628.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -698,7 +692,7 @@ LG
 
 ????(3?14?)????????????????????·????(Rodrigo Duterte)???????????(ICC)????????????????????????????? “??”???????????????
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045451im_%2Fhttps%3A%2Fgdb.voanews.com%2F6f3be9b7-9439-4575-b99b-9a0cdf484122_w250_r1_s.jpg&q=75" alt="??????????????????????????????????? “????” ??? “????”?(????2025?3?14?)"></div><p align="center"><em>??????????????????????????????????? “????” ??? “????”?(????2025?3?14?)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045451im_%2Fhttps%3A%2Fgdb.voanews.com%2F6f3be9b7-9439-4575-b99b-9a0cdf484122_w250_r1_s.jpg&q=75" alt="??????????????????????????????????? “????” ??? “????”?(????2025?3?14?)"></div><p align="center"><em>??????????????????????????????????? “????” ??? “????”?(????2025?3?14?)</em></p>
 
 菲律賓前總統杜特爾特以視訊方式現身國際刑事法院舉行的聽證會。杜特爾特的 “反毒戰爭” 遭指控 “反人類罪”。(路透社：2025年3月14日)
 
@@ -850,11 +844,109 @@ This item is part of
 ---
 ### 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
 
-*2021-12-29 18:55｜美國之音*
+*2021-12-29 18:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261109225543im_%2Fhttps%3A%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1_s.jpg&q=75" alt="資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）"></div><p align="center"><em>資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）</em></p>
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/suspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry/6374474.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音 * 松仁
+
+2021年12月30日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w1023_r1_s.jpg&q=75" alt="Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）"></div><p align="center"><em>Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）</em></p>
+
+資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）
+
+華盛頓 —
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1.jpg&q=75" alt="Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者"></div><p align="center"><em>Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+* 64 kbps, selected * 128 kbps
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入 分享
+
+by 美國之音
+
+代碼已複製到剪貼板。
+
+The URL has been copied to your clipboard
+
+* * *
+
+* * *
 
 No media source currently available
+
+彈出播放器
 
 中國政府由於不計代價實施對新冠病毒和疫情零容忍的政策，常常出台令人咂舌的嚴苛管控措施早已讓人見怪不怪。但是最近在廣西街頭出現的防疫違規者被押解遊街示眾的視頻曝光，卻讓人不僅驚嘆“羞辱人格”無底線，而且痛感“文革”陰魂不散。
 
@@ -882,13 +974,49 @@ No media source currently available
 
 針對遊街示眾觸犯的眾怒，廣西靖西市公安局曾辯解稱，這屬於“現場懲戒警示活動，是按要求處罰，沒有不合適”，而且這麼做也可以“嚇阻邊境犯罪行為”。
 
+不過中國網民對此並不買賬。
+
 有人在社媒上質問，“建議刑罰裡有沒有油階（遊街）這一條？”
 
 “遊街？這是在清朝嗎？” 另一位網友問。
 
 “按照法律來行不？法律裡有哪一條是遊街示眾的？”還有人指出。
 
-標籤：中國、遊街示眾
+Follow us
+
+打印
+
+* #### 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者 * #### 宋永毅文革新著- 毛澤東的非理性思維加劇文革災難 * #### 半個世紀後，他寫下自己逃港奔自由的故事 * #### 中共淨化意識形態建立新時代的“學習班” * #### 文革檄文驚天下 誰讓這份“大字報”出籠？
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者](https://www.voacantonese.com/a/suspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry/6374474.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -940,11 +1068,109 @@ No media source currently available
 ---
 ### 塔利班發佈旅行新法規進一步限制阿富汗婦女
 
-*2021-12-27 10:35｜古爾*
+*2021-12-27 10:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261205232727im_%2Fhttps%3A%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w250_r1_s.jpg&q=75" alt="2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。"></div><p align="center"><em>2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。</em></p>
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/Taliban-further-restrict-afghan-women-with-new-travel-rules-20211226/6371081.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+塔利班發佈旅行新法規進一步限制阿富汗婦女
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 古爾
+
+最後更新 {0} 2021年12月27日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w1023_r1_s.jpg&q=75" alt="Image 8: 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。"></div><p align="center"><em>Image 8: 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。</em></p>
+
+2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。
+
+伊斯蘭堡 —
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w250_r1.jpg&q=75" alt="Image 9: 塔利班發佈旅行新法規進一步限制阿富汗婦女"></div><p align="center"><em>Image 9: 塔利班發佈旅行新法規進一步限制阿富汗婦女</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+* 64 kbps, selected * 128 kbps
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入 分享
+
+by 美國之音
+
+代碼已複製到剪貼板。
+
+The URL has been copied to your clipboard
+
+* * *
+
+* * *
 
 No media source currently available
+
+彈出播放器
 
 統治阿富汗的塔利班當局星期天發佈​針對阿富汗婦女的新的旅行限制。美國批評說，這是在這個恐怖組織進一步不當對待阿富汗婦女。
 
@@ -970,7 +1196,41 @@ No media source currently available
 
 塔利班一直敦促華盛頓解凍阿富汗中央銀行大約94億美元的資金，解除相關的金融限制，聲言塔利班新政府代表全體阿富汗人，而且也根據伊斯蘭法尊重所有公民的人權。
 
-標籤：國際、阿富汗、塔利班、伊斯蘭、婦女、女子、當局、統治、符合、教規
+Follow us
+
+打印
+
+* #### 塔利班發佈旅行新法規進一步限制阿富汗婦女 * #### 年終報導：風雨飄搖的阿富汗 * #### 穆斯林世界設立基金幫助阿富汗避免人道主義災難 * #### 帕米爾高原民怨鼎沸 中國在當地活動也日益活躍 * #### 中國恢復從阿富汗進口松子
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[塔利班發佈旅行新法規進一步限制阿富汗婦女](https://www.voacantonese.com/a/Taliban-further-restrict-afghan-women-with-new-travel-rules-20211226/6371081.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1436,7 +1696,7 @@ LG
 
 *2025-03-12 17:12｜黃麗玲*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260513224819im_%2Fhttps%3A%2Fgdb.voanews.com%2F227A2232-8316-46CD-9B03-150BDF7387D5_w250_r1_s.jpg&q=75" alt="全球零售公司沃爾瑪(Walmart, Inc.)在中國廣東省深圳市開設的首家店。 (2018年4月4日)"></div><p align="center"><em>全球零售公司沃爾瑪(Walmart, Inc.)在中國廣東省深圳市開設的首家店。 (2018年4月4日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260513224819im_%2Fhttps%3A%2Fgdb.voanews.com%2F227A2232-8316-46CD-9B03-150BDF7387D5_w250_r1_s.jpg&q=75" alt="全球零售公司沃爾瑪(Walmart, Inc.)在中國廣東省深圳市開設的首家店。 (2018年4月4日)"></div><p align="center"><em>全球零售公司沃爾瑪(Walmart, Inc.)在中國廣東省深圳市開設的首家店。 (2018年4月4日)</em></p>
 
 No media source currently available
 
@@ -1932,7 +2192,7 @@ LG
 
 *2025-03-12 10:04｜美國之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2Fbad9d7cb-3007-41b2-a020-eba5277444cf_w250_r1_s.jpg&q=75" alt="共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)"></div><p align="center"><em>共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2Fbad9d7cb-3007-41b2-a020-eba5277444cf_w250_r1_s.jpg&q=75" alt="共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)"></div><p align="center"><em>共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)</em></p>
 
 共和黨佔多數的美國眾議院星期二(3月11日)通過重要舉措，為3月14日聯邦政府停擺期限後繼續提供營運資金，邁出了關鍵一步。
 
@@ -1940,7 +2200,7 @@ No media source currently available
 
 這項短期支出法案(也稱為“持續決議Continuing Resolution”)以217票對213票獲得通過，其中一名共和黨眾議員投了反對票，一名民主黨眾議員投了贊成票。該案仍需在共和黨佔多數的美國參議院獲得通過，才能由總統簽署成為法律。 “投票反對‘持續決議’將傷害美國人民，扼殺特朗普(Donald Trump)總統在過去51天裡建立起來的極佳勢頭，”白宮新聞秘書卡洛琳·萊維特(Karoline Leavitt)星期二下午對記者表示。 撥款法案在參議院必須獲得60票門檻以上的讚成，才能通過。這意味著共和黨需要獲得民主黨的贊成票。眾議院本週從星期二下午開始休會，向參議員施壓通過眾院版本的“持續決議”。 “我們準備在參議院討論該案，並確保星期五(3月14日)政府繼續運作。但從現在到那時，此情況實現與否，將由民主黨人決定，”參議院多數黨領袖約翰·圖恩(John Thune)星期二對記者說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2F4b366ecb-9241-4c36-892d-5888e2c04e42_cx0_cy10_cw100_w250_r1_s.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2F4b366ecb-9241-4c36-892d-5888e2c04e42_cx0_cy10_cw100_w250_r1_s.jpg&q=75"></div>
 
 眾議院議長麥克·約翰遜(Mike Johnson)平息了黨內的反對聲音，通過了這項支出法案。他週二對記者表示，這項為期七個月的“持續決議”是落實特朗普議程的重要一步，旨在透過政府效率部(DOGE)根除政府浪費和濫用現象。 “這使我們能夠繼續推進調整聯邦政府規模和職能的進程。華盛頓現在正進行一場劇烈變革，這是我們前所未有的時刻。政府效率部正找出大量欺詐、浪費和濫用行為，”約翰遜說。 “我們有一個確實致力於讓我們重回財政負責軌道的白宮。” 不過，獨立監督機構和一些分析人士表示，政府效率部的詐欺指控過於寬泛，以為其大規模削減聯邦計畫和機構經費提供支持。 週二較早時候，美國副總統JD·萬斯(JD Vance)在國會山莊與立法者交談，爭取對該支出法案的支持。眾議員湯米斯·馬西(Thomas Massie)是唯一一位未投票支持的共和黨人，即使特朗普星期一晚間在真相社交(Truth Social)平台的一篇貼文中說，如果馬西投票反對該支出法案，他將會失去其議席。 這項持續決議為國會議員爭取了時間，就參議院和眾議院的政府支出版本達成妥協，這對推動特朗普國內政策議程至關重要。 問題在於如何以及何時實施擬議的2017年減稅延長措施，以及如何在不削減有助於美國選民的關鍵社會安全網計畫的情況下，償還美國財政赤字。 “特朗普、馬斯克(Elon Musk)和參議院共和黨人都知道，如果不削減這些至關重要的福利，他們對億萬富翁的減稅方案在數學上就行不通，”參議院少數黨領袖查克·舒默(Chuck Schumer)星期二對記者表示。 參議院領導層已提議，將減稅政策另立法案，計劃於今年稍後通過。 (美國之音駐白宮記者阿妮塔‧鮑威爾對本文有所貢獻。)
 
@@ -2634,21 +2894,55 @@ This item is part of
 
 
 ---
-### ??????????? ??????30?????????
+### 美國總統特使抵達莫斯科 俄高官放話對30天停火方案非常不滿
 
-*2025-03-13 13:56｜松仁*
+*2025-03-13 13:56*
 
-?????????·?????Steve Witkoff????3?13????????????????????????????????????????????????????????
+華盛頓 —
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260608055903im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa91a9360-9cad-4a00-a920-9b73909bfe3a_w250_r1_s.jpg&q=75" alt="?????????·????(Steve Witkoff)??????? (2025?3?6?)"></div><p align="center"><em>?????????·????(Steve Witkoff)??????? (2025?3?6?)</em></p>
+美國總統特使史蒂夫·威特科夫（Steve Witkoff）週四（3月13日）早晨剛抵達莫斯科，俄羅斯高級官員就放話對美國帶來的停火方案表示不滿，認為它只會給烏克蘭軍隊提供一個喘息之機。
 
-美國總統特使史蒂夫·威特科夫(Steve Witkoff)接受媒體採訪。 (2025年3月6日)
+俄羅斯前駐美大使烏沙科夫（Yuri Ushakov）週四對俄羅斯官方電視台表示，他週三與沃爾茲（Mike Waltz）進行了交談，表達了俄羅斯對停火的基本立場。路透社引用他的話說，“我表明了我們的立場，這只不過是烏克蘭軍隊的暫時喘息，僅此而已。”
 
-美國總統特使史蒂夫·威特科夫（Steve Witkoff）週四（3月13日）早晨剛抵達莫斯科，俄羅斯高級官員就放話對美國帶來的停火方案表示不滿，認為它只會給烏克蘭軍隊提供一個喘息之機。 俄羅斯前駐美大使烏沙科夫（Yuri Ushakov）週四對俄羅斯官方電視台表示，他週三與沃爾茲（Mike Waltz）進行了交談，表達了俄羅斯對停火的基本立場。路透社引用他的話說，“我表明了我們的立場，這只不過是烏克蘭軍隊的暫時喘息，僅此而已。” “我們的目標是達成長期和平解決方案，兼顧我國的合法利益和眾所周知的關注。在我看來，在這種情況下，沒有人需要採取任何（僅僅）來模仿和平行動的措施，”烏沙科夫說。 沙科夫也表示，俄羅斯總統普京（Vladimir Putin）將於週四稍晚向傳媒發表講話，更詳細地闡述俄羅斯的立場。 美國代表與烏克蘭代表週二在沙烏地阿拉伯就俄烏停火三十天達成共識。威特科夫此行訪問莫斯科就是將這個停火協議的具體條件向普京通報，同時努力說服普京同意停火。 美國總統特朗普（Donald Trump）週三向記者表示“在我們說話之時，有人正在前往俄羅斯。但願我們能讓俄羅斯同意停火。” 白宮發言人萊維特（Karoline Leavitt）在接受福克斯電視台（Fox News）採訪時透露，白宮國家安全顧問沃爾茲（Mike Waltz）星期三已經與他的俄方對等官員通了話。 美國高級官員本週較早前在沙特阿拉伯與烏克蘭官員舉行會晤，並向他們介紹了美國提出的停火建議。 烏克蘭總統澤連斯基（Volodymyr Zelenskyy）星期三對美方的停火建議表示贊成，強調烏克蘭“準備接受美方提出的為期30天的停火”。 澤連斯基表示，停火期間可以進一步探討一項範圍更廣的結束戰爭的和平協議。 美聯社在報導中指出，烏克蘭公開表明接受停火提議有可能給莫斯科帶來一個很大的難題，特別是在俄軍目前在戰場上佔據主動並且在戰鬥中頻頻得手之時：莫斯科是接受停火提議而放棄在戰場上奪取更多的勝利，還是拒絕停火協議，從而面臨破壞與華盛頓審慎重新交好的風險？ 普京曾一再排除在烏克蘭實施短暫停留的可能性，聲稱此舉只對烏克蘭及其西方盟友有利，讓他們對烏軍進行彈藥補充和後勤補給。普京強調，俄羅斯想要的是一項一勞永逸的全面結束衝突的協議。 克里姆林宮對基輔在美烏官員星期二的會談中接受美國停火提議的反應相當審慎，聲稱只有在更多了解美烏會談的細節後，才能表達俄方的看法。 美聯社指出，俄羅斯方面的審慎態度表明，普京了解完全拒絕停火提議存在可能破壞正在改善之中的美俄關係的風險。 美聯社引述分析人士的話說，普京可能不會直接拒絕停火，但會為停火設立一些先決條件以維護俄羅斯的利益。 俄軍上週日出動一支特種部隊利用庫爾斯克州已被廢棄的天然氣管道爬行15公里後，出其不意地衝出管道，從背後偷襲佔領庫爾斯克州邊境城市蘇賈（Sudzha）的烏克蘭守軍。 俄羅斯國防部星期四宣布，俄軍已經將蘇賈完全奪回和控制。僅僅在幾個小時之前，普京身著軍服剛在庫爾斯克州會見了俄軍的戰地指揮官。 烏軍一支由數千人組成的突擊部隊在坦克和裝甲車的掩護下，去年八月初越境攻入俄羅斯庫爾斯克州，並迅速佔領了俄羅斯邊境地區約1300平方公里的領土。烏軍此舉旨在為日後的和談增添籌碼，同時也希望迫使在烏東前線的俄軍精銳部隊後撤回防，減輕烏東前線烏軍的壓力。 俄軍去年八月從最初的震驚和驚慌中緩過神來之後，一直調兵遣將，甚至部署了一萬多名朝鮮援俄的特戰部隊，試圖將烏軍圍殲或趕出俄羅斯國境，但是始終無法如願以償。不過烏軍控制的俄羅斯領土一直在逐漸縮小，普京在美國提出停火提議後視察庫爾斯克，俄軍奪回蘇賈似乎是在向外界展示俄軍在戰場上所處的有利地位。 特朗普星期三表示，烏克蘭停火能否實現，“現在就要看俄羅斯”，他並暗示，如果莫斯科不願參與和配合和平的努力，美國將對俄羅斯祭出新的制裁措施。
+“我們的目標是達成長期和平解決方案，兼顧我國的合法利益和眾所周知的關注。在我看來，在這種情況下，沒有人需要採取任何（僅僅）來模仿和平行動的措施，”烏沙科夫說。
 
-標籤：國際、美國、烏克蘭何去何從、編輯推薦
+沙科夫也表示，俄羅斯總統普京（Vladimir Putin）將於週四稍晚向傳媒發表講話，更詳細地闡述俄羅斯的立場。
 
-> 原文出處：[??????????? ??????30?????????](https://www.voacantonese.com/a/kremlin-says-us-proposed-truce-would-merely-give-relief-to-ukraines-military--031325/8009382.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+美國代表與烏克蘭代表週二在沙烏地阿拉伯就俄烏停火三十天達成共識。威特科夫此行訪問莫斯科就是將這個停火協議的具體條件向普京通報，同時努力說服普京同意停火。
+
+美國總統特朗普（Donald Trump）週三向記者表示“在我們說話之時，有人正在前往俄羅斯。但願我們能讓俄羅斯同意停火。”
+
+白宮發言人萊維特（Karoline Leavitt）在接受福克斯電視台（Fox News）採訪時透露，白宮國家安全顧問沃爾茲（Mike Waltz）星期三已經與他的俄方對等官員通了話。
+
+美國高級官員本週較早前在沙特阿拉伯與烏克蘭官員舉行會晤，並向他們介紹了美國提出的停火建議。
+
+烏克蘭總統澤連斯基（Volodymyr Zelenskyy）星期三對美方的停火建議表示贊成，強調烏克蘭“準備接受美方提出的為期30天的停火”。
+
+澤連斯基表示，停火期間可以進一步探討一項範圍更廣的結束戰爭的和平協議。
+
+美聯社在報導中指出，烏克蘭公開表明接受停火提議有可能給莫斯科帶來一個很大的難題，特別是在俄軍目前在戰場上佔據主動並且在戰鬥中頻頻得手之時：莫斯科是接受停火提議而放棄在戰場上奪取更多的勝利，還是拒絕停火協議，從而面臨破壞與華盛頓審慎重新交好的風險？
+
+普京曾一再排除在烏克蘭實施短暫停留的可能性，聲稱此舉只對烏克蘭及其西方盟友有利，讓他們對烏軍進行彈藥補充和後勤補給。普京強調，俄羅斯想要的是一項一勞永逸的全面結束衝突的協議。
+
+克里姆林宮對基輔在美烏官員星期二的會談中接受美國停火提議的反應相當審慎，聲稱只有在更多了解美烏會談的細節後，才能表達俄方的看法。
+
+美聯社指出，俄羅斯方面的審慎態度表明，普京了解完全拒絕停火提議存在可能破壞正在改善之中的美俄關係的風險。
+
+美聯社引述分析人士的話說，普京可能不會直接拒絕停火，但會為停火設立一些先決條件以維護俄羅斯的利益。
+
+俄軍上週日出動一支特種部隊利用庫爾斯克州已被廢棄的天然氣管道爬行15公里後，出其不意地衝出管道，從背後偷襲佔領庫爾斯克州邊境城市蘇賈（Sudzha）的烏克蘭守軍。
+
+俄羅斯國防部星期四宣布，俄軍已經將蘇賈完全奪回和控制。僅僅在幾個小時之前，普京身著軍服剛在庫爾斯克州會見了俄軍的戰地指揮官。
+
+烏軍一支由數千人組成的突擊部隊在坦克和裝甲車的掩護下，去年八月初越境攻入俄羅斯庫爾斯克州，並迅速佔領了俄羅斯邊境地區約1300平方公里的領土。烏軍此舉旨在為日後的和談增添籌碼，同時也希望迫使在烏東前線的俄軍精銳部隊後撤回防，減輕烏東前線烏軍的壓力。
+
+俄軍去年八月從最初的震驚和驚慌中緩過神來之後，一直調兵遣將，甚至部署了一萬多名朝鮮援俄的特戰部隊，試圖將烏軍圍殲或趕出俄羅斯國境，但是始終無法如願以償。不過烏軍控制的俄羅斯領土一直在逐漸縮小，普京在美國提出停火提議後視察庫爾斯克，俄軍奪回蘇賈似乎是在向外界展示俄軍在戰場上所處的有利地位。
+
+特朗普星期三表示，烏克蘭停火能否實現，“現在就要看俄羅斯”，他並暗示，如果莫斯科不願參與和配合和平的努力，美國將對俄羅斯祭出新的制裁措施。
+
+This item is part of
+
+> 原文出處：[美國總統特使抵達莫斯科 俄高官放話對30天停火方案非常不滿](https://www.voacantonese.com/a/kremlin-says-us-proposed-truce-would-merely-give-relief-to-ukraines-military--031325/8009382.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3396,9 +3690,9 @@ This item is part of
 ---
 ### 威脅台獨“死路一條”後 北京又稱願盡力爭取“和平統一”
 
-*2025-03-10 13:50｜美國之音*
+*2025-03-10 13:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260519101932im_%2Fhttps%3A%2Fgdb.voanews.com%2F84800d2e-4d3e-4161-a112-26e6872b98cc_cx0_cy9_cw0_w250_r1_s.jpg&q=75" alt="2024年8月26日台灣軍人在軍演中遮蓋反坦克飛彈運載車。"></div><p align="center"><em>2024年8月26日台灣軍人在軍演中遮蓋反坦克飛彈運載車。</em></p>
+華盛頓 —
 
 中國外交部星期一（3月10日）重申，中國政府願以“最大誠意”、盡“最大努力”爭取與台灣實現“和平統一”，但也將採取一切必要措施捍衛國家主權和領土完整。
 
@@ -3430,6 +3724,6 @@ This item is part of
 
 “台灣問題是中國核心利益的核心，也是中美關係第一條不可逾越的首道紅線。”毛寧說。
 
-標籤：中國、台灣、編輯推薦、美國、台灣關係法、台灣海峽、一個中國九二共識
+This item is part of
 
 > 原文出處：[威脅台獨“死路一條”後 北京又稱願盡力爭取“和平統一”](https://www.voacantonese.com/a/china-vows-utmost-efforts-for-peaceful-reunification-with-taiwan-20250310/8005166.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準

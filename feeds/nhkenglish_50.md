@@ -214,6 +214,56 @@ ANA and other airlines experienced cancellations and delays on Wednesday due to 
 
 
 ---
+### N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News
+
+*2026-12-13 20:03*
+
+North Korea has sharply criticized Japan's deployment of long-range missiles at a Ground Self-Defense Force camp in the northern prefecture of Hokkaido, warning that sites hosting the weapons could become key targets for Pyongyang.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90943_E0000270757_L.jpg&q=75"></div>
+
+Japan's Defense Ministry began deploying the missiles at Camp Kamifurano on Friday. The ministry says they can serve as counterstrike capabilities.
+
+Kim Jong Sik, first vice department director of the Central Committee of the ruling Workers' Party of Korea, issued a statement through the state-run Korean Central News Agency on Saturday night. He is a central figure in North Korea's ballistic missile development program.
+
+In the statement, Kim said what he described as moves by Japanese "neo-militarists" to strengthen preemptive strike capabilities had "almost reached the red line." He warned that North Korea had no choice but to designate locations hosting long-range weapons as major military targets.
+
+Russia's Foreign Ministry also criticized the deployment, saying Moscow would be forced to take countermeasures to offset the threat.
+
+China's Foreign Ministry likewise condemned the move, saying it clearly exceeds the scope of Japan's exclusively defense-oriented policy.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+> 原文出處：[N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90943/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News
+
+*2026-12-13 15:29*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90807_E0000270165_L.jpg&q=75"></div>
+
+Rare snow grouses have molted into their pure white winter plumage at a zoo in Toyama City, central Japan.
+
+The Toyama City Family Park is working on breeding and rearing Japanese rock ptarmigans, a Special Natural Monument of Japan. Some of the birds, primarily young ones hatched at the zoo in July, are now on public display.
+
+The natural habitat of the species is high mountains like Japan's Northern Alps. The birds' plumage turns wintry white as daylight hours grow shorter. This helps them blend into the snowy landscape and become harder for predators to find.
+
+As winter nears, the zoo reduces the amount of time the lights are on in the breeding space to recreate the natural environment.
+
+Male and female birds have different colored winter feathers on their faces. The zoo found that five were male and one was female among the six birds that hatched this summer.
+
+The zoo says visitors will be able to see the birds in their winter finery until around February. After that, they gradually molt into black and brown summer plumage.
+
+Akiba Yuki of the park said a zoo is the best place to see pure white ptarmigans. She said she would like visitors to check out the white feathers covering the birds right down to their toes, and notice the differences between male and female specimens.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+> 原文出處：[Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90807/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Many visit zoo to mourn death of popular monkey Punch | NHK WORLD-JAPAN News
 
 *2026-12-12 22:20*
@@ -248,56 +298,6 @@ Zoo officials say the floral tribute stand will remain in place for the time bei
 
 
 ---
-### Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News
-
-*2026-12-13 15:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90807_E0000270165_L.jpg&q=75"></div>
-
-Rare snow grouses have molted into their pure white winter plumage at a zoo in Toyama City, central Japan.
-
-The Toyama City Family Park is working on breeding and rearing Japanese rock ptarmigans, a Special Natural Monument of Japan. Some of the birds, primarily young ones hatched at the zoo in July, are now on public display.
-
-The natural habitat of the species is high mountains like Japan's Northern Alps. The birds' plumage turns wintry white as daylight hours grow shorter. This helps them blend into the snowy landscape and become harder for predators to find.
-
-As winter nears, the zoo reduces the amount of time the lights are on in the breeding space to recreate the natural environment.
-
-Male and female birds have different colored winter feathers on their faces. The zoo found that five were male and one was female among the six birds that hatched this summer.
-
-The zoo says visitors will be able to see the birds in their winter finery until around February. After that, they gradually molt into black and brown summer plumage.
-
-Akiba Yuki of the park said a zoo is the best place to see pure white ptarmigans. She said she would like visitors to check out the white feathers covering the birds right down to their toes, and notice the differences between male and female specimens.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-> 原文出處：[Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90807/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News
-
-*2026-12-13 20:03*
-
-North Korea has sharply criticized Japan's deployment of long-range missiles at a Ground Self-Defense Force camp in the northern prefecture of Hokkaido, warning that sites hosting the weapons could become key targets for Pyongyang.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90943_E0000270757_L.jpg&q=75"></div>
-
-Japan's Defense Ministry began deploying the missiles at Camp Kamifurano on Friday. The ministry says they can serve as counterstrike capabilities.
-
-Kim Jong Sik, first vice department director of the Central Committee of the ruling Workers' Party of Korea, issued a statement through the state-run Korean Central News Agency on Saturday night. He is a central figure in North Korea's ballistic missile development program.
-
-In the statement, Kim said what he described as moves by Japanese "neo-militarists" to strengthen preemptive strike capabilities had "almost reached the red line." He warned that North Korea had no choice but to designate locations hosting long-range weapons as major military targets.
-
-Russia's Foreign Ministry also criticized the deployment, saying Moscow would be forced to take countermeasures to offset the threat.
-
-China's Foreign Ministry likewise condemned the move, saying it clearly exceeds the scope of Japan's exclusively defense-oriented policy.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-> 原文出處：[N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90943/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Trump reportedly urges Zelenskyy to visit Moscow | NHK WORLD-JAPAN News
 
 *2026-12-13 13:39*
@@ -320,29 +320,27 @@ When asked by reporters on Saturday about the phone talks, Trump said, "It was a
 
 
 ---
-### Iran reportedly rejects US offer of humanitarian aid | NHK WORLD-JAPAN News
+### Japan PM Takaichi to meet EU chief von der Leyen at G20 | NHK WORLD-JAPAN News
 
-*2026-12-13 01:26*
+*2026-12-13 15:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90729_E0000269924_L.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90801_E0000270163_L.jpg&q=75"></div>
 
-A US news website says Tehran has rejected Washington's offer of humanitarian aid of medicine and gasoline. This comes as Iran grapples with the spread of influenza and serious fuel shortages.
+Japanese Prime Minister Takaichi Sanae is expected to meet with European Commission President Ursula von der Leyen on the sidelines of the Group of 20 summit, where the two leaders are likely to discuss a proposed EU initiative that would favor electric vehicles made within the bloc.
 
-Axios reported the news on Friday, citing two US officials and a regional source. It reveals that several days earlier President Donald Trump's administration extended the offer through the United Arab Emirates.
+Japanese and EU officials are arranging the meeting as concerns grow that the proposal could affect vehicles produced outside the EU, including those manufactured by Japanese automakers.
 
-The article notes that the assistance would have included 200 million to 300 million dollars' worth of US-made medicine. It says the US proposed that Gulf nations bankroll the shipments.
+Takaichi will depart Tokyo's Haneda Airport on Sunday afternoon for Miami, which is hosting the G20 summit.
 
-The report discloses that the US also floated the idea of a 72-hour window during which Iran would have suspended strikes on vessels navigating the Strait of Hormuz. Axios says the US would also have used the period to streamline access of aid freighters to Iranian ports.
+During the meeting, Takaichi is expected to stress the importance of avoiding measures that could disrupt trade or investment. The two leaders could agree to begin formal discussions on the proposed policy, while Japan is expected to seek treatment for vehicles from Japanese automakers comparable to that given to those manufactured in the EU.
 
-However, the article reports that Iran's Islamic Revolutionary Guard Corps turned down the US offer and described it as an "insult." Axios adds the IRGC also claimed that Iran can manufacture its own medicine.
+Takaichi is also considering issuing a document outlining the outcome of their talks. The document would likely reaffirm the importance of the Japan-EU strategic partnership in areas including democracy, human rights and the rules-based international order.
 
-Analysts say the US hoped the offer would help revive stalled negotiations with Iran.
-
-Iran declared December 9 and 12 public holidays to curtail energy consumption and stop the spread of flu infections.
+At the G20 summit, Takaichi is expected to outline Japan's positions on energy, artificial intelligence and other key issues.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-> 原文出處：[Iran reportedly rejects US offer of humanitarian aid | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90729/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Japan PM Takaichi to meet EU chief von der Leyen at G20 | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90801/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

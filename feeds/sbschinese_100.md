@@ -668,50 +668,6 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-### 中國「國車」進軍澳洲 目標超越國際大品牌
-
-*2026-08-18 14:31*
-
-被譽為中國「國車」的紅旗車，預計明年初在澳洲銷售，長遠目標是一年全澳銷量達到 30,000 輛，力求「超越特斯拉 (Tesla)」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbrand_new_cars.jpg&q=75" alt="Sri Lanka Politics"></div><p align="center"><em>Sri Lanka Politics</em></p>
-
-再有中國汽車品牌進軍澳洲市場，紅旗大型電動 SUV 預計明年初在全澳銷售。 Source: SBS
-
-Published 18 August 2026 2:31 pm
-
-Updated 18 August 2026 2:38 pm
-
-總部在雪梨的經銷商，綠色科技電動車公司 (Greentech) 證實，紅旗電動車將以「HQ」這簡稱進入澳洲市場。
-
-有市場人士認為，「HQ」會挑戰目前在澳洲電動車市場的品牌，包括瑞典高端品牌極星 (Polestar)、美國通用汽車豪華品牌凱迪拉克 (Cadillac)、同屬中國品牌的極氪及騰勢，以及美國品牌特拉斯 (Tesla)。
-
-紅旗的母公司第一汽車集團 (First Automotive Works, FAW) 目前在澳洲銷售多款商用重型及中型貨車，紅旗車將是該集團首次在澳洲銷售的乘用車。
-
-綠色科技電動車公司行政總裁吳保軍接受傳媒訪問時指出，計劃在全澳首府城市設立經銷商，力求紅旗車在澳洲市場「超越特斯拉」。
-
-以 2025 年澳洲本地新車銷量推算，紅旗車年銷量達到 30,000 輛，銷售會排第 14 位，僅次於奇瑞的 34,889 輛，領先福士 (Volkswagen) 的 28,970 輛。豪華車方面，平治 (Mercedes-Benz) 以 27,581 輛排第 16，寶馬 BMW 以 26,842 輛的銷量緊隨其後，排第 17。
-
-預計紅旗車第一款進入澳洲市場，是大型三排座電動運動型多用途車(SUV)，E-HS9，也是第一款紅旗車進軍歐洲，2021 年在挪威開始銷售。
-
-紅旗車在澳洲的售價及配置尚未公布。上述車款現時在歐洲市場新車售價約為 80,000 至 103,000 歐元 (約 130,000 澳元至 167,890 澳元)，視乎容量及配備等級。
-
-目前澳洲新車市場，中國品牌車突破 20 個，市佔率在四年間由 9.0% 增至 25.8%，中國已超越日本，成為澳洲最大的新車進口來源國。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[中國「國車」進軍澳洲 目標超越國際大品牌](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-auto-influx-hongqi-lands-in-australia-and-aim-to-surpass-tesla/8f5amrod7)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 阿尔巴尼斯赴美出席G20峰会 网络安全与AI成重点议题
 
 *2026-12-12 08:27*

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title><![CDATA[香港電台 RTHK 中文新聞]]></title>
-  <updated>2026-12-14T12:34:00+08:00</updated>
+  <updated>2026-12-14T13:06:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,30 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1881445-20261214.htm</id>
+    <title><![CDATA[恒指下午初段靠穩]]></title>
+    <updated>2026-12-14T13:06:00+08:00</updated>
+    <content type="html"><![CDATA[<html><body>
+<p>2026-12-14 HKT 13:06
+</p>
+<p align="center"><img alt="恒指較早時報22291點，升64點，升幅0.29%。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881445_1_20261214130531.jpg&amp;q=75"/>
+</p>
+<p>恒指較早時報22291點，升64點，升幅0.29%。（港台圖片）
+</p>
+<p>恒指下午初段靠穩，較早時報22291點，升64點，升幅0.29%。 科技指數報3620點，升60點，升幅1.71%。 編輯：宋家樑
+</p>
+</body></html>
+<hr/>
+<p>原文出處：<a href="https://news.rthk.hk/rthk/ch/component/k2/1881445-20261214.htm">香港電台 RTHK 中文新聞</a><br/>授權條款：版權屬香港電台（RTHK）所有及公眾<br/>香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881445-20261214.htm"/>
+    <summary><![CDATA[恒指下午初段靠穩，較早時報22291點，升64點，升幅0.29%。 科技指數報3620點，升60點，升幅1.71%。 編輯：宋家樑]]></summary>
+    <published>2026-12-14T13:06:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881444-20261214.htm</id>
     <title><![CDATA[中原地產認為加息對置業帶來心理壓力大過實質影響]]></title>
-    <updated>2026-12-14T12:34:00+08:00</updated>
+    <updated>2026-12-14T04:34:00+00:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>中原地產認為加息對置業帶來心理壓力大過實質影響
 </p>
@@ -36,7 +57,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881443-20261214.htm</id>
     <title><![CDATA[甘肅地震增至39死　國家地震災害應急響應級別升至二級]]></title>
-    <updated>2026-12-14T12:31:00+08:00</updated>
+    <updated>2026-12-14T04:31:00+00:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>甘肅地震增至39死 國家地震災害應急響應級別升至二級
 </p>
@@ -59,7 +80,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881442-20261214.htm</id>
     <title><![CDATA[謝春濤：黨越是堅強有力、先進純潔　一國兩制越能行穩致遠]]></title>
-    <updated>2026-12-14T12:27:00+08:00</updated>
+    <updated>2026-12-14T04:27:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>謝春濤：黨越是堅強有力、先進純潔 一國兩制越能行穩致遠
 </p>
@@ -77,7 +98,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881441-20261214.htm</id>
     <title><![CDATA[恒指半日升38點　汽車股造好]]></title>
-    <updated>2026-12-14T12:18:00+08:00</updated>
+    <updated>2026-12-14T04:18:00+00:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>2026-12-14 HKT 12:18
 </p>
@@ -98,7 +119,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881439-20261214.htm</id>
     <title><![CDATA[內地經濟日報：要擺脫擴內需等同短期刺激慣性認知]]></title>
-    <updated>2026-12-14T12:07:00+08:00</updated>
+    <updated>2026-12-14T04:07:00+00:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>內地經濟日報：要擺脫擴內需等同短期刺激慣性認知
 </p>
@@ -121,14 +142,19 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881440-20261214.htm</id>
     <title><![CDATA[上月訪港旅客按年增11%　今年首11個月旅客超越去年全年]]></title>
-    <updated>2026-12-14T12:02:00+08:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2026-12-14T05:23:48.370506+00:00</updated>
+    <content type="html"><![CDATA[<html><body>
 <p>上月訪港旅客按年增11% 今年首11個月旅客超越去年全年
 </p>
 <p>2026-12-14 HKT 12:02
 </p>
+<p align="center"><img alt="今年首11個月訪港旅客量錄得5048萬人次，按年增加12%。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881440_1_20261214132107.jpg&amp;q=75"/>
+</p>
+<p>今年首11個月訪港旅客量錄得5048萬人次，按年增加12%。（港台圖片）
+</p>
 <p>旅發局公布，11 月初步訪港旅客人次為465萬，較去年同期上升11%。旅發局說，月內多項大型演唱會、體育賽事、國際會展活動接連舉行，加上冬日節慶氣氛濃厚，進一步提升香港的旅遊吸引力。 旅發局說，11 月份訪港旅客增長主要由中國內地及長途市場帶動。短途市場整體表現仍面對一定挑戰，但個別市場錄得增長，其中新加坡、馬來西亞及印度市場受惠於當地學校假期及公眾假期，訪港旅客人次均有所上升。 累積計算，今年首11個月訪港旅客量錄得5048萬人次，按年增加12%，並已超越去年全年總訪港旅客數字。 編輯：譚佩貞
 </p>
+</body></html>
 <hr/>
 <p>原文出處：<a href="https://news.rthk.hk/rthk/ch/component/k2/1881440-20261214.htm">香港電台 RTHK 中文新聞</a><br/>授權條款：版權屬香港電台（RTHK）所有及公眾<br/>香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
 </p>]]></content>
@@ -139,7 +165,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881437-20261214.htm</id>
     <title><![CDATA[李家超：要以從嚴高標準自我完善　全面提升管治效能]]></title>
-    <updated>2026-12-14T11:50:00+08:00</updated>
+    <updated>2026-12-14T03:50:00+00:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>李家超：要以從嚴高標準自我完善 全面提升管治效能
 </p>
@@ -2350,26 +2376,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1881314-20261213.htm"/>
     <summary><![CDATA[以色列總理艾森科特任命現任駐德國大使普羅索爾，擔任新的駐美國大使。以色列官員表示，這項任命由艾森科特和新任外長拉皮德共同決定。 現年68歲的普羅索爾是資深外交官，曾任以色列外交部總司長、以色列常駐聯合國代表及駐英國大使。 以色列傳媒較早時報...]]></summary>
     <published>2026-12-13T06:26:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1881313-20261213.htm</id>
-    <title><![CDATA[美軍航母喬治華盛頓號返回日本橫須賀基地]]></title>
-    <updated>2026-12-14T02:48:04.587502+00:00</updated>
-    <content type="html"><![CDATA[<html><body>
-<p>2026-12-13 HKT 05:13
-</p>
-<p align="center"><img alt="有家屬到場迎接回來的親人。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881313_1_20261213051311.jpg&amp;q=75"/>
-</p>
-<p align="center"><em>有家屬到場迎接回來的親人。（路透社）</em>
-</p>
-<p>美國海軍核動力航母喬治華盛頓號，昨日返回作為母港的日本神奈川縣橫須賀基地。艦長德里奧表示，為船員的奉獻精神和堅韌感到無比自豪。 美國海軍表示，喬治華盛頓號將會停泊至明年春季前後，進行維護檢修，艦載機已返回駐日美軍位於山口縣和神奈川縣的基地。 喬治華盛頓號為執行對伊朗戰事的任務，在5月出港，先後在太平洋和南海活動後，8月開赴中東，一直執行海上封鎖等任務至11月。 喬治華盛頓號通常主要部署在第七艦隊管轄的西太平洋海域。被派往中東之後，外界曾經指出太平洋地區的美國海軍戰力因而削弱。 編輯：許敬軒
-</p>
-</body></html>
-<hr/>
-<p>原文出處：<a href="https://news.rthk.hk/rthk/ch/component/k2/1881313-20261213.htm">香港電台 RTHK 中文新聞</a><br/>授權條款：版權屬香港電台（RTHK）所有及公眾<br/>香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881313-20261213.htm"/>
-    <summary><![CDATA[美國海軍核動力航母喬治華盛頓號，昨日返回作為母港的日本神奈川縣橫須賀基地。艦長德里奧表示，為船員的奉獻精神和堅韌感到無比自豪。 美國海軍表示，喬治華盛頓號將會停泊至明年春季前後，進行維護檢修，艦載機已返回駐日美軍位於山口縣和神奈川縣的基地。...]]></summary>
-    <published>2026-12-13T05:13:00+08:00</published>
   </entry>
 </feed>

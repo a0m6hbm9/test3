@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title><![CDATA[香港電台 RTHK 中文新聞]]></title>
-  <updated>2026-12-14T12:34:00+08:00</updated>
+  <updated>2026-12-14T13:06:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,30 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1881445-20261214.htm</id>
+    <title><![CDATA[恒指下午初段靠穩]]></title>
+    <updated>2026-12-14T13:06:00+08:00</updated>
+    <content type="html"><![CDATA[<html><body>
+<p>2026-12-14 HKT 13:06
+</p>
+<p align="center"><img alt="恒指較早時報22291點，升64點，升幅0.29%。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881445_1_20261214130531.jpg&amp;q=75"/>
+</p>
+<p>恒指較早時報22291點，升64點，升幅0.29%。（港台圖片）
+</p>
+<p>恒指下午初段靠穩，較早時報22291點，升64點，升幅0.29%。 科技指數報3620點，升60點，升幅1.71%。 編輯：宋家樑
+</p>
+</body></html>
+<hr/>
+<p>原文出處：<a href="https://news.rthk.hk/rthk/ch/component/k2/1881445-20261214.htm">香港電台 RTHK 中文新聞</a><br/>授權條款：版權屬香港電台（RTHK）所有及公眾<br/>香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881445-20261214.htm"/>
+    <summary><![CDATA[恒指下午初段靠穩，較早時報22291點，升64點，升幅0.29%。 科技指數報3620點，升60點，升幅1.71%。 編輯：宋家樑]]></summary>
+    <published>2026-12-14T13:06:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881444-20261214.htm</id>
     <title><![CDATA[中原地產認為加息對置業帶來心理壓力大過實質影響]]></title>
-    <updated>2026-12-14T12:34:00+08:00</updated>
+    <updated>2026-12-14T04:34:00+00:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>中原地產認為加息對置業帶來心理壓力大過實質影響
 </p>
@@ -36,7 +57,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881443-20261214.htm</id>
     <title><![CDATA[甘肅地震增至39死　國家地震災害應急響應級別升至二級]]></title>
-    <updated>2026-12-14T12:31:00+08:00</updated>
+    <updated>2026-12-14T04:31:00+00:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>甘肅地震增至39死 國家地震災害應急響應級別升至二級
 </p>
@@ -59,7 +80,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881442-20261214.htm</id>
     <title><![CDATA[謝春濤：黨越是堅強有力、先進純潔　一國兩制越能行穩致遠]]></title>
-    <updated>2026-12-14T12:27:00+08:00</updated>
+    <updated>2026-12-14T04:27:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>謝春濤：黨越是堅強有力、先進純潔 一國兩制越能行穩致遠
 </p>
@@ -77,7 +98,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881441-20261214.htm</id>
     <title><![CDATA[恒指半日升38點　汽車股造好]]></title>
-    <updated>2026-12-14T12:18:00+08:00</updated>
+    <updated>2026-12-14T04:18:00+00:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>2026-12-14 HKT 12:18
 </p>
@@ -98,7 +119,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881439-20261214.htm</id>
     <title><![CDATA[內地經濟日報：要擺脫擴內需等同短期刺激慣性認知]]></title>
-    <updated>2026-12-14T12:07:00+08:00</updated>
+    <updated>2026-12-14T04:07:00+00:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>內地經濟日報：要擺脫擴內需等同短期刺激慣性認知
 </p>
@@ -121,14 +142,19 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881440-20261214.htm</id>
     <title><![CDATA[上月訪港旅客按年增11%　今年首11個月旅客超越去年全年]]></title>
-    <updated>2026-12-14T12:02:00+08:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2026-12-14T05:23:48.370506+00:00</updated>
+    <content type="html"><![CDATA[<html><body>
 <p>上月訪港旅客按年增11% 今年首11個月旅客超越去年全年
 </p>
 <p>2026-12-14 HKT 12:02
 </p>
+<p align="center"><img alt="今年首11個月訪港旅客量錄得5048萬人次，按年增加12%。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881440_1_20261214132107.jpg&amp;q=75"/>
+</p>
+<p>今年首11個月訪港旅客量錄得5048萬人次，按年增加12%。（港台圖片）
+</p>
 <p>旅發局公布，11 月初步訪港旅客人次為465萬，較去年同期上升11%。旅發局說，月內多項大型演唱會、體育賽事、國際會展活動接連舉行，加上冬日節慶氣氛濃厚，進一步提升香港的旅遊吸引力。 旅發局說，11 月份訪港旅客增長主要由中國內地及長途市場帶動。短途市場整體表現仍面對一定挑戰，但個別市場錄得增長，其中新加坡、馬來西亞及印度市場受惠於當地學校假期及公眾假期，訪港旅客人次均有所上升。 累積計算，今年首11個月訪港旅客量錄得5048萬人次，按年增加12%，並已超越去年全年總訪港旅客數字。 編輯：譚佩貞
 </p>
+</body></html>
 <hr/>
 <p>原文出處：<a href="https://news.rthk.hk/rthk/ch/component/k2/1881440-20261214.htm">香港電台 RTHK 中文新聞</a><br/>授權條款：版權屬香港電台（RTHK）所有及公眾<br/>香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
 </p>]]></content>
@@ -139,7 +165,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881437-20261214.htm</id>
     <title><![CDATA[李家超：要以從嚴高標準自我完善　全面提升管治效能]]></title>
-    <updated>2026-12-14T11:50:00+08:00</updated>
+    <updated>2026-12-14T03:50:00+00:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>李家超：要以從嚴高標準自我完善 全面提升管治效能
 </p>
@@ -1258,28 +1284,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1881378-20261214.htm"/>
     <summary><![CDATA[國家主席習近平乘坐專機，在美國東岸時間星期日上午抵達邁阿密，應美國總統特朗普邀請，將會出席二十國集團領導人第二十一次峰會。 新華社報道，習近平抵達邁阿密國際機場時，禮兵分列紅毯兩側，美國政府高級官員和中國駐美國大使謝鋒到場迎接。 謝鋒說，今...]]></summary>
     <published>2026-12-14T00:29:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1881377-20261214.htm</id>
-    <title><![CDATA[以色列新外長承諾扭轉內塔尼亞胡處理國際關係災難級表現]]></title>
-    <updated>2026-12-14T02:48:04.587502+00:00</updated>
-    <content type="html"><![CDATA[<html><body>
-<p>以色列新外長承諾扭轉內塔尼亞胡處理國際關係災難級表現
-</p>
-<p>2026-12-14 HKT 00:26
-</p>
-<p align="center"><img alt="拉皮德說，未來幾年不會建立巴勒斯坦國，但以色列與巴勒斯坦人的關係並非零和博弈。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881377_1_20261214002627.jpg&amp;q=75"/>
-</p>
-<p>拉皮德說，未來幾年不會建立巴勒斯坦國，但以色列與巴勒斯坦人的關係並非零和博弈。（路透社）
-</p>
-<p>以色列新任外長拉皮德表示，將會扭轉前總理內塔尼亞胡在處理國際關係上的災難級表現，同時承諾絕不會將巴勒斯坦人的苦難當作武器。 拉皮德與前任外長薩爾舉行職務交接儀式時說，由於安全條件不具備可行性，未來幾年不會建立巴勒斯坦國，但以色列與巴勒斯坦人的關係並非零和博弈。拉皮德嚴厲抨擊約旦河西岸針對巴勒斯坦人的暴力行為，強調政府必須加以制止，並已經恢復針對相關人員的行政拘留措施。 談及加沙局勢，拉皮德形容，當地大約140萬民眾住在帳篷、缺乏水電和排污設施，是一場人道主義悲劇，對以色列的安全毫無益處，人類的苦難不是武器。但他同時強調，巴勒斯坦武裝組織哈馬斯繼續控制加沙並保有武裝是不可想像，誓言繼續打擊哈馬斯。 拉皮德說，以色列將毫不猶疑打擊敵人，但亦會維繫國際友好關係，新政府將努力與周邊鄰國和平共處。他同時宣布調整外交政策，以色列大使將返回西班牙首都馬德里，以方亦希望重開駐愛爾蘭都柏林大使館。
-</p>
-</body></html>
-<hr/>
-<p>原文出處：<a href="https://news.rthk.hk/rthk/ch/component/k2/1881377-20261214.htm">香港電台 RTHK 中文新聞</a><br/>授權條款：版權屬香港電台（RTHK）所有及公眾<br/>香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881377-20261214.htm"/>
-    <summary><![CDATA[以色列新任外長拉皮德表示，將會扭轉前總理內塔尼亞胡在處理國際關係上的災難級表現，同時承諾絕不會將巴勒斯坦人的苦難當作武器。 拉皮德與前任外長薩爾舉行職務交接儀式時說，由於安全條件不具備可行性，未來幾年不會建立巴勒斯坦國，但以色列與巴勒斯坦人...]]></summary>
-    <published>2026-12-14T00:26:00+08:00</published>
   </entry>
 </feed>

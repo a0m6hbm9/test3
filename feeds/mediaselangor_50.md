@@ -1,3 +1,179 @@
+### 圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险
+
+*2026-12-14 05:42｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F53884c37142f7df1962dad77da87ca24.webp&q=75" alt="圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险"></div><p align="center"><em>圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险</em></p>
+
+（莎阿南14日讯）为有效舒缓反复发生的闪电水灾问题，巴生圣淘沙千禧花园（Taman Millenium Sentosa）将兴建一座干式滞洪池，以便在豪雨来袭时发挥储水功能，继而降低水灾风险。
+
+巴生市议员罗伊指出，为顾及居民希望保留现有草场的意愿，巴生皇城市政厅（MBDK）决定在胡鲁巴朗37B路（Jalan Hulubalang 37B）旁的草场，兴建一座占地0.17公顷的干式滞洪池（dry detention pond）。
+
+据《星报》报道，他表示，这项工程将惠及胡鲁巴朗37A路、37B路及胡鲁巴朗37/KS07巷，沿线约800个住宅单位。
+
+“经与当地居民协商后，市政厅决定采用干式滞洪池，而非长期蓄水的蓄水池。”
+
+他日前进行实地考察时解释，干式滞洪池是一种地势较低、铺有草坪的蓄水设施，主要用于在豪雨期间暂时储存地表径流，并在雨后缓慢排水，以此防止下游地区发生水灾。
+
+罗伊提及，选择建设干式滞洪池，旨在避免长期积水所带来的安全隐患，同时减少定期维护的需求。
+
+他保证，只要没有下雨，居民仍可继续使用有关草场，以进行休闲活动。
+
+“豪雨期间，周边排水沟多余的地表径流将被引入该滞洪池，暂时储存雨水，以减轻附近排水系统所承受的负担，并将在水位下降后，逐步排水。”
+
+罗伊表示，该工程乃市政厅改善巴生南区排水系统整体计划的一部分。当地每逢遭遇豪雨来袭，皆会面对频繁发生闪电水灾的问题。
+
+他说，这种做法也有助于应对人口稠密住宅区，缺乏土地兴建防洪设施的挑战。
+
+“将公共草场及游乐场改造成兼具蓄洪功能的空间，不仅能在豪雨期间收集大量地表径流，也能保留原有的休闲空间。”
+
+他续称，作为即时应对措施，当局将指示承包商在胡鲁巴朗37A路、37B路及胡鲁巴朗37/KS07巷，展开清淤工程。
+
+另一方面，巴生皇城市政厅工程局主任莫哈末再迪则透露，将休闲草场改造成临时干式滞洪池，确实是市政厅的防洪策略之一。
+
+他说，这类蓄洪池利用重力原理运作，因此无需安装抽水泵。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F161e29b2aee14d9f446d66d0f5303481.webp&q=75" alt="i-City闪电水灾频发 各造拟建新滞洪池治水"></div><p align="center"><em>i-City闪电水灾频发 各造拟建新滞洪池治水</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fc05fdafb4f8ff20ad359c8cf1d162a7e.jpg&q=75" alt="政府拟永久保留滞洪池 减缓雪隆闪电水灾"></div><p align="center"><em>政府拟永久保留滞洪池 减缓雪隆闪电水灾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe8c14ac03d92e8b6ac820dab93cf24d6.jpg&q=75" alt="雪州各地方政府受促 对付未维护滞洪池发展商"></div><p align="center"><em>雪州各地方政府受促 对付未维护滞洪池发展商</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa001b3c59e10782b5fb8b3344f2b0d74.jpg&q=75" alt="圣淘沙管线横跨沟渠卡垃圾 古纳拉促统一纳入专用管道槽"></div><p align="center"><em>圣淘沙管线横跨沟渠卡垃圾 古纳拉促统一纳入专用管道槽</em></p>
+
+標籤：滞洪池、圣淘沙、MBDK、闪电水灾
+
+> 原文出處：[圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险](https://mediaselangor.com/zh/2026/12/412742)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 涉嫌在云顶谋杀本地老翁 2外籍男今面控谋杀罪
+
+*2026-12-14 05:39｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F70943b51e517f0830d7afb1ad4e57111.jpg&q=75" alt="涉嫌在云顶谋杀本地老翁 2外籍男今面控谋杀罪"></div><p align="center"><em>涉嫌在云顶谋杀本地老翁 2外籍男今面控谋杀罪</em></p>
+
+（文冬14日讯）一名阿尔及利亚籍男子及一名黎巴嫩籍男子，涉嫌于11月29日在云顶高原谋杀一名60岁本地男子，今日在文冬推事庭面控谋杀罪。
+
+马新社报道，由于分别31岁及27岁的两名被告，均不谙马来语或英语，因此法庭未向他们宣读控状。
+
+副检察司西蒂纳必拉向法庭申请择定新的过堂日期，并要求禁止让两名被告保释。
+
+推事莫哈末艾曼随后择定案件于12月29日过堂，以便安排阿拉伯语翻译员出庭，同时谕令两名被告不得保释。
+
+两名男子均面对刑事法典第302条文（谋杀）下的控罪。一旦罪成，可被判处死刑；若未被判处死刑，则可被判监禁30至40年，以及鞭笞不少于12下。
+
+文冬代警区主任阿兹米副警监于12月1日发文告指出，警方于11月29日上午8时13分，在云顶高原一家酒店客房的浴室内，发现一具疑遭谋杀的本地男子遗体。
+
+他表示，酒店管理层是在接获水管漏水的投诉后，发现死者遗体，经调查发现，死者身上有多处伤痕而涉及刑事罪。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F6c386b7355ed41e22c79636d0ea71d96.webp&q=75" alt="涉嫌谋杀印尼男子 2好友今面控"></div><p align="center"><em>涉嫌谋杀印尼男子 2好友今面控</em></p>
+
+【永平中四女生毙命】同班男学生被控谋杀 不准保释
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fdc02ded9fab169387adc8d2ed1436e01.jpg&q=75" alt="【永平中四女生毙命】同班男学生被控谋杀 不准保释"></div>
+
+【永平中四女生毙命】16岁同班男同学今被控谋杀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fa164950c8c62e2de996c97e9cbbfb316.jpg&q=75" alt="【永平中四女生毙命】16岁同班男同学今被控谋杀"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F94927b5d02fe5fc83d12b3a40457e0cc.jpg&q=75" alt="失踪华商变浮尸案 4被告今被控谋杀罪"></div><p align="center"><em>失踪华商变浮尸案 4被告今被控谋杀罪</em></p>
+
+標籤：谋杀罪、外籍男子、面控、云顶高原
+
+> 原文出處：[涉嫌在云顶谋杀本地老翁 2外籍男今面控谋杀罪](https://mediaselangor.com/zh/2026/12/412743)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患
+
+*2026-12-14 05:31｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0a229ffbac9f8727e4595d3fafe36c4e.jpg&q=75" alt="拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患"></div><p align="center"><em>拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe03c983aeb9820ce0ff8a467fa8c613d.jpg&q=60" alt="拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa4de93a7d2a09a3b07631c7fa97b4834.jpg&q=75" alt="拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患"></div>
+
+（莎阿南14日讯）为确保河流顺畅流通，水利灌溉局（JPS）将在巴生武吉拉惹镇，拆除11座非法桥梁，同时重建另6座合法桥梁，以期降低水灾发生风险。
+
+巴生新城区州议员柯鹏飞指出，现有的老旧及非法桥梁几乎与河面持平，导致河水流动受到阻碍，尤其当水位上涨时，将徒增闪电水灾的发生风险。
+
+对此，他表示，当局将拆除11座非法桥梁，同时重建另6座合法桥梁，将之抬高至约15厘米（6英寸）。
+
+”上述工程乃水利灌溉局（JPS）计划于明年落实的短期至中期措施之一。“
+
+他今日透过脸书发文说，他于12月9日亲自与相关机构代表，前往武吉拉惹镇展开实地考察，并从上游至下游区域，检查当地的排水系统。
+
+此外，他说，水利灌溉局也在布洛河（Sungai Puluh）上游，增设一台抽水泵，以加快排水速度，同时计划扩大防洪闸门的结构，至现有规格的3倍。
+
+与此同时，当局将同步展开长期的防洪措施，包括一项由联邦政府拨款、耗资超过1亿令吉的扩建河口工程，预计于2029年前竣工。
+
+他提及，发展商森那美（Sime Darby）也将在双溪布洛路（Jalan Sungai Puloh），进行修复受损河岸、清除淤泥及疏浚河床等工程，预计于2027年3月前完成。
+
+“此外，当局目前也正扩建及加深武吉拉惹镇，现有的4座临时蓄洪池，以提高豪雨期间的蓄水量。”
+
+另一方面，巴生皇城市政厅（MBDK）将在罗达路（Jalan Rodat）及苏马绍路（Jalan Sumazau）的蓄洪池，推进疏浚工程，并于今年12月底巡视马勇路（Jalan Makyong）的排水系统。
+
+“至于公共工程局（JKR）则将协助协调道路基础设施，以及技术方面的工作。
+
+“我与团队也将继续协调及监督实地工程进展，确保各项应急计划及防洪措施，都按照时间表落实，以保障武吉拉惹镇居民的安全与福祉。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f4f136ab00e65840d194144bf2b285f.jpg&q=75" alt="柯鹏飞提4长期防洪建议 促检讨武吉拉惹排水系统"></div><p align="center"><em>柯鹏飞提4长期防洪建议 促检讨武吉拉惹排水系统</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Facb396fe4eac9177790b3187e6fdf2db.jpg&q=60" alt="武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪"></div><p align="center"><em>武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F53884c37142f7df1962dad77da87ca24.webp&q=75" alt="圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险"></div><p align="center"><em>圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe033156fc8044b78f98fcac2a20353df.jpg&q=75" alt="强降雨昨午袭击巴生河流域 数区道路现积水"></div><p align="center"><em>强降雨昨午袭击巴生河流域 数区道路现积水</em></p>
+
+標籤：武吉拉惹镇、闪电水灾、桥梁、柯鹏飞、JPS
+
+> 原文出處：[拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患](https://mediaselangor.com/zh/2026/12/412739)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周
+
+*2026-12-14 05:17｜雪兰莪媒体团队*
+
+配合西海岸大道（WCE）工程施工，巴生沙白县路（Jalan Klang-Sabak Bernam，FT05）南向左侧车道从即日起封闭，直至12月22日。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd3881cfc86913bf12be34895ee1646aa.jpg&q=75" alt="配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周"></div><p align="center"><em>配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周</em></p>
+
+（莎阿南14日讯）配合西海岸大道（WCE）工程施工，巴生沙白安南路（FT05）南向左侧车道从即日起封闭，直至12月22日。
+
+瓜拉雪兰莪县公共工程局（JKR）发文告指出，封路措施由WCE工程承包商实施，以进行西海岸大道与联邦公路FT05之间的道路衔接工程。
+
+当局表示，施工期间，受影响路段将全面封闭，禁止所有车辆通行。
+
+因此，当局提醒道路使用者遵守现场安全告示牌的指示，并使用已准备好的替代路线，以避免发生意外。
+
+当局也呼吁驾驶人士听从现场交通指挥人员的指示，确保交通顺畅及各方安全。
+
+瓜拉雪兰莪县公共工程局也为封路期间造成的不便致歉，并感谢道路使用者的耐心与配合。
+
+WCE第4路段迟未开放 货运业：交通拥堵推高营运成本
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F8c7648c3f13a33a534c63bd354a10d5f.jpg&q=75" alt="WCE第4路段迟未开放 货运业：交通拥堵推高营运成本"></div>
+
+国庆学校假期车流料破15万 WCE促提前规划避高峰
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F8692fcade581f49e9ddec9f0863dcfc9.webp&q=75" alt="国庆学校假期车流料破15万 WCE促提前规划避高峰"></div>
+
+WCE改善雪北交通连接 丹绒加弄至巴生车程料缩短近半
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F07%2F5367be47a3649e92c8e44bbcdf1feb59.png&q=75" alt="WCE改善雪北交通连接 丹绒加弄至巴生车程料缩短近半"></div>
+
+配合西海岸大道衔接工程 巴生沙白安南路左车道关9天
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F09a3fcd2d50dae1b1316d2bb20965e31.jpg&q=75" alt="配合西海岸大道衔接工程 巴生沙白安南路左车道关9天"></div>
+
+標籤：WCE、封路、西海岸大道
+
+> 原文出處：[配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周](https://mediaselangor.com/zh/2026/12/412741)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 卫生部：放眼医疗机构数码化 提前5年达标
 
 *2026-12-14 04:58｜马新社*
@@ -658,181 +834,15 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Fc6d86dada391ede594b3de16a7c00b2a.jpg&q=60" alt="蒲种公主城将设U转天桥 明日起动工至7月3日"></div><p align="center"><em>蒲种公主城将设U转天桥 明日起动工至7月3日</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F87819bba97afc5c41ae41f114d0b4477.jpg&q=75" alt="巴生百年旧墓地疑遭侵占 黄思汉：LIMAS将展开核查"></div><p align="center"><em>巴生百年旧墓地疑遭侵占 黄思汉：LIMAS将展开核查</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F329278c1bdd37ad1ccb968fd5e5b9f28.jpg&q=75" alt="BK5隧道完成维修 今晚重新开放通行"></div><p align="center"><em>BK5隧道完成维修 今晚重新开放通行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F4ede8b44fed92bfe3da16bb2a7272c33.jpg&q=75" alt="鹅唛教育机构通报57宗德国麻疹 黄思汉提醒家长留意病征"></div><p align="center"><em>鹅唛教育机构通报57宗德国麻疹 黄思汉提醒家长留意病征</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F92cb82e818faff19cbe093d34a0de622.jpg&q=75" alt="雪州教育拨款惠及瓜雪及沙白县 黄思汉移交55万予20华小"></div><p align="center"><em>雪州教育拨款惠及瓜雪及沙白县 黄思汉移交55万予20华小</em></p>
-
 標籤：蒲种公主城、黄思汉、排水系统
 
 > 原文出處：[黄思汉跟进公主城防洪进展 确保排水系统运作正常](https://mediaselangor.com/zh/2026/12/412685)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险
-
-*2026-12-14 01:17｜Suhaila Shahrul Annuar*
-
-雪州额外拨款1300万令吉提升莎阿南第7区两座蓄水池，工程下周动工，目标一个月内竣工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb30bb19747a291fe6c7dbad049430c1e.jpg&q=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
-
-（安邦再也14日讯）雪兰莪州政府额外拨款1300万令吉，提升莎阿南第7区两座蓄水池，包括进行挖深及结构改善工程，以降低武吉拉惹路口及Central i-City购物广场一带的水灾风险。
-
-雪州农业及基础设施行政议员拿督依兹汉指出，工程也涵盖提升溢洪道结构，以扩大蓄水容量，并更有效控制流向低洼地区的水流。
-
-他说，工程预计下周动工，目标是在一个月内竣工。
-
-“由于大量雨水从高处流向i-City一带，现有蓄水池的容量不足，因此必须提升溢洪道结构，以便更好地控制水流，并储存更多雨水。”
-
-他昨日出席2026年班登英达电子竞技锦标赛后，接受媒体访问时这么指出。
-
-依兹汉于12月7日曾透露，州政府已鉴定导致武吉拉惹路口水灾反复发生的4个水流来源，并已展开数项紧急维修工程。
-
-他说，当局检查后发现，该路口承接大量来自较高地势地区的水流，随后水流同时涌向附近低洼地区。
-
-他指出，若无法预先控制上游水流，现有水泵系统将难以应付大量涌入的雨水。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F463fdd156eed92615db694fa9effd94b.jpg&q=75" alt="雪州提升峇克里路至哥本路沟渠 依兹汉：加强排水缓解水患"></div><p align="center"><em>雪州提升峇克里路至哥本路沟渠 依兹汉：加强排水缓解水患</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F172e0cf42ea9c742ce7aebab8a242478.jpg&q=15" alt="休闲湖变蓄洪池 莎阿南第7区率先落实"></div><p align="center"><em>休闲湖变蓄洪池 莎阿南第7区率先落实</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe218c137e55ad1e6e6dfd34883d40d44.png&q=75" alt="雪州政府新规定 任何发展项目须先建蓄水池"></div><p align="center"><em>雪州政府新规定 任何发展项目须先建蓄水池</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Ffc63143adb0fd3e2acf80822da2a36a7.jpg&q=75" alt="雪州零工计划获肯定 助送餐员提升技能与收入"></div><p align="center"><em>雪州零工计划获肯定 助送餐员提升技能与收入</em></p>
-
-標籤：雪州政府、莎阿南、蓄水池、提升、依兹汉
-
-> 原文出處：[雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险](https://mediaselangor.com/zh/2026/12/412682)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 沙叻市集回收116.61公斤食物 转赠有需要群体减少浪费
-
-*2026-12-14 01:11｜雪兰莪媒体团队*
-
-雪邦沙叻市集商贩通过食物回收计划收集116.61公斤未售食物及饮料，经品质检查后转赠有需要群体。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fda1939b1eae814f0b1a99aadaa43c83e.jpg&q=75" alt="沙叻市集回收116.61公斤食物 转赠有需要群体减少浪费"></div><p align="center"><em>沙叻市集回收116.61公斤食物 转赠有需要群体减少浪费</em></p>
-
-（莎阿南14日讯）雪邦沙叻市集（Pasar Sari Salak）商贩通过食物回收计划，成功收集116.61公斤未售出的食物及饮料，转赠予有需要的群体，减少食物浪费。
-
-雪邦市议会（MPSepang）发文告指出，所有收集到的食物及饮料均经过品质检查，确认适合食用后才贴上标签，并交由甘榜沙叻丁宜清真寺代表接收。
-
-市议会指出，这项计划旨在提高社会对食物浪费问题的关注，通过回收仍完好且安全可食用的剩余食物，让资源得以善用，并送到有需要人士手中。
-
-文告引述市议会说法：“这项计划展现各方携手推动永续生活的努力，同时在社会中培养关怀精神及社会责任感。”
-
-这项活动于昨日早上8时至下午1时举行，由苏丹依德理斯教育大学（UPSI）2026/2027学年学生理事会主办，并获得大马Gema青年组织、MySaveFood及玛拉工艺大学（UiTM）龙溪校区作为策略合作伙伴支持。
-
-活动开幕仪式由雪邦市议会执照组助理主任阿末阿兹里主持。
-
-市议会希望，这项跨单位合作能为当地社区带来正面影响，并进一步推动社会建立更具关怀、责任感及永续意识的生活方式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F45ea27967027c454bea7cca7b13af8c4.png&q=75" alt="雪州3县遇强降雨袭击 至少8个地区发生水灾"></div><p align="center"><em>雪州3县遇强降雨袭击 至少8个地区发生水灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb74ef753dcf3c00a5ee9999fb25d3083.png&q=75" alt="凌晨强降雨袭雪州 雪邦·蒲种现闪电水灾"></div><p align="center"><em>凌晨强降雨袭雪州 雪邦·蒲种现闪电水灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Faeb9824f3cfa0033fb48356fe6ff2581.png&q=75" alt="苏海里伤警案12月23日过堂 法庭发封口令媒体仍可报道"></div><p align="center"><em>苏海里伤警案12月23日过堂 法庭发封口令媒体仍可报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fea388eca660a2262210571d7e4a1368d.jpg&q=75" alt="【雪州议会】SELCAT将查4县防洪工程 刘永山：检视拨款及进展"></div><p align="center"><em>【雪州议会】SELCAT将查4县防洪工程 刘永山：检视拨款及进展</em></p>
-
-標籤：雪邦、沙叻市集、回收计划
-
-> 原文出處：[沙叻市集回收116.61公斤食物 转赠有需要群体减少浪费](https://mediaselangor.com/zh/2026/12/412679)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭
-
-*2026-12-14 01:00｜雪兰莪媒体团队*
-
-为改善哥打哥文宁湖滨公园步道湿滑及积水问题，莎阿南市政厅（MBSA）耗资20万7000令吉展开步道提升工程，施工期间部分路段将暂时关闭，以保障公众安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F556898ad0377b9d04f41f1666e92f249.jpg&q=45" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div><p align="center"><em>耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5b4b0791a41a6822472c215ebdd8e810.jpg&q=15" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7a36b5fab491e2c0e2651726cd8ce8af.jpg&q=75" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
-
-（莎阿南14日讯）为改善哥打哥文宁湖滨公园（Taman Tasik Kota Kemuning）步道湿滑及积水问题，莎阿南市政厅（MBSA）耗资20万7000令吉展开步道提升工程，施工期间部分路段将暂时关闭，以保障公众安全。
-
-莎阿南市议员黄智荣在脸书发文指出，他早前接获居民投诉，反映公园步道湿滑，甚至发生长者跌倒事故，因此于12月10日联同市政厅官员及居民前往现场视察，了解情况。
-
-他说，尽管施工范围已设置警告告示及安全警戒线，仍有部分居民继续使用有关步道。
-
-“让我更担忧的是，部分施工区域有外露铁筋、混凝土碎块及凹凸不平的路面。尤其近期频频下雨，若有人不慎跌倒在外露铁筋上，后果可能相当严重。”
-
-黄智荣指出，经过与相关部门现场商议后，当局决定暂时关闭部分施工中的步道，并加强施工范围的安全围封措施。
-
-他强调，此次安排并非全面关闭哥打哥文宁湖滨公园，居民仍可使用其他不受工程影响且安全的步道及休闲区域。
-
-黄智荣也要求相关部门加强监督承包商，确保施工安全、建筑废料清理及外露铁筋防护措施妥善落实。
-
-他说，此次工程不仅是重建损坏的步道，也着重解决长期困扰居民的步道积水问题。
-
-他指出，湖滨公园现有步道全长约2500公尺，此次工程将优先提升其中700公尺，占整体长度约28%，并在25个容易积水的地点安装PVC横向排水管。
-
-“截至12月9日，整体工程已完成15%至20%，预计于2027年2月2日竣工。”
-
-他也提醒访客在工程期间遵守现场安全指示，并穿着合适的鞋子，尤其雨季期间更须提高警惕。
-
-他强调，工程品质与居民安全同样重要，他将持续跟进工程进度及施工安全，并呼吁公众给予配合。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb30bb19747a291fe6c7dbad049430c1e.jpg&q=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75" alt="安荣美食中心完成提升 改善商贩访客用餐环境"></div><p align="center"><em>安荣美食中心完成提升 改善商贩访客用餐环境</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F463fdd156eed92615db694fa9effd94b.jpg&q=75" alt="雪州提升峇克里路至哥本路沟渠 依兹汉：加强排水缓解水患"></div><p align="center"><em>雪州提升峇克里路至哥本路沟渠 依兹汉：加强排水缓解水患</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F02%2Fb0f93107cb9aedb0d06bae2703af44c6.jpg&q=75" alt="DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月"></div><p align="center"><em>DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月</em></p>
-
-標籤：哥打哥文宁湖滨公园、步道、湿滑、提升、黄智荣
-
-> 原文出處：[耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭](https://mediaselangor.com/zh/2026/12/412634)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安
-
-*2026-12-14 00:30｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F1fb125f79062fba5e578aca480620a37.jpg&q=75" alt="益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安"></div><p align="center"><em>益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安</em></p>
-
-（莎阿南14日讯）益山慈悯市集今日将到雪兰莪州4个地点，一只肉鸡卖10令吉。
-
-雪州农业发展机构（PKPS）在脸书贴文表示，市集将于上午9时30分至下午1时开卖。
-
-今日设市集的州选区分别是莲花苑、双溪侨华、乌鲁安南及史里肯邦安。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fscontent.fkul4-4.fna.fbcdn.net%2Fv%2Ft39.99422-6%2F937446241_1020645261094116_6301597041858681687_n.png%3Fstp%3Ddst-jpg_tt6%26cstp%3Dmx1080x1350%26ctp%3Ds1080x1350%26_nc_cat%3D103%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D127cfc%26_nc_eui2%3DAeEDxhl24z112jxbq-Ul0KIhU0D5TQVbRHVTQPlNBVtEdUDg_X-ChK4i5xcwVgNR20Y%26_nc_ohc%3D1xdPPllCG6YQ7kNvwHZjUye%26_nc_oc%3DAdpmDmaxBGKFxFwoFziZZpaqNLRKWFPl4KMutO_UoERm9V9EbQphPhbWNBrX_9xaCIWiVKkgDOzFCOklwoea7o9Q%26_nc_zt%3D14%26_nc_ht%3Dscontent.fkul4-4.fna%26_nc_gid%3DL2m4ioT-DA4ACQi_lsW5rg%26_nc_ss%3D7b3a8%26oh%3D00_AQUgSkRxBJdH0r48MzTiKj05isuRd8N45uv9lNkNbdONvA%26oe%3D6B240880&q=75" alt="可能是包含下列内容的图片：文字"></div><p align="center"><em>可能是包含下列内容的图片：文字</em></p>
-
-由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
-
-市集商品新价格将从2026年1月起生效，其中小幅度调整的只有鱼，即从6令吉调至6令吉50仙，而纸尿片则是从10令吉降价至8令吉。
-
-至于其他厨房食材和商品都维持原价，即肉鸡（10令吉）、牛肉（10令吉）、一托B级鸡蛋（9令吉）、白米（12令吉）、2公斤食用油（10令吉）、面粉（2令吉）、沙丁鱼罐头（5令吉50仙）、洗衣皂（14令吉）、米粉（2令吉50仙）、饼干（3令吉）。
-
-益山慈悯市集明早4地点 促銷便宜厨房食材
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc04d8568583d4cdca0788a1ad230adf1.jpg&q=75" alt="益山慈悯市集明早4地点 促銷便宜厨房食材"></div>
-
-益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1cecebc0d45667759daac8879de31168.jpg&q=75" alt="益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江"></div>
-
-益山慈悯市集明4地促销 有米油鸡鱼等食材出售
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F265530fbacd8c94fdfbe5d80bf7a6b5a.png&q=75" alt="益山慈悯市集明4地促销 有米油鸡鱼等食材出售"></div>
-
-配合雪州苏丹诞辰 益山慈悯市集明起休市两天
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3e36afd54f077c8008dda4a130d08df1.jpg&q=75" alt="配合雪州苏丹诞辰 益山慈悯市集明起休市两天"></div>
-
-標籤：益山慈悯市集
-
-> 原文出處：[益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安](https://mediaselangor.com/zh/2026/12/412568)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1092,41 +1102,169 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 
 ---
-### 4岁男童疑遭虐死案 继父生母延扣助查
+### 雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险
 
-*2026-12-13 09:45｜雪兰莪媒体团队*
+*2026-12-14 01:17｜Suhaila Shahrul Annuar*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F09%2F8acc8afbf5326c0a34b57bad0826a7b3.jpg&q=75" alt="4岁男童疑遭虐死案 继父生母延扣助查"></div><p align="center"><em>4岁男童疑遭虐死案 继父生母延扣助查</em></p>
+雪州额外拨款1300万令吉提升莎阿南第7区两座蓄水池，工程下周动工，目标一个月内竣工。
 
-（瓜拉勿浪13日讯）登嘉楼一名4岁男童疑遭继父虐待致死，警方今日获准延扣男童继父7天，以协助调查这起命案，而男童生母则因涉嫌毒品罪行，延扣至下周三。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb30bb19747a291fe6c7dbad049430c1e.jpg&q=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
 
-乌鲁登嘉楼推事诺阿蒂拉今日在推事庭批准警方的延扣申请。
+（安邦再也14日讯）雪兰莪州政府额外拨款1300万令吉，提升莎阿南第7区两座蓄水池，包括进行挖深及结构改善工程，以降低武吉拉惹路口及Central i-City购物广场一带的水灾风险。
 
-男童继父从今日起延扣7天，警方援引刑事法典第302条文（谋杀）展开调查。
+雪州农业及基础设施行政议员拿督依兹汉指出，工程也涵盖提升溢洪道结构，以扩大蓄水容量，并更有效控制流向低洼地区的水流。
 
-至于男童生母，则在1952年危险毒品法令第15（1）（a）条文下接受调查，并被延扣至本月16日（周三）。
+他说，工程预计下周动工，目标是在一个月内竣工。
 
-此前报道指出，这名在乌鲁登嘉楼阿吉（Ajil）疑遭继父虐待，最终不幸身亡。
+“由于大量雨水从高处流向i-City一带，现有蓄水池的容量不足，因此必须提升溢洪道结构，以便更好地控制水流，并储存更多雨水。”
 
-乌鲁登嘉楼警区主任沙鲁丁警监指出，解剖报告显示，男童因遭受钝器创伤，导致肠道断裂而死亡。
+他昨日出席2026年班登英达电子竞技锦标赛后，接受媒体访问时这么指出。
 
-拳殴踩踏腹背及石头敲头 4岁男童疑遭继父虐打致死
+依兹汉于12月7日曾透露，州政府已鉴定导致武吉拉惹路口水灾反复发生的4个水流来源，并已展开数项紧急维修工程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75" alt="拳殴踩踏腹背及石头敲头 4岁男童疑遭继父虐打致死"></div>
+他说，当局检查后发现，该路口承接大量来自较高地势地区的水流，随后水流同时涌向附近低洼地区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F6c386b7355ed41e22c79636d0ea71d96.webp&q=75" alt="母亲与姐弟被控虐童 3人不认罪保外候审"></div><p align="center"><em>母亲与姐弟被控虐童 3人不认罪保外候审</em></p>
+他指出，若无法预先控制上游水流，现有水泵系统将难以应付大量涌入的雨水。
 
-虐待7岁自闭男童罪成 托儿所教师罚800令吉监7天
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F463fdd156eed92615db694fa9effd94b.jpg&q=75" alt="雪州提升峇克里路至哥本路沟渠 依兹汉：加强排水缓解水患"></div><p align="center"><em>雪州提升峇克里路至哥本路沟渠 依兹汉：加强排水缓解水患</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F5f405d9f5dac38a2efd3535b39a0791d.png&q=75" alt="虐待7岁自闭男童罪成 托儿所教师罚800令吉监7天"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F172e0cf42ea9c742ce7aebab8a242478.jpg&q=15" alt="休闲湖变蓄洪池 莎阿南第7区率先落实"></div><p align="center"><em>休闲湖变蓄洪池 莎阿南第7区率先落实</em></p>
 
-涉嫌虐待1岁继孙女致死 39岁女子明被控谋杀
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe218c137e55ad1e6e6dfd34883d40d44.png&q=75" alt="雪州政府新规定 任何发展项目须先建蓄水池"></div><p align="center"><em>雪州政府新规定 任何发展项目须先建蓄水池</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F7ea580ed47712b10ffb59036a01616f6.webp&q=75" alt="涉嫌虐待1岁继孙女致死 39岁女子明被控谋杀"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Ffc63143adb0fd3e2acf80822da2a36a7.jpg&q=75" alt="雪州零工计划获肯定 助送餐员提升技能与收入"></div><p align="center"><em>雪州零工计划获肯定 助送餐员提升技能与收入</em></p>
 
-標籤：虐童、继父、乌鲁登嘉楼警区
+標籤：雪州政府、莎阿南、蓄水池、提升、依兹汉
 
-> 原文出處：[4岁男童疑遭虐死案 继父生母延扣助查](https://mediaselangor.com/zh/2026/12/412640)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险](https://mediaselangor.com/zh/2026/12/412682)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 沙叻市集回收116.61公斤食物 转赠有需要群体减少浪费
+
+*2026-12-14 01:11｜雪兰莪媒体团队*
+
+雪邦沙叻市集商贩通过食物回收计划收集116.61公斤未售食物及饮料，经品质检查后转赠有需要群体。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fda1939b1eae814f0b1a99aadaa43c83e.jpg&q=75" alt="沙叻市集回收116.61公斤食物 转赠有需要群体减少浪费"></div><p align="center"><em>沙叻市集回收116.61公斤食物 转赠有需要群体减少浪费</em></p>
+
+（莎阿南14日讯）雪邦沙叻市集（Pasar Sari Salak）商贩通过食物回收计划，成功收集116.61公斤未售出的食物及饮料，转赠予有需要的群体，减少食物浪费。
+
+雪邦市议会（MPSepang）发文告指出，所有收集到的食物及饮料均经过品质检查，确认适合食用后才贴上标签，并交由甘榜沙叻丁宜清真寺代表接收。
+
+市议会指出，这项计划旨在提高社会对食物浪费问题的关注，通过回收仍完好且安全可食用的剩余食物，让资源得以善用，并送到有需要人士手中。
+
+文告引述市议会说法：“这项计划展现各方携手推动永续生活的努力，同时在社会中培养关怀精神及社会责任感。”
+
+这项活动于昨日早上8时至下午1时举行，由苏丹依德理斯教育大学（UPSI）2026/2027学年学生理事会主办，并获得大马Gema青年组织、MySaveFood及玛拉工艺大学（UiTM）龙溪校区作为策略合作伙伴支持。
+
+活动开幕仪式由雪邦市议会执照组助理主任阿末阿兹里主持。
+
+市议会希望，这项跨单位合作能为当地社区带来正面影响，并进一步推动社会建立更具关怀、责任感及永续意识的生活方式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F45ea27967027c454bea7cca7b13af8c4.png&q=75" alt="雪州3县遇强降雨袭击 至少8个地区发生水灾"></div><p align="center"><em>雪州3县遇强降雨袭击 至少8个地区发生水灾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb74ef753dcf3c00a5ee9999fb25d3083.png&q=75" alt="凌晨强降雨袭雪州 雪邦·蒲种现闪电水灾"></div><p align="center"><em>凌晨强降雨袭雪州 雪邦·蒲种现闪电水灾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Faeb9824f3cfa0033fb48356fe6ff2581.png&q=75" alt="苏海里伤警案12月23日过堂 法庭发封口令媒体仍可报道"></div><p align="center"><em>苏海里伤警案12月23日过堂 法庭发封口令媒体仍可报道</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fea388eca660a2262210571d7e4a1368d.jpg&q=75" alt="【雪州议会】SELCAT将查4县防洪工程 刘永山：检视拨款及进展"></div><p align="center"><em>【雪州议会】SELCAT将查4县防洪工程 刘永山：检视拨款及进展</em></p>
+
+標籤：雪邦、沙叻市集、回收计划
+
+> 原文出處：[沙叻市集回收116.61公斤食物 转赠有需要群体减少浪费](https://mediaselangor.com/zh/2026/12/412679)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭
+
+*2026-12-14 01:00｜雪兰莪媒体团队*
+
+为改善哥打哥文宁湖滨公园步道湿滑及积水问题，莎阿南市政厅（MBSA）耗资20万7000令吉展开步道提升工程，施工期间部分路段将暂时关闭，以保障公众安全。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F556898ad0377b9d04f41f1666e92f249.jpg&q=45" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div><p align="center"><em>耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5b4b0791a41a6822472c215ebdd8e810.jpg&q=15" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7a36b5fab491e2c0e2651726cd8ce8af.jpg&q=75" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
+
+（莎阿南14日讯）为改善哥打哥文宁湖滨公园（Taman Tasik Kota Kemuning）步道湿滑及积水问题，莎阿南市政厅（MBSA）耗资20万7000令吉展开步道提升工程，施工期间部分路段将暂时关闭，以保障公众安全。
+
+莎阿南市议员黄智荣在脸书发文指出，他早前接获居民投诉，反映公园步道湿滑，甚至发生长者跌倒事故，因此于12月10日联同市政厅官员及居民前往现场视察，了解情况。
+
+他说，尽管施工范围已设置警告告示及安全警戒线，仍有部分居民继续使用有关步道。
+
+“让我更担忧的是，部分施工区域有外露铁筋、混凝土碎块及凹凸不平的路面。尤其近期频频下雨，若有人不慎跌倒在外露铁筋上，后果可能相当严重。”
+
+黄智荣指出，经过与相关部门现场商议后，当局决定暂时关闭部分施工中的步道，并加强施工范围的安全围封措施。
+
+他强调，此次安排并非全面关闭哥打哥文宁湖滨公园，居民仍可使用其他不受工程影响且安全的步道及休闲区域。
+
+黄智荣也要求相关部门加强监督承包商，确保施工安全、建筑废料清理及外露铁筋防护措施妥善落实。
+
+他说，此次工程不仅是重建损坏的步道，也着重解决长期困扰居民的步道积水问题。
+
+他指出，湖滨公园现有步道全长约2500公尺，此次工程将优先提升其中700公尺，占整体长度约28%，并在25个容易积水的地点安装PVC横向排水管。
+
+“截至12月9日，整体工程已完成15%至20%，预计于2027年2月2日竣工。”
+
+他也提醒访客在工程期间遵守现场安全指示，并穿着合适的鞋子，尤其雨季期间更须提高警惕。
+
+他强调，工程品质与居民安全同样重要，他将持续跟进工程进度及施工安全，并呼吁公众给予配合。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb30bb19747a291fe6c7dbad049430c1e.jpg&q=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75" alt="安荣美食中心完成提升 改善商贩访客用餐环境"></div><p align="center"><em>安荣美食中心完成提升 改善商贩访客用餐环境</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F463fdd156eed92615db694fa9effd94b.jpg&q=75" alt="雪州提升峇克里路至哥本路沟渠 依兹汉：加强排水缓解水患"></div><p align="center"><em>雪州提升峇克里路至哥本路沟渠 依兹汉：加强排水缓解水患</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F02%2Fb0f93107cb9aedb0d06bae2703af44c6.jpg&q=75" alt="DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月"></div><p align="center"><em>DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月</em></p>
+
+標籤：哥打哥文宁湖滨公园、步道、湿滑、提升、黄智荣
+
+> 原文出處：[耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭](https://mediaselangor.com/zh/2026/12/412634)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安
+
+*2026-12-14 00:30｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F1fb125f79062fba5e578aca480620a37.jpg&q=75" alt="益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安"></div><p align="center"><em>益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安</em></p>
+
+（莎阿南14日讯）益山慈悯市集今日将到雪兰莪州4个地点，一只肉鸡卖10令吉。
+
+雪州农业发展机构（PKPS）在脸书贴文表示，市集将于上午9时30分至下午1时开卖。
+
+今日设市集的州选区分别是莲花苑、双溪侨华、乌鲁安南及史里肯邦安。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fscontent.fkul4-4.fna.fbcdn.net%2Fv%2Ft39.99422-6%2F937446241_1020645261094116_6301597041858681687_n.png%3Fstp%3Ddst-jpg_tt6%26cstp%3Dmx1080x1350%26ctp%3Ds1080x1350%26_nc_cat%3D103%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D127cfc%26_nc_eui2%3DAeEDxhl24z112jxbq-Ul0KIhU0D5TQVbRHVTQPlNBVtEdUDg_X-ChK4i5xcwVgNR20Y%26_nc_ohc%3D1xdPPllCG6YQ7kNvwHZjUye%26_nc_oc%3DAdpmDmaxBGKFxFwoFziZZpaqNLRKWFPl4KMutO_UoERm9V9EbQphPhbWNBrX_9xaCIWiVKkgDOzFCOklwoea7o9Q%26_nc_zt%3D14%26_nc_ht%3Dscontent.fkul4-4.fna%26_nc_gid%3DL2m4ioT-DA4ACQi_lsW5rg%26_nc_ss%3D7b3a8%26oh%3D00_AQUgSkRxBJdH0r48MzTiKj05isuRd8N45uv9lNkNbdONvA%26oe%3D6B240880&q=75" alt="可能是包含下列内容的图片：文字"></div><p align="center"><em>可能是包含下列内容的图片：文字</em></p>
+
+由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
+
+市集商品新价格将从2026年1月起生效，其中小幅度调整的只有鱼，即从6令吉调至6令吉50仙，而纸尿片则是从10令吉降价至8令吉。
+
+至于其他厨房食材和商品都维持原价，即肉鸡（10令吉）、牛肉（10令吉）、一托B级鸡蛋（9令吉）、白米（12令吉）、2公斤食用油（10令吉）、面粉（2令吉）、沙丁鱼罐头（5令吉50仙）、洗衣皂（14令吉）、米粉（2令吉50仙）、饼干（3令吉）。
+
+益山慈悯市集明早4地点 促銷便宜厨房食材
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc04d8568583d4cdca0788a1ad230adf1.jpg&q=75" alt="益山慈悯市集明早4地点 促銷便宜厨房食材"></div>
+
+益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1cecebc0d45667759daac8879de31168.jpg&q=75" alt="益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江"></div>
+
+益山慈悯市集明4地促销 有米油鸡鱼等食材出售
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F265530fbacd8c94fdfbe5d80bf7a6b5a.png&q=75" alt="益山慈悯市集明4地促销 有米油鸡鱼等食材出售"></div>
+
+配合雪州苏丹诞辰 益山慈悯市集明起休市两天
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3e36afd54f077c8008dda4a130d08df1.jpg&q=75" alt="配合雪州苏丹诞辰 益山慈悯市集明起休市两天"></div>
+
+標籤：益山慈悯市集
+
+> 原文出處：[益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安](https://mediaselangor.com/zh/2026/12/412568)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1583,140 +1721,6 @@ Worldwide Holdings集团总执行长阿末扎基指出，而榄的第一及第�
 標籤：社区菜园、雪州、荒置土地、农作物
 
 > 原文出處：[【种种乐2】从荒地到社区菜园 收获硕果凝聚邻里情谊](https://mediaselangor.com/zh/2026/12/412565)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险
-
-*2026-12-13 05:46｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F818e64bf7a97f424c584650b5576b0ff.jpg&q=75" alt="丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险"></div><p align="center"><em>丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险</em></p>
-
-（巴生13日讯）为改善居民生活环境及提升社区设施，巴生武吉古打（Bukit Kuda）目前同步展开两项提升工程，包括兴建新排水沟，以及改善Haji Wahid祈祷室的设施。
-
-峇都知甲区州议员丹尼尔在社交媒体发文指出，他持续跟进两项工程的进展，确保工程顺利完成，让当地居民受惠。
-
-他说，其中一项工程是在哈芝沙烈路（Jalan Haji Salleh）后巷兴建新排水沟，以改善当地频频发生的闪电水灾问题。
-
-“由于原有排水沟尺寸过小，无法在豪雨期间及时排走大量雨水，导致排水系统不胜负荷。”
-
-他指出，当局目前正兴建一条宽1公尺的新排水沟，并将水流直接引入主要沟渠，以提高排水效率，降低闪电水灾重演的风险。
-
-“至于另一项工程，则是在Haji Wahid祈祷室增建祈祷壁龛（Mihrab）及围栏，进一步完善祈祷室设施，为信众提供更舒适的礼拜空间。”
-
-丹尼尔希望，两项提升工程能够在来临的斋戒月前竣工，让信众届时能在更完善的环境中进行礼拜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75" alt="私人戒毒中心入住者遭带走 警方调查非法闯入事件"></div><p align="center"><em>私人戒毒中心入住者遭带走 警方调查非法闯入事件</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e94984ba8b2fa581b85d60e46fa8a6f.jpg&q=75" alt="巴生中路园槟城8路猴患扰民 市议员建议设捕笼缓解问题"></div><p align="center"><em>巴生中路园槟城8路猴患扰民 市议员建议设捕笼缓解问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Facb396fe4eac9177790b3187e6fdf2db.jpg&q=60" alt="武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪"></div><p align="center"><em>武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F11e58bd68b0cdbb6d27c013872df11c1.jpg&q=75" alt="武吉古布路墓地疑遭侵占 半年埋葬约30外籍遗体"></div><p align="center"><em>武吉古布路墓地疑遭侵占 半年埋葬约30外籍遗体</em></p>
-
-標籤：巴生、武吉古打、排水沟、祈祷室
-
-> 原文出處：[丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险](https://mediaselangor.com/zh/2026/12/412580)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【种种乐1】从住宅区到市政厅 雪州各地打造社区菜园
-
-*2026-12-13 05:26｜Nazli Ibrahim*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F03%2Fd251b2ec2dd47cb4200822e0d0636f25.jpg&q=45" alt="【种种乐1】从住宅区到市政厅 雪州各地打造社区菜园"></div><p align="center"><em>【种种乐1】从住宅区到市政厅 雪州各地打造社区菜园</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F169c1e2017faf5dc2e9544abec9fac10.jpg&q=65" alt="【种种乐1】从住宅区到市政厅 雪州各地打造社区菜园"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fe0254677dd9fae3f0d284a46fb8d6c8b.jpg&q=35" alt="【种种乐1】从住宅区到市政厅 雪州各地打造社区菜园"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F65abc343a24161cef7a2a265f83aa209.jpg&q=75" alt="【种种乐1】从住宅区到市政厅 雪州各地打造社区菜园"></div>
-
-（莎阿南13日讯）推动社区菜园发展的脚步并不局限于莎阿南，雪兰莪州其他地方政府也因应各地环境与社区需求，采取不同方式推广城市农业，让更多居民参与其中。
-
-在安邦再也，迈入第5届的2026年社区菜园比赛共吸引27个菜园参赛，并设有10个竞赛组别，让各社区展示种植成果及创新方式。
-
-参赛菜园也各展所长，引入不同种植技术，包括运用物联网（IoT）打造自动灌溉系统，以及结合水耕、鱼菜共生和蚯蚓堆肥等方式，提升种植效率。
-
-另一方面，梳邦再也市政厅管辖区的斯里沙登2花园（Flat Ikan）社区，自2018年起便着手开辟 社区菜园 ，成功将原本杂草丛生、垃圾遍地的空地，转变为绿意盎然的种植空间。
-
-当地菜园种植多达20种农作物，同时也推行雨水收集、厨余堆肥、蘑菇种植及罗非鱼养殖等项目，拓展社区农业的多元用途。
-
-不同年龄层的居民，包括乐龄人士也积极参与其中，让社区菜园成为邻里交流、分享种植经验及推广环保意识的平台。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F5f34172328c184eb87c797fdf83a6084.jpg&q=65"></div>
-
-巴生皇城市政厅（MBDK）则设立可持续社区奖，并将市政厅大楼社区菜园（Kebuniti Bangunan MBDK）列为其中一个竞赛组别，鼓励社区善用现有空间推动种植活动。
-
-从住宅区到公寓，再到城市建筑范围内的有限空间，各地实践显示，社区菜园并没有固定模式，只要因地制宜，便能找到适合的发展方式。
-
-社区菜园不仅是居民种植农作物的场所，也逐渐成为课堂以外的学习空间，让年轻一代通过亲身体验，认识农业活动及环境保护的重要性。
-
-莎阿南市政厅（MBSA）主办的城市农园探索计划，便是其中一项让学生近距离接触农业的活动，约有50名学生参与。
-
-活动期间，学生有机会亲手播种蔬菜、为植物施肥、观察养鸡过程，甚至到指定社区农园体验捕捉鲶鱼，从不同环节认识农业种植。
-
-通过这些实践体验，学生不仅能进一步了解食物的来源，也能认识到农业生产不一定局限于大型农场，只要善用现有空间及资源，便能自行种植和生产食物。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fcc10e6b1d74ee4cc1e82454de62c7dba.jpg&q=65"></div>
-
-莎阿南市政厅社区发展组主任沙林指出，市政厅鼓励居民申请设立社区菜园，让他们能够自行种植蔬菜，满足部分日常所需。
-
-“有意推动社区菜园的居民可向莎阿南市政厅提出申请，以便当局提供相关指南及专业建议，协助落实计划。”
-
-从基层推动农业教育，不仅有助于培养民众的环保意识，也能让更多人认识保护绿化空间及善用天然资源的重要性。
-
-从荒置土地重新焕发生机，到邻里关系逐渐拉近，社区菜园的每一步发展，都在为社会注入重视环境保护的理念。
-
-雪州的可持续发展不能单靠政策与规划，绿化州属的愿景更需要转化为实际行动，凝聚社会各阶层的力量共同参与。
-
-设立社区菜园看似简单，却是人们亲近土地、实践绿色生活的重要一步，不仅有助于提升粮食自给能力，也能为下一代留下一份珍贵的绿色遗产。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Ff7b63be1792605a27b8a033544e8ee5c.jpg&q=75" alt="【种种乐2】从荒地到社区菜园 收获硕果凝聚邻里情谊"></div><p align="center"><em>【种种乐2】从荒地到社区菜园 收获硕果凝聚邻里情谊</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F813514f1566ecf38141990a7c9dd668c.jpg&q=75" alt="雪州扩大社区菜园计划 强化城市农业与粮食安全"></div><p align="center"><em>雪州扩大社区菜园计划 强化城市农业与粮食安全</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F07%2Ffb87014945e0fb9c1db365561854f7a9.jpg&q=75" alt="农业部推动社区菜园 引入科技吸引年轻人参与"></div><p align="center"><em>农业部推动社区菜园 引入科技吸引年轻人参与</em></p>
-
-標籤：社区菜园、城市农业、雪州、农业教育
-
-> 原文出處：[【种种乐1】从住宅区到市政厅 雪州各地打造社区菜园](https://mediaselangor.com/zh/2026/12/412567)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 方便学生步行上下学 MPAJ耗43万令吉建人行道
-
-*2026-12-13 04:23｜雪兰莪媒体团队*
-
-为提升学生步行上下学的安全，安邦再也市议会（MPAJ）耗资43万令吉，在南柏克拉末花园（Taman Lembah Keramat）AU4路兴建人行道，让学生拥有更安全、舒适的通行空间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed98a675507372e6fbac8036ded83cfe.png&q=75" alt="方便学生步行上下学 MPAJ耗43万令吉建人行道"></div><p align="center"><em>方便学生步行上下学 MPAJ耗43万令吉建人行道</em></p>
-
-（淡江13日讯）为提升学生步行上下学的安全，安邦再也市议会（MPAJ）耗资43万令吉，在冷巴克拉末花园（Taman Lembah Keramat）AU4路兴建人行道，让学生拥有更安全、舒适的通行空间。
-
-这项工程毗邻南柏克拉末国中（SMK Lembah Keramat），是市议会接获南柏克拉末国中及斯里克拉末国中（SMK Seri Keramat）家教协会提出申请后落实。
-
-安邦再也市议会在脸书发文指出，工程经费来自地方政府发展部（KPKT）拨款，并已于今年10月8日全面竣工。
-
-市议会说，新建的人行道不仅方便学生往返学校，也有助于改善周边行人通行环境，提升道路安全。
-
-这项工程也是MPAJ推动“设施再生：公共设施改革”倡议的一部分，旨在通过提升公共基础设施，为当地社区营造更安全、舒适的生活环境。
-
-安荣美食中心完成提升 改善商贩访客用餐环境
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75" alt="安荣美食中心完成提升 改善商贩访客用餐环境"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F91729ad690ecbd02924b874f1c7fa32f.jpg&q=75" alt="取缔违规商家 安邦再也市会查封6店面"></div><p align="center"><em>取缔违规商家 安邦再也市会查封6店面</em></p>
-
-MPAJ响应国际反贪日 强调廉洁施政与透明治理
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe4e17861ad57043bce00155bc8cc361d.jpg&q=75" alt="MPAJ响应国际反贪日 强调廉洁施政与透明治理"></div>
-
-安邦市会呈2.2亿令吉财案 拨130万研究交通大蓝图
-
-標籤：MPAJ、南柏克拉末花园、学生、人行道
-
-> 原文出處：[方便学生步行上下学 MPAJ耗43万令吉建人行道](https://mediaselangor.com/zh/2026/12/412557)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

@@ -584,6 +584,8 @@ zhanglili456@yna.co.kr
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
+
 韩行安、文体两部部长人选听证报告获国会通过
 
 > 原文出處：[韩行安、文体两部部长人选听证报告获国会通过 | 韩联社](https://cn.yna.co.kr/view/ACK20261214001400881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
@@ -704,6 +706,8 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
+
 > 原文出處：[韩情报机构负责人人选反驳“亲华倾向”质疑 | 韩联社](https://cn.yna.co.kr/view/ACK20261211001600881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -750,6 +754,8 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
+
 > 原文出處：[韩国安高官：韩美商定尽早重启核能合作磋商 | 韩联社](https://cn.yna.co.kr/view/ACK20261211000200881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -771,6 +777,8 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
 
 > 原文出處：[韩总统府就国会通过最高院院长弹劾案表态 | 韩联社](https://cn.yna.co.kr/view/ACK20261210006000881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -828,6 +836,8 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
+
 > 原文出處：[详讯：韩国国会通过最高院院长曹喜大弹劾案 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005700881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -851,6 +861,8 @@ lizhengyun@yna.co.kr
 12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
 
 > 原文出處：[韩最高院院长曹喜大对弹劾案主张予以驳斥 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005800881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -907,6 +919,8 @@ lizhengyun@yna.co.kr
 韩国法官代表发表联合声明反对弹劾最高法院院长
 
 韩最高法院长：国会和总统无法干预大法院长提请权
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
 
 简讯：韩国国会通过最高院院长曹喜大弹劾案
 
@@ -991,6 +1005,8 @@ lizhengyun@yna.co.kr
 韩防长：韩美防长下月会晤 两军关系无异常
 
 韩国驻美大使：情报合作是韩美关系当前最大难题
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
 
 韩总统府：韩美就涉朝情报共享问题保持沟通
 
@@ -1133,6 +1149,8 @@ lizhengyun@yna.co.kr
 KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
 
 > 原文出處：[股市开盘：KOSPI▲98.84 | 韩联社](https://cn.yna.co.kr/view/ACK20261214000600881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
