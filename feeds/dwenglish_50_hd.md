@@ -1,3 +1,15 @@
+### Former Canadian Prime Minister Paul Martin dies at 88
+
+*2026-12-14 02:54*
+
+Paul Martin, who was one of Canada's most important finance ministers, has died at the age of 88. Martin helped establish the Group of 20 (G20) forum in 1999.
+
+標籤：News
+
+> 原文出處：[Former Canadian Prime Minister Paul Martin dies at 88](https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### World leaders prepare for G20 summit in Miami
 
 *2026-12-14 01:51*
@@ -223,18 +235,6 @@ Thousands of people caught in the violence between international security forces
 標籤：News
 
 > 原文出處：[Haiti: Gang violence near capital city sees thousands evacuated](https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### G20 summit: US downplays expectations for Trump-Xi dinner
-
-*2026-12-13 02:01*
-
-Donald Trump and Xi Jinping are set to meet for the fourth time this year on Tuesday after the G20 summit in Miami. Russia's Vladimir Putin is expected to join G20 talks virtually.
-
-標籤：News
-
-> 原文出處：[G20 summit: US downplays expectations for Trump-Xi dinner](https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

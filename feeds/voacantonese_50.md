@@ -18,13 +18,59 @@
 
 
 ---
-### G7??????????? “????” ????????
+### G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
-*2025-03-15 13:24｜美國之音*
+*2025-03-15 13:24*
 
-????(G7)???????(3?14?)??????????????????????????? “????” ???????????????????????????????????????????????
+前進
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045508im_%2Fhttps%3A%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75" alt="G7???????????????????????????????? “????”??????(????2025?3?14?)"></div><p align="center"><em>G7???????????????????????????????? “????”??????(????2025?3?14?)</em></p>
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
+
+G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
 七國集團(G7)外交部長星期五(3月14日)發表的聯合聲明增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國” 政策的言論，對中國採取了更為強硬的立場。中國稱該聲明粗暴干涉中國內政，對此強烈不滿、堅決反對。
 
@@ -50,9 +96,49 @@
 
 最新七國集團外長聯合聲明也不再包括過去聲明中的一些和解性言論。例如去年11月的聲明表示，七國集團 “不會脫鉤或閉關鎖國”，並承認中國在全球貿易中的重要性。
 
-標籤：中國、國際、台灣、編輯推薦、一個中國政策、“一個中國”、G7外長聲明涉台措辭不再提 “一個中國”、G7外長聲明涉台措辭刪除 “一個中國”、七國集團涉台言論
+(本文部分依據了路透社的報道。)
 
-> 原文出處：[G7??????????? “????” ????????](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+Follow us
+
+打印
+
+This item is part of
+
+* #### 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系 * #### 美跨黨派國會議員提案將“駐美國台北經濟文化代表處”更名為“台灣代表處” * #### 賴清德定義中國為"境外敵對勢力"台灣恢復軍審制度嚴懲共諜 * #### 賴清德發表國安演說全面闡述應對中共併吞統戰滲透威脅 * #### 台灣退役軍官再爆洩密案中共滲透觸角延伸至低階軍官 * #### 北京加劇對台威脅 美國在台協會處長：努力加速交付台灣軍備
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
+
+> 原文出處：[G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -342,6 +428,8 @@ This item is part of
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045457im_%2Fhttps%3A%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="???(Anny Vu)"></div><p align="center"><em>???(Anny Vu)</em></p>
 
+武安妮(Anny Vu)
+
 路透社獨家報道，在美國駐中國大使人選戴維·珀杜(David Perdue)任命案得到參議院批准前，國務院指派美國在台北協會(AIT)政治科科長武安妮(Anny Vu)出任臨時代辦，督導駐北京大使館的1300名工作人員和在中國的其他領事館人員。
 
 美國國務院一名發言人星期四(3月13日)晚間向路透社透露，武安妮將擔任美國駐中國大使館臨時代辦。她將領導中國使團，直到參議院批准的大使到任。
@@ -476,6 +564,8 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045508im_%2Fhttps%3A%2Fgdb.voanews.com%2F09320000-0a00-0242-17fe-08db0503190b_w250_r1_s.jpg&q=75" alt="2023?2?1???????????????B-1B??????????????????????"></div><p align="center"><em>2023?2?1???????????????B-1B??????????????????????</em></p>
 
+2023年2月1日，美國派出包括能攜帶核武器的B-1B型戰略轟炸機參與美韓軍演。（韓國國防部照片）
+
 在南韓總統尹錫悅短暫實施戒嚴和首爾可能研發核武器的說法傳出後，根據美國能源部發言人星期五(3月14日)的說法，美國能源部已將盟友南韓列為 “敏感” 國家名單中。
 
 美國能源部在書面回覆路透社詢問時表示，今年1月，時任總統喬·拜登(Joe Biden)的政府在離任前，將南韓列入了 “敏感國家和其他指定國家名單” (Sensitive and Other Designated Countries List)的最低級別。
@@ -523,6 +613,8 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 ????(3?14?)????????????????????·????(Rodrigo Duterte)???????????(ICC)????????????????????????????? “??”???????????????
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045451im_%2Fhttps%3A%2Fgdb.voanews.com%2F6f3be9b7-9439-4575-b99b-9a0cdf484122_w250_r1_s.jpg&q=75" alt="??????????????????????????????????? “????” ??? “????”?(????2025?3?14?)"></div><p align="center"><em>??????????????????????????????????? “????” ??? “????”?(????2025?3?14?)</em></p>
+
+菲律賓前總統杜特爾特以視訊方式現身國際刑事法院舉行的聽證會。杜特爾特的 “反毒戰爭” 遭指控 “反人類罪”。(路透社：2025年3月14日)
 
 於星期五(3月14日)本應首次出庭的時間，菲律賓前總統羅德里戈·杜特爾特(Rodrigo Duterte)沒有出現在國際刑事法院(ICC)，他的律師告訴法官，杜特爾特在被帶到海牙接受謀殺指控之前被 “綁架”，病得太重，因而無法現身作證。
 
@@ -1762,7 +1854,7 @@ No media source currently available
 
 這項短期支出法案(也稱為“持續決議Continuing Resolution”)以217票對213票獲得通過，其中一名共和黨眾議員投了反對票，一名民主黨眾議員投了贊成票。該案仍需在共和黨佔多數的美國參議院獲得通過，才能由總統簽署成為法律。 “投票反對‘持續決議’將傷害美國人民，扼殺特朗普(Donald Trump)總統在過去51天裡建立起來的極佳勢頭，”白宮新聞秘書卡洛琳·萊維特(Karoline Leavitt)星期二下午對記者表示。 撥款法案在參議院必須獲得60票門檻以上的讚成，才能通過。這意味著共和黨需要獲得民主黨的贊成票。眾議院本週從星期二下午開始休會，向參議員施壓通過眾院版本的“持續決議”。 “我們準備在參議院討論該案，並確保星期五(3月14日)政府繼續運作。但從現在到那時，此情況實現與否，將由民主黨人決定，”參議院多數黨領袖約翰·圖恩(John Thune)星期二對記者說。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2F4b366ecb-9241-4c36-892d-5888e2c04e42_cx0_cy10_cw100_w250_r1_s.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2F4b366ecb-9241-4c36-892d-5888e2c04e42_cx0_cy10_cw100_w250_r1_s.jpg&q=75"></div>
 
 眾議院議長麥克·約翰遜(Mike Johnson)平息了黨內的反對聲音，通過了這項支出法案。他週二對記者表示，這項為期七個月的“持續決議”是落實特朗普議程的重要一步，旨在透過政府效率部(DOGE)根除政府浪費和濫用現象。 “這使我們能夠繼續推進調整聯邦政府規模和職能的進程。華盛頓現在正進行一場劇烈變革，這是我們前所未有的時刻。政府效率部正找出大量欺詐、浪費和濫用行為，”約翰遜說。 “我們有一個確實致力於讓我們重回財政負責軌道的白宮。” 不過，獨立監督機構和一些分析人士表示，政府效率部的詐欺指控過於寬泛，以為其大規模削減聯邦計畫和機構經費提供支持。 週二較早時候，美國副總統JD·萬斯(JD Vance)在國會山莊與立法者交談，爭取對該支出法案的支持。眾議員湯米斯·馬西(Thomas Massie)是唯一一位未投票支持的共和黨人，即使特朗普星期一晚間在真相社交(Truth Social)平台的一篇貼文中說，如果馬西投票反對該支出法案，他將會失去其議席。 這項持續決議為國會議員爭取了時間，就參議院和眾議院的政府支出版本達成妥協，這對推動特朗普國內政策議程至關重要。 問題在於如何以及何時實施擬議的2017年減稅延長措施，以及如何在不削減有助於美國選民的關鍵社會安全網計畫的情況下，償還美國財政赤字。 “特朗普、馬斯克(Elon Musk)和參議院共和黨人都知道，如果不削減這些至關重要的福利，他們對億萬富翁的減稅方案在數學上就行不通，”參議院少數黨領袖查克·舒默(Chuck Schumer)星期二對記者表示。 參議院領導層已提議，將減稅政策另立法案，計劃於今年稍後通過。 (美國之音駐白宮記者阿妮塔‧鮑威爾對本文有所貢獻。)
 
@@ -2461,6 +2553,8 @@ This item is part of
 ?????????·?????Steve Witkoff????3?13????????????????????????????????????????????????????????
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260608055903im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa91a9360-9cad-4a00-a920-9b73909bfe3a_w250_r1_s.jpg&q=75" alt="?????????·????(Steve Witkoff)??????? (2025?3?6?)"></div><p align="center"><em>?????????·????(Steve Witkoff)??????? (2025?3?6?)</em></p>
+
+美國總統特使史蒂夫·威特科夫(Steve Witkoff)接受媒體採訪。 (2025年3月6日)
 
 美國總統特使史蒂夫·威特科夫（Steve Witkoff）週四（3月13日）早晨剛抵達莫斯科，俄羅斯高級官員就放話對美國帶來的停火方案表示不滿，認為它只會給烏克蘭軍隊提供一個喘息之機。 俄羅斯前駐美大使烏沙科夫（Yuri Ushakov）週四對俄羅斯官方電視台表示，他週三與沃爾茲（Mike Waltz）進行了交談，表達了俄羅斯對停火的基本立場。路透社引用他的話說，“我表明了我們的立場，這只不過是烏克蘭軍隊的暫時喘息，僅此而已。” “我們的目標是達成長期和平解決方案，兼顧我國的合法利益和眾所周知的關注。在我看來，在這種情況下，沒有人需要採取任何（僅僅）來模仿和平行動的措施，”烏沙科夫說。 沙科夫也表示，俄羅斯總統普京（Vladimir Putin）將於週四稍晚向傳媒發表講話，更詳細地闡述俄羅斯的立場。 美國代表與烏克蘭代表週二在沙烏地阿拉伯就俄烏停火三十天達成共識。威特科夫此行訪問莫斯科就是將這個停火協議的具體條件向普京通報，同時努力說服普京同意停火。 美國總統特朗普（Donald Trump）週三向記者表示“在我們說話之時，有人正在前往俄羅斯。但願我們能讓俄羅斯同意停火。” 白宮發言人萊維特（Karoline Leavitt）在接受福克斯電視台（Fox News）採訪時透露，白宮國家安全顧問沃爾茲（Mike Waltz）星期三已經與他的俄方對等官員通了話。 美國高級官員本週較早前在沙特阿拉伯與烏克蘭官員舉行會晤，並向他們介紹了美國提出的停火建議。 烏克蘭總統澤連斯基（Volodymyr Zelenskyy）星期三對美方的停火建議表示贊成，強調烏克蘭“準備接受美方提出的為期30天的停火”。 澤連斯基表示，停火期間可以進一步探討一項範圍更廣的結束戰爭的和平協議。 美聯社在報導中指出，烏克蘭公開表明接受停火提議有可能給莫斯科帶來一個很大的難題，特別是在俄軍目前在戰場上佔據主動並且在戰鬥中頻頻得手之時：莫斯科是接受停火提議而放棄在戰場上奪取更多的勝利，還是拒絕停火協議，從而面臨破壞與華盛頓審慎重新交好的風險？ 普京曾一再排除在烏克蘭實施短暫停留的可能性，聲稱此舉只對烏克蘭及其西方盟友有利，讓他們對烏軍進行彈藥補充和後勤補給。普京強調，俄羅斯想要的是一項一勞永逸的全面結束衝突的協議。 克里姆林宮對基輔在美烏官員星期二的會談中接受美國停火提議的反應相當審慎，聲稱只有在更多了解美烏會談的細節後，才能表達俄方的看法。 美聯社指出，俄羅斯方面的審慎態度表明，普京了解完全拒絕停火提議存在可能破壞正在改善之中的美俄關係的風險。 美聯社引述分析人士的話說，普京可能不會直接拒絕停火，但會為停火設立一些先決條件以維護俄羅斯的利益。 俄軍上週日出動一支特種部隊利用庫爾斯克州已被廢棄的天然氣管道爬行15公里後，出其不意地衝出管道，從背後偷襲佔領庫爾斯克州邊境城市蘇賈（Sudzha）的烏克蘭守軍。 俄羅斯國防部星期四宣布，俄軍已經將蘇賈完全奪回和控制。僅僅在幾個小時之前，普京身著軍服剛在庫爾斯克州會見了俄軍的戰地指揮官。 烏軍一支由數千人組成的突擊部隊在坦克和裝甲車的掩護下，去年八月初越境攻入俄羅斯庫爾斯克州，並迅速佔領了俄羅斯邊境地區約1300平方公里的領土。烏軍此舉旨在為日後的和談增添籌碼，同時也希望迫使在烏東前線的俄軍精銳部隊後撤回防，減輕烏東前線烏軍的壓力。 俄軍去年八月從最初的震驚和驚慌中緩過神來之後，一直調兵遣將，甚至部署了一萬多名朝鮮援俄的特戰部隊，試圖將烏軍圍殲或趕出俄羅斯國境，但是始終無法如願以償。不過烏軍控制的俄羅斯領土一直在逐漸縮小，普京在美國提出停火提議後視察庫爾斯克，俄軍奪回蘇賈似乎是在向外界展示俄軍在戰場上所處的有利地位。 特朗普星期三表示，烏克蘭停火能否實現，“現在就要看俄羅斯”，他並暗示，如果莫斯科不願參與和配合和平的努力，美國將對俄羅斯祭出新的制裁措施。
 

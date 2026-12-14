@@ -1,54 +1,12 @@
-### 华裔老人外出钓鱼两周未归，警方呼吁公众提供线索
-
-*2026-12-14 11:57｜RNZ | Te Reo Irirangi o Aotearoa*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--0z49QwZy--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-警方表示，已经在坎特伯雷Castle Hill区域部署无人机来搜寻一名失踪超过两周的钓鱼爱好者。
-
-11月28日，66岁的基督城居民Junlin Zhou外出钓鱼，至今未归。
-
-警方表示，他们正在使用无人机对一大片地势陡峭、位置偏远的开阔区域进行搜索，同时也投入了全地形车辆UTV进行地面搜索。
-
-目前警方正在比对志愿者此前完成的搜索记录，以确定下一步的搜索方向。
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--PajjjH0k--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_934771504_4737160896612812_1596535025067252643_n_jpg?w=1200&ssl=1&quality=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div><p align="center"><em>Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9</em></p>
-
-"一些钓鱼爱好者也参与了搜救工作，但近期的恶劣天气导致大家无法接近某些水域。"警方说，"我们继续呼吁公众提供Junlin失踪的相关线索。"
-
-警方在上周日表示，他们对于这名失踪老人的境遇表示担忧。
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=1200&ssl=1&quality=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
-
-据悉，Zhou经常外出钓鱼，不过这次长达两周多未归的情况让家人感到担忧，因为他通常不会如此久出不归。
-
-警方呼吁任何知情人士拨打105报警电话，向警方提供包括监控录像或车辆目击信息在内的各类线索。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
-
-> 原文出處：[华裔老人外出钓鱼两周未归，警方呼吁公众提供线索](https://www.rnz.co.nz/news/chinese/3203482/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 美中科技战扩展至人形机器人领域 中国企业主导全球市场
 
 *2026-12-14 13:32｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3207427
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--jFdBk92c--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jFdBk92c--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+
+Photo credit: 123RF
 
 By Patrick Martin, Kai Feng 和 Echo Hui
 
@@ -144,13 +102,11 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 "这些优势既不是排他的，也不是一成不变的，"她说。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3207427
 
@@ -158,61 +114,111 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 
 ---
-### 网络攻击日趋频繁，防御部门主管呼吁民众注意基本安全常识
+### 为避免法律纠纷，RNZ叫停包括亚洲团队在内四个部门的裁员计划
 
-*2026-12-11 16:54｜RNZ | Te Reo Irirangi o Aotearoa*
+*2026-12-14 16:20｜RNZ | Te Reo Irirangi o Aotearoa*
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
+为避免与工会陷入法律程序带来的"损失和延误"，RNZ决定放弃首轮裁员计划，但不排除在明年开始新一轮裁员。
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Je9x_ftB--/w_32/f_auto/q_auto:eco/4JGBAY4_nine_to_noon_internal_cover_Jul_2026_png?w=1200&ssl=1&quality=75)
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3210301%2Frnz
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--gboJ3ZqQ--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--f9Kktafz--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_craig_mcculloch_2_profile_tight_2026_png&q=75"></div>
 
-新西兰国家网络安全中心NCSC平均每天都要应对一起借助人工智能实施的网络攻击，目前新西兰企业界和多家组织机构都在经历黑客攻击事件。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--AhqnQu5t--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
 
-NCSC主管Catriona Robinso对RNZ表示，这是一个很高的数量，自去年 11 月以来，该中心工作人员一直在全力应对规模越来越大、技术越来越复杂的袭击。
+Photo credit: RNZ / Samuel Rillstone
 
-最近几周以来，多家大型企业、媒体以及公共服务部门均遭受到网络攻击。
+这家公共广播媒体已经完成了其首轮裁员的内部意见征询，原定的裁员计划中，RNZ亚洲团队、乡村新闻团队、播客团队以及技术团队共近12个全职岗位将被裁撤。
 
-超市连锁企业Woolworths的线上订单功能在本周大部分时间里都无法正常使用，而昨晚，建材连锁企业Bunnings也表示，其供应商和7万名客户成为攻击的目标。
+本周一上午，RNZ一名发言人在一份声明中表示，决策层决定不再推进上述计划。
 
-上周，NCSC召集公共部门负责人开会，并警告各部门主管，鉴于网络攻击的频率和强度不断增加，该中心可能无法对所有攻击做出全面回应。
+"在对所收到的意见征询进行考虑后，我们认为这是对RNZ整体而言最好的做法。"发言人说，"这样可以避免诉讼带来的损失和延误，也能平衡员工之间的不同意见。有些员工希望暂停改革，有些则希望在圣诞节前得到一些确定性。"
 
-Robinson认为，本轮大规模袭击背后既有国家意志，也有网络犯罪分子，他们使用的是高效的人工智能工具，很难妥善防御。
+不过发言人强调，放弃此次裁员并非意味着RNZ的整体财务状况得到了改善。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--zHLImF0e--/w_614/f_auto/q_auto:eco/4JHTTXJ_cat_robinson_jpg?w=1200&ssl=1&quality=75" alt="Head of the National Cyber Security Centre Catriona Robinson."></div><p align="center"><em>Head of the National Cyber Security Centre Catriona Robinson.</em></p>
+"我们仍然需要节省开支，并在本个财年结束前恢复我们的可持续性。我们将在明年初评估RNZ的财务状况。"
 
-"由人工智能驱动的'agent'正进行撒网式嗅探，寻找一切可以利用的漏洞和薄弱环节。"她说，"虽然我们呼吁大家务必重视并落实那些广为人知的基础安全措施--这仍然很重要--但我们也应该明白，有时候，具备自主决策能力的AI工具可能会发现此前被人忽视的漏洞并加以利用。"
+上个月，RNZ宣布由于出现意外超支近1200万纽元，需要在3月底之前裁减约60个全职雇员，大概占全体员工总数的六分之一。
 
-Robinson以Woolworths超市临时关闭线上服务为例，建议所有企业自查网络系统中的薄弱环节。
+RNZ放弃本轮裁员之前几天，Etū和PSA两家工会与RNZ的谈判破裂，促使工会向雇佣关系管理局申请召开紧急听证会。
 
-"这有点像隔离病人，你把需要修复的地方隔离起来，这样其他部分就是安全的。"她说。
+两家工会在一份联合声明中表示，经过周末与RNZ的讨论，工会方面决定撤回诉讼。
 
-她还建议各组织机构应该建立多层防御机制，不能仅依赖一套系统。
+PSA工会全国事务总干事Fleur Fitzsimons称，RNZ今天上午的决定对于员工和公众来说是一次"重大胜利"。
 
-"这样即便AI突破了你家正门--暂时这么说--它们也无法进一步造成更多破坏。"
+"人员变动不会继续推进，员工的工作也保住了。"她说，"这是RNZ员工们团结一致、共同行动的结果。"
 
-Robinson相信，像亚马逊、微软和谷歌这样的大企业正在全力应对，保护自身和客户免受日趋智能化的黑客工具的影响。
+不过Fitzsimons表示，如果RNZ未来再出现违反集体协议的情况下提出裁员计划的情况，工会将毫不犹豫地再次诉诸法律。
 
-她表示，虽然现在黑客入侵事件越来越智能、复杂，但一些基本的网络安全措施依然有效。
+"集体协议和诚信义务神圣且不可侵犯。它们的存在是为了确保进行任何变动时，工人们都能得到充分的协商和公平对待。我们将要求RNZ以及所有雇主都严格遵守这些法律规定。"
 
-"我们看到的趋势是，很多被利用的依然是那种普遍存在的漏洞。"
+"RNZ未来要进行任何改革都必须确保履行相关义务，尊重关于裁员只应是最后手段的条款，同时要认识到失业对于员工个人及其家庭造成的严重影响。如果做不到这一点，我们将毫不犹豫地再次向监管部门提出申诉。"
 
-Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及更复杂的密码，同时考虑在其他银行开设额外的银行账户以保万全。
+Etū工会总监Amy Hansen呼吁下届政府妥善处理RNZ的预算问题。
+
+"当前全国的媒体行业都在面临裁员，在这种情况下，一家预算充足的公共媒体比过去任何时候都重要。"
+
+"这些团队报道着新西兰各个多元社区的新闻，这些新闻需要得到报道。削减RNZ资金是一个非常短视的决定，新西兰人将在未来很长一段时间内为此付出代价。"
+
+上周五，RNZ选择普华永道作为审计方来查明其赤字产生的原因，以及为什么管理层、董事会和主管部长没能及时发现问题。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3210301%2Frnz
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+> 原文出處：[为避免法律纠纷，RNZ叫停包括亚洲团队在内四个部门的裁员计划](https://www.rnz.co.nz/news/chinese/3210301/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
 
-> 原文出處：[网络攻击日趋频繁，防御部门主管呼吁民众注意基本安全常识](https://www.rnz.co.nz/news/chinese/3167755/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
+---
+### 华裔老人外出钓鱼两周未归，警方呼吁公众提供线索
+
+*2026-12-14 11:57｜RNZ | Te Reo Irirangi o Aotearoa*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--0z49QwZy--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+
+Caption: 失踪老人Junlin Zhou。 Photo credit: Supplied
+
+警方表示，已经在坎特伯雷Castle Hill区域部署无人机来搜寻一名失踪超过两周的钓鱼爱好者。
+
+11月28日，66岁的基督城居民Junlin Zhou外出钓鱼，至今未归。
+
+警方表示，他们正在使用无人机对一大片地势陡峭、位置偏远的开阔区域进行搜索，同时也投入了全地形车辆UTV进行地面搜索。
+
+目前警方正在比对志愿者此前完成的搜索记录，以确定下一步的搜索方向。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PajjjH0k--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDN2VJ_934771504_4737160896612812_1596535025067252643_n_jpg&q=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div><p align="center"><em>Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9</em></p>
+
+警方搜索工作。 Supplied / Police
+
+"一些钓鱼爱好者也参与了搜救工作，但近期的恶劣天气导致大家无法接近某些水域。"警方说，"我们继续呼吁公众提供Junlin失踪的相关线索。"
+
+警方在上周日表示，他们对于这名失踪老人的境遇表示担忧。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--e_p23jFn--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg&q=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
+
+Supplied / Police
+
+据悉，Zhou经常外出钓鱼，不过这次长达两周多未归的情况让家人感到担忧，因为他通常不会如此久出不归。
+
+警方呼吁任何知情人士拨打105报警电话，向警方提供包括监控录像或车辆目击信息在内的各类线索。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
+
+> 原文出處：[华裔老人外出钓鱼两周未归，警方呼吁公众提供线索](https://www.rnz.co.nz/news/chinese/3203482/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -220,17 +226,23 @@ Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及
 
 *2026-12-11 10:48｜RNZ | Te Reo Irirangi o Aotearoa*
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3162744
+RNZ / News / 中文 / 精选新闻
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--soOurxfA--/w_32/f_auto/q_auto:eco/4JMUAYH_Serena_solomon_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3162744
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--rZpER316--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--rZpER316--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+
+Caption: 住在海边附近并且家里有小孩的家庭最容易受洗衣机故障的困扰。 Photo credit: Derek Owens/Unplash
 
 当一个家住海边的客户请Daniel Jang修理洗衣机时，他相当确信问题出在哪里：沙子，大量的沙子。如果家里还有个小孩子，那"罪魁祸首"就更明确了--小魔丸们会把口袋里装满沙子带回家。
 
 "这些沙子会进入排水泵，洗衣机排水靠得就是它。"基督城家电维修企业"Repair Mate"的Jang说。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--W77jUGhw--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KMS9VH_045_IS076_004_jpg?w=1200&ssl=1&quality=75" alt="Teenage boy watching washing machine (Photo by ANSGAR WERRELMANN / Image Source / Image Source via AFP)"></div><p align="center"><em>Teenage boy watching washing machine (Photo by ANSGAR WERRELMANN / Image Source / Image Source via AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--W77jUGhw--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KMS9VH_045_IS076_004_jpg&q=75" alt="Teenage boy watching washing machine (Photo by ANSGAR WERRELMANN / Image Source / Image Source via AFP)"></div><p align="center"><em>Teenage boy watching washing machine (Photo by ANSGAR WERRELMANN / Image Source / Image Source via AFP)</em></p>
+
+ANSGAR WERRELMANN
 
 "沙子会堵住排水泵的电机，因为它们排不掉，并且除非你把泵拆下来，否则你也很难自己清除这些沙子。"
 
@@ -240,7 +252,9 @@ Jang表示，避免机器故障的最好方式就是一开始就不要让沙子�
 
 "如果洗衣机里已经有了沙子，用湿巾把洗衣机门的密封圈擦一下，然后用热水空转清洗，让机体和过滤装置得到充分冲洗。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--UHHiqHlH--/w_292/f_auto/q_auto:eco/4JE78HW_2beed442_c487_4747_864f_34155823d9cf_jfif?w=1200&ssl=1&quality=75" alt="Daniel Jang from Repair Mate in Christchurch."></div><p align="center"><em>Daniel Jang from Repair Mate in Christchurch.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--UHHiqHlH--%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4JE78HW_2beed442_c487_4747_864f_34155823d9cf_jfif&q=75" alt="Daniel Jang from Repair Mate in Christchurch."></div><p align="center"><em>Daniel Jang from Repair Mate in Christchurch.</em></p>
+
+基督城家电修理行业的Daniel Jang。 supplied
 
 基督城家电修理行业的Daniel Jang。
 
@@ -266,17 +280,9 @@ Jang建议保持过滤装置的清洁，清除棉絮和沙粒至关重要。无�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3162744
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3162744
-
-> 原文出處：[又到了孩子在海边玩沙的季节，家长请注意洗衣机维护](https://www.rnz.co.nz/news/chinese/3162744/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
+> 原文出處：[又到了孩子在海边玩沙的季节，家长请注意洗衣机维护](https://www.rnz.co.nz/news/chinese-featured/3162744/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -288,9 +294,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114284%2Fellerslie-26
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1HzN9fqV--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1HzN9fqV--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
+
+Caption: Lok Fung Lorrence Li , pictured in August. Photo credit: Nick Monro
 
 Ellerslie华裔夫妇遇害案主犯凶手今日被定罪，Lok Fung Lorrence Li因对Kwok夫妇实施谋杀、以及预谋杀害前房东未遂被判处终身监禁。
 
@@ -298,7 +306,9 @@ Ellerslie华裔夫妇遇害案主犯凶手今日被定罪，Lok Fung Lorrence Li
 
 12月9日，法官Jane Anderson在奥克兰高院给出量刑判决，称Li对受害者夫妇施加的暴力令人发指、冷酷无情。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---yZfeMLC--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JHLBWX_Fuk_Fu_Joseph_Kwok_and_Mei_Han_Chong_16x10_jpg?w=1200&ssl=1&quality=75" alt="Fuk Fu Joseph Kwok and Mei Han Chong"></div><p align="center"><em>Fuk Fu Joseph Kwok and Mei Han Chong</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---yZfeMLC--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JHLBWX_Fuk_Fu_Joseph_Kwok_and_Mei_Han_Chong_16x10_jpg&q=75" alt="Fuk Fu Joseph Kwok and Mei Han Chong"></div><p align="center"><em>Fuk Fu Joseph Kwok and Mei Han Chong</em></p>
+
+受害者Kwok夫妇。 NZ Police
 
 法官对Li做出终身监禁的判决，同时需至少在监内服刑26年。
 
@@ -312,7 +322,9 @@ Ellerslie华裔夫妇遇害案主犯凶手今日被定罪，Lok Fung Lorrence Li
 
 "任何人都不应该遭受那样的对待，任何人也都不应该眼睁睁地看着自己所爱的人遭受那样的对待。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--52ja1qWN--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDVVTG_Ricky_Kwok_jpg?w=1200&ssl=1&quality=75" alt="Ricky Kwok told the court his father&#x27;s birthday should be a day of celebration, but will now be a day of mourning."></div><p align="center"><em>Ricky Kwok told the court his father&#x27;s birthday should be a day of celebration, but will now be a day of mourning.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--52ja1qWN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDVVTG_Ricky_Kwok_jpg&q=75" alt="Ricky Kwok told the court his father&#x27;s birthday should be a day of celebration, but will now be a day of mourning."></div><p align="center"><em>Ricky Kwok told the court his father&#x27;s birthday should be a day of celebration, but will now be a day of mourning.</em></p>
+
+Ricky Kwok。 RNZ / Amy Williams
 
 Ricky说，父母是在父亲生日当天遇害的，现在，"那个原本应该庆祝的日子变成了悼念的日子"。
 
@@ -356,14 +368,6 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75" alt="Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept."></div><p align="center"><em>Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114284%2Fellerslie-26
 
 > 原文出處：[Ellerslie谋杀案主犯被判终身监禁，至少监内服刑26年](https://www.rnz.co.nz/news/chinese-featured/3114284/ellerslie-26)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -378,7 +382,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--fgaqBv7T--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fgaqBv7T--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
+
+Caption: 中国涉外干预问题专家Anne-Marie Brady。 Photo credit: 123RF / Canterbury University
 
 一名中国涉外干预领域的新西兰专家日前指出，那些有机会接触到涉密信息的新西兰人应该考虑远离社交媒体。
 
@@ -406,119 +412,11 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75" alt="Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept."></div><p align="center"><em>Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75" alt="Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept."></div><p align="center"><em>Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
 
 > 原文出處：[政治学者呼吁接触机密信息的人远离社交媒体，避免外国势力干预](https://www.rnz.co.nz/news/chinese-featured/3114760/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
-### 奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查
-
-*2026-12-08 16:40｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
-
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--xOA4dybR--/w_32/f_auto/q_auto:eco/4JMUAYH_Blessen_Tom_profile_tight_2026_png?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--H1Oa2Z02--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-在有关前任会长涉及的多项违规财务交易引发质疑后，警方正就一起涉及奥克兰南区一家商业协会的欺诈指控进行调查。
-
-RNZ获得的一份财务审查简报显示，奥克兰南区商业协会Papatoetoe Central Main Street Society（PCMSS）在近10年间存在多项财务违规行为，其中包括前任会长Albert Lim涉嫌自己批准向他本人支付的款项，以及涉及其亲属和关联商家的交易。
-
-报告还对涉及Lim一名亲属的交易表示关切，这名亲属目前是奥克兰市议会员工。市议会确认，正就相关事宜与该名员工了解情况。
-
-报告还发现了潜在的利益冲突，以及未经协会执行委员会批准的支付款项。其中一组总额为14115纽元的款项被报告归类为"可能涉嫌欺诈"。
-
-报告还显示，Lim曾自行批准向本人支付服务费用，但这些服务并未获得执行委员会的批准。相关发票同样由Lim本人开具，而他也是这些款项的签署批准人之一。
-
-报告还另外发现了总额近10万纽元（$99470）的关联方交易，以及价值1700纽元的促销兑换款项。
-
-除此之外，报告中还显示总额16387纽元、涉及协会资金的资产采购，相关费用随后被报销给这名前会长。
-
-报告显示，协会一直试图从Lim手中追回相关资产，但对方迄今为止几乎不配合。
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--LgO1GO3c--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JSUTOU_0S7A0388_jpg?w=1200&ssl=1&quality=75" alt="Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board."></div><p align="center"><em>Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board.</em></p>
-
-Albert Lim曾担任该商业协会会长，同时也是奥克兰Ōtara-Papatoetoe地方委员会的前任委员。
-
-此次财务审查源于2025年对该协会财务状况进行的一次审计。当时审计发现了多项违规情况，促使奥克兰市议会的"商业改善区项目"（Business Improvement District）团队要求进一步审查协会的财务状况。
-
-最新一次审查由该协会在2026年初委托开展，审查范围涵盖2016年7月至2025年6月期间的财务流水。
-
-审查由一名具有商业改善区项目经验的注册特许会计师负责，并发现了多项财务违规情况。
-
-RNZ获悉，负责此次审查的会计师随后已将此事移交警方。
-
-该协会于2026年10月发布的绩效报告也对涉及Lim亲属的交易表示关切。
-
-报告指出，在分别截至2025年3月31日和2026年3月31日的两个财年中，Lim的一名亲属曾为协会提供活动管理服务，并分别在这两个财年获得1.2万纽元报酬。
-
-"执行委员会已对这些交易进行了审查，并指出，目前没有足够的信息证明相关服务是在独立、公平的交易原则下发生的，也无法证明其收费标准符合市场价格。"
-
-"因此，委员会无法认定这些款项是否是按照正常商业条款支付的。"
-
-报告还指出，在财务结算日之后，协会向该亲属及其他与Lim有关联人士支付款项的问题，已向警方报案。报案内容涉及这些交易的合理性、授权情况，以及是否属于潜在的关联方交易。
-
-警方向RNZ证实，今年6月确实收到了一项有关欺诈的指控，目前由警方主导调查。
-
-"作为调查流程的一部分，警方曾向严重欺诈办公室（Serious Fraud Office）寻求专业指导意见。"警方发言人称，"目前，该案件已交回警方，正等待指派调查人员。"
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s----Ub79BN--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JE8WMS_lim_2_png?w=1200&ssl=1&quality=75" alt="Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket."></div><p align="center"><em>Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket.</em></p>
-
-Albert Lim曾以独立候选人身份参加2026年4月Ōtara-Papatoetoe地方委员会Papatoetoe选区的补选。
-
-市议会告诉RNZ，2025年11月，市议会工作人员受邀就该协会即将召开的年度会员大会的成员提名程序提供建议，市议会由此发现了协会在治理方面存在违规情况。
-
-随后，市议会依据其2025年【商业改善区政策】第2条71款规定对其展开审查。
-
-奥克兰市议会集团战略、转型与合作关系主管Anna Bray表示："作为此次审查的一部分，市议会工作人员发现了与支出审批治理流程有关的违规情况，并建议PCMSS聘请独立会计师对过往财务记录进行审查。"
-
-Bray表示，审计发现，该协会在财务职责、决策及款项审批方面不符合相关专业知识、规范流程以及操作程序。
-
-她还确认，市议会已经获悉一名市议会员工也牵涉其中，正在按照适当程序审查。
-
-"鉴于此事仍在处理中，同时为确保相关程序的完整性，市议会无法就是否有任何现任或前任雇员涉及相关指控、调查或纪律处分发表评论。"Bray说。
-
-PCMSS是代表在当地商业改善区内经营的企业的商业协会组织。该协会获得由奥克兰市议会征收的专项地税资金，用于资助旨在支持和推广当地商业群体的各项举措。
-
-根据奥克兰市议会网站公布的信息，奥克兰共有50个商业改善区，代表超过2.5万家企业，其物业资本价值总额估计达727亿纽元。
-
-该协会一名发言人对RNZ表示，协会执行委员会已接受财务审查的结果，并正在严肃处理此事。
-
-"我们正在等待有关部门进一步调查的结果，并将继续按要求予以配合。"发言人说。
-
-协会表示，已多次尝试从Lim手中追回协会资产，但均未成功。该发言人说："据信，相关协会资产仍然由前任会长持有，有关资产追讨事宜，我们已另行向警方报案。"
-
-发言人表示，协会的首要任务是维护会员的最大利益、支持当地企业，并推动区域中心的发展。
-
-" 鉴于调查仍在进行，现阶段不宜就具体事项进一步发表评论。"
-
-Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委员会委员。今年4月，他曾以独立候选人身份竞选Ōtara-Papatoetoe地方委员会Papatoetoe选区的议席，但未能当选。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75" alt="Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept."></div><p align="center"><em>Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
-
-> 原文出處：[奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查](https://www.rnz.co.nz/news/chinese-featured/3093471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -532,9 +430,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--PxIzviKT--/w_32/f_auto/q_auto:eco/4JLOMOY_susan_edmunds_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxIzviKT--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOMOY_susan_edmunds_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75" alt="Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept."></div><p align="center"><em>Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aCVXvFcB--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75" alt="Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept."></div><p align="center"><em>Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.</em></p>
+
+Caption: 如果合同中有具体安排，则雇主可以要求员工在公共假期期间工作。 Photo credit: 123RF
 
 Hesketh Henry律所合伙人Alison Maelzer以及暑期实习生Olivia Sheehan就这一话题的常见疑惑给出了解答。
 
@@ -576,14 +476,6 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
 > 原文出處：[年假期间赶上生病，可以要求雇主年假改病假吗？](https://www.rnz.co.nz/news/chinese-featured/3081160/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -598,7 +490,9 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--hmSAFG9---/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KRY4YW_Weather_warnings_JPG?w=1200&ssl=1&quality=75" alt="MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange."></div><p align="center"><em>MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hmSAFG9---%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KRY4YW_Weather_warnings_JPG&q=75" alt="MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange."></div><p align="center"><em>MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.</em></p>
+
+Photo credit: Supplied/MetService
 
 不过，天气预报中的红色、橙色、黄色到底是什么意思？天气情况要糟糕的什么程度才会触发警报（warning）或预警（watch）？而一旦相关提醒发布，人们如何获悉？
 
@@ -608,7 +502,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--eIdShvos--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY8D1_MicrosoftTeams_image_10_png?w=1200&ssl=1&quality=75" alt="The Waiho River sitting above 8m as rain hits the West Coast."></div><p align="center"><em>The Waiho River sitting above 8m as rain hits the West Coast.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eIdShvos--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY8D1_MicrosoftTeams_image_10_png&q=75" alt="The Waiho River sitting above 8m as rain hits the West Coast."></div><p align="center"><em>The Waiho River sitting above 8m as rain hits the West Coast.</em></p>
+
+随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。 RNZ/Nathan Mckinnon
 
 随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
 
@@ -622,7 +518,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--lA4e7tCz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY6M2_MicrosoftTeams_image_12_png?w=1200&ssl=1&quality=75" alt="The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast."></div><p align="center"><em>The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--lA4e7tCz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY6M2_MicrosoftTeams_image_12_png&q=75" alt="The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast."></div><p align="center"><em>The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.</em></p>
+
+Supplied/Stewart Glasson
 
 Supplied/Stewart Glasson
 
@@ -644,7 +542,9 @@ MetService表示，红色警报意味着需要立即采取行动保护受天气�
 
 "公众也应该做好准备，听从官方机构和应急部门的建议。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--kRzPuNAb--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KTOWST_IMG_4509_JPG?w=1200&ssl=1&quality=75" alt="A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle."></div><p align="center"><em>A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--kRzPuNAb--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KTOWST_IMG_4509_JPG&q=75" alt="A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle."></div><p align="center"><em>A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.</em></p>
+
+Leonard Powell
 
 在气象地图中，红色警报的图标用三角形表示。
 
@@ -670,13 +570,9 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
@@ -690,7 +586,9 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--jtLwOofj--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L5N0N5_RNZAsia1_jpg?w=1200&ssl=1&quality=75" alt="RNZ Chinese screenshot of homepage on launch day, 19 July 2023."></div><p align="center"><em>RNZ Chinese screenshot of homepage on launch day, 19 July 2023.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jtLwOofj--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4L5N0N5_RNZAsia1_jpg&q=75" alt="RNZ Chinese screenshot of homepage on launch day, 19 July 2023."></div><p align="center"><em>RNZ Chinese screenshot of homepage on launch day, 19 July 2023.</em></p>
+
+Caption: 图源 Photo credit: RNZ
 
 从今天开始，各位读者将发现我们rnz.co.nz 的网页发生了变化，包括新增两个刚刚推出的亚洲频道：RNZ中文和IndoNZ，旨在为华人社区和印度社区提供新闻报道与相关资讯。
 
@@ -724,17 +622,71 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
 
 > 原文出處：[RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯](https://www.rnz.co.nz/news/chinese/494063/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 网络攻击日趋频繁，防御部门主管呼吁民众注意基本安全常识
+
+*2026-12-11 16:54｜RNZ | Te Reo Irirangi o Aotearoa*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Je9x_ftB--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JGBAY4_nine_to_noon_internal_cover_Jul_2026_png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gboJ3ZqQ--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
+
+Photo credit: 123RF
+
+新西兰国家网络安全中心NCSC平均每天都要应对一起借助人工智能实施的网络攻击，目前新西兰企业界和多家组织机构都在经历黑客攻击事件。
+
+NCSC主管Catriona Robinso对RNZ表示，这是一个很高的数量，自去年 11 月以来，该中心工作人员一直在全力应对规模越来越大、技术越来越复杂的袭击。
+
+最近几周以来，多家大型企业、媒体以及公共服务部门均遭受到网络攻击。
+
+超市连锁企业Woolworths的线上订单功能在本周大部分时间里都无法正常使用，而昨晚，建材连锁企业Bunnings也表示，其供应商和7万名客户成为攻击的目标。
+
+上周，NCSC召集公共部门负责人开会，并警告各部门主管，鉴于网络攻击的频率和强度不断增加，该中心可能无法对所有攻击做出全面回应。
+
+Robinson认为，本轮大规模袭击背后既有国家意志，也有网络犯罪分子，他们使用的是高效的人工智能工具，很难妥善防御。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zHLImF0e--%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JHTTXJ_cat_robinson_jpg&q=75" alt="Head of the National Cyber Security Centre Catriona Robinson."></div><p align="center"><em>Head of the National Cyber Security Centre Catriona Robinson.</em></p>
+
+Catriona Robinson。 Supplied / NCSC
+
+"由人工智能驱动的'agent'正进行撒网式嗅探，寻找一切可以利用的漏洞和薄弱环节。"她说，"虽然我们呼吁大家务必重视并落实那些广为人知的基础安全措施--这仍然很重要--但我们也应该明白，有时候，具备自主决策能力的AI工具可能会发现此前被人忽视的漏洞并加以利用。"
+
+Robinson以Woolworths超市临时关闭线上服务为例，建议所有企业自查网络系统中的薄弱环节。
+
+"这有点像隔离病人，你把需要修复的地方隔离起来，这样其他部分就是安全的。"她说。
+
+她还建议各组织机构应该建立多层防御机制，不能仅依赖一套系统。
+
+"这样即便AI突破了你家正门--暂时这么说--它们也无法进一步造成更多破坏。"
+
+Robinson相信，像亚马逊、微软和谷歌这样的大企业正在全力应对，保护自身和客户免受日趋智能化的黑客工具的影响。
+
+她表示，虽然现在黑客入侵事件越来越智能、复杂，但一些基本的网络安全措施依然有效。
+
+"我们看到的趋势是，很多被利用的依然是那种普遍存在的漏洞。"
+
+Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及更复杂的密码，同时考虑在其他银行开设额外的银行账户以保万全。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
+
+> 原文出處：[网络攻击日趋频繁，防御部门主管呼吁民众注意基本安全常识](https://www.rnz.co.nz/news/chinese/3167755/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -744,7 +696,9 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3160651
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--PO5KSwyt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PO5KSwyt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+
+Caption: 本周四，消防员在南岛Swannanoa进行灭火作业，86户居民被疏散。目前火情已经得到控制。 Photo credit: Nathan Mckinnon
 
 受野火肆虐影响，北坎特伯雷的Swannanoa地区已有四处民宅和两处商业设施被毁。
 
@@ -760,13 +714,7 @@ RNZ是新西兰法定的民防应急广播电台，当紧急情况发生时，RN
 
 国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3160651
 
@@ -782,9 +730,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--woTsN9m7--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--woTsN9m7--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
+
+Caption: 银行和官方提醒消费者，在自动取款机或EFTPOS终端输入密码时，应始终用手遮挡密码。 Photo credit: 123RF
 
 随着购物旺季到来，多人在社交媒体上分享自己银行卡信息遭窃取的经历，有关部门提醒消费者提高警惕。
 
@@ -824,7 +774,9 @@ Lough表示，警方还接获了其他涉及同一家银行客户的类似报案
 
 "警方建议，无论在哪里使用银行卡，包括自动取款机和停车缴费机，都应始终用手遮挡，防止他人看到密码。"Lough说。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--xJ3XReae--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEIG0C_Black_Friday_5_jpg?w=1200&ssl=1&quality=75" alt="Black Friday sales Auckland"></div><p align="center"><em>Black Friday sales Auckland</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xJ3XReae--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEIG0C_Black_Friday_5_jpg&q=75" alt="Black Friday sales Auckland"></div><p align="center"><em>Black Friday sales Auckland</em></p>
+
+奥克兰一处"黑色星期五"促销活动的标志。 Nick Monro
 
 奥克兰一处"黑色星期五"促销活动的标志。
 
@@ -840,7 +792,9 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 
 "[我担心]又有钱被人盗刷了。"她说。她还表示，自己到现在也不知道银行卡的信息是如何泄露的。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--hQ5AXMyR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGEOWR_Roger_Beaumont_outside_1_jpeg?w=1200&ssl=1&quality=75" alt="New Zealand Banking Association chief executive Roger Beaumont"></div><p align="center"><em>New Zealand Banking Association chief executive Roger Beaumont</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hQ5AXMyR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGEOWR_Roger_Beaumont_outside_1_jpeg&q=75" alt="New Zealand Banking Association chief executive Roger Beaumont"></div><p align="center"><em>New Zealand Banking Association chief executive Roger Beaumont</em></p>
+
+新西兰银行业协会首席执行官Roger Beaumont。 Supplied
 
 新西兰银行业协会首席执行官Roger Beaumont。
 
@@ -856,14 +810,6 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 
 Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75" alt="Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept."></div><p align="center"><em>Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
 > 原文出處：[奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷](https://www.rnz.co.nz/news/chinese/3137826/5000)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -878,9 +824,11 @@ RNZ / News / 中文 / 英语新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136247%2Fcard-skimming-warning-amid-busy-shopping-season
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--woTsN9m7--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--woTsN9m7--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
+
+Caption: Consumers are being reminded to cover their hand whenever inputting PIN numbers into an ATM or EFTPOS terminal. Photo credit: 123RF
 
 Authorities are warning consumers to stay vigilant over the shopping season after reports of card-skimming activities have emerged on social media.
 
@@ -920,7 +868,9 @@ Lough said police were aware of other reports of a similar nature from victims o
 
 "Police advise when using bank cards anywhere, including ATMs and parking machines, to always cover your hand so PIN numbers cannot be seen by others," Lough said.
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--xJ3XReae--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEIG0C_Black_Friday_5_jpg?w=1200&ssl=1&quality=75" alt="Black Friday sales Auckland"></div><p align="center"><em>Black Friday sales Auckland</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xJ3XReae--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEIG0C_Black_Friday_5_jpg&q=75" alt="Black Friday sales Auckland"></div><p align="center"><em>Black Friday sales Auckland</em></p>
+
+A Black Friday sale sign in Auckland Nick Monro
 
 A Black Friday sale sign in Auckland
 
@@ -936,7 +886,9 @@ Huang applied for a new bank card as she was worried that details of her previou
 
 "I worry that there will be more unauthorised transactions," she said, adding that she still didn't know how her card details had been compromised.
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--hQ5AXMyR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGEOWR_Roger_Beaumont_outside_1_jpeg?w=1200&ssl=1&quality=75" alt="New Zealand Banking Association chief executive Roger Beaumont"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hQ5AXMyR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGEOWR_Roger_Beaumont_outside_1_jpeg&q=75" alt="New Zealand Banking Association chief executive Roger Beaumont"></div>
+
+New Zealand Banking Association chief executive Roger Beaumont Supplied
 
 New Zealand Banking Association chief executive Roger Beaumont
 
@@ -952,13 +904,11 @@ For online shopping fraud, a hacker might have accessed a retailer's online cust
 
 Consumers were encouraged to check the association's website for more tips on banking safety, Beaumont said.
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136247%2Fcard-skimming-warning-amid-busy-shopping-season
 
@@ -972,7 +922,9 @@ Consumers were encouraged to check the association's website for more tips on ba
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+
+Photo credit: RNZ
 
 机遇党党魁Qiulae Wong表示，该党的国会议员和工作人员本周已与国家党的相关人员多次会面，以期寻求共识、努力化解分歧。
 
@@ -1000,105 +952,13 @@ Seymour昨天（周三）证实，自谈判开始以来，他只与国家党和�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
 
 > 原文出處：[机遇党与国家党已举行“多次”会谈，Wong对进展感到满意](https://www.rnz.co.nz/news/chinese/3139328/wong)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
-### Who is Shen Yixin, the alleged lone wolf spy for China charged with foreign interference?
-
-*2026-12-10 11:15｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 英语新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136630%2Fwho-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference
-
-<div align="center"><img src="https://kete-ta-rnz.vercel.app/_next/image?url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--wxIfdh1Z--%2F4KBFJML_partner_icon_abc_svg%3F_a%3DBAMAMikS0&w=3840&q=75" alt="ABC News"></div><p align="center"><em>ABC News</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--R-r1ZjeX--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
-
-Shen Yixin, the alleged lone-wolf spy for China charged with foreign interference, has spent years in Australia directing businesses and is also known as "Fernando", according to public records.
-
-Business documents show the 40-year-old Sydney man, arrested by the Australian Federal Police today, is listed as a former director of construction and wealth management companies.
-
-A LinkedIn page under the name "Fernando Shen" features a profile photo of him with former Prime Minister Tony Abbott.
-
-Here's what public records say about Shen, who has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency.
-
-The ABC understands Shen, born in China, came to Australia as an international student to study accounting.
-
-He became an Australian citizen in 2015.
-
-Business records indicate that Shen served as a director and secretary of an Australian company, Shanghai Construction Group Pty Ltd, between 2014 and 2015.
-
-The Australian company has a name identical to that of China's state enterprise and construction firm, Shanghai Construction Group, which maintains an overseas presence in Australia.
-
-An interview published on a WeChat public account in 2019 described Shen as the founder of FCS Group, which it said provided migration, finance and tax advice to dozens of investor migrants.
-
-In the interview, Shen discussed why people migrate and gave advice on meeting the requirements for the 188C Significant Investor Visa, a now-closed visa stream requiring applicants to put at least $5 million in Australian investments.
-
-Business registers also indicate that Shen was a director of FCS Business Service Pty Ltd in Sydney from 2013 to 2022.
-
-A Fair Work unfair dismissal case said that Shen was the boss of the Sydney firm and was also known as "Fernando".
-
-Abbott told the ABC he had "no recollection" or "knowledge" of Shen, whom he was pictured alongside in the profile picture of Fernando Shen's LinkedIn page.
-
-"People in the public eye are stopped for selfies a dozen times a day, and I'm normally only too happy to be snapped with members of the public, but can hardly be accountable for what subsequently happens to the pic," he said.
-
-Shen is also listed as the founder of WMOA Fund Management Pty Ltd, set up in 2017.
-
-According to its website, WMOA, also called Aoya Group, is a wealth management firm with offices in Sydney, Singapore and Shanghai.
-
-The website says it serves mainly ultra-high-net-worth Chinese families and entrepreneurs.
-
-It says it facilitates "their entry into the Australian and Singaporean markets, as well as overseas investment in China".
-
-The firm's Chinese-language website describes Shen as a chartered accountant recognised in Australia, New Zealand and Singapore.
-
-It also says he has handled property transactions worth more than $4 billion.
-
-The ABC has not verified these claims.
-
-The firm's English-language website does not carry any description of him.
-
-The AFP alleges Shen "proactively reached out" to China's Ministry of State Security (MSS) to help it gather intelligence.
-
-AFP Deputy Commissioner Hilda Sirec said its investigation began in August 2025 after an ASIO investigation.
-
-She said Shen had allegedly "compiled and provided dossiers using open source information on pro-Hong Kong democracy activists, senior religious leaders, Australian office holders and other government officials".
-
-Police also allege Shen hired a private investigator to collect personal details of an Australian resident who is a known pro-Hong Kong democracy activist.
-
-The ABC understands Shen was also being paid to spy on senior government officials, public servants, a Buddhist leader and a mix of Australian and New Zealand high office holders.
-
-When asked about the allegations, Chinese Foreign Ministry spokesperson Mao Ning said she was "not familiar" with the matter.
-
-The ABC had put questions to the ministry several hours before a daily press briefing in Beijing.
-
-Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than operating as part of a broader network.
-
-* This article first appeared in the ABC .
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136630%2Fwho-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference
-
-> 原文出處：[Who is Shen Yixin, the alleged lone wolf spy for China charged with foreign interference?](https://www.rnz.co.nz/news/chinese/3136630/who-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1108,7 +968,9 @@ Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than o
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--R-r1ZjeX--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--R-r1ZjeX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+
+Caption: 沈易欣被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。 (LinkedIn: Yixin Shen) Photo credit: LinkedIn: Yixin Shen
 
 By Xiaoning Mo 和 Echo Hui
 
@@ -1174,17 +1036,97 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
 
 > 原文出處：[澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面](https://www.rnz.co.nz/news/chinese/3134461/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Who is Shen Yixin, the alleged lone wolf spy for China charged with foreign interference?
+
+*2026-12-10 11:15｜RNZ | Te Reo Irirangi o Aotearoa*
+
+RNZ / News / 中文 / 英语新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136630%2Fwho-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KBFJML_partner_icon_abc_svg%3F_a%3DBAMAMikS0&q=75" alt="ABC News"></div><p align="center"><em>ABC News</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--R-r1ZjeX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+
+Caption: Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen) Photo credit: LinkedIn: Yixin Shen
+
+Shen Yixin, the alleged lone-wolf spy for China charged with foreign interference, has spent years in Australia directing businesses and is also known as "Fernando", according to public records.
+
+Business documents show the 40-year-old Sydney man, arrested by the Australian Federal Police today, is listed as a former director of construction and wealth management companies.
+
+A LinkedIn page under the name "Fernando Shen" features a profile photo of him with former Prime Minister Tony Abbott.
+
+Here's what public records say about Shen, who has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency.
+
+The ABC understands Shen, born in China, came to Australia as an international student to study accounting.
+
+He became an Australian citizen in 2015.
+
+Business records indicate that Shen served as a director and secretary of an Australian company, Shanghai Construction Group Pty Ltd, between 2014 and 2015.
+
+The Australian company has a name identical to that of China's state enterprise and construction firm, Shanghai Construction Group, which maintains an overseas presence in Australia.
+
+An interview published on a WeChat public account in 2019 described Shen as the founder of FCS Group, which it said provided migration, finance and tax advice to dozens of investor migrants.
+
+In the interview, Shen discussed why people migrate and gave advice on meeting the requirements for the 188C Significant Investor Visa, a now-closed visa stream requiring applicants to put at least $5 million in Australian investments.
+
+Business registers also indicate that Shen was a director of FCS Business Service Pty Ltd in Sydney from 2013 to 2022.
+
+A Fair Work unfair dismissal case said that Shen was the boss of the Sydney firm and was also known as "Fernando".
+
+Abbott told the ABC he had "no recollection" or "knowledge" of Shen, whom he was pictured alongside in the profile picture of Fernando Shen's LinkedIn page.
+
+"People in the public eye are stopped for selfies a dozen times a day, and I'm normally only too happy to be snapped with members of the public, but can hardly be accountable for what subsequently happens to the pic," he said.
+
+Shen is also listed as the founder of WMOA Fund Management Pty Ltd, set up in 2017.
+
+According to its website, WMOA, also called Aoya Group, is a wealth management firm with offices in Sydney, Singapore and Shanghai.
+
+The website says it serves mainly ultra-high-net-worth Chinese families and entrepreneurs.
+
+It says it facilitates "their entry into the Australian and Singaporean markets, as well as overseas investment in China".
+
+The firm's Chinese-language website describes Shen as a chartered accountant recognised in Australia, New Zealand and Singapore.
+
+It also says he has handled property transactions worth more than $4 billion.
+
+The ABC has not verified these claims.
+
+The firm's English-language website does not carry any description of him.
+
+The AFP alleges Shen "proactively reached out" to China's Ministry of State Security (MSS) to help it gather intelligence.
+
+AFP Deputy Commissioner Hilda Sirec said its investigation began in August 2025 after an ASIO investigation.
+
+She said Shen had allegedly "compiled and provided dossiers using open source information on pro-Hong Kong democracy activists, senior religious leaders, Australian office holders and other government officials".
+
+Police also allege Shen hired a private investigator to collect personal details of an Australian resident who is a known pro-Hong Kong democracy activist.
+
+The ABC understands Shen was also being paid to spy on senior government officials, public servants, a Buddhist leader and a mix of Australian and New Zealand high office holders.
+
+When asked about the allegations, Chinese Foreign Ministry spokesperson Mao Ning said she was "not familiar" with the matter.
+
+The ABC had put questions to the ministry several hours before a daily press briefing in Beijing.
+
+Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than operating as part of a broader network.
+
+* This article first appeared in the ABC .
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136630%2Fwho-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference
+
+> 原文出處：[Who is Shen Yixin, the alleged lone wolf spy for China charged with foreign interference?](https://www.rnz.co.nz/news/chinese/3136630/who-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1194,7 +1136,9 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--QYAy01nw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=1200&ssl=1&quality=75" alt="Anna Breman and banknotes"></div><p align="center"><em>Anna Breman and banknotes</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QYAy01nw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75" alt="Anna Breman and banknotes"></div><p align="center"><em>Anna Breman and banknotes</em></p>
+
+Photo credit: RNZ / Supplied
 
 与预期判断一致，央行上调了基准利率，并承认需要采取行动来控制通胀，同时暗示未来可能还会出台更多措施。
 
@@ -1228,17 +1172,113 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
 
 > 原文出處：[央行加息25个基点，OCR升至3%；明年或将继续加息](https://www.rnz.co.nz/news/chinese/3118434/25-ocr-3-percent)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查
+
+*2026-12-08 16:40｜RNZ | Te Reo Irirangi o Aotearoa*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xOA4dybR--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Blessen_Tom_profile_tight_2026_png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
+
+Caption: Papatoetoe城区中心。 Photo credit: RNZ / Blessen Tom
+
+在有关前任会长涉及的多项违规财务交易引发质疑后，警方正就一起涉及奥克兰南区一家商业协会的欺诈指控进行调查。
+
+RNZ获得的一份财务审查简报显示，奥克兰南区商业协会Papatoetoe Central Main Street Society（PCMSS）在近10年间存在多项财务违规行为，其中包括前任会长Albert Lim涉嫌自己批准向他本人支付的款项，以及涉及其亲属和关联商家的交易。
+
+报告还对涉及Lim一名亲属的交易表示关切，这名亲属目前是奥克兰市议会员工。市议会确认，正就相关事宜与该名员工了解情况。
+
+报告还发现了潜在的利益冲突，以及未经协会执行委员会批准的支付款项。其中一组总额为14115纽元的款项被报告归类为"可能涉嫌欺诈"。
+
+报告还显示，Lim曾自行批准向本人支付服务费用，但这些服务并未获得执行委员会的批准。相关发票同样由Lim本人开具，而他也是这些款项的签署批准人之一。
+
+报告还另外发现了总额近10万纽元（$99470）的关联方交易，以及价值1700纽元的促销兑换款项。
+
+除此之外，报告中还显示总额16387纽元、涉及协会资金的资产采购，相关费用随后被报销给这名前会长。
+
+报告显示，协会一直试图从Lim手中追回相关资产，但对方迄今为止几乎不配合。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LgO1GO3c--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JSUTOU_0S7A0388_jpg&q=75" alt="Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board."></div><p align="center"><em>Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board.</em></p>
+
+Albert Lim曾担任该商业协会会长，同时也是奥克兰Ōtara-Papatoetoe地方委员会的前任委员。 RNZ / Blessen Tom
+
+Albert Lim曾担任该商业协会会长，同时也是奥克兰Ōtara-Papatoetoe地方委员会的前任委员。
+
+此次财务审查源于2025年对该协会财务状况进行的一次审计。当时审计发现了多项违规情况，促使奥克兰市议会的"商业改善区项目"（Business Improvement District）团队要求进一步审查协会的财务状况。
+
+最新一次审查由该协会在2026年初委托开展，审查范围涵盖2016年7月至2025年6月期间的财务流水。
+
+审查由一名具有商业改善区项目经验的注册特许会计师负责，并发现了多项财务违规情况。
+
+RNZ获悉，负责此次审查的会计师随后已将此事移交警方。
+
+该协会于2026年10月发布的绩效报告也对涉及Lim亲属的交易表示关切。
+
+报告指出，在分别截至2025年3月31日和2026年3月31日的两个财年中，Lim的一名亲属曾为协会提供活动管理服务，并分别在这两个财年获得1.2万纽元报酬。
+
+"执行委员会已对这些交易进行了审查，并指出，目前没有足够的信息证明相关服务是在独立、公平的交易原则下发生的，也无法证明其收费标准符合市场价格。"
+
+"因此，委员会无法认定这些款项是否是按照正常商业条款支付的。"
+
+报告还指出，在财务结算日之后，协会向该亲属及其他与Lim有关联人士支付款项的问题，已向警方报案。报案内容涉及这些交易的合理性、授权情况，以及是否属于潜在的关联方交易。
+
+警方向RNZ证实，今年6月确实收到了一项有关欺诈的指控，目前由警方主导调查。
+
+"作为调查流程的一部分，警方曾向严重欺诈办公室（Serious Fraud Office）寻求专业指导意见。"警方发言人称，"目前，该案件已交回警方，正等待指派调查人员。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs----Ub79BN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WMS_lim_2_png&q=75" alt="Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket."></div><p align="center"><em>Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket.</em></p>
+
+Albert Lim曾以独立候选人身份参加2026年4月Ōtara-Papatoetoe地方委员会Papatoetoe选区的补选。 RNZ / Blessen Tom
+
+Albert Lim曾以独立候选人身份参加2026年4月Ōtara-Papatoetoe地方委员会Papatoetoe选区的补选。
+
+市议会告诉RNZ，2025年11月，市议会工作人员受邀就该协会即将召开的年度会员大会的成员提名程序提供建议，市议会由此发现了协会在治理方面存在违规情况。
+
+随后，市议会依据其2025年【商业改善区政策】第2条71款规定对其展开审查。
+
+奥克兰市议会集团战略、转型与合作关系主管Anna Bray表示："作为此次审查的一部分，市议会工作人员发现了与支出审批治理流程有关的违规情况，并建议PCMSS聘请独立会计师对过往财务记录进行审查。"
+
+Bray表示，审计发现，该协会在财务职责、决策及款项审批方面不符合相关专业知识、规范流程以及操作程序。
+
+她还确认，市议会已经获悉一名市议会员工也牵涉其中，正在按照适当程序审查。
+
+"鉴于此事仍在处理中，同时为确保相关程序的完整性，市议会无法就是否有任何现任或前任雇员涉及相关指控、调查或纪律处分发表评论。"Bray说。
+
+PCMSS是代表在当地商业改善区内经营的企业的商业协会组织。该协会获得由奥克兰市议会征收的专项地税资金，用于资助旨在支持和推广当地商业群体的各项举措。
+
+根据奥克兰市议会网站公布的信息，奥克兰共有50个商业改善区，代表超过2.5万家企业，其物业资本价值总额估计达727亿纽元。
+
+该协会一名发言人对RNZ表示，协会执行委员会已接受财务审查的结果，并正在严肃处理此事。
+
+"我们正在等待有关部门进一步调查的结果，并将继续按要求予以配合。"发言人说。
+
+协会表示，已多次尝试从Lim手中追回协会资产，但均未成功。该发言人说："据信，相关协会资产仍然由前任会长持有，有关资产追讨事宜，我们已另行向警方报案。"
+
+发言人表示，协会的首要任务是维护会员的最大利益、支持当地企业，并推动区域中心的发展。
+
+" 鉴于调查仍在进行，现阶段不宜就具体事项进一步发表评论。"
+
+Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委员会委员。今年4月，他曾以独立候选人身份竞选Ōtara-Papatoetoe地方委员会Papatoetoe选区的议席，但未能当选。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
+
+> 原文出處：[奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查](https://www.rnz.co.nz/news/chinese/3093471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1250,9 +1290,11 @@ RNZ / News / 中文 / 英语新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3080515%2Fpolice-assess-alleged-financial-irregularities-at-papatoetoe-business-society
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--xOA4dybR--/w_32/f_auto/q_auto:eco/4JMUAYH_Blessen_Tom_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xOA4dybR--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Blessen_Tom_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--H1Oa2Z02--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
+
+Caption: Papatoetoe town centre Photo credit: RNZ / Blessen Tom
 
 Police are making enquiries into an allegation of fraud involving a South Auckland business association after concerns have been raised about payments and financial transactions involving a former chairperson.
 
@@ -1278,7 +1320,9 @@ According to the report, the society had been trying to recover the assets from 
 
 RNZ has reached out to Lim multiple times for comment.
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--LgO1GO3c--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JSUTOU_0S7A0388_jpg?w=1200&ssl=1&quality=75" alt="Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board."></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LgO1GO3c--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JSUTOU_0S7A0388_jpg&q=75" alt="Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board."></div>
+
+Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board. RNZ / Blessen Tom
 
 Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board.
 
@@ -1310,7 +1354,9 @@ Police confirmed to RNZ they had received an allegation of fraud in June and wer
 
 "This matter is now back with police and awaiting assignment to an investigator.
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s----Ub79BN--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JE8WMS_lim_2_png?w=1200&ssl=1&quality=75" alt="Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket."></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs----Ub79BN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WMS_lim_2_png&q=75" alt="Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket."></div>
+
+Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket. RNZ / Blessen Tom
 
 Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket.
 
@@ -1348,13 +1394,11 @@ Lim is a former member of Auckland’s Ōtara-Papatoetoe Local Board, serving fr
 
 He unsuccessfully contested the Papatoetoe subdivision election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket in April.
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--icGSVAAO--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
-
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3080515%2Fpolice-assess-alleged-financial-irregularities-at-papatoetoe-business-society
 
@@ -1370,7 +1414,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6Sek4RuL--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4M30NTL_copyright_image_276925?w=1200&ssl=1&quality=75" alt="Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park"></div><p align="center"><em>Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6Sek4RuL--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75" alt="Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park"></div><p align="center"><em>Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park</em></p>
+
+Caption: 通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。 Photo credit: 123rf.com
 
 通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。
 
@@ -1378,7 +1424,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 如果想获得一个长达12天的连休，可以在上述公假前请12月23日、24日，以及29日至31日的年假进行拼假，这样节后复工时间为1月5日。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Exr2do5D--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4K8TCKT_cybele_and_bevan_heSw4bqjgCk_unsplash_jpg?w=1200&ssl=1&quality=75" alt="A person with cupped hands full of foil-wrapped Easter eggs."></div><p align="center"><em>A person with cupped hands full of foil-wrapped Easter eggs.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Exr2do5D--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4K8TCKT_cybele_and_bevan_heSw4bqjgCk_unsplash_jpg&q=75" alt="A person with cupped hands full of foil-wrapped Easter eggs."></div><p align="center"><em>A person with cupped hands full of foil-wrapped Easter eggs.</em></p>
+
+Cybèle and Bevan / Unsplash
 
 Cybèle and Bevan / Unsplash
 
@@ -1420,14 +1468,6 @@ Westland 纪念日：11月29日周一；
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
 > 原文出處：[2027年拼假指南及公共假期提醒](https://www.rnz.co.nz/news/chinese/3062377/2027)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -1444,9 +1484,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--jsExG5Kw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=1200&ssl=1&quality=75" alt="Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background."></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jsExG5Kw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75" alt="Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background."></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
+
+Caption: 新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"。 Photo credit: RNZ
 
 此外，移民局还对黄金签证申请人的资金来源方式进行收紧，严格限制"贷款投资"或成人娱乐业的利润作为资金来源。
 
@@ -1522,14 +1564,6 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
 > 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -1542,9 +1576,11 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--8zJgHPeb--/w_32/f_auto/q_auto:eco/4JM8EXH_giles_dexter_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--8zJgHPeb--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_giles_dexter_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--_cFWyYR4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg?w=1200&ssl=1&quality=75" alt="David Seymour and Christopher Luxon at Cardinal McKeefry School"></div><p align="center"><em>David Seymour and Christopher Luxon at Cardinal McKeefry School</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--_cFWyYR4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75" alt="David Seymour and Christopher Luxon at Cardinal McKeefry School"></div><p align="center"><em>David Seymour and Christopher Luxon at Cardinal McKeefry School</em></p>
+
+Caption: 行动党党魁David Seymour与国家党党魁Christopher Luxon进行了"建设性"会面。 Photo credit: RNZ / Angus Dreaver
 
 自一周多以前正式大选结果公布以来，国家党和行动党两党党魁终于进行了一次面对面的正式对话。
 
@@ -1560,13 +1596,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
 
@@ -1580,7 +1610,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--LUEN_1fJ--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE095K_coalition_talks_jpg?w=1200&ssl=1&quality=75" alt="National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour."></div><p align="center"><em>National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LUEN_1fJ--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE095K_coalition_talks_jpg&q=75" alt="National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour."></div><p align="center"><em>National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.</em></p>
+
+Caption: 随着重新计票结果的完成，预计国家党、行动党、优先党和机遇党之间的谈判工作本周开始提速。 Photo credit: RNZ
 
 在经历了此前速度缓慢的开局后，组建下一届政府的谈判预计将在本周加快步伐。
 
@@ -1598,13 +1630,7 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
@@ -1618,9 +1644,11 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--YnDCN5x4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEHYM8_Image_8_jfif?w=1200&ssl=1&quality=75" alt="National leader Christopher Luxon speaks after the final results for the 2026 election were announced."></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--YnDCN5x4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75" alt="National leader Christopher Luxon speaks after the final results for the 2026 election were announced."></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
+
+Caption: 国家党党魁Christopher Luxon必须要让国家党、行动党、优先党和机遇党达成共识才能组建政府。 Photo credit: RNZ/Samuel Rillstone
 
 时评： 特殊选票计票结果公布至今已经一周，没有什么明确证据能够显示四个党派正在进行任何组建政府的谈判。
 
@@ -1646,7 +1674,9 @@ Luxon此前称行动党和优先党是一群"愣头青"和"老顽固"，并表�
 
 国家党可能会被指责有意拖延时间--该党今年曾多次表示不满选举委员会的工作效率太低，但自己却花了五天时间才作出申请验票的决定。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--iAF46hE4--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEDC2D_Luxon_Wong_Peters_Seymour_jpg?w=1200&ssl=1&quality=75" alt="Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong."></div><p align="center"><em>Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--iAF46hE4--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75" alt="Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong."></div><p align="center"><em>Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.</em></p>
+
+四个党派必须达成一致才能组建政府。 Various / RNZ
 
 Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让党内其他现任部长们接手这些空缺（作为奖励）；也可以回应执政盟友的要求，让包括Seymour、Peters和Jones在内的其他资深部长分担这些要职。
 
@@ -1666,13 +1696,9 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
@@ -1686,9 +1712,11 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--f9Kktafz--/w_32/f_auto/q_auto:eco/4JM8EXH_craig_mcculloch_2_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--f9Kktafz--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_craig_mcculloch_2_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--3cYbXtAA--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JENXN7_261124_RNZ_generics_14_jpg?w=1200&ssl=1&quality=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cYbXtAA--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
+
+Photo credit: RNZ / Samuel Rillstone
 
 尽管有关部长希望对RNZ的财务审计能够在圣诞节前给出结果，但最新进展显示，这份近1200万纽元财务亏损的审计结果预计要等到明年第一季度末才能得出。
 
@@ -1744,129 +1772,13 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
 > 原文出處：[RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动](https://www.rnz.co.nz/news/chinese/3005283/rnz-3)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
-### 解释性报道：在新西兰旅行，如何才能避免吃停车罚单？
-
-*2026-12-03 17:26｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
-
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
-
-解释性报道 -- 新西兰保育部（Department of Conservation）将在南北岛另外八个热门旅游景点开始收取停车费。
-
-南岛将有七个地点将按每半小时收费，并设每日收费上限。这些地点包括塔斯曼冰川（Tasman Glacier）、Kepler Track的Control Gates、Kura Tāwhiti/Castle Hill、Blue Pools、Routeburn Divide、Deepwater Basin（Milford Sound/ Piopiotahi）和Devils Punchbowl。
-
-在北岛，Leigh附近的Te Hāwere-a-Maki/山羊岛海洋保护区也将收取停车费。
-
-在决定对这些新的地点收费之前，保育部去年已开始在Punakaiki Pancake Rocks、Franz Josef Glacier，以及库克山国家公园热门的Hooker Valley Track附近的White Horse Hill停车场收取停车费。
-
-一些国际游客在网上分享了自己在保育部景点或其他地方收到停车罚单的经历，原因包括没有缴费，或把车停在了不允许停车的地方。
-
-没有旅客希望在途中遇到额外的麻烦。以下是一些停车时需要留意的事项，以避免收到罚单。
-
-驾驶者不应在交通标志禁止停车或临时停车的地方停车。
-
-司机在停车时不得逆向停车（即道路右侧，但单行道除外）；也不能在路边画有黄色虚线的禁停路段停车。
-
-驾驶者也不能把车停在人行道、人行横道、自行车道、交通岛、出租车停靠点或有标识的公交车站，也不能停在有标志注明仅供公交车、出租车或货运服务车辆使用的路段。
-
-车辆也不得停在阻碍消防栓的地方，或与另一辆已停放的车辆并排停车。
-
-私营或公共停车场也可能根据自身需求对特定类型车辆规划停车区域限制。
-
-不当停车可能面临罚款，车辆也可能被拖走。
-
-更多规定可以在新西兰 交通局网站 上找到。
-
-不一定。标志通常会注明驾驶者在某个地方最长可以停多久，通常会配有字母"P"。
-
-例如，"P60"表示最多可以停车一小时。
-
-装卸区（loading zone）通常有更短的停车时间限制，例如5分钟或10分钟，供人们装卸货物或接送乘客，但车辆无人看管的时间不能超过标志上规定的时限。
-
-购物中心和超市通常会为顾客提供免费停车位，但如果停车者并非顾客，或停车时间超过规定时限，就可能面临罚款。
-
-新西兰 交通局网站 例举了一些停车标识。
-
-如何缴费取决于你把车停在哪里。许多市议会管理的停车场和路边停车位采用"按车牌付费"（pay-by-plate）系统，驾驶者只需要输入自己的车牌号码，无需在车内展示停车票。
-
-议会管理的停车场通常接受信用卡和借记卡，但并不是所有地方都接受硬币或纸币。
-
-保育部表示，其收费停车场的缴费机都设在显眼位置，可使用借记卡和信用卡，但不接受现金。
-
-在已经收费的三个保育部景点--Punakaiki、Franz Josef和库克山--驾驶者可以在抵达时缴费，也可以在离开前缴费。
-
-对于从12月14日起实施收费的八个景点，驾驶者必须在抵达时缴费。
-
-停车违规费一般由中央政府制定，并由地方政府执行，因此不同地方议会的罚款金额大致相同，不过对于部分超时停车行为，议会可以选择设定较低的收费。
-
-例如，一般而言，超过规定停车时限可面临20至97纽元的罚款。
-
-把车停在黄色虚线上可能面临100纽元罚款；没有展示有效许可证而把车停在无障碍停车位上，罚款为750纽元。
-
-在保育部景点，没有缴纳停车费将收到75纽元的罚款。
-
-可以，但提出异议并不意味着罚款一定会被撤销。
-
-如果你认为停车违规通知开错了，可以要求发出通知的机构进行复核，并提供支持自己主张的证据。
-
-例如，奥克兰市议会表示，成功的申诉应该具有有效的法律依据，并有充分的证据支持。
-
-奥克兰市议会还说，如果驾驶者打算对罚单提出异议或要求法院审理，应在付款之前进行；另外，驾驶者应以书面形式提出异议，这样既可以附上相关证据，也能够留下关于申诉过程的书面记录。
-
-保育部停车场的停车收费将由外部公司Stellar负责执行，该公司提供了保育部收费停车所需的硬件设施。
-
-没有明显的摄像头或停车执法人员，并不意味着停车场无人监管。
-
-在一些地方，摄像头会记录车辆进出停车场的时间以及车辆的车牌信息。
-
-在另一些地方，工作人员每天会对停车地点进行巡查。
-
-离开新西兰并不一定意味着未缴纳的停车罚款会随之消失，驾驶者人在海外仍可能需要处理相关罚款。
-
-对于地方议会或其他机构发出的停车违规通知，如果人们没有在截止日期前缴纳，罚款将被移交法院。
-
-此后，它会成为"违规罚款"（infringement fine），并额外加收55纽元的法院费用。
-
-人们可以联系司法部（Ministry of Justice）安排付款计划。
-
-如果游客驾驶的是租赁车辆，归还车辆并不会终止其责任。
-
-新西兰法律规定，租车公司必须保存其车辆以及租车人的记录，这意味着租车人可以被识别，并可能需要对其使用车辆期间发生的违规行为承担责任。
-
-如果你认为相关罚单有误，最好按照相应的申诉程序提出异议，而不是置之不理。
-
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4MAX985_copyright_image_262909?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
-
-> 原文出處：[解释性报道：在新西兰旅行，如何才能避免吃停车罚单？](https://www.rnz.co.nz/news/chinese/2981881/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1878,7 +1790,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--hmSAFG9---/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KRY4YW_Weather_warnings_JPG?w=1200&ssl=1&quality=75" alt="MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange."></div><p align="center"><em>MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hmSAFG9---%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KRY4YW_Weather_warnings_JPG&q=75" alt="MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange."></div><p align="center"><em>MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.</em></p>
+
+Photo credit: Supplied/MetService
 
 不过，天气预报中的红色、橙色、黄色到底是什么意思？天气情况要糟糕的什么程度才会触发警报（warning）或预警（watch）？而一旦相关提醒发布，人们如何获悉？
 
@@ -1888,7 +1802,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--eIdShvos--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY8D1_MicrosoftTeams_image_10_png?w=1200&ssl=1&quality=75" alt="The Waiho River sitting above 8m as rain hits the West Coast."></div><p align="center"><em>The Waiho River sitting above 8m as rain hits the West Coast.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eIdShvos--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY8D1_MicrosoftTeams_image_10_png&q=75" alt="The Waiho River sitting above 8m as rain hits the West Coast."></div><p align="center"><em>The Waiho River sitting above 8m as rain hits the West Coast.</em></p>
+
+随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。 RNZ/Nathan Mckinnon
 
 随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
 
@@ -1902,7 +1818,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--lA4e7tCz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY6M2_MicrosoftTeams_image_12_png?w=1200&ssl=1&quality=75" alt="The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast."></div><p align="center"><em>The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--lA4e7tCz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY6M2_MicrosoftTeams_image_12_png&q=75" alt="The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast."></div><p align="center"><em>The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.</em></p>
+
+Supplied/Stewart Glasson
 
 Supplied/Stewart Glasson
 
@@ -1924,7 +1842,9 @@ MetService表示，红色警报意味着需要立即采取行动保护受天气�
 
 "公众也应该做好准备，听从官方机构和应急部门的建议。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--kRzPuNAb--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KTOWST_IMG_4509_JPG?w=1200&ssl=1&quality=75" alt="A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle."></div><p align="center"><em>A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--kRzPuNAb--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KTOWST_IMG_4509_JPG&q=75" alt="A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle."></div><p align="center"><em>A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.</em></p>
+
+Leonard Powell
 
 在气象地图中，红色警报的图标用三角形表示。
 
@@ -1950,13 +1870,9 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
@@ -1972,9 +1888,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--woTsN9m7--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--woTsN9m7--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
+
+Caption: 银行和官方提醒消费者，在自动取款机或EFTPOS终端输入密码时，应始终用手遮挡密码。 Photo credit: 123RF
 
 随着购物旺季到来，多人在社交媒体上分享自己银行卡信息遭窃取的经历，有关部门提醒消费者提高警惕。
 
@@ -2014,7 +1932,9 @@ Lough表示，警方还接获了其他涉及同一家银行客户的类似报案
 
 "警方建议，无论在哪里使用银行卡，包括自动取款机和停车缴费机，都应始终用手遮挡，防止他人看到密码。"Lough说。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--xJ3XReae--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEIG0C_Black_Friday_5_jpg?w=1200&ssl=1&quality=75" alt="Black Friday sales Auckland"></div><p align="center"><em>Black Friday sales Auckland</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xJ3XReae--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEIG0C_Black_Friday_5_jpg&q=75" alt="Black Friday sales Auckland"></div><p align="center"><em>Black Friday sales Auckland</em></p>
+
+奥克兰一处"黑色星期五"促销活动的标志。 Nick Monro
 
 奥克兰一处"黑色星期五"促销活动的标志。
 
@@ -2030,7 +1950,9 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 
 "[我担心]又有钱被人盗刷了。"她说。她还表示，自己到现在也不知道银行卡的信息是如何泄露的。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--hQ5AXMyR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGEOWR_Roger_Beaumont_outside_1_jpeg?w=1200&ssl=1&quality=75" alt="New Zealand Banking Association chief executive Roger Beaumont"></div><p align="center"><em>New Zealand Banking Association chief executive Roger Beaumont</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hQ5AXMyR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGEOWR_Roger_Beaumont_outside_1_jpeg&q=75" alt="New Zealand Banking Association chief executive Roger Beaumont"></div><p align="center"><em>New Zealand Banking Association chief executive Roger Beaumont</em></p>
+
+新西兰银行业协会首席执行官Roger Beaumont。 Supplied
 
 新西兰银行业协会首席执行官Roger Beaumont。
 
@@ -2046,17 +1968,109 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 
 Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75" alt="Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept."></div><p align="center"><em>Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
 > 原文出處：[奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷](https://www.rnz.co.nz/news/chinese-featured/3137826/5000)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查
+
+*2026-12-08 16:40｜RNZ | Te Reo Irirangi o Aotearoa*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xOA4dybR--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Blessen_Tom_profile_tight_2026_png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
+
+Caption: Papatoetoe城区中心。 Photo credit: RNZ / Blessen Tom
+
+在有关前任会长涉及的多项违规财务交易引发质疑后，警方正就一起涉及奥克兰南区一家商业协会的欺诈指控进行调查。
+
+RNZ获得的一份财务审查简报显示，奥克兰南区商业协会Papatoetoe Central Main Street Society（PCMSS）在近10年间存在多项财务违规行为，其中包括前任会长Albert Lim涉嫌自己批准向他本人支付的款项，以及涉及其亲属和关联商家的交易。
+
+报告还对涉及Lim一名亲属的交易表示关切，这名亲属目前是奥克兰市议会员工。市议会确认，正就相关事宜与该名员工了解情况。
+
+报告还发现了潜在的利益冲突，以及未经协会执行委员会批准的支付款项。其中一组总额为14115纽元的款项被报告归类为"可能涉嫌欺诈"。
+
+报告还显示，Lim曾自行批准向本人支付服务费用，但这些服务并未获得执行委员会的批准。相关发票同样由Lim本人开具，而他也是这些款项的签署批准人之一。
+
+报告还另外发现了总额近10万纽元（$99470）的关联方交易，以及价值1700纽元的促销兑换款项。
+
+除此之外，报告中还显示总额16387纽元、涉及协会资金的资产采购，相关费用随后被报销给这名前会长。
+
+报告显示，协会一直试图从Lim手中追回相关资产，但对方迄今为止几乎不配合。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LgO1GO3c--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JSUTOU_0S7A0388_jpg&q=75" alt="Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board."></div><p align="center"><em>Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board.</em></p>
+
+Albert Lim曾担任该商业协会会长，同时也是奥克兰Ōtara-Papatoetoe地方委员会的前任委员。 RNZ / Blessen Tom
+
+Albert Lim曾担任该商业协会会长，同时也是奥克兰Ōtara-Papatoetoe地方委员会的前任委员。
+
+此次财务审查源于2025年对该协会财务状况进行的一次审计。当时审计发现了多项违规情况，促使奥克兰市议会的"商业改善区项目"（Business Improvement District）团队要求进一步审查协会的财务状况。
+
+最新一次审查由该协会在2026年初委托开展，审查范围涵盖2016年7月至2025年6月期间的财务流水。
+
+审查由一名具有商业改善区项目经验的注册特许会计师负责，并发现了多项财务违规情况。
+
+RNZ获悉，负责此次审查的会计师随后已将此事移交警方。
+
+该协会于2026年10月发布的绩效报告也对涉及Lim亲属的交易表示关切。
+
+报告指出，在分别截至2025年3月31日和2026年3月31日的两个财年中，Lim的一名亲属曾为协会提供活动管理服务，并分别在这两个财年获得1.2万纽元报酬。
+
+"执行委员会已对这些交易进行了审查，并指出，目前没有足够的信息证明相关服务是在独立、公平的交易原则下发生的，也无法证明其收费标准符合市场价格。"
+
+"因此，委员会无法认定这些款项是否是按照正常商业条款支付的。"
+
+报告还指出，在财务结算日之后，协会向该亲属及其他与Lim有关联人士支付款项的问题，已向警方报案。报案内容涉及这些交易的合理性、授权情况，以及是否属于潜在的关联方交易。
+
+警方向RNZ证实，今年6月确实收到了一项有关欺诈的指控，目前由警方主导调查。
+
+"作为调查流程的一部分，警方曾向严重欺诈办公室（Serious Fraud Office）寻求专业指导意见。"警方发言人称，"目前，该案件已交回警方，正等待指派调查人员。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs----Ub79BN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WMS_lim_2_png&q=75" alt="Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket."></div><p align="center"><em>Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket.</em></p>
+
+Albert Lim曾以独立候选人身份参加2026年4月Ōtara-Papatoetoe地方委员会Papatoetoe选区的补选。 RNZ / Blessen Tom
+
+Albert Lim曾以独立候选人身份参加2026年4月Ōtara-Papatoetoe地方委员会Papatoetoe选区的补选。
+
+市议会告诉RNZ，2025年11月，市议会工作人员受邀就该协会即将召开的年度会员大会的成员提名程序提供建议，市议会由此发现了协会在治理方面存在违规情况。
+
+随后，市议会依据其2025年【商业改善区政策】第2条71款规定对其展开审查。
+
+奥克兰市议会集团战略、转型与合作关系主管Anna Bray表示："作为此次审查的一部分，市议会工作人员发现了与支出审批治理流程有关的违规情况，并建议PCMSS聘请独立会计师对过往财务记录进行审查。"
+
+Bray表示，审计发现，该协会在财务职责、决策及款项审批方面不符合相关专业知识、规范流程以及操作程序。
+
+她还确认，市议会已经获悉一名市议会员工也牵涉其中，正在按照适当程序审查。
+
+"鉴于此事仍在处理中，同时为确保相关程序的完整性，市议会无法就是否有任何现任或前任雇员涉及相关指控、调查或纪律处分发表评论。"Bray说。
+
+PCMSS是代表在当地商业改善区内经营的企业的商业协会组织。该协会获得由奥克兰市议会征收的专项地税资金，用于资助旨在支持和推广当地商业群体的各项举措。
+
+根据奥克兰市议会网站公布的信息，奥克兰共有50个商业改善区，代表超过2.5万家企业，其物业资本价值总额估计达727亿纽元。
+
+该协会一名发言人对RNZ表示，协会执行委员会已接受财务审查的结果，并正在严肃处理此事。
+
+"我们正在等待有关部门进一步调查的结果，并将继续按要求予以配合。"发言人说。
+
+协会表示，已多次尝试从Lim手中追回协会资产，但均未成功。该发言人说："据信，相关协会资产仍然由前任会长持有，有关资产追讨事宜，我们已另行向警方报案。"
+
+发言人表示，协会的首要任务是维护会员的最大利益、支持当地企业，并推动区域中心的发展。
+
+" 鉴于调查仍在进行，现阶段不宜就具体事项进一步发表评论。"
+
+Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委员会委员。今年4月，他曾以独立候选人身份竞选Ōtara-Papatoetoe地方委员会Papatoetoe选区的议席，但未能当选。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
+
+> 原文出處：[奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查](https://www.rnz.co.nz/news/chinese-featured/3093471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2068,7 +2082,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6Sek4RuL--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4M30NTL_copyright_image_276925?w=1200&ssl=1&quality=75" alt="Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park"></div><p align="center"><em>Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6Sek4RuL--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75" alt="Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park"></div><p align="center"><em>Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park</em></p>
+
+Caption: 通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。 Photo credit: 123rf.com
 
 通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。
 
@@ -2076,7 +2092,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 如果想获得一个长达12天的连休，可以在上述公假前请12月23日、24日，以及29日至31日的年假进行拼假，这样节后复工时间为1月5日。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Exr2do5D--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4K8TCKT_cybele_and_bevan_heSw4bqjgCk_unsplash_jpg?w=1200&ssl=1&quality=75" alt="A person with cupped hands full of foil-wrapped Easter eggs."></div><p align="center"><em>A person with cupped hands full of foil-wrapped Easter eggs.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Exr2do5D--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4K8TCKT_cybele_and_bevan_heSw4bqjgCk_unsplash_jpg&q=75" alt="A person with cupped hands full of foil-wrapped Easter eggs."></div><p align="center"><em>A person with cupped hands full of foil-wrapped Easter eggs.</em></p>
+
+Cybèle and Bevan / Unsplash
 
 Cybèle and Bevan / Unsplash
 
@@ -2118,14 +2136,6 @@ Westland 纪念日：11月29日周一；
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
 > 原文出處：[2027年拼假指南及公共假期提醒](https://www.rnz.co.nz/news/chinese-featured/3062377/2027)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -2142,9 +2152,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--jsExG5Kw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=1200&ssl=1&quality=75" alt="Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background."></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jsExG5Kw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75" alt="Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background."></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
+
+Caption: 新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"。 Photo credit: RNZ
 
 此外，移民局还对黄金签证申请人的资金来源方式进行收紧，严格限制"贷款投资"或成人娱乐业的利润作为资金来源。
 
@@ -2220,14 +2232,6 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
 > 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese-featured/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -2242,9 +2246,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eo09tCft--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75" alt="Caption: 到访Leigh附近热门浮潜胜地山羊岛（Goat Island）的游客将需要支付每半小时2.5纽元的停车费。"></div><p align="center"><em>Caption: 到访Leigh附近热门浮潜胜地山羊岛（Goat Island）的游客将需要支付每半小时2.5纽元的停车费。</em></p>
 
 解释性报道 -- 新西兰保育部（Department of Conservation）将在南北岛另外八个热门旅游景点开始收取停车费。
 
@@ -2330,15 +2334,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 如果你认为相关罚单有误，最好按照相应的申诉程序提出异议，而不是置之不理。
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4MAX985_copyright_image_262909?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4MAX985_copyright_image_262909&q=75"></div>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
@@ -2354,9 +2350,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--tEsSMk2W--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg?w=1200&ssl=1&quality=75" alt="Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term."></div><p align="center"><em>Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--tEsSMk2W--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75" alt="Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term."></div><p align="center"><em>Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.</em></p>
+
+Caption: 新一届国会中，绿党排名议员南西（左）和机遇党党魁Qiulae Wong将成为唯二两名华裔议员。 Photo credit: RNZ / Cole Eastham-Farrelly (left); Getty Images / Phil Walter (right)
 
 政界人士和社区领袖担心，下届国会中华人面孔的减少可能会让华裔新西兰人的代表性下降，并让这部分群体的声音在未来三年间很难被聆听。他们表示，这一情况在两大主要政党中尤其显著。
 
@@ -2364,7 +2362,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 但另一方面，这次大选也让国家党和工党在华裔代表性上"开倒车"，两党均没能出现华裔议员进入国会。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BGmB4pYu--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFIUE1_Image_jfif?w=1200&ssl=1&quality=75" alt="Cheung is supported by his wife and daughter at his base at a local sports club."></div><p align="center"><em>Cheung is supported by his wife and daughter at his base at a local sports club.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BGmB4pYu--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIUE1_Image_jfif&q=75" alt="Cheung is supported by his wife and daughter at his base at a local sports club."></div><p align="center"><em>Cheung is supported by his wife and daughter at his base at a local sports club.</em></p>
+
+大选日当天，国家党候选人张隽浩与其家人在竞选办公室合影。 RNZ / Yiting Lin
 
 大选日当天，国家党候选人张隽浩与其家人在竞选办公室合影。
 
@@ -2380,7 +2380,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 据2023年人口普查数据显示，华裔血统新西兰人在新西兰的人口占比中占比为5.6%。如果议员比例能够反映出人口结构，那么在一个130个席位的国会中，应该有7名华裔议员。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--xk29CNBN--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFIIN8_IMG_1097_jpeg?w=1200&ssl=1&quality=75" alt="Nancy Lu and her supporters on election night. The former National MP has missed out a seat at the general election this year."></div><p align="center"><em>Nancy Lu and her supporters on election night. The former National MP has missed out a seat at the general election this year.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xk29CNBN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIIN8_IMG_1097_jpeg&q=75" alt="Nancy Lu and her supporters on election night. The former National MP has missed out a seat at the general election this year."></div><p align="center"><em>Nancy Lu and her supporters on election night. The former National MP has missed out a seat at the general election this year.</em></p>
+
+国家党排名候选人陆楠在大选日当天与支持者合影。 RNZ / Liu Chen
 
 国家党排名候选人陆楠在大选日当天与支持者合影。
 
@@ -2398,7 +2400,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 "（对华人社区来说）将非常难。"他说，"还有一个担忧是，我们华人社区中有些声音就没办法（被）国会听到了。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--b-rllqdC--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGU83M_20261013_0S8A6628_jpg?w=1200&ssl=1&quality=75" alt="Naisi Chen"></div><p align="center"><em>Naisi Chen</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--b-rllqdC--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGU83M_20261013_0S8A6628_jpg&q=75" alt="Naisi Chen"></div><p align="center"><em>Naisi Chen</em></p>
+
+前工党议员陈耐锶今年未能胜选。 RNZ / Yiting Lin
 
 陈耐锶说，亚裔新西兰人在国会的代表性历来较低，而两大主要政党中没有华人进入国会，这是华人社区的重大损失。
 
@@ -2408,7 +2412,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 她认为，语言障碍、文化隔阂、对新西兰政治体系的陌生以及政府决策层中缺乏亚裔部长都是国会中该群体代表性不足的原因。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--l-SVGh2I--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFISJT_Image_2026_11_07T205734_456_jpg?w=1200&ssl=1&quality=75" alt="Green MP Lawrence Xu-Nan."></div><p align="center"><em>Green MP Lawrence Xu-Nan.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--l-SVGh2I--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFISJT_Image_2026_11_07T205734_456_jpg&q=75" alt="Green MP Lawrence Xu-Nan."></div><p align="center"><em>Green MP Lawrence Xu-Nan.</em></p>
+
+南西今年以绿党排名议员身份重返国会。 Cole Eastham-Farrelly
 
 Cole Eastham-Farrelly
 
@@ -2422,7 +2428,9 @@ Cole Eastham-Farrelly
 
 许多学者和社区领袖也对下届国会中华人面孔减少感到担忧。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--T1BH5Tlk--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4K5PQ4O_Paul_Chin_JPG?w=1200&ssl=1&quality=75" alt="Paul Chin, national president of the New Zealand Chinese Association"></div><p align="center"><em>Paul Chin, national president of the New Zealand Chinese Association</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--T1BH5Tlk--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4K5PQ4O_Paul_Chin_JPG&q=75" alt="Paul Chin, national president of the New Zealand Chinese Association"></div><p align="center"><em>Paul Chin, national president of the New Zealand Chinese Association</em></p>
+
+纽西兰华联总会主席陈植钦。 Supplied
 
 纽西兰华联总会主席陈植钦表示，一个多世纪以来，华人社区一直是新西兰社会不可或缺的一部分。他强调，新西兰华人在经济、社会、文化及各个专业领域都为国家作出了重大贡献，但这些贡献却没能在国会代表性中得到恰当体现。
 
@@ -2440,7 +2448,9 @@ Cole Eastham-Farrelly
 
 陈植钦还提到，社区也有责任培养从政人才，并鼓励人们走上通往政治领导岗位的道路。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---U6AKYBk--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4L30DDI_Jason_Young_jpg?w=1200&ssl=1&quality=75" alt="Jason Young"></div><p align="center"><em>Jason Young</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---U6AKYBk--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4L30DDI_Jason_Young_jpg&q=75" alt="Jason Young"></div><p align="center"><em>Jason Young</em></p>
+
+惠灵顿维多利亚大学当代中国研究中心主任Jason Young。 Supplied
 
 惠灵顿维多利亚大学当代中国研究中心主任Jason Young。
 
@@ -2464,7 +2474,9 @@ Young认为，在提升华人国会代表性方面仍有改进空间；各个党
 
 "如果今年我们的党团中能够出现华人面孔就太好了，我们希望下次大选时能够实现这个目标。"该发言人称，"我们清楚，让华人在国会中看到自己的身影至关重要，我们将继续重视并支持他们对我们的社区和国家所做出的贡献。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JrB1Krs6--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFFTRS_Image_1_jpg?w=1200&ssl=1&quality=75" alt="Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong."></div><p align="center"><em>Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JrB1Krs6--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFFTRS_Image_1_jpg&q=75" alt="Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong."></div><p align="center"><em>Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.</em></p>
+
+机遇党党魁Qiulae Wong是新西兰国会中首个亚裔党魁。 RNZ / Mark Papalii
 
 机遇党党魁Qiulae Wong是新西兰国会中首个亚裔党魁。
 
@@ -2473,14 +2485,6 @@ Young认为，在提升华人国会代表性方面仍有改进空间；各个党
 Wong表示，自己在竞选期间与多个华人团体进行过接触，以深入了解他们所面临的挑战与机遇，其中包括心理健康、成瘾问题、创业，以及他们在新西兰的归属感。
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
@@ -2496,9 +2500,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--soOurxfA--/w_32/f_auto/q_auto:eco/4JMUAYH_Serena_solomon_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ATe7aase--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Christmas cards from kids."></div><p align="center"><em>Christmas cards from kids.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ATe7aase--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75" alt="Christmas cards from kids."></div><p align="center"><em>Christmas cards from kids.</em></p>
+
+Caption: 在卡片上写一些感谢老师的话，可能是更好的表达心意的方式。 Photo credit: Unsplash
 
 在Shirley Serban的教师生涯中，她收到过的最贴心、也最另类的礼物之一就是自己一个学生送的礼品篮子，里面装着一罐雪碧、一些狗粮，还有一支香蕉。
 
@@ -2506,7 +2512,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 "我确实养狗，但我并不清楚雪碧和香蕉的用意是什么--因为我不喝碳酸饮料，也不爱吃香蕉。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4KC79FC_shirleyserban_jpg?w=1200&ssl=1&quality=75" alt="Author Shirley Serban."></div><p align="center"><em>Author Shirley Serban.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KC79FC_shirleyserban_jpg&q=75" alt="Author Shirley Serban."></div><p align="center"><em>Author Shirley Serban.</em></p>
+
+Shirley Serban。 Supplied
 
 随着圣诞临近，又到了老师们的抽屉里会塞满来自孩子们各种各样有用、千奇百怪，以及喜欢或不喜欢的礼物的时候。而很多家长也会为准备什么礼物而感到纠结。
 
@@ -2518,7 +2526,9 @@ Serban自1990年以来大部分时间都在教育行业，她主要教三年级�
 
 "在某些文化中，送礼物是一种习俗。" Manukau理工学院初等教育专业高级讲师Pennie Togiatama说。她说，她自己的孩子上学时，她也会利用这个机会让孩子们去感受给他人送礼物的快乐。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4KCRRD0_Penz_profile_pic_jpg?w=1200&ssl=1&quality=75" alt="Reverend Dr Vaione Pennie Togiatama."></div><p align="center"><em>Reverend Dr Vaione Pennie Togiatama.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KCRRD0_Penz_profile_pic_jpg&q=75" alt="Reverend Dr Vaione Pennie Togiatama."></div><p align="center"><em>Reverend Dr Vaione Pennie Togiatama.</em></p>
+
+Reverend Dr Vaione Pennie Togiatama。 Supplied
 
 Reverend Dr Vaione Pennie Togiatama。
 
@@ -2562,14 +2572,6 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
 > 原文出處：[你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的](https://www.rnz.co.nz/news/chinese-featured/2979416/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -2584,9 +2586,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--zNgz3Wpa--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEDC2D_Luxon_Wong_Peters_Seymour_jpg?w=1200&ssl=1&quality=75" alt="Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong."></div><p align="center"><em>Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zNgz3Wpa--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75" alt="Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong."></div><p align="center"><em>Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.</em></p>
+
+Caption: Winston Peters、Christopher Luxon、David Seymour以及Qiulae Wong。 Photo credit: Various / RNZ
 
 一场涉及四个党派的执政谈判可能会发生什么差错？
 
@@ -2602,7 +2606,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 但行动党不同意这项改革，不但完全反对强制参缴，甚至还希望取消对KiwiSaver收益扣税。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--goXJQtIL--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEHYM8_Image_8_jfif?w=1200&ssl=1&quality=75" alt="National leader Christopher Luxon speaks after the final results for the 2026 election were announced."></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--goXJQtIL--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75" alt="National leader Christopher Luxon speaks after the final results for the 2026 election were announced."></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
+
+Luxon在计票结果公布后发表讲话。 RNZ/Samuel Rillstone
 
 RNZ/Samuel Rillstone
 
@@ -2614,7 +2620,9 @@ RNZ/Samuel Rillstone
 
 但在该领域他几乎无能为力，无论怎么反对都无济于事。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--V7yK5oVK--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEHVYF_Image_11_jfif?w=1200&ssl=1&quality=75" alt="ACT leader David Seymour speaks after the final election results were announced."></div><p align="center"><em>ACT leader David Seymour speaks after the final election results were announced.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--V7yK5oVK--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEHVYF_Image_11_jfif&q=75" alt="ACT leader David Seymour speaks after the final election results were announced."></div><p align="center"><em>ACT leader David Seymour speaks after the final election results were announced.</em></p>
+
+David Seymour在计票结果公布后发表讲话。 RNZ/Nosiphi Mapukata
 
 David Seymour在计票结果公布后发表讲话。
 
@@ -2628,7 +2636,9 @@ RNZ/Nosiphi Mapukata
 
 但另一边，国家党和机遇党则表示继续兑现气候承诺是一条底线。此外，保住气候变化委员会是机遇党没有协商空间的硬性底线，国家党也无意解散该委员会。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--MbYP_H8O--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFFTRS_Image_3_jpg?w=1200&ssl=1&quality=75" alt="Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong."></div><p align="center"><em>Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MbYP_H8O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFFTRS_Image_3_jpg&q=75" alt="Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong."></div><p align="center"><em>Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.</em></p>
+
+在Qiulae Wong（中）的带领下，机遇党首次实现进入国会的成绩。 RNZ / Mark Papalii
 
 在Qiulae Wong（中）的带领下，机遇党首次实现进入国会的成绩。
 
@@ -2638,7 +2648,9 @@ RNZ/Nosiphi Mapukata
 
 机遇党的态度尚不明确。该党政策底线当中说，"【怀唐伊条约】关系的维护无法靠单一政策来实现，但我们将在谈判桌上探讨这个议题。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ziq4AVBB--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFINYR_Image_2026_11_07T223636_259_jpg?w=1200&ssl=1&quality=75" alt="NZ First leader Winston Peters"></div><p align="center"><em>NZ First leader Winston Peters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ziq4AVBB--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFINYR_Image_2026_11_07T223636_259_jpg&q=75" alt="NZ First leader Winston Peters"></div><p align="center"><em>NZ First leader Winston Peters</em></p>
+
+优先党党魁Winston Peters。 Mark Papalii
 
 优先党党魁Winston Peters。
 
@@ -2648,7 +2660,9 @@ RNZ/Nosiphi Mapukata
 
 如果在这个政策领域进行妥协，优先党肯定会要求巨大回报；行动党的政策可能会被视为一个折中方案。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6CDbjhXL--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFIW9Y_Image_2026_11_07T193654_266_jpg?w=1200&ssl=1&quality=75" alt="NZ First deputy leader Shane Jones."></div><p align="center"><em>NZ First deputy leader Shane Jones.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6CDbjhXL--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIW9Y_Image_2026_11_07T193654_266_jpg&q=75" alt="NZ First deputy leader Shane Jones."></div><p align="center"><em>NZ First deputy leader Shane Jones.</em></p>
+
+Shane Jones。 RNZ / Mark Papalii
 
 政府在8月时推行的16岁以下未成年人社交媒体禁令并没有得到优先党和行动党的支持，事实上，这项法案激怒了两党，因为国家党在两个执政盟友的反对下其作为政府事务强行通过。
 
@@ -2656,7 +2670,9 @@ RNZ/Nosiphi Mapukata
 
 这在右翼阵营内部埋下了怨恨的种子，Seymour希望保类似事件不再发生。他可能会力求在任何协议中都加入这样一条：各执政党必须在政府事务上保持一致。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--MM6GNcMR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGIRI9_Image_2_jfif?w=1200&ssl=1&quality=75" alt="Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected."></div><p align="center"><em>Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MM6GNcMR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGIRI9_Image_2_jfif&q=75" alt="Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected."></div><p align="center"><em>Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected.</em></p>
+
+工党在10月时承诺，如果胜选，将在100天内禁止16岁以下青少年使用社交媒体。 RNZ / Baz Macdonald
 
 工党在10月时承诺，如果胜选，将在100天内禁止16岁以下青少年使用社交媒体。
 
@@ -2669,14 +2685,6 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 机遇党赞同缩减公务员规模，但该党更希望改革之前经过精心规划，而不是"随意"裁员。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
@@ -2692,9 +2700,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--9MElZ-Uw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JJPARX_IMG_6241_jpeg?w=1200&ssl=1&quality=75" alt="Wellington Beehive"></div><p align="center"><em>Wellington Beehive</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9MElZ-Uw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75" alt="Wellington Beehive"></div><p align="center"><em>Wellington Beehive</em></p>
+
+Caption: 新一届国会必须在1月14日前开幕。 Photo credit: Alexia Russell/The Detail
 
 现在随着最终大选结果已经出炉，许多截止日期迫在眉睫，与此同时，国家党、行动党、优先党和机遇党之间的谈判也已开始。
 
@@ -2740,14 +2750,6 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
 > 原文出處：[新政府、国会组建时间线：换届过渡期什么时候才算结束？](https://www.rnz.co.nz/news/chinese-featured/2922848/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -2762,9 +2764,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--IOeF-4qt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHSYZB_election_2026_nz_first_leaders_jpg?w=1200&ssl=1&quality=75" alt="Election 2026: Composite of NZ First leaders"></div><p align="center"><em>Election 2026: Composite of NZ First leaders</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--IOeF-4qt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHSYZB_election_2026_nz_first_leaders_jpg&q=75" alt="Election 2026: Composite of NZ First leaders"></div><p align="center"><em>Election 2026: Composite of NZ First leaders</em></p>
+
+Photo credit: RNZ
 
 分析： 国家党和行动党此前都曾警告过一种风险的可能性，即Winston Peters寻求与工党组建政府。而在本周一晚间，Christopher Luxon和David Seymour的这个最糟糕的噩梦开始初步成型。
 
@@ -2772,7 +2776,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 工党党团于12月1日上午在国会召开党团会议，虽然Hipkins已经承诺将留任至政府组建完成，但他本人继续坐在党魁位置上可能本身就是工党在最后一刻翻盘执政的关键绊脚石。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--fYSQm4xA--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEI395_Image_jfif?w=1200&ssl=1&quality=75" alt="Labour leader Chris Hipkins."></div><p align="center"><em>Labour leader Chris Hipkins.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYSQm4xA--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEI395_Image_jfif&q=75" alt="Labour leader Chris Hipkins."></div><p align="center"><em>Labour leader Chris Hipkins.</em></p>
+
+工党党魁 Chris Hipkins。 RNZ / Samuel Rillstone
 
 RNZ / Samuel Rillstone
 
@@ -2786,7 +2792,9 @@ RNZ / Samuel Rillstone
 
 而部落主席论坛就扮演了这个角色--该论坛呼吁优先党与工党和绿党展开对话。更关键的是，这些党派的高级议员似乎都对对话持开放态度。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--zFMvFUo7--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGPV52_Media_79_jpg?w=1200&ssl=1&quality=75" alt="NZ First leader Winston Peters at an MMA gym."></div><p align="center"><em>NZ First leader Winston Peters at an MMA gym.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zFMvFUo7--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGPV52_Media_79_jpg&q=75" alt="NZ First leader Winston Peters at an MMA gym."></div><p align="center"><em>NZ First leader Winston Peters at an MMA gym.</em></p>
+
+优先党党魁Winston Peters。 NICK MONRO / RNZ
 
 优先党党魁Winston Peters。
 
@@ -2804,7 +2812,9 @@ RNZ / Samuel Rillstone
 
 优先党可能会选择留在中间席位，或者通过协议迫使毛利党无法加入全面联合政府，仅以信任供给协议模式参与中左翼政府事务。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Hqq9sv2e--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JZG8L0_Willie_Jackson_1_jpg?w=1200&ssl=1&quality=75" alt="Rueben Taipari deliver sign petitions to parliament"></div><p align="center"><em>Rueben Taipari deliver sign petitions to parliament</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Hqq9sv2e--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JZG8L0_Willie_Jackson_1_jpg&q=75" alt="Rueben Taipari deliver sign petitions to parliament"></div><p align="center"><em>Rueben Taipari deliver sign petitions to parliament</em></p>
+
+工党毛利竞选主席Willie Jackson。 RNZ / Mark Papalii
 
 工党毛利竞选主席Willie Jackson。
 
@@ -2816,7 +2826,9 @@ RNZ / Samuel Rillstone
 
 Swarbrick此前与Peters、Jones二人之间公开的激烈分歧更像是一种政治作秀，实际关系并没有那么糟。因此如果谈判能够取得进展，或许将有助于左翼执政。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--fYsXZWYY--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFIO4J_0H2A2954_jpg?w=1200&ssl=1&quality=75" alt="Green Party stand up - Chlöe Swarbrick and Marama Davidson"></div><p align="center"><em>Green Party stand up - Chlöe Swarbrick and Marama Davidson</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYsXZWYY--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIO4J_0H2A2954_jpg&q=75" alt="Green Party stand up - Chlöe Swarbrick and Marama Davidson"></div><p align="center"><em>Green Party stand up - Chlöe Swarbrick and Marama Davidson</em></p>
+
+Green Party co-leader 绿党联合党魁Chlöe Swarbrick。 RNZ / Cole Eastham-Farrelly
 
 Green Party co-leader 绿党联合党魁Chlöe Swarbrick。
 
@@ -2826,7 +2838,9 @@ RNZ / Cole Eastham-Farrelly
 
 Peters应该会很想看到自己这两位执政联盟搭档如何回应部落主席论坛，优先党希望的是国家党终止优先与机遇党对话，这样优先党才能重新掌握核心话语权。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--osoCgpNz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JH4X7R_election_2026_luxon_seymour_jpg?w=1200&ssl=1&quality=75" alt="Election 2026: Composite of Christopher Luxon and David Seymour."></div><p align="center"><em>Election 2026: Composite of Christopher Luxon and David Seymour.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--osoCgpNz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JH4X7R_election_2026_luxon_seymour_jpg&q=75" alt="Election 2026: Composite of Christopher Luxon and David Seymour."></div><p align="center"><em>Election 2026: Composite of Christopher Luxon and David Seymour.</em></p>
+
+国家党党魁 Christopher Luxon、行动党党魁David Seymour。 RNZ
 
 国家党党魁 Christopher Luxon、行动党党魁David Seymour。
 
@@ -2837,14 +2851,6 @@ Peters应该会很想看到自己这两位执政联盟搭档如何回应部落�
 如果工党和绿党真的认真考虑与优先党合作，这可能是自Luxon排除与机遇党合作可能性以来，迄今为止本届大选中最大的政治翻盘。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
 
@@ -2860,7 +2866,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--U4kfIzz1--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JENXC0_261124_RNZ_generics_16_jpg?w=1200&ssl=1&quality=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--U4kfIzz1--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXC0_261124_RNZ_generics_16_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
+
+Photo credit: RNZ / Samuel Rillstone
 
 新西兰公共广播机构RNZ又有三个团队收到结构调整的提案，相关工作岗位将受到影响。
 
@@ -2896,14 +2904,6 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 
 您对我们的翻译满意吗？如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
 
 > 原文出處：[财务危机持续发酵，RNZ Asia 、商业新闻及技术团队或面临裁员](https://www.rnz.co.nz/news/chinese-featured/2816188/rnz-asia)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -2918,9 +2918,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814442%2Fyfc
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ttIUerO8--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEM1U6_Ben_Yang_and_his_logos_jpg?w=1200&ssl=1&quality=75" alt="Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo."></div><p align="center"><em>Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ttIUerO8--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEM1U6_Ben_Yang_and_his_logos_jpg&q=75" alt="Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo."></div><p align="center"><em>Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.</em></p>
+
+Caption: 基督城创业者Ben Yang与他的旧商标（左）和新商标（右）。 Photo credit: Supplied
 
 一名年轻创业者表示，在他第二次申请注册其炸鸡生意商标后，再次遭到快餐巨头肯德基（KFC）的反对，这让他感到很无助。
 
@@ -2942,7 +2944,9 @@ Yang表示，他当时询问这家快餐巨头能否承担部分他炸鸡品牌�
 
 “由于这次申请的只是‘YFC’这几个字母，我觉得值得一试。”
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--AdDFMcV3--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4M4HS5P_Takeaways-1?w=1200&ssl=1&quality=75" alt="Exteriors of shopping brands"></div><p align="center"><em>Exteriors of shopping brands</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--AdDFMcV3--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4M4HS5P_Takeaways-1&q=75" alt="Exteriors of shopping brands"></div><p align="center"><em>Exteriors of shopping brands</em></p>
+
+RNZ / Simon Rogers
 
 然而，肯德基在提交给商标专员（Commissioner of Trade Marks）的异议函中表示，这项申请是“试图注册申请人此前未能注册的内容”。
 
@@ -2974,7 +2978,9 @@ James表示，一旦申请获接受，就会予以公告，让认为自身权利
 
 James表示，如果没有人提出异议，或者提出的异议未获支持，申请之后就可以进入注册程序。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ISaQPA2O--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4NB1DF5_35892_REC001_jpg?w=1200&ssl=1&quality=75" alt="Professor Jessica Lai."></div><p align="center"><em>Professor Jessica Lai.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ISaQPA2O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4NB1DF5_35892_REC001_jpg&q=75" alt="Professor Jessica Lai."></div><p align="center"><em>Professor Jessica Lai.</em></p>
+
+惠灵顿维多利亚大学教授Jessica Lai Supplied / Robert Cross
 
 惠灵顿维多利亚大学教授Jessica Lai
 
@@ -2998,14 +3004,6 @@ Lai还表示，由于费用问题，小企业往往会放弃商标争议。
 
 “法律费用可能相当高昂，尤其是对小型企业而言，而且任何形式的法律程序都可能带来很大压力。”她说。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814442%2Fyfc
 
 > 原文出處：[遭肯德基反对，亚裔少年再次放弃注册“YFC”商标](https://www.rnz.co.nz/news/chinese-featured/2814442/yfc)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -3020,9 +3018,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--2Pw8G99s--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEHYM8_Image_10_jfif?w=1200&ssl=1&quality=75" alt="National leader Christopher Luxon speaks after the final results for the 2026 election were announced."></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2Pw8G99s--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_10_jfif&q=75" alt="National leader Christopher Luxon speaks after the final results for the 2026 election were announced."></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
+
+Caption: 国家党党魁Christopher Luxon只有在与行动党、优先党和机遇党达成协议的情况下才能组成政府。 Photo credit: RNZ/Samuel Rillstone
 
 时评： 大选最终结果已经出炉，虽然最终只会有一个Chris成为总理，但两个Chris却都宣称自己获得了胜利。
 
@@ -3040,7 +3040,9 @@ Hipkins难以掩盖自己的失望情绪，同时也将工党当前的局面归�
 
 Hipkins接下来将暂时"沉寂"，等待新政府组建完成。并且工党在这之后也会进行复盘，对这次大选和整个竞选期间的问题进行内部反思。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--fYSQm4xA--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEI395_Image_jfif?w=1200&ssl=1&quality=75" alt="Labour leader Chris Hipkins."></div><p align="center"><em>Labour leader Chris Hipkins.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYSQm4xA--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEI395_Image_jfif&q=75" alt="Labour leader Chris Hipkins."></div><p align="center"><em>Labour leader Chris Hipkins.</em></p>
+
+Hipkins未来去向也充满变数。 RNZ / Samuel Rillstone
 
 RNZ / Samuel Rillstone
 
@@ -3056,7 +3058,9 @@ RNZ / Samuel Rillstone
 
 国家党的支持率已经在28%出头，而行动党和优先党加起来的支持率也已经达到了20%。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JEI4Q1_Image_1_jpg?w=1200&ssl=1&quality=75" alt="Opportunity Party leader Qiulae Wong addressing media after the final election results were revealed."></div><p align="center"><em>Opportunity Party leader Qiulae Wong addressing media after the final election results were revealed.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JEI4Q1_Image_1_jpg&q=75" alt="Opportunity Party leader Qiulae Wong addressing media after the final election results were revealed."></div><p align="center"><em>Opportunity Party leader Qiulae Wong addressing media after the final election results were revealed.</em></p>
+
+如果国家党、行动党、优先党和机遇党没能达成协议，新西兰将重新大选。 RNZ/Giles Dexter
 
 如果国家党、行动党、优先党和机遇党没能达成协议，新西兰将重新大选。
 
@@ -3074,14 +3078,6 @@ RNZ / Samuel Rillstone
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
 
 > 原文出處：[Luxon的“办公室保卫战”：复杂的四党谈判是必经之路](https://www.rnz.co.nz/news/chinese-featured/2835604/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -3096,9 +3092,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--p84Eyqse--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JF04G7_20261117_0S8A9097_jpg?w=1200&ssl=1&quality=75" alt="Browns Bay Senior Citizens Association English class senior Chinese"></div><p align="center"><em>Browns Bay Senior Citizens Association English class senior Chinese</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--p84Eyqse--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JF04G7_20261117_0S8A9097_jpg&q=75" alt="Browns Bay Senior Citizens Association English class senior Chinese"></div><p align="center"><em>Browns Bay Senior Citizens Association English class senior Chinese</em></p>
+
+Caption: 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。 Photo credit: RNZ / Yiting Lin
 
 60多岁、70多岁时再学一门新的语言，并非一件易事。
 
@@ -3126,7 +3124,9 @@ Video player removed for printing
 
 “但现在，我今天读了，明天就忘记，现在这个问题越来越严重。”
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--eMDJVzrU--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF0159_20261118_0S8A9124_jpg?w=1200&ssl=1&quality=75" alt="Lu Qingyuan"></div><p align="center"><em>Lu Qingyuan</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eMDJVzrU--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF0159_20261118_0S8A9124_jpg&q=75" alt="Lu Qingyuan"></div><p align="center"><em>Lu Qingyuan</em></p>
+
+79岁的陆青原已经学习英文四年。 RNZ / Yiting Lin
 
 尽管如此，陆青原表示，每周的英语课已经成为他生活中重要的一部分。这些课程不仅为他提供了一个社交圈，也让她的日常生活变得更轻松。
 
@@ -3138,7 +3138,9 @@ Video player removed for printing
 
 刚开始学习时，她几乎连英文字母都不认识。如今，她已经能够自信地用英语介绍自己以及家庭成员。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--go8MgvI0--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF01C2_20261118_0S8A9119_jpg?w=1200&ssl=1&quality=75" alt="Liu Junrong"></div><p align="center"><em>Liu Junrong</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--go8MgvI0--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF01C2_20261118_0S8A9119_jpg&q=75" alt="Liu Junrong"></div><p align="center"><em>Liu Junrong</em></p>
+
+经过六年的英语学习，70岁的刘俊荣如今已经可以用英文自信地介绍自己的家庭成员。 RNZ / Yiting Lin
 
 经过六年的英语学习，70岁的刘俊荣如今已经可以用英文自信地介绍自己的家庭成员。
 
@@ -3158,7 +3160,9 @@ Video player removed for printing
 
 她也经常在课堂上使用图片来教学，帮助学生理解和记住新的单词。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--LDCTTO9u--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF05G4_20261117_0S8A9070_jpg?w=1200&ssl=1&quality=75" alt="Bronwyn Young"></div><p align="center"><em>Bronwyn Young</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LDCTTO9u--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF05G4_20261117_0S8A9070_jpg&q=75" alt="Bronwyn Young"></div><p align="center"><em>Bronwyn Young</em></p>
+
+杨丽云已经教华人长者英语超过17年，她很欣慰看到学生从一开始只认识几个单词，到如今可以用英文自信地与当地人交流。 RNZ / Yiting Lin
 
 杨丽云已经教华人长者英语超过17年，她很欣慰看到学生从一开始只认识几个单词，到如今可以用英文自信地与当地人交流。
 
@@ -3172,7 +3176,9 @@ Video player removed for printing
 
 同样是在奥克兰北岸，每周三和周五早上7点半到8点半，30名年龄在60岁至75岁之间的华人长者，也会不定期参加由北岸华人协会（North Shore Chinese Association）开设的清晨线上英语课。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---e23qfUz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JELTJH_early_bird_english_class_jpg?w=1200&ssl=1&quality=75" alt="Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings."></div><p align="center"><em>Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---e23qfUz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JELTJH_early_bird_english_class_jpg&q=75" alt="Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings."></div><p align="center"><em>Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings.</em></p>
+
+华人长者每周三和周五早上参加清晨线上英语课。 Supplied
 
 华人长者每周三和周五早上参加清晨线上英语课。
 
@@ -3186,7 +3192,9 @@ Video player removed for printing
 
 “这个过程中，他们的自信在建立。不会因为语言，开会总是坐到角落里去。”
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--9INmF6XR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF04YY_20261117_0S8A9088_jpg?w=1200&ssl=1&quality=75" alt="Lu Qingyuan"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9INmF6XR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF04YY_20261117_0S8A9088_jpg&q=75" alt="Lu Qingyuan"></div>
+
+长者学生通过图解的场景，学习乘坐公交时会用到的英语表达。 RNZ / Yiting Lin
 
 长者学生通过图解的场景，学习乘坐公交时会用到的英语表达。
 
@@ -3202,7 +3210,9 @@ Dudgeon说，一些移民在申请签证时需要支付英语语言培训费用�
 
 “每位移民可以获得的英语课程学习专款金额，取决于他们申请签证时的英语水平，以及他们当时向新西兰移民局缴纳的金额。”Dudgeon说。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--27fn5x2y--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KQX43H_GillianDx2_jpg?w=1200&ssl=1&quality=75" alt="Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission."></div><p align="center"><em>Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--27fn5x2y--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KQX43H_GillianDx2_jpg&q=75" alt="Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission."></div><p align="center"><em>Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission.</em></p>
+
+新西兰高等教育委员会副首席执行官Gillian Dudgeon。 Supplied
 
 新西兰高等教育委员会副首席执行官Gillian Dudgeon。
 
@@ -3214,17 +3224,11 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 华人长者群体中，这一增长则更加明显。同期，华人学习者人数增加了20.9%，总体课时数则增长了8.4%。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Qeo91l0r--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF00TV_20261118_0S8A9139_jpg?w=1200&ssl=1&quality=75" alt="Browns Bay Senior Citizens Association"></div><p align="center"><em>Browns Bay Senior Citizens Association</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Qeo91l0r--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF00TV_20261118_0S8A9139_jpg&q=75" alt="Browns Bay Senior Citizens Association"></div><p align="center"><em>Browns Bay Senior Citizens Association</em></p>
+
+华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。 RNZ / Yiting Lin
 
 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
@@ -3240,7 +3244,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2791365%2F250
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--NLcH8L00--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JN1TX1_PXL_20260613_231835620_MP_1_jpg?w=1200&ssl=1&quality=75" alt="Fisheries are currently reviewing Auckland’s shellfish harvesting rules."></div><p align="center"><em>Fisheries are currently reviewing Auckland’s shellfish harvesting rules.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--NLcH8L00--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JN1TX1_PXL_20260613_231835620_MP_1_jpg&q=75" alt="Fisheries are currently reviewing Auckland’s shellfish harvesting rules."></div><p align="center"><em>Fisheries are currently reviewing Auckland’s shellfish harvesting rules.</em></p>
+
+Caption: 资料图片。 Photo credit: Supplied / MERC
 
 无视赶海禁令在奥克兰至Coromandel部分海岸线违规捡捞受保护海洋生物的人现在可以被处以250纽元罚金。
 
@@ -3262,14 +3268,6 @@ Shane Jones表示，作为一项广泛的宣传活动的一部分，渔政部门
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2791365%2F250
 
 > 原文出處：[违规赶海处罚新规今起实施，违反者可处250纽元罚金](https://www.rnz.co.nz/news/chinese-featured/2791365/250)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -3284,9 +3282,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814085
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--NSuAkL-Q--/w_32/f_auto/q_auto:eco/4JQECDT_morning_report_internal_cover_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--NSuAkL-Q--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JQECDT_morning_report_internal_cover_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--QsNliTPr--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JFYEM1_POU_2601028_0004_jpg?w=1200&ssl=1&quality=75" alt="A selection of tiki ready for their journey to China."></div><p align="center"><em>A selection of tiki ready for their journey to China.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QsNliTPr--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JFYEM1_POU_2601028_0004_jpg&q=75" alt="A selection of tiki ready for their journey to China."></div><p align="center"><em>A selection of tiki ready for their journey to China.</em></p>
+
+Caption: 一批已经挑选好准备送往中国参展的碧玉艺术品。 Photo credit: Supplied/Canterbury Museum
 
 超过280件新西兰碧玉（毛利玉）艺术品将被送往中国，参加湖南博物院举办的一个国际展览。
 
@@ -3294,7 +3294,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 坎特伯雷博物馆副馆长Sarah Murray在RNZ的早间新闻节目中表示，这是一个探索新西兰、中国和中美洲的玉石和碧玉传统有哪些共同之处，以及它们各自的独特之处的绝佳机会。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--63BQe4Lu--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFYEDQ_20180202_120340_jpg?w=1200&ssl=1&quality=75" alt="Canterbury Museum Collections Assistant Emmy Boyce working on the binding for a toki."></div><p align="center"><em>Canterbury Museum Collections Assistant Emmy Boyce working on the binding for a toki.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--63BQe4Lu--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFYEDQ_20180202_120340_jpg&q=75" alt="Canterbury Museum Collections Assistant Emmy Boyce working on the binding for a toki."></div><p align="center"><em>Canterbury Museum Collections Assistant Emmy Boyce working on the binding for a toki.</em></p>
+
+坎特伯雷博物馆藏品助理Emma Boyce在工作中。 Supplied/Canterbury Museum
 
 坎特伯雷博物馆藏品助理Emma Boyce在工作中。
 
@@ -3312,7 +3314,9 @@ Murray说，坎特伯雷博物馆中的馆藏碧玉有数万件，此次前往�
 
 "我们想完整地呈现我们的碧玉文化，因此选出的藏品中还包括从南岛西海岸开采的碧玉原石。这些原石重达好几吨，还有一些是经过粗加工的石料、传统工具、装饰品和当代玉雕。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---E-_PTDv--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFYEHJ_POU_2601028_0110_jpg?w=1200&ssl=1&quality=75" alt="Canterbury Museum Senior Curator Human History Julia Bradshaw with a pounamu boulder."></div><p align="center"><em>Canterbury Museum Senior Curator Human History Julia Bradshaw with a pounamu boulder.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---E-_PTDv--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFYEHJ_POU_2601028_0110_jpg&q=75" alt="Canterbury Museum Senior Curator Human History Julia Bradshaw with a pounamu boulder."></div><p align="center"><em>Canterbury Museum Senior Curator Human History Julia Bradshaw with a pounamu boulder.</em></p>
+
+坎特伯雷博物馆人类史高级策展人Julia Bradshaw在检查一块碧玉原石。 Supplied/Canterbury Museum
 
 坎特伯雷博物馆人类史高级策展人Julia Bradshaw在检查一块碧玉原石。
 
@@ -3328,14 +3332,6 @@ Murray表示，他们希望在完成博物馆主楼的重建后将展览带回�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814085
 
 > 原文出處：[坎特伯雷数百件碧玉珍宝前往中国参展](https://www.rnz.co.nz/news/chinese-featured/2814085/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -3350,9 +3346,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--udIlBEn9--/w_32/f_auto/q_auto:eco/4JMUGM4_lillian_hanly_profile_photo_june_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--udIlBEn9--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUGM4_lillian_hanly_profile_photo_june_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JEUYWH_FOCUS_ON_POLITICS_november_png?w=1200&ssl=1&quality=75" alt="Chris Hipkins and Christopher Luxon on election night in front of a flag, in the corner is the Focus on Politics logo."></div><p align="center"><em>Chris Hipkins and Christopher Luxon on election night in front of a flag, in the corner is the Focus on Politics logo.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JEUYWH_FOCUS_ON_POLITICS_november_png&q=75" alt="Chris Hipkins and Christopher Luxon on election night in front of a flag, in the corner is the Focus on Politics logo."></div><p align="center"><em>Chris Hipkins and Christopher Luxon on election night in front of a flag, in the corner is the Focus on Politics logo.</em></p>
+
+Caption: Chris Hipkins（左）和Christopher Luxon。 Photo credit: RNZ
 
 随着今年参与大选投票的选民数量创下历史第二低的最差表现，舆论也出现了大量关于负面竞选策略的批评声音。新西兰人已经开始厌倦民主政治了吗？
 
@@ -3376,7 +3374,9 @@ RNZ在大选竞选期间的报道中探讨了国会议员受到的威胁日益�
 
 曾任新西兰总理首席科学顾问的Peter Gluckman爵士将这一现象描述为政治领域里的"中间派空心化"现象，这是传统自由民主国家所面临的一系列问题之一。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--GcwMFnEi--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4L4FZRL_Sir_Peter_Gluckman_jpg?w=1200&ssl=1&quality=75" alt="Sir Peter Gluckman"></div><p align="center"><em>Sir Peter Gluckman</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--GcwMFnEi--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4L4FZRL_Sir_Peter_Gluckman_jpg&q=75" alt="Sir Peter Gluckman"></div><p align="center"><em>Sir Peter Gluckman</em></p>
+
+前首席科学顾问Peter Gluckman爵士。 Supplied / University of Auckland
 
 前首席科学顾问Peter Gluckman爵士。
 
@@ -3398,7 +3398,9 @@ Steff认为新西兰的情况也符合这个趋势。
 
 "民众的孤独感和疏离感日益加强。我不是在危言耸听，（民主）政体可能正在面临合法性危机。"他对RNZ说。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--9ZKklH0S--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4NK3NB0_copyright_image_179857?w=1200&ssl=1&quality=75" alt="Dr Reuben Steff"></div><p align="center"><em>Dr Reuben Steff</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9ZKklH0S--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4NK3NB0_copyright_image_179857&q=75" alt="Dr Reuben Steff"></div><p align="center"><em>Dr Reuben Steff</em></p>
+
+国际关系专家Reuben Steff。 supplied
 
 Gluckman曾在2023年警告候任的胜选总理Luxon，称新西兰也无法免受其他自由民主国家所面临的压力，他形容这些压力可能会"压倒"民主体制。
 
@@ -3420,7 +3422,9 @@ Gluckman在提到中间派的"空心化现象"时表示，传统的MMP制度无�
 
 奥克兰大学媒体与影视研究学教授Neal Curtis把注意力经济描述为一种信息总量过载、但人们能够保持专注的能力却"不断下降"的局面。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--lQdFxGtX--/t_kt-crop-1x1/w_292/f_auto/q_auto:eco/4L0UIC3_neal_jpg?w=1200&ssl=1&quality=75" alt="Auckland University arts professor Neal Curtis"></div><p align="center"><em>Auckland University arts professor Neal Curtis</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--lQdFxGtX--%2Ft_kt-crop-1x1%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4L0UIC3_neal_jpg&q=75" alt="Auckland University arts professor Neal Curtis"></div><p align="center"><em>Auckland University arts professor Neal Curtis</em></p>
+
+奥大教授Neal Curtis。 Supplied
 
 Curtis表示，之所以称之为注意力经济，是因为企业依靠吸引顾客的注意力来销售产品。
 
@@ -3460,7 +3464,9 @@ McLauchlan今年早些时候在【听众】杂志刊发的一篇文章中提到�
 
 他认为，政客们数十年来对短期政治胜利的过度关注，导致了民主政体和经济的失能。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--HoBgBH-O--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEUF5R_Danyl_McLauchlan_AP_by_Russell_Kleyn_2021_webp?w=1200&ssl=1&quality=75" alt="Danyl McLauchlan."></div><p align="center"><em>Danyl McLauchlan.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--HoBgBH-O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEUF5R_Danyl_McLauchlan_AP_by_Russell_Kleyn_2021_webp&q=75" alt="Danyl McLauchlan."></div><p align="center"><em>Danyl McLauchlan.</em></p>
+
+时政专栏作家Danyl McLauchlan。 Supplied / Te Herenga Waka University Press
 
 时政专栏作家Danyl McLauchlan。
 
@@ -3474,7 +3480,9 @@ Gluckman在大选后接受RNZ采访时表示，这次结果印证了他此前的
 
 他认为，这类"大难题"不应该在"三年一届的政治周期中"用短期手段干预。"我们新西兰迫切地需要一些具备长远眼光的思考。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--gf3MwHkt--/t_kt-crop-1x1/w_292/f_auto/q_auto:eco/4JEUEYP_Veronica_Tawhai_webp?w=1200&ssl=1&quality=75" alt="Veronica Tawhai."></div><p align="center"><em>Veronica Tawhai.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gf3MwHkt--%2Ft_kt-crop-1x1%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4JEUEYP_Veronica_Tawhai_webp&q=75" alt="Veronica Tawhai."></div><p align="center"><em>Veronica Tawhai.</em></p>
+
+Veronica Tawhai。 Supplied / Huia Publishers
 
 Supplied / Huia Publishers
 
@@ -3494,14 +3502,6 @@ Tawhai认为，红蓝两党支持率下跌的主要原因在于短时思维和"�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 
 > 原文出處：[是厌倦政治还是厌倦政客？时政专家：传统大党如不反思，选民将进一步流失](https://www.rnz.co.nz/news/chinese-featured/2772524/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -3516,9 +3516,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2748471
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--92A6iRp0--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NGCMQB_image_crop_75112?w=1200&ssl=1&quality=75" alt="An empty primary school classroom."></div><p align="center"><em>An empty primary school classroom.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--92A6iRp0--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NGCMQB_image_crop_75112&q=75" alt="An empty primary school classroom."></div><p align="center"><em>An empty primary school classroom.</em></p>
+
+Photo credit: 123rf
 
 奥克兰一所特许学校（Charter School）近日发生一起涉嫌教师拍打学生的投诉事件。这一事件也引发相应讨论，在法律允许的范围内，教师究竟在何种情况下被允许与学生发生身体接触。
 
@@ -3570,7 +3572,9 @@ Hurst表示，在日常校园生活中，教师及其他学校的教职工人员
 
 这些规定适用于包括特许学校在内的学校，早教机构则受另一套独立监管制度的约束。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1uccT0h---/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4M3L2M9_SeanTedd_jpg?w=1200&ssl=1&quality=75" alt="Sean Teddy, chief executive of Charter School Agency."></div><p align="center"><em>Sean Teddy, chief executive of Charter School Agency.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1uccT0h---%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4M3L2M9_SeanTedd_jpg&q=75" alt="Sean Teddy, chief executive of Charter School Agency."></div><p align="center"><em>Sean Teddy, chief executive of Charter School Agency.</em></p>
+
+特许学校管理局首席执行官Sean Teddy。 Supplied
 
 特许学校管理局首席执行官Sean Teddy。
 
@@ -3592,7 +3596,9 @@ Teddy说："我们会定期监督特许学校办学机构是否遵守合同规�
 
 教育部的Hurst则表示，学校有责任处理涉及教职员工行为的投诉，并可在适当情况下将有关事件转交警方、新西兰儿童事务机构Oranga Tamariki，或教师委员会。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Z3dIbeis--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEX7VI_Patrick_Walsh_photo_png?w=1200&ssl=1&quality=75" alt="Patrick Walsh, chair of the Teaching Council"></div><p align="center"><em>Patrick Walsh, chair of the Teaching Council</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Z3dIbeis--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEX7VI_Patrick_Walsh_photo_png&q=75" alt="Patrick Walsh, chair of the Teaching Council"></div><p align="center"><em>Patrick Walsh, chair of the Teaching Council</em></p>
+
+新西兰教师委员会主席Patrick Walsh。 Supplied
 
 新西兰教师委员会主席Patrick Walsh。
 
@@ -3614,14 +3620,6 @@ Walsh表示，儿童及青少年的安全与福祉是首要考虑因素。任何
 
 Walsh说："教师委员会及其纪律机构审理的所有案件，都会根据行为准则以及严重不当行为的认定标准进行评估。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2748471
 
 > 原文出處：[解释性报道：老师碰触学生身体是否合法，新西兰法律有相应规定](https://www.rnz.co.nz/news/chinese-featured/2748471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -3636,9 +3634,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2710354%2F12
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4OSLD4L_image_crop_13846?w=1200&ssl=1&quality=75" alt="Employment Relations Authority"></div><p align="center"><em>Employment Relations Authority</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4OSLD4L_image_crop_13846&q=75" alt="Employment Relations Authority"></div><p align="center"><em>Employment Relations Authority</em></p>
+
+Photo credit: SUPPLIED
 
 十多年来，华人农民Jun Niu曾断断续续住在Levin的一处菜园，并在那里干了一些农活。
 
@@ -3712,14 +3712,6 @@ Higgins还指出，Niu从未申请过允许他在新西兰合法从事有偿工�
 
 他说，综合考虑所有因素后，Niu未能使他信服，在其提出主张的那些时间段内，他与菜园经营者之间存在雇佣关系。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2710354%2F12
 
 > 原文出處：[受雇工作，还是善意帮扶？华人在农场12年，被裁定雇佣关系不成立](https://www.rnz.co.nz/news/chinese-featured/2710354/12)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -3734,7 +3726,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2684719
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--jiBA1r3b--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEXAWL_Screenshot_2026_11_19_112813_png?w=1200&ssl=1&quality=75" alt="Auckland mayor Wayne Brown during his interview with CGTN in China."></div><p align="center"><em>Auckland mayor Wayne Brown during his interview with CGTN in China.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jiBA1r3b--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEXAWL_Screenshot_2026_11_19_112813_png&q=75" alt="Auckland mayor Wayne Brown during his interview with CGTN in China."></div><p align="center"><em>Auckland mayor Wayne Brown during his interview with CGTN in China.</em></p>
+
+Caption: Brown接受专访时的截图。 Photo credit: Screenshot
 
 奥克兰市长Wayne Brown接受中国官方电视媒体的长时专访的节目日前播出，他在节目中称，惠灵顿方面虽然与美国结盟，但奥克兰支持中国。
 
@@ -3762,7 +3756,9 @@ Brown在采访中几乎忘记了自己的公职身份。
 
 "我之前几任市长都当过政客。"他说， "（但）我不一样，我是从基层干起来的总理--呃不，最大城市的市长。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Klto-Mi4--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JOND4B_Image_160_jpg?w=1200&ssl=1&quality=75" alt="Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role."></div><p align="center"><em>Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Klto-Mi4--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JOND4B_Image_160_jpg&q=75" alt="Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role."></div><p align="center"><em>Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role.</em></p>
+
+奥克兰市长Wayne Brown。 RNZ / Marika Khabazi
 
 RNZ / Marika Khabazi
 
@@ -3802,14 +3798,6 @@ Brown说，他此前试图游说中央政府放宽中国游客的签证要求。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2684719
 
 > 原文出處：[奥克兰市长接受中国官媒专访：惠灵顿支持美国，但我们支持中国](https://www.rnz.co.nz/news/chinese-featured/2684719/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -3824,9 +3812,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2660157%2Fmmp
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--vuhVplnd--/w_32/f_auto/q_auto:eco/4JM8EXH_russell_palmer_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vuhVplnd--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_russell_palmer_profile_tight_2026_png&q=75"></div>
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--SzASk6B9--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEZAQH_IMG_0984_JPG_16x10_jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--SzASk6B9--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEZAQH_IMG_0984_JPG_16x10_jpg&q=75" alt="Caption: 今年的初步计票结果显示将出现11个超额席位。"></div><p align="center"><em>Caption: 今年的初步计票结果显示将出现11个超额席位。</em></p>
 
 46名专家学者日前公开呼吁政界人士对混合成员比例选举制度（MMP）进行紧急改革，避免未来出现不符合民主原则的大选。
 
@@ -3844,7 +3832,9 @@ Geddis说，毛利党带来的4个超额席位，是竞选期间通过有意引�
 
 "民主制度真的不应该这样运作，也绝对不是MMP制度应有的运作方式。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Or8Reecl--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JWMKWX_Andrew_Geddis_website_photo_1300x760_png?w=1200&ssl=1&quality=75" alt="Andrew Geddis is a law professor at University of Otago."></div><p align="center"><em>Andrew Geddis is a law professor at University of Otago.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Or8Reecl--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JWMKWX_Andrew_Geddis_website_photo_1300x760_png&q=75" alt="Andrew Geddis is a law professor at University of Otago."></div><p align="center"><em>Andrew Geddis is a law professor at University of Otago.</em></p>
+
+Andrew Geddis。 Supplied
 
 Rashbrooke警告称，今年大选这种情况在未来可能会变得常态化。
 
@@ -3860,7 +3850,9 @@ Geddis表示，有些人可能会认为，政客本身不应该亲自设计选�
 
 今年大选期间，亿万富翁Harry Mowbray就发起了一场明确表示要削弱MMP制度的活动。他说这个选举制度"糟糕透顶"，因为它确保了少数派在国会的政治权力。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--yiNgATA1--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFN04J_harry_mowbray_scaled_webp?w=1200&ssl=1&quality=75" alt="Harry Mowbray was known as an organic dairy farmer, then as the patriarch of the billionaire Zuru family – and now finds himself a conservative political activist. Photo: Supplied"></div><p align="center"><em>Harry Mowbray was known as an organic dairy farmer, then as the patriarch of the billionaire Zuru family – and now finds himself a conservative political activist. Photo: Supplied</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--yiNgATA1--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFN04J_harry_mowbray_scaled_webp&q=75" alt="Harry Mowbray was known as an organic dairy farmer, then as the patriarch of the billionaire Zuru family – and now finds himself a conservative political activist. Photo: Supplied"></div><p align="center"><em>Harry Mowbray was known as an organic dairy farmer, then as the patriarch of the billionaire Zuru family – and now finds himself a conservative political activist. Photo: Supplied</em></p>
+
+Harry Mowbray。 Supplied
 
 不过，Mowbray本人更倾向于一种类似并立制（Supplementary Member System）的选举制度。但这种制度的民意代表性较低，并且地方选区对国会产生过大的影响。
 
@@ -3880,7 +3872,9 @@ Rashbrooke说，不应因为MMP制度存在缺陷就因噎废食。
 
 "这就有点像--比如说你有一栋非常坚固的房子，屋况整体很好，但你刚刚发现它存在一个很小的缺陷……有些地方需要补一补，有些地方需要修一修，但房子整体地基仍然是相当坚固的。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--viz3vgaF--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JMVUT5_Max_Rashbrooke_4F0A0111_jpg?w=1200&ssl=1&quality=75" alt="Writer and researcher Max Rashbrooke"></div><p align="center"><em>Writer and researcher Max Rashbrooke</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--viz3vgaF--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JMVUT5_Max_Rashbrooke_4F0A0111_jpg&q=75" alt="Writer and researcher Max Rashbrooke"></div><p align="center"><em>Writer and researcher Max Rashbrooke</em></p>
+
+Max Rashbrooke。 RNZ / Cole Eastham-Farrelly
 
 RNZ / Cole Eastham-Farrelly
 
@@ -3898,14 +3892,6 @@ Rashbrooke指出，1986年皇家委员会关于选举体制改革的调查中发
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2660157%2Fmmp
 
 > 原文出處：[数十名学者联名呼吁改革MMP制度：蓄意制造超额席位，已背离民主原则](https://www.rnz.co.nz/news/chinese-featured/2660157/mmp)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -3922,7 +3908,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2653053%2Fmmp
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--CG-9E1E4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JOND4B_Image_159_jpg?w=1200&ssl=1&quality=75" alt="Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role."></div><p align="center"><em>Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--CG-9E1E4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JOND4B_Image_159_jpg&q=75" alt="Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role."></div><p align="center"><em>Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role.</em></p>
+
+Caption: 奥克兰市长Wayne Brown十分认可中国在许多方面的行事方式。 Photo credit: RNZ / Marika Khabazi
 
 Brown不久前与一个商务代表团出访中国，在结束了对中国6座城市的访问后，他在接受Stuff采访时首次透露了自己对大选结果的批评。此次出访恰逢新西兰大选，由于超额席位，国家党获得了最多的国会议席，而工党则在党票方面获得了更多选民支持。
 
@@ -3968,14 +3956,6 @@ Brown此行前往中国主要目的是参加在上海举办的第九届中国国
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2653053%2Fmmp
 
 > 原文出處：[“民主的辉煌时代已经过去”：奥克兰市长结束中国访问后呼吁新西兰重新审视MMP制度](https://www.rnz.co.nz/news/chinese-featured/2653053/mmp)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
@@ -3992,9 +3972,11 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2634753
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--PxIzviKT--/w_32/f_auto/q_auto:eco/4JLOMOY_susan_edmunds_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxIzviKT--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOMOY_susan_edmunds_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ina6EsNX--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JF8C75_AFP__20260716__C2CE4GU__v1__HighRes__JapanUsAiNvidiaShipsKawasakiGamesSega_jpg?w=1200&ssl=1&quality=75" alt="Nvidia CEO Jensen Huang attends the Q&amp;A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant&#x27;s CEO Jensen Huang."></div><p align="center"><em>Nvidia CEO Jensen Huang attends the Q&amp;A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant&#x27;s CEO Jensen Huang.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ina6EsNX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JF8C75_AFP__20260716__C2CE4GU__v1__HighRes__JapanUsAiNvidiaShipsKawasakiGamesSega_jpg&q=75" alt="Nvidia CEO Jensen Huang attends the Q&amp;A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant&#x27;s CEO Jensen Huang."></div><p align="center"><em>Nvidia CEO Jensen Huang attends the Q&amp;A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant&#x27;s CEO Jensen Huang.</em></p>
+
+Caption: 黄仁勋因婚外情风波辞职，其影响力已从科技界扩散到更大领域。 Photo credit: AFP
 
 英伟达掌门人黄仁勋近期因多段婚外情关系曝光而身陷舆论危机， 其中一名女子甚至被指控为中国间谍。在宣布从英伟达辞职后，本周有消息称，黄仁勋正在考虑重新回到领导职位。
 
@@ -4026,66 +4008,6 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2634753
 
 > 原文出處：[公关专家分析黄仁勋婚外情风波：道德瑕疵或要为股东利益让步](https://www.rnz.co.nz/news/chinese-featured/2634753/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
-### 统计局发布10月份通胀数据，油价反弹冲抵食品价格下降，市场对央行加息预期不变
-
-*2026-11-17 15:17｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2639202%2F10
-
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TvM0daYW--/w_32/f_auto/q_auto:eco/4JL2MDH_gyles_beckford_profile_tight_2026_png?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--vh8b_oGt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JR7QUQ_fuel_pump_price_jpg?w=1200&ssl=1&quality=75" alt="Composite of hand pumping fuel, money and cars."></div><p align="center"><em>Composite of hand pumping fuel, money and cars.</em></p>
-
-最新数据显示，尽管10月份食品价格有所下降，但上涨的油价冲抵了这部分价格回落，继续对新西兰居民生活成本构成压力。
-
-统计局数据显示，由于美伊战争持续带来的供应链压力导致全球能源价格反弹，本地汽油价格在6月时上涨11.9%，柴油上涨11.1%。
-
-"汽油价格自2026年2月至今已经累计上涨40.8%，柴油更是上涨了73.6%。"统计局物价与平减指数发言人Jason Attewell说。
-
-在广义通胀衡量标准--消费者价格指数（CPI）中，油价占比达到4%，食品价格占到近19%，虽然当月下降0.4%，但较一年前仍上涨2.3%。
-
-由于包装食品价格更低，杂货类日用品成为本月的主要驱动因素，其次是水果和蔬菜（尤其是黄瓜和辣椒），这反映了季节性因素对供应的影响。
-
-洋葱、块装及盒装巧克力、T骨牛排和西冷牛排价格均出现上涨。
-
-电力、燃气及房租均有所上涨，酒店旅馆等价格也继续涨价。
-
-此外，另一个出现显著上涨的领域是国内机票价格。9月上涨13.6%，年涨幅33.5%，这是自2023年4月以来的最高水平。
-
-"机票价格反映的是提前 12 个月制定的价格，因此价格波动会受到包括燃油价格在内的多种因素的影响。"Attewell说。
-
-所有商品领域涨幅占到CPI整体数据的一半左右，截至9月的一年里，CPI从两年高点回落至3.7%，但预计到年底时将再次大幅反弹到4%以上。
-
-ANZ资深经济师Miles Workman说，统计局相关数据支持他早前季度通胀1.4%、年度通胀4.5%的预期。
-
-"总体来说，今天发布的数据总体上对我们对央行下一步动作的预判影响有限。我们仍然认为央行将在12月加息。"
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2639202%2F10
-
-> 原文出處：[统计局发布10月份通胀数据，油价反弹冲抵食品价格下降，市场对央行加息预期不变](https://www.rnz.co.nz/news/chinese-featured/2639202/10)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準

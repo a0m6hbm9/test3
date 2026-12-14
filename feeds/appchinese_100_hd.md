@@ -2,8 +2,6 @@
 
 *2026-12-11*
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
 据周五发布的新闻稿，此次会议由巴赫里亚大学伊斯兰堡校区人文与社会科学学院联合中国传媒大学共同未来研究院以及中国驻巴基斯坦大使馆共同举办。
 
 会议重点探讨中巴经济走廊2.0的新发展方向，包括科技创新、数字互联互通、创业、新兴技术、技能培训和青年赋权。
@@ -28,22 +26,6 @@
 
 发言嘉宾包括Muhammad Asim Khan Nyazee、Zarmina Baloch博士、Sidra Jalil、Junaid Ahmed、Kamran Khan以及巴赫里亚大学学生Laiba Farid。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型](https://chinese.app.com.pk/2026/12/11/35717/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -51,8 +33,6 @@
 ### 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
 *2026-12-11*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
 
 巴通社迪拜12月11日电 巴基斯坦技术和电信部长莎扎·法蒂玛·哈瓦贾(Shaza Fatima Khawaja)会见了由华为全球网络安全与隐私保护总裁王杰夫(Jeff Wang)率领的华为高级代表团，双方就人工智能(AI)、网络安全、数字基础设施、互联互通、创新和技能发展等领域的合作进行了探讨。
 
@@ -76,22 +56,6 @@
 
 双方探讨了与华为合作建立国家人工智能中心的可能性，旨在为初创企业、开发者、专业人士和学生提供价格合理的计算资源。双方还探讨了人工智能代币和本地人工智能基础设施投资的相关机遇。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作](https://chinese.app.com.pk/2026/12/11/35714/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -99,8 +63,6 @@
 ### 总理向商界保证全力支持解决贸易壁垒
 
 *2026-12-11*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月11日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周五向商界领袖保证，政府将全力支持他们应对贸易相关挑战，并指示有关部门在他们赴新加坡开展业务之前解决运输、认证和其他问题。
 
@@ -120,31 +82,15 @@
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
 
 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
 
 总统在国际人权日重申巴基斯坦对人权的承诺
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
 中国芯片设备行业蓄势待发，即将迎来强劲增长
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
 
 Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
 
@@ -155,8 +101,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 ### 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
 
 *2026-12-11*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
 
 巴通社北京, : 中国国家铁路集团有限公司（China Railway）表示，中国将于12月28日起实施新的全国铁路列车运行图，届时，京沪高速铁路所有高铁列车将统一使用按照时速350公里标准运行的“复兴号”动车组。
 
@@ -176,22 +120,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 此次运行图调整正值中国持续推进高速铁路技术创新之际。目前，中国正进一步朝着实现时速400公里高铁商业化运营的目标迈进。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组](https://chinese.app.com.pk/2026/12/11/35708/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -199,8 +127,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 ### 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
 *2026-12-10*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
 
 巴通社北京12月9日电 2026年金砖国家治理与文化交流研讨会于12月8日至9日在中国东南部福建省厦门市举行，与会者齐聚一堂，探讨金砖国家间的合作与发展。
 
@@ -216,22 +142,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[金砖国家论坛在厦门举行，聚焦合作与共同发展](https://chinese.app.com.pk/2026/12/10/35706/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -239,8 +149,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 ### 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
 
 *2026-12-10*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
 
 巴通社伦敦12月10日电 巴基斯坦联邦商务部长贾姆·卡迈勒·汗在巴基斯坦驻伦敦高级专员公署的商务厅与英国-巴基斯坦工商会（UKPCCI）举行了午餐会。
 
@@ -252,22 +160,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 一些关注酒店业、培训技能和妇女经济赋权的商界人士也参加了会议。部长在开场白中感谢英国巴基斯坦工商会自1979年以来为促进英巴两国企业与两国政府之间的联系所做出的努力。他表示，巴基斯坦的地理位置、年轻且技术娴熟的劳动力以及正在进行的经济改革，使其成为英国企业拓展供应链、进军海湾地区、中亚和中国市场的天然合作伙伴。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地](https://chinese.app.com.pk/2026/12/10/35702/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -275,8 +167,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 ### 总统在国际人权日重申巴基斯坦对人权的承诺
 
 *2026-12-10*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月10日电 值此国际人权日之际，阿西夫·阿里·扎尔达里总统重申巴基斯坦致力于保护基本人权，确保所有公民无论信仰、种姓或信条，享有平等和正义。
 
@@ -292,22 +182,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[总统在国际人权日重申巴基斯坦对人权的承诺](https://chinese.app.com.pk/2026/12/10/35699/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -315,8 +189,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 ### 中国芯片设备行业蓄势待发，即将迎来强劲增长
 
 *2026-12-10*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡，12月10日电据野村证券评估，中国半导体设备行业正进入一个重要的增长周期。预计国内领先制造商2026年的新订单增长率将超过50%，且2027年的大部分产能已被预订。人工智能、存储芯片和先进半导体制造领域的投资不断增长，推动了市场需求。
 
@@ -346,22 +218,6 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 他表示，人工智能、数据中心、高性能计算和先进电子产品的快速发展，促使制造商投资于日益复杂的生产技术。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[中国芯片设备行业蓄势待发，即将迎来强劲增长](https://chinese.app.com.pk/2026/12/10/35695/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -370,25 +226,9 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 *2022-10-04*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/10/round-696x486-1.jpg?w=1200&ssl=1&quality=75" alt="SEZs under CPEC to further augment Pakistan’s industrial growth: President"></div><p align="center"><em>SEZs under CPEC to further augment Pakistan’s industrial growth: President</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F10%2Fround-696x486-1.jpg&q=75" alt="SEZs under CPEC to further augment Pakistan’s industrial growth: President"></div><p align="center"><em>SEZs under CPEC to further augment Pakistan’s industrial growth: President</em></p>
 
 巴通社伊斯兰堡10月4日电 巴基斯坦总统阿里夫·阿尔维周二表示，根据中巴经济走廊(CPEC)第二阶段在全国范围内发展的经济特区(SEZ)将进一步促进巴基斯坦的工业增长，提升交通、基础设施和能源行业。 总统在巴基斯坦总统府举行的第三次圆桌会议上发表讲话，主题为“巴基斯坦投资天堂和中巴经济走廊-2030：从喀什到瓜达尔及其他地方的经济革命”，他表示，中巴经济走廊正在开发的五个经济特区将拥有最先进的基础设施。 他说，巴基斯坦政府将提供一切必要的便利，在经济特区建立该行业。他敦促当地和外国投资者充分受益于该国改善的经商便利性，并利用该国的商业和投资友好政策提供的机会。 中国驻巴基斯坦大使农融和巴基斯坦观察家报总编辑Faisal Zahid Malik也在会上致辞，外交界人士、媒体和商界人士出席了会议。 总统强调，巴基斯坦的投资友好政策已经开始产生效果，鼓励著名手机品牌在巴基斯坦投资制造和组装手机。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[中巴经济走廊下的经济特区将进一步促进巴基斯坦的工业增长](https://chinese.app.com.pk/2022/10/04/4799/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -398,25 +238,9 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 *2022-10-04*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/10/image-16.png?w=1200&ssl=1&quality=75" alt="CPEC energy projects generate 46,000 job opportunities"></div><p align="center"><em>CPEC energy projects generate 46,000 job opportunities</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F10%2Fimage-16.png&q=75" alt="CPEC energy projects generate 46,000 job opportunities"></div><p align="center"><em>CPEC energy projects generate 46,000 job opportunities</em></p>
 
 巴通社伊斯兰堡10月4日电 到目前为止，已有46,500名巴基斯坦人受雇于中巴经济走廊(CPEC)下的能源项目(已建成和在建)。 中国三峡国际最近发布的一份题为《巴基斯坦电力行业概况及其未来展望》的报告称，考虑到巴基斯坦普遍存在的各种经济裂痕(即不公平的欠发达、低能源获取、低人力资本以及伴随而来的低生产率)，中巴经济走廊发电厂在提高整个巴基斯坦当地的总体直接就业(4.65万人)方面表现良好。 报告称，大约4.6万个家庭的总体社会经济人口得到了提高，因此熟练劳动力享受到了当地和国际专业人员的现场培训，专业的工作环境远远超过了他们在当地其他项目中受雇时得到的那种工作环境。 它说，所有中巴经济走廊发电厂都是根据GOP政策2002、2015以及AEDB政策2006和2019年作为独立发电商(IPP)安装的，都是纯粹的国际直接投资(FDI)。所有股权和私人债务都由各自的项目公司安排。 煤基中巴经济走廊项目基于超临界煤炭技术。目前工程学毕业生的技能不足以满足对技术人员的要求。因此，中国管理层开始关注巴基斯坦特定大学毕业生的就业问题。 第一批完全是从卡拉奇的NED工程技术大学和伊斯兰堡的巴基斯坦国立科技大学(NUST)聘请的。600名年轻而充满活力的工程师被选中，并被派往中国进行为期6个月的技术和管理培训。训练结束后，他们回到项目现场，负责重要的作业工作。招聘后不久，工程人员被派往中国进行为期6个月的技术培训，以完成专门为这些发电厂的运营阶段设计的模块计划。报告补充说，目前，外国工人大多受雇于维修部门，并有三年的退出巴基斯坦劳动力市场的窗口。 该公司表示，根据公司领导层的愿景和方向，巴基斯坦劳动力的份额将在未来五年内从目前的68%提高到80%。此外，在未来十年，工厂将完全(100%)由巴基斯坦劳动力运营。从调查中可以明显看出，这一阶段雇用的外国工人将在5-10年内返回本国，因为他们的合同期限很长，而且作为工地本身的做法，还有持续的人力资源开发。考虑到这一点，在这一阶段采用的雇用劳动力的有利办法包括一项政策，要求所有家政工人都是来自巴基斯坦境内许多工程大学的新获得资格的工程师。 此外，计划在园区内开设新的高级技术培训机构，为国内工人提供免费的技术培训，例如中国三峡南亚投资有限公司(CSAIL)与当地政府合作，为当地居民建立技术培训学校。 为了满足卡洛特水电项目的技术人力需求，该公司从当地挑选学生，并根据深思熟虑的国际奖学金计划授予他们电气工程学位。报告补充说，这些学生已经完成了他们的学位，并在卡洛特水电站找到了工作。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[中巴经济走廊能源项目创造4.6万个就业机会](https://chinese.app.com.pk/2022/10/04/4796/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -426,25 +250,9 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 *2022-10-05*
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/10/image-17.png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F10%2Fimage-17.png&q=75"></div>
 
 巴通社华盛顿10月5日电 马苏德·汗大使在一次筹款活动上表示，妇女和儿童在临时避难所遭受的痛苦最大，这突显了巴基斯坦数百万人流离失所的洪水浩劫。 根据巴基斯坦大使馆的一份新闻稿，巴基斯坦大使表示，这些气候难民被迫在临时避难所面临各种困难，经历着数不清的苦难，他们需要国际社会的紧急关注和长期承诺。 马苏德·汗是在全球难民女孩组织（RGW）组织的活动上发表上述讲话。RGW组织是一个非营利性慈善组织，致力于改善土耳其、巴勒斯坦、乌克兰、巴基斯坦和加拿大的难民女孩。 出席会议的有散居海外的著名巴基斯坦人、慈善家以及美国国务院和巴基斯坦大使馆的官员。 马苏德·汗说，在3300万受洪灾影响的人口中，妇女和儿童占70%以上。每天有2000名妇女在不安全和不卫生的条件下分娩。他说，胃肠道感染和其他通过水传播的疾病，包括登革热和疟疾，已经造成了“灾难中的灾难”。 大使在感谢美国政府、公民社会、慈善家，特别是巴基斯坦裔美国人在救援行动中的慷慨捐助的同时，呼吁国际社会为重建阶段做出长期承诺。 美国国务院的Christopher Jester在会上谈到了美国对洪灾影响的援助，并表示需要创新的方式来帮助洪灾灾民进行重建和恢复。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[巴基斯坦气候引发洪水最严重的受害者：马苏德·汗](https://chinese.app.com.pk/2022/10/05/4805/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -454,7 +262,7 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 *2023-11-27*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2023/11/image-125.png?w=1200&ssl=1&quality=75" alt="MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred &amp; violence"></div><p align="center"><em>MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred &amp; violence</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2023%2F11%2Fimage-125.png&q=75" alt="MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred &amp; violence"></div><p align="center"><em>MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred &amp; violence</em></p>
 
 巴通社吉达11月26日电 伊斯兰世界联盟（MWL）召集了由57个国家组成的伊斯兰会议组织通讯社联盟，以及来自亚洲、欧洲和美洲的最重要的国际通讯社，参加了周日在这里开幕的“媒体在煽动仇恨和暴力中的作用”国际论坛。
 
@@ -522,22 +330,6 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 联盟总干事Mohammed bin Abdulrab Al-Yami代表联盟签名，主管企业传播的助理秘书长Abdulwahab Al-Shehri代表伊斯兰世界联盟签名。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[国际新闻机构齐聚伊斯兰世界联盟，表达对巴勒斯坦人的声援，打击仇恨和暴力言论](https://chinese.app.com.pk/2023/11/27/18800/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -546,7 +338,7 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 *2022-09-14*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/09/image-102.png?w=1200&ssl=1&quality=75" alt="PM to visit flood-affected areas of Sohbatpur today: Marriyum"></div><p align="center"><em>PM to visit flood-affected areas of Sohbatpur today: Marriyum</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F09%2Fimage-102.png&q=75" alt="PM to visit flood-affected areas of Sohbatpur today: Marriyum"></div><p align="center"><em>PM to visit flood-affected areas of Sohbatpur today: Marriyum</em></p>
 
 巴通社伊斯兰堡9月14日电 新闻和广播部部长周三表示，总理夏巴兹·谢里夫将于今日视察俾路支省Sohbatpur区洪灾灾区。她在推特上写道，首席坏秘书俾路支省将就洪灾造成的破、对灾民的援助以及正在进行的修复受损基础设施的努力进行简报。她说，总理将会见该地区的洪灾灾民。
 
@@ -554,33 +346,17 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 巴基斯坦国际航空公司为学生提供巴基斯坦-中国之间航班22%的折扣
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
 
 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
 总统在国际人权日重申巴基斯坦对人权的承诺
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 中国芯片设备行业蓄势待发，即将迎来强劲增长
 
@@ -592,7 +368,7 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 *2022-09-14*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/09/image-101.png?w=1200&ssl=1&quality=75" alt="PM to visit Balochistan’s flood-hit Sohbatpur today"></div><p align="center"><em>PM to visit Balochistan’s flood-hit Sohbatpur today</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F09%2Fimage-101.png&q=75" alt="PM to visit Balochistan’s flood-hit Sohbatpur today"></div><p align="center"><em>PM to visit Balochistan’s flood-hit Sohbatpur today</em></p>
 
 巴通社伊斯兰堡9月14日电 巴基斯坦总理夏巴兹今日将访问俾路支省Sohbatpur地区的洪灾灾区。首席秘书俾路支省将向总理简要介绍目前为应对洪灾造成的破坏所做的努力。总理将审查救灾安排，并将与洪灾灾民进行互动。
 
@@ -600,33 +376,17 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 巴基斯坦新闻和广播部部长称总理今日将访问Sohbatpur洪灾灾区
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
 
 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
 总统在国际人权日重申巴基斯坦对人权的承诺
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 中国芯片设备行业蓄势待发，即将迎来强劲增长
 
@@ -638,7 +398,7 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 *2022-09-14*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/09/image-103.png?w=1200&ssl=1&quality=75" alt="PIA offers 22 percent discount for students on flights between Pakistan-China"></div><p align="center"><em>PIA offers 22 percent discount for students on flights between Pakistan-China</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F09%2Fimage-103.png&q=75" alt="PIA offers 22 percent discount for students on flights between Pakistan-China"></div><p align="center"><em>PIA offers 22 percent discount for students on flights between Pakistan-China</em></p>
 
 巴通社北京9月14日电 巴基斯坦国际航空公司(PIA)将学生折扣从10%提高到15%，并额外增加了7%的附加费折扣，使巴基斯坦和中国之间的航班总共折扣约22%。航空官员周三在接受巴通社的采访时发布，该公司还将学生的行李限额提高到80公斤。值得一提的是，由于西安和北京的机场因新冠肺炎预防措施而关闭国际航班，巴基斯坦航空公司在中断6个月后恢复了巴基斯坦和中国之间的航班。6月20日，巴基斯坦国际航空公司的一架专机首批巴基斯坦学生从伊斯兰堡送到了中国西安。这些学生因为新冠肺炎而回不了中国。大量因新冠肺炎旅行限制而滞留巴基斯坦的巴基斯坦学生已经开始抵达中国复学。
 
@@ -646,33 +406,17 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 三名士兵接受殉难，挫败了Kharlachi的恐怖袭击,巴基斯坦三军公共关系部
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
-
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
-
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
 
 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
 总统在国际人权日重申巴基斯坦对人权的承诺
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 中国芯片设备行业蓄势待发，即将迎来强劲增长
 

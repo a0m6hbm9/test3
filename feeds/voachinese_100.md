@@ -1,3 +1,133 @@
+### 迈阿密特习会前瞻：美中或就涉台红线各自表态
+
+*2026-12-14 01:42*
+
+华盛顿 —
+
+美国总统唐纳德·特朗普(Donald Trump)预计在20国集团(G20)峰会中再度与中国国家主席习近平举行会谈，这是两人今年第四次会面，台湾议题的交锋也如过往几次美中峰会一样，持续是各方观察重点。有看法认为，美中两国对台湾议题的长期立场不会改变，此次会谈双方将各自画出红线，试图维持现状以避免冲突，而今年5月被特朗普称为“暂停”批准(put in abeyance)的140亿美元对台军售，也可望在此次会谈后有一些进展。
+
+20国集团峰会将于12月14-15日在佛罗里达州迈阿密召开，特朗普与习近平也计划在峰会期间再次举行美中领导人峰会。这是自今年5月、9月两人在北京和华盛顿的互访，以及11月在中国深圳亚太经济合作组织(APEC)期间第3度会面后，两人再一次举行双边会谈。
+
+美中峰会有积极作用
+
+美国国务卿马尔科·卢比奥(Marco Rubio)12月9日在国务院一场年终记者会上对这场即将到来的第四次会谈表示，两国元首能进行对话“绝非坏事”，并称这并不意味着双方不会存在分歧，“也不保证在分歧严重的领域就能取得重大突破”。他说，无论美国如何看待中国的威胁，双方防务部门保持一定程度的沟通，对全球和平与安全以及美国自身的国家利益都是有益的，“这有助于避免误判和误解”。
+
+在峰会前，美国参议院跨党联邦议员这个星期再次呼吁特朗普政府，落实国会已批准的2026财年对外军事融资(FMF)及《台湾安全合作倡议》(TSCI)两笔对台资金，并将今年一月国会已初步批准的140亿美元对台军售(FMS)正式通报国会。
+
+特朗普在5月访问北京时称，此一军售方案被他“暂停”批准；则表示，对台军售案仍在审议中。
+
+针对特习峰会是否再触及台湾议题，以及尚未通报国会的对台军售案是否能往前推进，华盛顿全球风险咨询公司化险集团(Control Risks)副主任丹尼尔·雷克沙芬(Daniel Rechtschaffen)在接受美国之音采访时说，对华盛顿而言，保持台海和平稳定是其印太安全战略与可信度的核心，尤其是对地区盟友，像是日本、菲律宾与韩国来说，美国的可信度尤其重要。此外，台湾企业台积电(TSMC)也位于全球超级智能(通常被称为人工智能或AI)供应链的中心点。
+
+台湾是长期分歧议题须画红线
+
+“所以，这使得台海两岸议题不仅为美国和中国，也为全世界带来战略安全与经济层面的考量。我认为，正如人们所知道的，最近台湾的地方选举强化了北京对台湾政治走向的担忧，北京视执政的民进党为分裂分子而拒绝与他们接触，但他们持续获得广泛民意支持，同时在选举中的表现也优于主要在野党国民党，”雷克沙芬说。
+
+他还提到，近两个月来，美国与印太地区的安全合作正在扩大中，包括11月在马尼拉的四方安全对话，以及美国与日本、菲律宾宣布的防务合作，“所有这些都强化了美国在地区更广泛的安全架构，而这个架构被北京视为是美国意在试图围堵中国影响力的努力。”
+
+“所以这是一个极具争议性的议题，它涉及多方利益相关方。从我们的角度而言，长期来说，现状已经越来越不稳定，所以这是双方都会提出的议题。他们具体会说什么？我想，他们会再次画出红线。不要越过这条红线。这是我们的立场，双方接着表明他们的立场，但我们不预期各方会偏离他们长期所持的立场，”雷克沙芬说。
+
+此外，雷克沙芬还表示，他认为在民主党居多数的新一届国会中，美国与台湾的关系可能面临更多的质疑，尤其是国会一年前已批准，但目前仍遭政府延滞的军售案，这可能是出于他们想要保留目前与中国维持某种战术性休战状态的考虑。
+
+对台军售、赖清德过境美本土，峰会后或有进展
+
+华盛顿智库战略与国际研究中心(CSIS)地缘政治与外交政策部主任车维德(Victor Cha)也认为，在G20特习峰会后，不仅目前被特朗普政府延滞的140亿美元对台军售案可能往前推进，台湾总统赖清德也有望在出访中南美邦交国时可以在美国本土过境。
+
+“我认为美国有可能在2027年批准140亿美元军售其中某一部分——这，正如人们所知，特朗普尚未批准。除此以外，2027年还有可能出现台湾(领导人)过境的情况。台湾总统赖清德尚未在美国本土过境过，此前他只曾在夏威夷与关岛过境，”车维德在该智库12月7日针对G20峰会的线上讨论中说道。
+
+他说：“特朗普政府阻止了早些时候赖清德出访拉丁美洲时在纽约和达拉斯过境的要求，因为他们不想影响与中国的谈判。不过现在，第120届国会可能会有更积极的做法，像是做出以禁止资金被用于阻止过境等事情的方式。”
+
+车维德说，尽管他个人并没有这方面的信息，但他认为国会高级领导层将会访问台湾。
+
+“众议院议长哈基姆·杰弗里斯(Harkeem Jeffries)甚至可能访问台湾，而且他们可以做一些事情，像是将‘六项保证’写进法律；这些保证其中之一说：美国不会就对台军售一事与中国磋商，所以有可能——未来的道路有可能会比较艰难，而且他们也不会有像2026年一样的频繁会面，”他说。
+
+“这举措几乎一定会引来中国的报复，”车维德说，中国已经宣布对机器人技术的新出口管制措施，他们也可能违背“30换30”协议中关于农产品采购的承诺，而且他们也可能在2027年重新实施稀土出口管制，彻底破坏美中贸易休战协议。
+
+新国会将推翻北京改变美对台政策意图
+
+曾任小布什(George W. Bush)总统白宫国安会亚洲事务主任的车维德认为，北京当局在深圳APEC的美中峰会后发布的声明显示，中方认为他们已经成功的通过这四次与特朗普总统的会面，慢慢以“切香肠”方式将美国传统对台政策移转，让140亿美元对台军售被暂停批准是重大一步，而赖清德至今未能在美国本土过境，可能被中方视为是另一个胜利，不过他说：“当新一届国会开始后，他们将试图撤销这个局面，习近平也不会再这么高兴。”
+
+车维德说，中方在深圳亚太经合组织峰会后发布的会谈纪要“基本上是在说：习近平拍拍特朗普的背，赞扬他在台湾议题上持续的正确做法”，这显然表明他们感觉自己在那方面做的很好，“不过，这其中的某些部分有可能被一月开始的第120届国会推翻。”
+
+北京当局在11月深圳特习会后发布的声明中说，习近平在会中敦促美方，“在台湾问题上，美方要坚持做正确的事，避免中美关系出现大波折”。声明还说，特朗普对习近平表示，美国“不支持‘台独’”，不过美国政府并未证实此一说法。
+
+台湾方面则表示，台湾并非该峰会重点，陆委会副主委梁文杰说，即便台湾议题被提到，也“可能是比较边缘性的话题”。
+
+> 原文出處：[迈阿密特习会前瞻：美中或就涉台红线各自表态](https://www.voachinese.com/a/experts-expect-taiwan-red-line-to-be-drawn-when-trump-and-xi-meet-during-upcoming-g20-summit-20261213/8233608.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 以色列新总理宣布将对2023年哈马斯袭击时以方安全失误展开调查
+
+*2026-12-13 21:33*
+
+以色列新总理加迪·艾森科特(Gadi Eisenkot)表示，他所领导的新政府将于本周启动一项各方期待已久的调查，以查明2023年10月7日哈马斯对以色列发动突然袭击前以方所存在的安全疏漏。哈马斯那次袭击是以色列历史上伤亡最惨重的一天。
+
+据总理办公室透露，艾森科特已告知以色列最高法院首席大法官伊萨克·阿米特(Isaac Amit)，内阁将于星期一批准成立一个国家调查委员会。
+
+2023年10月7日，哈马斯恐怖分子从加沙地带向以色列南部发动大规模的突然袭击，而以色列事前对此毫不知情，事发当时又猝不及防，导致以色列1200多人死亡，另有251人被劫持为人质。
+
+这场始于2023年10月7日的加沙战争，是一场由突袭与人质危机触发、演变为加沙严重人道灾难并深层重塑中东安全格局与国际外交版图的长期冲突。
+
+尽管面对公众的强烈要求，以色列前总理本雅明·内塔尼亚胡(Benjamin Netanyahu)此前一直抗拒对这次袭击展开调查。
+
+由120名成员组成的以色列议会12月10日以58票赞成、50票反对的结果，批准了艾森科特组建的新政府。这使得该政府成为以色列政治体制中罕见的一个少数派政府。它之所以能获得议会批准，得益于“共同名单”(Joint List)--一个由以色列阿拉伯人领导、持反犹太复国主义立场的政党--投下的11张弃权票。
+
+现年66岁的以色列国防军前总参谋长埃森科特于12月10日晚间宣誓就任新总理，而内塔尼亚胡则正式下台。
+
+艾森科特誓言要扭转内塔尼亚胡时期的多项政策。他表示，将致力于推动美国总统唐纳德·特朗普(Donald Trump)此前陷入停滞的加沙和平计划，并针对被占领的约旦河西岸地区发生的定居者暴力事件采取法律行动。
+
+以色列新任外交部长亚伊尔·拉皮德(Yair Lapid)表示，以色列与巴勒斯坦人之间的关系“并非零和博弈”。他称加沙的人道主义危机是一场悲剧，且“对以色列的安全毫无助益”。他强调，孩子们“不应死于成年人的战争之中--无论是犹太儿童还是阿拉伯儿童”。
+
+特朗普邀请艾森科特访美，两人将在海湖庄园会谈
+
+美国总统唐纳德·特朗普(Donald Trump)在艾森科特宣誓就职后已经多次与他通话，两人不仅迅速表达了改善两国关系的意愿，特朗普还邀请艾森科特前往美国举行会晤。
+
+一位不愿透露姓名的白宫官员星期五在谈及两国领导人的通话时表示，特朗普是在星期四以色列议会以微弱优势批准组建新政府、从而使内塔尼亚胡下台后，在通话中发出这一邀请的。
+
+美联社星期天援引一位不具名美国官员的话说，特朗普总统将在佛罗里达州会见艾森科特。此次会晤为两国领导人讨论伊朗问题、加沙局势及其他议题提供了契机。
+
+美国官员向美联社表示，特朗普将在圣诞假期中，抽空在位于佛罗里达州棕榈滩的海湖庄园(Mar-a-Lago)接待艾森科特，并与其进行会谈。
+
+美国和以色列是传统盟友，美以关系有着深厚的历史渊源。但在前总理内塔尼亚胡执政期间，美以关系出现了不协调和恶化。
+
+特朗普曾与内塔尼亚胡也曾有过密切合作的关系，内塔尼亚胡甚至曾敦促特朗普对伊朗发动联合打击。特朗普在以色列大选前夕也曾公开表达对内塔尼亚胡的支持。
+
+但是随着与伊朗冲突的持续，两人的关系实际上在逐渐转冷。鉴于美国国内对以色列的批评声日益高涨，特朗普曾在11月表示，将从2027年起停止每年向以色列提供40亿美元的援助。
+
+艾森科特就职后曾在星期五承诺要“为以色列开启新的篇章”，而尽早与特朗普举行会晤也被视为开启与美国这个以色列最重要盟友关系新篇章的一个重要部分。
+
+艾森科特领导的新政府星期五就开始采取行动，遏制犹太定居者在被占领的约旦河西岸日益严重的暴力行为。
+
+在内塔尼亚胡执政期间，此类暴力事件严重损害了以色列的国际声誉。
+
+以色列新任国防部长阿维格多·利伯曼(Avigdor Liberman)宣布，将恢复相关规定，允许拘留被控对巴勒斯坦人实施暴力的以色列定居者。此前，内塔尼亚胡政府曾限制对定居者使用“行政拘留”措施--该措施允许当局在不提出正式指控的情况下拘留嫌疑人。
+
+内塔尼亚胡誓言推翻新政府
+
+艾森科特一上任就与内塔尼亚胡划清界线，并扭转他的前任的许多政策也引起内塔尼亚胡及其支持者的强烈不满与抗议。
+
+艾森科特本人也承认以色列国内存在严重分歧，并提醒支持者，变革可能需要循序渐进。与此同时，内塔尼亚胡则敦促其支持者抗议新政府，并誓言要将新政府推翻。
+
+作为以色列任期最长的总理，内塔尼亚胡已誓言将继续抗争。 内塔尼亚胡办公室的前发言人多伦·斯皮尔曼(Doron Spielman)在一份声明中表示，“他将领导反对派，并致力于推翻本届政府。”
+
+“毫无疑问，内塔尼亚胡及其极右翼‘弥赛亚主义’执政联盟的前成员们，定会试图破坏现任政府，”日内瓦安全政策中心全球研究员诺米·巴尔-雅科夫(Nomi Bar-Yaacov)对美联社表示。她还指出，人们担心右翼势力可能会针对新政府及其官员发动暴力袭击。
+
+数千名支持内塔尼亚胡的右翼示威者星期六响应他的号召在特拉维夫举行集会，抗议以色列新政府。部分示威者在星期六晚间曾封锁了特拉维夫的一条主要公路。有抗议者点燃火堆并高呼反阿拉伯口号。
+
+示威者与警方发生了冲突，而警方则动用骑警和高压水枪驱散人群。
+
+以色列警方表示，有5名警员受伤，30名示威者被拘留。不过警方星期天表示，被拘留的30人已经全部获释。
+
+内塔尼亚胡在其社交媒体电报(Telegram)频道上发文称，“我们才刚刚开始。为今天到场的无数以色列民众感到自豪。今晚，一场让以色列国家回归犹太人民及其忠实伙伴的斗争拉开了序幕。”
+
+在抗议集会上播放的一段预先录制的视频中，内塔尼亚胡站在三面以色列国旗前，指责艾森科特及其盟友违背了不与阿拉伯政党合作的竞选承诺。
+
+“这个左翼政府及其恐怖主义支持者，不仅危及以色列的安全，还将摧毁以色列的民主，”路透社援引内塔尼亚胡的话说。
+
+> 原文出處：[以色列新总理宣布将对2023年哈马斯袭击时以方安全失误展开调查](https://www.voachinese.com/a/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-20261213/8234542.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 泽连斯基接受特朗普提议的俄乌假日停火，但警告盟友不要轻易欢迎俄罗斯重返国际舞台
 
 *2026-12-13 19:04*
@@ -144,9 +274,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 贝森特财长：美国对伊朗的封锁切断了其对最大客户中国的石油出口
 
-*2026-12-12 21:40｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261213151457im_%2Fhttps%3A%2Fgdb.voanews.com%2F6d0d6406-4cdf-4260-bd97-78a3805207fe_w250_r1_s.jpg&q=75" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)</em></p>
+*2026-12-12 21:40*
 
 美国财政部长斯科特·贝森特(Scott Bessent)星期六(12月12日)高度评价美国军方在霍尔木兹海峡周边海域对伊朗的封锁行动，认为这一封锁行动已经有效切断伊朗对其最大客户中国的石油出口。
 
@@ -194,8 +322,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 “很多事情最好还是在私下里处理，”贝森特说。
 
-標籤：中东、美中关系、每日要闻
-
 > 原文出處：[贝森特财长：美国对伊朗的封锁切断了其对最大客户中国的石油出口](https://www.voachinese.com/a/bessent-says-us-blockade-has-effectively-cut-off-iran-s-oil-export-to-china-20261212/8234315.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -218,9 +344,63 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 美国网络司令部两个网络疑遭敌对势力入侵，战争部回应美国之音：受影响环境已恢复运作
 
-*2026-12-12 16:44｜美国之音*
+*2026-12-12 16:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261213151614im_%2Fhttps%3A%2Fgdb.voanews.com%2F632f74ed-d0ab-4660-b6f2-bf92b5c15654_w250_r1_s.jpg&q=75" alt="资料照片：美国网络司令部司令兼国家安全局局长约书亚·拉德(Joshua Rudd)在国会山出席参议院军事委员会的听证会。(2026年4月28日)"></div><p align="center"><em>资料照片：美国网络司令部司令兼国家安全局局长约书亚·拉德(Joshua Rudd)在国会山出席参议院军事委员会的听证会。(2026年4月28日)</em></p>
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/foreign-adversary-hacked-two-us-cyber-command-networks-20261212/8234258.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+美国网络司令部两个网络疑遭敌对势力入侵，战争部回应美国之音：受影响环境已恢复运作
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 11:47 2026年12月14日 星期一
+
+* 美国之音
+
+2026年12月13日 00:44
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F632f74ed-d0ab-4660-b6f2-bf92b5c15654_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：美国网络司令部司令兼国家安全局局长约书亚·拉德(Joshua Rudd)在国会山出席参议院军事委员会的听证会。(2026年4月28日)"></div><p align="center"><em>Image 9: 资料照片：美国网络司令部司令兼国家安全局局长约书亚·拉德(Joshua Rudd)在国会山出席参议院军事委员会的听证会。(2026年4月28日)</em></p>
+
+资料照片：美国网络司令部司令兼国家安全局局长约书亚·拉德(Joshua Rudd)在国会山出席参议院军事委员会的听证会。(2026年4月28日)
 
 一个外国敌对势力的黑客最近入侵了美国网络司令部(US Cyber Command)的网络，但美国战争部向美国之音(VOA)表示，因黑客入侵而受影响的是一个非涉密开发环境，而且受影响的开发环境在完成补丁更新和系统稳定化之后已经恢复运作。
 
@@ -264,7 +444,45 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 “受影响的开发环境现已完成恢复、补丁更新及系统稳定化工作。我们已采取了强化安全措施，并将继续进行监测，”这位官员对美国之音说。
 
-標籤：美国、军事、每日要闻
+打印
+
+This item is part of
+
+* #### 美国众议院两党议员提出新法案，要求开源平台对使用中国开发人工智能工具用户进行登记注册 * #### 英国：伊朗对英企业发动网络攻击并监视外交人员 * #### 与中国有关黑客被指利用超级智能工具对FBI、CIA发动网络攻击 * #### 黑客侵入了美国空军云计算系统，但是核心部分据报未受影响 * #### 众院两委员会调查报告对美企依赖中国AI模型发出警告 * #### 联邦调查局正就一个关键刑事司法信息数据库疑遭黑客入侵一事展开调查
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[美国网络司令部两个网络疑遭敌对势力入侵，战争部回应美国之音：受影响环境已恢复运作](https://www.voachinese.com/a/foreign-adversary-hacked-two-us-cyber-command-networks-20261212/8234258.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -290,7 +508,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 VOA快讯
 
-中国时间 10:45 2026年12月14日 星期一
+中国时间 11:47 2026年12月14日 星期一
 
 2026年12月12日 11:27
 
@@ -302,13 +520,13 @@ Video Player is loading.
 
 Current Time 0:00
 
-Loaded: 1.19%
+Loaded: 0%
 
-Duration 2:42
+Duration 0:00
 
 Stream Type直播
 
-* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+* 更换播放源
 
 嵌入
 
@@ -428,7 +646,9 @@ Stream Type直播
 ---
 ### 台湾空军首批美制MQ-9B无人机接装，专家：掌握台海周边动态的关键利器
 
-*2026-12-11 23:12｜锺辰芳*
+*2026-12-11 23:12*
+
+华盛顿 —
 
 台湾空军星期二(12月8日)为2架向美国采购的MQ-9B型“海上卫士”(Sea Guardian)无人机举行接装仪式，并邀请美国在台协会(AIT)代表出席仪式，见证此一实现强化台湾现代化无人机战力目标的重要时刻。
 
@@ -436,7 +656,9 @@ Stream Type直播
 
 空军司令部说：“MQ-9B无人机具备长时间滞空及多元侦搜效能，系统列装后，与现有侦照能量结合，可提升整体情监侦能力；后续将依计划节点逐步推动专业训练，建立维修能量及扩大系统整合等工作，以加速成军，强化周边动态掌握。”
 
-<div align="center"><img src="http://web.archive.org/web/20261212051534im_/https://gdb.voanews.com/f471f362-d629-4345-10e6-08df3f223b28_cx3_cy1_cw96_w250_r1_s.jpg" alt="台湾空军司令部在花莲空军基地举行MQ-9B“海上卫士”接装典礼。(2026年12月8日，台湾国防部X帐号)"></div><p align="center"><em>台湾空军司令部在花莲空军基地举行MQ-9B“海上卫士”接装典礼。(2026年12月8日，台湾国防部X帐号)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff471f362-d629-4345-10e6-08df3f223b28_cx3_cy1_cw96_w250_r1_s.jpg&q=75" alt="Image 1: 台湾空军司令部在花莲空军基地举行MQ-9B“海上卫士”接装典礼。(2026年12月8日，台湾国防部X帐号)"></div><p align="center"><em>Image 1: 台湾空军司令部在花莲空军基地举行MQ-9B“海上卫士”接装典礼。(2026年12月8日，台湾国防部X帐号)</em></p>
+
+台湾空军司令部在花莲空军基地举行MQ-9B“海上卫士”接装典礼。(2026年12月8日，台湾国防部X帐号)
 
 北京当局宣称台湾是其领土一部分，不排除以武力实现统一；台北拒绝北京的主权宣示，赖清德领导的执政当局多次表明，中华民国与中华人民共和国互不隶属。
 
@@ -462,17 +684,15 @@ Stream Type直播
 
 “引进MQ-9B的核心政策在于实质纳入第一岛链区域联防，”高志荣说：“鉴于印太美军与日本自卫队均部署同型机，台湾应争取透过通用通讯协定与资料格式，建立美、日、台三方即时情报分享机制链结，加速将我方侦巡数据与友盟串接，构筑印太‘共同作战图像(COP)’。”
 
-標籤：台湾、军事、每日要闻
-
 > 原文出處：[台湾空军首批美制MQ-9B无人机接装，专家：掌握台海周边动态的关键利器](https://www.voachinese.com/a/taiwan-receives-two-us-made-mq-9-sea-guardian-drones-for-enhanced-aerial-surveillance-20261211/8234077.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 特朗普称美中将延长贸易休战，北京尚未确认；迈阿密特习会能否化解经贸分歧？
 
-*2026-12-11 21:39｜林枫*
+*2026-12-11 21:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214005235im_%2Fhttps%3A%2Fgdb.voanews.com%2Fffbf3ba3-a358-49d6-c106-08df3efe370f_cx0_cy3_cw0_w250_r1_s.jpg&q=75" alt="唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)"></div><p align="center"><em>唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)</em></p>
+华盛顿 —
 
 唐纳德·特朗普(Donald Trump)总统表示，美国和中国将延长贸易休战。中国外交部星期五(12月11日)证实，中国国家主席习近平将前来美国佛罗里达州出席二十国集团(G20)峰会，但没有确认双方已就延期达成协议。两大经济体的贸易休战即将在明年1月10日到期，休战能否延长、延长多久以及附带哪些条件，都还有待双方敲定。
 
@@ -483,6 +703,8 @@ Stream Type直播
 中国外交部发言人毛宁星期五在回答有关特朗普这番话的提问时表示，中美双方应共同落实两国元首达成的重要共识，保持双边经贸关系稳定发展。她没有证实双方已同意延长贸易休战。
 
 习近平此次行程为12月13日至16日。特朗普和习近平预计将在12月14日至15日于迈阿密附近举行的二十国集团峰会期间会面。这将是两人今年第四次面对面会晤，距离上一次在中国深圳会面还不到一个月。
+
+华盛顿愿意把休战期延长多久？
 
 美国贸易代表杰米森·格里尔(Jamieson Greer)在深圳会晤后透露了华盛顿的考量。他11月20日接受彭博电视采访时说，美中两国政府9月同意将贸易休战期只延长两个月，主要是出于对履约情况的担忧。
 
@@ -506,6 +728,8 @@ Stream Type直播
 
 路透社查阅的美国政府数据显示，从5月北京特习会到9月底，美国对华出口的这类农产品总值不足25亿美元。这一数字只涵盖这段时间内实际出口的货物。中国另有多少已签约、尚待交货的订单，从这组数据中还看不出来。
 
+稀土出口许可仍是谈判难点
+
 对美国制造商来说，中国何时批准稀土出口申请，可能决定它们能否及时拿到原料，维持生产线运转。
 
 美中经济与安全审查委员会(USCC)在11月公布的 报告 中说，企业向北京申请稀土出口许可证时仍屡遇审批延误。申请方必须详细说明最终用户是谁、这些材料将用于什么用途。
@@ -513,6 +737,8 @@ Stream Type直播
 中国海关数据显示，中国对美国的稀土永磁体出口量9月比8月增加18%，10月又比9月下降6.7%，降至563.6公吨。但仅凭这些数据，还无法判断审批延误在多大程度上导致了出口量下降。
 
 美国智库哈德逊研究所(Hudson Institute)高级研究员约翰·李(John Lee)对美国之音说，北京有能力限制稀土供应，这让中国在短期内占有优势。不过，他说，中国经济面临的困难也让习近平有理由避免再打一场关税战。
+
+相互降税能走多远？
 
 今年9月，两国政府成立的双边经贸机制美中贸易理事会(U.S.-China Board of Trade)建议，两国各自对从对方进口的价值300亿美元的非敏感商品降低关税。
 
@@ -524,6 +750,8 @@ Stream Type直播
 
 谈到两国经贸争端的根源，他说：“我认为，双方会一次又一次地延长贸易休战期，但我不认为这个问题最终能得到解决。”
 
+休战一旦到期，美国出口商面临哪些风险？
+
 对美国出口商来说，明年1月10日还有另一层意义。美国商务部一项扩大出口管制范围的规定，目前暂缓执行的期限也将在当天届满。
 
 根据这项规定，如果一家企业由美国商务部“实体清单”(Entity List)上的一个或多个实体合计持股至少50%，即使这家企业本身没有被列入清单，也可能受到相关出口限制。
@@ -534,8 +762,6 @@ Stream Type直播
 
 “我觉得，局面很快就会变得非常混乱，”雷希特沙芬说。
 
-標籤：经济·金融·贸易、美中关系、编辑推荐、G20峰会、美中经贸、美中峰会、每日要闻、美中贸易休战、2026 G20 Miami Summit
-
 > 原文出處：[特朗普称美中将延长贸易休战，北京尚未确认；迈阿密特习会能否化解经贸分歧？](https://www.voachinese.com/a/trump-says-us-china-trade-truce-will-be-extended-beijing-has-yet-to-confirm-20261211/8233952.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -544,7 +770,7 @@ Stream Type直播
 
 *2026-12-11 21:18｜锺辰芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212041207im_%2Fhttps%3A%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212144537im_%2Fhttps%3A%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
 
 由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
 
@@ -612,7 +838,9 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 ---
 ### 日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件
 
-*2026-12-11 21:02｜吴心欣*
+*2026-12-11 21:02*
+
+华盛顿 —
 
 星期五(12月11日)，日本证实已在北海道部署远程导弹“25式高速滑翔弹”。中国和俄罗斯对此部署提出抗议。不过也有分析人士认为，此项部署是东北亚安全的里程碑事件，预计将对东北亚地区安全带来积极影响。
 
@@ -621,6 +849,8 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 该型导弹射程达数百公里，具备高超音速飞行和滑翔变轨能力，且难以被传统防空系统拦截，防卫省此前称其可在紧急情况下作为拥有“反击能力”的装备使用。
 
 上富良野驻地靠近千岛群岛。该群岛南部四个岛屿二战前属于日本，二战末期被苏联占领，此后一直由俄罗斯实际控制。日俄两国几十年来因日本所称的“北方四岛”归属问题长期争议不断。
+
+中俄提出抗议
 
 俄罗斯外交部12月8日发布通报称，12月7日已向日本驻俄大使馆提出抗议。俄方称，上富良野距离“俄罗斯领土”库纳希尔岛只有大约200公里，此举对俄罗斯安全构成直接威胁，若日本付诸实施，俄方将不得不采取反制措施。
 
@@ -636,11 +866,15 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 加拿大曼尼托巴大学(University of Manitoba)防务与安全研究中心学者赖小刚也持类似的观点。 赖小刚告诉美国之音说：“它标志着日本以更为积极的态度承担起自己的安全责任，也标志着日本国防工业的新水平。”
 
+对东北亚地区带来什么影响？
+
 居住在日本秋田的陈宥桦告诉美国之音，虽然日本《读卖新闻》与日本国际问题研究所今年的民调显示，74%的日本人赞成强化日本的防卫能力，但居住在导弹部署地附近的居民还是会有“避邻效应”。
 
 陈宥桦表示，目前上富良野驻地附近有部分居民抗议，担心导弹意外爆炸或者上富良野会成为敌国的攻击目标；不过，陈宥桦强调，该部署对整体印太区域而言，代表着日本“对于承担自身、乃至印太地区的防卫责任与稳定，一直都采取实际作为而非只是口号，不会因它国施压而停止”。
 
 曾是解放军中校的赖小刚指出，“25式高速滑翔弹” 的部署是事关东北亚安全的里程碑事件。他说：“这会有效增强民主国家海上联盟的军事威慑，也会巩固东北亚以及整个西太平洋的安全与稳定”。
+
+日俄关系近期不断恶化
 
 11月17日，日本防卫省通报称，两架疑似俄罗斯军机短暂进入了日本西南沿海的领空，日本航空自卫队随即紧急出动战机应对。据日本媒体报道，这是自2013年以来，日方首次确认有飞机沿类似航线进入日本领空。
 
@@ -648,15 +882,15 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 自10月以来，日本《北海道新闻》一位记者在俄罗斯因涉嫌间谍活动被拘留，同时日本烟草公司在俄四家制造实体于11月被俄方“临时管理”，其控制权移交至一家俄罗斯公司，再加上双方长期以来的领土争端，日俄关系持续恶化。
 
-此外，日本防卫省今年3月底在熊本市首次部署了具备“反击能力”的远程导弹“25式陆基反舰导弹”，当时外界普遍认为这是日本防卫政策向“反击能力”转型的重要一步。
+导弹部署
+
+日本防卫省今年3月底在熊本市首次部署了具备“反击能力”的远程导弹“25式陆基反舰导弹”，当时外界普遍认为这是日本防卫政策向“反击能力”转型的重要一步。
 
 根据日本共同社星期五的报道，与“25式陆基反舰导弹”同系列的舰载型预计在2026年末完成研发、2027年度起在护卫舰“照月”号开始运用；机载型则计划2027年度搭载到F-2战机性能提升型。
 
 陈宥桦告诉美国之音，日本在熊本部署不同类型的远程导弹，也暗示了“俄罗斯与中国一直是日本认为的两个潜在对手” 。
 
 美国战争部在回复美国之音请求置评的电邮中，表示对日本部署远程导弹一事“无可置评”。
-
-標籤：印太、军事、每日要闻
 
 > 原文出處：[日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件](https://www.voachinese.com/a/japan-deploys-long-range-missiles-near-russia--20261211/8234049.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -666,7 +900,7 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 *2026-12-11 20:45｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212072617im_%2Fhttps%3A%2Fgdb.voanews.com%2F82a4b345-7761-4a0a-b53e-576f6a9490c7_w250_r1_s.jpg&q=75" alt="英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)"></div><p align="center"><em>英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212072617im_%2Fhttps%3A%2Fgdb.voanews.com%2F82a4b345-7761-4a0a-b53e-576f6a9490c7_w250_r1_s.jpg&q=75" alt="英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)"></div><p align="center"><em>英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)</em></p>
 
 英伟达(Nvidia)首席执行官黄仁勋(Jensen Huang)已就个人及安全方面的疏漏致歉，并承诺对公司海外业务运营进行全面整改，以防止先进的超级智能(通常被称为人工智能或AI)芯片被转运至中国。
 
@@ -852,9 +1086,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[面对美国经济压力，伊朗宣布再次实施全国范围停摆](https://www.voachinese.com/a/iran-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211/8234007.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1090,7 +1324,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
@@ -1100,7 +1334,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[一名前美陆军士兵因串谋获取并向中国传输国防信息被判70个月监禁](https://www.voachinese.com/a/former-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211/8233980.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1252,9 +1486,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平](https://www.voachinese.com/a/france-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211/8233933.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1318,7 +1552,63 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 俄军袭击乌克兰巴士致20人死亡；导弹袭击迫使美国关闭驻基辅大使馆
 
-*2026-12-11 18:12｜美国之音*
+*2026-12-11 18:12*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/russian-attack-on-bus-kills-20-us-embassy-in-kyiv-closes-amid-russian-missile-barrage-20261211/8233967.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+俄军袭击乌克兰巴士致20人死亡；导弹袭击迫使美国关闭驻基辅大使馆
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 11:47 2026年12月14日 星期一
+
+* 美国之音
+
+2026年12月12日 02:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa63addd2-901f-4037-b265-a21467a062fb_w1023_r1_s.jpg&q=75" alt="Image 9: 这张由乌克兰紧急服务部门提供的照片显示，俄罗斯对乌克兰扎波罗热的袭击击中这辆公交车，造成20人死亡。(2026年12月11日)"></div><p align="center"><em>Image 9: 这张由乌克兰紧急服务部门提供的照片显示，俄罗斯对乌克兰扎波罗热的袭击击中这辆公交车，造成20人死亡。(2026年12月11日)</em></p>
+
+这张由乌克兰紧急服务部门提供的照片显示，俄罗斯对乌克兰扎波罗热的袭击击中这辆公交车，造成20人死亡。(2026年12月11日)
 
 乌克兰官员表示，俄罗斯对扎波罗热市一辆公交车发动的袭击造成至少20人死亡、11人受伤。
 
@@ -1330,11 +1620,15 @@ Your feedback will be used to help improve Google Translate
 
 联合国人权代表团本星期表示，6月1日至11月30日期间，乌克兰至少有2087名平民丧生，12390人受伤。这一数字比去年同期增加了76%。
 
+基辅爆炸事件中一名将军丧生
+
 基辅市中心星期五发生一起汽车爆炸事件，导致4人死亡，其中包括一名乌克兰准将及另外两名军官。乌克兰检方已将此次爆炸定性为恐怖袭击。
 
 乌克兰媒体报道，在爆炸中身亡的将军是北方作战司令部副司令谢尔希·西尔琴科(Serhii Sirchenko)。自俄罗斯发动全面入侵之初，他便一直以乌克兰军方高级指挥员之一的身份参与指挥部队作战。
 
 基辅市长维塔利·克利奇科(Vitali Klitschko)表示，此次爆炸与俄罗斯对该市发动的袭击无关。
+
+加里宁格勒局势紧张
 
 泽连斯基总统星期四援引乌克兰军事情报称，莫斯科计划在其位于波罗的海地区的飞地加里宁格勒部署的部队，从目前的3000人增加到超过4万人，并正图谋在欧洲制造进一步的不稳定。
 
@@ -1348,7 +1642,45 @@ Your feedback will be used to help improve Google Translate
 
 特朗普总统与北约秘书长吕特11月25日在佛罗里达州会晤后发表联合声明，敦促俄罗斯避免采取“任何可能有意或无意导致战争扩大的行动”。
 
-標籤：欧洲、军事、每日要闻
+打印
+
+This item is part of
+
+* #### 普京把和平协议的达成与攻占乌克兰顿涅茨克地区其余部分挂钩 * #### 俄罗斯声称在乌克兰扎波罗热和顿涅茨克地区取得进展，并展开导弹和无人机袭击 * #### 美国特使与克里姆林宫助手讨论换俘及战后安全问题 * #### 中情局局长：普京不太可能在春季之前寻求与乌克兰达成和平协议 * #### 英国情报官员：乌克兰战事爆发后已有60万俄军阵亡 * #### 俄罗斯主要核武器研究中心爆炸，五人丧生 * #### 特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[俄军袭击乌克兰巴士致20人死亡；导弹袭击迫使美国关闭驻基辅大使馆](https://www.voachinese.com/a/russian-attack-on-bus-kills-20-us-embassy-in-kyiv-closes-amid-russian-missile-barrage-20261211/8233967.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1470,7 +1802,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -1480,7 +1812,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[英国首相誓言在G20峰会上就乌克兰问题与普京正面交锋](https://www.voachinese.com/a/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213/8234552.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1512,7 +1844,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 10:46 2026年12月14日 星期一
+中国时间 11:47 2026年12月14日 星期一
 
 2026年12月13日 09:00
 
@@ -1532,7 +1864,7 @@ Video Player is loading.
 
 Current Time 0:00
 
-Loaded: 0.73%
+Loaded: 0.33%
 
 00:00
 
@@ -1622,9 +1954,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
@@ -1758,7 +2090,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
@@ -1768,7 +2100,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 > 原文出處：[【鹰与盾】美军F-16坠海，救人的竟是无人艇！从救人到突袭伊朗港口 揭秘美军在中东的无人舰队](https://www.voachinese.com/a/eagle-and-shield-ep164-20261210/8233805.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1778,7 +2110,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-11 04:00｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211164951im_%2Fhttps%3A%2Fgdb.voanews.com%2F653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w250_r1.jpg&q=75" alt="G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211164951im_%2Fhttps%3A%2Fgdb.voanews.com%2F653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w250_r1.jpg&q=75" alt="G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
 
 研究显示，G20成员国对2025年峰会承诺的履行率跌至2013年开始追踪以来的最低水平。G20峰会承诺越来越多，为什么兑现的却越来越少？特朗普总统将于１２月１４至１５日在迈阿密主持G20峰会。面对地缘政治竞争和成员国利益分歧，美国能否推动G20从会谈转向具体行动？多伦多大学G20研究小组主任约翰·柯顿(John Kirton) 接受美国之音采访时表示，他期待特朗普总统能够“让G20再次伟大”。
 
@@ -1912,7 +2244,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
@@ -1922,9 +2254,147 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 > 原文出處：[VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤](https://www.voachinese.com/a/voatoday-20261211/8234078.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤
+
+*2026-12-11*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+VOA快讯
+
+中国时间 11:44 2026年12月14日 星期一
+
+2026年12月12日 06:27
+
+* 美国之音
+
+* * *
+
+Video 2
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe9829ffa-e24e-4a92-f299-08df3efe22be_w1023_r1.jpg&q=75" alt="Image 7: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 7: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
+
+Video Player is loading.
+
+播放
+
+暂停
+
+Current Time 0:00
+
+Loaded: 0%
+
+00:00
+
+Duration 14:59
+
+Stream Type直播
+
+音量
+
+* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+
+更换播放源Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代码已经复制到剪贴板。
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
+
+2026年12月11日《VOA今日焦点》重点新闻内容包括：特朗普总统将在G20期间与中国国家主席习近平会晤；特朗普总统与普京通话，俄罗斯同意节日期间停火；梁杰财命案被告母亲现身法院 纽约市民要求司法伸张正义；埃森科特正式取代内塔尼亚胡出任以色列总理；纪念国际人权日 美国众议院举办人权展会；一名前美陆军士兵因串谋获取并向中国传输国防信息被判70个月监禁；美国海军近日宣布成立美国第九舰队，以加强对海军弹道导弹核潜艇部队的指挥与控制。
+
+分享
+
+* 复制链接 * Facebook * Twitter +%e7%89%b9%e6%9c%97%e6%99%ae%e6%80%bb%e7%bb%9f%e5%b0%86%e5%9c%a8G20%e6%9c%9f%e9%97%b4+%e4%b8%8e%e4%b8%ad%e5%9b%bd%e5%9b%bd%e5%ae%b6%e4%b8%bb%e5%b8%ad%e4%b9%a0%e8%bf%91%e5%b9%b3%e4%bc%9a%e6%99%a4&via=voachinese "Twitter") * WhatsApp * WhatsApp * Telegram * Line * Line * Email%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%80%BB%E7%BB%9F%E5%B0%86%E5%9C%A8G20%E6%9C%9F%E9%97%B4%20%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E6%99%A4 "Email")
+
+* 2026年12月11日#### VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战 * 2026年12月10日#### VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的 * 2026年12月9日#### VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人 * 2026年12月8日#### VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪 * 2026年12月5日#### VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼 * 2026年12月4日#### VOA今日焦点 (2026年12月3日) 黄仁勋参议院公听会受“拷问” 特朗普总统：让他专注发展英伟达
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg&q=75" alt="Image 9: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 9: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbdca06fb-66ac-4deb-0de4-08df3efe32e2_w33_r1.jpg&q=75" alt="Image 11: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的"></div><p align="center"><em>Image 11: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe5378728-ca0b-4f19-e63b-08df3f2283ee_w33_r1.jpg&q=75" alt="Image 13: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人"></div><p align="center"><em>Image 13: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F84b6ee17-6975-4824-1063-08df3f223b28_w33_r1.jpg&q=75" alt="Image 15: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪"></div><p align="center"><em>Image 15: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2c9e263b-9393-4095-c2c6-08df3efe370f_w33_r1.jpg&q=75" alt="Image 17: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼"></div><p align="center"><em>Image 17: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe1a057a8-c757-444e-8f85-b6e1641f4040_w33_r1.jpg&q=75" alt="Image 19: VOA今日焦点 (2026年12月3日) 黄仁勋参议院公听会受“拷问” 特朗普总统：让他专注发展英伟达"></div><p align="center"><em>Image 19: VOA今日焦点 (2026年12月3日) 黄仁勋参议院公听会受“拷问” 特朗普总统：让他专注发展英伟达</em></p>
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
+> 原文出處：[VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤](https://www.voachinese.com/a/8234078.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2048,7 +2518,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
@@ -2058,7 +2528,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
 > 原文出處：[美国之音中文广播 (2026年12月11日) 以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台；法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平](https://www.voachinese.com/a/8228862.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2202,9 +2672,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -2552,9 +3022,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -2746,7 +3216,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 10:46 2026年12月14日 星期一
+中国时间 11:47 2026年12月14日 星期一
 
 * 郑裕文
 
@@ -2820,9 +3290,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
@@ -2960,9 +3430,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 > 原文出處：[金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话](https://www.voachinese.com/a/kim-jong-un-to-make-first-state-visit-to-china-ahead-of-miami-g20-20261130/8229593.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3070,7 +3540,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -3080,7 +3550,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[菲律宾前总统杜特尔特在国际刑事法院的庭审中拒绝认罪](https://www.voachinese.com/a/former-philippines-president-duterte-pleads-not-guilty-as-trial-begins-at-international-criminal-court-20261130/8229562.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3258,9 +3728,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[菲律宾：中国“无权也无道德基础”指使菲律宾如何选择防务伙伴](https://www.voachinese.com/a/philippines-no-need-for-beijing-s-permission-to-pursue-defense-ties-20261127/8228643.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3540,9 +4010,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[美众议院通过旨在瓦解与中国有关联的诈骗集团的法案](https://www.voachinese.com/a/u-s-house-passes-bill-aimed-at-dismantling-scam-syndicates-linked-to-china-20261119/8225715.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3676,9 +4146,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -4078,7 +4548,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 10:18 2026年12月14日 星期一
+中国时间 11:48 2026年12月14日 星期一
 
 * 美国之音
 
@@ -4162,17 +4632,17 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[“四方安全对话”峰会结束，美日印澳深化“自由开放的印太”愿景](https://www.voachinese.com/a/quad-summit-concludes-deepen-commitment-to-a-free-and-open-indo-pacific-20261117/8224688.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4304,7 +4774,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -4314,7 +4784,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战](https://www.voachinese.com/a/world-leaders-warn-human-rights-are-under-pressure-on-human-rights-day-20261210/8233434.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4440,9 +4910,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 > 原文出處：[2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多](https://www.voachinese.com/a/press-freedom-worsens-globally-in-2026-despite-fewer-journalist-deaths-20261209/8233082.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4578,7 +5048,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
 
@@ -4588,7 +5058,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
 
 > 原文出處：[北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外](https://www.voachinese.com/a/nato-russia-20261202/8230686.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4708,9 +5178,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 > 原文出處：[COP31联合国气候峰会结束，未能达成协议](https://www.voachinese.com/a/cop31-un-climate-summit-ends-without-agreement-20261123/8227105.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4866,9 +5336,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 > 原文出處：[美中俄三方会谈 特朗普总统：我们正在创造历史，许多议题待讨论](https://www.voachinese.com/a/us-china-russia-trilateral-meeting-starts-trump-let-s-see-if-we-can-get-something-done-20261119/8225466.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5046,9 +5516,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -5168,9 +5638,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -5326,9 +5796,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[一文看懂：中菲外交辞令升温，南中国海局势面临哪些风险？](https://www.voachinese.com/a/explainer-china-philippines-tensions-and-the-risks-in-the-south-china-sea-20261016/8212108.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5442,9 +5912,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -5568,9 +6038,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
@@ -5718,9 +6188,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击](https://www.voachinese.com/a/ai-investment-is-keeping-global-growth-up-but-also-impact-job-market-20261012/8210428.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5746,7 +6216,7 @@ Your feedback will be used to help improve Google Translate
 
 VOA快讯
 
-中国时间 10:19 2026年12月14日 星期一
+中国时间 11:48 2026年12月14日 星期一
 
 2026年10月10日 08:00
 
@@ -5758,15 +6228,15 @@ Video 3
 
 Video Player is loading.
 
-Current Time 0:01
+Current Time 0:00
 
-Loaded: 10.99%
+Loaded: 0%
 
-Duration 3:56
+Duration 0:00
 
 Stream Type直播
 
-* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+* 更换播放源
 
 嵌入
 
@@ -5896,7 +6366,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -5906,7 +6376,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[卡岗、硖合宪三以镜像分子研究获诺贝尔化学奖](https://www.voachinese.com/a/kagan-soai-win-nobel-chemistry-prize-for-work-on-mirror-image-molecules-20261007/8208765.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -6028,7 +6498,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -6038,7 +6508,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[G20贸易部长会议将聚焦强迫劳动与产能过剩等议题](https://www.voachinese.com/a/g20-trade-ministers-take-on-forced-labor-and-global-overcapacity-20260928/8205375.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -6394,7 +6864,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -6404,7 +6874,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[特朗普总统在联合国大会演讲，重点表述伊朗、联合国改革和西半球问题](https://www.voachinese.com/a/president-trump-addresses-un-general-assembly-with-focus-on-iran-un-reform-western-hemisphere-20260922/8202958.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -6520,7 +6990,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -6530,9 +7000,135 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡](https://www.voachinese.com/a/russian-strikes-kill-five-in-ukraine-ahead-of-trump-zelenskyy-meeting-in-new-york-20260922/8202900.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 特别报道：美国总统特朗普第81届联大演说(同声传译)
+
+*2026-09-22*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+特别报道：美国总统特朗普第81届联大演说(同声传译)
+
+分享
+
+* 复制链接 * Facebook * Twitter &via=voachinese "Twitter") * WhatsApp * WhatsApp * Telegram * Line * Line * Email "Email")
+
+VOA快讯
+
+中国时间 11:48 2026年12月14日 星期一
+
+2026年9月22日 21:40
+
+* 樊冬宁
+
+* * *
+
+Video 3
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F35f417d1-c9ba-4f39-d448-08df13de69b6_w1023_r1.jpg&q=75" alt="Image 8: 特别报道：美国总统特朗普第81届联大演说(同声传译)"></div><p align="center"><em>Image 8: 特别报道：美国总统特朗普第81届联大演说(同声传译)</em></p>
+
+Video Player is loading.
+
+播放
+
+暂停
+
+Current Time 0:00
+
+Loaded: 0%
+
+0:00
+
+Duration 0:00
+
+Stream Type直播
+
+音量
+
+* 更换播放源
+
+更换播放源Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代码已经复制到剪贴板。
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
+
+美中峰会前夕，特朗普总统第六度在联合国大会发表演说，美国之音全程直播加同声传译，并有记者从联合国总部发来现场观察与幕后花絮，聚焦特朗普总统如何阐述美国外交政策与“美国优先”理念、中国在联合国的角色以及台湾推动入联的进展。
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+> 原文出處：[特别报道：美国总统特朗普第81届联大演说(同声传译)](https://www.voachinese.com/a/unga-special-live-20260922/8202885.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6732,7 +7328,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -6742,7 +7338,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[世界各国领导人齐聚纽约，共同应对全球紧张局势、冲突、海上袭击和人口流离](https://www.voachinese.com/a/world-leaders-gather-in-new-york-amid-global-tension-conflicts-maritime-attacks-and-displacement-20260918/8201607.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -6960,9 +7556,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[印度斡旋金砖峰会催生《新德里宣言》 印中关系回暖但进展有限](https://www.voachinese.com/a/india-mediates-brics-warming-with-china-with-limited-progress-20260914/8197882.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -7014,9 +7610,13 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 新德里金砖峰会看什么？中东冲突、去美元化、是否反美和回温的印中关系
 
-*2026-09-12 01:12｜杨安*
+*2026-09-12 01:12*
+
+台北 —
 
 第18次金砖国家峰会星期六(9月12日)在印度新德里登场，在中东冲突阴影垄罩下，这场包括冲突相关国家的高峰会恐怕难以避免分歧；而中国国家主席习近平在2020年中印边境冲突后首次访问印度，显示两国关系有望进一步改善。
+
+中东冲突恐成重要议题
 
 在美伊冲突近期升温，伊朗持续打击周遭国家美军基地之际，伊朗总统马苏德·佩泽希齐扬(Masoud Pezeshkian)星期五抵达新德里出席金砖国家会议。
 
@@ -7031,6 +7631,8 @@ Your feedback will be used to help improve Google Translate
 美国政治学者、政治风险研究和咨询公司欧亚集团(Eurasia Group)的创始人兼总裁伊恩·布雷默(Ian Bremmer)星期五在《时代》周刊撰文说，核心问题是峰会的最终公报将如何处理战争问题。最近举行的上海合作组织峰会在发表的最终文件中，含蓄地批评了美国和以色列。“我们将拭目以待，看看阿联酋代表团是否会允许德里方面使用类似的措辞。”
 
 印度金尔德全球大学国际事务学院副教授潘孟吉(Manoj Kumar Panigrahi)认为，如何对中东战争作出表态自然是峰会观察重点，不过超过半年的战争推升全球油价与通膨，而金砖国家成员又都是受影响最深的新兴经济体，“石油”是怎样都绕不开的议题。
+
+去美元化? 印中俄各有盘算
 
 至于与石油深度绑定的美元，在尝试推动去美元化金砖国家中也会是讨论重点。
 
@@ -7048,6 +7650,8 @@ Your feedback will be used to help improve Google Translate
 
 观察人士分析，随着俄罗斯因为战争开销而沦为中国附庸的角色，该机制内现在最具话语权的自然是印度和中国。
 
+印中争夺全球南方
+
 新德里尼赫鲁大学中国研究教授谢钢(Srikanth Kondapalli)9月7日在由南亚外国记者具乐部召开的研讨会上表示，对中国而言，中国希望将金砖国家定义为一个对抗西方的单边主义和保护主义的组织。他又说，金砖国家的扩张将更有利于中国而非其他国家。
 
 台湾淡江大学国际事务与战略研究所助理教授林筱甄指出，作为东道主的印度总理纳伦德拉·莫迪(Narendra Modi)希望借由主办金砖峰会的机会，获取更大话语权。
@@ -7064,6 +7668,8 @@ Your feedback will be used to help improve Google Translate
 
 林筱甄说，现阶段的俄罗斯比中印都更需要金砖机制，一来作为西方制度以外的替代方案，二来证明莫斯科没有被孤立于国际舞台之外。
 
+印度会继续淡化金砖内部反美的色彩？
+
 从最初寻求提高新兴经济体在全球治理中的话语权，到如今推动金融和国际治理体系多元化，金砖国家的合作正日益被视为挑战美国主导全球秩序的一股力量。
 
 但分析人士说，过去金砖内部的任何反美言论都会被印度消化掉，但由于美国和印度关系最近的疏远，今年可能有所不同。
@@ -7079,8 +7685,6 @@ Your feedback will be used to help improve Google Translate
 不过，欧亚集团的布雷默在《时代》杂志的 文章 中说，作为东道主，印度希望此次峰会在不激怒美国的前提下取得尽可能多的成果。印度始终重视与华盛顿关系的稳定，尤其将其视为制衡中国在亚洲及其他地区日益增长的影响力的重要手段。
 
 他说，金砖创始国印度、中国、俄罗斯和巴西的联盟并不十分紧密，这限制了该集团的野心。他还说一个分裂的金砖对美国构不成威胁。
-
-標籤：中国、全球议题、每日要闻
 
 > 原文出處：[新德里金砖峰会看什么？中东冲突、去美元化、是否反美和回温的印中关系](https://www.voachinese.com/a/brics-summit-preview-20260911/8196997.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -7166,6 +7770,62 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-10 18:52*
 
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/centcom-says-us-naval-blockade-cut-off-35-billion-in-iranian-oil-revenue-20261210/8233470.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 11:48 2026年12月14日 星期一
+
+* 美国之音
+
+2026年12月11日 02:52
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3f1f73ff-2c2b-4bbe-be93-e0b1404d3bd9_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：美国中央司令部司令、海军上将布拉德·库珀在美国国会山出席众议院军事委员会的一场工作会议，会议议题为“大中东及非洲地区的美国军事态势与国家安全挑战”。（2026年5月19日）"></div><p align="center"><em>Image 9: 资料照片：美国中央司令部司令、海军上将布拉德·库珀在美国国会山出席众议院军事委员会的一场工作会议，会议议题为“大中东及非洲地区的美国军事态势与国家安全挑战”。（2026年5月19日）</em></p>
+
+资料照片：美国中央司令部司令、海军上将布拉德·库珀在美国国会山出席众议院军事委员会的一场工作会议，会议议题为“大中东及非洲地区的美国军事态势与国家安全挑战”。（2026年5月19日）
+
 美国在中东地区的最高军事指挥官星期四(12月10日)说，美国对伊朗实施的海上封锁已导致伊朗军方损失了350多亿美元的收入，较10月份报告的250亿美元有大幅增加。
 
 布拉德·库珀(Brad Cooper)海军上将说，伊朗正在筹备2027年的预算，其中石油收入为“零”；此外，一家服务于伊朗伊斯兰革命卫队(IRGC)的国有银行已于两星期前倒闭；美国中央司令部(CENTCOM)仍在继续执行大约五个月前重新实施的封锁措施。
@@ -7206,7 +7866,43 @@ Your feedback will be used to help improve Google Translate
 
 特朗普总统誓言阻止伊朗获取核武器，并断言，如果伊朗政权有机会，它早就已经动用核武器了。
 
+打印
+
 This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入](https://www.voachinese.com/a/centcom-says-us-naval-blockade-cut-off-35-billion-in-iranian-oil-revenue-20261210/8233470.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -7526,7 +8222,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -7536,7 +8232,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[面临压力，伊朗关闭政府办公机构一天以节约能源](https://www.voachinese.com/a/under-pressure-iran-shuts-down-government-offices-for-a-day-to-save-energy-20261209/8233004.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -7706,9 +8402,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -7848,7 +8544,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -7858,7 +8554,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[贝森特财长：美国将加大对伊朗的经济施压](https://www.voachinese.com/a/secretary-bessent-says-us-economic-pressure-against-iran-to-intensify-20261208/8232572.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -7996,9 +8692,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[特朗普出席台积电亚利桑那扩厂动土，称美国芯片制造将很快取得全球重要地位](https://www.voachinese.com/a/president-trump-participates-tsmc-groundbreaking-ceremony-20261204/8231318.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -8182,9 +8878,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 > 原文出處：[台立委称台日经贸协定或下周签署](https://www.voachinese.com/a/taiwan-and-japan-could-sign-comprehensive-trade-agreement-as-early-as-next-week-20261203/8230883.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -8436,7 +9132,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
@@ -8446,7 +9142,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[黄仁勋再赴国会出席听证，誓言会将事件查个“水落石出”](https://www.voachinese.com/a/jensen-huang-to-testify-before-senate-in-opening-hearing-20261203/8230713.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -8566,9 +9262,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[因与伊朗交易有关联，美国财政部制裁巴基斯坦某银行阿联酋分行](https://www.voachinese.com/a/us-treasury-moves-to-sanction-uae-branch-of-pakistani-bank-over-links-with-iran-transactions-20261202/8230486.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -8906,9 +9602,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 

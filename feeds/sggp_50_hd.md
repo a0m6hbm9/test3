@@ -4,9 +4,9 @@
 
 据越通社报道，当地时间12月12日下午，越南党中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：越南党中央总书记、国家主席、苏林、迈阿密、G20峰会、越南美国、全球经济治理、2027 APEC年东道主、双边活动、国际难民事务
 
@@ -20,7 +20,7 @@
 
 苏林总书记、国家主席在会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚时高度评价近年来两国合作取得的丰硕成果，建议双方继续有效落实已达成的各项协议，研究制定具体举措，进一步深化能源、贸易、农业、旅游及民间交流等重要领域的专业合作。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
@@ -36,9 +36,9 @@
 
 12月9日上午，胡志明市人委会主席黎国峰在第十一届胡志明市人民议会第八次会议上发表讲话时表示，本市确定提高管理和调度能力，发挥体制优势，在可持续增长方面实现突破，并加快科技发展和数字化转型。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：重点任务、管理能力、体制优势、可持续增长、数字化转型、机制政策、公共投资、中小企业、战略基础设施、社会住房
 
@@ -46,15 +46,31 @@
 
 
 ---
+### 党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+*2026-12-14 10:36｜更新：2026-12-14 10:51*
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+標籤：苏林、总书记、国家主席、迈阿密、Jadestone Energy、阿德尔·沙乌奇、Carlyle Aviation Partners、亚历山大·拉斯纳瓦德、西贡解放日报
+
+> 原文出處：[党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%9C%A8%E7%BE%8E%E5%9B%BD%E4%BC%9A%E8%A7%81jadestone-energy%E5%92%8Ccarlyle-aviation-partners%E5%85%AC%E5%8F%B8%E8%B4%9F%E8%B4%A3%E4%BA%BA-post147674.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 苏林总书记、国家主席见证越美双方交换多份双边合作文本
 
-*2026-12-14 09:16*
+*2026-12-14 09:16｜更新：2026-12-14 10:08*
 
 越通社特派记者报道，出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，党中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-9269-1713.jpg&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：苏林、总书记、国家主席、2026年G20峰会、越美双边合作文本、迈阿密市、越南科技部、Meta、Trump Tower Hanoi、Sun PhuQuoc Airways
 
@@ -68,9 +84,9 @@
 
 据越通社报道，当地时间12月13日上午，越南党中央总书记、国家主席苏林在美国迈阿密市会见了美国FedEx、Golding Brothers Partners、Atlas Air Worldwide、FTAI Aviation等集团领导。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-9269-1713.jpg&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：苏林、美国迈阿密、FedEx联邦快递、Golding Brothers Partners、Atlas Air Worldwide、FTAI Aviation、越美合作、航空货运、国际物流、隆城机场
 
@@ -84,9 +100,9 @@
 
 据越通社报道，在出席G20峰会并在美国开展系列双边活动期间，当地时间12月13日中午，越南党中央总书记、国家主席苏林在全球技术论坛上发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-9269-1713.jpg&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：苏林、党中央总书记、国家主席、全球技术论坛、科学技术、创新创意、数字化转型、人工智能、半导体产业、数字基础设施
 
@@ -100,29 +116,13 @@
 
 据越通社报道，当地时间12月13日上午，越南党中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-9269-1713.jpg&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：苏林、迈阿密、莫德纳公司、越南疫苗股份公司、越南疫苗产业、mRNA技术、疫苗研发、疫苗生产、波音公司、波音全球集团
 
 > 原文出處：[越南党中央总书记、国家主席苏林会见美国企业及跨国集团代表](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E4%BC%9A%E8%A7%81%E7%BE%8E%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%8F%8A%E8%B7%A8%E5%9B%BD%E9%9B%86%E5%9B%A2%E4%BB%A3%E8%A1%A8-post147664.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
-
-*2026-12-13 21:10*
-
-据越通社报道，在2026年越南国际防务展框架下，越南与英国、美国、韩国、加拿大、日本等合作伙伴联合举办了系列国防工业合作研讨会，为双方管理机构、科研院所及国防工业企业搭建了面对面直接交流的平台。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
-
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
-
-標籤：越南、韩国、加拿大、日本、2026年越南国际防务展、英国、美国、越美全面战略伙伴关系、越英全面战略伙伴关系、越加全面战略伙伴关系
-
-> 原文出處：[2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E7%B3%BB%E5%88%97%E7%A0%94%E8%AE%A8%E4%BC%9A%E6%90%AD%E5%BB%BA%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E6%96%B0%E6%A1%A5%E6%A2%81-post147658.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -132,7 +132,7 @@
 
 值传统农历新年即将来临，胡志明市黄馆联勇堂国术龙狮团第五十届理事会，于公历十二月十二日晚假莲潭水榭酒楼举行新届理事会就职暨点睛开光礼。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=1200&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -142,11 +142,43 @@
 
 
 ---
+### 菲律宾马尼拉一直升机坠毁 5人受伤
+
+*2026-12-14 10:38*
+
+据中新网援引菲律宾媒体12月13日报道，一架直升机当天在菲律宾首都地区蒙廷卢帕市起飞后不久坠毁，机上5人受伤并被送医治疗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+標籤：菲律宾、马尼拉、直升机、蒙廷卢帕市、5人受伤、菲律宾首都、贝尔505型直升机、西贡解放日报
+
+> 原文出處：[菲律宾马尼拉一直升机坠毁 5人受伤](https://cn.sggp.org.vn/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E9%A9%AC%E5%B0%BC%E6%8B%89%E4%B8%80%E7%9B%B4%E5%8D%87%E6%9C%BA%E5%9D%A0%E6%AF%81-5%E4%BA%BA%E5%8F%97%E4%BC%A4-post147670.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 12月14日汇率：美元汇率一律上涨
+
+*2026-12-14 10:07｜黎芳／越通社*
+
+12月14日，越南盾兑美元汇率在各家银行一律上涨。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：汇率、越南盾、美元、中心汇率、越南国家银行、Vietcombank、BIDV、人民币、西贡解放日报
+
+> 原文出處：[12月14日汇率：美元汇率一律上涨](https://cn.sggp.org.vn/12%E6%9C%8814%E6%97%A5%E6%B1%87%E7%8E%87%E7%BE%8E%E5%85%83%E6%B1%87%E7%8E%87%E4%B8%80%E5%BE%8B%E4%B8%8A%E6%B6%A8-post147672.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 上周国际经济十大要闻
 
 *2026-12-14 09:39*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/usd-15032025-01-7512-4956.jpg?w=1200&ssl=1&quality=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
 
 12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
 
@@ -162,7 +194,7 @@
 
 12月14日上午，南部气象水文台预报，未来3天，南部地区和胡志明市天气普遍晴朗，云量较少，局部地区出现高温。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/vna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg?w=1200&ssl=1&quality=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
 
 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
@@ -176,7 +208,7 @@
 
 *2026-12-14 09:22｜《越通社》*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/usd-15032025-01-7512-4956.jpg?w=1200&ssl=1&quality=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
 
 12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
 
@@ -192,7 +224,7 @@
 
 据越通社报道，老挝媒体在报道2026年越南国际防务展时称，本届防务展集中展示了越南在自主研发、设计和制造武器及技术装备方面的诸多丰硕成果，其中多款新产品充分折射出越南在科学技术以及军事装备研发、生产能力上的长足进步。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
@@ -204,13 +236,13 @@
 ---
 ### 2026年越南国际防务展吸引约70万人次观展
 
-*2026-12-14 08:40｜更新：2026-12-14 09:27｜陈平、嘉庆*
+*2026-12-14 08:40｜更新：2026-12-14 09:54｜陈平、嘉庆*
 
 在为期4天的展期内，展会累计接待观展人数约70万人次。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：黎光道上将、2026年越南国际防务展、越南人民军副总参谋长、各国际合作伙伴、越南
 
@@ -224,7 +256,7 @@
 
 据越通社报道，老街省边境旅游不仅有助于增进民间友好交流、巩固对外关系，还能有效挖掘边境地区旅游潜力，推动当地经济社会高质量发展。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_06/potal-quy-nhon-mo-khong-gian-phat-trien-moi-8843645-29-9656.jpg?w=1200&ssl=1&quality=75" alt="2026年国家旅游年: 嘉莱省接待游客同比增长近30%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-quy-nhon-mo-khong-gian-phat-trien-moi-8843645-29-9656.jpg&q=75" alt="2026年国家旅游年: 嘉莱省接待游客同比增长近30%"></div>
 
 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
 
@@ -234,47 +266,15 @@
 
 
 ---
-### 越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
-
-*2026-12-14 06:47*
-
-据越通社报道，应美国总统唐纳德·特朗普邀请，越南党中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_12_14/img-8703-1372-9872.jpeg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在全球技术论坛上发表讲话。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在全球技术论坛上发表讲话。图自越通社</em></p>
-
-越南党中央总书记、国家主席苏林：推动增长与合作，为共同繁荣开辟道路
-
-標籤：越南、党中央总书记、国家主席、苏林、外交部、范光荣、美国、越美全面战略伙伴关系、2027 年APEC会议、世界贸易组织（WTO）
-
-> 原文出處：[越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%87%BA%E5%B8%ADg20%E5%B3%B0%E4%BC%9A%E5%BD%B0%E6%98%BE%E5%9B%BD%E5%AE%B6%E5%9C%B0%E4%BD%8D-%E6%8B%93%E5%B1%95%E5%90%88%E4%BD%9C%E4%B8%8E%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4-post147651.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 构建现代化、具备区域和国际贸易互联互通能力的口岸经济区
-
-*2026-12-14 06:00*
-
-据越通社报道，位于越中边境线上的谅山省芝麻口岸多年来已成为重要的贸易枢纽之一，为促进进出口活动，边境贸易发展，为当地居民创造生计作出了积极贡献。随着发展需求不断提高，口岸地区的基础设施和功能空间仍存在一定局限，尚未充分发挥其潜力和优势。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/usd-15032025-01-7512-4956.jpg?w=1200&ssl=1&quality=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：越南、谅山省、芝麻口岸、同登-谅山口岸经济区管委会、越中边境线、政府总理于2026年9月4日的第1723号《决定》、数字技术、数字化转型、谅山省人委会
-
-> 原文出處：[构建现代化、具备区域和国际贸易互联互通能力的口岸经济区](https://cn.sggp.org.vn/%E6%9E%84%E5%BB%BA%E7%8E%B0%E4%BB%A3%E5%8C%96%E5%85%B7%E5%A4%87%E5%8C%BA%E5%9F%9F%E5%92%8C%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%BA%92%E8%81%94%E4%BA%92%E9%80%9A%E8%83%BD%E5%8A%9B%E7%9A%84%E5%8F%A3%E5%B2%B8%E7%BB%8F%E6%B5%8E%E5%8C%BA-post147645.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 2026年越南国际防务展：越南科技闪耀海陆空
 
 *2026-12-13 17:14｜更新：2026-12-13 18:14*
 
 据越通社报道，2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：越南、无人航行器技术、国防部、国防工业总局下、军用船舶设计院、军队电信工业集团（Viettel）、Viettel航空航天总公司、越南飞行传奇公司（Flying Legend Vietnam）、意大利、2026年第三届越南国际防务展
 
@@ -288,7 +288,7 @@
 
 12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=1200&ssl=1&quality=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
 越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
@@ -304,7 +304,7 @@
 
 12月12日，2026年第十届全国体育运动会闭幕仪式在胡志明市富寿马戏团和多功能表演剧场（富寿坊）隆重举行。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=1200&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
 
 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
 
@@ -320,7 +320,7 @@
 
 西贡国际大学（SIU）日前举行第三届“东方之行”文化节（Journey to the East），通过丰富多彩的文化体验与艺术展演，带领师生领略东方文化的独特魅力，感受不同文化的深厚底蕴。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_30/hs-8835-9184.jpg?w=1200&ssl=1&quality=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div><p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div><p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
 
 2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
 
@@ -336,7 +336,7 @@
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_03/vf-5924-4316.jpg?w=1200&ssl=1&quality=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div><p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_03%2Fvf-5924-4316.jpg&q=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div><p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
 
 《绽放 VI——从实验到现实》展览再现科学知识向现实生活应用转化的历程
 
@@ -352,7 +352,7 @@
 
 值越南人民军建军日（12月22日）到来之际，12月11日至13日，胡志明市左关坊领导率领代表团，与各华人会馆代表及退伍军人前往第四海军区司令部开展探访慰问活动，与海军亲切交流，致以节日问候和诚挚祝福。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=1200&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -368,13 +368,45 @@
 
 12月12日，胡志明市司令部举行“全民建设强大、现代化国防”运动启动仪式第二次预演。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：胡志明市、司令部、全民建设强大现代化国防、运动启动仪式预演、武文田少将、闭海朝少将、越南人民军、建军82周年、全民国防日、37周年
 
 > 原文出處：[胡志明市举行“全民建设强大、现代化国防”运动启动仪式预演](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%B8%BE%E8%A1%8C%E5%85%A8%E6%B0%91%E5%BB%BA%E8%AE%BE%E5%BC%BA%E5%A4%A7%E7%8E%B0%E4%BB%A3%E5%8C%96%E5%9B%BD%E9%98%B2%E8%BF%90%E5%8A%A8%E5%90%AF%E5%8A%A8%E4%BB%AA%E5%BC%8F%E9%A2%84%E6%BC%94-post147614.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+*2026-12-14 06:47*
+
+据越通社报道，应美国总统唐纳德·特朗普邀请，越南党中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-9269-1713.jpg&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：越南、党中央总书记、国家主席、苏林、外交部、范光荣、美国、越美全面战略伙伴关系、2027 年APEC会议、世界贸易组织（WTO）
+
+> 原文出處：[越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%87%BA%E5%B8%ADg20%E5%B3%B0%E4%BC%9A%E5%BD%B0%E6%98%BE%E5%9B%BD%E5%AE%B6%E5%9C%B0%E4%BD%8D-%E6%8B%93%E5%B1%95%E5%90%88%E4%BD%9C%E4%B8%8E%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4-post147651.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 构建现代化、具备区域和国际贸易互联互通能力的口岸经济区
+
+*2026-12-14 06:00*
+
+据越通社报道，位于越中边境线上的谅山省芝麻口岸多年来已成为重要的贸易枢纽之一，为促进进出口活动，边境贸易发展，为当地居民创造生计作出了积极贡献。随着发展需求不断提高，口岸地区的基础设施和功能空间仍存在一定局限，尚未充分发挥其潜力和优势。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：越南、谅山省、芝麻口岸、同登-谅山口岸经济区管委会、越中边境线、政府总理于2026年9月4日的第1723号《决定》、数字技术、数字化转型、谅山省人委会
+
+> 原文出處：[构建现代化、具备区域和国际贸易互联互通能力的口岸经济区](https://cn.sggp.org.vn/%E6%9E%84%E5%BB%BA%E7%8E%B0%E4%BB%A3%E5%8C%96%E5%85%B7%E5%A4%87%E5%8C%BA%E5%9F%9F%E5%92%8C%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%BA%92%E8%81%94%E4%BA%92%E9%80%9A%E8%83%BD%E5%8A%9B%E7%9A%84%E5%8F%A3%E5%B2%B8%E7%BB%8F%E6%B5%8E%E5%8C%BA-post147645.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -384,13 +416,29 @@
 
 据越通社报道，2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-9269-1713.jpg&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：越南、外交部、黎氏秋姮、陈青敏、国会主席、哈萨克斯坦、俄罗斯
 
 > 原文出處：[巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊](https://cn.sggp.org.vn/%E5%B7%A9%E5%9B%BA%E6%94%BF%E6%B2%BB%E4%BA%92%E4%BF%A1%E6%B7%B1%E5%8C%96%E8%B6%8A%E5%8D%97%E4%B8%8E%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6%E5%8F%8A%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6%E7%9A%84%E4%BC%A0%E7%BB%9F%E5%8F%8B%E8%B0%8A-post147648.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+*2026-12-13 21:10*
+
+据越通社报道，在2026年越南国际防务展框架下，越南与英国、美国、韩国、加拿大、日本等合作伙伴联合举办了系列国防工业合作研讨会，为双方管理机构、科研院所及国防工业企业搭建了面对面直接交流的平台。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：越南、韩国、加拿大、日本、2026年越南国际防务展、英国、美国、越美全面战略伙伴关系、越英全面战略伙伴关系、越加全面战略伙伴关系
+
+> 原文出處：[2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E7%B3%BB%E5%88%97%E7%A0%94%E8%AE%A8%E4%BC%9A%E6%90%AD%E5%BB%BA%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E6%96%B0%E6%A1%A5%E6%A2%81-post147658.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -400,7 +448,7 @@
 
 据越通社报道，当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_26/potal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg?w=1200&ssl=1&quality=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div><p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div><p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
 
 贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
 
@@ -416,7 +464,7 @@
 
 据中新网报道， 菲律宾火山地震研究所12月13日表示，坎拉翁火山当天清晨连续发生两次中等强度爆发式喷发，前后历时17分钟。西内格罗斯省两地出现火山灰飘落。目前，该火山维持2级警戒。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -432,7 +480,7 @@
 
 贯彻落实越南共产党第十四次全国代表大会《文件》精神以及党中央政治局2026年1月7日颁布的关于发展越南文化的第8号《决议》，广宁将文化产业确定为重要增长动力，着力从单纯开发资源转向建设创意生态体系。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_06/potal-quy-nhon-mo-khong-gian-phat-trien-moi-8843645-29-9656.jpg?w=1200&ssl=1&quality=75" alt="2026年国家旅游年: 嘉莱省接待游客同比增长近30%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-quy-nhon-mo-khong-gian-phat-trien-moi-8843645-29-9656.jpg&q=75" alt="2026年国家旅游年: 嘉莱省接待游客同比增长近30%"></div>
 
 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
 
@@ -448,45 +496,13 @@
 
 加拿大首次在展会设立独立国家展馆并组织8家防务企业参展，表明加方对本届防务展、对越南乃至整个地区的关注度持续升温。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：越南、加拿大、2026年越南国际防务展、德里克·麦考利（Derek Macaulay）中将、英国、国防部、国防工业总局、越英伙伴关系、印太地区、英国驻越南国防武官
 
 > 原文出處：[2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B6%8A%E5%8D%97%E4%B8%8E%E5%90%84%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E7%9A%84%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%90%88%E4%BD%9C%E5%89%8D%E6%99%AF%E5%B9%BF%E9%98%94-post147654.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 手机充电时发生爆炸 12岁男童痛失右眼球
-
-*2026-12-13 18:42｜玉蓉*
-
-手机在充电过程中突然爆炸，导致一名男童双眼及双手严重受伤。患儿被迫接受右眼球摘除手术，一节手指断离，其余手指亦遭受重创。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=1200&ssl=1&quality=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
-
-越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
-
-標籤：老街省全科医院、中央眼科医院、眼球、眼角膜、充电、易燃物品、发生爆炸、摘除手术
-
-> 原文出處：[手机充电时发生爆炸 12岁男童痛失右眼球](https://cn.sggp.org.vn/%E6%89%8B%E6%9C%BA%E5%85%85%E7%94%B5%E6%97%B6%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8-12%E5%B2%81%E7%94%B7%E7%AB%A5%E7%97%9B%E5%A4%B1%E5%8F%B3%E7%9C%BC%E7%90%83-post147656.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南希望美国及国际友人继续在新时代新征程上给予支持
-
-*2026-12-13 17:55*
-
-据越通社报道，越南常驻联合国代表团团长杜雄越大使12月11日晚在美国纽约主持见面会，答谢美国和国际友人，分享越南2026年突出成就和2027年发展方向。老挝、古巴和尼加拉瓜常驻联合国代表团的大使及外交官也出席了活动。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
-
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
-
-標籤：越南、杜雄越大使、党中央总书记、国家主席、苏林、联合国、越美全面战略伙伴关系、党“十四大”《决议》、国际海洋法法庭（ITLOS）、美国
-
-> 原文出處：[越南希望美国及国际友人继续在新时代新征程上给予支持](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%B8%8C%E6%9C%9B%E7%BE%8E%E5%9B%BD%E5%8F%8A%E5%9B%BD%E9%99%85%E5%8F%8B%E4%BA%BA%E7%BB%A7%E7%BB%AD%E5%9C%A8%E6%96%B0%E6%97%B6%E4%BB%A3%E6%96%B0%E5%BE%81%E7%A8%8B%E4%B8%8A%E7%BB%99%E4%BA%88%E6%94%AF%E6%8C%81-post147652.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -496,7 +512,7 @@
 
 距离圣诞节仅剩十余天，胡志明市多条街道、教堂及教区已张灯结彩、璀璨夺目。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/vna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg?w=1200&ssl=1&quality=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
 
 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
@@ -512,7 +528,7 @@
 
 12月13日，胡志明市司法厅与市律师团配合举办2026年律师执业相关法律专题培训会议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/vna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg?w=1200&ssl=1&quality=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
 
 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
@@ -528,7 +544,7 @@
 
 河内市人民检察院近日发布起诉书，以《刑法》第189条第3款规定的“非法运输货物、货币跨境罪”，起诉被告人阮文恋（1978年出生，居住于河靖省奇春乡）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_01/aic-5651-9410.jpg?w=1200&ssl=1&quality=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
 
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
@@ -544,7 +560,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月10日下午，胡志明市人民法院对伪造8名海外亲属死亡证明以侵占继承房产案的各名被告作出初审判决。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_01/aic-5651-9410.jpg?w=1200&ssl=1&quality=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
 
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
@@ -560,7 +576,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月10日，胡志明市公安机关正式公布关于社交网站上传“12月7日一名学生在校门口遭陌生男子诱拐绑架”疑似事件的核查结果。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_01/aic-5651-9410.jpg?w=1200&ssl=1&quality=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
 
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
@@ -576,7 +592,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 岁末佳节来临，位于 Union Square 三楼的 Noi 餐厅推出两款地中海风味节日菜单：Noël Set Menu圣诞套餐（2026年12月1日至23日）及 The Grand Festive Menu 节庆菜单（2026年12月24日至2027年1月3日）。餐厅环境优雅温馨，充满圣诞气息，适合商务会晤、庆祝特别时刻及亲友聚餐，皆是理想之选。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=1200&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
@@ -592,7 +608,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 敬请读者关注招聘信息，欢迎有意者查询及应征。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=1200&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
@@ -608,7 +624,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 对于喜爱越南传统滴漏咖啡的人而言，浓郁醇厚的咖啡香始终令人回味。TWOSIX COFFEE 推出纸袋滤泡咖啡，以轻巧便捷的设计，让传统咖啡融入现代生活，满足办公室、居家及旅行等不同场景的饮用需求。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=1200&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
@@ -624,7 +640,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据新华社消息，据菲律宾媒体13日报道，该国甲米地省日前发生一起运钞车劫案，7名武装人员劫持运钞车并抢走大约2亿菲律宾比索（约合312万美元）的现金，目前案件正在调查中。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -634,29 +650,13 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 塞尔维亚军工厂爆炸致11死1772伤 全国哀悼三天
-
-*2026-12-13 09:54*
-
-军工厂爆炸致11死1772伤，爆炸时天空腾起巨大蘑菇云，塞尔维亚宣布全国哀悼三天，两地进入紧急状态，最新情况汇总
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-標籤：塞尔维亚、军工厂爆炸、贝尔格莱德、巴里奇、爆炸事件、医疗救助、应急机制、奥布雷诺瓦茨、丘卡里察
-
-> 原文出處：[塞尔维亚军工厂爆炸致11死1772伤 全国哀悼三天](https://cn.sggp.org.vn/%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E8%87%B411%E6%AD%BB1772%E4%BC%A4-%E5%85%A8%E5%9B%BD%E5%93%80%E6%82%BC%E4%B8%89%E5%A4%A9-post147633.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 胡志明市8名优秀少数民族学生、青年获表扬
 
 *2026-12-12 14:45｜更新：2026-12-12 15:46｜心雨*
 
 12月11日至13日，民族与宗教部联合教育与培训部、越南祖国阵线中央委员会举办2026年优秀少数民族学生、青年聚会及表扬活动。来自全国各地的100多名学生、青年获表扬，其中胡志明市共有8名优秀少数民族学生、青年获此殊荣，肯定他们在学习、竞赛及工作等领域取得的优异成绩。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=1200&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -672,7 +672,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月13日，共青团胡志明市市委、胡志明市国立大学与市科技厅配合举办2026年第28届尤雷卡(Euréka)科研大学生奖总结暨颁奖仪式。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_30/hs-8835-9184.jpg?w=1200&ssl=1&quality=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div><p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div><p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
 
 2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
 
@@ -688,7 +688,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月12日，胡志明市教育与培训厅通报了元康外语中心的运营情况。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_30/hs-8835-9184.jpg?w=1200&ssl=1&quality=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div><p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div><p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
 
 2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
 
@@ -704,7 +704,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_13/dai-hoi-the-thao-6515-871.jpg?w=1200&ssl=1&quality=75" alt="本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮"></div><p align="center"><em>本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_13%2Fdai-hoi-the-thao-6515-871.jpg&q=75" alt="本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮"></div><p align="center"><em>本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮</em></p>
 
 2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一
 
@@ -720,9 +720,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_13/potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg?w=1200&ssl=1&quality=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 標籤：烈士亲属、DNA生物样本、广治古城、500昼夜行动、知恩图报、饮水思源、范氏青茶、香溪乡、胡志明市黎氏莲文化公园
 
@@ -736,7 +736,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 胡志明市正进入加快都市整饬的阶段，决心到2030年完成迁移逾4万间在河涌与沿涌住房的目标。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/vna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg?w=1200&ssl=1&quality=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
 
 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
@@ -752,7 +752,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 7月1日上午，正在委内瑞拉执行国际救援任务的越南公安部工作组通报称，救援力量已抵达位于拉瓜伊拉州一栋倒塌的9层居民楼现场。目前，仍有15名居民被困在废墟之中。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/vna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg?w=1200&ssl=1&quality=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
 
 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
@@ -768,7 +768,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/yqdxlbjwq/2026_12_05/a0c68e1e008080ded991-4282-5714-340-8962.jpg?w=1200&ssl=1&quality=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
 
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 
@@ -784,7 +784,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 出席2026年越南国际防务展的各国驻越大使、国际组织代表及外国代表团高度评价本届展会的规模和专业水平，认为展会为深化与越南在国防工业领域的合作提供了良好契机。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/yqdxlbjwq/2026_12_05/a0c68e1e008080ded991-4282-5714-340-8962.jpg?w=1200&ssl=1&quality=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
 
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 

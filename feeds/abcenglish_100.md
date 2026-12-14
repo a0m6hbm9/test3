@@ -1,3 +1,99 @@
+### Can you roll back your data exposure online?
+
+*2026-12-14 03:42｜Anna Chisholm*
+
+There are some limited ways to reduce risks when it comes to your personal and financial information.
+
+標籤：Online Safety、Cyber Crime
+
+> 原文出處：[Can you roll back your data exposure online?](https://www.abc.net.au/news/2026-12-14/can-you-roll-back-your-data-exposure-online/107495800)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Fresh produce returned to Tasmanian farm in wake of Woolworths hack
+
+*2026-12-14 03:41｜Sandy Powell*
+
+Tasmanian produce grown for the interstate market has been unable to leave the island as the fallout from the Woolworths cyber attack continues.
+
+標籤：Local Food Systems、Cyber Security、Food Delivery Services、Supermarkets
+
+> 原文出處：[Fresh produce returned to Tasmanian farm in wake of Woolworths hack](https://www.abc.net.au/news/2026-12-14/tas-produce-from-tasmania-affected-by-woolies-hack/107496874)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Victoria Police cracking down on firebugs during summer danger period
+
+*2026-12-14 03:31｜Laura Mayers*
+
+Locals and visitors alike can expect an increase in patrols in high-risk areas as authorities look to crack down on deliberately lit and unlawful fires.
+
+標籤：Bushfires、Arson
+
+> 原文出處：[Victoria Police cracking down on firebugs during summer danger period](https://www.abc.net.au/news/2026-12-14/fire-danger-period-crackdown-on-offenders-victoria/107495752)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Businesses could lose $50k a week due to Woolworths cyber attack
+
+*2026-12-14 03:30｜Amelia Walters*
+
+Beverage company Nippy's says it could lose tens of thousands of dollars a week if Woolworths deliveries aren't able to be redistributed following the cyber attack.
+
+標籤：Cyber Crime、Retail Industry
+
+> 原文出處：[Businesses could lose $50k a week due to Woolworths cyber attack](https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Breaking: At least 37 people killed by magnitude-5.8 earthquake in China
+
+*2026-12-14 03:05*
+
+A rescue team of more than 900 people has been mobilised to help unblock roads and pull trapped residents from rubble in China's northwest.
+
+標籤：Earthquakes
+
+> 原文出處：[Breaking: At least 37 people killed by magnitude-5.8 earthquake in China](https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 'ISIS bride' who returned to Sydney granted bail amid alleged terror links
+
+*2026-12-14 02:53｜Jamie McKinnell*
+
+Janai Samarra Safar faces charges of being a member of a terrorist organisation and entering or remaining in a declared conflict zone.
+
+標籤：Courts、Islam、Terrorism
+
+> 原文出處：['ISIS bride' who returned to Sydney granted bail amid alleged terror links](https://www.abc.net.au/news/2026-12-14/nsw-janai-samarra-safar-islamic-state-bail-granted/107496680)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Woman charged with murder after 28-year-old partner's death in hospital
+
+*2026-12-14 02:52｜Matt Garrick*
+
+NT Police have confirmed a 28-year-old woman has been charged with murder after her partner died in Royal Darwin Hospital.
+
+標籤：Crime、Homicide、Domestic Violence
+
+> 原文出處：[Woman charged with murder after 28-year-old partner's death in hospital](https://www.abc.net.au/news/2026-12-14/woman-charged-with-murder-after-partner-death-minyerri-nt/107495940)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Cyber attack targets IT systems of Tasmania Legal Aid service
+
+*2026-12-14 02:51｜Josh Duggan*
+
+A cyber attack has attempted to gain unauthorised access to the IT systems of Tasmania Legal Aid, resulting in the body shutting down its online lodgement system as a precaution.
+
+標籤：Cyber Security、Cyber Crime
+
+> 原文出處：[Cyber attack targets IT systems of Tasmania Legal Aid service](https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Police seize nearly $50,000 from alleged illegal gambling ring in Toorak
 
 *2026-12-14 02:37｜Natasha Schapova*
@@ -10,7 +106,7 @@ Authorities searched an apartment in Melbourne's south-east where 13 people had 
 
 
 ---
-### Man charged with allegedly planning terrorist act, child abuse offences
+### Man accused of terror plot charged with almost 300 child abuse offences
 
 *2026-12-14 02:23*
 
@@ -18,7 +114,7 @@ The 18-year-old is alleged to have drafted a manifesto and discussed carrying ou
 
 標籤：Crime
 
-> 原文出處：[Man charged with allegedly planning terrorist act, child abuse offences](https://www.abc.net.au/news/2026-12-14/qld-man-charged-with-298-more-offences/107496486)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Man accused of terror plot charged with almost 300 child abuse offences](https://www.abc.net.au/news/2026-12-14/qld-man-charged-with-298-more-offences/107496486)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -34,7 +130,7 @@ While wars rage, tariffs wreak havoc on trade relationships and climate disrupti
 
 
 ---
-### PM says advanced AI models 'explicitly' discussed with tech CEOs
+### Albanese meets Anthropic, OpenAI CEOs in push for frontier model access
 
 *2026-12-14 02:16｜Tom Lowrey*
 
@@ -42,7 +138,7 @@ The prime minister has used the meeting with AI company bosses to press the issu
 
 標籤：AI、Federal Government、Government and Politics、Federal Parliament、Cyber Security
 
-> 原文出處：[PM says advanced AI models 'explicitly' discussed with tech CEOs](https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Albanese meets Anthropic, OpenAI CEOs in push for frontier model access](https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -199,99 +295,3 @@ An NDIS support provider is $80,000 in debt after trying to help maintain a woma
 標籤：People With Disability、Carers、Health Policy
 
 > 原文出處：[NDIS cuts force 23yo woman out of home and into hospital](https://www.abc.net.au/news/2026-12-14/woman-with-disability-in-hospital-after-ndis-cuts/107480266)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Another 40C day for parts of Sydney as heatwave rolls on
-
-*2026-12-13 20:18*
-
-A cool change is forecast to move up the NSW coast from Monday afternoon, bringing much-needed relief to parts of the state after 40-degree-plus temperatures.
-
-標籤：Heatwaves、Weather Forecasts
-
-> 原文出處：[Another 40C day for parts of Sydney as heatwave rolls on](https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Young doctor's cancer journey prompts medical graduate to stay regional
-
-*2026-12-13 20:13｜Katrina Beavan*
-
-Medical students at the city-based university can now complete their entire studies from select regional locations. As the program's inaugural cohort graduates, there are calls to build on it to address the rural doctor shortage.
-
-標籤：Doctors and Medical Professionals、Universities、Regional Communities
-
-> 原文出處：[Young doctor's cancer journey prompts medical graduate to stay regional](https://www.abc.net.au/news/2026-12-14/uq-medical-pathway-class-graduates-doctor-shortage/107479250)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Aussie misses maiden European Tour win as Frenchman hits eagle on last hole
-
-*2026-12-13 20:06*
-
-Austin Bautista has come agonisingly close to celebrating a memorable 30th birthday, but was undone by his own error and a moment of brilliance by Frenchman Julien Sale.
-
-標籤：Golf、Sport
-
-> 原文出處：[Aussie misses maiden European Tour win as Frenchman hits eagle on last hole](https://www.abc.net.au/news/2026-12-14/austin-bautista-ties-for-second-at-european-tour-mauritius-open/107495228)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Emotional Wilson fulfils promise to dad as he claims world title
-
-*2026-12-13 20:04*
-
-Australia's newest boxing world champion has detailed the extent of his rough upbringing in the aftermath of an emotional triumph on the Gold Coast.
-
-標籤：Boxing、Sport
-
-> 原文出處：[Emotional Wilson fulfils promise to dad as he claims world title](https://www.abc.net.au/news/2026-12-14/liam-wilson-wba-super-featherweight-world-title/107495230)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Live: Woolworths flags $180 million hit to sales as cyber fallout continues
-
-*2026-12-13 20:00｜Stephen Letts*
-
-Supply disruptions continue across Woolworths in the wake of a cyber attack. The ASX slips dragged down by Woolworths and the banks. Follow live.
-
-標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
-
-> 原文出處：[Live: Woolworths flags $180 million hit to sales as cyber fallout continues](https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Live: Corruption watchdog finds former senior public servant engaged in 'serious corrupt conduct'
-
-*2026-12-13 19:58｜Joshua Boscaini*
-
-The National Anti-Corruption Commission says a former senior public servant engaged in "serious corrupt conduct" by subverting recruitment and procurement processes. Follow live.
-
-標籤：Government and Politics、Federal Government、Parliament
-
-> 原文出處：[Live: Corruption watchdog finds former senior public servant engaged in 'serious corrupt conduct'](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### CSIRO reveals tick-induced meat allergy hotspots as cases climb
-
-*2026-12-13 19:55｜Emma Johnson*
-
-Research has flagged parts of NSW and Queensland as hotspots for mammalian meat allergy, which causes severe or potentially life-threatening reactions to meat products.
-
-標籤：Public Health、Allergies
-
-> 原文出處：[CSIRO reveals tick-induced meat allergy hotspots as cases climb](https://www.abc.net.au/news/2026-12-14/csiro-tick-induced-mammalian-meat-allergy-hotspots-qld-nsw/107487486)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Sweltering days ahead for Queensland as heatwave conditions continue
-
-*2026-12-13 19:48｜Charmayne Allison*
-
-Queenslanders are being warned "hot and sticky" conditions will likely persist across parts of the state until Wednesday.
-
-標籤：Weather
-
-> 原文出處：[Sweltering days ahead for Queensland as heatwave conditions continue](https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

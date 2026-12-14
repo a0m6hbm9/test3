@@ -104,7 +104,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?itok=B05PIbxX&width=289&height=192" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2024-11/hub_safety_of_journalists_1900x800.jpg.webp?w=1200&ssl=1&quality=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
@@ -150,7 +150,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?itok=B05PIbxX&width=289&height=192" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
@@ -212,7 +212,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?itok=B05PIbxX&width=289&height=192" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
@@ -262,7 +262,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?itok=B05PIbxX&width=289&height=192" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
@@ -312,7 +312,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?itok=B05PIbxX&width=289&height=192" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
@@ -364,7 +364,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=1200&ssl=1&quality=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="印度尼西亚布朗阿韦村教师阿齐扎的一天"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?itok=kXZscnnp&width=289&height=192" alt="印度尼西亚布朗阿韦村教师阿齐扎的一天"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
 
 標籤：信息与传播
 
@@ -428,7 +428,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="印度尼西亚布朗阿韦村教师阿齐扎的一天"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?itok=kXZscnnp&width=289&height=192" alt="印度尼西亚布朗阿韦村教师阿齐扎的一天"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
 
 標籤：信息与传播
 
@@ -462,7 +462,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?itok=B05PIbxX&width=289&height=192" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
@@ -512,7 +512,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?itok=B05PIbxX&width=289&height=192" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div>
 
@@ -1808,7 +1808,7 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 完整填写 申请表 APPLICATION FORM ；
 
-![](https://i3.wp.com/www.whitr-ap.org/kindeditor/skins/default/doc.gif?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://i3.wp.com/www.whitr-ap.org/kindeditor/skins/default/doc.gif?w=1200&ssl=1&quality=75"></div>
 
 专题报告：提交一份 不超过2000字的简要报告 ，介绍所在国家世界遗产管理体系现状，内容应包括该国世界遗产相关法律体系、治理框架，以及国家层面和遗产地层面的资源配置情况。
 
@@ -2018,27 +2018,73 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 *2026-06-23 14:30*
 
+UNESCO
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg" alt="Image 1: 主页"></div><p align="center"><em>Image 1: 主页</em></p>
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg" alt="Image 2: 主页"></div><p align="center"><em>Image 2: 主页</em></p>
+
+* 会员国门户
+
+中文
+
+* 我们是谁
+
+* 我们的工作
+
+* 资源
+
+* 新闻
+
+搜索
+
+新闻
+
+联合国机构和中国合作伙伴今日共同呼吁采取持续、系统性的行动，进一步推进残障人士权利保障与平等参与。
+
+23 June 2026
+
 北京，2026年6月23日 —— 联合国机构和中国合作伙伴今日共同呼吁采取持续、系统性的行动，进一步推进残障人士权利保障与平等参与。当天，联合国中国残障包容发展联合项目在北京举行结项与前瞻对话，为期三年的联合项目也由此画上阶段性句号。
 
-“ 联合国中国残障包容发展联合项目结项与前瞻对话 ” 汇聚了来自政府、民间社会、学术界、私营部门和残障者自组织等约 80 位利益相关方，共同回顾项目三年来取得的成果与经验，并探讨未来推进残障包容发展的优先方向。
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/GP.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 22: Group Photo © UNESCO"></div><p align="center"><em>Image 22: Group Photo © UNESCO</em></p>
+
+Group Photo © UNESCO
+
+“联合国中国残障包容发展联合项目结项与前瞻对话” 汇聚了来自政府、民间社会、学术界、私营部门和残障者自组织等约 80 位利益相关方，共同回顾项目三年来取得的成果与经验，并探讨未来推进残障包容发展的优先方向。
 
 该项目由联合国教科文组织、联合国人口基金和国际劳工组织共同实施，在联合国驻华协调员办公室支持下，由全球残障基金提供资助。项目于 2024 年至 2026 年实施，围绕无障碍博物馆与文化参与、数字素养与包容、性与生殖健康及权利以及融合就业四大领域开展工作，通过跨部门合作和创新实践推动残障包容发展。
 
 在开幕环节，来自联合国和中国残疾人联合会的代表指出，残障包容并非单一领域或部门的议题，而是一项贯穿经济、社会和文化发展的跨领域任务。它既是落实《残疾人权利公约》承诺的重要体现，也是建设人人享有平等机会、能够充分参与社会的发展环境的重要基础。与会嘉宾强调，要推动残障包容发展取得持久成效，必须超越单个项目和零散行动，持续推进以权利为基础的系统性变革。
 
-“ 对联合国而言，残障包容并不是一个孤立议题。它是人权、可持续发展和社会进步的重要组成部分。 ” —— 联合国驻华协调员杰思衡先生
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture2_0.png.webp?w=1200&ssl=1&quality=75" alt="Image 23: Mr. Stephen Jackson delivering opening remarks © UNESCO"></div><p align="center"><em>Image 23: Mr. Stephen Jackson delivering opening remarks © UNESCO</em></p>
 
-“ 通过这一项目形成的框架、工具、专业人才和伙伴关系，都是能够在 ‘ 十五五 ’ 时期及以后继续服务中国残障包容发展的宝贵资产。摆在我们面前的问题，是如何确保这些成果真正持续下去 —— 如何从个别举措走向更系统性的变革。 ” —— 联合国教科文组织东亚地区办事处主任兼代表、联合国中国残障主题组主席夏泽翰教授
+Mr. Stephen Jackson delivering opening remarks © UNESCO
 
-“ 中国愿与相关联合国机构进一步深化合作，携手推动全方位包容发展，让更多残疾人过上幸福而有尊严的生活。 ” —— 中国残疾人联合会国际部一级巡视员牟芳廷先生
+“对联合国而言，残障包容并不是一个孤立议题。它是人权、可持续发展和社会进步的重要组成部分。” —— 联合国驻华协调员杰思衡先生
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture3_0.png.webp?w=1200&ssl=1&quality=75" alt="Image 24: Prof. Shahbaz Khan delivering opening remarks © UNESCO"></div><p align="center"><em>Image 24: Prof. Shahbaz Khan delivering opening remarks © UNESCO</em></p>
+
+Prof. Shahbaz Khan delivering opening remarks © UNESCO
+
+“通过这一项目形成的框架、工具、专业人才和伙伴关系，都是能够在‘十五五’ 时期及以后继续服务中国残障包容发展的宝贵资产。摆在我们面前的问题，是如何确保这些成果真正持续下去——如何从个别举措走向更系统性的变革。” —— 联合国教科文组织东亚地区办事处主任兼代表、联合国中国残障主题组主席夏泽翰教授
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture5.png.webp?w=1200&ssl=1&quality=75" alt="Image 25: Mr. Mu Fangting delivering opening remarks © UNESCO"></div><p align="center"><em>Image 25: Mr. Mu Fangting delivering opening remarks © UNESCO</em></p>
+
+Mr. Mu Fangting delivering opening remarks © UNESCO
+
+“中国愿与相关联合国机构进一步深化合作，携手推动全方位包容发展，让更多残疾人过上幸福而有尊严的生活。” —— 中国残疾人联合会国际部一级巡视员牟芳廷先生
 
 随后，联合国人口基金驻华代表兼蒙古国别主任那迪娅女士介绍了项目的主要成果、创新实践和经验。她表示，项目不仅致力于开展具体活动，更着眼于推动系统性变革，通过搭建合作平台，将政府部门、残障者自组织、学术机构、用人单位、文化机构、卫生专业人员以及联合国机构联结起来，共同推进残障包容发展。
 
-“ 残障包容不仅仅是消除障碍。它还意味着释放潜能、拓展机会，并确保每个人都能充分而平等地参与社会。 ” —— 联合国人口基金驻华代表兼蒙古国别主任那迪娅女士
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture4.png.webp?w=1200&ssl=1&quality=75" alt="Image 26: Ms. Nadia Rasheed presenting an overview of the Joint Programme © UNESCO"></div><p align="center"><em>Image 26: Ms. Nadia Rasheed presenting an overview of the Joint Programme © UNESCO</em></p>
+
+Ms. Nadia Rasheed presenting an overview of the Joint Programme © UNESCO
+
+“残障包容不仅仅是消除障碍。它还意味着释放潜能、拓展机会，并确保每个人都能充分而平等地参与社会。” —— 联合国人口基金驻华代表兼蒙古国别主任那迪娅女士
 
 活动期间还举行了四场专题对话，来自政府部门、学术机构、残障者自组织、社会组织和私营部门的 19 位专家参与讨论。
 
-贯穿四场讨论的共同主题十分明确：包容不仅是 “ 能够进入 ” ，更是 “ 真正参与 ” 。无论是在博物馆、数字平台、健康服务还是工作场所，与会者一致认为，残障包容的目标不应是让残障人士适应既有体系，而是围绕他们的实际需求、权利诉求和生活经验，不断完善和重塑相关制度与服务。
+贯穿四场讨论的共同主题十分明确：包容不仅是“能够进入”，更是“真正参与”。无论是在博物馆、数字平台、健康服务还是工作场所，与会者一致认为，残障包容的目标不应是让残障人士适应既有体系，而是围绕他们的实际需求、权利诉求和生活经验，不断完善和重塑相关制度与服务。
 
 与会代表反复强调，残障人士不仅是发展成果的受益者，更是权利主体、知识贡献者和变革推动者；他们的有意义参与，对于塑造影响其生活的政策、服务和制度至关重要。
 
@@ -2046,17 +2092,37 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 对话最后，各方共同承诺，将继续深化合作，推动项目形成的工具、框架和伙伴关系发挥更大作用，促进更广泛、更持久的系统性变革。
 
-“ 这标志着一个重要的转变 —— 从 ‘ 为残障人士实现包容 ’ ，走向 ‘ 与残障人士一起、与残障人士共同推动包容 ’ 。 ” —— 国际劳工组织中国和蒙古局局长李昌徽先生
+<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/1_6.png.webp?itok=b4hkOt8p" alt="Image 27: Mr. Changhee Lee delivering closing remarks © UNESCO"></div><p align="center"><em>Image 27: Mr. Changhee Lee delivering closing remarks © UNESCO</em></p>
 
-四个工作领域的成果、创新和经验，已收录于出版物《迈向中国残障包容发展：联合国中国残障包容发展联合项目成果、创新与经验（ 2024–2026 ）》。
+Mr. Changhee Lee delivering closing remarks © UNESCO
 
-在中国《无障碍环境建设法》于 2023 年正式施行的背景下，项目通过全国性对话和务实行动，推动无障碍理念进一步融入博物馆发展实践。主要成果包括：中国首份系统性的《中国博物馆无障碍建设指南》、全国优秀实践案例征集《博物馆无障碍优秀案例集》，以及面向博物馆工作人员的专业培训。项目推动 14 家博物馆加入 “ 无障碍博物馆 ” 倡议，从全国 60 家博物馆征集并遴选 75 个优秀实践案例，并通过无障碍与包容性服务设计专项培训，帮助 40 余名博物馆专业人员提升相关知识和实践能力，进一步促进文化机构提升无障碍服务水平和公众参与体验。
+“这标志着一个重要的转变——从‘为残障人士实现包容’，走向‘与残障人士一起、与残障人士共同推动包容’。” —— 国际劳工组织中国和蒙古局局长李昌徽先生
+
+四个工作领域的成果、创新和经验，已收录于出版物《迈向中国残障包容发展：联合国中国残障包容发展联合项目成果、创新与经验（2024–2026）》。
+
+在中国《无障碍环境建设法》于 2023 年正式施行的背景下，项目通过全国性对话和务实行动，推动无障碍理念进一步融入博物馆发展实践。主要成果包括：中国首份系统性的《中国博物馆无障碍建设指南》、全国优秀实践案例征集《博物馆无障碍优秀案例集》，以及面向博物馆工作人员的专业培训。项目推动 14 家博物馆加入“无障碍博物馆” 倡议，从全国 60 家博物馆征集并遴选 75 个优秀实践案例，并通过无障碍与包容性服务设计专项培训，帮助 40 余名博物馆专业人员提升相关知识和实践能力，进一步促进文化机构提升无障碍服务水平和公众参与体验。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/P1_0.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 28: Panel Discussion I © UNESCO"></div><p align="center"><em>Image 28: Panel Discussion I © UNESCO</em></p>
+
+Panel Discussion I © UNESCO
 
 项目围绕残障大学生和残障女性开展需求评估，开发了基于大语言模型的学习智能体和无障碍数字学习平台，并开展数字无障碍和人工智能素养能力建设。共有 450 余名参与者参与需求评估，推动形成了一个包含 600 多项资源的人工智能学习生态系统。线上培训工作坊覆盖了 100 余名残障人士、残障服务提供者和社区利益相关方。
 
-项目通过社区外展、本土化培训和 “ 不再 ‘橙’ 默 ” 无障碍小程序，扩大了残障女性和青年获取信息、支持服务和转介路径的机会。参与者不仅是服务的受益者，也积极作为同伴教育者、培训者和倡导者参与项目实施与推广。依托同伴支持网络和社区宣传活动，项目成果覆盖全国六个省份，惠及 900 余名残障女性和青年。
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/P2_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 29: Panel Discussion II © UNESCO"></div><p align="center"><em>Image 29: Panel Discussion II © UNESCO</em></p>
 
-在就业领域，项目与杭州残联和温州残联开展合作，推动融合就业。在实施项目期间，杭州残联出台《杭州市融合就业指导意见》，在中国社会保障和劳动科学研究院指导下开发并发布融合就业指数，发起 “ 潮未来 ” 融合就业联盟， 吸引 70 多家企业加入了联盟，项目开展的培训和外展活动覆盖 1000 余人。
+Panel Discussion II © UNESCO
+
+项目通过社区外展、本土化培训和“不再‘橙’默”无障碍小程序，扩大了残障女性和青年获取信息、支持服务和转介路径的机会。参与者不仅是服务的受益者，也积极作为同伴教育者、培训者和倡导者参与项目实施与推广。依托同伴支持网络和社区宣传活动，项目成果覆盖全国六个省份，惠及 900 余名残障女性和青年。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/P3_0.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 30: Panel Discussion III © UNESCO"></div><p align="center"><em>Image 30: Panel Discussion III © UNESCO</em></p>
+
+Panel Discussion III © UNESCO
+
+在就业领域，项目与杭州残联和温州残联开展合作，推动融合就业。在实施项目期间，杭州残联出台《杭州市融合就业指导意见》，在中国社会保障和劳动科学研究院指导下开发并发布融合就业指数，发起“潮未来” 融合就业联盟，吸引 70 多家企业加入了联盟，项目开展的培训和外展活动覆盖 1000 余人。
+
+<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture4.jpg.webp?itok=qQVDgmRP" alt="Image 31: Panel Discussion IV © UNESCO"></div><p align="center"><em>Image 31: Panel Discussion IV © UNESCO</em></p>
+
+Panel Discussion IV © UNESCO
 
 联合国中国残障包容发展联合项目由联合国教科文组织、联合国人口基金和国际劳工组织共同实施，在联合国驻华协调员办公室支持下，由全球残障基金提供资助。项目于 2024 年至 2026 年实施，聚焦无障碍博物馆与文化参与、数字素养与包容、性与生殖健康及权利以及融合就业四大领域，通过协调行动、创新实践和跨部门伙伴合作，促进残障人士平等参与社会生活，推动更加包容、公平和可持续的发展。
 
@@ -2064,21 +2130,41 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 联合国人口基金驻华代表处 刘书君，传播官员
 
+sliu@unfpa.org
+
 国际劳工组织中国和蒙古局 郑传琦，新闻传播官员 zhengg@ilo.org
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+Copied to clipboard
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+SDG 16 - Promote peaceful and inclusive societies for sustainable development, provide access to justice for all and build effective, accountable and inclusive institutions at all levels
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="Image 32: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 32: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div>
+新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 33: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>Image 33: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-標籤：信息与传播
+文章 2026IYF南京篇——青年主导的文化遗产与人工智能创新 6 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 34: 2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>Image 34: 2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
+
+文章 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达 6 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 35: 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>Image 35: 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 2 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75" alt="Image 38: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 38: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办 19 November 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 39: 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>Image 39: 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
+
+我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+
+close
 
 > 原文出處：[联合国中国残障包容发展联合项目举行结项与前瞻对话，呼吁持续推进残障包容发展](https://www.unesco.org/zh/articles/lianheguozhongguocanzhangbaorongfazhanlianhexiangmujuxingjiexiangyuqianzhanduihuahuxuchixutuijincanz)｜授權：版權屬聯合國教科文組織（UNESCO）及公眾｜自動轉載整理，如有出入以原文為準
 

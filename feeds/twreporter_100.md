@@ -114,7 +114,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105810-238232a14796ba264bab1a0a7fe50a5f-mobile.jpg&q=75" alt="臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）"></div><p align="center"><em>臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105840-8fc95b18a829fa13f6ba6c54ade3ab3e-mobile.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105840-8fc95b18a829fa13f6ba6c54ade3ab3e-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105919-fde9a34f230569d8c0ed4975c039fff6-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
@@ -126,7 +126,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112124-4879656e966e4adb50fe33234efcd014-mobile.jpg&q=75" alt="祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta&#x27;ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）"></div><p align="center"><em>祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta&#x27;ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112140-763aa0b0c5d3fc9673adb3f142ba56c7-mobile.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112140-763aa0b0c5d3fc9673adb3f142ba56c7-mobile.jpg&q=75" alt="祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）"></div><p align="center"><em>祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112734-c04ea8d7506afce5125a42b0b457065f-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
@@ -158,7 +158,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112832-615b25f7a5b256b9070c5e4371e73911-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261212101058-04d1729e78f5fbbc4727436d52c0ea0f-mobile.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261212101058-04d1729e78f5fbbc4727436d52c0ea0f-mobile.jpg&q=75" alt="祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta&#x27;ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）"></div><p align="center"><em>祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta&#x27;ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112920-f41f3bc401a630ddbd0cb73d356dd13a-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
@@ -168,7 +168,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113015-aaac431fef08d5669c75097f6afd3629-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75" alt="走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定</em></p>
 
@@ -882,7 +882,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 這一點也可以從華瑟對 約翰．彌爾（J. S. Mill） 「社群自決」（communal self-determination）思想的改造看出。華瑟大抵接受彌爾關於政治共同體應當自行爭取並決定其政治命運、外國不應輕率介入的基本主張，但不接受19世紀自由主義與國際法中常見的「文明」與「野蠻」之等級區分，而且將自決原則普遍化為所有政治共同體原則上都應受到尊重的權利。要進一步理解這些延續與改造，仍有必要繼續這一部義戰論傳統的極簡史。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201113601-32bf747a95684aed3c2dbf3b9c8cd034-desktop.png&q=70)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201113601-32bf747a95684aed3c2dbf3b9c8cd034-desktop.png&q=70"></div>
 
 （本文由衛城出版提供，文章標題與文內小標經《報導者》編輯所改寫）
 
@@ -966,7 +966,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 與時俱進的應用性轉化，可謂義戰論的核心傳統。 華瑟（Michael Walzer） 的義戰論亦是如此，而理解這一轉化的關鍵，就在萬民法逐漸演化為現代國際法的過程。按照主流國際關係課本的歷史敘事，1648年結束30年戰爭的 《西伐利亞和約》（Peace of Westphalia） ，向來被視為現代主權國家體系形成的起點。早在1555年的 《奧格斯堡和約》（Peace of Augsburg） 中，「教隨君定」（cuius regio, eius religio）便已成為處理宗教歧見所造成的政治衝突之方案，讓各領地自行選擇教派；《西伐利亞和約》則進一步重整了神聖羅馬帝國內部政治與宗教權威的關係，後來也逐漸成為領土內政治權威與外部不干涉原則的象徵性起點。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201113601-32bf747a95684aed3c2dbf3b9c8cd034-desktop.png&q=70)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201113601-32bf747a95684aed3c2dbf3b9c8cd034-desktop.png&q=70"></div>
 
 國際關係教科書向來將這套安排理解為一種以「宗教寬容」為名義的「暫定協議」（modus vivendi，原意為「活命之道」），也經常以羅馬民法中的財產權概念說明近代領土主權逐漸形成的排他性。正如財產所有人原則上有權排除他人介入其所有物，領土政治權威也逐漸被理解為在一定疆界之內享有排他的統治權。土地、統治權與君主之間原本緊密交纏的關係，因而提供了一種理解近代領土主權的重要法律類比；國家之間的互不干涉，也逐漸被理解為彼此尊重各自在領土範圍內的政治權威。
 
@@ -1604,7 +1604,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 有時候，公所也會特別跟我們說，這位往生者雖然沒有親屬認領，但有朋友很想送他最後一程，能不能通知他？我們一定會通知。只要有人願意來，一方面讓亡者得到安慰，另一方面，也讓活著的朋友不會留下遺憾。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260909163902-7762dda657ff257cd4aba00448975e64-desktop.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260909163902-7762dda657ff257cd4aba00448975e64-desktop.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914193637-44315304b996badf037906a315cdb2ad-w400.jpg&q=75" alt="消失以前：家人變少、關係變遠的「無緣時代」來臨，人生歸途終究孤獨？"></div><p align="center"><em>消失以前：家人變少、關係變遠的「無緣時代」來臨，人生歸途終究孤獨？</em></p>
 
@@ -1942,7 +1942,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」，但也強調復職黃仁勳的決定，是在與「美國政府高層」交換意見後的結果：
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261124085011-7ef04e9e8283d4ff771aec5e3da1cb8a-mobile.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261124085011-7ef04e9e8283d4ff771aec5e3da1cb8a-mobile.jpg&q=75"></div>
 
 美國時間2026年11月23日，紐約證券交易所易大廳的螢幕上顯示黃仁勳重新擔任NVIDIA執行長。（攝影／Angela Weiss／AFP）
 
@@ -2180,7 +2180,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg&q=75"></div>
 
 你家的小孩平常怎麼上下學？家長放心讓小孩自己走路上學嗎？近幾年台灣努力改善交通安全，試圖擺脫行人地獄稱號，但國小、國中和高中學生的交通傷亡事故仍逐年上升。政府花上百億元改善通學廊道《報導者》亦推出 數篇報導 ，從數據面和法規面檢討通學區對學童保護的不足之處。
 
@@ -3020,7 +3020,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 除了有訪談、有現場，還製作新聞摘要單元「今天來敲婉」、國際新聞單元「儘管世界爛透了」，帶你在更短時間透視國內外新聞焦點。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210416135803-5bea8b54638674a91b115d039efaab92-mobile.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210416135803-5bea8b54638674a91b115d039efaab92-mobile.jpg&q=75"></div>
 
 《On the Ground路邊攤計畫》由報導者製播，授權KKBOX平台獨家同時與報導者網站刊登播出。節目中，製作團隊去到台灣各地，透過在視角、小人物故事，理解這塊土地上不同的台式生活。 （系列聲音節目僅刊登KKBOX平台）
 
@@ -3316,7 +3316,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011031-ccde8fa367d4c0ef190404c53d287ba3-mobile.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011031-ccde8fa367d4c0ef190404c53d287ba3-mobile.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011043-6c1fbc2d46db52a4a4a499766b1e1a19-mobile.jpg&q=75" alt="張震今年接任金馬執委會主席，被外界寄予厚望。（攝影／鄭宇辰）"></div><p align="center"><em>張震今年接任金馬執委會主席，被外界寄予厚望。（攝影／鄭宇辰）</em></p>
 
@@ -3590,7 +3590,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 在6月23日初步評估，萬里溪堰塞湖滿水位高度為海拔1,080公尺，最大蓄水量預估為420萬立方公尺，當時水位為海拔1,049公尺、蓄水量約78萬立方公尺，估算每日自然流入約20萬噸，預估19天後（即7月13日）會蓄滿溢流。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722202425-3ed5cdef009fd7b840e9a6d26282c268-mobile.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722202425-3ed5cdef009fd7b840e9a6d26282c268-mobile.png&q=75"></div>
 
 當時訂定的警戒條件為，若堰塞湖可能在48小時內蓄滿溢流將發布黃色警戒，展開預警性撤離；若可能在24小時內蓄滿溢流，則要發布紅色警戒，展開下游保全戶的強制撤離。
 
@@ -3600,7 +3600,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 陽明交大土木工程學系副教授趙韋安解釋，當米克拉颱風可能帶來大雨讓堰塞湖溢流時間提前，應變團隊在極短時間內能做的只有撤離；但颱風帶來的預期雨量不如預期，溢流時間往後延，就有時間派出特遣隊，尋找更靠近堰塞湖的地點以及通訊良好的地方，後續才能在較近的位置使用無人機空中勘察並快速回傳影像，更精確掌握堰塞湖狀況，「有多少應變時間，規劃能做多少事。」
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722202445-c3907c9b2bdd39ddc90597c58e81f37b-mobile.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722202445-c3907c9b2bdd39ddc90597c58e81f37b-mobile.png&q=75"></div>
 
 不過，6月25日的實際降雨量不如預期，堰塞湖的水位持續維持在3成左右，且中央氣象署預報雨量又下修，6月26日下午4點花蓮分署解除黃色警戒，預估不會在48小時內溢流，花蓮縣政府的災害應變中心降為常態開設，預警性疏散的居民也得以返家。
 
@@ -3610,7 +3610,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 然而，紅色警戒維持了30小時後便再恢復黃色警戒。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260723122249-cc6266bd189b1226f341f408929d6394-mobile.png&q=65)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260723122249-cc6266bd189b1226f341f408929d6394-mobile.png&q=65"></div>
 
 要推估堰塞湖的溢流時間需要考量集水區雨量、蓄容量及水位變化。從通報單會發現，堰塞湖警戒變動主要有三大不確定性：
 
@@ -3624,7 +3624,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 李國維表示，預測有落差除了是因為無法實際掌握降雨量外，也因為對於集水區的環境資訊不夠了解，最初預估降雨的30%會入滲到土壤中，70%會隨著地表徑流進入河川，後來發現原先集水區相當乾燥，大部分的雨水會入滲到土壤中，只有少部分會流入堰塞湖。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722190806-4d7c9039528bb2e34a951e5d85f91f21-mobile.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722190806-4d7c9039528bb2e34a951e5d85f91f21-mobile.png&q=75"></div>
 
 花蓮縣長徐榛蔚也在6月28日會議反映，由於發布紅色警戒需要強制疏散居民，雖然第一線都確實執行撤離任務，若警戒的時間一長或反覆變動，擔心收容安置避難的民眾情緒上會有所躁動，希望中央提供更精確詳實的降雨預估及堰塞湖即時水位。
 
@@ -3636,7 +3636,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 從6月29日過後，堰塞湖的水位約以每天約上升2%的速度緩慢增加，花蓮分署也趁著天氣晴朗在7月1日派出特遣隊，在空勤總隊的協助下，將9名深山特遣人員以直升機吊掛至大安山西峰南側谷地，再徒步約3公里深入堰塞湖區展開現地調查，特遣隊總嚮導由去年馬太鞍溪堰塞湖的探勘隊總領隊張光承擔任。他受訪時指出，規劃路線時搭乘直升機直接從大安山西峰海拔2,830公尺的山頭降落、整隊後徒步下切，沿途記錄軌跡與偵測周圍地區的收訊狀況，也在壩體採樣、記錄岩石走向、湖區探勘、堰塞湖、壩體、崩塌地對岸、入水口及出水口現地勘查，擔心天候變差提早於7月4日完成任務。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722190826-c691c22724a95a747e4790e09c6cab6e-mobile.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722190826-c691c22724a95a747e4790e09c6cab6e-mobile.png&q=75"></div>
 
 隨著7月8日巴威颱風逐步靠近台灣，增加雨量預測上的高度變因，應變小組再度增加警報發布標準條件：「若氣象署發布海上颱風警報則發布黃色警戒、陸上颱風警報則發布紅色警戒。」7月9日上午10點氣象署發布海上颱風警報，萬里溪堰塞湖也發布黃色警戒；7月10日凌晨5點，氣象署發布陸上颱風警報，花蓮分署也發出紅色警戒通報單。7月12日8點半因海陸颱風警報解除，也同步解除紅色及黃色警戒。
 
@@ -3996,7 +3996,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 《報導者》能持續不受任何政治與廣告干預走到現在，仰賴所有捐款者的支持。我們深知自己還有許多不足之處，期待所有讀者、捐款者給予鞭策指教。希望每一筆捐款匯聚成持續改變的力量，與我們一起走更長遠的路。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG&q=50)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG&q=50" alt="2020影響力報告內頁圖"></div><p align="center"><em>2020影響力報告內頁圖</em></p>
 
 創立4年、獲得超過40座國內外專業新聞獎項之後，《報導者》第一份影響力報告出爐，完整呈現《報導者》走過的路。
 
@@ -4072,7 +4072,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 您的公益贊助，可以讓《報導者》發揮各項影響力：
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095555-12289ec7bb6200bbc6f3176bd82552d9-mobile.png&q=1)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095555-12289ec7bb6200bbc6f3176bd82552d9-mobile.png&q=1"></div>
 
 您的公益贊助，可以讓 《少年報導者》 提升兒少媒體識讀能力：
 
@@ -4084,7 +4084,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 合作案例：中華電信、RC文化藝術基金會、研華文教基金會
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095611-3237fd16a5482812609ff65848b7e3ad-mobile.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095611-3237fd16a5482812609ff65848b7e3ad-mobile.png&q=75"></div>
 
 每年贊助財團法人報導者文化基金會10萬元以上，連續贊助3年。
 
@@ -4096,7 +4096,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 如有興趣以各種形式與《報導者》合作，歡迎 填寫表單 ，或來信《報導者》行銷部 [email protected] ，02-2536-3030。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095640-60e4653f4475aa042302c200572e64f9-mobile.png&q=1)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095640-60e4653f4475aa042302c200572e64f9-mobile.png&q=1"></div>
 
 © 2024 All rights reserved.
 
@@ -4162,9 +4162,9 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 您可追蹤以下《報導者》相關社群，加好加滿，資訊不漏接！
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200213144235-848ab8178492ed6b18cf6869e4c66104-mobile.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200213144235-848ab8178492ed6b18cf6869e4c66104-mobile.jpg&q=75" alt="額外分享一個Twitter實用小技巧，點進《報導者》Twitter的資料頁後，點擊右上角小鈴鐺開啟推播功能，即可在手機上接收到最新訊息通知。"></div><p align="center"><em>額外分享一個Twitter實用小技巧，點進《報導者》Twitter的資料頁後，點擊右上角小鈴鐺開啟推播功能，即可在手機上接收到最新訊息通知。</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg&q=75"></div>
 
 是真的，《報導者》可以用聽的了！由《報導者》製播的 Podcast頻道《The Real Story》by 報導者 正式開台，在各大Podcast平台搜尋「報導者」，就能聽到我們推出的所有節目。每個星期，記者和來賓將在節目上透過訪談、對話、第一人稱敘事，帶你一起走進現場，看見我們發現的故事、採訪的幕後、遇見的人物。
 

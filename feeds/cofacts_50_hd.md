@@ -1,3 +1,23 @@
+### https://www.nippon.com/hk/behind/l00130/
+
+*2026-12-14 03:43｜Cofacts 真的假的（社群查核資料）*
+
+https://www.nippon.com/hk/behind/l00130/
+
+> 原文出處：[https://www.nippon.com/hk/behind/l00130/](https://cofacts.tw/article/2l2yjl2gedwda)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr
+
+*2026-12-14 02:54｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr](https://cofacts.tw/article/1e5xnco2xain9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://www.threads.com/@310mnzuo
 
 *2026-12-14 02:40｜Cofacts 真的假的（社群查核資料）*
@@ -1147,23 +1167,3 @@ https://www.facebook.com/share/v/1A1ygG6PJi/
 （溫馨提示：匯款需謹慎，防止詐騙）
 
 > 原文出處：[尊敬陳啟航您好：您的跨境匯款已出境，收款方境內未能聯繫，請確認是否被騙，如否，請收款人聯繫我們：http://line.me/ti/p/~135889 中華民國…](https://cofacts.tw/article/27mas6s30t2dm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://health.tvbs.com.tw/life/367452?from=readmore&utm_medium=health_fb_cmttex…
-
-*2026-12-13 10:23｜Cofacts 真的假的（社群查核資料）*
-
-https://health.tvbs.com.tw/life/367452?from=readmore&utm_medium=health_fb_cmttext&fbclid=IwRlRTSAWLUUJleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUCZhmacQzeYMLNNZ9NQR4FKwHDxnXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8LKG-5GsGN0EIVQF6WDq9IQgkY68ht2pvVTk2q0jjOBSpzp-OGyi_kHV7lrQ_aem_qEvCNbdyon_Iq7l-mQvqlQ
-
-> 原文出處：[https://health.tvbs.com.tw/life/367452?from=readmore&utm_medium=health_fb_cmttex…](https://cofacts.tw/article/1pnesogq1m4f9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv
-
-*2026-12-13 10:23｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv
-
-> 原文出處：[https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv](https://cofacts.tw/article/2jh0muxqy5cuk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

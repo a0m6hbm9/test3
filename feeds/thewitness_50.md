@@ -26,15 +26,15 @@
 
 宏福大火一年專題 結語：怎樣面對哀傷？
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage.png&q=75"></div>
 
 其他宏福苑相關報道
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-1.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-1.png&q=75"></div>
 
 內地生被控假冒公安串謀詐騙
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-2.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-2.png&q=75"></div>
 
 維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊
 
@@ -326,7 +326,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-1.jpg&q=75" alt="47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）"></div><p align="center"><em>47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_sq_01-copy.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_sq_01-copy.jpg&q=75"></div>
 
 署理終院首席法官李義，在雙方陳詞之前表明， 就 5 個上訴庭批出證明書的法律議題 ，終院上訴委員會傾向就當中 4 項批准許可：
 

@@ -22,7 +22,7 @@
 
 *2026-12-14 11:02*
 
-澳洲今年 11 月每售出 10 輛新車，約有 4 輛在中國製造，佔整體新車銷量 41%。當月最暢銷的車款是哪款？ #sbsaudiopodcast #sbscantonese #cantonese
+澳洲今年 11 月每售出 10 輛新車，有 4 輛在中國製造，佔整體新車銷量 41%。最暢銷車款是哪款？ #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【41%中國製造】澳洲11月中國製新車銷量按年倍增](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-china-built-new-car-sales-november-2026/8fih1rw1r)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -32,7 +32,7 @@
 
 *2026-12-14 10:59*
 
-一份研究首次披露由蜱蟲叮咬的肉類過敏症的澳洲高危地區。 #sbsaudiopodcast #sbscantonese #cantonese
+一項研究首次揭示，澳洲因蜱蟲叮咬而引發肉類過敏症的高危地區。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[CSIRO首揭澳洲蜱蟲肉類過敏症高危區](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-csiro-has-identified-mammalian-meat-allergy-mma-hotspots/z1nr736uf)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -158,13 +158,13 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-### 【旅程一波三折】瓦努阿圖有何魅力令 Mavis 想重遊？
+### 【旅程一波三折】瓦努阿圖有何魅力令Mavis想重遊？
 
 *2026-12-11 12:26*
 
 被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖（Vanuatu），對獨遊女生李越芙（Mavis）卻暗藏不少旅遊考驗。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【旅程一波三折】瓦努阿圖有何魅力令 Mavis 想重遊？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-bumpy-journey-yet-worth-a-return-why-vanuatu-won-over-solo-traveller-mavis/nzn0xaft3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[【旅程一波三折】瓦努阿圖有何魅力令Mavis想重遊？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-bumpy-journey-yet-worth-a-return-why-vanuatu-won-over-solo-traveller-mavis/nzn0xaft3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

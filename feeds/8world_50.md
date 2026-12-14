@@ -1,3 +1,245 @@
+### 印度西孟加拉邦煤矿发生强烈爆炸 约40名矿工恐受困
+
+*2026-12-14 11:40｜8world*
+
+摘要：印度西孟加拉邦阿散索尔一座煤矿发生强烈爆炸，约40名矿工可能受困井下。
+
+印度煤炭与矿业部长雷迪说，受困矿工正等待救援。
+
+西孟加拉邦官员表示救援正在进行，当局也在调查爆炸原因。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2FScreenshot%25202026-12-14%2520114139.png%3Fitok%3DV_ITko3V&q=75" alt="印度西孟加拉邦一座煤矿场发生强烈爆炸，可能导致大约40名矿工受困。（图：今日印度）"></div>
+
+印度西孟加拉邦一座煤矿场发生强烈爆炸，可能导致大约40名矿工受困。（图：今日印度）
+
+印度西孟加拉邦一座煤矿场发生强烈爆炸，可能导致大约40名矿工受困。法新社报道，出事矿场位于阿散索尔（Asansol）。印度煤炭与矿业部长雷迪（G Kishan Reddy）在X社交平台说，相信有大约40名矿工受困在矿底，等待救援。西孟加拉邦的工业、商业与企业部长罗伊（Tapas Roy）受访时说，救援工作正在进行中，当局正在调查爆炸导因。
+
+標籤：印度、India、煤矿场、爆炸、blast、coal mine
+
+> 原文出處：[印度西孟加拉邦煤矿发生强烈爆炸 约40名矿工恐受困](https://www.8world.com/world/india-coal-mine-blast-3369151)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 特朗普：国防授权法案若限制对伊朗战争拨款或遭否决
+
+*2026-12-14 11:30｜8world*
+
+摘要：特朗普表示，若《国防授权法案》包含限制对伊朗战争拨款的条款，他可能否决法案。
+
+国会公布总额1万1500亿美元的年度国防授权法案最终版本；特朗普此前要求大幅增加五角大楼预算。
+
+众议院民主党修正案要求，未经国会授权或正式宣战，不得动用相关资金在伊朗境内或针对伊朗军事行动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_064049.png%3Fitok%3DZ3iarZZe&q=75" alt="美国总统特朗普。（图：路透社）"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+
+美国总统特朗普表示，如果《国防授权法案》包含限制拨款用于对伊朗战争的条款，他可能会否决法案。特朗普已抵达迈阿密，准备主持二十国集团峰会。他在旗下的多拉尔高尔夫俱乐部会见沙特阿拉伯国防部长时，向记者表示这点。美国国会早前公布了拨款规模达1万1500亿美元的年度《国防授权法案》最终版本，金额大致相当于瑞士一年的国内生产总值。特朗普此前呼吁大幅增加五角大楼的预算。众议院民主党人上星期对法案提出修正案，规定如果没有获得国会授权或未正式宣战的情况下，就不得动用有关资金用于在伊朗境内或针对伊朗采取的军事行动。预计，伊朗问题将是本届二十国集团峰会的讨论议题之一。
+
+標籤：国防授权法案、特朗普、美国、United States、Donald Trump、伊朗、Iran
+
+> 原文出處：[特朗普：国防授权法案若限制对伊朗战争拨款或遭否决](https://www.8world.com/world/trump-says-may-veto-defense-spending-bill-if-restrict-military-action-in-3369146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 两男涉嫌贩毒被捕 当局起获1407克海洛因
+
+*2026-12-14 11:00｜8world*
+
+摘要：一名24岁马来西亚籍男子和一名62岁本地男子因涉嫌贩毒被逮捕。当局共起获1407克海洛因，估值超过14万8000元。
+
+24岁马国男子是于本月8日开着一辆马国注册的摩托，试图从大士关卡入境时被发现车内藏有1407克海洛因。
+
+经后续调查，肃毒局人员在后港51街展开行动，并逮捕了一名62岁新加坡籍男子。这名男子涉嫌从事毒品贩运活动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fgfxcr_ica_cnb.png%3Fitok%3Db2CApvKE&q=75" alt="当局共起获1407克海洛因，估值超过14万8000元。（图：中央肃毒局）"></div>
+
+当局共起获1407克海洛因，估值超过14万8000元。（图：中央肃毒局）
+
+一名24岁马来西亚籍男子和一名62岁本地男子因涉嫌贩毒被逮捕。当局共起获1407克海洛因，估值超过14万8000元。
+
+移民与关卡局和中央肃毒局今天（14日）联合发文告指出，一名24岁马国男子于本月8日开着一辆马国注册的摩托车，试图从大士关卡走私1407克海洛因入境我国。
+
+移民局人员于当天早上对这辆摩托车进行深入检查时，在摩托车里找到一个藏在雨衣下的黑色背包，并在背包里头发现三个疑似含有管制毒品的包裹。移民局人员立即通知肃毒局，并将男子逮捕。
+
+当局共起获1407克海洛因，估值超过14万8000元。这些毒品足以供约670名吸毒者使用一周。
+
+当局的调查工作仍在进行中。根据《1973年滥用毒品法令》，贩运超过15克二醋吗啡（diamorphine，俗称海洛因），一旦罪名成立，可判处死刑。
+
+根据《1973年滥用毒品法令》第五条，贩运、代人贩运，或为贩运受管制毒品进行任何准备工作，皆属严重罪行。
+
+標籤：贩毒、drug offence、drugs、毒品、heroin、海洛因、移民与关卡局、Immigration & Checkpoints Authority、中央肃毒局、Central Narcotics Bureau
+
+> 原文出處：[两男涉嫌贩毒被捕 当局起获1407克海洛因](https://www.8world.com/singapore/two-men-arrested-for-suspected-drug-offences-3369131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 微软云端服务全球多地故障逾八小时 印度靛蓝航空取消逾260趟航班
+
+*2026-12-14 10:54｜8world*
+
+摘要：微软Azure储存服务13日起全球多地故障，至少12项云端服务受影响，中断逾8小时仍未全面恢复。
+
+微软初步判断故障或与近期软件或配置变更有关，未发现涉及网络安全事故，并已暂停常规软件部署。
+
+故障波及印度靛蓝航空，逾260趟航班取消、约60个机场受影响；公司称系统已恢复并逐步稳定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Findigo.jpg%3Fitok%3D4emNL6Kq&q=75" alt="微软全球服务故障波及印度靛蓝航空。（图：今日印度）"></div>
+
+微软全球服务故障波及印度靛蓝航空。（图：今日印度）
+
+微软Azure储存服务自昨天（13日）起在全球多个地区出现故障，导致部分储存及相关云端服务受到影响，服务中断持续超过八个小时。印度靛蓝航空（IndiGo）的营运也受到波及，超过260趟航班被迫取消，数百名乘客滞留机场。
+
+微软初步调查显示，故障可能与近期的软件或配置变更有关，目前没有证据显示涉及网络安全事故。
+
+中国《澎湃新闻》报道，根据微软Azure服务状态页面，故障从新加坡时间今天（14日）凌晨1点30分左右开始，波及北美、南美、欧洲、亚洲、非洲和澳大利亚的基础设施。
+
+至少12项Azure服务一度无法使用，包括云端备份、数据库、虚拟机和网页应用程序等，导致部分客户无法正常访问相关服务。
+
+截至今天早上10点27分，故障已持续超过八个小时，服务尚未全面恢复。
+
+微软初步调查发现，一个负责管理Azure储存服务服务器、名为RDAgent的软件组件出现内存损坏的迹象，导致相关服务器无法继续处理储存请求。
+
+微软表示，故障可能与近期的软件或配置变更有关，确切原因仍在调查中，目前没有证据显示涉及网络安全事故。
+
+作为预防措施，微软已暂停常规软件部署工作，并着手验证系统恢复程序。
+
+微软今天早上初步预计，全面恢复所有受影响客户的服务至少还需要三个小时。部分客户反馈服务已有所改善，但仍有部分服务受到影响。
+
+由于储存服务处于云端架构的底层，一旦发生故障，影响可能迅速蔓延至依赖相关储存资源的其他服务，包括数据库、备份、应用程序托管及通讯服务
+
+此次微软服务故障也波及印度靛蓝航空，导致公司部分系统和线上服务间歇性出现技术问题，航班营运受到干扰。
+
+印度媒体《今日印度》（India Today）报道，靛蓝航空今天有超过260趟航班被迫取消，波及约60个机场，数百名乘客滞留机场。
+
+其中以德里机场的情况最为严重，共有90趟航班被取消，包括45趟抵境航班和45趟离境航班。孟买机场也有超过50趟航班被取消，班加罗尔（Bengaluru）机场则有超过40趟航班被取消。
+
+靛蓝航空随后发布最新通报，表示公司系统已恢复运作，各项服务也逐步趋于稳定，工作人员正持续处理尚未解决的问题，以全面恢复正常营运。
+
+航空公司促请旅客在前往机场前查询航班状态，原定今天出行的受影响乘客可选择全额退款，或免费改签同一航段的其他航班。
+
+印度民航部表示，当局正全天候密切关注事态发展，并同航空公司及各机场协调，为受影响乘客提供协助。
+
+微软上个月12日至13日也曾发生大规模服务故障，导致旗下多项服务长时间中断，包括Microsoft 365、电子邮件服务Outlook和通讯协作平台Teams，波及澳大利亚、日本和美国等多个国家的政府部门、交易机构及航空公司。
+
+微软首席执行官纳德拉（Satya Nadella）随后在年度技术大会Ignite上回应事件，承认公司在提升服务韧性方面仍有改善空间，并承诺持续吸取教训，提高系统的可靠性。
+
+標籤：microsoft、微软、应用软件、故障、Airline
+
+> 原文出處：[微软云端服务全球多地故障逾八小时 印度靛蓝航空取消逾260趟航班](https://www.8world.com/world/global-microsoft-service-outage-3369121)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 黄总理抵达迈阿密出席G20峰会 期待与各国进行有成效讨论
+
+*2026-12-14 10:51｜洪宝玲*
+
+摘要：黄循财总理应美国总统特朗普邀请，抵达迈阿密准备出席二十国集团峰会，并表示期待接下来几天同各国领导人展开富有成果的讨论。
+
+黄循财抵达后会见芬兰总统斯图布，强调两国同为小型开放经济体，都重视开放贸易和以规则为基础的国际秩序，并期待深化能源、量子科技和人工智能等领域的合作。
+
+新加坡近20年来一直以受邀国身份积极参与二十国集团活动，借此反映小型开放经济体的观点，并加强同大国和中等强国的伙伴关系。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fmddi_01.jpg%3Fitok%3DfcECF_F_&q=75" alt="黄循财总理在美国佛罗里达州迈阿密会见芬兰总统斯图布。（图：数码发展及新闻部）"></div>
+
+黄循财总理在美国佛罗里达州迈阿密会见芬兰总统斯图布。（图：数码发展及新闻部）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F02328948-7828-4065-b575-b520003a3039%2Fimage.jpg%3Ft%3D1797219187%26size%3DMedium&q=75"></div>
+
+黄循财总理抵达美国佛罗里达州迈阿密，准备出席今年的二十国集团峰会。 总理表示， 期待接下来几天同各国领导人展开富有成果的讨论。
+
+黄循财总理抵达美国佛罗里达州迈阿密，准备出席今年的二十国集团（G20）峰会。总理表示期待接下来几天同各国领导人展开富有成果的讨论。 应美国总统特朗普邀请出席峰会的黄总理，当地时间星期天（13日）抵达迈阿密，随后会见芬兰总统斯图布。 黄总理在社交媒体贴文说，同为小型开放经济体，我国和芬兰都重视维持开放贸易和以规则为基础的国际秩序，好让两国能继续自主决定未来。 总理也说，两国在能源、量子科技和人工智能等领域的合作不断深化，包括前沿人工智能安全方面的合作。他期待同斯图布总统合作，进一步加强我国同芬兰和欧盟的关系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fmddi_02.jpg%3Fitok%3DgFRiAOuA&q=75" alt="黄循财总理在美国佛罗里达州迈阿密会见芬兰总统斯图布。（图：数码发展及新闻部）"></div>
+
+在当前全球经济不确定性加剧之际，二十国集团峰会对新加坡来说是一个重要的多边论坛。 我国支持美国担任二十国集团轮值主席国，也支持美国将促进经济增长、创新和能源安全列为优先事项。 我国虽然不是二十国集团成员，但近20年来一直以受邀国身份积极参与二十国集团的活动。我国重视通过这个平台参与国际经济讨论，反映小型开放经济体的观点，同时加强同大国和中等强国的伙伴关系。
+
+標籤：黄循财总理、Lawrence Wong、二十国集团峰会
+
+> 原文出處：[黄总理抵达迈阿密出席G20峰会 期待与各国进行有成效讨论](https://www.8world.com/singapore/prime-minister-lawrence-wong-at-g20-summit-3369116)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中国甘肃发生5.8级地震 习近平指示全力搜救伤员
+
+*2026-12-14 10:52｜8world*
+
+摘要：中国甘肃发生5.8级地震并造成死伤，国家主席习近平要求全力搜救和救治伤员，尽量减少人员伤亡。
+
+习近平要求密切监测震情和天气，防范次生灾害，并调拨救灾物资、安置灾民。
+
+国务院总理李强作出类似批示；副总理刘国中已率队赶赴灾区指导救援。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_105158.png%3Fitok%3DhmDPhWr-&q=75" alt="消防救援人员在甘肃省白银市会宁县老君坡镇疏散群众。（图：新华社）"></div>
+
+消防救援人员在甘肃省白银市会宁县老君坡镇疏散群众。（图：新华社）
+
+中国甘肃发生5.8级地震、造成死伤，正在美国出席二十集团领导人峰会的国家主席习近平立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。《新华社》报道，习近平也要求各方密切检测震情和天气变化，防范发生次生灾害，同时尽快调拨救灾物资，安置灾民，确保群众温暖过冬。与此同时，国务院总理李强也作出类似批示。报道说，国务院副总理刘国中已率领有关部门负责人赶赴地震灾区，指导救援工作。
+
+標籤：中国、甘肃、地震、习近平、China、earthquake、Xi Jinping
+
+> 原文出處：[中国甘肃发生5.8级地震 习近平指示全力搜救伤员](https://www.8world.com/greater-china/china-xi-jinping-on-gansu-earthquake-3369111)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 纽约华裔厨师遇袭身亡 市长称暂无证据显示涉仇恨犯罪
+
+*2026-12-14 10:48｜8world*
+
+摘要：纽约市长马姆达尼说，目前没有证据显示华裔厨师梁杰财地铁遇袭身亡案涉及仇恨犯罪。
+
+涉案最年轻嫌犯案发时12岁，已在布鲁克林家庭法院被控谋杀；若罪成，最高可被少年拘留18个月。
+
+案件引发纽约少年刑事法律争议；市府已增加地铁警力，并探讨加强心理健康援助和拨款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fd9ea9d95-a8bc-4d73-8f89-16fa1f1b8f15.png%3Fitok%3DNTYmPuun&q=75" alt="美国纽约市长马姆达尼。（图：The Hill)"></div>
+
+美国纽约市长马姆达尼。（图：The Hill)
+
+美国纽约市长马姆达尼（Zohran Mamdani）表示，目前没有证据显示，华裔移民厨师梁杰财（Jie Cai “Jacky” Liang）在地铁遇袭身亡事件涉及仇恨犯罪。
+
+根据美国《国会山报》（The Hill）报道，马姆达尼星期天（12月13日）接受美国全国广播公司（NBC）节目《与媒体见面》（Meet the Press）访问时说，现阶段没有证据证明，袭击者带有特定仇恨动机，相关控状也反映了这一点。
+
+涉案最年轻的嫌犯，案发时只有12岁，目前已满13岁。他在布鲁克林家庭法院（ Brooklyn Family Court）被控谋杀罪，若罪名成立，最高可被判处18个月少年拘留，法官也可延长拘留期限。
+
+案件引发外界对纽约少年刑事法律的争议，并引起美国总统特朗普的关注。特朗普日前签署了一项行政命令，鼓励各州扩大以成年人身份起诉未成年人暴力犯罪的情形。
+
+马姆达尼说，梁杰财原本希望在美国打拼，与表亲梦想开设餐馆。他本身曾致电特朗普，请求批准梁杰财家人的签证，让家人能赴美团聚。目前，梁杰财的家人已全部抵达纽约。
+
+马姆达尼也表示，市府已增加地铁警力的部署，并探讨加强心理健康援助及相关拨款。
+
+標籤：华裔厨师遇袭、Chinese chef subway murder、梁杰财、Jacky Liang Jie Cai、地铁袭击、Subway Attack
+
+> 原文出處：[纽约华裔厨师遇袭身亡 市长称暂无证据显示涉仇恨犯罪](https://www.8world.com/world/mamdani-says-no-evidence-deadly-subway-attack-on-chinese-immigrant-was-3369106)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 本地老字号餐馆第二代 勇闯越南开分店售卖地道潮州卤味
 
 *2026-12-14 10:04｜贺玉荣*
@@ -12,7 +254,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/%E4%BF%AE%E5%A4%8D%20%E6%B8%85%E6%99%B0%E7%89%88.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2FImage_20261214101333_293_2.jpg%3Fitok%3D3Frn8yjG&q=75" alt="本地老字号馨香园二代许伟文勇闯越南开潮州卤味餐馆。（图：许伟文）"></div>
 
 本地老字号馨香园二代许伟文勇闯越南开潮州卤味餐馆。（图：许伟文）
 
@@ -34,7 +276,7 @@
 
 许伟文说，餐厅开业后生意还不错，除了吸引不少旅客，也让他们有机会接触到许多当地本土的食客。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/laoluguan2lou.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Flaoluguan2lou.jpg%3Fitok%3DSm5g8-CK&q=75" alt="餐馆装修古色古香，二楼设置“戏馆”。（图：许伟文）"></div>
 
 餐馆装修古色古香，二楼设置“戏馆”。（图：许伟文）
 
@@ -56,7 +298,7 @@
 
 “我们对有些菜品的味道进行了微调，减少卤菜的咸味，增加了甘甜的口感，以迎合当地人的口味。”
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/laoluguan2.jpg?w=800&ssl=1&quality=65)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Flaoluguan2.jpg%3Fitok%3DG9U1NBLh&q=70" alt="很多游客来这里用餐打卡拍照。（图：许伟文）"></div>
 
 很多游客来这里用餐打卡拍照。（图：许伟文）
 
@@ -92,7 +334,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_103341.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_103341.png%3Fitok%3DQbGY-HKa&q=75" alt="中国甘肃省发生5.8级地震。（图：央视新闻）"></div>
 
 中国甘肃省发生5.8级地震。（图：央视新闻）
 
@@ -118,7 +360,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_102813.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_102813.png%3Fitok%3Dp9s5OhZX&q=75" alt="中国国家主席习近平（中）在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩（右）。（图：新华社）"></div>
 
 中国国家主席习近平（中）在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩（右）。（图：新华社）
 
@@ -146,7 +388,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/dongtie.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fdongtie.jpg%3Fitok%3DiYtdfiwo&q=75" alt="东铁预计将吸引投资者沿线设厂，带动旅游和经济发展，惠及当地居民。（图：CNA)"></div>
 
 东铁预计将吸引投资者沿线设厂，带动旅游和经济发展，惠及当地居民。（图：CNA)
 
@@ -176,7 +418,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 自本月5日开放售票以来，已售出超过10万张车票，预计开斋节返乡高峰期间，需求将进一步增加。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/east.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Feast.jpg%3Fitok%3DRJFTebYO&q=75" alt="东铁采用动态票价机制，票价会随市场需求等因素调整。（图：CNA)"></div>
 
 东铁采用动态票价机制，票价会随市场需求等因素调整。（图：CNA)
 
@@ -224,7 +466,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/b8bed11f-3db6-4525-9fcd-23a58da5a1a0.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fb8bed11f-3db6-4525-9fcd-23a58da5a1a0.png%3Fitok%3DcuYZ_6g2&q=75" alt="美国俄州70岁老妇涉嫌超速驾驶被过度执法引发争议。（图：KNWA-FOX24/YouTube）"></div>
 
 美国俄州70岁老妇涉嫌超速驾驶被过度执法引发争议。（图：KNWA-FOX24/YouTube）
 
@@ -252,55 +494,59 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 
 ---
-### 丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会
+### 汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过
+
+*2026-12-14 11:49｜8world*
+
+摘要：武吉班让高架桥上个星期四（10日）发生惊险一幕，一辆行驶中的汽车车尾所载的脚踏车突然脱落，滑入相邻车道。
+
+一名摩托车骑士闪避不及，撞上脚踏车后连人带车摔倒，所幸后方车辆及时驶向路肩，避免酿成更严重的车祸。
+
+根据行车记录仪的画面，涉事汽车在脚踏车脱落后并未立即停下，目前尚不清楚司机是否察觉脚踏车掉落，以及摩托车骑士的伤势。《8视界新闻网》已向警方和民防部队查询。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_11.49.00_am.jpeg%3Fitok%3DkYgW9nGX&q=75" alt="架在一辆汽车车尾的脚踏车突然脱落并滑入隔壁车道。（图：Facebook/SGRV）"></div>
+
+架在一辆汽车车尾的脚踏车突然脱落并滑入隔壁车道。（图：Facebook/SGRV）
+
+一辆汽车在行驶途中，架在车尾的脚踏车突然脱落并滑入隔壁车道，导致一名摩托车骑士闪避不及，连人带车摔倒在马路中央。 根据网民在社交媒体Facebook专页SGRV分享的视频，这起事故发生在上个星期四（10日）下午1点47分左右，地点是武吉班让高架桥。 视频画面显示，一辆汽车在公路上行驶时，原本架在车尾的脚踏车突然掉落，滑入相邻车道。在隔壁车道行驶的摩托车司机来不及刹车闪避，撞上脚踏车后失去平衡，连人带车摔倒在马路中央，险些被后方的车辆碾过。幸好后方车辆的司机反应及时，快速将车辆驶往左边的路肩才没有酿成严重车祸。画面也显示，涉事汽车在脚踏车脱落后并立即未停下，而是继续往前行驶一段距离。 根据行车记录仪，后方车辆当时开启了挡风玻璃的雨刷，事发时似乎正在下小雨。 目前尚不清楚摩托车骑士的伤势，以及汽车司机是否察觉脚踏车掉落。
+
+標籤：脚踏车、摩托车
+
+> 原文出處：[汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过](https://www.8world.com/singapore/bicycle-fell-off-from-car-3369156)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 丰城淡滨尼开设霸级旗舰店 业务扩展提供逾300个就业机会
 
 *2026-12-14 09:34｜8world*
 
-摘要：丰城电器在淡滨尼北5道开设大型旗舰店，并计划将十层楼建筑打造成集零售、餐饮、自动化仓库、培训学院、研发实验室和企业总部于一体的综合商业零售中心。
+摘要：丰城在淡滨尼北5道开设大型旗舰店，并计划将十层楼建筑打造成集零售、餐饮、自动化仓库、培训学院、研发实验室和企业总部于一体的综合商业零售中心。
 
 新建筑融入多项节能环保设计，包括太阳能板、冷凝水循环利用和垂直绿化设施，整体绿化覆盖率超过30%。
 
-配合业务扩展，丰城电器提供超过300个就业机会，涵盖零售、餐饮、技术服务和营运等领域，目前超过一半的职位已填补。
+配合业务扩展，丰城提供超过300个就业机会，涵盖零售、餐饮、技术服务和营运等领域，目前超过一半的职位已填补。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-家电零售商丰城电器在淡滨尼的全新大型旗舰店。（图：丰城电器）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Ftpm_building.jpg%3Fitok%3DSqPsKW0I&q=75" alt="家电零售商丰城在淡滨尼的全新霸级旗舰店。（图：丰城电器）"></div>
 
-本地家电零售商丰城电器（Gain City）在淡滨尼的全新大型旗舰店正式开幕，公司计划将所在的十层楼建筑发展成集零售、餐饮、自动化仓库、培训学院、研发实验室和企业总部于一体的综合商业零售中心。 配合业务扩展，公司也提供超过300个就业机会，目前超过一半的职位已填补。 丰城电器发表声明说，位于淡滨尼北5道的新综合发展项目，总建筑面积超过80万平方英尺，其中超过10万平方英尺是零售、餐饮和体验空间，当中包括三家餐饮概念店。 除了零售和餐饮设施，公司也将分阶段启用自动化仓库、培训学院、研发实验室和企业总部。自动化仓库将协助公司改善库存管理，提高订单处理效率，并加快送货安排。新设立的培训设施也配备实训实验室，让员工通过实际操作提升技能。公司希望接下来能进一步加强员工培训、产品创新和业务营运能力。
+家电零售商丰城在淡滨尼的全新霸级旗舰店。（图：丰城电器）
+
+本地家电零售商丰城（Gain City）在淡滨尼开设全新霸级旗舰店 （Gain City Megastore@Tampines） ，公司宣布将所在的十层楼建筑发展成集零售、餐饮、自动化仓库、培训学院、研发实验室和企业总部于一体的综合商业零售中心。 配合业务扩展，公司也提供超过300个就业机会，目前超过一半的职位已填补。 丰城发表声明说，位于淡滨尼北5道的新综合发展项目，总建筑面积超过80万平方英尺，其中超过10万平方英尺是零售、餐饮和体验空间，当中包括三家餐饮概念店。 除了零售和餐饮设施，公司也将分阶段启用自动化仓库、培训学院、研发实验室和企业总部。自动化仓库将协助公司改善库存管理，提高订单处理效率，并加快送货安排。新设立的培训设施也配备实训实验室，让员工通过实际操作提升技能。公司希望接下来能进一步加强员工培训、产品创新和业务营运能力。
 
 新建筑也融入多项环保设计，包括安装太阳能板、双层玻璃窗，以及采用建筑管理系统监测和管理水电消耗。 建筑也将收集和循环利用冷气系统产生的冷凝水，用于灌溉植物和水景设施。公司也落实厨余管理措施，减少废弃物。 文告指出，新发展项目的绿化覆盖率超过30%，包括屋顶花园和垂直绿化设施。
 
-公司表示，早前在双溪加株开设的大型旗舰店取得成功，因此希望在淡滨尼扩大业务规模，满足东部居民的需求。 为了筹备新店开业，丰城电器同东北社区发展理事会及终身学习学院合作，通过邻里就业计划提供超过300个就业机会。 公司今年6月在淡滨尼尚育民众俱乐部举办招聘活动，招聘岗位包括零售、餐饮、技术服务和营运等领域。目前，超过一半的职位已成功填补，公司仍在积极招聘员工，以应付业务扩展需求。 另一方面，配合新店开业，丰城电器推出12%折扣优惠，不设最低消费额和折扣上限，消费者还可获得高达12%的购物回扣券。 公司也同信用卡发行商联名推出信用卡，为持卡人提供高达3%的综合奖励。
+公司表示，早前在双溪加株开设的大型旗舰店取得成功，因此希望在淡滨尼扩大业务规模，满足东部居民的需求。 为了筹备新店开业，丰城同东北社区发展理事会及终身学习学院合作，通过邻里就业计划提供超过300个就业机会。 公司今年6月在淡滨尼尚育民众俱乐部举办招聘活动，招聘岗位包括零售、餐饮、技术服务和营运等领域。目前，超过一半的职位已成功填补，公司仍在积极招聘员工，以应付业务扩展需求。 另一方面，配合新店开业，丰城推出12%折扣优惠，不设最低消费额和折扣上限，消费者还可获得高达12%的购物回扣券。 公司也同信用卡发行商联名推出信用卡，为持卡人提供高达3%的综合奖励。
 
 標籤：丰城电器公司、Gain city
 
-> 原文出處：[丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会](https://www.8world.com/singapore/opening-of-gain-city-megastore-at-tampines-3369056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 曼谷渡轮撞码头致24人受伤 包括五名新加坡人
-
-*2026-12-14 08:47｜8world*
-
-摘要：曼谷13日发生渡轮撞码头事故，造成24人受伤，包括5名新加坡人。
-
-初步调查显示，渡轮变速系统突然故障，船只失控后在早上11点35分左右撞上码头。
-
-警方正问话并查看闭路电视厘清原因和责任；船公司承诺赔偿伤者损失。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。（图：Khaosod）
-
-泰国首都曼谷发生渡轮撞码头事故，造成24人受伤，包括五名新加坡人。泰国媒体警方的话说，事故发生在昨天（13日）。涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。初步调查显示，渡轮的变速系统突然发生故障，导致船只失控，在早上11点35分左右，撞上四号码头。伤者包括五名新加坡人、五名日本人、五名泰国人、四名韩国人、两名马来西亚人，以及法国、缅甸和中国公民各一人。警方已向伤者和其他涉事人员问话，并查看闭路电视画面，以查明事发原因和厘清责任。警方说，渡轮所属的苏帕特拉船运公司（Supatra Boat Co）已承诺赔偿受伤乘客的损失。
-
-標籤：泰国、渡轮、Thailand、ferry、ICONSIAM、码头
-
-> 原文出處：[曼谷渡轮撞码头致24人受伤 包括五名新加坡人](https://www.8world.com/southeast-asia/thailand-ferry-hits-iconsiam-pier-3369036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[丰城淡滨尼开设霸级旗舰店 业务扩展提供逾300个就业机会](https://www.8world.com/singapore/opening-of-gain-city-megastore-at-tampines-3369056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -318,115 +564,15 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_chinatown_haze.jpg%3Fitok%3D3j5Bm-xs&q=75" alt="烟霾。（图：CNA）"></div><p align="center"><em>烟霾。（图：CNA）</em></p>
 
 国家环境局就跨境烟霾展开的调查，向本地上市公司丰益国际（Wilmar International）发出后续通知，要求公司在12月18日之前，提交尚未提供的所有相关文件和资料。丰益国际表示，将遵从当局的要求，继续全面、透明地配合调查。 丰益国际昨天（13日）下午在新加坡交易所发文告说，公司这个月8日接获环境局根据《跨境烟霾污染法令》发出的后续通知，指环境局正针对可能抵触有关法令的罪行展开调查。 文告指出，当局审阅公司11月2日和11月10日，针对首轮通知提交的回应后，发现仍有部分文件和资料未提交。环境局于是要求公司提交尚未提供的文件和资料。 但如果丰益国际认为印度尼西亚的法律或条例禁止公司提交某些资料，就必须列出有关文件和资料的清单，并说明所依据的具体法律条文。 丰益国际表示，公司在本月9日回复环境局时解释，此前已将资料交给受委调查公司是否涉及跨境烟霾污染的评估机构化险集团（Control Risks Group），原以为评估机构会将所有文件和资料同环境局共享。 不过，环境局随后告知丰益国际，即使公司已向评估机构提交资料，仍须在本月18日之前，直接向环境局提交尚未提供的文件和资料。丰益国际已通知当局，会遵从后续通知的要求。 公司重申，将全面、透明地配合环境局和评估机构，并在有重大进展时发布公告。 国家环境局今年10月依据《跨境烟霾污染法令》，首次向十家在新加坡注册的企业发出通知，要求它们提供相关文件和资料，以调查跨境烟霾问题。 这十家公司主要从事棕油或林业业务，在印尼拥有土地特许经营权，或有关联企业在当地持有这类土地。当局这个月初再次向尚未交齐资料的企业发出第二次通知。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/firefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png?w=800&ssl=1&quality=75" alt="涉跨境烟霾污染 环境局再向十家本地企业发通知索资料"></div><p align="center"><em>涉跨境烟霾污染 环境局再向十家本地企业发通知索资料</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffirefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png%3Fitok%3Du3YRP3Kc&q=75" alt="涉跨境烟霾污染 环境局再向十家本地企业发通知索资料"></div><p align="center"><em>涉跨境烟霾污染 环境局再向十家本地企业发通知索资料</em></p>
 
 標籤：跨境烟霾污染法令、国家环境局、调查、haze
 
 > 原文出處：[环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从](https://www.8world.com/singapore/wilmar-responses-to-nea-follow-up-notice-3369031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 特朗普：相信出席G20领导人会尊重视讯与会的普京
-
-*2026-12-14 08:42｜8world*
-
-摘要：特朗普称，相信二十国集团峰会各国领导人会尊重以视讯与会的俄罗斯总统普京。
-
-普京视讯参会引发部分欧洲国家不安；英国首相伯纳姆表示将在峰会上公开谴责俄罗斯入侵乌克兰。
-
-伯纳姆称英国明年在曼彻斯特主办峰会时，不会邀请普京出席。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-14T003552Z_1919430687_RC2C7PALH474_RTRMADP_3_G20-SUMMIT-TRUMP.JPG?w=800&ssl=1&quality=75)
-
-美国总统特朗普表示，相信出席二十国集团峰会的各国领导人会以尊重的态度，对待通过视讯方式与会的俄罗斯总统普京。较早前，特朗普透露，普京将通过视讯方式，参与峰会，引起一些欧洲国家的不安。英国首相伯纳姆表示，将在峰会上公开谴责普京入侵乌克兰。伯纳姆在专机上接受媒体访问时说，经过慎重考虑，他认为正确的做法是留在会场，明确谴责俄罗斯非法入侵乌克兰，并呼吁立即停火。伯纳姆指出，俄方已有数十万人伤亡。他认为，这是让国际社会和俄罗斯民众了解这个事实的机会，而且直接谴责俄罗斯，比采取象征性的抗议行动更有力。伯纳姆也表示，英国明年在曼彻斯特主办二十国集团峰会时，不会邀请普京出席。
-
-標籤：美国、特朗普、普京、Putin、二十国集团峰会、G20 summit
-
-> 原文出處：[特朗普：相信出席G20领导人会尊重视讯与会的普京](https://www.8world.com/world/trump-urges-respect-for-putin-g20-summit-3369026)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 以外长：卡萨苦难是“人道悲剧” 将继续打击哈马斯
-
-*2026-12-14 08:31｜8world*
-
-摘要：以色列新任外交部长拉皮德形容卡萨巴勒斯坦人苦难是“人道悲剧”，但强调以色列会继续打击哈马斯。
-
-拉皮德说，新政府无意恢复同巴勒斯坦的和平进程，未来几年也不会建立巴勒斯坦国。
-
-哈马斯批评拉皮德言论是在粉饰占领者形象，并掩盖以色列对巴勒斯坦人的罪行。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_222858.png?w=800&ssl=1&quality=75)
-
-以色列新上任的外交部长拉皮德。（图：法新社）
-
-以色列新任外交部长拉皮德（Yair Lapid）形容，卡萨地带巴勒斯坦人遭受的苦难是“人道悲剧”，但强调以色列会继续打击哈马斯组织。他在外交部权力交接仪式上说，让哈马斯继续在卡萨持有武器和掌握控制权，是令人无法接受的。拉皮德也表明，以色列新政府无意恢复同巴勒斯坦的和平进程。他说，未来几年都不会建立巴勒斯坦国，因为从安全角度来看，这并不可行，而且在2023年10月7日的突袭事件后，这在以色列国内也缺乏多数民意支持。拉皮德指前总理内坦亚胡领导的上届政府表面上，接受美国提出、旨在结束以巴冲突的20点计划，但实际上在竭力破坏。他说，新政府会立即着手解决这个问题。哈马斯回应时说，拉皮德的言论是企图粉饰占领者的形象，并掩盖以色列对巴勒斯坦人民所犯下的滔天罪行。
-
-標籤：Yair Lapid、Israel、以色列、拉皮德、卡萨地带、哈马斯、Hamas
-
-> 原文出處：[以外长：卡萨苦难是“人道悲剧” 将继续打击哈马斯](https://www.8world.com/world/new-israel-foreign-minister-acknowledges-human-tragedy-in-gaza-3369021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 特朗普料下周在佛州会晤以色列新任总理艾森科特
-
-*2026-12-14 07:52｜8world*
-
-摘要：特朗普预计下星期在佛罗里达海湖庄园会晤以色列新任总理艾森科特。
-
-CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，并透露很快会面。
-
-特朗普幕僚认为，艾森科特上台为改善美以关系提供契机，双方在结束中东战乱上有共同利益。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/canva_61.png?w=800&ssl=1&quality=75)
-
-美国总统特朗普（左）和以色列总理艾森科特（右）。（图：路透社、法新社）
-
-美国总统特朗普预计下个星期在佛罗里达州海湖庄园，会晤以色列新任总理艾森科特。《美国有线电视新闻网（CNN）》引述美国和以色列官员的话说，特朗普近日已同艾森科特通电话至少两次。他上星期接受美国新闻网站Axios访问时也透露，很快就会同艾森科特会面。报道指出，尽管特朗普在以色列10月27日举行大选前几天，仍公开支持时任总理内坦亚胡，但他已逐渐厌倦这名长期盟友的强硬作风。特朗普预计在佛州出席二十国集团峰会后的一个星期，会晤艾森科特。特朗普的幕僚认为，艾森科特上台为改善美以关系提供契机。尽管两人私交不深，但一些顾问相信，两人在结束中东战乱方面，拥有更多共同利益，足以弥补这方面的不足。
-
-標籤：美国、特朗普、以色列、Donald Trump、艾森科特、Israel、Gadi Eisenkot、会晤
-
-> 原文出處：[特朗普料下周在佛州会晤以色列新任总理艾森科特](https://www.8world.com/world/israel-eisenkot-meet-donald-trump-florida-3369011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南将取消对美国工业和农产品关税
-
-*2026-12-14 07:45｜8world*
-
-摘要：越南将取消对美国工业品和几乎所有农产品的关税，作为美越贸易协议一部分。
-
-美国贸易代表格里尔说，协议将为美国创造新市场，但未说明美国给越南商品的优惠。
-
-特朗普预计14日签署协议；美国将继续对越南商品征收20%对等关税，部分产品可豁免额外关税。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/27/000_36xa6jp.jpg?w=800&ssl=1&quality=75)
-
-越南将取消对美国工业和农产品的关税。美国贸易代表格里尔（Jamieson Greer）告诉《福克斯新闻》，越南将把所有美国工业品进口的关税降到零，并取消几乎所有农产品的关税，作为美越两国这个星期将在美国迈阿密举行的二十国集团峰会上签署的贸易协议的一部分。他说，这将为美国创造巨大的新市场，但他没有透露美国会为让越南商品享有什么优惠措施。预料，美国总统特朗普今天（14日）将签署有关协议。格里尔提及的措施，同美越两国在去年秋季达成的框架协议中措施一致。在协议下，河内将为美国产品提供“优惠市场准入”，并减少部分监管壁垒；美国则将继续对越南商品征收20%的对等关税，但部分产品可豁免额外关税。
-
-標籤：越南、美国、关税、Vietnam、United States、tariffs、格里尔、Jamieson Greer
-
-> 原文出處：[越南将取消对美国工业和农产品关税](https://www.8world.com/world/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-3369006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -444,7 +590,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ashr-07.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fashr-07.jpg%3Fitok%3Dg7HAZE9a&q=75" alt="在新加坡国际青少年羽球系列赛的一场表演赛中，新加坡律政部长兼内政部第二部长唐振辉（中）与印尼前世界冠军Mohammad Ahsan搭档出赛；南洋理工大学的研究人员利用人工智能技术对他们的动作进行了分析。（图：0G SINGAPORE/YB EVENTS &amp; SPORTS）"></div>
 
 在新加坡国际青少年羽球系列赛的一场表演赛中，新加坡律政部长兼内政部第二部长唐振辉（中）与印尼前世界冠军Mohammad Ahsan搭档出赛；南洋理工大学的研究人员利用人工智能技术对他们的动作进行了分析。（图：0G SINGAPORE/YB EVENTS & SPORTS）
 
@@ -454,7 +600,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 南大研究团队拍摄了这场表演赛的画面，利用人工智能分析球员的移动速度、击球方式、跑动范围，以及双打搭档之间的站位。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ashr6919.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fashr6919.jpg%3Fitok%3DckgSEcmG&q=75" alt="南洋理工大学研究团队通过人工智能分析进行了3D重现。该系统不仅能识别出每一拍由哪位球员击出以及击球类型，还能追踪每位球员的移动速度、场地覆盖范围，以及他们与搭档之间的站位情况。（图：0G SINGAPORE/YB EVENTS &amp; SPORTS）"></div>
 
 南洋理工大学研究团队通过人工智能分析进行了3D重现。该系统不仅能识别出每一拍由哪位球员击出以及击球类型，还能追踪每位球员的移动速度、场地覆盖范围，以及他们与搭档之间的站位情况。（图：0G SINGAPORE/YB EVENTS & SPORTS）
 
@@ -486,7 +632,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/boys_arrested_for_stealing_motorbike.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fboys_arrested_for_stealing_motorbike.jpg%3Fitok%3DfbLtAtXJ&q=75" alt="三名少年为了兜风，涉嫌在盛港偷走一辆摩托车。（图：Facebook/SGRV FRONT MAN）"></div>
 
 三名少年为了兜风，涉嫌在盛港偷走一辆摩托车。（图：Facebook/SGRV FRONT MAN）
 
@@ -530,7 +676,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/untitled_design_13.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Funtitled_design_13.png%3Fitok%3DF6yt8h0B&q=75" alt="七男四女因涉嫌充当诈骗集团的钱骡，协助诈骗集团洗钱，将在明天（14日）起陆续被控上庭。（图：新加坡警察部队）"></div>
 
 七男四女因涉嫌充当诈骗集团的钱骡，协助诈骗集团洗钱，将在明天（14日）起陆续被控上庭。（图：新加坡警察部队）
 
@@ -556,7 +702,7 @@ Sgcarmart目前尚未发现相关资料遭滥用的证据，但仍提醒会员�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/02/2025-07-02_19h00_30.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F02%2F2025-07-02_19h00_30.png%3Fitok%3Dc1PpUa2D&q=75" alt="Sgcarmart和MyCarForum共用的会员资料库遭入侵，会员的住址和车牌号码等个人资料可能外泄。（示意图：iStock）"></div>
 
 Sgcarmart和MyCarForum共用的会员资料库遭入侵，会员的住址和车牌号码等个人资料可能外泄。（示意图：iStock）
 
@@ -626,7 +772,7 @@ Punggol Digital District
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_yio_little_beginning.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_yio_little_beginning.png%3Fitok%3DJ9VRjddP&q=75" alt="杨厝港在“杨厝港日”活动上推介新生儿家庭援助计划。图为活动宣传海报。（图：Facebook/Yio Chu Kang）"></div>
 
 杨厝港在“杨厝港日”活动上推介新生儿家庭援助计划。图为活动宣传海报。（图：Facebook/Yio Chu Kang）
 
@@ -662,7 +808,7 @@ Punggol Digital District
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/photo_1.jpg?w=800&ssl=1&quality=70)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fphoto_1.jpg%3Fitok%3D8xWgG4_I&q=75" alt="维多利亚街和密驼路交界处发生车祸，一辆汽车冲上中央分界堤。（图：Facebook/SG Road Vigilante）"></div>
 
 维多利亚街和密驼路交界处发生车祸，一辆汽车冲上中央分界堤。（图：Facebook/SG Road Vigilante）
 
@@ -684,129 +830,29 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 
 ---
-### 我国经济需要外籍员工 如何促进社会融合成挑战
+### 曼谷渡轮撞码头致24人受伤 包括五名新加坡人
 
-*2026-12-13 20:25｜8world*
+*2026-12-14 08:47｜8world*
 
-我国今年的人口增长1.6%，达到621万人，增幅主要来自持有工作准证的建筑业人员。
+摘要：曼谷13日发生渡轮撞码头事故，造成24人受伤，包括5名新加坡人。
 
-面对低生育率和人口老龄化，在引进外籍员工的同时，保持国家认同感及增强社会凝聚力，是我国一大挑战。
+初步调查显示，渡轮变速系统突然故障，船只失控后在早上11点35分左右撞上码头。
 
-我国去年的新生儿首次跌破3万名，创下历史新低。随着人口老龄化，外籍员工对我国经济至关重要。
-
-13年前移居新加坡的查尔斯，在同事的帮助下，很快适应这里的职场文化。
-
-他说：“当我来到新加坡后，同事们经常邀请我一起吃午餐。我觉得围坐在一起用餐，让不同职级、不同背景的人更容易拉近彼此的距离。
-
-新加坡全国雇主联合会今年7月推出职场融合指导手册，目前已有超过120家企业的600多名雇主参与相关研讨会。
-
-新加坡全国雇主联合会人力与工作场所发展高级司长佘瑞河说：“初步反馈令人鼓舞。参与者表示，研讨会为他们提供了实际可行的方法，帮助他们管理不同文化背景员工的团队，并改善团队沟通。”
-
-不过,就业竞争、公共资源压力以及社会规范差异,仍然是人们关注的问题。
-
-新加坡国立大学政策研究所首席研究员兼社会研究室主管马修博士(Dr Mathew Mathews）表示，社会融合通常是双向的，因此无论是本地居民还是新来人士，双方都需要为促进融合付出努力。 如何增进彼此的信任与理解，建立共同的归属感，是我国面对人口结构变化的一大挑战。
-
-標籤：低生育率、人口老龄化、外籍员工、融合、integration、foreign employees
-
-> 原文出處：[我国经济需要外籍员工 如何促进社会融合成挑战](https://www.8world.com/singapore/population-and-integration-singapore-3368741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 兀兰垃圾车涉致命车祸 72岁女脚踏车骑士身亡
-
-*2026-12-13 19:13｜8world*
-
-摘要：兀兰发生一起涉及垃圾车和脚踏车的致命车祸，导致72岁女骑士当场身亡。
-
-意外发生在兀兰16通道第573C座组屋的侧路。
-
-52岁垃圾车司机在清醒的情况下被送往医院。他目前正协助警方调查。
+警方正问话并查看闭路电视厘清原因和责任；船公司承诺赔偿伤者损失。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/accident.jpeg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_084729.png%3Fitok%3D7LMzL9tF&q=75" alt="涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。（图：Khaosod）"></div>
 
-兀兰16通道组屋区。（图：Google 地图）
+涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。（图：Khaosod）
 
-兀兰发生一起涉及垃圾车和脚踏车的致命车祸，导致72岁女骑士当场身亡。52岁垃圾车司机正协助警方调查。
+泰国首都曼谷发生渡轮撞码头事故，造成24人受伤，包括五名新加坡人。泰国媒体警方的话说，事故发生在昨天（13日）。涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。初步调查显示，渡轮的变速系统突然发生故障，导致船只失控，在早上11点35分左右，撞上四号码头。伤者包括五名新加坡人、五名日本人、五名泰国人、四名韩国人、两名马来西亚人，以及法国、缅甸和中国公民各一人。警方已向伤者和其他涉事人员问话，并查看闭路电视画面，以查明事发原因和厘清责任。警方说，渡轮所属的苏帕特拉船运公司（Supatra Boat Co）已承诺赔偿受伤乘客的损失。
 
-警方回复《8视界新闻网》询问时表示，昨天（12日）上午10点零5分左右接获通报，指兀兰16通道第573C座组屋的侧路（service road）发生交通事故。
+標籤：泰国、渡轮、Thailand、ferry、ICONSIAM、码头
 
-民防部队救护人员当场宣告72岁女脚踏车骑士死亡。
-
-52岁男垃圾车司机则在清醒的情况下被送往医院，目前正协助警方调查。警方调查仍在进行中。
-
-《8视界新闻网》已向涉事的垃圾车公司发出询问，以了解更多。
-
-標籤：交通意外、脚踏车骑士、垃圾车、fatal accident、cyclist、died
-
-> 原文出處：[兀兰垃圾车涉致命车祸 72岁女脚踏车骑士身亡](https://www.8world.com/singapore/woodlands-rubbish-truck-cyclist-died-3368636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 熟悉邻里有新发现 碧山邻里导览爆满再增两场
-
-*2026-12-13 19:11｜吕思娴*
-
-摘要：由全国商联总会和碧山商联会联合推出的碧山邻里导览活动反应热烈，原定九场导览的名额一早被人预定一空，主办方决定再增办两场。
-
-通过这次邻里探索路线，参与者有机会到碧山13街第192座组屋的贵宾观景廊，俯瞰碧山全景。
-
-一名50岁的碧山居民林美云受访时表示，自己在碧山住了近28年，却从来不知道第192座组屋楼上还有这样一个观景点，让她倍感新鲜。
-
-主办方希望通过这项活动，让公众探索碧山的特色景点，同时带动社区消费。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-你知道碧山有一座组屋楼上，藏着一个平时鲜少对外开放的贵宾观景廊吗？由全国商联总会和碧山商联会联合推出的碧山邻里导览活动反应热烈，原定九场导览的名额一早被人预定一空，主办方决定再增办两场。
-
-位于碧山13街第192座组屋的贵宾观景廊，是本地12个贵宾观景廊之一，平时鲜少对外开放。
-
-通过这次邻里探索路线，参与者不仅有机会登上观景廊，俯瞰碧山全景，还能穿梭邻里大街小巷，沿途探访商家，并参观由居民共同打理的社区空间，近距离感受当地的社区生活。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/dsc02429.jpg?w=800&ssl=1&quality=75)
-
-参与者登上观景廊，俯瞰碧山全景。（图：刘伟聪）
-
-50岁的碧山居民林美云受访时表示，自己在碧山住了近28年，却从来不知道第192座组屋楼上还有这样一个观景点，让她倍感新鲜。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/WhatsApp%20Image%202026-12-13%20at%207.28.50%20PM.jpeg?w=800&ssl=1&quality=75" alt="碧山。(图：刘伟聪）"></div><p align="center"><em>碧山。(图：刘伟聪）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/dsc02435.jpg?w=800&ssl=1&quality=75" alt="(图：刘伟聪）"></div><p align="center"><em>(图：刘伟聪）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/dsc02460.jpg?w=800&ssl=1&quality=75" alt="(图：刘伟聪）"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/dsc02465.jpg?w=800&ssl=1&quality=60" alt="(图：刘伟聪）"></div>
-
-32岁的国人郑凯亮则是第一次参加类似的文化导览活动。他说，参观贵宾观景廊是这趟旅程的一大亮点，让他大开眼界。
-
-来自英国、热衷于参加导览活动的Tolly也很享受这次体验。
-
-“整个体验真的很好玩，这是探索新加坡不同角落的一种方式。有些地方我以前去过，有些是我第一次到访，这让我有机会发掘一些新鲜事物。”
-
-主办方说，除了让公众重新认识邻里，也希望活动能提高邻里商家的知名度，吸引更多人前来消费。
-
-新加坡全国商联总会副会长兼碧山商联会主席洪启强指出，如今一些邻里商圈的人流已不如以往，希望通过导览活动，让更多国人从不同角度认识各个社区，发掘当地值得到访的地方。
-
-主办方也希望，参与者在导览结束后，愿意带着亲朋好友再次到访，长期支持邻里商家。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/dsc02326.jpg?w=800&ssl=1&quality=75" alt="(图：刘伟聪）"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/dsc02330.jpg?w=800&ssl=1&quality=75" alt="(图：刘伟聪）"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/dsc02382.jpg?w=800&ssl=1&quality=75" alt="(图：刘伟聪）"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/dsc02319.jpg?w=800&ssl=1&quality=75" alt="(图：刘伟聪）"></div>
-
-全国商联总会计划到了2028年，推出至少九条邻里探索路线。继义顺之后，碧山是第二站。第三条邻里探索路线将在蔡厝港推出，导览活动将于明年1月至3月举行，目前已有六场导览开放报名。
-
-標籤：新加坡全国商联总会、FMAS、Bishan Merchants Association、碧山商联会、邻里探索路线、Heartland Trails
-
-> 原文出處：[熟悉邻里有新发现 碧山邻里导览爆满再增两场](https://www.8world.com/singapore/fmas-bishan-heartland-trail-3368631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[曼谷渡轮撞码头致24人受伤 包括五名新加坡人](https://www.8world.com/southeast-asia/thailand-ferry-hits-iconsiam-pier-3369036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -824,7 +870,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312casino.jpg?w=800&ssl=1&quality=70)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312casino.jpg%3Fitok%3D4mn1k1lA&q=75" alt="截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。这些赌场被指涉及网络诈骗活动。（图：柬华日报）"></div>
 
 截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。这些赌场被指涉及网络诈骗活动。（图：柬华日报）
 
@@ -850,7 +896,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_233713.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_233713.png%3Fitok%3DuyxywxhL&q=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
 
 马来西亚政府把柴油补贴范围扩大至宗教、慈善与福利组织，以减少这些组织的燃油开销，同时上调执法津贴以防纰漏。
 
@@ -886,7 +932,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fdz_9931.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffdz_9931.jpg%3Fitok%3Dv95Bk7Dl&q=75" alt="砂拉越政党联盟在州选中横扫77席，以压倒性优势继续执政。（图：CNA）"></div>
 
 砂拉越政党联盟在州选中横扫77席，以压倒性优势继续执政。（图：CNA）
 
@@ -906,7 +952,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 不过，阿旺阿兹曼提醒，砂盟大胜并不意味着联邦政府就会接受砂拉越的所有诉求。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/936038064_4612514228996032_8698160843084071341_n.jpeg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F936038064_4612514228996032_8698160843084071341_n.jpeg%3Fitok%3DgmbyuWmQ&q=75" alt="砂拉越民主行动党主席张健仁走访选区，向选民谢票。（图：Facebook/@Chong Chieng Jen）"></div>
 
 砂拉越民主行动党主席张健仁走访选区，向选民谢票。（图：Facebook/@Chong Chieng Jen）
 
@@ -920,7 +966,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 阿旺阿兹曼也指出，民行党在城市选民中依然有一定的支持度，尤其是在权力制衡、行政透明度及地方社区事务等议题上。不过，诗巫和美里的选举结果显示，民行党已不能再把城市及华裔占多数选区的支持视为理所当然。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fdz_0129.jpg?w=800&ssl=1&quality=65)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffdz_0129.jpg%3Fitok%3DEpsaNNgF&q=75" alt="砂拉越总理阿邦佐哈里（Abang Johari Openg，中）在古晋举行的选举成绩之夜活动上召开记者会。（图：CNA）"></div>
 
 砂拉越总理阿邦佐哈里（Abang Johari Openg，中）在古晋举行的选举成绩之夜活动上召开记者会。（图：CNA）
 
@@ -934,7 +980,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 马国第16届全国大选最迟须于2028年2月举行。在2022年的全国大选中，砂盟赢得砂拉越31个国会议席中的23席。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DfiSIur5S&q=75" alt="砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）"></div>
 
 砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
@@ -966,7 +1012,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/07/screenshot_2026-11-07_194502.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F07%2Fscreenshot_2026-11-07_194502.png%3Fitok%3DZpuxoDAb&q=75" alt="马来西亚首相安华。（图：Facebook/Anwar Ibrahim）"></div>
 
 马来西亚首相安华。（图：Facebook/Anwar Ibrahim）
 
@@ -1004,7 +1050,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_214700.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_214700.png%3Fitok%3Dp_PQhlnM&q=75" alt="印度尼西亚一架军用直升机在西爪哇省坠毁。（图：X/RadioElshinta）"></div>
 
 印度尼西亚一架军用直升机在西爪哇省坠毁。（图：X/RadioElshinta）
 
@@ -1036,7 +1082,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_171746.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_171746.png%3Fitok%3DKPfNAgsf&q=75" alt="马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）"></div>
 
 马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）
 
@@ -1074,7 +1120,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image_20261213170537_290_2.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage_20261213170537_290_2.jpg%3Fitok%3DfEcZUacY&q=75" alt="网贷公司遭曝光后变本加厉扬言烧屋。（图：星洲日报）"></div>
 
 网贷公司遭曝光后变本加厉扬言烧屋。（图：星洲日报）
 
@@ -1102,7 +1148,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 李文彬计划下星期派助理前往武吉阿曼警察总部，致函全国总警长，要求警方尽快逮捕涉案跑腿，以起到阻吓作用，防止类似事件再次发生。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fe32d73c-4241-4509-b1fc-30247f8412a6.png?w=800&ssl=1&quality=75" alt="马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆"></div><p align="center"><em>马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffe32d73c-4241-4509-b1fc-30247f8412a6.png%3Fitok%3Dg3y2FbXL&q=75" alt="马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆"></div><p align="center"><em>马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆</em></p>
 
 標籤：网贷骗局、变本加厉、扬言烧屋、恐吓信、泼漆、人生安全威胁、投掷汽油弹
 
@@ -1124,7 +1170,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_164516.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_164516.png%3Fitok%3DUXXjmqwl&q=75" alt="菲律宾发生一起涉及2亿菲律宾比索（约405万新元）的运钞车抢劫案。（图：马尼拉公报）"></div>
 
 菲律宾发生一起涉及2亿菲律宾比索（约405万新元）的运钞车抢劫案。（图：马尼拉公报）
 
@@ -1190,7 +1236,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312klang.jpeg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312klang.jpeg%3Fitok%3DMGMItI-E&q=75" alt="警员和消防员合力摇晃轿车，唤醒在车内熟睡的男子。（图：光华日报）"></div>
 
 警员和消防员合力摇晃轿车，唤醒在车内熟睡的男子。（图：光华日报）
 
@@ -1201,6 +1247,106 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 標籤：睡着、阻碍交通、疲劳、开罚、巴生
 
 > 原文出處：[疑因太累交通灯前睡着 马国警消摇车唤醒司机](https://www.8world.com/southeast-asia/malaysia-klang-driver-falls-asleep-traffic-light-3368551)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 特朗普：相信出席G20领导人会尊重视讯与会的普京
+
+*2026-12-14 08:42｜8world*
+
+摘要：特朗普称，相信二十国集团峰会各国领导人会尊重以视讯与会的俄罗斯总统普京。
+
+普京视讯参会引发部分欧洲国家不安；英国首相伯纳姆表示将在峰会上公开谴责俄罗斯入侵乌克兰。
+
+伯纳姆称英国明年在曼彻斯特主办峰会时，不会邀请普京出席。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-14T003552Z_1919430687_RC2C7PALH474_RTRMADP_3_G20-SUMMIT-TRUMP.JPG%3Fitok%3Dx-ZCjGe1&q=75" alt="美国总统特朗普。（图：路透社）"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+
+美国总统特朗普表示，相信出席二十国集团峰会的各国领导人会以尊重的态度，对待通过视讯方式与会的俄罗斯总统普京。较早前，特朗普透露，普京将通过视讯方式，参与峰会，引起一些欧洲国家的不安。英国首相伯纳姆表示，将在峰会上公开谴责普京入侵乌克兰。伯纳姆在专机上接受媒体访问时说，经过慎重考虑，他认为正确的做法是留在会场，明确谴责俄罗斯非法入侵乌克兰，并呼吁立即停火。伯纳姆指出，俄方已有数十万人伤亡。他认为，这是让国际社会和俄罗斯民众了解这个事实的机会，而且直接谴责俄罗斯，比采取象征性的抗议行动更有力。伯纳姆也表示，英国明年在曼彻斯特主办二十国集团峰会时，不会邀请普京出席。
+
+標籤：美国、特朗普、普京、Putin、二十国集团峰会、G20 summit
+
+> 原文出處：[特朗普：相信出席G20领导人会尊重视讯与会的普京](https://www.8world.com/world/trump-urges-respect-for-putin-g20-summit-3369026)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 以外长：卡萨苦难是“人道悲剧” 将继续打击哈马斯
+
+*2026-12-14 08:31｜8world*
+
+摘要：以色列新任外交部长拉皮德形容卡萨巴勒斯坦人苦难是“人道悲剧”，但强调以色列会继续打击哈马斯。
+
+拉皮德说，新政府无意恢复同巴勒斯坦的和平进程，未来几年也不会建立巴勒斯坦国。
+
+哈马斯批评拉皮德言论是在粉饰占领者形象，并掩盖以色列对巴勒斯坦人的罪行。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_222858.png%3Fitok%3DZVzBGTrQ&q=75" alt="以色列新上任的外交部长拉皮德。（图：法新社）"></div>
+
+以色列新上任的外交部长拉皮德。（图：法新社）
+
+以色列新任外交部长拉皮德（Yair Lapid）形容，卡萨地带巴勒斯坦人遭受的苦难是“人道悲剧”，但强调以色列会继续打击哈马斯组织。他在外交部权力交接仪式上说，让哈马斯继续在卡萨持有武器和掌握控制权，是令人无法接受的。拉皮德也表明，以色列新政府无意恢复同巴勒斯坦的和平进程。他说，未来几年都不会建立巴勒斯坦国，因为从安全角度来看，这并不可行，而且在2023年10月7日的突袭事件后，这在以色列国内也缺乏多数民意支持。拉皮德指前总理内坦亚胡领导的上届政府表面上，接受美国提出、旨在结束以巴冲突的20点计划，但实际上在竭力破坏。他说，新政府会立即着手解决这个问题。哈马斯回应时说，拉皮德的言论是企图粉饰占领者的形象，并掩盖以色列对巴勒斯坦人民所犯下的滔天罪行。
+
+標籤：Yair Lapid、Israel、以色列、拉皮德、卡萨地带、哈马斯、Hamas
+
+> 原文出處：[以外长：卡萨苦难是“人道悲剧” 将继续打击哈马斯](https://www.8world.com/world/new-israel-foreign-minister-acknowledges-human-tragedy-in-gaza-3369021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 特朗普料下周在佛州会晤以色列新任总理艾森科特
+
+*2026-12-14 07:52｜8world*
+
+摘要：特朗普预计下星期在佛罗里达海湖庄园会晤以色列新任总理艾森科特。
+
+CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，并透露很快会面。
+
+特朗普幕僚认为，艾森科特上台为改善美以关系提供契机，双方在结束中东战乱上有共同利益。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fcanva_61.png%3Fitok%3DTsIbGY3-&q=75" alt="美国总统特朗普（左）和以色列总理艾森科特（右）。（图：路透社、法新社）"></div>
+
+美国总统特朗普（左）和以色列总理艾森科特（右）。（图：路透社、法新社）
+
+美国总统特朗普预计下个星期在佛罗里达州海湖庄园，会晤以色列新任总理艾森科特。《美国有线电视新闻网（CNN）》引述美国和以色列官员的话说，特朗普近日已同艾森科特通电话至少两次。他上星期接受美国新闻网站Axios访问时也透露，很快就会同艾森科特会面。报道指出，尽管特朗普在以色列10月27日举行大选前几天，仍公开支持时任总理内坦亚胡，但他已逐渐厌倦这名长期盟友的强硬作风。特朗普预计在佛州出席二十国集团峰会后的一个星期，会晤艾森科特。特朗普的幕僚认为，艾森科特上台为改善美以关系提供契机。尽管两人私交不深，但一些顾问相信，两人在结束中东战乱方面，拥有更多共同利益，足以弥补这方面的不足。
+
+標籤：美国、特朗普、以色列、Donald Trump、艾森科特、Israel、Gadi Eisenkot、会晤
+
+> 原文出處：[特朗普料下周在佛州会晤以色列新任总理艾森科特](https://www.8world.com/world/israel-eisenkot-meet-donald-trump-florida-3369011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越南将取消对美国工业和农产品关税
+
+*2026-12-14 07:45｜8world*
+
+摘要：越南将取消对美国工业品和几乎所有农产品的关税，作为美越贸易协议一部分。
+
+美国贸易代表格里尔说，协议将为美国创造新市场，但未说明美国给越南商品的优惠。
+
+特朗普预计14日签署协议；美国将继续对越南商品征收20%对等关税，部分产品可豁免额外关税。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F27%2F000_36xa6jp.jpg%3Fitok%3DjM_4tDns&q=75" alt="格里尔。（图：法新社）"></div><p align="center"><em>格里尔。（图：法新社）</em></p>
+
+越南将取消对美国工业和农产品的关税。美国贸易代表格里尔（Jamieson Greer）告诉《福克斯新闻》，越南将把所有美国工业品进口的关税降到零，并取消几乎所有农产品的关税，作为美越两国这个星期将在美国迈阿密举行的二十国集团峰会上签署的贸易协议的一部分。他说，这将为美国创造巨大的新市场，但他没有透露美国会为让越南商品享有什么优惠措施。预料，美国总统特朗普今天（14日）将签署有关协议。格里尔提及的措施，同美越两国在去年秋季达成的框架协议中措施一致。在协议下，河内将为美国产品提供“优惠市场准入”，并减少部分监管壁垒；美国则将继续对越南商品征收20%的对等关税，但部分产品可豁免额外关税。
+
+標籤：越南、美国、关税、Vietnam、United States、tariffs、格里尔、Jamieson Greer
+
+> 原文出處：[越南将取消对美国工业和农产品关税](https://www.8world.com/world/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-3369006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1218,7 +1364,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-12T214748Z_105741554_RC2K6PAO4X6J_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-RALLY.JPG?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-12T214748Z_105741554_RC2K6PAO4X6J_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-RALLY.JPG%3Fitok%3DXoGB8Wv_&q=75" alt="以色列数以千计的右翼示威者在特拉维夫举行集会，抗议新政府上台。示威者同警方爆发冲突，造成五名警员受伤，30人被捕。（图：路透社）"></div>
 
 以色列数以千计的右翼示威者在特拉维夫举行集会，抗议新政府上台。示威者同警方爆发冲突，造成五名警员受伤，30人被捕。（图：路透社）
 
@@ -1244,7 +1390,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/Screenshot%202026-12-13%20204237.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2FScreenshot%25202026-12-13%2520204237.png%3Fitok%3DoHplUXIB&q=75" alt="塞尔维亚发生爆炸的军工炸药厂。（图：路透社）"></div>
 
 塞尔维亚发生爆炸的军工炸药厂。（图：路透社）
 
@@ -1270,7 +1416,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/gadi.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgadi.jpg%3Fitok%3DBtSiqIoq&q=75" alt="以色列总理艾森科特。（图：美国有线电视新闻网）"></div>
 
 以色列总理艾森科特。（图：美国有线电视新闻网）
 
@@ -1279,142 +1425,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 標籤：以色列、Israel、哈马斯、巴勒斯坦、Hamas、Gadi Eisenkot
 
 > 原文出處：[以色列新政府拟成立委员会 彻查哈马斯突袭事件](https://www.8world.com/world/israel-to-launch-independent-probe-into-october-7-attacks-3368966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 日法律禁止爱子公主继承皇位 支持者走上街头抗议
-
-*2026-12-14 00:07｜8world*
-
-摘要：日本修订皇室继承相关规定，进一步巩固男性继承制度，排除爱子公主继位资格，引发持续抗议。
-
-支持者几乎每个周末集会，请愿要求建立性别平等继承制度并承认爱子公主为皇储，已获逾12万个签名。
-
-争议凸显日本社会对女性继承皇位的支持，也让皇室性别歧视、政治人物与民意脱节等问题再受关注。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-日本天皇德仁的独生女爱子公主因现行法律禁止女性继承皇位，被排除在继承顺位之外，引发支持者不满，部分原本从未参与政治活动的民众也走上街头抗议，要求修改法律，让爱子公主有机会继承皇位。 美联社报道，尽管日本社会广泛支持女性继承皇位，高市早苗今年夏天仍推动通过新规定，进一步巩固男性继承制度，并排除爱子公主的继承资格。 自规定通过修订后，爱子公主的支持者几乎每个周末都会聚集抗议。一项要求建立性别平等继承制度、正式承认爱子公主为皇储的请愿活动，已收集超过12万个签名。
-
-本月初，近200名支持者在东京市中心举行游行。当时距离爱子公主25岁生日仅数天，示威者高举横幅，并高喊“爱子公主应该成为皇储“。 此外，日本知名漫画家小林善纪（Yoshinori Kobayashi）也针对一项允许皇室收养远亲男性、让他们成为皇室成员并延续男性继承制度的修订，向政府提出诉讼。 尽管这起诉讼胜诉机会不大，但专家认为，这反映日本社会支持爱子公主的声浪正在扩大，也让日本社会长期以来鲜少公开讨论的高层性别歧视问题，再次受到关注。 高市早苗曾表明，日本唯一合法的天皇必须来自男性血统。 反对相关立场的民众包括退休人士、上班族及家庭主妇，其中不少是过去从未考虑参与政治集会的保守派女性。 51岁音乐教师村上理惠（Rie Murakami）说，禁止爱子公主继承皇位，等同于宣称日本是一个男性沙文主义国家。 她原本对日本首位女首相能够带来正面改变抱有很高期望，但结果却恰恰相反，因此认为自己必须站出来发声。 75岁退休德士司机中田敏子（Toshiko Nakata）则协助派发传单、筹备集会，有时也会开车参与活动，其车辆的扬声器会播放支持爱子公主的歌曲。 她说，支持者从爱子公主小时候就一直关注她，视她如自己的女儿，并质疑皇室为何仍存在性别歧视。 她也质问，高市早苗为何要替男性争取权益，并表示自己有种被欺骗的感觉。
-
-不少日本民众原本认为，爱子公主将来会继承父亲的皇位。然而，根据现行制度，皇位继承顺序将由德仁天皇的弟弟秋筱宫文仁亲王（Crown Prince Akishino），再轮到文仁亲王的儿子悠仁亲王（Prince Hisahito）。 现年20岁的悠仁亲王，是目前不断高龄化、人数日益减少的日本皇室中最年轻的成员。 立命馆大学（Ritsumeikan University）政治学教授上久保诚人（Masato Kamikubo）认为，日本政府明显低估了民众对皇室，尤其是爱子公主的支持程度。 他说，示威者代表了沉默的大多数，也反映政治人物与普通民众的想法脱节。 爱子公主在11月中旬访问新加坡期间，进一步提升了人气。她在一场以英语发表的演讲中，提及日本应铭记过去在区域内的战争历史。 日本拥有约1500年历史的皇室，长期实行男性继承制度。目前，在德仁天皇之后，皇室仅有两名男性继承人，分别是文仁亲王及悠仁亲王，而整个皇室共有16名成员。 最新修订规定允许皇室收养与天皇血缘关系相隔甚远的男性亲属，让他们成为皇室成员，并延续男性继承制度。 不少日本民众对这项安排感到震惊，尤其是部分被考虑纳入皇室的男性亲属，与天皇的血缘关系相隔多达36至38代。
-
-主张皇室血统必须延续的保守派组织“日本会议“（Nippon Kaigi），一直支持日本自神武天皇以来延续2600年的皇统说法。该组织也是高市所属政党自民党的重要支持力量。 不过，历史学家指出，日本历史上曾出现过八名女性天皇。专家也认为，男性继承制度是随着佛教从中国传入日本的传统。 日本首次在1890年颁布的《皇室典范》中明确规定男性继承制度。当时明治天皇推动父权制度，以加强军事及工业发展，协助日本追赶西方国家。 1947年制定的现行《皇室典范》，大致延续了这项规定。 日本国立历史民俗博物馆教授仁藤敦史（Atsushi Nito）认为，高市政府是将明治时期的国家体制理想化，而非依据日本古代传统制定相关修订。
-
-曾任杂志编辑、现为支持爱子公主继承皇位运动成员的木俣正刚（Seigo Kimata）说，这场运动需要更多人参与，尤其是年轻一代，以推动修改皇位继承法律。 他认为，这是日本改变现状的机会，也让社会重新关注性别不平等，以及政治人物忽视民意等问题。 上久保诚人则指出，高市政府能够轻易修改《皇室典范》，说明相关法律并非不能改变，相关修订甚至可能让爱子公主有朝一日成为日本女天皇。 自民党资深议员森山裕（Hiroshi Moriyama）也透露，部分自民党议员在修订《皇室典范》后与选民会面时，曾接获爱子公主支持者的投诉。 集会组织者久保田贞夫（Sadao Kubota）则认为，支持爱子公主继承皇位的集会人数增加，反映民众对政治人物未能回应社会诉求感到不满。 他说，重要的是深入讨论皇室对日本及日本人民所具有的意义。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1312aiko2.jpg?w=800&ssl=1&quality=75)
-
-12月5日，示威者在东京集会，要求允许爱子公主继承日本皇位。（图：Anadolu）
-
-標籤：日本爱子公主、王位继承顺位、日本、princess aiko
-
-> 原文出處：[日法律禁止爱子公主继承皇位 支持者走上街头抗议](https://www.8world.com/world/japan-princess-aiko-supporters-protest-male-only-succession-3368951)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 模仿动画电影气球带屋升空 美国网红挑战世界纪录失败
-
-*2026-12-13 23:10｜8world*
-
-摘要：美国网红米歇尔·卡雷11日仿《天外奇迹》用609个氦气球让房子升空，挑战氦气球飞行时间世界纪录失败。
-
-房子从加州特梅库拉附近升空，飞行约130公里、最高约3658米，8小时5分钟后在科切拉市以南安全降落。
-
-现有纪录为13小时36分57秒；参与公司称装置重逾3.6公吨，美国联邦航空管理局将其归类为“航空器”。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312ballon.jpeg?w=800&ssl=1&quality=75)
-
-网红米歇尔·卡雷（Michelle Khare）进行挑战，利用609个氦气球让一间房子升空，尝试打破氦气球飞行时间世界纪录，不过最终挑战失败。（图：纽约时报）
-
-美国一名网红仿照动画电影《天外奇迹》（Up）的经典场景，利用609个氦气球让一间房子升空，尝试打破氦气球飞行时间世界纪录。不过，房子飞行8小时5分钟后便安全降落，挑战最终失败。 《纽约时报》报道，这名网红米歇尔·卡雷（Michelle Khare）在YouTube频道拥有超过500万名粉丝。她星期五（11日）在美国加利福尼亚州展开挑战，从洛杉矶东南部约137公里处的特梅库拉市（Temecula）附近升空，乘坐由超过600个氦气球带动的房子飞行约130公里，最高升至约3658米。 卡雷在社媒Instagram分享的视频显示，她身穿安全吊带，站在房子的门廊上，向下方的民众挥手。 不少人把车停在路旁，观看这间由气球带动、漂浮在空中的房子。 她在另一段视频透露，团队花了18个月设计、建造和测试这间房子，并指它最高可升至1万8000英尺（约5486米）。 卡雷原本希望打破氦气球飞行时间的世界纪录。根据健力士世界纪录，现有纪录由乔纳森·特拉普（Jonathan Trappe）于2010年创下，他当时乘坐一组氦气球飞行了13小时36分57秒。
-
-卡雷的挑战最终未能成功。 追踪数据显示，房子当天早上约8点升空，飞行8小时5分钟后，在加州科切拉市（Coachella）以南地区降落。目前不清楚房子为何提早降落。 参与这项挑战的德国热气球公司Ballon.NRW随后在社媒Instagram发文，证实房子已安全着陆，并透露整座装置重量超过3.6公吨。 美国联邦航空管理局（FAA）通过电邮向《纽约时报》表示，这间房子被归类为一架“航空器“，并于2013年获得“实验展示适航证书” （Experimental-Exhibition Airworthiness Certificate）。当局没有提供更多详情。 报道指出，挑战前一晚，有一支志愿者团队负责为609个氦气球充气。根据主办方招募志愿者的网上表格，充气工作从下午2点30分持续至凌晨1点，参与者无需具备相关经验。 这次挑战也由氦气球飞行纪录保持者特拉普（Trappe）协助操控。 他曾于2010年成为首名乘坐一组氦气球横越英吉利海峡的人，最终降落在法国一处卷心菜田。
-
-標籤：气球、屋子升空、挑战纪录、美国
-
-> 原文出處：[模仿动画电影气球带屋升空 美国网红挑战世界纪录失败](https://www.8world.com/world/movie-up-inspired-house-helium-balloons-flight-3368906)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 以色列新外长拟派驻西班牙大使 重开驻爱尔兰大使馆
-
-*2026-12-13 22:29｜8world*
-
-摘要：以色列外长拉皮德计划恢复派驻西班牙大使，并重开驻爱尔兰大使馆。
-
-西班牙和爱尔兰此前强烈批评以色列在卡萨的军事行动；相关决定推翻前总理内坦亚胡政府做法。
-
-拉皮德称以色列将更愿意倾听批评者；爱尔兰外长欢迎决定，认为有助改善双边关系。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_222858.png?w=800&ssl=1&quality=75)
-
-以色列新上任的外交部长拉皮德。（图：法新社）
-
-以色列新上任的外交部长拉皮德（Yair Lapid）计划恢复向西班牙派驻大使，并重新开放以色列驻爱尔兰大使馆。
-
-西班牙和爱尔兰一直强烈批评以色列在卡萨的军事行动。
-
-《法新社》报道，拉皮德表示，以色列将撤销前总理内坦亚胡的决定，重新开放位于爱尔兰首都都柏林的大使馆，并已将有关决定通知爱尔兰政府。
-
-以色列也会重新派遣大使前往西班牙首都马德里，恢复外交代表安排。
-
-拉皮德承诺，以色列今后将更愿意倾听批评者的意见，包括那些反对以色列政策的国家。
-
-另一方面，爱尔兰外交部长麦肯蒂（Helen McEntee）对以色列的宣布表示欢迎。
-
-麦肯蒂说，拉皮德推翻内坦亚胡政府先前的决定，为双方改善外交关系提供了机会。
-
-標籤：拉皮德、外交部长、Yair Lapid、以色列驻爱尔兰大使馆
-
-> 原文出處：[以色列新外长拟派驻西班牙大使 重开驻爱尔兰大使馆](https://www.8world.com/world/israel-planning-to-reopen-its-embassy-in-dublin-3368826)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 塞尔维亚军工厂爆炸再寻获两具遗体 死亡人数增至13人
-
-*2026-12-13 19:55｜8world*
-
-塞尔维亚救援人员在发生爆炸的军工炸药厂附近发现两具遗体，使这场事件的死亡人数增加到13人，另外超过1700人受伤。《美联社》引述塞尔维亚内政部官员的话说，救援人员在炸药厂附近的两栋房屋内，各找到一具遗体。由于炸药厂仍不时发生小规模爆炸，搜救工作面临挑战。当局前一天只能进行地面搜索，随着情况稍微稳定，救援人员已重新进入灾区，继续搜寻可能受困的人。现场画面显示，炸药厂几乎被夷为平地，只剩下烧焦的废墟。当局已宣布全国哀悼三天，并将召开高级安全官员会议，调查爆炸原因。另一方面，数百名受影响居民被迫撤离家园，在附近城镇的学校过夜。当局也在首都贝尔格莱德设立临时收容中心，安置灾民。塞尔维亚各地民众纷纷伸出援手，捐赠救援物资，数百人也排队捐血。当地酒店和出租房屋业者则免费提供住宿。
-
-摘要：塞尔维亚军工炸药厂爆炸死亡人数增至13人，另有逾1700人受伤。
-
-炸药厂仍不时发生小规模爆炸，救援人员已重新进入灾区，继续搜寻可能受困者。
-
-当局宣布全国哀悼3天，并将调查爆炸原因；数百名居民被迫撤离，临时收容中心已设立。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-附近发现两具遗体，使这场事件的死亡人数增加到13人，另外超过1700人受伤。
-
-《美联社》引述塞尔维亚内政部官员的话说，救援人员在炸药厂附近的两栋房屋内，各找到一具遗体。
-
-由于炸药厂仍不时发生小规模爆炸，搜救工作面临挑战。当局前一天只能进行地面搜索，随着情况稍微稳定，救援人员已重新进入灾区，继续搜寻可能受困的人。
-
-现场画面显示，炸药厂几乎被夷为平地，只剩下烧焦的废墟。
-
-，并将召开高级安全官员会议，调查爆炸原因。
-
-另一方面，数百名受影响居民被迫撤离家园，在附近城镇的学校过夜。当局也在首都贝尔格莱德设立临时收容中心，安置灾民。
-
-塞尔维亚各地民众纷纷伸出援手，捐赠救援物资，数百人也排队捐血。当地酒店和出租房屋业者则免费提供住宿。
-
-標籤：大爆炸、军工炸药厂、塞尔维亚、explosion、Serbia
-
-> 原文出處：[塞尔维亚军工厂爆炸再寻获两具遗体 死亡人数增至13人](https://www.8world.com/world/serbia-blast-3368746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1432,7 +1442,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_074009.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_074009.png%3Fitok%3DEUOd3K7W&q=75" alt="中国甘肃省发生5.8级地震。（图：中国地震台网中心）"></div>
 
 中国甘肃省发生5.8级地震。（图：中国地震台网中心）
 
@@ -1458,7 +1468,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/download_3.jpeg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fdownload_3.jpeg%3Fitok%3DlIJBFRaY&q=75" alt="中国国家主席习近平抵达美国迈阿密，准备出席二十国集团峰会。（图：新华社）"></div>
 
 中国国家主席习近平抵达美国迈阿密，准备出席二十国集团峰会。（图：新华社）
 
@@ -1484,7 +1494,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312twn.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312twn.jpg%3Fitok%3DZUVIExjM&q=75" alt="陈姓女宫主涉嫌假借神佛与过世家人附身等名义，对信徒谎称捐献金钱可保家人平安。（图：ETtoday新闻云）"></div>
 
 陈姓女宫主涉嫌假借神佛与过世家人附身等名义，对信徒谎称捐献金钱可保家人平安。（图：ETtoday新闻云）
 
@@ -1538,7 +1548,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hk1.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hk1.jpg%3Fitok%3DtmC9x4eg&q=75" alt="霍启山及娜然与一众婚礼宾客合影，800名宾客到贺出现婚礼酒会。（图：香港01）"></div>
 
 霍启山及娜然与一众婚礼宾客合影，800名宾客到贺出现婚礼酒会。（图：香港01）
 
@@ -1548,11 +1558,11 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 仪式结束后，新人与宾客在霍家大宅共进午餐，随后于下午移师湾仔香港君悦酒店举行结婚酒会。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hk2.jpg?w=800&ssl=1&quality=50)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hk2.jpg%3Fitok%3Dj5uQkLu6&q=65" alt="一对新人在沙宣道霍家大宅举行简单而隆重的婚礼。（图：香港01）"></div>
 
 一对新人在沙宣道霍家大宅举行简单而隆重的婚礼。（图：香港01）
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hkcake.jpg?w=800&ssl=1&quality=65)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hkcake.jpg%3Fitok%3DKbCNKVZ5&q=75" alt="新人切结婚蛋糕，与到贺亲友一同分享。（图：香港中通社）"></div>
 
 新人切结婚蛋糕，与到贺亲友一同分享。（图：香港中通社）
 
@@ -1564,11 +1574,11 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 酒会期间，新人向宾客祝酒，并举行切结婚蛋糕仪式，霍震霆也上台致辞。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hk3.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hk3.jpg%3Fitok%3DiGVw-6u2&q=75" alt="李家超先生与一对新人合照。（图：香港01）"></div>
 
 李家超先生与一对新人合照。（图：香港01）
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hkleung_chun-ying.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hkleung_chun-ying.jpg%3Fitok%3DsE0q_cWN&q=75"></div>
 
 霍震霆致辞时感谢娜然的家人远道而来，为新人送上祝福，也感谢亲友及宾客到场见证婚礼。
 
@@ -1579,16 +1589,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 他说，随着自己成家，家中三兄弟如今都各自拥有家庭，相信对父母而言是一件圆满的事。
 
 他也以英语向娜然的母亲表达谢意，感谢对方的信任，并承诺会用余生好好照顾娜然。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1213hklizawang2.jpg?w=800&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hkloletta.jpg?w=800&ssl=1&quality=75)
-
-霍震霆（右）与长子霍启刚（左起）、前妻朱玲玲欢迎李家超出席酒会。（图：明报）
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hkahsa.jpg?w=800&ssl=1&quality=75)
-
-香港艺人蔡卓妍也是会上嘉宾。（图：明报）
 
 標籤：霍启山、娜然、结婚、香港李家超、霍英东集团
 
@@ -1610,7 +1610,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/12/istock-1198444825.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F12%2Fistock-1198444825.jpg%3Fitok%3Dzlz7EUnG&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国民航局拟进一步收紧行动电源（俗称充电宝）登机规定，不仅把3C认证限制扩大至从中国境内出发的国际及地区航班，每名旅客最多也只能携带两个充电宝，且飞行期间禁止使用。目前相关规定仍在公开征求意见阶段。
 
@@ -1654,7 +1654,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212huang.jpeg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212huang.jpeg%3Fitok%3DXMIWv0HP&q=75" alt="2024年6月2日，英伟达首席执行官黄仁勋在台北一项国际电脑展发表主题演讲后，与一位支持者握手致意，黄乐在一旁观看。（图：路透社）"></div>
 
 2024年6月2日，英伟达首席执行官黄仁勋在台北一项国际电脑展发表主题演讲后，与一位支持者握手致意，黄乐在一旁观看。（图：路透社）
 
@@ -1684,7 +1684,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212train.jpeg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212train.jpeg%3Fitok%3D2nk00Ewk&q=75" alt="女子的外套遭列车车门夹住，列车启动后对将她拖行，所幸女子最后成功脱掉外套，安全脱困。（图：网络）"></div>
 
 女子的外套遭列车车门夹住，列车启动后对将她拖行，所幸女子最后成功脱掉外套，安全脱困。（图：网络）
 
@@ -1714,7 +1714,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/b09ddf28-3a58-4392-88ab-a4912b4d6b22.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fb09ddf28-3a58-4392-88ab-a4912b4d6b22.png%3Fitok%3DdpTbLdtT&q=75" alt="香港位元堂疑遭黑客入侵资料外泄。（图：香港虎报）"></div>
 
 香港位元堂疑遭黑客入侵资料外泄。（图：香港虎报）
 
@@ -1738,48 +1738,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 
 ---
-### 中国25岁女子切除卵巢 冷冻组织两年后移植恢复功能
-
-*2026-12-12 14:11｜8world*
-
-摘要：中国25岁子宫内膜癌患者切除子宫和卵巢后，接受冻存卵巢组织自体移植，术后4个月恢复卵巢内分泌功能。
-
-浙江大学医学院附属第一医院今年6月完成浙江省首例相关手术；卵巢组织曾以零下196摄氏度液氮冷冻保存两年。
-
-医生仅移植七八片卵巢皮质，称这项技术可为年轻女性癌症患者保留卵巢内分泌功能提供新选择。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/whatsapp_image_2026-12-12_at_2.11.47_pm.jpeg?w=800&ssl=1&quality=75)
-
-中国一名25岁女子确诊癌症，切除卵巢在-196℃的液氮中冻存两年后移回体内。（图：极目新闻）
-
-中国一名25岁女子因患癌切除子宫和卵巢，医生将她的卵巢组织置于零下196摄氏度的液氮中冷冻保存，两年后再移植回体内。在术后仅四个月，她的卵巢内分泌功能就已恢复。
-
-中国媒体《极目新闻》报道，该女子早前确诊患上子宫内膜癌，为了根治癌症，接受了子宫和卵巢切除手术。
-
-切除卵巢后，她体内的雌激素水平骤降，就出现潮热、失眠和骨质疏松等更年期症状，就连皮肤状况和血糖稳定性也受到明显影响。
-
-为兼顾治疗和生活质量，浙江大学医学院附属第一医院的医生将部分卵巢皮质冷冻保存在零下196摄氏度的液氮中，待肿瘤风险受控后再移植回体内。
-
-今年6月，女子接受浙江省首例冻存卵巢组织自体移植手术，整个手术属低创伤，且仅耗时30分钟。
-
-报道称，术后四个月的复查结果显示，女子体内的雌激素水平明显回升，卵巢组织也恢复了内分泌功能，且皮肤，血糖及睡眠质量也明显改善。
-
-该院主任钱建华表示，医生此次移植的并非完整的卵巢，而是薄薄的卵巢皮质，手术中共植入七八片卵巢皮质组织。
-
-他说，卵巢组织冻存和移植技术，为年轻女性癌症患者保留卵巢内分泌功能提供了新选择，尤其有助于需要接受放射治疗、化疗或盆腔手术的患者。
-
-这是浙江省首次为妇科肿瘤患者完成从卵巢组织冻存、复苏到自体移植的完整治疗过程。
-
-標籤：中国、china、癌症、卵巢、冷冻
-
-> 原文出處：[中国25岁女子切除卵巢 冷冻组织两年后移植恢复功能](https://www.8world.com/greater-china/chinese-woman-has-ovaries-removed-after-cancer-diagnosis-3367871)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 新元兑澳元汇率创一年新高 一度逼近1.19水平
 
 *2026-12-13 15:19｜8world*
@@ -1796,7 +1754,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/istock-517749746.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fistock-517749746.jpg%3Fitok%3D-i81nLWg&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 新元兑澳元汇率走强，创下一年来的新高，1新元一度可兑换近1.19澳元。
 
@@ -1846,7 +1804,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/063_1076544194.jpg?w=800&ssl=1&quality=65)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F063_1076544194.jpg%3Fitok%3DliIH4HCz&q=75" alt="纽约证券交易所。（图：法新社）"></div><p align="center"><em>纽约证券交易所。（图：法新社）</em></p>
 
 道琼斯工商指数跌155点，报4万8993点；标准与普尔500指数上涨20点，报7066点；反映科技股走势的纳斯达克指数起254点，报2万3588点。
 

@@ -1142,6 +1142,8 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 市场预测这部电影票房将超过20亿元。 ( 微博 )
 
+市场预测这部电影票房将超过20亿元。 ( 微博 )
+
 然而，随着票房与舆论热度持续攀升，这部原本以人性与亲情为核心的电影，也逐渐被赋予越来越浓厚的政治色彩。
 
 从公开信息可见，从电影题材发源地广东汕头，到北京、安徽、江苏、河南等地党政机关、统战部门以及高校，都曾组织相关“主题观影活动”。
@@ -1174,7 +1176,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 她还表示，台湾民众喜爱这部电影，充分说明两岸同胞对中华文化有着共同传承和强烈共鸣，并希望未来有更多大陆电影能在台湾上映。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0104677c2b447d966b88e99031e36012&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0104677c2b447d966b88e99031e36012&q=75" alt="中国国台办新闻发言人朱凤莲说台湾民众喜爱这部电影，充分说明两岸同胞对中华文化有着共同传承和强烈共鸣。 ( Reuters/Stringer )"></div>
 
 中国国台办新闻发言人朱凤莲说台湾民众喜爱这部电影，充分说明两岸同胞对中华文化有着共同传承和强烈共鸣。 ( Reuters/Stringer )
 
@@ -1201,6 +1203,8 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 澳大利亚广播公司致信中国国务院新闻办公室请求就此做出回应，但直至截稿未收到回复。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3ca23626ecf5e01b88e21c961ecf7607&q=75" alt="专家认为，电影不应被过度政治化。"></div><p align="center"><em>专家认为，电影不应被过度政治化。</em></p>
+
+专家认为，电影不应被过度政治化。 ( 微博 )
 
 专家认为，电影不应被过度政治化。 ( 微博 )
 
@@ -1466,6 +1470,8 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 江启文对耳部健康医学充满热忱。 ( Supplied )
 
+江启文对耳部健康医学充满热忱。 ( Supplied )
+
 在一个空气潮湿的夜晚，霓虹灯映照在雨后上海昏暗的人行道上。江启文医生（Dr Kelvin Kong）坐在城郊一家小酒吧里，周围是素不相识的陌生人，他却莫名感到亲切。
 
 音乐风格如此独特。即使听不到声音，也能感受到它。
@@ -1504,6 +1510,8 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 江启文的父母。 ( Supplied )
 
+江启文的父母。 ( Supplied )
+
 他的故事始于出生之前，家庭环境、政策和国界共同塑造了他的命运。
 
 江医生的父亲在“白澳政策”时期作为马来西亚留学生赴新南威尔士大学攻读医学，在那里他遇到了他的母亲，一位沃里米（Worimi）女性，当时她是一名护士学生。
@@ -1522,6 +1530,8 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 江启文和他的父亲。 ( Supplied )
 
+江启文和他的父亲。 ( Supplied )
+
 他说：“在那样的小社区长大，你总被告诫不要谈论自己的文化，因为这会惹麻烦，让你显得格格不入。”
 
 “你只想融入群体。成长过程中，‘白澳政策’的影响力无处不在。尤其在那个年代，当你处处模仿他人时，真的会感到自己微不足道。”
@@ -1535,6 +1545,8 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 “在和谐日（Harmony Day），孩子们会探讨不同语言和文化。这对孩子们至关重要，让他们明白自己成长的世界，与我们这代人的成长环境截然不同。"
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F12eef1cc6b70ddc32379e72dacf6ad20&q=75" alt="Kelvin Kong poses for a photo with his wife and children at the beach."></div><p align="center"><em>Kelvin Kong poses for a photo with his wife and children at the beach.</em></p>
+
+江启文、妻子和孩子们。 ( Supplied )
 
 江启文、妻子和孩子们。 ( Supplied )
 
@@ -1559,6 +1571,8 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 “Ngangkari才是我们真正的初代医生与外科医师，但西方医学体系从未承认他们的存在。”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c9dad0907b18c2619aa264157452a79&q=75" alt="Kelvin Kong takes a selfie with some colleagues in scrubs in a hospital."></div><p align="center"><em>Kelvin Kong takes a selfie with some colleagues in scrubs in a hospital.</em></p>
+
+江启文和同事。 ( Supplied )
 
 江启文和同事。 ( Supplied )
 
@@ -2622,6 +2636,8 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbc3179b3c504d4fb85e431e3c70e7b4c&q=75" alt="moody image of 50- and 100-dollar notes laid out over bank statements"></div><p align="center"><em>moody image of 50- and 100-dollar notes laid out over bank statements</em></p>
 
+目前，澳大利亚面对严峻的宏观经济环境：高通胀、高利率、消费者信心下降，以及政府收入预计会不稳定。 ( ABC News: Sharon Gordon )
+
 目前，澳大利亚]面对严峻的宏观经济环境：高通胀、高利率、消费者信心下降，以及政府收入预计会不稳定。 ( ABC News: Sharon Gordon )
 
 1999年改革后，原有的通胀调整机制替换为统一的50%折扣——即资本增值的一半免税。
@@ -2658,6 +2674,8 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 在政府推出预算案后，国会两院需要予以通过才能生效。
 
+在政府推出预算案后，国会两院需要予以通过才能生效。
+
 是否豁免新建住宅仍不确定，但此举有助于政府将政策包装为“鼓励住房供应”。
 
 2019年大选时，工党还计划将资产增值税折扣从50%减半至25%。
@@ -2685,6 +2703,8 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 李博士表示，税改看起来是开源，节流则是以收紧全国残障社会保障计划（NDIS）支出来完成的。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feeec74535e743e934d01a127adb628a2&q=75" alt="Collage of scrabble letters spelling &quot;winners&quot; and &quot;losers&quot; with blue background, two cutout people walking with dark shadows."></div><p align="center"><em>Collage of scrabble letters spelling &quot;winners&quot; and &quot;losers&quot; with blue background, two cutout people walking with dark shadows.</em></p>
+
+谁会是赢家与输家？
 
 一些经济学家认为，税收优惠减少后，部分投资者可能退出市场，将房屋出售给自住买家，从而提高房屋自住率。
 
@@ -2800,6 +2820,8 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 安格斯·泰勒的社交媒体发帖乌龙。 ( Supplied )
 
+安格斯·泰勒的社交媒体发帖乌龙。 ( Supplied )
+
 泰勒面临的第一道难题就是苏珊·李宣布将退出政坛，此举将引发她所在选区的议员补选。
 
 而她所在的位于新州乡村地区的法勒选区（Farrer）与两个州选区重叠，一个由自由党把持，另一个虽由独立候选人持有但长期以来一直是国家党的票仓。
@@ -2844,6 +2866,8 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F17f4ce4fca24ae4b0599cfb061cb4e2b&q=75" alt="2026年米兰冬奥会将于当地时间周五拉开帷幕。"></div><p align="center"><em>2026年米兰冬奥会将于当地时间周五拉开帷幕。</em></p>
 
+2026年米兰冬奥会将于当地时间周五拉开帷幕。 ( Reuters: Denis Balibouse )
+
 由于意大利处于中欧时间，大多数比赛将安排在当地白天和傍晚进行。对亚太地区观众而言，这意味着许多重点赛事将在晚上至凌晨播出，而决赛时段则普遍落在亚太地区的黄金或次黄金时段。相比之下，北美观众需要在清晨或深夜观看。
 
 滑雪登山（SkiMountaineering）将在2026年冬奥会上首次作为正式奖牌项目亮相。该项目强调耐力、攀爬能力和高山技术，被认为更贴近阿尔卑斯地区传统雪上运动文化，也被视为冬奥项目年轻化的一次尝试。
@@ -2851,6 +2875,8 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 在传统强项方面，自由式滑雪、单板滑雪、短道速滑和速度滑冰仍是关注焦点。多位在北京冬奥会和近年世界大赛中表现突出的选手，预计将再次成为全球焦点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6ca7db3b1eeb3f9b7bd18423b90f61db&q=75" alt="A woman and a man standing in the snow with an Australian flag."></div><p align="center"><em>A woman and a man standing in the snow with an Australian flag.</em></p>
+
+马特·格雷厄姆（左）和贾卡拉·安东尼是澳大利亚代表队的旗手。 ( Getty Images: Cameron Spencer )
 
 澳大利亚观众可通过九频道、9Now和Stan Sport观看2026年冬奥会。部分比赛将在开幕式前开始，首场赛事于澳大利亚东部夏令时周四凌晨5点开赛，开幕式直播将于周六早上6点播出。
 
@@ -2862,17 +2888,23 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F361ba7e0a73b4d0227b4ce707d7bbd87&q=75" alt="中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。奥会外，参赛人数最多的一次。"></div><p align="center"><em>中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。奥会外，参赛人数最多的一次。</em></p>
 
+中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。 ( AP: Antonio Calanni )
+
 2026年冬奥会在中国大陆及澳门的独家全媒体转播权由中央广播电视总台（CCTV）获得。
 
 赛事将通过CCTV-5、CCTV-5+及央视频等平台进行直播，并计划制作8K超高清公用信号。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7650f6b62f7e04e5248d67a1db76755d&q=75" alt="为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。"></div><p align="center"><em>为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。</em></p>
 
+为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。 ( AP: Antonio Calanni )
+
 据冬奥会官网显示，香港的网络及手机应用平台相关版权由Infront公司负责分销。不过，截至目前，香港本地电视台（包括TVB、ViuTV和HOY TV）尚未公布直播安排。
 
 澳门方面，澳门广播电视股份有限公司（TDM）已获中央广播电视总台授权，确认转播2026年米兰冬奥会赛事。澳门目前没有运动员参加冬季奥运会。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4fc933332e5f3b4ef5f3be1c82600f92&q=75" alt="就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。"></div><p align="center"><em>就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。</em></p>
+
+就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地热身中。 ( Reuters: Piroschka Van De Wouw )
 
 爱尔达科技取得2026年冬奥会在台湾的转播权，赛事将自2月4日起播出，开幕式于2月7日凌晨2时50分（台北时间）直播。观众可通过 爱尔达电视 （ELTA.tv）、中华电信MOD和Hami Video收看。
 
@@ -2949,6 +2981,8 @@ Winter Olympic Games
 2024年，澳洲牛肉恢复对华出口。 中国海关 数据显示，当年牛肉的关税触发数量为20.224万吨，2025年为20.830万吨。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fabba0abda3926967bb5b646aa82d3517&q=75" alt="过去几年，澳大利亚及美国对华牛肉出口对比图。"></div><p align="center"><em>过去几年，澳大利亚及美国对华牛肉出口对比图。</em></p>
+
+( Reuters: Chiang Ying-ying )
 
 ( Reuters: Chiang Ying-ying )
 
@@ -3180,6 +3214,8 @@ Winter Olympic Games
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe7a0336a2e2e518d8eed13965b90ba16&q=75" alt="Black and white photograph of a woman in a long fur coat with a young child on her back"></div><p align="center"><em>Black and white photograph of a woman in a long fur coat with a young child on her back</em></p>
 
+1860年，南澳大利亚，一位穿着袋鼠皮斗篷的原住民妇女抱着一个孩子。 ( Wikimedia Commons: Samuel Sweet/Library of Harry Grattan-Guinness )
+
 澳大利亚的第一批原住民在艰难的地形中航行，迅速建立了一个约有1000人的新族群。千百年来，这些族群在这里繁衍生息。农耕和贸易为原住民和托雷斯海峡岛民的生计做出了贡献，在殖民化之前，这里的人口已达到80万， 有些估计数字甚至更高。
 
 警告：本文包含的细节可能会让某些读者感到不安
@@ -3241,6 +3277,8 @@ Winter Olympic Games
 社会对她们的期望也很高。第一次世界大战和第二次世界大战结束后，社会希望妇女通过生育来帮助战后重建的压力仍然很大。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3d2e4c0fa37fc195b90f2556eb42dd45%3Fsrc&q=75" alt="A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella"></div><p align="center"><em>A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella</em></p>
+
+一幅20世纪早期的提倡生育的宣传漫画。 ( Wikimedia Commons )
 
 但到了20世纪20年代初，生育率的下降引起了政府的注意。1921年，总和生育率为平均每名妇女生育3.1个孩子。政府非常希望进一步提高生育率，因此同年新州的基本工资专员开始关注养育子女的相关成本。
 
@@ -3421,6 +3459,8 @@ Pregnancy and Childbirth
 她在首次国会演讲中就主张设立强有力的联邦廉政机构。她提出的模式草案，被认为是2023年成立的国家反腐败委员会（NACC）的重要基础，她后来出任监督该机构的议会联合委员会副主席。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef1461088a33ecd8cae849f294a6c547&q=75" alt="年轻女子在摆放鲜花"></div><p align="center"><em>年轻女子在摆放鲜花</em></p>
+
+海伦·海恩斯遇袭后，民众在事发现场摆上鲜花表示慰问和支持。
 
 海伦·海恩斯遇袭后，民众在事发现场摆上鲜花表示慰问和支持。
 

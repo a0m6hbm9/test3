@@ -4,9 +4,9 @@
 
 经济记者索菲·希曼斯基 (Sophie Schimansky) 最青睐纯数字支付，商人弗里德曼·伯格 (Friedemann Berg) 则将现金视为自由的象征。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2025-05/sophieschimansky8584.jpeg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2025-05%2Fsophieschimansky8584.jpeg%3Fitok%3DajIF1-ob&q=75"></div>
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2025-05/dr_friedemann_berg-002-.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2025-05%2Fdr_friedemann_berg-002-.jpg%3Fitok%3DFb0R_JNi&q=75"></div>
 
 弗里德曼·伯格是“现金支付”协会的主席。
 
@@ -40,11 +40,11 @@
 
 作家萨拉·韦伯 (Sara Weber) 认为四天工作制既合理又可行，而劳动学家法伊特·哈特曼 (Veit Hartmann) 则持怀疑态度。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2025-08/weber_h24_-c-maya-claussen_002_0.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2025-08%2Fweber_h24_-c-maya-claussen_002_0.jpg%3Fitok%3DoOwDMQVk&q=75"></div>
 
 萨拉·韦伯是一位德美混血作家，研究领域包括未来工作模式。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2025-08/hartmann_farbe.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2025-08%2Fhartmann_farbe.jpg%3Fitok%3DZTJtdwZD&q=75"></div>
 
 法伊特·哈特曼是杜塞尔多夫应用劳动科学研究所 (ifaa) 的研究员。
 
@@ -78,11 +78,11 @@
 
 青少年总是泡在网上——在学校里也不例外。两位教育专家就手机禁令是能促进注意力还是阻碍发展机会展开了争论。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2025-11/silke-mueller-4-photo-by-carolin-windel1_0.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2025-11%2Fsilke-mueller-4-photo-by-carolin-windel1_0.jpg%3Fitok%3DCwYATVSv&q=75"></div>
 
 西尔克·米勒是下萨克森州数字大使、畅销书作家，也是拥有 16 年学校管理经验的教育专家。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2025-11/getattachmentthumbnail1.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2025-11%2Fgetattachmentthumbnail1.jpg%3Fitok%3DPey-8rjr&q=75"></div>
 
 约兰·穆乌斯-梅尔霍兹是教育专家、作家，也是学校和继续教育领域的数字战略顾问。
 
@@ -116,11 +116,11 @@
 
 联邦议院选举年龄应该降低吗？一名法学专业学生和一名政治记者阐述了支持与反对的理由。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-01/foto-shayan-mirmoayedi.png?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-01%2Ffoto-shayan-mirmoayedi.png%3Fitok%3Ds1fI_1Fe&q=75"></div>
 
 沙扬·米尔莫阿耶迪 (Shayan Mirmoayedi) 是法学专业学生，也是“青年选举”协会的主席。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-01/22012026_sonder_pro-contra-wahlalter_susann-kreutzmann.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-01%2F22012026_sonder_pro-contra-wahlalter_susann-kreutzmann.jpg%3Fitok%3Dy6w7al1i&q=75"></div>
 
 苏珊·克劳茨曼 (Susann Kreutzmann) 是《新苏黎世报》(NZZ) 驻柏林编辑。
 
@@ -150,11 +150,11 @@
 
 澳大利亚率先推行，法国也在推动类似法规。在德国，相关讨论也日益升温。究竟什么才能真正保护青少年：禁令还是媒体素养？
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-03/simon-schnetzer-studienleitung_bildnachweis-marc-steffen-unger-berlin_.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-03%2Fsimon-schnetzer-studienleitung_bildnachweis-marc-steffen-unger-berlin_.jpg%3Fitok%3DHajdxA70&q=75"></div>
 
 青少年研究学者西蒙·施内策尔致力于研究年轻人的生活现实以及数字媒体对其心理健康的影响。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-03/2025-02-18_frense_z8b3434_.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-03%2F2025-02-18_frense_z8b3434_.jpg%3Fitok%3Di3DA5aN3&q=75"></div>
 
 传播学专家埃琳娜·弗伦泽是德国儿童保护协会媒体与数字事务专家顾问。
 
@@ -188,11 +188,11 @@
 
 德国是否应该重新实行普遍义务兵役制？两位年轻人就此交换了意见。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-05/leocadie-reimers-c-arx-robotics_2.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-05%2Fleocadie-reimers-c-arx-robotics_2.jpg%3Fitok%3DLBl3Zpbp&q=75"></div>
 
 莱奥卡迪·赖默斯就职于 ARX Robotics，一家国防技术领域的初创公司。她是海军预备役军人。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-05/ole-nymoen_514078307.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-05%2Fole-nymoen_514078307.jpg%3Fitok%3DZYyrP6qS&q=75"></div>
 
 奥勒·尼门是作家、记者和播客主。2025 年，他的著作《为什么我绝不会为祖国而战》出版。
 
@@ -222,11 +222,11 @@
 
 航空旅行将人与人、文化与文化连接起来，却给气候带来负担。一位航空专家和一位科学家就责任归属以及航空出行是否需要改变展开了讨论。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-09/2212_laura_007_0.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F2212_laura_007_0.jpg%3Fitok%3DzgdHHHSU&q=75"></div>
 
 劳拉·弗龙贝格是航空专家，也是 aeroTELEGRAPH 的主编。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-09/charlotte-senkpiel_1.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-09%2Fcharlotte-senkpiel_1.jpg%3Fitok%3De9mzoiB1&q=75"></div>
 
 夏洛特·森克皮尔博士是能源系统分析领域的科学家，并在 terran 协会致力于倡导无飞机旅行。
 
@@ -258,11 +258,11 @@
 
 是否应针对选择党启动禁令程序？历史学家诺贝特·弗赖和联邦宪法法院前院长汉斯-于尔根·帕皮尔持不同立场。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-09/frei-procontra-neu.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-09%2Ffrei-procontra-neu.jpg%3Fitok%3DScjSLF09&q=75"></div>
 
 历史学家诺贝特·弗赖曾任耶拿弗里德里希·席勒大学近现代史教授。2026 年出版了他的阿登纳传记《灾难之后的总理》。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-09/papier-procontra-neu.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-09%2Fpapier-procontra-neu.jpg%3Fitok%3DQwiBnlVW&q=75"></div>
 
 宪法学者汉斯-于尔根·帕皮尔曾任联邦宪法法院院长 (2002–2010)。2026 年出版了他的著作《不可侵犯：为什么一个强大的联邦宪法法院决定着民主与自由的未来》。
 
@@ -294,9 +294,9 @@
 
 通过社会化能否打破租金上涨的恶性循环——还是会让住房变得更贵？租户和房东双方的两位代表就此展开了辩论。
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-11/wibke-werner-5_.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fwibke-werner-5_.jpg%3Fitok%3DF7lrG6sH&q=75"></div>
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/2026-11/mk-berliner-vb-c-marcel-schwickerath-nr-2.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmk-berliner-vb-c-marcel-schwickerath-nr-2.jpg%3Fitok%3DN0nlww5A&q=75"></div>
 
 玛伦·克恩是柏林-勃兰登堡住房企业协会的董事会成员。
 
@@ -354,7 +354,7 @@
 
 *2012-08-13 14:52｜更新：2016-07-15 14:59*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_167024_tued_wissen_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_167024_tued_wissen_A.jpg&q=75"></div>
 
 科研所在地德国状态良好。过去几年的改革奏效，科研比以往更加面向国际。
 
@@ -378,7 +378,7 @@
 
 *2026-11-06 14:52｜更新：2026-11-09 10:44*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/media/image/germany-brandenburger-tor-reunion-fall-of-the-wall.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Fmedia%2Fimage%2Fgermany-brandenburger-tor-reunion-fall-of-the-wall.jpg&q=75"></div>
 
 1989年11月9日是柏林墙倒塌的日子，也是一场革命式运动的高潮。东德民 众在其中发挥了主要作用：有人竭尽全力要离开拒绝给他们旅行自由的国家，他们占领驻外大使馆、以期强行出境；有人则大声宣布自己愿意呆在东德，但他们要求 进行根本性改革，而当权者要批准这样的要求不可能绕开自己的覆灭。在双重冲击之下，东德虽然采取了大量安全预防措施，仍旧在短短几个月内像空中楼阁 一样崩溃了。这为1990年10月3日德国终结分裂实现统一铺平了道路。
 
@@ -412,7 +412,7 @@
 
 *2012-08-15 14:52｜更新：2016-07-15 14:47*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/gesellschaft-kinder-vater-mutter_a.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fgesellschaft-kinder-vater-mutter_a.jpg&q=75"></div>
 
 德国是一个开放的、生活方式多元化的国家。人口结构的转变将在未来几年带来很大的影响。
 
@@ -438,7 +438,7 @@
 
 *2012-08-13 14:52｜更新：2016-07-15 14:07*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/tatsachen_kultur_a_neu.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Ftatsachen_kultur_a_neu.jpg&q=75"></div>
 
 德国作为重要文化国度的声誉是建立在历史伟人的名字之上，建立在当前活跃的艺术界以及开放的多样性之上。
 
@@ -460,7 +460,7 @@
 
 *2016-08-13 14:52｜更新：2017-07-27 10:27*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/lebensart_a.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Flebensart_a.jpg&q=75"></div>
 
 德国是一个适宜生活、多姿多彩的国家。引人入胜的城市与北海或阿尔卑斯山等丰富多彩的景观令许多游客流连忘返。
 
@@ -484,7 +484,7 @@
 
 *2012-08-13 14:52｜更新：2018-05-04 13:51*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_167048_tued_medien_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_167048_tued_medien_A.jpg&q=75"></div>
 
 德国拥有自由的、多种声音的媒体格局。数字化是结构深刻转型的导因。
 
@@ -514,7 +514,7 @@
 
 *2012-08-13 14:52｜更新：2018-05-04 12:50*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/media/image/Marie-Elisabeth-Luder-Building.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Fmedia%2Fimage%2FMarie-Elisabeth-Luder-Building.jpg&q=75"></div>
 
 德意志联邦共和国是一个基于价值观的、活跃的民主国家，政治格局多元化。
 
@@ -538,7 +538,7 @@
 
 *2012-08-13 14:52｜更新：2017-02-08 11:28*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/solar-technology_a.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fsolar-technology_a.jpg&q=75"></div>
 
 德国在国际上是气候保护的先行者，也是扩建可再生能源的先锋。退出核电的计划已经开始实施。
 
@@ -590,7 +590,7 @@
 
 *2025-01-09 11:33｜更新：2025-03-31 11:07*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/media/image/federal-government-bundestag-germany.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Fmedia%2Fimage%2Ffederal-government-bundestag-germany.jpg&q=75"></div>
 
 德国和欧洲的政府机关和办公室的职责是什么？在这里你可以找到关于德国国家、政治和民主的相关链接，联系行政机构以及使用公民服务。
 
@@ -622,7 +622,7 @@ www.bundesregierung.de
 
 *2025-04-21 13:37｜更新：2025-11-14 17:31*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/media/image/tdt_29092020_1_staat_16_laender_schwerin.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Fmedia%2Fimage%2Ftdt_29092020_1_staat_16_laender_schwerin.jpg&q=75"></div>
 
 无论是经济区域、科研高地、自然空间还是文化场景：您都可以在这里得到大致了解。
 
@@ -810,7 +810,7 @@ An error has occurred. Please try again later.
 
 2009年，德国将庆祝两个重要的纪念日：60年前，随着《基本法》的颁布，德意志联邦共和国成立。20年前，东西柏林之间的柏林墙倒塌。德国60年一览
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_170706_Chronik_2-09_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_170706_Chronik_2-09_A.jpg&q=75"></div>
 
 终结和新的开始：1945年5月，纳粹德国投降。12年的纳粹专政把欧洲推入深渊，带来了种族狂妄和残暴的罪恶，在二战炮火和毁灭一切的集中营里夺走了近6000万人的生命。获胜的同盟国把德国分为4个占领区。西方强国主张建立议会民主制，苏联则在东部为社会主义铺平了道路。冷战开始了。1949年5月23日，随着《基本法》的颁布，西部成立了德意志联邦共和国。8月14日举行了第一次联邦议会选举，康拉德·阿登纳（基民盟）当选联邦总理。1949年10月7日，德意志民主共和国（DDR）在“东部占领区”成立。这样，德国实际上被分割成了东、西两部分。
 
@@ -834,7 +834,7 @@ An error has occurred. Please try again later.
 
 *2024-03-18 10:42*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/media/image/421530211.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Fmedia%2Fimage%2F421530211.jpg&q=75"></div>
 
 在德国、荷兰和丹麦的北海沿岸，潮汐的相互作用造就了非凡的自然景观：瓦登海。
 
@@ -860,7 +860,7 @@ Piwik is not available or is blocked. Please check your adblocker settings.
 
 *2012-09-25 18:04｜更新：2018-10-26 14:11*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_173528_Start-Hilfe-fuer-Einwandererkinder-Interkulturell_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_173528_Start-Hilfe-fuer-Einwandererkinder-Interkulturell_A.jpg&q=75"></div>
 
 希尔梯基金会（Hertie-Stiftung）资助移民家庭中天资聪颖且积极投身社会活动的中小学生完成教育。一项成功的促进融合倡议行动。
 
@@ -886,7 +886,7 @@ www.interkulturellewoche.de
 
 *2012-11-30 18:48｜更新：2018-10-25 09:19*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_181169_Ehrenamt_buergerschaftliches_Engagement_Bundesfreiwilligendienst_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_181169_Ehrenamt_buergerschaftliches_Engagement_Bundesfreiwilligendienst_A.jpg&q=75"></div>
 
 有大约2300万德国人从事志愿者工作，积极为社会做贡献。国际志愿人员日就是为了向他们的投入致敬。
 
@@ -910,7 +910,7 @@ www.engagiert-in-deutschland.de
 
 *2012-12-11 18:03｜更新：2014-11-25 16:13*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_184023_Energiewende_Bundesregierung_Kraftwerke_Strom_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184023_Energiewende_Bundesregierung_Kraftwerke_Strom_A.jpg&q=75"></div>
 
 对于扩建可再生能源，联邦政府制定了雄心勃勃的目标。在这个系列中，我们将介绍那些切实推动能源转向的项目。“能源转向”系列，第1部分
 
@@ -934,7 +934,7 @@ www.bmu.de/allgemein/aktuell/160.php
 
 *2012-12-12 19:00｜更新：2013-06-24 16:10*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_184100_Video-duale-Ausbildung_B.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184100_Video-duale-Ausbildung_B.jpg&q=75"></div>
 
 德国的青少年失业率是欧洲较低的。专家认为，这与双轨制的职业教育体系有关。
 
@@ -950,7 +950,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 
 *2012-12-17 17:55｜更新：2014-11-25 16:12*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_184205_Video-Energiewende-Europa-Nachbarn-Windrad_B.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184205_Video-Energiewende-Europa-Nachbarn-Windrad_B.jpg&q=75"></div>
 
 德国已经宣布要实行能源转型，但是告别核能，改用可再生能源需要花费巨大的成本，而邻国也受到影响。
 
@@ -966,7 +966,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 
 *2012-12-18 16:44｜更新：2015-07-28 14:54*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_184122_Weihnachtsdekoration_Erzgebirge_Nussknacker_Raeuchermaennchen_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184122_Weihnachtsdekoration_Erzgebirge_Nussknacker_Raeuchermaennchen_A.jpg&q=75"></div>
 
 从胡桃夹子到烟烛小人：产自厄尔士山区的手工制品属于圣诞期间最受欢迎的装饰品 -- 在美国亦是如此。
 
@@ -988,7 +988,7 @@ www.sachsenimports.com
 
 *2012-12-20 15:12｜更新：2018-10-25 08:57*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_184114_Reise_Dresden_Tourismus_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184114_Reise_Dresden_Tourismus_A.jpg&q=75"></div>
 
 “发现 DE”系列将带您纵览德国。第一个目的地是德累斯顿。
 
@@ -1010,7 +1010,7 @@ www.sachsenimports.com
 
 *2012-12-20 16:35｜更新：2017-03-09 12:26*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_184142_Spielwaren_Bobby%20Car_Made_in_Germany_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184142_Spielwaren_Bobby%2520Car_Made_in_Germany_A.jpg&q=75"></div>
 
 一款来自巴伐利亚的经典玩具为新系列 -- 出自德国的“好创意”开篇：波比车早已成为全世界的玩具圣品。
 
@@ -1036,7 +1036,7 @@ www.land-der-ideen.de
 
 *2012-12-20 17:19｜更新：2018-11-05 17:19*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_184154_Bibliothek_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184154_Bibliothek_A.jpg&q=75"></div>
 
 德意志数字图书馆的门户网站已经开放，人们可以通过网络，方便地接触到德国的文化和科学宝藏。
 
@@ -1060,7 +1060,7 @@ www.deutsche-digitale-bibliothek.de
 
 *2012-12-28 14:34｜更新：2014-10-10 10:48*
 
-![](https://www.deutschland.de/sites/default/files/article_images/pimg_185173_Grueffelo_0301_Kinder-lesen_A.jpg)
+<div align="center"><img src="https://www.deutschland.de/sites/default/files/article_images/pimg_185173_Grueffelo_0301_Kinder-lesen_A.jpg"></div>
 
 一个怪物的成功使他成为全世界最受欢迎的德国插画家之一：从Axel Scheffler的画笔下走出来的了畅销书《咕噜牛》
 
@@ -1082,7 +1082,7 @@ www.deutsche-digitale-bibliothek.de
 
 *2013-01-08 17:42｜更新：2015-02-05 11:20*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/pimg_185361_reise_garmisch_partenkirchen_zugspitze_a.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fpimg_185361_reise_garmisch_partenkirchen_zugspitze_a.jpg&q=75"></div>
 
 “Entdecke DE”系列带领我们游遍德国。本期冬意盎然的目的地是：加米施-帕滕基兴和楚格峰。
 
@@ -1104,7 +1104,7 @@ www.deutsche-digitale-bibliothek.de
 
 *2013-01-16 17:20｜更新：2018-09-14 11:35*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_185537_Deutsche_Gesellschaft_fuer_Ernaehrung_Gemuese_Obst_Fleisch_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_185537_Deutsche_Gesellschaft_fuer_Ernaehrung_Gemuese_Obst_Fleisch_A.jpg&q=75"></div>
 
 蔬菜多了，但水果少了，而总的来说是肉类太多：德国营养与饮食习惯协会最新的营养报告对德国人做了调查。
 
@@ -1126,7 +1126,7 @@ www.deutsche-digitale-bibliothek.de
 
 *2013-01-24 18:07｜更新：2018-05-30 14:28*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_185951_Juedisches_Leben_Deutschland_Juedische_Gemeinden_Dieter_Graumann_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_185951_Juedisches_Leben_Deutschland_Juedische_Gemeinden_Dieter_Graumann_A.jpg&q=75"></div>
 
 移民和重新定向改变了德国的犹太社会和文化，使之变得更加丰富多彩。
 
@@ -1154,7 +1154,7 @@ www.zentrum-juedische-studien.de
 
 *2013-01-28 17:36｜更新：2017-01-31 12:45*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_186042_Spielwaren_Playmobil_Geobra_Brandstaetter_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_186042_Spielwaren_Playmobil_Geobra_Brandstaetter_A.jpg&q=75"></div>
 
 近40年来，百乐宝（Playmobil）小人友善的圆脸在全世界无数孩子的心中微笑。而这一切都源自弗兰肯的一家小企业。
 
@@ -1176,7 +1176,7 @@ www.spielwarenmesse.de
 
 *2013-02-06 18:57｜更新：2015-02-04 12:52*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_186374_Film_Berlinale_2013_Dieter_Kosslick_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_186374_Film_Berlinale_2013_Dieter_Kosslick_A.jpg&q=75"></div>
 
 迪特考斯里克（Dieter Kosslick）自2001年起执掌柏林国际电影节。他以独创的创意为电影节带来了新元素，增强了德国电影的地位。
 
@@ -1198,7 +1198,7 @@ www.berlinale.de/en/im_fokus/videostreaming
 
 *2013-02-13 12:14｜更新：2017-03-09 12:25*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_187097_Kamera_Leica_Fotografie_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_187097_Kamera_Leica_Fotografie_A.jpg&q=75"></div>
 
 莱卡不仅仅是一个潮流品牌：“德国制造”的相机树立了国际标准，也在无意间为摄影和媒体报道带来了革命。
 
@@ -1218,7 +1218,7 @@ www.berlinale.de/en/im_fokus/videostreaming
 
 *2013-02-14 13:17｜更新：2018-11-01 08:33*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_187445_Reise_Bayreuth_Richard_Wagner_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_187445_Reise_Bayreuth_Richard_Wagner_A.jpg&q=75"></div>
 
 “Entdecke .de”系列带领我们游遍德国。本期目的地是：拜罗伊特，它在瓦格纳周年庆期间推出了热火朝天的文化节目，同时城市本身也值得一游。
 
@@ -1240,7 +1240,7 @@ www.bayreuther-festspiele.de
 
 *2013-02-15 16:38｜更新：2013-02-15 16:55*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_187450_Sissel_Tolaas_Duft_Expertin_Gerueche_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_187450_Sissel_Tolaas_Duft_Expertin_Gerueche_A.jpg&q=75"></div>
 
 柏林气味专家Sissel Tolaas希望改变我们感知世界的方式。
 
@@ -1262,7 +1262,7 @@ Sissel Tolaas自视为某种气味大使。她认为人们应当更有意识地�
 
 *2013-02-21 10:41｜更新：2018-11-01 08:39*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_189009_Demografie_Mehrgenerationenhaus_Bevoelkerungsentwicklung_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_189009_Demografie_Mehrgenerationenhaus_Bevoelkerungsentwicklung_A.jpg&q=75"></div>
 
 它令人回想起有组织的大家庭：多代之家中汇聚了所有年龄层次的人 -- 从婴儿到八旬老人。这是在人口和社会变迁时代的一个成功模式。
 
@@ -1288,7 +1288,7 @@ www.mehrgenerationenhaeuser.de
 
 *2013-02-26 18:36｜更新：2014-11-25 16:11*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_190250_Energiewende_Elektrizitaet_Schwarmstrom_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_190250_Energiewende_Elektrizitaet_Schwarmstrom_A.jpg&q=75"></div>
 
 德国对扩建可再生能源有着雄心勃勃的目标。我们推出系列文章介绍对能源转向有实际促进的项目。deutschland.de系列“能源转向”，第3部分。
 
@@ -1310,7 +1310,7 @@ www.mehrgenerationenhaeuser.de
 
 *2013-03-05 16:44｜更新：2015-02-25 09:27*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_191201_Sanfter_Tourismus_Nachhaltigkeit_Bergwaldprojekt_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_191201_Sanfter_Tourismus_Nachhaltigkeit_Bergwaldprojekt_A.jpg&q=75"></div>
 
 旅游业如果遵循可持续原则，可以为自然和风景带来良好影响。德国有各种“软”旅游产品。
 
@@ -1334,7 +1334,7 @@ www.bergwaldprojekt.de
 
 *2013-03-06 15:27｜更新：2015-02-25 09:17*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_191435_Messe_ITB_Asien_A.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_191435_Messe_ITB_Asien_A.jpg&q=75"></div>
 
 亚洲是一个增长中的市场 -- 对于正在乐观展望2013年的旅游业也是如此。第六届亚洲国际旅游交易会将于10月在新加坡举行。
 
@@ -1358,7 +1358,7 @@ www.bergwaldprojekt.de
 
 *2013-03-08 12:16｜更新：2013-03-08 12:29*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_191477_Video-Stud-in-D_Bild-B.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_191477_Video-Stud-in-D_Bild-B.jpg&q=75"></div>
 
 Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 

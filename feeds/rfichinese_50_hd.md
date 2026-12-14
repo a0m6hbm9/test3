@@ -2,13 +2,15 @@
 
 *2026-12-13 23:47｜安东尼*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 00:47
 
 周日，中国国家主席习近平及其他世界领导人陆续抵达佛罗里达州，参加由特朗普主办的二十国集团（G20）峰会。棘手的乌克兰冲突及人工智能管控问题，预计都包含在此次峰会的核心议题中。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=1200&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+
+要闻分析 RFI
 
 在美国中期选举中，美国总统特朗普所在的共和党遭遇民主党的重挫，导致他在国内的政治影响力有所减弱；如今，特朗普正试图借此机会向外界展示，自己在国际舞台上依然是一股不可忽视的力量。
 
@@ -60,7 +62,9 @@
 
 发表时间： 14/12/2026 - 00:46
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/83394f32-4ac1-11f0-9c68-005056a97e36/w:1024/p:16x9/AP25167444162623.jpg?w=1200&ssl=1&quality=75" alt="以色列外交部长亚伊尔·拉皮德 Yair Lapid"></div><p align="center"><em>以色列外交部长亚伊尔·拉皮德 Yair Lapid</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F83394f32-4ac1-11f0-9c68-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FAP25167444162623.jpg&q=75" alt="以色列外交部长亚伊尔·拉皮德 Yair Lapid"></div><p align="center"><em>以色列外交部长亚伊尔·拉皮德 Yair Lapid</em></p>
+
+以色列外交部长亚伊尔·拉皮德 Yair Lapid AP - Jacquelyn Martin
 
 哈马斯星期天认为，拉皮德拒绝在近期内承认巴勒斯坦建国，并称其立场“不仅无助于解决危机，反而使危机进一步加剧”。
 
@@ -94,7 +98,7 @@
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b64bc172-f743-11f1-92c4-efe0e62d6892/w:1024/p:16x9/AP26347793514833.jpg?w=1200&ssl=1&quality=75" alt="资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。"></div><p align="center"><em>资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb64bc172-f743-11f1-92c4-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAP26347793514833.jpg&q=75" alt="资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。"></div><p align="center"><em>资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。</em></p>
 
 资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。 Jonathan Hayward/The Canadian Pr - Jonathan Hayward
 
@@ -118,7 +122,9 @@
 
 发表时间： 13/12/2026 - 21:17
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/40cace22-f732-11f1-aa34-af8654021c81/w:1024/p:16x9/2026-12-13T032551Z-1124972183-RC2M6PAPH28I-RTRMADP-3-USA-CRIME-NEW-YORK-PROTESTS.jpg?w=1200&ssl=1&quality=75" alt="2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。"></div><p align="center"><em>2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40cace22-f732-11f1-aa34-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-13T032551Z-1124972183-RC2M6PAPH28I-RTRMADP-3-USA-CRIME-NEW-YORK-PROTESTS.jpg&q=75" alt="2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。"></div><p align="center"><em>2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。</em></p>
+
+2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。 REUTERS - Ed Ou
 
 美国总统特朗普（Donald Trump）周六在社交平台Truth Social发文表示，梁杰财的家人已抵达美国，将出席下周五举行的丧礼。他形容协助家属赴美是“莫大的荣幸”，并感谢中国国家主席习近平协助促成安排。
 
@@ -156,7 +162,9 @@
 
 发表时间： 13/12/2026 - 21:20
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/65ee11de-f6ef-11f1-886e-250d84a13695/w:1024/p:16x9/AP26347415943758.jpg?w=1200&ssl=1&quality=75" alt="2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。"></div><p align="center"><em>2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F65ee11de-f6ef-11f1-886e-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2FAP26347415943758.jpg&q=75" alt="2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。"></div><p align="center"><em>2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。</em></p>
+
+2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。 © Alessandra Tarantino / AP
 
 良十四世表示，新枢机主教将于明年2月22日在梵蒂冈举行的枢密会议上正式擢升。他是在主日诵念《三钟经》后宣布这项消息，并呼吁信众为他们祈祷。
 
@@ -182,7 +190,9 @@
 
 发表时间： 13/12/2026 - 21:20
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/72c3c98e-e80e-11f1-a050-c131ae9bfe9c/w:1024/p:16x9/2026-11-24T093046Z-1975486994-RC29UOAAPAD2-RTRMADP-3-GERMANY-BUDGET.jpg?w=1200&ssl=1&quality=75" alt="默茨"></div><p align="center"><em>默茨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F72c3c98e-e80e-11f1-a050-c131ae9bfe9c%2Fw%3A1024%2Fp%3A16x9%2F2026-11-24T093046Z-1975486994-RC29UOAAPAD2-RTRMADP-3-GERMANY-BUDGET.jpg&q=75" alt="默茨"></div><p align="center"><em>默茨</em></p>
+
+默茨 © Liesa Johannssen / Reuters
 
 德国电视二台（ZDF）表示：放松监管、化石能源和超级人工智能，是特朗普在佛罗里达州举行的G20峰会上的三大重点议题。特朗普向专制统治者普京和习近平示好。乌克兰战争不是话题。乌克兰战争和伊朗战争恐怕仍将无法得到解决。要是美国真能领导世界就好了。由于这个超级大国美国缺乏领导力，世界恐怕还要继续怀着期盼等待一个真正能够发挥领导作用的国家。
 
@@ -210,7 +220,9 @@
 
 发表时间： 13/12/2026 - 20:13 更改时间： 13/12/2026 - 20:13
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c84d548e-f6e5-11f1-bb46-79671445f994/w:1024/p:16x9/AFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg?w=1200&ssl=1&quality=75" alt="2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc84d548e-f6e5-11f1-bb46-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
+
+2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。 © Kenzo Tribouillard / AFP
 
 绿党表示，在为期四天的党内投票中，75%的党员参与投票，其中67%支持这项联盟协议。根据协议，如果梅朗雄胜选，绿党将参与组阁，并将在下一届国民议会选举中获得95个选区的提名机会。
 
@@ -230,11 +242,39 @@
 
 
 ---
+### 否认退出OPEC传言　伊拉克称正协商增产以抵销中东战争冲击
+
+*2026-12-14 00:35｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社巴格达13日电） 伊拉克石油部长今天表示，巴格达当局无意退出石油输出国组织（OPEC），并指出，伊拉克正持续协商提高石油产量，以因应中东战争对该国造成的重大冲击。
+
+发表时间： 14/12/2026 - 01:35
+
+2月底战争爆发前，伊拉克每天产油量约400万桶，每月出口约1亿500万桶，其中大部分经由荷莫兹海峡（Strait of Hormuz）附近的巴斯拉港（Basra）出口。
+
+然而，伊朗封锁这条重要航道，导致伊拉克在战争爆发后最初几周的石油出口大幅下滑，重创伊拉克经济。伊拉克原油出口占国家总收入逾9成。
+
+伊拉克是OPEC创始成员国，近日要求提高石油生产配额，以抵销战争带来的冲击。
+
+伊拉克石油部长库代尔（Bassem Mohammed Khudair）今天向官方媒体伊拉克通讯社（Iraq News Agency）表示：「有关退出OPEC的传言毫无根据，这个组织符合我国利益，我们将继续留在这个组织的架构下。」
+
+经过上个月密集协商后，OPEC以中东与乌克兰战争引发市场不确定性为由，决定暂缓敲定产量基准。
+
+库代尔还说：「我们目前正与OPEC官员持续协商，以提高伊拉克的产油量与出口率。」
+
+伊拉克总理柴迪（Ali al-Zaidi）多次表示，政府正努力在2030年前将石油日产量提高至1000万桶。
+
+> 原文出處：[否认退出OPEC传言　伊拉克称正协商增产以抵销中东战争冲击](https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261214-%E5%90%A6%E8%AE%A4%E9%80%80%E5%87%BAopec%E4%BC%A0%E8%A8%80-%E4%BC%8A%E6%8B%89%E5%85%8B%E7%A7%B0%E6%AD%A3%E5%8D%8F%E5%95%86%E5%A2%9E%E4%BA%A7%E4%BB%A5%E6%8A%B5%E9%94%80%E4%B8%AD%E4%B8%9C%E6%88%98%E4%BA%89%E5%86%B2%E5%87%BB)｜授權：版權屬法國國際廣播電台（RFI）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 欧盟执委会主席：准备好与以色列重启双边关系
 
 *2026-12-13 22:33｜RFI - 法国国际广播电台*
 
-![](https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 欧盟执委会主席：准备好与以色列重启双边关系
 
@@ -258,7 +298,7 @@
 
 *2026-12-13 22:31｜RFI - 法国国际广播电台*
 
-![](https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社华盛顿13日电） 美国贸易代表葛里尔今天宣布，根据一项美国与越南预计在20国集团（G20）峰会场边签署的协议，越南将取消对美国多项工业与农产品的关税。
 
@@ -280,7 +320,7 @@
 
 *2026-12-13 12:35｜RFI - 法国国际广播电台*
 
-![](https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 以色列新政府将成立调查委员会 追究3年前哈玛斯恐攻维安疏失
 
@@ -302,7 +342,7 @@
 
 *2026-12-13 11:31｜RFI - 法国国际广播电台*
 
-![](https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 印度杀人公老虎逃脱数日 挨了镇静剂后最终被捕获
 
@@ -326,34 +366,6 @@
 
 
 ---
-### 联合国赞成成立新工作小组 查核禁止生物武器公约实行
-
-*2026-12-13 10:31｜RFI - 法国国际广播电台*
-
-![](https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75)
-
-（法新社日内瓦12日电） 联合国（UN）所有成员国今天开会通过赞成成立1个新的工作小组，来查核1975年生效的「禁止生物武器公约」各缔约国遵守情况，为加强把关生物武器开启大门。
-
-发表时间： 13/12/2026 - 11:31
-
-「禁止生物武器公约」（Biological Weapons Convention，BWC）是首个针对某类别大规模毁灭性武器要求全面禁止的多边裁军条约，目前有189个缔约国，但始终缺乏查核机制。
-
-1个工作小组过去4年来持续讨论强化这份公约的方法，并于7日起在瑞士日内瓦召开最后1次会议，为工作画下句点。
-
-小组提出的最终报告今天在联合国获得共识通过，当中赞成成立1个不限名额工作小组（OEWG）来强化遵约与查核。
-
-根据通过的报告内容，为了「建立对遵约情形的信心，以及侦测和吓阻违约行为」，这个新工作小组将负责提出具体建议，「包括可能具有法律约束力的措施」。
-
-报告指出，新工作小组在过程中应考量「与生物武器的制剂、毒素、制造设备及投放工具有关的研发、生产、储存、取得及持有」等活动；此外从2028到2031年，各缔约国每年应安排20天与小组开会。
-
-联合国秘书长古特瑞斯（Antonio Guterres）在今天会议开幕致词时警告，生物武器可能引发「让世界永远无法复原的浩劫」，尤其是生物科技的发展正受惠于人工智慧（AI）而加速前进。目前运用AI强化的生物武器仍在公约禁止之列。
-
-接下来「禁止生物武器公约」缔约国将在14至16日于联合国日内瓦办事处开会，最新提案则预定在明年举行的下届公约检讨会议通过。这项会议通常每5年举行一次，是公约的重要会议。
-
-> 原文出處：[联合国赞成成立新工作小组 查核禁止生物武器公约实行](https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261213-%E8%81%94%E5%90%88%E5%9B%BD%E8%B5%9E%E6%88%90%E6%88%90%E7%AB%8B%E6%96%B0%E5%B7%A5%E4%BD%9C%E5%B0%8F%E7%BB%84-%E6%9F%A5%E6%A0%B8%E7%A6%81%E6%AD%A2%E7%94%9F%E7%89%A9%E6%AD%A6%E5%99%A8%E5%85%AC%E7%BA%A6%E5%AE%9E%E8%A1%8C)｜授權：版權屬法國國際廣播電台（RFI）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 法国总统选战升温：右翼候选人利斯纳集会吸引约一万多人
 
 *2026-12-13 18:13｜更新：2026-12-13 20:42｜娜塔莎*
@@ -362,7 +374,9 @@
 
 发表时间： 13/12/2026 - 19:13 更改时间： 13/12/2026 - 21:42
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/09a3591e-f71e-11f1-b8fd-79671445f994/w:1024/p:16x9/AFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg?w=1200&ssl=1&quality=75" alt="2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F09a3591e-f71e-11f1-b8fd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
+
+2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。 © Alex Martin, AFP
 
 法新社报道，这是法国右翼阵营近十年来规模较大的政治集会之一。现年57岁的利斯纳目前担任法国南部城市戛纳市长。他在演讲中批评极左翼势力，并提出自由市场经济主张。
 
@@ -386,7 +400,9 @@
 
 发表时间： 13/12/2026 - 19:07 更改时间： 13/12/2026 - 19:08
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9045153e-f552-11f1-933a-af8654021c81/w:1024/p:16x9/AP26343396283987.jpg?w=1200&ssl=1&quality=75" alt="2026年12月9日星期三，加迪·艾森科特在耶路撒冷的以色列议会（克内塞特）出席议会会议。"></div><p align="center"><em>2026年12月9日星期三，加迪·艾森科特在耶路撒冷的以色列议会（克内塞特）出席议会会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9045153e-f552-11f1-933a-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26343396283987.jpg&q=75" alt="2026年12月9日星期三，加迪·艾森科特在耶路撒冷的以色列议会（克内塞特）出席议会会议。"></div><p align="center"><em>2026年12月9日星期三，加迪·艾森科特在耶路撒冷的以色列议会（克内塞特）出席议会会议。</em></p>
+
+2026年12月9日星期三，加迪·艾森科特在耶路撒冷的以色列议会（克内塞特）出席议会会议。 © AP Photo/Ohad Zwigenberg - Ohad Zwigenberg
 
 以色列总理办公室星期天表示，艾森科特已告知最高法院首席大法官阿米特，内阁将于星期一批准成立国家调查委员会。
 
@@ -416,7 +432,9 @@
 
 发表时间： 13/12/2026 - 17:12 更改时间： 13/12/2026 - 17:14
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/01ad5e76-f70f-11f1-a708-af8654021c81/w:1024/p:16x9/Capture-3830.jpg?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林和美国总统特朗普资料图片"></div><p align="center"><em>越共中央总书记、国家主席苏林和美国总统特朗普资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F01ad5e76-f70f-11f1-a708-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FCapture-3830.jpg&q=75" alt="越共中央总书记、国家主席苏林和美国总统特朗普资料图片"></div><p align="center"><em>越共中央总书记、国家主席苏林和美国总统特朗普资料图片</em></p>
+
+越共中央总书记、国家主席苏林和美国总统特朗普资料图片 © 法新社图片
 
 格里尔当天在接受福克斯新闻频道采访时，首次披露了该贸易协议的相关细节，并称这将为美国开辟一个“巨大的新市场”。
 
@@ -444,7 +462,9 @@
 
 发表时间： 13/12/2026 - 16:53 更改时间： 13/12/2026 - 16:58
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c93dfa90-bb19-11f1-9628-8f3418d01115/w:1024/p:16x9/2026-09-25T000810Z-1990009338-RC2ZPNA63J1Y-RTRMADP-3-USA-CHINA.jpg?w=1200&ssl=1&quality=75" alt="中国国家主席习近平和美国总统特朗普资料图片"></div><p align="center"><em>中国国家主席习近平和美国总统特朗普资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc93dfa90-bb19-11f1-9628-8f3418d01115%2Fw%3A1024%2Fp%3A16x9%2F2026-09-25T000810Z-1990009338-RC2ZPNA63J1Y-RTRMADP-3-USA-CHINA.jpg&q=75" alt="中国国家主席习近平和美国总统特朗普资料图片"></div><p align="center"><em>中国国家主席习近平和美国总统特朗普资料图片</em></p>
+
+中国国家主席习近平和美国总统特朗普资料图片 © 路透社图片
 
 在特朗普总统与习近平主席之间这一年的外交互动中，中美人工智能对话是双方取得进展的一个领域。两人在美国佛罗里达州的此次会晤将是他们今年内的第四次面对面会晤——这在美中两国元首交往史上尚属首次。
 
@@ -478,7 +498,9 @@
 
 发表时间： 13/12/2026 - 17:44 更改时间： 13/12/2026 - 17:46
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bcf9ac60-e0db-11f1-95d6-3f371022a770/w:1024/p:16x9/2026-11-14T100143Z-149600601-RC2138AXSI4C-RTRMADP-3-NVIDIA-CEO.jpg?w=1200&ssl=1&quality=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbcf9ac60-e0db-11f1-95d6-3f371022a770%2Fw%3A1024%2Fp%3A16x9%2F2026-11-14T100143Z-149600601-RC2138AXSI4C-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
+
+2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。 © 路透社图片
 
 即将出任美国众议院外交委员会主席的民主党众议员米克斯（Gregory Meeks）周三在接受美国有线电视新闻网（CNN）采访时表示，他计划要求鲁比奥到该委员会作证。
 
@@ -502,7 +524,9 @@
 
 发表时间： 13/12/2026 - 14:34 更改时间： 13/12/2026 - 14:35
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f17a5ff4-f0dd-11f1-9bee-bb901a9e300d/w:1024/p:16x9/2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg?w=1200&ssl=1&quality=75" alt="2026年12月3日，德国外交部长瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff17a5ff4-f0dd-11f1-9bee-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg&q=75" alt="2026年12月3日，德国外交部长瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
+
+2026年12月3日，德国外交部长瓦德富尔在柏林举行的新闻发布会上发言。 © 路透社图片
 
 瓦德富尔周六在接受《明镜》采访中指责俄总统普京不愿就结束其对乌克兰的侵略战争进行严肃谈判。他将普京决定不出席即将举行的二十国集团（G20）峰会解读为一种信号，即“普京目前尚未准备好进行谈判”。瓦德富尔续指：“这种会议形式本会迫使他露出真实面目，并不得不参与谈判”。
 
@@ -542,7 +566,9 @@
 
 发表时间： 13/12/2026 - 15:49 更改时间： 13/12/2026 - 16:03
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4d2fe9a0-f704-11f1-a777-2733bb4eb9ba/w:1024/p:16x9/Capture-3829.jpg?w=1200&ssl=1&quality=75" alt="在这张拍摄于2018年11月的照片中，韩国士兵正在济州岛的济州国际机场，准备将一箱箱柑橘装上韩国空军的C-130运输机。"></div><p align="center"><em>在这张拍摄于2018年11月的照片中，韩国士兵正在济州岛的济州国际机场，准备将一箱箱柑橘装上韩国空军的C-130运输机。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4d2fe9a0-f704-11f1-a777-2733bb4eb9ba%2Fw%3A1024%2Fp%3A16x9%2FCapture-3829.jpg&q=75" alt="在这张拍摄于2018年11月的照片中，韩国士兵正在济州岛的济州国际机场，准备将一箱箱柑橘装上韩国空军的C-130运输机。"></div><p align="center"><em>在这张拍摄于2018年11月的照片中，韩国士兵正在济州岛的济州国际机场，准备将一箱箱柑橘装上韩国空军的C-130运输机。</em></p>
+
+在这张拍摄于2018年11月的照片中，韩国士兵正在济州岛的济州国际机场，准备将一箱箱柑橘装上韩国空军的C-130运输机。 © 美联社图片
 
 韩联社报导指，据警方称，两人于6日在济州机场擅自拍摄了约100张军用飞机和民用飞机等照片，后被目击此事的市民拨打112报警，随即被紧急逮捕。
 
@@ -568,13 +594,15 @@
 
 *2026-12-13 11:33｜更新：2026-12-13 11:33｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 13/12/2026 - 12:33
 
 在首都贝尔格莱德附近的一家军民两用工厂周六发生灾难性爆炸后，塞尔维亚于周日开启为期三天的全国哀悼。此次爆炸造成至少11人死亡，近1800人受伤，数十栋房屋被夷为平地。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/73e5b37e-f617-11f1-a236-250d84a13695/w:1024/p:16x9/2026-12-12T085013Z-273900240-RC286PA0DACM-RTRMADP-3-SERBIA-BLAST.jpg?w=1200&ssl=1&quality=75" alt="Une vue prise par drone montre la fumée et les flammes s&#x27;élevant d&#x27;un bâtiment endommagé sur le site d&#x27;une explosion survenue dans une zone abritant un complexe industriel chimique à Baric, près de Belgrade, en Serbie, le 12 décembre 2026."></div><p align="center"><em>Une vue prise par drone montre la fumée et les flammes s&#x27;élevant d&#x27;un bâtiment endommagé sur le site d&#x27;une explosion survenue dans une zone abritant un complexe industriel chimique à Baric, près de Belgrade, en Serbie, le 12 décembre 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F73e5b37e-f617-11f1-a236-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T085013Z-273900240-RC286PA0DACM-RTRMADP-3-SERBIA-BLAST.jpg&q=75" alt="Une vue prise par drone montre la fumée et les flammes s&#x27;élevant d&#x27;un bâtiment endommagé sur le site d&#x27;une explosion survenue dans une zone abritant un complexe industriel chimique à Baric, près de Belgrade, en Serbie, le 12 décembre 2026."></div><p align="center"><em>Une vue prise par drone montre la fumée et les flammes s&#x27;élevant d&#x27;un bâtiment endommagé sur le site d&#x27;une explosion survenue dans une zone abritant un complexe industriel chimique à Baric, près de Belgrade, en Serbie, le 12 décembre 2026.</em></p>
+
+Une vue prise par drone montre la fumée et les flammes s'élevant d'un bâtiment endommagé sur le site d'une explosion survenue dans une zone abritant un complexe industriel chimique à Baric, près de Belgrade, en Serbie, le 12 décembre 2026. © Reuters/Marko Djurica
 
 塞尔维亚议会议长、同时担任临时总统的亚历山大·丘皮奇（Aleksandar Cupic）宣布，周日将召开国家安全委员会会议。检察机关的代表将出席。他强调，政府必须向公民公布这场悲剧背后的“真相”。目前，爆炸事故的具体原因仍有待调查。
 
@@ -622,7 +650,9 @@
 
 发表时间： 13/12/2026 - 13:42
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ab44ec9c-f6f1-11f1-b7ba-efe0e62d6892/w:1024/p:16x9/Capture-3828.jpg?w=1200&ssl=1&quality=75" alt="印度海军参谋长、海军上将克里希纳·斯瓦米纳坦资料图片"></div><p align="center"><em>印度海军参谋长、海军上将克里希纳·斯瓦米纳坦资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fab44ec9c-f6f1-11f1-b7ba-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FCapture-3828.jpg&q=75" alt="印度海军参谋长、海军上将克里希纳·斯瓦米纳坦资料图片"></div><p align="center"><em>印度海军参谋长、海军上将克里希纳·斯瓦米纳坦资料图片</em></p>
+
+印度海军参谋长、海军上将克里希纳·斯瓦米纳坦资料图片 © 网络图片
 
 斯瓦米纳坦指出，印度洋地区的广阔范围也是印度海军认为核动力攻击潜艇有用的原因之一；在印度政府批准下，目前已有两艘此类潜艇正在建造中。
 
@@ -668,13 +698,15 @@
 
 *2026-12-13 13:45｜呢喃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 13/12/2026 - 14:45
 
 本期法国世界报头版大篇幅聚焦2027年法国大选，各党派目前动向、乌克兰军队逐渐蚕食东线战场领土、法国外交部对马克龙的不满、巴黎公共课外托管丑闻不断、迈阿密为即将举办的二十国集团峰会做最后的准备、挪威对俄罗斯的北极策略表达不满等。本次节目中，我们继续为您选取和中国相关的话题做综述。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a3c877cc-e80f-11f1-b2ba-81da3ab2acbb/w:1024/p:16x9/2026-11-21T082258Z-620254143-RC29QOA463HN-RTRMADP-3-APEC-SUMMIT-USA-CHINA.jpg?w=1200&ssl=1&quality=75" alt="2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。"></div><p align="center"><em>2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa3c877cc-e80f-11f1-b2ba-81da3ab2acbb%2Fw%3A1024%2Fp%3A16x9%2F2026-11-21T082258Z-620254143-RC29QOA463HN-RTRMADP-3-APEC-SUMMIT-USA-CHINA.jpg&q=75" alt="2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。"></div><p align="center"><em>2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。</em></p>
+
+2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。 © via REUTERS - Mark Schiefelbein摄影
 
 世界报在一篇分析文章中指出，在迈阿密峰会召开前，欧洲人对美国总统的意图一无所知。本次二十国集团峰会将于12月14日和15日在距离棕榈滩数公里的迈阿密特朗普国家多拉尔高尔夫俱乐部举行。美国总统并不太在意将个人事务与国家事务区分开来，他向各代表团提出，可以入住其集团旗下的客房。但据世界报了解，法国代表团更倾向于入住附近的诺富特酒店，并将美国政府提供的少量客房留作双边会谈和内部会议之用。
 
@@ -718,7 +750,9 @@
 
 发表时间： 13/12/2026 - 11:18 更改时间： 13/12/2026 - 11:20
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/055a3b8e-050c-11f1-9e1a-005056a90284/w:1024/p:16x9/000-969P4T3.jpg?w=1200&ssl=1&quality=75" alt="波兰总理图斯克和乌克兰总统泽连斯基资料图片"></div><p align="center"><em>波兰总理图斯克和乌克兰总统泽连斯基资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F055a3b8e-050c-11f1-9e1a-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F000-969P4T3.jpg&q=75" alt="波兰总理图斯克和乌克兰总统泽连斯基资料图片"></div><p align="center"><em>波兰总理图斯克和乌克兰总统泽连斯基资料图片</em></p>
+
+波兰总理图斯克和乌克兰总统泽连斯基资料图片 © 法新社图片
 
 泽连斯基表示：“我感谢了唐纳德（图斯克）提供的帮助。他在中国会晤期间所提出的议题中，包括实现和平以及支持乌克兰，这一点非常重要。如果中国确实决定推动俄罗斯走向和平，那么俄罗斯将不得不听取中国的意见”。
 
@@ -750,13 +784,13 @@
 
 *2026-12-13 23:46*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第一次播音 06:00 - 07:00（北京时间）
 
 法广2026年12月14日第一次播音北京时间6点至7点
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/84a2951c-7471-11ea-b63e-005056bff430/w:1024/p:16x9/1e%20tranche.JPG?w=1200&ssl=1&quality=75" alt="第一次播音 北京时间 06:00-07:00"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84a2951c-7471-11ea-b63e-005056bff430%2Fw%3A1024%2Fp%3A16x9%2F1e%2520tranche.JPG&q=75" alt="第一次播音 北京时间 06:00-07:00"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
 
 第一次播音 北京时间 06:00-07:00 © RFI
 
@@ -780,13 +814,13 @@
 
 *2026-12-13 12:56｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第二次播音 19:00 - 20:00（北京时间）
 
 法广2026年12月13日第二次播音 北京时间19至20点
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c1971a54-0e0b-11f0-9012-005056bf30b7/w:1024/p:16x9/MICRO%20RFI_PRW__K3B3661.JPG?w=1200&ssl=1&quality=75" alt="RFI"></div><p align="center"><em>RFI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc1971a54-0e0b-11f0-9012-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FMICRO%2520RFI_PRW__K3B3661.JPG&q=75" alt="RFI"></div><p align="center"><em>RFI</em></p>
 
 RFI Pierre RENE-WORMS/FMM
 
@@ -810,13 +844,15 @@ RFI Pierre RENE-WORMS/FMM
 
 *2026-12-12 23:36｜安东尼*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 13/12/2026 - 00:36
 
 美国白宫表示，美国总统特朗普将于周二在G20峰会结束后，于迈阿密设晚宴款待中国国家主席习近平，但预计这次会晤不会有重大声明发布。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=1200&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+
+要闻分析 RFI
 
 两人曾于11月在中国深圳进行过会谈，这次在迈阿密的会晤将是两人今年的第四次，但美国官员淡化了在贸易紧张局势、人工智能等议题上取得突破的可能性。
 
@@ -870,7 +906,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 13/12/2026 - 12:05 更改时间： 13/12/2026 - 12:31
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5e314568-9cf5-11ed-8d02-005056a90321/w:1024/p:16x9/la-chine-et-les-usa-coopereront-pour-regler-les-differends-commerciaux-indique-pekin.png?w=1200&ssl=1&quality=75" alt="中美两国国旗。"></div><p align="center"><em>中美两国国旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e314568-9cf5-11ed-8d02-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fla-chine-et-les-usa-coopereront-pour-regler-les-differends-commerciaux-indique-pekin.png&q=75" alt="中美两国国旗。"></div><p align="center"><em>中美两国国旗。</em></p>
+
+中美两国国旗。 © REUTERS
 
 据路透社报道，这项美国法案拟以国家安全为由，限制中国网联汽车及相关软硬件在美国进口、生产和销售。
 
@@ -898,7 +936,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 13/12/2026 - 10:19 更改时间： 13/12/2026 - 13:40
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/28b4207e-f6d6-11f1-915c-af8654021c81/w:1024/p:16x9/2026-12-12T225215Z-1693577621-RC2M6PAGHXRY-RTRMADP-3-G20-SUMMIT-BUSINESS-ROUNDTABLE.jpg?w=1200&ssl=1&quality=75" alt="“2026年G20迈阿密峰会”的标志。"></div><p align="center"><em>“2026年G20迈阿密峰会”的标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F28b4207e-f6d6-11f1-915c-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T225215Z-1693577621-RC2M6PAGHXRY-RTRMADP-3-G20-SUMMIT-BUSINESS-ROUNDTABLE.jpg&q=75" alt="“2026年G20迈阿密峰会”的标志。"></div><p align="center"><em>“2026年G20迈阿密峰会”的标志。</em></p>
+
+“2026年G20迈阿密峰会”的标志。 © REUTERS - Kylie Cooper摄影
 
 综合路透社消息，特朗普对媒体表示，自己曾对泽连斯基说，“你们必须达成协议，必须签署协议，必须把这件事彻底完成。你们必须结束这场战争…在这场战争中，每个月都有2.5万人死掉”。
 
@@ -926,7 +966,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 13/12/2026 - 09:54
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2205ecec-2bc2-11f1-bb61-005056a97e36/w:1024/p:16x9/CHINE-JAPON-DRAPEAUX.jpg?w=1200&ssl=1&quality=75" alt="中国举行南京大屠杀89周年国家公祭 日本驻华使馆呼吁在华日本人注意安全"></div><p align="center"><em>中国举行南京大屠杀89周年国家公祭 日本驻华使馆呼吁在华日本人注意安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2205ecec-2bc2-11f1-bb61-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCHINE-JAPON-DRAPEAUX.jpg&q=75" alt="中国举行南京大屠杀89周年国家公祭 日本驻华使馆呼吁在华日本人注意安全"></div><p align="center"><em>中国举行南京大屠杀89周年国家公祭 日本驻华使馆呼吁在华日本人注意安全</em></p>
+
+中国举行南京大屠杀89周年国家公祭 日本驻华使馆呼吁在华日本人注意安全 © AP - Eugene Hoshiko摄影
 
 与最近几年一样，没有政治局常委及更高级别领导人出席，国务院副总理刘国中参会并致辞，强调牢记历史不是要延续仇恨，而是要唤起善良的人们对和平的向往和坚守。他指出：“日本军国主义余毒未清、潜滋暗长”，右翼势力极尽歪曲甚至美化侵略罪行。他强调，要坚持正确二战史观，坚决维护二战胜利成果和战后国际秩序，绝不允许日本右翼势力开历史倒车，绝不允许日本军国主义死灰复燃，坚决防止和遏制新型军国主义，坚定防守人类正义与和平。日本驻华大使馆12月4日在使馆网页发出公告，呼吁在华日本公民注意外出时的人身安全。
 
@@ -962,7 +1004,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 13/12/2026 - 00:31
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3f551e7c-1660-11ea-bba4-005056a99247/w:1024/p:16x9/000_par8083476_0.jpg?w=1200&ssl=1&quality=75" alt="以色列新任国防部长阿维格多·利伯曼（Avigdor Liberman）档案照片"></div><p align="center"><em>以色列新任国防部长阿维格多·利伯曼（Avigdor Liberman）档案照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3f551e7c-1660-11ea-bba4-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_par8083476_0.jpg&q=75" alt="以色列新任国防部长阿维格多·利伯曼（Avigdor Liberman）档案照片"></div><p align="center"><em>以色列新任国防部长阿维格多·利伯曼（Avigdor Liberman）档案照片</em></p>
+
+以色列新任国防部长阿维格多·利伯曼（Avigdor Liberman）档案照片 AFP/VASILY MAXIMOV
 
 法新社报道，利伯曼是以色列新一届联合政府的成员之一。这届政府由前军队总参谋长加迪·艾森科特领导；艾森科特于周四晚间宣誓就任以色列总理，取代了长期执政的内塔尼亚胡。
 
@@ -994,7 +1038,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 12/12/2026 - 22:38 更改时间： 12/12/2026 - 22:40
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4b2e479a-f674-11f1-bc7b-2733bb4eb9ba/w:1024/p:16x9/2026-12-12T211445Z-1982862752-RC2K6PA0IJIW-RTRMADP-3-CANADA-INDIA.jpg?w=1200&ssl=1&quality=75" alt="2026年12月12日，加拿大总理马克·卡尼和印度总理纳伦德拉·莫迪抵达加拿大安大略省渥太华的国会山，参加欢迎仪式。"></div><p align="center"><em>2026年12月12日，加拿大总理马克·卡尼和印度总理纳伦德拉·莫迪抵达加拿大安大略省渥太华的国会山，参加欢迎仪式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4b2e479a-f674-11f1-bc7b-2733bb4eb9ba%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T211445Z-1982862752-RC2K6PA0IJIW-RTRMADP-3-CANADA-INDIA.jpg&q=75" alt="2026年12月12日，加拿大总理马克·卡尼和印度总理纳伦德拉·莫迪抵达加拿大安大略省渥太华的国会山，参加欢迎仪式。"></div><p align="center"><em>2026年12月12日，加拿大总理马克·卡尼和印度总理纳伦德拉·莫迪抵达加拿大安大略省渥太华的国会山，参加欢迎仪式。</em></p>
+
+2026年12月12日，加拿大总理马克·卡尼和印度总理纳伦德拉·莫迪抵达加拿大安大略省渥太华的国会山，参加欢迎仪式。 REUTERS - Patrick Doyle
 
 卡尼在迎接莫迪时表示，两国正在为“深层战略伙伴关系”奠定基础，未来合作范围将涵盖贸易、防务、安全、文化联系以及科技领域。双方预计将在会谈后发表联合声明，并公布一系列重要协议。
 
@@ -1020,13 +1066,15 @@ RFI Pierre RENE-WORMS/FMM
 
 *2026-12-12 13:40｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1931358e-6ff2-11ed-95fe-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD-microconversations.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 12/12/2026 - 14:40
 
 11月25日一名42岁的中国移民厨师梁杰财（Jacky Jie Cai Liang）在美国纽约布鲁克林下班搭地铁回家途中在列车上遭3名未成年的美国青少年围殴重创，最后重伤不治。对一些亚裔纽约人来说，这起案件激起了他们熟悉的一种恐惧感。虽然美国检方表示，目前尚未发现任何证据显示这些攻击者是因为梁杰财的族裔背景而锁定他。但纽约华人社会已感受到对其自身的威胁，并走上街头高呼：「华人的命也是命」。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1fe13e18-f34e-11f1-a908-6f4f4903fd92/w:1024/p:16x9/2026-12-07T192422Z-1432698950-RC273PAYFRQW-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=1200&ssl=1&quality=75" alt="42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。"></div><p align="center"><em>42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1fe13e18-f34e-11f1-a908-6f4f4903fd92%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T192422Z-1432698950-RC273PAYFRQW-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75" alt="42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。"></div><p align="center"><em>42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。</em></p>
+
+42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。 Jiming Wu via REUTERS - Jiming Wu via gofundme
 
 11月25日一名42岁的中国移民厨师梁杰财（Jacky Jie Cai Liang）在美国纽约布鲁克林下班搭地铁回家途中在列车上遭3名分别为12、15以及17岁皆为未成年的美国青少年围殴重创，住院9天后于12月4日伤重不治。
 
@@ -1098,13 +1146,15 @@ RFI Pierre RENE-WORMS/FMM
 
 *2026-12-12 12:40｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/770a47dc-50c4-11ee-a73a-005056a90284/w:480/p:1x1/KINMEN-National-Park-Map-Taiwan-1.png?w=1200&ssl=1&quality=75" alt="台湾海峡"></div><p align="center"><em>台湾海峡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F770a47dc-50c4-11ee-a73a-005056a90284%2Fw%3A480%2Fp%3A1x1%2FKINMEN-National-Park-Map-Taiwan-1.png&q=75" alt="台湾海峡"></div><p align="center"><em>台湾海峡</em></p>
 
 发表时间： 12/12/2026 - 13:40
 
 黄仁勋风波的真正核心其实是「晶片走私疑云」，在3日的美国国会听证会中，其攻防焦点在于黄仁勋对英伟达高阶晶片流向中国的情况究竟知情多少。而美国晶片走私相关调查是否可能扩大至台湾企业则会是接下来关注重点。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/87d673b6-f4e4-11f1-b84b-f7e012e49acf/w:1024/p:16x9/2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg?w=1200&ssl=1&quality=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F87d673b6-f4e4-11f1-b84b-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
+
+2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。 © REUTERS - Evelyn Hockstein摄影
 
 英伟达执行长黄仁勋日前因与「中国间谍」黄乐婚外情争议短暂辞职后，在美国总统特朗普的力挺下又再度复职。在3 日黄仁勋出席美国参议院公开听证会，作为唯一证人接受 23 名跨党派参议员长达逾三小时的质询，内容包括 AI 晶片出口管制与走私、白宫捐款争议和个人婚外情风波。
 
@@ -1148,13 +1198,15 @@ RFI Pierre RENE-WORMS/FMM
 
 *2026-12-11 14:52｜华盛顿特约记者 陈米亚*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 11/12/2026 - 15:52
 
 美国纽约市一名42岁华裔厨师梁杰财（Jie Cai Liang，绰号Jacky）11月25日在布鲁克林地铁遭多名青少年袭击，头部严重受创，送院抢救数日后于12月4日不治。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1fe13e18-f34e-11f1-a908-6f4f4903fd92/w:1024/p:16x9/2026-12-07T192422Z-1432698950-RC273PAYFRQW-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=1200&ssl=1&quality=75" alt="42岁的厨师、华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。"></div><p align="center"><em>42岁的厨师、华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1fe13e18-f34e-11f1-a908-6f4f4903fd92%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T192422Z-1432698950-RC273PAYFRQW-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75" alt="42岁的厨师、华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。"></div><p align="center"><em>42岁的厨师、华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。</em></p>
+
+42岁的厨师、华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。 Jiming Wu via REUTERS - Jiming Wu via gofundme
 
 美国总统特朗普（Donald Trump）10日在维珍尼亚州匡蒂科（Quantico）出席联邦调查局（FBI）学院毕业典礼时，公开谈及梁杰财遇袭身亡事件，形容死者是一名“非常好的人”，并表示自己已经协助其家人从中国赴美奔丧。
 
@@ -1224,13 +1276,15 @@ RFI Pierre RENE-WORMS/FMM
 
 *2026-12-11 09:30｜更新：2026-12-11 14:57｜瑞迪*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6abca866-6fe8-11ed-aaee-005056bf30b7/w:480/p:1x1/carre-3000-%E5%85%AC%E6%B0%91%E8%AE%BA%E5%9D%9B-forumcitoyen.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6abca866-6fe8-11ed-aaee-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%2585%25AC%25E6%25B0%2591%25E8%25AE%25BA%25E5%259D%259B-forumcitoyen.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 11/12/2026 - 10:30
 
 朝鲜领导人金正恩刚刚结束对中国的国事访问。这是时隔44年朝鲜领导人对中国最高规格的访问。如果说中国长期是朝鲜最重要的经济援手的话，双边政治关系则时起时伏。二十一世纪初年，中国曾积极推动解决朝鲜核危机的六方会谈，也曾与美欧国家一道在联合国安理会通过决议，制裁朝鲜执意研发弹道导弹以及核武器的努力。如今朝鲜已经公开宣称自己是拥核国家，并毫不掩饰地宣示扩充核武库、壮大核能力的决心，中国却张开双臂，隆重迎接金正恩来访，为平壤政权走出常年的孤立提供国际舞台。美国卡内基国际和平研究院高级研究员赵通先生认为，这是因为在中美竞争的大环境下，中国认为有必要与朝鲜当局保持密切联系，以便维持自己对朝鲜半岛，尤其是东北亚地区安全局势的掌控力。中国因此在核问题上做出重要让步。但平壤当局尤其善于推动大国之间的相互制衡，让自身的利益最大化。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ef3442c2-edd7-11f1-a363-7f8fe5b7a3f8/w:1024/p:16x9/2026-12-01T222032Z-1667635970-RC29ZOA1JM55-RTRMADP-3-CHINA-NORTHKOREA.jpg?w=1200&ssl=1&quality=75" alt="2026年12月1日，中国北京，朝鲜领导人金正恩受到中国国家主席习近平的热烈欢迎。此照片由朝鲜官方媒体朝中社于2026年12月2日发布。"></div><p align="center"><em>2026年12月1日，中国北京，朝鲜领导人金正恩受到中国国家主席习近平的热烈欢迎。此照片由朝鲜官方媒体朝中社于2026年12月2日发布。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fef3442c2-edd7-11f1-a363-7f8fe5b7a3f8%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T222032Z-1667635970-RC29ZOA1JM55-RTRMADP-3-CHINA-NORTHKOREA.jpg&q=75" alt="2026年12月1日，中国北京，朝鲜领导人金正恩受到中国国家主席习近平的热烈欢迎。此照片由朝鲜官方媒体朝中社于2026年12月2日发布。"></div><p align="center"><em>2026年12月1日，中国北京，朝鲜领导人金正恩受到中国国家主席习近平的热烈欢迎。此照片由朝鲜官方媒体朝中社于2026年12月2日发布。</em></p>
+
+2026年12月1日，中国北京，朝鲜领导人金正恩受到中国国家主席习近平的热烈欢迎。此照片由朝鲜官方媒体朝中社于2026年12月2日发布。 via REUTERS - KCNA
 
 中美竞争大环境下，中国大大降低了在朝鲜核问题上的目标
 
@@ -1294,13 +1348,15 @@ RFI Pierre RENE-WORMS/FMM
 
 *2026-12-10 13:55｜曼谷特约记者 江枫*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3c695e30-6ffe-11ed-adec-005056a97e36/w:480/p:1x1/carre-3000-%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F-bankok.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3c695e30-6ffe-11ed-adec-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259B%25BC%25E8%25B0%25B7%25E4%25B8%2593%25E6%25A0%258F-bankok.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 10/12/2026 - 14:55
 
 2026年岁末之际，中美大国之间的地缘政治博弈正从地球表面的芯片出口管制升级为地球之外的太空基础设施竞逐。然而在极度烧钱的算力与太空探索竞赛中，全球金融体系已经亮起警惕‘高利率常态化’的红灯，提醒所有政策制定者、科技巨头与全球投资者低头审视前所未有的公债压力。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/63991b78-e8d9-11f1-8825-1991d4929b54/w:1024/p:16x9/2026-11-25T012833Z-1635552843-RC2OUOAYS56O-RTRMADP-3-SPACE-EXPLORATION-CHINA-SHENZHOU.jpg?w=1200&ssl=1&quality=75" alt="2026年11月25日，一枚长征二号运载火箭搭载着神舟24号载人飞船，从位于中国甘肃省酒泉附近的酒泉卫星发射中心发射升空，飞往中国的“天宫”空间站。"></div><p align="center"><em>2026年11月25日，一枚长征二号运载火箭搭载着神舟24号载人飞船，从位于中国甘肃省酒泉附近的酒泉卫星发射中心发射升空，飞往中国的“天宫”空间站。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63991b78-e8d9-11f1-8825-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2F2026-11-25T012833Z-1635552843-RC2OUOAYS56O-RTRMADP-3-SPACE-EXPLORATION-CHINA-SHENZHOU.jpg&q=75" alt="2026年11月25日，一枚长征二号运载火箭搭载着神舟24号载人飞船，从位于中国甘肃省酒泉附近的酒泉卫星发射中心发射升空，飞往中国的“天宫”空间站。"></div><p align="center"><em>2026年11月25日，一枚长征二号运载火箭搭载着神舟24号载人飞船，从位于中国甘肃省酒泉附近的酒泉卫星发射中心发射升空，飞往中国的“天宫”空间站。</em></p>
+
+2026年11月25日，一枚长征二号运载火箭搭载着神舟24号载人飞船，从位于中国甘肃省酒泉附近的酒泉卫星发射中心发射升空，飞往中国的“天宫”空间站。 REUTERS - Tingshu Wang
 
 根据国际金融协会（IIF）12月8日发布的最新报告，2026年前三季度全球债务累计增加逾16万亿美元，推动全球债务总额攀升至372万亿美元的历史新高，预计到2026年底将突破377万亿美元。本轮债务扩张的主要推手来自中国和美国的借贷增长。报告指出，各国政府与人工智能（AI）企业不断扩大融资规模，使全球资本竞争日趋激烈。在地缘冲突推高国防与能源安全开支、人口老龄化增加医疗保健支出的背景下，庞大的政府财政赤字正与全球AI基础设施融资共同争夺有限的储蓄资金，进而推高整体融资成本。
 
@@ -1344,13 +1400,15 @@ RFI Pierre RENE-WORMS/FMM
 
 *2026-12-10 12:35｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4fa8bf9e-6fd7-11ed-bf9e-005056bf30b7/w:480/p:1x1/carre-3000-sante%CC%81-K%C9%9Bn%C9%9Bya%20j%C9%9Bmukan.jpg?w=1200&ssl=1&quality=75" alt="健康时间"></div><p align="center"><em>健康时间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4fa8bf9e-6fd7-11ed-bf9e-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-sante%25CC%2581-K%25C9%259Bn%25C9%259Bya%2520j%25C9%259Bmukan.jpg&q=75" alt="健康时间"></div><p align="center"><em>健康时间</em></p>
 
 发表时间： 10/12/2026 - 13:35
 
 说起每天入口的吃食中，从五颜六色的糖果、汽水，到薯片和各种超加工食品，食品色素几乎无处不在。它们让食物看起来更加鲜艳诱人，也让工业食品拥有了更丰富的外观。然而，这些添加在食品中的色素，以及食品加工过程中产生或从环境中进入食物链的污染物，是否真的对人体健康无害呢？法国国家健康与医学研究院日前公布了两项最新研究，为这个问题敲响了警钟。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/927dbe84-117d-11ea-9bc8-005056bf7c53/w:1024/p:16x9/soda.jpg?w=1200&ssl=1&quality=75" alt="五颜六色的各种碳酸饮料。"></div><p align="center"><em>五颜六色的各种碳酸饮料。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F927dbe84-117d-11ea-9bc8-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fsoda.jpg&q=75" alt="五颜六色的各种碳酸饮料。"></div><p align="center"><em>五颜六色的各种碳酸饮料。</em></p>
+
+五颜六色的各种碳酸饮料。 RFI
 
 同一天分别发表在专业期刊——《PLOS医学》和《柳叶刀区域健康——欧洲》上的这两项研究，是基于法国大型营养健康队列NutriNet-Santé的数据，对超过10万名成年人进行了长期追踪，分析食品色素和食品相关污染物与高血压、心血管疾病之间的关系。
 
@@ -1398,7 +1456,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 12/12/2026 - 21:46 更改时间： 12/12/2026 - 21:47
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=1200&ssl=1&quality=75" alt="2026年9月9日，位于法国巴黎的法国经济与财政部大楼。"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75" alt="2026年9月9日，位于法国巴黎的法国经济与财政部大楼。"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+
+2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 © Abdul Saboor, Reuters
 
 法国经济部表示，黑客于12月9日至10日夜间，利用微软一款软件最新发现的严重安全漏洞，攻击财政部总司的信息系统。为防止风险扩大，当局已预防性关闭部分网络服务，并强调攻击不会扩散至整个经济部系统。截至目前，尚未发现任何数据遭窃。
 
@@ -1422,7 +1482,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 12/12/2026 - 21:44 更改时间： 12/12/2026 - 22:03
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3b0c7798-f65a-11f1-a52d-79671445f994/w:1024/p:16x9/2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=1200&ssl=1&quality=75" alt="2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b0c7798-f65a-11f1-a52d-79671445f994%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75" alt="2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
+
+2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。 REUTERS - Eduardo Munoz
 
 全美华人及不同族裔社区组织12月12日发起超过100场集会、游行及悼念活动，遍及美国45个州至少84个城市，并延伸至加拿大，从纽约、华盛顿特区、洛杉矶、芝加哥、休斯顿到阿拉斯加州安克雷奇，均有民众走上街头，悼念梁杰财之余，也要求政府加强公共交通安全、保障移民及劳工家庭，并检讨青少年暴力犯罪的法律责任。
 
@@ -1478,7 +1540,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 12/12/2026 - 21:23 更改时间： 12/12/2026 - 21:53
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5cfda550-d6b8-11f1-bb06-695cb59fade5/w:1024/p:16x9/AP26306397518919.jpg?w=1200&ssl=1&quality=75" alt="2025年12月19日星期五，比利时首相巴特·德韦弗在布鲁塞尔举行的新闻发布会上发言。"></div><p align="center"><em>2025年12月19日星期五，比利时首相巴特·德韦弗在布鲁塞尔举行的新闻发布会上发言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5cfda550-d6b8-11f1-bb06-695cb59fade5%2Fw%3A1024%2Fp%3A16x9%2FAP26306397518919.jpg&q=75" alt="2025年12月19日星期五，比利时首相巴特·德韦弗在布鲁塞尔举行的新闻发布会上发言。"></div><p align="center"><em>2025年12月19日星期五，比利时首相巴特·德韦弗在布鲁塞尔举行的新闻发布会上发言。</em></p>
+
+2025年12月19日星期五，比利时首相巴特·德韦弗在布鲁塞尔举行的新闻发布会上发言。 © Geert Vanden Wijngaert / AP Photo
 
 法新社引述比利时王室发布的声明说，国王已经接受辞呈，并要求现任政府继续处理日常事务。这意味着德韦弗暂时将以看守政府首相的身份留任。
 
@@ -1508,7 +1572,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 12/12/2026 - 21:18 更改时间： 12/12/2026 - 22:22
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2259ddbc-f669-11f1-9263-efe0e62d6892/w:1024/p:16x9/AP26340674275733.jpg?w=1200&ssl=1&quality=75" alt="2026年12月6日星期日，非洲民主大会总统候选人、尼日利亚反对派领袖阿蒂库·阿布巴卡尔抵达尼日利亚拉各斯，参加一场总统大选市政厅会议。"></div><p align="center"><em>2026年12月6日星期日，非洲民主大会总统候选人、尼日利亚反对派领袖阿蒂库·阿布巴卡尔抵达尼日利亚拉各斯，参加一场总统大选市政厅会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2259ddbc-f669-11f1-9263-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAP26340674275733.jpg&q=75" alt="2026年12月6日星期日，非洲民主大会总统候选人、尼日利亚反对派领袖阿蒂库·阿布巴卡尔抵达尼日利亚拉各斯，参加一场总统大选市政厅会议。"></div><p align="center"><em>2026年12月6日星期日，非洲民主大会总统候选人、尼日利亚反对派领袖阿蒂库·阿布巴卡尔抵达尼日利亚拉各斯，参加一场总统大选市政厅会议。</em></p>
+
+2026年12月6日星期日，非洲民主大会总统候选人、尼日利亚反对派领袖阿蒂库·阿布巴卡尔抵达尼日利亚拉各斯，参加一场总统大选市政厅会议。 © AP Photo/Sunday Alamba
 
 法新社报道，阿布巴卡尔是前副总统，代表非洲民主大会参选，挑战现任总统提努布。事发时，他正在河流州展开竞选活动，其车队遭到攻击。
 
@@ -1540,7 +1606,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 12/12/2026 - 21:04 更改时间： 12/12/2026 - 22:03
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2c587f90-b5e5-11f1-a7a4-4d220c210a04/w:1024/p:16x9/2026-09-21T123859Z-254738772-RC2ONNA2KTPA-RTRMADP-3-GERMANY-ELECTION-CDU.jpg?w=1200&ssl=1&quality=75" alt="默茨"></div><p align="center"><em>默茨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c587f90-b5e5-11f1-a7a4-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2F2026-09-21T123859Z-254738772-RC2ONNA2KTPA-RTRMADP-3-GERMANY-ELECTION-CDU.jpg&q=75" alt="默茨"></div><p align="center"><em>默茨</em></p>
+
+默茨 REUTERS - Annegret Hilse
 
 卡塞尔《黑森汇报》（Hessische Allgemeine）批评默茨说：他的言论简直令人感到不安。面对齐格蒙德以及选择党（AfD）的崛起，默茨却以所谓的“冷静”和“正常状态”作出回应。一方面，这听起来反映出他的联邦政府目前所表现出的茫然无措和犹豫不决，而这种状态正是导致政府工作陷入瘫痪的原因之一。另一方面，这样的措辞也让人无法确定：这是否意味着基民盟与德国选择党之间的“不相容决议”即将走向终结。因为，一旦极端主义被视为“正常”现象，它似乎就获得了某种合法性，并可能成为一个正在不断萎缩的联盟党获取议会多数席位的工具。
 
@@ -1564,7 +1632,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 12/12/2026 - 19:31
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3b0c7798-f65a-11f1-a52d-79671445f994/w:1024/p:16x9/2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=1200&ssl=1&quality=75" alt="2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b0c7798-f65a-11f1-a52d-79671445f994%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75" alt="2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
+
+2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。 REUTERS - Eduardo Munoz
 
 42岁的梁杰财于11月25日在纽约地铁遭到多名青少年殴打，因伤势过重，上周末不幸离世。案件中，两名分别为13岁和17岁的少年被控谋杀，一名15岁少女则被控威胁及企图袭击。
 
@@ -1588,7 +1658,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 12/12/2026 - 18:33 更改时间： 12/12/2026 - 18:34
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9210ed34-e0f3-11f1-87de-f71d22e7fea9/w:1024/p:16x9/2026-11-15T112742Z-1126522605-RC2138A6839V-RTRMADP-3-NVIDIA-CEO.jpg?w=1200&ssl=1&quality=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9210ed34-e0f3-11f1-87de-f71d22e7fea9%2Fw%3A1024%2Fp%3A16x9%2F2026-11-15T112742Z-1126522605-RC2138A6839V-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
+
+2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。 © 路透社图片
 
 据这两位了解该纠纷的人士以及来自黄乐和迫使她离职的高管之间的公司内部消息显示，尽管黄乐没有正式头衔，但她实际上一直掌控着珑腾智算，直到今年5月，她在一场权力斗争中被竞争对手赶下台。这两位人士均表示，据他们所了解，在此次冲突发生前，黄乐除了珑腾智算和其他中国关联企业外，仍掌控着Megaspeed。
 
@@ -1666,7 +1738,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 12/12/2026 - 16:25 更改时间： 12/12/2026 - 17:38
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0729040a-e4a8-11f1-9a46-e56ab3dc0809/w:1024/p:16x9/2026-11-19T150428Z-1598215862-RC2UQOAFCD13-RTRMADP-3-APEC-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="11月19日，美国总统特朗普和中国国家主席习近平在深圳麒麟山庄共进午餐资料图片"></div><p align="center"><em>11月19日，美国总统特朗普和中国国家主席习近平在深圳麒麟山庄共进午餐资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0729040a-e4a8-11f1-9a46-e56ab3dc0809%2Fw%3A1024%2Fp%3A16x9%2F2026-11-19T150428Z-1598215862-RC2UQOAFCD13-RTRMADP-3-APEC-SUMMIT.jpg&q=75" alt="11月19日，美国总统特朗普和中国国家主席习近平在深圳麒麟山庄共进午餐资料图片"></div><p align="center"><em>11月19日，美国总统特朗普和中国国家主席习近平在深圳麒麟山庄共进午餐资料图片</em></p>
+
+11月19日，美国总统特朗普和中国国家主席习近平在深圳麒麟山庄共进午餐资料图片 © 路透社图片
 
 特朗普计划周六在新泽西州观看美国海军陆军橄榄球赛后抵达佛罗里达州，尽管美中在贸易和半导体芯片等问题上存在紧张局势，但特朗普一直坚持要改善关系。此前，中国外交部发言人周五宣布，应特朗普邀请，习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。
 
@@ -1696,7 +1770,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 12/12/2026 - 15:38 更改时间： 12/12/2026 - 16:34
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/612b2386-f63a-11f1-9302-250d84a13695/w:1024/p:16x9/AP26267589733521.jpg?w=1200&ssl=1&quality=75" alt="2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。"></div><p align="center"><em>2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F612b2386-f63a-11f1-9302-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2FAP26267589733521.jpg&q=75" alt="2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。"></div><p align="center"><em>2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。</em></p>
+
+2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。 © 美联社图片
 
 此次当选新一届中国文联副主席的包括，王六顺、卢映川、朱彤、李宁（回族）、李舸、张政、张继、陈涌泉、林蓝（女）、迪丽娜尔·阿布拉（女，维吾尔族）、孟广禄、胡智锋、美朗多吉（藏族）、徐姗娜（女）、高世名、诸迪、盛小云（女）、阎晶明、彭丽媛（女）、傅若清、潘鲁生共21人。演员靳东、香港立法会议员霍启刚等7人当选主席团委员。
 
@@ -1714,13 +1790,15 @@ RFI Pierre RENE-WORMS/FMM
 
 *2026-12-12 13:41｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 12/12/2026 - 14:41
 
 周六出版的法国各大全国性报纸的头版头条主要关注法国国内新闻。《退休、工作、住房：代际之战》是右派费加罗报关注的重点，指出半个世纪以来，法国年轻人的贫困率翻了一番，而退休人员的贫困率却下降了三分之二。总理勒科尔努刚刚宣布了一项“代际协议”。该报称：法国年轻人指责长辈让他们背上了沉重的债务，购买力也日益下降。而老年人则反驳说，自己当年既无享受现代生活的舒适，也无法环游世界，更无法获得新的社会福利。在年轻的劳动者和婴儿潮一代之间，一场代际之战正在激烈上演。随着总统大选的临近，候选人将无法回避关于代际财富公平分配的根本性辩论。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+
+资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
 
 左派解放报则《从（戛纳的）克鲁瓦塞特大道到博洛雷：（来细看总统候选人）利斯纳尔的制度》，调查分析了这位自称“反建制派”的戛纳市长周日将在里昂举行的首次大型竞选集会，指出支持他的网络融合了政治专业人士、经验丰富的传播专家和商界人士。
 
@@ -1756,7 +1834,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 10/12/2026 - 23:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8cc7c1a4-f4e9-11f1-b109-f11af202405b/w:1024/p:16x9/2026-12-10T134247Z-856758035-RC205PAAQXK4-RTRMADP-3-RUSSIA-PUTIN.jpg?w=1200&ssl=1&quality=75" alt="2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。"></div><p align="center"><em>2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8cc7c1a4-f4e9-11f1-b109-f11af202405b%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T134247Z-856758035-RC205PAAQXK4-RTRMADP-3-RUSSIA-PUTIN.jpg&q=75" alt="2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。"></div><p align="center"><em>2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。</em></p>
+
+2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。 REUTERS - Ramil Sitdikov
 
 也许这场侵略战争持续太久，普京少了些讽刺，也淡化了说教的语气。与2025年不同，今年的基调似乎是低调克制。往年普京此类大型活动的讲话大多以经济开篇，今年俄罗斯经济更加乏善可陈，普京大谈俄军的胜利。尽管前线战况不利、乌克兰对俄罗斯境内的无人机打击已经造成不小的影响，且俄罗斯民众已显疲态，普京仍坚称其部队将继续推进自2022年启动的大规模攻势，并将夺取顿巴斯东部全境。
 
@@ -1794,7 +1874,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 10/12/2026 - 22:56
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/87d673b6-f4e4-11f1-b84b-f7e012e49acf/w:1024/p:16x9/2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg?w=1200&ssl=1&quality=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F87d673b6-f4e4-11f1-b84b-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
+
+2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。 REUTERS - Evelyn Hockstein
 
 根据美国政治新闻网站Politico公布的最新民调，47%的受访者认为黄仁勋不应重新出任英伟达执行长，只有28%认为他回任是正确决定。调查结果显示，在黄仁勋面临政治及安全方面的争议之际，美国社会对他继续领导这家全球重要芯片企业的决定存在明显疑虑。
 
@@ -1842,7 +1924,9 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 10/12/2026 - 22:52
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/aca42d40-e824-11f1-8905-95e072ff0a91/w:1024/p:16x9/AP26322455619306.jpg?w=1200&ssl=1&quality=75" alt="中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。"></div><p align="center"><em>中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faca42d40-e824-11f1-8905-95e072ff0a91%2Fw%3A1024%2Fp%3A16x9%2FAP26322455619306.jpg&q=75" alt="中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。"></div><p align="center"><em>中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。</em></p>
+
+中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。 Maxim Shemetov/Pool Reuters via - Maxim Shemetov
 
 2026年二十国集团迈阿密峰会将于2026年12月14日至15日在美国佛罗里达州举行。中国国家主席习近平应与美国总统特朗普在峰会期间举行峰会，这将是两人年内第四次会晤。
 

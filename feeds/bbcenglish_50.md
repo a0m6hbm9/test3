@@ -8,16 +8,6 @@ The prime minister says he will demand an immediate ceasefire in Ukraine in any 
 
 
 ---
-### 39 dead in earthquake in north-west China - state media
-
-*2026-12-14 02:39*
-
-Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.
-
-> 原文出處：[39 dead in earthquake in north-west China - state media](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Survivors to address grooming gangs inquiry as public hearings begin
 
 *2026-12-14 02:09*

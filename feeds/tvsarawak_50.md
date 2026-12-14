@@ -1,8 +1,58 @@
+### 经济部明年聚焦薪资 力破中等收入陷阱
+
+*2026-12-14 03:20｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FPIXX-20260717-CYBERJAYA-BERNAMA-AKMALNASRULLAH.jpg&q=75"></div>
+
+（吉隆坡14日讯）经济部将于2027年把薪资问题列为重点议程之一，以应对中等收入陷阱，并确保薪资水平与生活成本及生产力相匹配。
+
+经济部长阿克玛指出，政府在制定相关政策时，必须重视年轻群体的意见，尤其是大学生及即将步入职场的毕业生，以确保薪资政策充分反映求职者所面对的现实处境与挑战。
+
+他表示，大学毕业生及即将步入职场的年轻人是薪资政策的重要利益相关者，因此，政府有必要凝聚各方共识，将年轻群体的意见与诉求纳入政策考量。
+
+阿克玛是在出席由马大经济系学生协会主办的“2027年青年薪资决议学生大会”后，向媒体发表上述谈话。
+
+大会针对薪资问题提出多项建议，包括确保薪资水平符合年轻群体的生活成本需求、解决就业不足问题，以及改善员工薪酬待遇。
+
+此外，大会也建议提高薪资透明度，让求职者提前了解薪酬待遇，并拥有协商薪资的空间。
+
+对此，阿克玛指出，部分发达国家已强制雇主向求职者公开薪资待遇，但我国在采取进一步措施前，仍需依据事实与研究进行深入评估。
+
+他强调，改善国家薪资结构不能仅依赖政策制定者，更需要业界、员工及学术界共同参与，以确保相关措施取得更显著的成效。
+
+与此同时，政府正加紧落实渐进式薪金政策，并获得参与各方的高度认同。不过，政府仍将展开检讨，以评估该政策是否在2027年后继续推行。
+
+> 原文出處：[经济部明年聚焦薪资 力破中等收入陷阱](https://www.tvsarawak.my/2026/12/14/%e7%bb%8f%e6%b5%8e%e9%83%a8%e6%98%8e%e5%b9%b4%e8%81%9a%e7%84%a6%e8%96%aa%e8%b5%84-%e5%8a%9b%e7%a0%b4%e4%b8%ad%e7%ad%89%e6%94%b6%e5%85%a5%e9%99%b7%e9%98%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 轿车失控坠达闽河 渔民及时援救两女子
+
+*2026-12-14 03:13｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-3.png&q=75"></div>
+
+（古晋14日讯）一辆轿车昨日清晨在古晋新渔村码头附近失控，冲进达闽河，车内两名女子在当地居民的协助下脱困，所幸均未受伤。
+
+这起事故于昨日清晨5时30分左右发生，事发时，轿车正从朋岭路驶往哥打三马拉汉方向。
+
+古晋警区主任艾力森助理总监发文告指出，初步调查显示，涉事轿车由一名20余岁的本地女子驾驶，车内另有一名年龄相仿的女性乘客。
+
+据悉，轿车行驶至有关路段末端时，疑因失控冲出道路，随后坠入河中，事发时有一搜刚出海回来的渔船，船上的船员马上将女司机和女乘客拉上船，均未受伤。
+
+警方援引1987年陆路交通法令第43（1）条文调查此案。
+
+艾力森也提醒道路使用者时刻保持警惕，谨慎驾驶，并秉持礼让精神，以避免交通事故发生。
+
+> 原文出處：[轿车失控坠达闽河 渔民及时援救两女子](https://www.tvsarawak.my/2026/12/14/%e8%bd%bf%e8%bd%a6%e5%a4%b1%e6%8e%a7%e5%9d%a0%e8%be%be%e9%97%bd%e6%b2%b3-%e6%b8%94%e6%b0%91%e5%8f%8a%e6%97%b6%e6%8f%b4%e6%95%91%e4%b8%a4%e5%a5%b3%e5%ad%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 4岁男童遭虐致死 继父延扣7天助查
 
 *2026-12-13 11:15｜Dawson*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T101504.334.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T101504.334.png&q=75"></div>
 
 （登嘉楼13日讯）乌鲁登嘉楼一名4岁男童疑遭继父虐待，导致肠道破裂，不幸身亡。警方已逮捕涉案的32岁男子，并从今日起将其延扣7天，以协助调查。
 
@@ -26,7 +76,7 @@
 
 *2026-12-13 09:58｜Bong Yi Sien*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-2026-11-04T215153.383.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-04T215153.383.jpg&q=75"></div>
 
 （吉隆坡13日讯）砂盟在第13届砂选举中取得压倒性胜利，通讯部长拿督斯里法米认为，这有助于增强联邦政治稳定的信心，让现有政府能稳定执政至本届任期结束。
 
@@ -54,7 +104,7 @@
 
 *2026-12-13 09:39｜Dawson*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-15-3.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-15-3.png&q=75"></div>
 
 （吉隆坡13日讯）首相拿督斯里安华恭贺砂总理拿督巴丁宜丹斯里阿邦佐哈里，在昨日举行的第13届砂选举中，率领砂盟取得重大胜利。
 
@@ -72,75 +122,11 @@
 
 
 ---
-### 砂河沿岸捕获3鳄鱼 SFC提醒勿掉以轻心
-
-*2026-12-13 09:32｜Bong Yi Sien*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T090713.964.png?w=800&ssl=1&quality=75)
-
-（古晋13日讯）砂森林企业机构从12月7日起，在砂拉越河沿岸展开监测及捕捉行动，至今已成功捕获3跳鳄鱼，并将它们从河域移除。
-
-当局在12月7日展开行动中，森林机构野生动物行动队伍（SWAT）及持牌鳄鱼猎人Sarawak CROCTER展开合作，成功捕获两条分别长5迟及8尺鳄鱼。
-
-有关行动是在接获多起民众投报，指在河滨公园一带，尤其是人潮聚集处发现鳄鱼踪迹后展开。
-
-砂森林企业机构发表文告指出，目前的监控与捕捉行动仍在持续进行中，以追踪其余出没的鳄鱼，特别是早前据报在附近水域现身的大型鳄鱼。
-
-“尽管已有3条鳄鱼落网，但民众切勿因此认为河滨公园一带已完全摆脱鳄鱼威胁。公众受促在靠近河岸活动时务必时刻保持警惕，避免过于靠近水边。”
-
-文告也呼吁民众切勿喂食鳄鱼，或将食物残渣丢入河中，以免引来鳄鱼聚集。
-
-任何人士若发现鳄鱼踪迹，受促立即通过“Sarawak Croc Watch”手机应用程式、热线电话或联系邻近的砂森林企业机构办事处作出投报。
-
-砂森林企业机构向提供情报的民众及所有协助促成此次行动的单位致谢，并重申将继续致力于妥善处理人鳄冲突，把社区安全放在首位。
-
-> 原文出處：[砂河沿岸捕获3鳄鱼 SFC提醒勿掉以轻心](https://www.tvsarawak.my/2026/12/13/%e7%a0%82%e6%b2%b3%e6%b2%bf%e5%b2%b8%e6%8d%95%e8%8e%b73%e9%b3%84%e9%b1%bc-sfc%e6%8f%90%e9%86%92%e5%8b%bf%e6%8e%89%e4%bb%a5%e8%bd%bb%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 黄鸿圣坦然接受败选 坚定延续服务承诺
-
-*2026-12-13 09:18｜Jeeridyne*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/938072622_1091688440607157_3256301379108712363_n.jpg?w=800&ssl=1&quality=75)
-
-（古晋13日讯）砂盟朋岭区候选人拿督黄鸿圣尊重并接受第13届砂选举成绩，同时向成功守住朋岭议席的杨薇讳致以祝贺，并强调选举虽然结束，但为民服务的责任不会因此终止。
-
-黄鸿圣透过文告指出，朋岭选民已作出民主抉择，并将代表选区的责任交托予杨薇讳。他祝愿对方履职顺利，并表示凡是有利于朋岭居民福祉的事务，只要有合作机会，他都愿意尽力配合。
-
-他也向所有支持他的选民表达谢意，坦言此次选举成绩并非自己与支持者所期待的结果，但他将以平常心面对，并认真检讨自身不足。
-
-黄鸿圣特别感谢年轻选民，尤其是首次投票的选民，积极履行民主责任，为朋岭未来表达自身期盼。
-
-他也向投票支持杨薇讳的选民表示，无论他们在选举中作出任何选择，日后若遇到困难，依然可以向他寻求协助。
-
-“无论你有没有投票给我，我都会一样欢迎你，认真聆听你的诉求，并尽我所能提供协助。”
-
-他指出，竞选期间走访民达华、新渔村、肯雅兰及周边社区时，不仅获得居民鼓励，也听取了不少直接而坦诚的批评。这些意见将成为他检讨自身不足、改善服务的重要参考。
-
-针对居民在竞选期间反映的沟渠排水及水患问题，黄鸿圣强调，民生问题不会随着选举结束而消失，曾经作出的承诺也不会因选举结果而改变。
-
-“我将继续跟进居民反映的各项问题，并如实交代处理进展，确保曾经承诺给予的答复得到落实。”
-
-他也感谢砂人联党领导层、全体党员及砂盟各成员党给予的信任，同时向竞选团队、义工、选举工作人员及家人表达谢意。
-
-黄鸿圣表示，作为候选人，他有责任承担此次选举结果，接下来将与团队深入检讨，并认真聆听基层党工在走访过程中所收集的民意。
-
-黄鸿圣也呼吁支持者以平常心接受选举结果，大方祝贺胜选者，并强调不同政治选择，不应影响居民之间的情谊与社区和谐。
-
-他重申，尽管未能赢得朋岭议席，但能继续以古晋南市市长身份为民服务，同样是他的荣幸。
-
-“选举已结束，无论大家有没有投票给我，往后有事，依然可以来找我。我会继续为朋岭每一位居民服务。”
-
-> 原文出處：[黄鸿圣坦然接受败选 坚定延续服务承诺](https://www.tvsarawak.my/2026/12/13/%e9%bb%84%e9%b8%bf%e5%9c%a3%e5%9d%a6%e7%84%b6%e6%8e%a5%e5%8f%97%e8%b4%a5%e9%80%89-%e5%9d%9a%e5%ae%9a%e5%bb%b6%e7%bb%ad%e6%9c%8d%e5%8a%a1%e6%89%bf%e8%af%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Peti undi terakhir selamat tiba, DUN Belaga dimenangi Liwan Lagang
 
 *2026-12-13 04:51｜Connie Grace*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T123304.226.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T123304.226.png&q=75"></div>
 
 BELAGA, 13 Dis: Keputusan Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak bagi kawasan DUN Belaga yang ditangguhkan malam tadi akhirnya berjaya diisytiharkan hari ini selepas peti undi terakhir yang sebelum ini terkandas akibat faktor lokasi dan keselamatan petugas Suruhanjaya Pilihan Raya (SPR) selamat tiba di Belaga.
 
@@ -166,43 +152,11 @@ Pada masa sama, Bidah menzahirkan penghargaan kepada petugas Polis Diraja Malays
 
 
 ---
-### PBDS gagal menang 29 kerusi, mesej rakyat tolak politik perkauman - Dr Simon
-
-*2026-12-13 03:45｜Muqri Aziz*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-16-1.png?w=800&ssl=1&quality=75)
-
-TEBEDU, 13 Dis: Kegagalan Parti Bansa Dayak Sarawak (PBDS) memenangi kesemua 29 kerusi Dewan Undangan Negeri (DUN) yang ditandinginya pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 membuktikan rakyat menolak politik berasaskan kaum.
-
-Ahli Dewan Undangan Negeri (ADUN) Tebedu, Dr Simon Sinang Bada berkata, keputusan itu merupakan isyarat jelas bahawa pendekatan politik yang hanya berpaksikan kepentingan satu kaum tidak mendapat tempat dalam masyarakat Sarawak yang terdiri daripada pelbagai etnik dan kepercayaan.
-
-Menurutnya, kegagalan PBDS memenangi sebarang kerusi juga seharusnya menjadi pengajaran kepada parti itu untuk memahami realiti kepelbagaian masyarakat serta isu setempat sebelum menawarkan pendekatan politik kepada pengundi.
-
-“Di Sarawak, tidak ada satu kaum atau komuniti yang menjadi majoriti mutlak. Sebaliknya, kita saling memerlukan antara satu sama lain. Justeru, politik yang berasaskan kaum tertentu tidak mempunyai tempat di Sarawak dan keputusan itu membuktikan bahawa rakyat menolak politik berasaskan kaum.
-
-“Ini merupakan satu pengajaran kepada kita bahawa sekiranya mahu terus hidup dalam suasana aman dan harmoni, kita perlu menghormati setiap bangsa, agama, warna kulit dan kepercayaan. Kita perlu memastikan Sarawak terus kekal sebagai negeri yang aman dan damai seperti yang dinikmati pada hari ini,” katanya.
-
-Beliau berkata demikian pada sidang media selepas mempertahankan kerusi DUN Tebedu pada PRU DUN Sarawak Ke-13 di Awah Gawai Tun Abdul Razak, Kampung Pichin, di sini, hari ini.
-
-Mengulas lanjut, Dr Simon turut mempersoalkan pendekatan kempen PBDS yang memulakan gerakan sebulan sebelum pembubaran DUN, sambil menyifatkan perkara itu mungkin mencerminkan kelemahan calon parti berkenaan dalam memahami keadaan serta isu setempat.
-
-Tambahnya, Sarawak perlu terus mempertahankan keharmonian masyarakat dan menolak sebarang pendekatan politik yang berpotensi mencetuskan perpecahan dalam kalangan rakyat.
-
-“Rakyat hari ini menolak parti berkenaan kerana tidak bersetuju dengan pendekatan politik berasaskan kaum yang cuba dibawa PBDS kepada masyarakat.
-
-“Bagi saya, kita menerima kepelbagaian yang menjadi kekuatan Sarawak dan menolak politik yang hanya berpaksikan kepada satu kaum,” katanya lagi.
-
-Dr Simon mempertahankan kerusi DUN Tebedu dengan majoriti 7,221 undi selepas memperoleh 9,461 undi, mengatasi calon PBDS, Kembi Rigong (2,240 undi), calon PBK, Dr Anselm Diye (339 undi) dan calon Bebas, Roland Bangu (141 undi), sekali gus melebarkan majoriti berbanding 3,273 undi pada PRU DUN Sarawak Ke-12.- TVS
-
-> 原文出處：[PBDS gagal menang 29 kerusi, mesej rakyat tolak politik perkauman - Dr Simon](https://www.tvsarawak.my/2026/12/13/pbds-gagal-menang-29-kerusi-mesej-rakyat-tolak-politik-perkauman-dr-simon/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia
 
 *2026-12-13 09:49｜更新：2026-12-13 09:53｜Bernama*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-48-1.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-48-1.jpg&q=75"></div>
 
 MIRI, 13 Dis: Nurfatin Syafawani Tahamat daripada Gabungan Parti Sarawak (GPS) menjadi calon termuda memenangi Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 apabila menang tanpa bertanding bagi kerusi Dewan Undangan Negeri (DUN) Bekenu.
 
@@ -226,7 +180,7 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 *2026-12-13 04:03｜TVS*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-47.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-47.jpg&q=75"></div>
 
 LUNDU, 13 Dis: Seorang wanita ditemukan rentung dalam kebakaran sebuah rumah di Kampung Jangkar, Jalan Biawak di sini, pagi tadi.
 
@@ -254,7 +208,7 @@ Operasi melibatkan seramai 11 anggota BBP Lundu dengan bantuan sebuah jentera CF
 
 *2026-12-13 12:42｜Asmah Adenan*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-52-1.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-52-1.jpg&q=75"></div>
 
 SRI AMAN, 13 Dis: Kemenangan tipis Ahli Dewan Undangan Negeri (ADUN) N.32 Simanggang, Leonard Libau Anol pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 semalam disifatkan sebagai peluang untuk beliau membuktikan kemampuan serta menunaikan janji kepada penduduk setempat.
 
@@ -298,11 +252,109 @@ Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32
 
 
 ---
+### Rekod pembangunan Kennedy terus raih kepercayaan penduduk Murum
+
+*2026-12-13 09:54｜Atikah Norman*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fcombine-rtp.png&q=75"></div>
+
+MURUM, 13 Dis: Kemenangan Kennedy Chukpai Ugon di kerusi Dewan Undangan Negeri (DUN) N.66 Murum disifatkan sebagai bukti kepercayaan rakyat terhadap kepimpinan beliau yang dilihat prihatin serta komited membawa pembangunan ke kawasan berkenaan.
+
+Kanselor Majlis Daerah Kapit, Lawing Luat berkata, kepimpinan Kennedy sepanjang 10 tahun lalu memperlihatkan komitmen tinggi dalam memastikan pembangunan diagihkan secara adil tanpa mengira latar belakang kaum.
+
+“Inilah satu kebaikan beliau. Seorang yang amat bekerja keras, turun padang bersama-sama dengan Pejabat Daerah dan Residen di Daerah Kapit,” katanya kepada TVS hari ini.
+
+Menurutnya, pelaksanaan projek melalui peruntukan Program Transformasi Luar Bandar (RTP) dan projek pembangunan lain turut memberi manfaat secara sama rata kepada masyarakat Kayan, Kenyah, Penan dan Iban di kawasan DUN berkenaan.
+
+Beliau yang mewakili Uma Baha turut menyatakan sokongan terhadap Kennedy dalam memimpin masyarakat Murum sekali gus meneruskan usaha pembangunan di kawasan berkenaan, khususnya melibatkan kemudahan jalan raya ke setiap kampung dan lot penempatan serta sektor pendidikan.
+
+Jelasnya, sokongan terhadap Kennedy di Uma Baha turut meningkat apabila beliau memperoleh 738 undi daripada komuniti berkenaan.
+
+Sementara itu, suri rumah dari Uma Daro, Hulo Jalong berkata, kemenangan semula Kennedy amat menggembirakan memandangkan pelbagai kemudahan asas berjaya dibangunkan sepanjang tempoh beliau berkhidmat.
+
+Antara perubahan yang dirasai penduduk termasuk pembinaan Pejabat Daerah di Sungai Asap, pelancaran klinik kesihatan berkonsepkan hospital desa, penambahbaikan jalan raya serta penubuhan Pejabat Pertanian yang memudahkan urusan komuniti petani.
+
+“Harapan saya supaya beliau kekal prihatin kepada setiap penduduk di Sungai Asap.
+
+“Contohnya, pendawaian elektrik di setiap rumah panjang sewajarnya dibaiki kerana keadaan ini merisaukan penduduk, terutama apabila ada pendawaian yang sudah terputus akibat terlalu lama digunakan,” katanya.
+
+Pada masa sama, beliau turut berharap Kennedy memberi perhatian kepada isu kos sara hidup dalam kalangan masyarakat tempatan termasuk usaha mengurangkan beban bil elektrik.
+
+Terdahulu, Kennedy berjaya mempertahankan kerusi DUN N.66 Murum buat penggal ketiga pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 dengan memperoleh 7,019 undi dengan majoriti 4,034 undi. – TVS
+
+> 原文出處：[Rekod pembangunan Kennedy terus raih kepercayaan penduduk Murum](https://www.tvsarawak.my/2026/12/13/rekod-pembangunan-kennedy-terus-raih-kepercayaan-penduduk-murum/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 砂河沿岸捕获3鳄鱼 SFC提醒勿掉以轻心
+
+*2026-12-13 09:32｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T090713.964.png&q=75"></div>
+
+（古晋13日讯）砂森林企业机构从12月7日起，在砂拉越河沿岸展开监测及捕捉行动，至今已成功捕获3跳鳄鱼，并将它们从河域移除。
+
+当局在12月7日展开行动中，森林机构野生动物行动队伍（SWAT）及持牌鳄鱼猎人Sarawak CROCTER展开合作，成功捕获两条分别长5迟及8尺鳄鱼。
+
+有关行动是在接获多起民众投报，指在河滨公园一带，尤其是人潮聚集处发现鳄鱼踪迹后展开。
+
+砂森林企业机构发表文告指出，目前的监控与捕捉行动仍在持续进行中，以追踪其余出没的鳄鱼，特别是早前据报在附近水域现身的大型鳄鱼。
+
+“尽管已有3条鳄鱼落网，但民众切勿因此认为河滨公园一带已完全摆脱鳄鱼威胁。公众受促在靠近河岸活动时务必时刻保持警惕，避免过于靠近水边。”
+
+文告也呼吁民众切勿喂食鳄鱼，或将食物残渣丢入河中，以免引来鳄鱼聚集。
+
+任何人士若发现鳄鱼踪迹，受促立即通过“Sarawak Croc Watch”手机应用程式、热线电话或联系邻近的砂森林企业机构办事处作出投报。
+
+砂森林企业机构向提供情报的民众及所有协助促成此次行动的单位致谢，并重申将继续致力于妥善处理人鳄冲突，把社区安全放在首位。
+
+> 原文出處：[砂河沿岸捕获3鳄鱼 SFC提醒勿掉以轻心](https://www.tvsarawak.my/2026/12/13/%e7%a0%82%e6%b2%b3%e6%b2%bf%e5%b2%b8%e6%8d%95%e8%8e%b73%e9%b3%84%e9%b1%bc-sfc%e6%8f%90%e9%86%92%e5%8b%bf%e6%8e%89%e4%bb%a5%e8%bd%bb%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 黄鸿圣坦然接受败选 坚定延续服务承诺
+
+*2026-12-13 09:18｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F938072622_1091688440607157_3256301379108712363_n.jpg&q=75"></div>
+
+（古晋13日讯）砂盟朋岭区候选人拿督黄鸿圣尊重并接受第13届砂选举成绩，同时向成功守住朋岭议席的杨薇讳致以祝贺，并强调选举虽然结束，但为民服务的责任不会因此终止。
+
+黄鸿圣透过文告指出，朋岭选民已作出民主抉择，并将代表选区的责任交托予杨薇讳。他祝愿对方履职顺利，并表示凡是有利于朋岭居民福祉的事务，只要有合作机会，他都愿意尽力配合。
+
+他也向所有支持他的选民表达谢意，坦言此次选举成绩并非自己与支持者所期待的结果，但他将以平常心面对，并认真检讨自身不足。
+
+黄鸿圣特别感谢年轻选民，尤其是首次投票的选民，积极履行民主责任，为朋岭未来表达自身期盼。
+
+他也向投票支持杨薇讳的选民表示，无论他们在选举中作出任何选择，日后若遇到困难，依然可以向他寻求协助。
+
+“无论你有没有投票给我，我都会一样欢迎你，认真聆听你的诉求，并尽我所能提供协助。”
+
+他指出，竞选期间走访民达华、新渔村、肯雅兰及周边社区时，不仅获得居民鼓励，也听取了不少直接而坦诚的批评。这些意见将成为他检讨自身不足、改善服务的重要参考。
+
+针对居民在竞选期间反映的沟渠排水及水患问题，黄鸿圣强调，民生问题不会随着选举结束而消失，曾经作出的承诺也不会因选举结果而改变。
+
+“我将继续跟进居民反映的各项问题，并如实交代处理进展，确保曾经承诺给予的答复得到落实。”
+
+他也感谢砂人联党领导层、全体党员及砂盟各成员党给予的信任，同时向竞选团队、义工、选举工作人员及家人表达谢意。
+
+黄鸿圣表示，作为候选人，他有责任承担此次选举结果，接下来将与团队深入检讨，并认真聆听基层党工在走访过程中所收集的民意。
+
+黄鸿圣也呼吁支持者以平常心接受选举结果，大方祝贺胜选者，并强调不同政治选择，不应影响居民之间的情谊与社区和谐。
+
+他重申，尽管未能赢得朋岭议席，但能继续以古晋南市市长身份为民服务，同样是他的荣幸。
+
+“选举已结束，无论大家有没有投票给我，往后有事，依然可以来找我。我会继续为朋岭每一位居民服务。”
+
+> 原文出處：[黄鸿圣坦然接受败选 坚定延续服务承诺](https://www.tvsarawak.my/2026/12/13/%e9%bb%84%e9%b8%bf%e5%9c%a3%e5%9d%a6%e7%84%b6%e6%8e%a5%e5%8f%97%e8%b4%a5%e9%80%89-%e5%9d%9a%e5%ae%9a%e5%bb%b6%e7%bb%ad%e6%9c%8d%e5%8a%a1%e6%89%bf%e8%af%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 钱进一连任再获委托 武吉阿瑟重建提速
 
 *2026-12-13 08:42｜Jeeridyne*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-12-4.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-4.png&q=75"></div>
 
 （诗巫13日讯）钱进一在第13届砂选举中获得选民更强有力的委托，成功连任武吉阿瑟区议员，而加快落实武吉阿瑟重建计划，将是他新一届任期的首要任务。
 
@@ -334,7 +386,7 @@ Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32
 
 *2026-12-13 08:14｜Jeeridyne*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-11.56.09-AM.jpeg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-11.56.09-AM.jpeg&q=75"></div>
 
 （古晋13日讯）石隆门碧湖德教会紫卯阁昨日圆满举行创阁21周年庆典，吸引来自东马31个友阁及友社的同德参与，共襄盛举。
 
@@ -376,7 +428,7 @@ Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32
 
 *2026-12-13 07:37｜Wee Sing Chia*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/jolok-micheal.jpg.jpeg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fjolok-micheal.jpg.jpeg&q=75"></div>
 
 （诗巫13日讯）砂政党联盟（GPS）柏拉旺区议席中选议员拿督程明智表示，未来5年将全力推动诗巫发展，并积极为选区争取更多发展资源，以回应选民给予的强大委托。
 
@@ -412,7 +464,7 @@ Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32
 
 *2026-12-13 07:26｜Bong Yi Sien*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-47.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-47.jpg&q=75"></div>
 
 （伦乐13日讯）伦乐甘榜Jangkar一间住宅今早发生火灾，一名47岁妇女被发现时已不幸葬身火海。
 
@@ -436,7 +488,7 @@ Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32
 
 *2026-12-13 05:17｜Bong Yi Sien*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-45-1.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-45-1.jpg&q=75"></div>
 
 （古晋13日讯）第13届砂选举顺利落幕！砂盟成功获得人民授权，继续组成砂政府。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，砂政府将继续依据联邦宪法及《1963年大马建国契约》，争取和捍卫砂应有权益。
 
@@ -460,41 +512,11 @@ Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32
 
 
 ---
-### Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak
-
-*2026-12-13 02:33｜TVS*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T090713.964.png?w=800&ssl=1&quality=75)
-
-KUCHING, 13 Dis: Tiga ekor buaya berjaya ditangkap dan dikeluarkan dari Sungai Sarawak menerusi operasi pemantauan dan penangkapan yang dijalankan Sarawak Forestry Corporation (SFC) sejak 7 Disember lalu.
-
-Dalam operasi terbaharu kelmarin pasukan Swift Wildlife Action Team (SWAT) SFC dengan kerjasama pemburu buaya berlesen, Sarawak CROCTER, berjaya menangkap dua ekor buaya masing-masing berukuran lima dan lapan kaki.
-
-Operasi berkenaan dilaksanakan susulan beberapa laporan penampakan buaya di sekitar Tebingan Sungai Sarawak khususnya di kawasan tumpuan orang ramai.
-
-SFC dalam kenyataannya memaklumkan operasi pemantauan dan penangkapan masih diteruskan bagi mengesan buaya lain, terutama yang bersaiz besar dan dilaporkan berada di sekitar kawasan berkenaan.
-
-“Orang ramai bagaimanapun diingatkan supaya tidak menganggap kawasan Tebingan Sungai Sarawak sudah bebas daripada ancaman buaya walaupun tiga reptilia itu berjaya ditangkap.
-
-“Mereka turut dinasihatkan supaya sentiasa berwaspada ketika berada berhampiran sungai serta mengelakkan diri daripada berada terlalu dekat dengan gigi air,” kata kenyataan itu.
-
-Orang ramai juga diminta tidak memberi makanan kepada buaya atau membuang sisa makanan ke dalam sungai kerana tindakan itu boleh menarik kehadiran reptilia berkenaan.
-
-Sebarang penampakan buaya hendaklah dilaporkan segera menerusi aplikasi Sarawak Croc Watch, talian hotline atau pejabat SFC berhampiran.
-
-SFC merakamkan penghargaan kepada orang ramai yang menyalurkan maklumat serta semua pihak yang membantu menjayakan operasi berkenaan.
-
-SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan mengutamakan keselamatan komuniti.-TVS
-
-> 原文出處：[Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak](https://www.tvsarawak.my/2026/12/13/tiga-ekor-buaya-berjaya-ditangkap-di-tebingan-sungai-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 阿邦佐宣誓就任砂总理 开启第三执政任期
 
 *2026-12-13 04:51｜Dawson*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-45.jpg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-45.jpg&q=75"></div>
 
 （古晋13日讯）砂盟主席拿督巴丁宜丹斯里阿邦佐哈里今日在砂元首敦旺朱乃迪见证下，正式宣誓就任砂总理，开启其第三个领导任期。
 
@@ -516,7 +538,7 @@ SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan men
 
 *2026-12-13 04:45｜Jeeridyne*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-12.17.55-PM.jpeg?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-12.17.55-PM.jpeg&q=75"></div>
 
 （美里13日讯）砂盟史纳汀区候任议员拿督斯里李景胜在第13届砂选举中，以1万1274张多数票击败三名对手，成功捍卫史纳汀议席，迎来第七届议员任期。
 
@@ -540,7 +562,7 @@ SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan men
 
 *2026-12-13 04:34｜Kah Joo*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T075253.178.png?w=800&ssl=1&quality=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T075253.178.png&q=75"></div>
 
 （古晋13日讯）副首相拿督阿玛法迪拉尤索夫指出，砂政府与联邦政府保持紧密合作，是推动《1963年大马建国契约》所赋予砂权益得以归还及落实的关键。
 
@@ -557,45 +579,3 @@ SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan men
 他指出，砂人民意识到，砂在部分领域发展相对落后，一些原有权益也逐渐被削弱，因此希望通过落实《1963年大马建国契约》，缩小发展差距，保障砂长远利益。
 
 > 原文出處：[法迪拉：凝聚联砂合作力量 加快落实MA63权益](https://www.tvsarawak.my/2026/12/13/%e6%b3%95%e8%bf%aa%e6%8b%89%ef%bc%9a%e5%87%9d%e8%81%9a%e8%81%94%e7%a0%82%e5%90%88%e4%bd%9c%e5%8a%9b%e9%87%8f-%e5%8a%a0%e5%bf%ab%e8%90%bd%e5%ae%9ema63%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 卡林：砂盟扩大议席优势 城市选区支持攀升
-
-*2026-12-13 04:26｜Kah Joo*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T075544.105.png?w=800&ssl=1&quality=75)
-
-（古晋13日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂土保党宣传主任拿督斯里阿都卡林指出，砂盟不仅扩大整体议席优势，在部分城市选区的得票表现也显著提升，反映城市选民，尤其是华裔选民，对砂盟支持进一步增强。
-
-阿都卡林表示，砂盟在本届选举中的表现优于上届选举，从五年前赢得76席增至如今的77席，显示砂盟依然获得广大人民信任与支持，也反映选民对砂总理领导及砂盟施政方向的肯定。
-
-“本届选举另一值得关注的现象，是砂盟在多个华裔选民占多数的城市选区取得亮眼成绩，包括峇旺阿山、柏拉旺及武吉阿瑟。”
-
-他以柏拉旺选区为例指出，砂盟在2021年砂选举中仅以约100张多数票险胜，而本届选举的多数票则大幅攀升至6805张，选情出现明显变化。
-
-阿都卡林认为，这一选举成绩反映城市选区的政治支持格局有所转变，尤其是华裔选民对砂盟支持度明显提升。
-
-> 原文出處：[卡林：砂盟扩大议席优势 城市选区支持攀升](https://www.tvsarawak.my/2026/12/13/%e5%8d%a1%e6%9e%97%ef%bc%9a%e7%a0%82%e7%9b%9f%e6%89%a9%e5%a4%a7%e8%ae%ae%e5%b8%ad%e4%bc%98%e5%8a%bf-%e5%9f%8e%e5%b8%82%e9%80%89%e5%8c%ba%e6%94%af%e6%8c%81%e6%94%80%e5%8d%87/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 沈桂贤：尊重人民最终裁决 选战落幕实干为先
-
-*2026-12-13 04:16｜Jeeridyne*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-12.06.45-PM.jpeg?w=800&ssl=1&quality=75)
-
-（古晋13日讯）砂人联党主席拿督阿玛沈桂贤指出，在本届砂选举竞选期间，部分人士涉嫌利用社交媒体散播虚假信息，试图影响选民判断及左右选情。
-
-不过，他相信，砂人民具备足够政治智慧与民主素养，能明辨是非，理性分析各方信息，并自主作出政治抉择。
-
-针对砂盟峇都林当区候选人施志豪及哥打圣淘沙选区的选举成绩，沈桂贤强调，无论选战胜负，砂人联党始终尊重民主制度，坦然接受选民的最终裁决。
-
-也是砂盟石角区候任议员的沈桂贤昨晚在古晋婆罗洲会展中心，与砂盟领袖观看砂选举官方成绩后，接受媒体访问时，如是指出。
-
-他也肯定哥打圣淘沙选民在本届选举中所作出的选择，并形容这是正确的政治抉择。
-
-沈桂贤强调，随着选举尘埃落定，政治角力与竞选交锋也应告一段落。如今，各方应重返工作岗位，切实履行人民赋予的政治委托，将重心重新转向民生、经济建设及砂长远发展。
-
-> 原文出處：[沈桂贤：尊重人民最终裁决 选战落幕实干为先](https://www.tvsarawak.my/2026/12/13/%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e5%b0%8a%e9%87%8d%e4%ba%ba%e6%b0%91%e6%9c%80%e7%bb%88%e8%a3%81%e5%86%b3-%e9%80%89%e6%88%98%e8%90%bd%e5%b9%95%e5%ae%9e%e5%b9%b2%e4%b8%ba%e5%85%88/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準

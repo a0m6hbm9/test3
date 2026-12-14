@@ -230,7 +230,7 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 「我以為，在這個國家裡，委內瑞拉人還有什麼暴力聲響沒有見識過？但這個聲音完全是另一回事──它既陌生又令人膽寒。」
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F01%2FScreenshots-from-El-Comercio-Caracas-Jan-3-2026-.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F01%2FScreenshots-from-El-Comercio-Caracas-Jan-3-2026-.jpg&q=75"></div>
 
 2026 年一月三日／鏡頭下的委國首都卡拉卡斯（ Diario El Comercio 影片 截圖 via Canva／合理使用）
 
@@ -298,7 +298,7 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 太極拳基本上是武術，很重視實戰⋯⋯如果想達到養生的境界，還是要剛柔並進⋯⋯陳氏太極拳同時要有發力和不發力的，兩者結合才能達到健身養生的作用。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FScreenshot-2025-07-23-5.32.02-PM.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FScreenshot-2025-07-23-5.32.02-PM.png&q=75"></div>
 
 提起太極拳，不少人首先會想到的便是早晨公園裡緩慢舞動的老人；也有的人會聯想到武俠電影中那些快如閃電、力道十足的打鬥場面。雖然太極拳的確是一套剛柔並濟的拳法，也可以用於實戰，但這兩種形象卻都遠不能體現它的真正精髓。
 
@@ -376,7 +376,7 @@ JC：你對太極 拳的 初學者，有何建議？
 
 族語教學的錄影很簡單，剪輯卻很困難──要讓族人理解自己的文化容易，但要如何用第三視角讓別人也能理解，就很值得探討。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FSayun-Pihaw.jpeg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FSayun-Pihaw.jpeg&q=75"></div>
 
 來自臺中的賽德克族語工作者 Sayun Pihaw（照片提供：Sayun Pihaw；經同意使用）
 
@@ -424,7 +424,7 @@ SP： 賽德克族維基百科借鑑了排灣族的 排灣經典 ， 採用短�
 
 數位世界能讓年輕人有更多機會接觸族語，自然感受到：聽／說族語是很正常的事情──對於過往被剝奪聲音的原住民族來說，這將會是很大的一個內在轉變
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-17-112141.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-17-112141.png&q=75"></div>
 
 來自南投的泰雅族語工作者 Tapas Katu（照片提供：Tapas Katu；經同意使用）
 
@@ -442,7 +442,7 @@ RV：你在應用數位工具的經驗中，看見了哪些原住民語言的契
 
 TK： 因為個人能力有限，比較能注意到的是泰雅語的部分，偶爾也會參照美國一些原住民族語言社團的新聞。 以下是自己一些日常學習族語的經驗和總結：
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-18-9.14.15-AM.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-18-9.14.15-AM.png&q=75"></div>
 
 族語 E 樂園 是一個原住民語言學習網站，匯集了許多不同的數位教材和影音資源（網站截圖／合理使用）
 
@@ -482,7 +482,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 要讓年輕人覺得：使用族語不只是學習義務，而是一件「酷的事」；只有讓語言成為生活的一部分，才能把它真正地延續下去
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FIMG_9986.jpeg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FIMG_9986.jpeg&q=75"></div>
 
 泰雅 族語工作者 Pasang Teru（照片提供：Pasang Teru；經同意使用）
 
@@ -496,7 +496,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 Pasang Teru（PT）： lokah cimu qabax, lalu mu ga Pasang Teru. 大家好，我是呂仲安，來自泰雅族，目前就讀國立清華大學臺灣語言與教學研究所，專注於族語教學與推廣。我目前在新北市、基隆市及新竹市擔任原住民學生的族語老師，協助學生學習族語，也參與多項語言教材的編輯與翻譯工作──例如： 泰雅族語維基百科 、四季泰雅語參考語法書及原民繪本的翻譯等。此外，我也在原民廣播電台主持教育文化類節目，將語言與大眾媒介結合，期待讓更多人聽見族語、認識族語。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-17-8.08.22-PM.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-17-8.08.22-PM.png&q=75"></div>
 
 泰雅語的維基百科歷經六年編修，終於在 2021 年正式上線（Wikibitia na Tayal 網站截圖／合理使用）
 
@@ -526,7 +526,7 @@ PT： 我認為可以從「語言+興趣」的結合開始做起， 像是開設
 
 *2025-06-18 10:00｜更新：2025-08-19 15:32｜Yanne C*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-12-124303.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-12-124303.png&q=75"></div>
 
 來自花蓮的阿美族語工作者 Omah Canglah（照片提供：Omah Canglah；經同意使用）
 
@@ -568,7 +568,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 誠摯地邀請你，在 2025 年的六月二十八日，一起來參加「臺灣原住民語言的數位推動」分享活動──我們希望能邀請在地的族語數位工作者一起來進行交流，共同分享復振工作中數位工具運用的實地經驗。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F05%2Ftw.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F05%2Ftw.png&q=75"></div>
 
 插圖：由 Khin-bun Ong（ Wong Cin Wun ）為發聲計畫繪製
 
@@ -608,7 +608,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 如果霸凌是種後天習得的行為，那就表示：（1）這樣的行為是可以改變的；並且（2）我們有責任要慎始，從一開始就不要養成這樣的行為模式
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F03%2FGV-1-2.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F03%2FGV-1-2.jpg&q=75"></div>
 
 編按： 千里達及托巴哥新任總理多年前疑似涉及（校園）霸凌的 黑歷史 ，在本月初重又浮上檯面。在該國 大選 將屆的此時，許多人只把這件事情當作可以拿來操作的政治議題，罔顧現實之中的霸凌問題有多麼 亟待正視 ；而校園之中的霸凌事件，又經常是如何遭到草率對待。為了促進對話，讓大家能夠把政治放在一旁、更有建設性地來談談「霸凌」這個社會議題，我們決定將以下這篇文章呈現給我們的讀者──本文作者已從事教育工作逾 25 年，教育對象橫跨不同年齡層，從孩童到成人都有；他也積極推動「 美德計畫 」，希望能將品德教育落實到學校、家庭及各種不同的情境之中。
 
@@ -650,7 +650,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 就算起步得晚，隨著當地使用網路人數增長，加勒比地區的網紅在這十年來開始接受與過去十年不同的資訊傳播型態，建立穩定的播客聽眾。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FGV-5.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FGV-5.jpg&q=75"></div>
 
 9 月 30 日 星期一是 國際播客日（International Podcast Day） 。截至 2024 年 6 月，全球有 超過四百萬個已註冊的播客 ，這些播客在多個熱門平台上大量傳播資訊、個人觀點等內容，吸引了超過 5.46 億聽眾 。
 
@@ -700,7 +700,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 *2025-01-11 22:24｜更新：2025-02-11 22:32｜Stephanie Wild*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest.jpg&q=65)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest.jpg&q=65"></div>
 
 亞馬遜雨林的鳥瞰景色。2019年，巴西前總統波索納洛否認亞馬遜雨林正面臨存亡危機並即將釀成氣候災難的明顯事實，直接掐斷了國際欲投入巴西氣候政策來阻止浩劫的金援。影像來源： Neil Palmer/CIAT 。授權條款：需標示原作者姓名，禁止應用於商業用途，不可修改著作內容。（CC BY-NC-ND 2.0）
 
@@ -746,7 +746,7 @@ ANC總部。影像來源： Babak Fakhamzadeh. 授權條款：需標示原作者
 
 港警考慮使用無人機執行例行勤務，並利用AI分析無人機捕捉的影像。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F12%2Fpexels-peepsbeirne-20339626.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F12%2Fpexels-peepsbeirne-20339626.jpg&q=75"></div>
 
 飛行中的無人機。由Ryan Beirne上傳至 Pexels ，可免費使用。
 
@@ -798,7 +798,7 @@ To further enhance the regulation of the application of drones, the Transport an
 
 沒有國籍，通常也意味著你沒有辦法在銀行開戶、無法進行財產登記，不能找工作、結婚、讓孩子上學，更無法就醫。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F10%2Fagus-dietrich-eUjufrdx_bM-unsplash.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F10%2Fagus-dietrich-eUjufrdx_bM-unsplash.jpg&q=75"></div>
 
 圖片 ： Agus Dietrich ／ Unsplash （依 Unsplash 授權 使用）
 
@@ -840,7 +840,7 @@ Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕�
 
 在這類社群平台之中，TikTok 又是特別容易讓複雜的地緣政治關係被簡化、激化的一個；上面流通的訊息，也常常經過刻意曲解。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEthiopiavsEgypt.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEthiopiavsEgypt.png&q=75"></div>
 
 圖片截取自 TLDR News Global 的 YouTube 影片「 為什麼埃及和索馬利亞要聯合起來對付衣索比亞 」 （合理使用）
 
@@ -848,7 +848,7 @@ Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕�
 
 這場地緣政治資訊戰有兩個主要的引爆點：其一是 尼羅河 上游正在進行的 衣索比亞復興大壩 興建工程，其二則是衣索比亞近期與 索馬利蘭 之間的外交接觸──索馬利蘭〔於 1991 年自索馬利亞〕宣布獨立，目前尚未獲得廣泛的國際認可。對於依賴尼羅河水源的埃及，這座大壩被視為對於自身生命線的直接威脅；而衣索比亞與索馬利蘭之間的接觸，也在索馬利亞引起了 公憤 ──索馬利亞將此視為對於維護自家領土完整的公然挑釁。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FMafi-Screenshot_20240921_065447_TikTok.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FMafi-Screenshot_20240921_065447_TikTok.jpg&q=75"></div>
 
 圖片截取自 Mafi Fasil 所發布的 TikTok 短片 （合理使用）
 
@@ -858,7 +858,7 @@ Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕�
 
 埃及的 TikTok 用戶也以 相同 的手法予以回敬。在一段 影片 中，有兩名男子將水從一個標有衣索比亞的大碗分別倒入標有埃及和蘇丹的杯子裡面，隨後又將水再倒回大碗。在這段影片的結尾，可以見到這個大碗被安上了一個爆炸裝置，間接表達了埃及的不滿、也暗示大壩有遭到蓄意破壞的可能。雖然這些都只是象徵性質的影片，但它們所反映出來的緊張情勢，卻是非常真實。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEgypt-Screenshot_20240923_094744_TikTok.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEgypt-Screenshot_20240923_094744_TikTok.jpg&q=75"></div>
 
 圖片截取自 eslamyears22 所發布的 TikTok 短片 （合理使用）
 
@@ -868,7 +868,7 @@ Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕�
 
 其中最為挑釁的，要算是 TikTok 匿名用戶 user74220974543408 所製作的一系列短片了；而這些煽動意味濃厚的短片，也為他帶來許多流量。我們可以從他的影片中看到：衣索比亞的地圖被踩在腳下、四周還圍繞著埃及國旗；它所使用的背景音樂，也明顯讓人感受到威脅。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEgypt-vs-Ethiopia-Screenshot_20240922_074502_TikTok.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEgypt-vs-Ethiopia-Screenshot_20240922_074502_TikTok.jpg&q=75"></div>
 
 圖片截取自 user74220974543408 所發布的 TikTok 短片 （合理使用）
 
@@ -884,7 +884,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 與此同時，支持衣索比亞和索馬利蘭的一方，也引用了川普過去對於索（馬利亞）裔美籍眾議員 Ilhan Omar 的攻擊，指稱索馬利亞是個「 毫無法治 」的地方，意圖破壞索馬利亞政府的威信。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FTrump-Screenshot_20240923_101751_TikTok.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FTrump-Screenshot_20240923_101751_TikTok.jpg&q=75"></div>
 
 圖片截取自 mona_christ1 所發布的 TikTok 短片 （合理使用）
 
@@ -892,7 +892,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 支持衣索比亞政府的 TikTok 用戶，也並未在這場數位衝突之中保持沉默。他們援引了衣索比亞 對抗 外來勢力的悠長歷史──包括與埃及之間的歷史 衝突 ──來回應這些陰謀論述，將衣索比亞復興大壩比作國家主權的象徵；從爭取民族自決的 大脈絡 看來，大壩在他們的心目中，是衣索比亞的榮耀。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FAI-Images-2.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FAI-Images-2.png&q=75"></div>
 
 圖片截取自 GMN TV Ethiopia 的 YouTube 影片 （合理使用）
 
@@ -902,7 +902,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 隨著各種未經查核的內容相繼被轉發到臉書和 X 等其他平台之上，這場假訊息之戰也如野火燎原、難以遏止──各種迷因和模仿言論迅速地傳了開來，錯誤的訊息四處流竄，也讓本就岌岌可危的地區情勢更為緊張。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FAI-Images.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FAI-Images.png&q=75"></div>
 
 雖然 TikTok 已仿效 Meta 監督委員會的模式，針對南撒哈拉地區 成立 了安全諮詢委員會。不過，此舉能否有效遏止有害內容傳播，不讓這片土地更添動盪，仍有待觀察。
 
@@ -918,7 +918,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 為了深入了解身為紀錄片工作者在尼泊爾所要面臨到的挑戰與喜悅，全球之聲對加德滿都電影工作者 Rajan Kathet 進行了採訪
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM.png&q=75"></div>
 
 來自 TIDF YouTube 頻道 的 Rajan Kathet 紀錄片《巡冬沒有假期》截圖
 
@@ -928,7 +928,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 本次的訪談是在加德滿都的面談過後，透過電子郵件完成的。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FRajan-Kathet_-BT.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FRajan-Kathet_-BT.jpg&q=75"></div>
 
 Rajan Khatet：本照片經授權使用
 
@@ -978,7 +978,7 @@ RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國�
 
 許多國際品牌因人權問題而停止使用中國新疆生產的棉花，但是一些替代的生產國，包括烏茲別克，卻有其自身的環境和勞工權利問題。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FCotton_cultivation_in_Uzbekistan_01.jpg&q=45)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FCotton_cultivation_in_Uzbekistan_01.jpg&q=45"></div>
 
 烏茲別克的棉花採摘工人。圖片來自 Wikipedia 。 創用CC授權 CC0 1.0
 
@@ -1026,7 +1026,7 @@ RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國�
 
 中國的電動汽車已在巴西的汽車工業中取得了重大進展，然而，對中國電動汽車增加關稅可能會減慢這方面的進展。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F07%2F1024px-BR_Nissan_Leaf_08_2013_Rio_6908.jpeg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F07%2F1024px-BR_Nissan_Leaf_08_2013_Rio_6908.jpeg&q=75"></div>
 
 里約熱內盧的計程車 Nissan leaf。圖片來自 Wikipedia license CC BY-SA 3.0
 
@@ -1072,13 +1072,13 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 中國是世界上最大的木材進口國，它正在如何影響非洲的森林和木材工業？
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FFlickr_-_ggallice_-_Miombo_woodland_1.jpeg&q=45)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FFlickr_-_ggallice_-_Miombo_woodland_1.jpeg&q=45"></div>
 
 米歐波林地。圖片許可：Wikicommons license CC BY 2.0 DEED
 
 米翁波林地 涵蓋了剛果盆地和南部非洲的好幾個國家。 這些林地由熱帶和亞熱帶草原組成，每公頃每年可吸收 0.5 噸至 0.9 噸的碳 ，使它們成為抵消人類碳排放的重要組成部分。 布隆迪、坦尚尼亞、馬拉威、剛果民主共和國、安哥拉、莫三比克、南非、納米比亞、尚比亞和辛巴威等擁有米翁波林地的國家從森林中受益匪淺，因為這些森林能有效對抗全球暖化和侵蝕現象，並有助於 限制該地區的氣候災害 。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FNyika_miombo.jpg&q=70)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FNyika_miombo.jpg&q=70"></div>
 
 馬拉維的米翁波森林。圖片許可： Wikicommons license CC BY-SA 3.0
 
@@ -1098,7 +1098,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 Fodeco 公司不是孤例 。 Downstream 是一家在香港註冊的公司，它是 Booming 集團 的子公司，同樣 違反了剛果法律 而從事硬木採伐。這些公司也獲得了當地的伐木許可證，在地方政府官員的參與或默許下，從事非法伐木和運輸。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-05-at-6.54.32%E2%80%AFPM.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-05-at-6.54.32%E2%80%AFPM.png&q=75"></div>
 
 在 Linkedin 上的一篇帖子中，Booming Green 公司董事長宣傳了該公司的瀕危樹種 Afrormosia。
 
@@ -1138,7 +1138,7 @@ Timber processing enterprises shall establish ledgers for the entry and exit of 
 
 厄瓜多歷史性的全民公投，要求停止在蘇尼國家公園的所有石油開採。中國石油公司會否因此陷入艱難？
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F16531213928_dcdd2b0e8a_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F16531213928_dcdd2b0e8a_b.jpg&q=75"></div>
 
 厄瓜多的亞蘇尼公園 （Yasuní National Park） , 照片來源：Matt Hewit。拍攝於2015年。 CC BY 2.0 .
 
@@ -1168,7 +1168,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 厄瓜多政府已將 ITT 區塊的 四份敏感石油鑽探合約 授予這兩家公司，價值數十億美元，這兩家公司是中國國營企業「中國石油天然氣集團公司」 (CNPC) 的子公司。厄國對中國的長期債務是推動ITT區塊石油擴張的關鍵原因之一，因為根據其債務重組計劃，該國已同意至少在2025年之前透過石油來 償還債務 。但根據目前公投的結果，無論他們的合約或營運狀況如何，他們都必須在一年內停止在ITT區塊的所有活動。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F32317210836_80b0a0cb0e_o-scaled-e1717494933286.jpeg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F32317210836_80b0a0cb0e_o-scaled-e1717494933286.jpeg&q=75"></div>
 
 厄瓜多亞蘇尼公園的地圖，以及 伊什平戈-蒂普蒂尼-坦博科查區塊。 圖片來源： GRID-Arendal 。設計年份：2013年。 CC BY-NC-SA 2.0 .
 
@@ -1216,7 +1216,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 為減少碳排放，中國正尋求從煤炭向天然氣過渡。其中大部分天然氣來自土庫曼斯坦。這將對每年的總碳排放量產生怎樣的影響？
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F1024px-Oil-well-donkeys-Balkan-province-Turkmenistan.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F1024px-Oil-well-donkeys-Balkan-province-Turkmenistan.jpg&q=75"></div>
 
 土庫曼巴爾坎州的油井。 圖片來自 Wikicommons license (CC BY-SA 4.0)
 
@@ -1224,7 +1224,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 一直以來，中國的經濟和能源產業都依賴煤炭，替中國和其他國家帶來環境和健康風險。為了減少對煤炭的依賴，中國國務院在 2013 年公佈了一項 空氣污染防治行動計劃 ，並提出實施「煤改氣」和「煤改電」。儘管中國正在提升 國內的天然氣和石油生產 ，但目前仍依賴進口天然氣。2021 年，中國對 外國天然氣的依賴度 達到了44.37％。中國的主要天然氣 供應國 有澳洲、俄羅斯、卡達和土庫曼，其中土庫曼的天然氣佔中國管道天然氣進口的 一半以上 。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.35.17%E2%80%AFPM.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.35.17%E2%80%AFPM.png&q=75"></div>
 
 中亞-中國天然氣管道系統的一部分。圖片來自中國新華電視TV Youtube 頻道。
 
@@ -1232,7 +1232,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 中國天然氣進口包括管道天然氣和液化天然氣（LNG）兩種。二者區別在於，管道一旦建成，其位置就固定不變，而液化天然氣則通過運輸油輪運輸。2022 年，管道天然氣進口佔中國總天然氣進口的 42％ 。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.38.54%E2%80%AFPM.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.38.54%E2%80%AFPM.png&q=75"></div>
 
 中國新疆的工人在檢查中亞天然氣管道的一部分，該管道始於土庫曼。圖片截圖來自於中國 China Global News Network's YouTube 頻道。
 
@@ -1242,7 +1242,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 土庫曼在中國的中亞天然氣供應中扮演著重要角色，雙邊關係對兩國至關重要。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FW020230521654849736671.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FW020230521654849736671.png&q=75"></div>
 
 2023 年 5 月 18 日，中國國家主席習近平與土庫曼總統 謝爾達爾·別迪穆罕默多夫 握手。在這次會面中，他們討論了兩國的能源貿易協議等問題。圖片來自中華人民共和國外交部。免費使用。
 
@@ -1278,7 +1278,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 多年來，巴西一直依賴中國的太陽能電池板助力其綠色能源轉型。但隨著巴西對進口太陽能設備徵收新稅，該行業格局面臨衝擊。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2Fsignal-2024-06-03-154109_002.jpeg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2Fsignal-2024-06-03-154109_002.jpeg&q=75"></div>
 
 圖片由 Laís Martins 提供。
 
@@ -1322,7 +1322,7 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 亞塞拜然針對女性的仇恨謀殺犯罪尚待被重視
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2FScreen-Shot-2021-02-13-at-16.34.17.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2FScreen-Shot-2021-02-13-at-16.34.17.png&q=75"></div>
 
 一群婦女拿著「殺謬女性是具政治性的手段」的標語。照片取自古爾娜拉·邁赫迪耶娃（Gulnara Mehdiyeva）的臉書專頁，通過OC Media的使用許可。
 
@@ -1352,7 +1352,7 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 當世人還沉浸在瑪丹娜的音樂時，巴西南部的「高楚人」歷經一夜水中沉浮，在屋頂上等待救援。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53701360763_3cd384f042_c.jpg&q=65)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53701360763_3cd384f042_c.jpg&q=65"></div>
 
 巴西南大河州（Rio Grande do Sul，或譯南里約格朗德州）首府阿列格雷港（Porto Alegre）市中心在雨後遭瓜伊巴河（Guaíba River）暴漲的河水侵襲。照片來源： Gustavo Mansur/Palácio Piratini （ CC BY-NC 2.0） 。拍攝日期：2024年5月5日。
 
@@ -1368,7 +1368,7 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 南大河州的497個城市中，已有 414 個受到影響，目前仍有許多民眾受困於洪水，在屋頂上等待救援；有些民眾則在尋找土石流的受害者。大多數人都無乾淨的水源和電力，加上道路與橋樑多被淹沒或是摧毀，交通更是受阻。降雨正在往南移動，預計將再次影響已經受災的城市。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53696561993_058e63c7bd_c.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53696561993_058e63c7bd_c.jpg&q=75"></div>
 
 南里南大河州的錫寧布（Sinimbu）為第一波受暴雨摧殘的城市之一。照片來源：Gustavo Mansur/Palácio Piratini（ CC BY-NC 2.0 ）。
 
@@ -1392,7 +1392,7 @@ AGORA | Capa histórica e uma das mais impactantes da história centenária do j
 
 在南大河州首府阿列格雷港（Porto Alegre），瓜伊巴河（Guaíba River）的河水高度突破了83年來的 歷史紀錄 ，漲到4.77公尺，幾天後又漲到5.3公尺，而洪水警報系統的設計是在河水高度抵達3公尺時即會發出警報。周邊從未見過洪水的社區都被疏散，但許多民眾人仍被困在家中。超過85%的人口即使前往超商也無法獲得乾淨的水源；機場仍在水面以下， 班機預計也都暫停到月底 。全球之聲貢獻者 Nonada 也因此不得不暫停出版工作數日。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53701145896_c55a2e3f39_k.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53701145896_c55a2e3f39_k.jpg&q=75"></div>
 
 民眾從阿列格雷港周遭的小島上獲救並上岸。 照片 來源：Gustavo Mansur/ Palácio Piratini（ CC BY-NC 2.0 ）。
 
@@ -1426,7 +1426,7 @@ Caíque用船隻協助救援 Rochet從第一天起就在幫忙製作和分包餐
 
 然而在另一方面，利用洪災進行金融詐騙、散布假新聞騙取關注或政治聲量、乃至趁火打劫的情況也依然層出不窮。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F06MAI2024_Alex-Rocha_GVP_Resgates_-27.jpeg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F06MAI2024_Alex-Rocha_GVP_Resgates_-27.jpeg&q=75"></div>
 
 5月6日，阿列格雷港市北邊的居民獲救。 照片 來源：Alex Rocha/PMPA。 自由使用 。
 
@@ -1440,7 +1440,7 @@ Todo ano o governo do Rio Grande do Sul fica extremamente espantado que as chuva
 
 州長 愛德華多．萊特，在面對批評時僅表示 「現在不是究責的時機」。各界質疑，南大河州是否做足了面對暴雨和洪災的相關準備，以及是否能在後續協助受災民眾。在萊特的兩屆任期當中，他 改變 了對於環境法案的看法， 鬆綁 了在環境保護地區建置水壩的法規，更將2024年的 民防預算刪減 到比前一年更低。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F20240505121422_IMG_8971.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F20240505121422_IMG_8971.jpg&q=75"></div>
 
 獲救的南大河州阿列格雷港市民眾。 照片 來源：Giulian Serafim/PMPA。 自由使用 。
 
@@ -1452,7 +1452,7 @@ Ao decretar emergência climática, você pode ter ações que sejam continuadas
 
 頒訂氣候緊急法令，讓我們可以採取一連串的行動，必要時進行人口疏散、洩洪、邊坡穩定、適當的基礎建設、快速的預警系統，結合科技與社區整合。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53699604977_16df95eca3_o_0.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53699604977_16df95eca3_o_0.webp&q=75"></div>
 
 泡在水中的阿列格雷港。 照片 來源：Ricardo Stuckert/Presidency of the Republic，經許可使用。
 
@@ -1466,7 +1466,7 @@ Ao decretar emergência climática, você pode ter ações que sejam continuadas
 
 不願捲入戰爭的不只是婦女、兒童和老人。許多不能／不願參戰的烏克蘭役齡男性，也都紛紛上網搜尋：如何從烏克蘭逃往摩爾多瓦？
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2Fphoto-1485286162995-aa63d31c06cb.jpeg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2Fphoto-1485286162995-aa63d31c06cb.jpeg&q=75"></div>
 
 （ 圖片 ： Tina Hartung / Unsplash / Unsplash license 授權）
 
@@ -1520,9 +1520,9 @@ Fesenko 認為，戰爭期間，對於〔個人〕權利和自由的限縮，都
 
 他進一步指出，在烏克蘭國會針對該項動員法案進行審議之後，摩爾多瓦境內的烏克蘭男性並未見增加：「如果你看一下移民當局的每週例行報告，就會發現這一類申請遠比 2022 年少了十倍。」看來身在摩爾多瓦的烏克蘭難民，暫時可以安心了。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ffr.globalvoicesonline.org%2Fwp-content%2Fuploads%2F2014%2F05%2FBulli_BTE_CreditBaptisteCogitore.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ffr.globalvoicesonline.org%2Fwp-content%2Fuploads%2F2014%2F05%2FBulli_BTE_CreditBaptisteCogitore.jpg&q=75"></div>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2013%2F04%2Ftr.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2013%2F04%2Ftr.png&q=75"></div>
 
 > 原文出處：[烏克蘭：房間裡的大象──役齡男性逃避動員](https://zht.globalvoices.org/2024/04/30/36424/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
@@ -1534,7 +1534,7 @@ Fesenko 認為，戰爭期間，對於〔個人〕權利和自由的限縮，都
 
 加勒比區蜜蜂族群面臨的主要威脅包括了化學製品在農業中的使用、糟糕的耕作方式如皆伐和極端除草手段、及都市化的加速發展。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FMale-Xylocopa-mordax-Carpenter-Bee-Mandeville-4-Nov-19-087-1.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FMale-Xylocopa-mordax-Carpenter-Bee-Mandeville-4-Nov-19-087-1.jpg&q=75"></div>
 
 雄性木蜂（Caroebter Bee，學名為Xylocopa mordax）。作為獨居蜂，木蜂會在木材、竹子和類似的硬木結構上挖洞築巢。它們能夠為豆科植物、鼠尾草、西番蓮和辣木授粉。（照片：Vaughan Turland／經許可使用）
 
@@ -1562,7 +1562,7 @@ Rowan-Campbell的職業生涯大部分時間都在牙買加和加拿大從事新
 
 1987年，Rowan-Campbell回到牙買加。她開始擔任顧問，處理與婦女、性別、政策、環境和變革管理有關的問題。五年後，由於她的父母都移居到加拿大，她繼承了她父親牙買加狹小且失修的咖啡種植園，開啟建立有機農場的漫長之路。如今，她是 牙買加咖啡種植者協會（Jamaica Coffee Growers Association） 的副主席。她不僅代表著小型生產者，還將其農場作為對咖啡種植有興趣的農民的培訓基地，特別培訓婦女和年輕人。她也是唯一一個通過美國農業部國家有機計畫（National Organic Program of USDA，簡稱NOP）法規、歐盟EC標準、加拿大有機認證標準（Canada Organic Regime，簡稱COR）和日本農林規格（Japanese Agricultural Standards，簡稱JAS）的牙買加藍山咖啡（Jamaica Blue Mountain coffee）有機生產商。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2Fdorienne-for-website.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2Fdorienne-for-website.jpg&q=75"></div>
 
 來自牙買加的有機農民——Dorienne Rowan-Campbell。（照片：Rowan Royale Farms／經許可使用）
 
@@ -1578,7 +1578,7 @@ DRC : We have so many flowering bushes and trees and wildflowers that bees visit
 
 DRC： 我們的農場有許多開花的灌木叢和樹木以及野花，足以吸引蜜蜂停駐。2018年，一項為 牙買加咖啡種植者協會（Jamaica Coffee Growers Association） 發起的研究顯示，在我的農場中共發現了三種蜂，不單單只是蜜蜂（honey bees）。一到每年咖啡樹開花的季節，我都會從一位鄰近的農民那裡得到蜂箱。他是個養蜂人，但他從來不在養蜂時使用化學製品。他告訴我，蜂蜜的品質之所以能夠這麼高，是因為蜜蜂獲得了充足的食物，而且沒有接觸過化學製品。當他採收蜂蜜時，我的農場裡便會出現大量蜜蜂來為作物授粉，特別是咖啡。目前我的農場經理擁有一個蜂箱，並且正在學習養蜂知識。到了明年，他將會在農場裡養蜂。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FCentris-decolorata-Parottee-27-April-21_DSC9020.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FCentris-decolorata-Parottee-27-April-21_DSC9020.jpg&q=75"></div>
 
 在加勒比地區，Centris decolorata相當於熊蜂（Bumblebee）。它們通常生活在具有北方氣候的地方。這種體型肥碩的蜜蜂會為大型的熱帶花卉授粉。（照片：Vaughan Turland／經許可使用）
 
@@ -1594,7 +1594,7 @@ DRC : Major threats are the chemicals we apply on our farms, which kill bees. Bu
 
 DRC ：我們在農場中使用的 化學製品 是蜜蜂面臨的主要威脅，這是會殺死蜜蜂的。而我們普遍採用的耕作方式也對蜜蜂造成很大的影響，例如皆伐與極端的野花、灌木和開花樹木清除計畫，都是在破壞野生蜜蜂種群的棲息地。都市化的加速移除了城鎮中的樹木和灌木叢，覆蓋地面的植被也逐漸被取代。「升級」的高速公路占據了大片從前蜜蜂能夠找到花粉的土地。更甚者，高速公路建成後，許多沿線被砍伐的樹木和灌木叢並沒有被重植。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FOrchid-Bee-Euglossa-jamaicensis-endemic-YS-Ipswich-12-Jul-22_DSC4165.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FOrchid-Bee-Euglossa-jamaicensis-endemic-YS-Ipswich-12-Jul-22_DSC4165.jpg&q=75"></div>
 
 牙買加蘭花蜂（Jamaican Orchid Bee，學名為Euglossa jamaicensis）是牙買加的特有品種。它們並不是「善於交際」的蜜蜂。雄性的牙買加蘭花蜂會從它們授粉的花卉中採集花蜜，作為製造香水的材料。（照片：Vaughan Turland／經許可使用）
 
@@ -1610,7 +1610,7 @@ DRC : Yes, the flowering periods are far less predictable. The initial work on t
 
 DRC ：是的，咖啡樹的花期變得越來越難以預測。當這個計畫剛開始進行且處於初始工作階段時，研究者幾乎無法確定甚麼時候應該進入咖啡種植園的特定區域，以及如何在花期時抵達那裡。因為那裡的道路建設很糟糕，只有四輪驅動車才能開進去，而且現有資金根本無法負擔日益增加的交通成本。然而，他們依舊找到了一些有著非常少蜜蜂的區域。話說回來，氣候變化確實影響了咖啡樹開花的質量。已經有其他國家的研究表明，氣溫上升會導致開出的花朵變形，或者說導致更少花朵開花。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FCentris-fasciata-Folichon-18-June-21_DSC9654.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FCentris-fasciata-Folichon-18-June-21_DSC9654.jpg&q=75"></div>
 
 條紋油蜂（又稱Striped Oil-Digger，學名為Centris fasciata）是一種在牙買加發現的野生蜜蜂。它也可能在大安地列斯群島的其他地區生存。（照片：Vaughan Turland／經許可使用）
 
@@ -1688,7 +1688,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 "目前的問題在於台灣目前沒有一個團結力量來代表當初太陽花運動所揭起的價值，所以當年經歷太陽花運動的這群人只能將選票投給民進黨以及後續新興的民眾黨。"
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2Fmiao.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2Fmiao.jpg&q=75"></div>
 
 Image from Miao Poya's Facebook . Used with permission.
 
@@ -1868,7 +1868,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 隨著真主黨和以色列之間的衝突不斷升溫，中東北非地區的情勢如今是一觸即發，隨時可能將黎巴嫩和周邊國家捲入戰火。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FScreen-Shot-2024-01-14-at-22.04.34-1.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FScreen-Shot-2024-01-14-at-22.04.34-1.png&q=75"></div>
 
 以軍空襲過後，硝煙在黎巴嫩南部冉冉升起（法新社 影片 截圖／合理使用）
 
@@ -1936,7 +1936,7 @@ The location and nature of the response cannot be determined because it is linke
 
 緬懷 Ignacio Tomichá Chuvé ── 一位利用數位工具推動 Bésiro 復振的玻利維亞語言工作者。他所留下的影音內容，將會透過數位的方式被永久地保留下來，成為後人據以推廣 Bésiro 語及其文化的重要資產。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F09%2Fignaciotomicha.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F09%2Fignaciotomicha.png&q=75"></div>
 
 Ignacio Tomichá Chuvé（照片提供：Anna Luisa Daigneault／瀕危語言振興協會／經授權使用）
 
@@ -1982,7 +1982,7 @@ Ignacio Tomichá 是個開路先鋒，讓我們看到應該怎樣讓原住民語
 
 （編按：安地斯山脈由南向北將玻利維亞分成兩個部分， 地勢較低的東側 正是 Ignacio 的故鄉）
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F09%2F374653313_705644704938877_3254453768275541442_n.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F09%2F374653313_705644704938877_3254453768275541442_n.jpg&q=75"></div>
 
 正在進行「都原之聲」廣播節目的 Ignacio Tomichá Chuvé（照片提供：都原之聲／經授權使用）
 
@@ -1998,7 +1998,7 @@ This past year, I had the great honor of helping him edit and upload over 900 ne
 
 在過去的這一年裡，我有幸〔和 Ignacio 共事〕、協助他進行 Bésɨro 線上詞典 的編輯工作，並將他所編纂、超過 900 條的 Bésɨro 新詞一一上傳──這是我們從 2013 年在智利所舉辦的「恆遠之聲」工作坊以來，就一直在做的事情；我們原本還有幾百條的新詞，預計要在今年內上傳。我對於他的驟然離世，感到非常地難過；謹此向他在玻利維亞的親人，獻上我最誠摯的慰問。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F09%2Fsantiagoworkshop.jpeg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F09%2Fsantiagoworkshop.jpeg&q=75"></div>
 
 「恆遠之聲」工作坊的成員（照片提供：發聲計畫／經授權使用）
 
@@ -2016,7 +2016,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28 06:00｜更新：2024-01-29 14:28｜Nurbek Bekmurzaev*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75"></div>
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 
@@ -2046,7 +2046,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 而這組化石的故事背後所揭露的，正是蒙古古生物學界所面臨到的最大挑戰：恐龍化石的走私行為──這組勇士特暴龍化石當初差點在 2012 年一場紐約的拍賣會上被賣掉，後來才在 2013 年被 歸還 給蒙古。而在 2016 年，更有超過 30 組化石是在美國的拍賣會上被找回來的；現如今，這些化石都各自被陳列在蒙古恐龍中央博物館的 不同展廳 之中。 據說 ，在當初被尋回的恐龍化石之中，有一組正是由好萊塢演員 尼可拉斯凱吉 所買下的。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345.jpg&q=75"></div>
 
 勇士特暴龍 化石／烏蘭巴托蒙古恐龍中央博物館（照片由作者提供／經授權使用）
 
@@ -2110,7 +2110,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 大家對於 AI 技術認識不足，連帶對於演算法中所帶有的偏見也是一知半解
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2Fi.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2Fi.png&q=75"></div>
 
 這是全球之聲「 公民媒體觀測站 」電子報《Undertones》最新一期的內容。不想錯過這類文章？你可以在 這裡 進行訂閱。
 
@@ -2126,7 +2126,7 @@ Ingelse 曾就荷蘭社會對於演算法的討論做過一番分析。在這個
 
 確切來說，如果你（a）身為女性、（b）會說多種語言、（c）年齡在二、三十歲，且（d）有小孩，那麼不論你過去的紀錄為何，這套演算法都會將你貼上「可能詐領津貼」的標籤；如果你在社工面前表現得相對羞澀，你詐騙的嫌疑就會更大。你不會知道自己是否已被演算法列入了黑名單，也不會知道自己被列入黑名單的原因；就算覺得不安，你還是得接受主管機關的 調查 ，也不一定保得住你的社福津貼。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2FAlgorithm-welfare.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2FAlgorithm-welfare.png&q=75"></div>
 
 截圖：鹿特丹當局所採行之演算法背後的社福詐騙風險評估標準（資料重建：Lighthouse Reports）
 
@@ -2172,7 +2172,7 @@ Ingelse 進一步指出：「仇外和歧視言論的存在，都是可以預見
 
 雖然多數維吾爾人都身處中國，但也有為數不少的維吾爾人以中亞地區的哈薩克為家；在那裡，他們得以享有較多的言論自由。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2Fphoto_2023-04-30-15.17.22.jpeg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2Fphoto_2023-04-30-15.17.22.jpeg&q=75"></div>
 
 Ramil Niyazov-Adyldzhyan 於伊斯坦堡（經授權使用）
 
@@ -2252,7 +2252,7 @@ RNA： 除了談論歧視又恐伊的俄羅斯政府是如何在九〇年代屠�
 
 Mohammed Kamal-Deen Fuseini 是一名熱衷於以數位方式來推廣迦納本土語言的倡議人士；透過維基媒體項目，他大大地提升了迦納本土語言在網路世界的能見度。一起來看看他的努力成果。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FWikiGhanaIMG_2477.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FWikiGhanaIMG_2477.jpg&q=75"></div>
 
 Mohammed Kamal-Deen Fuseini／照片：由本人提供，經許可使用
 
@@ -2304,7 +2304,7 @@ MKF ： 提升語言和文化的能見度，應該 可以算是鼓勵年輕人�
 
 剛果裔的奧地利作家 Fiston Mwanza Mujila 認為：法語文壇的基本生態，正是法語系非裔作家所要面臨的最大挑戰。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F11%2FPHOTO-METAILIE-.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F11%2FPHOTO-METAILIE-.jpg&q=75"></div>
 
 Fiston Mwanza Mujila（照片：Jürgen Fuchs／經許可使用）
 
@@ -2404,7 +2404,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 尼泊爾人每天至少要吃上兩次達八。這道由米飯、扁豆湯及其他時令蔬菜所組成的當地料理，並不僅僅是尼泊爾的國民美食；它也是南亞地區的日常生活之中，不可或缺的傳統料理。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv3.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv3.jpg&q=75"></div>
 
 以米飯和扁豆為主的「達八」富含碳水化合物、蛋白質、維生素、纖維和多種礦物質，是道營養均衡的料理（攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用）
 
@@ -2472,7 +2472,7 @@ Subhadra 還教導他，在進行餐前禱告的時候，要為神明獻上米�
 
 為了撫慰卡赫拉曼馬拉什的大小災民，Ömer Faruk Amca 透過清真寺的擴音器為大家唱了首土耳其童謠。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F03%2Fjames-tiono-KNQMq7_rG-c-unsplash.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F03%2Fjames-tiono-KNQMq7_rG-c-unsplash.jpg&q=75"></div>
 
 （照片來源： James Tiono ／ 依 Unsplash 授權 使用 ）
 
@@ -2512,7 +2512,7 @@ Omer Faruk 叔叔曾經在卡赫拉曼馬拉什這裡擔任過宗教領袖。我
 
 透過一場「命案導覽」來探討「生命意義」、認識「香港現狀」。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F01%2F2800345688_f802bee3e6_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F01%2F2800345688_f802bee3e6_b.jpg&q=75"></div>
 
 香港油麻地廟街（照片：David Yan／CC BY 2.0）
 
@@ -2600,7 +2600,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 在 1895 年、日本殖民台灣之前，賽德克族原本是在霧社的深山裡頭，與世隔絕地過著自己的日子；他們也以獨特的 紋面 文化而聞名。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FToda-Village.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FToda-Village.png&q=75"></div>
 
 霧社山上的村落（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2612,13 +2612,13 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 而霧社事件也以電影的形式被記錄了下來 ── 由 魏德聖 所導演的《 賽德克．巴萊 》（意即「真正的賽德克」或「真正的人」）便是以霧社事件為藍本改編而來的；其獨特之處在於，裡面的演員是真正以賽德克語來演出。這部電影在賽德克族人之間廣受歡迎，並且在 2012 年的威尼斯影展獲得 金獅獎 （最佳影片）的提名。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FWall-Painting.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FWall-Painting.png&q=75"></div>
 
 南投霧社事件紀念公園裡的壁畫（照片：Kaisanan Ahuan／經許可使用）
 
 自 1940 年代後期、 國民黨 來到台灣之後，為了方便管理，賽德克族被錯誤地歸類為 泰雅族 的一支，達七十年之久；一直要到 2008 年的四月，賽德克族才 終獲正名 ，成為台灣的第十四個原住民族。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FScreen-Shot-2019-07-25-at-10.44.59-am.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FScreen-Shot-2019-07-25-at-10.44.59-am.png&q=75"></div>
 
 描繪賽德克族的壁畫（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2638,7 +2638,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 粉紅或藍色，漂亮還是勇敢：我們的童年竟充斥著這許多關於性別的刻板印象，支配著我們的一舉一動；讓我們直到成人，也擺脫不了。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FSri_Ram_Ashram_Shyampur.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FSri_Ram_Ashram_Shyampur.jpg&q=75"></div>
 
 印度 Shyampur 地區 Sri Ram 孤兒之家 ，排隊領取甜食的孩子們（照片：Will Humprey／維基共享資源／CC BY-SA 3.0）
 
@@ -2662,13 +2662,13 @@ https://www.instagram.com/p/BVfZKljBKBc/
 
 在演示男女生該怎麼哭、怎麼笑的時候，〔男孩、女孩的詮釋〕並沒有什麼不同；但讓他們演示男女生分別該怎麼坐、怎麼站，又該怎麼走路、怎麼跳舞的時候，差別可就大了──男孩、女孩都覺得，女生在「坐」的時候，會擺出特別「女性化」的姿態：一手撫上臉頰、規規矩矩地併攏雙腿；而男生在「坐」的時候，會滿不在乎地把雙手交叉在胸前、以示威嚴，又或者會雙腿開開、擺出一副大剌剌的樣子。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2Fboys-sitting.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2Fboys-sitting.jpg&q=75"></div>
 
 讓他們模仿男生的坐姿時，不論女孩或男孩都擺出一副頗具威嚴的樣子。
 
 走路的時候呢，女生應該輕搖款擺；男生則該把衣領立起、昂首闊步，還少不了要戴副眼鏡。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2Fgirls-sits.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2Fgirls-sits.jpg&q=75"></div>
 
 根據刻板印象，女生走路的時候應該要輕搖款擺。
 
@@ -2676,11 +2676,11 @@ https://www.instagram.com/p/BVfZKljBKBc/
 
 而女孩們覺得，男生跳起舞來就和 旁遮普 的 邦哥拉舞蹈 沒有兩樣，會毫不保留地表現出興高采烈的樣子；可男孩們卻認為，跳舞嘛，就是要把自己有多麼身強力壯給好好地表現出來，所以會特意在跳舞時加入側手翻、或者一些複雜的 地板動作 。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FBoys-Do-the-Bhangra.gif&q=10)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FBoys-Do-the-Bhangra.gif&q=10"></div>
 
 這個小女孩覺得，男生跳起舞來就是這個樣子。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FHow-do-Girls-Dance.gif&q=15)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FHow-do-Girls-Dance.gif&q=15"></div>
 
 這個男孩認為，女生〔跳舞的時候〕會像這樣扭動屁股。
 
@@ -2716,7 +2716,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 在巴西西北部的亞馬遜州，氣候變遷已經影響到當地原住民的傳統農作方式，不但威脅到他們的糧食安全、也危及他們原有的生活方式。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2Fprodutos-oriundos-das-roc%CC%A7as-de-agricultures-indi%CC%81gena-Foto-Paulo-Desana-1.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2Fprodutos-oriundos-das-roc%CC%A7as-de-agricultures-indi%CC%81gena-Foto-Paulo-Desana-1.jpg&q=75"></div>
 
 原住民在當地市場販售自己的農產品（照片來源：Paulo Desana/Agência Pública）
 
@@ -2742,7 +2742,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 「在亞馬遜地區，生物多樣性在本質上便與地域、文化和生活方式密不可分。當土地受到侵蝕或者外來的干擾，傳統知識就變得毫無用武之地了──我們再也沒有辦法知道該去順應什麼周期、該在什麼時候種下什麼、或者花期會在何時。」
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2F2-Peneirando-Massa-de-Mandioca-Foto-Paulo-Desana.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2F2-Peneirando-Massa-de-Mandioca-Foto-Paulo-Desana.jpg&q=75"></div>
 
 原住民婦女揉製木薯麵團（照片來源：Paulo Desana/Agência Pública）
 
@@ -2762,7 +2762,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 「我們這裡一開始下雨、就是魚兒要開始繁殖的時候了。然後到了六月，魚就肥了。」但問題是，隨著降雨型態改變，本來在六月才會長出的苔蘚、現在五月就出現了，比大家預期的都要早；而一旦魚兒開始吃起這些苔蘚，就不長肉了。他的結論是：「所以，魚還沒肥、雨卻早早來了，魚就肥不起來了。」
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2FAlcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2FAlcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2.jpg&q=75"></div>
 
 Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內格羅河漂流至此的垃圾（照片來源：Paulo Desana/Agência Pública）
 
@@ -2842,7 +2842,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 從「海鳥為什麼愛吃塑膠？」到收穫滿滿的公民科學計畫
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-7.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-7.jpg&q=75"></div>
 
 小孩子喜歡大自然，對於事情的前因後果也充滿好奇，所以潛力無窮（攝影：Michał Karmelita／經許可使用）
 
@@ -2852,7 +2852,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 經過一番抽絲剝繭，大家才慢慢找到了答案。一開始，科學家發現海鳥〔在辨識不明物體的時候〕，不只會用到視覺、 也會用到嗅覺 ；嗅覺不只可以幫助牠們導航、覓食，還可以 讓牠們知道自己飛到了哪裡 。幾年前，又有研究發現，海鳥會吃塑膠，不全然是因為塑膠看起來像食物，而是因為它連聞起來都像──原來，塑膠在海上漂流了一段時間之後，會開始 釋放出一種特定的物質 ，叫做 二甲硫醚 ，簡稱 DMS。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita1.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita1.jpg&q=75"></div>
 
 在潮間帶的滿潮線附近，經常可以見到塑膠廢棄物的蹤影（攝影：Michał Karmelita／經許可使用）
 
@@ -2860,7 +2860,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 所以，我們已經知道塑膠對動物有害，也知道我們應該找出對應之道──除了限制塑膠的生產和使用，我們也該盡力地去移除自然環境裡的這些人為污染。但要找到可行的辦法，我們得先知道海裡、海邊到底有多少塑膠，而它們又是怎麼去到那裡的。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-5.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-5.jpg&q=75"></div>
 
 波羅的海、格但斯克灣畔，格丁尼亞的海灘（攝影：Michał Karmelita／經許可使用）
 
@@ -2870,7 +2870,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-4.jpg&q=65)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-4.jpg&q=65"></div>
 
 公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
 
@@ -2908,7 +2908,7 @@ I would say that collecting mesoplastics is not only useful but also fun to do. 
 
 近期有兩起事件，在巴西掀起有關墮胎權的討論──其中一起涉及十一歲女孩在合法行使相關權益之時，所遭遇到的重重阻礙；另一起則涉及性侵產子後，孩子的收養問題。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2F30276810068_0c6f4be4fc_c.jpg&q=65)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2F30276810068_0c6f4be4fc_c.jpg&q=65"></div>
 
 2018 年，有民眾身著《 使女的故事 》戲服，在巴西最高法院前進行抗議｜照片：Midia Ninja／CC 2.0
 
@@ -2996,7 +2996,7 @@ Among innumerable setbacks, the manual foresees criminal investigation on abused
 
 根據估計，當前在加勒比地區的英語系國家之中，共有約 280 萬人──也就是將近四成──不得溫飽；他們多數來自低收入家庭。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2F757170786_598c37d862_o.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2F757170786_598c37d862_o.jpg&q=75"></div>
 
 2007 年，千里達及托巴哥待售的農地──地價飆漲可能也讓有意投入農業的人望而卻步（ 照片 來自 Flickr 用戶 Georgia Popplewell／ CC BY-NC-ND 2.0 ）
 
