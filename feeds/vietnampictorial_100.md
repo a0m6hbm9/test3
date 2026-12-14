@@ -3892,13 +3892,13 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg&q=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/2017-14-46-25.jpg?w=800&ssl=1&quality=75" alt="第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来"></div><p align="center"><em>第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2017-14-46-25.jpg&q=75" alt="第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来"></div><p align="center"><em>第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/2117-14-46-32.jpg?w=800&ssl=1&quality=75" alt="第49届东盟峰会：湄公河-日本合作携手创新，坚定适应"></div><p align="center"><em>第49届东盟峰会：湄公河-日本合作携手创新，坚定适应</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2117-14-46-32.jpg&q=75" alt="第49届东盟峰会：湄公河-日本合作携手创新，坚定适应"></div><p align="center"><em>第49届东盟峰会：湄公河-日本合作携手创新，坚定适应</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/1817-14-46-11.jpg?w=800&ssl=1&quality=75" alt="东盟3：提高预测与合作成效，主动预防和应对挑战"></div><p align="center"><em>东盟3：提高预测与合作成效，主动预防和应对挑战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F1817-14-46-11.jpg&q=75" alt="东盟3：提高预测与合作成效，主动预防和应对挑战"></div><p align="center"><em>东盟3：提高预测与合作成效，主动预防和应对挑战</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg?w=800&ssl=1&quality=75" alt="第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg&q=75" alt="第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-phien-doi-thoai-cua-lanh-dao-cap-cao-asean-voi-hoi-dong-lien-nghi-vien-asean-915575616-8-49-51.jpg&q=75" alt="第49届东盟峰会：越南为东盟与东盟议会联盟大会合作提出三项重点方向"></div><p align="center"><em>第49届东盟峰会：越南为东盟与东盟议会联盟大会合作提出三项重点方向</em></p>
 

@@ -64,8 +64,6 @@
 
 *2026-12-11*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75"></div>
-
 巴通社伊斯兰堡12月11日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周五向商界领袖保证，政府将全力支持他们应对贸易相关挑战，并指示有关部门在他们赴新加坡开展业务之前解决运输、认证和其他问题。
 
 在会见即将参加12月17日在新加坡举行的巴基斯坦-新加坡商业论坛的巴基斯坦商业代表团时，总理表示，此次访问为加强巴基斯坦和新加坡之间的经贸联系、促进双边贸易提供了绝佳机会。
@@ -84,19 +82,11 @@
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=800&ssl=1&quality=75"></div>
-
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=800&ssl=1&quality=75"></div>
 
 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=800&ssl=1&quality=75"></div>
 
 总统在国际人权日重申巴基斯坦对人权的承诺
 
@@ -178,8 +168,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 *2026-12-10*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=800&ssl=1&quality=75"></div>
-
 巴通社伊斯兰堡12月10日电 值此国际人权日之际，阿西夫·阿里·扎尔达里总统重申巴基斯坦致力于保护基本人权，确保所有公民无论信仰、种姓或信条，享有平等和正义。
 
 总统在致辞中表示，巴基斯坦与国际社会一道，纪念联合国大会通过《世界人权宣言》78周年。
@@ -193,12 +181,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 扎尔达里总统强调人权的切实落实，指出衡量承诺的真正标准在于确保遭受暴力的妇女得到保护，儿童享有不受歧视的受教育权，残疾人享有公共服务，以及所有信仰的人享有宗教自由。
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 > 原文出處：[总统在国际人权日重申巴基斯坦对人权的承诺](https://chinese.app.com.pk/2026/12/10/35699/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 

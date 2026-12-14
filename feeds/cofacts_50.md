@@ -1,3 +1,205 @@
+### https://www.taichung.gov.tw/8868/8872/9962/3424083
+
+*2026-12-14 08:22｜Cofacts 真的假的（社群查核資料）*
+
+https://www.taichung.gov.tw/8868/8872/9962/3424083
+
+> 原文出處：[https://www.taichung.gov.tw/8868/8872/9962/3424083](https://cofacts.tw/article/cbnp604h2339)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 先和你自我介紹一下，我住新北，77年次，自己開了一個小服裝設計工作室，有一個9歲的女兒，丈夫是車禍去世了....前些年因為這事情把自己封閉了起來，現在一切慢慢好…
+
+*2026-12-14 08:19｜Cofacts 真的假的（社群查核資料）*
+
+先和你自我介紹一下，我住新北，77年次，自己開了一個小服裝設計工作室，有一個9歲的女兒，丈夫是車禍去世了....前些年因為這事情把自己封閉了起來，現在一切慢慢好起來，想多認識些朋友，當然有遇到聊得來的話會選擇往伴侶方向去發展
+
+> 原文出處：[先和你自我介紹一下，我住新北，77年次，自己開了一個小服裝設計工作室，有一個9歲的女兒，丈夫是車禍去世了....前些年因為這事情把自己封閉了起來，現在一切慢慢好…](https://cofacts.tw/article/h3apjuedxisf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.facebook.com/share/v/1Fc3hFxXee/?mibextid=wwXIfr
+
+*2026-12-14 08:06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1Fc3hFxXee/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/v/1Fc3hFxXee/?mibextid=wwXIfr](https://cofacts.tw/article/3n9jg8xu9nbu6)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 3:40
+
+*2026-12-14 08:01｜Cofacts 真的假的（社群查核資料）*
+
+3:40
+
+83
+
+tranbinhduy0801@gma...》
+
+今天下午 2:45
+
+【蝦皮通知中心】帳號安全警示:
+
+您的帳戶疑似發生盜刷情形,
+
+請留意
+
+經系統偵測,您的蝦皮帳號有一
+
+筆未經您授權的消費紀錄,該筆
+
+登入的裝置與地點均與您平日使
+
+用習慣不符。為保障您的帳號與
+
+資金安全,請您儘速核對以下異
+
+常交易內容。
+
+2026/12/14,已有一筆訂單送出
+
+並完成授權:
+
+品項:蝦皮購物卡 NT$3,000,共
+
+30 張,合計 NT$90,000
+
+我好不你全顔黃早
+
+123
+
+> 原文出處：[3:40](https://cofacts.tw/article/QjmSc6IBEY7yIwhpXqd2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 3:41
+
+*2026-12-14 08:01｜Cofacts 真的假的（社群查核資料）*
+
+3:41
+
+裝置與地點均
+
+<2 不符。為保障
+
+資金安全,請您儘
+
+以下異
+
+83
+
+常交易内 tranbinhduy0801@gma... 》
+
+2026/12/14,已有一筆訂單送出
+
+並完成授權:
+
+品項:蝦皮購物卡 NT$3,000,共
+
+30張,合計 NT$90,000
+
+現況:已授權,待出貨
+
+系統將此筆交易標記為異常的原
+
+因有兩點:第一,此筆高額消費
+
+與您過去的消費模式有明顯落差;
+
+第二,本次登入所用設備為陌生
+
+裝置,並非您慣用的手機。倘若
+
+您未及時處理,款項將自您綁定
+
+的卡片完成扣款,帳戶亦可能面
+
+臨凍結,請於期限內與蝦皮支援
+
+中心客服聯繫。
+
+iMessage
+
+有依您的具际月形囚恶
+
+我好不你全顔黃早⊗
+
+123
+
+> 原文出處：[3:41](https://cofacts.tw/article/PzmSc6IBEY7yIwhpWaez)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 3:41
+
+*2026-12-14 08:01｜Cofacts 真的假的（社群查核資料）*
+
+3:41
+
+消費
+
+本次登入所用
+
+陌生
+
+裝置,並非你惯田的
+
+83
+
+您未及時 tranbinhduy0801@gma... 》
+
+的卡片完成扣款,帳戶亦可能面
+
+臨凍結,請於期限內與蝦皮支援
+
+中心客服聯繫。
+
+截止時間:2026/12/14 23:59前
+
+請依您的實際情形因應:
+
+若這筆是您本人消費,不需另外
+
+操作,系統會依流程正常出貨。
+
+若此筆交易不是您本人授權,代
+
+表帳號可能已經被盜用,請立刻
+
+聯絡蝦皮支援中心申請止付、攔
+
+截訂單,並盡快更改密碼、檢查
+
+綁定的付款卡。
+
+蝦皮支援官方客服LINE
+
+ID:@677iwjjj
+
++
+
+Message
+
+我好不你全顔黃早⊗
+
+123
+
+> 原文出處：[3:41](https://cofacts.tw/article/PjmSc6IBEY7yIwhpWadz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
+
+*2026-12-14 07:42｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
+
+> 原文出處：[https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf](https://cofacts.tw/article/2vw0fkglc6wcm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### OMG. 是真的還是AI？
 
 *2026-12-14 07:29｜Cofacts 真的假的（社群查核資料）*
@@ -1111,181 +1313,3 @@ https://youtu.be/T_9xGAhfRjc?si=luL1MIVeBmmZAulq
 https://youtube.com/shorts/hw7tCuFfRm8?si=d1VFHZUG9S9k8t4J
 
 > 原文出處：[https://youtube.com/shorts/hw7tCuFfRm8?si=d1VFHZUG9S9k8t4J](https://cofacts.tw/article/2dfn8201t6yy9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/r/1XTmBPALFS/
-
-*2026-12-13 12:44｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1XTmBPALFS/
-
-> 原文出處：[https://www.facebook.com/share/r/1XTmBPALFS/](https://cofacts.tw/article/248gfpxtkxj9x)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.threads.com/share/BAP1877kil
-
-*2026-12-13 12:39｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BAP1877kil
-
-> 原文出處：[https://www.threads.com/share/BAP1877kil](https://cofacts.tw/article/1rmpgnupacvj2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ
-
-*2026-12-13 12:31｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ
-
-> 原文出處：[https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ](https://cofacts.tw/article/1j19c8kqnqmmt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://vt.tiktok.com/ZSGkxwgq7/
-
-*2026-12-13 12:16｜Cofacts 真的假的（社群查核資料）*
-
-https://vt.tiktok.com/ZSGkxwgq7/
-
-> 原文出處：[https://vt.tiktok.com/ZSGkxwgq7/](https://cofacts.tw/article/onidm1pc328j)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr
-
-*2026-12-13 12:02｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr](https://cofacts.tw/article/3n3vrn433z4qb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.instagram.com/reel/DbNvd8eh4Bt/?cnvx=Z2MycHY4cXViZnA=
-
-*2026-12-13 11:48｜Cofacts 真的假的（社群查核資料）*
-
-https://www.instagram.com/reel/DbNvd8eh4Bt/?cnvx=Z2MycHY4cXViZnA=
-
-> 原文出處：[https://www.instagram.com/reel/DbNvd8eh4Bt/?cnvx=Z2MycHY4cXViZnA=](https://cofacts.tw/article/2o4ajno1u4pnp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 首次合作「讓公司挺你」
-
-*2026-12-13 11:22｜Cofacts 真的假的（社群查核資料）*
-
-首次合作「讓公司挺你」
-
-程式測試員 成功提領實證
-
-17:03
-
-已讀 這樣要怎麼詐騙呢?
-
-。 程式測試員
-
-活動儲菌存款 ∠
-
-對對對 17:04
-
-054840T0Y00045
-
-轉帳
-
-提款
-
-存款 分享帳號
-
-就是這樣我才選擇跟你們合作看看的!
-
-17:04
-
-$357,783
-
-可用餘 $357,783
-
-有這筆錢我終於可以把之前借的信用貸
-
-款還清了。
-
-17:05
-
-當日成功提領
-
-17:06 以後對於自身的財務規劃需要謹慎打理唷!
-
-$357,783
-
-已經收到獲利了! 17:00
-
-程式測試員 林先生
-
-必須好好給你們一個好評!
-
-回饋好評
-
-真的很專業又很有耐心,過程都透明,
-
-讓我很放心
-
-17:08
-
-當初跟你們配合還以為是詐騙
-
-真不好意思是我想太多了
-
-17:02
-
-已請
-
-17:02
-
-林先生別這樣說
-
-會再介紹朋友給你們的!謝謝
-
-17:10
-
-已讀
-
-17:02
-
-只是我們公司提供資金,
-
-也提供技術支援
-
-已請
-
-17:03
-
-第一您的財物沒有損失,第二您的資料
-
-也沒有提供給我們,提款跟資產分配都是
-
-您實際操作。
-
-+ 輸入訊息
-
-有機會一定會介紹朋友來合作的! 17:08
-
-17:09
-
-感謝林先生的信任與支持!
-
-我們會持續提供最優質的服務
-
-資金由您操作|
-
-利潤當日提領
-
-技術專人支援
-
-過程公開透明
-
-立即領取限定回饋名額
-
-> 原文出處：[首次合作「讓公司挺你」](https://cofacts.tw/article/hzkjb6IBEY7yIwhpuJ-Y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

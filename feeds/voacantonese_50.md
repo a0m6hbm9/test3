@@ -282,19 +282,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-突發新聞
-
-* 美國之音
-
-2025年3月15日
-
 為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
 
 分享
 
 * Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w250_r1_s.jpg&q=75" alt="Image 8: 美國國務院(資料圖片)"></div><p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg&q=75" alt="Image 8: 美國國務院(資料圖片)"></div><p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
 
 美國國務院(資料圖片)
 
@@ -420,13 +420,57 @@ This item is part of
 
 
 ---
-### ??????????????????????????
+### 路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
 
-*2025-03-15 13:10｜美國之音*
+*2025-03-15 13:10*
 
-????????????????????·??(David Perdue)????????????????????????(AIT)????????(Anny Vu)????????????????1300??????????????????
+前進
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045457im_%2Fhttps%3A%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="???(Anny Vu)"></div><p align="center"><em>???(Anny Vu)</em></p>
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
 
 武安妮(Anny Vu)
 
@@ -450,9 +494,47 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 特朗普在他的社交媒體真相社交上發帖說：“作為財富500強的首席執行官，戴維擁有40年的國際商業生涯，並曾在美國參議院任職，他帶來寶貴的專業知識，以幫助我們建立與中國的關系。他將在實施我的戰略以維護該地區的和平以及與中國領導人建立富有成效的工作關系方面發揮重要作用。”
 
-標籤：中國、美國、美中關係、編輯推薦、美國駐華大使、戴維·珀杜、David Perdue、美國在台協會政治組長武安妮、武安妮、Anny Vu
+Follow us
 
-> 原文出處：[??????????????????????????](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+打印
+
+This item is part of
+
+* #### 美國駐華使館抗議微博帖文再遭刪除：“我們歡迎公開的公眾討論 支持言論自由” * #### 推特上的中國：特朗普新任命的駐華大使對中國會是甚麼態度？ 美國人也很糾結 * #### 壞也壞不到哪裡去？新一年美中關係展望 * #### 即將離任的美駐華大使伯恩斯為美中關係留下了甚麼？ * #### 中國輿論熱議美國駐華大使人選“反華友台” 分析：珀杜將扮“白臉” * #### 路透社：魯比奧出任國務卿體現特朗普對華政策影響力將超越高關稅
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
+
+> 原文出處：[路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -556,19 +638,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-突發新聞
-
-* 美國之音
-
-2025年3月15日
-
 克里姆林宮：有理由對停火協議感到樂觀
 
 分享
 
 * Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg&q=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
 
 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
@@ -3146,9 +3228,9 @@ LG
 ---
 ### 美國企業接手巴拿馬運河的經營權對中國意味著什麼？
 
-*2025-03-13 15:55｜易林*
+*2025-03-13 15:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260120031559im_%2Fhttps%3A%2Fgdb.voanews.com%2Fe356a66b-5750-4d78-bcd8-18858d30b094_w250_r1_s.png&q=75" alt="巴拿馬運河。"></div><p align="center"><em>巴拿馬運河。</em></p>
+華盛頓 —
 
 上週，美國資產管理巨頭貝萊德集團(BlackRock)牽頭與香港首富李嘉誠旗下的長江和記實業達成交易，收購世界23個國家的43個港口，其中就包括巴拿馬運河兩端的巴爾博亞港(Balboa)和克里斯托瓦爾港(Cristóbal)。此項交易是在美國總統唐納德·特朗普(Donald Trump)多次稱中國在巴拿馬運河管理上的影響力讓人擔心之後進行的。
 
@@ -3174,15 +3256,25 @@ LG
 
 美國陸軍戰爭學院的艾利斯說，與中國撇清關係也為這些港口獲得更多注資鋪平了道路。 “人們認為這項協議意味著新股東將增加投資。其一，貝萊德擁有更多的資金，其二，這些港口撇去了中國因素的敏感性。”他告訴美國之音。
 
+美國的擔憂不能完全消除
+
 巴拿馬運河自1914年通航，作為連接大西洋與太平洋的重要水道，長期以來在全球經濟和軍事領域中佔據舉足輕重的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260120031559im_%2Fhttps%3A%2Fgdb.voanews.com%2F3057ca31-7f18-47d2-bd51-aca9083e395d_w250_r0_s.jpg&q=75" alt="從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短"></div><p align="center"><em>從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3057ca31-7f18-47d2-bd51-aca9083e395d_w250_r0_s.jpg&q=75" alt="Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短"></div><p align="center"><em>Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短</em></p>
+
+從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短
 
 透過運河，船隻不必經由南美洲最南端，節省了航程和時間，進而降低運輸成本。
 
-每年約有1.3萬艘船隻通過這條51英里長的運河，佔 了 全球貿易總量的5%至6%。 美國是巴拿馬運河的 最大用戶 ，美國商品出口和進口貨櫃總量約佔巴拿馬運河運輸量的73%。每年，美國40%的貨櫃運輸量通過巴拿馬運河，每年運輸的貨物總額高達2,700億美元。 2017年，巴拿馬與台灣斷絕外交關係，承認台灣是中國的一部分，這為中國在該地區的重大基礎設施項目投資和投標鋪平了道路。近40家中國公司已在巴拿馬開展業務，涉及採礦、金融、物流和電信等多個領域。巴拿馬也加入了中國的「一帶一路」倡議。
+每年約有1.3萬艘船隻通過這條51英里長的運河，佔 了 全球貿易總量的5%至6%。
 
-華盛頓智庫國際戰略研究中心(CSIS)在2021年的 報告 中稱，北京「在運河內外日益增強的存在，使這條水道成為中美爭奪勢力範圍的導火線」。 特朗普總統一直對於該運河對美國船隻的收費不滿，稱費用過高。同時，他認為中國能夠透過營運巴拿馬運河兩個港口的長江和記對該運河管理施加影響力，從而威脅美國在該地區的利益。
+美國是巴拿馬運河的 最大用戶 ，美國商品出口和進口貨櫃總量約佔巴拿馬運河運輸量的73%。每年，美國40%的貨櫃運輸量通過巴拿馬運河，每年運輸的貨物總額高達2,700億美元。
+
+2017年，巴拿馬與台灣斷絕外交關係，承認台灣是中國的一部分，這為中國在該地區的重大基礎設施項目投資和投標鋪平了道路。近40家中國公司已在巴拿馬開展業務，涉及採礦、金融、物流和電信等多個領域。巴拿馬也加入了中國的「一帶一路」倡議。
+
+華盛頓智庫國際戰略研究中心(CSIS)在2021年的 報告 中稱，北京「在運河內外日益增強的存在，使這條水道成為中美爭奪勢力範圍的導火線」。
+
+特朗普總統一直對於該運河對美國船隻的收費不滿，稱費用過高。同時，他認為中國能夠透過營運巴拿馬運河兩個港口的長江和記對該運河管理施加影響力，從而威脅美國在該地區的利益。
 
 佛羅里達國際大學公共政策研究所國家安全事務副主任勒蘭德·拉扎勒斯(Leland Lazarus)曾告訴美國之音，令人擔憂的是，如果中美在台灣海峽或南中國海爆發衝突，而美國海軍需要迅速將船隻從大西洋通過巴拿馬運河運往太平洋，中國公司可能會拖延這些行動。
 
@@ -3220,7 +3312,9 @@ RSIS的 分析 指出，關於企業對港口管理與國家權力的相關性�
 
 RSIS的分析說，貝萊德交易規模太大、太引人注目，對地緣經濟的影響太大，無法超越政治。
 
-在中國，已經有人擔心美國企業接管巴拿馬運河後，中國可能會在因為安檢拖延，保險以及錨地費用的提升以及海運航線的改變而增加航運成，另外，通行的中國貨輪可能也會有數據安全方面的隱患。他們建議中國政府找出長期的安全替代方案。 美國私企在地緣政治中的作用
+在中國，已經有人擔心美國企業接管巴拿馬運河後，中國可能會在因為安檢拖延，保險以及錨地費用的提升以及海運航線的改變而增加航運成，另外，通行的中國貨輪可能也會有數據安全方面的隱患。他們建議中國政府找出長期的安全替代方案。
+
+美國私企在地緣政治中的作用
 
 除了巴拿馬的兩個重要港口，此交易涉及全球除中國和香港以外的43個港口，他們不僅是物流和運輸樞紐，它們也是全球貿易流動中的關鍵節點。
 
@@ -3231,10 +3325,6 @@ RSIS的分析說，貝萊德交易規模太大、太引人注目，對地緣經�
 鑑於特朗普公開祝賀這家“大型美國公司”，並表示希望他們也能購買“其他幾條運河”，新加坡拉惹勒南國際研究學院的分析認為，他的政府正在培養這樣一種印象：他們促成了這筆交易，並將繼續引導私人資本進入關鍵基礎設施交易。
 
 目前，各國政府以及航運和貿易業將密切關注這一領域。該協議仍在敲定中，甚至也有可能失敗。交易將由巴拿馬政府批准。
-
-2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
-
-標籤：美國、編輯推薦、盧比奧、李嘉誠、巴拿馬運河、特朗普、美國優先
 
 > 原文出處：[美國企業接手巴拿馬運河的經營權對中國意味著什麼？](https://www.voacantonese.com/a/panama-canal-us-china-20250313/8009540.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 

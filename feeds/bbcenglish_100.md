@@ -20,7 +20,7 @@ The mother tells BBC Newsnight she never suspected her husband's sexual abuse, a
 ---
 ### Burnham will call out Putin if he joins G20 via video
 
-*2026-12-14 01:18*
+*2026-12-14 08:13*
 
 The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
 
@@ -28,19 +28,9 @@ The prime minister says he will demand an immediate ceasefire in Ukraine in any 
 
 
 ---
-### Survivors to address grooming gangs inquiry as public hearings begin
-
-*2026-12-14 02:09*
-
-The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.
-
-> 原文出處：[Survivors to address grooming gangs inquiry as public hearings begin](https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### BP agrees $3.6bn deal to exit North Sea after 60 years
 
-*2026-12-14 03:42*
+*2026-12-14 07:54*
 
 The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
 
@@ -55,6 +45,16 @@ The move is likely to trigger fresh debate about Britain's energy strategy and t
 The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
 
 > 原文出處：[MPs urge home secretary to 'urgently review' Prince Harry's family security](https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Survivors to address grooming gangs inquiry as public hearings begin
+
+*2026-12-14 02:09*
+
+The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.
+
+> 原文出處：[Survivors to address grooming gangs inquiry as public hearings begin](https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -78,6 +78,16 @@ Dozens are believed to be trapped as the quake in Gansu collapsed buildings and 
 
 
 ---
+### Defensive shambles and missed chances - Man Utd survival in serious doubt
+
+*2026-12-13 23:23*
+
+Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.
+
+> 原文出處：[Defensive shambles and missed chances - Man Utd survival in serious doubt](https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Anthropic boss says 'we don't know how' AI models work
 
 *2026-12-14 04:45*
@@ -85,16 +95,6 @@ Dozens are believed to be trapped as the quake in Gansu collapsed buildings and 
 "It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.
 
 > 原文出處：[Anthropic boss says 'we don't know how' AI models work](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Temperatures could touch 17C in unseasonably mild spell
-
-*2026-12-14 01:31*
-
-Temperatures could reach 17C this week with exceptionally mild air from the sub-tropics moving in across the UK, as Simon King explains.
-
-> 原文出處：[Temperatures could touch 17C in unseasonably mild spell](https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -158,6 +158,16 @@ England captain Harry Kane is named BBC Sports Personality of the Year and Men's
 
 
 ---
+### Customers pay thousands for garden rooms that were never built
+
+*2026-12-14 06:09*
+
+Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.
+
+> 原文出處：[Customers pay thousands for garden rooms that were never built](https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Israel's new foreign minister says suffering of Gazans is 'human tragedy'
 
 *2026-12-13 18:45*
@@ -168,13 +178,13 @@ In his first major speech, Yair Lapid says the plight of Palestinians in the Str
 
 
 ---
-### Customers pay thousands for garden rooms that were never built
+### Temperatures could touch 17C in unseasonably mild spell
 
-*2026-12-14 06:09*
+*2026-12-14 01:31*
 
-Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.
+Temperatures could reach 17C this week with exceptionally mild air from the sub-tropics moving in across the UK, as Simon King explains.
 
-> 原文出處：[Customers pay thousands for garden rooms that were never built](https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Temperatures could touch 17C in unseasonably mild spell](https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -188,23 +198,13 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 
 
 ---
-### Nigeria ranks world's second-deadliest conflict zone after Ukraine
+### Nigeria ranks world's second-deadliest conflict nation after Ukraine
 
 *2026-12-14 06:38*
 
 Violence has also raised concerns ahead of the January 2027 presidential election.
 
-> 原文出處：[Nigeria ranks world's second-deadliest conflict zone after Ukraine](https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Canada's former Prime Minister Paul Martin dies aged 88
-
-*2026-12-14 01:08*
-
-Prime Minister Mark Carney said Martin "was devoted to his country and leaves an extraordinary legacy of public service".
-
-> 原文出處：[Canada's former Prime Minister Paul Martin dies aged 88](https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Nigeria ranks world's second-deadliest conflict nation after Ukraine](https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -258,13 +258,23 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-### Defensive shambles and missed chances - Man Utd survival in serious doubt
+### Battles England must win to have any chance of beating SA
 
-*2026-12-13 23:23*
+*2026-12-14 07:32*
 
-Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.
+The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.
 
-> 原文出處：[Defensive shambles and missed chances - Man Utd survival in serious doubt](https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Battles England must win to have any chance of beating SA](https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### New Zealand superstar Barrett to join Bristol
+
+*2026-12-14 08:12*
+
+Bristol Bears announce a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season.
+
+> 原文出處：[New Zealand superstar Barrett to join Bristol](https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -295,23 +305,3 @@ Aston Martin has ended its sponsorship contract with a company that makes drones
 As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.
 
 > 原文出處：['Brain team & the professor' - how Hull City are defying the odds](https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 'Inconsistent but electric' - why future looks bright for Emery's new Villa
-
-*2026-12-13 23:19*
-
-Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.
-
-> 原文出處：['Inconsistent but electric' - why future looks bright for Emery's new Villa](https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### England's Fitzpatrick and Woad win Grant Thornton Invitational
-
-*2026-12-13 22:33*
-
-English pair Alex Fitzpatrick and Lottie Woad finish 28 under to win the 2026 Grant Thornton Invitational.
-
-> 原文出處：[England's Fitzpatrick and Woad win Grant Thornton Invitational](https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

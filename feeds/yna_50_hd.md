@@ -1,10 +1,40 @@
+### 2026年12月14日韩联社要闻简报 | 韩联社
+
+*2026-12-14 17:00｜朴慧润*
+
+▲特朗普称将在G20峰会期间与李在明会面美国总统特朗普在二十国集团（G20）领导人峰会前夕表示，他将与韩国总统李在明会面。双方是否会借此次峰会之机另举行双边首脑会谈备受关注。本届G...
+
+▲特朗普称将在G20峰会期间与李在明会面
+
+美国总统特朗普在二十国集团（G20）领导人峰会前夕表示，他将与韩国总统李在明会面。双方是否会借此次峰会之机另举行双边首脑会谈备受关注。本届G20峰会将于14日至15日在美国佛罗里达州迈阿密举行，李在明将于14日晚出席特朗普主持的招待会和晚宴。
+
+据韩国总统府青瓦台发言人金成完（音）14日发布的消息，正在美国访问的韩国总统李在明批准了行政安全部和文化体育观光部长官被提名人任命案。由此，韩俊镐正式获任行政安全部长官，姜由桢正式获任文化体育观光部长官。
+
+▲韩前行安部长李祥敏参与内乱案终审被判9年
+
+“12·3紧急戒严”事件发生741天后，韩国迎来首例内乱案终审有罪判决。大法院（最高法院）14日对前行政安全部长官李祥敏参与内乱案作出终审判决，判处其有期徒刑9年，维持原审判决。
+
+韩国政府和民企携手推出的全民人工智能（AI）服务“大家的AI”正式上线。从15日起，用户可通过手机应用程序、电话、短信、电视等多种方式使用AI服务，无论是搜索信息，还是预约、申办公共服务等，都可得到AI的帮助。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002500881_01_i_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+
+资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+
+> 原文出處：[2026年12月14日韩联社要闻简报 | 韩联社](https://cn.yna.co.kr/view/ACK20261214002500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 中国绿地集团将助力韩国济州医疗城项目重启 | 韩联社
 
 *2026-12-14 16:24｜李政芸*
 
 韩联社济州12月14日电 韩国济州国际自由城市开发中心（JDC）14日表示，该中心11日在上海与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录（MOU），推动长期停滞的项目重回正轨。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2022/01/20/PYH2022012013040005600_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2022%2F01%2F20%2FPYH2022012013040005600_P4.jpg&q=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
 
 资料图片：济州国际自由城市开发中心医疗服务中心 韩联社
 
@@ -14,7 +44,7 @@
 
 济州医疗城位于济州道西归浦市，占地约154万平方米，是集医疗、休养等功能于一体的综合医疗园区。绿地济州自2017年起推动开设外资营利性医院，在韩国引发广泛争议。2019年，济州道撤销医院开设许可，项目此后长期陷入停滞。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002400881_01_i_P4.jpg&q=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
 
 12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）
 
@@ -40,7 +70,7 @@ lizhengyun@yna.co.kr
 
 弹劾案需在180天的期限内，即明年6月8日之前完成审理，而曹喜大的任期则原本于明年6月5日结束。宪院公报官千才玹此前曾表示，宪院将迅速、公正地审理此案。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121403270001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月14日，宪法法院院长金尚焕正准备上班。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121403270001300_P4.jpg&q=75" alt="12月14日，宪法法院院长金尚焕正准备上班。 韩联社"></div>
 
 12月14日，宪法法院院长金尚焕正准备上班。 韩联社
 
@@ -110,7 +140,7 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 以此次AI服务上线为契机，科技信息通信部还将与有关部门合作，开设“AI国民教室”，帮助老年人和残障人士体验和使用AI服务。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090407160001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F04%2FPYH2026090407160001300_P4.jpg&q=75" alt="资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社"></div>
 
 资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社
 
@@ -130,7 +160,7 @@ zhanglili456@yna.co.kr
 
 韩联社首尔12月14日电 “12·3紧急戒严”事件发生741天后，韩国迎来首例内乱案终审有罪判决。大法院（最高法院）14日对前行政安全部长官李祥敏参与内乱案作出终审判决，判处其有期徒刑9年，维持原审判决。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/05/12/PYH2026051218190001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：5月12日，在位于首尔瑞草区的首尔高等法院，韩国前行政安全部长官李祥敏（居中）出席二审宣判庭审。 韩联社/首尔高等法院（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F12%2FPYH2026051218190001300_P4.jpg&q=75" alt="资料图片：5月12日，在位于首尔瑞草区的首尔高等法院，韩国前行政安全部长官李祥敏（居中）出席二审宣判庭审。 韩联社/首尔高等法院（图片严禁转载复制）"></div>
 
 资料图片：5月12日，在位于首尔瑞草区的首尔高等法院，韩国前行政安全部长官李祥敏（居中）出席二审宣判庭审。 韩联社/首尔高等法院（图片严禁转载复制）
 
@@ -138,7 +168,7 @@ zhanglili456@yna.co.kr
 
 大法院指出，对媒体断水断电意在通过控制媒体掩盖紧急戒严的违宪、违法实质，从而维持戒严状态。由于内乱罪具有集团性犯罪特征，“被告人是否在内乱中执行重要任务”的判断依据为其行为在整体内乱中的分量，而非相关措施是否真正落实。基于该判断标准，即便断水断电最终未能付诸实施，也依然不影响对李祥敏相关罪名的认定。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121407720001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月14日，大法院（最高法院）对前行政安全部长官李祥敏内乱案作出终审判决。 韩联社/大法院官方直播截图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121407720001300_P4.jpg&q=75" alt="12月14日，大法院（最高法院）对前行政安全部长官李祥敏内乱案作出终审判决。 韩联社/大法院官方直播截图（图片严禁转载复制）"></div>
 
 12月14日，大法院（最高法院）对前行政安全部长官李祥敏内乱案作出终审判决。 韩联社/大法院官方直播截图（图片严禁转载复制）
 
@@ -146,7 +176,7 @@ zhanglili456@yna.co.kr
 
 负责内乱案的独检组针对终审结果表示，此次判决的重大意义在于从司法终审层面正式确立了“12·3紧急戒严”构成内乱的历史定性。李祥敏的辩护律师则对判决表示遗憾，认为在主案被告人尹锡悦尚未终审定罪的情况下，共犯却先被裁定有罪，令人难以接受。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/graphic/YH/2026/12/14/GYH2026121400040004400_P4.jpg?w=1200&ssl=1&quality=75" alt="左起依次是前防长金龙显、李祥敏、韩惪洙和前法务部长官朴性载 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Fgraphic%2FYH%2F2026%2F12%2F14%2FGYH2026121400040004400_P4.jpg&q=75" alt="左起依次是前防长金龙显、李祥敏、韩惪洙和前法务部长官朴性载 韩联社"></div>
 
 左起依次是前防长金龙显、李祥敏、韩惪洙和前法务部长官朴性载 韩联社
 
@@ -170,7 +200,7 @@ lizhengyun@yna.co.kr
 
 当天上午，国会行政安全委员会和文化体育观光委员会在执政党共同民主党的主导下表决通过针对两人的人事听证报告，最大在野党国民力量所属议员集体离场表示抗议。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214001800881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：韩俊镐（左）和姜由桢 韩联社"></div><p align="center"><em>资料图片：韩俊镐（左）和姜由桢 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214001800881_01_i_P4.jpg&q=75" alt="资料图片：韩俊镐（左）和姜由桢 韩联社"></div><p align="center"><em>资料图片：韩俊镐（左）和姜由桢 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -472,52 +502,6 @@ lizhengyun@yna.co.kr
 
 
 ---
-### 2026年12月14日韩国历史上的今天 | 韩联社
-
-*2026-12-14 00:00｜尹洪京*
-
-1901年 抗日独立运动家李光世（1901—1972）出生。1926年 抗日独立运动家金九出任大韩民国临时政府国务领。1950年 联合国通过关于组建韩国停战委员团的决议。1959年...
-
-1901年 抗日独立运动家李光世（1901—1972）出生。
-
-1926年 抗日独立运动家金九出任大韩民国临时政府国务领。
-
-1950年 联合国通过关于组建韩国停战委员团的决议。
-
-1959年 975名旅日韩侨从日本新泻港启程前往朝鲜。
-
-1979年 联合国教科文组织将庆州列为世界十大古都之一。
-
-2002年 韩国民众在全国各地举行集会游行，悼念被驻韩美军装甲车轧死的2名女初中生。游行在全国60多个地区和美、德等12个国家举行，共有30多万人参与。
-
-2006年 韩国外交部长官潘基文就任联合国秘书长。
-
-2009年 三星电子研发的第四代长期演进技术（LTE）终端在世界上首次承载商用化服务。
-
-2011年 公民团体举行旨在敦促日本解决慰安妇问题的第1000次“周三集会”，并在日本驻韩国大使馆前树立“和平少女像”。
-
-2017年 韩国总统文在寅在北京同中国国家主席习近平举行会谈。双方就韩半岛和平稳定四项原则达成协议：即不容许韩半岛生战；坚持韩半岛无核化原则；通过对话谈判以和平方式解决朝核等所有问题；韩朝关系改善有利于解决韩半岛问题。
-
-2018年 韩朝在开城联络办公室举行第二次体育合作小组会谈，就共同出战2020年东京奥运会暨残奥会的方案达成一致，并决定继续协商联合申办2032年夏季奥运会。
-
-2018年 济州出入境外国人厅给予申请难民资格的2名也门公民难民地位。
-
-2019年 LG集团荣誉会长具滋暻去世，享年94岁。
-
-2020年 韩国国会召开全体会议，通过《禁止散发反朝传单法》（《韩朝关系发展法》修正案）。该法禁止在韩朝军事分界线一带向北投送反朝传单，以及进行扩音器喊话等行为，违者将被处以3年以下的有期徒刑和3000万韩元以下罚款。
-
-2021年 济州道西归浦市西南偏西方向41公里海域发生4.9级地震，震中位于北纬33.15度、东经126.24度，推测震源深度17千米。
-
-2024年 韩国国会表决通过总统尹锡悦的弹劾动议案。尹锡悦的总统职务随即停止。
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
-
-> 原文出處：[2026年12月14日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261105004100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 李在明批准行安部和文体部长官任命案 | 韩联社
 
 *2026-12-14 14:51｜全寅庆*
@@ -539,8 +523,6 @@ lizhengyun@yna.co.kr
 韩文体部长官人选：将了解旅游业界对华业务需求
 
 韩文体部长官人选：“韩流”有望进一步拓展中国市场
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[李在明批准行安部和文体部长官任命案 | 韩联社](https://cn.yna.co.kr/view/ACK20261214001800881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -570,8 +552,6 @@ lizhengyun@yna.co.kr
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 韩行安、文体两部部长人选听证报告获国会通过
 
 > 原文出處：[韩行安、文体两部部长人选听证报告获国会通过 | 韩联社](https://cn.yna.co.kr/view/ACK20261214001400881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
@@ -595,8 +575,6 @@ lizhengyun@yna.co.kr
 lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[韩防长姜信哲访美 将会晤美防长赫格塞思 | 韩联社](https://cn.yna.co.kr/view/ACK20261214001300881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -626,8 +604,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[特朗普称将在G20峰会期间与李在明会面 | 韩联社](https://cn.yna.co.kr/view/ACK20261214000300881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -650,8 +626,6 @@ lizhengyun@yna.co.kr
 
 详讯：韩国光复节特赦84万人 含革新党前党首曹国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[韩政府或不在今年圣诞和元旦实施特赦 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000400881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -673,8 +647,6 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 李在明13日起出访美国和秘鲁 将出席G20峰会
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[李在明启程赴美 将出席G20领导人峰会 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000200881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -700,8 +672,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[韩情报机构负责人人选反驳“亲华倾向”质疑 | 韩联社](https://cn.yna.co.kr/view/ACK20261211001600881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -723,8 +693,6 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[李在明接见捷克副总理共商核电合作 | 韩联社](https://cn.yna.co.kr/view/ACK20261211001500881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -750,8 +718,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411980088100_P2.jpg&q=75" alt="安洗莹回国"></div><p align="center"><em>安洗莹回国</em></p>
-
 > 原文出處：[韩国安高官：韩美商定尽早重启核能合作磋商 | 韩联社](https://cn.yna.co.kr/view/ACK20261211000200881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -773,8 +739,6 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[韩总统府就国会通过最高院院长弹劾案表态 | 韩联社](https://cn.yna.co.kr/view/ACK20261210006000881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -800,8 +764,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[朝鲜向东发射多枚短程弹道导弹 飞行超900公里 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005600881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -812,7 +774,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月10日电 韩国国会10日召开全体会议，在执政党共同民主党的主导下表决通过大法院（最高法院）院长曹喜大弹劾案。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121023090001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121023090001300_P4.jpg&q=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
 
 12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社
 
@@ -824,17 +786,15 @@ lizhengyun@yna.co.kr
 
 民主党党首金民锡表示，国会本着对宪法和历史负责的使命感作出了重大决断，希望宪法法院根据宪法和法律作出客观且严肃的判断。国民力量党鞭郑点植则表示，今天的不当弹劾不是针对曹喜大一人，而是针对司法部门、宪法秩序和全体国民。他呼吁各方团结一心，行使抵抗不公与压迫的权利。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121021290001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121021290001300_P4.jpg&q=75" alt="12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社"></div>
 
 12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社
 
 9日下午3时许，共同民主党和四大进步派政党向国会提出关于弹劾曹喜大的议案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事件发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时采用不寻常的审判程序等；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121021900001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121021900001300_P4.jpg&q=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[详讯：韩国国会通过最高院院长曹喜大弹劾案 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005700881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -860,8 +820,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[韩最高院院长曹喜大对弹劾案主张予以驳斥 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005800881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -885,8 +843,6 @@ lizhengyun@yna.co.kr
 资料图片：11月4日，在首尔站候车室，电视播放有关朝鲜射弹的新闻节目。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[详讯：朝鲜连续两天向东发射多枚短程弹道导弹 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005400881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -920,8 +876,6 @@ lizhengyun@yna.co.kr
 
 韩最高法院长：国会和总统无法干预大法院长提请权
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 简讯：韩国国会通过最高院院长曹喜大弹劾案
 
 > 原文出處：[简讯：韩国国会通过最高院院长曹喜大弹劾案 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005500881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
@@ -936,8 +890,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 快讯：韩国国会通过最高院院长曹喜大弹劾案
 
 > 原文出處：[快讯：韩国国会通过最高院院长曹喜大弹劾案 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005300881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
@@ -951,8 +903,6 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2023%2F08%2F24%2F18%2FPCM20230824000118990_P4.jpg&q=75" alt="韩联社快讯"></div><p align="center"><em>韩联社快讯</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 快讯：韩军称朝鲜从平壤一带发射多枚短程弹道导弹
 
@@ -979,8 +929,6 @@ lizhengyun@yna.co.kr
 资料图片：2026年11月19日，在中国深圳宝安国际机场，李在明（右）和夫人金惠景启程回国。图为李在明和金惠景在总统专机“空军一号”舷梯上向前来送行的人士挥手致意。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[李在明13日起出访美国和秘鲁 将出席G20峰会 | 韩联社](https://cn.yna.co.kr/view/ACK20261210003700881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1012,8 +960,6 @@ lizhengyun@yna.co.kr
 
 韩国驻美大使：情报合作是韩美关系当前最大难题
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 韩总统府：韩美就涉朝情报共享问题保持沟通
 
 > 原文出處：[韩总统府：韩美就涉朝情报共享问题保持沟通 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005000881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
@@ -1037,8 +983,6 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 详讯：朝鲜发射数枚短程弹道导弹 飞行距离超800公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[简讯：朝鲜向东部海域发射不明飞行器 | 韩联社](https://cn.yna.co.kr/view/ACK20261210004000881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1068,8 +1012,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[朝外务省谴责韩美核咨商小组会议重申无核化目标 | 韩联社](https://cn.yna.co.kr/view/ACK20261211000300881?section=nk/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1092,8 +1034,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[朝媒尚未报道朝军连日射弹消息引关注 | 韩联社](https://cn.yna.co.kr/view/ACK20261211000700881?section=nk/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1113,8 +1053,6 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F08%2F20%2F02%2FPCM20250820000002990_P4.jpg&q=75" alt="资料图片：金与正 韩联社"></div><p align="center"><em>资料图片：金与正 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[金与正批韩美核咨商小组会议：拥核地位不可侵犯 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005900881?section=nk/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1138,8 +1076,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[统计：韩2025年工作岗位同比增24万个 增幅仅0.9% | 韩联社](https://cn.yna.co.kr/view/ACK20261211001800881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1150,7 +1086,7 @@ lizhengyun@yna.co.kr
 
 韩联社济州12月14日电 韩国济州国际自由城市开发中心（JDC）14日表示，该中心11日在上海与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录（MOU），推动长期停滞的项目重回正轨。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2022/01/20/PYH2022012013040005600_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2022%2F01%2F20%2FPYH2022012013040005600_P4.jpg&q=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
 
 资料图片：济州国际自由城市开发中心医疗服务中心 韩联社
 
@@ -1160,15 +1096,13 @@ lizhengyun@yna.co.kr
 
 济州医疗城位于济州道西归浦市，占地约154万平方米，是集医疗、休养等功能于一体的综合医疗园区。绿地济州自2017年起推动开设外资营利性医院，在韩国引发广泛争议。2019年，济州道撤销医院开设许可，项目此后长期陷入停滞。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002400881_01_i_P4.jpg&q=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
 
 12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[中国绿地集团将助力韩国济州医疗城项目重启 | 韩联社](https://cn.yna.co.kr/view/ACK20261214002400881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1182,8 +1116,6 @@ KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[股市收盘：KOSDAQ▲26.29 | 韩联社](https://cn.yna.co.kr/view/ACK20261214002200881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1196,8 +1128,6 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[股市收盘：KOSPI▲66.92 | 韩联社](https://cn.yna.co.kr/view/ACK20261214002100881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1209,8 +1139,6 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 韩元对美元汇率报1322.3，较前一交易日上升5.4韩元。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 15：30外汇汇率：1美元=1322.3韩元
 
@@ -1226,8 +1154,6 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
-
 > 原文出處：[股市开盘：KOSPI▲98.84 | 韩联社](https://cn.yna.co.kr/view/ACK20261214000600881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1239,7 +1165,5 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121414660088100_P2.jpg&q=75" alt="文体部长官崔辉永离任"></div><p align="center"><em>文体部长官崔辉永离任</em></p>
 
 > 原文出處：[股市开盘：KOSDAQ▲14.42 | 韩联社](https://cn.yna.co.kr/view/ACK20261214000500881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準

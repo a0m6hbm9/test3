@@ -1492,58 +1492,6 @@ Your feedback will be used to help improve Google Translate
 
 
 ---
-### 英伟达CEO黄仁勋就安全疏漏致歉，承诺遏制超级智能芯片违规流向中国
-
-*2026-12-11 20:45｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212072617im_%2Fhttps%3A%2Fgdb.voanews.com%2F82a4b345-7761-4a0a-b53e-576f6a9490c7_w250_r1_s.jpg&q=75" alt="英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)"></div><p align="center"><em>英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)</em></p>
-
-英伟达(Nvidia)首席执行官黄仁勋(Jensen Huang)已就个人及安全方面的疏漏致歉，并承诺对公司海外业务运营进行全面整改，以防止先进的超级智能(通常被称为人工智能或AI)芯片被转运至中国。
-
-在星期四(12月10日)闭门机密听证会召开前，黄仁勋在向众议院情报委员会提交的书面证词中表示，英伟达将对其海外业务运营进行全面整改，以防止先进的超级智能芯片被转运至中国。
-
-“我们正在对业务开展方式进行重大调整，以杜绝非法转运，并更好地维护国家安全，”黄仁勋说。
-
-黄仁勋表示，根据这项新安排，“英伟达将提供完整的集成式计算机系统，并在这些系统的整个使用寿命期间保留其所有权，让我们能够掌握每一套系统的具体位置在哪里以及谁在使用它”。
-
-另一方面，黄仁勋承认了有关芯片被走私到中国的报道，并承诺将加强公司的安全及出口合规措施。
-
-“近期的报道似乎证实，令人遗憾的是，英伟达的芯片已被转运至中国，”黄仁勋在会上表示。“芯片和计算机的供应链极其庞大且复杂。这种复杂性解释了转运现象是如何发生的，但这并不能成为其借口。”
-
-黄仁勋在声明中还就其访问中国期间将电子设备置于无人看管状态一事，表达了歉意。
-
-“我没做到像英伟达这样的公司的领导者该做的那样去保护他们，”他说。“虽然我没看到它们被泄露的任何证据，但这并非衡量标准。”
-
-在事先准备好的书面证词中，黄仁勋还就他与被美国官员怀疑和中国情报部门存在关联的黄乐(Alice Huang)之间的婚外情表达了歉意。
-
-“我与黄乐之间的婚外情是我个人犯下的严重错误。这也反映出我在安全问题上判断失当，”黄仁勋说。
-
-星期四的听证会是黄仁勋在短短一周多时间里第三次在国会作证，而美国两党对英伟达商业往来以及他与被美国官员怀疑与中国情报机构有关联的前Megaspeed高管黄乐关系的潜在国家安全隐患的审视力度不断加强。
-
-在之前的听证会上，黄仁勋表示，他不“相信”Megaspeed公司曾将英伟达芯片转运至中国。此外，他还就自己德安全许可、与黄乐的关系，以及在访问中国期间对电子设备的处理方式等问题，接受了质询。
-
-星期二，美国司法部公布了一份起诉书，指控一名代表Megaspeed公司工作的中国电子行业高管与其他商业伙伴合谋，将装有英伟达先进超级智能芯片的计算机服务器转移至中国。
-
-美国当局自2024年起就一直在对总部位于新加坡、并且也是英伟达在东南亚主要客户的云计算公司Megaspeed展开调查，原因就是怀疑其违反出口管制规定。
-
-华盛顿限制向中国出口先进超级智能芯片，原因在于担心北京可能利用这些技术增强其军事和情报能力。
-
-黄仁勋在星期四发表的声明中承诺，将防止此类安全疏漏再次发生，并与美国当局开展合作。
-
-“我们将继续与所有相关主管部门合作，确保我们的产品不会被滥用于威胁美国国家安全的目的，”他对美国国会议员们表示。“我正在采取措施，确保此类错误都不会由我或英伟达的任何其他人重犯。”
-
-听证会结束后，共和党籍国会众议员帕特·法伦(Pat Fallon)对记者表示，“在我们德工作中，有些日子会让人感到极度反胃，今天就是其中一天。英伟达首席执行官所表现出的那种天真，简直令人惊叹，也令人震惊。”
-
-民主党籍众议员杰森·克罗(Jason Crow)表示，“我们对这件事挖掘和审视得越深，产生的问题就越多。这只是针对该问题开展强有力监督与调查的开端，而非终结。”
-
-共和党籍委员会主席里克·克劳福德(Rick Crawford)在一份声明中表示，他对黄仁勋未能回答某些问题“感到失望”，但同时也认可其“配合态度与透明度”
-
-標籤：国会报道、科技、每日要闻
-
-> 原文出處：[英伟达CEO黄仁勋就安全疏漏致歉，承诺遏制超级智能芯片违规流向中国](https://www.voachinese.com/a/nvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211/8234046.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 面对美国经济压力，伊朗宣布再次实施全国范围停摆
 
 *2026-12-11 19:48*
@@ -2744,7 +2692,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 10:13 2026年12月14日 星期一
+中国时间 16:34 2026年12月14日 星期一
 
 2026年12月12日 06:27
 
@@ -2766,7 +2714,7 @@ Current Time 0:00
 
 Loaded: 0%
 
-0:00
+00:00
 
 Duration 14:59
 
@@ -2842,15 +2790,15 @@ LG
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 > 原文出處：[VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤](https://www.voachinese.com/a/voatoday-20261211/8234078.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3474,7 +3422,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 14:15 2026年12月14日 星期一
+中国时间 16:34 2026年12月14日 星期一
 
 * 郑裕文
 
@@ -3546,17 +3494,17 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[德外长访华前夕，德驻台代表强调德台关系不受中国左右](https://www.voachinese.com/a/german-foreign-minister-to-visit-china-next-week-as-berlin-s-taipei-envoy-says-ties-with-taiwan-won-t-be-dictated-by-beijing-20261204/8231132.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -6950,7 +6898,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 10:18 2026年12月14日 星期一
+中国时间 16:34 2026年12月14日 星期一
 
 * 美国之音
 
@@ -7026,17 +6974,17 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击](https://www.voachinese.com/a/ai-investment-is-keeping-global-growth-up-but-also-impact-job-market-20261012/8210428.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -9190,7 +9138,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 14:15 2026年12月14日 星期一
+中国时间 16:34 2026年12月14日 星期一
 
 * 美国之音
 
@@ -9248,15 +9196,15 @@ LG
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[卡塔尔称其天然气运输船在霍尔木兹海峡遇袭是“敌对行为”](https://www.voachinese.com/a/qatar-says-hormuz-attack-on-its-gas-tanker-a-hostile-act-20261208/8232582.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -9630,13 +9578,17 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-03 21:46*
 
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/a/taiwan-and-japan-could-sign-comprehensive-trade-agreement-as-early-as-next-week-20261203/8230883.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://www.voachinese.com/a/taiwan-and-japan-could-sign-comprehensive-trade-agreement-as-early-as-next-week-20261203/8230883.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
@@ -9654,23 +9606,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-VOA快讯
-
-中国时间 13:58 2026年12月14日 星期一
-
-* 锺辰芳
-
-2026年12月4日 05:46
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 台立委称台日经贸协定或下周签署
 
@@ -9678,7 +9622,15 @@ VOA快讯
 
 * 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F41df9234-fb01-434a-e5d8-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpg&q=75" alt="Image 8: 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)"></div><p align="center"><em>Image 8: 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)</em></p>
+VOA快讯
+
+中国时间 16:34 2026年12月14日 星期一
+
+* 锺辰芳
+
+2026年12月4日 05:46
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F41df9234-fb01-434a-e5d8-08df3f2283ee_cx0_cy8_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)"></div><p align="center"><em>Image 9: 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)</em></p>
 
 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)
 
@@ -9733,6 +9685,18 @@ SM
 MD
 
 LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[台立委称台日经贸协定或下周签署](https://www.voachinese.com/a/taiwan-and-japan-could-sign-comprehensive-trade-agreement-as-early-as-next-week-20261203/8230883.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -9890,7 +9854,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 13:58 2026年12月14日 星期一
+中国时间 16:34 2026年12月14日 星期一
 
 * 郑裕文
 
@@ -9986,15 +9950,15 @@ LG
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[黄仁勋再赴国会出席听证，誓言会将事件查个“水落石出”](https://www.voachinese.com/a/jensen-huang-to-testify-before-senate-in-opening-hearing-20261203/8230713.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 

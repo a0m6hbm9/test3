@@ -80,7 +80,7 @@
 
 *2026-12-13*
 
-<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/a0f5d602cd1092bfee82cf2c504902e0.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fa0f5d602cd1092bfee82cf2c504902e0.webp&q=75"></div>
 
 具有历史深度和全面战略性质的牢固友好关系
 
@@ -96,7 +96,7 @@
 
 *2026-12-13*
 
-<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/b4d9a5d34d5c8cef6e9bb1a5216703f5.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb4d9a5d34d5c8cef6e9bb1a5216703f5.webp&q=75"></div>
 
 2026年十二月13日 周日 14:44
 

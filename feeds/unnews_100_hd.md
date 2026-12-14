@@ -430,8 +430,6 @@ Unsplash/Nikola Aleksic 塞尔维亚首都贝尔格莱德。
 
 * 捐款
 
-Back to top
-
 > 原文出處：[联合国警告：苏丹冲突外溢加剧中非地区安全风险](https://news.un.org/zh/story/2026/12/1143344)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -496,6 +494,8 @@ Back to top
 
 * 捐款
 
+Back to top
+
 > 原文出處：[古特雷斯：塞浦路斯问题谈判进程取得进展 希土双方同意增设新过境点](https://news.un.org/zh/story/2026/12/1143343)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -510,6 +510,8 @@ Back to top
 
 搜索
 
+Video 3
+
 Play
 
 00:00
@@ -518,13 +520,15 @@ Seek 10 seconds backwards
 
 Seek 10 seconds forward
 
-00:00 / 00:00
+00:00 / 19:24
 
 Mute
 
 Volume control
 
 Press TAB to open volume control Use the arrows to control the volume
+
+Settings
 
 Turn on Picture in picture
 
@@ -537,6 +541,10 @@ Play video
 2026年12月11日 联合国事务
 
 纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，古特雷斯表示，安理会“瘫痪”导致下一任秘书长人选久拖未决；八十年前的今天，联合国儿童基金会成立；二十美元，在联合国市集能淘到什么礼物？挑战开始！
+
+Video 4
+
+Share
 
 直接通过您的邮箱接收每日更新 点击此处订阅相关主题
 
@@ -815,6 +823,8 @@ Copy debug info
 搜索
 
 Video 3
+
+Loading
 
 Play
 

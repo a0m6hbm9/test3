@@ -1,65 +1,3 @@
-### 中国官媒：习近平为G20峰会抵达迈阿密
-
-*2026-12-13 22:05｜更新：2026-12-13 22:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535636.jpg%3Fver%3Dd583d97a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社迈阿密13日电） 中国中央电视台报导，中国国家主席习近平今天已抵达美国佛罗里达州，准备出席明后天将在迈阿密举行的20国集团（G20）领袖峰会，并与美国总统川普（Donald Trump）会晤。
-
-全球两大经济体的领袖预计在G20峰会场边举行会谈。中国官方媒体稍早报导，习近平本次出访美国，是由外交部长王毅与国务院副总理何立峰等高层官员陪同。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[中国官媒：习近平为G20峰会抵达迈阿密](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e5%ae%98%e5%aa%92%ef%bc%9a%e4%b9%a0%e8%bf%91%e5%b9%b3%e4%b8%bag20%e5%b3%b0%e4%bc%9a%e6%8a%b5%e8%be%be%e8%bf%88%e9%98%bf%e5%af%86/92535649)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 以色列宣布与西班牙爱尔兰修复关系　新总理拟赴美会川普
-
-*2026-12-13 22:05｜更新：2026-12-13 22:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535622.jpg%3Fver%3Df9184e5a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷13日电） 一名知情人士今天透露，以色列新任总理艾森科特正计划下周前往佛罗里达州，与美国总统川普举行首次会晤。同时，以色列新任外交部长宣布，将与爱尔兰和西班牙恢复全面外交关系。
-
-这名消息人士向法新社透露，本月10日就任的艾森科特（Gadi Eisenkot）正安排于耶诞节前一周前往海湖俱乐部（Mar-a-Lago），和川普（Donald Trump）会面。
-
-就外界所知，艾森科特近几周已与川普通话两次，尽管川普先前曾表态支持他的竞争对手、以色列前总理尼坦雅胡（Benjamin Netanyahu）。
-
-另一方面，以色列新外交部长拉皮德（Yair Lapid）宣布，新政府将重新开设以色列驻都柏林大使馆，并重新向马德里派驻大使，撤销尼坦雅胡执政时期做出的决定。
-
-西班牙与爱尔兰政府都曾指控以色列，在加萨走廊透过毁灭性攻势实施种族灭绝，且两国均于2024年承认巴勒斯坦国。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[以色列宣布与西班牙爱尔兰修复关系　新总理拟赴美会川普](https://www.swissinfo.ch/chi/%e4%bb%a5%e8%89%b2%e5%88%97%e5%ae%a3%e5%b8%83%e4%b8%8e%e8%a5%bf%e7%8f%ad%e7%89%99%e7%88%b1%e5%b0%94%e5%85%b0%e4%bf%ae%e5%a4%8d%e5%85%b3%e7%b3%bb%e3%80%80%e6%96%b0%e6%80%bb%e7%90%86%e6%8b%9f%e8%b5%b4%e7%be%8e%e4%bc%9a%e5%b7%9d%e6%99%ae/92535635)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 白宫：越南将对多项美农工产品取消关税
-
-*2026-12-13 22:05｜更新：2026-12-13 22:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535650.jpg%3Fver%3D40524abe&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿13日电） 美国贸易代表葛里尔今天宣布，根据一项美国与越南预计在20国集团（G20）峰会场边签署的协议，越南将取消对美国多项工业与农产品的关税。
-
-葛里尔（Jamieson Greer）告诉福斯新闻（Fox News）：「越南对美国工业产品课徵的关税将全部降至零，对农产品也将几乎全部降为零关税。」
-
-他表示，这项协议将为美国创造「一个庞大的新市场」，但并未具体说明华府将做出哪些让步作为回报。
-
-美国总统川普（Donald Trump）预计明天在佛罗里达州多罗（Doral）主持G20峰会期间签署这项协议。越南并非G20成员国，但受邀出席本次峰会。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[白宫：越南将对多项美农工产品取消关税](https://www.swissinfo.ch/chi/%e7%99%bd%e5%ae%ab%ef%bc%9a%e8%b6%8a%e5%8d%97%e5%b0%86%e5%af%b9%e5%a4%9a%e9%a1%b9%e7%be%8e%e5%86%9c%e5%b7%a5%e4%ba%a7%e5%93%81%e5%8f%96%e6%b6%88%e5%85%b3%e7%a8%8e/92535663)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 以色列新政府将成立调查委员会　追究3年前哈玛斯恐攻维安疏失
 
 *2026-12-13 12:05｜更新：2026-12-13 12:40｜SWI swissinfo.ch*
@@ -1008,7 +946,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 03:20｜更新：2026-12-12 03:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530803.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530803.jpg%3Fver%3D978838f4&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿11日电） 白宫今天为川普决定在迈阿密的自家高尔夫俱乐部举办20国集团（G20）峰会辩护，表示这位美国总统不会从这场活动中获取任何私人利益。
 
@@ -1044,7 +982,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 02:50｜更新：2026-12-12 03:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530727.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530727.jpg%3Fver%3D27a71f9d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿11日电） 美国威斯康辛州密尔瓦基（Milwaukee）今天发生清真寺枪击案，警方表示犯嫌身上衣服有纳粹「?」字符号，犯嫌开火造成1人丧生、1人受伤，随后遭人还击身亡。
 
@@ -1074,7 +1012,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 密尔瓦基清真寺枪击1死1伤 19岁犯嫌遭击毙
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530619.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530619.jpg%3Fver%3Da945d8d5&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿11日电） 美国警方表示，一名男子今天在威斯康辛州密尔瓦基（Milwaukee）一座清真寺开枪，随后遭另一名持枪人士击毙，事后发现他身上的防弹衣有纳粹「卐」字符号。
 

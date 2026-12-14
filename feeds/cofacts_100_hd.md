@@ -1,3 +1,205 @@
+### https://www.taichung.gov.tw/8868/8872/9962/3424083
+
+*2026-12-14 08:22｜Cofacts 真的假的（社群查核資料）*
+
+https://www.taichung.gov.tw/8868/8872/9962/3424083
+
+> 原文出處：[https://www.taichung.gov.tw/8868/8872/9962/3424083](https://cofacts.tw/article/cbnp604h2339)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 先和你自我介紹一下，我住新北，77年次，自己開了一個小服裝設計工作室，有一個9歲的女兒，丈夫是車禍去世了....前些年因為這事情把自己封閉了起來，現在一切慢慢好…
+
+*2026-12-14 08:19｜Cofacts 真的假的（社群查核資料）*
+
+先和你自我介紹一下，我住新北，77年次，自己開了一個小服裝設計工作室，有一個9歲的女兒，丈夫是車禍去世了....前些年因為這事情把自己封閉了起來，現在一切慢慢好起來，想多認識些朋友，當然有遇到聊得來的話會選擇往伴侶方向去發展
+
+> 原文出處：[先和你自我介紹一下，我住新北，77年次，自己開了一個小服裝設計工作室，有一個9歲的女兒，丈夫是車禍去世了....前些年因為這事情把自己封閉了起來，現在一切慢慢好…](https://cofacts.tw/article/h3apjuedxisf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.facebook.com/share/v/1Fc3hFxXee/?mibextid=wwXIfr
+
+*2026-12-14 08:06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1Fc3hFxXee/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/v/1Fc3hFxXee/?mibextid=wwXIfr](https://cofacts.tw/article/3n9jg8xu9nbu6)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 3:40
+
+*2026-12-14 08:01｜Cofacts 真的假的（社群查核資料）*
+
+3:40
+
+83
+
+tranbinhduy0801@gma...》
+
+今天下午 2:45
+
+【蝦皮通知中心】帳號安全警示:
+
+您的帳戶疑似發生盜刷情形,
+
+請留意
+
+經系統偵測,您的蝦皮帳號有一
+
+筆未經您授權的消費紀錄,該筆
+
+登入的裝置與地點均與您平日使
+
+用習慣不符。為保障您的帳號與
+
+資金安全,請您儘速核對以下異
+
+常交易內容。
+
+2026/12/14,已有一筆訂單送出
+
+並完成授權:
+
+品項:蝦皮購物卡 NT$3,000,共
+
+30 張,合計 NT$90,000
+
+我好不你全顔黃早
+
+123
+
+> 原文出處：[3:40](https://cofacts.tw/article/QjmSc6IBEY7yIwhpXqd2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 3:41
+
+*2026-12-14 08:01｜Cofacts 真的假的（社群查核資料）*
+
+3:41
+
+裝置與地點均
+
+<2 不符。為保障
+
+資金安全,請您儘
+
+以下異
+
+83
+
+常交易内 tranbinhduy0801@gma... 》
+
+2026/12/14,已有一筆訂單送出
+
+並完成授權:
+
+品項:蝦皮購物卡 NT$3,000,共
+
+30張,合計 NT$90,000
+
+現況:已授權,待出貨
+
+系統將此筆交易標記為異常的原
+
+因有兩點:第一,此筆高額消費
+
+與您過去的消費模式有明顯落差;
+
+第二,本次登入所用設備為陌生
+
+裝置,並非您慣用的手機。倘若
+
+您未及時處理,款項將自您綁定
+
+的卡片完成扣款,帳戶亦可能面
+
+臨凍結,請於期限內與蝦皮支援
+
+中心客服聯繫。
+
+iMessage
+
+有依您的具际月形囚恶
+
+我好不你全顔黃早⊗
+
+123
+
+> 原文出處：[3:41](https://cofacts.tw/article/PzmSc6IBEY7yIwhpWaez)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 3:41
+
+*2026-12-14 08:01｜Cofacts 真的假的（社群查核資料）*
+
+3:41
+
+消費
+
+本次登入所用
+
+陌生
+
+裝置,並非你惯田的
+
+83
+
+您未及時 tranbinhduy0801@gma... 》
+
+的卡片完成扣款,帳戶亦可能面
+
+臨凍結,請於期限內與蝦皮支援
+
+中心客服聯繫。
+
+截止時間:2026/12/14 23:59前
+
+請依您的實際情形因應:
+
+若這筆是您本人消費,不需另外
+
+操作,系統會依流程正常出貨。
+
+若此筆交易不是您本人授權,代
+
+表帳號可能已經被盜用,請立刻
+
+聯絡蝦皮支援中心申請止付、攔
+
+截訂單,並盡快更改密碼、檢查
+
+綁定的付款卡。
+
+蝦皮支援官方客服LINE
+
+ID:@677iwjjj
+
++
+
+Message
+
+我好不你全顔黃早⊗
+
+123
+
+> 原文出處：[3:41](https://cofacts.tw/article/PjmSc6IBEY7yIwhpWadz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
+
+*2026-12-14 07:42｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
+
+> 原文出處：[https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf](https://cofacts.tw/article/2vw0fkglc6wcm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### OMG. 是真的還是AI？
 
 *2026-12-14 07:29｜Cofacts 真的假的（社群查核資料）*
@@ -1903,103 +2105,3 @@ https://www.facebook.com/share/r/1CipZJ8Nog/
 接收驗證碼。
 
 > 原文出處：[· 新聞網](https://cofacts.tw/article/Pzm1baIBEY7yIwhpOJzs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中時
-
-*2026-12-13 04:42｜Cofacts 真的假的（社群查核資料）*
-
-中時
-
-新聞網
-
-A
-
-AI「駭客末日」恐幾周內
-
-來襲!專家籲備妥現金、
-
-淘汰1物4招自保
-
-隨著人工智慧(AI)快速發展,一場被稱為「駭客末日」(hackpocalypse)的資安危機恐正在逼近。(示意
-
-圖:shutterstock/達志)
-
-> 原文出處：[中時](https://cofacts.tw/article/Pjm1baIBEY7yIwhpNZy7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/r/1ChZEFfAJa/
-
-*2026-12-13 04:41｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1ChZEFfAJa/
-
-> 原文出處：[https://www.facebook.com/share/r/1ChZEFfAJa/](https://cofacts.tw/article/2gc3d6e6hz9bv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 純素食者在入冬寒季吃白蘿蔔很有幫助，特別適合搭配冬季常見的麻油、薑母、菇類或湯圓、年糕等澱粉料理，能助消化、解膩降燥並補充膳食纖維與維生素C。
-
-*2026-12-13 03:53｜Cofacts 真的假的（社群查核資料）*
-
-純素食者在入冬寒季吃白蘿蔔很有幫助，特別適合搭配冬季常見的麻油、薑母、菇類或湯圓、年糕等澱粉料理，能助消化、解膩降燥並補充膳食纖維與維生素C。
-
-冬季白蘿蔔對純素餐食的實用功效
-
-• 幫助消化、緩解脹氣：含有澱粉酶等消化酵素，冬天吃年糕、湯圓、糯米類或豆類、根莖澱粉較多時，有助分解澱粉、減輕腸胃負擔。
-
-• 中和溫補燥熱：純素冬天若吃麻油、老薑或熱鍋進補，白蘿蔔性涼、味甘辛，能幫忙平衡燥熱感，讓湯頭更清甜。
-
-• 促進腸道蠕動與排鈉：天冷活動量少容易卡卡或水腫，白蘿蔔的膳食纖維與鉀離子能助排便、幫助排出多餘鈉分。
-
-• 當季甜度高、低熱量：台灣冬季（約 11 月至隔年 3 月）低溫會讓白蘿蔔澱粉轉化為糖分，口感清甜耐煮，每 100 克熱量約十幾到 18 大卡，還含維生素C與十字花科植化素。
-
-吃法與注意事項
-
-• 搭配薑或菇類更溫和：若本身容易手腳冰冷、怕冷或腸胃較弱，建議煮熟吃，並可加薑片或搭配猴頭菇、香菇、昆布一起煮，降低寒涼感。
-
-• 避開同時大量吃補氣藥材：白蘿蔔與人參等補氣食材同食可能互相影響作用，若有在吃相關草本補品，建議錯開時間食用。
-
-> 原文出處：[純素食者在入冬寒季吃白蘿蔔很有幫助，特別適合搭配冬季常見的麻油、薑母、菇類或湯圓、年糕等澱粉料理，能助消化、解膩降燥並補充膳食纖維與維生素C。](https://cofacts.tw/article/2kg3byefo3gr0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/r/1FqjRbiYoV/?mibextid=wwXIfr
-
-*2026-12-13 03:50｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1FqjRbiYoV/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/r/1FqjRbiYoV/?mibextid=wwXIfr](https://cofacts.tw/article/3jroq5clh5z8a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/9SAB4uvXQdw?si=IZY8ru1-J4aIi8sA
-
-*2026-12-13 03:50｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/9SAB4uvXQdw?si=IZY8ru1-J4aIi8sA
-
-> 原文出處：[https://youtube.com/shorts/9SAB4uvXQdw?si=IZY8ru1-J4aIi8sA](https://cofacts.tw/article/8jmmsmw15bxr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtu.be/sALlDxlvcHU?si=Q7LdFzEjzaKxOMvi
-
-*2026-12-13 03:35｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/sALlDxlvcHU?si=Q7LdFzEjzaKxOMvi
-
-> 原文出處：[https://youtu.be/sALlDxlvcHU?si=Q7LdFzEjzaKxOMvi](https://cofacts.tw/article/3vyhmect8t9wb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ…
-
-*2026-12-13 03:11｜Cofacts 真的假的（社群查核資料）*
-
-https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQUumcmVc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfc4aV1bdFRxuJ4yNPb1gFXevE4D_YiPYs974ZVV0vZJd7X8nN78tzhiG9nNs_aem_glzakW_uBdpS54rbqXkHrg&utm_medium=paid&utm_source=fb&utm_id=120252509470010373&utm_content=120252509471170373&utm_term=120252509470250373&utm_campaign=120252509470010373
-
-> 原文出處：[https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ…](https://cofacts.tw/article/126aoedjzllux)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

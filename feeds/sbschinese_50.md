@@ -154,7 +154,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 13 December 2026 10:33 am
 
-Updated 5 hrs ago, 2:04 pm
+Updated 6 hrs ago, 2:04 pm
 
 保持全球最長壽在世人士紀錄的英國人瑞卡特姆 (Ethel Caterham) 離世，享年 117 歲。
 
@@ -206,7 +206,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 總理艾巴尼斯今天 (12 月 12 日) 前往美國參加二十國集團峰會，預計網絡安全將成為此行與其他各國領袖討論的重點之一。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/bd/8b/f1276e5c47638127b2f2a8d43956/20260918125156876100-original.jpg?w=800&ssl=1&quality=75" alt="Emirates Gisec Global"></div><p align="center"><em>Emirates Gisec Global</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbd%2F8b%2Ff1276e5c47638127b2f2a8d43956%2F20260918125156876100-original.jpg&q=75" alt="Emirates Gisec Global"></div><p align="center"><em>Emirates Gisec Global</em></p>
 
 艾巴尼斯將會在美國首次與 OpenAI 行政總裁阿爾特曼 (Sam Altman) 進行會晤。 Source: AP / Fatima Shbair/AP Photo/Fatima Shbair
 
@@ -264,7 +264,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 財長查默斯承認，澳洲經濟正處於嚴峻時刻，可能在好轉前，進一步轉差。澳洲家庭未來一段時間將面對更大經濟壓力。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/04/a4/bfa41cb64239a13a8f56f623f6cb/gfx-251126-economic-pain-lead-image.png?w=800&ssl=1&quality=75" alt="A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs."></div><p align="center"><em>A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F04%2Fa4%2Fbfa41cb64239a13a8f56f623f6cb%2Fgfx-251126-economic-pain-lead-image.png&q=75" alt="A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs."></div><p align="center"><em>A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.</em></p>
 
 財長查默斯 (Jim Chalmers) 警告，全球及本地多項因素影響下，踏入 2027 年，全澳失業率和通脹率仍會維持高企，經濟增長則會放緩。 Source: AAP, Getty / AdobeStock / agrus / Rawf8 / Ioana / creativestock / Mick Tsikas / NurPhoto
 
@@ -362,7 +362,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 美國傳奇投資者、「股神」巴菲特 (Warren Buffett) 逝世，終年 96 歲。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/25/a4/6712c1a24c149e6f860c6dc12cce/20261202189026617984-original.jpg?w=800&ssl=1&quality=75" alt="Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag."></div><p align="center"><em>Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F25%2Fa4%2F6712c1a24c149e6f860c6dc12cce%2F20261202189026617984-original.jpg&q=75" alt="Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag."></div><p align="center"><em>Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.</em></p>
 
 美國投資大師巴菲特 (Warren Buffett) 被譽為股神。 Source: AP / Andrew Harnik
 
@@ -404,7 +404,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 聯邦政府於日前公布年中經濟及財政展望 (MYEFO) 報告，財政部文件確認政府早前預測，淨海外移民人數將由 2025-26 年度的 29 萬人，降至本財政年度的 24.5 萬人，而在 2027-28 年度移民人數會穩定在 22.5 萬人。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/fb/10/b7b284e348ad9ea09e74eb19a2d7/38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg?w=800&ssl=1&quality=75" alt="Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him."></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffb%2F10%2Fb7b284e348ad9ea09e74eb19a2d7%2F38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg&q=75" alt="Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him."></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
 
 《年中經濟與財政展望》(MYEFO) 報告估計，本年度實施上調的簽證申請費用，將於五年內為政府額外帶來 53 億元的收益。 Source: AAP / Hilary Wardhaugh
 
@@ -476,7 +476,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=800&ssl=1&quality=75" alt="A police officer speaks at a press conference. The Australian Federal Police logo is behind her."></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75" alt="A police officer speaks at a press conference. The Australian Federal Police logo is behind her."></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -524,7 +524,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=800&ssl=1&quality=75" alt="Untitled.jpg"></div><p align="center"><em>Untitled.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75" alt="Untitled.jpg"></div><p align="center"><em>Untitled.jpg</em></p>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -616,7 +616,7 @@ Share this with family and friends
 
 澳洲大部份地區受熱浪侵襲，除塔州外，各州及領地已發出熱浪警告。昆州一個偏遠小鎮周五錄得攝氏 44.5 度高溫。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cc/77/e43e7247431db4d05a8ea72a4421/20260205199307827484-original.jpg?w=800&ssl=1&quality=75" alt="A man and a woman sit by an ocean pool at Bronte Beach in Sydney"></div><p align="center"><em>A man and a woman sit by an ocean pool at Bronte Beach in Sydney</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcc%2F77%2Fe43e7247431db4d05a8ea72a4421%2F20260205199307827484-original.jpg&q=75" alt="A man and a woman sit by an ocean pool at Bronte Beach in Sydney"></div><p align="center"><em>A man and a woman sit by an ocean pool at Bronte Beach in Sydney</em></p>
 
 維州及南澳部份地區預料周日起降溫，新州東岸可能要到周一晚上才會降溫。 Source: AAP / Jessica Hromas
 
@@ -684,7 +684,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 中方公布對 49 個國家延長赴華免簽政策至 2028 年 12 月 31 日。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d4/be/db393d4c4c5d81165200fce1d1fb/20250708177896157966-original.jpg?w=800&ssl=1&quality=75" alt="China Visa Free"></div><p align="center"><em>China Visa Free</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&q=75" alt="China Visa Free"></div><p align="center"><em>China Visa Free</em></p>
 
 澳洲人自 2024 年中開始可免簽入境中國。 Source: AP / Andy Wong/AP/AAP Image
 

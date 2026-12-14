@@ -1,3 +1,45 @@
+### Tokyo court hands death sentence to 'Luffy' ringleader | NHK WORLD-JAPAN News
+
+*2026-12-14 16:17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91312_E0000272364_L.jpg&q=75"></div>
+
+The Tokyo District Court has handed down a death sentence for Watanabe Yuki, a key figure in the Luffy criminal group.
+
+He was charged in multiple cases, including a robbery leading to death which he is said to have directed from the Philippines.
+
+The Luffy group was allegedly responsible for a string of cases across Japan from 2022 to 2023. They were directed by ringleaders who called themselves Luffy and other aliases. Prosecutors had demanded the death penalty for Watanabe, saying the cases in which he was involved were unprecedented and caused widespread anxiety.
+
+This was the first time for a Japanese court to hand down a death sentence for a case involving a single death.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+> 原文出處：[Tokyo court hands death sentence to 'Luffy' ringleader | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261214de91312/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Hitachi, Sakana AI combine on cybersecurity | NHK WORLD-JAPAN News
+
+*2026-12-14 16:14*
+
+Japan's Hitachi is teaming up with Tokyo startup Sakana AI to improve cybersecurity in artificial intelligence for robots and other devices.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91201_E0000272089_L.jpg&q=75"></div>
+
+The two firms say they are aiming to safely deploy physical AI across social infrastructure and industry.
+
+They plan to combine their expertise to enhance the cyberdefense process for manufacturers and other businesses. This includes the analysis of the potential impact of cyberattacks and the restoration of compromised systems.
+
+The firms also aim to jointly develop a platform that would allow businesses to securely handle sensitive data. This would involve the use of domestic AI models to avoid overreliance on technologies from specific countries or companies.
+
+Hitachi Vice President and Executive Officer Hosoya Yoshinori said that some clients want AI to learn their know-how and designs without releasing their data to third parties. He added that Hitachi will help customers select AI models that match their operations.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+> 原文出處：[Hitachi, Sakana AI combine on cybersecurity | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261214de91201/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Japan's Diet passes bill to cut consumption tax on food | NHK WORLD-JAPAN News
 
 *2026-12-14 14:23*
@@ -124,58 +166,6 @@ The choirmaster added that it also gives individuals around the world a chance t
 
 
 ---
-### Chicken-raising methods linked to egg flavor profiles | NHK WORLD-JAPAN News
-
-*2026-12-14 08:25*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91035_E0000271278_L.jpg&q=75"></div>
-
-A multi-institutional research team, led by Tokyo University of Agriculture and Technology, reports finding that chickens' living environments can alter the flavor profile of their eggs, even among those fed the same diet.
-
-The group conducted an experiment to analyze the flavor characteristics of eggs by feeding the same diet to chickens raised in cages and those kept in cage-free indoor housing.
-
-The researchers statistically analyzed the results after having over 100 participants taste-test puddings and savory steamed egg custards made from each group's eggs.
-
-According to their findings, puddings made with eggs from the caged group were noted for their "creaminess," while savory steamed egg custards made with eggs from the cage-free group were noted for their "umami," or rich flavor.
-
-The researchers say their chemical analysis also revealed that the caged group's yolks contained more fat, which can enhance creaminess, whereas the cage-free group's whites had more amino acids, which can boost umami.
-
-The group says the fact that physical activity is restricted in cages, while cage-free housing allows chickens to move around freely, may have altered the fat and amino acid levels in the eggs of both groups. The team adds that these differences likely contributed to the eggs' distinct flavor characteristics.
-
-Tokyo University of Agriculture and Technology Professor Shimmura Tsuyoshi said the team found that the characteristics of eggs vary depending on the chickens' environment. He added that there appears to be an optimal way to cook each type of egg.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-> 原文出處：[Chicken-raising methods linked to egg flavor profiles | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261214de91035/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Zelenskyy cautions G20 against embracing Russia | NHK WORLD-JAPAN News
-
-*2026-12-14 11:09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91042_E0000271352_L.jpg&q=75"></div>
-
-Ukrainian President Volodymyr Zelenskyy has cautioned world leaders against warming to Russia ahead of the Group of 20 summit. He argued that Moscow has repeatedly hindered the peace process aimed at ending hostilities between the two sides.
-
-Zelenskyy made the remark in a social media post on Sunday, ahead of the gathering due to open on Monday in Miami in the US state of Florida.
-
-US President Donald Trump said Russian President Vladimir Putin is expected to join the meeting via video link, while Zelenskyy has not been invited.
-
-The Ukrainian president said, "We responded positively to every constructive diplomatic proposal, but Russia always delayed decisions and prevented the peace process from working."
-
-He added that "It is important that our partners do not forget this obvious truth" when deciding whether to welcome Russia on the international stage.
-
-He went on to say, "To bring this war to a durable end, we must not forget who the real aggressor is, and we must support the protection of lives."
-
-Earlier, Trump said he had held telephone talks with Putin and announced that the Russian leader had agreed to two temporary ceasefires during the New Year and other holiday periods. Zelenskyy indicated that he would accept the ceasefire proposal.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-> 原文出處：[Zelenskyy cautions G20 against embracing Russia | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261214de91042/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News
 
 *2026-12-13 17:13*
@@ -230,6 +220,30 @@ Takaichi is also hoping to exchange opinions with US President Donald Trump duri
 
 
 ---
+### N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News
+
+*2026-12-13 20:03*
+
+North Korea has sharply criticized Japan's deployment of long-range missiles at a Ground Self-Defense Force camp in the northern prefecture of Hokkaido, warning that sites hosting the weapons could become key targets for Pyongyang.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90943_E0000270757_L.jpg&q=75"></div>
+
+Japan's Defense Ministry began deploying the missiles at Camp Kamifurano on Friday. The ministry says they can serve as counterstrike capabilities.
+
+Kim Jong Sik, first vice department director of the Central Committee of the ruling Workers' Party of Korea, issued a statement through the state-run Korean Central News Agency on Saturday night. He is a central figure in North Korea's ballistic missile development program.
+
+In the statement, Kim said what he described as moves by Japanese "neo-militarists" to strengthen preemptive strike capabilities had "almost reached the red line." He warned that North Korea had no choice but to designate locations hosting long-range weapons as major military targets.
+
+Russia's Foreign Ministry also criticized the deployment, saying Moscow would be forced to take countermeasures to offset the threat.
+
+China's Foreign Ministry likewise condemned the move, saying it clearly exceeds the scope of Japan's exclusively defense-oriented policy.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+> 原文出處：[N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90943/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News
 
 *2026-12-13 15:29*
@@ -253,30 +267,6 @@ Akiba Yuki of the park said a zoo is the best place to see pure white ptarmigans
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90807/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News
-
-*2026-12-13 20:03*
-
-North Korea has sharply criticized Japan's deployment of long-range missiles at a Ground Self-Defense Force camp in the northern prefecture of Hokkaido, warning that sites hosting the weapons could become key targets for Pyongyang.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90943_E0000270757_L.jpg&q=75"></div>
-
-Japan's Defense Ministry began deploying the missiles at Camp Kamifurano on Friday. The ministry says they can serve as counterstrike capabilities.
-
-Kim Jong Sik, first vice department director of the Central Committee of the ruling Workers' Party of Korea, issued a statement through the state-run Korean Central News Agency on Saturday night. He is a central figure in North Korea's ballistic missile development program.
-
-In the statement, Kim said what he described as moves by Japanese "neo-militarists" to strengthen preemptive strike capabilities had "almost reached the red line." He warned that North Korea had no choice but to designate locations hosting long-range weapons as major military targets.
-
-Russia's Foreign Ministry also criticized the deployment, saying Moscow would be forced to take countermeasures to offset the threat.
-
-China's Foreign Ministry likewise condemned the move, saying it clearly exceeds the scope of Japan's exclusively defense-oriented policy.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-> 原文出處：[N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90943/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -311,60 +301,6 @@ Zoo officials say the floral tribute stand will remain in place for the time bei
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[Many visit zoo to mourn death of popular monkey Punch | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261212de90711/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Japan PM Takaichi to meet EU chief von der Leyen at G20 | NHK WORLD-JAPAN News
-
-*2026-12-13 15:22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90801_E0000270163_L.jpg&q=75"></div>
-
-Japanese Prime Minister Takaichi Sanae is expected to meet with European Commission President Ursula von der Leyen on the sidelines of the Group of 20 summit, where the two leaders are likely to discuss a proposed EU initiative that would favor electric vehicles made within the bloc.
-
-Japanese and EU officials are arranging the meeting as concerns grow that the proposal could affect vehicles produced outside the EU, including those manufactured by Japanese automakers.
-
-Takaichi will depart Tokyo's Haneda Airport on Sunday afternoon for Miami, which is hosting the G20 summit.
-
-During the meeting, Takaichi is expected to stress the importance of avoiding measures that could disrupt trade or investment. The two leaders could agree to begin formal discussions on the proposed policy, while Japan is expected to seek treatment for vehicles from Japanese automakers comparable to that given to those manufactured in the EU.
-
-Takaichi is also considering issuing a document outlining the outcome of their talks. The document would likely reaffirm the importance of the Japan-EU strategic partnership in areas including democracy, human rights and the rules-based international order.
-
-At the G20 summit, Takaichi is expected to outline Japan's positions on energy, artificial intelligence and other key issues.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-> 原文出處：[Japan PM Takaichi to meet EU chief von der Leyen at G20 | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90801/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Foreign accounts posing as Japanese flood social media | NHK WORLD-JAPAN News
-
-*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
-
-A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
-
-A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
-
-But the account behind the post listed its location as Africa and had repeatedly shared stories that presented the author as Japanese. They included claims that the car of a colleague's mother was hit by a foreigner, and others involving disputes on a bullet train with a non-Japanese.
-
-These posts began to surge in September and more than 10,000 had appeared by mid-November. NHK analyzed 13 accounts that repeatedly shared such content. Together they posted more than 6,500 times in the month through November 15, and they were reposted more than 145,000 times. Posts containing anti-foreigner or discriminatory content were particularly likely to gain traction. A total of 129 such posts were reposted about 48,000 times. One was reposted more than 12,000 times.
-
-Some posts contained phrases indicating that AI had been used to generate them, such as instructions to shorten the text for X. These accounts appear to have repeatedly posted AI-generated content in an effort to increase views and earn revenue.
-
-Similar cases have occurred before, when overseas-based accounts spread unverified or false information in Japanese. After the Noto Peninsula earthquake in January 2024, accounts listing locations such as Pakistan, India and the United Arab Emirates posted false rescue requests on X. The posts were deemed to be from "impression zombies" - Japanese slang for accounts earning revenue through large numbers of impressions, or views. Some of the posts disrupted rescue efforts and made accurate disaster information harder to find. One Pakistani man told NHK that he had repeatedly posted in Japanese to earn money. Recently, content depicting Japanese family life and everyday experiences has been posted by accounts based in countries including South Korea, Vietnam and India. Those posts are believed to have been generated using AI. Some of the accounts have posted what appear to be manuals on how to create Japanese-language content, while others have shared reports of the revenue they earned from such activity.
-
-NHK reached out to one of the accounts that listed its location as "Africa". It had posted content giving the impression the writer was Japanese and included posts containing discriminatory remarks about foreigners. The account responded by asking what benefit it would gain from speaking to NHK and stopped replying.
-
-Taira Kazuhiro, a professor at J. F. Oberlin University in Tokyo, who specializes in the flow of information on social media, says X has a large user base in Japan compared with many countries, making it an attractive market for people seeking to generate revenue. He says advances in generative AI may be contributing to the rise of a new type of "impression zombie" account. These can produce natural-sounding Japanese posts that are increasingly difficult to distinguish from those of genuine Japanese users.
-
-Taira says posts about foreigners may spread more easily because many are designed to attract attention and provoke anger. He points out that some content creators have realized that posts about foreigners are particularly effective at generating engagement with Japanese users. The professor cautions people against reacting immediately to posts that use emotionally charged language. He advises users to take time to check the source and examine what kind of account is behind the content.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-> 原文出處：[Foreign accounts posing as Japanese flood social media | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261202de84791/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -443,6 +379,36 @@ Amran was sworn in the same day. He will serve as vice president until the curre
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[Indonesia picks new vice president | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261211de90456/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Foreign accounts posing as Japanese flood social media | NHK WORLD-JAPAN News
+
+*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
+
+A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
+
+A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
+
+But the account behind the post listed its location as Africa and had repeatedly shared stories that presented the author as Japanese. They included claims that the car of a colleague's mother was hit by a foreigner, and others involving disputes on a bullet train with a non-Japanese.
+
+These posts began to surge in September and more than 10,000 had appeared by mid-November. NHK analyzed 13 accounts that repeatedly shared such content. Together they posted more than 6,500 times in the month through November 15, and they were reposted more than 145,000 times. Posts containing anti-foreigner or discriminatory content were particularly likely to gain traction. A total of 129 such posts were reposted about 48,000 times. One was reposted more than 12,000 times.
+
+Some posts contained phrases indicating that AI had been used to generate them, such as instructions to shorten the text for X. These accounts appear to have repeatedly posted AI-generated content in an effort to increase views and earn revenue.
+
+Similar cases have occurred before, when overseas-based accounts spread unverified or false information in Japanese. After the Noto Peninsula earthquake in January 2024, accounts listing locations such as Pakistan, India and the United Arab Emirates posted false rescue requests on X. The posts were deemed to be from "impression zombies" - Japanese slang for accounts earning revenue through large numbers of impressions, or views. Some of the posts disrupted rescue efforts and made accurate disaster information harder to find. One Pakistani man told NHK that he had repeatedly posted in Japanese to earn money. Recently, content depicting Japanese family life and everyday experiences has been posted by accounts based in countries including South Korea, Vietnam and India. Those posts are believed to have been generated using AI. Some of the accounts have posted what appear to be manuals on how to create Japanese-language content, while others have shared reports of the revenue they earned from such activity.
+
+NHK reached out to one of the accounts that listed its location as "Africa". It had posted content giving the impression the writer was Japanese and included posts containing discriminatory remarks about foreigners. The account responded by asking what benefit it would gain from speaking to NHK and stopped replying.
+
+Taira Kazuhiro, a professor at J. F. Oberlin University in Tokyo, who specializes in the flow of information on social media, says X has a large user base in Japan compared with many countries, making it an attractive market for people seeking to generate revenue. He says advances in generative AI may be contributing to the rise of a new type of "impression zombie" account. These can produce natural-sounding Japanese posts that are increasingly difficult to distinguish from those of genuine Japanese users.
+
+Taira says posts about foreigners may spread more easily because many are designed to attract attention and provoke anger. He points out that some content creators have realized that posts about foreigners are particularly effective at generating engagement with Japanese users. The professor cautions people against reacting immediately to posts that use emotionally charged language. He advises users to take time to check the source and examine what kind of account is behind the content.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+> 原文出處：[Foreign accounts posing as Japanese flood social media | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261202de84791/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

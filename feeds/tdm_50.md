@@ -210,17 +210,75 @@
 
 
 ---
+### 4男女墮假抖音客服騙局 共損失逾93萬
+
+*2026-12-14 16:02｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd300b854a4b323d6da27eca66717e679.jpg&q=75"></div>
+
+(澳門電台消息) 司警再接獲 3宗假冒抖音客服詐騙案，共有 4名本地男女受騙，合共損失 93.5萬元。
+
+司警稱，3宗騙案手法相若，騙徒致電受害人，訛稱他們開通的抖音直播免費服務已到期，若不取消，每月需繳費 800元人民幣，受害人想取消服務，按指示下載手機程式和共享屏幕功能，騙徒亦要求受害人轉賬，聲稱稍後將退回款項。
+
+其中 1宗案件 2名被騙青年是家人關係，當中 1人轉賬 48.2萬元後，再叫家人轉賬 24.1萬元，而另外 2名受害人是男長者和女子，分別損失 8.9萬元和 12.3萬元。(黃偉昌 李芬艷)
+
+> 原文出處：[4男女墮假抖音客服騙局 共損失逾93萬](https://www.tdm.com.mo/zh-hant/news/1272675)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 首批“琴澳研發+澳門監製”註冊中成藥抵澳
+
+*2026-12-14 15:58｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb523c12d011d12a92d8e8fbfc19c24eb.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff08bfae2d24af58e29cff5a58ccf8209.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a165eb6089ae034fa0ea57c1ee810ab.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb36c70ac9c65e2173525f8588d13cde3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe7ee67893596ef7a27f8dc95bd97998e.jpg&q=75"></div>
+
+(澳門電台消息) 首批近百箱實現“琴澳研發+澳門監製”模式的澳門註冊中成藥，從橫琴粵澳合作中醫藥科技產業園啟運，經橫琴口岸運抵澳門，即將在澳門和新加坡上市銷售。
+
+今次抵澳的 7款不同品牌風油精，由產業園全資子公司粵澳藥業有限公司受託研發及生產。澳門投資發展股份有限公司行政總裁張海鴻表示，今次中成藥抵澳是打通澳琴中醫藥跨境產業鏈的又一標誌性成果。與粵澳藥業合作研發的本地藥企負責人施煌基稱，這批藥品已完成新加坡註冊並將上市銷售，初步形成“琴澳研發+澳門註冊+橫琴生產+海外銷售”的全鏈條合作模式。
+
+澳投公司又稱，目前共有 11家企業的 90款產品獲准使用“三澳”標識，產品均由產業園子公司受託生產或入園企業自主生產。產業園將支持更多澳門中醫藥品牌和產品落地轉化，推動澳門中醫藥產業朝產業化、品牌化及國際化方向穩步發展。 (梁婉琦 雷翠雲)
+
+> 原文出處：[首批“琴澳研發+澳門監製”註冊中成藥抵澳](https://www.tdm.com.mo/zh-hant/news/1272678)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 甘肅陜西湖北等局地料今明有大到暴雪
 
 *2026-12-14 15:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b467980788c49a9faf4435dccc215dc5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb467980788c49a9faf4435dccc215dc5.jpg&q=75"></div>
 
 (澳門電台消息) 中央氣象台預計，甘肅、陜西及湖北等地部分地區今明 2天 (14日和15日)有大到暴雪，其中湖北西南部局地有降雪量 20至 25毫米的大暴雪，部分地區新增積雪深度 3至 10厘米，局地可達 15厘米以上。
 
 交通運輸部將低溫雨雪冰凍防禦響應等級由三級提升至二級，要求各地嚴格落實預警響應閉環，嚴防暴雪、凍雨、冰粒複合災害風險，抓好交通管控，加密主要通道巡查頻次，及時發布路況信息，引導公眾錯峰、避峰出行。(鄭家賜 李美琪)
 
 > 原文出處：[甘肅陜西湖北等局地料今明有大到暴雪](https://www.tdm.com.mo/zh-hant/news/1272666)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 9居民疑墮防漏水工程詐騙失近15萬元 司警拘2人
+
+*2026-12-14 15:35｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd4e26ced1c428514f15512e9866b966.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F959c43fe48bcc33696022c7a1d309bd4.jpg&q=75"></div>
+
+(澳門電台消息) 司警偵破維修防漏水詐騙案，拘捕 2名分別 47歲和 26歲的內地男子，他們按內地上線指示來澳作案。司警調查發現相關犯罪集團至少有 9人曾來澳作案，正追查其餘涉案人士，目前 9名居民受騙，涉案款項約 14.9萬元。
+
+司警自 7月起先後接獲 8名居民懷疑受騙，他們透過網上委託自稱本地工程公司開展維修防漏水工程，騙徒訛稱使用的防水物料每斤約值 780元至 990元，整個工程約需數千元，工程完成後，騙徒誇大材料用量等，要求支付更多費用，8名受害人損失介乎 1萬元至 3.5萬元。2人於上週六 (12日)再次來澳，並到沙梨頭大廈單位作案，成功詐騙 1名居民 5,000元，2名嫌疑人離開單位時被截獲，警方在 2人入住的中區賓館和身上共搜出 4袋防水物料和作案工具等。
+
+司警稱，搜獲的 4袋防水物料證實為“三無”產品，總值約 150元，相關工程亦沒有達到基本防漏標準。2人涉嫌觸犯犯罪集團和貨物欺詐罪，已被移送檢察院。 (譚偉浩 雷翠雲)
+
+> 原文出處：[9居民疑墮防漏水工程詐騙失近15萬元 司警拘2人](https://www.tdm.com.mo/zh-hant/news/1272669)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -246,6 +304,26 @@
 
 
 ---
+### 無人機競速世界盃 本澳兩小將主場爭佳績
+
+*2026-12-14 15:29｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5e42994cba38323a450d75b16d8dd80.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2dc20701aa2c52e6a1597ef829aa1779.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1ee78c5cc457acad84f47ed67d1d3727.jpg&q=75"></div>
+
+(澳門電台消息) 2026無人機競速世界盃(中國澳門站)正在東亞運動會體育館舉行，匯聚全球 120名精英飛手同場角逐，當中包括 2名本澳選手。
+
+16歲的澳門選手、高二學生黎岱鑫受訪時稱，接觸無人機競速運動已經近 4年，首次有機會在本澳參加國際賽事，形容十分榮幸。另 1名 15歲的澳門選手、高一學生梁宏業稱，透過校園活動接觸無人機競速，首次在本澳參賽期望可以爭取佳績，並促進與不同國家選手交流。
+
+擔任澳門選手教練的無人機競賽運動協會副會長韋志華受訪時稱，近年無人機競速不斷發展，協會在本澳推廣無人機競速亦有近 10年，樂見本澳迎來首次舉辦世界盃分站賽事，有助吸引全球選手來澳促進交流，帶動“體育+旅遊”融合發展。(蔡鎮涵 李芬艷)
+
+> 原文出處：[無人機競速世界盃 本澳兩小將主場爭佳績](https://www.tdm.com.mo/zh-hant/news/1272660)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 無人機競速世界盃澳門站舉行
 
 *2026-12-14 13:31｜澳廣視 TDM（澳門廣播電視）*
@@ -262,11 +340,11 @@
 
 *2026-12-14 13:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aff82891d9b8606671741532216292b7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faff82891d9b8606671741532216292b7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/547264fa08a8628d48e7fc55c84c8f59.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F547264fa08a8628d48e7fc55c84c8f59.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/998ea1a9c623dc8c80a43d1f12cf8a3f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F998ea1a9c623dc8c80a43d1f12cf8a3f.jpg&q=75"></div>
 
 (澳門電台消息) 英格蘭超級足球聯賽，榜首阿仙奴主場 4:1擊敗般尼茅夫，結束各項賽事連續 6場不勝，榜首領先優勢擴大至 6分。曼聯在榜尾大戰作客水晶宮，輸 1:2。
 
@@ -332,7 +410,7 @@
 
 *2026-12-14 13:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1c80671d18ed1baba60bfafbf0c9e3d3.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c80671d18ed1baba60bfafbf0c9e3d3.jpeg&q=75"></div>
 
 (澳門電台消息) 德國鍍膜材料公司辛德豪瑟獲中方解除出口管制。
 
@@ -484,11 +562,11 @@
 
 *2026-12-14 11:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/50aa5b7a72c10e7652242937b3b4f9e7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F50aa5b7a72c10e7652242937b3b4f9e7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7938b085c45c5d4763aa290a95c00587.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7938b085c45c5d4763aa290a95c00587.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0952a43c45bb7675b89672c4610d048f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0952a43c45bb7675b89672c4610d048f.jpg&q=75"></div>
 
 (澳門電台消息) 甘肅 5.8級地震，連同鄰近的寧夏自治區，至今共 39人遇難，其中在甘肅 37人死亡、88人受傷、41人被困。寧夏 2死 3傷，逾 400間房屋倒塌或出現裂縫，有道路塌方。
 
@@ -504,7 +582,7 @@
 
 *2026-12-14 11:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/54a045bd6fcaa82c6ee8dbe39d8d6d85.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F54a045bd6fcaa82c6ee8dbe39d8d6d85.jpg&q=75"></div>
 
 (澳門電台消息) 經濟及科技發展局表示，商社通今日(14日)起新增“中小企業援助計劃”及“青年創業援助計劃”的網上申請服務，合資格的商業企業主及創業青年，可透過商社通網站或手機應用程式提交網上申請，並利用電子身份識別工具確認所需簽署的電子文件。
 
@@ -630,7 +708,7 @@
 
 *2026-12-14 10:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d26963c36c379222d3d6abb40d3b8904.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd26963c36c379222d3d6abb40d3b8904.jpg&q=75"></div>
 
 (澳門電台消息) 經濟及科技發展局表示，因辦公大廈將於週六(19日)上午 11時至晚上 9時展開電力系統維護，期間局方網站及透過商社通平台提供的電子服務會暫停。
 
@@ -660,7 +738,7 @@
 
 *2026-12-14 09:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2822955f82f0e4b92e4c09cbe364c7f2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2822955f82f0e4b92e4c09cbe364c7f2.jpg&q=75"></div>
 
 (澳門電台消息) 法院將於週三 (16日) 起推出線上聲請證明和發出電子證明服務。
 
@@ -676,7 +754,7 @@
 
 *2026-12-14 08:54｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/701bce2a68692f53ef99d046c9b5a3d3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F701bce2a68692f53ef99d046c9b5a3d3.jpg&q=75"></div>
 
 (澳門電台消息) 甘肅會寧縣 5.8級淺層地震，央視報道，至今 1人遇難，部分房屋倒塌，多人被困。中國地震局把應急響應級別升至 3級。由於當地降雪仍持續，為抗震救災工作帶來較大影響。
 
@@ -692,7 +770,7 @@
 
 *2026-12-14 08:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a1ad6bb37a785845ab87e32d957c2122.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa1ad6bb37a785845ab87e32d957c2122.jpg&q=75"></div>
 
 (澳門電台消息) 土耳其、埃及、印尼、約旦、巴基斯坦、卡塔爾、沙特阿拉伯和阿聯酋 8國外長發表聯合聲明，強烈譴責以色列近日空襲加沙地帶，造成平民傷亡，呼籲以方立即停止襲擊，全面遵守停火協議。
 
@@ -708,7 +786,7 @@
 
 *2026-12-14 07:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/399b7001b22537fa60441e207659afbb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F399b7001b22537fa60441e207659afbb.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平在美國邁阿密會見歐洲理事會主席科斯塔和歐盟委員會主席馮德萊恩。
 
@@ -738,7 +816,7 @@
 
 *2026-12-14 07:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e3554208ecc8ca28cc5867a5d00e2db2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe3554208ecc8ca28cc5867a5d00e2db2.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普據報下週與以色列新任總理艾森科特會面。
 
@@ -756,7 +834,7 @@
 
 *2026-12-14 06:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eada3893c67b9bd591bde7f306887a4e.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feada3893c67b9bd591bde7f306887a4e.jpg&q=60"></div>
 
 (澳門電台消息) 塞爾維亞軍工廠爆炸事件，消防部門再在現場發現 1遺體，死亡人數增至 14人，另有 1,700多人受傷。
 
@@ -772,7 +850,7 @@
 
 *2026-12-14 06:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0f9f924afcc34e302b149fc21e247eda.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0f9f924afcc34e302b149fc21e247eda.jpg&q=75"></div>
 
 (澳門電台消息) 甘肅白銀市會寧縣發生 5.8級地震，震源深度 10公里。中國地震局啟動 4級應急響應。
 
@@ -788,7 +866,7 @@
 
 *2026-12-14 00:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0bc8541428d32e86b0c28ed50b89e3d0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0bc8541428d32e86b0c28ed50b89e3d0.jpg&q=75"></div>
 
 (澳門電台消息) 央視報道，國家主席習近平乘坐專機抵達美國邁阿密，應美國總統特朗普邀請，出席二十國集團 (G20) 峰會。
 
@@ -809,61 +887,3 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 比賽吸引共51間中學及大專院校、逾1,800名學生參與，逾500人獲獎。主辦的中華學生聯合總會期望以書法為載體，為學生搭建書法交流平台，傳承中華文化。比賽籌委會主席姜家莉表示，本屆參賽學生書法水準顯著提高，反映出各校近年對硬筆書法的重視和推廣取得良好成效。
 
 > 原文出處：[書法比賽冀搭建交流平台](https://www.tdm.com.mo/zh-hant/news/1272420)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 印度逃脫老虎逾一周後被捕獲
-
-*2026-12-13 23:41｜澳廣視 TDM（澳門廣播電視）*
-
-印度南部一隻老虎從動物園的救援中心逃脫，當局經過逾一星期搜索，成功將牠麻醉並捕獲。
-
-當局公開捕捉老虎的片段，可見老虎原本緩慢步行，被麻醉槍擊中後突然奔跑。這隻12歲雄性老虎本月5日從泰米爾納德邦一個動物園的救援中心逃脫，牠被圈養前曾造成至少一人死亡。當局出動武裝警員，並利用無人機及大象協助搜索，亦以活羊等引誘老虎，最終於周日成功將牠捕獲。老虎目前健康狀況穩定。當局將詳細調查老虎逃脫原因，並全面加強救援中心的保安措施。
-
-> 原文出處：[印度逃脫老虎逾一周後被捕獲](https://www.tdm.com.mo/zh-hant/news/1272492)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 以色列反政府示威至少30人被捕
-
-*2026-12-13 23:41｜澳廣視 TDM（澳門廣播電視）*
-
-以色列特拉維夫分別有民眾集會支持和反對新政府，有反政府示威者封鎖高速公路，警方出動水砲車驅散，至少三十人被捕。
-
-大批以色列民眾當地周六聚集在特拉維夫市中心，抗議由總理艾森科特領導的新政府。有示威者指責政府違背競選承諾。集會期間播放了前總理內塔尼亞胡的講話片段，他呼籲民眾走上街頭發聲。
-
-大批示威者其後封鎖高速公路，警方出動水砲車驅散人群，指有人投擲石塊及襲擊警員，造成多名警員受傷。
-
-另一方面，市內亦有數千名民眾集會，表達對新政府的支持。有參與者期望國家在經歷三年以巴戰事後，能夠迎來和平及合作的新時代。
-
-正直黨領袖艾森科特組建的新政府早前宣誓就職，結束內塔尼亞胡的長期執政。新政府是主要由五個政黨組成的少數派聯合政府。路透社分析指出，內塔尼亞胡很可能利用執政聯盟內部的意識形態分歧，企圖推翻新政府，為重新掌權製造機會。
-
-> 原文出處：[以色列反政府示威至少30人被捕](https://www.tdm.com.mo/zh-hant/news/1272495)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 童夢啟航助弱勢兒童實現飛行夢
-
-*2026-12-13 23:41｜澳廣視 TDM（澳門廣播電視）*
-
-一個慈善飛行體驗活動將於本月啟動，幫助40名弱勢家庭兒童體驗首次乘搭飛機。
-
-由澳門IN義工團主辦的《童夢啟航2026》將於12月19日啟動。主辦方表示，活動已舉行八屆，為310個弱勢家庭實現飛行夢想。今年將組織40位從未乘搭飛機的弱勢家庭兒童及其家長前往廈門展開四天三夜學習旅程，期望鼓勵兒童勇敢追夢，創造精彩的人生。
-
-> 原文出處：[童夢啟航助弱勢兒童實現飛行夢](https://www.tdm.com.mo/zh-hant/news/1272498)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 澳門國際小型賽車：祖莫贏得成人組錦標
-
-*2026-12-13 23:40｜澳廣視 TDM（澳門廣播電視）*
-
-澳門國際格蘭披治小型賽車大賽IAME亞洲總決賽，英國車手祖莫贏得成人組冠軍。
-
-成人組決賽壓軸上演，以滾動式起步。排頭位出發的是英國車手祖莫開賽後受到不少衝擊，仍守住領先位置，首圈後嘗試拉開距離。但排第九出發意大利的比祖尼亞衝上次席之後劍指領先位置，在第六圈刷出快時間佔據頭位。前十的車手們都不斷挑戰快時間，競爭相當激烈，穩固領先位置才是最困難。領頭車手多次轉換，另一名英國車手圖尼尾段霸佔第一。成人組比賽共有95名車手參加經過四日的角逐，只有32名車手躋身決賽，澳門的劉司鑾在本地車手中表現最好，在超級熱身賽排第48位，未能晉級。決賽鬥21圈，贏得冠軍的話可以取得明年的IAME亞洲總決賽入場券，前三車手鬥到最後一圈，圖尼未能保持優勢到最後，意大利車手加連貝迪和祖莫衝刺階段發動攻勢，最後首名衝線的是加連貝迪，祖莫第二，後面兩位是圖尼和中國車手盧祐德。但由於加連貝迪在黃旗之下超越其他車手，賽後被罰10秒，最終名列第十九，前列車手最終遞升一位，祖莫成為冠軍。
-
-大師組決賽方面，共有31位車手角逐，包括張鵬和李志恆兩名澳門車手，開賽後第一個彎位便出現紅旗，不少車手受到影響，比賽重開後亦有輕微意外，但不影響賽事。澳門車手中只有張鵬順利完成18圈比賽，名列第十六位，冠軍是吉爾吉斯車手。
-
-至於青少年組錦標由香港的韓兆恩贏得。
-
-> 原文出處：[澳門國際小型賽車：祖莫贏得成人組錦標](https://www.tdm.com.mo/zh-hant/news/1272489)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準

@@ -1,3 +1,25 @@
+### 潘隆铭：选举虽落幕 服务人民不间断
+
+*2026-12-14 08:19｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-14T124713.637.png&q=75"></div>
+
+（民都鲁14日讯）丹绒峇都区议员潘隆铭表示，亲近民众及服务人民的工作不会随着选举结束而停止，反而将继续成为其首要任务。
+
+为感谢选民在第13届砂选举中给予的支持，潘隆铭今日率领团队走访民都鲁中央市场及多家餐饮场所，与商贩及民众亲切交流。
+
+他指出，随着竞选活动落幕，民众生活逐渐恢复常态，但身为人民代议士，服务人民的责任始终不变。
+
+“选举虽然已经结束，但我们服务人民的承诺始终如一。我将珍惜人民给予的信任，并把人民的期盼化为实际行动。”
+
+他强调，民众的诉求与期盼将成为未来五年履行职责的重要指引。
+
+他也呼吁各界继续携手合作，共同推动丹绒峇都区的发展，携手创造更美好的未来。
+
+> 原文出處：[潘隆铭：选举虽落幕 服务人民不间断](https://www.tvsarawak.my/2026/12/14/%e6%bd%98%e9%9a%86%e9%93%ad%ef%bc%9a%e9%80%89%e4%b8%be%e8%99%bd%e8%90%bd%e5%b9%95-%e6%9c%8d%e5%8a%a1%e4%ba%ba%e6%b0%91%e4%b8%8d%e9%97%b4%e6%96%ad/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 3名上议员宣誓就职 阿旺比米吁恪守廉正
 
 *2026-12-14 04:49｜Bong Yi Sien*
@@ -100,28 +122,6 @@
 
 
 ---
-### 轿车失控坠达闽河 渔民及时援救两女子
-
-*2026-12-14 03:13｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-3.png&q=75"></div>
-
-（古晋14日讯）一辆轿车昨日清晨在古晋新渔村码头附近失控，冲进达闽河，车内两名女子在当地居民的协助下脱困，所幸均未受伤。
-
-这起事故于昨日清晨5时30分左右发生，事发时，轿车正从朋岭路驶往哥打三马拉汉方向。
-
-古晋警区主任艾力森助理总监发文告指出，初步调查显示，涉事轿车由一名20余岁的本地女子驾驶，车内另有一名年龄相仿的女性乘客。
-
-据悉，轿车行驶至有关路段末端时，疑因失控冲出道路，随后坠入河中，事发时有一搜刚出海回来的渔船，船上的船员马上将女司机和女乘客拉上船，均未受伤。
-
-警方援引1987年陆路交通法令第43（1）条文调查此案。
-
-艾力森也提醒道路使用者时刻保持警惕，谨慎驾驶，并秉持礼让精神，以避免交通事故发生。
-
-> 原文出處：[轿车失控坠达闽河 渔民及时援救两女子](https://www.tvsarawak.my/2026/12/14/%e8%bd%bf%e8%bd%a6%e5%a4%b1%e6%8e%a7%e5%9d%a0%e8%be%be%e9%97%bd%e6%b2%b3-%e6%b8%94%e6%b0%91%e5%8f%8a%e6%97%b6%e6%8f%b4%e6%95%91%e4%b8%a4%e5%a5%b3%e5%ad%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia
 
 *2026-12-13 09:49｜更新：2026-12-13 09:53｜Bernama*
@@ -194,30 +194,6 @@ Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32
 
 
 ---
-### Kebakaran panel solar surau berjaya dipadamkan penduduk
-
-*2026-12-13 13:58｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-53-1.jpg&q=75"></div>
-
-SIMUNJAN, 13 Dis: Kebakaran melibatkan bateri panel solar di Surau Sabal Jaya di sini, berjaya dipadamkan penduduk kampung sebelum ketibaan pasukan bomba, petang tadi.
-
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada 5.53 petang.
-
-“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian dengan kekuatan lapan anggota bersama sebuah jentera FRT dan sebuah kenderaan Hilux tiba di lokasi pada 6.37 petang.
-
-“Setibanya di lokasi, pasukan bomba mendapati kebakaran melibatkan bahagian bateri panel solar surau, manakala dinding bangunan turut mengalami kesan bahangan api,” kata kenyataan itu.
-
-Kebakaran bagaimanapun berjaya dipadamkan penduduk menggunakan dua unit alat pemadam api jenis debu kering sebelum ketibaan pasukan bomba.
-
-Pasukan bomba kemudian menjalankan pemeriksaan bagi memastikan keadaan selamat serta tiada tanda-tanda kebakaran berulang.
-
-Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 petang.-TVS
-
-> 原文出處：[Kebakaran panel solar surau berjaya dipadamkan penduduk](https://www.tvsarawak.my/2026/12/13/kebakaran-panel-solar-surau-berjaya-dipadamkan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Rekod pembangunan Kennedy terus raih kepercayaan penduduk Murum
 
 *2026-12-13 09:54｜Atikah Norman*
@@ -252,11 +228,35 @@ Terdahulu, Kennedy berjaya mempertahankan kerusi DUN N.66 Murum buat penggal ket
 
 
 ---
+### Kebakaran panel solar surau berjaya dipadamkan penduduk
+
+*2026-12-13 13:58｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-53-1.jpg&q=75"></div>
+
+SIMUNJAN, 13 Dis: Kebakaran melibatkan bateri panel solar di Surau Sabal Jaya di sini, berjaya dipadamkan penduduk kampung sebelum ketibaan pasukan bomba, petang tadi.
+
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada 5.53 petang.
+
+“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian dengan kekuatan lapan anggota bersama sebuah jentera FRT dan sebuah kenderaan Hilux tiba di lokasi pada 6.37 petang.
+
+“Setibanya di lokasi, pasukan bomba mendapati kebakaran melibatkan bahagian bateri panel solar surau, manakala dinding bangunan turut mengalami kesan bahangan api,” kata kenyataan itu.
+
+Kebakaran bagaimanapun berjaya dipadamkan penduduk menggunakan dua unit alat pemadam api jenis debu kering sebelum ketibaan pasukan bomba.
+
+Pasukan bomba kemudian menjalankan pemeriksaan bagi memastikan keadaan selamat serta tiada tanda-tanda kebakaran berulang.
+
+Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 petang.-TVS
+
+> 原文出處：[Kebakaran panel solar surau berjaya dipadamkan penduduk](https://www.tvsarawak.my/2026/12/13/kebakaran-panel-solar-surau-berjaya-dipadamkan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Pembinaan kilang pemprosesan durian dicadang di Limbang
 
 *2026-12-13 10:12｜Yazid Ibrahim*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/pakcik-ijo-.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fpakcik-ijo-.png&q=75"></div>
 
 LIMBANG, 13 Dis: Pembinaan kilang pemprosesan durian dicadang diwujudkan di Limbang bagi menangani isu lambakan hasil ketika musim durian, selain meningkatkan nilai tambah produk pertanian tempatan.
 
@@ -277,6 +277,28 @@ Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk
 “Kita berharap dengan wakil rakyat yang baharu ini, perkara seperti ini dapat diteruskan dan diberi perhatian kerana manfaatnya bukan untuk satu kampung sahaja, tetapi boleh memberi kesan kepada komuniti di seluruh Limbang,” katanya. -TVS
 
 > 原文出處：[Pembinaan kilang pemprosesan durian dicadang di Limbang](https://www.tvsarawak.my/2026/12/13/pembinaan-kilang-pemprosesan-durian-dicadang-di-limbang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 轿车失控坠达闽河 渔民及时援救两女子
+
+*2026-12-14 03:13｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-3.png&q=75"></div>
+
+（古晋14日讯）一辆轿车昨日清晨在古晋新渔村码头附近失控，冲进达闽河，车内两名女子在当地居民的协助下脱困，所幸均未受伤。
+
+这起事故于昨日清晨5时30分左右发生，事发时，轿车正从朋岭路驶往哥打三马拉汉方向。
+
+古晋警区主任艾力森助理总监发文告指出，初步调查显示，涉事轿车由一名20余岁的本地女子驾驶，车内另有一名年龄相仿的女性乘客。
+
+据悉，轿车行驶至有关路段末端时，疑因失控冲出道路，随后坠入河中，事发时有一搜刚出海回来的渔船，船上的船员马上将女司机和女乘客拉上船，均未受伤。
+
+警方援引1987年陆路交通法令第43（1）条文调查此案。
+
+艾力森也提醒道路使用者时刻保持警惕，谨慎驾驶，并秉持礼让精神，以避免交通事故发生。
+
+> 原文出處：[轿车失控坠达闽河 渔民及时援救两女子](https://www.tvsarawak.my/2026/12/14/%e8%bd%bf%e8%bd%a6%e5%a4%b1%e6%8e%a7%e5%9d%a0%e8%be%be%e9%97%bd%e6%b2%b3-%e6%b8%94%e6%b0%91%e5%8f%8a%e6%97%b6%e6%8f%b4%e6%95%91%e4%b8%a4%e5%a5%b3%e5%ad%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -549,31 +571,3 @@ Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk
 死者遗体随后交由警方及卫生部处理，以采取进一步行动。
 
 > 原文出處：[伦乐甘榜住宅失火 妇女逃生不及葬身火海](https://www.tvsarawak.my/2026/12/13/%e4%bc%a6%e4%b9%90%e7%94%98%e6%a6%9c%e4%bd%8f%e5%ae%85%e5%a4%b1%e7%81%ab-%e5%a6%87%e5%a5%b3%e9%80%83%e7%94%9f%e4%b8%8d%e5%8f%8a%e8%91%ac%e8%ba%ab%e7%81%ab%e6%b5%b7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 阿邦佐：砂依法争取权益 携联邦寻求共赢
-
-*2026-12-13 05:17｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-45-1.jpg&q=75"></div>
-
-（古晋13日讯）第13届砂选举顺利落幕！砂盟成功获得人民授权，继续组成砂政府。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，砂政府将继续依据联邦宪法及《1963年大马建国契约》，争取和捍卫砂应有权益。
-
-阿邦佐哈里指出，争取砂应有权益依然是砂政府接下来的重点工作之一，这包括确保各方尊重与天然气分配相关的法律规定。
-
-他表示，为了维护国家法律所赋予砂自主权，《天然气分配条例》是各方必须持续关注与遵守的重要法律。
-
-“这包括《天然气分配条例》，它是一项具有法律效力的条例，各方必须予以尊重，相关条款已明确载入联邦宪法及《1963年大马建国契约》中，任何尚未废除的法律依然有效，并对国家具有现实意义。”
-
-阿邦佐哈里昨晚在古晋婆罗洲会展中心，出席砂盟第13届砂选举开票夜及观看官方成绩后，在新闻发布会上，发表上述谈话。
-
-他强调，砂政府将继续与联邦政府合作，针对相关课题寻求解决方案，以达致双方都能受惠的结果。
-
-同时，阿邦佐哈里重申，砂政府将致力于持续强化砂经济，确保各项发展规划能切实惠及子孙后代。
-
-他也提及，砂未来主权财富基金将在未来扮演关键催化剂角色，全面推动砂迈向新一轮经济成长。
-
-随着砂盟在本届选举中大获全胜，该盟已获得人民赋予的新委托，将继续掌舵砂政权。
-
-> 原文出處：[阿邦佐：砂依法争取权益 携联邦寻求共赢](https://www.tvsarawak.my/2026/12/13/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e7%a0%82%e4%be%9d%e6%b3%95%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a-%e6%90%ba%e8%81%94%e9%82%a6%e5%af%bb%e6%b1%82%e5%85%b1%e8%b5%a2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準

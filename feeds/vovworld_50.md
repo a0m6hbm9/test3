@@ -44,7 +44,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_14.12_fms_4_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_14.12_fms_4_0.jpg&q=75"></div>
 
 星期一, 10:34, 14/12/2026
 
@@ -66,7 +66,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/14.12%20fms%203.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12%2520fms%25203.jpg&q=75"></div>
 
 2027年亚太经合组织峰会：越南融入进程的新里程碑
 
@@ -94,7 +94,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 长期视野和主动扩大合作正助力胡志明市巩固其作为企业和国际伙伴可信赖目的地的地位。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_8_anh_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_8_anh_1.jpg&q=75"></div>
 
 《胡志明市公布百年愿景规划，迈向全球城市》
 
@@ -142,7 +142,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_14.12_am_10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_14.12_am_10.jpg&q=75"></div>
 
 星期一, 14:17, 14/12/2026
 
@@ -186,7 +186,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-13*
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/tri%E1%BB%83n%20l%C3%A3m%20qu%E1%BB%91c%20ph%C3%B2ng.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Ftri%25E1%25BB%2583n%2520l%25C3%25A3m%2520qu%25E1%25BB%2591c%2520ph%25C3%25B2ng.jpg&q=75"></div>
 
 星期日, 11:30, 13/12/2026
 
@@ -230,7 +230,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月10日至12日，越南外交部副部长阮明姮率领由外交部和财政部官员组成的跨部门工作代表团出席在美国佛罗里达州迈阿密市举行的二十国集团（G20）峰会第四次协调人会议（Sherpa）。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/1000308595.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F1000308595.jpg&q=75"></div>
 
 这是2026年最后一次协调人会议，目的是完成将于12月14日至15日在迈阿密举行的二十国集团峰会的筹备工作。二十国集团成员国和受邀国家高级官员参加会议，其中包括越南。
 
@@ -254,7 +254,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-12*
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12_am_20_anh_2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_am_20_anh_2.png&q=75"></div>
 
 2026年越南国际防务展：拓展全球交流与合作
 
@@ -298,17 +298,15 @@ Latest Tab Most Popular Tab
 
 2026年概览：世界仍在努力应对气候变化
 
-APEC 2027：共同构建共同繁荣的新合作阶段
-
 2026年越南国际防务展开幕式第二次彩排
 
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
+APEC 2027：共同构建共同繁荣的新合作阶段
 
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-VOV加快数字化转型，提升多媒体新闻报道水平
+奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
-苏林总书记、国家主席出席“山河誓言”政论艺术晚会
+VOV加快数字化转型，提升多媒体新闻报道水平
 
 標籤：VOV、VOVWORLD
 
@@ -338,15 +336,13 @@ Latest Tab Most Popular Tab
 
 2026年概览：世界仍在努力应对气候变化
 
-APEC 2027：共同构建共同繁荣的新合作阶段
-
 2026年越南国际防务展开幕式第二次彩排
 
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
+APEC 2027：共同构建共同繁荣的新合作阶段
 
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-苏林总书记、国家主席出席“山河誓言”政论艺术晚会
+奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 VOV加快数字化转型，提升多媒体新闻报道水平
 
@@ -378,17 +374,15 @@ Latest Tab Most Popular Tab
 
 2026年概览：世界仍在努力应对气候变化
 
-APEC 2027：共同构建共同繁荣的新合作阶段
-
 2026年越南国际防务展开幕式第二次彩排
 
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
+APEC 2027：共同构建共同繁荣的新合作阶段
 
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-VOV加快数字化转型，提升多媒体新闻报道水平
+奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
-苏林总书记、国家主席出席“山河誓言”政论艺术晚会
+VOV加快数字化转型，提升多媒体新闻报道水平
 
 標籤：VOV、VOVWORLD
 
@@ -400,7 +394,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 *2026-12-14*
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/14.12_tsct_fm_anh_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_tsct_fm_anh_2.jpg&q=75"></div>
 
 星期一, 14:45, 14/12/2026
 
@@ -426,7 +420,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/14.12_am_12_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_am_12_0.jpg&q=75"></div>
 
 星期一, 14:24, 14/12/2026
 
@@ -446,7 +440,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/14.12_fms_8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_fms_8.jpg&q=75"></div>
 
 美国或将与中国的贸易休战协议再延长两个月
 
@@ -506,15 +500,13 @@ Latest Tab Most Popular Tab
 
 2026年概览：世界仍在努力应对气候变化
 
-APEC 2027：共同构建共同繁荣的新合作阶段
-
 2026年越南国际防务展开幕式第二次彩排
 
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
+APEC 2027：共同构建共同繁荣的新合作阶段
 
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-苏林总书记、国家主席出席“山河誓言”政论艺术晚会
+奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 VOV加快数字化转型，提升多媒体新闻报道水平
 
@@ -610,15 +602,13 @@ Latest Tab Most Popular Tab
 
 2026年概览：世界仍在努力应对气候变化
 
-APEC 2027：共同构建共同繁荣的新合作阶段
-
 2026年越南国际防务展开幕式第二次彩排
 
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
+APEC 2027：共同构建共同繁荣的新合作阶段
 
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-苏林总书记、国家主席出席“山河誓言”政论艺术晚会
+奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 VOV加快数字化转型，提升多媒体新闻报道水平
 
@@ -650,15 +640,13 @@ Latest Tab Most Popular Tab
 
 2026年概览：世界仍在努力应对气候变化
 
-APEC 2027：共同构建共同繁荣的新合作阶段
-
 2026年越南国际防务展开幕式第二次彩排
 
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
+APEC 2027：共同构建共同繁荣的新合作阶段
 
 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
-苏林总书记、国家主席出席“山河誓言”政论艺术晚会
+奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 VOV加快数字化转型，提升多媒体新闻报道水平
 
@@ -742,46 +730,6 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 
 ---
-### 2026/12/07
-
-*2026-12-07*
-
-星期一, 21:18, 07/12/2026
-
-Latest Tab Most Popular Tab
-
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-2027年亚太经合组织峰会：越南融入进程的新里程碑
-
-美国或将与中国的贸易休战协议再延长两个月
-
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
-
-2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-2026年概览：世界仍在努力应对气候变化
-
-APEC 2027：共同构建共同繁荣的新合作阶段
-
-2026年越南国际防务展开幕式第二次彩排
-
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
-
-价值300万美元的2026年全球科技奖授予6位海洋研究科学家
-
-苏林总书记、国家主席出席“山河誓言”政论艺术晚会
-
-VOV加快数字化转型，提升多媒体新闻报道水平
-
-標籤：VOV、VOVWORLD
-
-> 原文出處：[2026/12/07](https://vovworld.vn/zh-CN/yizhouyinpin/20261207-2486153.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 2026年概览：世界仍在努力应对气候变化
 
 *2026-12-08*
@@ -813,6 +761,44 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 標籤：VOV、VOVWORLD、2026年、概览、世界、努力、应对、气候、变化
 
 > 原文出處：[2026年概览：世界仍在努力应对气候变化](https://vovworld.vn/zh-CN/shishipinglun/2026niangailanshijierengzainuliyingduiqihoubianhua-2486240.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 2026/12/07
+
+*2026-12-07*
+
+星期一, 21:18, 07/12/2026
+
+Latest Tab Most Popular Tab
+
+苏林总书记、国家主席见证越美双方交换多份双边合作文本
+
+2027年亚太经合组织峰会：越南融入进程的新里程碑
+
+美国或将与中国的贸易休战协议再延长两个月
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
+2026年概览：世界仍在努力应对气候变化
+
+2026年越南国际防务展开幕式第二次彩排
+
+APEC 2027：共同构建共同繁荣的新合作阶段
+
+价值300万美元的2026年全球科技奖授予6位海洋研究科学家
+
+奠边省一千多名工人参加“拒绝毒品”运动响应活动
+
+VOV加快数字化转型，提升多媒体新闻报道水平
+
+標籤：VOV、VOVWORLD
+
+> 原文出處：[2026/12/07](https://vovworld.vn/zh-CN/yizhouyinpin/20261207-2486153.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -866,11 +852,65 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 
 ---
+### 2026/12/10
+
+*2026-12-10*
+
+Thứ năm, 20:30, 10/12/2026
+
+Latest Tab Most Popular Tab
+
+苏林总书记、国家主席见证越美双方交换多份双边合作文本
+
+2027年亚太经合组织峰会：越南融入进程的新里程碑
+
+美国或将与中国的贸易休战协议再延长两个月
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
+2026年概览：世界仍在努力应对气候变化
+
+2026年越南国际防务展开幕式第二次彩排
+
+APEC 2027：共同构建共同繁荣的新合作阶段
+
+价值300万美元的2026年全球科技奖授予6位海洋研究科学家
+
+奠边省一千多名工人参加“拒绝毒品”运动响应活动
+
+VOV加快数字化转型，提升多媒体新闻报道水平
+
+標籤：VOV、VOVWORLD
+
+> 原文出處：[2026/12/10](https://vovworld.vn/zh-CN/yizhouyinpin/20261210-2487012.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
+
+*2026-12-05*
+
+[VOVWORLD] -以“启迪科学，创造繁荣”为主题的2026年全球科技奖（VinFuture）颁奖典礼4日在河内举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_05.12_fms_1.jpg&q=75"></div>
+
+价值300万美元的主奖授予6位海洋研究科学家。3个特别奖各价值50万美元，分别授予来自发展中国家的科学家以及研究新领域的女科学家。 越共中央总书记、国家主席苏林在颁奖典礼上发表讲话时强调，经过6个评奖季，由越南人发起的全球科技奖倡议连接了多国科学家，为他们与越南同行会面、交流并共同寻找世界共同挑战的解决方案创造了机会。 苏林强调：“越南将科学、技术和创新确定为实现到2045年成为发达、高收入国家目标的动力。我们郑重邀请国际科学家来越南工作，与越南研究院所、大学和企业共同开展项目。越南面对的切实问题，从保障水安全、适应气候变化到照顾人民健康，也是许多国家关心的问题。越南有价值的解决方案可以帮助世界许多地方的人民。我特别希望各位花时间指导越南青年科学家，为他们参与研究并贡献自己的想法创造机会。” 2026年，该奖项收到来自世界各地的1800多项提名，比上一年增加近100项。申报成果涵盖医学、医疗保健、环境、地球科学到能源、交通、农业以及许多先进技术领域。
+
+標籤：VOV、VOVWORLD、300万美元、2026年、全球、科技奖、6位、海洋、研究、科学家
+
+> 原文出處：[价值300万美元的2026年全球科技奖授予6位海洋研究科学家](https://vovworld.vn/zh-CN/jinrijiaodian/jiazhi300wanmeiyuande2026nianquanqiukejijiangshouyu6weihaiyangyanjiukexuejia-2485482.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 *2026-12-05*
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/05.12_ams_14.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F05.12_ams_14.jpg&q=75"></div>
 
 奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
@@ -892,27 +932,11 @@ Audio Player Latest Section Popular Section
 
 
 ---
-### 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
-
-*2026-12-05*
-
-[VOVWORLD] -以“启迪科学，创造繁荣”为主题的2026年全球科技奖（VinFuture）颁奖典礼4日在河内举行。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_05.12_fms_1.jpg?w=800&ssl=1&quality=75"></div>
-
-价值300万美元的主奖授予6位海洋研究科学家。3个特别奖各价值50万美元，分别授予来自发展中国家的科学家以及研究新领域的女科学家。 越共中央总书记、国家主席苏林在颁奖典礼上发表讲话时强调，经过6个评奖季，由越南人发起的全球科技奖倡议连接了多国科学家，为他们与越南同行会面、交流并共同寻找世界共同挑战的解决方案创造了机会。 苏林强调：“越南将科学、技术和创新确定为实现到2045年成为发达、高收入国家目标的动力。我们郑重邀请国际科学家来越南工作，与越南研究院所、大学和企业共同开展项目。越南面对的切实问题，从保障水安全、适应气候变化到照顾人民健康，也是许多国家关心的问题。越南有价值的解决方案可以帮助世界许多地方的人民。我特别希望各位花时间指导越南青年科学家，为他们参与研究并贡献自己的想法创造机会。” 2026年，该奖项收到来自世界各地的1800多项提名，比上一年增加近100项。申报成果涵盖医学、医疗保健、环境、地球科学到能源、交通、农业以及许多先进技术领域。
-
-標籤：VOV、VOVWORLD、300万美元、2026年、全球、科技奖、6位、海洋、研究、科学家
-
-> 原文出處：[价值300万美元的2026年全球科技奖授予6位海洋研究科学家](https://vovworld.vn/zh-CN/jinrijiaodian/jiazhi300wanmeiyuande2026nianquanqiukejijiangshouyu6weihaiyangyanjiukexuejia-2485482.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 苏林总书记、国家主席出席“山河誓言”政论艺术晚会
 
 *2026-12-06*
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/6.12_am_1_anh_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F6.12_am_1_anh_2.jpg&q=75"></div>
 
 苏林总书记、国家主席出席“山河誓言”政论艺术晚会
 
@@ -932,53 +956,13 @@ Audio Player Latest Section Popular Section
 
 
 ---
-### 2026/12/09
-
-*2026-12-09*
-
-星期三, 19:47, 09/12/2026
-
-Latest Tab Most Popular Tab
-
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-2027年亚太经合组织峰会：越南融入进程的新里程碑
-
-美国或将与中国的贸易休战协议再延长两个月
-
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
-
-2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-2026年概览：世界仍在努力应对气候变化
-
-APEC 2027：共同构建共同繁荣的新合作阶段
-
-2026年越南国际防务展开幕式第二次彩排
-
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
-
-价值300万美元的2026年全球科技奖授予6位海洋研究科学家
-
-苏林总书记、国家主席出席“山河誓言”政论艺术晚会
-
-VOV加快数字化转型，提升多媒体新闻报道水平
-
-標籤：VOV、VOVWORLD
-
-> 原文出處：[2026/12/09](https://vovworld.vn/zh-CN/yizhouyinpin/20261209-2486709.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 越南国际防务展：夯实地位，促进和平
 
 *2026-12-10*
 
 [VOVWORLD] - 12月10日至13日在首都河内嘉林机场举行的第三届越南国际防务展吸引数百家国防工业企业和国际代表团参加。展会不仅介绍越南国防工业成就，还为越南扩大合作关系，推介国内研发生产能力，重申对地区和世界和平、稳定的责任创造机会。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75"></div>
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
@@ -1018,7 +1002,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12%20tsct%20am%20anh%201.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75"></div>
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -1052,7 +1036,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 [VOVWORLD] - 中东冲突引发的能源冲击，以及人工智能（AI）技术投资浪潮是2026年主导全球经济的主要因素，与此同时，主要经济体之间的贸易冲突和关税问题得到了一定程度的控制。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12%20tsqt%20am%20anh%201.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75"></div>
 
 在2026年全球经济展望年终报告中，主要经济和金融机构预测2026年全球经济增长率为3.1%至3.2%，低于2025年，但可以避免衰退风险。
 

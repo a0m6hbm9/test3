@@ -1,3 +1,87 @@
+### Great-grandma's Christmas shopping derailed by carjacking and theft of $2,000
+
+*2026-12-14 08:30｜James Elton*
+
+A Katherine great-grandmother says she is thinking about leaving town after seven decades following a carjacking that left her with a lump on her head "like a bloody football".
+
+標籤：Crime、Older People、Youth Crime
+
+> 原文出處：[Great-grandma's Christmas shopping derailed by carjacking and theft of $2,000](https://www.abc.net.au/news/2026-12-14/great-grandma-linda-daw-victim-of-katherine-carjacking/107496728)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Parents of overseas worker killed in crash regret letting her come to Australia
+
+*2026-12-14 08:10｜Charmaine Manuel*
+
+The Coroners Court of Victoria hears emotional statements from the families of overseas workers killed in a crash in Victoria, while also looking into road safety at the intersection near Strathmerton.
+
+標籤：Road Accidents and Incidents
+
+> 原文出處：[Parents of overseas worker killed in crash regret letting her come to Australia](https://www.abc.net.au/news/2026-12-14/strathmerton-crash-inquest-held-victoria-coroners-court/107497158)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Fruit piles up at Perth's biggest market as Woolworths hack bites
+
+*2026-12-14 08:08｜Briana Shepherd and Madigan Landry*
+
+The Woolworths hack has left some fruits in oversupply, as the ripple effects of the cyber attack are keenly felt by fresh produce growers.
+
+標籤：Cyber Crime、Cyber Security、Supermarkets、Retail Industry、Food Delivery Services
+
+> 原文出處：[Fruit piles up at Perth's biggest market as Woolworths hack bites](https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### One Nation candidate refused recount in seat of Melton
+
+*2026-12-14 08:01*
+
+Matthew Katselis congratulates Liberal MP Jarrod Bingham for his win in Melton, after the electoral commission declined his party's request for a recount in the seat.
+
+標籤：State and Territory Elections
+
+> 原文出處：[One Nation candidate refused recount in seat of Melton](https://www.abc.net.au/news/2026-12-14/one-nation-matthew-katselis-refused-recount-vic-election-melton/107498982)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Teenager fighting for life after stolen car crashes in WA's north
+
+*2026-12-14 07:49｜Giulia Bertoglio*
+
+A 15-year-old boy is in a critical condition after the stolen car he was allegedly driving crashed in Western Australia's north.
+
+標籤：Police、Road Accidents and Incidents
+
+> 原文出處：[Teenager fighting for life after stolen car crashes in WA's north](https://www.abc.net.au/news/2026-12-14/teenager-critically-injured-stolen-car-kununurra/107498230)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Coroner rules out foul play in island disappearance case
+
+*2026-12-14 07:46｜Chloe Chomicki*
+
+A coroner finds a young man who disappeared from a north Queensland island likely died after becoming lost or suffering a fatal fall.
+
+標籤：Missing Person
+
+> 原文出處：[Coroner rules out foul play in island disappearance case](https://www.abc.net.au/news/2026-12-14/coroner-ben-chisholm-magnetic-island-disappearance/107495790)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Woolworths shares tumble as financial fallout of cyber attack mounts
+
+*2026-12-14 07:46｜Stephanie Chalmers*
+
+Retail giant Woolworths tumbles on the share market as the company starts to count the financial cost of a highly disruptive cyber attack.
+
+標籤：Company News、Cyber Crime、Cyber Security、Supermarkets
+
+> 原文出處：[Woolworths shares tumble as financial fallout of cyber attack mounts](https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Sacred tribute to Bondi's 16 victims 'a living reminder'
 
 *2026-12-14 07:38*
@@ -34,7 +118,7 @@ A former ambulance volunteer says the lifeguards "seem panicked" and he "took ov
 
 
 ---
-### Breaking: Mine plan rejected for potentially 'irreversible' risks to human health
+### Mine plan rejected for potentially 'irreversible' risks to human health
 
 *2026-12-14 07:21｜Hamish Cole*
 
@@ -42,11 +126,11 @@ The Independent Planning Commission rejects an application to develop the Bowden
 
 標籤：Mining and Metals Industry
 
-> 原文出處：[Breaking: Mine plan rejected for potentially 'irreversible' risks to human health](https://www.abc.net.au/news/2026-12-14/bowdens-silver-mine-near-mudgee-rejected-by-ipc/107484404)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Mine plan rejected for potentially 'irreversible' risks to human health](https://www.abc.net.au/news/2026-12-14/bowdens-silver-mine-near-mudgee-rejected-by-ipc/107484404)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### $10,000 donated after church break-in leaves Christmas hampers damaged
+### Police investigating break-in at church which left nearly 250 hampers damaged
 
 *2026-12-14 07:10｜Eliza Bidstrup*
 
@@ -54,7 +138,7 @@ When parish priest Father Peter James Porteous arrived at his church on Sunday h
 
 標籤：Crime、Christmas、Regional Communities
 
-> 原文出處：[$10,000 donated after church break-in leaves Christmas hampers damaged](https://www.abc.net.au/news/2026-12-14/christmas-hampers-damaged-after-church-break-in/107496766)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Police investigating break-in at church which left nearly 250 hampers damaged](https://www.abc.net.au/news/2026-12-14/christmas-hampers-damaged-after-church-break-in/107496766)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -70,7 +154,7 @@ A deadly explosion has triggered a large-scale rescue operation involving India'
 
 
 ---
-### 'Unpretentious' SA premier Kerin farewelled at state funeral
+### 'Unpretentious' SA premier Rob Kerin farewelled at state funeral
 
 *2026-12-14 06:36｜George Yankovich*
 
@@ -78,7 +162,7 @@ Former SA premier Rob Kerin has been remembered for his work ethic, "unpretentio
 
 標籤：Funerals and Memorial Services、State and Territory Government、State and Territory Parliament、Death and Dying
 
-> 原文出處：['Unpretentious' SA premier Kerin farewelled at state funeral](https://www.abc.net.au/news/2026-12-14/state-funeral-sa-premier-rob-kerin/107498040)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：['Unpretentious' SA premier Rob Kerin farewelled at state funeral](https://www.abc.net.au/news/2026-12-14/state-funeral-sa-premier-rob-kerin/107498040)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -211,87 +295,3 @@ From standalone meals to versatile sides, we've rounded up five salads you can b
 標籤：Recipes
 
 > 原文出處：[Main stage or sideshow? These salads work for any gathering](https://www.abc.net.au/news/2026-12-14/festive-salad-wrap/107452746)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Man who murdered partner tried to flee abroad, lied to daughters, court told
-
-*2026-12-14 04:52｜Alexandra Alvaro*
-
-Allen Keys will be sentenced next year after pleading guilty to murdering 53-year-old Eva Lasrini, a mother of two, in April this year.
-
-標籤：Courts、Domestic Violence
-
-> 原文出處：[Man who murdered partner tried to flee abroad, lied to daughters, court told](https://www.abc.net.au/news/2026-12-14/allen-keys-murder-plea-eva-lasrini-dandenong-mother-little-river/107495926)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Can you roll back your data exposure online?
-
-*2026-12-14 03:42｜Anna Chisholm*
-
-There are some limited ways to reduce risks when it comes to your personal and financial information.
-
-標籤：Online Safety、Cyber Crime
-
-> 原文出處：[Can you roll back your data exposure online?](https://www.abc.net.au/news/2026-12-14/can-you-roll-back-your-data-exposure-online/107495800)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Fresh produce returned to Tasmanian farm in wake of Woolworths hack
-
-*2026-12-14 03:41｜Sandy Powell*
-
-Tasmanian produce grown for the interstate market has been unable to leave the island as the fallout from the Woolworths cyber attack continues.
-
-標籤：Local Food Systems、Cyber Security、Food Delivery Services、Supermarkets
-
-> 原文出處：[Fresh produce returned to Tasmanian farm in wake of Woolworths hack](https://www.abc.net.au/news/2026-12-14/tas-produce-from-tasmania-affected-by-woolies-hack/107496874)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Victoria Police cracking down on firebugs during summer danger period
-
-*2026-12-14 03:31｜Laura Mayers*
-
-Locals and visitors alike can expect an increase in patrols in high-risk areas as authorities look to crack down on deliberately lit and unlawful fires.
-
-標籤：Bushfires、Arson
-
-> 原文出處：[Victoria Police cracking down on firebugs during summer danger period](https://www.abc.net.au/news/2026-12-14/fire-danger-period-crackdown-on-offenders-victoria/107495752)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Businesses could lose $50k a week due to Woolworths cyber attack
-
-*2026-12-14 03:30｜Amelia Walters*
-
-Beverage company Nippy's says it could lose tens of thousands of dollars a week if Woolworths deliveries aren't able to be redistributed following the cyber attack.
-
-標籤：Cyber Crime、Retail Industry
-
-> 原文出處：[Businesses could lose $50k a week due to Woolworths cyber attack](https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Magnitude-5.8 earthquake kills at least 61 people in China
-
-*2026-12-14 03:05*
-
-A rescue team of more than 900 people mobilises to help unblock roads and pull trapped residents from the rubble in China's northwest.
-
-標籤：Earthquakes
-
-> 原文出處：[Magnitude-5.8 earthquake kills at least 61 people in China](https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 'ISIS bride' who returned to Sydney granted bail amid alleged terror links
-
-*2026-12-14 02:53｜Jamie McKinnell*
-
-Janai Samarra Safar faces charges of being a member of a terrorist organisation and entering or remaining in a declared conflict zone.
-
-標籤：Courts、Islam、Terrorism
-
-> 原文出處：['ISIS bride' who returned to Sydney granted bail amid alleged terror links](https://www.abc.net.au/news/2026-12-14/nsw-janai-samarra-safar-islamic-state-bail-granted/107496680)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
