@@ -228,3 +228,9 @@
 - 文章數波動（17,864 → 17,052）成因已查 CI log（run 49281313983）：RTHK 嗰輪俾來源 403 封（sitemap 搵到 35,160 篇但文章頁全 403，靠 Jina 救返 15 篇）、AKP 撞 Jina 匿名 401/429、VOV 部分抓取失敗——全部係出口／限流瞬態，唔係回歸；下個 round 自然回升。
 - 剩低審計flag：montsame/uza EMPTY-BODY（相片文＋短電訊，來源本來就係咁；montsame 嗰批係 retained 舊 feed，下個成功 round 會俾二次檢查剔走）、pictorial DUP-PARA 1 篇（前後兩棵樹同一篇，觀察中）。
 - 用戶側待辦維持：CI repo secret 加 `JINA_API_KEY`（AKP 嗰類靠 Jina 後備嘅源成日撞匿名限流 401/429）。
+
+## 最終核查（2026-12-14，樹 `9a7c8f11`）
+
+- 全樹頁尾標記：MD `^> 原文出處` = 0 檔、XML `<p>原文出處：` = 0 檔（328 XML 全掃）。Hakkatv 最後 4 檔因 CI 連續幾輪 Jina 401 保留舊檔，改為本機補跑生成（15 篇有日期、頁尾 0）直接提交；CI 下個成功 round 會覆寫補齊。
+- 廣告保留：AD_DIVIDER 全樹 808 處（XML）。
+- validator ALL OK、157 測試 OK；audit 淨返 montsame/uza EMPTY-BODY（相片文／短電訊，retained-feedback 滯留，屬已知類別）同 pictorial DUP-PARA 1 篇。
