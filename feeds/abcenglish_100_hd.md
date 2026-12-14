@@ -1,3 +1,63 @@
+### NFL player restrained by teammates after fight, Bears score wild touchdown
+
+*2026-12-14 00:13*
+
+Detroit Lions safety Chuck Clark had to be restrained by his teammates as he reacted with rage to his ejection from Sunday's game against the Tennessee Titans.
+
+標籤：American Football、Sport
+
+> 原文出處：[NFL player restrained by teammates after fight, Bears score wild touchdown](https://www.abc.net.au/news/2026-12-14/detroit-lions-safety-chuck-clark-ejected-nfl-week-14/107495916)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Eastern Arrernte sisters make dream a reality with gallery opening
+
+*2026-12-14｜Elsie Lange*
+
+An Arrernte-owned gallery and cultural space celebrating art, culture, storytelling and language preservation has opened in the centre of Alice Springs.
+
+標籤：Indigenous Australians、Retail Industry、Art
+
+> 原文出處：[Eastern Arrernte sisters make dream a reality with gallery opening](https://www.abc.net.au/news/2026-12-14/nt-alice-springs-gallery-arrernte-sisters-aboriginal-art/107491278)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Australia Post data advertised for sale on dark web for $US15,000
+
+*2026-12-13 23:22｜Ange Lavoipierre*
+
+The stolen Australia Post database of more than 5 million customer records is being advertised for sale on the dark web for $US15,000.
+
+標籤：Cyber Security、Cyber Crime、AI、Data Privacy
+
+> 原文出處：[Australia Post data advertised for sale on dark web for $US15,000](https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### F1 team ends deal with military drone maker after staff walk-out
+
+*2026-12-13 23:01*
+
+The Aston Martin Formula 1 team has ended a partnership with Florida-based Ondas, a company that announced in August it would build Israel's next-generation military tactical attack drones.
+
+標籤：Formula 1、Motor Sports、Sport
+
+> 原文出處：[F1 team ends deal with military drone maker after staff walk-out](https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Advocates say families lack energy security during 'unprecedented heat'
+
+*2026-12-13 22:59｜Rachel Jackson*
+
+Prepayment is the default way of paying for electricity in many Kimberley communities. Families say automatic disconnections are leaving them without cooling or a running fridge on days above 40 degrees.
+
+標籤：Heating and Cooling、Regional Communities、Indigenous Australians
+
+> 原文出處：[Advocates say families lack energy security during 'unprecedented heat'](https://www.abc.net.au/news/2026-12-14/kimberley-power-cuts-prepaid-systems-rising-temepratures/107470550)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Woolworths hack means slashed strawberries and 1,000km grocery run in WA
 
 *2026-12-13 21:57｜Alistair Bates, Mark Bennett, and Neve Brissenden*
@@ -22,7 +82,7 @@ Tim Tszyu has been cleared of serious brain damage as the boxing world remains d
 
 
 ---
-### What is 'castle law' and what would it change in the NT?
+### A billboard in Katherine backs 'castle law'. What does that actually mean?
 
 *2026-12-13 21:20｜James Elton*
 
@@ -30,7 +90,7 @@ Tim Tszyu has been cleared of serious brain damage as the boxing world remains d
 
 標籤：Crime、Laws、State and Territory Government
 
-> 原文出處：[What is 'castle law' and what would it change in the NT?](https://www.abc.net.au/news/2026-12-14/what-is-castle-law-and-what-would-it-change-in-the-nt/107486128)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[A billboard in Katherine backs 'castle law'. What does that actually mean?](https://www.abc.net.au/news/2026-12-14/what-is-castle-law-and-what-would-it-change-in-the-nt/107486128)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -122,7 +182,7 @@ Australia's newest boxing world champion has detailed the extent of his rough up
 
 *2026-12-13 20:00｜Stephen Letts*
 
-Supply disruptions continue across Woolworths in the wake of a cyber attack. The ASX is set to follow Wall Street's lead higher after oil prices and global interest rates fall. Follow live.
+Supply disruptions continue across Woolworths in the wake of a cyber attack. The ASX is set to follow Wall Street's lead higher after oil prices and global interest rates fell. Follow live.
 
 標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
 
@@ -130,15 +190,15 @@ Supply disruptions continue across Woolworths in the wake of a cyber attack. The
 
 
 ---
-### Live: OpenAI chief tells PM 'no evidence' its models behind cyber attacks
+### Live: PM says advanced AI models 'explicitly' discussed with company bosses
 
 *2026-12-13 19:58｜Joshua Boscaini*
 
-Anthony Albanese meets with OpenAI chief during the prime minister's visit to the US. Follow live.
+OpenAI's chief told the prime minister there is no evidence its artificial intelligence models are behind cyber attacks on Australian businesses. Follow live.
 
 標籤：Government and Politics、Federal Government、Parliament
 
-> 原文出處：[Live: OpenAI chief tells PM 'no evidence' its models behind cyber attacks](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Live: PM says advanced AI models 'explicitly' discussed with company bosses](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -202,7 +262,7 @@ A Hobart barrister ends his weekly column in The Mercury after 24 years, saying 
 
 
 ---
-### People at Bondi during terror attack say the trauma is still 'raw'
+### People at Bondi during terror attack say trauma still 'raw'
 
 *2026-12-13 19:19｜Pablo Viñales*
 
@@ -210,7 +270,7 @@ A year on from Australia's worst terrorist attack, those affected by Bondi say t
 
 標籤：Terrorism、Community and Society、Religion
 
-> 原文出處：[People at Bondi during terror attack say the trauma is still 'raw'](https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-community-reflects/107475960)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[People at Bondi during terror attack say trauma still 'raw'](https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-community-reflects/107475960)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -235,63 +295,3 @@ Set on subantarctic Macquarie Island, this new Australian film uses a time-loop 
 標籤：Comedy Movies、Movies
 
 > 原文出處：[Absurdly funny, this twisty-turny time-loop movie will have you in stitches](https://www.abc.net.au/news/2026-12-14/yesterday-island-ivan-aristeguieta/107484914)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Jetting off on your summer holiday? Here's how to stay healthy
-
-*2026-12-13 18:30｜Lauren Roberts*
-
-Are you up to date with your measles vaccine? We ask the experts about which vaccines travellers need, and how to keep safe this holiday season.
-
-標籤：Vaccines and Immunity、Travel Preparation、Christmas、Community and Cultural Events
-
-> 原文出處：[Jetting off on your summer holiday? Here's how to stay healthy](https://www.abc.net.au/news/health/2026-12-14/vaccines-before-you-travel-christmas/107468984)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Charging queues forecast as EV uptake collides with holiday season
-
-*2026-12-13 18:30｜James Purtill and Alex Lim*
-
-EV ownership is outstripping public charging infrastructure; here's what it means for summer road trips.
-
-標籤：Electric Vehicles、Science and Technology、Road Trips、Roads、Technology、Science
-
-> 原文出處：[Charging queues forecast as EV uptake collides with holiday season](https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### A neuroscientist explains friction-maxxing and why it's good for our brains
-
-*2026-12-13 18:30｜Kellie Scott*
-
-Friction-maxxing is the act of deliberately introducing slower and less convenient options to your everyday life. A neuroscientist explains why that's good for our brain.
-
-標籤：Technology、Wellbeing
-
-> 原文出處：[A neuroscientist explains friction-maxxing and why it's good for our brains](https://www.abc.net.au/news/2026-12-14/friction-maxxing-and-how-it-improves-brain-health-explained/107425712)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Lawyer for Amber Heard turns fight to defamation laws silencing women
-
-*2026-12-13 18:30｜Georgia Hitch*
-
-In a new documentary, internationally renowned human rights lawyer Jennifer Robinson examines how costly and public defamation court cases are used to silence women.
-
-標籤：Courts、Human Rights、Human Interest、Women、Journalism、Crime、Government and Politics、Documentaries、Movies
-
-> 原文出處：[Lawyer for Amber Heard turns fight to defamation laws silencing women](https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Hundreds of Tasmanian nurses miss out on graduate jobs
-
-*2026-12-13 18:23｜Ashleigh Barraclough and Josh Duggan*
-
-There are concerns about shrinking opportunities for young Tasmanian workers, after hundreds of nursing graduates missed out on positions and the state government cut the state service graduate program for next year.
-
-標籤：Work、State and Territory Government、Nurses、Public Sector
-
-> 原文出處：[Hundreds of Tasmanian nurses miss out on graduate jobs](https://www.abc.net.au/news/2026-12-14/tasmanian-nurses-miss-out-graduate-jobs-state-service-cut/107473528)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

@@ -100,6 +100,62 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【錯誤】網傳紐約廚師梁傑財之死不存在、實為割器官？陰謀論文章！捐贈器官為家屬決定
+
+*2026-12-14*
+
+網傳紐約地鐵梁傑財命案不存在？多家國際媒體及紐約市議會均有相關記錄；捐贈器官是家屬決定，網傳說法沒有事實依據。
+
+原始稿件：https://docs.google.com/document/d/106JGmP0iOnwbUiN2bABYHSrOEfXpN9Ge38ZNQciphvQ/edit?tab=t.0 原始謠傳版本： 主要流傳這個影片： 並在社群平台流傳： 查證解釋： 資料來源：Reuters - AP - BBC - NBC News - CNN - 中央通訊社 - 聯合新聞網 - ETtoday 新聞雲 - New York City Council - YouTube - X - 世界新聞網 - IBTimes -
+
+（1）網傳訊息出自陰謀論部落格，國際通訊社與外媒皆有跟進梁傑財命案的報導。（2）川普已批准梁傑財家屬赴美的簽證申請，死後捐贈器官是家屬的決定。
+
+網傳「梁傑財慘死不存在」的影片及訊息，內容聲稱發生於 2026 年 11 月 25 日紐約地鐵的梁傑財慘案，不僅過了 14 天仍不見家屬奔喪，還馬上答應捐贈器官，推論這件事可能實際上根本不存在。經查證，傳言出自陰謀論部落格，路透社、美聯社、CNN 等國際通訊社與外媒，以及台灣中央通訊社、聯合新聞網等皆有跟進報導，並非不存在的事件，川普也已批准梁傑財家屬（約 12 人）赴美處理後事的簽證申請。梁傑財過世後，由與他同在美國的表弟吳繼明（Jimmy Wu）負責對外發聲，家屬決定捐贈器官，是希望這場悲劇可以化為陌生人的明燈，網傳訊息沒有事實依據。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEirkY_3M-_ssN7_xamfB-lA6WOn0LNbYCPkqSH2CAwXHUvdhWMxjHiy1c0O0YxZ-63Nq8335cQhWu1eHp_FOiydx6fM6rUzNqZvEL3UBAQAMa3mCnhtDM3I01vzNhmGY36GZJSPkqLpC63kIItj2LaJGk_SA_NisXHbtgArkjs0o2GeK5LPtqKsSKOPHFA%2Fs1600%2Fsocial-cover-1797205960581.png&q=75)
+
+標題： 中國廚師梁傑財慘死事件根本不存在！重點在這…. 關於發生在11月25日紐約地鐵的梁傑財慘案，目前已過14天，惟仍不見他的親屬赴美奔喪，處理後事，卻神秘的答應可割器官。這在華人傳統上處極端不合理現象。這事件怎麼看怎麼怪，於是我必須下個結論，梁傑財的慘死，可能根本不存在！ 我在昨晚直播時已初步揭示本案貓膩，譬如身為42歲的紐約居民，卻沒有中美兩地的社交媒體帳號。除了一張美美的沙龍照外，梁沒任何生活照，沒有與他表弟Jimmy Wu的紐約點滴，沒有妻小與老母的家庭照，甚至連案發當下，如大象事件般，媒體有著矛盾的記載。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjczWUwpWAZOCgrTVy1Gbv3kV3I4vhKItw-EGoPM7gndFF-R0jCskx_L33M9w79ampO3EjecPgfe3DS2112v3X1UAHP3zMuS_Z8Kflxc0U4x3aPz4WRayW5GtFa4RIOhyQFeQPPhoNuy6BX5dh6OlXVEv_wXKLaOlKRyLf9mnW53DBZZXlkr71DrWPlCow%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-14%2520%25E6%25B8%2585%25E6%2599%25A87.54.50-stamped.png&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhY3bMBF-JE1_vMK7yw5bk1FOgGRPCkQ2n-Eqww2gta_dmtX6FrUAZLXdG6TAQqCfUikK3ePKh_yLV52umyGBW_J0xh5uMM3wlskvoaK2cSn2soK9IC1KPnUtZp29sZwjj_wIbRx1yV2YnYLZUdbmcSUgMNxDSTf1tGyKpEPF3EUFCzwxCZG9w2Th50V5o%2Fs1600%2Fclipboard.jpeg&q=75" alt="網傳梁傑財命案相關說法的社群貼文截圖"></div><p align="center"><em>網傳梁傑財命案相關說法的社群貼文截圖</em></p>
+
+根據網傳訊息所附連結，可以找到痞客邦「」於 2026 年 12 月 9 日發布的文章，內容聲稱 11 月 25 日發生在美國紐約的中國廚師梁傑財慘案，至今仍未見家屬赴美奔喪，且火速同意捐贈器官，懷疑這起事件背後另有隱情。MyGoPen ，例如聲稱 2025 年發生的北捷踹人、花蓮光復滅鄉與美國 Kirk 刺殺事件存在關聯性等，內容夾雜許多個人觀點，暫不在本次查核範疇內。回到傳言本身，梁傑財之死是真實發生的案件，包括（Reuters）、（AP）等國際通訊社，國外媒體如 、，台灣媒體如、、等，也都有發布相關報導，可以得知這起案件並非地方性命案，而是全球媒體皆有報導。於 12 月 9 日發布公開聲明，悼念梁傑財之死，美國總統也有親自回覆對於這起案件的看法，紐約市長（Zohran Kwame Mamdani）也在 X 上發文，表示川普已批准梁傑財家屬與兒子赴美的簽證請求，一共有 （來自中國大陸、台灣、委內瑞拉）將到美國處理後事。至於捐贈器官一事，根據 、 等媒體報導，梁傑財於 12 月 4 日去世，，並希望「這場悲劇能成為他人的指路明燈，透過對素未謀面的陌生人，做出最後的慷慨之舉，從表哥的死中找到意義。」總結來說，網傳訊息出自陰謀論文章，各大通訊社與外媒皆有報導梁傑財之死，而他過世後捐贈器官是家屬的決定，傳言提及的各項指控，沒有事實依據。
+
+檢視該部落格過去發布的文章，發現有許多陰謀論描述
+
+他的表弟吳繼明（Jimmy Wu）表示，家人決定捐贈他的器官
+
+New York City teens charged with murder on subway, China protests killing
+
+A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged
+
+What we know about New York subway killing of chef Liang Jie Cai
+
+New York City subway rider dies after alleged brutal subway attack by 12-year-old and teens, sources say
+
+12-year-old among three juveniles charged after Brooklyn chef dies from brutal subway attack
+
+中國廚師紐約地鐵站遭痛毆喪命 12歲涉案少年預計被控謀殺
+
+猛踩致腦死…華裔廚師紐約地鐵站遭痛毆喪命 其中一名兇嫌年僅12歲
+
+華裔廚師慘死！紐約地鐵遭3青少年圍毆「踩踏頭部」 搶救9天不治
+
+Statements from Speaker Menin and Council Members on Council Actions to Support AAPI Community
+
+Trump DEMANDS retribution | President responds to Jacky Liang NYC attack
+
+Mayor Zohran Kwame Mamdani
+
+梁傑財在台灣有親屬 台外交部協助辦簽證奔喪
+
+'We Hope His Life Can Go On': Slain NYC Chef Jacky Liang's Family Chooses To Donate His Organs To Save Lives
+
+> 原文出處：[【錯誤】網傳紐約廚師梁傑財之死不存在、實為割器官？陰謀論文章！捐贈器官為家屬決定](https://www.mygopen.com/2026/12/liang-jie-cai.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【錯誤】網傳高市早苗痛批中國威脅、評論馬喰町站命案？非近期影片！挪用2024年片段
 
 *2026-12-11*
@@ -4189,51 +4245,3 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「重工鲁
 第29回 ITTF-ATTUアジア卓球選手権大会 2026 (ウズベキスタン)
 
 > 原文出處：[【錯誤】亞運會日本男桌選手疑似作弊？遭帶走調查？YouTube農場頻道虛構故事](https://www.mygopen.com/2026/10/youtube.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【誤導】影片：全支付驚爆39人慘遭盜刷340萬？別綁銀行帳戶？實為釣魚網站詐騙與誇大描述
-
-*2026-10-02*
-
-原始謠傳版本： 並在社群平台流傳這樣的影片： 查證解釋： 資料來源：經濟日報 - 全支付 - CIO Taiwan - 數位時代 - 中央通訊社 - 延伸閱讀：
-
-（1）事件發生於 2025 年 11 月，實為詐騙集團利用假的全支付釣魚網站騙取個資與驗證碼，藉此盜刷。 （2）銀行轉帳比信用卡「危險百倍」為誇大描述，重點是切勿點擊不明連結或提供驗證碼給他人。
-
-網傳「全支付爆盜刷事件」的影片及訊息，內容聲稱全支付發生盜刷事件，共有 39 人受害，損失金額約 340 萬元，顯示銀行帳戶轉帳比信用卡危險百倍。經查證，傳言實為 2025 年 11 月發生的盜刷事件，該次事故並非全支付發生個資外洩，而是詐騙集團偽冒全支付官網，受害者進入釣魚網站輸入個資與提供驗證碼（OTP）後，隨即遭到盜刷。一般來說，消費者使用信用卡、簽帳卡（銀行轉帳）還是現金屬於個人自由，影片為誇大描述，重點是不要隨意點擊不明連結，或是將驗證碼提供給他人，才能杜絕詐騙。
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjSBuvxdySgcqyHlvSCai0XCsw78Y51IwA54HR215C_JAEuDZ7dXtvI4WAO4hxvA3z5PPWIk-iyW2k4VuN87afBKkJhLHA68MJi3SezIZ3APzwI4TnE5qGVxBUDJqbalp9fiod5PEJ2bCi3kIRhg36DSmtC-Xz4x5ReYQGYhiaPh9svexibwnraWbpG7g%2Fs1600%2Fsocial-cover-1790947724212.png&q=75)
-
-網傳影片：全支付爆發盜刷事件？39 人受害？
-
-全支付驚爆39人慘遭盜刷340萬！為什麼綁定「銀行帳戶」比信用卡危險百倍？30秒教你改設定自保 #全支付 #盜刷 #銀行帳戶#信用卡 #資安危機#帳戶被盜 #詐騙警訊#shorts
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjjflulnQaya7ECafRyA1YWY64NmkykNplFraSaWZXZRnxfptj7ERZihaNxltNoTSI1efHgCVrM96f9nH8O48Xae-cFedpnM_o6GZugTHEQFwGjeaTYlY7uFdexufa-vvzfQBKfE7ILtyCfgWL4QZQlZUNgT8ELkl28KvBUGiUKxXdQl97vdO90KK0t4Vw&q=75)
-
-MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地誌」於 2026 年 9 月 27 日發布的短片，經檢視後，確認即為網傳影片原始出處。「寶島地誌」屬於內容農場頻道，自 2026 年 5 月 6 日創立以來，發布過 88 部影片，多數為短影音，主題大都圍繞台灣社會民生議題，。 以「全聯盜刷 340 萬」等關鍵字進行搜索，可以找到於 2025 年 12 月 3 日的報導，內容提到全支付於 11 月初發生釣魚盜刷事件，共有 39 名用戶受害，損失金額約 340 萬元，報導內容與傳言大致相同。根據全支付官方於 11 月 3 日發布的，，詐騙集團發送電子郵件給受害者，聲稱全支付帳號要進行安全更新，並於信中附上釣魚連結，用戶點擊後，會進到假的全支付網站，要求輸入個資，並誘導民眾完成手機驗證（OTP），一旦輸入，詐騙集團就能登入用戶帳戶進行盜刷。全支付的聲明也提到防範詐騙 4 大要點：1. 切勿點擊可疑連結，請確認網址是否為品牌官方網站或 App。2. 請勿提供任何個資或驗證碼（OTP） 給未經查證之陌生來源。3. 若發現疑似詐騙行為，請立即撥打 165 反詐騙專線或報警處理。4. 如已提供資料或遭盜刷，請儘速聯繫發卡銀行與遭偽冒單位官方客服，以利後續協助。至於網傳影片後半段的內容，可以參考當時全支付盜刷事件爆發後，「數位時代」於 11 月 6 日發布的文章，提到為何推薦使用信用卡，而非使用銀行轉帳或是即時扣款。不過，信用卡與銀行帳戶扣款的核心差異，在於信用卡是「先消費、後付款」（有信用額度上限），銀行帳戶則是「即刷即扣」（有多少錢扣多少），。於 2025 年 11 月 11 日的報導，金管會銀行局副局長王允中指出，如果消費者沒有過失但卻出現盜用，不管是綁定信用卡或綁定銀行帳戶，電子支付機構都要負責。不過，如果是選擇綁定信用卡，若出問題時，第二條路是找發卡機構，透過爭議款方式處理。但王允中也提醒，根據規定，電子支付機構都要遵守定型化契約應記載及不得記載事項，如果用戶資料被盜用，電子支付機構原則上須負責，除非可以證明沒有故意或過失；但如果是消費者自行把 OTP（一次性密碼）輸入傳給別人，那就不可歸責於電子支付機構。總結來說，網傳訊息出自 2025 年 11 月發生的事件，當時詐團利用釣魚網站，詐騙全支付用戶，並非使用全支付個資會外洩；消費綁定信用卡還是簽帳卡是個人自由，「危險百倍」的說法屬於誇大描述，重點還是不要隨意點擊不明連結，或是把驗證碼（OTP）授予他人。
-
-所有影片皆使用來源不明的畫面，並且搭配 AI 旁白配音，加上聳動標題，吸引民眾點閱，賺取流量，並非優良的資訊獲取管道
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjKPa5BrcZIw0UJ2yVeulZWHOiWwEnGl-2f7Ku6S1_VIwWxd1I5uZ3e8bnEEqSCdRozyfyA-S58jQFL0BgFcS9iL_p8cfO5RoZm5yRxDSqHoIQraJctRqeK3DhKivzs5Becl1Uj5frtF1_RyD2_PefIk_T5xShndVHlrB8vsVWBPNh1FBotyydXgg2gpXE&q=75)
-
-此次盜刷事件並非全支付發生消費者個資外洩，而是典型的詐騙
-
-《全支付被盜刷，8 萬元一夜蒸發！從 3 大保障解構支付安全網：為什麼你該用「信用卡」？》
-
-要使用哪種消費方式，屬於消費者個人自由，並沒有對錯
-
-全支付首度曝盜刷金額！39人被詐340萬元
-
-【重要公告】全支付嚴正聲明：請注意近期網路各種詐騙行為，全支付消費者資料安全無虞，針對部分社群不實言論將保留法律告訴權
-
-【全支付盜刷事件】你需要知道：偽冒釣魚如何發生、該如何判斷與應對
-
-全支付被盜刷，8萬元一夜蒸發！從3大保障解構支付安全網：為什麼你該用「信用卡」？
-
-全支付傳遭盜刷通報重大偶發 金管會：17日前交報告
-
-【錯誤】網傳全聯超商這13款熟食即食熟食不能吃的影片？出自AI內容農場頻道！缺乏檢驗依據
-
-【詐騙】親戚家小孩參加繪畫比賽幫忙投票？要輸入簡訊驗證碼？當心LINE帳號遭盜用
-
-> 原文出處：[【誤導】影片：全支付驚爆39人慘遭盜刷340萬？別綁銀行帳戶？實為釣魚網站詐騙與誇大描述](https://www.mygopen.com/2026/10/PXPayPlus.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準

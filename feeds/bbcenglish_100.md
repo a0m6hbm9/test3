@@ -18,13 +18,13 @@ Europe correspondent Nick Beake reports from inside Baric a day after a deadly b
 
 
 ---
-### Burnham won't walk out if Putin joins G20 via video
+### Burnham will call out Putin if he joins G20 via video
 
 *2026-12-13 21:36*
 
 The prime minister tells reporters he will stay in meetings to "call out" Russia's invasion of Ukraine.
 
-> 原文出處：[Burnham won't walk out if Putin joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Burnham will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -188,6 +188,16 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 
 
 ---
+### Canada's former Prime Minister Paul Martin dies aged 88
+
+*2026-12-13 23:00*
+
+Prime Minister Mark Carney said Martin "was devoted to his country and leaves an extraordinary legacy of public service".
+
+> 原文出處：[Canada's former Prime Minister Paul Martin dies aged 88](https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Archbishop of Westminster Richard Moth to become Cardinal
 
 *2026-12-13 16:14*
@@ -195,16 +205,6 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo.
 
 > 原文出處：[Archbishop of Westminster Richard Moth to become Cardinal](https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### The Chase star in hospital after falling ill before panto
-
-*2026-12-13 11:21*
-
-Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriously unwell".
-
-> 原文出處：[The Chase star in hospital after falling ill before panto](https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -268,13 +268,13 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-### Match of the Day
+### Defensive shambles and missed chances - Man Utd survival in serious doubt
 
-*2026-12-13 23:42*
+*2026-12-13 23:23*
 
-Leaders Arsenal face Bournemouth on a busy Sunday in the Premier League.
+Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.
 
-> 原文出處：[Match of the Day](https://www.bbc.co.uk/iplayer/episode/m0035lq3?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Defensive shambles and missed chances - Man Utd survival in serious doubt](https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -285,6 +285,16 @@ Leaders Arsenal face Bournemouth on a busy Sunday in the Premier League.
 Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.
 
 > 原文出處：[Aston Martin ditch sponsor that supplies Israeli army](https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 'Inconsistent but electric' - why future looks bright for Emery's new Villa
+
+*2026-12-13 23:19*
+
+Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.
+
+> 原文出處：['Inconsistent but electric' - why future looks bright for Emery's new Villa](https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -305,3 +315,13 @@ Why does Arsenal's Premier League title defence increasingly feel like a formali
 English pair Alex Fitzpatrick and Lottie Woad finish 28 under to win the 2026 Grant Thornton Invitational.
 
 > 原文出處：[England's Fitzpatrick and Woad win Grant Thornton Invitational](https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Resilient Rangers end trophy famine - now they hope feast will follow
+
+*2026-12-13 19:35*
+
+It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.
+
+> 原文出處：[Resilient Rangers end trophy famine - now they hope feast will follow](https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

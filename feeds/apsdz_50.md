@@ -64,6 +64,8 @@
 
 *2026-12-13*
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0ffe9f9f3f5ddf8510b5aa31867e5ef6.webp&q=75)
+
 总理会见联合国副秘书长兼《联合国防治荒漠化公约》执行秘书
 
 2026年十二月13日 周日 20:04
@@ -110,6 +112,8 @@
 
 *2026-12-13*
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb7ae8e63877731d36e77cb9c0b56f734.webp&q=75)
+
 纳斯里先生会见中国全国人民代表大会常务委员会委员长赵乐际
 
 2026年十二月13日 周日 19:57
@@ -139,6 +143,8 @@
 ### 民防总局局长接见安哥拉民防部门负责人
 
 *2026-12-13*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F78d7f6b58ae4d2c4844263d4a4f095d3.webp&q=75)
 
 2026年十二月13日 周日 19:42
 

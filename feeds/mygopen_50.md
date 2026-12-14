@@ -100,6 +100,62 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【錯誤】網傳紐約廚師梁傑財之死不存在、實為割器官？陰謀論文章！捐贈器官為家屬決定
+
+*2026-12-14*
+
+網傳紐約地鐵梁傑財命案不存在？多家國際媒體及紐約市議會均有相關記錄；捐贈器官是家屬決定，網傳說法沒有事實依據。
+
+原始稿件：https://docs.google.com/document/d/106JGmP0iOnwbUiN2bABYHSrOEfXpN9Ge38ZNQciphvQ/edit?tab=t.0 原始謠傳版本： 主要流傳這個影片： 並在社群平台流傳： 查證解釋： 資料來源：Reuters - AP - BBC - NBC News - CNN - 中央通訊社 - 聯合新聞網 - ETtoday 新聞雲 - New York City Council - YouTube - X - 世界新聞網 - IBTimes -
+
+（1）網傳訊息出自陰謀論部落格，國際通訊社與外媒皆有跟進梁傑財命案的報導。（2）川普已批准梁傑財家屬赴美的簽證申請，死後捐贈器官是家屬的決定。
+
+網傳「梁傑財慘死不存在」的影片及訊息，內容聲稱發生於 2026 年 11 月 25 日紐約地鐵的梁傑財慘案，不僅過了 14 天仍不見家屬奔喪，還馬上答應捐贈器官，推論這件事可能實際上根本不存在。經查證，傳言出自陰謀論部落格，路透社、美聯社、CNN 等國際通訊社與外媒，以及台灣中央通訊社、聯合新聞網等皆有跟進報導，並非不存在的事件，川普也已批准梁傑財家屬（約 12 人）赴美處理後事的簽證申請。梁傑財過世後，由與他同在美國的表弟吳繼明（Jimmy Wu）負責對外發聲，家屬決定捐贈器官，是希望這場悲劇可以化為陌生人的明燈，網傳訊息沒有事實依據。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEirkY_3M-_ssN7_xamfB-lA6WOn0LNbYCPkqSH2CAwXHUvdhWMxjHiy1c0O0YxZ-63Nq8335cQhWu1eHp_FOiydx6fM6rUzNqZvEL3UBAQAMa3mCnhtDM3I01vzNhmGY36GZJSPkqLpC63kIItj2LaJGk_SA_NisXHbtgArkjs0o2GeK5LPtqKsSKOPHFA%2Fs1600%2Fsocial-cover-1797205960581.png&q=75)
+
+標題： 中國廚師梁傑財慘死事件根本不存在！重點在這…. 關於發生在11月25日紐約地鐵的梁傑財慘案，目前已過14天，惟仍不見他的親屬赴美奔喪，處理後事，卻神秘的答應可割器官。這在華人傳統上處極端不合理現象。這事件怎麼看怎麼怪，於是我必須下個結論，梁傑財的慘死，可能根本不存在！ 我在昨晚直播時已初步揭示本案貓膩，譬如身為42歲的紐約居民，卻沒有中美兩地的社交媒體帳號。除了一張美美的沙龍照外，梁沒任何生活照，沒有與他表弟Jimmy Wu的紐約點滴，沒有妻小與老母的家庭照，甚至連案發當下，如大象事件般，媒體有著矛盾的記載。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjczWUwpWAZOCgrTVy1Gbv3kV3I4vhKItw-EGoPM7gndFF-R0jCskx_L33M9w79ampO3EjecPgfe3DS2112v3X1UAHP3zMuS_Z8Kflxc0U4x3aPz4WRayW5GtFa4RIOhyQFeQPPhoNuy6BX5dh6OlXVEv_wXKLaOlKRyLf9mnW53DBZZXlkr71DrWPlCow%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-14%2520%25E6%25B8%2585%25E6%2599%25A87.54.50-stamped.png&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhY3bMBF-JE1_vMK7yw5bk1FOgGRPCkQ2n-Eqww2gta_dmtX6FrUAZLXdG6TAQqCfUikK3ePKh_yLV52umyGBW_J0xh5uMM3wlskvoaK2cSn2soK9IC1KPnUtZp29sZwjj_wIbRx1yV2YnYLZUdbmcSUgMNxDSTf1tGyKpEPF3EUFCzwxCZG9w2Th50V5o%2Fs1600%2Fclipboard.jpeg&q=75" alt="網傳梁傑財命案相關說法的社群貼文截圖"></div><p align="center"><em>網傳梁傑財命案相關說法的社群貼文截圖</em></p>
+
+根據網傳訊息所附連結，可以找到痞客邦「」於 2026 年 12 月 9 日發布的文章，內容聲稱 11 月 25 日發生在美國紐約的中國廚師梁傑財慘案，至今仍未見家屬赴美奔喪，且火速同意捐贈器官，懷疑這起事件背後另有隱情。MyGoPen ，例如聲稱 2025 年發生的北捷踹人、花蓮光復滅鄉與美國 Kirk 刺殺事件存在關聯性等，內容夾雜許多個人觀點，暫不在本次查核範疇內。回到傳言本身，梁傑財之死是真實發生的案件，包括（Reuters）、（AP）等國際通訊社，國外媒體如 、，台灣媒體如、、等，也都有發布相關報導，可以得知這起案件並非地方性命案，而是全球媒體皆有報導。於 12 月 9 日發布公開聲明，悼念梁傑財之死，美國總統也有親自回覆對於這起案件的看法，紐約市長（Zohran Kwame Mamdani）也在 X 上發文，表示川普已批准梁傑財家屬與兒子赴美的簽證請求，一共有 （來自中國大陸、台灣、委內瑞拉）將到美國處理後事。至於捐贈器官一事，根據 、 等媒體報導，梁傑財於 12 月 4 日去世，，並希望「這場悲劇能成為他人的指路明燈，透過對素未謀面的陌生人，做出最後的慷慨之舉，從表哥的死中找到意義。」總結來說，網傳訊息出自陰謀論文章，各大通訊社與外媒皆有報導梁傑財之死，而他過世後捐贈器官是家屬的決定，傳言提及的各項指控，沒有事實依據。
+
+檢視該部落格過去發布的文章，發現有許多陰謀論描述
+
+他的表弟吳繼明（Jimmy Wu）表示，家人決定捐贈他的器官
+
+New York City teens charged with murder on subway, China protests killing
+
+A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged
+
+What we know about New York subway killing of chef Liang Jie Cai
+
+New York City subway rider dies after alleged brutal subway attack by 12-year-old and teens, sources say
+
+12-year-old among three juveniles charged after Brooklyn chef dies from brutal subway attack
+
+中國廚師紐約地鐵站遭痛毆喪命 12歲涉案少年預計被控謀殺
+
+猛踩致腦死…華裔廚師紐約地鐵站遭痛毆喪命 其中一名兇嫌年僅12歲
+
+華裔廚師慘死！紐約地鐵遭3青少年圍毆「踩踏頭部」 搶救9天不治
+
+Statements from Speaker Menin and Council Members on Council Actions to Support AAPI Community
+
+Trump DEMANDS retribution | President responds to Jacky Liang NYC attack
+
+Mayor Zohran Kwame Mamdani
+
+梁傑財在台灣有親屬 台外交部協助辦簽證奔喪
+
+'We Hope His Life Can Go On': Slain NYC Chef Jacky Liang's Family Chooses To Donate His Organs To Save Lives
+
+> 原文出處：[【錯誤】網傳紐約廚師梁傑財之死不存在、實為割器官？陰謀論文章！捐贈器官為家屬決定](https://www.mygopen.com/2026/12/liang-jie-cai.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【錯誤】網傳高市早苗痛批中國威脅、評論馬喰町站命案？非近期影片！挪用2024年片段
 
 *2026-12-11*
@@ -2111,55 +2167,3 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 【查證】雞蛋微波變炸蛋？吃一口雞蛋後舌頭被炸爛？微波當心！專家詳解正確觀念
 
 > 原文出處：[【錯誤】網傳用冷水煮蛋是錯的？把每一顆雞蛋煮成垃圾？假冒機構報告！硫化亞鐵不實說法影片](https://www.mygopen.com/2026/11/eggs.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【錯誤】中研院努力了10年才完成的排毒最強食物？資深謠言！假冒冠名並無此研究
-
-*2026-11-09*
-
-原始謠傳版本： 並在社群平台流傳： 查證解釋： 延伸閱讀：
-
-（1）中研院曾經澄清「沒有從事此研究」，傳言為假冒冠名的錯誤訊息。（2）MyGoPen 曾於 2017、2019 年提出這個傳言的查核報告，最近改編版本又開始流傳。
-
-網路流傳「中研院努力了10年才完成的排毒最強的食物」貼文，但根據過去 MyGoPen 多次查核，不但中研院沒有這個研究，專家也同時強調，不同蔬菜各有營養成分，但這些營養成分其實別的蔬菜水果也都有，均衡、多元才是正確的飲食觀念，也才是能長期維持的飲食習慣。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjbOyV0XmAipVzBgGQxV4RTpmwvQ36Gb7Gq_sXu_qhepIwrX5Y-pI9ETV8O5Xk1GJZY96Ps5MUJdc6l0YBriT1xeIuzLAVcLUe3Wa7mWTSV1_269-OWS-8SY9SAAOhpgyJjTMtUlnr81YqKNxcbMYmFupqHUG1D003i-MVLRL6v4jl5TTUrkmSswTbUYFg%2Fs1600%2Fsocial-cover-1794211375712.png&q=75)
-
-中研院努力了10年才完成的排毒最強食物？
-
-中研院努力了10年才完成的排毒最強的食物…依序 1. 地瓜 2. 綠豆 3. 燕麥 4. 薏仁 5. 小米 6. 糙米 7. 紅豆 8. 胡蘿蔔 9. 山藥 10. 牛蒡 11. 蘆筍 12. 洋蔥 13. 蓮藕 14. 白蘿蔔 15. 山茼蒿 (裂葉茼蒿) 16. 地瓜葉 17. 蘿蔔葉 18. 川七 19. 優格 20. 醋 記得儲存, 也請轉發給您的親朋好友哦‼️
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgSRGP1ELCE_Qj5y2G3QePMbHEtPc4-3CK0iekL3bcfR8tyXrP9YTBzdCFPDa2XT46mffEtjhDQWjv60yi6WoLZ4PoGY_9a_hNrbyEN5SnFPeOsq8DvWa_yzLq6OKOUwRTJO5Vz-RTdC74ugUIr8j86vOzSQHeHq0LQkIewCRQUMeFo_IlC0rQaWekflrE%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-11-09%2520%25E4%25B8%258B%25E5%258D%25883.51.59-stamped.png&q=75)
-
-MyGoPen 在 2017 年 10 月發布「」，這篇查核報告引用過去曾有民眾去信詢問中研院，，並且強調研究成果都會登載於官網或是研究專刊，並註明刊名、日期等，提醒民眾這個出處不明的網路消息並非中研院所發布。 此外，2019 年 6 月相關的網路傳言又開始頻繁出現，MyGoPen 當時也提出 查核報告，再次闢謠有關中研院十大排毒食物，可見相關傳言每隔幾年，就會再次死灰復燃、重新流傳。 傳言第 1 項的地瓜、第 9 項的山藥，過去 MyGoPen 就曾於 2022 年 9 月提出查核報告，報告中「科學的養生保健」站長、加州大學舊金山分校（UCSF）醫學院教授林慶順表示，地瓜固然營養價值高，；而山藥並不等於山藥萃取物。由於傳言「排毒食物」的說法，並沒有明確指出「排毒」的意思是肝臟解毒、腸道排便、腎臟排尿，可見地瓜排毒、地瓜抗癌等說法廣泛在網路上流傳，但都缺乏科學實證。 傳言第 2 項是綠豆，MyGoPen 曾於 2022 年 4 月發布查核報告，報告中馬光中醫診所的中醫師鄭鴻強指出，綠豆皮含有大量抗氧化成分、如類黃酮等，能解熱毒，還有消腫、明目等功能，但綠豆性涼，如果飲用過多可能會拉肚子。 傳言第 8 項的紅蘿蔔、第 12 項的洋蔥，MyGoPen 2024 年 2 月刊登查核報告，報告中臺安醫院營養師孫榕表示： （1）紅蘿蔔有 β-胡蘿蔔素、維生素E；洋蔥則有類黃酮素、槲皮素、含硫化合物、蒜素等。（2）不同蔬菜各有營養成分，但這些營養成分其實別的蔬菜水果也都有，只要是當季、當地的生鮮食材都是好的選擇，當季最新鮮、營養成分最飽足，而當地可以減少食材運送導致營養成分的流失。 由上述列舉的 MyGoPen 查核報告可知，，傳言為錯誤資訊。 總結而言，傳言在沒有提出研究出處、科學證據的情況下，就貿然說某些食物是中研院研究出來的最強排毒食物，民眾看到這樣的訊息，應該就能據此判斷出可信度極低。此外，有的版本說是「中研院花費八年」、有的版本說「中研院努力十年」，東拼西湊、以訛傳訛的痕跡非常可疑。MyGoPen 提醒民眾，這種沒頭沒尾、查不到細節的傳言，不是正確、良好的養生健康知識來源，應以衛福部、各大醫學中心、醫學會的衛教為準。
-
-（一）中研院：沒有此研究 最早自 2017 年就開始流傳
-
-【假LINE】讓身體蠢蠢欲動的癌細胞多睡覺？十大恐怖美食？排毒最強的食物？全都是謠言啦！
-
-中研院回覆表示「院內可能相關之研究單位皆無研究人員從事此研究」
-
-「【假LINE】衛福部公布大腸癌的主因來自十大恐怖美食？謠言」
-
-（二）營養師：不同蔬菜各有營養成分 別的蔬菜水果也都有
-
-「【誤導】天天吃地瓜、茄子等食物殺死癌細胞？錯誤說法！營養師詳解相關研究」
-
-但「日本研究地瓜抗癌第一名」的說法，並沒有醫學實證依據
-
-「【誤導】甘草綠豆水能排疫苗中毒？解鉛中毒？無科學依據！腎臟病或心臟病患者應注意」
-
-「【易誤解】抗癌防老的哈佛蔬菜湯？食療的相關功效？建議多元攝取營養！專家詳解」
-
-相關食物雖各有營養，但傳言「最強排毒食物」的說法，既沒有引述的研究出處、也沒提出科學證據
-
-【易誤解】喝自製地瓜葉飲品抗癌縮小腫瘤？務必尋求正規治療！醫師詳解
-
-【錯誤】網傳洋蔥是尿酸殺手的影片？勿過度解讀！醫：誇大成效說法
-
-【錯誤】網傳吃鹼性食物？鹼化身體的方法？假借冠名研究與不實說法
-
-【錯誤】吃優酪乳、優格使腸道環境嚴重惡化？益生菌誤導描述！專家詳解
-
-> 原文出處：[【錯誤】中研院努力了10年才完成的排毒最強食物？資深謠言！假冒冠名並無此研究](https://www.mygopen.com/2026/11/food.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準

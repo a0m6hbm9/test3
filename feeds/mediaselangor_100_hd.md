@@ -1,3 +1,41 @@
+### 锡米山新村更换老旧水管 王俊伟：5公里工程完成37%
+
+*2026-12-14 00:00｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fddf271b867525db74ac4322eeeaf8f8c.jpg&q=75" alt="锡米山新村更换老旧水管 王俊伟：5公里工程完成37%"></div><p align="center"><em>锡米山新村更换老旧水管 王俊伟：5公里工程完成37%</em></p>
+
+（莎阿南14日讯）锡米山新村老旧水管更换工程持续推进，目前已完成约1.8公里新水管铺设，占全长5公里工程的约37%，以改善当地供水系统，减少水供中断问题。
+
+无拉港州议员王俊伟日前与团队前往工程现场巡视，了解施工进度及工程落实情况。
+
+他在脸书发文指出，这项工程获得今年度拨款，并由雪州水供管理公司（Air Selangor）负责执行，主要针对村内已使用约40年的老旧供水管进行全面更换。
+
+他说，希望工程能够按计划顺利竣工，通过更换老旧水管，减少水管爆裂事故，避免村民频频面对水供中断的问题。
+
+“一个运动一个地方政府”兼顾各运动 王俊伟：设施应公平分配
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fe9f14eab921bbb516447444a55e8e3ac.jpg&q=75" alt="“一个运动一个地方政府”兼顾各运动 王俊伟：设施应公平分配"></div>
+
+加影无拉港昌明杯篮球赛登场 发掘篮球新秀为雪州储备人才
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F298f10becaeb55db62be1423b8c20978.jpg&q=75" alt="加影无拉港昌明杯篮球赛登场 发掘篮球新秀为雪州储备人才"></div>
+
+【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资
+
+Siti Rohaizah Zainal
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F2b55381cb54b40ce211a93a7670ce073.jpg&q=75" alt="【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资"></div>
+
+资讯传播快更须独立思考 王俊伟：年轻人应辨别真伪
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa0755125212de64d4a94b90b595b83f9.jpg&q=75" alt="资讯传播快更须独立思考 王俊伟：年轻人应辨别真伪"></div>
+
+標籤：锡米山新村、水管更换、王俊伟
+
+> 原文出處：[锡米山新村更换老旧水管 王俊伟：5公里工程完成37%](https://mediaselangor.com/zh/2026/12/412637)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 《A Night of Soul》演唱会临时取消 沙登警方接获7宗投报
 
 *2026-12-13 11:50｜雪兰莪媒体团队*
@@ -152,7 +190,7 @@
 
 *2026-12-13 11:13｜Suhaila Shahrul Annuar*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/bbf340f347593612a82d23c794259d97.jpg?w=1200&ssl=1&quality=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div><p align="center"><em>雪州每周监督快速防洪工程 年底目标完成率近九成</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fbbf340f347593612a82d23c794259d97.jpg&q=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div><p align="center"><em>雪州每周监督快速防洪工程 年底目标完成率近九成</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9346af75ec5b505007a09d3f37543cbf.jpg&q=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div>
 
@@ -1630,47 +1668,11 @@ DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F11e58bd68b0cdbb6d27c013872df11c1.jpg&q=75" alt="武吉古布路墓地疑遭侵占 半年埋葬约30外籍遗体"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/a4e849300e1dbf3560e02428af742c0a.jpg?w=1200&ssl=1&quality=75" alt="加埔住家凌晨失火 一家五口烧伤"></div><p align="center"><em>加埔住家凌晨失火 一家五口烧伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa4e849300e1dbf3560e02428af742c0a.jpg&q=75" alt="加埔住家凌晨失火 一家五口烧伤"></div><p align="center"><em>加埔住家凌晨失火 一家五口烧伤</em></p>
 
 標籤：巴生、中路园、猴子、甘国泰
 
 > 原文出處：[巴生中路园槟城8路猴患扰民 市议员建议设捕笼缓解问题](https://mediaselangor.com/zh/2026/12/412476)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪
-
-*2026-12-12 10:51｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Facb396fe4eac9177790b3187e6fdf2db.jpg&q=75" alt="武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪"></div><p align="center"><em>武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7ebda91d045a9ef3a5696f65813af8cf.jpg&q=75" alt="武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪"></div>
-
-（莎阿南12日讯）针对 巴生武吉拉惹镇 早前发生严重积水事件，巴生新城区州议员柯鹏飞建议在旧火车路（Jalan Keretapi Lama）水闸增设抽水泵，以加强当地排水能力，降低再次发生积水的风险。
-
-他今日在脸书发文指出，在他与雪州农业及基础设施行政议员拿督依兹汉，以及雪州和巴生县水利灌溉局（JPS）代表巡视灾区后，当局已迅速跟进相关建议，并采取改善措施。
-
-“当局已于12月4日安装一台移动式自吸抽水泵，每秒抽水量约280公升，目前已准备就绪，必要时可配合现有固定式抽水泵运作，加快武吉拉惹镇及双溪普鲁路一带的排水。”
-
-他说，现有固定式抽水泵自2025年9月投入运作，新增的移动式抽水泵则可进一步提升当地排水效率。
-
-此外，巴生皇城市政厅（MBDK）市议员严玉梅也代表他前往现场，监督抽水泵安装工程，并了解水闸附近新桥梁的建设进度。
-
-他指出，待新桥竣工并开放通车后，原有道路将改建为水闸排水池，进一步提升当地的蓄水及排水能力。
-
-另一方面，他也促请目前在双溪普鲁路一带进行工程的发展商，加快排水系统及相关基础设施的建设，以免类似积水事件再次发生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F818e64bf7a97f424c584650b5576b0ff.jpg&q=75" alt="丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险"></div><p align="center"><em>丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e94984ba8b2fa581b85d60e46fa8a6f.jpg&q=75" alt="巴生中路园槟城8路猴患扰民 市议员建议设捕笼缓解问题"></div><p align="center"><em>巴生中路园槟城8路猴患扰民 市议员建议设捕笼缓解问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F11e58bd68b0cdbb6d27c013872df11c1.jpg&q=75" alt="武吉古布路墓地疑遭侵占 半年埋葬约30外籍遗体"></div><p align="center"><em>武吉古布路墓地疑遭侵占 半年埋葬约30外籍遗体</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/a4e849300e1dbf3560e02428af742c0a.jpg?w=1200&ssl=1&quality=75" alt="加埔住家凌晨失火 一家五口烧伤"></div><p align="center"><em>加埔住家凌晨失火 一家五口烧伤</em></p>
-
-標籤：巴生、武吉拉惹镇、积水、抽水泵
-
-> 原文出處：[武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪](https://mediaselangor.com/zh/2026/12/412473)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2304,7 +2306,7 @@ DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fd582fcbaf7ada016aba171c0429423ce.jpg&q=75" alt="【联访欧阳捍华】效仿KLIA航空城模式 PKFZ拟推海运电商一站式清关"></div><p align="center"><em>【联访欧阳捍华】效仿KLIA航空城模式 PKFZ拟推海运电商一站式清关</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/37269773b09ee50e83fd654c75eb885d.png?w=1200&ssl=1&quality=75" alt="🚢 雪州推动第三港口计划 预计2028年动工"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F37269773b09ee50e83fd654c75eb885d.png&q=75" alt="🚢 雪州推动第三港口计划 预计2028年动工"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
 
 標籤：巴生港口、巴生港务局、欧阳捍华、港口、北港、西港、吞吐量、集装箱
 
@@ -2652,7 +2654,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F6cf17da69b92544660c5a16682783f8b.jpg&q=75)
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/04f68be50f0a63d82a85a2ab43fd457d.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家4/5】不是“抓了就算” 地方政府面对治理挑战"></div><p align="center"><em>【街头，不该是它唯一的家4/5】不是“抓了就算” 地方政府面对治理挑战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F04f68be50f0a63d82a85a2ab43fd457d.jpg&q=75" alt="【街头，不该是它唯一的家4/5】不是“抓了就算” 地方政府面对治理挑战"></div><p align="center"><em>【街头，不该是它唯一的家4/5】不是“抓了就算” 地方政府面对治理挑战</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F04%2Ffecf273664443602f09d0b431c1692eb.jpg&q=75" alt="黄瑞林：流浪动物政策须与时并进 确保动物福利获保障"></div><p align="center"><em>黄瑞林：流浪动物政策须与时并进 确保动物福利获保障</em></p>
 
@@ -3098,7 +3100,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 “LRT3的通车对巴生区的居民与商家肯定是利好消息，因为这条现代化的公共交通系统已有效的贯通巴生，为社区发展注入新的活力。”
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/f3f68d045f597c219d0ac4d7f9ecd963.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Ff3f68d045f597c219d0ac4d7f9ecd963.jpg&q=75)
 
 巴生市中心与老街最能体现沉寂的缩影。务边路、太平街与中路，曾是商贸繁盛的地带，但如今人潮锐减，店屋大量空置。
 
@@ -3496,7 +3498,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
@@ -3606,7 +3608,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
@@ -3654,7 +3656,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
@@ -3670,31 +3672,31 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F33.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/21-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F21-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F17-500x338.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F30-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F41-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F41-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/40-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F40-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/54-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F54-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/57-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F57-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/51-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F51-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/4-1-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F4-1-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/11-1-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F11-1-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/23-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F23-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/39-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F39-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/46-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F46-500x333.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
 
 距离吉隆坡市中心约二十公里的安邦（Ampang），拥有百年老街这一珍贵文化瑰宝。这里早期大批华人南迁拓荒，挥洒汗水筑起家园，因此被誉为“吉隆坡开埠的火车头”。
 
@@ -3780,7 +3782,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F93da0c982586745af0156d1c1ad0d60d.jpg&q=75" alt="雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
@@ -3852,15 +3854,15 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7957-500x333.jpg&q=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7958-500x333.jpg&q=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7958-500x333.jpg&q=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7960-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7960-500x333.jpg&q=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7978-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7978-500x333.jpg&q=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7981-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7981-500x333.jpg&q=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7973-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7973-500x333.jpg&q=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
 
 在高楼林立、繁华热闹的八打灵再也，有一个同样热闹却别具文化底蕴的地方——双溪威新村！
 
@@ -3928,9 +3930,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 魅力四射的雪邦闪亮登场，逐渐成为雪兰莪热门旅游胜地之一，势必让来自各年龄层的游客都能找到属于自己的独特旅游体验！ 坐落在雪州南部的雪邦完美融合了迷人的自然风光、现代气息和丰富的文化遗产，是州内旅游宣传活动中最全方位、最值得一游的地区之一。 这里不仅仅是搭乘飞机抵达或离开大马的中转站，更是一个精彩...
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/001.jpg?w=1200&ssl=1&quality=75" alt="假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！"></div><p align="center"><em>假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2F001.jpg&q=75" alt="假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！"></div><p align="center"><em>假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/Farm-Fresh-@-UPM-500x333.jpg?w=1200&ssl=1&quality=75" alt="假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FFarm-Fresh-%40-UPM-500x333.jpg&q=75" alt="假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！"></div>
 
 坐落在雪州南部的雪邦完美融合了迷人的自然风光、现代气息和丰富的文化遗产，是州内旅游宣传活动中最全方位、最值得一游的地区之一。
 
@@ -4024,7 +4026,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg&q=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2Fc0eeb17a8a51c8a38b12f84e3d46fb4a.jpg&q=75" alt="【RMK13】拨510亿提升国安领域 拟设“未来部队”加强防御"></div><p align="center"><em>【RMK13】拨510亿提升国安领域 拟设“未来部队”加强防御</em></p>
 
@@ -4180,57 +4182,57 @@ klang_tourism_19&20：
 
 整理：刘淑美/张语萱 咚咚锵，新春去哪儿玩？与其远行过年，不如在多姿多彩的雪兰莪规划一场短途行程，感受“蛇”全“蛇”美的假期！ 雪州集新村文化、主题公园和神庙特色于一体，是新春出游的理想选择。传统华人新村的美食、渔村的风光、各种乐趣十足的主题乐园，都充满年味。 巴生天福宫（蛇庙）祈福，东禅寺的...
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_22.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div><p align="center"><em>【灵蛇献瑞】新春好去处，雪州玩翻天！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_22.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div><p align="center"><em>【灵蛇献瑞】新春好去处，雪州玩翻天！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_01.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_01.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_02.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_02.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_03.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_03.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_04.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_04.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_05.jpeg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_05.jpeg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_06.jpeg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_06.jpeg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_07.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_07.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_08.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_08.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_09.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_09.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_10.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_10.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_11.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_11.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_12.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_12.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_13.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_13.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_14.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_14.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_15.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_15.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_16.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_16.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_17.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_17.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_18.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_18.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_19.jpeg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_19.jpeg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_20.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_20.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_21.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_21.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_23.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_23.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_24.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_24.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_25.jpeg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_25.jpeg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_26.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_26.jpg&q=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
 雪州集新村文化、主题公园和神庙特色于一体，是新春出游的理想选择。传统华人新村的美食、渔村的风光、各种乐趣十足的主题乐园，都充满年味。
 
@@ -4330,7 +4332,7 @@ klang_tourism_19&20：
 
 📍Lot 683, Jalan Persiaran Bukit Enggang Sungai Long Hill, Sungai Long, 43200 Cheras, Selangor.
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
@@ -4498,33 +4500,33 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-16.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-22.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-22.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-20.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-20.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-19.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-19.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-23.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-23.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-25.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/S_TOURISMRAWANG-24.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FS_TOURISMRAWANG-24.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-1.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-1.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-2.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-2.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-4.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-4.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-5.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-5.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-9.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-9.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-7.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-7.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-12-e1730780965897.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-12-e1730780965897.jpg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-10.jpeg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-10.jpeg&q=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
 （莎阿南5日讯）万挠（Rawang），这座位于雪兰莪州北部的小镇，以其壮丽的自然景观和丰富的美食闻名，成为游客打卡与寻觅美食的热门地点。
 
@@ -4656,11 +4658,11 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_28.jpeg&q=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_29.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_29.jpg&q=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_30.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_30.jpg&q=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_32.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_32.jpg&q=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
 想找个好玩、好吃、还能趴趴走的地方？那就来沙登吧！这个兼具传统与现代魅力的小镇，是雪兰莪规模最大的华人新村，绝对是一日游的理想去处。
 
@@ -4856,7 +4858,7 @@ klang_tourism_19&20：
 
 雪州有许多宝藏景点等待大家挖掘。（雪州旅游局照片）
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
@@ -4892,7 +4894,7 @@ klang_tourism_19&20：
 
 【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div>
 
 雪州旅游展惊喜连连 民众游客争相探索隐藏景点
 
@@ -5010,9 +5012,9 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F07%2F2ee054ffd9cb0e84f27a35f09cbc04ff.jpg&q=75" alt="面对数码时代学生 教师教学需更创新"></div><p align="center"><em>面对数码时代学生 教师教学需更创新</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F65b956d1f5831492e72e201a2d94d620.jpg&q=75" alt="关东国际文化美食吸引约300人 促进人与人及社区交流"></div><p align="center"><em>关东国际文化美食吸引约300人 促进人与人及社区交流</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F65b956d1f5831492e72e201a2d94d620.jpg&q=75" alt="关东国际文化美食吸引约300人 促进人与人及社区交流"></div><p align="center"><em>关东国际文化美食吸引约300人 促进人与人及社区交流</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2017/02/409e27d58fb8204ca761ab2bde0934ea.jpg?w=1200&ssl=1&quality=75" alt="严打非法采矿开100档案 丹副大臣：51宗仍在调查"></div><p align="center"><em>严打非法采矿开100档案 丹副大臣：51宗仍在调查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2017%2F02%2F409e27d58fb8204ca761ab2bde0934ea.jpg&q=75" alt="严打非法采矿开100档案 丹副大臣：51宗仍在调查"></div><p align="center"><em>严打非法采矿开100档案 丹副大臣：51宗仍在调查</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fa517d5aed778491f9e4815fb5d42e326.jpg&q=75" alt="65岁割胶工倒毙住家后院 警方：初步调查无犯罪迹象"></div><p align="center"><em>65岁割胶工倒毙住家后院 警方：初步调查无犯罪迹象</em></p>
 
@@ -5030,7 +5032,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fd5cedd027c0a2367129a1c4fb70d241b.jpg&q=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8baf8764f81a66b8cf85435141fe4432.jpg?w=1200&ssl=1&quality=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F8baf8764f81a66b8cf85435141fe4432.jpg&q=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fbd30e8edf8265d50236f1d1b8d986262.jpg&q=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
 
@@ -5108,7 +5110,7 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 在接受《雪兰莪媒体》的采访中，双溪由渔村村长黄跃前安排了与村委成员吴秀慧、张伟佺、陈玟輮的对话，他们分享了与双溪由渔村的故事和回忆。
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8baf8764f81a66b8cf85435141fe4432.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F8baf8764f81a66b8cf85435141fe4432.jpg&q=75)
 
 双溪由渔村早期交通不便，村民们上下学都需依赖渡轮。一旦错过渡轮班次，必须绕过一座大山而行，得耗时1小时以上。
 
@@ -5160,21 +5162,21 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 雪兰莪州千百家村，不仅是数千户家庭落地生根的见证，更是一段关于迁徙、适应与团结的集体记忆。 对村民而言，这里不仅是“家”，更是人生轨迹的重要起点，承载着浓浓人情与身份认同。
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.23.jpeg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div><p align="center"><em>【新村志】从迁徙到扎根 千百家村的半世纪故事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FWhatsApp-Image-2025-07-21-at-09.04.23.jpeg&q=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div><p align="center"><em>【新村志】从迁徙到扎根 千百家村的半世纪故事</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-3-1-500x333.jpg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FPic-3-1-500x333.jpg&q=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.23-1-500x375.jpeg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FWhatsApp-Image-2025-07-21-at-09.04.23-1-500x375.jpeg&q=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-2-2-500x333.jpg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FPic-2-2-500x333.jpg&q=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-6-1-500x333.jpg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FPic-6-1-500x333.jpg&q=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-7-1-500x333.jpg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FPic-7-1-500x333.jpg&q=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.24-500x375.jpeg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FWhatsApp-Image-2025-07-21-at-09.04.24-500x375.jpeg&q=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/HFT_1572-2-500x333.jpg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FHFT_1572-2-500x333.jpg&q=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
 
 （莎阿南21日讯）雪兰莪州千百家村（Kampung Chempaka），不仅是数千户家庭落地生根的见证，更是一段关于迁徙、适应与团结的集体记忆。
 
@@ -5248,11 +5250,11 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 [caption id="attachment_654189" align="aligncenter" width="500"] 昔日位于千百家村内的育才小学。（摄影： HARUN TAJUDIN / MEDIA SELANGOR）[/caption]
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/573b7a29d0c42c73c8b4d99b2b3e527f.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】扩建巴生西港.加厘岛建第三港口 列海事战略基设推动经济增长"></div><p align="center"><em>【RMK13】扩建巴生西港.加厘岛建第三港口 列海事战略基设推动经济增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F02%2F573b7a29d0c42c73c8b4d99b2b3e527f.jpg&q=75" alt="【RMK13】扩建巴生西港.加厘岛建第三港口 列海事战略基设推动经济增长"></div><p align="center"><em>【RMK13】扩建巴生西港.加厘岛建第三港口 列海事战略基设推动经济增长</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/334f5039e47aa6217769573f3d2700db.jpg?w=1200&ssl=1&quality=75" alt="霸占森林保留地20年建宿舍 深夜突击捕104外籍住客！"></div><p align="center"><em>霸占森林保留地20年建宿舍 深夜突击捕104外籍住客！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F334f5039e47aa6217769573f3d2700db.jpg&q=75" alt="霸占森林保留地20年建宿舍 深夜突击捕104外籍住客！"></div><p align="center"><em>霸占森林保留地20年建宿舍 深夜突击捕104外籍住客！</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR
 

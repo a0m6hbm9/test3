@@ -128,6 +128,74 @@
 
 
 ---
+### 军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
+
+*2026-12-13 17:25｜BERNAMA*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F951719e6d020a76e35f4beb5577f60996b1e647f08bf7&q=75)
+
+（打巴13日马新社讯）内政部长拿督斯里赛夫丁纳苏申指出，警方在调查军机运毒案件中援引2012年国家安全罪行（特别措施）法令（SOSMA），主要是因为案件复杂，不仅涉及跨境毒品分销网络，也牵涉众多嫌犯。
+
+他说，在一般程序下，最长14天的延扣期限不足以让警方完成这宗备受关注案件的调查。
+
+他说，调查发现，该犯罪集团的毒品分销网络也涉及海外市场，因此警方必须进行跨境协调，耗费时间才能完成调查报告。
+
+“发生这类事件时，警方需要超过一般的14天延扣期限，即7天再延扣7天。
+
+“如果扣留期太短，警方难以取得最理想的调查成果。因此，我们必须援引SOSMA等其他法令条文，以获得更长的扣留期限，即28天。”
+
+他今日出席当地昌明领养村计划后，在记者会上这么说。
+
+针对被列为该犯罪集团幕后主谋的一对夫妇已潜逃海外，赛夫丁指出，警方已掌握两人的行踪，但为免影响调查，不便透露详情。
+
+“我们目前还不需要申请国际刑警组织的红色通缉令，因为他们的行踪仍在警方掌握之中。只要与邻国执法单位保持密切合作，例如在大卫乌丁案件中，与印尼警方分享他们的行踪情报，以追踪嫌犯，我有信心警方能够逮捕他们。”
+
+截至目前，警方已扣留27人，即9名空军军官及人员、2名监狱人员、1名关税局官员及15名公众人士，其中一人是外国公民，另包括幕后主谋大卫乌丁。
+
+另外两名主谋，即丈夫纳兹里费沙及妻子努鲁莱达，目前仍在追查中。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium&q=75)
+
+標籤：军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期、news malaysia
+
+> 原文出處：[军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期](https://bernama.com/man/news.php?id=2647610)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
+
+*2026-12-13 15:04｜BERNAMA*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38cbd4594ae64b35b730607532e7afdf6b1e436e214e8&q=75)
+
+（吧巴13日马新社讯）首相拿督斯里安华指出，联邦政府与沙巴州政府保持良好关系及紧密合作，不仅简化行政事务，也带动发展拨款增加及加快落实延误项目。
+
+他说，良好的合作也促成发展拨款的获批，包括经过漫长等待后获批的15亿令吉临时拨款，以及年度拨款从2022年的130亿令吉，增加至2027年的187亿令吉，增幅达43.8%。
+
+“州政府给予的合作让我们更容易处理事务，正因为双方关系良好，数十年来，昌明政府终于批准这笔15亿令吉拨款。”
+
+安华今日主持2026年沙巴昌明信心计划闭幕仪式时，这么说。这项计划于11月28日至12月13日在全国5个地点举行，沙巴是最后一站。
+
+安华提到，发展拨款逐年增加，反映政府有意平衡发展开销，满足全国各地人民的需求。
+
+他说，政府正加快落实出现问题及延误的项目，包括泛婆罗洲大道，因为人民已无法再继续等待。
+
+他说，这些努力也涵盖改善水电供应、道路基础设施，包括乡村道路、小路及坑洞路面。
+
+他感谢州政府、州秘书及地方领导层给予合作，齐心推动发展事务。
+
+他认为，全民需要对国家经济状况有全面了解，以便共同取得进步。
+
+他坦言，并非所有问题都能在短时间内解决，尽管目前持续采取措施应对这些问题。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium&q=75)
+
+標籤：联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款、news malaysia
+
+> 原文出處：[联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款](https://bernama.com/man/news.php?id=2647535)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 砂州内阁阵容尚未敲定·阿邦佐哈里：近期公布
 
 *2026-12-13 12:48｜BERNAMA*
@@ -198,6 +266,76 @@ RelatedNews Recommended
 
 
 ---
+### 法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战
+
+*2026-12-13 11:54｜BERNAMA*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd&q=75)
+
+（吉隆坡13日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米明日将前往新加坡进行为期一天的访问，与新加坡及印尼同僚会面，探讨如何加强区域社会的互联网安全。
+
+他说，此次会面旨在分享各国在确保更安全互联网环境方面所采取的各项措施及取得的成果与进展。
+
+他说，讨论也将考量其他国家的政策发展，包括澳洲通过有关社交媒体平台算法使用选择权的法律，以及英国限制16岁以下人士使用社交媒体的措施。
+
+“因此，我们看到许多国家已经开始采取类似的做法。”
+
+法米也是班底谷国会议员，他今早出席班底谷国会议员办公室主办的割礼活动后，向记者这么说。
+
+法米说，在访问新加坡期间，他计划与Meta、TikTok及谷歌等数码平台代表会面，讨论他们在落实有关儿童保护及网络安全的修订守则前的准备情况。
+
+他说，一些平台已展现落实必要调整的决心，而另有一些平台仍需进一步推动，以促使它们采取适当措施，确保遵守相关规定。
+
+“因此，我们希望确保这些平台做好准备，让过程顺利进行。”
+
+法米在11月提到，大马、新加坡及印尼预计于12月中旬举行讨论，以协调应对社交媒体平台不愿全面且自动化处理有害网络内容的问题。
+
+他补充，此次与邻国同僚会面，也旨在讨论数码平台服务提供商在处理相关内容时，缺乏合作所带来的共同挑战。
+
+另一方面，法米认为，应继续培养儿童的阅读习惯，以提高他们的专注力及理解能力。
+
+他说，阅读书本能够训练儿童较长时间专注于同一内容，相比之下，使用数码设备则让用户在不同内容之间轻易切换。
+
+“阅读书本时，书本是静止地放在他们手中。因此，阅读和理解能力的培养同样重要，这有助于训练孩子在进行某项活动时保持专注。”
+
+標籤：法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战、news malaysia
+
+> 原文出處：[法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战](https://bernama.com/man/news.php?id=2647473)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 布拉甲州席成绩今揭晓·砂盟原任议员成功守土
+
+*2026-12-13 11:25｜BERNAMA*
+
+布拉甲州席成绩今揭晓·砂盟原任议员成功守土
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75)
+
+（古晋13日马新社讯）根据选举委员会资料，砂拉越政党联盟（GPS）在第13届砂拉越州选举中赢得布拉甲州议席。
+
+根据选委会官方网站（https://dashboard.spr.gov.my/）显示，砂盟候选人兼原任州议员拿督里旺兰岸击败砂拉越达雅党候选人理查德萨金，成功守土。
+
+里旺兰岸获得4724张选票，以3413张多数票胜出。
+
+布拉甲州席的选举成绩今早才公布，因为其中一箱选票昨晚受物流问题及安全因素影响，无法运送至官方计票中心，导致计票工作被迫展延。
+
+由砂拉越总理丹斯里阿邦佐哈里领导的砂盟，赢得82个州议席中的77席，取得三分之二多数议席。
+
+RelatedNews Recommended
+
+军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
+
+警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
+
+联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
+
+標籤：布拉甲州席成绩今揭晓·砂盟原任议员成功守土、news malaysia
+
+> 原文出處：[布拉甲州席成绩今揭晓·砂盟原任议员成功守土](https://bernama.com/man/news.php?id=2647465)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 安华致电阿邦佐恭贺胜选 · 联邦与砂政府保持良好关系
 
 *2026-12-12 23:51｜BERNAMA*
@@ -265,6 +403,74 @@ RelatedNews Recommended
 標籤：安全后勤问题致票箱未能运出·选委会：布拉甲成绩延迟公布、news malaysia
 
 > 原文出處：[安全后勤问题致票箱未能运出·选委会：布拉甲成绩延迟公布](https://bernama.com/man/news.php?id=2647368)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
+
+*2026-12-12 22:50｜BERNAMA*
+
+张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38d7d7fd8aaf79be394139037f3175696b1d5e1eb946b&q=75)
+
+（古晋12日马新社讯）砂拉越民主行动党主席张健仁坦然接受在第13届砂州选举攻打哥打圣淘沙州议席落败的结果，并指担任人民代议士约20年后，如今是时候暂时告别州议会舞台。
+
+他说：“我尊重人民的决定，并将暂时告别州议会舞台，但仍将继续政治斗争，我将专注于在国会的角色。”
+
+他今晚在砂行动党总部观看非正式成绩后，对媒体这么说。
+
+张健仁说，本次败选不会阻碍他继续扮演制衡州政府的角色。
+
+他说：“尽管我无法在州议会发言，但我们拥有方式表达意见，我仍可在外扮演制衡角色。”
+
+代表砂拉越政党联盟（砂盟）出战哥打圣淘沙州席的人联党候选人叶耀星获得1万1925票，以875张多数票击败张健仁（1万1050票）及肯雅兰全民党候选人吕增兴（315票），在三角战中成功守土。
+
+哥打圣淘沙州议席自2006年设立以来，一直由张健仁担任州议员，直至他在上届州选转战浮罗岸，行动党改派江峰年上阵，惟不敌叶耀星。
+
+RelatedNews Recommended
+
+军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
+
+警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
+
+联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
+
+標籤：张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用、news malaysia
+
+> 原文出處：[张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用](https://bernama.com/man/news.php?id=2647365)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 拉赫蒙结束访问离马
+
+*2026-12-12 12:13｜BERNAMA*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75)
+
+（雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
+
+拉赫蒙及代表团于早上11时登机，并由作为侍从部长的卫生部长拿督斯里祖基菲里阿末博士送行。
+
+拉赫蒙此行旨在加强双边关系，并放眼扩大两国在贸易、投资和再生能源等重点领域的合作。
+
+较早前，拉赫蒙检阅由皇家马来军团第一营28名军官和士兵组成的仪仗队，领队为莫哈末依克万上尉。
+
+拉赫蒙于周四抵马，并于昨早出席在布城首相署举行的官方欢迎仪式。
+
+欢迎仪式后，拉赫蒙与首相拿督斯里安华举行四眼会谈，两国代表团接着举行会议。会后，安华设午宴款待拉赫蒙。
+
+塔吉克有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面扩大与大马的合作。
+
+拉赫蒙访马期间，大马也同意支持塔吉克的提议，参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，以加强双边经济联系。
+
+安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
+
+这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
+
+標籤：拉赫蒙结束访问离马、news malaysia
+
+> 原文出處：[拉赫蒙结束访问离马](https://bernama.com/man/news.php?id=2647118)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -340,19 +546,9 @@ RelatedNews Recommended
 ---
 ### 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
 
-*2026-12-11 12:54*
+*2026-12-11 12:54｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-更多新闻
-
-11/12/2026 12:54 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75)
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -374,71 +570,41 @@ RelatedNews Recommended
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 
-KEYWORDS
-
-推荐阅读
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d3970ca85c4f2d8118fa57a3b1095d9a6b1d719ce3db7-medium?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-8h ago
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/41db7278d8a98b4ed533ee116b716dab6b1d6d7634d25-medium?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-9h ago
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/57db8dacc0c24375bf3f4a5ec9307b646b1d64bc2d2a1-medium?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-\###### Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2646733#) helpdesk[at]bernama.com
-
-Share
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/facebook.svg" alt="Image 12: facebook sharing button"></div><p align="center"><em>Image 12: facebook sharing button</em></p>
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg" alt="Image 13: twitter sharing button"></div><p align="center"><em>Image 13: twitter sharing button</em></p>
-
-Share
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/whatsapp.svg" alt="Image 14: whatsapp sharing button"></div><p align="center"><em>Image 14: whatsapp sharing button</em></p>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg" alt="Image 15: arrow_left sharing button"></div><p align="center"><em>Image 15: arrow_left sharing button</em></p>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg" alt="Image 16: arrow_right sharing button"></div><p align="center"><em>Image 16: arrow_right sharing button</em></p>
+標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
 > 原文出處：[安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项](https://bernama.com/man/news.php?id=2646733)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作
+
+*2026-12-11 10:28｜BERNAMA*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75)
+
+（布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
+
+安华是于早上9时在首相署迎接拉赫蒙，随后为这名到我国进行3天访问的政府首脑，举行官方欢迎仪式。
+
+拉赫蒙自昨天起出访大马，以期加强双边关系及提升两国合作。
+
+会晤结束后，两国领导人继续举行双边会议，并召开联合记者会。
+
+出席者的包括外交部长拿督斯里莫哈末哈山、第二财政部长拿督斯里阿米尔韩沙，以及卫生部长拿督斯里祖基菲里阿末，祖基菲里也是拉赫蒙此行的侍从部长。
+
+外交部昨天发文告指出，两国领导人预计将评估双边关系的进展，并探讨新的合作机会，以加强主要领域的合作。
+
+有关领域包括贸易与投资、农产商、基础设施与联通、矿产资源、清真工业、旅游、教育及能力建设，双方也将就共同关注的区域及国际课题交换意见。
+
+双边会议结束后，两国领导人将见证金融情报交流、关税合作、促进出口领域的谅解备忘录交换仪式，此外，双方也将互换照会，涵盖投资、交通、可再生能源及数码转型等主要领域。
+
+2025年，马来西亚与塔吉克斯坦的双边贸易总额增至7200万令吉（1690万美元）。
+
+大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
+
+標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
+
+> 原文出處：[安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作](https://bernama.com/man/news.php?id=2646669)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -592,6 +758,44 @@ Share
 
 
 ---
+### 扎富睿：英伟达晶片许可短期不影响大马
+
+*2026-12-09 14:55｜BERNAMA*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d&q=75)
+
+（吉隆坡9日马新社讯）大马投资发展局（MIDA）主席东姑扎富睿说，美国对英伟达（Nvidia）晶片及服务器落实的许可要求，预计不会对大马半导体业产生任何短期影响。
+
+他指出，首相已指示投资、贸易及工业部、财政部和MIDA评估美国政策带来的影响，目前该工作尚未完成。
+
+他说：“然而，根据我们与业者交流的情况来看，我们认为短期内不会对现有业者产生任何影响。
+
+“但长期而言，我们将再向大家说明情况，因为目前仍在研究（美国政策带来的）影响。”
+
+他今天出席2026年国家投资峰会开幕礼后，对媒体这么说。
+
+东姑扎富睿说，投贸部和MIDA已接触现有已及潜在业者，并给予他们一个星期时间提成反馈，以供评估用途。
+
+“这不是一项禁令。不过，我们仍需美国进一步厘清相关政策，以了解其对我国业界的影响。
+
+“我们已接触我们的业者，他们将提供更多资料，以便我们可分析和研究影响。”
+
+询及关于英伟达检查员被禁在我国一座设施进行检查的指控，东姑扎富睿重申，大马在遵守本国法律的同时，也与外国有关当局紧密合作，不会依据单方面的法律或决定采取行动。
+
+另一方面，MIDA总执行长拿督锡山苏依布拉欣说，没遵守我国电源使用效率（PUE）和水资源使用效率（WUE）规定的数据中心营运商，可能面对税务奖掖被撤回的风险。
+
+他提到，该些规定是获批税务奖掖的条件之一，且必须在项目获得数据中心特工队（DCTF）批准之前，符合相关条件。
+
+“迄今没有（税务奖掖）被撤回，但一些营运商无法享有该奖掖，因为他们的商业模式不符合所申请的奖掖。
+
+“许多制造业公司也面对同样的问题，他们无法达到相关要求。”
+
+標籤：扎富睿：英伟达晶片许可短期不影响大马、news malaysia
+
+> 原文出處：[扎富睿：英伟达晶片许可短期不影响大马](https://bernama.com/man/news.php?id=2645833)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工【视频】
 
 *2026-12-09 09:03｜BERNAMA*
@@ -707,6 +911,36 @@ Share
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 > 原文出處：[安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克](https://bernama.com/man/news.php?id=2646732)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制
+
+*2026-12-10 15:20｜BERNAMA*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75)
+
+（峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
+
+国防部长拿督斯里卡立诺丁说，当局正深入调查此事，包括鉴定涉事船只的实际航行路线，以及潜入我国海域的原因。
+
+“逮捕这些人后，武装部队第一时间就是将所有涉事者移交警方，因为刑事调查属于警察的职责范围。
+
+“我们要了解一艘来自当地的船只，为何能够载着武器漂流至我国境内并登陆。因此，我们要求联合其他军种，如海军，加强协调管制，确保监控工作时刻维持在最高水平。”
+
+他今天在敦胡先翁大学（UTHM），为UTHM-ATSC综合工程中心主持开幕仪式后，在记者会上这么说。
+
+周二晚上8时40分，沙巴沿海安全行动拿笃区的执勤军人，在一个哨站附近发现一艘快艇行迹可疑，随即上前拦截和检查。
+
+检查发现快艇上共有7人，其中2人身穿类似菲律宾警察制服的服装，其余5人则穿着便服。
+
+军方同时起获多支枪械和其他装备，包括M16步枪、IWI Galil ACE-N 22步枪、M4榴弹发射器、3支手枪、手枪弹匣、3件防弹背心和一把巴冷刀。
+
+沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
+
+標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
+
+> 原文出處：[7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制](https://bernama.com/man/news.php?id=2646317)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

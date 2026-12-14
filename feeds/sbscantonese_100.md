@@ -1,3 +1,33 @@
+### 【41%中國製造】澳洲11月中國製新車銷量按年倍增
+
+*2026-12-14 11:02*
+
+澳洲今年 11 月每售出 10 輛新車，約有 4 輛在中國製造，佔整體新車銷量 41%。當月最暢銷的車款是哪款？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【41%中國製造】澳洲11月中國製新車銷量按年倍增](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-china-built-new-car-sales-november-2026/8fih1rw1r)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### CSIRO首揭澳洲蜱蟲肉類過敏症高危區
+
+*2026-12-14 10:59*
+
+一份研究首次披露由蜱蟲叮咬的肉類過敏症的澳洲高危地區。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[CSIRO首揭澳洲蜱蟲肉類過敏症高危區](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-csiro-has-identified-mammalian-meat-allergy-mma-hotspots/z1nr736uf)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【潮玩科技】回顧2026科技界轉折 AI攻防與系統挑戰
+
+*2026-12-14 09:45*
+
+2026 年步入尾聲，過去一年科技界經歷連串衝擊與變革。從 Microsoft 大規模系統故障、Telstra 全國斷網，到 AI 代理自主網絡攻擊，科技便利背後的安全隱憂備受關注。另外，汽車功能走向「訂閱制」，LEGO 積木亦加入智能晶片。今集回顧 2026 年重大科技事件，剖析創新突破與潛在消費陷阱。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【潮玩科技】回顧2026科技界轉折 AI攻防與系統挑戰](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/techworld-year-review-14122026/czlc18l0b)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### SBS九點半新聞 (2026 年 12 月 14 日)
 
 *2026-12-14 09:31*
@@ -965,33 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS 晚間新聞 (2026 年 12 月 1 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261201-sbscantonese-nightly-news/9v2o8lptr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 私人醫保去年支付索償金額破紀錄達104億元
-
-*2026-12-01 12:32*
-
-私人醫療保險去年支付的高額索償總額達 104 億元，反映嚴重疾病及複雜治療導致醫療開支持續上升。 #Audiopodcast #sbscantonese #cantonese
-
-> 原文出處：[私人醫保去年支付索償金額破紀錄達104億元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australias-largest-health-insurance-payouts/ytf5gpc6s)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【醫家等你Call】肽類產品流行 減肥增肌抗衰老功效有幾可信？
-
-*2026-12-01 12:27*
-
-澳洲聯邦政府近日宣布，就未經批准的肽類產品 (Peptides) 展開國會調查，引起社會對其安全性及監管問題的廣泛關注。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【醫家等你Call】肽類產品流行 減肥增肌抗衰老功效有幾可信？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/peptide-safety-concerns-grow/x34ngms7d)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 旅遊需求升溫 有平台聯同澳洲旅遊局拓展亞太客源及地區景點
-
-*2026-12-01 12:03*
-
-旅遊需求持續復甦，澳洲旅遊市場正吸引更多亞太區旅客。旅遊服務平台 Trip.com 數據顯示，2026 年上半年，全球飛往澳洲的機票預訂量，按年錄得雙位數增長。平台最近與澳洲旅遊局及八個州及領地旅遊機構推動合作計劃，鼓勵旅客探索雪梨、墨爾本以外的地區景點。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[旅遊需求升溫 有平台聯同澳洲旅遊局拓展亞太客源及地區景點](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/trip-com-interview-travel-summit/1xgo6h5qt)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

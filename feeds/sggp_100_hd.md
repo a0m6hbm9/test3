@@ -4,9 +4,9 @@
 
 据越通社报道，当地时间12月12日下午，越南党中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：越南党中央总书记、国家主席、苏林、迈阿密、G20峰会、越南美国、全球经济治理、2027 APEC年东道主、双边活动、国际难民事务
 
@@ -20,9 +20,9 @@
 
 苏林总书记、国家主席在会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚时高度评价近年来两国合作取得的丰硕成果，建议双方继续有效落实已达成的各项协议，研究制定具体举措，进一步深化能源、贸易、农业、旅游及民间交流等重要领域的专业合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2F1797054575671-5089444651203917330-5089444651203917330-337e633bdbbe7c3e2b14b46d8468e09d-3318-4626-461-5555.jpg&q=75" alt="出席预演活动的代表。"></div><p align="center"><em>出席预演活动的代表。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-胡志明市举行“全民建设强大、现代化国防”运动启动仪式预演
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：越南、党中央总书记、国家主席、苏林、河內、2026年越南国际防务展、阿尔及利亚、国防部、赛义德·谢赫里亚（Said Chanegriha）大将、越阿战略伙伴关系
 
@@ -36,13 +36,45 @@
 
 12月9日上午，胡志明市人委会主席黎国峰在第十一届胡志明市人民议会第八次会议上发表讲话时表示，本市确定提高管理和调度能力，发挥体制优势，在可持续增长方面实现突破，并加快科技发展和数字化转型。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2F1797054575671-5089444651203917330-5089444651203917330-337e633bdbbe7c3e2b14b46d8468e09d-3318-4626-461-5555.jpg&q=75" alt="出席预演活动的代表。"></div><p align="center"><em>出席预演活动的代表。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-胡志明市举行“全民建设强大、现代化国防”运动启动仪式预演
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：重点任务、管理能力、体制优势、可持续增长、数字化转型、机制政策、公共投资、中小企业、战略基础设施、社会住房
 
 > 原文出處：[胡志明市人委会主席黎国峰提出2027年实现突破的五项任务](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BA%BA%E5%A7%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%BB%8E%E5%9B%BD%E5%B3%B0%E6%8F%90%E5%87%BA2027%E5%B9%B4%E5%AE%9E%E7%8E%B0%E7%AA%81%E7%A0%B4%E7%9A%84%E4%BA%94%E9%A1%B9%E4%BB%BB%E5%8A%A1-post147464.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+*2026-12-14 06:47*
+
+据越通社报道，应美国总统唐纳德·特朗普邀请，越南党中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2F1797054575671-5089444651203917330-5089444651203917330-337e633bdbbe7c3e2b14b46d8468e09d-3318-4626-461-5555.jpg&q=75" alt="出席预演活动的代表。"></div><p align="center"><em>出席预演活动的代表。</em></p>
+
+胡志明市举行“全民建设强大、现代化国防”运动启动仪式预演
+
+標籤：越南、党中央总书记、国家主席、苏林、外交部、范光荣、美国、越美全面战略伙伴关系、2027 年APEC会议、世界贸易组织（WTO）
+
+> 原文出處：[越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%87%BA%E5%B8%ADg20%E5%B3%B0%E4%BC%9A%E5%BD%B0%E6%98%BE%E5%9B%BD%E5%AE%B6%E5%9C%B0%E4%BD%8D-%E6%8B%93%E5%B1%95%E5%90%88%E4%BD%9C%E4%B8%8E%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4-post147651.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 构建现代化、具备区域和国际贸易互联互通能力的口岸经济区
+
+*2026-12-14 06:00*
+
+据越通社报道，位于越中边境线上的谅山省芝麻口岸多年来已成为重要的贸易枢纽之一，为促进进出口活动，边境贸易发展，为当地居民创造生计作出了积极贡献。随着发展需求不断提高，口岸地区的基础设施和功能空间仍存在一定局限，尚未充分发挥其潜力和优势。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：越南、谅山省、芝麻口岸、同登-谅山口岸经济区管委会、越中边境线、政府总理于2026年9月4日的第1723号《决定》、数字技术、数字化转型、谅山省人委会
+
+> 原文出處：[构建现代化、具备区域和国际贸易互联互通能力的口岸经济区](https://cn.sggp.org.vn/%E6%9E%84%E5%BB%BA%E7%8E%B0%E4%BB%A3%E5%8C%96%E5%85%B7%E5%A4%87%E5%8C%BA%E5%9F%9F%E5%92%8C%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%BA%92%E8%81%94%E4%BA%92%E9%80%9A%E8%83%BD%E5%8A%9B%E7%9A%84%E5%8F%A3%E5%B2%B8%E7%BB%8F%E6%B5%8E%E5%8C%BA-post147645.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -52,9 +84,9 @@
 
 据越通社报道，2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：越南、外交部、黎氏秋姮、陈青敏、国会主席、哈萨克斯坦、俄罗斯
 
@@ -68,9 +100,9 @@
 
 据越通社报道，在2026年越南国际防务展框架下，越南与英国、美国、韩国、加拿大、日本等合作伙伴联合举办了系列国防工业合作研讨会，为双方管理机构、科研院所及国防工业企业搭建了面对面直接交流的平台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：越南、韩国、加拿大、日本、2026年越南国际防务展、英国、美国、越美全面战略伙伴关系、越英全面战略伙伴关系、越加全面战略伙伴关系
 
@@ -84,45 +116,13 @@
 
 在为期4天的展期内，展会累计接待观展人数约70万人次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：黎光道上将、2026年越南国际防务展、越南人民军副总参谋长、各国际合作伙伴、越南
 
 > 原文出處：[2026年越南国际防务展吸引约70万人次观展](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E5%90%B8%E5%BC%95%E7%BA%A670%E4%B8%87%E4%BA%BA%E6%AC%A1%E8%A7%82%E5%B1%95-post147662.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
-
-*2026-12-13 19:00*
-
-加拿大首次在展会设立独立国家展馆并组织8家防务企业参展，表明加方对本届防务展、对越南乃至整个地区的关注度持续升温。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-標籤：越南、加拿大、2026年越南国际防务展、德里克·麦考利（Derek Macaulay）中将、英国、国防部、国防工业总局、越英伙伴关系、印太地区、英国驻越南国防武官
-
-> 原文出處：[2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B6%8A%E5%8D%97%E4%B8%8E%E5%90%84%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E7%9A%84%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%90%88%E4%BD%9C%E5%89%8D%E6%99%AF%E5%B9%BF%E9%98%94-post147654.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南国际防务展：越南科技闪耀海陆空
-
-*2026-12-13 17:14｜更新：2026-12-13 18:14*
-
-据越通社报道，2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-標籤：越南、无人航行器技术、国防部、国防工业总局下、军用船舶设计院、军队电信工业集团（Viettel）、Viettel航空航天总公司、越南飞行传奇公司（Flying Legend Vietnam）、意大利、2026年第三届越南国际防务展
-
-> 原文出處：[2026年越南国际防务展：越南科技闪耀海陆空](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B6%8A%E5%8D%97%E7%A7%91%E6%8A%80%E9%97%AA%E8%80%80%E6%B5%B7%E9%99%86%E7%A9%BA-post147650.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -164,9 +164,9 @@
 
 据越通社报道，老挝媒体在报道2026年越南国际防务展时称，本届防务展集中展示了越南在自主研发、设计和制造武器及技术装备方面的诸多丰硕成果，其中多款新产品充分折射出越南在科学技术以及军事装备研发、生产能力上的长足进步。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：越南、老挝、党中央总书记、国家主席、苏林、2026年越南国际防务展、嘉林机场、河內、越南人民军建军82周年、全民国防日37周年
 
@@ -206,6 +206,22 @@
 
 
 ---
+### 2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+*2026-12-13 19:00*
+
+加拿大首次在展会设立独立国家展馆并组织8家防务企业参展，表明加方对本届防务展、对越南乃至整个地区的关注度持续升温。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
+
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+標籤：越南、加拿大、2026年越南国际防务展、德里克·麦考利（Derek Macaulay）中将、英国、国防部、国防工业总局、越英伙伴关系、印太地区、英国驻越南国防武官
+
+> 原文出處：[2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B6%8A%E5%8D%97%E4%B8%8E%E5%90%84%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E7%9A%84%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%90%88%E4%BD%9C%E5%89%8D%E6%99%AF%E5%B9%BF%E9%98%94-post147654.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 手机充电时发生爆炸 12岁男童痛失右眼球
 
 *2026-12-13 18:42｜玉蓉*
@@ -228,9 +244,9 @@
 
 据越通社报道，越南常驻联合国代表团团长杜雄越大使12月11日晚在美国纽约主持见面会，答谢美国和国际友人，分享越南2026年突出成就和2027年发展方向。老挝、古巴和尼加拉瓜常驻联合国代表团的大使及外交官也出席了活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：越南、杜雄越大使、党中央总书记、国家主席、苏林、联合国、越美全面战略伙伴关系、党“十四大”《决议》、国际海洋法法庭（ITLOS）、美国
 
@@ -238,19 +254,19 @@
 
 
 ---
-### 圣诞节前夕胡志明市天气反常闷热
+### 2026年越南国际防务展：越南科技闪耀海陆空
 
-*2026-12-13 16:49｜鸿达 / 越通社*
+*2026-12-13 17:14｜更新：2026-12-13 18:14*
 
-距离圣诞节仅剩十余天，胡志明市多条街道、教堂及教区已张灯结彩、璀璨夺目。
+据越通社报道，2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
-標籤：胡志明市、2026—2027年旱季、高温天气、资源与环境大学、气象与气候变化系、冷空气、烈日炎炎、少云闷热、圣诞节
+標籤：越南、无人航行器技术、国防部、国防工业总局下、军用船舶设计院、军队电信工业集团（Viettel）、Viettel航空航天总公司、越南飞行传奇公司（Flying Legend Vietnam）、意大利、2026年第三届越南国际防务展
 
-> 原文出處：[圣诞节前夕胡志明市天气反常闷热](https://cn.sggp.org.vn/%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%89%8D%E5%A4%95%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%A4%A9%E6%B0%94%E5%8F%8D%E5%B8%B8%E9%97%B7%E7%83%AD-post147649.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[2026年越南国际防务展：越南科技闪耀海陆空](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B6%8A%E5%8D%97%E7%A7%91%E6%8A%80%E9%97%AA%E8%80%80%E6%B5%B7%E9%99%86%E7%A9%BA-post147650.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -340,9 +356,9 @@
 
 12月12日，胡志明市司令部举行“全民建设强大、现代化国防”运动启动仪式第二次预演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：胡志明市、司令部、全民建设强大现代化国防、运动启动仪式预演、武文田少将、闭海朝少将、越南人民军、建军82周年、全民国防日、37周年
 
@@ -363,6 +379,22 @@
 標籤：同奈市、明兴工业区、政府常务副总理、范家足、明兴坊、人委会主席、阮文渥、成方、长鲜集团、西贡解放日报
 
 > 原文出處：[同奈市近485公顷的明兴工业区动工建设](https://cn.sggp.org.vn/%E5%90%8C%E5%A5%88%E5%B8%82%E8%BF%91485%E5%85%AC%E9%A1%B7%E7%9A%84%E6%98%8E%E5%85%B4%E5%B7%A5%E4%B8%9A%E5%8C%BA%E5%8A%A8%E5%B7%A5%E5%BB%BA%E8%AE%BE-post147613.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 圣诞节前夕胡志明市天气反常闷热
+
+*2026-12-13 16:49｜鸿达 / 越通社*
+
+距离圣诞节仅剩十余天，胡志明市多条街道、教堂及教区已张灯结彩、璀璨夺目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+
+500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+
+標籤：胡志明市、2026—2027年旱季、高温天气、资源与环境大学、气象与气候变化系、冷空气、烈日炎炎、少云闷热、圣诞节
+
+> 原文出處：[圣诞节前夕胡志明市天气反常闷热](https://cn.sggp.org.vn/%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%89%8D%E5%A4%95%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%A4%A9%E6%B0%94%E5%8F%8D%E5%B8%B8%E9%97%B7%E7%83%AD-post147649.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -436,29 +468,13 @@
 
 民族与宗教部12日晚在河内同越南祖国阵线中央委员会、教育与培训部联合举行2026年优秀、模范少数民族学生、大学生和青年表彰大会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：政府副总理、胡国勇、越南民族与宗教部、越南祖国阵线中央委员会、教育与培训部、优秀、模范少数民族学生、大学生和青年表彰大会、河内、少数民族学生
 
 > 原文出處：[政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀](https://cn.sggp.org.vn/%E6%94%BF%E5%BA%9C%E5%89%AF%E6%80%BB%E7%90%86%E8%83%A1%E5%9B%BD%E5%8B%87%E4%B8%BA%E5%90%84%E6%B0%91%E6%97%8F%E5%B9%B4%E8%BD%BB%E4%B8%80%E4%BB%A3%E5%A5%8B%E5%8F%91%E5%90%91%E4%B8%8A%E6%8F%92%E4%B8%8A%E7%BF%85%E8%86%80-post147641.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南出席二十国集团协调人会议
-
-*2026-12-13 12:13*
-
-据越通社报导，由越南外交部副部长阮明姮率领的越南外交部和财政部跨部门工作代表团12月10日至12日赴美国迈阿密出席第四次二十国集团（G20）协调人会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-標籤：二十国集团协调人会议、G20、美国迈阿密、二十国集团、G20领导人峰会、阮明姮、APEC
-
-> 原文出處：[越南出席二十国集团协调人会议](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%87%BA%E5%B8%AD%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E5%8D%8F%E8%B0%83%E4%BA%BA%E4%BC%9A%E8%AE%AE-post147639.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -676,9 +692,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2F1797054575671-5089444651203917330-5089444651203917330-337e633bdbbe7c3e2b14b46d8468e09d-3318-4626-461-5555.jpg&q=75" alt="出席预演活动的代表。"></div><p align="center"><em>出席预演活动的代表。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-胡志明市举行“全民建设强大、现代化国防”运动启动仪式预演
+越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
 標籤：烈士亲属、DNA生物样本、广治古城、500昼夜行动、知恩图报、饮水思源、范氏青茶、香溪乡、胡志明市黎氏莲文化公园
 
@@ -1693,19 +1709,3 @@ APEC 2027：富国国际机场和轻轨线路同步投资升级
 標籤：APEC 2027、富国国际机场、富国轻轨、LRT、太阳集团、Sun Group、安江省、苏林、西贡解放日报
 
 > 原文出處：[APEC 2027：富国国际机场和轻轨线路同步投资升级](https://cn.sggp.org.vn/apec-2027%E5%AF%8C%E5%9B%BD%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA%E5%92%8C%E8%BD%BB%E8%BD%A8%E7%BA%BF%E8%B7%AF%E5%90%8C%E6%AD%A5%E6%8A%95%E8%B5%84%E5%8D%87%E7%BA%A7-post147524.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 南部提前出现高温天气，多地气温达36摄氏度
-
-*2026-12-10 20:43｜福文*
-
-南部气象水文台12月10日下午预报，受轴线经过中部的副热带高压影响，12月11日至13日，南部地区普遍晴朗炎热。胡志明市、同奈市部分地区气温可能达到36摄氏度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
-
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
-
-標籤：南部、天气、高温、气象水文台、胡志明市、同奈、厄尔尼诺、旱季、西贡解放日报
-
-> 原文出處：[南部提前出现高温天气，多地气温达36摄氏度](https://cn.sggp.org.vn/%E5%8D%97%E9%83%A8%E6%8F%90%E5%89%8D%E5%87%BA%E7%8E%B0%E9%AB%98%E6%B8%A9%E5%A4%A9%E6%B0%94%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E8%BE%BE36%E6%91%84%E6%B0%8F%E5%BA%A6-post147529.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準

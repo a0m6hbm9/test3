@@ -1,3 +1,151 @@
+### https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq
+
+*2026-12-14 00:05｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq
+
+> 原文出處：[https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq](https://cofacts.tw/article/3f5de0hys3mjv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.facebook.com/share/v/1JaXrtrLT5/?mibextid=wwXIfr
+
+*2026-12-13 23:22｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1JaXrtrLT5/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/v/1JaXrtrLT5/?mibextid=wwXIfr](https://cofacts.tw/article/jcilrhe1pghp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 起床別急著喝水！醫示警：口腔細菌量「比糞便多10倍」 | 三立新聞網 | LINE TODAY
+
+*2026-12-13 23:11｜Cofacts 真的假的（社群查核資料）*
+
+起床別急著喝水！醫示警：口腔細菌量「比糞便多10倍」 | 三立新聞網 | LINE TODAY
+
+https://liff.line.me/1454987169-1WAXAP3K/v3/article/2DJ2RLP?utm_source=lineshare
+
+> 原文出處：[起床別急著喝水！醫示警：口腔細菌量「比糞便多10倍」 | 三立新聞網 | LINE TODAY](https://cofacts.tw/article/1ebvo61rjchsd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 通 知:本 群 即 將 要 刪 除
+
+*2026-12-13 22:58｜Cofacts 真的假的（社群查核資料）*
+
+通 知:本 群 即 將 要 刪 除
+
+> 原文出處：[通 知:本 群 即 將 要 刪 除](https://cofacts.tw/article/24rcjejiqs2w1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://tw.news.yahoo.com/%E8%B7%9F%E9%A2%A8%E7%8E%A9muse%E8%A2%AB%E7%9B%9C-%E8%…
+
+*2026-12-13 22:57｜Cofacts 真的假的（社群查核資料）*
+
+https://tw.news.yahoo.com/%E8%B7%9F%E9%A2%A8%E7%8E%A9muse%E8%A2%AB%E7%9B%9C-%E8%8B%A6%E4%B8%BB1%E5%A4%A9%E6%8F%9B4%E6%AC%A1%E5%AF%86%E7%A2%BC-%E5%AE%98%E6%96%B9%E6%95%991%E6%8B%9B%E6%B8%85%E9%99%A4%E8%B3%87%E6%96%99-080203843.html?fbclid=IwRlRTSAWMAeBleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUDSPHaYDvDIwwitHjLZf59kCy4XTHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR92hT7lvteenDlu_dt1gIGZmOld8-QQTrdevqHxgyEEdhwDJOHiij_R3plzIg_aem_5V7x0yTqMsuP8vWtzTxJqA
+
+> 原文出處：[https://tw.news.yahoo.com/%E8%B7%9F%E9%A2%A8%E7%8E%A9muse%E8%A2%AB%E7%9B%9C-%E8%…](https://cofacts.tw/article/39az3bvk79yah)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 以後任何選舉;
+
+*2026-12-13 22:51｜Cofacts 真的假的（社群查核資料）*
+
+以後任何選舉;
+
+沒有透明票箱不選
+
+- 沒有三方監票不選888
+
+^ 沒有全程錄影不選
+
+沒有公正唱票不選
+
+* 沒有正確記票不選
+
+REC
+
+計票
+
+美華
+
+冊
+
+假如做不到,請改用
+
+公正的電子實名認證系統選舉!!
+
+認同的智民請按讚分享+1
+
+> 原文出處：[以後任何選舉;](https://cofacts.tw/article/MjmacaIBEY7yIwhp4aPH)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【人間觀察報告：打開白左潘朵拉盒子的始作俑者，在華人血淚前悠然聽歌】
+
+*2026-12-13 22:51｜Cofacts 真的假的（社群查核資料）*
+
+【人間觀察報告：打開白左潘朵拉盒子的始作俑者，在華人血淚前悠然聽歌】
+
+紐約華裔廚師梁杰財（Jacky）在布魯克林地鐵遭暴徒活活踩踏致死，全世界有良心的人都心痛發聲，就連馬斯克（Elon Musk）都公開關注。
+
+而那位最愛把「種族平權、包容與正義」掛在嘴邊的前美國總統奧巴馬，在幹什麼？
+
+搜遍他的社交帳號，「Jacky」這兩個字，搜尋結果為零。
+
+取而代之的，是他在 12 月 9 日——梁杰財剛離世幾天後——
+
+悠然自得地曬出他的「2026 年度最愛歌單」，還熱情邀請網友給他推薦好歌。
+
+看著這副歲月靜好的嘴臉，人們不禁想起 2020 年弗洛伊德事件時，他是如何第一時間高調痛斥「系統性種族歧視」、號召全美上街抗議的。
+
+當年奧巴馬上台喊得震天響的口號是：
+
+Change「改變」。
+
+如今回頭看，簡直是天大的諷刺：
+
+> 他的「改變」，並沒有讓華人的地位改變，
+
+> 只是讓歧視、攻擊華人的兇手，由當年的白人，「改變」成了黑人！
+
+> 西方最偽善的意識形態，就是白左。
+
+從 1982 年底特律的陳果仁，到 2026 年紐約的梁杰財，四十多年過去了，華人依然是這片土地上最沉默的代罪羔羊。
+
+當年正是這個滿口「希望與改變」的政客，親手在美國打開了「白左身份政治」的潘朵拉盒子——
+
+用膚色撕裂社會、用「政治正確」縱容犯罪、用「逆向歧視」把勤奮守法的亞裔踩在腳底。
+
+如今，他放出的惡魔正在街頭奪走無辜亞裔的性命，而這位始作俑者卻戴著耳機、聽著年度金曲，對一條鮮活的亞裔生命連半個字都吝於施捨。
+
+在這些人的劇本裡，只有特定膚色的命才是命；
+
+至於奉公守法的亞裔，連成為他們「歌單背景音」的資格都沒有。
+
+歷史會記住這份歌單，更會記住這群偽善政客在鮮血面前的冷酷與雙標。
+
+\#人間觀察報告 #奧巴馬 #梁杰財 #陳果仁 #白左雙標 #亞裔的命也是命
+
+https://www.facebook.com/share/p/1A4EgqSQWC/?mibextid=wwXIfr
+
+> 原文出處：[【人間觀察報告：打開白左潘朵拉盒子的始作俑者，在華人血淚前悠然聽歌】](https://cofacts.tw/article/1w2076lkso5m7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv
+
+*2026-12-13 22:46｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv
+
+> 原文出處：[https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv](https://cofacts.tw/article/hsrp1ckjov5n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://tw.news.yahoo.com/%E8%B5%B7%E5%BA%8A%E5%88%A5%E6%80%A5%E8%91%97%E5%96%9D…
 
 *2026-12-13 22:07｜Cofacts 真的假的（社群查核資料）*
@@ -1747,159 +1895,3 @@ https://line.me/ti/g2/cKFPtZd8F_ZXsr3rKHAkcI9yANNXwL32st7j3Q?utm_source=invitati
 https://www.facebook.com/share/v/1EUUiC7KKp/
 
 > 原文出處：[https://www.facebook.com/share/v/1EUUiC7KKp/](https://cofacts.tw/article/2ywjuj0oo28jf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### AI直播解密 免費雙書
-
-*2026-12-12 21:43｜Cofacts 真的假的（社群查核資料）*
-
-AI直播解密 免費雙書
-
-12/12 今日截止
-
-CBOB
-
-AI
-
-CBOB
-
-知識
-
-煉金術
-
-用你的專業、經驗
-
-擦亮你的品牌,
-
-提煉一輩子的財富!
-
-電子手冊
-
-24小時手搓
-
-AI員工手冊
-
-1 Caro
-
-一條網線,一部電腦15天淨收入150萬
-
-一條線,一支手機8天淨收入103萬
-
-10分鐘專案訊售,花100萬,立即腺100萬
-
-一堂課,一天收單80萬
-
-a109s.com
-
-疫情期間,社群聚售,再創7天逾43萬、78萬、101萬、133萬、211萬!
-
-沒有資金,没有品牌,没有業務,一樣網路批量收錢
-
-12/15-12/17 三天直播解密
-
-一邊領書,一邊看 Caro 拆解電子手冊核心方法
-
-立即行動
-
-① 送書活動今天截止
-
-> 原文出處：[AI直播解密 免費雙書](https://cofacts.tw/article/Kjk2bKIBEY7yIwhpT5mz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 我朋友他是AI老師，他已經向這個單位學習一年多了，你如果有朋友想要學AI，趕快分享給他，今天是領書AI最後一天了喔(Sally cheer)
-
-*2026-12-12 21:43｜Cofacts 真的假的（社群查核資料）*
-
-我朋友他是AI老師，他已經向這個單位學習一年多了，你如果有朋友想要學AI，趕快分享給他，今天是領書AI最後一天了喔(Sally cheer)
-
-> 原文出處：[我朋友他是AI老師，他已經向這個單位學習一年多了，你如果有朋友想要學AI，趕快分享給他，今天是領書AI最後一天了喔(Sally cheer)](https://cofacts.tw/article/x27yr99onm4s)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 🔥 別再傻傻地學AI了！?
-
-*2026-12-12 21:43｜Cofacts 真的假的（社群查核資料）*
-
-🔥 別再傻傻地學AI了！?
-
-會做LINE貼圖，跟創造一個會自動做貼圖的AI，完全是兩回事！
-
-今天免費領書最後一天，除了贈送兩本好書，進群再加碼「LINE AI 貼圖孵化室」使用體驗！
-
-一張照片，就能讓AI幫你生成個人專屬貼圖！
-
-12/15～12/17三天直播，Caro老師將揭開打造AI員工的秘密！
-
-🚨 今天截止，錯過就沒有這次機會了！
-
-👇 免費領書連結：
-
-https://ai-lifes.vip/?ref=c0346246f6
-
-> 原文出處：[🔥 別再傻傻地學AI了！?](https://cofacts.tw/article/1rtoo50bycf40)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://ai-lifes.vip/?ref=c0346246f6
-
-*2026-12-12 21:43｜Cofacts 真的假的（社群查核資料）*
-
-https://ai-lifes.vip/?ref=c0346246f6
-
-> 原文出處：[https://ai-lifes.vip/?ref=c0346246f6](https://cofacts.tw/article/2rst12sr5iqjs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### file:///C:/Users/yutai/OneDrive/Desktop/【權威醫師推薦 】咳嗽氣喘止不住，快用麥冬枇杷葉甘草雪梨片！✨ 天然植物草本！🍃…
-
-*2026-12-12 21:25｜Cofacts 真的假的（社群查核資料）*
-
-file:///C:/Users/yutai/OneDrive/Desktop/【權威醫師推薦 】咳嗽氣喘止不住，快用麥冬枇杷葉甘草雪梨片！✨ 天然植物草本！🍃 修復肺部損傷💚，保護肺部健康，每次兩顆💊，化痰止咳，清理肺部有害垃圾！🌬️.lnk
-
-> 原文出處：[file:///C:/Users/yutai/OneDrive/Desktop/【權威醫師推薦 】咳嗽氣喘止不住，快用麥冬枇杷葉甘草雪梨片！✨ 天然植物草本！🍃…](https://cofacts.tw/article/2bw45g9i536q5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/p/1DnKgJYRqJ/
-
-*2026-12-12 18:48｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/p/1DnKgJYRqJ/
-
-> 原文出處：[https://www.facebook.com/share/p/1DnKgJYRqJ/](https://cofacts.tw/article/3rmvl03kl4w2n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.threads.com/share/BBis0dzkRu
-
-*2026-12-12 18:32｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BBis0dzkRu
-
-> 原文出處：[https://www.threads.com/share/BBis0dzkRu](https://cofacts.tw/article/33y3272mbcucs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 您的 Apple ID 帳戶正處於異常狀態。
-
-*2026-12-12 16:27｜Cofacts 真的假的（社群查核資料）*
-
-您的 Apple ID 帳戶正處於異常狀態。
-
-【目前狀況】
-
-一筆於 2026/12/12 提交的 Apple Store 禮品卡 3000元 (30張) 訂單，總計金額 NT$ 90,000，目前狀態為等待付款。由於付款失敗且交易行為與過往習慣不符，加上登入裝置異常，您的 ID 面臨被鎖定的風險。
-
-【解決方案】
-
-如果您本人正常購買，請勿手動嘗試付款，系統將依綁定「信用卡 / 簽帳金融卡」自動扣款並寄出。
-
-若您並未授權此交易，代表 ID 帳號密碼可能外洩，請於 2026/12/12 23:59 前聯絡 Apple 支援中心取消該筆自動扣款訂單。
-
-支援中心客服 Line：https://line.me/ti/p/~@281bqjhs
-
-支援中心 Line ID：@281bqjhs
-
-> 原文出處：[您的 Apple ID 帳戶正處於異常狀態。](https://cofacts.tw/article/1p006jdw89kxb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

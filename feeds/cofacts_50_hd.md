@@ -1,3 +1,151 @@
+### https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq
+
+*2026-12-14 00:05｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq
+
+> 原文出處：[https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq](https://cofacts.tw/article/3f5de0hys3mjv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.facebook.com/share/v/1JaXrtrLT5/?mibextid=wwXIfr
+
+*2026-12-13 23:22｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1JaXrtrLT5/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/v/1JaXrtrLT5/?mibextid=wwXIfr](https://cofacts.tw/article/jcilrhe1pghp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 起床別急著喝水！醫示警：口腔細菌量「比糞便多10倍」 | 三立新聞網 | LINE TODAY
+
+*2026-12-13 23:11｜Cofacts 真的假的（社群查核資料）*
+
+起床別急著喝水！醫示警：口腔細菌量「比糞便多10倍」 | 三立新聞網 | LINE TODAY
+
+https://liff.line.me/1454987169-1WAXAP3K/v3/article/2DJ2RLP?utm_source=lineshare
+
+> 原文出處：[起床別急著喝水！醫示警：口腔細菌量「比糞便多10倍」 | 三立新聞網 | LINE TODAY](https://cofacts.tw/article/1ebvo61rjchsd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 通 知:本 群 即 將 要 刪 除
+
+*2026-12-13 22:58｜Cofacts 真的假的（社群查核資料）*
+
+通 知:本 群 即 將 要 刪 除
+
+> 原文出處：[通 知:本 群 即 將 要 刪 除](https://cofacts.tw/article/24rcjejiqs2w1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://tw.news.yahoo.com/%E8%B7%9F%E9%A2%A8%E7%8E%A9muse%E8%A2%AB%E7%9B%9C-%E8%…
+
+*2026-12-13 22:57｜Cofacts 真的假的（社群查核資料）*
+
+https://tw.news.yahoo.com/%E8%B7%9F%E9%A2%A8%E7%8E%A9muse%E8%A2%AB%E7%9B%9C-%E8%8B%A6%E4%B8%BB1%E5%A4%A9%E6%8F%9B4%E6%AC%A1%E5%AF%86%E7%A2%BC-%E5%AE%98%E6%96%B9%E6%95%991%E6%8B%9B%E6%B8%85%E9%99%A4%E8%B3%87%E6%96%99-080203843.html?fbclid=IwRlRTSAWMAeBleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUDSPHaYDvDIwwitHjLZf59kCy4XTHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR92hT7lvteenDlu_dt1gIGZmOld8-QQTrdevqHxgyEEdhwDJOHiij_R3plzIg_aem_5V7x0yTqMsuP8vWtzTxJqA
+
+> 原文出處：[https://tw.news.yahoo.com/%E8%B7%9F%E9%A2%A8%E7%8E%A9muse%E8%A2%AB%E7%9B%9C-%E8%…](https://cofacts.tw/article/39az3bvk79yah)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 以後任何選舉;
+
+*2026-12-13 22:51｜Cofacts 真的假的（社群查核資料）*
+
+以後任何選舉;
+
+沒有透明票箱不選
+
+- 沒有三方監票不選888
+
+^ 沒有全程錄影不選
+
+沒有公正唱票不選
+
+* 沒有正確記票不選
+
+REC
+
+計票
+
+美華
+
+冊
+
+假如做不到,請改用
+
+公正的電子實名認證系統選舉!!
+
+認同的智民請按讚分享+1
+
+> 原文出處：[以後任何選舉;](https://cofacts.tw/article/MjmacaIBEY7yIwhp4aPH)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【人間觀察報告：打開白左潘朵拉盒子的始作俑者，在華人血淚前悠然聽歌】
+
+*2026-12-13 22:51｜Cofacts 真的假的（社群查核資料）*
+
+【人間觀察報告：打開白左潘朵拉盒子的始作俑者，在華人血淚前悠然聽歌】
+
+紐約華裔廚師梁杰財（Jacky）在布魯克林地鐵遭暴徒活活踩踏致死，全世界有良心的人都心痛發聲，就連馬斯克（Elon Musk）都公開關注。
+
+而那位最愛把「種族平權、包容與正義」掛在嘴邊的前美國總統奧巴馬，在幹什麼？
+
+搜遍他的社交帳號，「Jacky」這兩個字，搜尋結果為零。
+
+取而代之的，是他在 12 月 9 日——梁杰財剛離世幾天後——
+
+悠然自得地曬出他的「2026 年度最愛歌單」，還熱情邀請網友給他推薦好歌。
+
+看著這副歲月靜好的嘴臉，人們不禁想起 2020 年弗洛伊德事件時，他是如何第一時間高調痛斥「系統性種族歧視」、號召全美上街抗議的。
+
+當年奧巴馬上台喊得震天響的口號是：
+
+Change「改變」。
+
+如今回頭看，簡直是天大的諷刺：
+
+> 他的「改變」，並沒有讓華人的地位改變，
+
+> 只是讓歧視、攻擊華人的兇手，由當年的白人，「改變」成了黑人！
+
+> 西方最偽善的意識形態，就是白左。
+
+從 1982 年底特律的陳果仁，到 2026 年紐約的梁杰財，四十多年過去了，華人依然是這片土地上最沉默的代罪羔羊。
+
+當年正是這個滿口「希望與改變」的政客，親手在美國打開了「白左身份政治」的潘朵拉盒子——
+
+用膚色撕裂社會、用「政治正確」縱容犯罪、用「逆向歧視」把勤奮守法的亞裔踩在腳底。
+
+如今，他放出的惡魔正在街頭奪走無辜亞裔的性命，而這位始作俑者卻戴著耳機、聽著年度金曲，對一條鮮活的亞裔生命連半個字都吝於施捨。
+
+在這些人的劇本裡，只有特定膚色的命才是命；
+
+至於奉公守法的亞裔，連成為他們「歌單背景音」的資格都沒有。
+
+歷史會記住這份歌單，更會記住這群偽善政客在鮮血面前的冷酷與雙標。
+
+\#人間觀察報告 #奧巴馬 #梁杰財 #陳果仁 #白左雙標 #亞裔的命也是命
+
+https://www.facebook.com/share/p/1A4EgqSQWC/?mibextid=wwXIfr
+
+> 原文出處：[【人間觀察報告：打開白左潘朵拉盒子的始作俑者，在華人血淚前悠然聽歌】](https://cofacts.tw/article/1w2076lkso5m7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv
+
+*2026-12-13 22:46｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv
+
+> 原文出處：[https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv](https://cofacts.tw/article/hsrp1ckjov5n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://tw.news.yahoo.com/%E8%B5%B7%E5%BA%8A%E5%88%A5%E6%80%A5%E8%91%97%E5%96%9D…
 
 *2026-12-13 22:07｜Cofacts 真的假的（社群查核資料）*
@@ -905,99 +1053,3 @@ EBC 東森新聞
 https://myship.7-11.com.tw/general/detail/GM2608204962824
 
 > 原文出處：[https://myship.7-11.com.tw/general/detail/GM2608204962824](https://cofacts.tw/article/308barjllc0jt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.chinatimes.com/realtimenews/20261125004839-260407
-
-*2026-12-13 07:20｜Cofacts 真的假的（社群查核資料）*
-
-https://www.chinatimes.com/realtimenews/20261125004839-260407
-
-> 原文出處：[https://www.chinatimes.com/realtimenews/20261125004839-260407](https://cofacts.tw/article/1yvnme943qo5y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【Apple 通知中心】安全通告：Apple ID 發現一筆尚待核實的可疑帳款
-
-*2026-12-13 07:06｜Cofacts 真的假的（社群查核資料）*
-
-【Apple 通知中心】安全通告：Apple ID 發現一筆尚待核實的可疑帳款
-
-我們發現您的 Apple ID 出現了與平常不同的消費模式。為守護您的帳號及財務安全，請您撥空確認下列交易內容。
-
-2026/12/13 當天，一筆 Apple 禮品卡訂單雖然送出，卻未能順利成交，目前顯示為「等待付款」：
-
-商品：Apple Gift Card NT$3,000，數量 30 張，合計 NT$90,000
-
-狀態：扣款未成功，尚待付款
-
-> 原文出處：[【Apple 通知中心】安全通告：Apple ID 發現一筆尚待核實的可疑帳款](https://cofacts.tw/article/20hvetm3qhz6x)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/v/1MrtP2KfXv/
-
-*2026-12-13 06:17｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1MrtP2KfXv/
-
-> 原文出處：[https://www.facebook.com/share/v/1MrtP2KfXv/](https://cofacts.tw/article/393o3fxr1rycf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://news.cnyes.com/news/id/6691708
-
-*2026-12-13 06:14｜Cofacts 真的假的（社群查核資料）*
-
-https://news.cnyes.com/news/id/6691708
-
-> 原文出處：[https://news.cnyes.com/news/id/6691708](https://cofacts.tw/article/23h3an8uap28z)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 有錢能使鬼推磨，這個禮拜跟對岸的某雲端大公司的小兄弟吃飯。
-
-*2026-12-13 05:59｜Cofacts 真的假的（社群查核資料）*
-
-有錢能使鬼推磨，這個禮拜跟對岸的某雲端大公司的小兄弟吃飯。
-
-原來Nvidia GB300 一個Rack 出廠價300萬美金、在10月之前 賣到中國黑市價大約1000萬美金，在黃樂事件與BIS 新禁令之後，現在走私報價1600-2000萬美金，轉賣一個機櫃賺超過1000萬美金，而且沒有任何財務風險，都是先收現金，賣一個機櫃，就賺超過3億台幣，100個就300億台幣。這種暴利，只要是常人，都會想，黃樂也一樣。
-
-以前mtk 晶片抄貨價 10K的MT6577 缺貨，從20 美金漲到40美金，代理商轉賣10K 也只能賺20萬美金。 這一個機櫃就是1000萬美金。
-
-如果你能 搞2個rack 賣到中國，你就可以退休躺平了。
-
-其實這表示 中國對 NV Rack 算力的需求 還是非常大 。
-
-> 原文出處：[有錢能使鬼推磨，這個禮拜跟對岸的某雲端大公司的小兄弟吃飯。](https://cofacts.tw/article/211zpepbty0v)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/r/1GDvhGoLaW/?mibextid=wwXIfr
-
-*2026-12-13 05:55｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1GDvhGoLaW/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/r/1GDvhGoLaW/?mibextid=wwXIfr](https://cofacts.tw/article/37njela07675y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticleco…
-
-*2026-12-13 05:41｜Cofacts 真的假的（社群查核資料）*
-
-https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticlecomments&fbclid=IwZnRzaAWLDy9leHRuA2FlbQIxMQBwZG9mBWZkaWQWUUCAlN7UPRvZP-8o6h0WWh4G77UNynNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_tYR1alGXuiOdhhqPiTdusMLRCKpuy0PZLl0Tu6-NQCwGERhP-7Xn35f_hTQ_aem_43H2K2nWQuL_t0ZXHMuSww
-
-> 原文出處：[https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticleco…](https://cofacts.tw/article/ngwg0l0u989f)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E
-
-*2026-12-13 05:25｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E
-
-> 原文出處：[https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E](https://cofacts.tw/article/1ogy19gnmqgtv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

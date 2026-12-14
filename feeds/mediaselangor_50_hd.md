@@ -1,3 +1,41 @@
+### 锡米山新村更换老旧水管 王俊伟：5公里工程完成37%
+
+*2026-12-14 00:00｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fddf271b867525db74ac4322eeeaf8f8c.jpg&q=75" alt="锡米山新村更换老旧水管 王俊伟：5公里工程完成37%"></div><p align="center"><em>锡米山新村更换老旧水管 王俊伟：5公里工程完成37%</em></p>
+
+（莎阿南14日讯）锡米山新村老旧水管更换工程持续推进，目前已完成约1.8公里新水管铺设，占全长5公里工程的约37%，以改善当地供水系统，减少水供中断问题。
+
+无拉港州议员王俊伟日前与团队前往工程现场巡视，了解施工进度及工程落实情况。
+
+他在脸书发文指出，这项工程获得今年度拨款，并由雪州水供管理公司（Air Selangor）负责执行，主要针对村内已使用约40年的老旧供水管进行全面更换。
+
+他说，希望工程能够按计划顺利竣工，通过更换老旧水管，减少水管爆裂事故，避免村民频频面对水供中断的问题。
+
+“一个运动一个地方政府”兼顾各运动 王俊伟：设施应公平分配
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fe9f14eab921bbb516447444a55e8e3ac.jpg&q=75" alt="“一个运动一个地方政府”兼顾各运动 王俊伟：设施应公平分配"></div>
+
+加影无拉港昌明杯篮球赛登场 发掘篮球新秀为雪州储备人才
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F298f10becaeb55db62be1423b8c20978.jpg&q=75" alt="加影无拉港昌明杯篮球赛登场 发掘篮球新秀为雪州储备人才"></div>
+
+【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资
+
+Siti Rohaizah Zainal
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F2b55381cb54b40ce211a93a7670ce073.jpg&q=75" alt="【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资"></div>
+
+资讯传播快更须独立思考 王俊伟：年轻人应辨别真伪
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa0755125212de64d4a94b90b595b83f9.jpg&q=75" alt="资讯传播快更须独立思考 王俊伟：年轻人应辨别真伪"></div>
+
+標籤：锡米山新村、水管更换、王俊伟
+
+> 原文出處：[锡米山新村更换老旧水管 王俊伟：5公里工程完成37%](https://mediaselangor.com/zh/2026/12/412637)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 《A Night of Soul》演唱会临时取消 沙登警方接获7宗投报
 
 *2026-12-13 11:50｜雪兰莪媒体团队*
@@ -152,7 +190,7 @@
 
 *2026-12-13 11:13｜Suhaila Shahrul Annuar*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/bbf340f347593612a82d23c794259d97.jpg?w=1200&ssl=1&quality=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div><p align="center"><em>雪州每周监督快速防洪工程 年底目标完成率近九成</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fbbf340f347593612a82d23c794259d97.jpg&q=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div><p align="center"><em>雪州每周监督快速防洪工程 年底目标完成率近九成</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9346af75ec5b505007a09d3f37543cbf.jpg&q=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div>
 
@@ -1630,47 +1668,11 @@ DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F11e58bd68b0cdbb6d27c013872df11c1.jpg&q=75" alt="武吉古布路墓地疑遭侵占 半年埋葬约30外籍遗体"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/a4e849300e1dbf3560e02428af742c0a.jpg?w=1200&ssl=1&quality=75" alt="加埔住家凌晨失火 一家五口烧伤"></div><p align="center"><em>加埔住家凌晨失火 一家五口烧伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa4e849300e1dbf3560e02428af742c0a.jpg&q=75" alt="加埔住家凌晨失火 一家五口烧伤"></div><p align="center"><em>加埔住家凌晨失火 一家五口烧伤</em></p>
 
 標籤：巴生、中路园、猴子、甘国泰
 
 > 原文出處：[巴生中路园槟城8路猴患扰民 市议员建议设捕笼缓解问题](https://mediaselangor.com/zh/2026/12/412476)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪
-
-*2026-12-12 10:51｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Facb396fe4eac9177790b3187e6fdf2db.jpg&q=75" alt="武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪"></div><p align="center"><em>武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7ebda91d045a9ef3a5696f65813af8cf.jpg&q=75" alt="武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪"></div>
-
-（莎阿南12日讯）针对 巴生武吉拉惹镇 早前发生严重积水事件，巴生新城区州议员柯鹏飞建议在旧火车路（Jalan Keretapi Lama）水闸增设抽水泵，以加强当地排水能力，降低再次发生积水的风险。
-
-他今日在脸书发文指出，在他与雪州农业及基础设施行政议员拿督依兹汉，以及雪州和巴生县水利灌溉局（JPS）代表巡视灾区后，当局已迅速跟进相关建议，并采取改善措施。
-
-“当局已于12月4日安装一台移动式自吸抽水泵，每秒抽水量约280公升，目前已准备就绪，必要时可配合现有固定式抽水泵运作，加快武吉拉惹镇及双溪普鲁路一带的排水。”
-
-他说，现有固定式抽水泵自2025年9月投入运作，新增的移动式抽水泵则可进一步提升当地排水效率。
-
-此外，巴生皇城市政厅（MBDK）市议员严玉梅也代表他前往现场，监督抽水泵安装工程，并了解水闸附近新桥梁的建设进度。
-
-他指出，待新桥竣工并开放通车后，原有道路将改建为水闸排水池，进一步提升当地的蓄水及排水能力。
-
-另一方面，他也促请目前在双溪普鲁路一带进行工程的发展商，加快排水系统及相关基础设施的建设，以免类似积水事件再次发生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F818e64bf7a97f424c584650b5576b0ff.jpg&q=75" alt="丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险"></div><p align="center"><em>丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e94984ba8b2fa581b85d60e46fa8a6f.jpg&q=75" alt="巴生中路园槟城8路猴患扰民 市议员建议设捕笼缓解问题"></div><p align="center"><em>巴生中路园槟城8路猴患扰民 市议员建议设捕笼缓解问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F11e58bd68b0cdbb6d27c013872df11c1.jpg&q=75" alt="武吉古布路墓地疑遭侵占 半年埋葬约30外籍遗体"></div><p align="center"><em>武吉古布路墓地疑遭侵占 半年埋葬约30外籍遗体</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/a4e849300e1dbf3560e02428af742c0a.jpg?w=1200&ssl=1&quality=75" alt="加埔住家凌晨失火 一家五口烧伤"></div><p align="center"><em>加埔住家凌晨失火 一家五口烧伤</em></p>
-
-標籤：巴生、武吉拉惹镇、积水、抽水泵
-
-> 原文出處：[武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪](https://mediaselangor.com/zh/2026/12/412473)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2304,7 +2306,7 @@ DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fd582fcbaf7ada016aba171c0429423ce.jpg&q=75" alt="【联访欧阳捍华】效仿KLIA航空城模式 PKFZ拟推海运电商一站式清关"></div><p align="center"><em>【联访欧阳捍华】效仿KLIA航空城模式 PKFZ拟推海运电商一站式清关</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/37269773b09ee50e83fd654c75eb885d.png?w=1200&ssl=1&quality=75" alt="🚢 雪州推动第三港口计划 预计2028年动工"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F37269773b09ee50e83fd654c75eb885d.png&q=75" alt="🚢 雪州推动第三港口计划 预计2028年动工"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
 
 標籤：巴生港口、巴生港务局、欧阳捍华、港口、北港、西港、吞吐量、集装箱
 

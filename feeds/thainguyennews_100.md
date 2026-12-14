@@ -4,7 +4,7 @@
 
 近日，太原省委副书记、省人委会省长阮世孟就评估2026年经济社会发展目标、指标的实施结果，预计2027年的指标主持了会议。出席此会议的有省人委会各位副省长，以及省各行、各部门机关的领导人，等。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-12-01/a1ba1624-1947-4124-ad24-af4a1b07a0aa_ctt.jpg?w=800&ssl=1&quality=75" alt="太原省委副书记、省人委会省长阮世孟主持了会议。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-12-01%2Fa1ba1624-1947-4124-ad24-af4a1b07a0aa_ctt.jpg&q=75" alt="太原省委副书记、省人委会省长阮世孟主持了会议。"></div>
 
 太原省委副书记、省人委会省长阮世孟主持了会议。
 
@@ -28,7 +28,7 @@
 
 属于科技工艺部的创新局近日与太原科技厅、所属太原大学的工业技术大学配合举行了关于提高北部地区的加工制造业企业的科技和创新水平和能力的研讨会。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-12-01/b3fd76eb-02cd-4c92-bebe-7793c6405553_hoi-thao.jpg?w=800&ssl=1&quality=75" alt="加工制造业企业的科技和创新水平和能力的研讨会。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-12-01%2Fb3fd76eb-02cd-4c92-bebe-7793c6405553_hoi-thao.jpg&q=75" alt="加工制造业企业的科技和创新水平和能力的研讨会。"></div>
 
 加工制造业企业的科技和创新水平和能力的研讨会。
 
@@ -50,7 +50,7 @@
 
 太原省工商厅近日举行了2026年太原农产品、“一乡一品”OCOP产品、手工业村与旅游相结合的节日的开幕式。省委副书记、省祖国阵线主席丁光宣出席了此开幕式。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-12-01/c091b1b8-cb23-4c88-bf66-feb5c4b4308e_hoi-cho.jpg?w=800&ssl=1&quality=75" alt="2026年太原农产品、“一乡一品”OCOP产品、手工业村与旅游相结合的节日的开幕式。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-12-01%2Fc091b1b8-cb23-4c88-bf66-feb5c4b4308e_hoi-cho.jpg&q=75" alt="2026年太原农产品、“一乡一品”OCOP产品、手工业村与旅游相结合的节日的开幕式。"></div>
 
 2026年太原农产品、“一乡一品”OCOP产品、手工业村与旅游相结合的节日的开幕式。
 
@@ -70,7 +70,7 @@
 
 11月4日，党中央执委会委员、省委书记郑春长对嘉摆桥新建项目、以及从高岸桥到塔况坝段的右桥堤坝项目的展开进度进行检查。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-06/d62b2266-1d87-49ce-92c2-6cbee55ce193_bt.jpg?w=800&ssl=1&quality=75" alt="省委书记检查各项目的展开进度。"></div><p align="center"><em>省委书记检查各项目的展开进度。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-06%2Fd62b2266-1d87-49ce-92c2-6cbee55ce193_bt.jpg&q=75" alt="省委书记检查各项目的展开进度。"></div><p align="center"><em>省委书记检查各项目的展开进度。</em></p>
 
 嘉摆桥新建项目的总投资金额为 804 0 多 亿越盾。目前，该项目正在加快施工进度。就在玲山坊的征地拆迁工作已达 99.24% ，在潘廷逢坊的已达 98.42% 。 经实地 检查，省委书记建议各行、各有关部门、地方和投资业主集中实施完成征地拆迁工作，利用有利天气加快施工，力争于 2026 年 12 月 22 日进行技术通车。对于路过范廷逢、玲山、嘉床和关朝等四个坊的从高岸桥到塔况坝段的右桥堤坝项目，目前各职能单位正在对受该项目影响的民户开展统计、清点工作。
 
@@ -88,7 +88,7 @@
 
 11月1日，太原省委副书记、省人委会省长阮世孟赴访了罗平乡的茶原料区、茶叶生产基地和生态旅游模型。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-03/8c02a1df-5f07-49b6-b0dd-77922ba26e18_ctt.jpg?w=800&ssl=1&quality=75" alt="省长参观了石桥茶园、玉芽茶合作社的原料区、以及茶叶生产和展示区。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F8c02a1df-5f07-49b6-b0dd-77922ba26e18_ctt.jpg&q=75" alt="省长参观了石桥茶园、玉芽茶合作社的原料区、以及茶叶生产和展示区。"></div>
 
 省长参观了石桥茶园、玉芽茶合作社的原料区、以及茶叶生产和展示区。
 
@@ -110,7 +110,7 @@
 
 为评估2026年前9个月的任务实施结果，近日，太原省委副书记、省人民议会主席裴文良已与普安、万春、忠诚、福顺四个坊和成功乡等地进行了工作会谈。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-24/2d993e49-d609-495d-8950-877e7cafc1eb_bvl.jpg?w=800&ssl=1&quality=75" alt="太原省委副书记、省人民议会主席裴文良已与普安、万春、忠诚、福顺四个坊和成功乡进行了作会谈。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-24%2F2d993e49-d609-495d-8950-877e7cafc1eb_bvl.jpg&q=75" alt="太原省委副书记、省人民议会主席裴文良已与普安、万春、忠诚、福顺四个坊和成功乡进行了作会谈。"></div>
 
 太原省委副书记、省人民议会主席裴文良已与普安、万春、忠诚、福顺四个坊和成功乡进行了作会谈。
 
@@ -130,7 +130,7 @@
 
 太原省委副书记、省人委会省长阮世孟近日就督促2026年公共投资资金拨付、以及国家目标计划的实施进度主持了会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-22/70642bdf-813f-4316-bed4-39850c2ad38c_ct.jpg?w=800&ssl=1&quality=75" alt="太原省委副书记、省人委会省长阮世孟主持会议。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-22%2F70642bdf-813f-4316-bed4-39850c2ad38c_ct.jpg&q=75" alt="太原省委副书记、省人委会省长阮世孟主持会议。"></div>
 
 太原省委副书记、省人委会省长阮世孟主持会议。
 
@@ -150,7 +150,7 @@
 
 省人委会近日举行了关于督促新农村建设和减贫进度的会议。省人委会副省长、省国家目标计划指导委员会副会长杨文亮主持了此会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-29/df8f7ce2-8808-40c2-b091-a2c0a644459a_giam-ngheo.jpg?w=800&ssl=1&quality=75" alt="省人委会副省长、省国家目标计划指导委员会副会长杨文亮主持会议。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-29%2Fdf8f7ce2-8808-40c2-b091-a2c0a644459a_giam-ngheo.jpg&q=75" alt="省人委会副省长、省国家目标计划指导委员会副会长杨文亮主持会议。"></div>
 
 省人委会副省长、省国家目标计划指导委员会副会长杨文亮主持会议。
 
@@ -174,7 +174,7 @@
 
 近日，省委常委会委员、省人委会副省长、太原国际茶节组委会会长阮氏鸾就审查、评估2026年太原国际茶节的准备工作的进度情况主持了会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-24/8814756a-1485-4fdc-8e3c-e5c6f9ddd418_loan.jpg?w=800&ssl=1&quality=75" alt="省委常委会委员、省人委会副省长、太原国际茶节组委会会长阮氏鸾主持了会议。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-24%2F8814756a-1485-4fdc-8e3c-e5c6f9ddd418_loan.jpg&q=75" alt="省委常委会委员、省人委会副省长、太原国际茶节组委会会长阮氏鸾主持了会议。"></div>
 
 省委常委会委员、省人委会副省长、太原国际茶节组委会会长阮氏鸾主持了会议。
 
@@ -194,7 +194,7 @@
 
 近日，省委常委会委员、省人委会副省长阮氏鸾就检查、评估2026年太原国际茶节的组办任务的实施进度主持了会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-09/08848951-fb03-4b57-ae99-aca22e881552_pct.jpg?w=800&ssl=1&quality=75" alt="集中实施好茶节的准备工作。"></div><p align="center"><em>集中实施好茶节的准备工作。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-09%2F08848951-fb03-4b57-ae99-aca22e881552_pct.jpg&q=75" alt="集中实施好茶节的准备工作。"></div><p align="center"><em>集中实施好茶节的准备工作。</em></p>
 
 据文化、体育和旅游厅的报告显示，与在政府办公厅的国际会议中心成功举行的 2026 年太原国际茶节的新闻发布会的同时，目前， 2026-2030 年阶段的河内 - 太原铁路旅游产品的遗产列车开发组办的准备工作正在继续配合实施。投资促进活动、乡村集市空间、茶街与美食空间等的组办展示空间的建设工作 、茶节的推广介绍活动等正在受到各单位部门和地方配合实施 。 此外，人行道和步行街空间正在收到施工单位加快进度，力争最迟于 10 月 20 日之前将其移交给本省以举行茶节；后勤、安全秩序等工作在受到各职能机关制定展开方案。在 2026 年太原国际茶节的框架之内将举行步行街的剪彩仪式、以及步行街的艺术表演活动。
 
@@ -212,7 +212,7 @@
 
 近日，太原省委常委会委员、省人委会副省长阮氏鸾对本省一些社会住宅投资项目、以及拆迁补偿工作等的进度进行检查。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-16/5e5bd61b-9454-49f9-9850-b681ea3d185b_ktra-du-an.jpg?w=800&ssl=1&quality=75" alt="省人委会副省长阮氏鸾对本省一些社会住宅投资项目的进度进行检查。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-16%2F5e5bd61b-9454-49f9-9850-b681ea3d185b_ktra-du-an.jpg&q=75" alt="省人委会副省长阮氏鸾对本省一些社会住宅投资项目的进度进行检查。"></div>
 
 省人委会副省长阮氏鸾对本省一些社会住宅投资项目的进度进行检查。
 
@@ -236,7 +236,7 @@
 
 太原省人委会省长要求各行、各部门单位和地方就改善行政改革指数和国家行政机关服务满意度指数集中同步实施各项任务和措施；力争在2026年列入全国五个领先省市之组。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-16/4d0e048a-f77f-407a-86df-fc4b84532416_cchc.jpg?w=800&ssl=1&quality=75" alt="太原奋斗列入行政改革领先的五个地方之组。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-16%2F4d0e048a-f77f-407a-86df-fc4b84532416_cchc.jpg&q=75" alt="太原奋斗列入行政改革领先的五个地方之组。"></div>
 
 太原奋斗列入行政改革领先的五个地方之组。
 
@@ -256,11 +256,11 @@
 
 在2023-2025年阶段、展望至2030年的胡志明市与北部和中部以北的各地方之间的经济社会发展合作协议实施的总结活动之内，近日，参与此协议的各地方之间的大规模贸易联结及产品展示活动在义安省举行了。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/082026/nong-san-thai-nguyen-138_20260813191706_20260820183105.jpg?w=800&ssl=1&quality=75" alt="扩大跨国的农业和电子商贸的合作"></div><p align="center"><em>扩大跨国的农业和电子商贸的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F082026%2Fnong-san-thai-nguyen-138_20260813191706_20260820183105.jpg&q=75" alt="扩大跨国的农业和电子商贸的合作"></div><p align="center"><em>扩大跨国的农业和电子商贸的合作</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/112023/dscf6205_20231125173019_20231125181807_20231126140037.jpg?w=800&ssl=1&quality=75" alt="各企业、合作社之间的联结销售农产"></div><p align="center"><em>各企业、合作社之间的联结销售农产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F112023%2Fdscf6205_20231125173019_20231125181807_20231126140037.jpg&q=75" alt="各企业、合作社之间的联结销售农产"></div><p align="center"><em>各企业、合作社之间的联结销售农产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-15/289215e1-4fe2-4233-9654-9c4b861a3789_ket-noi-giao-thuong.jpg?w=800&ssl=1&quality=75" alt="贸易联结，拓展各地方之间的市场"></div><p align="center"><em>贸易联结，拓展各地方之间的市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-15%2F289215e1-4fe2-4233-9654-9c4b861a3789_ket-noi-giao-thuong.jpg&q=75" alt="贸易联结，拓展各地方之间的市场"></div><p align="center"><em>贸易联结，拓展各地方之间的市场</em></p>
 
 该活动吸引了来自 8 个省市的 150 多家企业的参与，带来了数百种“一乡一品” OCOP 产品、特征商品和典型的旅游服务。展示空间设计多样、介绍了区域性的各类农产品和地方特产，为推广各地的潜能、优势做出贡献。
 
@@ -282,7 +282,7 @@
 
 新工业区、工业群——为两位数增长拓展余地
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-06/8e9cf8bd-d27f-4204-ab52-c23bb122edf8_kcn.jpg?w=800&ssl=1&quality=75" alt="加快各工业区的基础设施建设。"></div><p align="center"><em>加快各工业区的基础设施建设。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-06%2F8e9cf8bd-d27f-4204-ab52-c23bb122edf8_kcn.jpg&q=75" alt="加快各工业区的基础设施建设。"></div><p align="center"><em>加快各工业区的基础设施建设。</em></p>
 
 个工业区加快征地拆迁、补偿和基础设施建设等工作。同时，
 
@@ -302,7 +302,7 @@
 
 2026年年末几个月，太原的交通及基础设施工程正在加速施工，利用天气的有利条件完成工作量。与此同时，各地方和投资业主都集中解决困难阻碍，加快公共投资资金的拨付，为促进经济增长做出贡献。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-03/28f90f77-bde2-42af-a56b-3aca91601cfc_ba-be-na-hang-2.jpg?w=800&ssl=1&quality=75" alt="北件——三海湖与宣光省那杭联接线路正在紧张完成剩余的项目。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F28f90f77-bde2-42af-a56b-3aca91601cfc_ba-be-na-hang-2.jpg&q=75" alt="北件——三海湖与宣光省那杭联接线路正在紧张完成剩余的项目。"></div>
 
 北件——三海湖与宣光省那杭联接线路正在紧张完成剩余的项目。
 
@@ -314,7 +314,7 @@
 
 今年， 甜瑞乡 收到公共投资资金的分摊为 249 0 亿越盾。截至目前，资金拨付率达 80% 以上 。 该 地方正在继续督促各投资业主、承包商，力整在年内完成资金拨付的计划。 太原省、甜瑞乡人委会副乡长 - 阮曰台先生，强调： 当各单位收到资金时就按每周、每月进行检查及评估进度，特别关注征地拆迁工作，为当地各项目服务。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-03/4107bbda-443a-4b3c-99b5-f237867b11f4_ba-be-na-hang.jpg?w=800&ssl=1&quality=75" alt="各省级机关单位及92个乡坊已有了资金拨付的保证书。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F4107bbda-443a-4b3c-99b5-f237867b11f4_ba-be-na-hang.jpg&q=75" alt="各省级机关单位及92个乡坊已有了资金拨付的保证书。"></div>
 
 各省级机关单位及92个乡坊已有了资金拨付的保证书。
 
@@ -336,7 +336,7 @@
 
 本着具有选择性的招商引资、优先高科技项目、加强外资企业与国内企业之间的联结的定向，太原在继续肯定其对投资商的吸引力。2026年9个月内的招商引资结果是个积极的信号，同时也提出了要提高资金源质量的要求，为经济可持续增长创造动力。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-24/a9f7653d-282d-42b2-9149-c53a74d40da7_thu-hut-2.jpg?w=800&ssl=1&quality=75" alt="招商引资是太原省的亮点。"></div><p align="center"><em>招商引资是太原省的亮点。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-24%2Fa9f7653d-282d-42b2-9149-c53a74d40da7_thu-hut-2.jpg&q=75" alt="招商引资是太原省的亮点。"></div><p align="center"><em>招商引资是太原省的亮点。</em></p>
 
 设于公江二号工业区的越南石贝德信息科技有限责任公司制定了 2026 年出口额达 4000 万美元的目标。截至九月底，该企业已完成了年度计划的 80% 以上。便利的投资环境、以及各职能部门的互助是有助于该企业维持生产经营活动的因素。 越南石贝德信息科技有限责任公司、进出口处处长——周雪彬女士，分享： 当问题发生时，企业也得到了太原海关的及时指导及互助。
 
@@ -344,7 +344,7 @@
 
 在 2026 年前 9 个月，太原省新颁发了总注册金额为 58.1 亿 多 美元的 23 个外商直接投资 ( FDI )项目；对 22 个项目调整增资总额为 22.4 亿多美元。至目前的累计，全省共有总注册资金为近 195 亿美元的 250 个外商直接投资 ( FDI )项目。这一结果表明投资环境的吸引力，同时对提高各项目的质量、加强外资企业与国内企业之间的联结、以及发挥投资资金效果等提出了要求。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-24/7289f7d0-07ff-48b1-8726-390d0d3e7793_thu-hut.jpg?w=800&ssl=1&quality=75" alt="全省共有总注册资金为近195亿美元的250个外商直接投资(FDI)项目。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-24%2F7289f7d0-07ff-48b1-8726-390d0d3e7793_thu-hut.jpg&q=75" alt="全省共有总注册资金为近195亿美元的250个外商直接投资(FDI)项目。"></div>
 
 全省共有总注册资金为近195亿美元的250个外商直接投资(FDI)项目。
 

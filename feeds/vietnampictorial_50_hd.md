@@ -68,31 +68,35 @@
 
 越共中央总书记、国家主席苏林率领越南高级代表团出席由全球规模最大的20个经济体组成的合作机制——二十国集团（G20）峰会，是越南在新的发展阶段贯彻落实对外路线的重要举措，旨在进一步发挥国家作用、提升国际地位，并为解决国际社会共同关切的问题作出积极、负责任的贡献。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div>
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div>
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
 
 2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -466,31 +470,35 @@
 
 双方还一致同意加强民间交流、文化、教育合作和年轻一代连接；继续关心、为两国公民在对方国家生活、学习和工作创造便利条件，发挥友好桥梁作用，为两国关系作出积极贡献。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div>
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div>
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
 
 2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -620,6 +628,426 @@
 
 
 ---
+### 2026年越南国际防务展：越南海陆空重器同台
+
+*2026-12-14 07:00｜vietnam.vnanet.vn*
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+逐步征服天空 在展会室外展区，越南飞行传奇公司（Flying Legend Vietnam）研发的TP-150型飞机凭借紧凑、现代化的设计吸引了众多参观者的目光，该机型主要面向初级飞行员训练、军事巡逻及通用航空发展等任务。TP-150的亮相不仅意味着一款新型飞行器的推出，还彰显了越南在构建整机制造与总装能力方面所作出的积极努力。
+
+TP-150是一款双座下单翼飞机，机身结构采用航空铝合金打造，由意大利合作伙伴飞行传奇公司的Tucano-R民用机型改进而来，经过针对性调整以满足军事任务需求。TP-150全长7.1米，翼展8.4米，空重500公斤，最大起飞重量750公斤。 尤为引人注目的是其国内制造能力。越南飞行传奇公司自2023年11月由意大利飞行传奇公司与越南合作伙伴联合成立以来，积极承接技术转移、建设生产基地，并逐步掌握了从航空铝合金、航空特种钢等原材料坯料加工到机身结构制造及TP-150整机总装的全流程工艺。自主掌握生产与总装生产线，为企业在飞机维护、修理、大修以及零部件物资供应链保障方面赢得了更大的主动权。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pNvJdR3i6JPfSfBC8c8C8jPQti8IcCpOkXb5e_E_h5FmMdWrz_RiPz8OfuEELwnZUW-IQkeWHhge2F-m43-uEDs1QDAzCmBQTBtIgma1t-42ob52CMlWEM6BZH2vWLEe2XflPn4Y4X0zF8WrCr3EN9XX2_Yx2v5ZJFwzAlf84bj%2Fvnanet_potal-cac-trang-thiet-bi-khi-tai-trung-bay-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-9214269.jpg.avif&q=75" alt="vnanet_potal-cac-trang-thiet-bi-khi-tai-trung-bay-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-9214269.jpg"></div><p align="center"><em>vnanet_potal-cac-trang-thiet-bi-khi-tai-trung-bay-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-9214269.jpg</em></p>
+
+军队电信工业集团（Viettel）在展会上推出的另一款航空武器类科技产品，是将常规航空炸弹升级为精确制导智能炸弹改装套件。该解决方案能够充分利用现有库存炸弹，在无需全部更换新型武器的情况下显著提升导弹精度。 据Viettel航空航天总公司介绍，该产品具备独立作战能力，可适配挂载于多种不同型号的战机，而不依赖于单一特定载机平台。这一方案使战机能够在更高的高度和更远的距离上投弹，减少抵近目标区域的风险，从而有效保障飞行员和载机的安全。 发展陆战武器装备，彰显本土研发制造实力 在陆战武器装备领域，在本届展会上亮相的多款产品充分展现了越南在高精度导弹系统及高技术含量装备研发方面的显著进展。其中，同样由Viettel研发制造、配装于“古螺”（VSSL-01）战术导弹系统的“闪电”（VSS-01）导弹尤为引人注目。“古螺”战术导弹系统也是在本届展会上首次向公众公开亮相的重点武器装备之一。 据介绍，Viettel已全面掌握“闪电”导弹的研发、设计、制造与生产全流程。该型导弹全长4.7米，弹体直径300毫米，重量约420公斤。在嘉林机场室外展区，该导弹模型与发射车及“古螺”系统配套保障车辆同台展出，其中包括作战指挥车、导弹发射车和导弹运输车。 将整套作战系统进行公开展示，表明越南国防工业的发展方向已不再局限于制造单一武器装备，而是向全面掌握完整武器系统各关键分系统的能力迈进，对于提升越南国防工业的科研、设计与系统集成能力具有重要意义，同时也进一步增强了在技术保障、装备升级改进及自主研发方面的主动权。 Viettel展区上还展出了涵盖多个国防工业领域的240余款产品、服务及解决方案，其中包含众多首次亮相的新型装备。上述成果表明，越南国防工业正逐步实现从代工、组装向自主研发、设计、制造以及掌握核心技术的转型升级。国内军工企业和科研院所的综合实力不断拓展，不仅体现在单一装备的突破上，更彰显出将多项前沿技术集成为完整作战体系的系统化能力。 以无人航行器技术迈向深蓝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5qjaXjTfT3wzLl24MnRVwKY0I4b6mt3VCJenAPb33uy8%2Fxuong-cam-tu.jpg.avif&q=75" alt="xuong-cam-tu.jpg"></div><p align="center"><em>xuong-cam-tu.jpg</em></p>
+
+在本届展会上，越南国防部国防工业总局下属军用船舶设计院推出了XKNL-01、XKNL-02、XKNL-03三款自杀式无人艇，以及YK-15C型自杀式无人潜航器。据军用船舶设计院船舶电气与自动控制室副主任陈孟忠上校介绍，该单位自2023年起启动无人艇研发工作。仅在约三年时间内，便在首款原型艇的基础上接连研制出两款升级新型号。 科研人员并未止步于水面领域，而是持续向水下空间拓展攻关。其中尤为亮眼的是首次在展会上公开亮相的YK-15C型无人潜航器。 据军用船舶设计院武器装备室副主任裴俊明中校介绍，YK-15C型无人潜航器的全部计算、设计、加工及壳体制造流程均由该院科研团队独立承担。尽管声呐、摄像头、传感器等部分设备目前国内尚无法生产而需从国外进口，但将其集成为完整作战系统的工作完全由该院自主完成。 展会上所展示的武器装备表明，技术自主并不一定意味着必须立即实现所有零部件和设备的百分之百国产化，更重要的是具备自主设计、制造核心部件、开展系统集成以及开发配套软件的能力，从而在装备运行和升级改进方面掌握主动权。这也是逐步减少对外部供应链的依赖、同时为国内深层次核心技术研发奠定坚实基础的务实路径。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div><p align="center"><em>2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div><p align="center"><em>越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div><p align="center"><em>2026年前11个月，越南对外投资资金达 34.6 亿美元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
+
+標籤：2026年越南国际防务展：越南海陆空重器同台
+
+> 原文出處：[2026年越南国际防务展：越南海陆空重器同台](https://vietnam.vnanet.vn/chinese/tin-van/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%EF%BC%9A%E8%B6%8A%E5%8D%97%E6%B5%B7%E9%99%86%E7%A9%BA%E9%87%8D%E5%99%A8%E5%90%8C%E5%8F%B0-482038.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+*2026-12-14 07:00｜vietnam.vnanet.vn*
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+在2026年越南国际防务展框架下，越南与英国、美国、韩国、加拿大、日本等合作伙伴联合举办了系列国防工业合作研讨会，为双方管理机构、科研院所及国防工业企业搭建了面对面直接交流的平台。
+
+同英国举办的研讨会上，两国企业得以面对面推介各自技术实力、产品及科技解决方案，同时深入了解对方的合作需求。越方希望在英方具备优势且越南有迫切需求的领域上加强合作，服务于建设独立、自主、自强的国防工业体系目标。
+
+英国驻越南大使伊恩·弗鲁（Iain Frew）表示，英方愿认真倾听越方需求，借此寻找切实契合的合作机遇。研讨会上，英国空中救援公司（Air Rescue）、英国宇航系统公司（BAE Systems）、莱昂纳多公司（Leonardo）等英方企业集中展示了优势产品，并分享了同越南合作伙伴开展对接的合作意向。
+
+在同美国举办的研讨会上，双方重点围绕两国国防机构及国防工业企业之间的技术实力、各自优势与合作需求对接展开探讨。美国企业集中推介了多项在国防工业领域极具应用潜力的前沿科技解决方案，涵盖人工智能、新型材料、电子作战以及无人航行器等领域。这些均紧扣现代军事科技发展趋势，有望为双方在未来一段时期内开辟新的交流、联合研发与务实合作方向。
+
+越南与韩国在该领域的合作前景建立在两国全面战略伙伴关系以及双边国防工业合作框架所取得积极进展的坚实基础之上。双方签署该领域合作谅解备忘录并成立国防工业合作委员会，为推动两国后续开展更加深入的合作活动奠定了重要前提。
+
+研讨会上，韩国企业重点推介了涵盖作战车辆、军用车辆、反无人机防御系统、先进材料、弹药、电子设备以及精确制导武器、侦察监视、指挥控制和电子作战等多元化产品与解决方案目录。
+
+越南与加拿大举办的研讨会则在两国关系提升为战略伙伴关系的背景下进一步拓宽了交流渠道。越方表达了朝着务实、高效、可持续方向拓展国防工业合作的意愿，重点聚焦联合研发、设计、技术转让、创新创意、贸易促进以及军用和军民两用技术产品与服务的交流。
+
+加拿大驻越南大使吉姆·尼克尔（Jim Nickel）高度评价此次研讨会是双方推动更深层次、更广领域合作决心的生动体现，同时期待进一步加强在军事科技研发、创新解决方案应用以及贸易促进等方面的协同合作。
+
+同日本开展合作方面，双边国防工业合作被置于两国友好互信的整体关系框架之下，依托双方在政策对话、人员培训、军医、联合国维和以及抢险救灾等领域已取得的积极成果不断推进。本次研讨会致力于探讨更具深度的合作内容，重点聚焦造船、精密机械、新型材料、光电子、军民两用产品以及人力资源培训等领域的联合研发与技术转让。
+
+系列研讨会取得的一项显著成果，是为越南国防机构及国防工业企业创造了与国际合作伙伴直接洽谈的更多宝贵机会。通过双方企业在论坛上共同推介产品、深入开展需求交流并现场解答彼此关切的问题，使对接活动不再局限于一般性交流与宣传推介，而是切实朝着寻找具体合作领域的方向迈进。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div>
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
+
+2026年前11个月，越南对外投资资金达 34.6 亿美元
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
+
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fcntt.png&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
+
+標籤：2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+> 原文出處：[2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁](https://vietnam.vnanet.vn/chinese/tin-van/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%EF%BC%9A%E7%B3%BB%E5%88%97%E7%A0%94%E8%AE%A8%E4%BC%9A%E6%90%AD%E5%BB%BA%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E6%96%B0%E6%A1%A5%E6%A2%81-482037.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+*2026-12-14 07:00｜vietnam.vnanet.vn*
+
+越南民族与宗教部12日晚在河内同越南祖国阵线中央委员会、教育与培训部联合举行2026年优秀、模范少数民族学生、大学生和青年表彰大会。
+
+作为一项年度活动，今年是表彰大会连续第13年举办，旨在及时表彰并激励全国少数民族学生、大学生和青年发扬勤奋努力、克服困难的精神，在学习、锻炼以及参与社会活动中取得优异且突出的成绩。通过该活动，进一步广泛传播并激发年轻一代的好学精神、奋发意志、奉献渴望以及对家乡和国家的责任感。同时也是青年学子们相聚交流、分享学习与锻炼经验的宝贵契机。 十余年来，表彰大会不仅是对各民族年轻一代克服艰难险阻、立志掌握知识与科技精神的充分肯定，还是贯彻落实党和国家关于实现教育培训突破性发展、加强少数民族和山区高素质人力资源建设等重大方针政策的切实举措。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pNvJdR3i6JPfSfBC8c8C8insMFh64ziCBz8eenOmI6H8JDHoI1neX2uWpPq9e9qfIukvRdSs-kC6289iSLlQ_vzgxynHzwead377jTclILCd1TOA9nSOCcYmiviJhPpEE5qjPqYef_H9IZJN7OCsYpoVl6aJZTH_Ehg6Ue4yZlV%2Fvnanet_potal-tuyen-duong-hoc-sinh-sinh-vien-thanh-nien-dan-toc-thieu-so-xuat-sac-tieu-bieu-nam-2026-9217008-1.jpg.avif&q=75" alt="vnanet_potal-tuyen-duong-hoc-sinh-sinh-vien-thanh-nien-dan-toc-thieu-so-xuat-sac-tieu-bieu-nam-2026-9217008-1.jpg"></div><p align="center"><em>vnanet_potal-tuyen-duong-hoc-sinh-sinh-vien-thanh-nien-dan-toc-thieu-so-xuat-sac-tieu-bieu-nam-2026-9217008-1.jpg</em></p>
+
+越南民族与宗教部部长阮廷康表示，2026年，从各部委、行业和地方推荐的696名少数民族学生、大学生和青年名单中，表彰大会组委会经过严格、客观的评审，最终遴选出代表全国34个省市、53个民族的133名优秀、模范青年代表在本届大会上予以表彰。 阮廷康部长强调，在党和国家多年来的密切关怀之下，上述成绩是教育部门、各地方以及学生们自身共同努力的丰硕成果。其中，持续开展少数民族语言教学，有助于学生在学习与锻炼的过程中，切实保护和传承本民族的语言、文字及文化特色。 优秀、模范少数民族学生、大学生和青年所取得的成绩，是家庭、学校和家乡的骄傲。这些成果充分表明，只要拥有良好的学习、锻炼和施展才华的条件，少数民族青年就能在众多领域中取得长足进步。他们的优异成绩与顽强毅力，为正在勤奋求学、立志创业并积极寻求报效家乡和国家之道的广大青年学子增添了坚定信心。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pNvJdR3i6JPfSfBC8c8C8insMFh64ziCBz8eenOmI6H8JDHoI1neX2uWpPq9e9qfIukvRdSs-kC6289iSLlQ_vzgxynHzwead377jTclILCd1TOA9nSOCcYmiviJhPpEE5qjPqYef_H9IZJN7OCsYpuWZp-HlZ7kXi77AguAmhw%2Fvnanet_potal-tuyen-duong-hoc-sinh-sinh-vien-thanh-nien-dan-toc-thieu-so-xuat-sac-tieu-bieu-nam-2026-9217008-2.jpg.avif&q=75" alt="vnanet_potal-tuyen-duong-hoc-sinh-sinh-vien-thanh-nien-dan-toc-thieu-so-xuat-sac-tieu-bieu-nam-2026-9217008-2.jpg"></div><p align="center"><em>vnanet_potal-tuyen-duong-hoc-sinh-sinh-vien-thanh-nien-dan-toc-thieu-so-xuat-sac-tieu-bieu-nam-2026-9217008-2.jpg</em></p>
+
+越南政府副总理胡国勇对获此殊荣的少数民族学生、大学生和青年所取得的优异成绩予以高度赞扬，建议各部委、行业和地方政府进一步完善求学与创业扶持政策；积极发掘、培养和造就高素质人力资源；将职业指导、职业培训与就业岗位紧密结合，为各民族年轻一代奋发向上插上翅膀。 对于广大少数民族学生、大学生和青年，胡国勇副总理希望青年学生始终为本民族的文化特色感到自豪，将民族语言、文字和传统文化作为前行的宝贵行囊，敢于怀揣远大梦想，求真学问，切实掌握科学技术、外语及数字技能；同时积极承担社会责任，成为家乡弟弟妹妹们的引路人，为建设家乡和报效国家贡献青春和力量。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div><p align="center"><em>2026年越南国际防务展：越南海陆空重器同台</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div><p align="center"><em>2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div><p align="center"><em>越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div><p align="center"><em>2026年前11个月，越南对外投资资金达 34.6 亿美元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
+
+標籤：越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+> 原文出處：[越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E5%89%AF%E6%80%BB%E7%90%86%E8%83%A1%E5%9B%BD%E5%8B%87%EF%BC%9A%E4%B8%BA%E5%90%84%E6%B0%91%E6%97%8F%E5%B9%B4%E8%BD%BB%E4%B8%80%E4%BB%A3%E5%A5%8B%E5%8F%91%E5%90%91%E4%B8%8A%E6%8F%92%E4%B8%8A%E7%BF%85%E8%86%80-482036.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越南希望美国及国际友人继续在新时代新征程上给予支持
+
+*2026-12-14 07:00｜vietnam.vnanet.vn*
+
+越南常驻联合国代表团团长杜雄越大使11日晚在美国纽约主持见面会，答谢美国和国际友人，分享越南2026年突出成就和2027年发展方向。老挝、古巴和尼加拉瓜常驻联合国代表团的大使及外交官也出席了活动。
+
+杜雄越在活动上发表讲话时强调，2026年标志着越南实施革新事业40周年。越南在经济社会领域取得诸多显著成就，今年前9个月经济增长率达9.01%，前10个月进出口总额突破1万亿美元大关，同时持续保障社会民生并不断提升人民生活水平。 在外交领域，杜雄越大使分享了越南2026年在联合国取得的突出成绩，包括担任《不扩散核武器条约》（NPT）审议大会主席、成功当选国际海洋法法庭（ITLOS）法官、积极推动“文化促进可持续发展国际十年”倡议以及为联合国维和行动作出积极贡献。杜雄越强调，越共中央总书记、国家主席苏林年初以来两次访美取得的成功，为提升越南在联合国的国际地位和推动越美全面战略伙伴关系作出了贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D21fgNeFhu2Ie_EWT3Jl62WosQWwDqsiDVW5TBthAwdMH7GrtPuc8Pn1fSl6Asp-auuokjdX2Wi73F0qXOGgQV189FpekeB9tZ67u0u1lk4jO7bUQGRaJO9B9hAe5k99IPw%2Fvnanet_potal-phai-doan-viet-nam-tai-lhq-tri-an-ban-be-my-va-quoc-te-9217252.jpg.avif&q=75" alt="vnanet_potal-phai-doan-viet-nam-tai-lhq-tri-an-ban-be-my-va-quoc-te-9217252.jpg"></div><p align="center"><em>vnanet_potal-phai-doan-viet-nam-tai-lhq-tri-an-ban-be-my-va-quoc-te-9217252.jpg</em></p>
+
+谈及2027年展望，杜雄越大使表示，越南将2027年确定为贯彻落实越共十四大决议加速突破之年，将继续推动越美全面战略伙伴关系向纵深、务实、高效方向发展，纪念加入联合国50周年，并主办2027年亚太经合组织（APEC）会议。 值此机会，杜雄越对美国及国际友人多年来给予越南的陪伴、支持与深厚情谊表示诚挚感谢，并希望美国及国际友人继续在越南新的发展征程上携手同行、给予支持并深化合作，共同致力于和平、稳定、合作与发展。 在真诚、开放、友好的氛围中，美国及国际友人深情回顾了长期以来与越南相互支持、团结相助的历程，特别是在越南争取民族独立、实现国家统一、解决战争遗留问题以及建设和发展国家的事业中给予越南的支持。与会代表祝贺并高度评价越南2026年取得的成就、越美关系取得的新进展以及越南为联合国所作的积极贡献，表达了对越南发展前景的信心，重申了对越南的团结友好情谊，并表示愿在越南新的发展征程中继续与越南同行、给予支持。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div><p align="center"><em>2026年越南国际防务展：越南海陆空重器同台</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div><p align="center"><em>2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div><p align="center"><em>越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div><p align="center"><em>2026年前11个月，越南对外投资资金达 34.6 亿美元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
+
+標籤：越南希望美国及国际友人继续在新时代新征程上给予支持
+
+> 原文出處：[越南希望美国及国际友人继续在新时代新征程上给予支持](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E5%B8%8C%E6%9C%9B%E7%BE%8E%E5%9B%BD%E5%8F%8A%E5%9B%BD%E9%99%85%E5%8F%8B%E4%BA%BA%E7%BB%A7%E7%BB%AD%E5%9C%A8%E6%96%B0%E6%97%B6%E4%BB%A3%E6%96%B0%E5%BE%81%E7%A8%8B%E4%B8%8A%E7%BB%99%E4%BA%88%E6%94%AF%E6%8C%81-482035.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+*2026-12-14 07:00｜vietnam.vnanet.vn*
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+2026年越南国际防务展不仅是各国展示国防工业实力与发展成就的契机，还为加强互联互通、物色合作伙伴以及推动该领域合作开辟了广阔空间。加拿大和英国防务企业的积极参展，彰显了两国对越南市场的高度关注，同时也体现了双方扩大合作、推进契合各自需求的务实研发、生产及技术转让项目的共同愿望。
+
+在2026年越南国际防务展上，加拿大首次设立国家展馆，共有8家防务企业参展。此举被视为加拿大日益重视越南市场以及越南在印太地区所发挥作用的具体体现。加拿大国防军印太地区高级代表德里克·麦考利（Derek Macaulay）中将表示，加拿大的首要任务是认真倾听越方需求，着力推进能够为双方带来切实利益的合作领域。
+
+在评价2026年越南国际防务展时，德里克·麦考利中将对本届防务展的规模、内容和办展水准留下深刻印象。他高度赞赏展会开幕式，认为其规模宏大、水准精湛，堪比他曾出席过的大型国际盛会。
+
+除了庄重热烈的现场氛围外，参演及保障力量的周密筹备以及展现越南文化特色的环节也给德里克·麦考利中将留下了深刻烙印。这位加拿大国防军印太地区高级代表认为，众多国家齐聚本届展会充分印证了该活动日益提升的重要影响力，同时也向外界传递出越南致力于同各国构建互信伙伴关系的坚定承诺。
+
+加拿大首次在展会设立独立国家展馆并组织8家防务企业参展，表明加方对本届防务展、对越南乃至整个地区的关注度持续升温。德里克·麦考利中将强调，此次盛会不仅为企业展示实力、寻求合作伙伴提供了平台，更有助于两军增进相互了解、分享经验并明确未来合作方向。
+
+德里克·麦考利中将表示，在防务领域，双方可以继续维持并拓展包括军事教育训练、专家交流在内的现有合作项目。其中，专业军事教育与培训合作被确定为近期最具前景的合作方向之一。此外，维和合作依然是加拿大高度关注的重点领域。
+
+在本届防务展上，英国共有9家国防企业参展，较2024年的5家增加约80%。英国驻越南国防武官朱利安·史密斯（Julian Smith）上校表示，这一增长出现在2025年10月越南与英国将双边关系提升为全面战略伙伴关系这一重要里程碑之后。双方将防务合作和国防工业合作确定为重点推进的领域。
+
+英国企业积极参加越南国际防务展，体现了英国防务工商界对越南日益浓厚的兴趣以及对越英合作前景的坚定信心。本届展会期间，英方与越南国防部国防工业总局联合举办了国防工业合作研讨会。双方期待通过这一活动进一步巩固合作关系，推动两国企业开展务实交流，开辟富有前景的未来合作新方向。
+
+朱利安·史密斯上校介绍，英国企业在雷达与监控系统、传感技术、反无人机技术、通信技术以及系统集成等领域具有显著优势；同时认为双方在航空搜救等部分专业深度培训领域拥有巨大合作潜力。他表示，英国的相关经验能够与越南正在发展的能力形成有益互补。英方秉持倾听越南伙伴声音的原则，培育长期稳定的伙伴关系，助力增强越南内生能力并实现可持续的互利共赢。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div>
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
+
+2026年前11个月，越南对外投资资金达 34.6 亿美元
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
+
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fcntt.png&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
+
+標籤：2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+> 原文出處：[2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔](https://vietnam.vnanet.vn/chinese/tin-van/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%EF%BC%9A%E8%B6%8A%E5%8D%97%E4%B8%8E%E5%90%84%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E7%9A%84%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%90%88%E4%BD%9C%E5%89%8D%E6%99%AF%E5%B9%BF%E9%98%94-482034.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+*2026-12-14 07:00｜vietnam.vnanet.vn*
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
+
+越南前外交部副部长、前驻美国大使范光荣就越共中央总书记、国家主席此次出访的意义，以及越美合作和越南与各伙伴合作的前景接受越通社记者的采访。
+
+范光荣表示，二十国集团是汇聚全球主要经济体的合作机制，其经济总量约占全球国内生产总值（GDP）的85%。这是各国商讨全球经济治理战略政策、具有全球影响力和辐射力的重要论坛。
+
+越南最高领导人出席本届峰会表明国际社会从三个方面高度评价越南：一是作为充满活力的新兴经济体以及全球供应链中的重要一环；二是奉行加强与各伙伴紧密联结、服务于和平、繁荣、发展与国际融入的对外路线政策；三是在亚太地区的地位以及在东盟和亚太经合组织（APEC）中发挥的积极作用。
+
+美国作为2026年二十国集团轮值主席国，邀请越南最高领导人出席峰会，体现了对越南的国际地位以及越美全面战略伙伴关系的高度重视。这也是越南参与世界经济重大议题讨论、同各国领导人及工商界广泛接触、拓展合作机遇以服务国家发展事业的宝贵契机。
+
+关于越南担任2027年APEC领导人会议的东道主，范光荣认为，越南能够充分发挥作为东盟积极、负责任成员国以及2027 APEC“越南年”东道主的作用。今年二十国集团峰会聚焦结合破除监管壁垒推动经济增长、能源以及创新创业等议题，而这些也正是越南在亚太经合组织和东盟框架内高度关注的重点内容。
+
+范光荣表示，当前亟需重视的一大课题是加强二十国集团同亚太地区及东南亚的互联互通。在竞争加剧、供应链断裂以及贸易投资活动面临重重困难的背景下，各国亟须寻求推动经济合作的有效路径。今年中东危机引发的供应链中断表明，其冲击不仅局限于能源领域，还波及物流及其他诸多行业，这对提升各经济体的韧性与抗风险能力提出了迫切要求。
+
+他同时指出，各国应妥善处理竞争、关税及贸易限制等问题，同时确保供应链的可持续性，维护正常合作与经贸往来。推动监管规则协调、促进贸易与投资便利化是二十国集团、亚太经合组织与东盟共同关切的议题，同时也是能够在区域合作与全球合作之间架起桥梁的内容。
+
+范光荣还强调，必须在世界贸易组织（WTO）框架内的原则、准则和惯例基础上，维护世界经济的共同规则。面对新形势新变化，二十国集团、亚太经合组织和东盟可以推动开展深入讨论，就完善不再合时宜的规则凝聚共识。
+
+凭借作为亚太地区充满活力经济体的地位，越南能够有效连接全球主要经济体与本地区，同时积极争取各合作伙伴对2027 年APEC会议的各项倡议与合作优先事项的支持。
+
+谈及对越共中央总书记、国家主席苏林此次工作访问将为越南拓展同美国及各合作伙伴的务实合作注入何种新动能的期待，范光荣认为，二十国集团峰会的重点讨论议题为各方开辟了具体合作机遇，特别是在能源与科学技术、人工智能（AI）深度融合的领域。
+
+当前能源需求日益攀升，尤其是依托新技术和人工智能发展的经济对能源的依赖尤为突出。因此，必须确保充足、优质、稳定、连续且可持续的能源供应，以支撑人工智能系统高效运行。这需要各国加强政策协调；哪个国家能率先满足能源保障条件，就能在从基础设施到技术创新的人工智能全产业链发展中抢占先机。
+
+建交30多年来，越南与美国在全面战略伙伴关系框架下持续保持积极发展势头。范光荣指出，能源、供应链可持续性以及包括半导体技术和人工智能在内的科学技术，是两国亟需加强政策协调的重点领域。
+
+越南还可进一步拓展同二十国集团成员国及受邀嘉宾国的合作。加拿大、俄罗斯及部分中东国家在能源领域拥有显著优势，峰会期间的双边会晤正是寻求能源合作的良好契机。越共中央总书记、国家主席苏林同美国工商界的会晤活动，也将为越南借力美方在科技和能源领域的优势、吸引国际资源服务国家经济增长与发展事业创造有利条件。
+
+范光荣对越共中央总书记、国家主席苏林此访寄予厚望。他认为，可以在全球和地区宏观层面加强政策协调，又可以推动政府间合作框架，包括越南与美国及其他合作伙伴之间的合作；同时，通过企业界会晤与对接推动达成更多具体务实的合作协议。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div>
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div>
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
+
+2026年前11个月，越南对外投资资金达 34.6 亿美元
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
+
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fcntt.png&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
+
+標籤：越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+> 原文出處：[越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E3%80%81%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%87%BA%E5%B8%ADg20%E5%B3%B0%E4%BC%9A%EF%BC%9A%E5%BD%B0%E6%98%BE%E5%9B%BD%E5%AE%B6%E5%9C%B0%E4%BD%8D-%E6%8B%93%E5%B1%95%E5%90%88%E4%BD%9C%E4%B8%8E%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4-482033.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 2026年前11个月，越南对外投资资金达 34.6 亿美元
 
 *2026-12-13 12:01｜vietnam.vnanet.vn*
@@ -630,31 +1058,35 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F13%2F913-11-57-22.png&q=75)
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div>
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div>
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
 
 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-11-57-10.png&q=75" alt="越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问"></div>
-
-越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -700,19 +1132,19 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 近年来，越美关系持续向好。两国高层及各级交往日益密切，政治互信不断巩固，经贸投资合作稳步发展。安全与国防合作取得积极进展，特别是在战后遗留问题处理方面取得了多项成果。双方还不断拓展科技合作，在半导体、人工智能、核能和高素质人才培养等领域开展合作。同时，两国在国际和地区论坛上保持协调，就共同关心的地区和国际问题加强沟通与合作。 苏林总书记、国家主席率领越南高级代表团出席G20峰会并在美国开展双边活动，是越南在新发展阶段积极开展对外活动的重要举措。此访有望为两国拓展合作领域、挖掘合作潜力创造新机遇，推动越美关系朝着稳定、长远、务实和可持续的方向发展，也有助于越南更加深入参与国际事务，为应对全球共同挑战作出积极贡献。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div><p align="center"><em>2026年越南国际防务展：越南海陆空重器同台</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div><p align="center"><em>2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div><p align="center"><em>越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div><p align="center"><em>2026年前11个月，越南对外投资资金达 34.6 亿美元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-11-57-10.png&q=75" alt="越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问"></div><p align="center"><em>越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -746,31 +1178,35 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F13%2F813-11-57-19.png&q=75)
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div>
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div>
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
 
 2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-11-57-10.png&q=75" alt="越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问"></div>
-
-越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -828,31 +1264,35 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 两国拥有深厚的传统友谊和良好的政治互信。在两国领导人的共同决心和推动下，越塔全面友好互利合作关系有望不断深化，取得更多务实成果，更好地造福两国人民。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div>
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div>
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
 
 2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-11-57-10.png&q=75" alt="越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问"></div>
-
-越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -914,31 +1354,35 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 阮氏明月在致闭幕词时表示，希望通过此次研讨会建立的联系能够发展成为两国机构、高校、企业和专家之间的长期合作关系，为深化越保两国在能源领域的战略伙伴关系作出积极贡献。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div>
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div>
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
 
 2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-11-57-10.png&q=75" alt="越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问"></div>
-
-越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -982,19 +1426,19 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 谈及两国友好关系的历史渊源，布亚诺夫特别提到胡志明主席为奠定双边友谊基础作出的重要贡献。他认为，传承老一辈留下的友好传统是后代肩负的重要责任。 为迎接2027年1月越俄建交77周年和2028年7月俄罗斯越南友好协会成立70周年，该协会正着手收集历史资料，筹备出版越俄关系史书，表彰为两国友谊发展作出贡献的人士。 近年来，该协会积极开展文化和教育交流，推动俄语在越南、越南语在俄罗斯的推广，并通过介绍越南风土人情、支持旅俄越南青年和留学生融入当地社会、为促进两国企业及地方合作等活动牵线搭桥，不断拓展两国民间交往。 布亚诺夫相信，陈青敏此次访问将为两国关系发展增添新动力。无论国际形势如何变化，俄越两国人民之间的团结、友谊和相互信任都值得倍加珍惜和不断巩固。 陈青敏表示，俄罗斯退伍军人和友好人士是两国友谊的亲历者和见证者，也是传承共同历史记忆的重要纽带。他相信，广大退伍军人和协会会员将继续为增进两国人民友谊、推动越俄关系在新时期不断发展作出贡献。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div><p align="center"><em>2026年越南国际防务展：越南海陆空重器同台</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div><p align="center"><em>2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div><p align="center"><em>越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div><p align="center"><em>2026年前11个月，越南对外投资资金达 34.6 亿美元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-11-57-10.png&q=75" alt="越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问"></div><p align="center"><em>越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1015,410 +1459,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 標籤：越南国会主席陈青敏会见俄越友好组织代表
 
 > 原文出處：[越南国会主席陈青敏会见俄越友好组织代表](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E4%BF%84%E8%B6%8A%E5%8F%8B%E5%A5%BD%E7%BB%84%E7%BB%87%E4%BB%A3%E8%A1%A8-481946.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南与新西兰促进城市治理与发展合作
-
-*2026-12-13 12:01｜vietnam.vnanet.vn*
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-据越通社驻大洋洲记者报道，12月10日，同越南驻新西兰大使馆举行工作会谈时，陈清河介绍首都河内发展方向。目前，河内正集中完善交通基础设施，制定城市长期发展规划，以科技、创新和数字化转型作为增长动力。在此过程中，河内市特别注重提升民选机构的运作效能，同时扩大国际合作，借鉴城市治理经验并动员各方资源，服务于首都发展事业。陈清河建议越南驻新西兰大使馆为河内民选机构与新西兰议会及地方议会搭建连接桥梁，同时促进吸引当地企业对贸易、服务、城市基础设施、数字化转型及教育培训等领域的投资，推动具体务实的合作项目落地见效。 越南驻新西兰大使潘明江重申，在越新全面战略伙伴关系框架下，两国地方合作仍拥有广阔发展空间。越南驻新西兰大使馆将为河内市与新西兰管理机构、科研院所和企业在城市治理、基础设施可持续发展、可再生能源和教育等优势领域中加强对接提供支持。 同日，与新西兰创意总部领导举行工作会谈时，双方就推进河内市民选机构数字化转型、特别是数据标准化、选民建议办理监督、人工智能（AI）应用及信息安全保障等问题深入交换意见。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tPXjhu544nWOHp5-ffBgNiVAFqOhERzsW2Y1lozd5rk8COE4kFatsQnlvf0DbanAzSHeW2J4HxMZxV-aYjFXimY40PXFy6Ow0erHpAz1pvGnFaU4g2h-VePau6cgzMFwrIbzqa95B8im8EhjJgSst9ifHEZZpsnqBYIc1QJ9bB_zV0BGOOG_ASxyHixdiFvW7g%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-2.jpg.avif&q=75" alt="vnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-2.jpg"></div><p align="center"><em>vnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-2.jpg</em></p>
-
-新西兰创意总部提议协助为河内市人民议会干部开设创新专题培训班，并研究试点开发选民建议办理跟踪工具。陈清河对上述建议表示赞赏，将向河内市主管部门汇报，责成有关机关和单位联合研究，按双方需求与优势将各项合作内容具体化。 12月11日，河内市代表团同惠灵顿市议会领导举行工作会谈，会见惠灵顿市长安德鲁·利特尔（Andrew Little）。双方围绕民选机构在决定和监督地方预算中的作用与责任、制定10年长期发展规划与预算的经验、保障政府运作公开透明的机制深入交换意见。河内市代表团还了解利用人工智能汇总分析民众意见、从而提升民选机构决策质量的做法。 基于两国首都的优势与发展需求，河内市代表团建议在分享民选机构运作经验；制定政策、监督政策落实情况以及审批与监督预算；城市规划与公共交通组织；环境管理、废弃物处理、绿色空间发展与应对气候变化；民选机构运作中的技术应用与数字化转型等五大领域推进合作。河内市代表团还希望双方加强数据框架构建和数据标准化经验交流，服务河内市国会代表团和两级人民议会运作。 安德鲁·利特尔高度评价同河内市的合作前景，希望两国首都进一步加强经验分享，寻求城市发展进程中共同挑战的解决方案，特别是适应气候变化和提升防灾能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tPXjhu544nWOHp5-ffBgNiVAFqOhERzsW2Y1lozd5rk8COE4kFatsQnlvf0DbanAzSHeW2J4HxMZxV-aYjFXimY40PXFy6Ow0erHpAz1pvGnFaU4g2h-VePau6cgzMFwrIbzqa95B8im8EhjJgSst9ifHEZZpsnqBYIc1QJ9bB_z7TsjapQvEsiAWAE93hMWHw%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-1.jpg.avif&q=75" alt="vnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-1.jpg"></div><p align="center"><em>vnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-1.jpg</em></p>
-
-同日，河内市代表团对新西兰国会大厦进行实地考察，了解惠灵顿数字孪生城市模型（Wellington Digital Twin），考察惠灵顿科技与创新区，了解金融扶持机制、联合办公空间模式及人才吸引政策。 这是河内市代表团了解民选机构组织运作、数字化转型及城市治理实践经验的良机，从而按首都河内条件加以研究与运用，为河内与惠灵顿继续交流，并进一步深化越新全面战略伙伴关系作出积极贡献。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div><p align="center"><em>2026年前11个月，越南对外投资资金达 34.6 亿美元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-11-57-10.png&q=75" alt="越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问"></div><p align="center"><em>越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
-
-標籤：越南与新西兰促进城市治理与发展合作
-
-> 原文出處：[越南与新西兰促进城市治理与发展合作](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E4%B8%8E%E6%96%B0%E8%A5%BF%E5%85%B0%E4%BF%83%E8%BF%9B%E5%9F%8E%E5%B8%82%E6%B2%BB%E7%90%86%E4%B8%8E%E5%8F%91%E5%B1%95%E5%90%88%E4%BD%9C-481945.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问
-
-*2026-12-13 12:01｜vietnam.vnanet.vn*
-
-越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问
-
-越通社特派记者报道，12月13日上午，越南国会主席陈青敏及夫人阮氏青娥率领越南高级代表团已回到首都河内，圆满结束对俄罗斯联邦进行的正式访问，并共同主持越南国会与俄罗斯联邦国家杜马议会合作委员会第五次会议。
-
-陈青敏主席此行是应俄罗斯联邦会议国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请进行的。
-
-访问期间，越南国会主席陈青敏会见了俄罗斯总统弗拉基米尔·普京（Vladimir Putin）；同俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈并共同主持越南国会与俄罗斯国家杜马议会合作委员会第五次会议；同俄罗斯联邦委员会主席瓦莲京娜·马特维延科（Valentina Matviyenko）举行会谈并向其授予“友谊勋章”。
-
-在各场双边会晤活动中，两国领导人高度评价俄越关系保持良好发展势头，重申愿继续推动两国在各渠道、各层级的全面合作，推动越俄全面战略伙伴关系日益走向务实、可持续发展，切实造福两国人民。
-
-就今后推动双边关系发展的方向和举措交换意见时，越南国会主席陈青敏与俄罗斯领导人一致同意，双方应继续加强在传统领域及各自优势领域的合作；进一步发挥双边合作机制特别是政府间委员会和议会间合作委员会的重要作用，为两国企业加强对接、寻求合作机遇创造有利条件，推动经贸合作关系发展与良好的政治关系相匹配。
-
-此次访问的一大突出亮点是双方成功举行了越南国会与俄罗斯国家杜马议会合作委员会第五次会议。
-
-本着坦诚、友好的精神，双方重申愿通过代表团互访和保持两国立法机构领导人接触，继续巩固俄越议会间关系；不断提升现有协调机制的运行效能；加强主动监督与联合监督，切实推动相关国际条约、双边协议条款以及两国最高领导人所达成各项承诺的落实；进一步完善法律基础，为推进具有战略意义领域的重点合作项目创造便利条件；促进两国国会专门机构、专门委员会及友好议员小组之间的沟通协作等。
-
-在首都莫斯科，越南国会主席陈青敏会见了俄罗斯联邦共产党主席、俄越友好协会及俄罗斯老战士协会代表团等；向胡志明主席纪念碑敬献鲜花，并向无名烈士墓敬献花圈。
-
-值此机会，越南国会主席陈青敏造访了越南驻俄罗斯大使馆，亲切看望大使馆工作人员及旅俄越南人社群代表；并见证了越南油气勘探开采总公司（PVEP）与北极股份公司（Artic）签署油气领域合作协议。
-
-越南国会主席陈青敏对俄罗斯联邦进行正式访问取得了圆满成功，为推动两国最高领导人达成各项承诺与协议的落实，特别是关于在新阶段进一步巩固越俄全面战略伙伴关系的联合声明中的重要内容注入了强劲动力，从而将高层共识转化为具体的合作计划与项目，切实造福两国人民。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
-
-2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fcntt.png&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
-
-標籤：越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问
-
-> 原文出處：[越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E5%8F%8A%E5%A4%AB%E4%BA%BA%E5%9C%86%E6%BB%A1%E7%BB%93%E6%9D%9F%E5%AF%B9%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6%E7%9A%84%E6%AD%A3%E5%BC%8F%E8%AE%BF%E9%97%AE-481944.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南国会主席陈青敏见证越俄油气合作协议签署
-
-*2026-12-13 12:01｜vietnam.vnanet.vn*
-
-越南国会主席陈青敏见证越俄油气合作协议签署
-
-据越通社特派记者报道，当地时间12日下午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科见证了越南国家工业与能源集团旗下越南油气勘探开发总公司（PVEP）与俄罗斯ARCTIC股份公司签署合作协议。
-
-此次签约旨在进一步深化越俄能源合作，拓展双方在油气勘探开发领域的合作空间。根据协议，双方将建立合作机制，共同寻找、研究和评估俄罗斯油气勘探、储量评价、油田开发及开采领域的投资机会。下一步，双方将重点评估此前商定的部分潜在项目，并继续寻找符合各自发展战略的其他合作项目。双方还将加强信息交流，围绕项目的技术、运营、商业、财务和法律等方面开展联合评估，探讨联合投资、转让项目权益等多种合作方式。越南与俄罗斯在油气领域保持着长期、良好的合作关系。数十年来，双方取得的合作成果已成为两国友好关系和全面战略伙伴关系的重要组成部分。
-
-此次PVEP与ARCTIC签署合作协议，体现了两家企业进一步拓展合作渠道、深化务实合作、挖掘俄罗斯市场潜力的积极意愿。对PVEP而言，此举也是拓展海外投资、优化油气资产布局的重要一步，有助于发掘新的油气储量和产量增长潜力，为企业中长期发展创造更多机遇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
-
-2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fcntt.png&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
-
-標籤：越南国会主席陈青敏见证越俄油气合作协议签署
-
-> 原文出處：[越南国会主席陈青敏见证越俄油气合作协议签署](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E8%A7%81%E8%AF%81%E8%B6%8A%E4%BF%84%E6%B2%B9%E6%B0%94%E5%90%88%E4%BD%9C%E5%8D%8F%E8%AE%AE%E7%AD%BE%E7%BD%B2-481943.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫
-
-*2026-12-12 05:08｜vietnam.vnanet.vn*
-
-越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫
-
-越通社特派记者报道，当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
-
-陈青敏强调，越南党、国家、国会和人民始终铭记苏联和俄罗斯在越南争取民族独立、实现国家统一以及建设和保卫祖国事业中给予的宝贵支持与帮助。他指出，越南共产党始终将俄罗斯联邦共产党视为最值得信赖的重要战略伙伴之一，两党传统友好关系是越俄全面战略伙伴关系的重要政治基础，对推动两国关系发展发挥着重要作用，并感谢久加诺夫及该党为深化两党、两国关系作出的积极贡献。
-
-久加诺夫高度评价此次访问的意义及2026年两国高层交往取得的积极成果，特别是陈青敏与俄罗斯总统弗拉基米尔·普京的会晤，认为双方深入、务实的交流将进一步推动两国关系发展。
-
-他同时高度评价越南经济社会发展成就，对越南2026年有望实现GDP增长超过10%表示欣喜，希望进一步深化两党合作，并强调俄罗斯联邦共产党支持加强两国在经贸、投资、能源、核电、教育、科研和技术等领域的合作。
-
-陈青敏感谢久加诺夫及俄罗斯联邦共产党对越南的深厚情谊和一贯支持，高度评价该党在俄罗斯政坛发挥的积极作用，并相信其将继续为俄罗斯发展、越俄友好关系以及国际共产主义和工人运动作出贡献。
-
-双方一致同意继续有效落实《关于扩大和深化两党关系的协议》，加强协调，积极筹备2027年重要纪念活动，包括越俄建立全面战略伙伴关系15周年（2012—2027年）和俄国十月革命110周年（1917—2027年）。
-
-陈青敏希望俄罗斯联邦共产党继续发挥促进两党及议会合作的桥梁作用，进一步巩固越俄全面战略伙伴关系的政治和民意基础，深化两国关系，为两国人民幸福以及地区和世界和平、稳定与繁荣作出贡献。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
-
-2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fcntt.png&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
-
-標籤：越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫
-
-> 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%BB%E5%B8%AD%E4%B9%85%E5%8A%A0%E8%AF%BA%E5%A4%AB-481854.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越美全面战略伙伴关系持续深化 合作迎来新机遇
-
-*2026-12-12 05:08｜vietnam.vnanet.vn*
-
-2026年12月12日至15日，越共中央总书记、国家主席苏林将率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。此访正值越美关系保持积极发展势头之际，旨在进一步巩固政治互信，推动落实高层共识，拓展长期合作，为两国关系稳定、可持续发展注入新动力。
-
-越美合作不断走深走实 1995年7月12日，越南与美国正式建立外交关系，开启两国关系新篇章。经过两国历代领导人和人民的不懈努力，双方逐步超越历史分歧，促进和平与合作。2013年7月，两国建立全面伙伴关系；2023年9月，进一步将关系提升为致力于和平、合作与可持续发展的全面战略伙伴关系。 三年来，越美关系持续深化，政治互信不断增强，各级别交流与高层交往保持密切。2026年，越南领导人多次与美国开展高层接触。苏林总书记、国家主席先后于2月赴美出席加沙和平委员会成立会议、9月出席第81届联合国大会并开展双边活动，11月19日在中国深圳出席2026年亚太经合组织（APEC）领导人会议期间会见美国总统唐纳德·特朗普。常务副总理阮和平、外交部长黎怀忠和政府总理黎明兴也分别通过访美或多边会议期间会晤等方式加强对美交流。 美国常务副国务卿克里斯托弗·兰道、美国贸易代表办公室副代表里克·斯威策和代理海军部长高雄等官员也于2026年先后访越。双方一致同意继续加强各渠道、各层级，特别是高层交往，为双边关系发展提供战略指引。 经贸与投资合作成为推动两国关系发展的重要动力。2025年，越美双边贸易额达1531.8亿美元，2026年前11个月超过2000亿美元。 截至2026年9月，美国在越南拥有约1409个投资项目，注册资本总额超过119亿美元，是越南第11大外资来源国。越南在美国投资项目达230个，注册资本近13亿美元，是美国第7大外国投资来源国。 惠普（HP）、英伟达（NVIDIA）、联邦快递（FedEx）、联合包裹（UPS）和Excelerate Energy等美国企业希望扩大在越投资；FPT、VinFast等越南企业也在积极拓展美国市场。 双方还不断拓展科学技术、创新、半导体、人工智能、能源转型和高素质人才培养等战略性新兴领域合作，着力培育新的增长动力。 此外，防务安全合作持续取得积极进展，特别是在战争遗留问题处理方面。双方在教育、医疗、文化和旅游等领域的合作日益务实，民间交流不断扩大，留学和旅游往来持续增长。两国还在多边和国际论坛上保持密切协调。 以G20峰会为契机 推动双边合作取得新突破
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpwOxCsa3m8LB7t2uKgk3dcrvpSQ-E86QZkTMFUqxD53CXNgqpOoSKw5PYPUcT042gpc8HqSjqBvfEcB6SvFtQz8myEiUbZ_Wz8FsL6dUUcXCxbtjqMTXS7WIiu32TuoQhQ%2Fvnanet_potal-hoi-nghi-thuong-dinh-doanh-nghiep-hoa-ky-viet-nam-nam-2026-9086370.jpg.avif&q=75" alt="vnanet_potal-hoi-nghi-thuong-dinh-doanh-nghiep-hoa-ky-viet-nam-nam-2026-9086370.jpg"></div><p align="center"><em>vnanet_potal-hoi-nghi-thuong-dinh-doanh-nghiep-hoa-ky-viet-nam-nam-2026-9086370.jpg</em></p>
-
-2026年，美国担任二十国集团（G20）轮值主席国，并邀请越南出席峰会。越南驻美国大使阮国勇表示，这是越南自2010年以来第七次应邀参加G20峰会，体现了国际社会对越南发展成就、国际地位、声誉及其全球贡献的高度认可，也反映出越南积极参与全球治理、共同应对国际挑战的责任担当。 阮国勇指出，苏林总书记、国家主席出席此次峰会将为越美加强高层交往、巩固政治互信和深化全面战略伙伴关系创造重要机遇。美国担任G20主席国期间提出的多项优先事项，与越南发展方向高度契合，尤其是在体制改革、能源安全、科学技术和创新领域。 越南外交部副部长阮明姮强调，美国总统唐纳德·特朗普邀请苏林出席G20峰会，体现了美国对越南国际地位、作用和发展潜力以及越美全面战略伙伴关系的高度重视。 她表示，建交30多年来，越美关系在政治互信不断巩固、共同利益持续扩大的基础上保持积极发展势头。苏林总书记、国家主席此次访美有望推动双方就完成《对等、公平与平衡贸易协定》(ART)谈判达成相关协议，并进一步深化经贸、投资、科技和创新合作，使这些领域成为两国战略合作的重要支柱，为双方人民和企业创造更多切实利益。 此次访问期间，苏林总书记、国家主席与美国领导人、各界人士及企业代表的会晤以及双方达成和签署的合作协议将进一步拓展合作空间，为两国关系长期、稳定、务实和可持续发展奠定基础。 苏林总书记、国家主席此次赴美出席G20峰会并开展双边活动，将有助于巩固越美关系良好发展势头，深化各领域合作，为两国人民带来切实利益，并为地区和世界和平、合作与发展作出积极贡献。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div><p align="center"><em>2026年前11个月，越南对外投资资金达 34.6 亿美元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
-
-標籤：越美全面战略伙伴关系持续深化 合作迎来新机遇
-
-> 原文出處：[越美全面战略伙伴关系持续深化 合作迎来新机遇](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E7%BE%8E%E5%85%A8%E9%9D%A2%E6%88%98%E7%95%A5%E4%BC%99%E4%BC%B4%E5%85%B3%E7%B3%BB%E6%8C%81%E7%BB%AD%E6%B7%B1%E5%8C%96-%E5%90%88%E4%BD%9C%E8%BF%8E%E6%9D%A5%E6%96%B0%E6%9C%BA%E9%81%87-481853.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
-
-*2026-12-12 05:08｜vietnam.vnanet.vn*
-
-2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
-
-12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖（Vietnam iContent Awards 2026）颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
-
-2026年越南数字内容创作奖设有数字创作者、数字产品、公益贡献和多渠道网络（MCN）四大类别，共颁发12个奖项。活动启动两个多月来，共收到近300份提名，数量较2025年增加一倍。其中，近180份提名入围投票环节，社交媒体累计投票达80万次，相关内容的浏览量和评论量达数百万次。
-
-今年数字内容创作奖的一大亮点是对利用数字媒体在现实生活中创造切实改变的公益项目予以充分肯定。
-
-“未来发射站”项目连续第二年荣获“社区公益组织奖”。从2025年获奖时建成的4个教学点起步，该项目目前已在全国建成13个教学点，为改善当地教育基础设施、激发学生学习热情、培养他们的梦想与奉献精神作出了积极贡献。
-
-在“社会公益个人奖”类别中，埃莫拉·范（Emora Pham）和律师陈曰河共同获奖。由埃莫拉·范发起的“百座民生桥”项目目前已建成20座桥梁，有效改善了农村居民的出行条件和生活环境。陈曰河则通过社交媒体发布贴近生活的普法短视频，帮助公众识别诈骗陷阱，提高防范意识，维护自身合法权益。 在数字产品类别中，阮明日（昵称“小日”）凭借作品《致十年后》荣获“励志视频奖”。该作品以珍惜与家人相伴的时光、守护亲情为主题，传递温暖而积极的情感。 另外，宁阳故事（Ninh Dương Story）斩获“年度内容创作者”和“最受欢迎内容创作者”两项大奖；Forest Studio荣获“年度内容创作机构”奖；“人事魁叔”（Chú Khôi Nhân Sự）和“巴西阮”（Brazil Nguyễn）共同获得“最具潜力内容创作者”；Quang Không Gờ荣获“励志内容创作者奖”。
-
-本届赛事的一大创新是增设“年度多渠道网络”奖项，以表彰多渠道网络在人才培养、内容导向以及助力创作者专业化运营方面发挥的重要作用。MCV Network、Yeah1和28 Entertainment三家机构获此荣誉。
-
-值此首届全国文化大会召开80周年暨越南文化日首次在全国范围内举行之际，组委会还表彰了5家在传播越南文化价值方面作出突出贡献的网络平台。
-
-获奖个人、组织和作品的多样性，充分展现了越南数字内容创作领域的蓬勃活力与发展潜力。这些优质内容不仅满足了公众的信息与娱乐需求，也成为普及科学文化知识、弘扬文化特色、推动数字时代文化产业发展的重要载体。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
-
-2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fcntt.png&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75)
-
-標籤：2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
-
-> 原文出處：[2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值](https://vietnam.vnanet.vn/chinese/tin-van/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E6%95%B0%E5%AD%97%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E5%A5%96%EF%BC%9A%E5%BC%98%E6%89%AC%E6%95%B0%E5%AD%97%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E4%B8%AD%E7%9A%84%E6%AD%A3%E5%90%91%E4%BB%B7%E5%80%BC-481852.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1454,31 +1494,35 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div>
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div>
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
 
 2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -1612,15 +1656,15 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75" alt="拔河——连接多元文化的遗产"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/29/vnanet-thang-lng29-14-44-41.jpg?w=1200&ssl=1&quality=75" alt="传统武术——连接越南与世界的新桥梁"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F29%2Fvnanet-thang-lng29-14-44-41.jpg&q=75" alt="传统武术——连接越南与世界的新桥梁"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/www26-12-41-19.jpg?w=1200&ssl=1&quality=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/24/tbt24-15-39-53.jpg?w=1200&ssl=1&quality=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F24%2Ftbt24-15-39-53.jpg&q=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F29%2F1429-15-29-13.jpg&q=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/14/114-7-54-55.jpg?w=1200&ssl=1&quality=75" alt="国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元"></div><p align="center"><em>国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F14%2F114-7-54-55.jpg&q=75" alt="国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元"></div><p align="center"><em>国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元</em></p>
 
 標籤：2027 APEC年：越南为塑造区域议程作出贡献
 
@@ -1636,39 +1680,39 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 随后，第九届越南传统武术国际节于2026年8月2日至5日举行，迎接来自法国、瑞士、德国、意大利、俄罗斯、摩洛哥、布基纳法索、泰国和中国等9个国家的16支代表团。
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-thang-long-3891-1-29-14-44-43.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-thang-long-3891-1-29-14-44-43.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-thang-long-661429-14-44-42.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-thang-long-661429-14-44-42.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-thang-lng29-14-44-41.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-thang-lng29-14-44-41.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/090dd506-43d2-438a-b597-af7a86ca29-14-44-39.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2F090dd506-43d2-438a-b597-af7a86ca29-14-44-39.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-thang-long-1-1-29-14-44-37.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-thang-long-1-1-29-14-44-37.jpg&q=75)
 
 特别是2026年8月7日至9日，河内首次在升龙皇城举办国际武术节，共有66支代表团参加，其中包括7支国际代表团，吸引约1.5万名观众现场观看，并通过电视和数字平台吸引数十万人次观看。，并在电视和数字平台上在线关注人数约十万人次。
 
 接受媒体采访时，越南传统武术联合会主席阮玉英表示，下一阶段的目标是推动越南民族武术可持续发展并融入国际社会。目前，遍布全国各地的数百家俱乐部和武馆吸引了众多人参与习练。此前，2025年，太原省传统武术运动员在国内外各项赛事中共获得86枚金牌。
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-potal-cup-lien-doan-vo-co29-14-29-45.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-potal-cup-lien-doan-vo-co29-14-29-45.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-potal-cup-lien-doan-vo-co-tr-529-14-29-44.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-potal-cup-lien-doan-vo-co-tr-529-14-29-44.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-potal-cup-lien-doan-vo-co-tr-329-14-29-43.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-potal-cup-lien-doan-vo-co-tr-329-14-29-43.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-potal-cup-lien-doan-vo-co-tr-229-14-29-41.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-potal-cup-lien-doan-vo-co-tr-229-14-29-41.jpg&q=75)
 
 越南武术于20世纪50年代初传入法国。据越通社驻巴黎记者报道，截至2026年7月，越武道在法国拥有1万多名习练者和约50家隶属于法国越武道联合会的俱乐部。
 
 2025年11月，在巴黎举行的陈辉峰锦标赛吸引来自法国、比利时、荷兰及其他欧洲国家的320名习武者和31名武师参加。越南驻法国文化中心主任丁玉德强调，越武道不仅是一项武术运动，也是越南文化的重要组成部分。
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-potal-chu-tich-quoc-hoi-x29-14-31-2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-potal-chu-tich-quoc-hoi-x29-14-31-2.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-potal-chu-tich-quoc-hoi-x-529-14-31-1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-potal-chu-tich-quoc-hoi-x-529-14-31-1.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-potal-chu-tich-quoc-hoi-x-429-14-30-59.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-potal-chu-tich-quoc-hoi-x-429-14-30-59.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-potal-chu-tich-quoc-hoi-x-229-14-30-58.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-potal-chu-tich-quoc-hoi-x-229-14-30-58.jpg&q=75)
 
 世界越武道联合会武师理事会主席陈元道大师表示，越武道在越南以外地区开展已有半个多世纪，从法国逐步传播到欧洲、非洲及其他地区。
 
@@ -1676,7 +1720,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 随着越共中央政治局于2025年9月9日颁布的关于采取突破性措施提高人民健康水平的第72-NQ/TW号决议，大力推进全民体育锻炼运动，并将每年4月7日定为“全民健康日”，传统武术未来将拥有更加广阔的传播空间，因为武术是简单易于参与、容易普及的运动项目之一。
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/ttxvn-0210-tong-bi-thu-chu-tich29-14-37-8.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fttxvn-0210-tong-bi-thu-chu-tich29-14-37-8.jpg&q=75)
 
 2026年10月2日，越共中央总书记、国家主席苏林强调，人民的健康和体质是国家实力的重要组成部分，同时要求重视校园体育运动。10月10日，越南在全国范围内启动“每位公民至少选择一项适合自己的体育项目并坚持经常锻炼”的运动。
 
@@ -1684,17 +1728,17 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 接受采访时，诸多学生对将武术纳入体育课感兴趣，练习武术也有助于缓解课后的学习压力。特别值得一提的是，来自同奈的18岁斯丁族学生诗莱（Thi Lai）在2025年印度尼西亚举行的世界越武道锦标赛上夺得金牌。她讲述说，她母亲曾因女儿习武而感到担忧，但她坚持不懈的努力逐渐赢得了母亲的支持和鼓励。她希望自己的经历能够激励更多女孩，特别是少数民族青少年勇敢追求传统武术梦想。
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/1-2025110719195329-14-37-51.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2F1-2025110719195329-14-37-51.jpg&q=75)
 
 越南传统武术的魅力与红河平原密切相关。这里是越南稻作文明的发源地，过去，各村庄居民曾通过自我习武来增强防卫能力。据历史资料记载，升龙成为越南京都后，各地武将和武师纷纷汇聚于此，逐渐形成武术文化中心，涌现出梅洞、罗溪等武术流派。这些流派注重弘扬勇气、荣誉、集体精神和师徒情谊等核心价值。许多传统武术流派通过家族传承、乡村节庆和私人武馆得以保存至今。
 
 对于平定传统武术而言，其影响力已提升至人类文化遗产的层面。嘉莱省人民委员会副主席阮氏清历表示，平定武术是越南武学传统的“核心”，越南许多具有代表性的拳法和技艺都诞生于这片土地。嘉莱省提请联合国教科文组织（UNESCO）将“平定传统武术”列入《人类非物质文化遗产代表作名录》的档案最后环节正在得到完善。
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/vnanet-cu-gia-tap-vo29-14-39-33.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fvnanet-cu-gia-tap-vo29-14-39-33.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/ttxvn-le-hoi-vat-truyen-thong-la29-14-39-34.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fttxvn-le-hoi-vat-truyen-thong-la29-14-39-34.jpg&q=75)
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/ttxvn-vo-co-truyen-ha-noi-av29-14-39-35.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fttxvn-vo-co-truyen-ha-noi-av29-14-39-35.jpg&q=75)
 
 首都河内应发展“升龙武术文化”活动，将武术表演、历史故事讲述、文化遗产教育和节庆体验相结合。专家们还认为，传统武术有望成为旅游业和文化产业的重要资源，推动电影、表演艺术和数字内容等领域的发展。 河内文化大学代理校长丁功俊武师
 
@@ -1702,13 +1746,13 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 这一目标也有助于落实越共中央政治局于2026年1月7日颁布的关于发展越南文化的第80-NQ/TW号决议。该决议提出新增5项文化遗产获得联合国教科文组织认可并列入名录的目标。
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/mark-vnanet-potal-ngay-hoi-dong-dien29-14-41-18.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fmark-vnanet-potal-ngay-hoi-dong-dien29-14-41-18.jpg&q=75)
 
 在不久的将来，越南传统武术联合会将邀请外国俱乐部正式参加全国性竞赛。这将成为落实第80号决议的切实举措，向世界推广越南文化，鼓励在海外建立越南传统武术俱乐部，并逐步扩大其全球网络。
 
 在2025年9月27日至28日举行的越南传统武术联合会第六次代表大会（2025—2030年任期）上，该联合会制定到2030年会员、俱乐部和武馆数量至少增加30%，所有省市开展传统武术运动，全面规范18套规定拳法，将传统武术列为扶董健康节、全国体育运动会和武装力量体育赛事的重点比赛项目等目标。在国际合作方面，该联合会计划将传统武术进入东南亚运动会比赛项目，并在东南亚各国成立传统武术联合会。
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/29/muc-tieu-vo-thuat-truyen-thong-203029-14-42-5.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F29%2Fmuc-tieu-vo-thuat-truyen-thong-203029-14-42-5.png&q=75)
 
 为实现上述目标，越南传统武术联合会仍面临诸多挑战，例如缺乏专业水平较高的教练员和助教、资金来源不足以及现代化基础设施欠缺。在河内，许多武术技艺、仪式和资料仍以口头方式传承，如果不及时记录并实现数字化的话，可能面临失传风险。同时，各武术流派之间的合作仍不够紧密，效果不高。
 
@@ -1718,15 +1762,15 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75" alt="拔河——连接多元文化的遗产"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/16-8-59-4.jpg?w=1200&ssl=1&quality=75" alt="2027 APEC年：越南为塑造区域议程作出贡献"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F16-8-59-4.jpg&q=75" alt="2027 APEC年：越南为塑造区域议程作出贡献"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/www26-12-41-19.jpg?w=1200&ssl=1&quality=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/24/tbt24-15-39-53.jpg?w=1200&ssl=1&quality=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F24%2Ftbt24-15-39-53.jpg&q=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F29%2F1429-15-29-13.jpg&q=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/14/114-7-54-55.jpg?w=1200&ssl=1&quality=75" alt="国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元"></div><p align="center"><em>国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F14%2F114-7-54-55.jpg&q=75" alt="国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元"></div><p align="center"><em>国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元</em></p>
 
 標籤：传统武术——连接越南与世界的新桥梁
 
@@ -1957,6 +2001,54 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 標籤：越南河粉的故事：从一道美食到文化象征的漫长历程
 
 > 原文出處：[越南河粉的故事：从一道美食到文化象征的漫长历程](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E6%B2%B3%E7%B2%89%E7%9A%84%E6%95%85%E4%BA%8B%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%81%93%E7%BE%8E%E9%A3%9F%E5%88%B0%E6%96%87%E5%8C%96%E8%B1%A1%E5%BE%81%E7%9A%84%E6%BC%AB%E9%95%BF%E5%8E%86%E7%A8%8B-481246.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
+
+*2026-12-14 07:00｜vietnam.vnanet.vn*
+
+数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
+
+老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F13%2F713-22-25-14.png&q=75)
+
+老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社
+
+比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。
+
+各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。
+
+比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。
+
+目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F26%2F326-15-7-45.png&q=75" alt="龙舟赛：将社区体育活动与传统文化保护相结合的平台"></div>
+
+龙舟赛：将社区体育活动与传统文化保护相结合的平台
+
+11月24日下午，2026年芹苴市龙舟赛—平明塑料杯赛在马斯佩罗河（Maspero）上正式闭幕。为期两天的赛事竞争激烈、精彩纷呈，共有84支男女龙舟队参赛，参赛规模创历届之最。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2Fvna-potal-be-mac-giai-marathon-co-so-luong-van-dong-vien-ky-luc-915564115-17-9-53.jpg&q=75" alt="参赛人数创纪录的马拉松赛圆满落幕"></div><p align="center"><em>参赛人数创纪录的马拉松赛圆满落幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F19%2F2619-8-33-9.jpg&q=75" alt="1.1万余名国内外选手角逐河内马拉松 在体育竞技中领略首都文化"></div>
+
+1.1万余名国内外选手角逐河内马拉松 在体育竞技中领略首都文化
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F04%2F114-22-36-20.jpg&q=75" alt="2026年亚运会：女子藤球为越南夺得第三枚金牌"></div>
+
+2026年亚运会：女子藤球为越南夺得第三枚金牌
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F03%2F33-8-31-13.jpeg&q=75" alt="越南逆转击败巴基斯坦 晋级2026年FIFA东盟杯季军争夺战"></div>
+
+越南逆转击败巴基斯坦 晋级2026年FIFA东盟杯季军争夺战
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F09%2F19%2Fbongda119-16-41-24.png&q=75" alt="少数民族女子足球迎来新的发展机遇"></div><p align="center"><em>少数民族女子足球迎来新的发展机遇</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F09%2F18%2Fpotal-doan-the-thao-viet-nam-du-le-thuong-co-asiad-20-9032657-218-21-39-25.png&q=75" alt="越南国旗在2026年亚运会赛场飘扬"></div><p align="center"><em>越南国旗在2026年亚运会赛场飘扬</em></p>
+
+> 原文出處：[数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛](https://vietnam.vnanet.vn/chinese/tin-tuc/%E6%95%B0%E7%99%BE%E5%90%8D%E8%BF%90%E5%8A%A8%E5%91%98%E6%8A%A5%E5%90%8D%E5%8F%82%E5%8A%A02026%E5%B9%B4%E4%B8%A4%E5%9B%BD%E4%B8%80%E8%B5%9B%E9%81%93%E8%80%81%E8%A1%97%EF%BC%88%E8%B6%8A%E5%8D%97%EF%BC%89%E2%80%94%E6%B2%B3%E5%8F%A3%EF%BC%88%E4%B8%AD%E5%9B%BD%EF%BC%89%E5%9B%BD%E9%99%85%E8%87%AA%E8%A1%8C%E8%BD%A6%E8%B5%9B-482040.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2296,6 +2388,56 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 
 ---
+### 越南留华青年知识分子网络正式成立
+
+*2026-12-14 07:00｜vietnam.vnanet.vn*
+
+越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
+
+越通社驻北京记者报道，该网络的成立是贯彻落实越南党和国家关于发挥海外越南人智力资源、吸引和重用人才等方针政策的切实举措，同时也是具体落实越共中央总书记、国家主席苏林于2026年4月对中国进行国事访问期间，在北京会见越南使馆工作人员及旅居中国越南人社群代表时所作指示精神的重要一步。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F13%2F813-22-25-20.png&q=75)
+
+越南留华青年知识分子网络正式成立。图自越通社
+
+越南驻中国大使范清平强调了在中国成立该网络的必要性和重要意义。范清平大使对与会代表提出的切实意见建议表示欢迎，高度评价创始成员团队自筹建伊始便秉持开拓创新精神，投入大量时间和精力，以系统、科学的方式搭建该网络平台。
+
+范清平大使建议，该网络在开展学术支持、提升科研能力、促进成员间经验分享及研究协作等活动时，应注重务实性、实效性以及长期可持续发展；逐步拓展与越南国内培训、科研机构及专家学者队伍的交流对接。越南驻中国大使馆及各驻华总领事馆承诺将一路同行，提供方向性支持并充分发挥桥梁纽带作用，推动广大青年学者的知识、经验与科研成果切实转化为服务于国家发展需求的动力。
+
+接受越通社驻北京记者采访时，越南留华青年知识分子网络主席阮光辉表示，VYSC的诞生源于一个十分清晰的现实背景：目前共有约2.3万名越南留学生在中国求学，其中硕士研究生、博士研究生及青年专家的数量日益增多。这是一支极为庞大的智力资源，但长期以来分散在不同高校、不同学科和不同年级之间。
+
+因此，成立VYSC旨在将在华越南青年知识分子以及已学成回国的留华校友凝聚并连接成一个统一平台，帮助成员在求学期间就能够不断提升科研能力、开展学术互助，并逐步将青年学子们的所学所研转化为服务国家发展需求的实际力量。
+
+“越南留华青年知识分子网络”的诞生，标志着在凝聚、连接和发挥在华越南青年知识分子资源工作方面迈出了新的重要一步；有助于激发在华越南留学生及知识分子群体的爱国情怀与奉献精神，弘扬知识共享、科研合作与创新创造的文化氛围，逐步将海外越南人的智力资源转化为推动国家在新发展阶段的重要动力。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75" alt="在华越南侨胞愿贡献智慧、汇聚资源助力国家发展"></div>
+
+在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
+
+回国出席第五届全球越南海外越南人会议期间，中国广东越越旅游贸易服务有限公司总经理范氏清鸾博士表示，希望大会建立务实高效的联络合作机制，充分发挥海外越南人在人才、科技、投资和国际合作网络等方面的优势，为国家发展贡献力量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75" alt="越中鲜果供应链对接论坛为双方企业创造洽谈平台"></div>
+
+越中鲜果供应链对接论坛为双方企业创造洽谈平台
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F27%2Fpotal-canh-sat-bien-viet-nam-va-trung-quoc-cung-xay-dung-mot-vung-bien-hoa-binh-on-dinh-ton-trong-phap-luat-918173827-21-5-56.png&q=75" alt="越中海警携手建设和平、稳定、尊重法律的海域"></div>
+
+越中海警携手建设和平、稳定、尊重法律的海域
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F18%2Fpotal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png&q=75" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg&q=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean-trung-quoc-lan-thu-29-915679616-21-35-58.jpg&q=75" alt="第49届东盟峰会：深化东盟与中国合作"></div><p align="center"><em>第49届东盟峰会：深化东盟与中国合作</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F12%2F1012-21-56-5.jpg&q=75" alt="北宁省加强与中国企业合作"></div><p align="center"><em>北宁省加强与中国企业合作</em></p>
+
+標籤：越南留华青年知识分子网络正式成立
+
+> 原文出處：[越南留华青年知识分子网络正式成立](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E7%95%99%E5%8D%8E%E9%9D%92%E5%B9%B4%E7%9F%A5%E8%AF%86%E5%88%86%E5%AD%90%E7%BD%91%E7%BB%9C%E6%AD%A3%E5%BC%8F%E6%88%90%E7%AB%8B-482039.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
 *2026-12-11 07:53｜vietnam.vnanet.vn*
@@ -2322,11 +2464,13 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 她希望，大会提出的意见建议得到充分吸纳，并转化为切实可行的行动计划和合作机制。尽管长期在海外生活和工作，她始终希望与祖国保持紧密联系，发挥自身知识和经验，为国家发展作出贡献。(完)
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75" alt="越南留华青年知识分子网络正式成立"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
+
+越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75" alt="越中鲜果供应链对接论坛为双方企业创造洽谈平台"></div>
 
 越中鲜果供应链对接论坛为双方企业创造洽谈平台
-
-越南工贸部与谅山省人民委员会日前共同召开越中鲜果供应链对接论坛。来自双方国家管理机构、地方政府、行业协会以及生产、进出口、分销、物流企业及相关机构代表出席论坛。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F27%2Fpotal-canh-sat-bien-viet-nam-va-trung-quoc-cung-xay-dung-mot-vung-bien-hoa-binh-on-dinh-ton-trong-phap-luat-918173827-21-5-56.png&q=75" alt="越中海警携手建设和平、稳定、尊重法律的海域"></div>
 
@@ -2339,8 +2483,6 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean-trung-quoc-lan-thu-29-915679616-21-35-58.jpg&q=75" alt="第49届东盟峰会：深化东盟与中国合作"></div><p align="center"><em>第49届东盟峰会：深化东盟与中国合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F12%2F1012-21-56-5.jpg&q=75" alt="北宁省加强与中国企业合作"></div><p align="center"><em>北宁省加强与中国企业合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F1211-22-11-56.jpg&q=75" alt="越中加强边境线和界碑管理保护协调配合"></div><p align="center"><em>越中加强边境线和界碑管理保护协调配合</em></p>
 
 標籤：在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
@@ -2490,11 +2632,13 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 为充分发挥自身优势，满足日益提高的进出口业务要求，谅山省正在集中投资建设交通、口岸和物流基础设施；发展仓储、冷库和冷链运输体系，同时加快数字化转型，开展智慧口岸试点建设。上述措施旨在提高口岸通关能力，缩短货物等待时间，降低物流成本，尤其是针对农产品和鲜果等对运输及保鲜条件有严格要求的商品。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75" alt="越南留华青年知识分子网络正式成立"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
+
+越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75" alt="在华越南侨胞愿贡献智慧、汇聚资源助力国家发展"></div>
 
 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
-
-回国出席第五届全球越南海外越南人会议期间，中国广东越越旅游贸易服务有限公司总经理范氏清鸾博士表示，希望大会建立务实高效的联络合作机制，充分发挥海外越南人在人才、科技、投资和国际合作网络等方面的优势，为国家发展贡献力量。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F27%2Fpotal-canh-sat-bien-viet-nam-va-trung-quoc-cung-xay-dung-mot-vung-bien-hoa-binh-on-dinh-ton-trong-phap-luat-918173827-21-5-56.png&q=75" alt="越中海警携手建设和平、稳定、尊重法律的海域"></div>
 
@@ -2508,45 +2652,9 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F12%2F1012-21-56-5.jpg&q=75" alt="北宁省加强与中国企业合作"></div><p align="center"><em>北宁省加强与中国企业合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F1211-22-11-56.jpg&q=75" alt="越中加强边境线和界碑管理保护协调配合"></div><p align="center"><em>越中加强边境线和界碑管理保护协调配合</em></p>
-
 標籤：越中鲜果供应链对接论坛为双方企业创造洽谈平台
 
 > 原文出處：[越中鲜果供应链对接论坛为双方企业创造洽谈平台](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E4%B8%AD%E9%B2%9C%E6%9E%9C%E4%BE%9B%E5%BA%94%E9%93%BE%E5%AF%B9%E6%8E%A5%E8%AE%BA%E5%9D%9B%E4%B8%BA%E5%8F%8C%E6%96%B9%E4%BC%81%E4%B8%9A%E5%88%9B%E9%80%A0%E6%B4%BD%E8%B0%88%E5%B9%B3%E5%8F%B0-479904.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### APEC 2027：中国学者解读区域价值链重塑新趋势
-
-*2026-11-30 08:02｜vietnam.vnanet.vn*
-
-在全球经济格局深刻调整、地缘经济竞争加剧、国际产业分工加速变化的背景下，亚太经合组织（APEC）正通过深化区域经济合作，推动区域价值链朝着多元化、安全、灵活和可持续的方向发展。
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F30%2Fgiao-su-vuong-hieu-tung-nhan-dinh-gia-tri-cot-loi-cua-apec-la-kha-nang-tao-dung-moi-truong-hop-tac-mo-bao-trum-tren-co-so-tham-van-va-tu-nguyen-anh-pv-tai-trung-quoc30-20-0-48.png&q=75)
-
-中国人民大学经济学院教授王孝松在接受越通社驻北京记者采访时分析认为，随着全球经济进入价值链时代，产品价值已不再仅由最终出口国决定，还取决于各经济体在生产、零部件供应和服务等环节的参与程度。因此，从增加值贸易角度分析，有助于更加准确地把握各经济体之间的产业联系和相互依存关系。 目前，亚太地区已成为全球价值链最具活力的地区之一。各经济体凭借不同的发展水平、产业结构、资源禀赋和技术优势，形成相互补充的产业分工体系，推动跨境生产合作不断深化。 与此同时，区域产业分工模式也在发生深刻变化。过去，企业在全球布局生产时主要考虑效率和成本；如今，面对地缘政治风险和供应链中断等挑战，安全性、抗风险能力和可持续性日益成为重要考量。这并不意味着全球生产网络收缩或生产活动向某一地区集中，而是促使企业通过拓宽供应来源、分散生产布局、增加供应链节点和完善物流体系等方式降低风险，增强应对外部冲击的能力。
-
-凭借庞大的市场规模和紧密的经济联系，APEC在推动区域价值链调整方面具有独特优势。2025年，APEC经济体人口占全球36%，GDP占全球61%，货物和服务贸易额占全球46%。这些数据体现了APEC在全球经济和贸易体系中的重要地位，也为深化区域生产合作提供了有力支撑。
-
-具体而言，APEC主要通过五个方面推动区域价值链发展。 一是促进贸易和投资自由化、便利化，降低价值链运行成本。通过《大阪行动议程》、《茂物目标》和《布特拉加亚愿景2040》等合作框架，APEC推动成员经济体改善贸易投资环境，简化海关手续，统一贸易单证标准，加快边境管理数字化进程。 二是加强规则协调，优化制度环境。通过推广良好监管实践、协调技术标准、加强合格评定合作和投资政策交流，减少制度差异带来的成本，为企业开展跨境生产合作创造更加便利的条件。 三是推进区域互联互通，统筹基础设施、制度和人员交流。港口、铁路、公路、航空、能源及通信网络构成区域价值链运行的基础，而制度对接和人员往来则有助于促进货物、资本、技术和劳动力跨境流动。 四是深化数字经济合作，推动价值链数字化转型。随着数字贸易和数字基础设施不断发展，加强数据流通和数字技术应用合作，有助于提高生产管理效率，促进区域企业之间的协作与联系。 五是增强供应链韧性。自2022年起，APEC推动实施《供应链连接框架行动计划》第三阶段（SCFAP III），重点围绕数字基础设施、数据流通、跨境支付和绿色供应链开展合作，推动区域合作从传统贸易便利化进一步拓展至供应链风险管理、物流通道保障和中小企业参与等领域。 经过多年发展，APEC经济体已在电子、信息技术、机械设备和汽车等行业形成紧密的生产网络。零部件、生产资料及相关服务在区域中高端产品贸易中占据重要地位，能源贸易也进一步加强了成员经济体之间的联系。这表明，区域经济合作已不再局限于商品进出口，而是逐步向生产环节跨境衔接、产业链深度融合的方向发展。 然而，区域价值链重塑仍面临不少制约因素。各经济体在发展水平、产业结构和技术能力方面存在差异，增加了规则协调和合作落实的难度。同时，APEC、《区域全面经济伙伴关系协定》（RCEP）和《全面与进步跨太平洋伙伴关系协定》（CPTPP）等多个贸易合作框架并存，加之各方在数字贸易、投资和环境标准方面的规定不尽相同，可能增加企业的合规成本。此外，地缘经济竞争、出口管制、投资审查以及关键技术领域的竞争，也给区域生产和供应链运行带来更多不确定性。 为进一步发挥APEC在区域价值链重塑中的作用，需要推动区域价值链协调发展，构建更加合理的产业分工体系；加强规则协调，降低跨境交易成本；完善供应链风险管理机制；促进数字经济与绿色经济融合发展；同时提升发展中经济体和中小企业参与区域价值链的能力。 APEC的独特价值并不在于直接配置产业资源或对成员经济体施加强制性约束，而在于坚持协商和自愿原则，构建开放、包容的合作平台，逐步消除制度性障碍，促进区域生产网络更加紧密、高效和稳定。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F05%2F95-7-55-24.png&q=75" alt="2027 APEC 越南年：彰显越南外交地位与战略担当：彰显越南外交地位与战略担当"></div><p align="center"><em>2027 APEC 越南年：彰显越南外交地位与战略担当：彰显越南外交地位与战略担当</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F29%2Fthongsavanh29-18-18-2.png&q=75" alt="老挝副总理通沙万·丰威汉：越南在地区和国际事务中发挥日益积极的作用"></div><p align="center"><em>老挝副总理通沙万·丰威汉：越南在地区和国际事务中发挥日益积极的作用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F28%2Fvna-potal-apec-2027-trung-quoc-ung-ho-viet-nam-to-chuc-thanh-cong-hoi-nghi-apec-918398828-12-34-16.jpg&q=75" alt="APEC 2027：中国支持越南成功举办APEC领导人会议"></div><p align="center"><em>APEC 2027：中国支持越南成功举办APEC领导人会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F27%2Fpotal-chuyen-gia-argentina-de-cao-vai-tro-lanh-dao-cua-dang-cong-san-viet-nam-trong-giai-doan-phat-trien-moi-898236627-17-29-1.png&q=75" alt="APEC 2027: 越南展示国家形象和发展成就的极好契机"></div><p align="center"><em>APEC 2027: 越南展示国家形象和发展成就的极好契机</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F25%2Fpotal-viet-nam-co-nhieu-dong-gop-trong-chuyen-hoa-cac-cam-ket-thanh-chuong-trinh-hop-tac-cu-the-917676225-11-13-28.png&q=75" alt="柬埔寨专家：越南为推动CLMV和ACMECS合作作出积极贡献"></div><p align="center"><em>柬埔寨专家：越南为推动CLMV和ACMECS合作作出积极贡献</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F05%2F15-11-28-20.jpg&q=75" alt="Hiroumi Hamajima眼中的越南团队凝聚的力量"></div><p align="center"><em>Hiroumi Hamajima眼中的越南团队凝聚的力量</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F215-23-30-25.jpg&q=75" alt="越南最高领导人出席2026年APEC会议助力推动发展经验分享、增进共识、深化多边合作"></div><p align="center"><em>越南最高领导人出席2026年APEC会议助力推动发展经验分享、增进共识、深化多边合作</em></p>
-
-標籤：APEC 2027：中国学者解读区域价值链重塑新趋势
-
-> 原文出處：[APEC 2027：中国学者解读区域价值链重塑新趋势](https://vietnam.vnanet.vn/chinese/tin-tuc/apec-2027%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%AD%A6%E8%80%85%E8%A7%A3%E8%AF%BB%E5%8C%BA%E5%9F%9F%E4%BB%B7%E5%80%BC%E9%93%BE%E9%87%8D%E5%A1%91%E6%96%B0%E8%B6%8B%E5%8A%BF-479862.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2574,19 +2682,19 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 明天（2026年10月7日），中央委员会将按照议程继续召开会议。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div><p align="center"><em>2026年越南国际防务展：越南海陆空重器同台</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div><p align="center"><em>2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div><p align="center"><em>越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div><p align="center"><em>2026年前11个月，越南对外投资资金达 34.6 亿美元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2620,19 +2728,19 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 关于与俄罗斯合作，阮国雄表示，俄罗斯支持越南的东道主角色，并期待APEC 2027推动集中于实质贸易自由化、亚欧基础设施连接和提高地区供应链抗风险能力的议程。俄罗斯将更深度融入亚太经济视为战略优先，其中越南是可信伙伴。 据此，俄罗斯期待越南推动四个重点合作领域。首先是贸易自由化和亚太自由贸易区（FTAAP）形成进程，通过减少贸易壁垒、维护平等和非歧视竞争环境。 第二是交通、物流连接和贸易手续数字化。俄罗斯关注将亚欧战略运输走廊，如南北运输走廊和北方海航道，与东南亚物流网络连接；同时推动多式联运、简化海关手续和贸易流程数字化。 第三是建设安全、畅通的金融和支付基础设施。APEC对话机制，其中包括财长进程和APEC工商咨询理事会（ABAC），有望为成员经济体之间多样、安全的贸易支付方式创造便利。 第四是保障能源和粮食供应链安全。作为世界大型能源、化肥和粮食供应国，俄罗斯希望越南推动切实合作机制，稳定必需品供应，提高应对外部冲击和气候变化的能力。 在评价双边合作前景时，阮国雄认为，APEC 2027将为越南和俄罗斯增添高层对话空间和制度建设动力，以解决瓶颈，使经济合作进入新发展阶段。两国有传统友好基础和高度政治互信优势。活动以富国岛为中心，也为促进文化交流、旅游和两国企业界直接对接创造机会。 阮国雄认为，具有在越俄合作中实现突破的潜力领域包括能源和绿色转型、物流和交通基础设施、高科技和数字经济、高科技农业和粮食安全。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div><p align="center"><em>2026年越南国际防务展：越南海陆空重器同台</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div><p align="center"><em>2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div><p align="center"><em>越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div><p align="center"><em>2026年前11个月，越南对外投资资金达 34.6 亿美元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2674,31 +2782,35 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 论坛还围绕完善政策和数字基础设施、发展战略技术、应用人工智能、保障能源安全及推动电子商务绿色可持续发展等议题展开讨论，提出支持中小企业和地方特色产品拓展数字市场、破解数字化转型瓶颈等建议。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-22-17-36.png&q=75" alt="2026年越南国际防务展：越南海陆空重器同台"></div>
+
+2026年越南国际防务展：越南海陆空重器同台
+
+2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。众多首度亮相的新型装备，反映出越南在航空、导弹、智能武器以及水面与水下无人航行器等关键核心技术领域的自主掌控能力日益深化。这些丰硕成果生动体现了越南主动攻关、创新的精神，稳步推进自力更生、自强不息的国防工业体系建设，并紧密契合贯彻落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-22-17-37.png&q=75" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div>
+
+2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-22-17-34.png&q=75" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div>
+
+越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-22-17-40.png&q=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+
+越南希望美国及国际友人继续在新时代新征程上给予支持
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-22-17-39.png&q=75" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div>
+
+2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-22-17-33.png&q=75" alt="越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间"></div>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F913-11-57-22.png&q=75" alt="2026年前11个月，越南对外投资资金达 34.6 亿美元"></div>
 
 2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div>
-
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
-
-2026年前11个月货物进出口总额增长 35.2%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div>
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
-
-越南与保加利亚分享核电和灵活电力系统经验
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -2771,39 +2883,3 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 標籤：越南数字经济发展“令人惊叹”
 
 > 原文出處：[越南数字经济发展“令人惊叹”](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E6%95%B0%E5%AD%97%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E4%BB%A4%E4%BA%BA%E6%83%8A%E5%8F%B9-477396.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南跻身数字竞争力和人工智能领域全球前50大经济体行列
-
-*2026-11-12 07:33｜vietnam.vnanet.vn*
-
-11月11日下午，越南科学技术部在河内举行越南在由瑞士的国际管理发展学院(IMD)发布的2026年《2026年世界数字竞争力及人工智能排名》（WDAIR 2026）中成绩公布仪式。
-
-越南政府副总理胡国勇出席仪式并发表指导性讲话。
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75)
-
-越南科学技术部科学技术战略学院副院长陈明新表示，在首次正式参加《2026年世界数字竞争力及人工智能排名》评估中，越南在70个经济体中排名第37位，得分78.09分，跻身全球前50大经济体之列。在东南亚地区，在接受评估的6个经济体（新加坡、马来西亚、泰国、越南、印度尼西亚和菲律宾）中，越南排名第3。这一积极成果体现了越南在落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议过程中取得的进展，尤其是在推进数字基础设施建设发展、数字化转型、技术成果转化以及治理方式转变等方面所作出的努力。 除综合排名外，越南在各分项指标中也取得了值得关注的成绩，其中，人工智能应用排名第13位，数字与人工智能治理排名第15位，效能排名第21位。这些成果表明，与其他参评经济体相比，越南在数字技术、人工智能应用和数字治理方面具有一定优势。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCFC6k9u4sUWlUS47M5adf8-mJs8xl986tqYwOzrqiD8kIbsCL8sunD1PCa1m-t2C%2Fvnanet_dpm-dung.jpg.avif&q=75" alt="vnanet_dpm-dung.jpg"></div><p align="center"><em>vnanet_dpm-dung.jpg</em></p>
-
-IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，该排名涵盖从世界各地区收集的数据和信息。据评价，与其他参评经济体相比，越南在数字技术、人工智能应用和数字治理方面具有一定优势。 越南政府副总理胡国勇在仪式上发表指导性讲话时强调，科技与创新已成为经济增长的关键动力；数字化转型正在改变治理、生产和服务提供方式；人工智能正为生产力、知识和创新能力的发展开辟新的空间。数字竞争力和人工智能能力是衡量各经济体把握机遇、适应变化和打造发展优势能力的重要参考依据。对越南而言，这既是重大发展机遇，也是亟待采取行动的紧迫要求。 胡国勇指出，充分认识这一发展趋势，越共中央政治局第57-NQ/TW号决议已将科技、创新和数字化转型确定为首要突破重点，提出到2030年越南数字竞争力和电子政府发展指数进入东南亚前三名、全球前50名，在人工智能研究与发展方面进入东南亚前三名的目标。这些目标要求越南坚持推进革新事业，切实提升自身能力和国家在全球价值链中的地位等。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F26-9-2-45.png&q=75" alt="战略技术为九龙江三角洲发展注入动力"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F133-23-55-14.png&q=75" alt="越南应用机器人技术推动工业发展"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2F32-0-9-39.png&q=75" alt="越南迈向数字基础设施自主化"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F119-14-33-19.jpg&q=75" alt="越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75" alt="河内：将知识转化为首都发展动力"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F07%2F77-23-20-3.jpg&q=75" alt="当乡村迈入数字空间：从一个二维码到数字社区"></div><p align="center"><em>当乡村迈入数字空间：从一个二维码到数字社区</em></p>
-
-標籤：越南跻身数字竞争力和人工智能领域全球前50大经济体行列
-
-> 原文出處：[越南跻身数字竞争力和人工智能领域全球前50大经济体行列](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E8%B7%BB%E8%BA%AB%E6%95%B0%E5%AD%97%E7%AB%9E%E4%BA%89%E5%8A%9B%E5%92%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%85%A8%E7%90%83%E5%89%8D50%E5%A4%A7%E7%BB%8F%E6%B5%8E%E4%BD%93%E8%A1%8C%E5%88%97-476734.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準

@@ -1,3 +1,33 @@
+### 【41%中國製造】澳洲11月中國製新車銷量按年倍增
+
+*2026-12-14 11:02*
+
+澳洲今年 11 月每售出 10 輛新車，約有 4 輛在中國製造，佔整體新車銷量 41%。當月最暢銷的車款是哪款？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【41%中國製造】澳洲11月中國製新車銷量按年倍增](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-china-built-new-car-sales-november-2026/8fih1rw1r)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### CSIRO首揭澳洲蜱蟲肉類過敏症高危區
+
+*2026-12-14 10:59*
+
+一份研究首次披露由蜱蟲叮咬的肉類過敏症的澳洲高危地區。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[CSIRO首揭澳洲蜱蟲肉類過敏症高危區](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-csiro-has-identified-mammalian-meat-allergy-mma-hotspots/z1nr736uf)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【潮玩科技】回顧2026科技界轉折 AI攻防與系統挑戰
+
+*2026-12-14 09:45*
+
+2026 年步入尾聲，過去一年科技界經歷連串衝擊與變革。從 Microsoft 大規模系統故障、Telstra 全國斷網，到 AI 代理自主網絡攻擊，科技便利背後的安全隱憂備受關注。另外，汽車功能走向「訂閱制」，LEGO 積木亦加入智能晶片。今集回顧 2026 年重大科技事件，剖析創新突破與潛在消費陷阱。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【潮玩科技】回顧2026科技界轉折 AI攻防與系統挑戰](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/techworld-year-review-14122026/czlc18l0b)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### SBS九點半新聞 (2026 年 12 月 14 日)
 
 *2026-12-14 09:31*
@@ -465,33 +495,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 2026 年 12 月 8 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS九點半新聞 (2026 年 12 月 8 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-08122026/l19a5h9r2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【華文報紙疑清盤】僱員收到通知等同失業？律師分析權益保障
-
-*2026-12-07 19:29*
-
-早前有華文報紙發出清盤通知，引發結業猜測。當僱員收到公司相關通知時，是否等於失去工作？欠薪、退休金和遣散費又能否追回？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【華文報紙疑清盤】僱員收到通知等同失業？律師分析權益保障](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/does-a-company-liquidation-mean-job-loss-lawyer-explains-workers-rights/qd0gfpu1g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 7 日)
-
-*2026-12-07 18:57*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS 晚間新聞 (2026 年 12 月 7 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261207-sbs-cantonese-nightly-news/guor5pizw)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 多項福利金明年元旦起增加3.9%
-
-*2026-12-07 16:56*
-
-明年 1 月 1 日起，部份福利金將上調，近百萬人受惠。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[多項福利金明年元旦起增加3.9%](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/payment-boost-for-students-young-job-seekers-and-carers/mom5y58i7)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

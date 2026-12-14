@@ -1,3 +1,15 @@
+### Somali Airlines back in the sky after 35-year break
+
+*2026-12-13 23:29*
+
+Somalia's national carrier has returned to the skies, 35 years after stopping service due to civil war. Televised images showed three Somali Airlines planes touching down at Mogadishu's Aden Adde Airport on Sunday.
+
+標籤：News
+
+> 原文出處：[Somali Airlines back in the sky after 35-year break](https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Foreign Minister Lapid says Israel will reset international relations
 
 *2026-12-13 20:51*
@@ -223,18 +235,6 @@ Donald Trump and Xi Jinping are set to meet for the fourth time this year on Tue
 標籤：News
 
 > 原文出處：[Rallies and recrimination in wake of brutal NY killing of Asian cook](https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### India, Canada end trade talks to cut tariffs, Carney says
-
-*2026-12-12 22:24*
-
-Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade. DW has more.
-
-標籤：News
-
-> 原文出處：[India, Canada end trade talks to cut tariffs, Carney says](https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

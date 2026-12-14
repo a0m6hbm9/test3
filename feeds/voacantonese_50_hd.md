@@ -56,19 +56,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 突發新聞
 
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -244,61 +244,15 @@ This item is part of
 
 
 ---
-### 為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
+### ??????? ????????40???????????
 
-*2025-03-15 13:34*
+*2025-03-15 13:34｜美國之音*
 
-前進
+??????????????????Donald Trump????????????????????????????????????????
 
-關閉 後退 前進
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045504im_%2Fhttps%3A%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w250_r1_s.jpg&q=75" alt="?????(????)"></div><p align="center"><em>?????(????)</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
-
-<div align="center"><img src="https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
-
-Print Options:
-
-* - [x] Images * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] Comments
-
-取消 打印
-
-Link has been copied to clipboard
-
-關注我們
-
-檢索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
-突發新聞
-
-* 美國之音
-
-2025年3月15日
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg&q=75" alt="Image 8: 美國國務院(資料圖片)"></div><p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
-
-美國國務院(資料圖片)
-
-華盛頓 — 消息人士向媒體透露，美國總統特朗普（Donald Trump）領導的政府正在考慮收緊美國的簽證政策，對全球幾十個國家實施分級簽證禁限制措施。
+消息人士向媒體透露，美國總統特朗普（Donald Trump）領導的政府正在考慮收緊美國的簽證政策，對全球幾十個國家實施分級簽證禁限制措施。
 
 路透社和紐約時報星期五（3月14日）報道說，美國外交和安全部門起草了一份簽證禁限制措施的國家列表，對三個類別的國家實施不同程度的簽證限制。不過這兩家媒體的報道對國家列表的內容和三個類別國家的區分存在分歧。
 
@@ -330,55 +284,19 @@ Link has been copied to clipboard
 
 路透社曾聯絡美國國務院，尋求對此事的評論，但是沒有收到立即的回應。
 
-Follow us
+標籤：國際、美國、編輯推薦、美國國家安全、美國實施簽證禁限制措施、美國簽證禁限制措施、美國簽證禁限制
 
-打印
-
-This item is part of
-
-* #### 眾院共和黨人提案 推動禁中國公民獲學生簽證 * #### 恐懼、擔憂和想離開 - 特朗普遣返政策下的中國“走線客” * #### 美國清空關塔那摩灣剩餘移民 * #### 在特朗普总统压力下，哥斯达黎加与洪都拉斯继巴拿马之后成为被美驱逐出境者的中途停留站 * #### 特朗普政府迅速落實大規模驅逐非法移民 * #### 特朗普推“金卡”簽證：500萬美元換綠卡，中國富人會買單嗎？
-
-關閉
-
-* 關注我們
-
-* * * * * *
-
-* 視頻
-
-* 聯絡我們
-
-* 聯絡我們
-
-* 音頻
-
-* 新聞報導
-
-* 聚合新聞
-
-* 聚合新聞
-
-* 關於我們
-
-* 其他信息
-
-XS
-
-SM
-
-MD
-
-LG
-
-> 原文出處：[為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[??????? ????????40???????????](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 眾院共和黨人提案 推動禁中國公民獲學生簽證
+### ???????? ????????????
 
-*2025-03-15 12:04*
+*2025-03-15 12:04｜美國之音*
 
-華盛頓 —
+????????????????????????????????????????????????????????????????????????????????
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045456im_%2Fhttps%3A%2Fgdb.voanews.com%2F6a9eade6-d3fc-460a-a8c6-4afc162e6cb0_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="??????????????·?????????????????????????????????(????2025?2?18?)"></div><p align="center"><em>??????????????·?????????????????????????????????(????2025?2?18?)</em></p>
 
 多位美國國會眾議院共和黨人聯合提出立法，目的在於全面停止向中國公民簽發赴美學生簽證。提案議員稱，他們擔憂中國政府可能利用留學生竊取美國的知識產權並威脅國家安全。
 
@@ -414,9 +332,9 @@ LG
 
 這項由共和黨眾議員推動的法案在推出後前景不明。任何法案都必須由參眾兩院通過文字一致的版本，才能送交總統簽署成法。
 
-This item is part of
+標籤：中國、美國、美中關係、編輯推薦、美國學生簽證、中國公民獲學生簽證、禁中國公民獲學生簽證
 
-> 原文出處：[眾院共和黨人提案 推動禁中國公民獲學生簽證](https://www.voacantonese.com/a/us-gop-lawmakers-bill-to-ban-china-access-to-student-visas-20250314/8011601.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[???????? ????????????](https://www.voacantonese.com/a/us-gop-lawmakers-bill-to-ban-china-access-to-student-visas-20250314/8011601.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -458,19 +376,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-突發新聞
-
-* 美國之音
-
-2025年3月15日
-
 路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
 
 分享
 
 * Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
 
 武安妮(Anny Vu)
 
@@ -602,57 +520,9 @@ LG
 ---
 ### 克里姆林宮：有理由對停火協議感到樂觀
 
-*2025-03-15 13:00*
+*2025-03-15 13:00｜美國之音*
 
-前進
-
-關閉 後退 前進
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
-
-<div align="center"><img src="https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
-
-Print Options:
-
-* - [x] Images * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] Comments
-
-取消 打印
-
-Link has been copied to clipboard
-
-關注我們
-
-檢索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-克里姆林宮：有理由對停火協議感到樂觀
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
-突發新聞
-
-* 美國之音
-
-2025年3月15日
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg&q=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
-
-烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045452im_%2Fhttps%3A%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75" alt="烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
 
 克里姆林宮發言人德米特里·佩斯科夫(Dmitry Peskov)星期五(3月14日)說，有理由對有關烏克蘭與俄羅斯之間的停火協議建議感到 “謹慎樂觀”，在此之前，美國特使與俄羅斯總統弗拉基米爾·普京(Vladimir Putin)在莫斯科舉行了會談。
 
@@ -680,45 +550,7 @@ Link has been copied to clipboard
 
 英國國防部說，俄羅斯在烏克蘭戰爭中遭受的50萬人傷亡幾乎可以肯定會繼續對俄羅斯軍事醫療系統所有層級的醫療照護造成壓力。
 
-Follow us
-
-打印
-
-This item is part of
-
-* #### G7促俄國接受停火協議 否則面臨進一步制裁 * #### 特朗普稱美方與普京談得“非常好” 但莫斯科對停火“審慎樂觀” * #### 歐盟外交政策主管卡拉斯稱歐盟今年對烏軍援將會翻倍至四百億歐元 * #### 七國集團外長會議聚焦烏克蘭和平與全球安全 * #### 美國總統特使抵達莫斯科 俄高官放話對30天停火方案非常不滿 * #### 法國防長：約15國有意討論烏克蘭“安全架構”方案
-
-關閉
-
-* 關注我們
-
-* * * * * *
-
-* 視頻
-
-* 聯絡我們
-
-* 聯絡我們
-
-* 音頻
-
-* 新聞報導
-
-* 聚合新聞
-
-* 聚合新聞
-
-* 關於我們
-
-* 其他信息
-
-XS
-
-SM
-
-MD
-
-LG
+標籤：國際、烏克蘭何去何從、編輯推薦、克里姆林宮、烏克蘭、烏克蘭停火協議、烏戰停火協議
 
 > 原文出處：[克里姆林宮：有理由對停火協議感到樂觀](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -768,63 +600,11 @@ LG
 
 
 ---
-### 律師說杜特爾特 “被綁架”和生病 無法在國際刑事法院作證
-
-*2025-03-15 13:29*
-
-於星期五(3月14日)本應首次出庭的時間，菲律賓前總統羅德里戈·杜特爾特(Rodrigo Duterte)沒有出現在國際刑事法院(ICC)，他的律師告訴法官，杜特爾特在被帶到海牙接受謀殺指控之前被 “綁架”，病得太重，因而無法現身作證。
-
-現年79歲的杜特爾特在1.5公里外的拘留所，通過視頻連線向法庭確認了自己的姓名、出生日期和出生地，聲音聽起來很虛弱。他著西裝打領帶戴著耳機聆聽聽證會，經常閉上眼睛。
-
-杜特爾特在總統任內的掃毒行動涉嫌 “反人類罪”，星期二在馬尼拉機場被依國際刑事法院通緝令逮捕，星期三由專機押送至荷蘭鹿特丹海牙機場，被移到荷蘭海岸國際刑事法院大樓附近的一個拘留所。國際刑事法院法官表示，杜特爾特剛剛結束長途飛行，因此被允許通過視頻會議參加首次聽證會。
-
-辯護律師薩爾瓦多·梅迪亞爾德亞(Salvador Medialdea)表示，杜特爾特病得太重，無法說更多；他患有會讓人 “衰弱” 的疾病，此前一直在醫院接受觀察。
-
-主審法官尤利婭·安托阿內拉·莫托克(Iulia Antoanella Motoc)回應說，在杜特爾特抵達後，法庭醫生對他進行了檢查，認為他 “精神狀況完全清醒以及健康”。
-
-梅迪亞爾德亞還批評，逮捕杜特爾特並將他轉移到荷蘭是 “純粹的綁架”，杜特爾特 “被剝奪了在其國籍所在的國家尋求法律援助的權利，這一切本質上都是政治清算。”
-
-莫托克對此則補充說，杜特爾特和律師可以在訴訟後續階段提出有關他被移送至法庭和其健康狀況的問題。
-
-杜特爾特此前說過，自己患有一系列疾病，包括慢性神經肌肉疾病、背部問題、偏頭痛以及一種會導致血管阻塞的疾病。
-
-在這次國際刑事法院的首次出庭，法官總結了針對杜特爾特的指控，但杜特爾特沒有被要求提出抗辯。這場聽證會比原定時間晚了半小時，持續了大約30分鐘。
-
-政治清算vs伸張正義
-
-“對於我們這些反毒戰爭的受害者來說，這是伸張正義的第一步，” 代表菲律賓反毒相關的殺人案受害者家屬律師吉爾伯特·安德烈斯(Gilbert Andres)在法庭外表示。
-
-杜特爾特的女兒、現任菲律賓副總統薩拉·杜特爾特(Sara Duterte)在公眾席上觀看了此次聽證會。她星期五在拘留所探望了父親，並在法庭外會見了支持者。
-
-美聯社報道，薩拉表示，父親 “精神很好” 並且 “得到了很好的照顧”，他唯一抱怨就是想念菲律賓食物。她也譴責了所謂的政治逮捕，“每個人都會有清算的一天”。在她周圍的人群激動高呼 “杜特爾特！” 和“是的，是的！”
-
-薩拉也是現任菲律賓總統費迪南德·小馬科斯(Ferdinand Marcos Jr)的政治對手。
-
-菲律賓駐美國大使何塞·曼努埃爾·羅穆亞爾德斯(Jose Manuel Romualdez)接受美國之音記者採訪時表示，逮捕的請求實際上是國際刑警組織(Interpol)正式提出的，正如小馬科斯總統所說，他遵從了該請求。
-
-羅穆亞爾德斯說，我們當然希望前總統杜特爾特能夠獲得公平的審判，並能夠在面對這一挑戰時為自己辯護。
-
-杜特爾特於2016年至2022年擔任菲律賓總統，他或將成為第一位在國際刑事法院接受審判的亞洲前國家元首。
-
-聽證會結束時，法官定於9月23日將舉行確認指控的聽證會，屆時檢察官可以出示部分證據，法官將決定起訴書中哪些指控可以提出。審判預計將於2026年初開始，可能需要數年時間，如果杜特爾特被定罪，他將面臨最高終身監禁的刑罰。
-
-檢察官已指控杜特爾特在其總統任內對平民進行了系統性攻擊。人權組織對杜特爾特在總統任期內的死亡人數估計各不相同、最高估計為3萬人，菲律賓國家警察報告的死亡數為6000多人。
-
-在一次鎮壓行動中，據稱由杜特爾特創建並武裝的行刑隊實施了大規模的法外處決，數千名所謂的毒販和吸毒者被殺害。
-
-杜特爾特在社交媒體上的一段視頻中表示，他對自己的行為負責。
-
-(本文部分依據了路透社的報道。)
-
-> 原文出處：[律師說杜特爾特 “被綁架”和生病 無法在國際刑事法院作證](https://www.voacantonese.com/a/lawyer-says-philippines-s-duterte-was-abducted-too-ill-to-testify-at-icc-20250315/8011638.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 伊拉克：伊斯蘭國一重要領導人被打死
 
-*2025-03-15 12:40*
+*2025-03-15 12:40｜美國之音*
 
-華盛頓 —
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045508im_%2Fhttps%3A%2Fgdb.voanews.com%2Fdcf13f3a-9b16-41c2-a16c-1d0e14484f4d_w250_r1_s.jpg&q=75" alt="伊拉克和敘利亞地理位置示意圖。"></div><p align="center"><em>伊拉克和敘利亞地理位置示意圖。</em></p>
 
 伊斯蘭國恐怖組織一名最高級別領導人據報已死亡，伊拉克稱，此人在美國支持的一次行動中被打死。
 
@@ -844,8 +624,6 @@ LG
 
 其他聯合國情報的報告指出，魯法伊是伊斯蘭國代表委員會的成員，該委員會被視為該恐怖組織最具影響力的執行機構。
 
-美國官員尚未對伊拉克的說法發表評論。
-
 多方情報估計，伊拉克和敘利亞境內的伊斯蘭國戰鬥人員數量在1500至3000人之間，其中大多數在敘利亞境外活動。
 
 美國軍方官員7月警告，伊斯蘭國可能會在該地區卷土重來，稱該恐怖組織正在以比去年在伊拉克和敘利亞發動的襲擊次數多一倍的步調展開襲擊活動。
@@ -864,17 +642,17 @@ LG
 
 但該行動尚未發現穆明或其他伊斯蘭國高層領導人的任何蹤跡。
 
-This item is part of
+標籤：國際、編輯推薦、伊拉克、伊斯蘭國、伊斯蘭國重要領導人被打死、魯法伊
 
 > 原文出處：[伊拉克：伊斯蘭國一重要領導人被打死](https://www.voacantonese.com/a/iraq-claims-key-is-leader-is-dead-20250314/8011612.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 第二艘疑似運載導彈原料的伊朗船隻離開中國
+### ????????????????????
 
-*2025-03-15 12:55*
+*2025-03-15 12:55｜美國之音*
 
-華盛頓 —
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045446im_%2Fhttps%3A%2Fgdb.voanews.com%2F73570913-c12b-459d-b0a3-828c76588f8a_w250_r1_s.jpeg&q=75" alt="??????????????????????????????????????????????(2022?11?)"></div><p align="center"><em>??????????????????????????????????????????????(2022?11?)</em></p>
 
 美國之音獨家分析顯示，第二艘被西方新聞報道點名、涉及從中國進口導彈推進劑原料的伊朗貨船，裝載著大量貨物正在駛向伊朗。船舶跟蹤網站的數據顯示，懸掛伊朗國旗的貨船 “Jairan” 於星期一(3月10日)離開中國，比一則新聞報道預計的出發時間晚了一個月。
 
@@ -914,117 +692,19 @@ This item is part of
 
 針對美國之音詢問關於這封信件的回應，國務院一位新聞官員表示：“我們不對國會信函發表評論。” 里基茨辦公室也未回應美國之音關於盧比奧是否已回覆該信件的詢問。
 
-(VOA普通話語組對本文有所貢獻。)
+標籤：中國、國際、編輯推薦、​伊朗、美國制裁伊朗、伊朗船隻離開中國、伊朗船隻疑似運載導彈原料
 
-> 原文出處：[第二艘疑似運載導彈原料的伊朗船隻離開中國](https://www.voacantonese.com/a/second-iranian-vessel-suspected-of-shipping-missile-ingredient-leaves-china-20250314/8011615.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[????????????????????](https://www.voacantonese.com/a/second-iranian-vessel-suspected-of-shipping-missile-ingredient-leaves-china-20250314/8011615.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
 
-*2021-12-29 18:55*
+*2021-12-29 18:55｜美國之音*
 
-前進
-
-關閉 後退 前進
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
-
-<div align="center"><img src="https://www.voacantonese.com/a/suspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry/6374474.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
-
-Print Options:
-
-* - [x] Images * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] Comments
-
-取消 打印
-
-Link has been copied to clipboard
-
-關注我們
-
-檢索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
-突發新聞
-
-* 美國之音 * 松仁
-
-2021年12月30日
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w1023_r1_s.jpg&q=75" alt="Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）"></div><p align="center"><em>Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）</em></p>
-
-資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）
-
-華盛頓 —
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1.jpg&q=75" alt="Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者"></div><p align="center"><em>Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者</em></p>
-
-Video Player is loading.
-
-play
-
-Current Time 0:00
-
-Loaded: 0%
-
-Duration-:-
-
-Stream Type Live
-
-volume
-
-source switch
-
-* 64 kbps, selected * 128 kbps
-
-This is a modal window.
-
-The media could not be loaded, either because the server or network failed or because the format is not supported.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset Done
-
-Close Modal Dialog End of dialog window.
-
-嵌入 分享
-
-by 美國之音
-
-代碼已複製到剪貼板。
-
-The URL has been copied to your clipboard
-
-* * *
-
-* * *
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261109225543im_%2Fhttps%3A%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1_s.jpg&q=75" alt="資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）"></div><p align="center"><em>資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）</em></p>
 
 No media source currently available
-
-彈出播放器
 
 中國政府由於不計代價實施對新冠病毒和疫情零容忍的政策，常常出台令人咂舌的嚴苛管控措施早已讓人見怪不怪。但是最近在廣西街頭出現的防疫違規者被押解遊街示眾的視頻曝光，卻讓人不僅驚嘆“羞辱人格”無底線，而且痛感“文革”陰魂不散。
 
@@ -1052,49 +732,13 @@ No media source currently available
 
 針對遊街示眾觸犯的眾怒，廣西靖西市公安局曾辯解稱，這屬於“現場懲戒警示活動，是按要求處罰，沒有不合適”，而且這麼做也可以“嚇阻邊境犯罪行為”。
 
-不過中國網民對此並不買賬。
-
 有人在社媒上質問，“建議刑罰裡有沒有油階（遊街）這一條？”
 
 “遊街？這是在清朝嗎？” 另一位網友問。
 
 “按照法律來行不？法律裡有哪一條是遊街示眾的？”還有人指出。
 
-Follow us
-
-打印
-
-* #### 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者 * #### 宋永毅文革新著- 毛澤東的非理性思維加劇文革災難 * #### 半個世紀後，他寫下自己逃港奔自由的故事 * #### 中共淨化意識形態建立新時代的“學習班” * #### 文革檄文驚天下 誰讓這份“大字報”出籠？
-
-* 關注我們
-
-* * * * * *
-
-* 視頻
-
-* 聯絡我們
-
-* 聯絡我們
-
-* 音頻
-
-* 新聞報導
-
-* 聚合新聞
-
-* 聚合新聞
-
-* 關於我們
-
-* 其他信息
-
-XS
-
-SM
-
-MD
-
-LG
+標籤：中國、遊街示眾
 
 > 原文出處：[文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者](https://www.voacantonese.com/a/suspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry/6374474.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1316,9 +960,9 @@ LG
 ---
 ### 越南等東盟國家相繼提升戰略夥伴關係，合力因應中國挑戰？
 
-*2025-03-14 16:56*
+*2025-03-14 16:56｜林柏宏*
 
-台北 —
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260521193150im_%2Fhttps%3A%2Fgdb.voanews.com%2F754c5d5f-dd23-444a-8ef3-04e3557bbfa6_w250_r1_s.jpg&q=75" alt="2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。"></div><p align="center"><em>2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。</em></p>
 
 越南近期外交動作頻頻，接連把它與新加坡及印尼的外交關係升級到最高級的全面戰略夥伴關係。觀察家分析，這不僅彰顯河內“竹子外交”的靈活性，也有助於在美中競爭中保持自主。他們也認為，東盟深化在海上安全與經貿領域的合作，或將強化區域應對中國威脅，並減少對其經濟依賴。
 
@@ -1378,65 +1022,19 @@ LG
 
 阮克江說：“這顯示了越南和印尼等東盟國家希望在經濟領域建立戰略自主權，保護本國經濟免受外部動盪的影響，因為這不僅關乎過度依賴中國經濟，也會帶來風險。因為當東盟經濟過度依賴中國時，它將更容易受到全球貿易戰、特朗普政府的懲罰措施的影響。”
 
+標籤：中國、國際、南中國海爭議、編輯推薦、東盟、戰略夥伴關係、越南、南中國海、泰國、ASEAN
+
 > 原文出處：[越南等東盟國家相繼提升戰略夥伴關係，合力因應中國挑戰？](https://www.voacantonese.com/a/vietnam-and-indonesia-strengthen-ties-20250314/8010856.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 加沙巴勒斯坦人外遷計畫正在實施 美聯社: 可能地點在非洲
 
-*2025-03-14 16:15*
+*2025-03-14 16:15｜美國之音*
 
-前進
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251208024911im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-8d98-08dc2e7304a1_cx0_cy66_cw0_w250_r1_s.png&q=75" alt="加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)"></div><p align="center"><em>加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)</em></p>
 
-關閉 後退 前進
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
-
-<div align="center"><img src="https://www.voacantonese.com/a/us-and-israel-look-to-africa-to-resettle-palestinians-from-gaza-202503114/8010820.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
-
-Print Options:
-
-* - [x] Images * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] Comments
-
-取消 打印
-
-Link has been copied to clipboard
-
-關注我們
-
-檢索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-加沙巴勒斯坦人外遷計畫正在實施 美聯社: 可能地點在非洲
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
-突發新聞
-
-* 美國之音
-
-2025年3月15日
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-8d98-08dc2e7304a1_cx0_cy66_cw0_w1023_r1_s.png&q=75" alt="Image 8: 加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)"></div><p align="center"><em>Image 8: 加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)</em></p>
-
-加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)
-
-華盛頓 — 美國和以色列官員已經與三個東非國家的官員接觸，商談將加沙巴勒斯坦人安置在這三個國家的可能性。出於加沙戰後重建的需要，美國總統唐納德·特朗普（Donald Trump）提議在中東地區之外尋找地方安置加沙得巴勒斯坦人。
+美國和以色列官員已經與三個東非國家的官員接觸，商談將加沙巴勒斯坦人安置在這三個國家的可能性。出於加沙戰後重建的需要，美國總統唐納德·特朗普（Donald Trump）提議在中東地區之外尋找地方安置加沙得巴勒斯坦人。
 
 美聯社週五（3月14日）報告說，美國和以色列官員向美聯社透露，兩國官員正在與蘇丹、索馬里和從索馬里分裂出來的領土索馬利蘭等非洲國家就此事進行接觸。美聯社說，最新披露的資訊顯示出美以官員對於落實加薩巴勒斯坦人外遷計畫的態度是認真的，儘管這項計畫在阿拉伯世界及其他國家中引起了廣泛的批評，他們稱這個計畫將會產生許多嚴重的法律和道德問題。
 
@@ -1452,8 +1050,6 @@ Link has been copied to clipboard
 
 加沙的巴勒斯坦人拒絕這項計劃，阿拉伯國家也對此表示譴責。本月稍早，阿拉伯國家領導人通過了一項埃及提出的在巴勒斯坦人不用離開的情況下，為加沙進行重建的價值530億美元的計畫。
 
-參與會議的國家就包含了蘇丹和sai日。
-
 不過美聯社引述白宮的話說，特朗普“堅持他的看法”。
 
 美聯社指出，受訪的美以官員不願具名，因為他們討論的是一項秘密的外交行動。美以官員證實已經跟索馬里和索馬利蘭官員有接觸，另有美方官員證實已與蘇丹官員有接觸。但他們都表示並不清楚這項外交行動已經取得多少進展或接觸是在哪一個政府層級進行。
@@ -1462,45 +1058,9 @@ Link has been copied to clipboard
 
 美聯社指出，美以手中握有各種各樣的獎勵措施可以提供給潛在的非洲夥伴，包括財政、外交和安全支援。五年前，特朗普曾經運用同樣的談判策略在中東促成亞伯拉罕協議，讓以色列實現了與阿拉伯聯合大公國和巴林的關係正常化。
 
-Follow us
+2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
 
-打印
-
-This item is part of
-
-* #### 以色列禁援助進入加沙後 胡塞武裝稱將恢復攻擊以色列船隻 * #### 以色列稱將切斷對加沙的電力供應 * #### 特朗普特使：美國與哈馬斯的會晤“非常有益” * #### 埃及提議讓巴勒斯坦人在重建期間留在加沙並讓技術官僚管理加沙
-
-關閉
-
-* 關注我們
-
-* * * * * *
-
-* 視頻
-
-* 聯絡我們
-
-* 聯絡我們
-
-* 音頻
-
-* 新聞報導
-
-* 聚合新聞
-
-* 聚合新聞
-
-* 關於我們
-
-* 其他信息
-
-XS
-
-SM
-
-MD
-
-LG
+標籤：國際、編輯推薦、美國、以色列、巴勒斯坦、索馬里、加沙、哈馬斯、加沙戰爭、特朗普
 
 > 原文出處：[加沙巴勒斯坦人外遷計畫正在實施 美聯社: 可能地點在非洲](https://www.voacantonese.com/a/us-and-israel-look-to-africa-to-resettle-palestinians-from-gaza-202503114/8010820.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1508,9 +1068,9 @@ LG
 ---
 ### 歐盟外交政策主管卡拉斯稱歐盟今年對烏軍援將會翻倍至四百億歐元
 
-*2025-03-14 16:01*
+*2025-03-14 16:01｜美國之音*
 
-華盛頓 —
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260521205433im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-c0a8-0242-39c5-08dbe53c9cd3_w250_r1_s.jpg&q=75" alt="歐盟外交與安全政策高級代表卡婭·卡拉斯"></div><p align="center"><em>歐盟外交與安全政策高級代表卡婭·卡拉斯</em></p>
 
 歐盟下週在布魯塞爾舉行的峰會上有可能討論將今年對烏克蘭的軍援增加一倍的提議。這項建議是由歐盟外交與安全政策高級代表卡婭·卡拉斯（Kaja Kallas）主導的歐盟對外行動署（EEAS）提出。
 
@@ -1548,7 +1108,7 @@ LG
 
 “我們需要保持頭腦冷靜，但當然必要時我們也準備採取行動捍衛我們的利益。”卡拉斯說。
 
-This item is part of
+標籤：國際、烏克蘭何去何從、美國、俄羅斯、歐盟、烏克蘭、特朗普、卡拉斯
 
 > 原文出處：[歐盟外交政策主管卡拉斯稱歐盟今年對烏軍援將會翻倍至四百億歐元](https://www.voacantonese.com/a/china-is-laughing-at-us-trade-wars-eu-top-diplomat-says-20250314/8010742.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1680,19 +1240,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-突發新聞
-
-* 美國之音
-
-2025年3月13日
-
 特朗普的鋼鋁關稅生效 全球反應強烈
 
 分享
 
 * Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdf8d5878-9389-4e17-af1c-35b6466297a6_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="Image 8: 2025年2月11日工人在加拿大安大略省多倫多的鋼鐵供應商”北約克鋼鐵公司“搬運鋼鐵產品。"></div><p align="center"><em>Image 8: 2025年2月11日工人在加拿大安大略省多倫多的鋼鐵供應商”北約克鋼鐵公司“搬運鋼鐵產品。</em></p>
+突發新聞
+
+* 美國之音
+
+2025年3月13日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdf8d5878-9389-4e17-af1c-35b6466297a6_cx0_cy10_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 2025年2月11日工人在加拿大安大略省多倫多的鋼鐵供應商”北約克鋼鐵公司“搬運鋼鐵產品。"></div><p align="center"><em>Image 8: 2025年2月11日工人在加拿大安大略省多倫多的鋼鐵供應商”北約克鋼鐵公司“搬運鋼鐵產品。</em></p>
 
 2025年2月11日工人在加拿大安大略省多倫多的鋼鐵供應商”北約克鋼鐵公司“搬運鋼鐵產品。
 
@@ -1770,65 +1330,17 @@ LG
 ---
 ### 沃爾瑪壓價中國供應商被中國商務部約談 分析：中企恐難敵美方的買家優勢
 
-*2025-03-12 17:12*
+*2025-03-12 17:12｜黃麗玲*
 
-全球零售公司沃爾瑪（Walmart）因應美國對華加徵的關稅，已要求中國供應商全面降價10%。此舉讓不少中國企業供應商大喊吃不消，但為保訂單，恐仍被迫忍痛降價。然而，中國商務部3月11日傳出已約談沃爾瑪，並對其壓價行為表示關注，引發市場對沃爾瑪可能遭到中國報復的擔憂。市場觀察家指出，沃爾瑪憑藉買家優勢，中企供應商恐難抗拒殺價壓力，但中國政府出面乾預，或將對沃爾瑪在華業務前景帶來不確定性。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260513224819im_%2Fhttps%3A%2Fgdb.voanews.com%2F227A2232-8316-46CD-9B03-150BDF7387D5_w250_r1_s.jpg&q=75" alt="全球零售公司沃爾瑪(Walmart, Inc.)在中國廣東省深圳市開設的首家店。 (2018年4月4日)"></div><p align="center"><em>全球零售公司沃爾瑪(Walmart, Inc.)在中國廣東省深圳市開設的首家店。 (2018年4月4日)</em></p>
 
-沃爾瑪壓價，中國政府壓力？
+No media source currently available
 
-中國官媒央視旗下的微博帳號“玉淵譚天”星期三(3月12日)引述不具名知情人士報道稱，中國商務部等相關部門已於3月11日約談沃爾瑪，原因是沃爾瑪“要求部份中國供應商大幅降價，企圖將美對華加徵關稅的負擔轉嫁給中國供應商和中國消費者。”
-
-該報道稱，此次約談傳聞有四大訊息點：一、沃爾瑪片面要求中企降價，可能引發供應鏈斷裂的風險，也損及中美企業和美國消費者的利益。二、沃爾瑪壓價可能“違反商業合約”並“擾亂正常的市場交易秩序”。三、美國單邊加徵關稅傷害中美企業，兩國企業應共同因應。四、若沃爾瑪執意壓價，“那等待沃爾瑪的就不只是約談了”。
-
-報告最後一條訊息意味深長，暗示中國政府可能對沃爾瑪採取更進一步的反制措施，加劇市場對其遭遇政治報復的疑慮。
-
-對此約談傳聞，中國商務部星期三未做出任何正式回應，而中國外交部發言人毛寧於星期三的例行記者會上也未予證實。
-
-毛寧僅對中美經貿協商的提問強硬表態稱：“如果(美國)一味對中國施壓，中方必將堅決反制。”
-
-美國之音亦分別向沃爾瑪中國公司及美國總部發去採訪要求，但截至發稿前，尚未收到任何回應。
-
-保訂單還是斷供？中企供應商兩難抉擇
-
-沃爾瑪全球營收逾6,400億美元，其中約60%的商品仍由中國供應商提供。根據路透社2023年底引用數據公司Import Yeti的統計，該比例在2018年曾高達80%，但過去五年間，印度供應商已逐漸取代部分中國供應商，目前佔比約20%。
-
-彭博社先前引述不具名消息人士報導稱，沃爾瑪因應美國對華加徵的兩輪各10%關稅，要求中國供應商吸收相關成本，包括廚具、服裝等類目供應商均被要求，每輪關稅降價10%，此舉在中國輿論場引發熱議。
-
-一位因議題敏感、不願具名中企供應商的員工透過抖音私訊向美國之音證實：這一波“是美國沃爾瑪通城外貿公司要求我們降價，我們公司降三個(百分)點，其他外貿公司承擔(7%)。”
-
-這位員工不願再透露更多細節，但他曾於抖音平台公開留言感嘆，他的公司早前已經降價6%，現工廠年營收約1億人民幣(約1378萬美元)，利潤只剩5%，約500萬人民幣，而且退靠中國政府提供的出口稅在苦撐。
-
-他還說，公司這波若不接受殺價、失去訂單，就會倒閉，因為“我們不做還有比我們單價低10%的小公司做。”
-
-中國網民力挺中企斷供抵抗
-
-對於沃爾瑪的壓價，多數中國網民都力挺中企，呼籲他們不惜斷供、也要抵抗。例如，遼寧微博用戶留言稱：“國內企業必須嚴守底線。行業協會要加大溝通，絕對不能讓我們自己的企業付關稅！”
-
-廣東微博用戶也留言稱：“中國供應商一定要拿到定價權，不能老被剝削。”
-
-不過，也有少數網友對沃爾瑪的壓價行為表諒解。
-
-例如，江西教育部落客“大奇聞”就留言批評：中國電動車大廠“比亞迪要求供應商降價10%，你怎麼不管，雙標。”
-
-中國官媒《環球時報》前總編胡錫進也加入論戰，他在抖音發布短影音呼籲“中國生產商奮起抵抗”，因為他認為，中國產品性價比高，無可取代，也是美國消費者的剛性需求，相比之下，沃爾瑪才是沒有議價權的那一方。
-
-市場分析：買家優勢仍在，中企恐被迫讓步
-
-不過，海內外的市場觀察家普遍認為，沃爾瑪壓價的成功率很高，因為中企供應商必須力保訂單，否則恐將出現轉單效應。
-
-一位位於北京、因議題敏感不願具名的消費產業分析師在接受美國之音採訪時表示，沃爾瑪及其所屬的山姆超市(Sam’s Club)一向是對中國供應商是比較友好的零售商，但這次為了應對關稅或競價，仿效比亞迪等中企，對供應商壓價的作法確實“可以理解”。
-
-他說，這雖非市場良性發展，但以比亞迪成功壓價的前例來看，最後，中企供應商恐還是要對沃爾瑪讓步。
-
-這位分析師說：“中企供應商的利潤空間“這些年都是在持續承壓的狀態，但這也沒有辦法，因為確實是供過於求的市場環境，(他們)也只能先忍著……因為最終肯定是還要做生意，他(們)不可能丟了(沃爾瑪)這麼大一個客戶。”
-
-在台北的亞太商工總會執行長邱達生也說，中企供應商的貨品若替代性高且不具定價權，就恐被迫降價，否則沃爾瑪將轉單給其他更價優的中企，或甚至從其他東南亞國家和墨西哥進貨，因為沃爾瑪不太可能將關稅負擔咬牙架上嫁給美國消費者，讓貨物上競爭的產品進一步失去價格。
-
-不過，他說，中國官方現在傳出出面為中企撐腰，未來沃爾瑪在華營運恐遭“報復”，至於中國如何反制，有待後續觀察，但整體而言，相較於中國對美出口量偏高，美方應有買家優勢。
-
-邱達生告訴美國之音：”美國是站在需求端(買家)，中國是供給端(賣家)，美國的產品有沒有賣到中國，對美國的影響不大…但是中國現在經濟下行，必須要想辦法讓中國供給(的貨)繼續在供應美國市場。所以，這兩個立場是不同的，當然(美國)買方比較大。​“
+全球零售公司沃爾瑪（Walmart）因應美國對華加徵的關稅，已要求中國供應商全面降價10%。此舉讓不少中國企業供應商大喊吃不消，但為保訂單，恐仍被迫忍痛降價。然而，中國商務部3月11日傳出已約談沃爾瑪，並對其壓價行為表示關注，引發市場對沃爾瑪可能遭到中國報復的擔憂。市場觀察家指出，沃爾瑪憑藉買家優勢，中企供應商恐難抗拒殺價壓力，但中國政府出面乾預，或將對沃爾瑪在華業務前景帶來不確定性。 沃爾瑪壓價，中國政府壓力？ 中國官媒央視旗下的微博帳號“玉淵譚天”星期三(3月12日)引述不具名知情人士報道稱，中國商務部等相關部門已於3月11日約談沃爾瑪，原因是沃爾瑪“要求部份中國供應商大幅降價，企圖將美對華加徵關稅的負擔轉嫁給中國供應商和中國消費者。” 該報道稱，此次約談傳聞有四大訊息點：一、沃爾瑪片面要求中企降價，可能引發供應鏈斷裂的風險，也損及中美企業和美國消費者的利益。二、沃爾瑪壓價可能“違反商業合約”並“擾亂正常的市場交易秩序”。三、美國單邊加徵關稅傷害中美企業，兩國企業應共同因應。四、若沃爾瑪執意壓價，“那等待沃爾瑪的就不只是約談了”。 報告最後一條訊息意味深長，暗示中國政府可能對沃爾瑪採取更進一步的反制措施，加劇市場對其遭遇政治報復的疑慮。 對此約談傳聞，中國商務部星期三未做出任何正式回應，而中國外交部發言人毛寧於星期三的例行記者會上也未予證實。 毛寧僅對中美經貿協商的提問強硬表態稱：“如果(美國)一味對中國施壓，中方必將堅決反制。” 美國之音亦分別向沃爾瑪中國公司及美國總部發去採訪要求，但截至發稿前，尚未收到任何回應。 保訂單還是斷供？中企供應商兩難抉擇 沃爾瑪全球營收逾6,400億美元，其中約60%的商品仍由中國供應商提供。根據路透社2023年底引用數據公司Import Yeti的統計，該比例在2018年曾高達80%，但過去五年間，印度供應商已逐漸取代部分中國供應商，目前佔比約20%。 彭博社先前引述不具名消息人士報導稱，沃爾瑪因應美國對華加徵的兩輪各10%關稅，要求中國供應商吸收相關成本，包括廚具、服裝等類目供應商均被要求，每輪關稅降價10%，此舉在中國輿論場引發熱議。 一位因議題敏感、不願具名中企供應商的員工透過抖音私訊向美國之音證實：這一波“是美國沃爾瑪通城外貿公司要求我們降價，我們公司降三個(百分)點，其他外貿公司承擔(7%)。” 這位員工不願再透露更多細節，但他曾於抖音平台公開留言感嘆，他的公司早前已經降價6%，現工廠年營收約1億人民幣(約1378萬美元)，利潤只剩5%，約500萬人民幣，而且退靠中國政府提供的出口稅在苦撐。 他還說，公司這波若不接受殺價、失去訂單，就會倒閉，因為“我們不做還有比我們單價低10%的小公司做。” 中國網民力挺中企斷供抵抗 對於沃爾瑪的壓價，多數中國網民都力挺中企，呼籲他們不惜斷供、也要抵抗。例如，遼寧微博用戶留言稱：“國內企業必須嚴守底線。行業協會要加大溝通，絕對不能讓我們自己的企業付關稅！” 廣東微博用戶也留言稱：“中國供應商一定要拿到定價權，不能老被剝削。” 不過，也有少數網友對沃爾瑪的壓價行為表諒解。 例如，江西教育部落客“大奇聞”就留言批評：中國電動車大廠“比亞迪要求供應商降價10%，你怎麼不管，雙標。” 中國官媒《環球時報》前總編胡錫進也加入論戰，他在抖音發布短影音呼籲“中國生產商奮起抵抗”，因為他認為，中國產品性價比高，無可取代，也是美國消費者的剛性需求，相比之下，沃爾瑪才是沒有議價權的那一方。 市場分析：買家優勢仍在，中企恐被迫讓步 不過，海內外的市場觀察家普遍認為，沃爾瑪壓價的成功率很高，因為中企供應商必須力保訂單，否則恐將出現轉單效應。 一位位於北京、因議題敏感不願具名的消費產業分析師在接受美國之音採訪時表示，沃爾瑪及其所屬的山姆超市(Sam’s Club)一向是對中國供應商是比較友好的零售商，但這次為了應對關稅或競價，仿效比亞迪等中企，對供應商壓價的作法確實“可以理解”。 他說，這雖非市場良性發展，但以比亞迪成功壓價的前例來看，最後，中企供應商恐還是要對沃爾瑪讓步。 這位分析師說：“中企供應商的利潤空間“這些年都是在持續承壓的狀態，但這也沒有辦法，因為確實是供過於求的市場環境，(他們)也只能先忍著……因為最終肯定是還要做生意，他(們)不可能丟了(沃爾瑪)這麼大一個客戶。” 在台北的亞太商工總會執行長邱達生也說，中企供應商的貨品若替代性高且不具定價權，就恐被迫降價，否則沃爾瑪將轉單給其他更價優的中企，或甚至從其他東南亞國家和墨西哥進貨，因為沃爾瑪不太可能將關稅負擔咬牙架上嫁給美國消費者，讓貨物上競爭的產品進一步失去價格。 不過，他說，中國官方現在傳出出面為中企撐腰，未來沃爾瑪在華營運恐遭“報復”，至於中國如何反制，有待後續觀察，但整體而言，相較於中國對美出口量偏高，美方應有買家優勢。 邱達生告訴美國之音：”美國是站在需求端(買家)，中國是供給端(賣家)，美國的產品有沒有賣到中國，對美國的影響不大…但是中國現在經濟下行，必須要想辦法讓中國供給(的貨)繼續在供應美國市場。所以，這兩個立場是不同的，當然(美國)買方比較大。​“
 
 邱達生說，美國總統特朗普(Donald Trump)發動關稅戰，最終是為了重振美國的製造業，“讓美國人買美國貨”，雖然具一定難度，但若策略奏效，部份美國產業就有機會受惠，也有望刺激美國長期的經濟增長率。
+
+標籤：中國、國際、經貿、美國、中國經濟、編輯推薦
 
 > 原文出處：[沃爾瑪壓價中國供應商被中國商務部約談 分析：中企恐難敵美方的買家優勢](https://www.voacantonese.com/a/china-reportedly-held-talks-with-walmart-20250312/8008293.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1890,45 +1402,13 @@ LG
 ---
 ### 中國造船業崛起的背後 華郵: 外國公司貢獻良多
 
-*2025-03-12 15:54*
+*2025-03-12 15:54｜美國之音*
 
-中國造船能力舉世矚目，華盛頓一家智庫稱，中國一家造船公司去年造船的噸位數量超過了美國整個造船業的生產總量。但是，這家智庫的報告指出，在中國造船業崛起和中國海軍快速發展過程中，不少外國公司也都為中國造船業的擴張做出了極大貢獻。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260521205459im_%2Fhttps%3A%2Fgdb.voanews.com%2F8aa4fb0b-2392-44ef-e90a-08dd4a81f35f_cx0_cy7_cw0_w250_r1_s.jpg&q=75" alt="2025年2月4日無人機拍攝的中國安徽省蕪湖港口的貨櫃和貨船。"></div><p align="center"><em>2025年2月4日無人機拍攝的中國安徽省蕪湖港口的貨櫃和貨船。</em></p>
 
-這家美國智庫就是位於首都華盛頓的戰略與國際研究中心（CSIS）。戰略與國際研究中心的報告說，中國造船業的崛起用了不過二十多年。在2000年的時候，中國製造的商船數量在全球的佔比不到5%，但在2024年，這個比例就超過了50%以上。同期，美國在全球造船業所佔比例還不到0.1%。中國船舶集團一年建造的商船噸位比美國全國造船業第二次世界大戰以後建造的商船總噸位還多。
+中國造船能力舉世矚目，華盛頓一家智庫稱，中國一家造船公司去年造船的噸位數量超過了美國整個造船業的生產總量。但是，這家智庫的報告指出，在中國造船業崛起和中國海軍快速發展過程中，不少外國公司也都為中國造船業的擴張做出了極大貢獻。 這家美國智庫就是位於首都華盛頓的戰略與國際研究中心（CSIS）。戰略與國際研究中心的報告說，中國造船業的崛起用了不過二十多年。在2000年的時候，中國製造的商船數量在全球的佔比不到5%，但在2024年，這個比例就超過了50%以上。同期，美國在全球造船業所佔比例還不到0.1%。中國船舶集團一年建造的商船噸位比美國全國造船業第二次世界大戰以後建造的商船總噸位還多。 隨著中國造船能力的擴大，中國海軍的發展速度也快速提升。目前，就軍艦數量而言，中國海軍超過了美國海軍，排名世界第一。中國海軍擁有234艘軍艦，美國海軍艦隊的軍艦數量為219艘。 中美造船業的差距對美國構成了嚴峻的國家安全風險。美國總統特朗普（Donald Trump）上星期向國會表示，行政當局將採取措施振興美國造船業，不僅要加快製造商業船隻，更要提高軍用船隻建造的速度。 在美國國會眾議院軍事委員會海上力量和兵力投射小組委員會星期二舉行的聽證會上，該小組委員會主席特倫特·凱利(Trent Kelly)說：“他們(中國等對手)展示了海上力量的價值，並在商業艦隊規模和海軍實力方面取得了重大飛躍。如果我們期望威懾或擊敗任何同儕對手，我們就必須維護美國對世界的控制權。” 不過，出席作證的相關官員及專家表示，美國造船業面臨製造業萎縮、勞動力短缺和供應鏈中斷等問題，需要長時間努力才能走出目前的困境。 上個月，美國四大工會負責人呼籲特朗普支持美國造船業，針對中國的強勢採取加徵關稅和其它強有力的懲罰措施。 特朗普政府也提議對停靠美國港口的中國船隻徵收高達150萬美元的關稅。這項擬議中的措施不僅適用於中國的船隻，也適用於所有在中國製造的外國船隻。觀察家指出，如果這個議案得以通過和實施，將會對中國的造船業產生重大的影響。 《紐約時報》報導說，根據荷蘭銀行業荷蘭國際集團數據，抵達美國港口的貨櫃船中，近五份之一是中國製造的，而在橫跨太平洋的貿易航線上，這一比例要高得多。 上週，貝萊德公司（BlackRock）主導的財團同意從一家香港企業集團收購全球 43 個港口的股份，包括巴拿馬運河兩岸的兩個港口。 《華盛頓郵報》週三（3月12日）的報導認為中國造船業的快速擴張與中國國企中國船舶工業集團公司（中船集團）有著密切的關係。這家公司與美國波音和洛克希德公司類似，不僅承包軍方項目，也從事商用船隻的建造，擁有軍用造船廠和民用造船廠兩個部門。 正是在這種架構之下，中船集團可以同時接受中國軍方和商用訂單，其中不少來自外國公司。華郵報道說，中船集團生產的船隻中，超過75%銷往國外，其中不少是與美國安全關係密切的國家的公司，如丹麥、法國、希臘、日本、新加坡和南韓。 戰略與國際研究中心的報告指出，“通過從這些船廠購買艦船，外國公司向對中國海軍現代化至關重要的實體注入了數十億美元的收入。” 戰略與國際研究中心的報告預測，到2030年，中國海軍艦艇數量將達到425艘，而支撐這支龐大海軍的是中國具有更換速度和維修速度都遠快於美國造船廠的工業基礎。 報告說，2019年至2023年，中船集團旗下的四家造船廠共下水了至少39艘軍艦，其噸位超過整個英國皇家海軍。另外，這四家工廠也生產了總噸位高達1,900萬噸的商用船舶。這幾乎相當於韓國整個造船業全年的總產量。 根據華郵報導，報告作者之一的馬修‧富納約萊(Matthew Funaiole)認為，這意味著外國公司可能無意中向中國海軍的擴張支付了它所需要的成本。 報告也特別提到，台灣航運公司長榮集團也從中船集團訂購了一些船隻。其中15%就是在中國福建號航空母艦傍邊的船塢建造的。也就是說，這家造船廠不僅為台灣製造商船，同時也為中國海軍製造用來攻擊台灣的軍艦。 中國要發動對台灣的軍事行動很可能就是從福建省開始，這其中的“象徵意義非常引人注目”，華郵說。
 
-隨著中國造船能力的擴大，中國海軍的發展速度也快速提升。目前，就軍艦數量而言，中國海軍超過了美國海軍，排名世界第一。中國海軍擁有234艘軍艦，美國海軍艦隊的軍艦數量為219艘。
-
-中美造船業的差距對美國構成了嚴峻的國家安全風險。美國總統特朗普（Donald Trump）上星期向國會表示，行政當局將採取措施振興美國造船業，不僅要加快製造商業船隻，更要提高軍用船隻建造的速度。
-
-在美國國會眾議院軍事委員會海上力量和兵力投射小組委員會星期二舉行的聽證會上，該小組委員會主席特倫特·凱利(Trent Kelly)說：“他們(中國等對手)展示了海上力量的價值，並在商業艦隊規模和海軍實力方面取得了重大飛躍。如果我們期望威懾或擊敗任何同儕對手，我們就必須維護美國對世界的控制權。”
-
-不過，出席作證的相關官員及專家表示，美國造船業面臨製造業萎縮、勞動力短缺和供應鏈中斷等問題，需要長時間努力才能走出目前的困境。
-
-上個月，美國四大工會負責人呼籲特朗普支持美國造船業，針對中國的強勢採取加徵關稅和其它強有力的懲罰措施。
-
-特朗普政府也提議對停靠美國港口的中國船隻徵收高達150萬美元的關稅。這項擬議中的措施不僅適用於中國的船隻，也適用於所有在中國製造的外國船隻。觀察家指出，如果這個議案得以通過和實施，將會對中國的造船業產生重大的影響。
-
-《紐約時報》報導說，根據荷蘭銀行業荷蘭國際集團數據，抵達美國港口的貨櫃船中，近五份之一是中國製造的，而在橫跨太平洋的貿易航線上，這一比例要高得多。
-
-上週，貝萊德公司（BlackRock）主導的財團同意從一家香港企業集團收購全球 43 個港口的股份，包括巴拿馬運河兩岸的兩個港口。
-
-《華盛頓郵報》週三（3月12日）的報導認為中國造船業的快速擴張與中國國企中國船舶工業集團公司（中船集團）有著密切的關係。這家公司與美國波音和洛克希德公司類似，不僅承包軍方項目，也從事商用船隻的建造，擁有軍用造船廠和民用造船廠兩個部門。
-
-正是在這種架構之下，中船集團可以同時接受中國軍方和商用訂單，其中不少來自外國公司。華郵報道說，中船集團生產的船隻中，超過75%銷往國外，其中不少是與美國安全關係密切的國家的公司，如丹麥、法國、希臘、日本、新加坡和南韓。
-
-戰略與國際研究中心的報告指出，“通過從這些船廠購買艦船，外國公司向對中國海軍現代化至關重要的實體注入了數十億美元的收入。”
-
-戰略與國際研究中心的報告預測，到2030年，中國海軍艦艇數量將達到425艘，而支撐這支龐大海軍的是中國具有更換速度和維修速度都遠快於美國造船廠的工業基礎。
-
-報告說，2019年至2023年，中船集團旗下的四家造船廠共下水了至少39艘軍艦，其噸位超過整個英國皇家海軍。另外，這四家工廠也生產了總噸位高達1,900萬噸的商用船舶。這幾乎相當於韓國整個造船業全年的總產量。
-
-根據華郵報導，報告作者之一的馬修‧富納約萊(Matthew Funaiole)認為，這意味著外國公司可能無意中向中國海軍的擴張支付了它所需要的成本。
-
-報告也特別提到，台灣航運公司長榮集團也從中船集團訂購了一些船隻。其中15%就是在中國福建號航空母艦傍邊的船塢建造的。也就是說，這家造船廠不僅為台灣製造商船，同時也為中國海軍製造用來攻擊台灣的軍艦。
-
-中國要發動對台灣的軍事行動很可能就是從福建省開始，這其中的“象徵意義非常引人注目”，華郵說。
-
-This item is part of
+標籤：中國、國際、經貿、科技、美國、編輯推薦
 
 > 原文出處：[中國造船業崛起的背後 華郵: 外國公司貢獻良多](https://www.voacantonese.com/a/chinese-naval-modernization-may-be-aided-by-foreign-firms-20250312/8008174.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2312,107 +1792,19 @@ LG
 ---
 ### 安大略省暫停調高電價後 特朗普暫停對加拿大鋼鋁加倍徵收關稅
 
-*2025-03-12 01:23*
+*2025-03-12 01:23｜美國之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260521023605im_%2Fhttps%3A%2Fgdb.voanews.com%2F1b40365b-8862-498a-9af4-ee1536c91526_w250_r1_s.jpg&q=75" alt="美國總統特朗普和特斯拉行政總裁馬斯克抵達白宮南草坪。 (2025年3月11日)"></div><p align="center"><em>美國總統特朗普和特斯拉行政總裁馬斯克抵達白宮南草坪。 (2025年3月11日)</em></p>
 
 美國總統特朗普(Donald Trump)星期二(3月11日)警告將對加拿大鋼鋁計劃加徵的關稅從25％加倍至50％，導致安大略省政府暫停對銷往美國的電力徵收附加費的計劃。
 
-因此，白宮貿易顧問彼得·納瓦羅(Peter Navarro)說，特朗普撤回了將鋼鋁關稅翻倍的計劃，但聯邦政府仍計劃星期三開始對所有鋼鋁進口徵收25%的關稅。
+No media source currently available
 
-週二戲劇性的事件發展讓特朗普獲勝，但也加劇了對關稅的擔憂，這些擔憂已經擾亂了股市並引發外界擔心會發生經濟衰退。
+因此，白宮貿易顧問彼得·納瓦羅(Peter Navarro)說，特朗普撤回了將鋼鋁關稅翻倍的計劃，但聯邦政府仍計劃星期三開始對所有鋼鋁進口徵收25%的關稅。 週二戲劇性的事件發展讓特朗普獲勝，但也加劇了對關稅的擔憂，這些擔憂已經擾亂了股市並引發外界擔心會發生經濟衰退。 特朗普週二上午表示將在星期三上調關稅，回應安大略省對美國售電價格上調25%，這番警告震驚了市場。 特朗普在真相社交(Truth Social)上貼文說，“我已指示商務部長對把從加拿大進入美國的所有鋼和鋁徵收的額外25%關稅提高至50%，這是世界各地關稅最高的國家之一。” 安大略省省長道格·福特(Doug Ford)星期二下午說，美國商務部長霍華德·盧特尼克(Howard Lutnick)給他打了電話，福特同意取消附加稅。他說相信特朗普也會放棄對加拿大鋼鋁徵收50%關稅的計劃。 福特在談到特朗普的鋼鋁關稅威脅時說，“他必須向總統反映，但我非常有信心他會收回自己的言論，我們絕不會屈服。我們要做的是進行建設性的對話。” 經歷了星期一股市暴跌和星期二進一步的恐慌之後，特朗普星期二表示，無論股市如何波動，關稅對改變美國經濟都至關重要。 加拿大通常是美國的堅定盟友，也是僅次於墨西哥的美國第二大貿易夥伴。特朗普上週發起了與加拿大的經濟戰，隨後又把對所有加拿大出口美國產品徵收的25%關稅推遲一個月執行。特朗普說，他正在向加拿大施加壓力，進一步遏制非法移民和非法藥物、特別是致命的阿片類芬太尼流入美國。 白宮新聞秘書卡洛琳·萊維特(Karoline Leavitt)對記者們說，特朗普加大鋼鋁關稅是因為“加拿大幾十年來一直在欺騙美利堅合眾國和辛勤工作的美國人”。 特朗普在週二的貼文中也重申了他把加拿大變成美國第51個州的打算。 “這將使所有關稅和其他一切完全消失，”特朗普力爭道。“加拿大人的稅將大幅減少，他們將在軍事上和其他方面比以往任何時候都更加安全，不再有北部邊境問題，世界上最偉大、最強大的國家將比以往任何時候都更大、更好、更強--而加拿大將是其中的重要部份。” 美加緊張 在特朗普警告要給加拿大帶來歷史性的金融災難後，即將上任的加拿大總理總理政府表現出尊重並說加拿大政府。 卡尼將於未來幾天宣誓就任新總理，他說，特朗普的最新關稅是對加拿大工人、家庭和企業的攻擊。 卡尼在聲明中說，“我的政府將維持關稅，直到美國對我們表示尊重，並對自由和公平貿易做出可信、可靠的承諾。” 加拿大官員正計劃對特朗普的鋼鋁的具體關稅採取報復性關稅，預計星期三公佈。 卡尼指的是初步對美國柳橙汁、花生醬、咖啡、電器、鞋類、化妝品、摩托車和某些紙漿和紙製品等產品徵收的價值300億加幣(210億美元)的報復性關稅。 特朗普也因對墨西哥販毒和非法移民的不滿而對墨西哥徵收25%的關稅，不過他暫停了對符合2020年美墨加貿易協定(USMCA)的進口產品徵稅一個月。 當被問及墨西哥是否擔心可能面臨與加拿大相同的50%的鋼鋁關稅時，墨西哥總統克勞迪婭·辛鮑姆(Claudia Sheinbaum)說,“不，我們很尊重。” 特朗普星期二下午參加了商業圓桌會議(Business Roundtable)的問答環節。商業圓桌會議是一個執行長行業協會，他在2024年競選期間承諾降低國內製造商的企業稅率，爭取該協會的支持。但他對加拿大、墨西哥、中國徵收關稅，並計劃對歐洲、巴西、南韓、藥品、銅、木材和電腦芯片徵收更多關稅，相當於大幅加稅。 “關稅正在產生巨大的正面影響--它們會產生，而且正在產生。”特朗普在商業圓桌會議中說，進口稅將導致更多工廠遷往美國。 (本文依據了美聯社的報導。)
 
-特朗普週二上午表示將在星期三上調關稅，回應安大略省對美國售電價格上調25%，這番警告震驚了市場。
-
-特朗普在真相社交(Truth Social)上貼文說，“我已指示商務部長對把從加拿大進入美國的所有鋼和鋁徵收的額外25%關稅提高至50%，這是世界各地關稅最高的國家之一。”
-
-安大略省省長道格·福特(Doug Ford)星期二下午說，美國商務部長霍華德·盧特尼克(Howard Lutnick)給他打了電話，福特同意取消附加稅。他說相信特朗普也會放棄對加拿大鋼鋁徵收50%關稅的計劃。
-
-福特在談到特朗普的鋼鋁關稅威脅時說，“他必須向總統反映，但我非常有信心他會收回自己的言論，我們絕不會屈服。我們要做的是進行建設性的對話。”
-
-經歷了星期一股市暴跌和星期二進一步的恐慌之後，特朗普星期二表示，無論股市如何波動，關稅對改變美國經濟都至關重要。
-
-加拿大通常是美國的堅定盟友，也是僅次於墨西哥的美國第二大貿易夥伴。特朗普上週發起了與加拿大的經濟戰，隨後又把對所有加拿大出口美國產品徵收的25%關稅推遲一個月執行。特朗普說，他正在向加拿大施加壓力，進一步遏制非法移民和非法藥物、特別是致命的阿片類芬太尼流入美國。
-
-白宮新聞秘書卡洛琳·萊維特(Karoline Leavitt)對記者們說，特朗普加大鋼鋁關稅是因為“加拿大幾十年來一直在欺騙美利堅合眾國和辛勤工作的美國人”。
-
-特朗普在週二的貼文中也重申了他把加拿大變成美國第51個州的打算。
-
-“這將使所有關稅和其他一切完全消失，”特朗普力爭道。“加拿大人的稅將大幅減少，他們將在軍事上和其他方面比以往任何時候都更加安全，不再有北部邊境問題，世界上最偉大、最強大的國家將比以往任何時候都更大、更好、更強--而加拿大將是其中的重要部份。”
-
-美加緊張
-
-在特朗普警告要給加拿大帶來歷史性的金融災難後，即將上任的加拿大總理總理政府表現出尊重並說加拿大政府。
-
-卡尼將於未來幾天宣誓就任新總理，他說，特朗普的最新關稅是對加拿大工人、家庭和企業的攻擊。
-
-卡尼在聲明中說，“我的政府將維持關稅，直到美國對我們表示尊重，並對自由和公平貿易做出可信、可靠的承諾。”
-
-加拿大官員正計劃對特朗普的鋼鋁的具體關稅採取報復性關稅，預計星期三公佈。
-
-卡尼指的是初步對美國柳橙汁、花生醬、咖啡、電器、鞋類、化妝品、摩托車和某些紙漿和紙製品等產品徵收的價值300億加幣(210億美元)的報復性關稅。
-
-特朗普也因對墨西哥販毒和非法移民的不滿而對墨西哥徵收25%的關稅，不過他暫停了對符合2020年美墨加貿易協定(USMCA)的進口產品徵稅一個月。
-
-當被問及墨西哥是否擔心可能面臨與加拿大相同的50%的鋼鋁關稅時，墨西哥總統克勞迪婭·辛鮑姆(Claudia Sheinbaum)說,“不，我們很尊重。”
-
-特朗普星期二下午參加了商業圓桌會議(Business Roundtable)的問答環節。商業圓桌會議是一個執行長行業協會，他在2024年競選期間承諾降低國內製造商的企業稅率，爭取該協會的支持。但他對加拿大、墨西哥、中國徵收關稅，並計劃對歐洲、巴西、南韓、藥品、銅、木材和電腦芯片徵收更多關稅，相當於大幅加稅。
-
-“關稅正在產生巨大的正面影響--它們會產生，而且正在產生。”特朗普在商業圓桌會議中說，進口稅將導致更多工廠遷往美國。
-
-(本文依據了美聯社的報導。)
-
-This item is part of
+標籤：國際、經貿、美國、編輯推薦
 
 > 原文出處：[安大略省暫停調高電價後 特朗普暫停對加拿大鋼鋁加倍徵收關稅](https://www.voacantonese.com/a/trump-doubles-tariffs-20250311/8007689.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美眾院軍委會小組委員會主席呼籲重建美國造船工業基礎 應對中國挑戰
-
-*2025-03-12 00:22*
-
-華盛頓 —
-
-美國國會眾議院軍事委員會海上力量和兵力投射小組委員會週二舉行聽證，聚焦美國造船業現狀。委員會主席及成員呼籲美國應加速重振造船業，應對中國等對手對美國的世界海洋控制權所構成的挑戰。出席作證的官員及專家說明，美國造船業面臨製造業萎縮、勞動力短缺和供應鏈中斷等問題，需要長時間努力才能走出目前的困境。
-
-該小組委員會主席特倫特·凱利(Trent Kelly)在開場白致詞中表示，美國作為一個海洋國家，憑藉水面艦艇和潛艇艦隊在海洋領域發揮了歷史性的作用。不幸的是，中國等競爭對手已經急起直追，美國不能再緩步前進。
-
-“他們(中國等對手)展現了海上力量的價值，並在商業艦隊規模和海軍實力方面取得了重大飛躍。如果我們期望威懾或擊敗任何同儕對手，我們就必須維護美國對世界海洋的控制權，”他說。
-
-凱利指出，根據美國國會2023年發表的《海軍戰鬥部隊艦艇評估和需求》報告，美國未來需要裝備381艘艦艇，然而從美國海軍最新的《30年造艦計劃》看來，美國要到2050年才能達成目標，這份計劃對採購成本和艦船交付速度做出了“可能不再可行的假設”。
-
-另一方面，凱利說，去年的45天造船審核結果表明，許多項目嚴重落後於計劃進度，例如“星座”級護衛艦的交付預計將推遲三年，這些預期的延遲令人警惕，特朗普總統要求再進行另外一次審核是正確的決定。
-
-“這些問題正是我對總統計劃在白宮設立專門的造船辦公室感到如此振奮的原因。這是確保造船業繼續成為國家優先事項的關鍵一步，也是我們採取整體政府方法來加強我們的工業基礎的關鍵一步，”凱利說。
-
-凱利警告，如果這種趨勢繼續下去，美國可能無法在不犧牲其他預算優先事項的情況下重新投資艦隊。為了因應這些挑戰，美國需要的不僅是小規模的調整，而是需要大膽而全面的承諾，重建美國的造船工業基礎。
-
-美國造船業面臨的挑戰
-
-出席聽證會的美國海軍研究、開發和採購部助理部長布雷特·賽德爾(Brett Seidle)表示，美國擁有世界歷史上最優秀的海軍,美國的造船廠也在繼續生產全球質量最高、最安全先進的軍艦。然而，美國造船業正面臨挑戰。
-
-“美國造船業面臨的挑戰是，如何以所需的速度生產出足夠數量的艦船，實現持久的效果和戰鬥力的可持續增長；海軍面臨的挑戰是，如何提供一致的方向，作為其成功的基礎；總的來說，成本和進度表現仍然面臨挑戰，交付時間大約推遲1到3年，成本上漲速度超過總體通脹率。這些問題在核動力和常規造船界都很普遍，”他說。
-
-賽德爾指出，美國造船業面臨的其他挑戰還包括製造業萎縮、勞動力短缺和供應鏈中斷等問題。冷戰結束後，投資不足和產業整合一直以來削弱了一級造船廠及供應商的競爭和能力，導致資源短缺和造艦計劃落後。繁瑣的採購流程、新冠疫情和海軍需求的變化也是原因之一。
-
-作證的國會預算辦公室海軍和武器高級分析師艾瑞克·萊布斯(Eric Labs)認為，勞動力短缺是美國造船廠和維修廠遇到的最大困境。他說，在這些地方招攬工作人員十分困難，要留住人才更是難上加難，特別是焊工、船舶裝配工和管道裝配工等關鍵工種，報告顯示人才流失率達30%，其他種類的工人流失率也達20%以上。
-
-萊布斯認為要改變這種情況，應從改善勞動力狀況做起。 “從大幅提高工資到改善福利，從幫助大衆更負擔得起住房，到為從事這項關鍵工作提供稅收優惠，從改善造船廠的生活質量，到增加機器人和自動化的使用，在我看來，如果不能充分應對勞動力的挑戰，所有其他努力都將是微不足道的，”他說。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff3a4d554-0afd-4149-0ca9-08dd5c8d307c_w250_r1_s.png&q=75" alt="Image 1: 美國海軍助理部長布雷特·賽德爾、國會預算辦公室高級分析師艾瑞克·萊布斯等人3月11日出席國會聽證會。"></div><p align="center"><em>Image 1: 美國海軍助理部長布雷特·賽德爾、國會預算辦公室高級分析師艾瑞克·萊布斯等人3月11日出席國會聽證會。</em></p>
-
-美國海軍助理部長布雷特·賽德爾、國會預算辦公室高級分析師艾瑞克·萊布斯等人3月11日出席國會聽證會。
-
-沒有靈丹妙藥，需要長時間努力才能走出困境
-
-萊布斯也建議使海軍的造船組合多樣化，讓其他船廠也能參與生產業務。隨著現有造船廠的滿載運轉，造船廠的多樣化值得討論，這意味著考慮改變海軍的購買計劃。他說，美國是經過很久才陷入這種局面，也需要很長的時間才能擺脫這種情況。 “沒有靈丹妙藥，沒有神奇的解決辦法。我們需要數年甚至數十年的艱苦努力和大量的資金，才能乘風破浪，”他說。
-
-政府問責辦公室承包和國家安全採購部主任謝爾比·奧克利(Shelby Oakley)在聽證會上說，“海軍面臨的問題不是新發現的”，他說，“過去20年來，海軍的造船方法總是導致成本超支、進度延誤以及艦船無法提供預期能力等結果”。他指出，海軍造船表現不佳的原因之一是海軍的預算和採購流程沒有使用商業公司的成功方法，例如護衛艦計劃未能在開始建造之前確保穩定的設計，因此，首艦現在至少被推遲了三年。而為了進一步獲得資金，海軍經常提出樂觀的商業案例並且經常獲得批准，儘管它們並不總是反映出在時間、金錢、技術或能力可用的情況下的實現性。
-
-"技術發展迅速，我們的對手不會等著我們趕上來，"她說，"如果海軍繼續一切照舊，我們就會發現這些裂縫將使海軍建立一支規模更大、能力更強的艦隊的願望與現實之間的鴻溝越來越大。如果不做出改變，這種現實可能會表現為艦隊規模縮小、能力下降，最終無法發揮海軍目前所擁有的優勢兵力。"
-
-This item is part of
-
-> 原文出處：[美眾院軍委會小組委員會主席呼籲重建美國造船工業基礎 應對中國挑戰](https://www.voacantonese.com/a/state-of-us-shipbuilding-20250311/8007649.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2454,7 +1846,97 @@ No media source currently available
 ---
 ### 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持
 
-*2025-03-14 11:14*
+*2025-03-14 11:14｜美國之音*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251208024912im_%2Fhttps%3A%2Fgdb.voanews.com%2FBA98694B-BDC5-4596-B5E2-E43A95E5038C_w250_r1_s.jpg&q=75)
+
+No media source currently available
+
+美國駐日本大使提名人格拉斯(George Edward Glass)星期四在參議院確認聽證會上說，美日關係固然存在挑戰，但機會是巨大的。如果得到確認，他將確保日本繼續加大對印太地區的防禦支持，並確保日本履行加強供應鏈韌性的承諾，以保護美日兩國免受中國的經濟脅迫。
+
+美國駐日本大使提名人喬治·愛德華·格拉斯稱，“當然會有挑戰，管理與對手的關係是一回事，但管理與朋友的關係又是另一回事。如果獲得確認，我將和日本就關稅和減少貿易逆差進行艱難的對話。我將確保日本繼續增加對地區國防、我們的聯盟和我們的軍隊的支持，並確保我們的關係對美國人民有利。我將確保我們在保護海外美國公民方面毫不妥協。”
+
+他繼續表示，“機會是巨大的。日本承諾透過購買美國液化天然氣來減少與美國的貿易逆差和對俄羅斯的依賴。如果得到確認，我將要求他們履行這項承諾。日本承諾提高國防預算，建立既能推進我們的國家安全目標又能加強區域威懾力的能力。如果得到確認，我將要求他們履行這項承諾。日本承諾要建立供應鏈的韌性，特別是在關鍵金屬方面，以及在尖端技術方面加深合作，從量子計算到人工智慧和半導體處理等。如果得到確認，我將要求他們履行這項承諾。”
+
+2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
+
+標籤：美國、編輯推薦、日本、格拉斯
+
+> 原文出處：[美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持](https://www.voacantonese.com/a/8010557.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### ?????????????
+
+*2025-03-14 11:03｜美國之音*
+
+?????????????????????????????????????????????????????????????
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260719101533im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg&q=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
+
+西方政界人士一再呼籲中國限製或停止對俄羅斯入侵烏克蘭的默許支持。對此，中國領導階層堅稱自己致力於和平，並尊重各國領土完整。 然而，與大多數聯合國成員國不同，中國從未譴責俄羅斯對烏克蘭的全面入侵，而兩國的軍事-外交夥伴關係--從阿拉斯加附近的聯合轟炸機巡航到在聯合國安理會的投票--幫助克里姆林宮緩解了其國際孤立狀態。 儘管美國總統特朗普(Donald Trump)表示，他與俄羅斯總統普京(Vladimir Putin)和中國國家主席習近平都有良好的個人關係，但華盛頓的專家普遍認為，中俄夥伴關係對美國利益構成威脅。儘管前總統喬·拜登(Joe Biden)曾嘗試與中國建立戰略對話，但特朗普團隊似乎更傾向於優先恢復與俄羅斯的正常關係，同時在貿易問題上懲罰中國。 在白宮討論恢復與俄羅斯的經濟合作可能性的同時，一些官員暗示可能會解除或減少近年來華盛頓對莫斯科實施的制裁。 西方-俄羅斯經濟關係與風險專家、《零和：俄羅斯國際商業軌跡》(Zero Sum: The Arc of International Business in Russia)書的作者查爾斯·赫克爾(Charles Hecker)認為，如果制裁被解除，一些西方公司，尤其是能源、金屬和礦產行業的公司，將很快重返俄羅斯市場。 “挪威的石油儲量有限，加拿大的石油儲量也有限，剩下的大部分石油都位於一些高風險環境的國家。”赫克爾在接受美國之音(VOA)俄語組採訪時表示，“這些公司已經習慣在這樣的地方開展業務，並且擁有內部結構來保護自身。例如，目前能源公司在伊拉克運營。我仍有俄羅斯和伊拉克相提並論，但俄羅斯和伊拉克的關係都是全面警告，但這些能源公司在伊拉克運營也是如此。不意味著中俄關係的破裂。” “我認為，西方要讓俄羅斯疏遠中國將非常困難。”他說。 他表示：“允許西方公司重返俄羅斯，並不一定會改變普丁總統對西方的敵意。普京總統仍然對西方主導的政治和經濟體系持敵對態度，並且他一再表示，他希望建立一個西方以外的政治和經濟環境。” 這個替代性的體系的一部分就包括中國。現在公民補充道，“你從未在國內法院調校發表任何反對中國社會的言論。” 地區 的公眾輿論。該機構最近對俄羅斯和中國社交媒體上的公眾態度的 評估 顯示，中俄關係“充滿基礎性的矛盾、不信任和利益競爭。”
+
+該報告的作者之一瓦西里·加托夫(Vasily Gatov)告訴美國之音(VOA)，他們的研究發現，“中國和俄羅斯民眾對兩國當局的聯盟並不開心，並在19世紀到20世紀初完全對中國採取了殖民政策。” 因此，儘管中俄在一些問題上有共同利益，但兩國並沒有“步調一致地前進”。 “它們非常不同，有著完全不同的地緣政治重點和政治理念。”他說。 然而，其他專家對過濾實驗室的研究結果表示質疑，並警告說，隨機讀取的俄羅斯和中國網路輿論價值有限，特別是因為發表這些看法的人並不會影響政府決策。 “有時間和興趣在社群媒體上評論時事的人，通常對國家政策的製定沒有太大影響。”總部位於柏林的卡內基俄羅斯-歐亞中心主任(Carnegie Russia Eurasia Center)亞歷山大·加布耶夫(Alexander Gabuev)告訴美國之音。 “在中國是否向俄羅斯提供武器零件，或者俄羅斯是否向中國提供某些軍事技術的問題上，這些人當然不會有多大影響，因為評論者其實並不了解實際發生的情況。” 加布耶夫補充道，“中國領導層有理由認為，他們可以從俄羅斯的軍事技術中獲取一些經驗。”暗示，中國對俄羅斯在烏克蘭戰爭中如何對抗西方武器的經驗。 川普是否將中國視為威脅？ 一些分析人士指出，一個關鍵問題是，華盛頓與俄羅斯關係的改善是否會削弱中俄聯盟，這取決於川普如何看待中國。 國際危機組織(International Crisis Group)美國-中國事務高級研究與倡議顧問阿里‧韋恩(Ali Wyne)認為，在美國政策上特朗普是個特例。 “從國會的廣泛兩黨共識到歷屆行政當局，大家都認為中國是美國最主要的戰略競爭對手。”他說，「但川普總統在許多方面是這一所謂對華共識最突出的異見者。“ ”他並不以敵手的方式來看待習近平主席。“韋恩表示，”他實際上的習近平主席為『親愛的朋友』。”
+
+標籤：中國、美國、編輯推薦、俄羅斯、普京、習近平、特朗普
+
+> 原文出處：[?????????????](https://www.voacantonese.com/a/can-the-us-pry-russia-away-from-china-20250313/8010548.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美跨黨派國會議員提案將“駐美國台北經濟文化代表處”更名為“台灣代表處”
+
+*2025-03-14 10:21｜鍾辰芳*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516210251im_%2Fhttps%3A%2Fgdb.voanews.com%2Fb6bc9ee5-2b08-4385-0882-08dd5c8b1668_w250_r1_s.jpg&q=75" alt="駐美國台北經濟文化代表處。 (2018年3月4日，美國之音鍾辰芳拍攝)"></div><p align="center"><em>駐美國台北經濟文化代表處。 (2018年3月4日，美國之音鍾辰芳拍攝)</em></p>
+
+No media source currently available
+
+一項旨在確認美國對台灣民主治理和國際參與承諾的國會立法本週由兩位美國聯邦參議員共同提出。該法案要求美國國務卿與“實際上是台灣駐美國大使館”的台灣駐美代表處協商，將其正式名稱“駐美國台北經濟文化代表處”更改為“台灣代表處”。
+
+這項名為《台灣代表處法案》(Taiwan Representative Office Act)的立法由新任猶他州共和黨籍參議員匡希恆(John Curtis)和奧勒岡州民主黨參議員傑夫·默克利（Jeff Merkley）聯合提出。法案核心內容是推動台灣在美國的實際大使館名稱變更，從“駐美國台北經濟文化代表處”(Taipei Economic and Cultural Representative Office, TECRO)更改為“台灣代表處”(Taiwan Representative Office, TRO),以更準確反映台灣的身份及其與美國的關係。
+
+默克利星期四(3月13日)在國會山接受美國之音採訪時說，提出法案的目的就是要展現美國對台灣民主的堅定支持，因為他在2000年台灣舉行第二次總統直選期間到台灣觀察選舉，看到台灣人民當時對民主體制的興奮感受，他覺得台灣民主的持續需要美國的強力支持。
+
+“我認為展現對台灣民主的支持非常重要。我曾經在台灣見證了他們舉行的第二次選舉，我看到人們不再生活在國民黨專制統治下所帶來的興奮感。他們成功地維持了這場民主進程，這個共和國在時間的考驗下延續下來。我希望給予他們更多的支持。”他說。
+
+至於他是否擔心這個立法會引起中國的憤怒，默克利說：“我們與中國的協議一直都是建立在一個前提上，那就是通過和平方式去協商未來的一個中國。只要中國威脅要採取軍事行動，我們就必須確保我們支持台灣的人民。”
+
+兩位參議員前一天在一個聲明中說，此一法案“強調了美國對台灣民主的承諾並強化美台關係的清晰度。”
+
+“美國不應該容忍中國以壓力去削弱台灣人民。相反的，它應該與它在全世界面對威權政權壓力和脅迫的民主盟友站在一起。”參議員匡希恆說：“通過將TECRO改名為台灣代表處，我們的法案體認到的現實是，這個代表處代表的是台灣人民，而不僅僅是台北這個城市的利益。”
+
+“台灣的民主對印太地區的和平穩定至為重要，美國必須繼續尋求機會來加強我們與台灣的伙伴關係，”默克利在聲明中說：“此一不分黨派立法展示了美國通過承認台灣的地位來支持台灣的長期承諾。我們必須持續發出強烈的信號說，美國會運用所有能用的資源來與我們的民主夥伴營造一個健康、有活力的關係，包括台灣在內。”
+
+聲明在介紹該項立法的背景時說，美國自1979年以來所實施的《台灣關係法》是為了維持與台灣的實質關係，此一法律強調了美國對台灣的安全與自主的承諾，這是TECRO成立的基礎，“TECRO的作用即為台灣在美國實際上的大使館。”
+
+“在TECRO命名時選擇使用『台北』而不是『台灣'，是為了避免冒犯中國，因為其立場認為台灣是中國不可分割的一部分，並堅持台灣的主權屬於北京。中國從未排除使用武力來取得對台灣的控制。”聲明說。
+
+聲明中也提到，美國的北大西洋公約組織(NATO)盟友之一立陶宛在2021年11月允許台灣使用「台灣」的名稱，而不是中國偏好的「中華台北」(Chinese Taipei)開設非官方大使館。北京以報復行動做出回應，但立陶宛忍受了中國的經濟戰並保持該代表處持續運作。拜登政府據報考慮讓台灣駐美代表處更名，但最後沒有採取行動。
+
+“《台灣代表處法案》提升美國與台灣的關係，同時也維持美國的『一個中國政策』，這不應被與中國的『一個中國原則』混淆在一起。”聲明說。
+
+《台灣代表處法案》的內容指出，美國的政策應與《台灣關係法》和1982年由雷根總統最初向台灣傳達的“六項保證”保持一致，為台灣人民提供相當於外國、國家、政府或類似實體的事實上的外交待遇。在此政策下，法案要求美國國務卿與駐美國台北經濟文化代表處協商，將其名稱更改為台灣代表處。
+
+法案說，如果更名得以實施，所有美國政府的文件、法律、地圖和記錄，在涉及TECRO時將更新為TRO。
+
+法案也強調，此部分條文不應被認為是：1) 它將導緻美國與中華民國(Republic of China, 台灣)恢復邦交；或2) 改變美國對台灣國際地位的立場。
+
+匡希恆在上屆國會時曾提出這個代表處更名的法案，當時為佛羅裡達州共和黨籍聯邦參議員、現為國務卿的馬科爾·盧比奧(Marco Rubio)是本案在參議員的提案人。
+
+此案提出後還須經過參、眾兩院委員會和兩院各自的審議和表決，再經過協調出一致文本並通過院會各自表決後才能送交總統簽署成法。
+
+(美國之音記者李逸華對本篇報導亦有貢獻。)
+
+標籤：美國、台灣、編輯推薦、台灣關係法、駐美國台北經濟文化代表處、台灣代表處
+
+> 原文出處：[美跨黨派國會議員提案將“駐美國台北經濟文化代表處”更名為“台灣代表處”](https://www.voacantonese.com/a/bipartisan-senate-bill-calls-for-taiwans-diplomatic-office-name-change-20250313/8010535.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談
+
+*2025-03-14 09:54*
 
 前進
 
@@ -2462,7 +1944,7 @@ No media source currently available
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
 
-<div align="center"><img src="https://www.voacantonese.com/a/8010557.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://www.voacantonese.com/a/china-iran-russia-nuclear-talk-20250314/8010523.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
 This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
@@ -2490,7 +1972,7 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持
+特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談
 
 分享
 
@@ -2502,9 +1984,9 @@ Link has been copied to clipboard
 
 2025年3月14日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2FBA98694B-BDC5-4596-B5E2-E43A95E5038C_w1023_r1_s.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w1023_r1_s.png&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2FBA98694B-BDC5-4596-B5E2-E43A95E5038C_w250_r1.jpg&q=75" alt="Image 9: 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持"></div><p align="center"><em>Image 9: 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_w250_r1.png&q=75" alt="Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談"></div><p align="center"><em>Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
 
 Video Player is loading.
 
@@ -2556,176 +2038,6 @@ No media source currently available
 
 彈出播放器
 
-美國駐日本大使提名人格拉斯(George Edward Glass)星期四在參議院確認聽證會上說，美日關係固然存在挑戰，但機會是巨大的。如果得到確認，他將確保日本繼續加大對印太地區的防禦支持，並確保日本履行加強供應鏈韌性的承諾，以保護美日兩國免受中國的經濟脅迫。
-
-美國駐日本大使提名人喬治·愛德華·格拉斯稱，“當然會有挑戰，管理與對手的關係是一回事，但管理與朋友的關係又是另一回事。如果獲得確認，我將和日本就關稅和減少貿易逆差進行艱難的對話。我將確保日本繼續增加對地區國防、我們的聯盟和我們的軍隊的支持，並確保我們的關係對美國人民有利。我將確保我們在保護海外美國公民方面毫不妥協。”
-
-他繼續表示，“機會是巨大的。日本承諾透過購買美國液化天然氣來減少與美國的貿易逆差和對俄羅斯的依賴。如果得到確認，我將要求他們履行這項承諾。日本承諾提高國防預算，建立既能推進我們的國家安全目標又能加強區域威懾力的能力。如果得到確認，我將要求他們履行這項承諾。日本承諾要建立供應鏈的韌性，特別是在關鍵金屬方面，以及在尖端技術方面加深合作，從量子計算到人工智慧和半導體處理等。如果得到確認，我將要求他們履行這項承諾。”
-
-Follow us
-
-打印
-
-This item is part of
-
-關閉
-
-* 關注我們
-
-* * * * * *
-
-* 視頻
-
-* 聯絡我們
-
-* 聯絡我們
-
-* 音頻
-
-* 新聞報導
-
-* 聚合新聞
-
-* 聚合新聞
-
-* 關於我們
-
-* 其他信息
-
-XS
-
-SM
-
-MD
-
-LG
-
-> 原文出處：[美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持](https://www.voacantonese.com/a/8010557.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美國能否讓俄羅斯疏遠中國？
-
-*2025-03-14 11:03*
-
-西方政界人士一再呼籲中國限製或停止對俄羅斯入侵烏克蘭的默許支持。對此，中國領導階層堅稱自己致力於和平，並尊重各國領土完整。
-
-然而，與大多數聯合國成員國不同，中國從未譴責俄羅斯對烏克蘭的全面入侵，而兩國的軍事-外交夥伴關係--從阿拉斯加附近的聯合轟炸機巡航到在聯合國安理會的投票--幫助克里姆林宮緩解了其國際孤立狀態。
-
-儘管美國總統特朗普(Donald Trump)表示，他與俄羅斯總統普京(Vladimir Putin)和中國國家主席習近平都有良好的個人關係，但華盛頓的專家普遍認為，中俄夥伴關係對美國利益構成威脅。儘管前總統喬·拜登(Joe Biden)曾嘗試與中國建立戰略對話，但特朗普團隊似乎更傾向於優先恢復與俄羅斯的正常關係，同時在貿易問題上懲罰中國。
-
-在白宮討論恢復與俄羅斯的經濟合作可能性的同時，一些官員暗示可能會解除或減少近年來華盛頓對莫斯科實施的制裁。
-
-西方-俄羅斯經濟關係與風險專家、《零和：俄羅斯國際商業軌跡》(Zero Sum: The Arc of International Business in Russia)書的作者查爾斯·赫克爾(Charles Hecker)認為，如果制裁被解除，一些西方公司，尤其是能源、金屬和礦產行業的公司，將很快重返俄羅斯市場。
-
-“挪威的石油儲量有限，加拿大的石油儲量也有限，剩下的大部分石油都位於一些高風險環境的國家。”赫克爾在接受美國之音(VOA)俄語組採訪時表示，“這些公司已經習慣在這樣的地方開展業務，並且擁有內部結構來保護自身。例如，目前能源公司在伊拉克運營。我仍有俄羅斯和伊拉克相提並論，但俄羅斯和伊拉克的關係都是全面警告，但這些能源公司在伊拉克運營也是如此。不意味著中俄關係的破裂。”
-
-“我認為，西方要讓俄羅斯疏遠中國將非常困難。”他說。
-
-他表示：“允許西方公司重返俄羅斯，並不一定會改變普丁總統對西方的敵意。普京總統仍然對西方主導的政治和經濟體系持敵對態度，並且他一再表示，他希望建立一個西方以外的政治和經濟環境。”
-
-這個替代性的體系的一部分就包括中國。現在公民補充道，“你從未在國內法院調校發表任何反對中國社會的言論。”
-
-地區
-
-的公眾輿論。該機構最近對俄羅斯和中國社交媒體上的公眾態度的 評估 顯示，中俄關係“充滿基礎性的矛盾、不信任和利益競爭。”
-
-該報告的作者之一瓦西里·加托夫(Vasily Gatov)告訴美國之音(VOA)，他們的研究發現，“中國和俄羅斯民眾對兩國當局的聯盟並不開心，並在19世紀到20世紀初完全對中國採取了殖民政策。”
-
-因此，儘管中俄在一些問題上有共同利益，但兩國並沒有“步調一致地前進”。
-
-“它們非常不同，有著完全不同的地緣政治重點和政治理念。”他說。
-
-然而，其他專家對過濾實驗室的研究結果表示質疑，並警告說，隨機讀取的俄羅斯和中國網路輿論價值有限，特別是因為發表這些看法的人並不會影響政府決策。
-
-“有時間和興趣在社群媒體上評論時事的人，通常對國家政策的製定沒有太大影響。”總部位於柏林的卡內基俄羅斯-歐亞中心主任(Carnegie Russia Eurasia Center)亞歷山大·加布耶夫(Alexander Gabuev)告訴美國之音。 “在中國是否向俄羅斯提供武器零件，或者俄羅斯是否向中國提供某些軍事技術的問題上，這些人當然不會有多大影響，因為評論者其實並不了解實際發生的情況。”
-
-加布耶夫補充道，“中國領導層有理由認為，他們可以從俄羅斯的軍事技術中獲取一些經驗。”暗示，中國對俄羅斯在烏克蘭戰爭中如何對抗西方武器的經驗。
-
-川普是否將中國視為威脅？
-
-一些分析人士指出，一個關鍵問題是，華盛頓與俄羅斯關係的改善是否會削弱中俄聯盟，這取決於川普如何看待中國。
-
-國際危機組織(International Crisis Group)美國-中國事務高級研究與倡議顧問阿里‧韋恩(Ali Wyne)認為，在美國政策上特朗普是個特例。
-
-“從國會的廣泛兩黨共識到歷屆行政當局，大家都認為中國是美國最主要的戰略競爭對手。”他說，「但川普總統在許多方面是這一所謂對華共識最突出的異見者。“
-
-”他並不以敵手的方式來看待習近平主席。“韋恩表示，”他實際上的習近平主席為『親愛的朋友』。”
-
-This item is part of
-
-> 原文出處：[美國能否讓俄羅斯疏遠中國？](https://www.voacantonese.com/a/can-the-us-pry-russia-away-from-china-20250313/8010548.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美跨黨派國會議員提案將“駐美國台北經濟文化代表處”更名為“台灣代表處”
-
-*2025-03-14 10:21*
-
-華盛頓 —
-
-一項旨在確認美國對台灣民主治理和國際參與承諾的國會立法本週由兩位美國聯邦參議員共同提出。該法案要求美國國務卿與“實際上是台灣駐美國大使館”的台灣駐美代表處協商，將其正式名稱“駐美國台北經濟文化代表處”更改為“台灣代表處”。
-
-這項名為《台灣代表處法案》(Taiwan Representative Office Act)的立法由新任猶他州共和黨籍參議員匡希恆(John Curtis)和奧勒岡州民主黨參議員傑夫·默克利（Jeff Merkley）聯合提出。法案核心內容是推動台灣在美國的實際大使館名稱變更，從“駐美國台北經濟文化代表處”(Taipei Economic and Cultural Representative Office, TECRO)更改為“台灣代表處”(Taiwan Representative Office, TRO),以更準確反映台灣的身份及其與美國的關係。
-
-美國須強力支持台灣民主體制
-
-默克利星期四(3月13日)在國會山接受美國之音採訪時說，提出法案的目的就是要展現美國對台灣民主的堅定支持，因為他在2000年台灣舉行第二次總統直選期間到台灣觀察選舉，看到台灣人民當時對民主體制的興奮感受，他覺得台灣民主的持續需要美國的強力支持。
-
-“我認為展現對台灣民主的支持非常重要。我曾經在台灣見證了他們舉行的第二次選舉，我看到人們不再生活在國民黨專制統治下所帶來的興奮感。他們成功地維持了這場民主進程，這個共和國在時間的考驗下延續下來。我希望給予他們更多的支持。”他說。
-
-至於他是否擔心這個立法會引起中國的憤怒，默克利說：“我們與中國的協議一直都是建立在一個前提上，那就是通過和平方式去協商未來的一個中國。只要中國威脅要採取軍事行動，我們就必須確保我們支持台灣的人民。”
-
-> New: Senators John Curtis and Jeff Merkley introduced legislation this week renaming Taiwan’s de facto embassy to include the country’s name, from the current one that appeases the Chinese government’s sensitivities. @NRO https://t.co/qxUuQExRJF > > — Jimmy Quinn (@james_t_quinn) March 12, 2025
-
-兩位參議員前一天在一個聲明中說，此一法案“強調了美國對台灣民主的承諾並強化美台關係的清晰度。”
-
-台灣代表處應代表民眾而非台北市
-
-“美國不應該容忍中國以壓力去削弱台灣人民。相反的，它應該與它在全世界面對威權政權壓力和脅迫的民主盟友站在一起。”參議員匡希恆說：“通過將TECRO改名為台灣代表處，我們的法案體認到的現實是，這個代表處代表的是台灣人民，而不僅僅是台北這個城市的利益。”
-
-“台灣的民主對印太地區的和平穩定至為重要，美國必須繼續尋求機會來加強我們與台灣的伙伴關係，”默克利在聲明中說：“此一不分黨派立法展示了美國通過承認台灣的地位來支持台灣的長期承諾。我們必須持續發出強烈的信號說，美國會運用所有能用的資源來與我們的民主夥伴營造一個健康、有活力的關係，包括台灣在內。”
-
-聲明在介紹該項立法的背景時說，美國自1979年以來所實施的《台灣關係法》是為了維持與台灣的實質關係，此一法律強調了美國對台灣的安全與自主的承諾，這是TECRO成立的基礎，“TECRO的作用即為台灣在美國實際上的大使館。”
-
-用台北命名為避免冒犯中國
-
-“在TECRO命名時選擇使用『台北』而不是『台灣'，是為了避免冒犯中國，因為其立場認為台灣是中國不可分割的一部分，並堅持台灣的主權屬於北京。中國從未排除使用武力來取得對台灣的控制。”聲明說。
-
-聲明中也提到，美國的北大西洋公約組織(NATO)盟友之一立陶宛在2021年11月允許台灣使用「台灣」的名稱，而不是中國偏好的「中華台北」(Chinese Taipei)開設非官方大使館。北京以報復行動做出回應，但立陶宛忍受了中國的經濟戰並保持該代表處持續運作。拜登政府據報考慮讓台灣駐美代表處更名，但最後沒有採取行動。
-
-“《台灣代表處法案》提升美國與台灣的關係，同時也維持美國的『一個中國政策』，這不應被與中國的『一個中國原則』混淆在一起。”聲明說。
-
-美國政策給予台灣與其他國家同等外交待遇
-
-《台灣代表處法案》的內容指出，美國的政策應與《台灣關係法》和1982年由雷根總統最初向台灣傳達的“六項保證”保持一致，為台灣人民提供相當於外國、國家、政府或類似實體的事實上的外交待遇。在此政策下，法案要求美國國務卿與駐美國台北經濟文化代表處協商，將其名稱更改為台灣代表處。
-
-法案說，如果更名得以實施，所有美國政府的文件、法律、地圖和記錄，在涉及TECRO時將更新為TRO。
-
-法案也強調，此部分條文不應被認為是：1) 它將導緻美國與中華民國(Republic of China, 台灣)恢復邦交；或2) 改變美國對台灣國際地位的立場。
-
-匡希恆在上屆國會時曾提出這個代表處更名的法案，當時為佛羅裡達州共和黨籍聯邦參議員、現為國務卿的馬科爾·盧比奧(Marco Rubio)是本案在參議員的提案人。
-
-此案提出後還須經過參、眾兩院委員會和兩院各自的審議和表決，再經過協調出一致文本並通過院會各自表決後才能送交總統簽署成法。
-
-_(美國之音記者李逸華對本篇報導亦有貢獻。)_
-
-This item is part of
-
-> 原文出處：[美跨黨派國會議員提案將“駐美國台北經濟文化代表處”更名為“台灣代表處”](https://www.voacantonese.com/a/bipartisan-senate-bill-calls-for-taiwans-diplomatic-office-name-change-20250313/8010535.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談
-
-*2025-03-14 09:54｜美國之音*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251210005439im_%2Fhttps%3A%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w250_r1_s.png&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251210005439im_%2Fhttps%3A%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_w250_r1.png&q=75" alt="特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談"></div><p align="center"><em>特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
-
-No media source currently available
-
 在美國總統特朗普(Donald Trump)恢復對伊朗實施“極限施壓”之後，中國星期五(3月14日)在北京就伊朗核問題與俄羅斯、伊朗舉行三國副外長層級的會談。
 
 根據中國官媒中央電視台(CCTV)報道，該會議由中國外交部副部長馬朝旭主持，俄羅斯副外長謝爾蓋·里亞布科夫(Sergei Ryabkov)、伊朗副外長卡澤姆·卡里巴巴迪(Kazem Gharibabadi)出席，三方“就伊朗核問題及其他共同關心的問題交換了意見”。
@@ -2760,9 +2072,45 @@ No media source currently available
 
 哈梅內伊本週表示，伊朗“沒有核武”，而且“不尋求”核武。
 
-2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
+Follow us
 
-標籤：國際、美國、編輯推薦、中國、俄羅斯、伊朗、伊朗核問題、特朗普
+打印
+
+This item is part of
+
+* #### 美國指責伊朗無視國際社會關注其核計劃 * #### 中國、伊朗和俄羅斯在中東舉行聯合海軍演習 德黑蘭與美國之間的緊張同時加劇 * #### 聯合國使團：伊朗考慮與美國就核計畫軍事化的擔憂舉行談判 * #### 就新核協議向伊朗施壓 特朗普放話準備採取軍事行動 * #### 特朗普: 他給伊朗領導人發信要求就伊朗核問題談判
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談](https://www.voacantonese.com/a/china-iran-russia-nuclear-talk-20250314/8010523.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2770,9 +2118,9 @@ No media source currently available
 ---
 ### 美國企業接手巴拿馬運河的經營權對中國意味著什麼？
 
-*2025-03-13 15:55*
+*2025-03-13 15:55｜易林*
 
-華盛頓 —
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260120031559im_%2Fhttps%3A%2Fgdb.voanews.com%2Fe356a66b-5750-4d78-bcd8-18858d30b094_w250_r1_s.png&q=75" alt="巴拿馬運河。"></div><p align="center"><em>巴拿馬運河。</em></p>
 
 上週，美國資產管理巨頭貝萊德集團(BlackRock)牽頭與香港首富李嘉誠旗下的長江和記實業達成交易，收購世界23個國家的43個港口，其中就包括巴拿馬運河兩端的巴爾博亞港(Balboa)和克里斯托瓦爾港(Cristóbal)。此項交易是在美國總統唐納德·特朗普(Donald Trump)多次稱中國在巴拿馬運河管理上的影響力讓人擔心之後進行的。
 
@@ -2798,25 +2146,15 @@ No media source currently available
 
 美國陸軍戰爭學院的艾利斯說，與中國撇清關係也為這些港口獲得更多注資鋪平了道路。 “人們認為這項協議意味著新股東將增加投資。其一，貝萊德擁有更多的資金，其二，這些港口撇去了中國因素的敏感性。”他告訴美國之音。
 
-美國的擔憂不能完全消除
-
 巴拿馬運河自1914年通航，作為連接大西洋與太平洋的重要水道，長期以來在全球經濟和軍事領域中佔據舉足輕重的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3057ca31-7f18-47d2-bd51-aca9083e395d_w250_r0_s.jpg&q=75" alt="Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短"></div><p align="center"><em>Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短</em></p>
-
-從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260120031559im_%2Fhttps%3A%2Fgdb.voanews.com%2F3057ca31-7f18-47d2-bd51-aca9083e395d_w250_r0_s.jpg&q=75" alt="從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短"></div><p align="center"><em>從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短</em></p>
 
 透過運河，船隻不必經由南美洲最南端，節省了航程和時間，進而降低運輸成本。
 
-每年約有1.3萬艘船隻通過這條51英里長的運河，佔 了 全球貿易總量的5%至6%。
+每年約有1.3萬艘船隻通過這條51英里長的運河，佔 了 全球貿易總量的5%至6%。 美國是巴拿馬運河的 最大用戶 ，美國商品出口和進口貨櫃總量約佔巴拿馬運河運輸量的73%。每年，美國40%的貨櫃運輸量通過巴拿馬運河，每年運輸的貨物總額高達2,700億美元。 2017年，巴拿馬與台灣斷絕外交關係，承認台灣是中國的一部分，這為中國在該地區的重大基礎設施項目投資和投標鋪平了道路。近40家中國公司已在巴拿馬開展業務，涉及採礦、金融、物流和電信等多個領域。巴拿馬也加入了中國的「一帶一路」倡議。
 
-美國是巴拿馬運河的 最大用戶 ，美國商品出口和進口貨櫃總量約佔巴拿馬運河運輸量的73%。每年，美國40%的貨櫃運輸量通過巴拿馬運河，每年運輸的貨物總額高達2,700億美元。
-
-2017年，巴拿馬與台灣斷絕外交關係，承認台灣是中國的一部分，這為中國在該地區的重大基礎設施項目投資和投標鋪平了道路。近40家中國公司已在巴拿馬開展業務，涉及採礦、金融、物流和電信等多個領域。巴拿馬也加入了中國的「一帶一路」倡議。
-
-華盛頓智庫國際戰略研究中心(CSIS)在2021年的 報告 中稱，北京「在運河內外日益增強的存在，使這條水道成為中美爭奪勢力範圍的導火線」。
-
-特朗普總統一直對於該運河對美國船隻的收費不滿，稱費用過高。同時，他認為中國能夠透過營運巴拿馬運河兩個港口的長江和記對該運河管理施加影響力，從而威脅美國在該地區的利益。
+華盛頓智庫國際戰略研究中心(CSIS)在2021年的 報告 中稱，北京「在運河內外日益增強的存在，使這條水道成為中美爭奪勢力範圍的導火線」。 特朗普總統一直對於該運河對美國船隻的收費不滿，稱費用過高。同時，他認為中國能夠透過營運巴拿馬運河兩個港口的長江和記對該運河管理施加影響力，從而威脅美國在該地區的利益。
 
 佛羅里達國際大學公共政策研究所國家安全事務副主任勒蘭德·拉扎勒斯(Leland Lazarus)曾告訴美國之音，令人擔憂的是，如果中美在台灣海峽或南中國海爆發衝突，而美國海軍需要迅速將船隻從大西洋通過巴拿馬運河運往太平洋，中國公司可能會拖延這些行動。
 
@@ -2854,9 +2192,7 @@ RSIS的 分析 指出，關於企業對港口管理與國家權力的相關性�
 
 RSIS的分析說，貝萊德交易規模太大、太引人注目，對地緣經濟的影響太大，無法超越政治。
 
-在中國，已經有人擔心美國企業接管巴拿馬運河後，中國可能會在因為安檢拖延，保險以及錨地費用的提升以及海運航線的改變而增加航運成，另外，通行的中國貨輪可能也會有數據安全方面的隱患。他們建議中國政府找出長期的安全替代方案。
-
-美國私企在地緣政治中的作用
+在中國，已經有人擔心美國企業接管巴拿馬運河後，中國可能會在因為安檢拖延，保險以及錨地費用的提升以及海運航線的改變而增加航運成，另外，通行的中國貨輪可能也會有數據安全方面的隱患。他們建議中國政府找出長期的安全替代方案。 美國私企在地緣政治中的作用
 
 除了巴拿馬的兩個重要港口，此交易涉及全球除中國和香港以外的43個港口，他們不僅是物流和運輸樞紐，它們也是全球貿易流動中的關鍵節點。
 
@@ -2867,6 +2203,10 @@ RSIS的分析說，貝萊德交易規模太大、太引人注目，對地緣經�
 鑑於特朗普公開祝賀這家“大型美國公司”，並表示希望他們也能購買“其他幾條運河”，新加坡拉惹勒南國際研究學院的分析認為，他的政府正在培養這樣一種印象：他們促成了這筆交易，並將繼續引導私人資本進入關鍵基礎設施交易。
 
 目前，各國政府以及航運和貿易業將密切關注這一領域。該協議仍在敲定中，甚至也有可能失敗。交易將由巴拿馬政府批准。
+
+2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
+
+標籤：美國、編輯推薦、盧比奧、李嘉誠、巴拿馬運河、特朗普、美國優先
 
 > 原文出處：[美國企業接手巴拿馬運河的經營權對中國意味著什麼？](https://www.voacantonese.com/a/panama-canal-us-china-20250313/8009540.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2932,7 +2272,7 @@ play
 
 Current Time 0:00
 
-Loaded: 0.00%
+Loaded: 11.20%
 
 0:00
 
@@ -3028,58 +2368,6 @@ LG
 
 
 ---
-### 美國總統特使抵達莫斯科 俄高官放話對30天停火方案非常不滿
-
-*2025-03-13 13:56*
-
-華盛頓 —
-
-美國總統特使史蒂夫·威特科夫（Steve Witkoff）週四（3月13日）早晨剛抵達莫斯科，俄羅斯高級官員就放話對美國帶來的停火方案表示不滿，認為它只會給烏克蘭軍隊提供一個喘息之機。
-
-俄羅斯前駐美大使烏沙科夫（Yuri Ushakov）週四對俄羅斯官方電視台表示，他週三與沃爾茲（Mike Waltz）進行了交談，表達了俄羅斯對停火的基本立場。路透社引用他的話說，“我表明了我們的立場，這只不過是烏克蘭軍隊的暫時喘息，僅此而已。”
-
-“我們的目標是達成長期和平解決方案，兼顧我國的合法利益和眾所周知的關注。在我看來，在這種情況下，沒有人需要採取任何（僅僅）來模仿和平行動的措施，”烏沙科夫說。
-
-沙科夫也表示，俄羅斯總統普京（Vladimir Putin）將於週四稍晚向傳媒發表講話，更詳細地闡述俄羅斯的立場。
-
-美國代表與烏克蘭代表週二在沙烏地阿拉伯就俄烏停火三十天達成共識。威特科夫此行訪問莫斯科就是將這個停火協議的具體條件向普京通報，同時努力說服普京同意停火。
-
-美國總統特朗普（Donald Trump）週三向記者表示“在我們說話之時，有人正在前往俄羅斯。但願我們能讓俄羅斯同意停火。”
-
-白宮發言人萊維特（Karoline Leavitt）在接受福克斯電視台（Fox News）採訪時透露，白宮國家安全顧問沃爾茲（Mike Waltz）星期三已經與他的俄方對等官員通了話。
-
-美國高級官員本週較早前在沙特阿拉伯與烏克蘭官員舉行會晤，並向他們介紹了美國提出的停火建議。
-
-烏克蘭總統澤連斯基（Volodymyr Zelenskyy）星期三對美方的停火建議表示贊成，強調烏克蘭“準備接受美方提出的為期30天的停火”。
-
-澤連斯基表示，停火期間可以進一步探討一項範圍更廣的結束戰爭的和平協議。
-
-美聯社在報導中指出，烏克蘭公開表明接受停火提議有可能給莫斯科帶來一個很大的難題，特別是在俄軍目前在戰場上佔據主動並且在戰鬥中頻頻得手之時：莫斯科是接受停火提議而放棄在戰場上奪取更多的勝利，還是拒絕停火協議，從而面臨破壞與華盛頓審慎重新交好的風險？
-
-普京曾一再排除在烏克蘭實施短暫停留的可能性，聲稱此舉只對烏克蘭及其西方盟友有利，讓他們對烏軍進行彈藥補充和後勤補給。普京強調，俄羅斯想要的是一項一勞永逸的全面結束衝突的協議。
-
-克里姆林宮對基輔在美烏官員星期二的會談中接受美國停火提議的反應相當審慎，聲稱只有在更多了解美烏會談的細節後，才能表達俄方的看法。
-
-美聯社指出，俄羅斯方面的審慎態度表明，普京了解完全拒絕停火提議存在可能破壞正在改善之中的美俄關係的風險。
-
-美聯社引述分析人士的話說，普京可能不會直接拒絕停火，但會為停火設立一些先決條件以維護俄羅斯的利益。
-
-俄軍上週日出動一支特種部隊利用庫爾斯克州已被廢棄的天然氣管道爬行15公里後，出其不意地衝出管道，從背後偷襲佔領庫爾斯克州邊境城市蘇賈（Sudzha）的烏克蘭守軍。
-
-俄羅斯國防部星期四宣布，俄軍已經將蘇賈完全奪回和控制。僅僅在幾個小時之前，普京身著軍服剛在庫爾斯克州會見了俄軍的戰地指揮官。
-
-烏軍一支由數千人組成的突擊部隊在坦克和裝甲車的掩護下，去年八月初越境攻入俄羅斯庫爾斯克州，並迅速佔領了俄羅斯邊境地區約1300平方公里的領土。烏軍此舉旨在為日後的和談增添籌碼，同時也希望迫使在烏東前線的俄軍精銳部隊後撤回防，減輕烏東前線烏軍的壓力。
-
-俄軍去年八月從最初的震驚和驚慌中緩過神來之後，一直調兵遣將，甚至部署了一萬多名朝鮮援俄的特戰部隊，試圖將烏軍圍殲或趕出俄羅斯國境，但是始終無法如願以償。不過烏軍控制的俄羅斯領土一直在逐漸縮小，普京在美國提出停火提議後視察庫爾斯克，俄軍奪回蘇賈似乎是在向外界展示俄軍在戰場上所處的有利地位。
-
-特朗普星期三表示，烏克蘭停火能否實現，“現在就要看俄羅斯”，他並暗示，如果莫斯科不願參與和配合和平的努力，美國將對俄羅斯祭出新的制裁措施。
-
-This item is part of
-
-> 原文出處：[美國總統特使抵達莫斯科 俄高官放話對30天停火方案非常不滿](https://www.voacantonese.com/a/kremlin-says-us-proposed-truce-would-merely-give-relief-to-ukraines-military--031325/8009382.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### ?????????“??”?? ????????????
 
 *2025-03-14 10:49｜美國之音*
@@ -3142,184 +2430,6 @@ This item is part of
 
 
 ---
-### 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系
-
-*2025-03-14 10:16*
-
-前進
-
-關閉 後退 前進
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
-
-<div align="center"><img src="https://www.voacantonese.com/a/th-anniversary-of-anti-secession-law-20250314/8010533.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
-
-Print Options:
-
-* - [x] Images * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] Comments
-
-取消 打印
-
-Link has been copied to clipboard
-
-關注我們
-
-檢索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
-突發新聞
-
-* 美國之音
-
-2025年3月14日
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2800f4e6-7c1f-4069-08c4-08dd5c8b1668_w1023_r1_s.jpg&q=75" alt="Image 8: 中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)"></div><p align="center"><em>Image 8: 中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)</em></p>
-
-中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2800f4e6-7c1f-4069-08c4-08dd5c8b1668_w250_r1.jpg&q=75" alt="Image 9: 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系"></div><p align="center"><em>Image 9: 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系</em></p>
-
-Video Player is loading.
-
-play
-
-Current Time 0:00
-
-Loaded: 0%
-
-Duration-:-
-
-Stream Type Live
-
-volume
-
-source switch
-
-This is a modal window.
-
-The media could not be loaded, either because the server or network failed or because the format is not supported.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset Done
-
-Close Modal Dialog End of dialog window.
-
-嵌入 分享
-
-by 美國之音
-
-代碼已複製到剪貼板。
-
-The URL has been copied to your clipboard
-
-* * *
-
-* * *
-
-No media source currently available
-
-下載
-
-* 64 kbps | MP3
-
-彈出播放器
-
-中共領導層第三號人物、中國全國人大常委會委員長趙樂際星期五(3月14日)表示，中國實施《反分裂國家法》20年以來，進一步豐富完善“以法懲獨”的製度體系，持續豐富打擊台獨法律工具箱。前一天，台灣總統賴清德明確定義中國為“境外敵對勢力”，並推出多項措施反制北京的滲透。
-
-趙樂際在出席北京人民大會堂東大廳舉行《反分裂國家法》實施20週年座談會時，發表上述演講。出席座談會的中國領導階層還包括全國人大常委會副委員長李鴻忠、中共中央外事辦主任王毅、中共中央統戰部長石泰峰、中共中央軍委聯合參謀部參謀長劉振立、公安部長王小洪等多名官員。
-
-中國上一次是2020年《反分裂國家法》實施15年時，舉辦了類似的會議。
-
-2005年3月14日，中國在第十屆全國人大第三次會議上通過《反分裂國家法》，提出在三種情況下得採取“非和平方式”促進國家統一，即出現台灣從中國分裂出去的事實、發生將會導致台灣從中國分裂出去的重大事變、和平統一的可能性完全喪失。
-
-新加坡《聯合早報》和台灣中央社報道，趙樂際在會中表示，中國《反分裂國家法》開宗明義將反對和遏制“台獨分裂勢力”作為立法宗旨之一，在習近平法治思想指引下，將中共中央關於“反對台獨分裂，促進國家統一”的大政方針，以法律形式固定下來。
-
-根據中國官媒新華社報道，趙樂際強調，要堅持以“習近平新時代中國特色社會主義”思想為指導，全面貫徹落實習近平對台工作的重要論述和中共對台的總體方案，深刻認識《反分裂國家法》的重要作用，“堅決打擊台獨分裂、遏制外部勢力干涉”，推進統一。
-
-與會的中國國台辦主任宋濤表示，要在“一個中國原則”基礎上推進統一，《反分裂國家法》是捍衛中國“國家主權和領土完整”、「“震懾和遏制台獨分裂”、“促進兩岸關係發展”、“推進統一”的法律，並重申要“堅決反對台獨分裂和外部勢力干涉”。
-
-台灣陸委會主委邱垂正星期五對此表示，中國通過法律戰、非和平的法律，作為併吞台灣的“惡法”， 這些法律對台灣人民沒有任何的拘束力，也不會改變中華民國作為主權國家的事實，且只會激化兩岸敵意、妨礙正常交流。
-
-他說，陸委會堅定守護國家主權、民主繁榮、和平穩定，團結全民共同拒絕中國的併吞，台灣反對中國併吞的意志會更加強烈。
-
-賴清德星期四在召開國安高層會議後的公開講話表示，中國已是台灣《反滲透法》所定義的“境外敵對勢力”， 因此，台灣沒有選擇，必須更積極地作為，採取相應防範措施，強化民主韌性與國安，保護台灣的自由民主和生活方式。
-
-這是台灣總統首次在官方場合明確將中國定義為“境外敵對勢力”。
-
-賴清德針對台灣目前所面對的五大國安及統戰威脅，提出17項應對策略，以凝聚反併吞的共識與應對中國統戰的滲透。
-
-華盛頓近來已多次表態對台灣的立場沒有改變。
-
-美國國防部主管政策的副部長提名人埃爾布里奇·科爾比(Elbridge Colby)在3月4日參議院聽證會上表示，台灣安全攸關美國利益，失去台灣對美國而言將是“災難性的”，美國國防部必須加速各項準備，集中軍事能力阻止台海衝突的發生，確保有能力因應中國犯台的可能性。
-
-Follow us
-
-打印
-
-This item is part of
-
-* #### 賴清德發表國安演說全面闡述應對中共併吞統戰滲透威脅 * #### 中國“兩會”加大對台文攻武嚇 台灣陸委會罕見強勢回應 * #### 國安新規生效 入境中國恐遭查驗手機電腦 * #### 中國為何發佈懲治台獨規定？專家：因害怕國際社會逐漸以獨立國家對待台灣
-
-關閉
-
-* 關注我們
-
-* * * * * *
-
-* 視頻
-
-* 聯絡我們
-
-* 聯絡我們
-
-* 音頻
-
-* 新聞報導
-
-* 聚合新聞
-
-* 聚合新聞
-
-* 關於我們
-
-* 其他信息
-
-XS
-
-SM
-
-MD
-
-LG
-
-> 原文出處：[中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系](https://www.voacantonese.com/a/th-anniversary-of-anti-secession-law-20250314/8010533.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 黃浦江封: 一個模糊性掩護策略的形成：中國“兩會”觀察
 
 *2025-03-13 15:07*
@@ -3376,77 +2486,15 @@ LG
 
 
 ---
-### 賴清德發表國安演說全面闡述應對中共併吞統戰滲透威脅
-
-*2025-03-13 14:54*
-
-台灣總統賴清德週四（3月13日）表示，中國一直在深化對民主的台灣的影響力和滲透。他表示一定要採取更強硬措施來應對北京併吞、滲透、間諜及其他削弱台灣國防的努力。這是賴清德自去年5月就任總統以來第一次全面闡述應對來自中共當局的危害。
-
-賴清德週四召開國安高層會議，討論“凝聚反併吞共識，因應中國統戰滲透”，並在會議結束後發表公開講話。
-
-賴清德發表此公開演說正值3月14日中國通過所謂的《反分裂國家法》20週年的前一天。賴清德表示，這次國安高層會議是為了應對來自中國以併吞台灣為目標的滲透統戰，針對各類型威脅，確保台灣人的民主生活不受危害。
-
-賴清德說，台灣人最近看到，有現役、退役軍人被中國收買，出賣情報，甚至組建武裝力量，計劃傷害台灣和國人；有藝人為了個人事業利益，不惜配合北京指令，說台灣不是國家；中國官媒節目台灣內部對立的訊息總是很快被特定管道傳播；有人甚至以協助中國人民統治和民主主義運動。
-
-他引述知名戰略學者凱利·格甚奈克(Kerry K. Gershaneck)對中國統戰的分析警告說，“中國是透過顛覆、滲透、收購媒體、發動傳媒戰、心理戰、法律戰來分裂和征服”台灣的。
-
-賴清德說，中共的企圖是，在台灣社會中種下不和的種子，讓台灣忙於內部矛盾，而忽略來自外部的真正威脅。
-
-賴清德也說，中國更利用民主台灣的自由與多元開放，吸收黑道、媒體、名嘴、政黨，甚至現、退役軍警，在台灣內部進行分化、破壞、顛覆等活動。
-
-根據台灣國安局報告，2024年因共諜案被起訴的人共64人，是2021年的三倍多，其中包括統促黨、復康聯盟黨、台灣軍政府等為中國發展叛國組織、佈建武裝力量的案例。中國更對國軍進行滲透及間諜活動，去年涉及共諜案遭起訴的現役及退役軍人分別為15人及28人，佔共諜案比例高達66%。
-
-賴清德表示，北京近來藉由廣泛核發中國護照、利誘台灣人申辦中國居住證、定居證、身分證等，企圖讓台灣民眾混淆自己的國家認同。
-
-他說，中國也將兩岸交流視為對台統戰管道，在台灣內部區隔敵我，分化台灣內部，削弱敵我意識，並意圖架空政府公權力，塑造中國已經在台灣治理的假象，藉此擴大對台灣內部的影響力。
-
-賴清德提醒說，中國持續擴大對台灣的融合發展策略，採取各種手段，要求、脅迫台商擴大在中國的投資，利誘台灣青年赴中國發展，且不擇手段覬覦台灣人才、竊取關鍵技術，影響台灣的經濟安全，也大幅升高台灣青年赴中國的風險。
-
-賴清德表示，這樣的中國已是台灣《逆滲透法》所定義的“境外敵對勢力”。因此，台灣沒有選擇，必須更積極地作為，採取相應防範措施，強化民主韌性與國安，保護台灣的自由民主和生活方式。
-
-賴清德宣佈針對台灣目前所面對的五大國安及統戰威脅以及十七項應對策略。
-
-第一是應對中國對台灣主權的威脅。賴清德重申，中華民國和中華人民共和國互不隸屬;台灣主權不容侵犯併吞，台灣的前途必須由2300萬台灣人民決定。這是台灣要捍衛的現狀，是社會最大共識：就是捍衛民主、維護主權、維持民主自由的生活方式，堅決反對台灣被中國所併吞。
-
-第二是因應中國對台軍滲透及間諜活動的威脅。策略一是全面檢討修正“軍事審判法”，恢復軍事審判制度，讓軍法官與檢調司法機關共同協力，處理現役軍人涉犯叛亂、利敵、洩密、廢弛職務、抗命等軍事犯罪之刑事案件。未來現役軍人觸犯陸海空軍刑法的軍事犯罪案例，將交由軍事法院審判。
-
-策略二是進行相關配套改革，包括訂定《軍法官人事條例》及軍事法院、軍事檢察署組織法等，將在完成全部規劃及討論定案後，由國防部向社會作完整說明及溝通，讓軍事審判制度的恢復能被社會信任及充分支持。
-
-策略三是為有效遏制現役及退役軍人各種嚴重打擊國軍士氣的爭議言行，國防部須研擬在陸海空軍刑法增訂“對敵人效忠表示”的處罰，並修正對於領取退除給與人員之相關規範，以有效維護軍隊的紀律。
-
-第三是應對中國混淆國人對國家認同的威脅。策略一是促請內政部、陸委會等相關機關就台灣人申請中國涉及身份認定的各種證件，包括護照、身分證、定居證、居住證等，持續進行必要的清查及管理，尤其是對國家有忠誠義務的軍公教人員，以嚴防並遏制中國借“融合發展”進一步採取試圖扭曲台灣人對國家認同的統戰。
-
-策略二是對中國人士及港澳人士歸化及融入台灣社會須有更多國安考量：原籍中國人士申請來台定居，應確實依台灣法律放棄中國戶籍與護照，不能兼具雙重身份。
-
-第四是因應中國藉兩岸交流對台灣社會統戰滲透的威脅。策略一是鑑於赴中國旅行的風險愈來愈高，包括被拘捕等，相關機關要提高台灣人赴中國旅遊風險意識，減少赴中國旅行的可能意外及風險。
-
-策略二是落實中央及地方各級公職人員赴中國交流的揭露（披露）制度，從行政官員到民意代表，從立法委員到村里長，都應將交流訊息公開化、透明化，以向國民負責。內政部也應建立宗教團體等公益組織赴中國交流的揭露制度，以防止中國的干預與統戰。
-
-策略三是對中國人士來台交流進行風險管理，應嚴格限制具有統戰背景的中國人士來台，以及禁止中國人士來台進行具有統戰性質的活動。
-
-策略四是兩岸交流要避免受中國政治幹預及衍生國安風險，包括宗教、文化、學術、教育等交流案件之審查及管理，應本於“去政治化”、“去風險化”的原則，讓民間交流盡量單純化，符合推動健康有序交流的初衷。
-
-第五是因應中國藉“融合發展”吸引台商、台青的威脅。策略一是促請國安會及行政部門基於“台灣優先”及“立足台灣、佈局全球”的經貿戰略，就台灣與中國的經貿關係進行策略性的結構調整；基於強本固台、風險管理原則，就兩岸經貿所涉及的人流、物流、金流及技術，進行必要、有序的調整，以強化台安全，有力應對中國經濟保護。
-
-策略二是請教育部會同陸委會、經濟部等相關機關，全面深化青年學子對中國的識讀教育，以及對兩岸交流應有的認知，同時也要廣泛宣導國內青年就業創業的各種機制，提供充分資訊及協助，讓青年學子對國家願景更有信心，更積極投入及發展台灣的行列。
-
-賴清德也呼籲每位台灣人參與守護民主自由的第一線，提高媒體識讀能力，不傳播、不轉發中國官宣的統戰訊息；參與、組織公民教育活動，增強對統戰的認識，強化社會防衛韌性；即時揭露各種協力統戰的行為，讓所有惡意企圖步難;拒絕參加所有寸寸國家利益的活動。
-
-近年來，兩岸關係持續緊張。中國政府不僅常態化地出動機艦在台灣週邊海空域舉行軍事演習或戰備警巡，也對台灣實施貿易限制和製裁。
-
-> 原文出處：[賴清德發表國安演說全面闡述應對中共併吞統戰滲透威脅](https://www.voacantonese.com/a/taiwan-president-warns-of-chinas-infiltration-effort-20240313/8009435.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 賴清德定義中國為"境外敵對勢力"台灣恢復軍審制度嚴懲共諜
 
-*2025-03-13 17:11*
+*2025-03-13 17:11｜楊安*
 
-台北 —
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516114536im_%2Fhttps%3A%2Fgdb.voanews.com%2F1580a28b-4349-44d5-3423-08dd5c897904_w250_r1_s.jpg&q=75" alt="台灣總統賴清德2025年3月13日在台北就中國對台灣的滲透發表演說。 （照片來源：台灣總統府/法新社）"></div><p align="center"><em>台灣總統賴清德2025年3月13日在台北就中國對台灣的滲透發表演說。 （照片來源：台灣總統府/法新社）</em></p>
+
+No media source currently available
 
 面對中共對台灣軍隊日益加劇的滲透威脅，台灣總統賴清德3月13日召開國安高層會議，正式宣布恢復軍事審判制度，專責處理現役軍人涉叛亂、洩密、利敵等重大案件。同時，他也首次在官方場合明確將中國定義為“境外敵對勢力”，強調中共正透過各種手段削弱台灣國防安全，甚至在台發展武裝組織，引發廣泛關注。分析家指出，此舉不僅是對近年共諜案激增的回應，也顯示台灣政府正採取更強硬的國安策略，以反制中共的"認知戰"與"法律戰"。
-
-賴清德：共諜案三年增三倍
 
 賴清德在會議中引述台灣國安局最新報告，指出台灣軍方中共滲透的情況已達前所未有的嚴重程度。他表示，2024年因共諜案起訴人數共64人，是2021年的三倍之多；其中統促黨、復康聯盟黨、台灣軍政府等為中國發展叛國組織，佈建武裝力量的案例，在民主自由社會令人匪夷所思，但卻真真實實存在當前台灣社會。
 
@@ -3460,8 +2508,6 @@ LG
 
 台灣陸軍步兵訓練指揮部作戰研究發展室時任上校主任研究官向德恩，遭到退役同袍邵維強吸收，簽下向北京投降承諾書，此後亦以「老張」的化名刺探國軍的軍情。
 
-台灣復設軍事審判強化懲治
-
 為因應中國對台灣軍隊的滲透及間諜活動之威脅，賴清德表示，將全面檢討修正《軍事審判法》，恢復軍事審判制度，讓軍法官回到第一線，與檢調司法機關共同協力，處理現役軍人涉犯叛亂、利敵、洩密、廢弛職務、抗命等軍事犯罪之刑事案件。未來現役軍人觸犯《陸海空軍刑法》之軍事犯罪案例，將交由軍事法院審判。
 
 另外，針對現役及退役軍人發表"效忠敵人"等各種嚴重打擊士氣的爭議言行，將修法增訂處罰，以有效維護軍隊的紀律。
@@ -3469,8 +2515,6 @@ LG
 2013年，一名即將退伍的陸軍下士洪仲丘在部隊中遭受凌虐致死，引發台灣公民社會對軍審制度的不滿，在經過立法院快速修法之後，軍人在非戰爭時期的犯罪案，不再由軍法機關處理，而是交由一般司法機關審理和起訴；惟戰爭時現役軍人犯法仍受軍事審判。
 
 然而軍審制度退場不久後，台灣軍方發現“名存實亡”的軍法難以管教部隊，尤其軍人涉犯國安的案件被輕判更打擊軍心，因此不少專家學者也支持恢復軍審制度。
-
-共諜輕判軍法官重新上陣
 
 台灣國防大學政戰學院前院長餘宗基接受美國之音採訪時表示，軍法官由軍事學院養成訓練，又長期身在軍中，對於機密案件的敏感度遠勝過民間法官。過去一些民間法官在審理共諜案時竟然只判處“貪污”罪，現在恢復軍事審判制度，讓軍法官回到第一線，主要就是杜絕輕判共諜的案例。
 
@@ -3486,8 +2530,6 @@ LG
 
 盧德允向美國之音表示：“前面已經搞了一堆間諜了，你到後面才要想辦法處理，這叫治標沒有治本嘛！”
 
-中國全方面滲透
-
 賴清德另外提到，中國企圖讓台灣人民混淆自己的國家認同；將兩岸交流視為對台統戰的管道，在台灣內部區隔敵我，削弱敵我意識；要求、脅迫台商擴大在中國的投資，利誘台灣青年赴中國發展，且不擇手段覬覦台灣人才、竊取關鍵技術，影響台灣的經濟安全。諸多手段已是台灣“逆滲透法”所定義的“境外敵對勢力”。
 
 由於賴清德明確將中國定義為“境外敵對勢力”，而軍事審判制度當初設下“戰時”回歸的前提，台灣社會因此瀰漫是否將開戰的不安感。
@@ -3498,13 +2540,13 @@ LG
 
 沈世偉強調，未來現役軍人平時觸犯如違反效忠國家職責等罪，將受軍事審判；軍人所犯的若是一般犯罪案件，規劃仍由司法機關辦理。
 
-在野黨批賴清德“準戒嚴”
-
 馬英九基金會執行長蕭旭岑則說，當賴清德稱“中國”為“境外敵對勢力”，兩岸恐將陷入萬劫不復的境地。這代表賴清德在法制上全面將大陸當成敵國，意圖模仿俄烏戰爭模式，藉由引戰、衝突取得通往台獨的路徑。
 
 蕭旭岑表示，當年“洪仲丘事件”後，馬英九前總統推動軍事審判回歸普通司法體系的改革，如今賴清德走回頭路，更讓人質疑政府是否一步步推動恢復叛亂時期的軍法統治。至於行政部門可能的濫權，未來一步一步走向戒嚴或準戒嚴的方向，國人應該感到戒慎恐懼。
 
 民眾黨則批評賴清德一聲令下要恢復軍事審判制度，面對重大的政策變革，缺乏社會討論。政府有責任也有義務，用更清楚的輪廓回應台灣社會對國家安全的期望。
+
+標籤：台灣、編輯推薦、中國、中共、共諜、台灣總統賴清德
 
 > 原文出處：[賴清德定義中國為"境外敵對勢力"台灣恢復軍審制度嚴懲共諜](https://www.voacantonese.com/a/taiwan-to-restore-military-court-in-response-of-spies-in-its-army-20250313/8009658.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3512,11 +2554,9 @@ LG
 ---
 ### 台灣強硬回擊中國“法律戰” 撤銷中國配偶居留嚴查藝人附和統戰言論
 
-*2025-03-13 10:34｜莊志偉*
+*2025-03-13 10:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260521202214im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0aff-0242-c4c8-08dcc1015571_w250_r1_s.jpg&q=75" alt="支持台灣獨立的人士在台北桃園國際機場舉牌抗議台灣前總統馬英九前往中國大陸的旅行。 (2023年4月7日)"></div><p align="center"><em>支持台灣獨立的人士在台北桃園國際機場舉牌抗議台灣前總統馬英九前往中國大陸的旅行。 (2023年4月7日)</em></p>
-
-No media source currently available
+台北 —
 
 台灣政府近日接連採取強硬措施，以應對中共日益加劇的“法律戰”與“認知作戰”。 3月11日，台灣移民署宣布撤銷一名中籍配偶的居留許可，原因是該女子赴台依親後，頻繁在社群平台發布宣揚“武統台灣”的言論。此外，近期多位台灣藝人在微博上附和“中國台灣省”的論調，引發輿論風波，台灣陸委會隨即表態，將依法調查相關行為。
 
@@ -3584,135 +2624,15 @@ No media source currently available
 
 新加坡學者莊嘉穎則表示，無論台灣藝人或中國網紅，過去都認為自己可以透過低成本，在台灣賺取中國的支持，現在台灣政府因應局勢改變作法，他們若在想參與中國大外宣，恐須重新評估大幅上升的成本。
 
+陸生訪台遭指出言矮化馬英九出面說明
+
 同樣身陷爭議的，還有台灣前總統馬英九。去年11月，馬英九基金會邀請大陸大學師生團赴台參訪，結果其中一名女學生在接受美體訪問時，公開稱台灣棒球隊為“中國台北隊”，還說“希望台灣同胞能繼續一起為祖國努力”等詞彙，遭質疑矮化台灣地位。
 
 對此台灣內政部依《行政程序法》函請馬英九基金會陳述意見，星期一馬英九親自前往說明，並呼籲台灣政府“高抬貴手”，不要做出處分，以免寒蟬效應阻斷兩岸青年交流。
 
 對此台灣內政部長劉世芳則重申，會依規定辦理。
 
-標籤：中國、台灣、編輯推薦、統戰、台灣移民署、在台居留許可、中國配偶、亞亞在台灣
-
 > 原文出處：[台灣強硬回擊中國“法律戰” 撤銷中國配偶居留嚴查藝人附和統戰言論](https://www.voacantonese.com/a/how-will-taiwan-toughen-up-against-pro-china-activities/8009179.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 台積電千億美元赴美投資 魏哲家澄清應對美國客戶需求“不會掏空台灣”
-
-*2025-03-13 10:17*
-
-台北 —
-
-全球半導體芯片巨頭台積電(TSMC)宣布追加千億美元赴美投資，興建三座晶圓廠、兩座先進封裝廠和一個研發中心，引發台灣內部對產業外移及國家安全的擔憂。對此，台積電董事長魏哲家親上火線解釋：赴美擴廠是為了滿足顧客需求，台灣的擴廠計畫不受影響。
-
-魏哲家：赴美設廠是顧客需求，台灣擴廠不變
-
-魏哲家與台灣總統賴清德星期四(3月6日)一同召開記者會，說明這項美國史上最大單一外國投資案的緣由。魏哲家強調，台積電每到一個地方設廠開生產線，都是為了滿足顧客的需求。
-
-魏哲家表示，台積電到日本設廠、到德國設廠，都是因為要滿足日本和德國客戶的需求。四年前去美國設廠自然是基於同樣的因素，現在又要加大投資，也是因為美國的客戶需求量非常的大。
-
-魏哲家與美國總統特朗普(Donald Trump)星期一在白宮共同宣布台積電加碼投資美國千億美元的計畫。
-
-> 台积电加码千亿美元在设厂，引起“掏空台湾”的疑虑，台积电董事长魏哲家在台湾总统赖清德陪同下星期四(3月6日)召开记者会说明这项重大投资决定。魏哲家说，加码投资美国是为了满足美国客户的需求，至于在台湾原订的扩厂计划不受影响。赖清德也针对“疑美论”辟谣强调，台积电赴美投资的过程当中并没有受到… pic.twitter.com/HGzmOVxRq3 > > — 美国之音中文网 (@VOAChinese) March 6, 2025
-
-魏哲家說：“我跟所有的客戶都溝通過，結果發覺台積電目前的擴展的計劃在美國不夠，沒有辦法符合他們的需求，所以內部就開始討論(擴展)。 那麼貴的地方，為什麼要擴展它的生產線？可是客戶的需求永遠是我們最大的考慮。”
-
-台積電是全球半導體芯片代工龍頭，市場佔有率逾六成，而在人工智能浪潮之下，市場預料相關產業對晶片的需求只會更高。魏哲家在記者會上還透露，台積電今年、明年生產線都滿了，後年要建的產線也被訂了，何況兩個“對手”都已經成了“客戶”。
-
-魏哲家表示，加大美國投資不會影響台灣的投資，台積電今年要在台灣興建11條生產線，而且還要請賴總統幫忙多找土地，讓台積電可以盡快多建生產線。
-
-赴美設立研發中心，會導致核心技術流失？
-
-外界關注，台積電在美國設立千人研發中心是否會造成核心技術外流。對此，魏哲家解釋道，台積電在全世界的生產線投入生產後，當地廠會努力研發繼續精進產線。在美國要成立一千人的研發團隊，主要目的是讓美國生產線繼續前進，不必每件事情向台灣請示。
-
-他以2奈米晶片為例，當台積電的技術研發出來後，必須經過優化，才交給生產線，而生產線取得技術後還要再優化，過程中又改機器和底下管線，到了真正生產後還在改，才有能力把一條生產線擴展到兩條。
-
-台積電赴美投資，台灣內部掀起“掏空”疑慮
-
-根據台灣半導體產業協會的報告，台積電佔台灣國內生產總額(GDP)比重達7.94%，被譽為“護國神山”，另一方面又在地緣政治層面更扮演“矽盾”關鍵角色，因此台積電這筆赴美投資案，也在台灣內部引發“掏空”的恐慌。
-
-儘管有了魏哲家出面背書，但似乎仍無法完全平息這筆投資案可能引起的國安疑慮。
-
-台灣前總統馬英九在其社群平台臉書發文表示，“護國神山”要被搬走了，這是重大的國家安全危機，對國人的信心、兩岸關係與未來台灣在地緣政治的位置，都有重大負面影響。
-
-在野黨國民黨及民眾黨也批評政府無能，放任台積電及供應鏈外移，使台灣在全球半導體供應鏈中的主導權逐漸流失。
-
-國民黨指出，台積電是台灣長期培育的核心企業，其半導體產業以“矽盾”之姿，讓台灣在國際間擁有舉足輕重的地位，並獲得各國保障。然而，若台積電及其供應鏈外移，台灣未來的“護國神山”何在？這是賴政府沒有回應的國安問題。
-
-民眾黨則表示，台積電率先宣佈在美投資追加千億美元，讓台灣政府在全球半導體供應鏈的佈局中，形同失去了主導權。面對嚴峻國際情勢，台灣應該緊握手中的王牌，而非埋頭假裝一切依舊美好，如今用再多美化過後的形容詞，也掩蓋不了賴清德政府的無能。
-
-賴清德：台積電拓展美國業務不受美方壓力
-
-針對媒體詢問台積電這次加碼投資是否因為受到美方的壓力，亦或能否換來美國的安全保障？賴清德回應說，台灣政府在台積電赴美投資的過程當中並沒有受到來自美國的壓力，並認為此舉是台美關係的歷史性時刻。
-
-他說：“每一次台積電的佈局，除了壯大台積電，讓台積電更有競爭力以外，也讓台灣的協力廠商企業，也得以有機會進入國際，跟國際進行更多的合作交流，也讓台灣的經濟有得到更進一步的發展。”
-
-賴清德指出，台積電的佈局象徵台灣產業是從“西進”、接續“南向”、進一步北邊合作“北合”，幾十年所累積的實力，已足夠讓台灣自信地跨越太平洋，“東拓”到美洲大陸，重新建構一個新的產業佈局。
-
-在安全方面，賴清德表示，特朗普內閣成員和美國國會也多次公開主張“不允許任何國家企圖用武力或脅迫的方式改變台海的現狀”。
-
-台積電能拖過2028年？
-
-華南金創投董事陳子昂在同一天的座談會上分析，台積電四年內對美投資一千億美元，導致其資本支出重心轉向美國，可能引發台灣產業空洞化，包括設備、原材料與供應鏈企業跟進遷移。
-
-然而，此舉“有捨有得”，台積電獨霸美國市場，壓制三星與英特爾，並提升其地緣政治影響力；但同時面臨美國高昂建廠與營運成本，毛利率恐下滑。
-
-至於“矽盾效應”，陳子昂認為若台積電全面落實千億美元投資，確實將弱化台灣的安全。
-
-不過他又說，台積電在美國興建一座廠要四年的時間，何況美國優秀科技人才既不太願意進無塵室跟著輪班，也難適應台積電的企業文化，投資設廠一事不太可能一帆風順，建議台積電“以拖待變”。
-
-他說：“(美國)建廠效率差、行政效率差，我(台積電)答應說我要幹，但是偏偏你(美國)效率這麼差，所以慢慢拖，拖到2028年。我會給台積電一個戰略建議，以拖待變，維持台灣在矽盾的戰略地位。”
-
-> 原文出處：[台積電千億美元赴美投資 魏哲家澄清應對美國客戶需求“不會掏空台灣”](https://www.voacantonese.com/a/taiwans-president-lai-ching-te-tsmc-ceo-c-c-wei-press-conference-20250306/8009174.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 台灣退役軍官再爆洩密案中共滲透觸角延伸至低階軍官
-
-*2025-03-13 10:11｜林乃絹*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260413121525im_%2Fhttps%3A%2Fgdb.voanews.com%2Fbc838044-b764-4509-9f3f-c7cdefceeb43_cx0_cy7_cw0_w250_r1_s.jpg&q=75" alt="一名台灣軍人在金門古寧頭戰役75週年紀念儀式上為公共墓地的一座墳墓上香。 (2024年10月25日)"></div><p align="center"><em>一名台灣軍人在金門古寧頭戰役75週年紀念儀式上為公共墓地的一座墳墓上香。 (2024年10月25日)</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260413121525im_%2Fhttps%3A%2Fgdb.voanews.com%2Fbc838044-b764-4509-9f3f-c7cdefceeb43_w250_r1.jpg&q=75" alt="台灣退役軍官再爆洩密案中共滲透觸角延伸至低階軍官"></div><p align="center"><em>台灣退役軍官再爆洩密案中共滲透觸角延伸至低階軍官</em></p>
-
-No media source currently available
-
-台灣退役軍官遭中共吸收、刺探軍事情報的案件頻傳。台灣國防部3月12日發布新聞稿指出，前空軍少校史浚程假借美智庫人員身份，接觸現役軍人蒐集機密情報，遭官兵檢舉後，台灣司法機關已依據《國家安全法》和《國家機密保護法》等相關法規將其起訴。
-
-專家警告，中共的滲透策略已擴展至低階軍官和基層士官，這些人員雖非決策核心，但因參與演習、操作武器裝備，掌握關鍵戰術情資，同時保密意識較薄弱，極易成為目標。
-
-根據台灣《鏡週刊》3月12日報道，史浚程自四年前便開始洩漏台灣應對共軍擾台的軍事策略，甚至包含國防部改良版“雄風三型”反艦飛彈的“雄鷙專案”等機密文件，嚴重威脅台灣國家安全。
-
-報道稱，史浚程2008年退役後赴中國發展，遭中共情報機關吸收，並進一步拉攏熟悉台灣空軍反製作業的空軍戰術管制聯隊管制官許展誠，謊稱其與美國軍方有合作，誘使其提供軍事機密。兩人以電競遊戲用語取代軍事敏感字眼規避調查，例如“造型”代表演訓機密或軍方情資，“造型儲值”代表支付有報酬，“電競比賽獎金”則代表另增酬勞等。兩人也設立空殼公司，用於掩飾間諜活動的資金流動。
-
-台灣《自由時報》3月12日也報道，調查顯示，史浚程試圖進一步吸收現役軍官，並提供高額報酬蒐集台灣軍事演習、戰術換裝等機密，每項機密將有最高300元美金報酬，但並未成功。史浚程已收受逾新台幣150萬元的報酬。
-
-台北淡江大學整合科技與戰略研究中心研究員楊太源分析，中共過去主要鎖定台灣退役將領，但近年來目標已逐漸擴展至低階軍官和士官，這些人員雖職級不高，卻因負責操控武器系統、指揮作戰演練，掌握第一手戰術情資，同時保密意識較薄弱，容易遭到利誘。
-
-楊太源表示，中國滲透台灣手法通常利用退役軍官親友或軍隊的關係網，尤其今年發生共諜案大多是退伍學長吸收現役學弟，因為熟悉的人際網絡，即便滲透失敗，遭受檢舉的風險相對低，也因為了解親友經濟狀況，利誘成功機會更高。楊太源曾統計，以金錢利誘的共諜案比例佔超過一半。
-
-台灣前國防大學政戰學院院長餘宗基也指出，中國吸收台灣軍事人員是“不擇手段”，透過女色引誘、地下錢莊設賭局、或鎖定經濟困難的官兵借貸，迫使其為中共進行情報徵搜，且目標不限於高階將領。
-
-余宗基對美國之音說：“中下階的軍官參與各種演習，其實他反而會有掌握到一些演習的或是直接使用的這一些武器裝備的這一些情報、參數資訊。他的警覺性低，也認為他能夠接觸的機密級別不是很高，中國他現在很明顯的要塑造一種台灣人。”
-
-過去，中共對台灣軍方的滲透主要依賴現金交易，但近年來滲透手法更加多元，包括利用公司行號創造“合法金流”，降低暴露風險。
-
-楊太源告訴美國之音：“他是用一個空殼公司，在情報工作上來講，他就解決掉了經費的一個交付，規避了大額資金流動的方式，對方有設計過的，他比較安全、第二個隱蔽他的身份、第三個讓拿到錢的人也有一個合法的說辭。”
-
-楊太源指出，許多赴中國發展的台灣退役軍人，若在中國涉及不法事件被當局“抓到把柄”，因而為其所用，從初始提供簡單的信息，等到以情資換取報酬後，未來會被要求提供更機敏的資料。尤其中共對台灣現役或研發的武器非常感興趣，取得相關參數後可以進行克製或電子干擾，對台灣國防安全是一大威脅。
-
-楊太源認為台灣洩漏國安情資的刑罰僅五年以下有期徒刑，嚇阻效果很微弱，只有現役軍人的刑罰較重，且涉及間諜罪出賣國家需追回終身俸，但退役軍人或一般百姓應加重刑法才有嚇阻效果。
-
-台國安局報告：共諜案激增2024年已起訴64人
-
-根據台灣國安局1月12日發布《共諜案滲透手法分析》報告，台灣2024年起訴共諜案達64人，其中有退伍軍人15人、現役軍人28人。
-
-曾任台灣國防部政治作戰局文宣心戰處處長的餘宗基直言，去年共諜案“數量驚人”，他分析台灣軍官被滲透事件層出不窮的原因分為三層面。首先是台灣司法體系對情報竊取案件刑罰太輕，缺乏嚴刑峻法以產生嚇阻效果；第二是“敵人”有意為之，台灣軍方洩密事件會影響美國軍售台灣先進武器或尖端裝備的意願越趨保守，甚至隨著美台軍事合作越頻密的趨勢下，希望透過台灣軍方滲透人員獲得美方的情報和軍事人員外移的情報和軍事人員從屬外管制人員也應帶。
-
-余宗基表示，中國政府和民間企業全面性對台灣進行滲透，統戰組織龐大，投入大量人力資源和資金。相較於台灣軍事安全保防跟監察的人員編制不斷被裁撤，情報安全部署人力嚴重不足，弱化保護軍事情資能力，台灣應正視並積極整合防範內部情報竊取的工作單位。
-
-標籤：台灣、編輯推薦、中國、中共、台灣國防部、共諜、台灣退役軍官
-
-> 原文出處：[台灣退役軍官再爆洩密案中共滲透觸角延伸至低階軍官](https://www.voacantonese.com/a/taiwan-retired-air-force-officer-suspected-of-leaking-military-secrets-to-china/8009168.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3834,42 +2754,812 @@ This item is part of
 
 
 ---
-### 威脅台獨“死路一條”後 北京又稱願盡力爭取“和平統一”
+### 北京抨擊台灣對美國“予取予求” 要將台積電變成“美積電”
 
-*2025-03-10 13:50*
+*2025-02-26 14:59*
 
-華盛頓 —
+前進
 
-中國外交部星期一（3月10日）重申，中國政府願以“最大誠意”、盡“最大努力”爭取與台灣實現“和平統一”，但也將採取一切必要措施捍衛國家主權和領土完整。
+關閉 後退 前進
 
-中國外交部發言人毛寧在週一舉行的例行記者會上回答記者提問時作上述表示。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
 
-中國當局目前正在北京舉行年度“全國人大”和“全國政協”兩會，而台灣問題通常都是“兩會”關注的重點之一。
+<div align="center"><img src="https://www.voacantonese.com/a/china-says-taiwan-seeks-to-give-away-chip-industry-to-us-20250226/7988784.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-中共中央政治局委員、中國外長王毅上週五曾在記者會上表示，“台灣在聯合國的唯一稱謂就是中國台灣省”，而且台灣“從來不是一個國家，過去不是，今後更絕無可能”。週六，解放軍和武警代表團發言人吳謙再次警告台灣民進黨政府“懸崖勒馬回頭是岸，執迷不悟死路一條”。中方對台的強硬表態遭到台灣政府的強烈譴責和國際媒體的高度關注。
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-毛寧星期一重談與台灣所謂的“和平統一”，並且還要以“最大誠意”和盡“最大努力”，被視為緩解台灣民眾感受和影響國際視聽的對台軟硬兼施策略的運用。
+Print Options:
 
-毛寧在被問及王毅有關台灣在聯合國“就是中國台灣省”的說法時重申，1971年聯合國大會第2758號決議明確了“世界上只有一個中國，台灣不是一個國家”的立場，儘管台灣和美國官員都表示，聯大2758號決議明確了“世界上只有一個中國，台灣不是一個國家”的立場，儘管台灣和美國官員都表示，聯大2758號決議明確了中國在聯合國代表權的問題，並沒有解決台灣的代表權問題甚至連台灣的代表權都沒有提及。
+* - [x] Images * - [x] Multimedia
 
-“我們始終堅持一個中國原則和'九二共識'，願以最大誠意、盡最大努力爭取和平統一的前景。”毛寧說。
+* - [x] Embedded Content * - [x] Comments
 
-國民黨在台灣主政時，曾與北京達成一項非正式的所謂“九二共識”，以便開展台海兩岸之間的經貿合作和人文交流。但雙方對“九二共識”的內容一直存在著不容的解讀。國民黨方面的解讀是“一個中國，各自表達”；而中共的解讀則是強調“一個中國”。民進黨籍的蔡英文2016年主政後，拒絕接受“九二共識”，中方切斷了與民進黨政府之間幾乎所有的官方聯繫。
+取消 打印
 
-賴清德去年5月宣誓就職台灣總統後，北京也以他不接受“九二共識”為由，拒絕與民進黨新政府發生關係，並將賴清德稱為「頑固的台獨分子」。
+Link has been copied to clipboard
 
-“同時，中方將採取一切必要措施捍衛國家主權和領土完整，堅決反對『台獨』分裂和外部勢力干涉。”毛寧在星期一舉行的記者會上又說。
+關注我們
 
-台海兩岸自1949年起分離分治、互不隸屬。北京當局堅持擁有對台灣的主權，而且宣稱即使訴諸武力，也要實現兩岸的統一。台灣的民進黨政府則堅持認為，台灣的未來只能由台灣2,300萬民眾自行決定。
+檢索
 
-近年來，兩岸關係持續緊張。中國政府不僅出動機艦常態化在台灣週邊海空域舉行軍事演習或戰警警巡，也對台灣實施貿易限制和製裁。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-美國與台灣沒有正式外交關係，但維持密切的經貿、人文和安全關係。美國也依據《台灣關係法》持續向台灣提供先進的武器裝備和訓練服務。隨著北京對台灣軍事威脅的升高，美國與台灣軍事安全領域的合作也逐漸擴大。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-毛寧呼籲美國停止向台灣出售武器並結束與台灣的軍事聯繫。
+直播
 
-“台灣問題是中國核心利益的核心，也是中美關係第一條不可逾越的首道紅線。”毛寧說。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+北京抨擊台灣對美國“予取予求” 要將台積電變成“美積電”
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音
+
+2025年2月26日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
+
+總部設在台灣新竹的台積電總部。 （2024年11月21日）
+
+中國當局週三（2月26日）抨擊台灣當局試圖將台灣的半導體產業作為“禮品”贈送給美國，並藉此尋求華盛頓的政治支持。
+
+根美國傳媒報導，全球最大的芯片代工製造商台積電正在與美國主要供應商蘋果和英偉達等進行談判，就入股美國芯片製造商英特爾事宜進行談判。
+
+台積電和英特爾都未證實這些說法。台灣政府表示尚未收到台積電任何有關進行海外投資申請的訊息。
+
+美國總統特朗普（Donald Trump）曾批評台灣搶走了美國的半導體業務，並表示希望台積電等台灣芯片企業到美國建廠生產。
+
+中國國台辦發言人朱鳳蓮週三在例行記者會上表示，台灣有人擔心台積電可能成為“美積電”，但朱鳳蓮並沒有為這種說法提供任何證據。
+
+朱鳳蓮批評台灣民進黨當局“為了謀取私利，對外部勢力予取予求，把台灣的半導體產業和實力企業作為‘倚外謀獨’的敲門磚，甚至當成‘伴手禮’拱手奉送，一再出賣台灣民眾和企業的利益福祉。”
+
+朱鳳蓮稱台灣的這種做法是為了“迎合美國”而作出的“無恥”賣台行為。
+
+路透社說，儘管中國聲稱民主台灣是中國的領土，中國擁有台灣的主權，但北京在台灣企業的對外投資審批過程中並沒有發言權。
+
+台灣管理兩岸事務的機構陸委會週三發表聲明對北京的指責作出回應。陸委會強調，台積電是台灣重要企業，面對特朗普新政，台灣政府將與產業界密切合作，維持台灣在先進科技領域的領先地位。
+
+聲明還說，今年一月，台積電董事長魏哲家在台大演講的時候談到了外界對台積電未來可能會變成“美積電“的質疑，他表示“門都沒有”，台積電會持續擴大台灣投資。
+
+魏哲家也說，如果沒有台積電，全世界經濟會有問題，包括汽車、手機和冰箱等消費性產品。
+
+路透社說，台積電沒有回應置評請求。
+
+儘管美國與台灣沒有正式的外交關係，但美國一直是台灣最重要的國際支持者和武器供應國。
+
+特朗普上個月就職後多次抱怨台灣，說台灣“偷走”了美國的芯片產業，甚至表示要對台灣芯片加100%的關稅。 2月13日，特朗普再次點名批評台灣“搶走了美國的半導體生意”，並語帶威脅地表示，如果相關業務不回流美國，“我們會很不高興”。
+
+同時，有消息傳出，特朗普可能要求台積電以合資方式，協助美商英特爾公司生產高階製程芯片。
+
+近日，白宮又傳出特朗普準備對美國進口的汽車、半導體和醫藥產品加徵“25%或更高”的關稅。相關課稅細節最快會在四月二日宣佈。
+
+台積電作為全球先進製程芯片的絕對領導者，市場佔比超過90%，其中六成以上的營收來自美國客戶，總產值約為500億美元。一旦特朗普的關稅威脅兌現，台灣芯片產業將會遭受嚴重的衝擊。
+
+Follow us
+
+打印
 
 This item is part of
 
-> 原文出處：[威脅台獨“死路一條”後 北京又稱願盡力爭取“和平統一”](https://www.voacantonese.com/a/china-vows-utmost-efforts-for-peaceful-reunification-with-taiwan-20250310/8005166.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+* #### 美國國會議員指中國婦女生育旅遊對美國構成安全隱患 * #### 彭博：特朗普政府擬聯合盟友對中國施加更為嚴厲芯片管控 * #### 路透社：DeepSeek引發需求增長 中國採購英偉達H20訂單暴增 * #### 台灣國科會主委：不需要單一國家壟斷半導體產業所有技術
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
+
+> 原文出處：[北京抨擊台灣對美國“予取予求” 要將台積電變成“美積電”](https://www.voacantonese.com/a/china-says-taiwan-seeks-to-give-away-chip-industry-to-us-20250226/7988784.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### ???????“?????”????????????????“??”??
+
+*2025-02-26 10:55｜鍾辰芳*
+
+??????????????????“???????”(Exercise Cobra Gold)???(2?25?)???????????????????????????????
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260607022226im_%2Fhttps%3A%2Fgdb.voanews.com%2Fca66a41d-379a-4087-e8dc-08dd4a81f35f_w250_r1_s.jpg&q=75" alt="??????????2025?“?????”????????????????? (2025?2?25??"></div><p align="center"><em>??????????2025?“?????”????????????????? (2025?2?25??</em></p>
+
+由美國與泰國主導、行之有年的聯合軍演“金色眼鏡蛇演習”(Exercise Cobra Gold)星期二(2月25日)起在泰國舉行，台灣據報也首次參與了這個亞洲本土最大的聯合軍演。 據台灣多家傳媒報導，美軍原本在官方臉書帳號貼文中列出的參與演習者包括台灣，但不久後“台灣”的字眼被刪除引起注意。一些台灣傳媒說，這是美軍“首次證實”台灣參與了“金色眼鏡蛇”軍演，不過截至美國之音發稿前美台官方都沒有證實此事。 美軍印太司令部太平洋陸軍星期二在其臉書帳號“金色眼鏡蛇演習”貼文說，超過200名來自美國、泰國、日本、新加坡、印尼及馬來西亞的軍人在聚集在泰國蘇羅納裡軍營(Camp Surnanaree)迎接2025年“金色眼鏡蛇”演習的開始。 貼文刪除台灣一詞 不過根據台灣聯合報的報道，該貼文發佈後59分鐘時的截圖，在馬來西亞的後面還有“台灣”；自由時報在報導中貼出的編輯記錄截圖也顯示，在當地時間下午6點17分時美軍的臉書貼文中，台灣仍然被列在馬來西亞後面，但下午9點14分時美軍的臉書貼文中，台灣仍然被列在馬來西亞後面，但下午9點14分的帖子中“台灣”的字眼已不再出現。報導稱，“疑因事涉敏感”貼文刪除了“Taiwan”的文字。 根據“金色眼鏡蛇”的臉書貼文，美國太平洋陸軍司令羅納德·克拉克(Gen. Ronald Clark)在開幕儀式中說：“我們在此地區有一個共同目標：以共同備戰來預防戰爭發生。預防戰爭需要許多的感謝，所以感謝泰國為今年第44屆金色眼鏡蛇年度演習付出的努力。” 他說。 貼文說，自1982年開始舉行的“金色眼鏡蛇”演習是亞洲本土最大的演習，今年有超過3,200名美國軍人參加演習，他們將與美國的盟友與夥伴並肩合作，參與聯合訓練、多邊交流和人道主義救援計劃。 印太地區最大聯合軍演 美國駐泰國大使館上週在新聞稿中表示，今年的“金色眼鏡蛇”軍演將從2月25日到3月7日在泰國舉行。 “‘金色眼鏡蛇’演習是印太地區規模最大的聯合及多國聯合軍事演習，充份體現了泰國與美國之間堅固的同盟關係和戰略夥伴關係，同時也展現了與其他參演盟友及夥伴國家之間的緊密合作。‘金色眼鏡蛇’彰顯了美國對本地區的承諾，透過提升聯合作戰能力、多邊合作安排，並加強對盟友合作的合作夥伴關係。” 新聞稿說，今年的演習將包括三項主要活動：指揮管制演習、人道公民救援項目，以及一個包括強化相互操作能力及加強地區關係的多種訓練實地演習。大約有30個國家直接參與或作為觀察員參與演習，約有3,200名美軍人員直接參與演習。 “金色眼鏡蛇”營造互通能力也有助於所有參與軍方在國際規規則與規範下的操作備戰能力。與在'金色眼鏡蛇聯合演習'獲得的訓練價值同樣重要的，是我們每個級別軍事人員在演習期間建立的關係。這方面的演習-關係的建立-營造的是一種合作與善意的精神，”新聞稿說。
+
+標籤：中國、國際、美國、台灣、美中台關係、編輯推薦
+
+> 原文出處：[???????“?????”????????????????“??”??](https://www.voacantonese.com/a/taiwan-reportedly-participated-in-joint-military-exercise-cobra-gold-hosted-by-us-and-thailand-20250225/7988541.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 台灣國安會秘書長：特朗普政府對台灣的支持仍然“強勁有力”
+
+*2025-02-20 16:35*
+
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/us-support-for-taiwan-remains-very-strong-taiwanese-official-says-20250220/7981996.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+突發新聞
+
+* 松仁
+
+2025年2月21日
+
+台灣國安會秘書長：特朗普政府對台灣的支持仍然“強勁有力”
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ca01e17-767e-4492-fc98-08dd4a817620_w250_r1_s.jpg&q=75" alt="Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。"></div><p align="center"><em>Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。</em></p>
+
+2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。
+
+華盛頓 — 台灣一位高級安全事務官員星期四（2月20日）表示，美國總統特朗普（Donald Trump）領導的新政府仍然“強勁有力”支持台灣，台灣也計劃增加對美國的採購，包括購買液化天然氣（LNG）以幫助平衡雙方的貿易。
+
+台灣總統府國家安全會議秘書長吳鑷燮是在台北舉行的哈利法克斯國際安全論壇（Halifax International Security Forum）上致詞時作上述表示的。哈利法克斯國際安全論壇始於2009年，這是首次在北美以外地區舉行。
+
+特朗普在美國大選期間以及宣誓就職以後，多次指責台灣“偷走”或“搶去”美國的半導體晶片產業和生意，要求全球先進製程的半導體廠商將各自的生產基地遷至美國。
+
+特朗普也對那些擁有龐大對美貿易順差的國家發出警告，美國將對它們輸美商品加徵高額關稅。台灣也在其中，因此，擔心自己會成為特朗普關稅大棒打擊的對象。
+
+"特朗普政府對台灣的支持仍然強勁有力，"吳釗燮在安全論壇上致詞時表示。 “我認為台灣處於很好的地位。”
+
+路透社引述吳釗燮的話說，台灣在特朗普新政府中擁有許多好朋友，特別是在安全和國防領域。
+
+當被問及特朗普在半導體芯片問題上對台灣的指責時，吳鑷燮表示，全球半導體產業龍頭老大台積電（TSMC）完全是在台灣特別從零起家的，沒有從任何地方偷走任何東西，而且已經成為台灣護國神山的台積電國際合作，台灣本土美國的關係也越來越緊密。
+
+“我只知道有一個人會搶別人生意，那人是我們的鄰居，”台灣的中央社引述吳鑷燮的話說。
+
+台灣在對美貿易中順差很大，僅是去年順差就暴漲83%。由於美國對台灣諸如半導體芯片等高科技產品需求旺盛，去年台灣對美出口總額高達1114億美元，順差則創下649億美元的歷史新高。
+
+路透社引述吳釗燮的話說，台灣目前正在考慮和討論如何擴大從美國的進口。
+
+“如果美國有一個很好的產品，而台灣正好又需要，那就是我們要考慮的產品，”吳鑷燮說。
+
+路透社指出，液化天然氣，特別是產自阿拉斯加的液化天然氣已經在台灣政府的考慮之中。台灣目前採購的液化天然氣主要來自卡達和澳洲。
+
+吳鑷燮表示，美國生產的液化天然氣品質非常好，但是目前的供應商主要集中在德州和路易斯安那州，由於運輸起來必須經過巴拿馬運河，因此運輸途中耗時更久。
+
+“如果阿拉斯加能夠生產大量的液化天然氣，那就是我們大量採購的非常好的時機。我們目前已經在與阿拉斯加進行討論，”吳釗燮說。但他並沒有透露任何細節。
+
+中央社引述吳釗燮的話說，台灣的命運必須掌握在自己手中，絕不退卻。
+
+“從前總統蔡英文到現任總統賴清德都強調，台灣不挑釁、不引戰，”吳鑷燮說。 “當全球領導人開始闡明台海和平穩定至關重要，這將讓台灣人民感到安心，面對中國壓力並不孤單。”
+
+賴清德週四也在安全論壇開幕式上致詞說，威權主義越集結，民主陣營更團結。他也呼籲打造“非紅”供應鏈，嚇阻威權主義擴張。
+
+“儘管眼前的安全挑戰大得無法由單一國家解決，但當全球民主國家攜手合作時，沒有任何挑戰是無法應對的，”賴清德說。
+
+Follow us
+
+打印
+
+This item is part of
+
+* #### 消息人士：台灣考慮從美國購買數十億美元的武器 * #### 美國軍艦台海“慢速航行”暗藏玄機 北京高調軍演強勢回應 * #### 美國務院官網刪除“不支持台獨”表述 北京批美涉台立場“嚴重倒退” * #### 美國國務院官網刪除“不支持台獨”表述 台灣外交部回應感謝
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
+
+> 原文出處：[台灣國安會秘書長：特朗普政府對台灣的支持仍然“強勁有力”](https://www.voacantonese.com/a/us-support-for-taiwan-remains-very-strong-taiwanese-official-says-20250220/7981996.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 賴清德會見美前副國安顧問博明：盼加強與美國關係打造“非紅供應鏈”
+
+*2025-02-19 10:33*
+
+華盛頓 —
+
+美國台灣總統賴清德星期一(2月17日)在台北會見前美國國安顧問博明(Matt Pottinger)時表示，台灣將持續強化自我防衛能力，期盼與美國加強安全、經貿與能源等領域的伙伴關係，共同打造“非紅供應鏈”以確保全球民主保持科技領先優勢。
+
+曾在美國總統特朗普(Donald Trump)第一個任期內任擔任副國家安全顧問的博明是史丹佛大學胡佛研究所訪問學者，也是華盛頓跨黨派智庫保衛民主基金會(FDD)中國項目主席。他和該智庫網絡與技術創新中心主任、退役海軍少將馬克·蒙哥馬利(RADM ret. Mark Montgomery)一同訪台，星期一在總統府先後與賴清德及副總統蕭美琴會面。
+
+賴清德提到，去年6月博明也曾和前國安會官員簡以榮(Ivan Kanapathy)訪問台灣，參加兩人及其他學者合著的新書《沸騰的護城河》(The Boiling Moat: Urgent Steps to Defendend Taiwan)新書發表會，當時他曾在總統府與兩人會面，就美台關係進入白宮的書已很高興；在台灣發行，他相信這本提供美國專家對美中台關係精闢看法、並對台灣國防安全提出建言的的書將使台灣讀者獲益良多。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-ce46-08dc8bc7f23d_w250_r1_s.jpg&q=75" alt="Image 1: 前美國副國家安全顧問博明(Matthew Pottinger 中)、簡以榮(左)以及壯闊台灣聯盟理事長吳怡農(右)在台北出席新書發表會，呼籲建構強大威懾能力以嚇阻習近平可能的侵台戰爭。 (美國之音特約記者李昕儒攝影)"></div><p align="center"><em>Image 1: 前美國副國家安全顧問博明(Matthew Pottinger 中)、簡以榮(左)以及壯闊台灣聯盟理事長吳怡農(右)在台北出席新書發表會，呼籲建構強大威懾能力以嚇阻習近平可能的侵台戰爭。 (美國之音特約記者李昕儒攝影)</em></p>
+
+前美國副國家安全顧問博明(Matthew Pottinger 中)、簡以榮(左)以及壯闊台灣聯盟理事長吳怡農(右)在台北出席新書發表會，呼籲建構強大威懾能力以嚇阻習近平可能的侵台戰爭。 (美國之音特約記者李昕儒攝影)
+
+《沸騰的護城河》一書呼籲自由民主國家必須立刻行動，以嚇阻中國武力犯台，此書共同作者之一簡以榮也曾在特朗普總統第一任內在白宮國安會負責中國、台灣及蒙古事務，不久前才被特朗普任命為國安會亞洲事務資深主任。
+
+“面對威權主義國家之間彼此強化合作，為地緣政治、區域安全都帶風險和挑戰，我們都有共同信念，就是靠實力來達到和平。也惟有強化國防力量、打造堅固的'金城湯池'，才能夠發揮嚇阻的力量，維持台海及世界的和平穩定，”賴清德說。
+
+他說，未來台灣會持續提升自我防衛的力量，也期盼跟美國在安全、經貿、能源等領域進一步強化夥伴關係，並且加強在關鍵及創新科技的合作，一起打造安全與堅韌的“非紅供應鏈”，確保台灣、美國與全球民主夥伴持續保有科技優勢。
+
+根據台灣總統府的中文新聞稿，博明在發言時除了祝賀賴清德當選總統一周年以來台灣經濟的“亮眼表現”外，還提到賴清德近日宣示要讓台灣國防預算達到GDP 3%以上，他認為這個目標“與美國國防預算的比例相當接近，對於台美兩國增加阻力阻力是量很好的開端。”
+
+以實力求和平為美台正確方向
+
+博明還說，賴清德在演講中提到“靠實力達到和平”，這是當前獨裁、侵略性政府逐漸崛起之際美國和台灣的正確方向，他以美國第一任總統喬治·華盛頓(George Washington)在首次就職演說中說過，維持和平最好的方式就是隨時準備應戰表示，這正是“靠實力達到和平”的含義。
+
+台灣副總統蕭美琴也在會見博明和蒙哥馬利少將時表示，台灣正面臨非常複雜的安全挑戰，近期台灣的海底電纜遭到破壞和乾擾，就是“灰色地帶侵擾的具體例證”，為了確保電信通訊及其他攸關社會穩定和繁榮基礎設施的韌性，台灣需要共同參與強化各種挑戰的社會防衛韌性。
+
+保衛民主基金會執行長馬克‧杜博韋茲(Mark Dubowitz)在社群媒體平台X發帖，感謝賴清德與他的兩位同仁見面，並表示該智庫堅定捍衛民主台灣。
+
+“中國共產黨在威脅美國與我們的民主盟友台灣。保衛民主基金會堅定捍衛那些處境困難的民主體制，”他說。
+
+美國支持烏克蘭可對北京發訊號
+
+保衛民主基金會上星期五發表的一篇政策分析指出，美國國防部長皮特·海格塞斯(Pete Hegseth)在歐洲告訴盟友，美國不能再“只注重歐洲的安全”是因為自印太地區發出的威脅，他也要求北大西洋公約組織(NATO)成員將防衛開支提高到至少GDP的5%。
+
+分析指出，美國對北約的承諾是對抗咄咄逼人行動和保護美國利益的有力遏阻，“美國對烏克蘭的支持對正在思考對台灣採取咄咄逼人行動的北京發出重要的遏阻訊號”，如果無法繼續對烏克蘭提供相對小且可持續的投資，將提高美國在一個可避免的未來衝突中必須付出的更大代價。
+
+This item is part of
+
+> 原文出處：[賴清德會見美前副國安顧問博明：盼加強與美國關係打造“非紅供應鏈”](https://www.voacantonese.com/a/taiwan-president-told-former-white-house-official-taiwan-will-increase-spending-for-selfdefense-20250218/7980265.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 消息人士：台灣考慮從美國購買數十億美元的武器
+
+*2025-02-18 12:40*
+
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/taiwan-to-buy-us-arms-20250217/7978884.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+消息人士：台灣考慮從美國購買數十億美元的武器
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音
+
+2025年2月18日
+
+Video 2
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feb2dc624-1f51-4e45-fa9f-08dd4a817620_tv_w1023_r0.jpg&q=75" alt="Image 8: 消息人士：台灣考慮從美國購買數十億美元的武器"></div><p align="center"><em>Image 8: 消息人士：台灣考慮從美國購買數十億美元的武器</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+0:00
+
+Duration 0:00
+
+Stream Type Live
+
+volume
+
+* Source switch
+
+source switch Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入 分享
+
+代碼已複製到剪貼板。
+
+* * *
+
+width px height px
+
+* * *
+
+The URL has been copied to your clipboard
+
+No media source currently available
+
+下載
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa60ec989-7cb5-4c6d-ae5a-1b1a0ecd3fef_w250_r1.jpg&q=75" alt="Image 9: 消息人士：台灣考慮從美國購買數十億美元的武器"></div><p align="center"><em>Image 9: 消息人士：台灣考慮從美國購買數十億美元的武器</em></p>
+
+Duration-:-
+
+source switch
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+by 美國之音
+
+* 64 kbps | MP3
+
+彈出播放器
+
+路透社(Reuters)星期一(1月17日)報道說，知情人士透露，台灣正探討從美國購買價值幾十億美元的武器，希望在中國繼續對台灣施加軍事壓力之際贏得特朗普新政府的支持。
+
+三位熟悉情況並要求匿名的消息人士向路透社透露，台灣正與華盛頓進行會談。
+
+其中一位消息人士說，這項計畫是為了向美國表明台灣致力於自身防禦。
+
+另一位消息人士說，這個計畫將包括岸防巡航飛彈和“海馬”(HIMARS)火箭。
+
+這名消息人士補充說，“如果金額低於80億美元，我會非常驚訝。應該在70億到100億美元之間。”
+
+白宮沒有立即回應置評要求。但是美國國家安全顧問麥克華爾滋(Mike Waltz)已表示過，他希望加快向台灣運送武器。
+
+台灣國防部拒絕對具體採購發表評論，但表示正聚焦打造自身防禦。
+
+台灣國防部說，“凡能實現軍隊建設目標的武器裝備都被列為招標目標。”
+
+中國聲稱實行民主治理的台灣是其領土，並從未放棄使用武力來控制台灣。台灣強烈反對中國的主權聲索，說只有本島人民才能決定自身未來。
+
+特朗普與台灣的關係
+
+美國總統特朗普(Donald Trump)在競選期間指責台灣搶走了美國的半導體業務，這種批評令台灣不安。他本月警告要對進口晶片徵收關稅。
+
+但他的政府仍保持對台灣的外交支持。
+
+特朗普和日本首相石破茂2月7日發表聯合聲明，反對任何試圖透過武力或脅迫改變台海現狀的行為。美國國務院也刪除了其網站上不支持台灣獨立的措辭，受到台灣政府的讚揚。中國敦促美國“糾正錯誤”。
+
+第三位知情人士說，台灣計畫提出一項特別國防預算，優先精確彈藥、防空升級、指揮和控制系統、預備役部隊裝備和反無人機技術。
+
+特朗普在2017年至2021年任期內建立了對台定期武器銷售，包括價值數十億美元的F-16戰鬥機協議。拜登政府繼續這些銷售，但軍售的價值金額通常較低。
+
+儘管關稅威脅影響了樂觀情緒，但台灣官員仍然從川普政府那裡看到令人鼓舞的跡象。
+
+其中一位消息人士說，台灣不認為特朗普正在尋求與中國國家主席習近平達成“大交易”以出賣台灣的利益。這位消息人士說，川普更關心對半導體徵收關稅。
+
+三位消息人士向路透社說，美國駐台灣最高外交官谷立言(Raymond Greene)將保留其職位，儘管其他美國外交職位將進行重大改組，這是美國對台灣承諾的另一個跡象。
+
+美國國務院發言人說，谷立言仍擔任美國在台協會(AIT)處長。
+
+_(本文依據了路透社的報導。)_
+
+Follow us
+
+打印
+
+This item is part of
+
+* #### 台灣自製勇鷹高教機首次失事墜海 飛行員跳傘獲救 * #### 美國國防部依“總統提取權”運抵台灣裝備受損發霉及過期 五角大樓監察報告指未有效落實問責管理並將有負面後果 * #### 美國議員促海軍部長解決交付台灣武器延誤問題 * #### 美眾議員稱必回應對台無端攻擊兩黨確保交付對台軍售項目
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
+
+> 原文出處：[消息人士：台灣考慮從美國購買數十億美元的武器](https://www.voacantonese.com/a/taiwan-to-buy-us-arms-20250217/7978884.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
+
+*2025-02-26*
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+突發新聞
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+
+2025年2月26日
+
+* * *
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w250_r1.png&q=75" alt="Image 8: 流亡委內瑞拉年輕人權活動人士馬蒂諾(Daniel Di Martino)的個人簡介。"></div><p align="center"><em>Image 8: 流亡委內瑞拉年輕人權活動人士馬蒂諾(Daniel Di Martino)的個人簡介。</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代碼已複製到剪貼板。
+
+No media source currently available
+
+下載
+
+* 64 kbps | MP3
+
+無獨有偶，原來“說好香港故事”這招客的伎倆，遠在16,356公里遠的南美洲委內瑞拉首都卡拉卡斯，同期間也出現了一個“說好委內瑞拉故事”的宣傳活動。
+
+彈出播放器
+
+分享
+
+* Copy link * Facebook * Twitter "Twitter") * WhatsApp * Line * Line * WhatsApp * Email "Email")
+
+* [ ](https://www.voacantonese.com/a/7988764.html "海外港人：反擊\"說好故事\"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)")2025年2月26日#### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日#### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日#### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日#### 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日#### 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日#### 海外港人：移英港人推動粵語文化創新 (第二集)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
+
+> 原文出處：[海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)](https://www.voacantonese.com/a/7988769.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
+
+*2025-02-26 22:45*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251129082905%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75" alt="海外港人"></div><p align="center"><em>海外港人</em></p>
+
+海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251129082905im_%2Fhttps%3A%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w250_r1.jpg&q=75" alt="一名反馬杜羅政權的示威者在首都卡拉卡斯在一隊防暴警察前下跪。（資料圖片：2020年3月10日）"></div><p align="center"><em>一名反馬杜羅政權的示威者在首都卡拉卡斯在一隊防暴警察前下跪。（資料圖片：2020年3月10日）</em></p>
+
+The URL has been copied to your clipboard
+
+No media source currently available
+
+正當北美地區一些網民本月期待幸運之神眷顧著他們能成功在香港政府舉辦的全球大抽獎中獲得免費來回機票，到香港一嚐美食，吃喝玩樂之際，一位目前在美國流亡來自委內瑞拉的年輕人權活動家，卻以自己家鄉的經驗為例訴說，不要做極權政府的幫兇，為他們唱讚歌，給予他們統治的合法性。這位二十來歲的小伙子說，你去了旅遊就是幫助他們說“復常”。
+
+海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
+
+海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
+
+海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
+
+海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
+
+海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
+
+海外港人：移英港人推動粵語文化創新 (第二集)
+
+標籤：海外港人
+
+> 原文出處：[海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)](https://www.voacantonese.com/a/7988764.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
+
+*2025-01-05*
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+突發新聞
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+
+2025年1月5日
+
+* * *
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w250_r1.png&q=75" alt="Image 8: 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。"></div><p align="center"><em>Image 8: 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代碼已複製到剪貼板。
+
+No media source currently available
+
+下載
+
+* 64 kbps | MP3
+
+鄧婉姍是一位在英國劍橋區任教的中學數學老師，來自香港的她能說一口流利粵語。在近年來大量香港父母選擇永久離開香港的背景下，英國全國各地接收了不少這些香港學生。這些學生在課堂學習與生活上的適應能力，也為各學校帶來挑戰。
+
+彈出播放器
+
+分享
+
+* Copy link * Facebook * Twitter "Twitter") * WhatsApp * Line * Line * WhatsApp * Email "Email")
+
+* [ ](https://www.voacantonese.com/a/7988769.html "海外港人：反擊\"說好故事\"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)")2025年2月26日#### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * [ ](https://www.voacantonese.com/a/7988764.html "海外港人：反擊\"說好故事\"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)")2025年2月26日#### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日#### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日#### 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日#### 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日#### 海外港人：移英港人推動粵語文化創新 (第二集)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
+
+> 原文出處：[海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)](https://www.voacantonese.com/a/7924948.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
