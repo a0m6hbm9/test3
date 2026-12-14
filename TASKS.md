@@ -203,3 +203,12 @@
   2. MD／XML 篇數不對齊（vietnampictorial_100：MD 94／XML 100）→ `main()` 加閘門：遷移後兩邊篇數唔同就還原兩邊原檔跳過嗰個源，唔出 parity 爛檔（cofacts 事故同類防護）。
 - 修復後複本再跑：圖說 parity 0 差異、escaped 內容 0、審計 0 問題、validator ALL OK；pictorial_100 兩檔被閘門正確還原。
 - TV BRICS 3 行舊格式仍待下個成功 round 轉換（保留舊 feed 設計）。
+
+## J. 移除頁尾署名段（用戶定版 2026-12-14）＋第五輪深層審計
+
+- [x] **J1 刪頁尾**：`build_feed`（XML）同 `build_markdown`（MD）唔再 append 原文出處＋授權＋公帑＋免責段；`attribution_footer` 函數刪除。保留：來源廣告（AD_DIVIDER＋廣告段喺文末）、圖說、標籤行、作者、8world 摘要、置頂縮圖、CDN 優化。授權資料仍喺 feed 級 description 同 `feeds/README.md` 索引。entry hash 唔受影響（頁尾從來唔入 content_html）。
+- [x] **J2 clean_feeds 同步**：遷移時剔走 MD 頁尾行（tail 過濾 ATTR_LINE_RE），唔再保留。
+- [x] **J3 測試**：FooterTextTests 改為斷言「無頁尾」；TagsAtEnd 改為標籤行係最後一行；煙霧 CNA 實證 MD/XML 原文出處 = 0、AD_DIVIDER 保留。
+- [x] **J4 同標題同日期去重**：`feed_clean.dedupe_by_title_date`＋`run()` 接線（無日期剔走之後、compute_entry_updates 之前，log 剔除數）：捉 RNZ `/chinese/` vs `/chinese-featured/` 同文兩路徑、PTS 台語台同日同題重刊。測試：同題同日剔一、同題不同日留、無日期留。
+- [x] **J5 alt 撇號可讀性**：`_escape_alt_attr` 取代 4 處 `html.escape(quote=True)`（撇號唔再轉 `&#x27;`）；Watchout 抽取迴圈 alt 補 `unescape_text_deep`，同主迴圈一致。
+- 深層審計結論（唔修，來源端事實）：UZA 38 篇薄正文係官方短電訊原文；Cofacts 標題=URL 係喂入嚟嘅分享連結本身；SBS 粵語 podcast 簡介本來就短；MD `&quot;` 殘留淨係屬性 escape 嘅正常結果（渲染無影響）；montsame 作者不對齊 1 條係審計腳本 parse 假陽性（MD meta 實查有作者）。

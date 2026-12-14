@@ -24,7 +24,7 @@ from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
 
 from feed_clean import (absolutize_url, atomic_write_text, clean_article_html, clean_text_line,
-                        clean_title, dedup_items, dedupe_by_link, filter_substance,
+                        clean_title, dedup_items, dedupe_by_link, dedupe_by_title_date, filter_substance,
                         img_identity, md_url_encode, og_text, parse_date,
                         unescape_text_deep)
 from rss_imageopt import (favicon_url, normalize_original_url, optimize_image_quality,
@@ -297,7 +297,7 @@ def _extract_content_html(ctx, soup):
         alt_raw = re.sub(r"\s+", " ", alt_raw).strip()
         caption_txt = _figure_caption_text(el)
         alt_txt = alt_raw or caption_txt
-        alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
+        alt_attr = (' alt="' + _escape_alt_attr(alt_txt) + '"') if alt_txt else ""
         out = ['<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>']
         if caption_txt and alt_raw and caption_txt != alt_raw:
             # 有 alt 又有不同 figcaption：圖說段跟喺圖後面（下游 builder 見 alt 已喺段落外
@@ -746,7 +746,7 @@ def _jina_md_to_html(md_text):
             if not url.startswith(("http://", "https://")):
                 return ""
             alt = html_mod.unescape(mm.group(1)).strip()
-            alt_attr = (' alt="' + html_mod.escape(alt, quote=True) + '"') if alt else ""
+            alt_attr = (' alt="' + _escape_alt_attr(alt) + '"') if alt else ""
             return '<img src="' + url + '"' + alt_attr + ">"
 
         def _link_repl(mm):
@@ -1152,19 +1152,9 @@ def print_image_stats(ctx, records, failures):
             ctx.log("⚠️", f"#{i} {f['article'][:40]} ─ {f['reason']} ─ {f['error'] or ''} ─ {f.get('original') or '(未知)'} → {f['url']}")
 
 
-def attribution_footer(ctx, link):
-    # 頁尾文字（無 emoji）：出處＋授權＋（如有）公帑聲明＋自動轉載說明＋版權歸屬
-    parts = [
-        '<hr/><p>原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + ctx.source + "</a><br/>",
-        "授權條款：" + html_mod.escape(ctx.license),
-    ]
-    if ctx.license_note:
-        parts.append("<br/>" + ctx.license_note)
-    if ctx.public_fund_note:
-        parts.append("<br/>公帑資助聲明：" + html_mod.escape(ctx.public_fund_note))
-    parts.append("<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。"
-                 "內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。</p>")
-    return "".join(parts)
+def _escape_alt_attr(s):
+    # alt 屬性 escape：撇號保持原文（html.escape 會將 ' 轉 &#x27;，raw 檔難讀又似 Ghost 實體編碼）
+    return html_mod.escape(s, quote=True).replace("&#x27;", "'")
 
 
 _ATOM_TEXT_ELEM_RE = re.compile(r"<(content|summary|title)(\b[^>]*)?>(.*?)</\1>", re.S)
@@ -1297,7 +1287,9 @@ def build_feed(ctx, items, hd=False):
             body = "<p>" + it["summary"] + "</p>"
         if not body:
             body = "<p>請到原文閱讀全文。</p>"
-        fe.content(_expand_html_blocks(_xml_img_captions(body) + attribution_footer(ctx, it["link"])), type="html")
+        # 用戶定版（2026-12-14）：唔再 append 頁尾署名段落入文章；來源廣告（AD_DIVIDER 段）
+        # 係正文一部分保留喺文末，授權資料只留喺 feed 級 description 同 README 索引
+        fe.content(_expand_html_blocks(_xml_img_captions(body)), type="html")
         if it["summary"]:
             fe.summary(it["summary"])
     return fg
@@ -1354,7 +1346,7 @@ def build_markdown(ctx, items, hd=False):
                             # Ghost 嘅 figure/figcaption/class 會俾 GitHub 剝走，唔抄）；
                             # MD 側 HTML 收縮做一行（圖＋圖說同行）
                             _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
-                                         + '" alt="' + html_mod.escape(alt_txt, quote=True) + '"></div>')
+                                         + '" alt="' + _escape_alt_attr(alt_txt) + '"></div>')
                             if alt_txt not in _seen_caption_alts and alt_txt not in _body_para_texts:
                                 _seen_caption_alts.add(alt_txt)
                                 _img_html += '<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>"
@@ -1380,8 +1372,7 @@ def build_markdown(ctx, items, hd=False):
             # 標籤放文章尾（頁尾行之前），唔再喺頂部 meta
             lines.append("")
             lines.append("標籤：" + "、".join(it["tags"]))
-        lines.append("")
-        lines.append("> 原文出處：[" + re.sub(r"[\[\]]", "", it["title"]) + "](" + md_url_encode(it["link"]) + ")｜授權：" + ctx.license + "｜自動轉載整理，如有出入以原文為準")
+        # 用戶定版（2026-12-14）：MD 唔再 append 頁尾署名行；廣告段保留喺正文末，標籤行係最後一行
         lines.append("")
     return "\n".join(lines)
 
@@ -1568,6 +1559,10 @@ def run(ctx, fetch_items_fn):
         if not items:
             ctx.log("❌", "全部文章都冇可信發布日期，不寫出檔案（保留上輪 feed）")
             return 2
+    _before_td = len(items)
+    items = dedupe_by_title_date(items)
+    if len(items) != _before_td:
+        ctx.log("🧹", f"剔除 {_before_td - len(items)} 篇同標題同日期重複文章（唔同路徑／重刊）")
     if ctx.slug == "8world":
         ctx.log("🔍", f"8world build 前含摘要標籤：{sum(1 for it in items if '本摘要由AI辅助生成，仅供参考' in (it.get('content_html') or ''))} 篇")
     entry_updates = compute_entry_updates(ctx, items)
@@ -2011,8 +2006,8 @@ async def fetch_watchout(ctx, client, news_url):
                             continue
                         if src.startswith("http"):
                             seen_srcs.add(src)
-                            alt_txt = re.sub(r"[\[\]]", "", (el.get("alt") or "").strip())
-                            alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
+                            alt_txt = re.sub(r"\s+", " ", re.sub(r"[\[\]]", "", unescape_text_deep((el.get("alt") or "").strip()))).strip()
+                            alt_attr = (' alt="' + _escape_alt_attr(alt_txt) + '"') if alt_txt else ""
                             paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>')
                         continue
                     text = unescape_text_deep(el.get_text(" ", strip=True))

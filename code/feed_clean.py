@@ -797,6 +797,28 @@ def dedupe_by_link(items):
     return out
 
 
+def dedupe_by_title_date(items):
+    """同標題＋同發布日期（UTC）只留第一篇：捉同一篇文章經唔同路徑／重刊入嚟嘅重複
+    （RNZ chinese vs chinese-featured 同一 article id 兩條路、PTS 台語台同日同題兩條 id 實證）。
+    標題空或者無日期唔當重複（嗰啲交返 link 去重／無日期剔走處理）。"""
+    seen = set()
+    out = []
+    for it in items:
+        title = re.sub(r"\s+", " ", (it.get("title") or "")).strip()
+        pub = it.get("published")
+        if title and pub is not None and getattr(pub, "tzinfo", None) is not None:
+            try:
+                key = (title, pub.astimezone(timezone.utc).date().isoformat())
+            except Exception:
+                key = None
+            if key is not None:
+                if key in seen:
+                    continue
+                seen.add(key)
+        out.append(it)
+    return out
+
+
 _ENTITY_RE = re.compile(r"&(?:[a-zA-Z][a-zA-Z0-9]{1,31}|#\d{1,7}|#[xX][0-9a-fA-F]{1,6});")
 _CDATA_TARGETS_RE = re.compile(r"<(content:encoded|description|title)>(.*?)</\1>", re.S)
 

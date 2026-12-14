@@ -2221,7 +2221,9 @@ class TagsAtEndTests(unittest.TestCase):
         md = generated.build_markdown([item])
         self.assertIn("標籤：甲、乙", md)
         self.assertLess(md.index("正文內容文字"), md.index("標籤：甲、乙"))
-        self.assertLess(md.index("標籤：甲、乙"), md.index("原文出處"))
+        # 頁尾署名段已刪（2026-12-14 定版）：標籤行係文章最後一行
+        self.assertNotIn("原文出處", md)
+        self.assertTrue(md.rstrip().endswith("標籤：甲、乙"))
         first_line = md.splitlines()[2] if len(md.splitlines()) > 2 else ""
         self.assertNotIn("標籤", first_line)
 
@@ -2237,7 +2239,8 @@ class TagsAtEndTests(unittest.TestCase):
         joined = "\n".join(out)
         self.assertIn("標籤：甲、乙", joined)
         self.assertLess(joined.index("正文內容文字"), joined.index("標籤：甲、乙"))
-        self.assertLess(joined.index("標籤：甲、乙"), joined.index("原文出處"))
+        # 頁尾署名行遷移時剔走（2026-12-14 定版）
+        self.assertNotIn("原文出處", joined)
         self.assertNotIn("｜標籤：", joined.split("正文內容文字")[0])
 
 
@@ -2552,21 +2555,26 @@ class TagsTests(unittest.TestCase):
 
 
 class FooterTextTests(unittest.TestCase):
-    def test_attribution_footer_no_emoji_enhanced(self):
+    def test_no_attribution_footer_appended(self):
+        # 用戶定版（2026-12-14）：唔再 append 頁尾署名段落入文章（XML＋MD 都冇），
+        # 廣告段係正文一部分保留；授權資料只留喺 feed 級 description
         try:
             import _engine
         except Exception:
             self.skipTest("_engine deps not installed")
+        self.assertFalse(hasattr(_engine, "attribution_footer"))
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": "<p>正文內容文字，夠長用來測試頁尾已移除。</p>",
+                "summary": "", "tags": []}
+        md = generated.build_markdown([item])
+        self.assertNotIn("原文出處", md)
+        self.assertNotIn("授權條款", md)
         ctx = _engine.Ctx(slug="demo", source="來源社", site_name="", source_url="https://e.com",
                           license="CC BY", license_note="註明出處", public_fund_note="公帑資助")
-        footer = _engine.attribution_footer(ctx, "https://e.com/1")
-        for emo in ("📄", "⚖️", "🏛️"):
-            self.assertNotIn(emo, footer)
-        self.assertIn("原文出處", footer)
-        self.assertIn("授權條款", footer)
-        self.assertIn("公帑資助聲明", footer)
-        self.assertIn("以原文為準", footer)
-        self.assertIn("版權", footer)
+        fg = _engine.build_feed(ctx, [dict(item)])
+        atom = fg.atom_str(pretty=True).decode("utf-8")
+        self.assertNotIn("原文出處", atom)
+        self.assertNotIn("自動轉載程式整理", atom)
 
     def test_clean_article_html_footer_split_new_marker(self):
         # 頁尾分界標記跟新頁尾文字同步（<hr/><p>原文出處：），舊 marker 揪唔到就正文會混埋頁尾一齊清
@@ -2898,6 +2906,65 @@ class CleanFeedsSafetyTests(unittest.TestCase):
         # 閘門觸發：兩邊還原原檔（MD 仲有兩篇標題，XML 仲有兩個 entry）
         self.assertEqual(md_after.count("### "), 2)
         self.assertEqual(xml_after.count("<entry>"), 2)
+
+
+class Round5FixTests(unittest.TestCase):
+    """2026-12-14 深層審計：同標題同日期去重＋alt 撇號可讀性"""
+
+    def test_dedupe_by_title_date(self):
+        from datetime import datetime, timezone
+        def _item(title, link, day):
+            return {"title": title, "link": link,
+                    "published": datetime(2026, 12, day, 10, 0, tzinfo=timezone.utc)}
+        items = [
+            _item("同一標題", "https://e.com/chinese/1", 13),
+            _item("同一標題", "https://e.com/chinese-featured/1", 13),  # 同文唔同路徑 → 剔
+            _item("同一標題", "https://e.com/chinese/2", 14),           # 唔同日期 → 留
+            {"title": "同一標題", "link": "https://e.com/3", "published": None},  # 無日期 → 留
+            _item("另一標題", "https://e.com/4", 13),
+        ]
+        out = _dedupe(items)
+        self.assertEqual([i["link"] for i in out],
+                         ["https://e.com/chinese/1", "https://e.com/chinese/2",
+                          "https://e.com/3", "https://e.com/4"])
+
+    def test_dedupe_by_title_whitespace_normalised(self):
+        from datetime import datetime, timezone
+        items = [
+            {"title": "標題  有多餘空白", "link": "https://e.com/1",
+             "published": datetime(2026, 12, 13, tzinfo=timezone.utc)},
+            {"title": "標題 有多餘空白", "link": "https://e.com/2",
+             "published": datetime(2026, 12, 13, 23, 0, tzinfo=timezone.utc)},
+        ]
+        self.assertEqual(len(_dedupe(items)), 1)
+
+    def test_alt_apostrophe_not_entity_encoded(self):
+        # alt 屬性入面撇號保持原文，唔好變 &#x27;（raw 檔可讀性，MD＋extractor 兩邊）
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><body><article>'
+            '<p>正文內容，夠長用來通過抽取檢查，繼續寫多幾句確保總長度足夠超過門檻值。</p>'
+            '<p><img src="https://e.com/a.jpg" alt="It\'s a test 圖說"></p>'
+            '<p>第二段正文內容，繼續寫多幾句確保段落存在並且長度足夠作測試用途。</p>'
+            '</article></body></html>', "lxml")
+        out = _engine._extract_content_html(self._ctx(), soup)
+        self.assertIn("alt=\"It's a test 圖說\"", out)
+        self.assertNotIn("&#x27;", out)
+        self.assertNotIn("&#39;", out)
+
+    def _ctx(self):
+        import _engine
+        return _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                           license="x", log_fn=lambda i, m: None)
+
+
+def _dedupe(items):
+    from feed_clean import dedupe_by_title_date
+    return dedupe_by_title_date(items)
 
 
 if __name__ == "__main__":

@@ -274,19 +274,9 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
             return m.group(1) + md_url_encode(m.group(2).strip()) + m.group(3)
         return re.sub(r"\]\(([^)]*)\)", lambda mm: "](" + md_url_encode(mm.group(1).strip()) + ")", line, count=1)
 
-    tail = [
-        _encode_attr_url(
-            re.sub(
-                r"(^> 原文出處：\[)(.*?)(\]\()",
-                lambda m: m.group(1) + _clean_t(slug, m.group(2)) + m.group(3),
-                l,
-                count=1,
-            )
-        )
-        if ATTR_LINE_RE.match(l)
-        else l
-        for l in tail
-    ]
+    # 用戶定版（2026-12-14）：頁尾署名行唔再保留，遷移時直接剔走（新生成器唔再 append）；
+    # 廣告段喺正文 body 入面（AD_DIVIDER 之前）唔受影響，照保留
+    tail = [l for l in tail if not ATTR_LINE_RE.match(l)]
     return result + tail
 
 
