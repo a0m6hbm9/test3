@@ -194,3 +194,12 @@
 - figcaption／圖片來源：DW `圖片來源` MD 78／XML 78；圖說 parity 抽查 dwchinese 78=78、factchecklab 98=98、cna 170=170、sputnikzh 272=272。
 - factchecklab 舊無 alt 行 394 → 0（多數經 I1 figcaption 補返 alt）。
 - 全樹：328 XML、17,956 篇、審計 0 問題、validator ALL OK、150 測試 OK。
+
+## 第四輪複驗結果（2026-12-14 clean_feeds 遷移實測）
+
+- 圖說 parity 全量（82 個 _50 配對）：0 差異。
+- `clean_feeds` 全量遷移實測（複本樹）揪到兩個舊 bug 並修好（152 測試）：
+  1. XML 內容寫返 escaped HTML（無 CDATA、`&amp;` 雙重編碼）→ `_clean_rss` 而家按篇保留原本 CDATA 寫法（逐篇記錄 was_cdata，`)]]>` 拆段同生成器一致）。
+  2. MD／XML 篇數不對齊（vietnampictorial_100：MD 94／XML 100）→ `main()` 加閘門：遷移後兩邊篇數唔同就還原兩邊原檔跳過嗰個源，唔出 parity 爛檔（cofacts 事故同類防護）。
+- 修復後複本再跑：圖說 parity 0 差異、escaped 內容 0、審計 0 問題、validator ALL OK；pictorial_100 兩檔被閘門正確還原。
+- TV BRICS 3 行舊格式仍待下個成功 round 轉換（保留舊 feed 設計）。

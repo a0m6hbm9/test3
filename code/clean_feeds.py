@@ -455,6 +455,7 @@ def _clean_rss(slug, path):
     with open(path, encoding="utf-8") as handle:
         raw = handle.read()
     items_html = []
+    items_cdata = []
 
     def _grab(m):
         text = m.group(2)
@@ -468,6 +469,7 @@ def _clean_rss(slug, path):
         if not was_cdata:
             text = html_mod.unescape(text)
         items_html.append(text)
+        items_cdata.append(was_cdata)
         return m.group(1) + "\0CLEAN%d\0" % (len(items_html) - 1) + m.group(3)
 
     raw = _clean_item_titles(_drop_bad_items(raw), slug)
@@ -477,11 +479,13 @@ def _clean_rss(slug, path):
     drop_texts = crossdup_texts(slug, pseudo_items)
 
     def _put(m):
-        html_text = items_html[int(m.group(1))]
-        return html_mod.escape(
-            clean_article_html(slug, html_text, drop_srcs=drop_srcs, drop_texts=drop_texts),
-            quote=False,
-        )
+        idx = int(m.group(1))
+        cleaned = clean_article_html(slug, items_html[idx], drop_srcs=drop_srcs, drop_texts=drop_texts)
+        if items_cdata[idx]:
+            # Atom CDATA 內容寫返 CDATA（唔好 escape 做 &lt;，同生成器 _atom_cdata 一致；
+            # 2026-12-14 全量遷移實測揪出：escaped 輸出會令 raw XML 變爛＋&amp; 雙重編碼）
+            return "<![CDATA[" + cleaned.replace("]]>", "]]]]><![CDATA[>") + "]]>"
+        return html_mod.escape(cleaned, quote=False)
 
     raw = re.sub(r"\0CLEAN(\d+)\0", _put, raw)
 
@@ -520,11 +524,29 @@ def main():
         slug = os.path.splitext(os.path.basename(md_path))[0]
         base_slug = slug[:-3] if slug.endswith("_hd") else slug
         xml_path = os.path.join(FEEDS_DIR, slug + ".xml")
+        _orig_xml = _orig_md = None
         if os.path.exists(xml_path):
+            with open(xml_path, encoding="utf-8") as handle:
+                _orig_xml = handle.read()
+            with open(md_path, encoding="utf-8") as handle:
+                _orig_md = handle.read()
             _clean_rss(base_slug, xml_path)
             print("cleaned xml:", slug)
         _clean_markdown(base_slug, md_path)
         print("cleaned md:", slug)
+        if _orig_xml is not None:
+            # MD／XML 篇數閘門（cofacts 不對稱事故同類，2026-12-14 遷移實測揪出）：
+            # 兩邊 drop 標準唔同令篇數分歧嗰陣，還原兩邊原檔唔寫入，費事出 parity 爛檔
+            with open(xml_path, encoding="utf-8") as handle:
+                _new_xml = handle.read()
+            with open(md_path, encoding="utf-8") as handle:
+                _new_md = handle.read()
+            _n_xml = len(ITEM_BLOCK_RE.findall(_new_xml))
+            _n_md = sum(1 for _ln in _new_md.splitlines() if _title_text(_ln) is not None)
+            if _n_xml != _n_md:
+                atomic_write_text(xml_path, _orig_xml)
+                atomic_write_text(md_path, _orig_md)
+                print(f"  ⚠️ {slug} MD/XML 篇數不對齊（XML {_n_xml} / MD {_n_md}），已還原原檔，跳過遷移")
 
 
 if __name__ == "__main__":

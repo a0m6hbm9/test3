@@ -2840,5 +2840,65 @@ class ImgAltDisplay2026Tests(unittest.TestCase):
         self.assertEqual("\n".join(out2).count('<img src="https://e.com/a.jpg">'), 1)
 
 
+class CleanFeedsSafetyTests(unittest.TestCase):
+    """clean_feeds 全量遷移安全（2026-12-14 migtest 實測揪出兩鑊）"""
+
+    def test_clean_rss_preserves_cdata_and_captions(self):
+        # XML 內容本來 CDATA 就寫返 CDATA（唔好 escape 成 &lt;p&gt; 兼 &amp; 雙重編碼）
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        import xml.etree.ElementTree as ET
+        xml_text = ('<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">'
+                    '<title>Demo</title>'
+                    '<entry><id>https://e.com/1</id><title>標題一</title>'
+                    '<content type="html"><![CDATA[<p>正文第一段內容，夠長用來測試 CDATA 保留是否正常，繼續寫多幾句確保段落存在。</p>'
+                    '<p align="center"><img src="https://e.com/a.jpg" alt="圖說文字內容"></p>'
+                    '<p align="center"><em>圖說文字內容</em></p>]]></content></entry></feed>')
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "demo_50.xml")
+            with open(p, "w", encoding="utf-8") as fh:
+                fh.write(xml_text)
+            clean_feeds._clean_rss("demo", p)
+            out = open(p, encoding="utf-8").read()
+        self.assertIn("<![CDATA[", out)
+        self.assertIn("<em>圖說文字內容</em>", out)
+        self.assertNotIn("&lt;p", out)
+        ET.fromstring(out)  # 合法 XML
+
+    def test_main_parity_guard_restores_on_count_mismatch(self):
+        # MD dedup 剔重複連結但 XML 抽唔到 link 保留晒嗰陣，兩邊還原原檔（唔出 parity 爛檔）
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        md_text = ("### 第一篇\n\n*2026-12-13*\n\n第一篇正文內容，夠長用來測試篇數閘門是否正常運作，繼續寫。\n\n"
+                   "> 原文出處：[第一篇](https://e.com/1)｜授權：CC\n\n"
+                   "### 第二篇\n\n*2026-12-13*\n\n第二篇正文內容，同一個連結嚟測試重複剔除機制，繼續寫。\n\n"
+                   "> 原文出處：[第二篇](https://e.com/1)｜授權：CC\n")
+        entry = ('<entry><title>標題</title>'
+                 '<content type="html"><![CDATA[<p>正文內容，夠長用來測試篇數閘門是否正常運作，繼續寫多幾句。</p>]]></content></entry>')
+        xml_text = ('<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">'
+                    '<title>Demo</title>' + entry + entry + '</feed>')
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "demo_50.md"), "w", encoding="utf-8") as fh:
+                fh.write(md_text)
+            with open(os.path.join(d, "demo_50.xml"), "w", encoding="utf-8") as fh:
+                fh.write(xml_text)
+            old_dir, old_argv = clean_feeds.FEEDS_DIR, sys.argv
+            try:
+                clean_feeds.FEEDS_DIR = d
+                sys.argv = ["clean_feeds.py", "demo_50"]
+                clean_feeds.main()
+            finally:
+                clean_feeds.FEEDS_DIR, sys.argv = old_dir, old_argv
+            md_after = open(os.path.join(d, "demo_50.md"), encoding="utf-8").read()
+            xml_after = open(os.path.join(d, "demo_50.xml"), encoding="utf-8").read()
+        # 閘門觸發：兩邊還原原檔（MD 仲有兩篇標題，XML 仲有兩個 entry）
+        self.assertEqual(md_after.count("### "), 2)
+        self.assertEqual(xml_after.count("<entry>"), 2)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
