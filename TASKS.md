@@ -212,3 +212,11 @@
 - [x] **J4 同標題同日期去重**：`feed_clean.dedupe_by_title_date`＋`run()` 接線（無日期剔走之後、compute_entry_updates 之前，log 剔除數）：捉 RNZ `/chinese/` vs `/chinese-featured/` 同文兩路徑、PTS 台語台同日同題重刊。測試：同題同日剔一、同題不同日留、無日期留。
 - [x] **J5 alt 撇號可讀性**：`_escape_alt_attr` 取代 4 處 `html.escape(quote=True)`（撇號唔再轉 `&#x27;`）；Watchout 抽取迴圈 alt 補 `unescape_text_deep`，同主迴圈一致。
 - 深層審計結論（唔修，來源端事實）：UZA 38 篇薄正文係官方短電訊原文；Cofacts 標題=URL 係喂入嚟嘅分享連結本身；SBS 粵語 podcast 簡介本來就短；MD `&quot;` 殘留淨係屬性 escape 嘅正常結果（渲染無影響）；montsame 作者不對齊 1 條係審計腳本 parse 假陽性（MD meta 實查有作者）。
+
+## 第五輪深層審計結果（2026-12-14）
+
+- 深層掃描（82 源 _50）：薄正文 150 篇入面大部份係來源本身短（UZA 官方短電訊、Cofacts 分享文、SBS 粵語 podcast 簡介）；真問題係 **summary 頂替截斷**——`build_feed`／`build_markdown` 以前喺 body HTML <100 字嗰陣用 summary 首行成段換走正文，Cofacts 多行短文（原文 35 字）變返 8 字首行、跌穿啦啦。改為正文文字 <20 字先用 summary，兩邊同步。
+- `run()` 加清洗後二次 `filter_substance`（dedup_items 再清後再驗），log「清洗後再剔除」。
+- 頁尾移除 CI 首輪驗證：9 個源嗰輪抓取失敗保留舊檔（含頁尾），其餘全轉新格式；廣告分隔線全球 818 處保留（修前 820，差幅係輪次 churn）。RNZ／台語台同標題同日期去重生效（CI 樹 dup 標題 = 0）。
+- 審計（audit_all）淨返：pictorial 1 篇 DUP-PARA（前後兩棵樹都係同一篇，化妝級問題，保留觀察）；Cofacts EMPTY-BODY 5 篇預期喺 CI 新 round 消失（summary 截斷修復）。
+- 157 測試全過（新增 summary 截斷回歸 2 測試）。

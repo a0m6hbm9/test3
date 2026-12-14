@@ -2967,5 +2967,33 @@ def _dedupe(items):
     return dedupe_by_title_date(items)
 
 
+class PostCleanSubstanceTests(unittest.TestCase):
+    def test_short_multiline_body_not_replaced_by_summary_first_line(self):
+        # Cofacts 多行短文（2026-12-14 live 實證）：body HTML <100 字嗰陣以前會用
+        # summary（首行）成段換走正文，截斷到 8 字；改為正文文字 <20 字先用 summary
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": "<p>我帶來的 徒子徒孫</p><p>個個背叛我</p><p>只剩民進黨在反共</p><p>PHOTOGRID</p>",
+                "summary": "我帶來的 徒子徒孫", "tags": []}
+        md = generated.build_markdown([item])
+        self.assertIn("個個背叛我", md)
+        self.assertIn("只剩民進黨在反共", md)
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", log_fn=lambda i, m: None)
+        atom = _engine.build_feed(ctx, [dict(item)]).atom_str(pretty=True).decode("utf-8")
+        self.assertIn("個個背叛我", atom)
+        self.assertIn("PHOTOGRID", atom)
+
+    def test_summary_used_only_when_body_text_emptyish(self):
+        # 真係空正文（文字 <20）嗰陣 summary 仍然頂上（feed-mode 來源慣例唔變）
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": "<p>短</p>", "summary": "摘要全文內容超過二十個字用來頂上空正文位置。", "tags": []}
+        md = generated.build_markdown([item])
+        self.assertIn("摘要全文內容超過二十個字用來頂上空正文位置。", md)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

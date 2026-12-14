@@ -1283,7 +1283,9 @@ def build_feed(ctx, items, hd=False):
         if it["author"]:
             fe.author({"name": it["author"]})
         body = it.get("content_hd") if hd and it.get("content_hd") is not None else it["content_html"]
-        if len(body) < 100 and it["summary"]:
+        # summary 只喺正文實質空（文字 <20 字）嗰陣先頂上：以前 HTML <100 字就換首行 summary，
+        # 會截斷 Cofacts 嗰種多行短文（2026-12-14 實證：35 字原文變返 8 字首行）
+        if len(re.sub(r"<[^>]+>", " ", body or "").strip()) < 20 and it["summary"]:
             body = "<p>" + it["summary"] + "</p>"
         if not body:
             body = "<p>請到原文閱讀全文。</p>"
@@ -1322,7 +1324,8 @@ def build_markdown(ctx, items, hd=False):
             lines.append("")
             lines.append("*" + "｜".join(meta) + "*")
         body = it.get("content_hd") if hd and it.get("content_hd") is not None else it["content_html"]
-        if len(body) < 100 and it["summary"]:
+        # 同 build_feed 一致：summary 淨喺正文文字 <20 字嗰陣先頂上，費事截斷多行短文
+        if len(re.sub(r"<[^>]+>", " ", body or "").strip()) < 20 and it["summary"]:
             body = "<p>" + it["summary"] + "</p>"
         if body:
             soup = BeautifulSoup(body, "lxml")
@@ -1550,6 +1553,15 @@ def run(ctx, fetch_items_fn):
     if ctx.counters.get("dead_dropped"):
         ctx.log("🧹", f"剔除 {ctx.counters['dead_dropped']} 張原圖已下線（HEAD 404）嘅圖片")
     items = dedup_items(ctx.slug, items)
+    # 清洗後二次 substance 檢查：dedup_items 再行 clean_article_html 可能將正文清到得返
+    # 短句（Cofacts 多行原文清走後淨第一行實證，2026-12-14），嗰啲空殼要喺出 feed 前剔走
+    _kept2 = filter_substance(items)
+    if len(_kept2) != len(items):
+        ctx.log("🧹", f"清洗後再剔除 {len(items) - len(_kept2)} 篇變空殼嘅文章")
+        items = _kept2
+        if not items:
+            ctx.log("❌", "清洗後全部文章都係空殼，不寫出檔案（保留上輪 feed）")
+            return 2
     _dated = [it for it in items if it["published"] is not None and it["published"].tzinfo is not None]
     if len(_dated) != len(items):
         # 冇可信日期嘅文章直接剔走（唔 mark processed，下輪重試）：出一篇無 published 嘅 entry
