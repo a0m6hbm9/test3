@@ -8,9 +8,9 @@
 
 ## 執行結果（2026-12-13 完成登記）
 
-- **新增 22 個源**（CONFIGS 61 → 83）：`ptstaigi`、`hakkatv`、`ctsnews`、`rtinews`、`fhbs`、`voh`、`kinmennews`、`matsunews`、`mediaselangor`、`vietnampictorial`、`bacninhnews`、`quangninhnews`、`thainguyennews`、`kazinform`、`sputnikzh`、`rtchina`、`irnazh`、`rfichinese`、`rcichinese`、`tvbrics`、`unescozh`、`undpzh`。每個先 probe（直連／Jina／Wayback 三層實證）再 `MAX_ITEMS` 煙霧跑驗證有可信日期先入。
+- **新增 21 個源**（CONFIGS 61 → 82）：`ptstaigi`、`hakkatv`、`ctsnews`、`rtinews`、`fhbs`、`voh`、`kinmennews`、`matsunews`、`mediaselangor`、`vietnampictorial`、`bacninhnews`、`quangninhnews`、`thainguyennews`、`kazinform`、`sputnikzh`、`rtchina`、`rfichinese`、`rcichinese`、`tvbrics`、`unescozh`、`undpzh`。每個先 probe（直連／Jina／Wayback 三層實證）再 `MAX_ITEMS` 煙霧跑驗證有可信日期先入。`irnazh` 原本入選，但 CI 首輪（`ebec89a7`）同沙盒一樣零產出（直連空殼＋Jina 422＋Wayback 429），已剔除。
 - **排除 8 個（有證據）**：ZBSchools（單一教育題材）、Shinmin（Next SPA 數據不可達＋內容同早報網重複）、VNA 主網（Angular SPA＋同 VietnamPlus 同一 VNA 線稿流）、AZERTAC／Pars Today／UNA-OIC（Cloudflare CAPTCHA 連 Jina 都死，Wayback 快照已陳舊 6–9 個月）、WAM（Angular SPA 無文字流，Wayback 陳舊）、SPA 沙地（`/zh` 存在但直連／Jina／Wayback 都唔暴露文章 href，引擎抽唔到連結）。
-- **保留待 CI 實證 3 個**：`ctsnews`（沙盒 IP 觸發 WAF 403，探測初期直連 200 拎到 25 條文章連結）、`tvbrics`（DDoS-Guard 封沙盒＋Jina，探測初期直連 200）、`irnazh`（直連 JS 空殼＋Jina 422，唯一後備 Wayback 快照 Dec 12 新鮮但沙盒 IP 被 archive.org 429 限流；快照內容已實證有文章連結）。三者 CI 出口再驗，唔通就保留舊檔／缺檔，唔會出爛 feed（套路同現有源一致）。
+- **保留待 CI 實證 2 個（CI 已驗）**：`ctsnews`（沙盒 IP 觸發 WAF 403，探測初期直連 200 拎到 25 條文章連結；CI 首輪出 23 篇 ✓）、`tvbrics`（DDoS-Guard 封沙盒＋Jina；CI 首輪出 2 篇，量低但有效，保留）。`irnazh` CI 都零產出，已剔除（見上）。
 - **分類補齊 21 個現有源**：VOA 中文／粵語（粵語用佢自己分類 ID 2158 等）、YNADW、UN News 12 個議題頁、RFI 類推嘅 TRT 文化欄、UzA 9 欄、MONTSAME 5 欄、APP 5 欄、SGGP 4 欄、Nhan Dan 3 欄、VietnamPlus 文化＋7 專題、HakkaNews 7 欄、Zaobao 財經／生活、Bernama 4 欄、TVS 分頁、Kabar 政治／文化、APS 總統欄、World Bank 全部新聞頁、VOV 生活／文化欄、SBS 生活資訊、RedAnts overview 頁。聚類型（sitemap/feed/API/`all_news`/`aall`）記錄依據唔加 URL。
 - **順手修 5 個通用 bug**（全部有回歸測試，套數 135 → 142）：sitemap `<loc>` 實體解碼；`parse_date` 認數字中文日期；scope 日期 regex 認數字月份；`extract_published` 加「發布日期」標籤偵測＋epoch／未來日期守衛＋h2/h3 標題 scope＋SPA 空殼頁（og:title==og:site_name）清空；`absolutize_url` 守衛畸形 IPv6 href。
 - RTI 揪出陷阱：`sitemap.xml` 係 2025-09-20 靜態舊檔（225 篇舊文），唔用得，改用 `newslist?cid=1..6` 列表頁。

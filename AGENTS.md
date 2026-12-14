@@ -463,15 +463,17 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
 
 ## 新媒體擴充 22 源＋分類補齊（2026-12-13 追加十一，任務檔 `TASKS.md`）
 
-- 對照 `research/media_2026_12_23.txt`（表格一 63＋表格二 6）：新增 22 源
+- 對照 `research/media_2026_12_23.txt`（表格一 63＋表格二 6）：新增 21 源
   （`ptstaigi hakkatv ctsnews rtinews fhbs voh kinmennews matsunews mediaselangor
   vietnampictorial bacninhnews quangninhnews thainguyennews kazinform sputnikzh
-  rtchina irnazh rfichinese rcichinese tvbrics unescozh undpzh`），CONFIGS 61 → 83，
+  rtchina rfichinese rcichinese tvbrics unescozh undpzh`；irnazh 試過但 CI 零產出已剔），CONFIGS 61 → 82，
   每個 probe 直連／Jina／Wayback 三層＋煙霧驗證有可信日期先入；排除 8 個
   （ZBSchools 單一題材、Shinmin／VNA 係 SPA＋同現有源重複、AZERTAC／Pars Today／
   UNA-OIC／WAM／SPA 技術上抽唔到文章流，證據喺 `TASKS.md`）。
-- `ctsnews`／`tvbrics`／`irnazh` 沙盒出口俾 WAF／DDoS-Guard／archive.org 429 擋，
-  設定保留待 CI 出口驗證（探測初期直連或快照都實證過有文章）。
+- `ctsnews`／`tvbrics` 沙盒出口俾 WAF／DDoS-Guard 擋，CI 首輪驗證：
+  ctsnews 出 23 篇、tvbrics 出 2 篇（量低但有效，保留）；`irnazh` CI 同沙盒一樣
+  零產出（直連空殼＋Jina 422＋Wayback 429，唯一後備鏈斷晒），已剔除，
+  CONFIGS 最終 82 源。
 - 現有源分類補齊 21 個（VOA 中／粵、YNA、DW、UN News 議題頁、UzA、MONTSAME、
   APP、SGGP、Nhan Dan、VietnamPlus、HakkaNews、Zaobao、Bernama、TVS、Kabar、
   APS、World Bank、VOV、SBS 生活、RedAnts、TRT 文化欄）：全部用站內導航實證 URL。
