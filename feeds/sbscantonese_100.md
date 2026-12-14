@@ -12,7 +12,7 @@
 
 *2026-12-14 18:22*
 
-雪梨一名八十多歲長者，近日接到電話，對方聲音與她認識、曾協助申請家居養老服務的工作人員一模一樣，要求她代買禮品卡 (Gift Card)，並提供卡背面嘅密碼 (PIN)，結果被騙去 2,000 元。 #sbsaudiopodcast #sbscantonese #cantonese
+雪梨一名 80 多歲長者，近日接到電話，當事人稱對方聲音與認識、曾協助申請家居養老服務的工作人員一樣，要求她代買禮品卡 (Gift Card)，並提供卡背面密碼 (PIN)，結果被騙去 2,000 元。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【禮品卡騙案】警方警告疑針對華人社區 雪梨八旬長者損失二千元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/gift-card-scams-targeting-multicultural-communities/a9vz1jeqw)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -38,13 +38,13 @@
 
 
 ---
-### 【宏福苑大火一年】遺屬創傷未平：賠償換不回至親
+### 【宏福苑大火一周年】在澳遺屬創傷未平：賠償換不回至親
 
 *2026-12-14 15:27*
 
 香港大埔宏福苑發生五級大火事隔一年，有身在澳洲的死難者家屬，憶述失去親人的創傷與及對事態發展的無奈。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【宏福苑大火一年】遺屬創傷未平：賠償換不回至親](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-year-after-the-tai-po-inferno-hong-kong-australian-family-member-reflects-on-grief-and-unanswered-questions/0qpdooezs)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[【宏福苑大火一周年】在澳遺屬創傷未平：賠償換不回至親](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-year-after-the-tai-po-inferno-hong-kong-australian-family-member-reflects-on-grief-and-unanswered-questions/0qpdooezs)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

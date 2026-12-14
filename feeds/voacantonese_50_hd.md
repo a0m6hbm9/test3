@@ -282,19 +282,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 突發新聞
 
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg&q=75" alt="Image 8: 美國國務院(資料圖片)"></div><p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
+為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w250_r1_s.jpg&q=75" alt="Image 8: 美國國務院(資料圖片)"></div><p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
 
 美國國務院(資料圖片)
 
@@ -458,19 +458,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-突發新聞
-
-* 美國之音
-
-2025年3月15日
-
 路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
 
 分享
 
 * Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
 
 武安妮(Anny Vu)
 
@@ -2492,21 +2492,179 @@ LG
 ---
 ### 政府停擺日期將近 美國眾議院通過短期支出法案
 
-*2025-03-12 10:04｜美國之音*
+*2025-03-12 10:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2Fbad9d7cb-3007-41b2-a020-eba5277444cf_w250_r1_s.jpg&q=75" alt="共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)"></div><p align="center"><em>共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)</em></p>
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: please wait"></div><p align="center"><em>Image 3: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/us-house-passes-short-term-funding-resolution-as-shutdown-date-nears-20250312/8007813.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+政府停擺日期將近 美國眾議院通過短期支出法案
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音
+
+2025年3月12日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbad9d7cb-3007-41b2-a020-eba5277444cf_w1023_r1_s.jpg&q=75" alt="Image 9: 共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)"></div><p align="center"><em>Image 9: 共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)</em></p>
+
+共和黨控制的眾議院通過了一項短期支出法案，旨在避免聯邦政府在3月14日後陷入停擺。 (圖為眾議院議長麥克約翰遜)
 
 共和黨佔多數的美國眾議院星期二(3月11日)通過重要舉措，為3月14日聯邦政府停擺期限後繼續提供營運資金，邁出了關鍵一步。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbad9d7cb-3007-41b2-a020-eba5277444cf_w250_r1.jpg&q=75" alt="Image 10: 政府停擺日期將近 美國眾議院通過短期支出法案"></div><p align="center"><em>Image 10: 政府停擺日期將近 美國眾議院通過短期支出法案</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入 分享
+
+by 美國之音
+
+代碼已複製到剪貼板。
+
+The URL has been copied to your clipboard
+
+* * *
+
+* * *
+
 No media source currently available
 
-這項短期支出法案(也稱為“持續決議Continuing Resolution”)以217票對213票獲得通過，其中一名共和黨眾議員投了反對票，一名民主黨眾議員投了贊成票。該案仍需在共和黨佔多數的美國參議院獲得通過，才能由總統簽署成為法律。 “投票反對‘持續決議’將傷害美國人民，扼殺特朗普(Donald Trump)總統在過去51天裡建立起來的極佳勢頭，”白宮新聞秘書卡洛琳·萊維特(Karoline Leavitt)星期二下午對記者表示。 撥款法案在參議院必須獲得60票門檻以上的讚成，才能通過。這意味著共和黨需要獲得民主黨的贊成票。眾議院本週從星期二下午開始休會，向參議員施壓通過眾院版本的“持續決議”。 “我們準備在參議院討論該案，並確保星期五(3月14日)政府繼續運作。但從現在到那時，此情況實現與否，將由民主黨人決定，”參議院多數黨領袖約翰·圖恩(John Thune)星期二對記者說。
+下載
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260306110520im_%2Fhttps%3A%2Fgdb.voanews.com%2F4b366ecb-9241-4c36-892d-5888e2c04e42_cx0_cy10_cw100_w250_r1_s.jpg&q=75"></div>
+* 64 kbps | MP3
 
-眾議院議長麥克·約翰遜(Mike Johnson)平息了黨內的反對聲音，通過了這項支出法案。他週二對記者表示，這項為期七個月的“持續決議”是落實特朗普議程的重要一步，旨在透過政府效率部(DOGE)根除政府浪費和濫用現象。 “這使我們能夠繼續推進調整聯邦政府規模和職能的進程。華盛頓現在正進行一場劇烈變革，這是我們前所未有的時刻。政府效率部正找出大量欺詐、浪費和濫用行為，”約翰遜說。 “我們有一個確實致力於讓我們重回財政負責軌道的白宮。” 不過，獨立監督機構和一些分析人士表示，政府效率部的詐欺指控過於寬泛，以為其大規模削減聯邦計畫和機構經費提供支持。 週二較早時候，美國副總統JD·萬斯(JD Vance)在國會山莊與立法者交談，爭取對該支出法案的支持。眾議員湯米斯·馬西(Thomas Massie)是唯一一位未投票支持的共和黨人，即使特朗普星期一晚間在真相社交(Truth Social)平台的一篇貼文中說，如果馬西投票反對該支出法案，他將會失去其議席。 這項持續決議為國會議員爭取了時間，就參議院和眾議院的政府支出版本達成妥協，這對推動特朗普國內政策議程至關重要。 問題在於如何以及何時實施擬議的2017年減稅延長措施，以及如何在不削減有助於美國選民的關鍵社會安全網計畫的情況下，償還美國財政赤字。 “特朗普、馬斯克(Elon Musk)和參議院共和黨人都知道，如果不削減這些至關重要的福利，他們對億萬富翁的減稅方案在數學上就行不通，”參議院少數黨領袖查克·舒默(Chuck Schumer)星期二對記者表示。 參議院領導層已提議，將減稅政策另立法案，計劃於今年稍後通過。 (美國之音駐白宮記者阿妮塔‧鮑威爾對本文有所貢獻。)
+彈出播放器
 
-標籤：經貿、美國、編輯推薦
+這項短期支出法案(也稱為“持續決議Continuing Resolution”)以217票對213票獲得通過，其中一名共和黨眾議員投了反對票，一名民主黨眾議員投了贊成票。該案仍需在共和黨佔多數的美國參議院獲得通過，才能由總統簽署成為法律。
+
+“投票反對‘持續決議’將傷害美國人民，扼殺特朗普(Donald Trump)總統在過去51天裡建立起來的極佳勢頭，”白宮新聞秘書卡洛琳·萊維特(Karoline Leavitt)星期二下午對記者表示。
+
+撥款法案在參議院必須獲得60票門檻以上的讚成，才能通過。這意味著共和黨需要獲得民主黨的贊成票。眾議院本週從星期二下午開始休會，向參議員施壓通過眾院版本的“持續決議”。
+
+“我們準備在參議院討論該案，並確保星期五(3月14日)政府繼續運作。但從現在到那時，此情況實現與否，將由民主黨人決定，”參議院多數黨領袖約翰·圖恩(John Thune)星期二對記者說。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4b366ecb-9241-4c36-892d-5888e2c04e42_cx0_cy10_cw100_w250_r1_s.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+眾議院議長麥克·約翰遜(Mike Johnson)平息了黨內的反對聲音，通過了這項支出法案。他週二對記者表示，這項為期七個月的“持續決議”是落實特朗普議程的重要一步，旨在透過政府效率部(DOGE)根除政府浪費和濫用現象。
+
+“這使我們能夠繼續推進調整聯邦政府規模和職能的進程。華盛頓現在正進行一場劇烈變革，這是我們前所未有的時刻。政府效率部正找出大量欺詐、浪費和濫用行為，”約翰遜說。 “我們有一個確實致力於讓我們重回財政負責軌道的白宮。”
+
+不過，獨立監督機構和一些分析人士表示，政府效率部的詐欺指控過於寬泛，以為其大規模削減聯邦計畫和機構經費提供支持。
+
+週二較早時候，美國副總統JD·萬斯(JD Vance)在國會山莊與立法者交談，爭取對該支出法案的支持。眾議員湯米斯·馬西(Thomas Massie)是唯一一位未投票支持的共和黨人，即使特朗普星期一晚間在真相社交(Truth Social)平台的一篇貼文中說，如果馬西投票反對該支出法案，他將會失去其議席。
+
+這項持續決議為國會議員爭取了時間，就參議院和眾議院的政府支出版本達成妥協，這對推動特朗普國內政策議程至關重要。
+
+問題在於如何以及何時實施擬議的2017年減稅延長措施，以及如何在不削減有助於美國選民的關鍵社會安全網計畫的情況下，償還美國財政赤字。
+
+“特朗普、馬斯克(Elon Musk)和參議院共和黨人都知道，如果不削減這些至關重要的福利，他們對億萬富翁的減稅方案在數學上就行不通，”參議院少數黨領袖查克·舒默(Chuck Schumer)星期二對記者表示。
+
+參議院領導層已提議，將減稅政策另立法案，計劃於今年稍後通過。
+
+(美國之音駐白宮記者阿妮塔‧鮑威爾對本文有所貢獻。)
+
+Follow us
+
+打印
+
+This item is part of
+
+* #### 美國務院設“公司”協助友邦抵禦中國經濟脅迫 分析家：經濟戰和政治戰緊密相連 * #### 美眾院委員會擬立法重置對華經濟關係涉及調整中國貿易地位 * #### 印太經濟架構- 美日安保全面相唱和 * #### 美台簽署科技合作協定 美國務院稱此為“重大成就”
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[政府停擺日期將近 美國眾議院通過短期支出法案](https://www.voacantonese.com/a/us-house-passes-short-term-funding-resolution-as-shutdown-date-nears-20250312/8007813.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3332,17 +3490,105 @@ RSIS的分析說，貝萊德交易規模太大、太引人注目，對地緣經�
 ---
 ### SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站
 
-*2025-03-13 15:20｜美國之音*
+*2025-03-13 15:20*
+
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/8009503.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站
 
-This part is for sticky navigation display
+分享
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260607012722im_%2Fhttps%3A%2Fgdb.voanews.com%2F4c7e3c90-e57a-4c9b-07db-08dd5c8b1668_tv_w250_r1.jpg&q=75" alt="SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站"></div>
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音
+
+2025年3月13日
+
+Video 2
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4c7e3c90-e57a-4c9b-07db-08dd5c8b1668_tv_w1023_r0.jpg&q=75" alt="Image 8: SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站"></div><p align="center"><em>Image 8: SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 11.20%
+
+0:00
+
+Duration 1:18
+
+Stream Type Live
+
+volume
+
+* Source switch * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+
+source switch Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入 分享
+
+代碼已複製到剪貼板。
+
+* * *
+
+width px height px
+
+* * *
 
 The URL has been copied to your clipboard
 
 No media source currently available
+
+下載
 
 由於技術問題，SpaceX 推遲了週三的太空船升空發射，此行原定是要替換滯留在國際太空站多個月的兩名太空人。
 
@@ -3356,13 +3602,43 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 但星際航線出現的多個問題，迫使太空總署決定星際航線在無人駕駛的情況下返回地球。
 
+Follow us
+
+打印
+
 This item is part of
 
-美國太空總署兩名受困太空人在太空中渡過9個月後終於快要返回地球
+關閉
 
-在最新一輪登月嘗試中 一家私人公司向月球發射登陸器
+* 關注我們
 
-標籤：國際、科技、美國、編輯推薦、SpaceX、SpaceX 獵鷹9號火箭、俄羅斯將退出國際太空站、SpaceX技術問題推遲太空船發射、SpaceX技術問題
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站](https://www.voacantonese.com/a/8009503.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 

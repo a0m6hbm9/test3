@@ -1,3 +1,43 @@
+### HK, mainland markets hop up amid wait for summit talks
+
+*2026-12-14 17:12*
+
+HK, mainland markets hop up amid wait for summit talks
+
+2026-12-14 HKT 17:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881465_1_20261214162351.jpg&q=75" alt="The Hang Seng Index ended 104 points, or 0.5 percent, to 22,332 in Hong Kong on Monday. File photo: Reuters"></div>
+
+The Hang Seng Index ended 104 points, or 0.5 percent, to 22,332 in Hong Kong on Monday. File photo: Reuters
+
+Hong Kong and mainland stocks rose on Monday after Beijing reiterated its pledge to steady markets while traders closely monitor Sino-US talks during the Group of 20 summit in Miami. The benchmark Hang Seng Index ended 104 points, or 0.5 percent, to 22,332 on turnover of HK$172.24 billion. The tech index rose 72 points, or two percent, to 3,632 while the China enterprises index was 54 points, or 0.7 percent, up at 7,587. Media, tech and consumption shares rose while banking and utility shares fell. On the mainland, the Shanghai Composite Index inched up three points, or 0.1 percent, to close at 3,632 on turnover of 714.43 billion yuan. The Shenzhen Component Index rose 64 points, or 0.6 percent, to 10,748 on turnover of 775.11 billion yuan while the ChiNext Index edged up five points, or 0.25 percent, to 2,322 on turnover of 333 billion yuan. Mainland markets have bounced off a 17-month low hit two weeks ago after Beijing urged state-backed "National Team" investors to step up stock buying. Although the rebound is losing steam, sentiment remains steady on the back of repeated government vows to keep the market stable. China's financial system should step up efforts to prevent and defuse financial risks, Vice Premier He Lifeng said on Friday, also calling for effective use of mechanisms to stabilise the capital market. The People's Bank of China also pledged on Friday to "resolutely" maintain financial market stability, adding it would cut interest rates and banks' required reserve ratios next year to bolster the economy. Traders are closely monitoring the Group of 20 summit in Miami, where President Xi Jinping is expected to discuss extending the US-China trade truce with his American counterpart, Donald Trump. Xi also discussed trade issues there with top EU officials as tensions simmer. China's automakers rose as investors bet on a potential easing of US restrictions against China, after Beijing summoned General Motors and other US automakers over proposed legislation restricting Chinese connected vehicles. But technology shares pulled back following strong rebounds over the past week. Information security stocks, chipmakers and big data companies were among the biggest losers on the mainland on Monday. In Tokyo, the Nikkei 225 advanced 1,118 points, or 1.94 percent, to end at 58,683 as the latest Bank of Japan's closely watched tankan survey showed business sentiment rose to its highest in more than 35 years in the December quarter and firms viewed financial conditions as loose. The broader Topix climbed 36 points, or 0.96 percent, to 3,815. In Seoul, the Kospi ended 66 points, or 1.3 percent, at 5,131, with index heavyweights SK Hynix up 2.2 percent and Samsung Electronics erasing early gains to close down 0.2 percent. (Agencies)
+
+Edited by Tony Sabine
+
+> 原文出處：[HK, mainland markets hop up amid wait for summit talks](https://news.rthk.hk/rthk/en/component/k2/1881465-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### November surge helps visitor numbers surge past 2025
+
+*2026-12-14 17:06*
+
+November surge helps visitor numbers surge past 2025
+
+2026-12-14 HKT 17:06
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881469_1_20261214162334.jpg&q=75" alt="The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK"></div>
+
+The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK
+
+The Hong Kong Tourism Board on Monday that visitor arrivals hit 4.65 million in November – an 11 percent increase year on year. This brought cumulative arrivals for the first 11 months of the year up 12 percent to nearly 50.5 million, which surpassed the total for all of last year, it said. Secretary for Culture, Sports and Tourism Rosanna Law has said Hong Kong hosted 49.9 million visitor arrivals last year. The board said last month's growth in arrivals was mainly driven by mainland and long-haul markets. Despite overall challenges faced in short-haul markets, individual markets still recorded growth, it said, adding that the SAR saw rising arrivals from Singapore, Malaysia and India thanks to both school and public holidays there. “A series of major concerts, sporting events and international meetings, incentives, conventions and exhibitions (Mice) events held throughout the month, together with a strong festive winter atmosphere across the city and an exciting line-up of activities, further enhanced Hong Kong’s appeal as a travel destination,” it said. The board said it would continue to attract more visitors to the city through mega events, Mice tourism and festive celebrations.
+
+Edited by Tony Sabine
+
+> 原文出處：[November surge helps visitor numbers surge past 2025](https://news.rthk.hk/rthk/en/component/k2/1881469-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### UK accuses Russia of cyberattack on energy sector
 
 *2026-12-14 16:49*
@@ -929,39 +969,3 @@ Overnight blasts at a Serbian military explosives factory near the country's cap
 Last updated: 2026-12-12 HKT 16:40
 
 > 原文出處：[At least 700 injured in blasts at Serbian factory](https://news.rthk.hk/rthk/en/component/k2/1881273-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### OpenAI sets up first Chinese unit in electronics push
-
-*2026-12-12 15:06｜Robert Yeap*
-
-OpenAI sets up first Chinese unit in electronics push
-
-2026-12-12 HKT 15:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881265_1_20261212123722.jpg&q=75" alt="OpenAI says its Shanghai unit has been set up to support supply-chain operations. Illustration: Reuters"></div>
-
-OpenAI says its Shanghai unit has been set up to support supply-chain operations. Illustration: Reuters
-
-ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainland as it expands into consumer electronics, an industry with supply chains heavily concentrated in the world's second-biggest economy. OpenAI acquired a hardware startup founded by former Apple design chief Jony Ive in a US$6.5 billion deal last year. It has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket AI device and approached Goertek, another Chinese supplier to Apple, for components, according to tech-focused publication The Information, which cited people familiar with the matter. An OpenAI spokesperson said the unit, Aolian (Shanghai) Supply Chain Management, was established to support supply-chain operations. The spokesperson said OpenAI needed to source some specialised components from Chinese suppliers, as did other US technology companies developing consumer hardware, including Apple, Google, Meta and Amazon. "We already have some manufacturing operations underway in the US and our goal is to expand domestic production over time, creating American jobs and strengthening American innovation," the spokesperson said. In January this year, OpenAI issued a public call for US manufacturers to submit proposals for everything from components to final assembly. Registered in Shanghai's free trade zone on October 12, its listed business activities include software development, industrial design and the sale of electronic products and machinery. (Reuters)
-
-> 原文出處：[OpenAI sets up first Chinese unit in electronics push](https://news.rthk.hk/rthk/en/component/k2/1881265-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Mable Chan says bus fare hikes 'difficult but needed'
-
-*2026-12-12 14:58*
-
-Mable Chan says bus fare hikes 'difficult but needed'
-
-2026-12-12 HKT 14:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881271_1_20261212141224.jpg&q=75" alt="Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK"></div>
-
-Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK
-
-Secretary for Transport and Logistics Mable Chan described the upcoming bus fare increases as a difficult but necessary step to keep operators financially viable and services stable. Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares by 7.3 percent to nine percent starting January 3. Speaking on a television programme on Saturday, Chan said passenger numbers had not shown clear growth and that two years of wage increases and higher fuel costs had left bus companies under financial pressures. "If fares are not reasonably adjusted at an appropriate time, you will see them facing in the coming year or two a situation where they cannot make ends meet," she said. "This will also greatly affect bus companies’ investment in maintaining stable, reliable and efficient service performance in the future as well as affect the public’s riding experience." Chan said handling fare increase applications has always made for relatively difficult decisions. "When we consider them, especially looking ahead, we very much hope to have some changes and optimisation in a broader direction," she said. Regarding suggestions that a fuel fund be set up for bus companies, or that a fuel surcharge adjustable up or down be levied, Chan pointed out that the government had already implemented a Franchised Bus Toll Exemption Fund - a financial account maintained by each franchised bus operator to hold money saved from government tunnel and road toll waivers. "If bus companies’ routes pass through some tolled tunnels or trunk roads, the tunnel fees we collect are placed with their respective bus companies," she said. "In fact, in the past, when handling bus companies’ fare increase applications, when we approved an increase, we would first use this toll-exemption fund to provide relief and reduction, as well as play a role in stabilising fare increases." She also urged the companies to expand non-fare revenue, such as developing more sightseeing routes and subletting depot charging facilities to other commercial vehicles for daytime charging.
-
-> 原文出處：[Mable Chan says bus fare hikes 'difficult but needed'](https://news.rthk.hk/rthk/en/component/k2/1881271-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

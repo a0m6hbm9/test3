@@ -210,11 +210,85 @@
 
 
 ---
+### NBA：雷霆 116-110 速龍
+
+*2026-12-14 17:41｜澳廣視 TDM（澳門廣播電視）*
+
+NBA，奧克拉荷馬城雷霆主場116比110擊敗多倫多速龍，連贏兩場，排西岸第十位。
+
+藍衫的雷霆賽前因夏頓史甸背部痙攣未能上陣，加上多名主力長期養傷，主場對速龍一戰，相比開季首場五名核心正選，只剩下基祖斯阿歷辛達孤獨在場上，首節獨取13分，第二節有其他隊友接力，無人看管的麥卡恩在外線出手，今場三分球六射四中，貢獻17分。
+
+雷霆打出一波攻勢拉開，新秀馬拿在籃底強攻，這位2米21的西班牙中鋒，都交出17分及搶到12個籃板球的雙雙數據，還有4次封阻，一度落後雙位數的速龍，半場追至5分差距，第三節速龍打出34比26，反超前3分。
+
+不過進入最後一節，雷霆即刻著火，早已準備的史托斯接球後，隨即起手射入三分球，拉開4分差距，主場球迷落力打氣，球員都識做，攻入全場最高32分及4次助攻的基祖斯阿歷辛達，完成快攻，這節雙方最大分差只有7分，餘下5分鐘戰情緊張，這場巴列特進帳16分，聯手交出24分的史葛迪班尼斯，速龍一度追至1分距離，不過防守上，專注看著基祖斯阿歷辛達，走漏了麥卡恩，被麥卡恩射入三分球，最後2分鐘，雷霆頂著速龍的追擊，結果贏116比110，取得兩連勝，位列西岸第十，速龍排東岸第八。
+
+> 原文出處：[NBA：雷霆 116-110 速龍](https://www.tdm.com.mo/zh-hant/news/1272723)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 校企合作推動量子通訊研究
+
+*2026-12-14 17:22｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbbc9759ce52123a5687129d050558481.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d5253fb88a4c7eb03d6ea616387fbdb.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff5c6330187f34e8878fc3ef35c5bbd0d.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1be042dfbe6ee517878e0059798283e0.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb61713488971d873fafbdbbc599b1697.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fea19f042c38259cafb39c61bc52cc16f.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F26095929869f9f02db84ec735dc26f27.jpg&q=75"></div>
+
+(澳門電台消息) 澳門科技大學與澳門電訊推進產研合作，成立量子通訊聯合研發中心，並正式啟動澳門量子網。
+
+澳門電訊網絡及服務拓展總監盧杰俊表示，量子加密技術可更有效防禦及抵抗黑客竊取和篡改資訊，以及 AI的攻擊等。目前量子通訊網以“試點”方式，率先與澳科大建立安全通訊連線，加密科研數據，未來期望擴大試點至智慧金融、醫療、政務、公共基礎設施及教育領域，並打造琴澳和大灣區跨域量子通訊連線，讓跨境資料、金融等高敏感價值資料得到保障，促進大灣區數據流通。
+
+科大副校長陳勇表示，量子科技屬新興技術，科大將整合校內師資，物色專門教授，成立專門的量子科技研究方向，並與內地相關科技中心合作，培養更多人才。 (林梓宏 李芬艷)
+
+> 原文出處：[校企合作推動量子通訊研究](https://www.tdm.com.mo/zh-hant/news/1272720)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 內地整治職業技能評價虛假宣傳等亂象
+
+*2026-12-14 17:20｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9fc46c55f79875a7ce19fcd73af9e318.jpg&q=75"></div>
+
+(澳門電台消息) 內地整治職業技能評價領域虛假宣傳、假冒權威、違規收費等亂象，重點整治使用“包過”、“代考”、“免考”、“內部推薦”等噱頭作欺詐的行為。
+
+人力資源社會保障部、中央網信辦和公安部等部門日前聯合發布通知，加強職業技能評價協同監管，包括嚴禁違規使用國徽、政府部門徽標及“國家”、“全國”等字樣；嚴厲查處收費標準不公開、非法制售證書等違法違規行為。(鄭家賜 李美琪)
+
+> 原文出處：[內地整治職業技能評價虛假宣傳等亂象](https://www.tdm.com.mo/zh-hant/news/1272699)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 市諮會續推動市政工作緊貼民情民意
+
+*2026-12-14 17:19｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbad7ebcf3b6817721cf7c70438a4760d.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fce821441713d2fd9cd2c064f1709b477.jpg&q=75"></div>
+
+(澳門電台消息) 市政諮詢委員會舉行特別大會，審議並一致通過 2026年度工作報告。市諮會主席許樂敏表示，全體委員未來將繼續透過所屬社團與專業網絡深入社區，持續跟進及梳理不同的民生個案，推動市政工作緊貼民情民意；堅持在行政主導下深化良性互動，發揮諮政實效，緊扣特區政府總體施政方針，將民生意見與專業智慧融入市政決策。
+
+市諮會在今年(2026年)共召開 24次全體大會及 17次專題小組會議；首次就專題研究開展系統性社團拜訪，累計開展 8場拜訪，聽取 11個社團意見，經整合後形成兼具民意基礎與專業建言的專題報告；完成 4份專題研究報告及 5份意見書，亦參與 40項市政署活動與交流，並實地視察 12項市政設施。 (譚偉浩 雷翠雲)
+
+> 原文出處：[市諮會續推動市政工作緊貼民情民意](https://www.tdm.com.mo/zh-hant/news/1272717)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 內地漢涉直播賭局被捕
 
 *2026-12-14 17:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbe83bad190a3b98a74b9bdd45bd78d06.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5cd2d6dd1b7e4792b048d8e8c835bee5.jpg&q=75"></div>
 
 (澳門電台消息) 司警拘捕 24歲內地男子，涉嫌在娛樂場不法直播賭局，嫌疑人經調查後被移送檢察院。
 
@@ -1671,83 +1745,3 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 財政局資料顯示，1至 11月公共財政總收入近 1,105.4億元，當中博彩稅收佔 81.3%。期內總開支近 833億元，按年減少約 3.3%。至 11月底公共財政結餘 272.5億元，按年增加 24.9%。 (陳彩新 李芬艷)
 
 > 原文出處：[公共財政至11月底結餘272億元](https://www.tdm.com.mo/zh-hant/news/1272336)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 傷健同行挑戰賽冀關注無障礙建設
-
-*2026-12-13 16:29｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1529d014c8406e189fdff49b93223ff6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5752f52992d49cb531573568b12727fa.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa2880e52c1fb3a20ef38f977f5a39fd2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F54c78fdf86c0c392d1bd3cbbc80b3ced.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb8f847624995a10284864edaf16bc798.jpg&q=75"></div>
-
-(澳門電台消息) 有協會舉行“傷健同行”大灣區無障礙挑戰賽，邀請大灣區傷健人士與本澳參賽者組隊完成挑戰，希望喚起社會對無障礙環境建設的關注，鼓勵年輕人投身社會服務。
-
-活動由黑沙環青年義務工作者協會主辦，今屆吸引來自 10間學校、超過 25支隊伍參與，挑戰賽分為同行組和體驗組，其中同行組由傷健伙伴共同組建，均需要在限時內到本澳北區、中區和南區完成指定關卡。
-
-黑沙環青年義務工作者協會會長譚文健稱，相信透過遊戲中的路線與關卡，可以讓參加者親身感受城市環境中可能存在的障礙，促進社區建設更為友善；並期望透過活動配合特區政府的無障礙建設步伐，鼓勵更多青年投身社會服務、融入大灣區發展大局。(蔡宛凌 李芬艷)
-
-> 原文出處：[傷健同行挑戰賽冀關注無障礙建設](https://www.tdm.com.mo/zh-hant/news/1272333)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 耆青同台獻藝促進代際共融
-
-*2026-12-13 16:10｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff854405cb432c8ca839a4a20cdacfc66.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F796a64078894b6b946b5a70f9822ce6c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe66a65cf0cababd2685e70ba9d28b3e0.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac88ab740c38281f9cd3b349a793b14d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F074e8661f53c2ffecc2a2f0889f537c8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb4c177175f8b3375bc7faf61789625e6.jpg&q=75"></div>
-
-(澳門電台消息) 中華青年展志協進會主辦長者展才活動，今屆共有 12支隊伍參賽，節目涵蓋男聲小組唱、柔力球、太極及樂隊演奏等，由青年義工與長者同台演繹，實現跨代互動交流。
-
-協進會會長馬志容致辭時表示，活動舉辦至第 17屆，搭建起澳門跨代溝通的舞台，得到社會各界認同與支持，成為弘揚敬老愛老、推動代際共融的品牌活動。她期望透過活動，在全社會營造敬老、親老、助老的良好風氣，也期盼青年繼續懷抱熱誠，攜手長者，共同建設溫暖有愛的澳門社區。 (謝娜娜 梁婉琦)
-
-> 原文出處：[耆青同台獻藝促進代際共融](https://www.tdm.com.mo/zh-hant/news/1272330)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 以色列總理艾森科特任命新任駐美大使
-
-*2026-12-13 15:40｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F781f6854ac7ff67f3bca9f9ebf93084a.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe38f59de5aa409417a39f1fdcca73a1a.jpg&q=75"></div>
-
-(澳門電台消息) 以色列總理艾森科特任命現任以色列駐德國大使普羅索爾為新任駐美國大使。以色列官員表示，有關任命由艾森科特和新任外長拉皮德共同決定。
-
-現年 68歲的普羅索爾是資深外交官，曾任以色列外交部總司長、以色列常駐聯合國代表及駐英國大使。
-
-早前有分析指，以色列新任大使將重點處理以美關係從“援助”轉為“夥伴”的談判，以及在伊朗問題上的合作等。(鄭家賜 李美琪)
-
-> 原文出處：[以色列總理艾森科特任命新任駐美大使](https://www.tdm.com.mo/zh-hant/news/1272318)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 女籃聯賽：大昌 38-75 昊青，火鳥 78-34 赤兔
-
-*2026-12-13 15:39｜澳廣視 TDM（澳門廣播電視）*
-
-全澳籃球聯賽女子公開組，昊青75比38大勝大昌，連贏四場，排B組首位。
-
-身處B組藍衫的昊青賽前三連勝，接著面對大昌，雖然只有八人出戰，但展現出壓倒性的優勢，莫秋萍和余淑華聯手包辦球隊首19分，其中莫秋萍首節已取得雙位數得分，全場共有15分進帳，助昊青大比數24比7領先，進入第二節大昌逐漸回勇，隨後製造不少威脅給對手，但要收窄差距並不容易，半場過後仍落後20分昊青並未放慢節奏，餘下時間保持強攻，不斷拉開優勢令勝負失去懸念，結果昊青75比38大勝大昌，連贏四場，排B組首位。
-
-同組另一場，白衫的火鳥迎戰赤兔，只有在首節拉成均勢，鬥至13平手，分水嶺在第二節出現，同樣形成一面倒戰況，戴婉琪和勞美欣合力搶分，協助火鳥單這節領先21比5拉開距離，之後都能保持強勢，區藹瑩尾段更接連得手，射入全場最高18分，結果火鳥78比34大勝赤兔，暫時取得兩勝一負。
-
-> 原文出處：[女籃聯賽：大昌 38-75 昊青，火鳥 78-34 赤兔](https://www.tdm.com.mo/zh-hant/news/1272315)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準

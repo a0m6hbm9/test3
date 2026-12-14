@@ -20,7 +20,7 @@ The mother tells BBC Newsnight she never suspected her husband's sexual abuse, a
 ---
 ### Burnham will call out Putin if he joins G20 via video
 
-*2026-12-14 08:13*
+*2026-12-14 09:15*
 
 The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
 
@@ -48,63 +48,13 @@ The group argue the Duke of Sussex's protection should be considered as he is "o
 
 
 ---
-### Survivors to address grooming gangs inquiry as public hearings begin
+### Scores killed as earthquake strikes mountainous Chinese region
 
-*2026-12-14 02:09*
+*2026-12-14 09:19*
 
-The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.
+Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.
 
-> 原文出處：[Survivors to address grooming gangs inquiry as public hearings begin](https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Man City appeal against financial breaches verdict set to start
-
-*2026-12-14 08:44*
-
-Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.
-
-> 原文出處：[Man City appeal against financial breaches verdict set to start](https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma
-
-*2026-12-14 01:09*
-
-Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.
-
-> 原文出處：[What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma](https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### China earthquake kills 61 as rescuers search for survivors in freezing weather
-
-*2026-12-14 05:33*
-
-Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.
-
-> 原文出處：[China earthquake kills 61 as rescuers search for survivors in freezing weather](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Anthropic boss says 'we don't know how' AI models work
-
-*2026-12-14 04:45*
-
-"It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.
-
-> 原文出處：[Anthropic boss says 'we don't know how' AI models work](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Should I ask my family to pay towards Christmas dinner?
-
-*2026-12-14 00:01*
-
-Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
-
-> 原文出處：[Should I ask my family to pay towards Christmas dinner?](https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Scores killed as earthquake strikes mountainous Chinese region](https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -118,6 +68,36 @@ Manchester United are facing up to the real prospect of being bottom of the Prem
 
 
 ---
+### What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma
+
+*2026-12-14 01:09*
+
+Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.
+
+> 原文出處：[What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma](https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Vasseur resigns as Ferrari team boss
+
+*2026-12-14 09:40*
+
+Frederic Vasseur resigns as Ferrari team principal with immediate effect.
+
+> 原文出處：[Vasseur resigns as Ferrari team boss](https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Should I ask my family to pay towards Christmas dinner?
+
+*2026-12-14 00:01*
+
+Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
+
+> 原文出處：[Should I ask my family to pay towards Christmas dinner?](https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### A year on from Bondi shooting, a divided Australia looks for hope
 
 *2026-12-13 19:02*
@@ -125,16 +105,6 @@ Manchester United are facing up to the real prospect of being bottom of the Prem
 Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
 
 > 原文出處：[A year on from Bondi shooting, a divided Australia looks for hope](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### The Papers: 'I will call out Putin' and 'Kane hits target'
-
-*2026-12-14 06:30*
-
-G20 summit tensions and Harry Kane's top sports honour make headlines in Monday's papers.
-
-> 原文出處：[The Papers: 'I will call out Putin' and 'Kane hits target'](https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -168,6 +138,26 @@ The musician and campaigner was given infected blood at a children's hospital wh
 
 
 ---
+### Anthropic boss says 'we don't know how' AI models work
+
+*2026-12-14 04:45*
+
+"It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.
+
+> 原文出處：[Anthropic boss says 'we don't know how' AI models work](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Man City appeal against financial breaches verdict set to start
+
+*2026-12-14 08:44*
+
+Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.
+
+> 原文出處：[Man City appeal against financial breaches verdict set to start](https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Kane wins BBC Sports Personality of the Year 2026
 
 *2026-12-13 19:42*
@@ -185,16 +175,6 @@ England captain Harry Kane is named BBC Sports Personality of the Year and Men's
 Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.
 
 > 原文出處：[Customers pay thousands for garden rooms that were never built](https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Israel's new foreign minister says suffering of Gazans is 'human tragedy'
-
-*2026-12-13 18:45*
-
-In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
-
-> 原文出處：[Israel's new foreign minister says suffering of Gazans is 'human tragedy'](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -225,16 +205,6 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 Violence has also raised concerns ahead of the January 2027 presidential election.
 
 > 原文出處：[Nigeria ranks world's second-deadliest conflict nation after Ukraine](https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Serbia explosion death toll rises to 14 as thousands still displaced
-
-*2026-12-13 20:59*
-
-The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
-
-> 原文出處：[Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -278,13 +248,13 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-### Battles England must win to have any chance of beating SA
+### Carse recalled and in contention for first Test
 
-*2026-12-14 07:32*
+*2026-12-14 09:32*
 
-The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.
+Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.
 
-> 原文出處：[Battles England must win to have any chance of beating SA](https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Carse recalled and in contention for first Test](https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -305,13 +275,3 @@ Bristol Bears announce a deal to bring New Zealand star Beauden Barrett to Engli
 The Buffalo Bills bounce back to beat the Green Bay Packers while the San Francisco 49ers become the first team to book their spot in the NFL play-offs.
 
 > 原文出處：[Bills deny Packers as 49ers book play-off spot - NFL week 14](https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Aston Martin ditch sponsor that supplies Israeli army
-
-*2026-12-13 21:14*
-
-Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.
-
-> 原文出處：[Aston Martin ditch sponsor that supplies Israeli army](https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

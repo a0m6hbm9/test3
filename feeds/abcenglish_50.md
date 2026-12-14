@@ -1,3 +1,39 @@
+### UK 'almost certain' Russia behind June energy sector cyber attack
+
+*2026-12-14 09:46*
+
+British Prime Minister Andy Burnham has accused Russia of being behind a cyber attack on the UK's energy sector in June.
+
+標籤：Cyber Security、Cyber Crime
+
+> 原文出處：[UK 'almost certain' Russia behind June energy sector cyber attack](https://www.abc.net.au/news/2026-12-14/uk-accuses-russia-of-energy-cyber-attack/107499214)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Nurses and midwives rally as pay negotiations continue with NT government
+
+*2026-12-14 09:28｜Tilda Colling and Elsie Lange*
+
+Hundreds of nurses and midwives have walked out of several hospitals across the NT, with the union promising escalated industrial action will "disrupt" the region's health system until a better wage is offered.
+
+標籤：Health Administration、Unions、Nurses、State and Territory Government、Wages and Benefits
+
+> 原文出處：[Nurses and midwives rally as pay negotiations continue with NT government](https://www.abc.net.au/news/2026-12-14/nurse-midwife-health-union-rally-nt-government-pay-negotiations/107498800)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### NT teenager charged with terror offences loses second bail bid
+
+*2026-12-14 09:19｜Olivana Lathouris*
+
+A 14-year-old boy, charged with terror offences, will spend Christmas behind bars after a bail application was knocked back in court for the second time.
+
+標籤：Courts
+
+> 原文出處：[NT teenager charged with terror offences loses second bail bid](https://www.abc.net.au/news/2026-12-14/teenage-boy-charged-with-terror-offences-loses-bail-bid/107496712)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Teen on machete assault charge against pregnant scooter rider denied bail
 
 *2026-12-14 09:00｜Liam McNally*
@@ -259,39 +295,3 @@ The 35-year-old was arrested in December last year, and charged with one count e
 標籤：Courts
 
 > 原文出處：[Former Broncos player Joshua McGuire pleads guilty to assaulting child](https://www.abc.net.au/news/2026-12-14/qld-josh-mcguire-pleads-guilty-to-assaulting-child/107496190)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Public hearing into troubled cardiology department won't happen before year's end
-
-*2026-12-14 05:11｜Emmy Groves and Annabel Whitehouse*
-
-A parliamentary committee has ruled out holding a public hearing into Canberra Hospital's cardiology department by the end of the week.
-
-標籤：Public Health
-
-> 原文出處：[Public hearing into troubled cardiology department won't happen before year's end](https://www.abc.net.au/news/2026-12-14/act-health-minister-calls-for-public-hearing-cardiology/107496624)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Adelaide 36ers sack coach Trevor Gleeson
-
-*2026-12-14 05:07*
-
-Gleeson was only appointed to the role in May, after his predecessor Mike Wells quit a month on from the 36ers losing the NBL championship series in a decisive match against Sydney Kings.
-
-標籤：Basketball、NBL
-
-> 原文出處：[Adelaide 36ers sack coach Trevor Gleeson](https://www.abc.net.au/news/2026-12-14/adelaide-36ers-coach-trevor-gleeson-sacked/107496666)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Australian man died in Bali after drug-fuelled party, inquest hears
-
-*2026-12-14 05:05｜Lottie Twyford*
-
-An inquest into the death of a 23-year-old Australian man in Bali has been played distressing CCTV audio of the minutes after his friend pulled him cold and unresponsive from a pool.
-
-標籤：Courts
-
-> 原文出處：[Australian man died in Bali after drug-fuelled party, inquest hears](https://www.abc.net.au/news/2026-12-14/qld-inquest-into-death-of-australian-in-bali/107497724)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

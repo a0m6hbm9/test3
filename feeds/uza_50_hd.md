@@ -82,6 +82,18 @@
 
 
 ---
+### 中国地震造成至少61人死亡
+
+*2026-12-14 14:24｜Sherzod Isayev*
+
+中国西北部发生5.8级地震，造成至少61人死亡。这场自然灾害对甘肃省居民点造成了严重破坏。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2020%2F10%2F05%2F07%2F29%2Fka3556cKr7SzGTjeBGx3tTykoOQuojZM_low.jpg&q=75" alt="在中国地震造成63人受伤"></div><p align="center"><em>在中国地震造成63人受伤</em></p>
+
+> 原文出處：[中国地震造成至少61人死亡](https://uza.uz/cn/posts/61_958773)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 青年柔道选手登上全国锦标赛榻榻米
 
 *2026-12-14 13:45｜Sherzod Isayev*
@@ -232,20 +244,6 @@
 
 
 ---
-### 乌兹别克斯坦—哈萨克斯坦：战略伙伴与同盟关系将进一步巩固
-
-*2026-12-12 10:00｜Sherzod Isayev*
-
-哈萨克斯坦共和国驻乌兹别克斯坦特命全权大使叶拉利·图格扎诺夫访问了最高会议参议院。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F19%2F16%2F23%2Fnc2l2BZ7m2y9PGu2slOaa9JgZTRefgHc_low.jpg&q=75" alt="乌兹别克斯坦总统强调了进一步扩大与哈萨克斯坦多方面合作的重要性"></div>
-
-乌兹别克斯坦总统强调了进一步扩大与哈萨克斯坦多方面合作的重要性
-
-> 原文出處：[乌兹别克斯坦—哈萨克斯坦：战略伙伴与同盟关系将进一步巩固](https://uza.uz/cn/posts/post_957798)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 辛多罗夫—古克什：第8轮双方选择和棋
 
 *2026-12-03 22:00｜Sherzod Isayev*
@@ -271,6 +269,20 @@
 乌兹别克斯坦跻身增长最快的旅游目的地之列
 
 > 原文出處：[《海湾时报》：乌兹别克斯坦的旅游潜力受到世界关注](https://uza.uz/cn/posts/post_946788)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 乌兹别克斯坦—哈萨克斯坦：战略伙伴与同盟关系将进一步巩固
+
+*2026-12-12 10:00｜Sherzod Isayev*
+
+哈萨克斯坦共和国驻乌兹别克斯坦特命全权大使叶拉利·图格扎诺夫访问了最高会议参议院。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F19%2F16%2F23%2Fnc2l2BZ7m2y9PGu2slOaa9JgZTRefgHc_low.jpg&q=75" alt="乌兹别克斯坦总统强调了进一步扩大与哈萨克斯坦多方面合作的重要性"></div>
+
+乌兹别克斯坦总统强调了进一步扩大与哈萨克斯坦多方面合作的重要性
+
+> 原文出處：[乌兹别克斯坦—哈萨克斯坦：战略伙伴与同盟关系将进一步巩固](https://uza.uz/cn/posts/post_957798)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -657,17 +669,3 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75" alt="宪法加强了对保护家庭、儿童权利的保障"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
 
 > 原文出處：[“宪法之旅”：为儿童创作了首部互动法律书籍和动画片](https://uza.uz/cn/posts/_940529)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 在塔什干举行了约旦国王著作的推介会
-
-*2026-11-17 15:12｜Sherzod Isayev*
-
-在塔什干中亚国际研究所举行了约旦国王阿卜杜拉二世著作《我们最后的最佳机会：危险时期对和平的追求》的推介会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F24%2F17%2F23%2F8SxFIngLChZEk4OlqHm0V7qq7HxWgg35_low.jpg&q=75" alt="乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章"></div>
-
-乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章
-
-> 原文出處：[在塔什干举行了约旦国王著作的推介会](https://uza.uz/cn/posts/_939344)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準

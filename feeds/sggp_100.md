@@ -240,7 +240,7 @@
 ---
 ### 2026年越南国际国防展签署逾10亿美元合同
 
-*2026-12-14 11:55｜陈留*
+*2026-12-14 11:55｜更新：2026-12-14 16:48｜陈留*
 
 据国防部12月14日上午更新的信息，越南国际国防展期间共签署23份商业合同，总额逾10亿美元及4490亿元。
 
@@ -363,22 +363,6 @@
 標籤：第十届全国体育运动会、胡志明市体育代表团、团体总成绩第一、197枚金牌、河内体育代表团、军队体育代表团、36个体育代表团、文化体育旅游部奖励旗帜、岘港市承办2030年运动会、会旗交接仪式
 
 > 原文出處：[2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一](https://cn.sggp.org.vn/2026%E5%B9%B4%E7%AC%AC%E5%8D%81%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%BD%93%E8%82%B2%E8%BF%90%E5%8A%A8%E4%BC%9A%E9%97%AD%E5%B9%95%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BD%93%E8%82%B2%E4%BB%A3%E8%A1%A8%E5%9B%A2%E8%8D%A3%E8%8E%B7%E5%9B%A2%E4%BD%93%E6%80%BB%E6%88%90%E7%BB%A9%E7%AC%AC%E4%B8%80-post147640.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 慈裕医院启用400张医保服务病床
-
-*2026-12-13 11:04｜更新：2026-12-13 17:02｜诚山*
-
-12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
-
-越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
-
-標籤：慈裕医院、医保服务病床、医疗保险、医院改造升级、诊疗质量、现代化医疗设施、医疗服务公平性、卫生部长陶红兰、医院管理效能、患者护理质量
-
-> 原文出處：[慈裕医院启用400张医保服务病床](https://cn.sggp.org.vn/%E6%85%88%E8%A3%95%E5%8C%BB%E9%99%A2%E5%90%AF%E7%94%A8400%E5%BC%A0%E5%8C%BB%E4%BF%9D%E6%9C%8D%E5%8A%A1%E7%97%85%E5%BA%8A-post147636.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -554,6 +538,22 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+### T&T集团与美国合作伙伴在越合作生产生物碳
+
+*2026-12-14 16:40*
+
+当地时间12月13日下午（河内时间12月14日凌晨），在美国佛罗里达州迈阿密市，在越美两国高层领导人的共同见证下，由企业家杜光显执掌的T&T集团（T&T Group）、美国阪和公司（Hanwa American Corp.，隶属于日本阪和兴业集团的成员企业）以及美国国家碳技术公司（National Carbon Technologies，商号为Aymium）正式交换了关于在越南合作建设生物碳（biocarbon）及富氢合成气（hydrogen-rich syngas）生产工厂的谅解备忘录。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：美国、佛罗里达州、迈阿密市、越美两国高层领导人、T&T集团、美国阪和公司（Hanwa American Corp)、美国国家碳技术公司（National Carbon Technologies)、生物碳（biocarbon）、富氢合成气（hydrogen-rich syngas）、二十国集团（G20）峰会
+
+> 原文出處：[T&T集团与美国合作伙伴在越合作生产生物碳](https://cn.sggp.org.vn/tt%E9%9B%86%E5%9B%A2%E4%B8%8E%E7%BE%8E%E5%9B%BD%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%9C%A8%E8%B6%8A%E5%90%88%E4%BD%9C%E7%94%9F%E4%BA%A7%E7%94%9F%E7%89%A9%E7%A2%B3-post147690.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味
 
 *2026-12-03 10:01*
@@ -602,19 +602,19 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 菲律宾坎拉翁火山连续发生两次喷发
+### 中国甘肃地震：遇难人数增至61人
 
-*2026-12-13 19:43*
+*2026-12-14 16:20｜庆兴*
 
-据中新网报道， 菲律宾火山地震研究所12月13日表示，坎拉翁火山当天清晨连续发生两次中等强度爆发式喷发，前后历时17分钟。西内格罗斯省两地出现火山灰飘落。目前，该火山维持2级警戒。
+12月14日下午，中国官方表示，发生在该国西北部地区的5.8级地震已造成61人死亡，另有120多人受伤，数千栋房屋倒塌或受损。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
-標籤：菲律宾、火山、内格罗斯岛、坎拉翁火山、菲火山地震研究所、火山灰柱、阿尔拜省、马荣火山、八打雁省、塔阿尔火山
+標籤：中国、国家主席、习近平、甘肃省、消防救援队伍、白银市、会宁县、发生地震、房屋倒塌、美国
 
-> 原文出處：[菲律宾坎拉翁火山连续发生两次喷发](https://cn.sggp.org.vn/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%9D%8E%E6%8B%89%E7%BF%81%E7%81%AB%E5%B1%B1%E8%BF%9E%E7%BB%AD%E5%8F%91%E7%94%9F%E4%B8%A4%E6%AC%A1%E5%96%B7%E5%8F%91-post147660.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[中国甘肃地震：遇难人数增至61人](https://cn.sggp.org.vn/%E4%B8%AD%E5%9B%BD%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E9%81%87%E9%9A%BE%E4%BA%BA%E6%95%B0%E5%A2%9E%E8%87%B361%E4%BA%BA-post147691.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -791,6 +791,22 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 標籤：老街省全科医院、中央眼科医院、眼球、眼角膜、充电、易燃物品、发生爆炸、摘除手术
 
 > 原文出處：[手机充电时发生爆炸 12岁男童痛失右眼球](https://cn.sggp.org.vn/%E6%89%8B%E6%9C%BA%E5%85%85%E7%94%B5%E6%97%B6%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8-12%E5%B2%81%E7%94%B7%E7%AB%A5%E7%97%9B%E5%A4%B1%E5%8F%B3%E7%9C%BC%E7%90%83-post147656.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 慈裕医院启用400张医保服务病床
+
+*2026-12-13 11:04｜更新：2026-12-13 17:02｜诚山*
+
+12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+
+越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
+
+標籤：慈裕医院、医保服务病床、医疗保险、医院改造升级、诊疗质量、现代化医疗设施、医疗服务公平性、卫生部长陶红兰、医院管理效能、患者护理质量
+
+> 原文出處：[慈裕医院启用400张医保服务病床](https://cn.sggp.org.vn/%E6%85%88%E8%A3%95%E5%8C%BB%E9%99%A2%E5%90%AF%E7%94%A8400%E5%BC%A0%E5%8C%BB%E4%BF%9D%E6%9C%8D%E5%8A%A1%E7%97%85%E5%BA%8A-post147636.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1095,6 +1111,22 @@ quangcaohoavan09@gmail.com;
 標籤：華文西貢解放日報—29/07/2025
 
 > 原文出處：[華文西貢解放日報—29/07/2025](https://cn.sggp.org.vn/%E8%8F%AF%E6%96%87%E8%A5%BF%E8%B2%A2%E8%A7%A3%E6%94%BE%E6%97%A5%E5%A0%B129072025-post125072.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 菲律宾坎拉翁火山连续发生两次喷发
+
+*2026-12-13 19:43*
+
+据中新网报道， 菲律宾火山地震研究所12月13日表示，坎拉翁火山当天清晨连续发生两次中等强度爆发式喷发，前后历时17分钟。西内格罗斯省两地出现火山灰飘落。目前，该火山维持2级警戒。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+標籤：菲律宾、火山、内格罗斯岛、坎拉翁火山、菲火山地震研究所、火山灰柱、阿尔拜省、马荣火山、八打雁省、塔阿尔火山
+
+> 原文出處：[菲律宾坎拉翁火山连续发生两次喷发](https://cn.sggp.org.vn/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%9D%8E%E6%8B%89%E7%BF%81%E7%81%AB%E5%B1%B1%E8%BF%9E%E7%BB%AD%E5%8F%91%E7%94%9F%E4%B8%A4%E6%AC%A1%E5%96%B7%E5%8F%91-post147660.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1667,35 +1699,3 @@ quangcaohoavan09@gmail.com;
 標籤：胡志明市、平富、平仙、平西、富林、少年儿童、第六郡少年宫、平仙坊人委会、阮文良街、郑氏贤珍
 
 > 原文出處：[投资总额近1340亿元的第六郡少年宫正式落成](https://cn.sggp.org.vn/%E6%8A%95%E8%B5%84%E6%80%BB%E9%A2%9D%E8%BF%911340%E4%BA%BF%E5%85%83%E7%9A%84%E7%AC%AC%E5%85%AD%E9%83%A1%E5%B0%91%E5%B9%B4%E5%AE%AB%E6%AD%A3%E5%BC%8F%E8%90%BD%E6%88%90-post147611.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 呼吁提供关于征集寻找堤岸坛庙区域的烈士遗骸相关线索
-
-*2026-12-12 13:48｜孟胜、秋怀*
-
-12月12日上午，第七军区关于寻找、归集和确认烈士遗骸身份指委会（第七军区515号指委会）发出呼吁书，呼吁社会各界提供关于胡志明市鸣凤坊堤岸坛庙区域烈士陵墓的相关信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
-
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
-
-標籤：胡志明市、第七军区515号指委会、市司令部、阮黄河上校、阮国庆上校、鸣凤坊、富寿街、堤岸坛庙、新山一机场、首都别区
-
-> 原文出處：[呼吁提供关于征集寻找堤岸坛庙区域的烈士遗骸相关线索](https://cn.sggp.org.vn/%E5%91%BC%E5%90%81%E6%8F%90%E4%BE%9B%E5%85%B3%E4%BA%8E%E5%BE%81%E9%9B%86%E5%AF%BB%E6%89%BE%E5%A0%A4%E5%B2%B8%E5%9D%9B%E5%BA%99%E5%8C%BA%E5%9F%9F%E7%9A%84%E7%83%88%E5%A3%AB%E9%81%97%E9%AA%B8%E7%9B%B8%E5%85%B3%E7%BA%BF%E7%B4%A2-post147608.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 模范少数民族青年绽放光彩
-
-*2026-12-12 12:45｜更新：2026-12-12 12:45｜林源*
-
-12月12日上午，由2026年133名优秀且具代表性的少数民族大中学生及青年组成的代表团出席了向胡志明主席报功仪式、瞻仰胡志明主席陵，并在文庙—国子监举行了留名金榜仪式。表彰大会则于同日晚上在河内隆重举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
-
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
-
-標籤：民族与宗教部、教育与培训部、越南祖国阵线中央委员会、大中学生、优秀少数民族、伊通、胡志明主席报功仪式、瞻仰胡志明主席陵、在文庙—国子监举行了留名金榜仪式
-
-> 原文出處：[模范少数民族青年绽放光彩](https://cn.sggp.org.vn/%E6%A8%A1%E8%8C%83%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F%E9%9D%92%E5%B9%B4%E7%BB%BD%E6%94%BE%E5%85%89%E5%BD%A9-post147603.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準

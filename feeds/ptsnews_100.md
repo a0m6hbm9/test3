@@ -1,3 +1,71 @@
+### 中國甘肅發生規模5.8地震 已知釀61人死亡、逾百人受傷 ｜ 公視新聞 PNN
+
+*2026-12-14 16:37｜更新：2026-12-14 16:48｜吳思嬋*
+
+中國甘肅地區今（14）日清晨發生規模5.8地震，造成當地農村多處建築物倒塌，根據中國官媒報導，截至今日下午13時，已造成61人死亡、100多人受傷，當地政府已派遣救援人員與民兵前往災區，但由於當地氣溫已降至0℃以下，降雪與路面結冰，均造成救災難度增加。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304845%2Fconversions%2FbN5zWhS7Z6b2rqU32pKGDxJ8LHPswHfgVodmOCqE-cover_lg.webp&q=75" alt="中國甘肅地區14日清晨發生規模5.8地震，釀61人死亡。（圖／法新社）"></div><p align="center"><em>中國甘肅地區14日清晨發生規模5.8地震，釀61人死亡。（圖／法新社）</em></p>
+
+根據 中國國家地震中心報告 ，中國西北部甘肅省會寧縣今日清晨5時許發生規模5.8地震，震源深度10公里， 美國地質調查局測得的規模則為5.4 、震源深度10公里。
+
+中國官媒新華社報導指出，當地農村地區多處建築物倒塌，估計逾6300棟房屋受損，已知 造成61人死亡 ，分別為59名甘肅及2名寧夏居民，另有100多人受傷，由於當地氣溫已降至0℃以下，降雪及結冰的道路均增添搜救難度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304846%2Fconversions%2F01M9SV5K3NCZY8KCMADBD55FBS-webp.webp&q=75"></div>
+
+英國衛報報導指出， 中國政府已派出工作小組前往災區 ，包含921名救援人員、202輛救援車輛和26隻救援犬，另外還有1萬4000件救災物資，包括帳篷、爐灶、保暖衣物和臨時住所等。 新華社報導則提及 ，會寧縣人民武裝部隊共派出百名民兵前往震央，協助疏散人員、險情處置及道路疏通等工作。
+
+12月14日，宁夏西吉县发生5.8级地震后，有网友拍摄到当地房屋受损情况。视频显示，部分房屋墙体出现明显裂缝，部分建筑受损严重。 https://t.co/SyCQ6uohQA
+
+正在美國出席G20的 中國國家主席習近平則指示 ，全力進行搜救工作，最大限度減少傷亡，並密切監測震情及天氣變化，以防再度發生災害。新華社報導，中國國家發展改革委員會擬撥款 1億人民幣 ，約相當於台幣5億元，用於甘肅救災與重建工作。
+
+> 原文出處：[中國甘肅發生規模5.8地震 已知釀61人死亡、逾百人受傷 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839953)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中山大學開發辨識人體小蛋白AI模型 有望成癌症診斷標記 ｜ 公視新聞 PNN
+
+*2026-12-14 16:19｜更新：2026-12-14 16:19｜洪詩宸*
+
+由中山大學精準醫學研究所助理教授于松桓率領的研究團隊，近期開發出一套名為「SPROTify」的AI機器學習模型，能夠精準辨識出人體內的小型蛋白質，有望用於診斷特定癌症，或是發展為癌症標靶治療，相關研究成果除發表於國際生物技術期刊《新生物技術》（New Biotechnology）外，研究團隊也將模型程式碼及相關資料開源，供全球研究者免費使用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304844%2Fconversions%2FPvdlYzmBSdihgyS02lZZfDz4cbflhNI9BH2BzGjx-cover_lg.webp&q=75" alt="中山大學研究團隊，開發出一套可精準辨識出小型蛋白質的AI機器學習模型。（圖／中山大學）"></div><p align="center"><em>中山大學研究團隊，開發出一套可精準辨識出小型蛋白質的AI機器學習模型。（圖／中山大學）</em></p>
+
+由中山大學精準醫學研究所助理教授于松桓率領的研究團隊，近期成功開發出能精準辨識人體內小型蛋白質（Small Proteins）的AI機器學習模型，並將其命名為「SPROTify」，相關研究成果除登上國際生物技術期刊《新生物技術》（New Biotechnology）外，研究團隊也將SPROTify模型程式碼及相關資料開源，供全球研究者免費使用。
+
+研究團隊指出，人體內有一群長度不到100個胺基酸的小型蛋白質，過去常被研究忽略，或被認為是大型蛋白質分解後的殘留片段，但近年研究發現，這些小型蛋白質可能參與DNA修復、粒線體轉譯、RNA代謝與細胞訊號傳遞等維持細胞正常運作的關鍵生物機制。
+
+然而由於小型蛋白質的長度短、含量低，過去不容易進行辨識，相關研究也因此受限。此次研究團隊以胺基酸序列呈現的物理化學特性作為分析依據，運用機器學習建立預測框架，成功開發出AI機器學習模型，辨識準確率達92%。
+
+研究團隊隨後將該模型運用在6組癌症蛋白質體資料中，最終成功辨識出334個小型蛋白質候選分子，其中36個呈現明顯差異表現，且在特定癌症中出現顯著不同。
+
+于松桓表示，這36個具有差異表現的小型蛋白質，未來有機會發展為癌症診斷標記或新藥標靶，但仍須透過後續實驗確認其作用機制與治療價值。中山大學則透過新聞稿指出，目前團隊研究方向主要聚焦於肺癌、大腸癌跟乳癌，未來有望延伸至各樣癌症。
+
+> 原文出處：[中山大學開發辨識人體小蛋白AI模型 有望成癌症診斷標記 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839952)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### WHO公布「青年健康政策指南」 台灣病友協會4建議獲採納 ｜ 公視新聞 PNN
+
+*2026-12-14 16:12｜更新：2026-12-14 16:13｜謝承恩*
+
+世衛組織青年理事會9日公布《2026年全民健康覆蓋青年夥伴關係政策指南》，內容彙整全球24個國家及地區青年的意見，並提出青年參與健康政策的6大建議。其中台灣年輕病友協會提供的4項政策建議獲得採納，且WHO的官方文件中對於協會名稱與受訪者來自何處，也均直接以「Taiwan」名稱進行記載。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304843%2FN6HfWEGZTcbKgpGN9EWE3IbX7SCcIR4UjqCnpe2x.webp&q=75" alt="WHO青年理事會公布《2026年全民健康覆蓋青年夥伴關係政策指南》文件。（圖／資料照）"></div><p align="center"><em>WHO青年理事會公布《2026年全民健康覆蓋青年夥伴關係政策指南》文件。（圖／資料照）</em></p>
+
+世界衛生組織（WHO）所屬的青年理事會，9日公布 《2026年全民健康覆蓋青年夥伴關係政策指南》 （UHC Youth Partnership Toolkit 2026），共提出6大政策方向，包含青年參與制度化、支持青年主導健康倡議、強化跨世代及社區參與、提升健康資訊可近性、回應青年特殊健康需求，以及建立青年參與問責機制等。
+
+WHO青年理事會代表團是自2025年11月起，開始調查各國青年健康政策，彙整來自澳洲、日本、新加坡等24個國家及地區青年的建議，其中台灣年輕病友協會（TYPA）共提出4項政策建議獲得採納。
+
+台灣年輕病友協會秘書長劉桓睿指出，獲採納的4項建議涵蓋投資青年健康政策知識與技能培訓、在政策機構設立青年及社區代表席次、提供參與經費並強化社群網絡，以及建立意見回饋與共同監督機制等。
+
+劉桓睿也提及，WHO此次公布的官方文件中，均直接標示協會英文全名「Taiwan Young Patient Association」，以及標註受訪者來自台灣，並未出現中國（China）字樣。
+
+而在此次WHO公布的政策指南中，也提及健康教育的重要性，包含協助青年認識焦慮與憂鬱等心理健康議題、性健康與生殖健康等正確性知識，以及在社群媒體分辨假訊息等方法，並建議各國政府建立分散式的青年諮詢平台與地方健康諮詢中心，確保弱勢及偏遠地區青年也能參與健康決策。
+
+> 原文出處：[WHO公布「青年健康政策指南」 台灣病友協會4建議獲採納 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839951)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 希望AI幫忙改善教育或工作？ Anthropic揭全球49萬人調查結果 ｜ 公視新聞 PNN
 
 *2026-12-14 15:39｜更新：2026-12-14 16:09｜洪詩宸*
@@ -128,17 +196,17 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 ---
 ### 教召明年起改1年1次、每次14天 國防部長顧立雄允研議補償機制 ｜ 公視新聞 PNN
 
-*2026-12-14 12:35｜更新：2026-12-14 14:35｜謝政霖*
+*2026-12-14 12:35｜更新：2026-12-14 17:10｜謝政霖*
 
-國防部宣布，後備軍人教召明（2027）年起改為1年1召、一次14天、連召4年，卻也引發部分民怨，擔心影響工作和生活。國防部長顧立雄承諾會檢討精進，研議補償制度，把影響降到最低，也強調後備戰力是聯合作戰的關鍵戰力。
+國防部宣布，後備軍人教召明（2027）年起改為1年1召、一次14天、連召4年，卻也引發部分民怨，擔心影響大家工作和生活，還有網友透露自己住在台北，召訓地點卻在離島。國防部長顧立雄承諾會檢討精進，研議補償制度，把影響降到最低，也強調後備戰力是聯合作戰的關鍵戰力。
 
 2027年的後備軍人教育召集，本（12）月9日開放查詢，不過從明年起改為1年1次、每次14天、連召4年，引發熱議。後備軍人除了擔心工作收入與生活安排受影響，還有網友透露自己住在台北，召訓地點卻在離島。
 
-國防部長顧立雄表示，「我們是在教召的天數跟教召的次數，還有教召年限不變的情況下，我們改成從每兩年一訓改成每年一訓。如何能夠讓那些受到衝擊而產生生活上不便的影響，能夠降到最低，我想我們會收整相關所有的意見。」
+國防部長顧立雄表示，「我們是在教召的天數跟教召的次數，還有教召年限不變的情況下，我們改成從每2年一訓改成每年一訓。如何能夠讓那些受到衝擊而產生生活上不便的影響，能夠降到最低，我想我們會收整相關所有的意見。」
 
 顧立雄強調，會對新制持續檢討精進，並研議補償機制。但立委徐巧芯質疑，如果7天就能完成的主要訓練，為什麼要拖到14天？再引發朝野立委論戰。
 
-民進黨立院黨團幹事長莊瑞雄表示，「不是說國會議員不能講話，而是你把它定性成『7天』的話，這在社會上會引起軒然大波。測試整個後備的一個動員能力，這是第1個；第2個，對於過去戰技、體能的恢復，7天到底夠不夠用，這必須要專業的評估。」
+民進黨立院黨團幹事長莊瑞雄表示，「不是說國會議員不能講話，而是你把它定性成『7天』的話，這在社會上會引起軒然大波。測試整個後備的一個動員能力，這是第一個；第二個，對於過去戰技、體能的恢復，7天到底夠不夠用，這必須要專業的評估。」
 
 國民黨立委賴士葆則說：「7天可以，改成14天，然後塑造緊張，而且美國武器還不給我們，我們要教召，教召是教什麼東西？你是教空氣喔？教空的喔？我們要看到實體的東西啊。」
 
@@ -298,6 +366,8 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 *2026-12-14 13:28｜更新：2026-12-14 14:32｜詹淑雲*
 
+花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
+
 海巡查獲集團走私中國動物疫苗 數量估可供12.5萬隻家禽施打
 
 海巡署偵破一起中國動物用疫苗非法輸入案，走私集團為規避海關查驗，冒用他人個資，拆分包裹虛報進口，並利用台灣的物流平台轉送至約定地點交貨。專案小組在2月底偵破這起走私案，檢方上個（11）月依違反《動物用藥品管理法》偵結起訴全案。
@@ -336,6 +406,8 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 *2026-12-14 12:35｜更新：2026-12-14 14:48｜張梓嘉*
 
+花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
+
 新莊違停車拒檢逃逸 駕駛三峽遭逮、毒品快篩呈陽性
 
 新北新莊警方12日凌晨取締違停車輛，林姓駕駛拒絕受檢並加速逃逸，過程中還擦撞一輛停等紅燈的車子後揚長而去。警方抽絲撥繭掌握林嫌行蹤，在三峽將他拘提到案，還搜索出喪屍菸彈。
@@ -350,17 +422,23 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 ---
 ### 涉竊專櫃價值850萬元黃金 2男一審認罪遭判刑 ｜ 公視新聞 PNN
 
-*2026-12-14 12:35｜更新：2026-12-14 14:48｜王龍韜*
+*2026-12-14 12:35｜更新：2026-12-14 17:42｜王龍韜*
 
 台中廣三SOGO傳出重大竊案，去（2025）年12月27日晚間，2樓金飾專櫃遭偷走價值850萬元的黃金，竊嫌又到精品店偷走手機等物品，隔日2嫌到銀樓銷贓時，當場被警方上銬逮捕。檢方查出，其中郭姓竊賊去年9月還曾2度到賣場犯下竊案。2人一審均認罪，依攜帶兇器竊盜等罪，分別判處郭男7月至2年8月、宋男8月至1年10月不等刑期。
 
-黃金熔鑄延展成細金絲，精緻工藝製成金飾，珠寶品牌形象影片推廣產品，不過高價產品也被竊賊盯上。去年12月27日晚間，1名郭姓竊賊由宋姓同夥接應，趁廣三SOGO百貨打烊後，潛入2樓珠寶專櫃竊取306件、總價約850萬元的黃金製品，又到精品店竊取手機等商品，得手後順利逃逸；2人隔天到太平區一間銀樓變賣贓物時被警方查獲。
+黃金熔鑄延展成細金絲，精緻工藝製成金飾，珠寶品牌形象影片推廣產品，不過高價產品也被竊賊盯上。
+
+去年12月27日晚間，1名郭姓竊賊由宋姓同夥接應，趁廣三SOGO百貨打烊後，潛入2樓珠寶專櫃竊取306件、總價約850萬元的黃金製品，又到精品店竊取手機等商品，得手後順利逃逸；2人隔天到太平區一間銀樓變賣贓物時被警方查獲。
 
 銀樓業者陳小姐指出，「他是想要進來先詢問一下現在回收的金價，然後就覺得價錢還可以他就直接出來，然後拿一個黑色的袋子請我們看他的舊金，後面就警察就跟著一起穿著便衣進來，然後就直接把他壓制。」
 
-郭姓竊賊落網後被查出，同年9月也涉犯賣場竊案且有毒品罪前科。一審郭男與共犯宋男均認罪，依攜帶兇器竊盜等罪分別判處郭男7月至2年8月、宋男8月至1年10月不等刑期。廣三SOGO表示，事發後已全面檢討，並升級夜間清場與警備巡邏機制。
+廣三SOGO表示，事發後已全面檢討並升級夜間清場與警備巡邏機制。郭姓竊賊落網後被查出，同年9月也涉犯賣場竊案，還有毒品罪前科；由於2名被告另有其他案件仍在偵查或審理中，一審尚未定應執行刑，全案目前已上訴，由第二審法院審理。
 
-而13日台中大遠百傳出更衣室偷拍案件，涉嫌偷拍的日籍男子被眾人壓制仍不斷抵抗。遭偷拍女子父親說道，「他現在要刪手機，你沒有偷拍你跑什麼跑？」
+台灣臺中地方法院行政庭長簡芳潔指出，「就郭姓被告部分，分別判處有期徒刑2年8月、10月；宋姓被告部分，分別判處有期徒刑1年10月及8月。」
+
+而13日台中大遠百傳出更衣室偷拍案件，涉嫌偷拍的日籍男子被眾人壓制仍不斷抵抗。
+
+遭偷拍女子父親說道，「他現在要刪手機，你沒有偷拍你跑什麼跑？」
 
 熱心民眾合力加入壓制行列，順利將人按在地上，等待警方到場處理。涉案男子情緒相當激動，趴在地上大喊道歉。
 
@@ -368,7 +446,7 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 第6分局市政派出所副所長廖述儀說明，「將現場涉案人逮捕後帶返所調查，全案詢後將依法移送台中地檢署偵辦。」
 
-警方獲報立即派員到場，確認涉案男子身分為20多歲的日籍人士，全案依照妨害秘密罪，移送台中地檢署偵辦，檢方目前已向法院聲請羈押。
+警方獲報立即派員到場，確認涉案男子身分為22歲的日籍人士，台中地檢署偵訊後聲押，台中地方法院於14日中午裁定羈押。
 
 > 原文出處：[涉竊專櫃價值850萬元黃金 2男一審認罪遭判刑 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839904)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -449,6 +527,8 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 ### 台東縣公布75家列管非法民宿 全縣旅宿暫未發現哄抬房價 ｜ 公視新聞 PNN
 
 *2026-12-14 13:56｜更新：2026-12-14 14:45｜章明哲*
+
+花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
 
 台東縣公布75家列管非法民宿 全縣旅宿暫未發現哄抬房價
 
@@ -1220,6 +1300,8 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 *2026-12-12 19:07｜更新：2026-12-12 20:11｜郭俊麟*
 
+花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
+
 國防部：教召選員非隨機抽籤 依各部隊任務需求辦理
 
 明（2027）年開始，後備軍人教育召集制度，將調整成連續4年、每年召訓1次，每次14天。國防部表示，新制是為了因應敵情威脅和強化戰力，依實戰化演訓經驗，逐年檢討精進。面對外界質疑「教召不公」，國防部今（12）日聲明表示，選員機制不是隨機抽籤，沒有重複動員或不公問題。
@@ -1550,6 +1632,8 @@ NHK分析，過去5年來，日本發生的老老照護殺人案件，發現嫌�
 
 *2026-12-11 21:10｜更新：2026-12-11 21:16｜陳秋玫*
 
+花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
+
 中國浙江省寧波市的2家工廠發生重大火警，大火延燒將近13個鐘頭，直到今（11）日凌晨才撲滅。目前已知有3人死亡，另外30幾人受傷。
 
 火警地點是在寧波市的北侖區，可以看到熊熊烈焰從廠房竄出來，大量濃煙直衝天際。
@@ -1621,6 +1705,8 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 ### 花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴 ｜ 公視新聞 PNN
 
 *2026-12-11 19:43｜更新：2026-12-11 19:43｜溫嘉楷*
+
+花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
 
 花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴
 
@@ -2345,63 +2431,3 @@ Angin monsun timur laut membuat cuaca di wilayah utara dan timur hari ini terasa
 Administrasi Cuaca Pusat (CWA) menyampaikan, seiring menjauhnya fron awan Tiongkok Selatan, curah hujan dari Taoyuan ke selatan berangsur mereda pada akhir pekan ini, namun wilayah Taipei Raya dan timur masih berpeluang diguyur hujan. Hujan akan mulai mereda dan suhu kembali menghangat pada hari Minggu tanggal 13. Menjelang Minggu larut malam hingga Senin, fron awan lainnya akan melintas dan membawa pola cuaca sejuk basah ke wilayah utara dan timur. Angin monsun timur laut melemah pada Rabu depan. Suhu bertahap naik, hujan mereda. Namun, kadar uap air akan kembali meningkat pada Kamis depan. Warga diimbau memerhatikan perubahan cuaca dan mengenakan pakaian hangat.
 
 > 原文出處：[Terdampak angin monsun timur laut, cuaca sejuk basah selimuti area utara+timur ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839649)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Bayi di Kaohsiung mati lemas saat tidur, rambutnya terdeteksi mengandung narkoba ｜ 公視新聞 PNN
-
-*2026-12-11 17:03｜Maidin Hindrawan*
-
-Seorang bayi laki-laki di Kaohsiung meninggal pada Februari lalu setelah dibaringkan dalam posisi tengkurap. Hasil uji forensik menunjukkan adanya kandungan narkoba pada rambut korban. Investigasi pihak berwenang mengungkapkan, kedua orang tuanya berkali-kali menggunakan katrid rokok elektrik yang mengandung narkoba di dekat bayi tersebut. Kini, keduanya didakwa atas sejumlah tuduhan, termasuk kelalaian yang menyebabkan kematian. Sementara kedua anak lain milik tersangka telah ditampung oleh Biro Urusan Sosial.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304632%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Di rumah sewaan masih terlihat ranjang bayi dan susu formula di atas meja, tapi bayi laki-laki berusia tak sampai tiga bulan sudah tidak mungkin kembali ke sana. Februari lalu, bayi tersebut mengalami sesak napas saat tidur dalam posisi tengkurap dan meninggal setelah dilarikan ke rumah sakit. Dalam penyelidikan, pihak kejaksaan menemukan kedua orang tua bayi memiliki catatan narkoba, dan hasil uji forensik menunjukkan adanya kandungan narkoba pada sampel rambut bayi. Pasutri ini juga diketahui berulang kali mengisap vape atau rokok elektrik berisi campuran etomidate dan ketamin di hadapan tiga anak mereka yang masih kecil sejak Desember tahun lalu hingga Februari tahun ini.
-
-==Wei Hao-yung//Wakil Kepala Jaksa Penuntut Senior Kejaksaan Distrik Kaohsiung== Pasutri bermarga Hsu dan Li kerap berada dalam satu ruangan dengan anak-anak mereka dan mengisap rokok dengan kartrid yang mengandung ketamin dan etomidate dalam jarak dekat Mengakibatkan ketiga anak mereka yang masih kecil positif terpapar narkoba
-
-Dokter menerangkan, etomidate dan ketamin merupakan zat yang menekan sistem saraf pusat. Terpapar asap narkoba berisiko mengalami gagal napas bagi anak-anak berusia di bawah tiga tahun, juga dapat memengaruhi perkembangan jaringan otak mereka dan berpotensi menimbulkan kerusakan jangka panjang.
-
-==Yen Tzung-hai//Dokter spesialis ginjal di Linkou Chang Gung Memorial Hospital== Yang paling dikhawatirkan adalah Dampak langsung yang bisa segera terjadi Misalnya penurunan kesadaran, gagal napas Kemungkinannya sangat besar
-
-Dua anak lain pasutri ini sekarang telah ditampung oleh Biro Urusan Sosial. Polisi menyatakan akan menerapkan mekanisme perlindungan anak untuk memastikan apakah tersangka memiliki anak di bawah 12 tahun, agar intervensi dan perlindungan dapat dilakukan sedini mungkin, sedangkan pengawasan terhadap pelaku akan diteruskan hingga selesainya pelaksanaan hukuman. Menurut pemkot, persyaratan pengembalian anak ke rumah akan dievaluasi dengan cermat tanpa adanya batasan waktu untuk periode penampungan.
-
-> 原文出處：[Bayi di Kaohsiung mati lemas saat tidur, rambutnya terdeteksi mengandung narkoba ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839648)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Kini hadir di Taiwan, agen AI pribadi Muse bantu pengguna laksanakan tugas ｜ 公視新聞 PNN
-
-*2026-12-11 17:02｜Jonathan*
-
-Teknologi AI generatif telah berkembang dari sekadar "bisa mengobrol" menjadi "mampu melakukan tugas". Muse, sebuah agen AI pribadi yang dikembangkan oleh Meta diluncurkan di Taiwan pada tanggal 10. Agen ini bukan cuma dapat menyediakan informasi, namun juga membantu pengguna melaksanakan tugas. Namun, seiring merambahnya aplikasi teknologi AI ke dalam kehidupan warga sehari-hari, muncul pula kekhawatiran terkait isu privasi dan keamanan data pribadi.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304631%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Cukup dengan memasukkan perintah, pengguna dapat meminta AI untuk membandingkan harga di berbagai platform atau menyusun agenda perjalanan. Tugas tetap akan dilaksanakan walau aplikasi telah ditutup. Kali ini, Meta bekerja sama dengan 11 mitra setempat dan berpotensi mengubah pola dan sikap konsumen di masa mendatang. Namun, akses akun e-mail dan medsos yang diperoleh AI dikhawatirkan meningkatkan risiko kebocoran data pribadi. Sekali salah beli atau salah pesan tiket, siapa yang akan bertanggung jawab? Meta menegaskan, pengoperasian sensitif memerlukan izin dari pengguna. Selain menyarankan untuk tidak memberikan izin berlebihan, pakar juga mengusulkan agar pengguna memverifikasi setiap transaksi penting dan prosedur pembayaran.
-
-> 原文出處：[Kini hadir di Taiwan, agen AI pribadi Muse bantu pengguna laksanakan tugas ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839647)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Jacky Liang, koki Tionghoa di AS dikeroyok 3 remaja kulit hitam hingga tewas ｜ 公視新聞 PNN
-
-*2026-12-11 17:02｜Maidin Hindrawan*
-
-Jacky Liang, seorang koki keturunan Tionghoa di Amerika mati konyol setelah dikeroyok oleh tiga remaja kulit hitam di Kota New York akhir bulan lalu. Hakim mengizinkan terdakwa usia 13 tahun untuk tidak hadir secara langsung dan menolak permohonan untuk memindahkannya ke fasilitas penahanan yang lebih ketat. Hal ini sontak memicu protes dari berbagai pihak. Sementara itu, Presiden Donald Trump menyerukan perubahan legislatif untuk menjatuhkan hukuman yang lebih berat bagi anak di bawah umur yang melakukan tindak pidana serius.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304630%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Tanggal 8, Dewan Perwakilan Rakyat (DPR) AS mengheningkan cipta untuk Jacky Liang, koki usia 42 tahun keturunan Tionghoa di Amerika yang tewas diserang di kereta bawah tanah Kota New York. Saat pulang kerja semalam menjelang perayaan Thanksgiving, Liang dihadang dan dikeroyok tiga remaja kulit hitam di bawah umur. Ia tewas akibat luka parah setelah diinjak di bagian kepalanya.
-
-Terdakwa usia 13 tahun yang divonis pidana pembunuhan tingkat dua dan pidana tingkat satu terkait kelalaian yang menyebakan kematian diizinkan hakim untuk tidak hadir dalam sidang. Usai menolak permohonan jaksa untuk memindahkannya ke lembaga pembinaan remaja (LPR) yang lebih ketat, hakim sebaliknya menempatkan oknum di LPR biasa, memicu ketidakpuasan para pengunjuk rasa di luar gedung pengadilan.
-
-==Demonstran== Bagi saya, ia (terdakwa 13 tahun) harus divonis bersalah baru adil Tak peduli berapa pun usianya Saya rasa pelaku yang membunuh Jacky Liang seharusnya divonis bersalah Kami menuntut keadilan
-
-Tanggal 10, Presiden AS Donald Trump menyatakan telah mengubungi Presiden RRT Xi Jinping untuk membicarakan masalah ini dan sepakat memfasilitasi kedatangan keluarga Liang dari Tiongkok ke AS sesegera mungkin. Selain menjelaskan kronologi insiden melalui rekaman kamera CCTV, Trump juga mengecam oknum termuda yang baru berusia 13 tahun sebagai sosok psikopat yang harus dijatuhi hukuman berat.
-
-==Donald Trump // Presiden AS== Saya tidak peduli apakah ia 12 tahun atau 100 tahun Ia adalah psikopat dan anak yang sangat bermasalah Dan lagi, ia tidak akan pernah berubah (bertobat)
-
-Trump mengkritik undang-undang yang berlaku di Negara Bagian New York dan mengecam sistemnya sebagai hal memalukan, karena sekalipun terbukti melakukan pembunuhan, terdakwa yang berusia 13 tahun hanya dapat dijatuhi hukuman maksimal 18 bulan di LPR. Trump juga menyatakan akan meneken perintah eksekutif yang mengharuskan pelaku tindak kekerasan berat di bawah umur untuk diadili sebagai orang dewasa, bahkan dapat menghadapi hukuman penjara seumur hidup. Usia muda tidak boleh lagi dijadikan alasan untuk menghindari hukuman berat, tegas Trump.
-
-> 原文出處：[Jacky Liang, koki Tionghoa di AS dikeroyok 3 remaja kulit hitam hingga tewas ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839646)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準

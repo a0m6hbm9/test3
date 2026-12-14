@@ -1,3 +1,203 @@
+### 抛妻弃子30年索赡养费 中国法院判三子女每人每月支付800元
+
+*2026-12-14 17:42｜8world*
+
+摘要：中国62岁男子中风瘫痪后起诉3名子女索赡养费，法院判每人每月支付800元人民币。
+
+长子抗辩称父亲年轻时入狱、离婚后30多年未抚养子女，且自己负债并需照顾母亲。
+
+法院认为男子缺乏劳动能力、生活困难，依法有权要求成年子女赡养，不采纳长子抗辩。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+
+中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
+
+据中国媒体《羊城晚报》报道，现年62岁的毛某，将三名亲生子女起诉到法院，要求每人每月支付1400元人民币（约259新元）。
+
+不过，长子谷某提出强烈抗议，指父亲在他出生仅六个月，就因偷窃罪入狱，出狱后与母亲离异，他从小由母亲独自抚养，学费、医药费和生活费都由母亲承担。
+
+谷某指出，父亲名下有房产，并非没有财产；自己则投资失败，背负十几万元人民币（约1万8500新元）债务，母亲也因摔伤行动不便，照料母亲已让他吃力。
+
+法院审理后认为，毛某中风瘫痪，无法自理，并获评肢体二级残疾，属于缺乏劳动能力、生活困难的情况，有权依法要求成年子女赡养。
+
+法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
+
+標籤：中国男子、入狱、离婚、中风瘫痪、赡养费、起诉、抗辩
+
+> 原文出處：[抛妻弃子30年索赡养费 中国法院判三子女每人每月支付800元](https://www.8world.com/greater-china/after-abandoning-his-wife-and-children-for-30-years-and-demanding-3369531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### WhatsApp和Facebook故障约三小时后恢复
+
+*2026-12-14 17:00｜8world*
+
+摘要：WhatsApp和Facebook今天（14日）中午发生故障约三小时后，已在下午3点左右，全面恢复正常运作。
+
+Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。
+
+Meta在下午3点后表示，导致WhatsApp简讯发送严重受阻的问题已获得解决。Facebook广告管理工具已恢复正常。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F6125176401724904717.jpg%3Fitok%3DcqS29mUK&q=75" alt="Facebook标志。（图：美联社/Michael Dwyer）"></div>
+
+Facebook标志。（图：美联社/Michael Dwyer）
+
+WhatsApp和Facebook今天（14日）中午发生故障约三小时后，已在下午3点左右，全面恢复正常运作。
+
+《8视界新闻网》早前报道，Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。
+
+根据网络故障追踪网站Downdetector的数据，今天中午12点31分左右，一度有超过4000名用户通报WhatsApp服务出现问题。
+
+根据Meta的状态页面，WhatsApp和Facebook的服务已恢复。
+
+Meta在下午3点零7分时表示，已针对导致WhatsApp简讯发送严重受阻的问题部署了修复措施，问题目前已获得解决。
+
+Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复正常。
+
+標籤：Meta、故障、当机、outage、Facebook、Instagram、WhatsApp
+
+> 原文出處：[WhatsApp和Facebook故障约三小时后恢复](https://www.8world.com/singapore/whatsapp-and-facebook-restored-3369521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中国富豪不再钟爱名牌 奢侈品巨头面临销售压力
+
+*2026-12-14 17:14｜8world*
+
+摘要：中国富裕消费者减少购买欧洲奢侈品牌，转向旅游体验、低调消费和本土品牌，令奢侈品巨头在华销售承压。
+
+古驰亚太区年度销售额较2021年高峰跌58%；BNP Paribas估计其最近一季对中国客户全球销售额跌19%。
+
+调查显示逾六成中国富裕消费者计划增加投资及财富管理支出，逾四成增旅游消费，仅约四分之一增服装和皮具开销。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214171315_306_2.jpg%3Fitok%3DJMrrzWDc&q=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
+
+中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）
+
+据报道，中国富裕消费者已逐渐减少购买古驰（Gucci）、路易威登（Louis Vuitton）等欧洲奢侈品牌，转而追求旅游体验、低调消费及本土品牌，令奢侈品巨头在中国市场面临销售压力。
+
+英国媒体《金融时报》（Financial Times）报道指出，中国消费者的消费观念正在改变，过去购买名牌是彰显身份的方式，如今不少人认为生活体验比昂贵的手袋和鞋子更重要。
+
+一位过去曾对品牌有强烈渴望的62岁中国设计师是其中一个例子。该设计师年轻时会从上海前往香港疯狂购物，甚至远赴欧洲，本身就积累了数百双鞋和一系列奢侈包。
+
+但现在，他感觉中国人不再像以前那样需要这些东西了，”这位老人说。“对我来说，现在体验更重要。”
+
+报道指出，意大利的古驰品牌，在亚太区的年度销售额自2021年高峰以来，下跌了58%，至18亿欧元（约27亿新元）。
+
+为赢回消费者，古驰近期调低部分产品的价格，但仍未能扭转颓势。据 BNP Paribas 估计， Gucci 在最近一个季度向中国客户的全球销售额下降了19%。
+
+路易威登和迪奥（Dior）所属的路威酩轩集团（LVMH），旗下时装及皮具部门第三季在中国的销售额，也估计下跌16%。
+
+咨询公司 Altiant 最近对约150名富裕中国消费者进行的一项调查发现，超过六成受访中国富裕消费者，计划增加投资及财富管理支出，超过四成打算增加旅游消费，只有约四分之一准备增加服装和皮具开销。
+
+与此同时，低调奢华（Quiet Luxury）趋势兴起，消费者更重视品质，不再看重醒目的品牌标志。
+
+不过，香奈儿（Chanel）仍表现亮眼，新设计师马修·布拉齐（Matthieu Blazy）带动品牌热度。
+
+报道指出，中国奢侈品市场第三季整体销售额估计下跌约一成。
+
+標籤：欧洲奢侈品牌、Gucci、路易威登、迪奥、财富管理、销售下跌
+
+> 原文出處：[中国富豪不再钟爱名牌 奢侈品巨头面临销售压力](https://www.8world.com/greater-china/why-chinas-wealthy-are-falling-out-of-love-with-luxury-labels-3369516)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 菲律宾至少85只海龟接连死亡 当局：正在调查
+
+*2026-12-14 17:04｜8world*
+
+摘要：菲律宾朗布隆省两个多星期内至少85只海龟死亡，当局称是该国有记录以来最大规模海龟集体死亡事件。
+
+死亡海龟可能包括绿海龟、玳瑁和丽龟，具体物种仍待核实；另有1只海龟情况危急。
+
+死因尚未确定，可能涉及渔业活动、藻类、毒素、疾病或污染；环境部已送检标本并展开调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_at_5.01.58_pm.png%3Fitok%3D-bg3vUzc&q=75" alt="海龟被冲上岸。（图：INQUIRER.net）"></div>
+
+海龟被冲上岸。（图：INQUIRER.net）
+
+菲律宾朗布隆省（Romblon）过去两个多星期已有至少85只海龟死亡，当中包括极度濒危物种。当局指出，这是菲律宾有记录以来规模最大的海龟集体死亡事件，死因仍有待查明。
+
+据法新社报道，朗布隆省省长今天（14日）在马尼拉召开记者会时透露，当地从11月27日至12月13日接连发现海龟遗体，今天又接获数只海龟死亡的通报。
+
+据菲律宾媒体INQUIRER.net报道，环保组织“锡布延之友“（Bayay Sibuyanon Inc）昨天（13日）发布公告称，最新的初步统计数字包括了新增的七只死亡海龟。
+
+另有一只海龟虽仍存活，但情况危急。这只海龟是在锡布延岛（Sibuyan Island）马格迪旺镇（Magdiwang town）阿格诺诺克村（Sitio Agnonoc）发现的，急需专业人员救治。
+
+环保组织表示，初步报告显示，受影响的海龟包括绿海龟（Green Turtle）、玳瑁海龟（Hawksbill Turtle）和丽龟（Olive Ridley Turtle），但具体物种的鉴定仍需进一步核实。
+
+海龟的可能死因包括渔业活动、渔具误捕、有害藻类爆发、海洋生物毒素、疾病和环境污染等，这些都仍需进一步调查。目前尚未确定真正的死因。
+
+环境与自然资源部已将朗布隆省收集的海龟标本运往马尼拉进行尸检和实验室检查，当局正在调查据报道的海龟大规模死亡事件。
+
+环境与自然资源部表示，将继续与科研机构、海龟专家、相关政府机构和地方政府部门合作，展开全面的科学调查，并确定适当的应对措施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+
+標籤：海龟、死亡、菲律宾、sea turtle
+
+> 原文出處：[菲律宾至少85只海龟接连死亡 当局：正在调查](https://www.8world.com/southeast-asia/dozens-of-sea-turtles-wash-up-dead-in-philippine-shore-3369511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 新捷运巴士疑打滑撞上分界堤 车头损毁
+
+*2026-12-14 17:22｜8world*
+
+一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。网民分享在Telegram群组SGRoad Blacks/Traffic News的照片显示，发生车祸的是一辆新捷运27号巴士，巴士车头损坏，还有部分碎片掉落在路上。警方答复《8视界新闻网》询问时表示，警方在今天早上6点左右接获通报，指一辆巴士在淡滨尼4道朝淡滨尼41街方向行驶时，疑似自行打滑，随后发生事故。警方指出，一名56岁的男巴士司机正在协助调查。民防部队受询时表示，一人在事故中受到轻伤，但拒绝送院。《8视界新闻网》已联系新捷运了解更多详情。
+
+摘要：淡滨尼一带发生一起巴士交通事故。一辆新捷运27号巴士疑似自行打滑，撞上中央分界堤，导致车头严重损毁，部分碎片散落在路面。
+
+警方答复《8视界新闻网》询问时表示，今天（14日）早上6点左右接获通报，指一辆巴士在淡滨尼4道朝淡滨尼41街方向行驶时疑似自行打滑。一名56岁男巴士司机正在协助调查。
+
+民防部队表示，一人在事故中受轻伤，但拒绝送院。《8视界新闻网》已联系新捷运了解更多详情。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_15.17.17.jpeg%3Fitok%3DOMPrbtnW&q=75" alt="一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）"></div>
+
+一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）
+
+一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。
+
+网民分享在Telegram群组SGRoad Blacks/Traffic News的照片显示，发生车祸的是一辆新捷运27号巴士，巴士车头损坏，还有部分碎片掉落在路上。
+
+警方答复《8视界新闻网》询问时表示，警方在今天早上6点左右接获通报，指一辆巴士在淡滨尼4道朝淡滨尼41街方向行驶时，疑似自行打滑，随后发生事故。
+
+警方指出，一名56岁的男巴士司机正在协助调查。
+
+民防部队受询时表示，一人在事故中受到轻伤，但拒绝送院。
+
+《8视界新闻网》已联系新捷运了解更多详情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_10.28.04.jpeg%3Fitok%3DUTy0fK3t&q=75" alt="警方和民防部队都抵达事故现场。（图：Telegram/SgRoad）"></div>
+
+警方和民防部队都抵达事故现场。（图：Telegram/SgRoad）
+
+標籤：新加坡、Singapore、新捷运、自行打滑
+
+> 原文出處：[新捷运巴士疑打滑撞上分界堤 车头损毁](https://www.8world.com/singapore/tampines-bus-crash-3369506)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 日本参议院通过减税法案 食品和饮料消费税率将从8%降至1%
 
 *2026-12-14 17:06｜8world*
@@ -256,44 +456,6 @@
 
 
 ---
-### 曼谷渡轮撞码头酿24人伤包括五狮城游客 泰国下令彻查
-
-*2026-12-14 16:24｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_15.png%3Fitok%3DT6X_HAod&q=75" alt="泰国曼谷一艘渡轮撞上码头造成24人受伤，包括五名新加坡人。（图：泰国公共广播电视台）"></div>
-
-泰国曼谷一艘渡轮撞上码头造成24人受伤，包括五名新加坡人。（图：泰国公共广播电视台）
-
-泰国曼谷一艘渡轮撞上码头造成24人受伤，包括五名新加坡人。泰国副交通部长已下令彻查事故原因，包括渡轮机械故障及是否涉及人为疏忽，并加强湄南河沿岸客船和码头的安全检查。
-
-泰国公共广播电视台（Thai PBS World）报道，泰国副交通部长桑佩（Sanphet Bunyamanee）星期天（13日）表示，已指示海事局全面调查事故原因，重点检查渡轮的引擎、转向及操控系统、维修保养记录，以及船长事发时的操作情况。
-
-他也要求渡轮营运商修复所有引擎及操控系统故障，才能恢复服务。如果调查发现有违反安全标准或涉及疏忽的情况，相关部门须依法追究责任。
-
-事故发生在曼谷湄南河，涉事渡轮当时正从沙吞码头驶往暹罗天地（ICONSIAM）购物中心，疑因变速箱突然发生故障而失控，于星期天早上11点35分左右撞上四号码头的浮动平台。
-
-24名伤者中有19名外国游客，包括五名新加坡人、五名日本人、四名韩国人、两名马来西亚人，以及法国、缅甸和中国公民各一人，其余五人为泰国人。
-
-由于涉事码头由私人业者经营，桑佩已指示海事局评估码头结构受损程度，并要求业者修复和加固受损部分。
-
-海事局也须监督维修工程，确认受损区域符合安全标准后，才能重新开放给乘客使用。
-
-桑佩同时要求相关部门跟进全部24名伤者的救治情况，确保他们获得妥善治疗和合理赔偿。
-
-涉事渡轮所属的苏帕特拉船运公司（Supatra Boat Co）早前已承诺赔偿伤者的损失。
-
-随着新年旅游旺季临近，桑佩也下令扩大湄南河沿岸的安全检查范围，涵盖载客船只、船长及码头，尤其是通勤人士和游客频繁使用的码头。
-
-检查项目包括码头和浮动平台的结构稳固程度、船只引擎及操控设备、救生设备，以及紧急应变演练。
-
-海事局也须持续汇报事故调查、码头维修及伤者援助工作的进展，以保障水上交通安全，维持公众对水上交通的信心，并维护泰国的国家形象。
-
-標籤：泰国、渡轮、Thailand、ferry、ICONSIAM、码头
-
-> 原文出處：[曼谷渡轮撞码头酿24人伤包括五狮城游客 泰国下令彻查](https://www.8world.com/southeast-asia/minister-orders-probe-after-ferry-hits-iconsiam-pier-injuring-24-3369441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 经发局与亚马逊云科技签备忘录 拟增100兆瓦数据中心容量
 
 *2026-12-14 16:01｜8world*
@@ -312,15 +474,15 @@
 
 新加坡经济发展局和亚马逊云科技签署合作备忘录，拟增100兆瓦数据中心容量。（图：经济发展局）
 
-我国拟向亚马逊云科技（Amazon Web Services，简称AWS）分配额外100兆瓦的数据中心容量，以满足日益增长的云端和人工智能服务需求，进一步巩固我国作为先进人工智能和芯片技术应用枢纽的地位。
+我国拟向亚马逊云科技（Amazon Web Services，简称AWS）分配额外100兆瓦的数据中心容量，以满足日益增长的云端和人工智能服务需求，进一步巩固我国作为先进人工智能和晶片科技应用枢纽的地位。
 
 新加坡经济发展局和亚马逊云科技今天（14日）发表联合文告说，双方已签署合作备忘录，目前正敲定容量分配的具体条款。
 
 额外的数据中心容量将满足本地企业、公共部门机构，以及服务区域市场的企业对云端和人工智能服务日益增长的需求。
 
-根据备忘录，双方也将探讨如何加快人工智能的应用、壮大本地人工智能生态系统，以及培养人工智能人才，以支持我国的国家人工智能任务。
+根据备忘录，双方也将探讨如何加快人工智能的应用、壮大本地人工智能生态系统，以及培养相关人才，助力我国实现人工智能发展目标。
 
-主管能源与工业的能源、贸易及工业部长陈诗龙医生今天在Facebook贴文说，他在访问美国和加拿大的第一天，同美国副国务卿兰道在迈阿密见证了双方签署合作备忘录。
+主管能源与工业事务的能源、贸易及工业部长陈诗龙医生今天在Facebook贴文说，他在访问美国和加拿大的第一天，同美国副国务卿兰道在迈阿密见证了双方签署合作备忘录。
 
 他表示：“亚马逊云科技等长期合作伙伴在我国投资，反映企业对新加坡这个值得信赖和可靠的投资与发展地点持续抱有信心。”
 
@@ -350,7 +512,7 @@
 
 標籤：亚马逊云科技、Amazon Web Services、新加坡经济发展局、economic development board、数据中心、data centre、合作备忘录、MOU
 
-> 原文出處：[经发局与亚马逊云科技签备忘录 拟增100兆瓦数据中心容量](https://www.8world.com/finance/aws-edb-new-data-centre-capacity-3369436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[经发局与亚马逊云科技签备忘录 拟增100兆瓦数据中心容量](https://www.8world.com/singapore/aws-edb-new-data-centre-capacity-3369436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -395,66 +557,6 @@
 標籤：新加坡邮政、SingPost、邮筒、posting box
 
 > 原文出處：[街头邮筒将升级 未来可接收鞋盒般大小的包裹](https://www.8world.com/singapore/singpost-to-upgrade-street-posting-boxes-to-accept-shoebox-sized-parcels-3369391)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 涉在济州机场偷拍军机 中国籍母子被捕
-
-*2026-12-14 16:15｜8world*
-
-摘要：一对中国籍母子涉嫌在韩国济州国际机场非法拍摄约100张飞机照片，11月6日遭警方逮捕。
-
-照片包括韩国空军军机和民用飞机；两人否认指控。
-
-警方已禁止两人离境，正分析相机和手机等物品，并调查是否涉及间谍活动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fjejuairport.jpg%3Fitok%3DJUZfb5Gi&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-一对中国籍母子涉嫌在韩国济州国际机场非法拍摄约100张飞机照片，包括韩国空军军机，遭警方逮捕。警方目前正调查案件是否涉及间谍活动。韩国《中央日报》报道，济州特别自治道警察厅星期天（13日）透露，警方于11月6日逮捕这对母子。这对母子于11月5日以免签游客身份入境济州岛，有目击者发现他们疑似在济州国际机场偷拍飞机，随后通过韩国警方紧急报案热线举报他们，警方随即采取行动。警方调查发现，涉案妇女与其儿子拍摄了约100张飞机照片，当中包括韩国空军军机及民用飞机。据报道，这对母子否认有关指控。一名警官说，当局目前正在分析起获的相机及手机等物品，同时已禁止两人离境，并调查案件是否涉及间谍活动。
-
-据报道，济州国际机场除了供民航飞机使用，也供韩国空军使用，因此被列为国家重要设施及最高级别的国家保安设施。根据韩国《军事基地及设施保护法》，未经授权的拍摄、描绘、记录及测量军事基地或设施均被禁止。
-
-標籤：济州岛、偷拍、军机、被逮捕、济州国际机场
-
-> 原文出處：[涉在济州机场偷拍军机 中国籍母子被捕](https://www.8world.com/world/china-mother-son-arrested-photographing-military-aircraft-jeju-airport-3369431)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 安华：三家机构管理不善 导致马国背负440亿令吉债务
-
-*2026-12-14 15:59｜8world*
-
-摘要：马国首相安华称，一马发展公司等3家机构管理不善，使国家背负440亿令吉债务。
-
-他说，当局仍在偿还一马发展公司210亿令吉债务；联邦土地发展局债务达100亿令吉。
-
-安华正式向贪腐宣战，呼吁全民尤其年轻人共同打击贪腐，称这是“救国”选择。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fdownload.jpg%3Fitok%3DND5p8ATu&q=75" alt="马来西亚首相安华。（图：Facebook/Anwar Ibrahim）"></div>
-
-马来西亚首相安华。（图：Facebook/Anwar Ibrahim）
-
-马来西亚首相安华表示，包括一马发展公司在内的三家机构因管理不善，促使国家背负着440亿令吉的巨额债务。
-
-安华出席“吉隆坡正义与信任峰会”时说，从一马发展公司到联邦土地发展局，再到朝圣基金局，这三家机构导致国家背负了数百亿令吉的债务。
-
-安华说，当局仍再偿还一马发展公司的210亿令吉债务。他出任首相后，也背负起了联邦土地发展局的100亿令吉债务，如果不偿还这些债务，国家将无法生存。
-
-安华因此正式向贪腐宣战，并呼吁所有国民，尤其是年轻人，和政府共同打击这些破坏国家的问题。
-
-他说，这只是受人瞩目的三大案件，还有成百上千的小型贪腐案正在发生。年轻人必须明白这无关政治，这是关于救国理念的政治选择。
-
-標籤：安华、一马公司、1MDB、债务
-
-> 原文出處：[安华：三家机构管理不善 导致马国背负440亿令吉债务](https://www.8world.com/southeast-asia/anwar-malaysia-rm44-billion-debt-due-to-mismanagement-3369426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -662,7 +764,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F2026-10-22_13h29_50.png%3Fitok%3D3uGC5WGl&q=75" alt="社交媒体巨头Meta。（图：路透社）"></div><p align="center"><em>社交媒体巨头Meta。（图：路透社）</em></p>
 
-科技巨头Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。 根据网络故障追踪网站Downdetector的数据，今天（13日）中午12点31分左右，一度有超过4000名用户通报WhatsApp服务出现问题。 截至新加坡时间今天（14日）中午12点59分，已有超过683名用户通报Instagram服务出现问题。同一时段，Muse和Facebook也分别有100多到200名用户通报服务有问题。 《8视界新闻网》记者发现，约12点半，WhatsApp无法发出照片和视频，简讯发送则不受影响。截至下午1点半，照片和视频发送功能仍未恢复。 Downdetector通过多个渠道收集服务状态报告，包括用户自行提交的故障报告，以追踪网络服务中断的情况。 Meta发言人答复《8视界新闻网》询问时表示，公司已知悉部分用户无法使用旗下的社交平台。
+科技巨头Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。 根据网络故障追踪网站Downdetector的数据，今天（14日）中午12点31分左右，一度有超过4000名用户通报WhatsApp服务出现问题。 截至新加坡时间今天（14日）中午12点59分，已有超过683名用户通报Instagram服务出现问题。同一时段，Muse和Facebook也分别有100多到200名用户通报服务有问题。 《8视界新闻网》记者发现，约12点半，WhatsApp无法发出照片和视频，简讯发送则不受影响。截至下午1点半，照片和视频发送功能仍未恢复。 Downdetector通过多个渠道收集服务状态报告，包括用户自行提交的故障报告，以追踪网络服务中断的情况。 Meta发言人答复《8视界新闻网》询问时表示，公司已知悉部分用户无法使用旗下的社交平台。
 
 “我们目前正设法尽快恢复正常服务，并对所造成的不便致歉。”
 
@@ -766,91 +868,75 @@
 
 
 ---
-### 疑似持有利器 66岁男子被捕
+### 曼谷渡轮撞码头酿24人伤包括五狮城游客 泰国下令彻查
 
-*2026-12-14 12:10｜8world*
+*2026-12-14 16:24｜8world*
 
-摘要：一名疑似持有利器的66岁男子，前天在湖畔地铁站附近，面对警方时情绪激动。警方于是亮出电击枪，对方才束手就擒。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_15.png%3Fitok%3DT6X_HAod&q=75" alt="泰国曼谷一艘渡轮撞上码头造成24人受伤，包括五名新加坡人。（图：泰国公共广播电视台）"></div>
 
-警方是在星期六（12日）下午5点40分接获求助电话，指永升路399号附近有一名男子疑似持有利器。男子随后在湖畔地铁站附近被警方发现并逮捕。
+泰国曼谷一艘渡轮撞上码头造成24人受伤，包括五名新加坡人。（图：泰国公共广播电视台）
 
-警方指出，将针对男子涉嫌使用刑事暴力及蓄意骚扰他人展开调查。没有人在事件中受伤。
+泰国曼谷一艘渡轮撞上码头造成24人受伤，包括五名新加坡人。泰国副交通部长已下令彻查事故原因，包括渡轮机械故障及是否涉及人为疏忽，并加强湄南河沿岸客船和码头的安全检查。
+
+泰国公共广播电视台（Thai PBS World）报道，泰国副交通部长桑佩（Sanphet Bunyamanee）星期天（13日）表示，已指示海事局全面调查事故原因，重点检查渡轮的引擎、转向及操控系统、维修保养记录，以及船长事发时的操作情况。
+
+他也要求渡轮营运商修复所有引擎及操控系统故障，才能恢复服务。如果调查发现有违反安全标准或涉及疏忽的情况，相关部门须依法追究责任。
+
+事故发生在曼谷湄南河，涉事渡轮当时正从沙吞码头驶往暹罗天地（ICONSIAM）购物中心，疑因变速箱突然发生故障而失控，于星期天早上11点35分左右撞上四号码头的浮动平台。
+
+24名伤者中有19名外国游客，包括五名新加坡人、五名日本人、四名韩国人、两名马来西亚人，以及法国、缅甸和中国公民各一人，其余五人为泰国人。
+
+由于涉事码头由私人业者经营，桑佩已指示海事局评估码头结构受损程度，并要求业者修复和加固受损部分。
+
+海事局也须监督维修工程，确认受损区域符合安全标准后，才能重新开放给乘客使用。
+
+桑佩同时要求相关部门跟进全部24名伤者的救治情况，确保他们获得妥善治疗和合理赔偿。
+
+涉事渡轮所属的苏帕特拉船运公司（Supatra Boat Co）早前已承诺赔偿伤者的损失。
+
+随着新年旅游旺季临近，桑佩也下令扩大湄南河沿岸的安全检查范围，涵盖载客船只、船长及码头，尤其是通勤人士和游客频繁使用的码头。
+
+检查项目包括码头和浮动平台的结构稳固程度、船只引擎及操控设备、救生设备，以及紧急应变演练。
+
+海事局也须持续汇报事故调查、码头维修及伤者援助工作的进展，以保障水上交通安全，维持公众对水上交通的信心，并维护泰国的国家形象。
+
+標籤：泰国、渡轮、Thailand、ferry、ICONSIAM、码头
+
+> 原文出處：[曼谷渡轮撞码头酿24人伤包括五狮城游客 泰国下令彻查](https://www.8world.com/southeast-asia/minister-orders-probe-after-ferry-hits-iconsiam-pier-injuring-24-3369441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 安华：三家机构管理不善 导致马国背负440亿令吉债务
+
+*2026-12-14 15:59｜8world*
+
+摘要：马国首相安华称，一马发展公司等3家机构管理不善，使国家背负440亿令吉债务。
+
+他说，当局仍在偿还一马发展公司210亿令吉债务；联邦土地发展局债务达100亿令吉。
+
+安华正式向贪腐宣战，呼吁全民尤其年轻人共同打击贪腐，称这是“救国”选择。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F6125176401724904383_1.jpg%3Fitok%3DmyghjAan&q=75" alt="66岁男子疑似持有利器，遭警方逮捕。（视频截图：TikTok/@aqssh）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fdownload.jpg%3Fitok%3DND5p8ATu&q=75" alt="马来西亚首相安华。（图：Facebook/Anwar Ibrahim）"></div>
 
-66岁男子疑似持有利器，遭警方逮捕。（视频截图：TikTok/@aqssh）
+马来西亚首相安华。（图：Facebook/Anwar Ibrahim）
 
-一名疑似持有利器的66岁男子，前天在湖畔地铁站附近，面对警方时情绪激动。警方于是亮出电击枪，对方才束手就擒。
+马来西亚首相安华表示，包括一马发展公司在内的三家机构因管理不善，促使国家背负着440亿令吉的巨额债务。
 
-据亚洲新闻台CNA报道，警方是在星期六（12日）下午5点40分接获求助电话，指永升路399号附近有一名男子疑似持有利器。
+安华出席“吉隆坡正义与信任峰会”时说，从一马发展公司到联邦土地发展局，再到朝圣基金局，这三家机构导致国家背负了数百亿令吉的债务。
 
-警员抵达时，男子已经离开现场，但警方随后在湖畔地铁站附近寻获他。警方表示，当警员尝试与男子沟通时，男子情绪变得激动，并以可疑方式将一只手放在背后。
+安华说，当局仍再偿还一马发展公司的210亿令吉债务。他出任首相后，也背负起了联邦土地发展局的100亿令吉债务，如果不偿还这些债务，国家将无法生存。
 
-考虑到男子可能对自己及他人构成伤害，一名警员于是拔出电击枪，并指示男子将手从背后移开。男子随后服从指示，并被警方逮捕。
+安华因此正式向贪腐宣战，并呼吁所有国民，尤其是年轻人，和政府共同打击这些破坏国家的问题。
 
-Singapore Police Force
+他说，这只是受人瞩目的三大案件，还有成百上千的小型贪腐案正在发生。年轻人必须明白这无关政治，这是关于救国理念的政治选择。
 
-標籤：电击枪、taser、新加坡警察部队、Singapore Police Force
+標籤：安华、一马公司、1MDB、债务
 
-> 原文出處：[疑似持有利器 66岁男子被捕](https://www.8world.com/singapore/66-yo-man-arrested-near-lakeside-mrt-station-3369201)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### CTE四车连环撞 一车侧翻一女司机送院
-
-*2026-12-14 12:07｜8world*
-
-摘要：中央快速公路周末发生一起涉及四辆车子的交通事故，其中一辆汽车侧翻，一名56岁女司机被送往医院。
-
-根据社交媒体TikTok上流传的照片，涉事车辆共占据三条车道。其中一辆车子侧翻，后备箱门开着。车子右侧则停着另一辆轿车，轿车车门明显凹陷。
-
-警方和民防部队答复《8视界新闻网》询问时表示，前天（12日）晚上8点30分左右接获通报，指中央快速公路（CTE）往实里达快速公路（SLE）方向，惹兰峇哈宜（Jalan Bahagia）出口前发生了一起交通事故。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F6125176401724904378.jpg%3Fitok%3Dvcq8xadB&q=75" alt="中央快速公路于12月12日晚上发生四车连环撞。（视频截图。视频：TikTok/@davengbh）"></div>
-
-中央快速公路于12月12日晚上发生四车连环撞。（视频截图。视频：TikTok/@davengbh）
-
-中央快速公路周末发生一起涉及四辆车子的交通事故，其中一辆汽车侧翻，一名56岁女司机被送往医院。
-
-事故涉及四辆汽车，造成五人受伤，其中一名56岁女司机在意识清醒的情况下被送往陈笃生医院。其余四人则受轻伤，拒绝送院。
-
-標籤：连环撞、chain collision
-
-> 原文出處：[CTE四车连环撞 一车侧翻一女司机送院](https://www.8world.com/singapore/chain-collision-cte-3369186)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过
-
-*2026-12-14 11:49｜8world*
-
-摘要：武吉班让高架桥上个星期四（10日）发生惊险一幕，一辆行驶中的汽车车尾所载的脚踏车突然脱落，滑入相邻车道。
-
-一名摩托车骑士闪避不及，撞上脚踏车后连人带车摔倒，所幸后方车辆及时驶向路肩，避免酿成更严重的车祸。
-
-根据行车记录仪的画面，涉事汽车在脚踏车脱落后并未立即停下，目前尚不清楚司机是否察觉脚踏车掉落，以及摩托车骑士的伤势。《8视界新闻网》已向警方和民防部队查询。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_11.49.00_am.jpeg%3Fitok%3DkYgW9nGX&q=75" alt="架在一辆汽车车尾的脚踏车突然脱落并滑入隔壁车道。（图：Facebook/SGRV）"></div>
-
-架在一辆汽车车尾的脚踏车突然脱落并滑入隔壁车道。（图：Facebook/SGRV）
-
-一辆汽车在行驶途中，架在车尾的脚踏车突然脱落并滑入隔壁车道，导致一名摩托车骑士闪避不及，连人带车摔倒在马路中央。 根据网民在社交媒体Facebook专页SGRV分享的视频，这起事故发生在上个星期四（10日）下午1点47分左右，地点是武吉班让高架桥。 视频画面显示，一辆汽车在公路上行驶时，原本架在车尾的脚踏车突然掉落，滑入相邻车道。在隔壁车道行驶的摩托车司机来不及刹车闪避，撞上脚踏车后失去平衡，连人带车摔倒在马路中央，险些被后方的车辆碾过。幸好后方车辆的司机反应及时，快速将车辆驶往左边的路肩才没有酿成严重车祸。画面也显示，涉事汽车在脚踏车脱落后并立即未停下，而是继续往前行驶一段距离。 根据行车记录仪，后方车辆当时开启了挡风玻璃的雨刷，事发时似乎正在下小雨。 目前尚不清楚摩托车骑士的伤势，以及汽车司机是否察觉脚踏车掉落。
-
-標籤：脚踏车、摩托车
-
-> 原文出處：[汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过](https://www.8world.com/singapore/bicycle-fell-off-from-car-3369156)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[安华：三家机构管理不善 导致马国背负440亿令吉债务](https://www.8world.com/southeast-asia/anwar-malaysia-rm44-billion-debt-due-to-mismanagement-3369426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1214,39 +1300,29 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 
 ---
-### 马国扩大柴油补贴至慈善宗教组织 上调执法津贴防堵漏洞
+### 涉在济州机场偷拍军机 中国籍母子被捕
 
-*2026-12-13 23:37｜8world*
+*2026-12-14 16:15｜8world*
 
-摘要：马来西亚政府将柴油补贴扩大至宗教、慈善与福利组织，减轻燃油开销。
+摘要：一对中国籍母子涉嫌在韩国济州国际机场非法拍摄约100张飞机照片，11月6日遭警方逮捕。
 
-首相安华说，沙巴路途遥远、柴油需求较高，补贴可避免相关组织负担加重。
+照片包括韩国空军军机和民用飞机；两人否认指控。
 
-明年起，合格执法人员每月执法津贴从200令吉调高至300令吉，以加强执法、防堵纰漏。
+警方已禁止两人离境，正分析相机和手机等物品，并调查是否涉及间谍活动。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_233713.png%3Fitok%3DuyxywxhL&q=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fjejuairport.jpg%3Fitok%3DJUZfb5Gi&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-马来西亚政府把柴油补贴范围扩大至宗教、慈善与福利组织，以减少这些组织的燃油开销，同时上调执法津贴以防纰漏。
+一对中国籍母子涉嫌在韩国济州国际机场非法拍摄约100张飞机照片，包括韩国空军军机，遭警方逮捕。警方目前正调查案件是否涉及间谍活动。韩国《中央日报》报道，济州特别自治道警察厅星期天（13日）透露，警方于11月6日逮捕这对母子。这对母子于11月5日以免签游客身份入境济州岛，有目击者发现他们疑似在济州国际机场偷拍飞机，随后通过韩国警方紧急报案热线举报他们，警方随即采取行动。警方调查发现，涉案妇女与其儿子拍摄了约100张飞机照片，当中包括韩国空军军机及民用飞机。据报道，这对母子否认有关指控。一名警官说，当局目前正在分析起获的相机及手机等物品，同时已禁止两人离境，并调查案件是否涉及间谍活动。
 
-《当今大马》报道，马国首相安华今天（13日）在沙巴吧巴举行的2026年沙巴昌明信心计划活动闭幕仪式上说，政府准备让慈善团体、福利组织，以及回教堂及其他非回教宗教组织也享有补贴柴油。
+据报道，济州国际机场除了供民航飞机使用，也供韩国空军使用，因此被列为国家重要设施及最高级别的国家保安设施。根据韩国《军事基地及设施保护法》，未经授权的拍摄、描绘、记录及测量军事基地或设施均被禁止。
 
-他说，此举至关重要，因为必须考虑到柴油使用量较高的需求，尤其是沙巴各地点之间路程遥远，同时确保柴油成本不会加重有关组织的负担。
+標籤：济州岛、偷拍、军机、被逮捕、济州国际机场
 
-“我们提供便利，以确保他们不必面对问题，同时也给予柴油补贴，避免加重他们的负担。”
-
-安华也宣布，从明年开始，符合资格的执法官员及人员，执法津贴将从目前每月200令吉（约62新元）调高至300令吉（约93新元）。
-
-“这些陆路交通局及移民局人员，我已要求他们更严格执法，不要出现纰漏与漏洞。”
-
-他说，马国必须打击漏洞及贪污问题，同时维护和平与政治稳定，以推动经济增长。
-
-標籤：Anwar Ibrahim、安华、津贴、柴油补贴
-
-> 原文出處：[马国扩大柴油补贴至慈善宗教组织 上调执法津贴防堵漏洞](https://www.8world.com/southeast-asia/skds-extended-to-charitable-religious-bodies-anwar-3368936)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[涉在济州机场偷拍军机 中国籍母子被捕](https://www.8world.com/world/china-mother-son-arrested-photographing-military-aircraft-jeju-airport-3369431)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1718,112 +1794,6 @@ Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来�
 
 
 ---
-### 霍启山娜然大婚 逾800政商名流到贺
-
-*2026-12-13 19:35｜8world*
-
-摘要：香港霍英东集团副主席霍启山12月12日与29岁女星娜然在香港举行婚礼及酒会。
-
-酒会逾800名宾客出席，李家超、三名前香港特首及澳门前特首何厚铧等政商演艺名人到贺。
-
-婚礼上午在霍家大宅举行，采用中西合璧仪式；下午移师香港君悦酒店办酒会。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hk1.jpg%3Fitok%3DtmC9x4eg&q=75" alt="霍启山及娜然与一众婚礼宾客合影，800名宾客到贺出现婚礼酒会。（图：香港01）"></div>
-
-霍启山及娜然与一众婚礼宾客合影，800名宾客到贺出现婚礼酒会。（图：香港01）
-
-香港霍英东集团副主席霍启山，星期六（ 12 月 12 日）与 29 岁俄蒙混血女星娜然（ Narána Erdynéyeva ）在香港举行婚礼及结婚酒会，超过 800 名宾客到贺。香港特区行政长官李家超、三名前行政长官曾荫权、梁振英及林郑月娥，以及澳门前行政长官何厚铧均出席酒会，政商界及演艺界名人云集。
-
-综合香港 01 、香港中通社及无线新闻报道，霍启山与娜然当天上午先在香港沙宣道霍家大宅举行婚礼，仪式采用中西合璧形式，由香港特区政府前律政司司长梁爱诗担任见证人，两人签署婚书及交换结婚戒指，逾百名亲友及宾客到贺。
-
-仪式结束后，新人与宾客在霍家大宅共进午餐，随后于下午移师湾仔香港君悦酒店举行结婚酒会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hk2.jpg%3Fitok%3Dj5uQkLu6&q=65" alt="一对新人在沙宣道霍家大宅举行简单而隆重的婚礼。（图：香港01）"></div>
-
-一对新人在沙宣道霍家大宅举行简单而隆重的婚礼。（图：香港01）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hkcake.jpg%3Fitok%3DKbCNKVZ5&q=75" alt="新人切结婚蛋糕，与到贺亲友一同分享。（图：香港中通社）"></div>
-
-新人切结婚蛋糕，与到贺亲友一同分享。（图：香港中通社）
-
-超过 800 名宾客出席婚礼酒会，包括香港特首李家超、三名前特首曾荫权、梁振英及林郑月娥，以及全国政协副主席、澳门前特首何厚铧。
-
-其他出席者还包括香港立法会主席李慧琼、全国政协常委及澳门企业家何超琼，以及艺人汪明荃、罗家英和方力申等。
-
-霍启山的父母霍震霆及朱玲玲也罕有同场，迎接到贺宾客。霍震霆与朱玲玲离婚多年，两人当天一同出席儿子的婚宴，成为现场受关注的画面之一。
-
-酒会期间，新人向宾客祝酒，并举行切结婚蛋糕仪式，霍震霆也上台致辞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hk3.jpg%3Fitok%3DiGVw-6u2&q=75" alt="李家超先生与一对新人合照。（图：香港01）"></div>
-
-李家超先生与一对新人合照。（图：香港01）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hkleung_chun-ying.jpg%3Fitok%3DsE0q_cWN&q=75"></div>
-
-霍震霆致辞时感谢娜然的家人远道而来，为新人送上祝福，也感谢亲友及宾客到场见证婚礼。
-
-霍启山的兄长、香港立法会议员霍启刚也上台致辞。他说，当天是弟弟人生中的重要日子，许多到场宾客都是看着兄弟俩长大的，感谢大家前来分享这份喜悦。
-
-霍启山随后发表感言，感谢母亲在筹备婚礼期间亲力亲为。
-
-他说，随着自己成家，家中三兄弟如今都各自拥有家庭，相信对父母而言是一件圆满的事。
-
-他也以英语向娜然的母亲表达谢意，感谢对方的信任，并承诺会用余生好好照顾娜然。
-
-標籤：霍启山、娜然、结婚、香港李家超、霍英东集团
-
-> 原文出處：[霍启山娜然大婚 逾800政商名流到贺](https://www.8world.com/greater-china/hk-eric-fok-narana-wedding-3368721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中国拟禁飞机上用行动电源 新规扩大至国际航班 限带两个
-
-*2026-12-13 19:08｜8world*
-
-摘要：中国民航局拟进一步收紧充电宝登机规定，相关草案仍在公开征求意见。
-
-每名旅客最多可携带2个充电宝；超过160Wh禁带，飞行期间也不得使用。
-
-无3C标志、标志不清晰、遭召回或认证被撤销的产品，禁带范围拟扩大至从中国境内出发的国际及地区航班。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F12%2Fistock-1198444825.jpg%3Fitok%3Dzlz7EUnG&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-中国民航局拟进一步收紧行动电源（俗称充电宝）登机规定，不仅把3C认证限制扩大至从中国境内出发的国际及地区航班，每名旅客最多也只能携带两个充电宝，且飞行期间禁止使用。目前相关规定仍在公开征求意见阶段。
-
-中国民航局于12月11日公布《关于旅客携带充电宝乘机的规定（征求意见稿）》，针对充电宝产品认证、电池容量及机上使用方式提出多项新要求，以进一步保障航空运输安全。
-
-根据草案，凡是在中国境内购买、属于3C强制认证范围的充电宝，必须具备有效的CCC认证标志。
-
-在电池容量方面，充电宝只能放在手提行李或随身携带，不得放入托运行李。
-
-额定能量不超过100Wh的充电宝，可直接携带登机；超过100Wh但不超过160Wh，则须事先获得航空公司批准；超过160Wh则禁止携带。
-
-此外，每名旅客最多只能携带两个充电宝。没有标明额定能量，或出现漏液、膨胀、破损及变形等安全问题的产品，也不得带上飞机。
-
-草案也明确规定，旅客不得在飞机上使用充电宝。若产品设有启动开关，飞行期间必须保持关闭。
-
-没有3C标志、标志不清晰、已遭召回的型号或批次，以及认证证书遭撤销的产品，将禁止携带搭乘中国国内航班，以及从中国境内出发的国际和地区航班。
-
-中国民航局此前已从2025年6月28日起，禁止旅客携带没有3C标志、标志不清晰或遭召回的充电宝搭乘国内航班，此次草案则进一步扩大适用范围。
-
-中国民航局同时提出，未来将在中国境内购买的充电宝，须符合新版《移动电源安全技术规范》，具体实施时间仍有待确定。
-
-目前，这项规定仍处于公开征求意见阶段，民航局开放社会各界于12月24日前提交意见，正式实施日期尚未公布。
-
-標籤：power bank、中国民航局、充电宝、行动电源、3C认证
-
-> 原文出處：[中国拟禁飞机上用行动电源 新规扩大至国际航班 限带两个](https://www.8world.com/greater-china/china-3c-certified-power-bank-could-extend-to-international-flights-3368626)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 新元兑澳元汇率创一年新高 一度逼近1.19水平
 
 *2026-12-13 15:19｜8world*
@@ -2123,6 +2093,30 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 標籤：美国华尔街、US wall street、华尔街股市、stock market
 
 > 原文出處：[美国华尔街股市变动不大](https://www.8world.com/finance/dow-3365776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美国二手房屋销量创近16年半来新低
+
+*2026-12-10 06:52｜8world*
+
+摘要：美国二手房销量连续两个月下跌，创近16年半新低。
+
+上月销量按月跌6.2%、年比跌14.7%，折合年率349万套，低于预期。
+
+经济师认为，数据进一步显示美国今年全年房屋销量将创30年来新低。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-1164254755.jpg%3Fitok%3D_jg0NR5Q&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+按揭贷款利率高企，削弱买家需求，导致美国二手房屋销量连续两个月下跌，并创下近16年半来的新低。全美房地产经纪商协会（NAR）公布，上个月的二手房屋销量按月下跌6.2%、年比下滑14.7%，到按年率计算的349万个单位，比市场预期少。房屋库存按月减少3.2%，到150万个单位，但供应年比增加4.2%。房价中位数年比微跌0.1%，到40万9千400美元，但仍处于高位。经济师认为，这些数据进一步印证，美国今年全年的房屋销量将创下30年来的新低。
+
+標籤：二手房屋销量、美国、us housing
+
+> 原文出處：[美国二手房屋销量创近16年半来新低](https://www.8world.com/finance/us-housing-3365771)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2498,11 +2492,11 @@ BWF World Tour Finals
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_eric-fok-narana-erdyneeva-1.jpg%3Fitok%3D_J945Myp&q=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div>
 
+良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！
+
 香格里拉酒店端出童趣圣诞甜点，能吃还能玩！泰式烤火鸡、香宫佳节套餐首登场
 
 这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！
-
-IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 ---
 
@@ -2561,6 +2555,10 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F08%2F20260808_ent_jay-chou_hannah_quinlivan_01.jpg.jpg%3Fitok%3DXABqqwop&q=75" alt="周杰伦儿子拜中医为师，帮昆凌把脉精准说中“这件事”"></div><p align="center"><em>周杰伦儿子拜中医为师，帮昆凌把脉精准说中“这件事”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F27%2F20260727_ent_e-news_the-real-surname-of-hannah-quinlivan.png%3Fitok%3DZjUGOYPO&q=75" alt="昆凌不姓“昆”，竟和唐朝一代女皇同姓！"></div><p align="center"><em>昆凌不姓“昆”，竟和唐朝一代女皇同姓！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
 
 ---
 
@@ -2890,6 +2888,152 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 
 ---
+### 吴宗宪曝员工年终奖金最高10个月，自嘲是公司乱花钱的人
+
+*2026-12-14 17:37｜vibes by 8world*
+
+摘要：吴宗宪出席新品发布会时透露，公司一向重视员工，过去年终奖金最高曾发出10个月，强调员工是公司最重要的资产。
+
+除了演艺事业，吴宗宪近年积极经营食品副业，现有牛肉面和自家品牌方便面，接下来还会继续推出新品，提升内容与品质。
+
+谈到后续计划，吴宗宪预告明年初将展开全台巡回演出，也打算走访各地教会，尽力贡献所长、回馈社会。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_jackywu.jpg%3Fitok%3DHQBhoXF_&q=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+（综合讯）台湾综艺天王吴宗宪近年积极拓展副业版图，今天（14日）出席新品发布会，大方透露公司员工年终奖金。
+
+吴宗宪透露，自己每年都不吝犒赏员工，公司过去最高曾发出10个月年终奖金，让现场众人直呼羡慕。他对此表示：“因为员工是我们公司最重要的资产嘛。”
+
+吴宗宪认为，大家在同一个工作环境中就应该共存共荣，更霸气笑喊：“每一年都是我最多的啦，不要问钱，问钱很尴尬。”
+
+当媒体进一步追问员工最多能领到几个月的年终奖金时，他也大方透露：“我们最多可以领到10个月。”
+
+谈到钱的话题，吴宗宪也忍不住提起陈汉典与Lulu（黄路梓茵）的婚事，笑称此前都是媒体追问他究竟要包多少红包。他坦言，当初之所以会撂下豪语，是因为自己原本不看好两人会结婚，没想到最后竟接到两人宣布婚讯的电话，让他直呼：“一言既出，驷马难追。”
+
+除了演艺事业，吴宗宪近年来也积极经营食品副业。他透露，公司除了推出牛肉面，也有自家品牌的方便面，接下来还将推出新品，希望持续提升食品内容及品质。
+
+不过，谈到自己的经营方式，吴宗宪却忍不住自嘲：“我就是随便乱花钱的那个人。”他也笑曝，女儿们都不准他在外面乱讲话。
+
+吴宗宪身穿演唱会服装亮相，谈及明年的工作规划，他预告明年初将展开全台巡回演出，笑称：“明年初我台湾绕圈圈。”
+
+此外，他也计划陆续拜访各地教会，了解是否有自己能够帮忙的地方。他希望，透过实际行动实践上帝交付的使命，认为即使个人能力有限，仍应尽可能贡献自身力量，回馈社会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_nono-is-still-in-jacky-wu-family-group-chat.png%3Fitok%3D-V_4L7Pt&q=75" alt="人在牢狱 吴宗宪曝NONO仍在“宪宪家族”群组"></div><p align="center"><em>人在牢狱 吴宗宪曝NONO仍在“宪宪家族”群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F02%2F20261102_ent_jacky-wu-kid_01.png%3Fitok%3DAzbRt5ig&q=75" alt="吴宗宪万圣节化身“安娜贝尔”，合体KID搭地铁！"></div><p align="center"><em>吴宗宪万圣节化身“安娜贝尔”，合体KID搭地铁！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_the-ooooone_02.jpg%3Fitok%3DBaqLaMgc&q=75" alt="20261027 ent the-ooooone 02"></div><p align="center"><em>20261027 ent the-ooooone 02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_ent_jacky-wu-kangkang-jason-chung-ju-pao_01.jpg%3Fitok%3D3x2yQS2y&q=75" alt="吴宗宪坦言想淡出演艺圈 有意来新发展事业？"></div><p align="center"><em>吴宗宪坦言想淡出演艺圈 有意来新发展事业？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：吴宗宪、Jacky Wu
+
+> 原文出處：[吴宗宪曝员工年终奖金最高10个月，自嘲是公司乱花钱的人](https://www.8world.com/e-news/jacky-wu-staff-bonuses-10-months-3369526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！
+
+*2026-12-14 16:48｜林家豪*
+
+摘要：良木园酒店（Goodwood Park Hotel）推出亚洲风味圣诞菜单，主打乌冬面酿无骨烤火鸡，灵感来自中式荷包鸡，结合福建大碌面做法与自制酱料。
+
+酒店也推出DIY樟茶烟熏火鸡配自制薄饼、火鸡芝士焗烤和圣诞彩球火鸡芋角，把传统节庆火鸡融入中式与本地元素。
+
+甜点方面有开心果库纳法圣诞树、雪白巧克力树桐蛋糕、Biscoff莓果圣诞彩球蛋糕，以及再度登场的猫山王榴梿树桐蛋糕与D24榴梿泡芙。
+
+为方便在家聚餐，良木园酒店另备传统圣诞套餐、本地风味圣诞套餐和圣诞美食礼盒，涵盖多款咸甜节庆食品。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+圣诞大餐也能吃出亚洲风味！良木园酒店（Goodwood Park Hotel）今年推出一系列创意节庆美食，从以传统中式荷包鸡为灵感的乌冬面酿烤火鸡、樟茶烟熏火鸡，到开心果圣诞树及招牌猫山王榴梿树桐蛋糕，为年终聚餐增添新意。
+
+今年的主打新品是 乌冬面酿无骨烤火鸡（$288，供8至12人享用） ，灵感源自拥有百年历史的传统中式料理荷包鸡。
+
+厨师将重约5kg的美国火鸡以手工去骨，在保持外皮完整的情况下腌制两天，再填入以马来西亚福建大碌面烹调方式制作的乌冬面、大白菜及火鸡肉碎，随后以手工缝合，烘烤超过1小时。
+
+切开金黄的火鸡，便可见丰盛的乌冬面内馅，搭配风味近似海南鸡饭辣椒酱的自制辣椒酱及蚝油酱。
+
+另一款新品 DIY樟茶烟熏火鸡配自制薄饼（$90，18份） ，灵感源自岷江的招牌樟茶鸭。火鸡胸肉以中式酒类、肉桂及香草腌制，再经过烘烤及烟熏，搭配自制薄饼、黄瓜、甜瓜及特制酱料，让食客自行包卷享用。
+
+其他创意新品还包括节庆 火鸡芝士焗烤（$60，供4人享用） ，以及以火鸡肉碎、红洋葱、冬瓜糖等制成内馅的 圣诞彩球火鸡芋角（$48，10个） 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_02.jpg%3Fitok%3DnFvAXM6f&q=75" alt="（图：良木园酒店）"></div><p align="center"><em>（图：良木园酒店）</em></p>
+
+甜点方面， 开心果库纳法圣诞树（$98，800g） 以香脆巧克力挞皮为底，堆叠18个泡芙，内馅为开心果库纳法及奶油芝士巧克力馅，再以开心果鲜奶油点缀。
+
+雪白巧克力树桐蛋糕（$128，1kg） 结合杏仁脆粒、巧克力海绵蛋糕、覆盆子凝乳及樱桃果酱，外层裹上白巧克力淋面，并饰以手工巧克力雪人。
+
+Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与草莓、覆盆子及黑莓的酸甜滋味结合，搭配黑巧克力甘纳许。
+
+今年的 无酒精提拉米苏（$52） 、采用Gordon Grill逾20年经典食谱制作的雪莉酒英式分层甜点（$56），以及时下流行的 迪拜风味软韧曲奇（$19，3片） 。
+
+榴梿爱好者也别错过再度登场的 招牌猫山王榴梿圣诞树桐蛋糕（$156，800g） 及 D24榴梿泡芙（$62，10个） 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_03.jpg%3Fitok%3Dmv--Xj5-&q=75" alt="（图：良木园酒店）"></div>
+
+计划在家举办圣诞聚会的食客，可选择良木园酒店推出的两款节庆美食组合及圣诞美食礼盒。
+
+传统圣诞套餐（$355） 汇集经典节庆佳肴，包括传统圣诞烤火鸡（供8至12人享用）、蜜汁无骨火腿（供4至6人享用）及1kg节庆巧克力树桐蛋糕。
+
+主打本地风味的 圣诞套餐（$340） ，则包括今年全新推出的乌冬面酿无骨烤火鸡配自制辣椒酱（供8至12人享用）、10个娘惹风味火鸡芋角及20个D24榴梿泡芙，为传统圣诞大餐融入熟悉的亚洲滋味。
+
+圣诞美食礼盒（$198，供6至8人享用 ）则汇集9款咸甜美食，包括烟熏三文鱼肉酱配鱼子酱及嫩水芹、烤春鸡、火鸡牧羊人派、新鲜烘焙的司康饼、玛德琳蛋糕及碧根果蔓越莓小挞等，让亲友在家也能轻松享用丰盛的圣诞大餐。
+
+地址：22 Scotts Road, Singapore 228221
+
+网站： www.goodwoodparkhotel.com/promotions/a-sweet-christmas
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2F20260911_ls_goodwoodpark_03.jpg%3Fitok%3DpChaq4Ia&q=75" alt="良木园中秋节 果香月饼站C位"></div><p align="center"><em>良木园中秋节 果香月饼站C位</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F12%2F20251212_ls_goodwoodparkhotel_01.jpg%3Fitok%3DEwxmd4Gg&q=75" alt="20251212 ls goodwoodparkhotel 01"></div><p align="center"><em>20251212 ls goodwoodparkhotel 01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F23%2F20250123_ls_goodwoodparkhotel_01.jpg%3Fitok%3DRDBE1GCU&q=75" alt="精致年菜与创意甜点齐备，到良木园酒店品味“年”的滋味！"></div><p align="center"><em>精致年菜与创意甜点齐备，到良木园酒店品味“年”的滋味！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F10%2F20241210_ls_goodwoodparkhotel_01.jpg%3Fitok%3DdR5_Fbvt&q=75" alt="到良木园酒店感受节日奢华滋味！"></div><p align="center"><em>到良木园酒店感受节日奢华滋味！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：良木园酒店、Goodwood Park Hotel、圣诞2026
+
+> 原文出處：[良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！](https://www.8world.com/food/goodwood-park-hotel-3369481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 观看次数突破100万，新传媒、Skydance原创动画“Stuffed Warriors”进军亚太12个市场
 
 *2026-12-14 16:33｜vibes by 8world*
@@ -2923,6 +3067,10 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 该动画由曾获艾美奖提名的美国编剧兼作家Jordan Gershowitz担任首席编剧，屡获殊荣的新加坡制作人Leslie Lee及Carlene Tan联同曾获金马奖及安纳西国际动画电影节奖项的新加坡制作公司Robot Playground Media的其他制作人共同打造，并由泰国Igloo Studio负责动画制作。
 
 除了推动作品在区域市场播出，此次合作也体现新传媒致力于发展原创知识产权（IP），让本地原创内容跨越不同平台、媒介形式及市场，触及更广泛的观众群。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
 
 ---
 
@@ -3040,6 +3188,10 @@ Jonalyn Saxer借机提醒大众注意安全：“我不建议大家跳进情况�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ent_perfect-crown.jpg%3Fitok%3D8zw-rMjw&q=55" alt="2026年“最烂韩剧”出炉，IU、边佑锡“Perfect Crown”夺冠！孙艺真、丁海寅新剧也上榜"></div><p align="center"><em>2026年“最烂韩剧”出炉，IU、边佑锡“Perfect Crown”夺冠！孙艺真、丁海寅新剧也上榜</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+
 ---
 
 ---
@@ -3093,6 +3245,10 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F22%2F20260322_ent_bruce-willis-demi-moore.jpg%3Fitok%3DB5LxYJOI&q=75" alt="Bruce Willis 71岁生日！前妻Demi Moore暖心发声：你需要的只有爱"></div><p align="center"><em>Bruce Willis 71岁生日！前妻Demi Moore暖心发声：你需要的只有爱</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F17%2F20260317_ent_e-news_bruce-willis.jpeg%3Fitok%3DGzW4Ue5D&q=75" alt="Bruce Willis病情持续恶化！妻子心碎宣布这项计划"></div><p align="center"><em>Bruce Willis病情持续恶化！妻子心碎宣布这项计划</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
 
 ---
 
@@ -3149,6 +3305,10 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_simu-liu-1.jpg%3Fitok%3DYaz_XbNp&q=75" alt="刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利"></div><p align="center"><em>刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_jimny-wong_01.jpg%3Fitok%3DhUfxEfcS&q=75" alt="《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！"></div><p align="center"><em>《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
 
 ---
 
@@ -3301,100 +3461,6 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 標籤：武贝、Vincent Zhou、金狮大赏、Golden Singa Awards、檀健次、Tan Jianci
 
 > 原文出處：[第3届金狮大赏评审阵容预告，檀健次有望来新担任颁奖嘉宾！](https://www.8world.com/movies-shows/vincent-zhou-3369191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 食谱：八宝清补凉糖水
-
-*2026-12-14 12:03｜vibes by 8world*
-
-材料：干银耳（雪耳）/20g莲子（去芯）/40g薏米/25g龙眼干/25g红枣/6颗白果/8颗斑斓叶（打结）/3片清水/1800ml冬瓜糖（切段）/3片冰糖（按喜好调整）/60g做法：1. 银耳用清水浸泡约2小时，待完全泡发后，剪去底部硬蒂，再撕成小朵。2. 莲子、薏米、龙眼干和红枣洗净，浸泡约30分钟。红枣可以划几刀或去核，方便释放甜味。3. 若使用新鲜生白果，必须去壳、去衣及中间绿色胚芽，并充分煮熟；若使用熟白果或罐头白果，稍后再加入。4. 锅中加入清水，放入莲子、薏米、红枣及打结的斑斓叶。以大火煮滚后，转中小火继续煮约25分钟，让莲子逐渐软化。5. 加入泡发好的银耳和桂圆干，继续以小火炖煮约35分钟，期间偶尔轻轻搅拌，避免银耳黏锅底。煮至银耳柔软、莲子粉糯，汤汁呈现微微浓稠的状态。6. 放入白果和切段的冬瓜糖，再煮约8分钟。如果使用生白果，必须确保已经彻底煮熟。7. 最后加入冰糖，轻轻搅拌至完全融化。可先试味，再按照个人喜好调整甜度。捞出斑斓叶，即可关火。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_eight-treasure-dessert-soup-recipe.jpeg%3Fitok%3D2Q4C05wF&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
-
-（食谱、图：Mr. Peter Cooking Show FB）
-
-干银耳（雪耳）/20g 莲子（去芯）/40g 薏米/25g 龙眼干/25g 红枣/6颗 白果/8颗 斑斓叶（打结）/3片 清水/1800ml 冬瓜糖（切段）/3片 冰糖（按喜好调整）/60g
-
-1. 银耳用清水浸泡约2小时，待完全泡发后，剪去底部硬蒂，再撕成小朵。 2. 莲子、薏米、龙眼干和红枣洗净，浸泡约30分钟。红枣可以划几刀或去核，方便释放甜味。 3. 若使用新鲜生白果，必须去壳、去衣及中间绿色胚芽，并充分煮熟；若使用熟白果或罐头白果，稍后再加入。 4. 锅中加入清水，放入莲子、薏米、红枣及打结的斑斓叶。以大火煮滚后，转中小火继续煮约25分钟，让莲子逐渐软化。 5. 加入泡发好的银耳和桂圆干，继续以小火炖煮约35分钟，期间偶尔轻轻搅拌，避免银耳黏锅底。煮至银耳柔软、莲子粉糯，汤汁呈现微微浓稠的状态。 6. 放入白果和切段的冬瓜糖，再煮约8分钟。如果使用生白果，必须确保已经彻底煮熟。 7. 最后加入冰糖，轻轻搅拌至完全融化。可先试味，再按照个人喜好调整甜度。捞出斑斓叶，即可关火。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUCIL8ghC&q=75" alt="食谱：番薯姜糖水"></div><p align="center"><em>食谱：番薯姜糖水</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75" alt="食谱：红枣龙眼黑糯米粥"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75" alt="食谱：芋头红豆汤"></div><p align="center"><em>食谱：芋头红豆汤</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：食谱大全、食谱、甜品、糖水
-
-> 原文出處：[食谱：八宝清补凉糖水](https://www.8world.com/food/eight-treasure-dessert-soup-recipe-3369181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 佘诗曼主动喊话想合作，刘嘉玲回应视后邀约
-
-*2026-12-14 11:58｜vibes by 8world*
-
-摘要：刘嘉玲与梁朝伟13日在香港中环合体现身时装展，两人手牵手拍照；刘嘉玲随后单独受访，透露有意重返电视剧。
-
-刘嘉玲表示正看两部香港新剧剧本，一部聚焦豪门恩怨，另一部是警匪题材，两个故事都不错，但暂未作最后决定。
-
-谈到佘诗曼曾表明想合作，刘嘉玲爽快回应，并直言期待与佘诗曼对戏，认为彼此都是一路成长的演员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_carinalau_charmainesheh.jpg%3Fitok%3D5plRKSNU&q=75"></div>
-
-（综合讯） 香港银色夫妻刘嘉玲、梁朝伟昨天（13日）携手现身香港中环出席时装展，两人手牵手接受媒体拍照，大方放闪。随后，刘嘉玲独自留下接受媒体访问，透露有意再拍电视剧，目前手上已有两个剧本，更直言期待与佘诗曼合作。
-
-现场有港媒提及，51岁的佘诗曼曾表示希望有机会与刘嘉玲、梁朝伟合作。对此，61岁的刘嘉玲爽快回应：“好呀！我觉得我们很像，我可以演她妈妈了，或者姐姐啦！”
-
-刘嘉玲坦言，一切皆有可能，也不讳言自己期待与佘诗曼合作：“我都想和佘诗曼合作，我们一路上都是进步的演员。”
-
-谈及是否有意回归电视圈，刘嘉玲自曝：“我都在看剧本，因为没有电影拍摄。其实，电视仍是潮流，因为疫情后大家都留在家里，不去戏院。”
-
-她透露，目前正在看两部香港新剧的剧本，一部讲述豪门恩怨，另一部则是警匪题材。她直言，两个剧本都非常好，但目前尚未做出最终决定。
-
-刘嘉玲早年从电视圈出道，80年代与梁朝伟因拍摄经典港剧《新扎师兄》相识。如今她松口有意再拍港剧，若能与佘诗曼同台飙戏，相信将成为一大看点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_carina-lau-tony-leung_01.jpg%3Fitok%3DPw45Kip0&q=75" alt="牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动"></div><p align="center"><em>牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F20261022_ent_tony-leung-carina-lau_01.jpg%3Fitok%3DDCyKApBC&q=75" alt="刘嘉玲曾强拉老公参加饭局！梁朝伟全程不开心，眼神狂喊“你不要过来”"></div><p align="center"><em>刘嘉玲曾强拉老公参加饭局！梁朝伟全程不开心，眼神狂喊“你不要过来”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_charmaine-sheh-1.jpg%3Fitok%3DgBHkEW8U&q=75" alt="与黄子华、林峯关系极度复杂 佘诗曼预告《雨夜之徒》：跟阿峯这次有点敌对"></div><p align="center"><em>与黄子华、林峯关系极度复杂 佘诗曼预告《雨夜之徒》：跟阿峯这次有点敌对</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_moses-chan-1.jpg%3Fitok%3DBRtqQd25&q=75" alt="陈豪被封“花旦收割机” 逐一点评5大花旦，赞佘诗曼无敌：跟她一起成长"></div><p align="center"><em>陈豪被封“花旦收割机” 逐一点评5大花旦，赞佘诗曼无敌：跟她一起成长</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：佘诗曼、Charmaine Sheh、Carina Lau、刘嘉玲
-
-> 原文出處：[佘诗曼主动喊话想合作，刘嘉玲回应视后邀约](https://www.8world.com/e-news/carina-lau-responds-charmaine-sheh-invite-collaboration-3369166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3658,6 +3724,10 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 “当你有一个真心的朋友的时候，他会在你最需要的时候出现。”曹瑞原感慨，自己身边的朋友虽然不多，但每一位都有着举足轻重的分量。他也将这份真诚融入创作理念，认为无论做人、交友还是演戏，真诚都是最重要的条件。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+
 ---
 
 ---
@@ -3870,6 +3940,46 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 
 ---
+### 食谱：八宝清补凉糖水
+
+*2026-12-14 12:03｜vibes by 8world*
+
+材料：干银耳（雪耳）/20g莲子（去芯）/40g薏米/25g龙眼干/25g红枣/6颗白果/8颗斑斓叶（打结）/3片清水/1800ml冬瓜糖（切段）/3片冰糖（按喜好调整）/60g做法：1. 银耳用清水浸泡约2小时，待完全泡发后，剪去底部硬蒂，再撕成小朵。2. 莲子、薏米、龙眼干和红枣洗净，浸泡约30分钟。红枣可以划几刀或去核，方便释放甜味。3. 若使用新鲜生白果，必须去壳、去衣及中间绿色胚芽，并充分煮熟；若使用熟白果或罐头白果，稍后再加入。4. 锅中加入清水，放入莲子、薏米、红枣及打结的斑斓叶。以大火煮滚后，转中小火继续煮约25分钟，让莲子逐渐软化。5. 加入泡发好的银耳和桂圆干，继续以小火炖煮约35分钟，期间偶尔轻轻搅拌，避免银耳黏锅底。煮至银耳柔软、莲子粉糯，汤汁呈现微微浓稠的状态。6. 放入白果和切段的冬瓜糖，再煮约8分钟。如果使用生白果，必须确保已经彻底煮熟。7. 最后加入冰糖，轻轻搅拌至完全融化。可先试味，再按照个人喜好调整甜度。捞出斑斓叶，即可关火。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_eight-treasure-dessert-soup-recipe.jpeg%3Fitok%3D2Q4C05wF&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
+
+（食谱、图：Mr. Peter Cooking Show FB）
+
+干银耳（雪耳）/20g 莲子（去芯）/40g 薏米/25g 龙眼干/25g 红枣/6颗 白果/8颗 斑斓叶（打结）/3片 清水/1800ml 冬瓜糖（切段）/3片 冰糖（按喜好调整）/60g
+
+1. 银耳用清水浸泡约2小时，待完全泡发后，剪去底部硬蒂，再撕成小朵。 2. 莲子、薏米、龙眼干和红枣洗净，浸泡约30分钟。红枣可以划几刀或去核，方便释放甜味。 3. 若使用新鲜生白果，必须去壳、去衣及中间绿色胚芽，并充分煮熟；若使用熟白果或罐头白果，稍后再加入。 4. 锅中加入清水，放入莲子、薏米、红枣及打结的斑斓叶。以大火煮滚后，转中小火继续煮约25分钟，让莲子逐渐软化。 5. 加入泡发好的银耳和桂圆干，继续以小火炖煮约35分钟，期间偶尔轻轻搅拌，避免银耳黏锅底。煮至银耳柔软、莲子粉糯，汤汁呈现微微浓稠的状态。 6. 放入白果和切段的冬瓜糖，再煮约8分钟。如果使用生白果，必须确保已经彻底煮熟。 7. 最后加入冰糖，轻轻搅拌至完全融化。可先试味，再按照个人喜好调整甜度。捞出斑斓叶，即可关火。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUCIL8ghC&q=75" alt="食谱：番薯姜糖水"></div><p align="center"><em>食谱：番薯姜糖水</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75" alt="食谱：红枣龙眼黑糯米粥"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75" alt="食谱：芋头红豆汤"></div><p align="center"><em>食谱：芋头红豆汤</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：食谱大全、食谱、甜品、糖水
+
+> 原文出處：[食谱：八宝清补凉糖水](https://www.8world.com/food/eight-treasure-dessert-soup-recipe-3369181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 食谱：番薯姜糖水
 
 *2026-12-11 23:19｜vibes by 8world*
@@ -3900,11 +4010,11 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
+良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！
+
 香格里拉酒店端出童趣圣诞甜点，能吃还能玩！泰式烤火鸡、香宫佳节套餐首登场
 
 这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！
-
-IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 ---
 
@@ -3921,128 +4031,6 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 標籤：食谱大全、食谱、番薯、甜品、糖水
 
 > 原文出處：[食谱：番薯姜糖水](https://www.8world.com/food/sweet-potato-ginger-dessert-soup-recipe-3367671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韩式炸鸡Thunder Chicken“雷”势登场！狮城首店落户四美，6款口味酥脆过瘾
-
-*2026-12-10 21:32｜陈诗雨*
-
-韩式炸鸡爱好者注意，又有韩国人气品牌来到抢攻你味蕾！在韩国拥有超过130家分店的获奖炸鸡连锁Thunder Chicken首次进军本地，落户四美Eastpoint Mall，已于11月5日起试营业，并将于12月18日正式开业。Thunder Chicken于2006年12月在韩国创立，凭借独特的炸鸡制作工艺及多元口味打响名堂，短短不到两年便开设73家分店，更先后于2023年及2024年荣获韩国顾客满意度品牌大奖及韩国连锁品牌大奖。新加坡首店设有110个座位，除了带来6款招牌炸鸡口味，也有佳节限定口味，以及多款韩国国民美食，让大家从午餐吃到宵夜。
-
-摘要：韩国炸鸡连锁Thunder Chicken首次进军新加坡，在四美Eastpoint Mall开设首店，已于11月5日起试营业，并将于12月18日正式开业。
-
-品牌于2006年在韩国创立，现有超过130家分店，凭炸鸡工艺与多元口味打出名堂，并于2023年及2024年获韩国品牌奖项肯定。
-
-新加坡首店设110个座位，主打6款炸鸡口味、无骨选择及节庆限定口味，也售卖韩式拌饭、炸酱面、泡菜锅等经典料理。
-
-店内也主推韩国“鸡啤”文化，供应Cass啤酒和烧酒；周五、周六及公共假日前夕营业至2am，瞄准聚餐与宵夜市场。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-cover.jpg%3Fitok%3D3ZV-uA3V&q=75" alt="（图：Thunder Chicken）"></div><p align="center"><em>（图：Thunder Chicken）</em></p>
-
-韩式炸鸡爱好者注意，又有韩国人气品牌来到抢攻你味蕾！
-
-在韩国拥有超过130家分店的获奖炸鸡连锁Thunder Chicken首次进军本地，落户四美Eastpoint Mall，已于11月5日起试营业，并将于12月18日正式开业。
-
-Thunder Chicken于2006年12月在韩国创立，凭借独特的炸鸡制作工艺及多元口味打响名堂，短短不到两年便开设73家分店，更先后于2023年及2024年荣获韩国顾客满意度品牌大奖及韩国连锁品牌大奖。
-
-新加坡首店设有110个座位，除了带来6款招牌炸鸡口味，也有佳节限定口味，以及多款韩国国民美食，让大家从午餐吃到宵夜。
-
-Thunder Chicken的招牌原味脆皮炸鸡（Crispy Original Chicken）外皮金黄酥脆，包裹着鲜嫩多汁的鸡肉。这美味秘诀在于品牌获专利认证的壳聚糖（Chitosan）腌制技术。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-crispy-original-chicken.jpg%3Fitok%3DtDh5jZN3&q=75" alt="原味脆皮炸鸡（图：Thunder Chicken）"></div>
-
-原味脆皮炸鸡（图：Thunder Chicken）
-
-鸡肉经过多道软化处理及低温盐水腌制程序，有助于锁住肉汁、去除鸡肉腥味，同时提升风味。炸鸡坚持现点现炸，原味炸鸡本身也带有微微辣劲，不必蘸酱就有滋有味，但带不嗜辣的孩童来得特别注意。
-
-整只炸鸡（$22.90）切成8块，适合与亲友分享。独自用餐则可选择3块炸鸡套餐（原味$13.90、其它口味$15.90）或4块炸鸡套餐（$16.90、其它口味$19.90），均搭配网格薯条及一罐饮料。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-boneless-fried-chicken.jpg%3Fitok%3DmtTlniKc&q=75" alt="无骨原味炸鸡（图：Thunder Chicken）"></div>
-
-无骨原味炸鸡（图：Thunder Chicken）
-
-懒得啃骨头的话，可选择无骨原味炸鸡（$15.90/400g、$21.90/600g），可搭配泰式Sriracha辣椒美乃滋、辣根奶油酱或韩式Ketma酱汁。
-
-除了经典原味，品牌还带来5款常驻炸鸡口味，从不辣到特辣，口味由你任选。
-
-蒜香炸鸡（Garlic Chicken，$26.90）裹上浓郁蒜香酱汁，每一块鸡肉都沾满咸香酱料；韩式烧烤风味炸鸡（Korean Galbi Chicken，$26.90）则将韩式烤肉酱的咸香与甘甜融入炸鸡，再撒上芝麻，两款皆不辣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-garlic-chicken-green-onion-chicken.jpg%3Fitok%3DK_8eKH_6&q=75" alt="蒜香炸鸡、青葱炸鸡（图：Thunder Chicken）"></div>
-
-蒜香炸鸡、青葱炸鸡（图：Thunder Chicken）
-
-想尝点独特滋味，推荐青葱炸鸡（Green Onion Chicken，$26.90）！酥脆炸鸡铺上满满的青葱丝，淋上特制青葱酱汁，再以芝麻点缀，清新葱香中透出微微的芥末辛辣滋味。
-
-喜欢经典韩式风味，可选择韩式甜辣炸鸡（Korean Sweet & Spicy Chicken，$26.90），甜中带辣，辣度适中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-korean-sweet-chilli-sun-of-god.jpg%3Fitok%3D7xGX3Lsl&q=75" alt="韩式甜辣炸鸡、Sun of Hot Chicken火辣炸鸡（图：Thunder Chicken）"></div>
-
-韩式甜辣炸鸡、Sun of Hot Chicken火辣炸鸡（图：Thunder Chicken）
-
-自认无辣不欢？挑战辣度最高的火辣炸鸡（Sun of Hot Chicken，$26.90），炸鸡裹上以韩国青阳辣椒制成的酱油酱汁，再撒上切碎的青阳辣椒及烘烤芝麻，双重辣劲火力全开！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-ban-ban.jpg%3Fitok%3DhDCUbSVQ&q=75" alt="双拼炸鸡（图：Thunder Chicken）"></div>
-
-双拼炸鸡（图：Thunder Chicken）
-
-有选择困难症？推荐点双拼炸鸡（Ban-Ban Half & Half，$26.90），从6款口味中任选两款，一次过足嘴瘾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-sweet-onion-chicken.jpg%3Fitok%3DSzIMofOi&q=75" alt="甜洋葱炸鸡（图：Thunder Chicken）"></div>
-
-甜洋葱炸鸡（图：Thunder Chicken）
-
-品牌会不定期推出季节限定口味，为炸鸡菜单增添新鲜感。这个年末佳节登场的甜洋葱（Sweet Onion，3块套餐$16.90、4块套餐$20.90、整只$28.90）口味，裹在炸鸡上的浓郁香葱奶油吃起来像Sour Cream & Onion，只推出至2027年1月底。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-bibimbap-tteokbokki.jpg%3Fitok%3D6EAV4K8p&q=75" alt="韩式拌饭、辣炒年糕（图：Thunder Chicken）"></div>
-
-韩式拌饭、辣炒年糕（图：Thunder Chicken）
-
-想来一顿丰盛的韩式大餐，菜单上还有韩式拌饭（$10.90）、韩式炸酱面（$10.90）、韩式辣味干拌拉面配无骨炸鸡（$10.90）、泡菜芝士焗饭配无骨炸鸡（$15.90）、泡菜锅（$14.90）及辣炒年糕（$12.90）等经典料理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-cheese-balls-soft-serve.jpg%3Fitok%3Dud4gKNFK&q=75" alt="炸芝士球、Milo和KITKAT口味霜淇淋（图：Thunder Chicken）"></div>
-
-炸芝士球、Milo和KITKAT口味霜淇淋（图：Thunder Chicken）
-
-从双人分享套餐（$38.90）、家庭分享套餐（$73.90）到一次端上5只炸鸡的办公室派对套餐（$188），品牌还推出不同分量的组合，满足不同聚餐需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-chimaek.jpg%3Fitok%3DwLIkvPLq&q=75" alt="（图：Thunder Chicken）"></div>
-
-品牌也将韩国盛行的“鸡啤”（Chimaek）炸鸡配啤酒饮食文化带到本地。点上一盘热腾腾的炸鸡，配上冰爽的韩国Cass啤酒（$9.90）或韩国烧酒（$17.90起），与三五好友边吃边聊，颇有韩剧里的聚餐氛围。
-
-夜猫子更有口福，餐厅每逢星期五、星期六及公共假日前夕营业至2am，东部居民又多一个宵夜好去处！
-
-Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 528833 营业时间：11am – 11pm *周五、周六和公共假日前夕营业至2am 官网： www.thunderchickensg.com
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261201_ls_bbq-chicken-express_01.jpg%3Fitok%3DHVXEMZqL&q=75" alt="韩剧同款炸鸡登陆新加坡！Stray Kids Felix爱吃的bb.q Chicken味道如何？"></div><p align="center"><em>韩剧同款炸鸡登陆新加坡！Stray Kids Felix爱吃的bb.q Chicken味道如何？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ls_hello-arigato.jpg%3Fitok%3DBe6l-X49&q=75" alt="圣诞聚餐换换口味！Hello Arigato日式炸鸡桶亲友共享，还有童趣周边收藏"></div><p align="center"><em>圣诞聚餐换换口味！Hello Arigato日式炸鸡桶亲友共享，还有童趣周边收藏</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F27%2F20260127_ls_berempah_bros_01.jpg%3Fitok%3DZAw89l9v&q=75" alt="热爱钻研美味，MasterChef冠军开档卖椰香鸡饭配避风塘香料炸鸡"></div><p align="center"><em>热爱钻研美味，MasterChef冠军开档卖椰香鸡饭配避风塘香料炸鸡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_kfc-doom-menu.jpg%3Fitok%3DkurCNb1_&q=75" alt="KFC联手漫威推出Doctor Doom限定美食，绿化炸鸡超邪恶！肯德基爷爷也玩Cosplay"></div><p align="center"><em>KFC联手漫威推出Doctor Doom限定美食，绿化炸鸡超邪恶！肯德基爷爷也玩Cosplay</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Thunder Chicken、韩式炸鸡、韩国炸鸡
-
-> 原文出處：[韩式炸鸡Thunder Chicken“雷”势登场！狮城首店落户四美，6款口味酥脆过瘾](https://www.8world.com/food/thunder-chicken-lands-in-simei-3366466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

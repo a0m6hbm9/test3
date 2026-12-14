@@ -1,20 +1,20 @@
-### 曾出演周董MV！　「最美妲己」嫁港千億富少霍啟山 - 國際
+### 塞爾維亞炸藥廠爆炸　背後事發原因引發關注 - 國際
 
-*2026-12-14 17:05｜華視新聞網*
+*2026-12-14 17:40｜華視新聞網*
 
-曾出演周董MV！ 「最美妲己」嫁港千億富少霍啟山
+塞爾維亞炸藥廠爆炸 背後事發原因引發關注
 
-中國香港豪門喜事登場！霍英東集團副主席霍啟山，12日迎娶29歲俄羅斯與蒙古混血女星娜然，兩人在香港君悅酒店舉辦私人結婚酒會，吸引超過800名政商、演藝界名人及外國王室成員到場祝賀。娜然在2023年憑藉電影《封神》飾演「妲己」暴紅，還曾登上周杰倫歌曲MV。至於霍啟山則出身香港霍家，長年投入家族事業與體育界發展。據香港媒體報導，兩人早在2015年就已經結識，2024年開始低調交往，如今步入婚姻，豪門與女星的戀情終於修成正果。
+東歐塞爾維亞的一座軍工炸藥廠，日前發生爆炸，造成14人死亡、近1800人受傷，數千名居民被迫撤離家園。這座工廠是塞爾維亞重要的軍火工業供應基地，爆炸原因也引發關注。根據CNN報導，爆炸發生前，歐洲安全機構曾經發出警告，指出向烏克蘭供應武器與彈藥的歐洲國防公司，可能成為攻擊目標。不過目前沒有證據顯示，這次爆炸與外部攻擊直接相關，塞爾維亞當局仍在調查當中。
 
-照片中，女方一襲白色長裙，配上簡約包頭，男方則是身穿黑色西裝套裝，兩人微笑一起合握蛋糕刀，為這場世紀婚禮切開序幕。
+火舌不斷從建築中竄出，伴隨大量黑煙直衝天際，民眾直擊畫面更拍下，爆炸瞬間劇烈火光四散在空中，塞爾維亞首都貝爾格勒，近郊一座軍工炸藥廠，12號凌晨發生多起爆炸，周邊民宅嚴重毀損，數千名居民被迫撤離家園。
 
-記者說：「霍英東集團副主席霍啟山，12日與29歲俄蒙混血女星娜然，在香港君悅酒店，舉行私人結婚酒會。」這場結婚酒會，吸引超過800名政商界，演藝界名人及外國王室成員到賀，包括香港特首李家超，不丹王子沙國王子卡達王子，商界名流何超瓊許晉亨與李嘉欣等等，場面非常盛大。
+當地居民說：【我受了傷被窗戶擊中，到處都是一片狼藉，所有東西像窗戶跟門什麼都不剩了。」根據了解，這座工廠是塞爾維亞重要的軍火工業供應基地，生產多種軍用高性能炸藥，可供軍火產業製造各類彈藥與爆炸裝置，儘管塞爾維亞宣稱，堅持軍事中立政策，但智庫歐洲政策分析中心指出，塞爾維亞的彈藥，很可能透過第三國轉運，間接流入烏克蘭戰場。
 
-俄蒙混血女星娜然說：「未來的日子我們會互相扶持，用心經營我們的小家庭，而此刻我非常高興，能與各位分享這個特別的時刻，再次感謝各位今晚到來，祝大家今天度過，一個美好的夜晚謝謝。」
+CNN報導，爆炸發生前，歐洲安全機構曾發出警告，指出向烏克蘭供應武器與彈藥的歐洲國防公司，可能成為攻擊目標，不過目前並沒有證據顯示，這次爆炸與俄羅斯直接相關，塞爾維亞當局仍在調查爆炸原因，代理總統也呼籲民眾，避免在調查結果出爐前妄下定論。
 
-2023年，娜然憑藉神話大片「封神」中，妲己的角色爆紅，就連天王周杰倫的歌曲MV裡，也出現過她的身影。而香港霍家的事業，則是橫跨地產船務體育教育與中國南沙開發，並在政商與體育界擁有深厚影響力。
+塞爾維亞代理總統丘皮奇說：「我也呼籲媒體和所有國民，在發表評論或進行揣測時務必格外謹慎，這種行為對任何人都沒有好處。」
 
-霍啟山多年來，專注家族業務跟體育界發展，據香港媒體報導，兩人早在2015年，透過模特兒公司結識，2024年起低調相戀，最後終於修成正果。
+美國商業雜誌財星分析，塞爾維亞軍工產業，具備符合北約、美國及俄羅斯標準的生產能力，是國際軍火市場的重要供應來源之一，如今這座重要工廠被炸毀，可能進一步影響歐洲軍火供應鏈。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -24,31 +24,35 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111516.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111859.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111443.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111855.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612123111388.jpg&q=75"></div>
 
-標籤：周杰倫、豪門、霍啟山、出演
+標籤：爆炸、藥廠、塞爾維亞
 
-> 原文出處：[曾出演周董MV！　「最美妲己」嫁港千億富少霍啟山 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111864.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[塞爾維亞炸藥廠爆炸　背後事發原因引發關注 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111873.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 蔡依林演唱會開搶爆災情　主辦公布重新釋票時間 - 娛樂
+### 梁傑財遇害！　事發地鐵站月台祭拜　疑姊妹痛哭跪地 - 國際
 
-*2026-12-14 17:01｜華視新聞網*
+*2026-12-14 17:25｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F86%2Fe8%2F78%2Fac86e878d093b4c737c5eb19c2761ff6.webp&q=75" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
+梁傑財遇害！ 事發地鐵站月台祭拜 疑姊妹痛哭跪地
 
-天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
+美國紐約亞裔廚師梁傑財，日前遭青少年攻擊身亡，親友們抵達紐約後，也到事發地鐵站出席追思活動。外媒報導，梁傑財的11歲兒子得知父親死訊後，傷心到一度雙腿無力、幾乎站不穩，祭拜現場還有疑似梁傑財姊妹的家屬，當場哭到跪在地上。如今多國亞裔同步為梁傑財哀悼，更為他的遭遇抱不平，其中加拿大多倫多一位亞裔主播，在參加相關遊行時，難掩激動情緒。
 
-遠大售票系統表示，JOLIN 蔡依林 PLEASURE 世界巡迴演唱會 TAIPEI 2027今日售票時，有部分訂單未順利完成付款。已用簡訊及 Email 個別通知受影響的消費者。付款期限延長至今日 12/14（一）18:00。
+加拿大多倫多市政府前，大批亞裔民眾手持反暴力標語，聲援在美國紐約遇害的亞裔廚師梁傑財。加拿大新聞主播Jennifer Hsiung說：「我忍不住去想，那，(受害者)，可能會是我爸，可能是每個移民的爸爸，一個無辜的人。」
 
-遠大售票系統指出，請登入遠大售票「會員專區＞我的訂單」，重新刷卡完成付款。逾時未付款，訂單將自動取消。實際付款結果，請以訂單頁面顯示為主。遠大售票同時也提醒，他們不會以電話或私訊要求提供信用卡資料，請小心詐騙。不過該則貼文曝光後隨即湧入不少網友留言，質疑搶票當下已經刷卡成功，但後續出現被刷退、票被取消、付款失敗等情形。
+加拿大新聞主播Jennifer Hsiung說：「我是中國移民的女兒，就像這國家的很多人一樣，他(梁傑財)的命也是命，我們的也是。」在鏡頭前說到忍不住哽咽，任職加拿大媒體的亞裔新聞主播，也加入這場遊行，只見她在人群中，拿起麥克風進行短講，臉上神情難掩激動情緒。
 
-而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
+梁傑財的家屬，12日也到事發地鐵站，出席追思活動。媒體拍到其中一人幾乎腿軟，是在旁人攙扶下走下樓梯。梁傑財的11歲兒子，同樣在攙扶下前進，香港媒體報導，他是在抵達紐約後，才得知父親死訊，因此痛哭到一度站不穩。
+
+事發月台上，一名疑似梁傑財姊妹的家屬，跪在黑白遺照前痛哭失聲，被一旁的人扶起，有美國記者拍到，將她扶起來的人，頭上的粉紅色帽子寫著「台灣」。現場也以佛教方式，舉行簡單的祭拜儀式，在法師的誦經聲中，家屬們上香祈福，也當場將紙錢燒給梁傑財。
+
+梁傑財表弟吳繼明說：「每一個晚上我將會遠望，無涯星海點點星光。」梁傑財的表弟吳繼明，也在站外的燭光晚會，哽咽高唱香港歌手林子祥的「每一個晚上」。突如其來的暴力，讓一個家庭天倫夢碎，家屬陷入巨大悲痛之際，也不忘藉由這起悲劇，呼籲全美華人團結。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -58,15 +62,73 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103340.jpg&q=75"></div>
+標籤：祭拜、地鐵站、遇害、梁傑財
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2Fa4%2F64%2F9a%2F84a4649a2a519814ce58cf030f197623.webp&q=75"></div>
+> 原文出處：[梁傑財遇害！　事發地鐵站月台祭拜　疑姊妹痛哭跪地 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111872.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
 
-標籤：蔡依林、演唱會、搶票
+---
+### WTT年終賽林昀儒止步16強　世界排名遭擠至第6 - 運動
 
-> 原文出處：[蔡依林演唱會開搶爆災情　主辦公布重新釋票時間 - 娛樂](https://news.cts.com.tw/cts/entertain/202612/202612143111865.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+*2026-12-14 17:25｜華視新聞網*
+
+WTT年終賽林昀儒止步16強 世界排名遭擠至第6
+
+2026年WTT年終總決賽落幕，世界排名也進行最後結算，台灣桌球一哥林昀儒從原本的世界第5名、稍微下滑，目前排在世界第6！然而最近男子桌球界，被形容進入了戰國時代，過去長期壟斷男單排名的中國隊似乎陷入「接班斷層」。在世界前10名裡，中國隊只剩下王楚欽，日本隊則是有3個人，擠進世界前10名！
+
+「沉默刺客」林昀儒，在WTT年終賽首輪，就遇到世界排名第2的日本名將張本智和，兩個人廝殺7局，「小林同學」錯失五個賽末點落敗、止步16強。而捧起男子單打冠軍的，是巴西名將Hugo Calderano，他不僅收下生涯第一座年終賽冠軍，排名積分也跟著大進補，登上世界第5，「小林同學」則是排名被擠下去，變成第6名。
+
+如今WTT年終賽落幕，世界排名結算卻震撼桌球界，過去中國桌球隊，不管是個人或是團體賽，都常常制霸全場，但是攤開男子單打最新的世界排名，前10名裡面，只剩下王楚欽一人，日本男桌，則是展現強大實力，總共有3個人，擠進前10，19歲新星松島輝空，更是穩坐球王寶座。
+
+雖然中國男子桌球，出現了接班斷層，但女子桌球界卻被「霸榜」，世界前10當中，就有8位是來自中國的選手。前球后也大復活，孫穎莎時隔三年，再度摘下WTT年終賽冠軍。
+
+在跟同鄉對手王藝迪廝殺了七局後，孫穎莎以11：9驚險關門，獨得將近260萬冠軍獎金，也重返世界第一的球后寶座。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104774.jpg&q=75"></div>
+
+標籤：桌球、世界排名、林昀儒、WTT
+
+> 原文出處：[WTT年終賽林昀儒止步16強　世界排名遭擠至第6 - 運動](https://news.cts.com.tw/cts/sports/202612/202612143111868.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 「斑馬」轟46分！　馬刺逆轉24分落後.延長賽掀翻快艇 - 運動
+
+*2026-12-14 17:25｜華視新聞網*
+
+「斑馬」轟46分！ 馬刺逆轉24分落後.延長賽掀翻快艇
+
+再來看另一場NBA例行賽，聖安東尼奧馬刺在主場迎戰洛杉磯快艇，他們在上半場一度落後24分！當家球星「斑馬」溫班亞馬Victor Wembanyama首節一分未得，但第二節火力全開，單節就攻下20分，全場更轟下46分，外帶15個籃板和8次助攻，帶領馬刺一路追進延長賽，終場以111比106逆轉快艇。
+
+賽事主播說：「延長賽開打，馬刺逆轉24分落後，Victor，延長賽一開始就起飛。」這場比賽得打到延長，還得從上半場，馬刺一度落後24分說起。主場迎戰快艇，Victor Wembanyama首節4投0中，得分掛蛋，第二節才開始有了手感，單節就拿了20分。馬刺也展開逆襲大秀，雙方打到第4節，2分差！
+
+賽事主播說：「壓低重心，尋找突破，轉身一次，兩次，往後退，進了。」第四節剩不到2分鐘，Wembanyama轉身後仰，把比分追成94比94，下一球進攻再沿底線上籃，讓馬刺整場第一次領先。不過快艇在最後3.5秒，硬是把比數扳平。雙方僵持不下。
+
+賽事主播說：「現在是Gillespie防守這位兩屆全明星球員，菜鳥防守Ingram，後仰跳投，又追平比數了。」
+
+賽事主播說：「Wembanyama面框運球，往禁區切入，WEMBY擦板進球，但裁判揮手，說不算。」Wembanyama「絕殺球」不算，球出手前，比賽時間已經終了！雙方殺進延長賽，班馬也把鬱悶的心情發洩在比賽上頭。
+
+賽事主播說：「後撤步，閃過兩個人，46分了。」延長賽，Wembanyama一個人拿了8分，全場更轟下46分，外帶15個籃板和8次助攻，馬刺終場以111比106獲勝，完成球隊本季最大逆轉。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+
+標籤：美國、NBA、斑馬、籃球、美國職籃
+
+> 原文出處：[「斑馬」轟46分！　馬刺逆轉24分落後.延長賽掀翻快艇 - 運動](https://news.cts.com.tw/cts/sports/202612/202612143111867.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -126,7 +188,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111730.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111729.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111729.jpg&q=75"></div>
 
 標籤：歌手、唱歌、阿妹、新歌、建中舞會
 
@@ -290,7 +352,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111727.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111725.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111725.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111724.jpg&q=75"></div>
 
@@ -330,7 +392,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fcc%2Fba%2Fbc%2Fa3%2Fccbabca38e285a364922404a6fef87a6.webp&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F87%2Ff9%2F0a%2F7f%2F87f90a7fd59f8a2d5f0d42d66d6fef08.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F87%2Ff9%2F0a%2F7f%2F87f90a7fd59f8a2d5f0d42d66d6fef08.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111723.jpg&q=75"></div>
 
@@ -366,7 +428,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111723.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111716.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111716.jpg&q=75"></div>
 
 標籤：輪椅、判刑、摔倒、照護員
 
@@ -406,7 +468,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111715.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111716.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111716.jpg&q=75"></div>
 
 標籤：舊制、吊照、毒駕
 
@@ -440,7 +502,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111650.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111650.jpg&q=75"></div>
 
 標籤：台鐵、跳電、南迴線
 
@@ -516,7 +578,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612123111246.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110935.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110935.jpg&q=75"></div>
 
 標籤：台中市長、內閣、何欣純、張廖萬堅
 
@@ -600,63 +662,29 @@
 
 
 ---
-### 挑戰入冬首波冷氣團！　週末有感降溫「低溫下探12度」 - 氣象
+### 黃國昌廣告時間突脫口嗆鄭麗文「忙找網軍洗訊息」　尹乃菁急出聲提醒 - 政治
 
-*2026-12-14 16:50｜華視新聞網*
+*2026-12-14 17:16｜華視新聞網*
 
-挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
+黃國昌廣告時間突脫口嗆鄭麗文「忙找網軍洗訊息」 尹乃菁急出聲提醒
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75" alt="(圖/氣象署)"></div><p align="center"><em>(圖/氣象署)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F42%2F14%2F79%2F11%2F42147911503d2e96833c0b7e9b427681.webp&q=1" alt="圖／資料照"></div><p align="center"><em>圖／資料照</em></p>
 
-今(14)、明(15)兩日受到東北季風影響，迎風面桃園以北、東半部地區及恆春半島有局部短暫雨，中南部地區為多雲到晴。週三(16日)起東北季風稍減弱，不過到了週六(19日)又有鋒面通過、冷空氣南下，氣溫逐漸下降，中部以北及宜蘭地區有局部短暫陣雨；週日(20日)晚間低溫可能降到12至15度，達入冬首波大陸冷氣團等級。
+隨著九合一大選落幕，國民黨不僅傳出內鬥，還疑似與民眾黨陷入合作僵局。民眾黨主席黃國昌選後曾多次砲轟國民黨主席鄭麗文，今(14)日中午登上節目《菁彩12點》還不慎於廣告時間脫口嗆鄭麗文「最忙的是選完以後去找一些KOL跟網軍，在網路洗她要的訊息」，立刻嚇到一旁的主持人尹乃菁急喊「節目是有放出去的」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F1e%2F19%2Ff3%2F081e19f3134637b77b4e890c3b70849b.webp&q=75" alt="(圖/氣象署)"></div>
+黃國昌今天接受節目專訪，當中聊到藍白合未來走向，依然砲火對準國民黨，直呼藍白溝通窗口形同處於「歇業狀態」。
 
-中央氣象署指出，明日持續受到東北季風影響，北部、宜蘭及花蓮天氣偏涼，其他地區早晚亦涼；迎風面桃園以北、東半部地區及恆春半島有局部短暫雨，中南部地區為多雲到晴。想看雙子座流星雨的民眾，西半部以及高山條件較佳，但前往觀賞要留意山區低溫、沿海強風。
+黃國昌透露，選後國民黨副主席李乾龍、副祕書長李哲華都沒跟民眾黨聯繫，而民眾黨無法停下腳步等待國民黨何時醒過來，認為現在國民黨對外沒回應，是因為李乾龍、李哲華請辭待命，這是比較文雅的講法，實際上就是「我沒有要理你」、「我們現在就是在歇業，你問100次都沒用」。
 
-週三東北季風稍減弱，各地白天氣溫稍回升，水氣也減少，僅東半部地區、恆春半島及大臺北山區有局部短暫雨，其他地區為多雲到晴。週四、週五水氣增加，再加上環境還是吹著東北風北部、東半部地區及恆春半島有局部短暫陣雨，中南部山區有零星短暫陣雨，其他地區為多雲。
+不過，黃國昌強調，這不代表民眾黨沒其他工作要繼續推展，儘管目前和國民黨中央沒溝通協調，但透露還是有跟國民黨的立院好戰友、新當選議員或縣市首長及落選者保持密切溝通聯絡，大家其實都很憂心接下來該怎麼做。
 
-到了週六鋒面通過、冷空氣南下，天氣明顯轉變。氣象署表示，週六上半天鋒面來臨前各地仍然溫暖、天氣穩定，下半天鋒面通過後，各地轉雨、起風，且北部宜蘭、離島的氣溫開始下降。中部以北及宜蘭地區有局部短暫陣雨，其他地區有零星短暫陣雨。
+黃國昌表示，從民眾黨立場，既無從也不適合介入藍營黨內民主，只能用民眾黨立場非常卑微的請教「國民黨你們2028年還有要合作嗎？」、「如果要合作，要怎麼讓我們相信，你們這次不會跟上次一樣說話不算話？」
 
-週日冷空氣持續南下、加上雲量偏多，各地氣溫明顯下降、天氣轉冷，中部以北及宜蘭低溫可能降到12至15度，南部及花東16至18度，澎湖18度，金門13度，馬祖12度。
+黃國昌也痛批，選後至今沒看到國民黨有任何檢討跟友黨合作模式，甚至截至目前為止，對於選舉是既無人負責，也無人承擔。
 
-氣象署提醒，週日晚間氣溫不排除將下降到大陸冷氣團的程度，「雖然預報還有變動的可能，但這波冷空氣強度比這幾波東北季風強，提醒大家要留意預報，整理一些冬季保暖的器具衣物」。
+後續進入廣告時間，黃國昌和尹乃菁仍持續聊相關話題，沒想到，這時黃竟突然脫口一句「我看你們主席（鄭麗文）最忙的事情是，選完以後趕快去找一些KOL跟網軍，怎麼樣在網路上面洗她要的訊息，我聽了真的大搖頭。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F68%2F26%2Ff7%2F82%2F6826f782757d337272438f2c936c7477.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2Fbb%2Fcf%2F5f%2F2cbbcf5f257f9c6978b4d3500c09ba77.webp&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2Fc9%2Fe5%2F15%2Fb3c9e51500929143507d490c249a33c8.webp&q=75"></div>
-
-標籤：天氣、大陸冷氣團、降溫、氣象、東北季風
-
-> 原文出處：[挑戰入冬首波冷氣團！　週末有感降溫「低溫下探12度」 - 氣象](https://news.cts.com.tw/cts/weather/202612/202612143111848.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中國甘肅5.8地震增至61死！　逾6000房屋倒塌、大雪阻救災 - 國際
-
-*2026-12-14 15:25｜華視新聞網*
-
-中國甘肅5.8地震增至61死！ 逾6000房屋倒塌、大雪阻救災
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5d%2F46%2F88%2Fc3%2F5d4688c3e7c46d29fd06817af7e38fe5.webp&q=75" alt="(圖/翻攝自 微博)"></div><p align="center"><em>(圖/翻攝自 微博)</em></p>
-
-中國甘肅省白銀市會寧縣今(14)日清晨5時許發生規模5.8地震，震源深度僅10公里。根據中國官方最新消息，這起地震已造成甘肅、寧夏兩地共61人死亡、121人受傷，搜救活動基本結束。據了解，當地有超過6000棟房屋因地震倒塌，救災團隊全力協助災民轉移安置。
-
-中國甘肅省白銀市會寧縣14日清晨5時13分發生規模5.8地震，震央在甘肅白銀市會寧縣老坡鎮老君村，地震深度僅10公里。根據新華社報導，地震已造成甘肅境內59人罹難、116人受傷，現場搜救基本結束；寧夏境內也有2人遇難、5人受傷。總計61人遇難、121人受傷。
-
-至於這起地震為何造成嚴重傷亡，有中國網友分析，因當地農村多為自建「土房子」，抗震能力弱，加上這起地震震源深度僅10公里，許多房屋倒塌，造成居民被活埋受困。新華社報導也指出，甘肅會寧因地震倒損的房屋多達6380間。
-
-且當地目前正在下雪，低溫約-2度至-7度，增加救援難度。在邁阿密參加G20峰會的中國國家主席習近平，在地震發生後也下令緊急調撥搶險救援物資，妥善安置受災群眾。
+言論一出瞬間嚇到尹乃菁，急忙提醒他「你竟然就在我們節目…我們這個節目是有放出去的」；黃國昌聽聞則愣了一下，回應「是喔？蛤？現在有放出去，Sorry、Sorry，我還以為現在在休息」。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -666,13 +694,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111747.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110202.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2F58%2F31%2F3f%2F1d58313f8dcecb6fc80a0f657105e485.webp&q=75"></div>
+標籤：國民黨、鄭麗文、網軍、黃國昌、民眾黨
 
-標籤：中國、地震、倒塌、甘肅
-
-> 原文出處：[中國甘肅5.8地震增至61死！　逾6000房屋倒塌、大雪阻救災 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111803.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[黃國昌廣告時間突脫口嗆鄭麗文「忙找網軍洗訊息」　尹乃菁急出聲提醒 - 政治](https://news.cts.com.tw/cts/politics/202612/202612143111866.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -716,7 +742,7 @@
 
 「蓬萊米百年特展暨市集活動」11/28-29華山盛大登場
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F52%2F0b%2F62%2F89520b628c0b337376a3cf5b00a22a9c.webp&q=1" alt="蓬萊米百年特展暨市集活動"></div><p align="center"><em>蓬萊米百年特展暨市集活動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F52%2F0b%2F62%2F89520b628c0b337376a3cf5b00a22a9c.webp&q=75" alt="蓬萊米百年特展暨市集活動"></div><p align="center"><em>蓬萊米百年特展暨市集活動</em></p>
 
 從1926年育成的第一粒蓬萊米，到如今餐桌上不可或缺的熱飯，蓬萊米在今年迎來百年里程碑。農業部特別以「一粒米的時代行旅」為題，於11月28日至29日在臺北華山1914文創園區東2C及東2D館推出「蓬萊米百年特展暨市集活動」。農業部胡忠一次長指出，臺灣稻米已從提升量產，蛻變為追求極致口感，近年來更積極導入AI科技，以因應氣候變遷；臺灣米風味口感同時也深受日本消費者的喜愛，114年更外銷逾萬噸支援日本缺糧危機。胡次長表示，本次特展除展現稻米世紀育種脈絡，現場更規劃食米教育互動體驗、「精饌米獎」品牌米試吃，並集結優質米糧業者舉辦市集活動，誠摯邀請國人於週末投完票後，前往共同見證臺灣米食百年的傳承與榮耀。
 
@@ -724,7 +750,7 @@
 
 農業部說明，本次特展在華山園區精心規劃四大核心展區與寓教於樂的互動體驗，非常適合全家大小及親子一同前來探索學習。展覽首先引領民眾穿越第一展區「時代的演進」，回顧蓬萊米自1926年定名，見證從以前「能吃飽」就好，到現在追求「香Q好吃」，看似平常的白飯，藏著無數人的智慧與汗水；第二展區「土地、農民與生活」透過傳統農耕機具實體展示，重現早期鄰舍互助與順應節氣的農村生活記憶；第三展區「從田裡到餐桌」則呈現稻穀蛻變為米飯的過程，現場打造古早「割稻飯」打卡場景，並規劃精饌米獎好米試吃活動，外食族民眾在外用餐時認明「臺灣米標章」，即可輕鬆吃到品質新鮮的優質國產米，為日常飲食健康把關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F80%2F32%2F2a%2F8c%2F80322a8ca429cd0d7819135d4f4b25c7.webp&q=1" alt="現場有親子共學互動闖關任務"></div><p align="center"><em>現場有親子共學互動闖關任務</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F80%2F32%2F2a%2F8c%2F80322a8ca429cd0d7819135d4f4b25c7.webp&q=75" alt="現場有親子共學互動闖關任務"></div><p align="center"><em>現場有親子共學互動闖關任務</em></p>
 
 至於第四展區「蓬萊米科技發展區」，則呈現全國農業試驗所及七大農業改良場以現代科技守護稻米的成果，讓每一口飯更好吃、更友善環境，包括面對極端氣候，育出更耐熱、節水的新品種，利用無人機、AI智慧監測與智慧水門落實精準控水，達到省水減碳；以及推出義式燉飯米、清酒專用米與多元米烘焙製品等，讓米食成為您我飲食日常。為了吸引更多親子共學，現場將推出「時空米粒集章護照」闖關任務，只要在展區完成農業趣味問答集滿印章，或參加「蓬萊米大搜查」化身米糧偵探尋找指定打卡線索並拍照上傳Facebook，即可至服務台兌換精美限量米禮，讓小朋友玩得開心、滿載而歸！
 
@@ -752,29 +778,27 @@
 
 
 ---
-### 年終加碼100元變200元！中市府推「甲安埔美食物調券」　發放時間、地點一次看 - 生活
+### 挑戰入冬首波冷氣團！　週末有感降溫「低溫下探12度」 - 氣象
 
-*2026-12-14 16:10｜華視新聞網*
+*2026-12-14 16:50｜華視新聞網*
 
-年終加碼100元變200元！中市府推「甲安埔美食物調券」 發放時間、地點一次看
+挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F63%2Fa8%2F38%2F5663a83842659eeee66363990407ac58.webp&q=70" alt="(圖/台中市政府經濟發展局 提供)"></div><p align="center"><em>(圖/台中市政府經濟發展局 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=1" alt="(圖/氣象署)"></div><p align="center"><em>(圖/氣象署)</em></p>
 
-台中市府經濟發展局首度推出「2026甲安埔美食物調券」，將於18日（五）上午11時在大安港媽祖文化園區開放民眾兌換，只要自備100元現金，即可兌換面額200元美食物調券，每人限領2份，現場限量1,000份，兌完為止。適用場域包括大甲、大安及外埔三區經公告之合作店家、大甲觀光商圈、大甲第一公有零售市場、大甲第二公有零售市場及大甲蔣公路觀光夜市攤販集中區。
+今(14)、明(15)兩日受到東北季風影響，迎風面桃園以北、東半部地區及恆春半島有局部短暫雨，中南部地區為多雲到晴。週三(16日)起東北季風稍減弱，不過到了週六(19日)又有鋒面通過、冷空氣南下，氣溫逐漸下降，中部以北及宜蘭地區有局部短暫陣雨；週日(20日)晚間低溫可能降到12至15度，達入冬首波大陸冷氣團等級。
 
-經發局長張峯源表示，大安港媽祖文化園區自今年10月開放參觀以來，每週吸引數千名遊客，此次首度在園區發放美食物調券，期盼透過消費加碼優惠，吸引遊客走進大甲、大安及外埔，發掘海線獨具特色的美食與物產，將媽祖園區的朝聖人潮導入在地商圈、市場及巷弄小店，讓觀光人潮轉化為地方消費商機。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F1e%2F19%2Ff3%2F081e19f3134637b77b4e890c3b70849b.webp&q=75" alt="(圖/氣象署)"></div>
 
-經發局表示，此次活動吸引近600間店家及攤商熱情響應，合作店家各具特色，民眾可到大安品嚐鮮美海產、走訪特色咖啡館，到外埔探索特色酒莊及地方物產，再到大甲品嚐傳承多年的糕餅與人氣小吃。
+中央氣象署指出，明日持續受到東北季風影響，北部、宜蘭及花蓮天氣偏涼，其他地區早晚亦涼；迎風面桃園以北、東半部地區及恆春半島有局部短暫雨，中南部地區為多雲到晴。想看雙子座流星雨的民眾，西半部以及高山條件較佳，但前往觀賞要留意山區低溫、沿海強風。
 
-經發局提醒，美食物調券使用期間為12月18日（五）至12月22日（二），共計5天，每人最高可持200元現金兌換400元美食物調券，享受消費金額翻倍的好康。物調券限於活動公告之適用場域使用，不得找零，逾期無效，民眾消費時可認明店家張貼的「2026甲安埔美食物調券」合作店家識別貼紙，歡迎大家12月18日相約大安港媽祖文化園區，領好康、吃美食、買好禮。
+週三東北季風稍減弱，各地白天氣溫稍回升，水氣也減少，僅東半部地區、恆春半島及大臺北山區有局部短暫雨，其他地區為多雲到晴。週四、週五水氣增加，再加上環境還是吹著東北風北部、東半部地區及恆春半島有局部短暫陣雨，中南部山區有零星短暫陣雨，其他地區為多雲。
 
-「2026甲安埔美食物調券」兌換及使用資訊：
+到了週六鋒面通過、冷空氣南下，天氣明顯轉變。氣象署表示，週六上半天鋒面來臨前各地仍然溫暖、天氣穩定，下半天鋒面通過後，各地轉雨、起風，且北部宜蘭、離島的氣溫開始下降。中部以北及宜蘭地區有局部短暫陣雨，其他地區有零星短暫陣雨。
 
-●兌換時間：12月18日（五）上午11時。 ●兌換地點：大安港媽祖文化園區。 ●兌換方式：自備100元現金，兌換面額200元美食物調券，每人限領2份。 ●發放數量：限量1,000份，兌完為止。 ●使用期間：12月18日（五）至12月22日（二）。 ●適用場域：大甲、大安及外埔三區經公告之合作店家、大甲觀光商圈、大甲第一公有零售市場、大甲第二公有零售市場及大甲蔣公路觀光夜市攤販集中區。
+週日冷空氣持續南下、加上雲量偏多，各地氣溫明顯下降、天氣轉冷，中部以北及宜蘭低溫可能降到12至15度，南部及花東16至18度，澎湖18度，金門13度，馬祖12度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe3%2F60%2F30%2F47%2Fe360304766ff15c35378dc0b612f9a71.webp&q=65" alt="(圖/台中市政府經濟發展局 提供)"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F43%2Fc7%2Ff6%2F68%2F43c7f668d6f4856eb278b6233d6e5e62.webp&q=1" alt="(圖/台中市政府經濟發展局 提供)"></div>
+氣象署提醒，週日晚間氣溫不排除將下降到大陸冷氣團的程度，「雖然預報還有變動的可能，但這波冷空氣強度比這幾波東北季風強，提醒大家要留意預報，整理一些冬季保暖的器具衣物」。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -784,15 +808,15 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610313095922.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F68%2F26%2Ff7%2F82%2F6826f782757d337272438f2c936c7477.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094479.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2Fbb%2Fcf%2F5f%2F2cbbcf5f257f9c6978b4d3500c09ba77.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F92%2F01%2F03%2F239201035228f46508c1ed26abeb360f.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2Fc9%2Fe5%2F15%2Fb3c9e51500929143507d490c249a33c8.webp&q=75"></div>
 
-標籤：大甲、台中、媽祖、大安港、外埔、物調券
+標籤：天氣、大陸冷氣團、降溫、氣象、東北季風
 
-> 原文出處：[年終加碼100元變200元！中市府推「甲安埔美食物調券」　發放時間、地點一次看 - 生活](https://news.cts.com.tw/cts/life/202612/202612143111832.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[挑戰入冬首波冷氣團！　週末有感降溫「低溫下探12度」 - 氣象](https://news.cts.com.tw/cts/weather/202612/202612143111848.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -878,7 +902,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110004.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=1"></div>
 
 挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
 
@@ -976,7 +1000,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111649.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111649.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111647.jpg&q=75"></div>
 
@@ -1110,7 +1134,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111776.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111775.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111775.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA
 

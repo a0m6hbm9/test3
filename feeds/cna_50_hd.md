@@ -360,29 +360,121 @@
 
 
 ---
-### 道爺圳被控占用民地　嘉義地院判2機關須還地
+### 京華城案二審　檢方指吳順民涉圖利盼改判有罪
 
-*2026-12-14 16:55｜更新：2026-12-14 17:09｜黃國芳*
+*2026-12-14 17:23｜更新：2026-12-14 17:41｜劉世怡*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x856_wmky_752118040605_202501130121000000.jpg&q=75" alt="圖為台灣嘉義地方法院。（中央社檔案照片）"></div><p align="center"><em>圖為台灣嘉義地方法院。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1154x900_wmky_0_C20261214000084.jpg&q=75" alt="京華城案一審判決國民黨台北市議員應曉薇無給職顧問吳順民無罪，二審台灣高等法院14日開庭，吳順民（中）出庭。中央社記者劉世怡攝 115年12月14日"></div><p align="center"><em>京華城案一審判決國民黨台北市議員應曉薇無給職顧問吳順民無罪，二審台灣高等法院14日開庭，吳順民（中）出庭。中央社記者劉世怡攝 115年12月14日</em></p>
 
-（中央社記者 黃國芳 嘉義市14日電）嘉義市鄰近道爺圳下游私人土地有產權糾紛，台灣嘉義地方法院判決農水署與嘉市府無權占用，法官指機關未積極處理國有地遭占現況，不應要求民眾「犧牲小我」；全案可上訴。
+（中央社記者 劉世怡 台北14日電）京華城案一審判決北市議員應曉薇顧問吳順民無罪，二審台灣高等法院今天開庭，檢方主張吳順民除涉違背職務收賄罪外，也涉犯圖利罪。吳順民及辯護人均認為檢方上訴無理由。
 
-根據判決書，羅姓地主土地相鄰道爺圳下游水道，水道由農業部農田水利署管理，羅姓地主主張自家部分土地遭占用為排水溝渠，且嘉義市政府在水道施作護岸改善工程時，又將護岸與水泥鋪面施作於羅姓地主土地上，侵害所有權，依民法提告，請求排除侵害並返還土地。
+台灣高等法院審理京華城案，今天傳喚吳順民到庭續行準備程序。公訴檢察官主張，吳順民應改判有罪，並指出應曉薇與吳順民共同收受威京集團主席沈慶京新台幣363萬餘元，對台北市政府公務員施壓，促使京華城取得容積獎勵。
 
-農水署主張道爺圳水道已與附近地下排水系統相連，如果貿然遷移，可能影響整體排水與公共安全；嘉市府抗辯占用面積極微、未阻擋通行且設護岸鋪面是為防範路人或車輛跌落水道。
+檢察官認為，應曉薇、吳順民與同案被告前台北市長柯文哲、前副市長彭振聲、前北市府秘書長黃景茂、前都委會執行秘書邵琇珮等人共同涉及圖利罪。
 
-嘉院表示，水道南寬北窄，占用羅姓地主土地約2.5坪處於南側較寬闊位置，面積甚小，機關也未提具體專業評估證明遷移將造成重大排水障礙，且鄰近國有地遭私占未處理。
+吳順民及辯護人表示，吳順民領取威京集團顧問薪資，並兼任應曉薇無給職顧問，遭檢方依貪污治罪條例違背職務收受賄賂罪嫌起訴。
 
-法官指如果機關能合作排除國有地遭私人占用現況，即可利用國有地擴建水道、加大寬度疏通水流，而非要求少數人民「犧牲小我」成全公益。
+吳順民及辯護人說，一審認為，吳順民參與歷次京華城容積案相關會議，並屢次關切案件進度，雖有不當且可能造成承辦公務員心理壓力，但尚無法形成有罪心證，依罪證有疑、利於被告原則判決無罪。檢方二審主張吳順民涉犯圖利罪，形同追加起訴，並不合理。
 
-法官表示，農水署稱道爺圳興建至今有數百年歷史，當初設置位置及形成目前占用土地現況原因已難確知，應不能苛責，但道爺圳沿線屢生界址爭議是不得不面對的現實。
+受命法官表示，犯罪事實相同，應適用何種法條，將由合議庭後續審理認定。吳順民辯護人對於今天法庭提示的供述及非供述證據均不爭執，但認為均不足以證明吳順民犯罪。
 
-法官說，不應無限延續這種長期由少數人民承擔「特別犧牲」例外情況，而應由國家依財政狀況逐年編列預算，積極謀求改善。
+台北地方法院審理京華城容積獎勵、柯文哲政治獻金等4大案，今年3月26日宣判，11名被告中9人有罪，柯文哲遭判刑17年、褫奪公權6年；沈慶京判刑10年，應曉薇判刑15年6月，另宣告鼎越公司應沒收121億餘元。
 
-法官表示，嘉市府今年普發市民現金新台幣6000元，可見財政狀況十分健全，堪稱具能力解決少數人民承擔「特別犧牲」現況的地方政府，更應當解決，謀求人民幸福。
+北院認定，沈慶京為爭取京華城容積獎勵，透過捐款等方式交付應曉薇5250萬元，由應曉薇以議員身分頻繁約見、質詢及索取資料，施壓北市府公務員，加速推動都市計畫變更，最終取得最高20%的容積獎勵。
 
-嘉院判決農水署與嘉市府應共同遷移占用土地部分的水道，回復為平地返還地主；嘉市府應拆除占用土地上的水泥鋪面，回復原狀返還地主。履行期間為1年6個月。（編輯：李明宗）1151214
+台北地檢署認為一審判決有量刑過輕等問題，對9名被告提起上訴，柯文哲、沈慶京、應曉薇等人也上訴。
+
+高院將全案區分為「政治獻金及眾望基金會」、「京華城議員行收賄」、「市府等人員圖利京華城」等3部分審理，預計就「京華城議員行收賄」部分28日傳喚應曉薇、明年1月4日傳喚沈慶京，另就「市府等人員圖利京華城」部分，明年1月11日傳喚柯文哲、李文宗、黃景茂及沈慶京。（編輯：李亨山）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：邵琇珮、吳順民、京華城案、彭振聲、柯文哲、威京集團、沈慶京、李文宗、北院、應曉薇
+
+> 原文出處：[京華城案二審　檢方指吳順民涉圖利盼改判有罪](https://www.cna.com.tw/news/asoc/202612140203.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### AI淨零／財政部釋地引進碳匯產業　估種出7.4萬噸碳匯量
+
+*2026-12-14 17:37｜呂晏慈*
+
+數位轉型已是產業進行式，人工智慧、淨零碳排更是政府與企業面對的兩大挑戰，攸關台灣未來競爭力。中央社第一線採訪團隊，深入報導政府與百工百業如何運用AI優化生產流程、驅動綠色創新，見證台灣產業再一次躍升。
+
+（中央社記者 呂晏慈 台北14日電）財政部國產署釋出國有土地引進包括碳匯、綠能及長照等產業，根據統計，截至今年11月，兩案新植造林預估可產生約7萬4000噸自然碳匯量，另以改良利用、委託經營方式提供設置太陽光電57案，面積662.43公頃，已併網發電476.83MW，地熱能方面則保留潛能區土地供經濟部能源署規劃招商。
+
+為積極活化國家資產，國產署自民國112年起新增「指定產業媒合中央主管機關改良利用」、「指定產業公開招標設定地上權」及「自行改良利用」作業機制。
+
+首先，對於指定產業媒合中央主管機關改良利用部分，國產署今天舉行例行記者會說明，因應氣候變遷及配合2050淨零排放政策，引進自然碳匯產業，已盤點較不適宜大型開發標的，擇定宜蘭縣三星鄉及台東縣池上鄉各一處，面積共93.5公頃，作為執行溫室氣體自願減量專案標的，媒合國立中興大學改良利用。
+
+國產署表示，經113年6月招商，得標廠商今年6月完成新植造林，正依相關規定申請取得溫室氣體減量額度，以提升森林覆蓋面積及碳匯量。
+
+根據評估，兩案新植造林預估可產生約7萬4000噸自然碳匯量，其中宜蘭縣三星鄉約1萬7000噸、台東縣池上鄉約5萬7000噸。
+
+官員說明，目前宜蘭縣三星鄉部分的第三方認證已經通過，正向環境部申請自願減量專案，環境部預定12月29日召開專案小組及現場勘查審查會議；台東縣池上鄉部分，目前還在進行第三方認證階段。
+
+國產署說明，指定產業公開招標設定地上權方面，先前已修正規定，新增配合國家政策指定產業公開招標，並擇定長期照顧服務優先推動。經辦理公開招標完成一處高雄左營區土地，面積0.24公頃，將布建日間照顧中心及團體家屋兩類長照機構。
+
+至於自行改良利用方面，國產署表示，去年起主動盤點閒置標的，邀集中央主管機關辦理現勘及會議，媒合10案提供辦理撥用、保留社會住宅、合作改良利用及興辦合署辦公大樓。
+
+官員補充，亦分階段透由委託專業服務規劃盤點直轄市大面積標的，分析不動產市場行情及開發可行性，去年聚焦高雄市，今年為台南市，明年將盤點台中市標的，篩選適宜開發活化者，建立國有土地活化資料庫，研議適宜活化利用模式，提高招商成功率，以引進民間資金，帶動產業發展。
+
+國產署補充，長照政策除招標設定地上權，也以改良利用、委託經營方式提供設置8處，面積10.71公頃。
+
+國產署表示，將持續配合國家政策推動及掌握產業發展脈動釋出國有土地，更積極透過活化國有資產，創造永續國庫財政收入，讓政府與民間共享國有資產活化成果，以達活化國家資產，創造多元效益目標。（編輯：蘇志宗）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：宜蘭縣三星鄉、碳匯、淨零台灣、綠能、國產署、社會住宅、國立中興大學、太陽光電
+
+> 原文出處：[AI淨零／財政部釋地引進碳匯產業　估種出7.4萬噸碳匯量](https://www.cna.com.tw/news/afe/202612140209.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 國稅局：機關團體短漏報收入　恐影響免稅權益並受罰
+
+*2026-12-14 17:35｜高華謙*
+
+（中央社記者 高華謙 台北14日電）財政部南區國稅局今天表示，教育、文化、公益、慈善機關或團體若符合行政院頒定的免納所得稅適用標準規定，除銷售貨物或勞務所得外，其餘所得都享免稅優惠。但若短漏報收入，恐影響免稅資格，並遭補稅及處罰。
+
+財政部南區國稅局透過新聞稿表示，教育、文化、公益、慈善機關或團體若符合行政院頒定的教育文化公益慈善機關或團體免納所得稅適用標準第2條第1項各款規定，其本身的所得及附屬作業組織的所得，除銷售貨物或勞務所得外，都享免納所得稅的優惠。但若有短漏報收入，恐會被視為不符合免稅適用標準第2條第1項第9款會計帳證完備的要件，而遭補稅處罰。
+
+國稅局表示，依免稅適用標準第2條第1項第9款規定，機關團體的財務收支應給與、取得及保存合法的憑證，有完備的會計紀錄，並經主管稽徵機關查核屬實。
+
+國稅局說，若機關團體短漏報收入，就屬於帳證不完備，進而影響免稅資格；不過依財政部83年函釋規定，若短漏報收入不超過新台幣10萬元，或短漏報收入占核定全年收入比例不超過10%，且不是透過詐術或其他不正當方法逃漏稅捐，視為短漏報情節輕微，仍符合免稅適用標準第2條第1項第9款帳證完備的要件，可享免稅優惠。
+
+國稅局舉例，某慈善基金會113年度所得稅結算申報，列報銷售貨物或勞務以外的收入300萬元，與創設目的有關的支出250萬元，經稽徵機關查獲短漏報捐贈收入100萬元。
+
+國稅局說，因漏報收入金額超過10萬元，且占核定全年收入400萬元的25%，不符合財政部83年函釋短漏報情節輕微情形，因此不符免稅適用標準第2條第1項第9款規定；於是國稅局就當年度全部餘絀數150萬元（收入400萬元-支出250萬元），補徵所得稅30萬元（150萬元x20%），並就漏稅額20萬元（100萬元x20%）依所得稅法第110條規定處罰。
+
+國稅局提醒，機關團體辦理結算申報，就取得的各項收入，應詳實記載會計紀錄並如實申報，以免因不符免稅適用標準第2條第1項第9款規定要件，而遭補稅及處罰。（編輯：萬淑彰）1151214
 
 ---
 
@@ -400,15 +492,223 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：台灣嘉義地方法院、農業部農田水利署、民法、嘉義市政府
+標籤：財政部南區國稅局、所得稅法
 
-> 原文出處：[道爺圳被控占用民地　嘉義地院判2機關須還地](https://www.cna.com.tw/news/asoc/202612140184.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[國稅局：機關團體短漏報收入　恐影響免稅權益並受罰](https://www.cna.com.tw/news/afe/202612140208.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 北市營養午餐業者廠房疑有鼠害　議員促教育局協助尋找替代廠商
+
+*2026-12-14 17:30｜楊淑閔*
+
+（中央社記者 楊淑閔 、黃麗芸台北14日電）營養午餐團膳業者「新北食品」廠房爆有鼠糞，北市議員許淑華今天表示，市府不能被動等待改善，要求教育局積極協助尋找替代廠商，回應家長希望明年1月1日起更換業者的訴求。
+
+北市大附小家長11月17日發現團膳業者「新北食品」供餐環境髒亂、廠區有鼠害等食安疑慮，且該業者供應雙北學校營養午餐，引發討論。台北市教育局12月11日回應說，經專案追蹤、稽查，確認各項缺失均已改善。
+
+民進黨台北市議員許淑華今天在臉書發文表示，日前接獲北市大附小家長陳情，反映營養午餐供應商「新北食品」的食安問題，現因暫時找不到替代供餐廠商，校方與家長會同意先給予限期改善機會，廠商也預計明天到校向家長說明。
+
+許淑華說，家長仍希望2027年1月1日起，不再由「新北食品」繼續供餐，並要求北市府積極協助學校尋找替代廠商。
+
+針對後續處理及改善措施，許淑華表示，將持續要求教育局積極協助學校尋找替代廠商，明確訂定改善期限及驗收標準、提高不預警稽查頻率，定期向家長公開稽查紀錄及改善進度，建立緊急供餐備援機制，以及全面清查該廠商供應的其他學校，確保學童飲食安全。
+
+許淑華說，限期改善不代表家長接受廠商長期繼續供餐，更不代表這起食安事件就此落幕；市府不能只是被動等待廠商改善，應主動協助學校解決供餐問題。
+
+台北市教育局表示，校園午餐食品安全為教育局最優先考量，針對「新北食品」食安議題，之前已要求廠商持續檢討改善供餐廠房環境衛生，業者另在11月27日邀委外業者加強老鼠環境自主檢測，針對較隱蔽區域及外圍場域精進改善，並經新北市衛生局於12月10日複查合格。廠商近期將赴學校向家長與校方說明改善情形。
+
+教育局說，將持續提高突擊查核團膳業者的頻率，以往每年90場次，115年度截至12月已近180場次，將持續無預警稽查並追蹤改善情形，以嚴格把關。（編輯：蕭博文）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：許淑華、台北市教育局
+
+> 原文出處：[北市營養午餐業者廠房疑有鼠害　議員促教育局協助尋找替代廠商](https://www.cna.com.tw/news/aloc/202612140207.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 環境部擬無人機投藥　防治高樓病媒蚊
+
+*2026-12-14 17:28｜張雄風*
+
+（中央社記者 張雄風 台北14日電）為減少高樓成為病媒蚊繁衍的機會，環境部化學署正在擬訂透過無人機協助投藥，未來將先建立高解析度圖資，並設定半徑15公尺的安全緩衝區，兼顧民眾安全與環境保護。
+
+環境部化學物質管理署擬訂「無人機輔助高空病媒蚊防治作業實務參考資料（草案）」，今天在高雄市果菜市場辦理實地觀摩交流說明會，邀集各縣市衛生、環保局處代表與會。
+
+化學署表示，由於高樓屋頂、天溝及雨水收集系統常成為地面巡檢的死角，攀高投藥對防治人員具高風險，因此運用無人機為「高空輔助利器」，可與地面「巡、倒、清、刷」工作相輔相成，藉由空地聯防密織立體數位化防疫網。
+
+化學署強調，無人機輔助高空病媒蚊防治將緊扣「安全、精準、法治」3大核心。首先，無人機操作與環境用藥皆須符合雙重法規，執行投藥須取得民航局能力審查核准，飛操手須具備「專業高級操作證」；執行單位亦須領有病媒防治業許可執照，並由合格專業技術人員與施藥人員負責藥劑管控與督導，從源頭落實飛航與用藥安全。
+
+第二，建立「事前規劃、事中管控、事後評估」標準作業程序（SOP）。先以高解析度鏡頭探查積水點並建置數位圖資，將作業區半徑15公尺劃設安全緩衝區，優先選用粒劑、砂粒劑或片劑等固體緩釋劑型定點投放，最後藉由誘蚊產卵桶監測成效。
+
+化學署說，若有法定緊急防疫需求，依「遙控無人機管理規則」啟動綠色通道，免除常態活動前15天申請限制。經現場指揮官同意即可迅速升空投藥，並於事後5天內補辦備查，爭取防疫黃金時間。
+
+化學署表示，未來實務參考資料正式定版並落實配套後，將能協助各地方政府依轄區特性彈性運用科技工具，兼顧民眾安全與環境保護，打造更具韌性的公共衛生防線。（編輯：李亨山）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：環境部化學物質管理署、病媒蚊、無人機、高雄市
+
+> 原文出處：[環境部擬無人機投藥　防治高樓病媒蚊](https://www.cna.com.tw/news/ahel/202612140206.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 長期臥床長者染流感　朴子醫院：當心併發肺炎與失能
+
+*2026-12-14 17:26｜蔡智明*
+
+（中央社記者 蔡智明 嘉義縣14日電）流感病例逐漸增加，衛生福利部朴子醫院指出，家中長期臥床長者若感染流感，可能進一步引發肺炎導致呼吸衰竭，或加速身體功能退化，建議接種流感疫苗、落實感染預防措施。
+
+朴子醫院今天發布新聞稿表示，感染科醫師曾政尹日前收治一名感染A型流感的長期臥床長者，因排痰能力較弱，感染流感後呼吸道分泌物不易排出，增加肺炎等併發症風險；除給予抗病毒藥物治療外，並依據病人呼吸功能及生理數據，擬定個別化照護計畫，透過血氧監測、姿位調整、口腔清潔及排痰照護，維持呼吸道通暢，降低併發症風險。
+
+此外，長時間臥床也可能造成肌力下降、關節僵硬及壓傷等問題，因此住院期間依病人身體狀況安排翻身、關節活動、營養補充及皮膚照護。
+
+曾政尹表示，對高齡衰弱長者而言，感染控制只是治療的一部分，如何避免住院期間身體功能進一步退化，同樣是照護的重要課題。此次患者住院期間透過跨專業團隊合作，已順利出院，返回社區生活。
+
+他提醒，高齡長者感染流感的症狀可能不典型，若出現活動力下降、食慾不振、呼吸急促或意識改變，應提高警覺並盡速就醫；接種流感疫苗及落實感染預防措施，是降低流感重症風險的重要策略。
+
+曾政尹強調，對於高齡長者的醫療照護，不應只著重於疾病治療，也要將身體功能維持納入照護目標；朴子醫院透過跨專業團隊合作，兼顧感染控制、營養及活動能力，協助長者在病情穩定後，盡可能維持原有的生活能力。（編輯：吳素柔）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：朴子醫院、嘉義縣、流感、肺炎、A型流感
+
+> 原文出處：[長期臥床長者染流感　朴子醫院：當心併發肺炎與失能](https://www.cna.com.tw/news/ahel/202612140205.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 家庭雇主外籍看護空窗期擬取消　勞動部1個月內提方案
+
+*2026-12-14 17:25｜吳欣紜*
+
+（中央社記者 吳欣紜 台北14日電）外籍看護工勞動權益及雇主聘僱空窗期近期引發熱議，勞動部長洪申翰今天表示，將以家庭雇主照顧需求為核心，1個月內提出具體方案，不排除修法取消家庭雇主1個月照護空窗期。
+
+由在台外籍看護工組成的台灣照顧勞動產業工會預計20日走上街頭，呼籲社會正視外籍看護工長期面臨的低薪、過勞問題。
+
+然而消息一出，卻引發外籍看護工雇主不滿，質疑移工來台前就已知道薪資、假期及工作內容，認為移工應履行工作契約、政府也應全面檢討移工及長照制度，落實照護零空窗。
+
+勞動部勞動力發展署今天舉行國家人才發展獎頒獎典禮。洪申翰接受媒體聯訪時指出，近期網路、社群上有不少針對外籍看護工及家庭雇主的討論，經過盤點後發現，部分資訊不正確，也有誇大渲染情況，已進行澄清，但也有部分討論確實反映政策需要檢討。
+
+洪申翰提到，企業雇主與家庭雇主聘僱移工的情境不同，企業主聘移工是為了運用勞動力營利，而家庭雇主多數是因家庭照顧需求無法獲得滿足，才聘僱外籍看護工照顧失能者或長輩。
+
+洪申翰表示，家庭雇主最關切的是照顧需求及權益能否獲得進一步支持，因此預計1個月內提出新方案，以家庭雇主照顧需求為核心，推動制度改革。
+
+當雇主聘僱的看護移工懷孕或失聯，許多雇主擔憂會有照護空窗期。洪申翰指出，勞動部將推動縮短家庭雇主的照顧空窗期，不排除以修法方式免除家庭雇主1個月的法定空窗期，也將鬆綁法規減少家庭雇主在行政程序方面的義務負擔，其次將擴大投入家庭雇主照顧需求的支持，讓家庭被看護者能夠獲得更好的照顧服務品質。
+
+針對重症家庭所需要的照顧替代人力銜接或資源，洪申翰表示，將與衛福部研議更可行的做法，盼讓家庭雇主的照顧需求能有更進一步支持，也減少勞雇之間的衝突及對立。（編輯：張雅淨）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：勞動部、洪申翰
+
+> 原文出處：[家庭雇主外籍看護空窗期擬取消　勞動部1個月內提方案](https://www.cna.com.tw/news/ahel/202612140204.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 泰航行李延誤風波後換執行長　可望首度由女性出任
+
+*2026-12-14 17:22｜李宗憲*
+
+（中央社記者 李宗憲 曼谷14日專電）泰國航空公司（Thai Airways）在曼谷洪災期間因機場行李大量滯留引發爭議，執行長因而去職；泰國媒體報導，泰航遴選委員會已選定航空業務部門主管瓦蘭卡娜為新任執行長，若獲董事會批准，她將成為泰航首位女性執行長，預計明年1月上任。
+
+泰國民族報（The Nation）今天報導，瓦蘭卡娜（Varangkana Luerojvong）在3名決選人選中獲得最高評分，遴選委員會預計25日將推薦名單提交董事會審議。泰航9月底因曼谷洪災期間，行李嚴重延誤及航班取消，引發爭議。原執行長柴伊・安西里（Chai Eamsiri）10月遭董事會決議停職。
+
+泰航董事維尼（Vinit Visessuvanapoom）兼任執行長遴選委員會主席，他向路透社證實，委員會已經選定一名人選，但未透露姓名。泰航方面則未對遴選結果發表評論。
+
+瓦蘭卡娜現任泰航航空業務部門主管，負責餐飲、貨運及地勤設備等業務。她1997年加入泰航，最初擔任地面旅客服務人員，之後逐步升遷，曾出任航空餐飲部門董事總經理，並於2021年5月起擔任現職。
+
+據報導，遴選委員會認為，瓦蘭卡娜具備跨部門營運管理經驗，熟悉航空支援服務各項業務，是她在評選中勝出的主要原因。
+
+瓦蘭卡娜畢業於朱拉隆功大學，主修英文、副修法文，並取得英國肯特大學（University of Kent）坎特伯雷商學院企管碩士學位。
+
+泰國「經濟基礎報」（Thansettakij）報導，她也是首位獲選進入美國國際航空服務協會（IFSA）董事會的泰國女性，當時也是該協會唯一的亞洲籍董事，負責機上餐飲食品安全相關事務。
+
+泰航此次尋找新任執行長期間，正值公司面臨營運挑戰。曼谷洪災期間，蘇凡納布機場（Suvarnabhumi Airport）旅客服務受到影響，行李積壓最嚴重時達2萬至2萬5000件，並波及超過200個航班，董事會隨後決定暫停柴伊的執行長職務。
+
+若董事會通過任命，瓦蘭卡娜預計明年1月接掌泰航。（編輯：陳慧萍）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：蘇凡納布機場、泰國、泰航
+
+> 原文出處：[泰航行李延誤風波後換執行長　可望首度由女性出任](https://www.cna.com.tw/news/afe/202612140202.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 吳志中：台海和平成國際共識　台灣持續強化自我防衛
 
-*2026-12-14 16:52｜謝怡璇*
+*2026-12-14 16:52｜更新：2026-12-14 17:16｜謝怡璇*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmkn_0_C20261214000080.jpg&q=75" alt="台大與美國范德堡大學舉辦2026台美國家韌性峰會。外交部13日晚宴峰會與會訪賓。圖為外交部政務次長吳志中（右3）晚宴致詞。（外交部提供）中央社記者謝怡璇傳真 115年12月14日"></div><p align="center"><em>台大與美國范德堡大學舉辦2026台美國家韌性峰會。外交部13日晚宴峰會與會訪賓。圖為外交部政務次長吳志中（右3）晚宴致詞。（外交部提供）中央社記者謝怡璇傳真 115年12月14日</em></p>
 
 （中央社記者 謝怡璇 台北14日電）外交部13日晚宴「2026台美國家韌性峰會」訪賓。外交部次長吳志中表示，台海和平穩定已成國際共識，台灣將持續強化自我防衛，與理念相近國家維護區域和平穩定；范德堡大學校長狄爾梅爾肯定台灣民主與經濟成就，盼透過峰會研議因應新興安全挑戰之道。
 
@@ -443,86 +743,6 @@
 標籤：吳志中、外交部、台灣大學
 
 > 原文出處：[吳志中：台海和平成國際共識　台灣持續強化自我防衛](https://www.cna.com.tw/news/aipl/202612140183.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 外銀齊估日銀12月升息　明年利率政策看法不一
-
-*2026-12-14 16:51｜呂晏慈*
-
-（中央社記者 呂晏慈 台北14日電）日本銀行將於17、18日召開金融政策決策會議，滙豐銀行今天指出，預期今年12月、明年3月合計仍有2次升息空間，基準利率上調至1.75%；瑞銀則估於今年12月、明年4月、明年7月各升息1次，使政策利率達2%。
-
-滙豐私人銀行及財富管理亞洲首席投資總監匡正今天於滙豐（台灣）商業銀行舉辦的2027年第1季投資展望記者會受訪表示，滙豐預期日本央行在今年12月、明年3月還會有2次升息空間，主要是面臨美國升息帶來的被動壓力，若不跟進升息，日圓將承受更大貶值壓力。
-
-匡正指出，另一個原因是，日本通膨壓力並未完全緩解，因此仍具升息條件。第3個原因則是基於日本經濟穩健性及韌性，應可承受兩次升息，使基準利率由目前1.25%提高至1.75%。
-
-同時，匡正認為，在此升息預期下，日圓不會有大幅貶值的風險，大致上會維持在目前區間震盪。
-
-瑞銀全球研究部日本首席經濟學家Akira Otani今天透過新聞稿指出，隨著實際通貨膨脹率達到2%，日本央行的政策重點已轉向錨定中長期通膨預期，使2%的通膨水準得以持續。
-
-他預期，日本央行將以中性利率為基準，根據經濟和通膨前景及相關風險靈活設定政策利率；估日本央行將在今年12月升息至1.5%，並於明年4月升息至1.75%，使政策利率達到中性水準，另因通膨升溫風險仍將持續，預計將在明年7月進一步升息至2%。
-
-此外，瑞銀外匯策略分析師預期，明年全年美元兌日圓匯率將維持在160左右，由於日本和美國的政策利率可能均將上升，兩國利差基本不變。預期10年期日本國債殖利率將在略低於3%至約3%的區間內波動，因為持續升息應有助於降低日本央行政策反應落後於通膨走勢的風險。（編輯：楊蘭軒）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：瑞銀、貶值、滙豐銀行、日圓、升息、日本銀行
-
-> 原文出處：[外銀齊估日銀12月升息　明年利率政策看法不一](https://www.cna.com.tw/news/afe/202612140182.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 江西2高官接連落馬　當地政府要求幹部管好家屬
-
-*2026-12-14 16:41｜呂佳蓉*
-
-（中央社記者 呂佳蓉 台北14日電）前江西省長葉建春和前中共江西省委常委、宣傳部長盧小青先後遭調查。江西省委常委會13日開會要求省級領導幹部帶頭嚴以律己，嚴格管好配偶、子女和身邊工作人員，自覺淨化社交圈、生活圈、朋友圈。
-
-中共中央紀委12日通報，盧小青涉嫌嚴重違紀違法，正接受紀律審查和監察調查。
-
-公開資料顯示，盧小青今年58歲，在中國藥企江中製藥工作近30年；2022年由企轉政，5月任江西省國資委主任；2023年當選江西省副省長，與時任省長葉建春共事。
-
-盧小青2024年躋身中共江西省委常委，後兼任宣傳部長，於今年11月江西省委常委換屆中卸任。卸任不到一個月後，盧小青遭查。而葉建春在今年8月於江西省長任上落馬。
-
-據江西日報報導，中共江西省委常委會13日開會，由江西省委書記尹弘主持會議，通報盧小青案。與會者表示，堅決擁護中共中央決定。
-
-會議表示，查處盧小青，體現中共「有腐必反、有貪必肅、除惡務盡」的態度，向社會釋放了反腐敗一步不停歇、半步不退讓的訊號。
-
-會議表示，省級領導幹部要帶頭嚴以律己，帶頭執行廉潔自律各項規定，帶頭自覺接受監督，帶頭加強家庭家教家風建設，嚴格管好配偶、子女和身邊工作人員，自覺淨化社交圈、生活圈、朋友圈。（編輯：馮昭）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：省委、葉建春、江西省、中共中央紀委
-
-> 原文出處：[江西2高官接連落馬　當地政府要求幹部管好家屬](https://www.cna.com.tw/news/acn/202612140181.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -605,84 +825,6 @@
 標籤：社會救助法、中華民國老人福利推動聯盟、衛生福利部、社會住宅、立法院、林月琴、呂建德、王育敏
 
 > 原文出處：[社救法修法公聽會　衛部允檢討、擬設計階梯式脫貧](https://www.cna.com.tw/news/aipl/202612140179.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 以色列新總理誓言　一年半內消滅哈瑪斯
-
-*2026-12-14 16:37｜陳正健*
-
-（中央社耶路撒冷14日綜合外電報導）以色列新總理艾森科特今天重申競選承諾，誓言將在一年半內消滅巴勒斯坦武裝組織哈瑪斯（Hamas）或使其解除武裝。
-
-法新社報導，艾森科特（Gadi Eisenkot）於10日晚間就任以色列總理，取代前總理尼坦雅胡（Benjamin Netanyahu）。
-
-艾森科特在內閣會議上表示：「我們曾承諾在一年半內消滅哈瑪斯或使其解除武裝，現在我們有責任履行這項承諾。」（編譯：）1151214
-
-以色列新政府將啟動調查 追究3年前哈瑪斯恐攻維安疏失
-
-艾森科特接任以色列總理 各國盼中東迎和平新局
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾森科特、以色列、哈瑪斯、尼坦雅胡
-
-> 原文出處：[以色列新總理誓言　一年半內消滅哈瑪斯](https://www.cna.com.tw/news/aopl/202612140178.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 短影音恐影響孩子專注力　專家籲每日閱讀1小時
-
-*2026-12-14 16:35｜更新：2026-12-14 17:01｜陳婕翎*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_0_C20261214000077.jpg&q=75" alt="中央大學文學院長張立杰（圖）說，現代兒童接觸手機、平板及短影音的機會大幅增加，家長應正視過度使用3C產品可能帶來的影響，包括注意力碎片化、睡眠品質下降、社交機會減少，以及成癮等問題。中央社記者陳婕翎攝 115年12月14日"></div><p align="center"><em>中央大學文學院長張立杰（圖）說，現代兒童接觸手機、平板及短影音的機會大幅增加，家長應正視過度使用3C產品可能帶來的影響，包括注意力碎片化、睡眠品質下降、社交機會減少，以及成癮等問題。中央社記者陳婕翎攝 115年12月14日</em></p>
-
-（中央社記者 陳婕翎 台北14日電）短影音導致注意力碎片化，專家呼籲在AI快速普及的時代，孩子更需要透過深度閱讀累積知識，建立自己的「大腦資料庫」，多帶孩子走訪圖書館及書店，達成每天1小時閱讀目標。
-
-國立中央大學今天舉辦「2026晨讀運動—明日閱讀日」成果表揚會，展現全台逾2400所學校推動閱讀成果。今年將閱讀運動從校園延伸至家庭，倡議家長入班陪讀，逐步實現「在校30分鐘、在家30分鐘」的每天1小時閱讀目標，培養孩子在AI時代不可或缺的深度思考與獨立判斷能力。
-
-中央大學文學院長張立杰說，現代兒童接觸手機、平板及短影音的機會大幅增加，家長應正視過度使用3C產品可能帶來的影響，包括注意力碎片化、睡眠品質下降、社交機會減少，以及成癮等問題。短影音內容快速且零碎，孩子長期沉浸其中，可能影響專注力、學習表現與人際互動。
-
-張立杰呼籲，家長不要將手機當成照顧孩子的主要工具，而應以閱讀取代過度依賴3C產品。閱讀不只是知識的累積，更能促進情感發展、自我認識，提升社交、溝通能力及心理韌性。面對快速變遷的社會，終身學習是不可或缺的核心能力，而終身閱讀正是培養終身學習者的重要途徑。
-
-張立杰指出，閱讀教育首先要從教師與家長的身教開始，家長應減少不必要的手機及電視使用，讓家庭形成共同閱讀的氛圍，可以從每天15分鐘閱讀開始，讓閱讀逐漸成為生活的一部分，閱讀習慣一旦建立，孩子就會逐漸成為真正的書迷，無論身在何處，都能主動拿起書來閱讀。
-
-中央大學校長蕭述三表示，研究顯示過早或過度依賴手機與AI，恐導致學童創造力與理解力下降，在中小學生心智成熟、學會負責任地使用AI前，更需透過閱讀扎根學習力與思辨判斷。呼籲家長減少以3C安撫孩童、多陪伴共讀，期盼產官學與家庭攜手在全台深耕閱讀風氣。
-
-中央大學網路學習科技研究所講座教授陳德懷指出，必須扭轉數位時代的「手機育兒」現象，在AI快速普及的時代，孩子更需要透過深度閱讀累積知識，建立自己的「大腦資料庫」，並藉由聊書、分享與表達，將知識內化為思考與判斷能力，而非將學習與思考交給AI。
-
-陳德懷提出，從學校每日15至30分鐘的閱讀扎根，鼓勵學校開放家長晨間入班陪讀，進而將「身教式持續安靜閱讀」（MSSR）延伸至家庭，多帶孩子走訪圖書館及書店，最終逐步達成「在校30分鐘、在家30分鐘」的每天1小時閱讀目標，讓閱讀真正成為孩子的生活習慣。（編輯：李亨山）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：蕭述三、國立中央大學、陳德懷、AI
-
-> 原文出處：[短影音恐影響孩子專注力　專家籲每日閱讀1小時](https://www.cna.com.tw/news/ahel/202612140177.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -998,6 +1140,140 @@
 
 
 ---
+### 柏南：英能源系統6月遭網攻　「幾乎確定」是俄所為
+
+*2026-12-14 17:07｜張正芊*
+
+（中央社邁阿密14日綜合外電報導）英國首相柏南表示，英國能源系統6月遭網路攻擊，「幾乎確定」是俄羅斯聯邦安全局（FSB）旗下網路間諜單位所為，他並稱這是首起俄國國家授意對英國能源基礎設施的攻擊。
+
+路透社報導，柏南（Andy Burnham）是在前往美國邁阿密出席20國集團（G20）峰會途中，對隨行媒體記者做出上述發言。
+
+柏南的辦公室另發布聲明表示，柏南還說：「俄羅斯的侵略行為不止於烏克蘭邊界。對我國能源系統發動的這起網攻，顯示出克里姆林宮願意做到什麼地步。」
+
+「無論是我們的關鍵基礎設施，或是我們的盟友，遭到國家支持的攻擊，我們都將不會容忍。」
+
+根據柏南辦公室的說法，6月這起攻擊的衝擊有限，未威脅到英國的能源供應；而發動方是俄羅斯聯邦安全局的第16中心（Centre 16），其也在去年12月對波蘭的電網發動網攻。英國已對這個單位實施制裁。
+
+俄羅斯駐英國大使館則表示，俄方「並無攻擊英國的計畫、理由或意圖」。
+
+柏南又說，俄羅斯總統普丁（Vladimir Putin）若如預期以視訊方式參加G20峰會，他會留在會場，並在會中「公開譴責俄羅斯對烏克蘭的非法入侵」。
+
+不過柏南也表示，他會清楚表明英國無意升高與俄羅斯的緊張關係，「我們尋求的是解決俄烏衝突」。（編譯： 張正芊 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：普丁、柏南、網攻、俄羅斯聯邦安全局、烏克蘭、俄羅斯、20國集團
+
+> 原文出處：[柏南：英能源系統6月遭網攻　「幾乎確定」是俄所為](https://www.cna.com.tw/news/aopl/202612140187.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 以色列新總理誓言　一年半內消滅哈瑪斯
+
+*2026-12-14 16:37｜陳正健*
+
+（中央社耶路撒冷14日綜合外電報導）以色列新總理艾森科特今天重申競選承諾，誓言將在一年半內消滅巴勒斯坦武裝組織哈瑪斯（Hamas）或使其解除武裝。
+
+法新社報導，艾森科特（Gadi Eisenkot）於10日晚間就任以色列總理，取代前總理尼坦雅胡（Benjamin Netanyahu）。
+
+艾森科特在內閣會議上表示：「我們曾承諾在一年半內消滅哈瑪斯或使其解除武裝，現在我們有責任履行這項承諾。」（編譯：）1151214
+
+以色列新政府將啟動調查 追究3年前哈瑪斯恐攻維安疏失
+
+艾森科特接任以色列總理 各國盼中東迎和平新局
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：艾森科特、以色列、哈瑪斯、尼坦雅胡
+
+> 原文出處：[以色列新總理誓言　一年半內消滅哈瑪斯](https://www.cna.com.tw/news/aopl/202612140178.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### AI晶片抵押融資達7.7兆元　專家警告景氣反轉恐釀風險
+
+*2026-12-14 15:55｜更新：2026-12-14 17:11｜張茗喧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F2000x1667_wmkn_33811018374237_0.jpg&q=75" alt="示意圖。（圖取自Unsplash圖庫）"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
+
+（中央社倫敦13日綜合外電報導）隨著人工智慧（AI）業者與新興雲端供應商紛紛以晶片作抵押舉債，以支付向輝達和Google採購處理器的費用，這類債務規模截至今年12月已達2320億美元（約新台幣7.7兆元）；專家警告，景氣一旦反轉恐釀風險。
+
+英國「金融時報」（Financial Times）報導，這種以晶片作為抵押的債務，已成為AI基礎建設支出中成長最迅速的領域之一，其中規模最大的幾筆交易都是先舉債購買晶片，再轉租給AI企業。
+
+知情人士透露，太空探索科技公司（SpaceX）近日完成一筆這類交易，價值高達440億美元（約新台幣1.5兆元）；博通（Broadcom）也協助籌資980億美元（約新台幣3.2兆元），用以支應租賃給Anthropic的晶片採購費用，預計明年還將增加約600億美元（約新台幣2兆元）；臉書母公司Meta目前也正研究類似的融資安排。
+
+在此之前，業界為興建容納這些半導體的資料中心已籌資數千億美元，如今這波晶片融資熱潮更讓舉債規模進一步攀升。
+
+摩根大通（JPMorgan）分析師哈密德（Tarek Hamid）預期，晶片融資所需資金未來幾年將「大幅增加」，2031年融資規模將達到資料中心建設所需資金的4倍。
+
+哈密德指出，這波晶片融資讓人聯想起美國的頁岩油熱潮，那是美國信用市場上一次由債務推動的大規模支出狂潮。他說：「頁岩油熱潮總共花掉3000億美元（約新台幣9.9兆元），而這波晶片融資光是在第一年，規模就已達到那次的2/3。」
+
+這波成長顯示，整個AI基礎建設熱潮中的財務槓桿正不斷攀升，而晶片抵押債務所綁定的擔保品，正是整個建設中折舊速度最快的資產。一旦算力或AI模型需求不如預期、導致晶片價值下跌，放款機構恐將蒙受損失。
+
+芝加哥大學布斯商學院（Chicago Booth）教授赫普（Stefan Hepp）指出，更大的風險在於一旦市場走下坡，將同時衝擊AI實驗室與晶片製造商，導致借款方在作為貸款抵押品的晶片貶值之際陷入還款困境，「這將是一場波及整個產業的系統性事件」。
+
+不過，對科技公司而言，租賃模式得以用分攤數年的租金，取代前期龐大的晶片採購支出；而且在晶片交貨、租約生效前，這些租約都不必列入資產負債表。
+
+隨著資本支出已超過本業產生的現金流，大型科技集團也開始研究租用晶片；亞馬遜（Amazon）、Google母公司Alphabet和Meta第3季都出現現金淨流出。
+
+瑞生國際律師事務所（Latham & Watkins）合夥人德達尼亞（Chirag Dedania）表示，科技集團對晶片採取和資料中心相同的策略，部分自有、部分租用。德達尼亞一年前手上只有1件晶片融資案，「現在大概有40件…從未有哪個產業成長得如此之快」。
+
+高盛（Goldman Sachs）和阿波羅全球管理公司（Apollo）最新促成一筆440億美元（約新台幣1.5兆元）的巨額融資案，這筆資金將用來採購輝達（Nvidia）處理器，再由阿波羅旗下控股實體租給SpaceX，租期5年。
+
+這筆交易獲信評機構穆迪（Moody's）給予投資等級評級，主因在於合約規定即使晶片故障或毀損，SpaceX仍須繼續支付租金。
+
+穆迪給予這批債務多數部位的評等，比SpaceX自身的信用評等高出1個級距，部分原因是SpaceX一旦違約，這批輝達晶片仍可轉售。
+
+協助促成SpaceX交易的高盛基礎建設融資主管葛林伍德（John Greenwood）說，投資人青睞晶片抵押債，是因為貸款期限短、通常為5年，也不像資料中心建設專案那樣有工程風險。他預估，明年晶片融資規模可能達到「數千億美元」。（編譯： 張茗喧 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、人工智慧、AI晶片、博通、輝達、金融時報、太空探索科技公司
+
+> 原文出處：[AI晶片抵押融資達7.7兆元　專家警告景氣反轉恐釀風險](https://www.cna.com.tw/news/aopl/202612140164.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 南韓總統任命韓俊鎬掌內政　民調指54%民眾認為不適任
 
 *2026-12-14 15:52｜施施*
@@ -1218,94 +1494,6 @@ agency一字已有約400年歷史，源自拉丁文agentia。自稱「文字狂�
 
 
 ---
-### 厄瓜多宣布進入緊急狀態　因應聖嬰現象引發豪雨洪災
-
-*2026-12-14 14:57｜施施*
-
-（中央社基多14日綜合外電報導）厄瓜多政府今天宣布進入為期90天的全國緊急狀態，讓總統諾波亞（Daniel Noboa）可調度約9億8000萬美元資金，因應聖嬰現象引發的豪雨及洪災。
-
-法新社報導，聖嬰現象會使熱帶太平洋海水溫度升高，導致部分地區嚴重乾旱，另一些地區則遭遇嚴重洪災。根據聯合國世界氣象組織（WMO），今年的聖嬰現象是自1950年有現代氣象紀錄以來最強的一次。
-
-厄瓜多國家風險管理秘書處（National Risk Management Secretariat）表示，自8月以來，當地已有63人因聖嬰現象相關災害喪生。
-
-基礎建設暨科技部長盧克（Roberto Luque）在電視轉播談話中表示，「今天我們宣布全國進入緊急狀態。」
-
-盧克指出，根據這項緊急狀態宣告，諾波亞總統可透過貸款籌措約9億8000萬美元，並加快公共採購程序，以取得應對緊急災害所需的機具、物資及基礎設施。
-
-緊急應變部門官員今天告訴法新社，本週末豪雨引發的災情已造成該國西南部沿海地區3人喪生，其中2人今天在聖艾倫納省（Santa Elena）搭乘計程車時，車輛遭洪水淹沒而溺斃。
-
-盧克表示，當地「一天之內就降下平常近一整年的雨量」。他還說，13日圭亞斯省（Guayas）也有1名男子遭雷擊身亡。
-
-根據官方統計，厄瓜多洪災迄今已摧毀281棟房屋、89公里道路及17座橋梁。
-
-教育官員今天宣布，本學年結束時間將從原定的明年2月提前至1月8日，但下個學期的開學日期尚未確定。（編譯： 施施 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：世界氣象組織、緊急狀態、諾波亞、洪災、豪雨、聖嬰現象、厄瓜多
-
-> 原文出處：[厄瓜多宣布進入緊急狀態　因應聖嬰現象引發豪雨洪災](https://www.cna.com.tw/news/aopl/202612140141.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 川普提議出任駐聯合國大使　伊凡卡迅速發文婉拒
-
-*2026-12-14 14:32｜張曉雯*
-
-（中央社美國多羅13日綜合外電報導）美國總統川普拋出由女兒伊凡卡（Ivanka Trump）出任下一任駐聯合國大使的構想，但伊凡卡今天迅速透過社群媒體婉拒這項提議。
-
-法新社報導，川普最近任命現任駐聯合國大使瓦爾茲（Mike Waltz）擔任白宮新聞秘書，使聯合國大使一職出現空缺。隨著川普進入任期最後兩年、成為跛腳總統，另有數名官員也已宣布離職。
-
-記者問到是否已找到接替瓦爾茲出任駐聯合國大使的人選時，川普說：「我曾考慮伊凡卡，也在考慮梅蘭妮亞（Melania）。」梅蘭妮亞是他的妻子、第一夫人。
-
-川普還開玩笑地說，他也曾考慮過延攬米勒（Stephen Miller）。米勒最近獲欽點出任白宮幕僚長，接替川普的忠實盟友威爾斯（Susie Wiles）。
-
-川普說：「喔，伊凡卡會很出色。全世界都會和平。」
-
-但伊凡卡今晚迅速在社群媒體否決這項提議。她在社群平台X上發文寫道：「總統這番美言讓我深受感動，也感謝他一直以來對我的信任。雖然他的提議讓我深感榮幸，但我不考慮出任美國駐聯合國大使一職。」她的丈夫、美國特使庫許納（Jared Kushner）也轉發這則貼文。
-
-伊凡卡補充說：「我很喜歡傑瑞德（庫許納名）與我在邁阿密建立的生活，我的重心仍是養育我們的3個孩子，以及在生意與慈善領域尋找能創造正面影響的機會。」
-
-自瓦爾茲獲任命接替8月卸任的白宮新聞秘書李威特（Karoline Leavitt）以來，駐聯合國大使這個職位便一直懸缺至今。
-
-聯合國目前面臨前所未有的全球局勢動盪、烏克蘭與伊朗等地的戰爭，以及自身嚴重的預算危機。（編譯： 張曉雯 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：瓦爾茲、米勒、庫許納、伊凡卡、川普
-
-> 原文出處：[川普提議出任駐聯合國大使　伊凡卡迅速發文婉拒](https://www.cna.com.tw/news/aopl/202612140131.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 川習四會 分析指美國對台軍售可望分批進行
 
 *2026-12-14 15:38｜更新：2026-12-14 15:56｜呂佳蓉*
@@ -1354,13 +1542,53 @@ agency一字已有約400年歷史，源自拉丁文agentia。自稱「文字狂�
 
 
 ---
+### 江西2高官接連落馬　當地政府要求幹部管好家屬
+
+*2026-12-14 16:41｜呂佳蓉*
+
+（中央社記者 呂佳蓉 台北14日電）前江西省長葉建春和前中共江西省委常委、宣傳部長盧小青先後遭調查。江西省委常委會13日開會要求省級領導幹部帶頭嚴以律己，嚴格管好配偶、子女和身邊工作人員，自覺淨化社交圈、生活圈、朋友圈。
+
+中共中央紀委12日通報，盧小青涉嫌嚴重違紀違法，正接受紀律審查和監察調查。
+
+公開資料顯示，盧小青今年58歲，在中國藥企江中製藥工作近30年；2022年由企轉政，5月任江西省國資委主任；2023年當選江西省副省長，與時任省長葉建春共事。
+
+盧小青2024年躋身中共江西省委常委，後兼任宣傳部長，於今年11月江西省委常委換屆中卸任。卸任不到一個月後，盧小青遭查。而葉建春在今年8月於江西省長任上落馬。
+
+據江西日報報導，中共江西省委常委會13日開會，由江西省委書記尹弘主持會議，通報盧小青案。與會者表示，堅決擁護中共中央決定。
+
+會議表示，查處盧小青，體現中共「有腐必反、有貪必肅、除惡務盡」的態度，向社會釋放了反腐敗一步不停歇、半步不退讓的訊號。
+
+會議表示，省級領導幹部要帶頭嚴以律己，帶頭執行廉潔自律各項規定，帶頭自覺接受監督，帶頭加強家庭家教家風建設，嚴格管好配偶、子女和身邊工作人員，自覺淨化社交圈、生活圈、朋友圈。（編輯：馮昭）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：省委、葉建春、江西省、中共中央紀委
+
+> 原文出處：[江西2高官接連落馬　當地政府要求幹部管好家屬](https://www.cna.com.tw/news/acn/202612140181.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 甘肅會寧5.8規模地震　增至61人罹難121人受傷
 
-*2026-12-14 14:35｜更新：2026-12-14 14:38｜朱建陵*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1184x674_wmkn_358554792744_0.jpg&q=75" alt="甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）"></div><p align="center"><em>甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）</em></p>
+*2026-12-14 14:35｜更新：2026-12-14 17:14｜朱建陵*
 
 （中央社台北14日電）中國甘肅省白銀市會寧縣今早發生規模5.8地震，根據甘肅省會寧縣、寧夏回族自治區西吉縣官方消息，目前這場強震已導致甘肅境內59人罹難、116人受傷，現場搜救基本結束；寧夏境內也有2人遇難、5人受傷。總計61人遇難、121人受傷。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1184x674_wmkn_358554792744_0.jpg&q=75" alt="甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）"></div><p align="center"><em>甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）</em></p>
 
 央視網報導，中國紅十字會總會為此啟動3級響應，緊急向受災地區調撥賑濟暖爐、帳篷、棉被等多項救災物資3500套件，並派出工作組赴災區指導受災地區紅十字會，協助做好群眾轉移安置和生活保障工作。
 
@@ -1478,7 +1706,7 @@ agency一字已有約400年歷史，源自拉丁文agentia。自稱「文字狂�
 ---
 ### 甘肅會寧強震釀死傷　陸委會表慰問
 
-*2026-12-14 12:36｜呂佳蓉*
+*2026-12-14 12:36｜更新：2026-12-14 17:14｜呂佳蓉*
 
 （中央社記者 呂佳蓉 台北14日電）中國甘肅白銀市會寧縣今晨發生規模5.8地震，造成多人死傷。陸委會今天代表政府向中國大陸有關方面表達誠摯的慰問與關懷之意，期盼搜救、後續復原及善後工作一切順利，並請在當地的國人留意自身安全。
 
@@ -1552,11 +1780,11 @@ agency一字已有約400年歷史，源自拉丁文agentia。自稱「文字狂�
 ---
 ### 甘肅會寧強震　遇難人數增至39人
 
-*2026-12-14 11:48｜更新：2026-12-14 12:01｜朱建陵*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1184x674_wmkn_358554792744_0.jpg&q=75" alt="甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）"></div><p align="center"><em>甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）</em></p>
+*2026-12-14 11:48｜更新：2026-12-14 17:14｜朱建陵*
 
 （中央社台北14日電）中國甘肅白銀市會寧縣今晨發生規模5.8地震，據新華社報導，從甘肅省會寧縣、寧夏回族自治區西吉縣相關部門獲悉，截至上午10時，甘肅會寧地震已造成甘肅省境內37人遇難、寧夏境內2人遇難。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1184x674_wmkn_358554792744_0.jpg&q=75" alt="甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）"></div><p align="center"><em>甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）</em></p>
 
 據指出，由於震央臨近寧夏固原市西吉縣，按照「寧夏回族自治區地震應急預案」規定，寧夏自治區防災減災救災委員會辦公室決定於今早7時啟動地震災害四級應急響應。
 
@@ -1640,6 +1868,228 @@ agency一字已有約400年歷史，源自拉丁文agentia。自稱「文字狂�
 
 
 ---
+### 東協財經／2026年12月14日東協快訊
+
+*2026-12-14 17:01｜更新：2026-12-14 17:13*
+
+● 越南：越南蔬果前10月出口逾100億美元 榴槤仍居首
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F800x600_wmkn_451936155609_0.jpg&q=75"></div>
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+越南：越南蔬果前10月出口逾100億美元 榴槤仍居首
+
+（中央社台北12月14日電）越南果蔬出口持續成長，2026年前10月對中國出口逾54億美元，年增20%，中國仍是最大出口市場，其次為美國、日本、韓國及荷蘭。榴槤仍是主要出口品項，前9月出口額逾34.5億美元，其中對中國出口約33億美元，火龍果、香蕉、椰子及芒果也有出口表現。
+
+越通社報導，越南果蔬業今年有望達成全年出口額突破100億美元目標，但仍面臨出口市場過度集中、原料供應不穩及成本上漲
+
+寮國：脫離最低度開發國家 2027年面臨經濟衝擊
+
+（中央社台北12月14日電）根據最新外電分析，寮國在正式脫離聯合國「最低度開發國家」行列後，明年經濟緩衝空間縮減，高通膨、家庭購買力下滑、燃料與物流成本攀升，失業與鄉村貧困也將持續加重經濟負擔。
+
+寮國今年底退出「最低度開發國家」，恐將削弱部分發展援助與優惠貿易待遇，政府財政將承受更大壓力。
+
+新加坡：金融管理局分析 人工智慧帶動擴張
+
+（中央社台北12月14日電）新加坡金融管理局發布「宏觀經濟評估」指出，全球人工智慧投資，推升新加坡經濟擴張高於長期趨勢。
+
+報告指出，核心通膨略高於2%，預計在2027年上半年維持在相近水準，並於2027年下半年明顯趨緩。
+
+金管局表示，2026年核心通膨平均預估為1.5%至2.0%，2027年為1.5%至2.5%，整體通膨今年約2.0%，明年為1.5%至2.5%。
+
+菲律賓：菲律賓航空拓展印度航線 盼帶動觀光貿易與投資
+
+（中央社台北12月14日電）菲律賓航空（PAL）14日開通馬尼拉直飛印度新德里航線，15日再開通孟買航線，兩條航線合計每週提供7班次，盼深化菲印經貿及觀光往來。菲律賓與印度2025至2026會計年度雙邊貿易額達39億美元，新航線可望促進商務旅行、投資交流及航空貨運。
+
+菲印正加強資訊科技、企業流程管理、製藥及基礎建設等領域合作。新航線也有助吸引更多印度旅客赴菲觀光，前往長灘島、巴拉望及宿霧等地，並便利在菲就讀醫學的印度學生往返。兩條航線均採用空中巴士A321neo客機，提供商務艙及經濟艙服務。
+
+緬甸：緬甸4到11月水產品出口額逾4.41億美元
+
+（中央社台北12月14日電）緬甸漁業局（Fisheries Department）表示，自4月1日開始的2026至2027會計年度期間，前8個月水產品出口額超過4.14億美元。
+
+「緬甸環球新光報」（Global New Light of Myanmar）報導，漁業局一名官員表示：「4月到11月期間，緬甸向約40個目的地出口超過24萬2568噸的水產品，涵蓋300多個物種。」目前主要出口市場包括日本、中東國家、歐洲聯盟（EU）成員國、馬來西亞、台灣與澳洲。
+
+馬來西亞：馬來西亞明年推動薪資改革 盼突破中等所得陷阱
+
+（中央社台北12月14日電）馬來西亞經濟部將薪資改革列為2027年施政重點，盼改善薪資結構，使勞工所得更符合生活成本及生產力水準，協助國家突破中等所得陷阱。經濟部長阿柯瑪（Akmal Nasrullah Mohd Nasir）表示，制定相關政策時，將納入大學生及應屆畢業生等求職族群的意見，並研議要求企業提前披露職缺薪資範圍。
+
+阿柯瑪指出，薪資改革須結合政府、企業、勞工及學界力量，不能單靠政府介入。他並表示，政府將持續推動漸進式薪資政策，雖已獲參與企業及勞工正面回應，仍將檢視政策能否在2027年後持續推行，以提升勞工所得及生產力。
+
+泰國：拓展醫療及健康旅遊市場 泰國醫療機構要上高德地圖
+
+（中央社台北12月14日電）為拓展醫療與健康旅遊市場，泰國健康服務促進廳近日將泰國健康機構與服務訊息，整合進中國地圖導航平台─高德。高德地圖月活躍用戶達8億9550戶，在中國App中排名第4，僅次於微信、抖音和淘寶。
+
+泰國頭條新聞報導，這次合作是利用數位技術促進泰國醫療與健康旅遊的重要一步；一方面可以使中國遊客更方便快捷的查找和獲取泰國的健康服務訊息，另一方面也能提升泰國作為國際醫療健康目的地的形象。
+
+柬埔寨：世銀：柬埔寨經濟成長放緩 2026年預估降至3.5%
+
+（中央社台北12月14日電）世界銀行預估，受生活成本上升、邊境局勢緊張、觀光及僑匯收入下滑、家庭債務高企等因素影響，柬埔寨經濟成長率將從2025年的5.3%降至2026年的3.5%，2027及2028年可望回升至4%及5%。今年前9個月商品出口年增21%，但進口原料依賴度高，對國內經濟帶動有限。
+
+柬中時報報導，此外，柬埔寨預計2029年底脫離低度開發國家行列，屆時貿易優惠減少恐衝擊勞工所得。世銀建議加強金融監管、協助弱勢家庭及返國勞工，並降低能源與物流成本。
+
+印尼：印尼耶誕跨年貨車限行 工業部憂供應鏈受阻
+
+（中央社台北12月14日電）「雅加達郵報」（Jakarta Post）報導，印尼工業部推動放寬耶誕節及新年假期期間物流貨車的通行限制，以避免供應鏈出現瓶頸。
+
+根據交通部、公共工程部及國家交通警察局（Korlantas）聯合發布的命令，三軸以上貨車自12月18日至1月5日連續19天，將在部分收費及非收費道路路段受到通行限制。不過，載運民生必需品的卡車不受這項限制。
+
+工業部長薩穆吉（Muhammad Sarmuji）對供應可能中斷表達憂慮，並提議在離峰時段彈性放行物流貨車。薩穆吉坦言，限行措施旨在確保年底假期的交通安全，並讓民眾出行更順暢，但他強調，工業生產沒有休息日。
+
+※更多資訊請洽張麗鵑組長（02）2505-1180#792EMAIL：mia@mail.cna.com.tw
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：高德地圖、世界銀行、新加坡金融管理局、抖音、人工智慧
+
+> 原文出處：[東協財經／2026年12月14日東協快訊](https://www.cna.com.tw/news/afe/202612143006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 智慧局SEP服務平台　助中小企業掌握國際專利授權資訊
+
+*2026-12-14 17:18｜曾筠庭*
+
+（中央社記者 曾筠庭 台北14日電）面對5G、AIoT及車聯網發展帶動標準必要專利（SEP）授權與訴訟需求，經濟部智慧財產局今天表示，已建置標準必要專利服務平台，協助中小企業以低門檻掌握國際SEP關鍵資訊，上線近2年至今累計瀏覽次數突破3.1萬次。
+
+智慧局指出，明年將推動「技術、專利、訴訟、產業」鏈結式全景分析，首波聚焦影像編碼專利趨勢，進一步協助產業布局。
+
+智慧局網站中指出，標準必要專利（Standard Essential Patent, SEP）是指實施特定技術標準時，無可避免必須使用的專利，因此更容易衍生權利金談判及專利侵權爭議。
+
+智慧局長廖承威今天主持「助攻台灣產業迎戰SEP挑戰！智慧局『標準必要專利服務平台』填補資訊落差 強化國際競爭力」記者會表示，台灣廠商產品銷往國際市場，難免面臨海外專利授權或訴訟，尤其標準必要專利（SEP）涉及跨國授權、權利金談判及各國司法制度差異，企業收到侵權通知時，須先確認專利是否具標準必要性，再評估回應方式及尋求專業協助。
+
+談及平台建置的背景，廖承威指出，2023年國內多家網通業者曾接獲中國大陸華為專利侵權通知，智慧局當時透過專利檢索中心與工研院合作，檢視相關專利的標準必要性，並搜尋先前技術，協助業者評估是否提出專利無效舉發；最終華為並未向台灣廠商收取權利金。
+
+智慧局指出，SEP服務平台自2025年上線，規劃6大主題專區，包括SEP基礎觀念、標準發展組織（SDO）智慧財產權政策、國際SEP動態、專利授權、爭議訴訟及參考資訊。
+
+智慧局指出，企業可依實際需求運用平台資源，主要包括3大情境，首先是當收到專利侵權通知或洽談授權時，可參考日本特許廳（JPO）授權談判指南及歐洲專利局（EPO）FRAND認定方法，了解善意談判原則與權利金計算方式，若進入訴訟，也可透過日本東京地方法院審理指南掌握相關流程。
+
+第二是評估對方專利是否具標準必要性時，可參考「SEP爭議訴訟」專區的判例，了解法院如何比對專利權利範圍與標準內容，作為初步檢視侵權通知及授權專利清單的依據。
+
+第三是當想掌握各國最新規範與市場動態時，平台「SEP動態」專區每年出刊3期，追蹤美國、中國大陸、世界智慧財產權組織（WIPO）、日本及歐洲等資訊，並收錄巴西、印度訴訟實務及韓國SEP指南2.0，協助企業因應不同市場需求調整布局。
+
+針對平台使用情形，智慧局表示，平台上線至今累計瀏覽次數已突破3.1萬次，現階段以中小企業為主要服務對象，考量中小企業普遍缺乏專業人力及因應管道，因此先提供基礎資訊與實務案例，協助業者建立相關知識，未來再逐步深化平台內容，擴大服務範圍。
+
+展望後續發展，智慧局表示，已規劃建構「技術、專利、訴訟、產業」鏈結式SEP全景分析，初步將以影像編解碼技術及多功能視訊編碼（VVC）為切入方向，盼加深平台深度與實務價值。（編輯：楊蘭軒）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：智慧財產局、華為、經濟部
+
+> 原文出處：[智慧局SEP服務平台　助中小企業掌握國際專利授權資訊](https://www.cna.com.tw/news/afe/202612140189.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 九豪：提升非電阻基板產值　開發CPO用氮化鋁基板
+
+*2026-12-14 17:05｜鍾榮峰*
+
+（中央社記者 鍾榮峰 台北14日電）電阻及非電阻陶瓷基板廠九豪今天表示，持續提升價格和毛利率較高的非電阻基板出貨及產值，擴大營收規模，九豪也與客戶合作開發人工智慧（AI）用共同封裝光學（CPO）應用氮化鋁（AIN）基板樣品。
+
+九豪下午舉行法人說明會，財務長陳永倉指出，提升非電阻基板產品比重和出貨，主要為降低營運風險，並提高產品價值，未來目標非電阻基板占比提升至超過6成，預估未來訂單需求仍大於產能供給。
+
+觀察第4季營運，陳永倉表示，九豪持續增加高階薄膜陶瓷基板產量，增加車用陶瓷材料及雷射加工產品，續布局高K值氮化鋁（AIN）產品及車用含氧感測元件用OSL材料。陳永倉指出，OSL材料在印度、東南亞、南美汽車和摩托車等車用領域需求高，短期燃油車仍有需求。
+
+在AI應用氮化鋁（AIN）基板進展，陳永倉表示，九豪與客戶合作開發矽光子共同封裝光學（CPO）光通訊模組零件用AIN金屬化基板樣品，客戶採購基板研發突破製程。
+
+在海外市場布局方面，陳永倉表示，九豪持續布局中國大陸當地被動元件台廠及北美、歐洲車用零配件廠商所需陶瓷基板，也考量前進日本市場可行性。
+
+觀察市場比重，九豪說明，今年前10月台灣市場業績占比約27%，海外市場占比約73%；在產品類別，電阻用陶瓷基板占比約至48%，非電阻用基板占比升至52%。從應用來看，車用是非電阻基板產品主力，占非電阻用基板比重約35%至40%。
+
+在中國大陸昆山廠區布局，九豪指出，目前8條生產線可全稼動生產，目前稼動率約9成區間，導入自動化設備，現狀產能每月2000萬片，目標全稼動率每月產能2400萬片。
+
+九豪自結11月合併營收新台幣9861萬元，年增26.1%；前11月營收約9.89億元，年增10%。
+
+法人評估，九豪12月營收可與11月相當，預估第4季營收維持第3季水準；在非電阻陶瓷基板產品出貨帶動下，預估第4季毛利率可優於第3季，2027年業績目標12億元，較今年成長10%。（編輯：張良知）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、法人說明會
+
+> 原文出處：[九豪：提升非電阻基板產值　開發CPO用氮化鋁基板](https://www.cna.com.tw/news/afe/202612140186.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 外銀齊估日銀12月升息　明年利率政策看法不一
+
+*2026-12-14 16:51｜呂晏慈*
+
+（中央社記者 呂晏慈 台北14日電）日本銀行將於17、18日召開金融政策決策會議，滙豐銀行今天指出，預期今年12月、明年3月合計仍有2次升息空間，基準利率上調至1.75%；瑞銀則估於今年12月、明年4月、明年7月各升息1次，使政策利率達2%。
+
+滙豐私人銀行及財富管理亞洲首席投資總監匡正今天於滙豐（台灣）商業銀行舉辦的2027年第1季投資展望記者會受訪表示，滙豐預期日本央行在今年12月、明年3月還會有2次升息空間，主要是面臨美國升息帶來的被動壓力，若不跟進升息，日圓將承受更大貶值壓力。
+
+匡正指出，另一個原因是，日本通膨壓力並未完全緩解，因此仍具升息條件。第3個原因則是基於日本經濟穩健性及韌性，應可承受兩次升息，使基準利率由目前1.25%提高至1.75%。
+
+同時，匡正認為，在此升息預期下，日圓不會有大幅貶值的風險，大致上會維持在目前區間震盪。
+
+瑞銀全球研究部日本首席經濟學家Akira Otani今天透過新聞稿指出，隨著實際通貨膨脹率達到2%，日本央行的政策重點已轉向錨定中長期通膨預期，使2%的通膨水準得以持續。
+
+他預期，日本央行將以中性利率為基準，根據經濟和通膨前景及相關風險靈活設定政策利率；估日本央行將在今年12月升息至1.5%，並於明年4月升息至1.75%，使政策利率達到中性水準，另因通膨升溫風險仍將持續，預計將在明年7月進一步升息至2%。
+
+此外，瑞銀外匯策略分析師預期，明年全年美元兌日圓匯率將維持在160左右，由於日本和美國的政策利率可能均將上升，兩國利差基本不變。預期10年期日本國債殖利率將在略低於3%至約3%的區間內波動，因為持續升息應有助於降低日本央行政策反應落後於通膨走勢的風險。（編輯：楊蘭軒）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：瑞銀、貶值、滙豐銀行、日圓、升息、日本銀行
+
+> 原文出處：[外銀齊估日銀12月升息　明年利率政策看法不一](https://www.cna.com.tw/news/afe/202612140182.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 滙豐估Fed明年僅3月升息1碼　新台幣走貶非關台美利差
 
 *2026-12-14 16:32｜更新：2026-12-14 16:41｜呂晏慈*
@@ -1718,254 +2168,6 @@ agency一字已有約400年歷史，源自拉丁文agentia。自稱「文字狂�
 
 
 ---
-### 光寶科擬6.8億元加碼高雄廠　提升供電容量
-
-*2026-12-14 15:40｜曾仁凱*
-
-（中央社記者 曾仁凱 台北14日電）不畏AI市場雜音，光寶科今天公告董事會通過高雄分公司資本支出投資案，擬投資新台幣6.8億元，提升高雄廠的供電容量與系統穩定性。
-
-光寶科表示，因應高雄廠擴產及未來用電需求成長，擬投資建置供電基礎設施及相關配套工程，提升供電容量與系統穩定性，以滿足營運發展及產能擴充需求，投資總金額約6.8億元。交易對象及交易金額確定時，將另依規定公告。
-
-光寶科先前法說會上調今年資本支出，從原本的130億元大幅上修至180億元，相較去年的70億元，足足成長1.5倍。
-
-光寶科總經理邱森彬表示，今年資本支出特別高，主要是因應AI資料中心的趨勢發展，光寶科積極投入開發大電力電源產品，包括研發、生產，需要很多新的設備投資。其次光寶科也將投入廠房擴建，以符合公司未來5年成長需要，這將有助提升光寶科後續業務接單的能力。180億元資本支出裡頭，大約3成將投入土地廠房擴建，7成投入研發及生產設備。
-
-光寶科10月已公告擬擴增高雄分公司產能規劃，辦理生產設備購置及廠房機電工程等資本支出，金額88.5億元。雖然近期AI市場雜音頻傳，光寶科仍然按照規劃穩步推出產能擴充。（編輯：楊蘭軒）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：AI資料中心、高雄廠、光寶科
-
-> 原文出處：[光寶科擬6.8億元加碼高雄廠　提升供電容量](https://www.cna.com.tw/news/afe/202612140162.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 國科會專題研究計畫系統遭攻擊　吳誠文：資料未遭竊
-
-*2026-12-14 15:29｜趙敏雅*
-
-（中央社記者 趙敏雅 台北14日電）國科會近期偵測到對外服務應用系統遭外部駭客攻擊，受影響範圍主要為專題研究計畫管理系統。立委關注資料是否遭駭客竊取，國科會主委吳誠文今天表示，目前確認資料未流失，而系統恢復過程中，曾發生部分使用者可看到他人資料的情形，已即時修正。
-
-立法院教育及文化委員會今天邀請國科會主委吳誠文就「龍科三期開發及台灣高科技產業供電問題影響企業投資布局情形」進行專題報告，並備質詢。
-
-多位朝野立委關注駭客攻擊對國科會專題研究計畫管理系統的影響，吳誠文表示，這次攻擊來自境外，國科會對資料保護嚴謹，經確認相關資料仍在資料庫內，並未流失，「沒有被駭客抓走」。
-
-吳誠文指出，系統恢復過程中，部分設定尚未完成，少數研究人員登入後看到其他人的資料，這部分已立即修正，並掌握相關使用者，個別通知、提醒注意，目前系統已逐步恢復，大部分服務已上線；考量系統影響，116年度相關計畫申請案也延長受理期限。
-
-吳誠文強調，國科會平時都有進行相關演練，「該做的都有做」，未來將強化防護機制，由於駭客利用人工智慧（AI）加速找漏洞、發動攻擊，全球資安事件頻傳，台灣也會努力運用AI工具防衛。（編輯：張均懋）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、吳誠文、駭客、國科會
-
-> 原文出處：[國科會專題研究計畫系統遭攻擊　吳誠文：資料未遭竊](https://www.cna.com.tw/news/afe/202612140154.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### SOGO今年全年業績估增10%　週年慶力拚持平
-
-*2026-12-14 15:22｜何秀玲*
-
-（中央社記者 何秀玲 台北14日電）遠東SOGO百貨全台既有店週年慶今天最後一日，營業總經理吳素吟表示，今年前3季業績成長亮眼，但第4季因股市震盪，氣溫偏高影響，導致消費動能放緩，今年週年慶業績力拚持平，不過今年全年業績有望成長10%。
-
-SOGO旗下大巨蛋商場遠東Garden City今天舉辦感謝慶媒體交流，吳素吟表示，隨新竹店週年慶今天將落幕，既有店今年週年慶全數結束，大巨蛋商場將接棒於17日起舉辦感謝慶，為今年最後一檔大型促銷活動，12天業績挑戰新台幣13億元。
-
-遠東SOGO今年10月訂出全台7店週年慶業績目標130億元，年增12.5%，不過吳素吟坦言，今年前3季業績成長表現不錯，第4季卻「頓了一下」，股市是影響消費的關鍵因素之一。
-
-觀察今年週年慶各業種表現，吳素吟指出，各店化妝品業績均成長，家電表現持平，未如往年在大型檔期出現銷售爆發力；寢具方面，高單價的棉被銷售受氣溫偏高影響，所幸床墊買氣佳，支撐整體寢具業績。戶外服飾銷售則受到天氣不冷影響，是她首次遇到戶外用品在週年慶銷售如此辛苦的情況。
-
-珠寶方面，吳素吟觀察，忠孝館、復興館週年慶首波檔期珠寶買氣尚可，但隨後金價下跌，消費者反而轉趨保守，反觀去年金價上漲時，消費者擔心價格越來越高而追買，呈兩樣情。
-
-至於大巨蛋商場營運，遠東Garden City店長賴必昌表示，自試營運以來，累計入店逾400萬人次，交易筆數超過300萬筆，全館平均客單價約1200元，扣除餐飲後約3600元，目前以餐飲表現最佳，運動休閒、女裝及親子服飾皆有不錯表現。
-
-吳素吟表示，大巨蛋商場明年首個完整營運年度將挑戰百億元業績；至於3年內能否超越復興館，成為SOGO新店王，她認為，目前商場許多品牌尚處於起步階段，加上各店核心業種不同，復興館擁有許多重量級精品，若大巨蛋商場引進相同品牌，只會分散既有業績，因此新商場的經營重點在於開拓新客群，滿足過去未能滿足的消費需求。（編輯：張均懋）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：遠東Garden City、吳素吟、遠東SOGO百貨、大巨蛋
-
-> 原文出處：[SOGO今年全年業績估增10%　週年慶力拚持平](https://www.cna.com.tw/news/afe/202612140151.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 張忠謀談台灣供電疑慮　吳誠文：科學園區無廠商反映缺電
-
-*2026-12-14 13:06｜趙敏雅*
-
-（中央社記者 趙敏雅 台北14日電）台積電創辦人張忠謀接受「哈佛商業評論」專訪談及，台積電營運核心仍以台灣為主，但台灣有電力不足等問題。國科會主委吳誠文今天表示，未接獲3大科學園區廠商反映缺電，政府與產業密切聯繫，將未來10年、甚至更長期的用電需求納入規劃，依目前掌握的產業建廠需求，電力規劃沒有問題。
-
-立法院教育及文化委員會今天邀請國科會主委吳誠文就「龍科三期開發及台灣高科技產業供電問題影響企業投資布局情形」進行專題報告，並備質詢。
-
-國民黨立委葛如鈞詢問，3大科學園區是否有廠商反映電力不足的問題，吳誠文回應，「沒有」。葛如鈞提及，外傳台積電曾詢問在南部科學園區設置小型模組化反應爐（SMR）的想法，吳誠文說，未收到相關詢問；國科會鼓勵學界進行SMR、核融合及新型態核能電廠等研究，但相關技術尚未成熟，待技術成熟、有必要進行評估時，國科會將與經濟部合作。
-
-民進黨立委陳培瑜也關注供電問題，吳誠文表示，經濟部與台電非常賣力，政府與產業密切聯繫，將未來10年、甚至更長期的用電需求納入規劃，依目前掌握的產業建廠需求，電力規劃沒有問題。
-
-陳培瑜詢問，台積電赴海外設廠，引發部分聲浪質疑，但「美積電是荒謬的說法，對不對？」吳誠文重申，是荒謬的說法，台積電研發中心設在台灣，所有先進製程開發的母廠一定在台灣，待製程技術發展至可量產、良率達到可獲利的程度，才可能複製到海外，「所有的根都是留在台灣」。
-
-吳誠文表示，多年來政府協助開發科學園區、解決產業面臨的問題，串聯學研界、技術研發及人才培育，對外貿易也協助產業形成國家隊，建立供應鏈與生態系，這是台灣在全球獨一無二的產業發展模式。（編輯：潘羿菁）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：龍科三期、張忠謀、吳誠文、台積電、國科會
-
-> 原文出處：[張忠謀談台灣供電疑慮　吳誠文：科學園區無廠商反映缺電](https://www.cna.com.tw/news/afe/202612140097.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 全球年終迎超級央行週　英歐日料接力升息抗通膨
-
-*2026-12-14 13:02｜更新：2026-12-14 13:13*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1080x720_wmkn_348438553103_0.jpg&q=75" alt="總部位於德國法蘭克福的歐洲央行。（路透社）"></div><p align="center"><em>總部位於德國法蘭克福的歐洲央行。（路透社）</em></p>
-
-（中央社華盛頓13日綜合外電報導）全球主要央行本週將迎來2026年終決策大戲，預料歐盟、英國與日本都將宣布升息，反映已開發經濟體壓制通膨的決心。
-
-彭博（Bloomberg News）報導，繼美國聯準會（Fed）與加拿大央行上週相繼升息後，英格蘭銀行（BOE,英國央行）與歐洲中央銀行（ECB）預料將於17日分別啟動伊朗戰爭爆發以來的第2、第3度升息，日本銀行（BOJ，日本央行）預計18日跟進，凸顯七大工業國集團（G7）在2026年歲末一致「轉鷹」的利率政策基調。
-
-自今年2月28日美國與以色列對伊朗開戰推升能源價格以來，通膨警報再響，經濟學家普遍預期升息循環將延續至2027年；美國聯準會官員在上週升息後便已暗示，明年至少還有兩次升息空間。
-
-本週全球約有20多國央行將公布利率決議，除英、歐、日3大央行外，瑞典與挪威央行預料將對能源價格及全球人工智慧（AI）熱潮帶動的通膨保持高度警戒；新興市場方面，從印尼到哥倫比亞也都有可能跟進升息。
-
-彭博經濟研究（Bloomberg Economics）經濟學家韓森（Dan Hanson）與達里基艾（Simona Delle Chiaie）在一份備忘錄說：「本週市場將緊盯英國和歐洲央行。我們預期兩者都會升息，只不過英國央行可能還有變數。」
-
-此外，美國總統川普14日在邁阿密主持二十國集團（G20）領袖峰會，並於15日峰會閉幕前與中國國家主席習近平私人晚宴，美中互動與貿易安全議題同樣備受矚目。
-
-美國勞工統計局將於15日公布11月生產者物價指數（PPI,追蹤生產者銷售商品或服務時的出廠/批發價格平均變動，反映生產端成本與通膨壓力），市場預期將呈現與消費者物價相似的走勢，即受能源價格下跌帶動整體指數走低，但扣除食品與燃料的核心物價仍溫和上揚。
-
-亞洲市場本週由央行決策與重要經濟數據主導。日銀將於18日公布利率決議，在總裁植田和男釋出鷹派訊號後，經濟學家普遍預期日銀將升息1碼，使基準利率來到1.5%；同日稍早還將公布的日本全國通膨數據。
-
-其他亞洲央行方面，印尼央行16日預料將基準利率維持在6%不變，但也不排除意外升息可能；菲律賓央行預計維持鷹派立場。物價方面，印度11月通膨壓力預期仍居高不下，連續第2個月超出印度央行2%至6%的容忍區間。
-
-中國將於本週發布11月零售銷售、工業生產、固定資產投資、失業率及房地產指標，外界將藉此評估製造業的強勁表現，是否足以彌補疲弱的內需消費與漫長的房市低迷。
-
-台灣央行將於12月17日召開第4季理監事會議，產學界普遍預估升息半碼機率高。專家指出，台灣經濟成長強勁加上美國聯準會日前升息擴大台美利差，央行須穩定匯率。
-
-歐洲央行將於17日召開決策會議，歐元區工業生產、PMI及法德兩國企業信心指標，將為官員提供決策前的最後經濟參考。
-
-外界預料歐洲央行屆時會升息1碼至2.75%，為今年第3次升息；11月歐元區通膨預計為3.7%；歐洲央行總裁拉加德（Christine Lagarde）將轉任世界經濟論壇，預計明年2月接任的新總裁德科斯（Pablo Hernandez de Cos）主張「適度」緊縮。
-
-英國央行同樣於17日決策，彭博調查的47位經濟學家中，有30位預測英國央行將連續第2次升息。
-
-其他央行動態方面，瑞典央行16日預料維持利率不變，但可能暗示未來有更多升息空間；挪威央行17日估將利率維持在4.5%；俄羅斯央行18日料連續第3次把利率維持在14%；匈牙利、捷克與烏克蘭央行本週也將陸續宣布利率。
-
-歐洲政局與財政動向同樣牽動市場神經。法國政府為推動預算案過關，在國會面臨更多不信任投票考驗；比利時總理德威弗（Bart De Wever）則因執政聯盟未能就預算案達成協議而宣布請辭；德國政府將於17日公布發債計畫。（編譯：陳亦偉）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：伊朗戰爭、人工智慧、歐洲中央銀行、美國聯準會、升息、台灣央行
-
-> 原文出處：[全球年終迎超級央行週　英歐日料接力升息抗通膨](https://www.cna.com.tw/news/afe/202612143005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### iRent與URiDE跨平台合作　推共享租車新模式
-
-*2026-12-14 12:37｜鍾榮峰*
-
-（中央社記者 鍾榮峰 台北14日電）和泰車關係企業和運租車今天宣布，和雲行動服務旗下共享汽機車品牌iRent，與中租控股旗下仲行智能行動共享租車品牌URiDE合作，共同推動跨平台共享租車新模式。
-
-對於此次跨平台合作，和雲行動服務透過新聞稿指出，共享租車提供24小時租還服務，搭配以時計費及遍布各地的站點網絡，讓用戶能依每次行程的目的與時段，自由選擇所需車型與取還地點。
-
-仲行智能行動營運長戴光顯表示，攜手雙平台合作，開拓共享租車市場，擴大觸及潛在客群，打造更完整的產業生態系。
-
-和雲行動服務指出，iRent此次與URiDE合作，是和雲行動服務邁向全方位智慧移動生態圈的關鍵一步，iRent透過和雲iRent App全新改版，串聯共享租車、門市租還、機場接送及全台停車管理等服務，並將服務版圖延伸至短期訪台旅客、企業用車與同業加盟，持續擴大移動服務，進一步擴充共享車輛資源與服務據點。
-
-和雲行動服務說明，即日起iRent會員可在和雲iRent App上預約URiDE提供的車輛，車型選擇更多元，提升租車彈性，未來雙方將持續推進合作，以雙平台車輛相互上架為目標，發揮平台與資源互補綜效。
-
-和運租車先前評估，2027年台灣新車市場規模約42萬輛到43萬輛，可較今年小幅成長，預期和運租車明年高價租賃車供應輛數可增加，業績目標持續成長。（編輯：張均懋）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：和運租車、iRent
-
-> 原文出處：[iRent與URiDE跨平台合作　推共享租車新模式](https://www.cna.com.tw/news/afe/202612140087.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### AI和半導體股漲勢帶動　日股收高日經漲逾千點
 
 *2026-12-14 14:48｜更新：2026-12-14 15:02｜劉淑琴*
@@ -1997,125 +2199,3 @@ AI和半導體股漲勢帶動 日股收高日經漲逾千點
 標籤：半導體類股、人工智慧、東證股價指數、日經指數、日本股市
 
 > 原文出處：[AI和半導體股漲勢帶動　日股收高日經漲逾千點](https://www.cna.com.tw/news/afe/202612140136.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 台股收漲逾200點　投顧：呈弱勢反彈、市場追價意願低
-
-*2026-12-14 15:13｜江明晏*
-
-（中央社記者 江明晏 台北14日電）美股反彈激勵，台股今天開高，但AI前景不明，早盤漲近千點後收斂，終場上漲213.78點，收在37028.17點，櫃買指數翻黑，終場跌逾1%；台積電、鴻海收紅，資安族群走勢搶眼。投顧分析，台股今天呈弱勢反彈，市場追價意願仍低。
-
-美股上週五勁揚，費半指數漲逾4%，激勵亞股走勢，日、韓股均漲超過1%；台股今天以37321點開高，早盤攻上37811點附近，漲近千點，不過隨後漲勢收斂，回測37000點關卡。
-
-加權指數終場收在37028.17點，上漲213.78點，漲幅0.58%，成交值新台幣6153.7億元，電子指數漲1%，金融指數跌0.01%；代表中小型股的櫃買OTC指數跌1.28%。
-
-權值股漲跌互見，台積電撐盤，終場上漲40元，收2050元，漲幅1.99%，鴻海漲1.46%；聯發科下跌1%、台達電下跌1.57%，國巨下跌逾2%。
-
-觀察AI指標股走勢，南亞收盤重挫逾9%，南亞科、南電跌逾5%。PCB股漲跌互見，欣興、台光電收紅；臻鼎-KY跌逾7.5%，華通以跌停183.5元作收。
-
-AI快速發展使全球資安風險升級，各國政府也持續強化包含身分管理、後量子密碼（PQC）等布局，資安股今天走勢搶眼，中華資安、資通、訊連、叡揚、東捷資訊、普鴻，分別以457.5元、83.6元、62.9元、126.5元、58.1元、186元同步收漲停。
-
-受惠油價走低，航空股高飛，華航漲7.51%、虎航漲8.5%，長榮航漲逾5%，星宇航空漲逾3%。
-
-高價股漲跌互見，股王信驊漲2.8%，健策漲逾6%，世芯-KY漲逾7%，力旺收漲停3400元，智邦漲近8%，致茂跌破千元，台股收盤退守31檔千金股。
-
-兆豐國際投顧副總經理黃國偉接受中央社記者訪問表示，台股今天呈現弱勢反彈，儘管盤中一度上漲近千點，但隨漲勢逐步收斂，顯示市場追價意願仍低；由於上週大跌留下長黑K棒，投資人對後市仍偏保守，反彈過程中賣壓持續出籠，市場觀望氣氛濃厚。
-
-黃國偉指出，本週三台指期將結算，不過外資接著進入耶誕假期，預期賣壓有機會減輕，盤勢可望轉由內資主導年終作帳行情。近期AI相關利空已逐步反映，但GPU出貨成長放緩的趨勢已逐漸確立，加上AI基礎建設業者Nscale接連傳出融資及投資計畫受阻，進一步加深市場疑慮。
-
-他分析，AI產業基本面並未出現根本性改變，但明年業績究竟會下修多少，目前仍存在高度不確定性，市場尚未確認利空是否出盡，因此買盤態度相對保守；不過，考量近期融資已大幅減少，籌碼經過一定程度沉澱，台股再度大幅下跌的機率不高。
-
-展望年底行情，黃國偉預估，台股將以區間震盪為主，並在過程中醞釀反彈，指數高點有機會上看4萬2000點。不過，關鍵仍在明年1月初外資歸隊後，能否重新回到買方、帶動指數站穩高檔，若外資歸隊後仍持續賣超，代表市場信心尚未恢復，明年台股行情恐須審慎看待。（編輯：林家嫻）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：費半指數、黃國偉、台積電、台股
-
-> 原文出處：[台股收漲逾200點　投顧：呈弱勢反彈、市場追價意願低](https://www.cna.com.tw/news/afe/202612140145.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 掩護性買權ETF成新顯學　統一台股千里馬1/4開募
-
-*2026-12-14 15:07｜曾仁凱*
-
-（中央社記者 曾仁凱 台北14日電）台股近期震盪加劇，主動選股搭配掩護性買權（Covered Call）的ETF產品，可增加操作靈活性，並且透過賣出買權收取權利金，做為每月配息重要來源，成為市場熱門新顯學，除了近期熱度快速竄升的主動中信台灣收益成長（00406A），統一投信今天也宣布推出統一台股千里馬主動式ETF（00428A），將於2027年1月4日開始募集，發行價每股新台幣10元。
-
-統一投信總經理董永寬今天表示，AI故事還沒走完，但相關概念股經過連續大漲，現在碰到一些變數有待釐清，預料2027年是台股的調整年，AI產業可能經歷大吃小、強併弱等整理階段，相關企業也會面臨更加激烈的競爭市場，市場速度會稍微放慢一些。
-
-董永寬強調，在新興科技發展的過程中，市場難免出現一些泡沫，稍微消消風不是壞事，AI產業的長期發展趨勢沒有改變，台灣仍是受惠者。
-
-統一投信今天宣布推出全新ETF 00428A，除了主動選股，精選優質大型股，最大特色是搭配「掩護性買權」等選擇權交易策略，提升資金運用效率，並增加多元收益來源。
-
-統一投信旗下擁有主動統一台股增長（00981A）、主動統一升級50（00403A）等熱門主動式台股ETF，今年上半年曾掀起主動式ETF投資熱潮，此次再度出手，格外受到業界關注。
-
-統一投信多元資產專戶管理部副總經理章錦正補充說明，搭配選擇權的ETF產品在國外行之有年。相較於目前台股ETF主要是現股操作，搭配選擇權，在市場波動的時候可增加操作靈活性，另外台灣投資人喜歡配息，過去配息來源主要來自成分股的股息，以及資本利得，而選擇權賣出買權可收取權利金，增加配息的重要來源，00428A將採取月配息機制。
-
-搭配掩護性買權的ETF產品，成為近期市場熱門的新顯學，今年6月剛掛牌的中信00406A，短短半年已衝進台股ETF規模排行榜前10名，根據證交所統計，00406A最新資產規模為1729億元。（編輯：張均懋）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：統一投信、AI
-
-> 原文出處：[掩護性買權ETF成新顯學　統一台股千里馬1/4開募](https://www.cna.com.tw/news/afe/202612140143.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 三大法人買超台股219.96億元
-
-*2026-12-14 15:06*
-
-（中央社台北14日電）台股今天漲213.78點，收在37028.17點，成交值新台幣6153.7億元。三大法人外資及陸資買超、投信賣超、自營商買超，合計買超219.96億元。
-
-自營商買超1.55億元，投信賣超30.66億元，外資及陸資買超249.07億元。1151214
-
-台股收漲逾200點 投顧：呈弱勢反彈、市場追價意願低
-
-外資上週減碼台股1298億元 今年累計賣超近3.6兆
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：外資及陸資、投信、台股、自營商
-
-> 原文出處：[三大法人買超台股219.96億元](https://www.cna.com.tw/news/afe/202612140142.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準

@@ -1,3 +1,51 @@
+### 马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗
+
+*2026-12-14 09:48｜马新社*
+
+马新同意加强网络安全合作，保护儿童及家庭免受威胁与诈骗，并研究年龄验证及防诈骗机制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed242a3deb362606a3dc834d0a7e216a.jpg&q=75" alt="马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗"></div><p align="center"><em>马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗</em></p>
+
+（新加坡14日讯）通讯部长拿督斯里法米指出，马来西亚与新加坡同意加强网络安全合作，包括保护儿童及家庭免受威胁与诈骗。
+
+他说，今日与新加坡数码发展及新闻部长杨莉明举行双边会谈时，分享我国在监管社交媒体服务提供商方面，取得的成果及最新进展。
+
+这项会谈是在马来西亚持牌社交媒体服务提供商，即将实施年龄验证机制之际举行，有关机制预计于2027年1月1日起推行，以符合2025年线上安全法令（ONSA）下的儿童保护守则要求。
+
+“她（杨莉明）告知，她所领导的部门与社交媒体平台之间的讨论进展。”
+
+“有些事项与我们希望在马来西亚实施的措施一致，但新加坡也有一些不同的做法，可能更适合当地情况，不过在许多方面，我们的方向是一致的。”
+
+他今日在新加坡会谈后，接受马新社访问时，这么表示。
+
+法米提到，他与杨莉明也交流有关新加坡建议限制网络平台自动播放功能的看法，该功能使内容持续播放，可能导致儿童沉迷于网络。
+
+“这项功能如果不加以监管、遏制及限制，可能导致儿童沉迷其中，对儿童的成长及心智发展造成负面影响。”
+
+“新加坡有意将自动播放时间限制在一小时，我们将研究是否适合设定相应的时限，因为我们不希望父母将电子设备视为保姆。”
+
+此外，他说，马来西亚也将研究新加坡打击网络诈骗的机制，包括为政府机构分配专属电话号码，让公众能够辨识经过认证的官方来电。
+
+“我们正在研究数个方面，如为特定政府机构分配专属电话号码，让接听者在接到经过认证的号码来电时，能够确认这是官方电话号码。”
+
+“因此，我们将研究类似机制是否适合马来西亚，若合适，我们可以实施。”
+
+在区域合作方面，法米强调，马来西亚、新加坡及印尼将继续加强合作，社交媒体的使用更加安全，并保护儿童及家庭。
+
+他说，其他东盟国家如柬埔寨、泰国及汶莱也已表达兴趣，希望了解这三个国家如何处理网络安全课题。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F8b0ce7814629ac3b1bfda3e4e995ba3e.png&q=75" alt="量子时代网安挑战加剧 法米：确保数码基建安全"></div><p align="center"><em>量子时代网安挑战加剧 法米：确保数码基建安全</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F11%2F6992ef9011202f2434f6ea28f500c2c8.jpg&q=75" alt="网安意识深入校园与社区 通讯部：近300万人参与"></div><p align="center"><em>网安意识深入校园与社区 通讯部：近300万人参与</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F33fc81335b8d304c39fa2b7ed729d467.jpg&q=75" alt="法米明日访新加坡商讨网络安全 马新印探讨社媒平台不配合挑战"></div><p align="center"><em>法米明日访新加坡商讨网络安全 马新印探讨社媒平台不配合挑战</em></p>
+
+標籤：法米、通讯部、网络安全、保护儿童
+
+> 原文出處：[马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗](https://mediaselangor.com/zh/2026/12/412812)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 解决轻快铁站到商业区断点 SS15增18电动滑板车停车点
 
 *2026-12-14 09:24｜Suhaila Shahrul Annuar*
@@ -1107,36 +1155,6 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 標籤：古邦巴素、车祸
 
 > 原文出處：[19岁少年过马路遭货车撞死 司机疑打瞌睡失控](https://mediaselangor.com/zh/2026/12/412715)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中国甘肃5.8级地震 多人死亡数人受困
-
-*2026-12-14 02:40｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F171bc573bc2c3621ab2f7773e024980e.webp&q=75" alt="中国甘肃5.8级地震 多人死亡数人受困"></div><p align="center"><em>中国甘肃5.8级地震 多人死亡数人受困</em></p>
-
-（兰州14日讯）中国西北部甘肃省今日凌晨发生5.8级地震，造成多人死亡，另有数人受困于倒塌建筑物内，伤亡情况仍有待进一步确认。
-
-中国地震台网中心（CENC）指出，地震于星期一凌晨5时13分（北京时间）发生，震央位于白银市会宁县。
-
-甘肃陇西凌晨5.6级地震 农村多栋房屋受损
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F9783226ab03b9728a663da1d40569132.webp&q=75" alt="甘肃陇西凌晨5.6级地震 农村多栋房屋受损"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa9ec2605eb663c2938b7bd6ced0ab846.jpg&q=75" alt="美促北京停止施压 尊重台湾民主选择"></div><p align="center"><em>美促北京停止施压 尊重台湾民主选择</em></p>
-
-雪州明年加强中国印尼旅游宣传 放眼吸引更多国际游客
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6abe7792d597ae360e4daf791ff01224.jpg&q=75" alt="雪州明年加强中国印尼旅游宣传 放眼吸引更多国际游客"></div>
-
-大马欢迎美企投资生产晶片 安华：不接受限制中企条件
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F1191dd7d8e7396348cd4db2c1f957f1c.jpg&q=75" alt="大马欢迎美企投资生产晶片 安华：不接受限制中企条件"></div>
-
-標籤：中国、甘肃省、地震
-
-> 原文出處：[中国甘肃5.8级地震 多人死亡数人受困](https://mediaselangor.com/zh/2026/12/412705)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

@@ -1,3 +1,43 @@
+### HK, mainland markets hop up amid wait for summit talks
+
+*2026-12-14 17:12*
+
+HK, mainland markets hop up amid wait for summit talks
+
+2026-12-14 HKT 17:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881465_1_20261214162351.jpg&q=75" alt="The Hang Seng Index ended 104 points, or 0.5 percent, to 22,332 in Hong Kong on Monday. File photo: Reuters"></div>
+
+The Hang Seng Index ended 104 points, or 0.5 percent, to 22,332 in Hong Kong on Monday. File photo: Reuters
+
+Hong Kong and mainland stocks rose on Monday after Beijing reiterated its pledge to steady markets while traders closely monitor Sino-US talks during the Group of 20 summit in Miami. The benchmark Hang Seng Index ended 104 points, or 0.5 percent, to 22,332 on turnover of HK$172.24 billion. The tech index rose 72 points, or two percent, to 3,632 while the China enterprises index was 54 points, or 0.7 percent, up at 7,587. Media, tech and consumption shares rose while banking and utility shares fell. On the mainland, the Shanghai Composite Index inched up three points, or 0.1 percent, to close at 3,632 on turnover of 714.43 billion yuan. The Shenzhen Component Index rose 64 points, or 0.6 percent, to 10,748 on turnover of 775.11 billion yuan while the ChiNext Index edged up five points, or 0.25 percent, to 2,322 on turnover of 333 billion yuan. Mainland markets have bounced off a 17-month low hit two weeks ago after Beijing urged state-backed "National Team" investors to step up stock buying. Although the rebound is losing steam, sentiment remains steady on the back of repeated government vows to keep the market stable. China's financial system should step up efforts to prevent and defuse financial risks, Vice Premier He Lifeng said on Friday, also calling for effective use of mechanisms to stabilise the capital market. The People's Bank of China also pledged on Friday to "resolutely" maintain financial market stability, adding it would cut interest rates and banks' required reserve ratios next year to bolster the economy. Traders are closely monitoring the Group of 20 summit in Miami, where President Xi Jinping is expected to discuss extending the US-China trade truce with his American counterpart, Donald Trump. Xi also discussed trade issues there with top EU officials as tensions simmer. China's automakers rose as investors bet on a potential easing of US restrictions against China, after Beijing summoned General Motors and other US automakers over proposed legislation restricting Chinese connected vehicles. But technology shares pulled back following strong rebounds over the past week. Information security stocks, chipmakers and big data companies were among the biggest losers on the mainland on Monday. In Tokyo, the Nikkei 225 advanced 1,118 points, or 1.94 percent, to end at 58,683 as the latest Bank of Japan's closely watched tankan survey showed business sentiment rose to its highest in more than 35 years in the December quarter and firms viewed financial conditions as loose. The broader Topix climbed 36 points, or 0.96 percent, to 3,815. In Seoul, the Kospi ended 66 points, or 1.3 percent, at 5,131, with index heavyweights SK Hynix up 2.2 percent and Samsung Electronics erasing early gains to close down 0.2 percent. (Agencies)
+
+Edited by Tony Sabine
+
+> 原文出處：[HK, mainland markets hop up amid wait for summit talks](https://news.rthk.hk/rthk/en/component/k2/1881465-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### November surge helps visitor numbers surge past 2025
+
+*2026-12-14 17:06*
+
+November surge helps visitor numbers surge past 2025
+
+2026-12-14 HKT 17:06
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881469_1_20261214162334.jpg&q=75" alt="The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK"></div>
+
+The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK
+
+The Hong Kong Tourism Board on Monday that visitor arrivals hit 4.65 million in November – an 11 percent increase year on year. This brought cumulative arrivals for the first 11 months of the year up 12 percent to nearly 50.5 million, which surpassed the total for all of last year, it said. Secretary for Culture, Sports and Tourism Rosanna Law has said Hong Kong hosted 49.9 million visitor arrivals last year. The board said last month's growth in arrivals was mainly driven by mainland and long-haul markets. Despite overall challenges faced in short-haul markets, individual markets still recorded growth, it said, adding that the SAR saw rising arrivals from Singapore, Malaysia and India thanks to both school and public holidays there. “A series of major concerts, sporting events and international meetings, incentives, conventions and exhibitions (Mice) events held throughout the month, together with a strong festive winter atmosphere across the city and an exciting line-up of activities, further enhanced Hong Kong’s appeal as a travel destination,” it said. The board said it would continue to attract more visitors to the city through mega events, Mice tourism and festive celebrations.
+
+Edited by Tony Sabine
+
+> 原文出處：[November surge helps visitor numbers surge past 2025](https://news.rthk.hk/rthk/en/component/k2/1881469-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### UK accuses Russia of cyberattack on energy sector
 
 *2026-12-14 16:49*
@@ -1985,43 +2025,3 @@ China slammed as "protectionist" on Thursday legislation approved by the US Hous
 Edited by Edmond Fong
 
 > 原文出處：[China denounces US bill banning auto imports](https://news.rthk.hk/rthk/en/component/k2/1881055-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Leading local banks raise interest rates
-
-*2026-12-10 17:12*
-
-Leading local banks raise interest rates
-
-2026-12-10 HKT 17:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881052_1_20261210171231.jpg&q=75" alt="For the first time since 2023, both the prime lending and savings rates are going up at HSBC. File photo: RTHK"></div>
-
-For the first time since 2023, both the prime lending and savings rates are going up at HSBC. File photo: RTHK
-
-Leading local banks HSBC, Bank of China (Hong Kong) and Standard Chartered on Thursday announced higher interest rates following a 0.25 percent rate hike by the US Federal Reserve overnight. HSBC said it will raise both prime lending and savings rates, the first time since 2023. From Friday, its prime lending rate will go up by 12.5 basis points to 5.125 percent, while its Hong Kong dollar savings rate will be raised by 12.4 basis points. Savings accounts with balances of HK$5,000 and above will earn 0.125 percent per annum, while those holding below HK$5,000 will earn no interest. "Our decision takes account of the latest US rates move and Hong Kong funding conditions. We'll continue to monitor market developments and the local economic outlook and adjust as appropriate," said Maggie Ng, CEO of HSBC Hong Kong. Bank of China (Hong Kong) and Standard Chartered also announced increases of 12.5 basis points in their prime lending rates, effective Monday. The key lending rate at Bank of China (Hong Kong) will be raised from 5 percent to 5.125 percent per annum, while at Standard Chartered it will go up from 5.25 percent to 5.375 percent.
-
-Edited by Edmond Fong
-
-> 原文出處：[Leading local banks raise interest rates](https://news.rthk.hk/rthk/en/component/k2/1881052-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### HK stocks slip as mainland shrugs off new tech curbs
-
-*2026-12-10 16:53*
-
-HK stocks slip as mainland shrugs off new tech curbs
-
-2026-12-10 HKT 16:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881045_1_20261210164442.jpg&q=75" alt="The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters"></div>
-
-The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters
-
-Mainland stocks rose on Thursday as investors shrugged off US rate hikes and intensified bets on local chipmakers after Washington prepared to tighten tech curbs against Beijing. In Hong Kong, the benchmark Hang Seng Index ended 18 points, or 0.1 percent, lower at 22,424 on turnover of HK$181.67 billion. The tech index rose 26 points, or 0.7 percent, to 3,549 while the China enterprises index gained 22 points, or 0.3 percent, to 7,541. AI and semiconductor stocks rose while energy and financial plays fell. On the mainland, the Shanghai Composite Index rose 17 points, or 0.49 percent, to close at 3,652 on turnover of 803.78 billion yuan. The Shenzhen Component Index was 127 points, or 1.2 percent, higher at 10,795 on turnover of 863.49 billion yuan while the ChiNext Index rose 35 points or 1.52 percent, to 2,339 on turnover of 396.88 billion yuan. The tech-focused Star Composite Index rose 1.2 percent. The mainland rebound adds to signs of stabilisation after Beijing unveiled a series of measures to steady share prices. Despite lingering weakness in the domestic economy, Chinese investors found solace in Beijing's recent stabilisation efforts, including calls for state-backed "national team" investors to buy stocks and an easing of margin financing rules. "Many investors see potential for a tradable rally," Goldman Sachs said in a note, citing low valuations and an earnings recovery from a low base this year. "Longer term, however, investors remain concerned about where to find good, persistent earnings growth." Tech shares led gains in China on Thursday, after a senior US House Republican released the text of a more than 4,000-page annual defence bill on Tuesday that would curb China's access to American AI chips and strengthen a ban on Chinese vehicles in the US. The bill includes the Match Act, which ⁠would require US allies to restrict more sales of chipmaking equipment to China, including ASML's DUV immersion chipmaking machines. An index tracking China's chipmaking materials and equipment companies gained nearly 3 percent on bets the sector will benefit from tighter US restrictions. In Tokyo, the Nikkei rose 459 points, or 0.77 percent, to end at 59,814 as investors looked past the Federal Reserve's interest-rate hike and returned to riskier assets, bringing gains of 4.79 percent for SoftBank Group, 2.55 percent for Ibiden and 1.59 percent for Kioxia Holdings. The broader Topix index climbed 0.61 percent to 3,894.61. In Seoul, the Kospi ended 90 points, or 1.71 percent, higher at 5,351, bringing gains of 2.47 percent for chipmaker Samsung Electronics and 3.17 percent for peer SK Hynix. (Agencies)
-
-Edited by Edmond Fong
-
-> 原文出處：[HK stocks slip as mainland shrugs off new tech curbs](https://news.rthk.hk/rthk/en/component/k2/1881045-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
