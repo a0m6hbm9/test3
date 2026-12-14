@@ -1,3 +1,15 @@
+### UK blames Russia for energy sector cyberattack, sanctions spy unit
+
+*2026-12-14 08:50*
+
+A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.
+
+標籤：News
+
+> 原文出處：[UK blames Russia for energy sector cyberattack, sanctions spy unit](https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Germany news: Merz calls on Xi to help end Ukraine conflict
 
 *2026-12-14 07:32*
@@ -1159,18 +1171,6 @@ Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, 
 標籤：News
 
 > 原文出處：['Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness](https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Germany's small parties BSW, FDP open door to far-right AfD
-
-*2026-12-01 15:57*
-
-Two small political parties, the BSW and the FDP, have decided to consider cooperating with the far-right Alternative for Germany (AfD). What will this shift mean for German politics?
-
-標籤：Germany
-
-> 原文出處：[Germany's small parties BSW, FDP open door to far-right AfD](https://www.dw.com/en/germany-s-small-parties-bsw-fdp-open-door-to-far-right-afd/a-80099605?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

@@ -1,12 +1,142 @@
-### 雪州及多州料雷暴豪雨强风 警报生效至傍晚6时
+### 解决轻快铁站到商业区断点 SS15增18电动滑板车停车点
+
+*2026-12-14 09:24｜Suhaila Shahrul Annuar*
+
+SS15商业区将增设18个电动滑板车停车点，与BEAM合作展开3个月试行，完善首末一公里衔接。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F6e82ae2c2c45ead8dfdae1c54cf2b7a6.jpg&q=75" alt="解决轻快铁站到商业区断点 SS15增18电动滑板车停车点"></div><p align="center"><em>解决轻快铁站到商业区断点 SS15增18电动滑板车停车点</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F2d70e6ebeb9ff1a983e43983f99f0b42.jpg&q=75" alt="解决轻快铁站到商业区断点 SS15增18电动滑板车停车点"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3d0b01c1f9f9a4bc6bb368ad7aedf1bb.jpg&q=75" alt="解决轻快铁站到商业区断点 SS15增18电动滑板车停车点"></div>
+
+SS15商业区将增设18个电动滑板车停车点，方便公共交通使用者衔接至最终目的地。
+
+梳邦再也州议员黄美诗表示，当局将与微型交通运营商BEAM公司合作，在SS15商业区增设上述停车点，并展开为期3个月的试行计划。
+
+她指出，BEAM于今年1月获交通部批准，在SS15区开展共享电动滑板车试跑计划，使用情况令人鼓舞。
+
+她希望通过扩大停车网络，让民众能从轻快铁站或双威大学（Sunway University）一带，使用电动滑板车前往商业区内的商店，进一步完善第一哩与最后一哩路的交通衔接。
+
+她表示，3个月试行期结束后，BEAM将分析各停车点的使用率，并向梳邦再也市政厅申请保留使用率较高的停车点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe4ec8b4b3a2a28c050bd9b1ba6425980.jpg&q=75"></div>
+
+雪州投资、贸易及交通行政议员黄思汉也出席了上述活动。
+
+黄美诗指出，此前试跑计划的不足之处，在于未能有效衔接轻快铁站或附近大学与商业区内的商店。因此，当局将增加商业区内的停车点，电动滑板车数量也会相应增加。
+
+她表示，其办公室将与BEAM合作提供使用奖励。首次使用电动滑板车并输入优惠码ADUNSJ5的用户，可获5令吉折扣；BEAM另提供5令吉折扣，完成安全测试者则可再获6令吉奖励，合共16令吉。
+
+她呼吁SS15当地居民、学生及访客善用新增的行人道设施与电动滑板车服务，并在使用时保持谨慎。
+
+她强调，各方携手合作至关重要，有助于舒缓交通拥堵，为所有人打造更安全、更具包容性的城市环境。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fd13fd3eb6936c9e8bd21fbcd37f473b7.jpg&q=75" alt="电动滑板车成新代步选择 SS15微型交通计划反应热烈"></div><p align="center"><em>电动滑板车成新代步选择 SS15微型交通计划反应热烈</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F778b619b9da6ca2fc7634f78ce34b66e.jpg&q=75" alt="SS15推电动滑板车微型出行计划 为通勤族提供“最后一里路”便利"></div><p align="center"><em>SS15推电动滑板车微型出行计划 为通勤族提供“最后一里路”便利</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3132875971a796d05802e0e0674ee3ab.jpg&q=75" alt="20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接"></div><p align="center"><em>20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F01%2Fb6eeadbbadb49ebda2c7bc4b37be75ec.jpg&q=75" alt="梳邦SS15五年改造计划 改善步行交通停车问题"></div><p align="center"><em>梳邦SS15五年改造计划 改善步行交通停车问题</em></p>
+
+標籤：电动滑板车、SS15、黄美诗
+
+> 原文出處：[解决轻快铁站到商业区断点 SS15增18电动滑板车停车点](https://mediaselangor.com/zh/2026/12/412810)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 手机存达伊沙宣传内容 餐厅职员改口认罪监3年
+
+*2026-12-14 09:06｜马新社*
+
+餐厅职员慕哈马祖凯里因手机存有达伊沙宣传内容，在高庭改口认罪，被判监禁3年。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F11%2Fa597cfdc86f0eb88bac829de83396603.jpg&q=75" alt="手机存达伊沙宣传内容 餐厅职员改口认罪监3年"></div><p align="center"><em>手机存达伊沙宣传内容 餐厅职员改口认罪监3年</em></p>
+
+（吉隆坡14日讯）一名餐厅职员因手机内存有与达伊沙恐怖组织有关的图片、视频及宣传文章，在被扣押逾两年后，今日在高庭改口认罪，被判监禁3年。
+
+根据控状，被告于2024年6月23日上午约9时35分，在槟城北海双溪赖，持有与达伊沙恐怖组织有关的物品，并将这些物品储存在其拥有的一部手机内。
+
+被告因此抵触刑事法典第130JB（1）（a）条文，并可在同一法典第130JB（1）条文下被判刑。一旦罪成，可被判处最高7年监禁或罚款，任何用于或意图用于该罪行的财物也可被充公。
+
+根据案情，警方于2024年8月28日申请专家报告，以鉴定被告手机内的10段视频、10张图片及两篇涉及达伊沙恐怖组织的宣传文章。
+
+警方于同年10月15日接获报告。报告指出，经分析，上述视频、图片及文章均含有达伊沙恐怖组织的宣传内容，其特征显示这些内容具有颠覆倾向，或涉及可能威胁国家安全的活动，并可能对我国的安全与和平构成恐怖主义威胁。
+
+被告代表律师诺姆妮拉求情时指出，被告没有犯罪前科，并在案件调查期间给予充分合作。
+
+她说，被告已婚，需照顾年迈父母，在被扣押期间已意识到自己的过错，并表达歉意。此外，被告今日认罪，也节省了法庭时间。
+
+她补充，被告的家人今日也到庭，祈盼他能够早日回到家人身边，因此恳请法庭判处最低的监禁刑期。
+
+主控官阿达玛里斯副检察司则援引近期法庭的判刑趋势，以备受媒体关注的乌鲁地南警局袭击案为例，指出该案被告在涉及刑事法典第130JB（1）（a）条文的罪名下，被判监禁3年。
+
+高庭法官拿督阿斯兰最终判处被告监禁3年，刑期从2024年6月23日被捕当天算起。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2Fcaab0eacf3b040b557da17e6c87d1f9e.jpg&q=75" alt="支持达伊沙拥相关物件 失业汉认罪判入狱16年"></div><p align="center"><em>支持达伊沙拥相关物件 失业汉认罪判入狱16年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F8b8fff99490a92dbd28478ea3766c427.webp&q=75" alt="冒充雪州王储随扈行骗 40岁男子被判监禁2年·鞭笞4下"></div><p align="center"><em>冒充雪州王储随扈行骗 40岁男子被判监禁2年·鞭笞4下</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F8c08de38175c946662961992d407989f.png&q=75" alt="冒充王储随扈涉房产汽车诈骗 男认罪监1年鞭2下女伴允保外"></div><p align="center"><em>冒充王储随扈涉房产汽车诈骗 男认罪监1年鞭2下女伴允保外</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fe69a940e750352780c6a9c03281ec2dd.webp&q=75" alt="涉隐瞒婴儿出生并弃尸沟渠 23岁女子判监3个月"></div><p align="center"><em>涉隐瞒婴儿出生并弃尸沟渠 23岁女子判监3个月</em></p>
+
+標籤：恐怖组织、监禁、餐厅
+
+> 原文出處：[手机存达伊沙宣传内容 餐厅职员改口认罪监3年](https://mediaselangor.com/zh/2026/12/412805)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家
+
+*2026-12-14 08:52｜马新社*
+
+首相安华悼念加拿大前总理保罗马丁，缅怀这名坚守原则的政治家及牢狱期间给予支持的挚友。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c58bdb8632a9eb0f9776ba2dfed18e3.jpg&q=75" alt="安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家"></div><p align="center"><em>安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家</em></p>
+
+（吉隆坡14日讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
+
+安华今天在脸书发文说，他对马丁的逝世深感悲痛，并忆述两人的友谊始于各自担任财政部长时期，从一开始就很投契，对世界理想模样也怀有共同的愿景。
+
+“在我多年的牢狱生涯中，他一直给予坚定的支持，我将永远铭记于心。在我人生最黑暗的时刻，他所展现的友谊与声援，彰显他坚毅的品格和深厚的人道情怀。”
+
+“马丁的离世，让我失去了一名挚友，也让世界失去了一名坚守原则的政治家。我谨向他的妻子希拉、马丁的家属，以及加拿大人民，致以最深切的哀悼。”
+
+安华肯定马丁在创立20国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
+
+国油敲定加拿大LNG项目扩建 安华：推进330亿加元私人投资
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F5e3c13344b2e65aba432714e4fb87dc4.jpg&q=75" alt="国油敲定加拿大LNG项目扩建 安华：推进330亿加元私人投资"></div>
+
+加拿大冀2035前出口翻倍 合作涵盖能源矿业与国防
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F633ce7528583b957e7546232b0134d41.jpg&q=75" alt="加拿大冀2035前出口翻倍 合作涵盖能源矿业与国防"></div>
+
+所有领袖须申报财产确保廉正 安华：政治地位不能谋取私利
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75" alt="所有领袖须申报财产确保廉正 安华：政治地位不能谋取私利"></div>
+
+联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F291ce9e73312cd6c74752b47a5fbdc60.jpg&q=75" alt="联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款"></div>
+
+標籤：安华、加拿大、保罗马丁
+
+> 原文出處：[安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家](https://mediaselangor.com/zh/2026/12/412803)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 雪兰莪及多州料雷雨强风 警报生效至傍晚6时
 
 *2026-12-14 08:40｜雪兰莪媒体团队*
 
 气象局发出雷暴、豪雨及强风警报，雪兰莪全境及多州受影响，有效至今日傍晚6时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F40ed52e31ff8bf3775b99f4435d8b038.png&q=75" alt="雪州及多州料雷暴豪雨强风 警报生效至傍晚6时"></div><p align="center"><em>雪州及多州料雷暴豪雨强风 警报生效至傍晚6时</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F40ed52e31ff8bf3775b99f4435d8b038.png&q=75" alt="雪兰莪及多州料雷雨强风 警报生效至傍晚6时"></div><p align="center"><em>雪兰莪及多州料雷雨强风 警报生效至傍晚6时</em></p>
 
-（莎阿南14日讯）雪兰莪全境及多个州属预计将出现雷暴、豪雨和强风，相关警报有效至今日傍晚6时。
+（莎阿南14日讯）雪兰莪全境及多个州属预计将出现雷雨和强风，相关警报有效至今日傍晚6时。
 
 马来西亚气象局指出，警报范围也涵盖槟城、霹雳、吉隆坡、布城、森美兰及马六甲全境。
 
@@ -32,7 +162,7 @@
 
 標籤：雷暴雨、强风、气象局
 
-> 原文出處：[雪州及多州料雷暴豪雨强风 警报生效至傍晚6时](https://mediaselangor.com/zh/2026/12/412802)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[雪兰莪及多州料雷雨强风 警报生效至傍晚6时](https://mediaselangor.com/zh/2026/12/412802)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -304,11 +434,11 @@ MHO的律师诺法兹林（Nur Fazrin Ahmad）指出，警方已针对受害者�
 
 有鉴于此，他向大型贪污宣战，并呼吁年轻人共同打击可能破坏制度及摧毁民族文明的贪腐行为。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c58bdb8632a9eb0f9776ba2dfed18e3.jpg&q=75" alt="安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家"></div><p align="center"><em>安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F291ce9e73312cd6c74752b47a5fbdc60.jpg&q=75" alt="联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款"></div><p align="center"><em>联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F32175c8b6d92c6baff78f896c14eab19.jpg&q=75" alt="扩大柴油补贴至慈善宗教组织 安华：执法津贴增至300令吉"></div><p align="center"><em>扩大柴油补贴至慈善宗教组织 安华：执法津贴增至300令吉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5ce8c0502f6a98bee7d57b95144c2329.jpg&q=75" alt="安华致电阿邦佐恭贺胜选 联邦与砂政府保持良好关系"></div><p align="center"><em>安华致电阿邦佐恭贺胜选 联邦与砂政府保持良好关系</em></p>
 
 標籤：安华、申报财产、政府首脑
 
@@ -468,7 +598,7 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F383ca7628fe2b72ad35a1af04ae55e77.webp&q=75" alt="丢石头持铁棍恐吓七旬妇女 3罗兴亚孩童今面控不认罪"></div><p align="center"><em>丢石头持铁棍恐吓七旬妇女 3罗兴亚孩童今面控不认罪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fccc4292464b687035adb00df790415b4.png&q=75" alt="坠入电话诈骗陷阱 菜农树下交款痛失69万"></div><p align="center"><em>坠入电话诈骗陷阱 菜农树下交款痛失69万</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c8883a7bfa018e2390a358acb753578.jpg&q=75" alt="雪州警方捣破6诈骗集团 逮捕38人起获逾17万财物"></div><p align="center"><em>雪州警方捣破6诈骗集团 逮捕38人起获逾17万财物</em></p>
 
 標籤：诈骗、面控、勋衔、不认罪
 
@@ -717,96 +847,6 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 標籤：谋杀罪、外籍男子、面控、云顶高原
 
 > 原文出處：[涉嫌在云顶谋杀本地老翁 2外籍男今面控谋杀罪](https://mediaselangor.com/zh/2026/12/412743)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患
-
-*2026-12-14 05:31｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0a229ffbac9f8727e4595d3fafe36c4e.jpg&q=75" alt="拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患"></div><p align="center"><em>拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe03c983aeb9820ce0ff8a467fa8c613d.jpg&q=60" alt="拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa4de93a7d2a09a3b07631c7fa97b4834.jpg&q=75" alt="拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患"></div>
-
-（莎阿南14日讯）为确保河流顺畅流通，水利灌溉局（JPS）将在巴生武吉拉惹镇，拆除11座非法桥梁，同时重建另6座合法桥梁，以期降低水灾发生风险。
-
-巴生新城区州议员柯鹏飞指出，现有的老旧及非法桥梁几乎与河面持平，导致河水流动受到阻碍，尤其当水位上涨时，将徒增闪电水灾的发生风险。
-
-对此，他表示，当局将拆除11座非法桥梁，同时重建另6座合法桥梁，将之抬高至约15厘米（6英寸）。
-
-”上述工程乃水利灌溉局（JPS）计划于明年落实的短期至中期措施之一。“
-
-他今日透过脸书发文说，他于12月9日亲自与相关机构代表，前往武吉拉惹镇展开实地考察，并从上游至下游区域，检查当地的排水系统。
-
-此外，他说，水利灌溉局也在布洛河（Sungai Puluh）上游，增设一台抽水泵，以加快排水速度，同时计划扩大防洪闸门的结构，至现有规格的3倍。
-
-与此同时，当局将同步展开长期的防洪措施，包括一项由联邦政府拨款、耗资超过1亿令吉的扩建河口工程，预计于2029年前竣工。
-
-他提及，发展商森那美（Sime Darby）也将在双溪布洛路（Jalan Sungai Puloh），进行修复受损河岸、清除淤泥及疏浚河床等工程，预计于2027年3月前完成。
-
-“此外，当局目前也正扩建及加深武吉拉惹镇，现有的4座临时蓄洪池，以提高豪雨期间的蓄水量。”
-
-另一方面，巴生皇城市政厅（MBDK）将在罗达路（Jalan Rodat）及苏马绍路（Jalan Sumazau）的蓄洪池，推进疏浚工程，并于今年12月底巡视马勇路（Jalan Makyong）的排水系统。
-
-“至于公共工程局（JKR）则将协助协调道路基础设施，以及技术方面的工作。
-
-“我与团队也将继续协调及监督实地工程进展，确保各项应急计划及防洪措施，都按照时间表落实，以保障武吉拉惹镇居民的安全与福祉。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f4f136ab00e65840d194144bf2b285f.jpg&q=75" alt="柯鹏飞提4长期防洪建议 促检讨武吉拉惹排水系统"></div><p align="center"><em>柯鹏飞提4长期防洪建议 促检讨武吉拉惹排水系统</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Facb396fe4eac9177790b3187e6fdf2db.jpg&q=60" alt="武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪"></div><p align="center"><em>武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F53884c37142f7df1962dad77da87ca24.webp&q=75" alt="圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险"></div><p align="center"><em>圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe033156fc8044b78f98fcac2a20353df.jpg&q=75" alt="强降雨昨午袭击巴生河流域 数区道路现积水"></div><p align="center"><em>强降雨昨午袭击巴生河流域 数区道路现积水</em></p>
-
-標籤：武吉拉惹镇、闪电水灾、桥梁、柯鹏飞、JPS
-
-> 原文出處：[拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患](https://mediaselangor.com/zh/2026/12/412739)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周
-
-*2026-12-14 05:17｜雪兰莪媒体团队*
-
-配合西海岸大道（WCE）工程施工，巴生沙白县路（Jalan Klang-Sabak Bernam，FT05）南向左侧车道从即日起封闭，直至12月22日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd3881cfc86913bf12be34895ee1646aa.jpg&q=75" alt="配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周"></div><p align="center"><em>配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周</em></p>
-
-（莎阿南14日讯）配合西海岸大道（WCE）工程施工，巴生沙白安南路（FT05）南向左侧车道从即日起封闭，直至12月22日。
-
-瓜拉雪兰莪县公共工程局（JKR）发文告指出，封路措施由WCE工程承包商实施，以进行西海岸大道与联邦公路FT05之间的道路衔接工程。
-
-当局表示，施工期间，受影响路段将全面封闭，禁止所有车辆通行。
-
-因此，当局提醒道路使用者遵守现场安全告示牌的指示，并使用已准备好的替代路线，以避免发生意外。
-
-当局也呼吁驾驶人士听从现场交通指挥人员的指示，确保交通顺畅及各方安全。
-
-瓜拉雪兰莪县公共工程局也为封路期间造成的不便致歉，并感谢道路使用者的耐心与配合。
-
-WCE第4路段迟未开放 货运业：交通拥堵推高营运成本
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F8c7648c3f13a33a534c63bd354a10d5f.jpg&q=75" alt="WCE第4路段迟未开放 货运业：交通拥堵推高营运成本"></div>
-
-国庆学校假期车流料破15万 WCE促提前规划避高峰
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F8692fcade581f49e9ddec9f0863dcfc9.webp&q=75" alt="国庆学校假期车流料破15万 WCE促提前规划避高峰"></div>
-
-WCE改善雪北交通连接 丹绒加弄至巴生车程料缩短近半
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F07%2F5367be47a3649e92c8e44bbcdf1feb59.png&q=75" alt="WCE改善雪北交通连接 丹绒加弄至巴生车程料缩短近半"></div>
-
-配合西海岸大道衔接工程 巴生沙白安南路左车道关9天
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F09a3fcd2d50dae1b1316d2bb20965e31.jpg&q=75" alt="配合西海岸大道衔接工程 巴生沙白安南路左车道关9天"></div>
-
-標籤：WCE、封路、西海岸大道
-
-> 原文出處：[配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周](https://mediaselangor.com/zh/2026/12/412741)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1100,83 +1140,93 @@ WCE改善雪北交通连接 丹绒加弄至巴生车程料缩短近半
 
 
 ---
-### 沟渠惊现人类头骨及骨骸 失踪者父亲认出部分物品
+### 拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患
 
-*2026-12-14 02:16｜雪兰莪媒体团队*
+*2026-12-14 05:31｜雪兰莪媒体团队*
 
-岭嘉一条沟渠发现人类头骨及多块骨骸，现场寻获个人物品，警方暂列猝死案处理。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0a229ffbac9f8727e4595d3fafe36c4e.jpg&q=75" alt="拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患"></div><p align="center"><em>拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e25c3657961db1eb4497ecc77036ea9.jpg&q=75" alt="沟渠惊现人类头骨及骨骸 失踪者父亲认出部分物品"></div><p align="center"><em>沟渠惊现人类头骨及骨骸 失踪者父亲认出部分物品</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe03c983aeb9820ce0ff8a467fa8c613d.jpg&q=60" alt="拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患"></div>
 
-（麻坡14日讯）岭嘉靠近惹兰梁峇株-岭章路（Jalan Liang Batu-Renchong）一条沟渠内昨日发现人类头骨及多块骨骸，现场还寻获衣物、拖鞋及背包等个人物品。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa4de93a7d2a09a3b07631c7fa97b4834.jpg&q=75" alt="拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患"></div>
 
-麻坡警区主任拉益慕克里兹助理总监今日发文告指出，警方于上午11时55分接获公众来电称发现人类骸骨，并于中午12时33分接获正式投报。
+（莎阿南14日讯）为确保河流顺畅流通，水利灌溉局（JPS）将在巴生武吉拉惹镇，拆除11座非法桥梁，同时重建另6座合法桥梁，以期降低水灾发生风险。
 
-“警方到场检查后，确认现场有一个人类头骨及数块骨骸，同时发现上述个人物品。”
+巴生新城区州议员柯鹏飞指出，现有的老旧及非法桥梁几乎与河面持平，导致河水流动受到阻碍，尤其当水位上涨时，将徒增闪电水灾的发生风险。
 
-他说，警方也向一名早前报案指孩子失踪的父亲录取口供，对方认出部分现场寻获的物品，相信属于其孩子。
+对此，他表示，当局将拆除11座非法桥梁，同时重建另6座合法桥梁，将之抬高至约15厘米（6英寸）。
 
-“头骨及骨骸已送往麻坡苏丹娜法蒂玛专科医院（HPSF），预计今日进行解剖，以确认死者身份及死因。”
+”上述工程乃水利灌溉局（JPS）计划于明年落实的短期至中期措施之一。“
 
-他说，在等待解剖报告期间，警方暂将此案列为猝死案（SDR）处理。
+他今日透过脸书发文说，他于12月9日亲自与相关机构代表，前往武吉拉惹镇展开实地考察，并从上游至下游区域，检查当地的排水系统。
 
-甲蓄水池惊现人类骨骸 州政府承诺确保水源安全
+此外，他说，水利灌溉局也在布洛河（Sungai Puluh）上游，增设一台抽水泵，以加快排水速度，同时计划扩大防洪闸门的结构，至现有规格的3倍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F04c760f9e8d5c33a9095327661bf9d81.jpg&q=75" alt="甲蓄水池惊现人类骨骸 州政府承诺确保水源安全"></div>
+与此同时，当局将同步展开长期的防洪措施，包括一项由联邦政府拨款、耗资超过1亿令吉的扩建河口工程，预计于2029年前竣工。
 
-一个月内第二宗！草丛现人体骨骸 警方以谋杀罪调查
+他提及，发展商森那美（Sime Darby）也将在双溪布洛路（Jalan Sungai Puloh），进行修复受损河岸、清除淤泥及疏浚河床等工程，预计于2027年3月前完成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F32ffc8580383bda5bf0a4326e5e23688.png&q=75" alt="一个月内第二宗！草丛现人体骨骸 警方以谋杀罪调查"></div>
+“此外，当局目前也正扩建及加深武吉拉惹镇，现有的4座临时蓄洪池，以提高豪雨期间的蓄水量。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd4a3dc9dc27d0507d1a1491fe7928090.webp&q=75" alt="菜园惊现疑似人类骨骸麻袋 警方展开调查"></div><p align="center"><em>菜园惊现疑似人类骨骸麻袋 警方展开调查</em></p>
+另一方面，巴生皇城市政厅（MBDK）将在罗达路（Jalan Rodat）及苏马绍路（Jalan Sumazau）的蓄洪池，推进疏浚工程，并于今年12月底巡视马勇路（Jalan Makyong）的排水系统。
 
-【尼泊尔山洪】奇迹还在！一失踪者今确认安全回国
+“至于公共工程局（JKR）则将协助协调道路基础设施，以及技术方面的工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F5735ed7392daddf94e0b5ed51e72a84c.jpg&q=75" alt="【尼泊尔山洪】奇迹还在！一失踪者今确认安全回国"></div>
+“我与团队也将继续协调及监督实地工程进展，确保各项应急计划及防洪措施，都按照时间表落实，以保障武吉拉惹镇居民的安全与福祉。”
 
-標籤：头骨、骨骸、岭嘉、失踪者
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f4f136ab00e65840d194144bf2b285f.jpg&q=75" alt="柯鹏飞提4长期防洪建议 促检讨武吉拉惹排水系统"></div><p align="center"><em>柯鹏飞提4长期防洪建议 促检讨武吉拉惹排水系统</em></p>
 
-> 原文出處：[沟渠惊现人类头骨及骨骸 失踪者父亲认出部分物品](https://mediaselangor.com/zh/2026/12/412700)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Facb396fe4eac9177790b3187e6fdf2db.jpg&q=60" alt="武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪"></div><p align="center"><em>武吉拉惹排水能力提升 柯鹏飞：新增抽水泵已就绪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F53884c37142f7df1962dad77da87ca24.webp&q=75" alt="圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险"></div><p align="center"><em>圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe033156fc8044b78f98fcac2a20353df.jpg&q=75" alt="强降雨昨午袭击巴生河流域 数区道路现积水"></div><p align="center"><em>强降雨昨午袭击巴生河流域 数区道路现积水</em></p>
+
+標籤：武吉拉惹镇、闪电水灾、桥梁、柯鹏飞、JPS
+
+> 原文出處：[拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患](https://mediaselangor.com/zh/2026/12/412739)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 与友人结伴出游戏水酿悲剧 41岁电召车司机溺毙
+### 配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周
 
-*2026-12-14 02:10｜雪兰莪媒体团队*
+*2026-12-14 05:17｜雪兰莪媒体团队*
 
-41岁电召车司机在马兰鲁布尤生态公园戏水时疑溺毙，遗体于傍晚5时50分寻获。
+配合西海岸大道（WCE）工程施工，巴生沙白县路（Jalan Klang-Sabak Bernam，FT05）南向左侧车道从即日起封闭，直至12月22日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fcd8d43c2557e1560c19248e227fb9277.webp&q=50" alt="与友人结伴出游戏水酿悲剧 41岁电召车司机溺毙"></div><p align="center"><em>与友人结伴出游戏水酿悲剧 41岁电召车司机溺毙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd3881cfc86913bf12be34895ee1646aa.jpg&q=75" alt="配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周"></div><p align="center"><em>配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周</em></p>
 
-（莎阿南14日讯）一名41岁电召车司机昨日傍晚在马兰鲁布尤生态公园（Taman Eko Rimba Lubuk Yu）戏水时疑溺毙，救援人员于傍晚5时50分寻获其遗体。
+（莎阿南14日讯）配合西海岸大道（WCE）工程施工，巴生沙白安南路（FT05）南向左侧车道从即日起封闭，直至12月22日。
 
-死者是来自雪州巴生港口甘榜拉惹乌达的沙米努哈迪。
+瓜拉雪兰莪县公共工程局（JKR）发文告指出，封路措施由WCE工程承包商实施，以进行西海岸大道与联邦公路FT05之间的道路衔接工程。
 
-立卑警区主任依斯迈曼警监指出，警方于下午4时30分通过MERS 999紧急热线接获通报。
+当局表示，施工期间，受影响路段将全面封闭，禁止所有车辆通行。
 
-他说，初步调查显示，死者与11名友人结伴骑摩托车从巴生出发，途中曾在淡马鲁享用午餐。
+因此，当局提醒道路使用者遵守现场安全告示牌的指示，并使用已准备好的替代路线，以避免发生意外。
 
-“众人随后前往马兰与一名来自而连突垦殖区（Jengka）的友人会合，过后决定到鲁布尤生态公园戏水。”
+当局也呼吁驾驶人士听从现场交通指挥人员的指示，确保交通顺畅及各方安全。
 
-依斯迈曼表示，死者当时从河流上游往下游游去，途中突然在水中挣扎，随后沉入水中。
+瓜拉雪兰莪县公共工程局也为封路期间造成的不便致歉，并感谢道路使用者的耐心与配合。
 
-死者的友人曾尝试施救，但未能成功，于是拨打999紧急热线求助。
+WCE第4路段迟未开放 货运业：交通拥堵推高营运成本
 
-他指出，垦殖区第二健康诊所的医护人员随后证实死者已身亡。遗体已送往垦殖区医院法医组进行解剖，以确定死因。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F8c7648c3f13a33a534c63bd354a10d5f.jpg&q=75" alt="WCE第4路段迟未开放 货运业：交通拥堵推高营运成本"></div>
 
-此次搜救行动由警方、消拯局、马来西亚民防部队（APM）及卫生部人员联合展开。
+国庆学校假期车流料破15万 WCE促提前规划避高峰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F91cea954d2426a5140738419fd8fe351.jpg&q=75" alt="疑独自在人工湖戏水 15岁少年溺毙"></div><p align="center"><em>疑独自在人工湖戏水 15岁少年溺毙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F8692fcade581f49e9ddec9f0863dcfc9.webp&q=75" alt="国庆学校假期车流料破15万 WCE促提前规划避高峰"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75" alt="疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙"></div><p align="center"><em>疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙</em></p>
+WCE改善雪北交通连接 丹绒加弄至巴生车程料缩短近半
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F80b8b07d730e7dd0f47535bd3567b8cf.webp&q=75" alt="怡保九洞峰瀑布山洪 3人获救一女溺毙"></div><p align="center"><em>怡保九洞峰瀑布山洪 3人获救一女溺毙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F07%2F5367be47a3649e92c8e44bbcdf1feb59.png&q=75" alt="WCE改善雪北交通连接 丹绒加弄至巴生车程料缩短近半"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb18732c98d3946f09c03686f6f713f07.webp&q=75" alt="河中寻蛤蜊失踪 少年遗体深夜寻获"></div><p align="center"><em>河中寻蛤蜊失踪 少年遗体深夜寻获</em></p>
+配合西海岸大道衔接工程 巴生沙白安南路左车道关9天
 
-標籤：溺毙、戏水、生态公园
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F09a3fcd2d50dae1b1316d2bb20965e31.jpg&q=75" alt="配合西海岸大道衔接工程 巴生沙白安南路左车道关9天"></div>
 
-> 原文出處：[与友人结伴出游戏水酿悲剧 41岁电召车司机溺毙](https://mediaselangor.com/zh/2026/12/412703)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+標籤：WCE、封路、西海岸大道
+
+> 原文出處：[配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周](https://mediaselangor.com/zh/2026/12/412741)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1364,7 +1414,9 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Fc6d86dada391ede594b3de16a7c00b2a.jpg&q=60" alt="蒲种公主城将设U转天桥 明日起动工至7月3日"></div><p align="center"><em>蒲种公主城将设U转天桥 明日起动工至7月3日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F87819bba97afc5c41ae41f114d0b4477.jpg&q=75" alt="雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭"></div><p align="center"><em>雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5792875bd73eaab6a7aad5bbaf3fb2e5.jpg&q=75" alt="雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭"></div><p align="center"><em>雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F87819bba97afc5c41ae41f114d0b4477.jpg&q=75" alt="巴生百年旧墓地疑遭侵占 黄思汉：LIMAS将展开核查"></div><p align="center"><em>巴生百年旧墓地疑遭侵占 黄思汉：LIMAS将展开核查</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F329278c1bdd37ad1ccb968fd5e5b9f28.jpg&q=75" alt="BK5隧道完成维修 今晚重新开放通行"></div><p align="center"><em>BK5隧道完成维修 今晚重新开放通行</em></p>
 
@@ -1663,42 +1715,6 @@ Siti Rohaizah Zainal
 標籤：快速见效、quick win、防洪工程、依兹汉、雪州
 
 > 原文出處：[雪州每周监督快速防洪工程 年底目标完成率近九成](https://mediaselangor.com/zh/2026/12/412642)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 65名小商贩参与转型计划 雪州助掌握AI拓展业务
-
-*2026-12-13 10:40｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6a94cfcb88fc5835224d90fe610c472e.jpg&q=65" alt="65名小商贩参与转型计划 雪州助掌握AI拓展业务"></div><p align="center"><em>65名小商贩参与转型计划 雪州助掌握AI拓展业务</em></p>
-
-（莎阿南13日讯）雪兰莪州政府通过2026年“ 雪州小商家转型援助计划 ”（TABS），为65名小商贩提供培训与指导，协助他们掌握人工智能（AI）技术及数码营销，提升业务经营能力。
-
-雪州消除贫穷及人力资源事务行政议员巴巴莱都指出，参与这项为期5个月计划的商家，皆为雪州消除贫穷蓝图援助计划（Blueprint）及雪州印裔企业家器材援助计划（i-SEED）的受惠者。
-
-他说，参与者将接触多项创业课程，包括策略规划、财务管理、数码营销与销售，以及如何在商业运作中应用人工智能。
-
-“计划也涵盖个人及小组指导环节，并安排参与者走访商家营业场所及进行标杆学习，让他们获得更全面的学习体验。”
-
-他在脸书发帖指出，参与者受促善用所学知识、技能及经验，进一步拓展业务、增加收入，并为当地社区创造更多就业机会。
-
-另一方面，巴巴莱都认为，雪州发展机构（PKNS）可通过旗下子公司PKNS FMI，探讨参与雪州关怀政府房屋计划的合作机会。
-
-“双方尤其可研究合作兴建房屋，为低收入群体及有需要的家庭提供更安全、舒适的居所。”
-
-他指出，这项合作也符合雪州政府的目标，即进一步强化PKNS作为州发展机构的角色，以推动社会经济发展及提升人民福祉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F37daa4f8309b956c8a71e6fa79fd79e5.jpg&q=75" alt="原住民青年掌握技能拓展出路 巴巴莱杜鼓励参与TVET"></div><p align="center"><em>原住民青年掌握技能拓展出路 巴巴莱杜鼓励参与TVET</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F3d9c5786312ec65c4bac6513a26ecb33.jpg&q=75" alt="雪州援助瓜雪26乡区小商贩 添购设备改善营运"></div><p align="center"><em>雪州援助瓜雪26乡区小商贩 添购设备改善营运</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F1ebbf161ec57b833546946caf6761f4f.jpg&q=75" alt="雪州小商家转型援助计划 扶持微企持续发展与竞争"></div><p align="center"><em>雪州小商家转型援助计划 扶持微企持续发展与竞争</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fbbf340f347593612a82d23c794259d97.jpg&q=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div><p align="center"><em>雪州每周监督快速防洪工程 年底目标完成率近九成</em></p>
-
-標籤：雪州、巴巴莱都、小贩商、AI、TABS、雪州小商家转型援助计划
-
-> 原文出處：[65名小商贩参与转型计划 雪州助掌握AI拓展业务](https://mediaselangor.com/zh/2026/12/412639)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

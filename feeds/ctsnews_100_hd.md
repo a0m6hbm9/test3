@@ -1,44 +1,72 @@
-### 年終加碼100元變200元！中市府推「甲安埔美食物調券」　發放時間、地點一次看 - 生活
+### 曾出演周董MV！　「最美妲己」嫁港千億富少霍啟山 - 國際
 
-*2026-12-14 16:10｜華視新聞網*
+*2026-12-14 17:05｜華視新聞網*
 
-年終加碼100元變200元！中市府推「甲安埔美食物調券」 發放時間、地點一次看
+曾出演周董MV！ 「最美妲己」嫁港千億富少霍啟山
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F63%2Fa8%2F38%2F5663a83842659eeee66363990407ac58.webp&q=75" alt="(圖/台中市政府經濟發展局 提供)"></div><p align="center"><em>(圖/台中市政府經濟發展局 提供)</em></p>
+中國香港豪門喜事登場！霍英東集團副主席霍啟山，12日迎娶29歲俄羅斯與蒙古混血女星娜然，兩人在香港君悅酒店舉辦私人結婚酒會，吸引超過800名政商、演藝界名人及外國王室成員到場祝賀。娜然在2023年憑藉電影《封神》飾演「妲己」暴紅，還曾登上周杰倫歌曲MV。至於霍啟山則出身香港霍家，長年投入家族事業與體育界發展。據香港媒體報導，兩人早在2015年就已經結識，2024年開始低調交往，如今步入婚姻，豪門與女星的戀情終於修成正果。
 
-台中市府經濟發展局首度推出「2026甲安埔美食物調券」，將於18日（五）上午11時在大安港媽祖文化園區開放民眾兌換，只要自備100元現金，即可兌換面額200元美食物調券，每人限領2份，現場限量1,000份，兌完為止。適用場域包括大甲、大安及外埔三區經公告之合作店家、大甲觀光商圈、大甲第一公有零售市場、大甲第二公有零售市場及大甲蔣公路觀光夜市攤販集中區。
+照片中，女方一襲白色長裙，配上簡約包頭，男方則是身穿黑色西裝套裝，兩人微笑一起合握蛋糕刀，為這場世紀婚禮切開序幕。
 
-經發局長張峯源表示，大安港媽祖文化園區自今年10月開放參觀以來，每週吸引數千名遊客，此次首度在園區發放美食物調券，期盼透過消費加碼優惠，吸引遊客走進大甲、大安及外埔，發掘海線獨具特色的美食與物產，將媽祖園區的朝聖人潮導入在地商圈、市場及巷弄小店，讓觀光人潮轉化為地方消費商機。
+記者說：「霍英東集團副主席霍啟山，12日與29歲俄蒙混血女星娜然，在香港君悅酒店，舉行私人結婚酒會。」這場結婚酒會，吸引超過800名政商界，演藝界名人及外國王室成員到賀，包括香港特首李家超，不丹王子沙國王子卡達王子，商界名流何超瓊許晉亨與李嘉欣等等，場面非常盛大。
 
-經發局表示，此次活動吸引近600間店家及攤商熱情響應，合作店家各具特色，民眾可到大安品嚐鮮美海產、走訪特色咖啡館，到外埔探索特色酒莊及地方物產，再到大甲品嚐傳承多年的糕餅與人氣小吃。
+俄蒙混血女星娜然說：「未來的日子我們會互相扶持，用心經營我們的小家庭，而此刻我非常高興，能與各位分享這個特別的時刻，再次感謝各位今晚到來，祝大家今天度過，一個美好的夜晚謝謝。」
 
-經發局提醒，美食物調券使用期間為12月18日（五）至12月22日（二），共計5天，每人最高可持200元現金兌換400元美食物調券，享受消費金額翻倍的好康。物調券限於活動公告之適用場域使用，不得找零，逾期無效，民眾消費時可認明店家張貼的「2026甲安埔美食物調券」合作店家識別貼紙，歡迎大家12月18日相約大安港媽祖文化園區，領好康、吃美食、買好禮。
+2023年，娜然憑藉神話大片「封神」中，妲己的角色爆紅，就連天王周杰倫的歌曲MV裡，也出現過她的身影。而香港霍家的事業，則是橫跨地產船務體育教育與中國南沙開發，並在政商與體育界擁有深厚影響力。
 
-「2026甲安埔美食物調券」兌換及使用資訊：
+霍啟山多年來，專注家族業務跟體育界發展，據香港媒體報導，兩人早在2015年，透過模特兒公司結識，2024年起低調相戀，最後終於修成正果。
 
-●兌換時間：12月18日（五）上午11時。 ●兌換地點：大安港媽祖文化園區。 ●兌換方式：自備100元現金，兌換面額200元美食物調券，每人限領2份。 ●發放數量：限量1,000份，兌完為止。 ●使用期間：12月18日（五）至12月22日（二）。 ●適用場域：大甲、大安及外埔三區經公告之合作店家、大甲觀光商圈、大甲第一公有零售市場、大甲第二公有零售市場及大甲蔣公路觀光夜市攤販集中區。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe3%2F60%2F30%2F47%2Fe360304766ff15c35378dc0b612f9a71.webp&q=75" alt="(圖/台中市政府經濟發展局 提供)"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F43%2Fc7%2Ff6%2F68%2F43c7f668d6f4856eb278b6233d6e5e62.webp&q=75" alt="(圖/台中市政府經濟發展局 提供)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111859.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610313095922.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111855.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094479.jpg&q=75"></div>
+標籤：周杰倫、豪門、霍啟山、出演
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F92%2F01%2F03%2F239201035228f46508c1ed26abeb360f.webp&q=75"></div>
+> 原文出處：[曾出演周董MV！　「最美妲己」嫁港千億富少霍啟山 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111864.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
-標籤：大甲、台中、媽祖、大安港、外埔、物調券
 
-> 原文出處：[年終加碼100元變200元！中市府推「甲安埔美食物調券」　發放時間、地點一次看 - 生活](https://news.cts.com.tw/cts/life/202612/202612143111832.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+---
+### 蔡依林演唱會開搶爆災情　主辦公布重新釋票時間 - 娛樂
+
+*2026-12-14 17:01｜華視新聞網*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F86%2Fe8%2F78%2Fac86e878d093b4c737c5eb19c2761ff6.webp&q=75" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
+
+天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
+
+遠大售票系統表示，JOLIN 蔡依林 PLEASURE 世界巡迴演唱會 TAIPEI 2027今日售票時，有部分訂單未順利完成付款。已用簡訊及 Email 個別通知受影響的消費者。付款期限延長至今日 12/14（一）18:00。
+
+遠大售票系統指出，請登入遠大售票「會員專區＞我的訂單」，重新刷卡完成付款。逾時未付款，訂單將自動取消。實際付款結果，請以訂單頁面顯示為主。遠大售票同時也提醒，他們不會以電話或私訊要求提供信用卡資料，請小心詐騙。不過該則貼文曝光後隨即湧入不少網友留言，質疑搶票當下已經刷卡成功，但後續出現被刷退、票被取消、付款失敗等情形。
+
+而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103340.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2Fa4%2F64%2F9a%2F84a4649a2a519814ce58cf030f197623.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
+
+標籤：蔡依林、演唱會、搶票
+
+> 原文出處：[蔡依林演唱會開搶爆災情　主辦公布重新釋票時間 - 娛樂](https://news.cts.com.tw/cts/entertain/202612/202612143111865.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -54,13 +82,13 @@
 
 中國央視記者說：「地震已經造成了人員遇難，有數名被困群眾被成功救出，並送往醫院接受救治。」根據中國地震台網速報目錄，震央周邊200公里內，近5年共發生28次規模3以上的地震，而這次的5.8強震也是當地近年來最大的一次。不料，強震過後又碰上持續降雪，甘肅省氣象台已經發布暴雪藍色預警，預計部分地區將出現大雪甚至暴雪，前往災區的高速公路也因積雪薄冰影響行車，讓原本就艱困的救援行動，更是雪上加霜。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2F58%2F31%2F3f%2F1d58313f8dcecb6fc80a0f657105e485.webp&q=75"></div>
 
@@ -86,13 +114,13 @@
 
 歌手張惠妹說：「謝謝，謝謝。」離開時大批粉絲守候在外頭，想要她的簽名，阿妹伸出手和大家擊掌，在這別具意義的日子裡，來到建中開唱，想必也在大家心中，留下難忘的回憶。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111736.jpg&q=75"></div>
 
@@ -140,13 +168,13 @@
 
 今雨緩天氣穩定 北台氣溫回升高溫上看30度
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111730.jpg&q=75"></div>
 
@@ -182,17 +210,17 @@
 
 除了自家競選及國會團隊入府，何欣純也跨縣市攬才，延攬前新竹市衛生局長吳欣席、前新北市經發局長何怡明，以及新竹市地政處長何憲棋、現任地方稅務局長沈政安則獲得留任。台中市長當選人(民)何欣純說：「我說我要組成一個最強台中隊，延攬不分黨派的人才。」何欣純首波小內閣，跨縣市攬才也啟用年輕世代，強調用人不分黨派，至於其他局處人選也將陸續公布。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fcd%2Fb9%2F25%2Fafcdb925b9aa9df1459038d58004f9b5.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111504.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111504.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612123111246.jpg&q=75"></div>
 
@@ -218,15 +246,15 @@
 
 俄羅斯外交部長拉夫羅夫同樣已經抵達邁阿密，總統普丁則將透過視訊與會。不過未獲邀出席的烏克蘭也在峰會場外引發關注，當地烏克蘭社群甚至擺出了兩萬隻泰迪熊，上面清楚排列出幾個大字，普丁綁架了兩萬名孩童，呼籲各國領袖持續施壓俄羅斯。
 
-烏克蘭倡議組織倡議經理Daryna Lesniak說：「，我感到非常憤怒，俄羅斯是美國的敵人，俄羅斯正向伊朗提供技術與情報支援，實際上就是在幫助伊朗人，殺害美國軍人。」G20峰會還沒正式揭幕，各國的政治角力卻早就已經提前上演。
+烏克蘭倡議組織倡議經理Daryna Lesniak說：「我感到非常憤怒，俄羅斯是美國的敵人，俄羅斯正向伊朗提供技術與情報支援，實際上就是在幫助伊朗人，殺害美國軍人。」G20峰會還沒正式揭幕，各國的政治角力卻早就已經提前上演。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111688.jpg&q=75"></div>
 
@@ -252,13 +280,13 @@
 
 對於屏東公園使用的泡泡液成分引發民眾疑慮，縣政府也火速出面澄清。傳播暨國際事務處副處長鄧媜瑛說：「我們這次使用的煙霧還有泡泡水，都是符合產品的合格檢驗規範，但是我們還是不建議民眾在體驗煙霧泡泡的時候，直接接觸眼睛或是臉部。」泡泡漫天飛舞，民眾也要留意別讓泡泡直接接觸眼睛，才能開心玩樂也玩得安心。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111727.jpg&q=75"></div>
 
@@ -292,13 +320,13 @@
 
 上週獲報泡沫污染河川時，北市環保局已經對社區，依法開罰5萬2500元，不到一週時間又重演，這回不排除加重開罰。北市環保局稽查大隊第一中隊長林建中說：「我們這次還會再做一次處分，他這個是處以3萬元，到3百萬元以下的罰鍰。」幸好截至14日上午，經過檢測水質狀況無異常，否則連續幾天「牛奶河」，附近居民難以安心。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fcc%2Fba%2Fbc%2Fa3%2Fccbabca38e285a364922404a6fef87a6.webp&q=75"></div>
 
@@ -326,13 +354,13 @@
 
 屏東縣政府長照處副處長田禮芳說：「應留意長者的動態狀況，採取適切的防護措施以及注意安全的看視，避免有應注意而未注意的情事。」法院認為陸姓照服員因為一時疏忽，造成老翁重傷不治，也讓家屬承受失去親人的痛苦，最終被判處有期徒刑5個月，全案仍可上訴。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111724.jpg&q=75"></div>
 
@@ -366,13 +394,13 @@
 
 ※《華視新聞網》提醒您，拒絕毒品 珍惜生命※
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111723.jpg&q=75"></div>
 
@@ -404,15 +432,15 @@
 
 428次列車外，還有多個班次也受到影響延誤，台鐵派柴電機車救援外，也啟動公路接駁，而民眾只希望回家的路，都能平安順利。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111650.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111650.jpg&q=75"></div>
 
 標籤：台鐵、跳電、南迴線
 
@@ -434,13 +462,13 @@
 
 13日同樣也安排一整天的文化體驗活動，開放民眾參加，兩天下來透過傳統辦桌和文化體驗，用不同角度感受獨特人文風情，讓紅毛港不再只是觀光景點，更成為鄉親凝聚情感的重要場域。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611153101264.jpg&q=75"></div>
 
@@ -476,19 +504,19 @@
 
 盧市府現任地方稅務局長沈政安則獲何欣純留任，沈政安為逢甲大學商學博士，歷任地方稅務局副局長、主任秘書、專門委員，推動智慧稅務與便民服務績效卓著，何欣純肯定其專業，期盼延續優質稅務服務，守護市民權益。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111504.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111504.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612123111246.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110935.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110935.jpg&q=75"></div>
 
 標籤：台中市長、內閣、何欣純、張廖萬堅
 
@@ -512,13 +540,13 @@
 
 走著走著民眾逐漸適應，也開始樂在其中，不過今日這天只是暫時開放，縣府說目前仍在招標階段，後續要等民間廠商進駐後，才會正式對外開放。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111602.jpg&q=75"></div>
 
@@ -552,13 +580,13 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb6%2F53%2F59%2Ff9%2Fb65359f94f1691a796c44b39ff687b9d.webp&q=75" alt="(圖/翻攝自 @shehg_pin Threads)"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fcd%2Fb9%2F25%2Fafcdb925b9aa9df1459038d58004f9b5.webp&q=75"></div>
 
@@ -572,65 +600,45 @@
 
 
 ---
-### 信義富境社區消防泡沫再度污染景美溪　北市環保局二次開罰 - 政治
+### 挑戰入冬首波冷氣團！　週末有感降溫「低溫下探12度」 - 氣象
 
-*2026-12-14 15:37｜華視新聞網*
+*2026-12-14 16:50｜華視新聞網*
 
-信義富境社區消防泡沫再度污染景美溪 北市環保局二次開罰
+挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2F7e%2F96%2F7f%2F2b7e967f1be928bd9f4a2d6faf2feeff.webp&q=75" alt="圖 / 北市環保局"></div><p align="center"><em>圖 / 北市環保局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75" alt="(圖/氣象署)"></div><p align="center"><em>(圖/氣象署)</em></p>
 
-台北市環保局今（14）日表示，今早7時許接獲1999通報北市文山區景美溪有白色泡沫污染情形，經溯源查出同為萬芳路8號信義富境社區所致。該社區日前補充消防泡沫原液時因操作不慎致污染景美溪，未料消防泡沬殘留於社區排水系統管線內今日再次流出，污染了社區前排水溝及景美溪。該局將依水污染防治法，再次處罰3萬元以上300萬元以下罰鍰。
+今(14)、明(15)兩日受到東北季風影響，迎風面桃園以北、東半部地區及恆春半島有局部短暫雨，中南部地區為多雲到晴。週三(16日)起東北季風稍減弱，不過到了週六(19日)又有鋒面通過、冷空氣南下，氣溫逐漸下降，中部以北及宜蘭地區有局部短暫陣雨；週日(20日)晚間低溫可能降到12至15度，達入冬首波大陸冷氣團等級。
 
-環保局表示，該局接獲通報後，稽查人員第一時間即前往了解。抵達時景美溪河面有殘餘泡沫，進行快篩檢測，水質狀況無異常。稽查人員巡查至信義富境社區，該社區正派員處理水溝泡沫，現場了解後，確認為上週社區排水管線內殘留的消防泡沫原液因雨水沖刷排出致再度造成污染。該局已要求其尋找專業廠商確實並徹底清理，以避免再次污染。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F1e%2F19%2Ff3%2F081e19f3134637b77b4e890c3b70849b.webp&q=75" alt="(圖/氣象署)"></div>
 
-環保局表示，市民若發現河川污染情況，為避免延遲處理，請撥打台北市民當家熱線1999進行通報，環保局將儘速派員前往查處，共同守護河川環境品質。
+中央氣象署指出，明日持續受到東北季風影響，北部、宜蘭及花蓮天氣偏涼，其他地區早晚亦涼；迎風面桃園以北、東半部地區及恆春半島有局部短暫雨，中南部地區為多雲到晴。想看雙子座流星雨的民眾，西半部以及高山條件較佳，但前往觀賞要留意山區低溫、沿海強風。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2F0e%2Ff3%2Fe8%2Fed0ef3e8ab9bddf706c6cccbe5d8b7b3.webp&q=75" alt="圖 / 北市環保局"></div>
+週三東北季風稍減弱，各地白天氣溫稍回升，水氣也減少，僅東半部地區、恆春半島及大臺北山區有局部短暫雨，其他地區為多雲到晴。週四、週五水氣增加，再加上環境還是吹著東北風北部、東半部地區及恆春半島有局部短暫陣雨，中南部山區有零星短暫陣雨，其他地區為多雲。
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+到了週六鋒面通過、冷空氣南下，天氣明顯轉變。氣象署表示，週六上半天鋒面來臨前各地仍然溫暖、天氣穩定，下半天鋒面通過後，各地轉雨、起風，且北部宜蘭、離島的氣溫開始下降。中部以北及宜蘭地區有局部短暫陣雨，其他地區有零星短暫陣雨。
 
-消防泡沫污染景美溪 北市環保局溯源並開罰
+週日冷空氣持續南下、加上雲量偏多，各地氣溫明顯下降、天氣轉冷，中部以北及宜蘭低溫可能降到12至15度，南部及花東16至18度，澎湖18度，金門13度，馬祖12度。
 
-連鎖麻鍋店「紅牛油」排進溝 環保局：已污染.開罰
+氣象署提醒，週日晚間氣溫不排除將下降到大陸冷氣團的程度，「雖然預報還有變動的可能，但這波冷空氣強度比這幾波東北季風強，提醒大家要留意預報，整理一些冬季保暖的器具衣物」。
 
-美媒：爭取被押公民獲釋 美國揚言調高赴中旅行警告級別
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
-一週內第二起！景美溪又被白色泡沫汙染 萬芳里長揭原因
-
-從政41年 86歲10屆嘉市副議長張榮藏退休
-
-經濟部：中小微企業補助輔導 資源要看得到也吃得到
-
-鄭麗文封殺2028立委提名？ 凌濤怒批阻止講真話
-
-台美國家韌性峰會 蔡英文籲海巡海軍合作強化海纜保護
-
-兩岸觀光沒開放仍編預算推廣 觀光署：需保持微溫
-
-賴總統監誓 核安會主委陳明真等7人完成宣誓
-
-景美溪變「牛奶河」 社區消防泡沫又外溢恐再挨罰
-
-境外業者招募導航基準站 綠籲拒絕利誘免成國安破口
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F68%2F26%2Ff7%2F82%2F6826f782757d337272438f2c936c7477.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2Fbb%2Fcf%2F5f%2F2cbbcf5f257f9c6978b4d3500c09ba77.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111727.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2Fc9%2Fe5%2F15%2Fb3c9e51500929143507d490c249a33c8.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fcc%2Fba%2Fbc%2Fa3%2Fccbabca38e285a364922404a6fef87a6.webp&q=75"></div>
+標籤：天氣、大陸冷氣團、降溫、氣象、東北季風
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611173102109.jpg&q=75"></div>
-
-標籤：台北、污染、環保局、泡沫、景美溪
-
-> 原文出處：[信義富境社區消防泡沫再度污染景美溪　北市環保局二次開罰 - 政治](https://news.cts.com.tw/cts/politics/202612/202612143111811.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[挑戰入冬首波冷氣團！　週末有感降溫「低溫下探12度」 - 氣象](https://news.cts.com.tw/cts/weather/202612/202612143111848.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -650,13 +658,13 @@
 
 且當地目前正在下雪，低溫約-2度至-7度，增加救援難度。在邁阿密參加G20峰會的中國國家主席習近平，在地震發生後也下令緊急調撥搶險救援物資，妥善安置受災群眾。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111747.jpg&q=75"></div>
 
@@ -682,13 +690,13 @@
 
 員工在菜園裡忙著採收，車板上堆了滿滿高麗菜，本來要開放給民眾自採，但因土壤太濕擔心安危，才改由員工採收便宜販售，后里區高麗菜園老闆說：「要趕快把它處理掉，我少賺一點，趕快賣給這些鄉親。」高麗菜價跌，農民開放自採或便宜販售，不只省了運送成本，也讓民眾體驗農夫樂趣，一舉兩得。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=75"></div>
 
@@ -699,62 +707,6 @@
 標籤：高麗菜、價跌、自採
 
 > 原文出處：[高麗菜價跌！菜農開放自採 - 綜合](https://news.cts.com.tw/cts/general/202612/202612133111602.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 滅火器攻蛋最終場！歌迷熱情喊「加班」　連兩場喊出二安 - 娛樂
-
-*2026-12-14 14:00｜華視新聞網*
-
-滅火器攻蛋最終場！歌迷熱情喊「加班」 連兩場喊出二安
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa3%2F60%2F86%2Fa2%2Fa36086a2e5bdff2e3a55e640c813c67f.webp&q=75" alt="圖 / 火氣音樂 提供"></div><p align="center"><em>圖 / 火氣音樂 提供</em></p>
-
-金曲最佳樂團滅火器「ON FIRE DAY 2026 滅火器高雄巨蛋演唱會」邁入第二日，在主唱楊大正清唱「時間是三點半，南下的長途暝車」歌聲中展開，萬名樂迷在〈長途夜車〉合唱中跟著滅火器重返 26 年前，位於高雄巨蛋旁的母校三民家商出發的這段旅程。緊接著，〈站在這裡〉在貝斯手皮皮的跳躍帶動下全場跳翻，樂迷在〈人生〉歌曲中跟著節奏興奮揮舞毛巾，點燃故鄉高雄樂迷的熱血。
-
-演出中團員們在台上聊起少年回憶，大正、宇辰、皮皮輪流分享，「當時我們三個高中同學，一路走到現在走了 26 年。」並開玩笑指鼓手柯光：「不包含後面這個年輕帥哥啦！當時他還在『媽媽十塊』！」大正感性分享，「那時候我們每天都在隔壁那個學校上課、當學生，一起有同樣的夢想，卻從來沒想過當時還是菱角田的這個地方，會長出一座巨蛋體育館，然後在 26 年後，我們一起回到夢想最開始的地方。」 圖 / 火氣音樂 提供
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa4%2Fb5%2F0c%2Ff4%2Fa4b50cf45309104b9d32dab76710dce3.webp&q=75" alt="圖 / 火氣音樂 提供"></div>
-
-主唱大正表示「今天是北高巨蛋的最後一場，也是我的家人唯一有來的一場，我媽媽有來、舅舅也有來。」大正分享自己會開始唱歌其實和舅舅很有關係，當時舅舅家有一台卡拉OK機，那時很常唱張學友的〈情書〉，大正笑說「剛剛在後台有看到張學友的海報，現在可以跟他在一樣的場地開唱，很值得鼓勵吧！」接著以描寫親情的〈心內話〉獻給家人，並以〈家和萬事興〉獻給每一位女性，也特別要獻給到場支持的母親。
-
-談及家人，大正分享最新發行的第七張新專輯《你也是夢想家》中，有一首新歌〈體會〉是寫給爸爸的，他透露當時在美國錄音時父親病情膠著，自己為此焦慮到失眠、頻繁致電家中關心病況，而寫下歌詞「請你保持健康」為父親祈願。「心裡有很多感觸，現在我希望爸爸一路順風，我相信他這兩天應該有來現場看我演出。」
-
-而在〈給女兒〉時大正拉新手爸爸宇辰獨唱一段，共唱關於父親的不捨心聲。身為二寶爸的大正前輩問起宇辰為人父至今的心情，宇辰表示：「我現在把百分之百的愛都給了我的女兒。」
-
-大正笑著分享稍早女兒多多在後台的可愛威脅：「她今天在後台特別警告『不准講我喔！』我想說我死定了，很怕回家她不跟我講話！」宇辰在受訪時感性分享，彩排時女兒有來現場，她在嬰兒車上原本正吃著自己的腳，一看到大螢幕上的宇辰，竟興奮大叫，好像認出爸爸一樣，讓他瞬間融化。
-
-滅火器以多首歌曲展現對家人的牽掛，也將這份溫柔化為守護家園的堅定力量，大正感性表示「台灣就像是一艘船，我們要開向哪裡，必須由船上的人共同決定；我希望台灣可以航向一個更美好的地方，接下來這個段落的歌曲，要感謝很多台灣民主前輩犧牲他們的生命、用他們的軀體去衝撞，換來今天自由、多元、民主的社會。」並接連演唱〈無名英雄〉、〈一九四五〉、〈島嶼天光〉等歌曲，更有許多樂迷在〈雙城記〉時紛紛自發高舉五一手勢代表「五大訴求，缺一不可」，大螢幕上也秀出「掛住你，望早歸」聲援香港。
-
-同年完成北高雙蛋四場演出的滅火器，被全場歌迷催喊「世運！世運！」敲碗下一站前進高雄世運主場館，主唱大正表示「完成高雄巨蛋後，算一算好像也只剩下世運了，但是那個很大，我們要再更努力一點才有機會，看 30 週年有沒有機會。」宇辰笑稱：「跟韓團演出就有機會！」
-
-大正更揭密滅火器早在 2009 年高雄世運開幕時就曾在世運演出：「宇辰甚至是全台灣第一個在那邊 SOLO 的吉他手！既然我們算第一組唱過的樂團，那還要開嗎？」談及 30 週年計畫，大正謙虛回應：「不知道到時候還有沒有人要聽，但我們會朝這個目標繼續努力。」
-
-在安可的尾聲，大正再次感謝所有參與演唱會的工作人員以及歌迷，他更感性表示：「滅火器其實就是一個平凡的存在，我們必須要很努力，也因為有你們的支持，才讓我們完成很多事情。我們希望大家可以把我們經歷二十六年的音樂生涯的這份勇氣分享出去，讓很多跟我們一樣的人不會害怕去做夢，可以相信自己也是夢想家，沒人擋得住。」
-
-安可最後一首歌〈繼續向前行〉結束後，滅火器在歌迷熱烈的呼喊中，回到台上二安，接連演唱多首成團初期作品〈今天喝酒了〉、〈惡夢9125〉、〈天鳥〉、〈你家爆炸我沒有哭〉，還驚喜為現場歌迷唱生日快樂歌，為北高雙蛋最終場的高雄巨蛋演出劃下圓滿感動的句點。 圖 / 火氣音樂 提供
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F13%2Fd2%2F39%2Fd7%2F13d239d7b9ab7fb363a77a11d64662e3.webp&q=75" alt="圖 / 火氣音樂 提供"></div>
-
-滅火器 12/12 實體發行第七張專輯《你也是夢想家 START to have a dream》，也搶先在高雄巨蛋宣布即將在明年（2027）5/29 高雄 LIVE WAREHOUSE、6/5 台中 Legacy、6/12 台北 Legacy TERA 展開專輯巡迴演出，新專輯則將在 1/1 正式上架數位串流平台。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111499.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612123111417.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111775.jpg&q=75"></div>
-
-標籤：演唱會、滅火器、北高雙蛋
-
-> 原文出處：[滅火器攻蛋最終場！歌迷熱情喊「加班」　連兩場喊出二安 - 娛樂](https://news.cts.com.tw/cts/entertain/202612/202612143111777.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -782,13 +734,13 @@
 
 11月28日至29日適逢週末假期，民眾在投下神聖一票、履行公民權利之餘，歡迎攜家帶眷相約華山1914文創園區，共同見證蓬萊米走過百年的璀璨歷程，親身感受臺灣稻作一路走來的科技進程與豐碩研發成果，並力挺在地辛勤耕耘的稻農與優質品牌，把產地直送的優質米糧與安心美味打包帶回家！
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611253105022.jpg&q=75"></div>
 
@@ -797,6 +749,50 @@
 標籤：蓬萊米
 
 > 原文出處：[「蓬萊米百年特展暨市集活動」11/28-29華山盛大登場 - 產業](https://news.cts.com.tw/cts/pr/202612/202612143111689.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 年終加碼100元變200元！中市府推「甲安埔美食物調券」　發放時間、地點一次看 - 生活
+
+*2026-12-14 16:10｜華視新聞網*
+
+年終加碼100元變200元！中市府推「甲安埔美食物調券」 發放時間、地點一次看
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F63%2Fa8%2F38%2F5663a83842659eeee66363990407ac58.webp&q=75" alt="(圖/台中市政府經濟發展局 提供)"></div><p align="center"><em>(圖/台中市政府經濟發展局 提供)</em></p>
+
+台中市府經濟發展局首度推出「2026甲安埔美食物調券」，將於18日（五）上午11時在大安港媽祖文化園區開放民眾兌換，只要自備100元現金，即可兌換面額200元美食物調券，每人限領2份，現場限量1,000份，兌完為止。適用場域包括大甲、大安及外埔三區經公告之合作店家、大甲觀光商圈、大甲第一公有零售市場、大甲第二公有零售市場及大甲蔣公路觀光夜市攤販集中區。
+
+經發局長張峯源表示，大安港媽祖文化園區自今年10月開放參觀以來，每週吸引數千名遊客，此次首度在園區發放美食物調券，期盼透過消費加碼優惠，吸引遊客走進大甲、大安及外埔，發掘海線獨具特色的美食與物產，將媽祖園區的朝聖人潮導入在地商圈、市場及巷弄小店，讓觀光人潮轉化為地方消費商機。
+
+經發局表示，此次活動吸引近600間店家及攤商熱情響應，合作店家各具特色，民眾可到大安品嚐鮮美海產、走訪特色咖啡館，到外埔探索特色酒莊及地方物產，再到大甲品嚐傳承多年的糕餅與人氣小吃。
+
+經發局提醒，美食物調券使用期間為12月18日（五）至12月22日（二），共計5天，每人最高可持200元現金兌換400元美食物調券，享受消費金額翻倍的好康。物調券限於活動公告之適用場域使用，不得找零，逾期無效，民眾消費時可認明店家張貼的「2026甲安埔美食物調券」合作店家識別貼紙，歡迎大家12月18日相約大安港媽祖文化園區，領好康、吃美食、買好禮。
+
+「2026甲安埔美食物調券」兌換及使用資訊：
+
+●兌換時間：12月18日（五）上午11時。 ●兌換地點：大安港媽祖文化園區。 ●兌換方式：自備100元現金，兌換面額200元美食物調券，每人限領2份。 ●發放數量：限量1,000份，兌完為止。 ●使用期間：12月18日（五）至12月22日（二）。 ●適用場域：大甲、大安及外埔三區經公告之合作店家、大甲觀光商圈、大甲第一公有零售市場、大甲第二公有零售市場及大甲蔣公路觀光夜市攤販集中區。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe3%2F60%2F30%2F47%2Fe360304766ff15c35378dc0b612f9a71.webp&q=75" alt="(圖/台中市政府經濟發展局 提供)"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F43%2Fc7%2Ff6%2F68%2F43c7f668d6f4856eb278b6233d6e5e62.webp&q=75" alt="(圖/台中市政府經濟發展局 提供)"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610313095922.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094479.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F92%2F01%2F03%2F239201035228f46508c1ed26abeb360f.webp&q=75"></div>
+
+標籤：大甲、台中、媽祖、大安港、外埔、物調券
+
+> 原文出處：[年終加碼100元變200元！中市府推「甲安埔美食物調券」　發放時間、地點一次看 - 生活](https://news.cts.com.tw/cts/life/202612/202612143111832.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -818,13 +814,13 @@
 
 隨著時代轉變，刺繡產業也走向機械化，即便機器刺繡逐漸取代人工，謝玉華沒有放下手中的針線，持續用雙手延續傳統老工藝。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107330.jpg&q=75"></div>
 
@@ -850,41 +846,41 @@ MLB封館後首次談判 「薪資上限」未達成共識
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-破冰會談！ MLB.球員工會封館後「首次談判」
+中職入札美職第一人！曾峻岳加盟大都會 富邦悍將祝福：早日登上大聯盟舞台
 
 一年內5度遭DFA 鄭宗哲談整年「跌谷底又爬上高峰」
 
-3屆救援王Clase涉打假球 4罪成立最重可判65年
-
-悍將證實曾峻岳加盟大都會 中職入札旅美第1人
+鈴木誠也披教士新戰袍 學長達比修有親眼見證
 
 Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
-陳柏毓花一個球季養好身體 繼續瞄準大聯盟
-
-昔學員今大聯盟球星！ 李灝宇化身青棒教練傳承
+悍將證實曾峻岳加盟大都會 中職入札旅美第1人
 
 封館風波蔓延 老大哥Scherzer嗆資方只想賺錢
 
+陳柏毓花一個球季養好身體 繼續瞄準大聯盟
+
+3屆救援王Clase涉打假球 4罪成立最重可判65年
+
+破冰會談！ MLB.球員工會封館後「首次談判」
+
+昔學員今大聯盟球星！ 李灝宇化身青棒教練傳承
+
 新勞資協議談不攏 大聯盟宣布12/2下午正式封館
 
-中職入札美職第一人！曾峻岳加盟大都會 富邦悍將祝福：早日登上大聯盟舞台
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
-鈴木誠也披教士新戰袍 學長達比修有親眼見證
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110004.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111557.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
 
-童畫變身布拉格街燈爆紅 純真夢幻被疑AI造假查核認證還清白
+挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
 
 標籤：薪資、談判、大聯盟、美國職棒、MLB
 
@@ -910,13 +906,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -972,13 +968,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111649.jpg&q=75"></div>
 
@@ -1006,13 +1002,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
@@ -1062,13 +1058,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 傳施壓幫中國瑞幸咖啡引進台灣？ 鄭正鈐認「收陳情」：從未要求任何機關違法放行
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
@@ -1102,13 +1098,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 

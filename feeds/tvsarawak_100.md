@@ -1,3 +1,25 @@
+### 甘肃会宁5.8级地震酿61死 习近平指示全力搜救
+
+*2026-12-14 08:57｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-18-3.png&q=75"></div>
+
+（甘肃14日讯）中国甘肃省会宁县今日凌晨5时13分发生5.8级地震，截至目前已造成61人遇难。
+
+据新华社报道，正在美国出席二十国集团（G20）峰会的中国国家主席习近平，在地震发生后立即作出指示，要求全力开展人员搜救及伤员救治工作，最大限度减少人员伤亡。
+
+习近平也要求有关部门密切监测震情及天气变化，严防次生灾害，并尽快调拨救援物资，妥善安置受灾群众，确保灾民温暖过冬。
+
+中国国务院总理李强也作出批示，要求全面排查灾情，加强监测预警及科学施救，同时保障灾区民众的基本生活需求。
+
+目前，中国国务院副总理刘国中已率领有关部门负责人赶赴灾区指导救援工作，甘肃及宁夏也已组织力量展开抢险救灾。
+
+另据央视新闻报道，中国财政部及应急管理部已紧急拨付1亿4000万元人民币救灾资金，用于人员搜救、灾民转移安置、排除安全隐患及受损民房修复等工作。
+
+> 原文出處：[甘肃会宁5.8级地震酿61死 习近平指示全力搜救](https://www.tvsarawak.my/2026/12/14/%e7%94%98%e8%82%83%e4%bc%9a%e5%ae%815-8%e7%ba%a7%e5%9c%b0%e9%9c%87%e9%85%bf61%e6%ad%bb-%e4%b9%a0%e8%bf%91%e5%b9%b3%e6%8c%87%e7%a4%ba%e5%85%a8%e5%8a%9b%e6%90%9c%e6%95%91/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 潘隆铭：选举虽落幕 服务人民不间断
 
 *2026-12-14 08:19｜Siaw Yan*
@@ -94,34 +116,6 @@
 
 
 ---
-### 经济部明年聚焦薪资 力破中等收入陷阱
-
-*2026-12-14 03:20｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FPIXX-20260717-CYBERJAYA-BERNAMA-AKMALNASRULLAH.jpg&q=75"></div>
-
-（吉隆坡14日讯）经济部将于2027年把薪资问题列为重点议程之一，以应对中等收入陷阱，并确保薪资水平与生活成本及生产力相匹配。
-
-经济部长阿克玛指出，政府在制定相关政策时，必须重视年轻群体的意见，尤其是大学生及即将步入职场的毕业生，以确保薪资政策充分反映求职者所面对的现实处境与挑战。
-
-他表示，大学毕业生及即将步入职场的年轻人是薪资政策的重要利益相关者，因此，政府有必要凝聚各方共识，将年轻群体的意见与诉求纳入政策考量。
-
-阿克玛是在出席由马大经济系学生协会主办的“2027年青年薪资决议学生大会”后，向媒体发表上述谈话。
-
-大会针对薪资问题提出多项建议，包括确保薪资水平符合年轻群体的生活成本需求、解决就业不足问题，以及改善员工薪酬待遇。
-
-此外，大会也建议提高薪资透明度，让求职者提前了解薪酬待遇，并拥有协商薪资的空间。
-
-对此，阿克玛指出，部分发达国家已强制雇主向求职者公开薪资待遇，但我国在采取进一步措施前，仍需依据事实与研究进行深入评估。
-
-他强调，改善国家薪资结构不能仅依赖政策制定者，更需要业界、员工及学术界共同参与，以确保相关措施取得更显著的成效。
-
-与此同时，政府正加紧落实渐进式薪金政策，并获得参与各方的高度认同。不过，政府仍将展开检讨，以评估该政策是否在2027年后继续推行。
-
-> 原文出處：[经济部明年聚焦薪资 力破中等收入陷阱](https://www.tvsarawak.my/2026/12/14/%e7%bb%8f%e6%b5%8e%e9%83%a8%e6%98%8e%e5%b9%b4%e8%81%9a%e7%84%a6%e8%96%aa%e8%b5%84-%e5%8a%9b%e7%a0%b4%e4%b8%ad%e7%ad%89%e6%94%b6%e5%85%a5%e9%99%b7%e9%98%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia
 
 *2026-12-13 09:49｜更新：2026-12-13 09:53｜Bernama*
@@ -194,6 +188,30 @@ Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32
 
 
 ---
+### Kebakaran panel solar surau berjaya dipadamkan penduduk
+
+*2026-12-13 13:58｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-53-1.jpg&q=75"></div>
+
+SIMUNJAN, 13 Dis: Kebakaran melibatkan bateri panel solar di Surau Sabal Jaya di sini, berjaya dipadamkan penduduk kampung sebelum ketibaan pasukan bomba, petang tadi.
+
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada 5.53 petang.
+
+“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian dengan kekuatan lapan anggota bersama sebuah jentera FRT dan sebuah kenderaan Hilux tiba di lokasi pada 6.37 petang.
+
+“Setibanya di lokasi, pasukan bomba mendapati kebakaran melibatkan bahagian bateri panel solar surau, manakala dinding bangunan turut mengalami kesan bahangan api,” kata kenyataan itu.
+
+Kebakaran bagaimanapun berjaya dipadamkan penduduk menggunakan dua unit alat pemadam api jenis debu kering sebelum ketibaan pasukan bomba.
+
+Pasukan bomba kemudian menjalankan pemeriksaan bagi memastikan keadaan selamat serta tiada tanda-tanda kebakaran berulang.
+
+Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 petang.-TVS
+
+> 原文出處：[Kebakaran panel solar surau berjaya dipadamkan penduduk](https://www.tvsarawak.my/2026/12/13/kebakaran-panel-solar-surau-berjaya-dipadamkan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Rekod pembangunan Kennedy terus raih kepercayaan penduduk Murum
 
 *2026-12-13 09:54｜Atikah Norman*
@@ -228,30 +246,6 @@ Terdahulu, Kennedy berjaya mempertahankan kerusi DUN N.66 Murum buat penggal ket
 
 
 ---
-### Kebakaran panel solar surau berjaya dipadamkan penduduk
-
-*2026-12-13 13:58｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-53-1.jpg&q=75"></div>
-
-SIMUNJAN, 13 Dis: Kebakaran melibatkan bateri panel solar di Surau Sabal Jaya di sini, berjaya dipadamkan penduduk kampung sebelum ketibaan pasukan bomba, petang tadi.
-
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada 5.53 petang.
-
-“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian dengan kekuatan lapan anggota bersama sebuah jentera FRT dan sebuah kenderaan Hilux tiba di lokasi pada 6.37 petang.
-
-“Setibanya di lokasi, pasukan bomba mendapati kebakaran melibatkan bahagian bateri panel solar surau, manakala dinding bangunan turut mengalami kesan bahangan api,” kata kenyataan itu.
-
-Kebakaran bagaimanapun berjaya dipadamkan penduduk menggunakan dua unit alat pemadam api jenis debu kering sebelum ketibaan pasukan bomba.
-
-Pasukan bomba kemudian menjalankan pemeriksaan bagi memastikan keadaan selamat serta tiada tanda-tanda kebakaran berulang.
-
-Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 petang.-TVS
-
-> 原文出處：[Kebakaran panel solar surau berjaya dipadamkan penduduk](https://www.tvsarawak.my/2026/12/13/kebakaran-panel-solar-surau-berjaya-dipadamkan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Pembinaan kilang pemprosesan durian dicadang di Limbang
 
 *2026-12-13 10:12｜Yazid Ibrahim*
@@ -277,6 +271,34 @@ Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk
 “Kita berharap dengan wakil rakyat yang baharu ini, perkara seperti ini dapat diteruskan dan diberi perhatian kerana manfaatnya bukan untuk satu kampung sahaja, tetapi boleh memberi kesan kepada komuniti di seluruh Limbang,” katanya. -TVS
 
 > 原文出處：[Pembinaan kilang pemprosesan durian dicadang di Limbang](https://www.tvsarawak.my/2026/12/13/pembinaan-kilang-pemprosesan-durian-dicadang-di-limbang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 经济部明年聚焦薪资 力破中等收入陷阱
+
+*2026-12-14 03:20｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FPIXX-20260717-CYBERJAYA-BERNAMA-AKMALNASRULLAH.jpg&q=75"></div>
+
+（吉隆坡14日讯）经济部将于2027年把薪资问题列为重点议程之一，以应对中等收入陷阱，并确保薪资水平与生活成本及生产力相匹配。
+
+经济部长阿克玛指出，政府在制定相关政策时，必须重视年轻群体的意见，尤其是大学生及即将步入职场的毕业生，以确保薪资政策充分反映求职者所面对的现实处境与挑战。
+
+他表示，大学毕业生及即将步入职场的年轻人是薪资政策的重要利益相关者，因此，政府有必要凝聚各方共识，将年轻群体的意见与诉求纳入政策考量。
+
+阿克玛是在出席由马大经济系学生协会主办的“2027年青年薪资决议学生大会”后，向媒体发表上述谈话。
+
+大会针对薪资问题提出多项建议，包括确保薪资水平符合年轻群体的生活成本需求、解决就业不足问题，以及改善员工薪酬待遇。
+
+此外，大会也建议提高薪资透明度，让求职者提前了解薪酬待遇，并拥有协商薪资的空间。
+
+对此，阿克玛指出，部分发达国家已强制雇主向求职者公开薪资待遇，但我国在采取进一步措施前，仍需依据事实与研究进行深入评估。
+
+他强调，改善国家薪资结构不能仅依赖政策制定者，更需要业界、员工及学术界共同参与，以确保相关措施取得更显著的成效。
+
+与此同时，政府正加紧落实渐进式薪金政策，并获得参与各方的高度认同。不过，政府仍将展开检讨，以评估该政策是否在2027年后继续推行。
+
+> 原文出處：[经济部明年聚焦薪资 力破中等收入陷阱](https://www.tvsarawak.my/2026/12/14/%e7%bb%8f%e6%b5%8e%e9%83%a8%e6%98%8e%e5%b9%b4%e8%81%9a%e7%84%a6%e8%96%aa%e8%b5%84-%e5%8a%9b%e7%a0%b4%e4%b8%ad%e7%ad%89%e6%94%b6%e5%85%a5%e9%99%b7%e9%98%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -547,27 +569,3 @@ Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk
 他强调，未来将继续按照同样的方向努力，全力以赴服务人民，以实际行动回报选民的信任。
 
 > 原文出處：[程明智：坚持做事路线 不分背景服务全民](https://www.tvsarawak.my/2026/12/13/%e7%a8%8b%e6%98%8e%e6%99%ba%ef%bc%9a%e5%9d%9a%e6%8c%81%e5%81%9a%e4%ba%8b%e8%b7%af%e7%ba%bf-%e4%b8%8d%e5%88%86%e8%83%8c%e6%99%af%e6%9c%8d%e5%8a%a1%e5%85%a8%e6%b0%91/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 伦乐甘榜住宅失火 妇女逃生不及葬身火海
-
-*2026-12-13 07:26｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-47.jpg&q=75"></div>
-
-（伦乐13日讯）伦乐甘榜Jangkar一间住宅今早发生火灾，一名47岁妇女被发现时已不幸葬身火海。
-
-死者为诺拉姆西雅，消拯员在展开灭火行动期间，发现她已被烧成焦尸。
-
-根据砂消拯局行动中心文告，当局于今早8时接获火灾投报，随后派遣伦乐消拯局队伍赶往现场，并于22分钟后抵达。
-
-起火单位是一间单层永久结构住宅，约有50%房屋结构被大火烧毁。
-
-文告指出，事发时屋内共有4人，其中3人及时逃生，惟女死者不幸受困火场。
-
-灭火行动期间，消拯员动用一条辅助水管及两条各长200英尺水管展开灌救。火势于上午8时45分受控，并在上午9时45分全面扑灭。
-
-死者遗体随后交由警方及卫生部处理，以采取进一步行动。
-
-> 原文出處：[伦乐甘榜住宅失火 妇女逃生不及葬身火海](https://www.tvsarawak.my/2026/12/13/%e4%bc%a6%e4%b9%90%e7%94%98%e6%a6%9c%e4%bd%8f%e5%ae%85%e5%a4%b1%e7%81%ab-%e5%a6%87%e5%a5%b3%e9%80%83%e7%94%9f%e4%b8%8d%e5%8f%8a%e8%91%ac%e8%ba%ab%e7%81%ab%e6%b5%b7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準

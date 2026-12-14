@@ -706,6 +706,8 @@ MH370原本是一班從吉隆坡飛往北京的定期航班。這架波音777客
 
 當被問及如果有機會與普京對話他會說甚麼時，貝安德表示，他會要求烏克蘭立即停火，並明確提及在衝突中喪生的俄羅斯人數。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa891%2Flive%2Fb2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp&q=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
+
 他補充道：「我想指出，俄羅斯傷亡人數高達數十萬，這或許是讓世界和俄羅斯民眾了解這一事實的機會。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a08%2Flive%2F20717c10-f73d-11f1-8851-fd9b8f0869f1.jpg.webp&q=75" alt="貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。"></div><p align="center"><em>貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。</em></p>
@@ -2394,7 +2396,7 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa891%2Flive%2Fb2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp&q=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2FB3E2%2Fproduction%2F_126605064_xxjpsgc007373_20220905_pepfn0a001.jpg.webp&q=75" alt="9月5日，武警四川總隊甘孜支隊官兵在甘孜州瀘定縣磨西鎮搜救被困群眾"></div><p align="center"><em>9月5日，武警四川總隊甘孜支隊官兵在甘孜州瀘定縣磨西鎮搜救被困群眾</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -3008,6 +3010,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa891%2Flive%2Fb2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp&q=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
+
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
 中國海關上一次錄得直接從伊朗進口原油是在2022年，儘管船舶追蹤公司此後仍持續錄得大量伊朗石油運抵中國。
@@ -3143,6 +3147,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 根據聯合國世界糧食計劃署的數據，超過40%的人口——近1100萬人——仍處於營養不良狀態。
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa891%2Flive%2Fb2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp&q=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
@@ -3689,6 +3695,8 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa891%2Flive%2Fb2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp&q=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 

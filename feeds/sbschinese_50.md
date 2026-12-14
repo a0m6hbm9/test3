@@ -622,7 +622,7 @@ Share this with family and friends
 
 Published 13 December 2026 9:33 am
 
-Updated 5 hrs ago, 2:09 pm
+Updated 6 hrs ago, 2:09 pm
 
 澳洲大陸大部份地區正受熱浪侵襲，部份地區周末氣溫預料升至攝氏 45 度。
 

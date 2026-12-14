@@ -78,6 +78,22 @@
 
 
 ---
+### 胡志明市加强与新加坡、马来西亚合作
+
+*2026-12-14 16:00｜方南*
+
+12月14日上午，党中央政治局委员、胡志明市市委书记陈留光会见访越并开展工作的新加坡国防部政务部长朱倍庆 （Desmond Choo Pey Ching）；同时会见任期届满、前来辞行的马来西亚驻胡志明市总领事菲尔道兹·本·奥斯曼（Firdauz Bin Othman）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：胡志明市、新加坡、马来西亚、越新合作关系、越马全面战略伙伴关系、陈留光、朱倍庆、菲尔道兹·本·奥斯曼、数字化转型合作、胡志明市外国投资
+
+> 原文出處：[胡志明市加强与新加坡、马来西亚合作](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%8A%A0%E5%BC%BA%E4%B8%8E%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E5%90%88%E4%BD%9C-post147692.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 政府总理黎明兴出席2027年医疗卫生工作部署会议
 
 *2026-12-14 13:00｜玉蓉*
@@ -91,22 +107,6 @@
 標籤：政府总理、黎明兴、2027年医疗卫生工作部署会议、卫生部长、陶红兰、党“十四大”决议、基层医疗网络、定期健康检查计划、数字化转型、西贡解放日报
 
 > 原文出處：[政府总理黎明兴出席2027年医疗卫生工作部署会议](https://cn.sggp.org.vn/%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E5%87%BA%E5%B8%AD2027%E5%B9%B4%E5%8C%BB%E7%96%97%E5%8D%AB%E7%94%9F%E5%B7%A5%E4%BD%9C%E9%83%A8%E7%BD%B2%E4%BC%9A%E8%AE%AE-post147675.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-*2026-12-14 10:36｜更新：2026-12-14 10:51*
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
-
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
-
-標籤：苏林、总书记、国家主席、迈阿密、Jadestone Energy、阿德尔·沙乌奇、Carlyle Aviation Partners、亚历山大·拉斯纳瓦德、西贡解放日报
-
-> 原文出處：[党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%9C%A8%E7%BE%8E%E5%9B%BD%E4%BC%9A%E8%A7%81jadestone-energy%E5%92%8Ccarlyle-aviation-partners%E5%85%AC%E5%8F%B8%E8%B4%9F%E8%B4%A3%E4%BA%BA-post147674.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -254,6 +254,22 @@
 
 
 ---
+### 越南国内咖啡价格大幅下跌，失守每公斤7万元关口。
+
+*2026-12-14 11:33｜更新：2026-12-14 16:02｜碧红、明恆*
+
+越南国内咖啡价格跟随国际市场走低，越南和巴西供应充足的预期进一步加大价格下行压力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：越南咖啡、咖啡价格、德乐省、嘉莱省、林同省、西原地区、巴西咖啡、阿拉比卡咖啡、罗布斯塔咖啡、咖啡出口
+
+> 原文出處：[越南国内咖啡价格大幅下跌，失守每公斤7万元关口。](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E5%86%85%E5%92%96%E5%95%A1%E4%BB%B7%E6%A0%BC%E5%A4%A7%E5%B9%85%E4%B8%8B%E8%B7%8C%E5%A4%B1%E5%AE%88%E6%AF%8F%E5%85%AC%E6%96%A47%E4%B8%87%E5%85%83%E5%85%B3%E5%8F%A3-post147669.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 12月14日汇率：美元汇率一律上涨
 
 *2026-12-14 10:07｜更新：2026-12-14 14:21｜黎芳／越通社*
@@ -318,22 +334,6 @@
 
 
 ---
-### 慈裕医院启用400张医保服务病床
-
-*2026-12-13 11:04｜更新：2026-12-13 17:02｜诚山*
-
-12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
-
-越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
-
-標籤：慈裕医院、医保服务病床、医疗保险、医院改造升级、诊疗质量、现代化医疗设施、医疗服务公平性、卫生部长陶红兰、医院管理效能、患者护理质量
-
-> 原文出處：[慈裕医院启用400张医保服务病床](https://cn.sggp.org.vn/%E6%85%88%E8%A3%95%E5%8C%BB%E9%99%A2%E5%90%AF%E7%94%A8400%E5%BC%A0%E5%8C%BB%E4%BF%9D%E6%9C%8D%E5%8A%A1%E7%97%85%E5%BA%8A-post147636.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### SIU大学第三届“东方之行”文化节精彩纷呈
 
 *2026-12-13 14:08｜更新：2026-12-13 14:51｜小宇*
@@ -366,35 +366,19 @@
 
 
 ---
-### 越南河粉荟萃 南北风味开启香飘世界新征程
+### 慈裕医院启用400张医保服务病床
 
-*2026-12-13 08:40｜更新：2026-12-13 12:24*
+*2026-12-13 11:04｜更新：2026-12-13 17:02｜诚山*
 
-从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
+12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_03%2Fvf-5924-4316.jpg&q=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div><p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
-《绽放 VI——从实验到现实》展览再现科学知识向现实生活应用转化的历程
+越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
-標籤：2026年越南河粉日、越南河粉文化、南北河粉风味、越南美食国际推广、全球河粉地图、美食旅游数字化、新定坊数字化美食旅游地图、百万碗河粉活动、传统餐饮数字化转型、全国越南河粉周
+標籤：慈裕医院、医保服务病床、医疗保险、医院改造升级、诊疗质量、现代化医疗设施、医疗服务公平性、卫生部长陶红兰、医院管理效能、患者护理质量
 
-> 原文出處：[越南河粉荟萃 南北风味开启香飘世界新征程](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%B2%B3%E7%B2%89%E8%8D%9F%E8%90%83-%E5%8D%97%E5%8C%97%E9%A3%8E%E5%91%B3%E5%BC%80%E5%90%AF%E9%A6%99%E9%A3%98%E4%B8%96%E7%95%8C%E6%96%B0%E5%BE%81%E7%A8%8B-post147631.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南国内咖啡价格大幅下跌，失守每公斤7万元关口。
-
-*2026-12-14 11:33｜碧红、明恆*
-
-越南国内咖啡价格跟随国际市场走低，越南和巴西供应充足的预期进一步加大价格下行压力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：越南咖啡、咖啡价格、德乐省、嘉莱省、林同省、西原地区、巴西咖啡、阿拉比卡咖啡、罗布斯塔咖啡、咖啡出口
-
-> 原文出處：[越南国内咖啡价格大幅下跌，失守每公斤7万元关口。](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E5%86%85%E5%92%96%E5%95%A1%E4%BB%B7%E6%A0%BC%E5%A4%A7%E5%B9%85%E4%B8%8B%E8%B7%8C%E5%A4%B1%E5%AE%88%E6%AF%8F%E5%85%AC%E6%96%A47%E4%B8%87%E5%85%83%E5%85%B3%E5%8F%A3-post147669.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[慈裕医院启用400张医保服务病床](https://cn.sggp.org.vn/%E6%85%88%E8%A3%95%E5%8C%BB%E9%99%A2%E5%90%AF%E7%94%A8400%E5%BC%A0%E5%8C%BB%E4%BF%9D%E6%9C%8D%E5%8A%A1%E7%97%85%E5%BA%8A-post147636.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -823,6 +807,22 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 標籤：越南、胡志明市、艺术企业Lune Production、《我的村庄》、新马戏、演唱会、音乐剧、马戏艺术、传统民族乐器演奏、德国
 
 > 原文出處：[新马戏成为全球新趋势](https://cn.sggp.org.vn/%E6%96%B0%E9%A9%AC%E6%88%8F%E6%88%90%E4%B8%BA%E5%85%A8%E7%90%83%E6%96%B0%E8%B6%8B%E5%8A%BF-post147661.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越南河粉荟萃 南北风味开启香飘世界新征程
+
+*2026-12-13 08:40｜更新：2026-12-13 12:24*
+
+从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_03%2Fvf-5924-4316.jpg&q=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div><p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
+
+《绽放 VI——从实验到现实》展览再现科学知识向现实生活应用转化的历程
+
+標籤：2026年越南河粉日、越南河粉文化、南北河粉风味、越南美食国际推广、全球河粉地图、美食旅游数字化、新定坊数字化美食旅游地图、百万碗河粉活动、传统餐饮数字化转型、全国越南河粉周
+
+> 原文出處：[越南河粉荟萃 南北风味开启香飘世界新征程](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%B2%B3%E7%B2%89%E8%8D%9F%E8%90%83-%E5%8D%97%E5%8C%97%E9%A3%8E%E5%91%B3%E5%BC%80%E5%90%AF%E9%A6%99%E9%A3%98%E4%B8%96%E7%95%8C%E6%96%B0%E5%BE%81%E7%A8%8B-post147631.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1450,22 +1450,6 @@ quangcaohoavan09@gmail.com;
 
 
 ---
-### 越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫
-
-*2026-12-09 20:19*
-
-据越通社报道，当地时间12月9日上午，在对哈萨克斯坦进行正式访问期间，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦总理奥尔扎斯·阿巴耶维奇·别克捷诺夫（Olzhas Abayevich Bektenov）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-標籤：越南、国会主席、陈青敏、哈萨克斯坦、阿斯塔纳、总理、《越南与欧亚经济联盟自由贸易协定》、越哈战略伙伴关系、党中央总书记、国家主席
-
-> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6%E6%80%BB%E7%90%86%E5%A5%A5%E5%B0%94%E6%89%8E%E6%96%AF%E5%88%AB%E5%85%8B%E6%8D%B7%E8%AF%BA%E5%A4%AB-post147485.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 沙特地标建筑王国中心大厦遭袭
 
 *2026-12-09 10:38｜方南*
@@ -1571,22 +1555,6 @@ quangcaohoavan09@gmail.com;
 標籤：弗拉基米尔·普京、唐纳德·特朗普、俄美总统、乌克兰冲突、双边关系、外交接触渠道、史蒂夫·维特科夫、贾里德·库什纳、斡旋努力、人道问题
 
 > 原文出處：[俄美总统通电话商讨解决乌克兰冲突](https://cn.sggp.org.vn/%E4%BF%84%E7%BE%8E%E6%80%BB%E7%BB%9F%E9%80%9A%E7%94%B5%E8%AF%9D%E5%95%86%E8%AE%A8%E8%A7%A3%E5%86%B3%E4%B9%8C%E5%85%8B%E5%85%B0%E5%86%B2%E7%AA%81-post143309.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南数字基础设施加快向现代化、一体化发展
-
-*2026-12-12 07:46*
-
-据越通社报道，面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实党中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57号《决议》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
-
-党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
-
-標籤：越南、大型数据中心、人工智能数据中心、越南邮政电信集团（VNPT）、越南军队工业与电信集团（Viettel）、公安部、国家数据中心、Vingroup集团、越南科学技术翰林院、2026年越南互联网日（Vietnam Internet Day 2026）
-
-> 原文出處：[越南数字基础设施加快向现代化、一体化发展](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%95%B0%E5%AD%97%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E5%8A%A0%E5%BF%AB%E5%90%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E4%B8%80%E4%BD%93%E5%8C%96%E5%8F%91%E5%B1%95-post147558.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1699,3 +1667,35 @@ quangcaohoavan09@gmail.com;
 標籤：胡志明市、平富、平仙、平西、富林、少年儿童、第六郡少年宫、平仙坊人委会、阮文良街、郑氏贤珍
 
 > 原文出處：[投资总额近1340亿元的第六郡少年宫正式落成](https://cn.sggp.org.vn/%E6%8A%95%E8%B5%84%E6%80%BB%E9%A2%9D%E8%BF%911340%E4%BA%BF%E5%85%83%E7%9A%84%E7%AC%AC%E5%85%AD%E9%83%A1%E5%B0%91%E5%B9%B4%E5%AE%AB%E6%AD%A3%E5%BC%8F%E8%90%BD%E6%88%90-post147611.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 呼吁提供关于征集寻找堤岸坛庙区域的烈士遗骸相关线索
+
+*2026-12-12 13:48｜孟胜、秋怀*
+
+12月12日上午，第七军区关于寻找、归集和确认烈士遗骸身份指委会（第七军区515号指委会）发出呼吁书，呼吁社会各界提供关于胡志明市鸣凤坊堤岸坛庙区域烈士陵墓的相关信息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+
+500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+
+標籤：胡志明市、第七军区515号指委会、市司令部、阮黄河上校、阮国庆上校、鸣凤坊、富寿街、堤岸坛庙、新山一机场、首都别区
+
+> 原文出處：[呼吁提供关于征集寻找堤岸坛庙区域的烈士遗骸相关线索](https://cn.sggp.org.vn/%E5%91%BC%E5%90%81%E6%8F%90%E4%BE%9B%E5%85%B3%E4%BA%8E%E5%BE%81%E9%9B%86%E5%AF%BB%E6%89%BE%E5%A0%A4%E5%B2%B8%E5%9D%9B%E5%BA%99%E5%8C%BA%E5%9F%9F%E7%9A%84%E7%83%88%E5%A3%AB%E9%81%97%E9%AA%B8%E7%9B%B8%E5%85%B3%E7%BA%BF%E7%B4%A2-post147608.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 模范少数民族青年绽放光彩
+
+*2026-12-12 12:45｜更新：2026-12-12 12:45｜林源*
+
+12月12日上午，由2026年133名优秀且具代表性的少数民族大中学生及青年组成的代表团出席了向胡志明主席报功仪式、瞻仰胡志明主席陵，并在文庙—国子监举行了留名金榜仪式。表彰大会则于同日晚上在河内隆重举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+
+500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+
+標籤：民族与宗教部、教育与培训部、越南祖国阵线中央委员会、大中学生、优秀少数民族、伊通、胡志明主席报功仪式、瞻仰胡志明主席陵、在文庙—国子监举行了留名金榜仪式
+
+> 原文出處：[模范少数民族青年绽放光彩](https://cn.sggp.org.vn/%E6%A8%A1%E8%8C%83%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F%E9%9D%92%E5%B9%B4%E7%BB%BD%E6%94%BE%E5%85%89%E5%BD%A9-post147603.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準

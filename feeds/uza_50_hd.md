@@ -82,6 +82,32 @@
 
 
 ---
+### 青年柔道选手登上全国锦标赛榻榻米
+
+*2026-12-14 13:45｜Sherzod Isayev*
+
+在布哈拉区，青年柔道乌兹别克斯坦锦标赛落下帷幕。在为期两天的比赛中，来自我国所有地区的525名年轻柔道选手在14个重量级别中争夺冠军。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F22%2F13%2F52%2FpzJqHAdEvXVrf2d31cz0noAM4T8KyjAQ_low.jpg&q=75" alt="我国青年柔道运动员正在参加混合团体赛"></div><p align="center"><em>我国青年柔道运动员正在参加混合团体赛</em></p>
+
+> 原文出處：[青年柔道选手登上全国锦标赛榻榻米](https://uza.uz/cn/posts/post_958772)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美国商务部长：我们看到与乌兹别克斯坦合作的巨大机遇
+
+*2026-12-14 12:00｜Sherzod Isayev*
+
+美国有意扩大与乌兹别克斯坦的经济合作并将其推向新阶段。投资、现代技术、农业、能源和战略矿产是这方面的优先方向。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F07%2F14%2F00%2F18%2FN3V1X4xfJOqLHikkKc6OUYsIi4lD60ab_low.jpg&q=75" alt="华盛顿讨论“乌兹别克斯坦商业领袖”计划前景"></div>
+
+华盛顿讨论“乌兹别克斯坦商业领袖”计划前景
+
+> 原文出處：[美国商务部长：我们看到与乌兹别克斯坦合作的巨大机遇](https://uza.uz/cn/posts/post_958774)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### “大运会—2026”：乒乓球项目冠军已揭晓
 
 *2026-12-14 09:00｜Sherzod Isayev*
@@ -220,30 +246,6 @@
 
 
 ---
-### 1000万辆汽车：中国达到历史性里程碑
-
-*2026-12-12 09:45｜Sherzod Isayev*
-
-中国汽车工业正在进一步巩固其在海外市场的地位。2026年，该国汽车出口首次超过1000万辆。这可能会加大对与更便宜电动汽车竞争的欧洲制造商的压力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F14%2F17%2F21%2FBzPFFMkpU9pKMvAFR7hu8EcHxbfCEF65_low.jpg&q=75" alt="中国在世界汽车工业中处于领先地位"></div><p align="center"><em>中国在世界汽车工业中处于领先地位</em></p>
-
-> 原文出處：[1000万辆汽车：中国达到历史性里程碑](https://uza.uz/cn/posts/1000_957802)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 乌兹别克斯坦总统抵达美国
-
-*2026-12-12 06:00｜Sherzod Isayev*
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75" alt="乌兹别克斯坦共和国总统到达华盛顿"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
-
-> 原文出處：[乌兹别克斯坦总统抵达美国](https://uza.uz/cn/posts/post_957782)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 辛多罗夫—古克什：第8轮双方选择和棋
 
 *2026-12-03 22:00｜Sherzod Isayev*
@@ -309,20 +311,6 @@
 乌兹别克斯坦和阿塞拜疆——两个因共同历史和价值观而团结在一起的民族
 
 > 原文出處：[乌兹别克斯坦代表团参加了第七届世界跨文化对话论坛](https://uza.uz/cn/posts/_930930)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
-
-*2026-10-25 16:15｜Sherzod Isayev*
-
-乌兹别克斯坦伊斯兰文明中心在日内瓦联合国办事处展示了中亚的科学和精神遗产，以及旨在研究、保护和广泛推广这些遗产的现代项目。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F14%2F12%2F42%2FEBYadIdVXfCLbtW5nogoBqcGvL3zi3d1_low.jpg&q=75" alt="外国议员们对伊斯兰文明中心赞赏有加，该中心完美地融合了历史与现代"></div>
-
-外国议员们对伊斯兰文明中心赞赏有加，该中心完美地融合了历史与现代
-
-> 原文出處：[在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。](https://uza.uz/cn/posts/_927644)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -481,6 +469,18 @@
 迈向绿色发展：乌兹别克斯坦在气候稳定道路上的倡议
 
 > 原文出處：[青年携手解决环境问题](https://uza.uz/cn/posts/_894566)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 乌兹别克斯坦总统抵达美国
+
+*2026-12-12 06:00｜Sherzod Isayev*
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75" alt="乌兹别克斯坦共和国总统到达华盛顿"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
+
+> 原文出處：[乌兹别克斯坦总统抵达美国](https://uza.uz/cn/posts/post_957782)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

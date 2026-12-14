@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-14T07:32:00+00:00</updated>
+  <updated>2026-12-14T08:50:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[UK blames Russia for energy sector cyberattack, sanctions spy unit]]></title>
+    <updated>2026-12-14T08:50:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf">Deutsche Welle English（德國之聲英文）</a><br/>授權條款：版權屬德國之聲（Deutsche Welle）及公眾<br/>DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.]]></summary>
+    <category term="News"/>
+    <published>2026-12-14T08:50:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Germany news: Merz calls on Xi to help end Ukraine conflict]]></title>
@@ -1367,20 +1381,6 @@
     <summary><![CDATA["Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda. Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.]]></summary>
     <category term="News"/>
     <published>2026-12-01T17:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-s-small-parties-bsw-fdp-open-door-to-far-right-afd/a-80099605?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Germany's small parties BSW, FDP open door to far-right AfD]]></title>
-    <updated>2026-12-01T15:57:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Two small political parties, the BSW and the FDP, have decided to consider cooperating with the far-right Alternative for Germany (AfD). What will this shift mean for German politics?
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.dw.com/en/germany-s-small-parties-bsw-fdp-open-door-to-far-right-afd/a-80099605?maca=en-rss-en-all-1573-rdf">Deutsche Welle English（德國之聲英文）</a><br/>授權條款：版權屬德國之聲（Deutsche Welle）及公眾<br/>DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-s-small-parties-bsw-fdp-open-door-to-far-right-afd/a-80099605?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Two small political parties, the BSW and the FDP, have decided to consider cooperating with the far-right Alternative for Germany (AfD). What will this shift mean for German politics?]]></summary>
-    <category term="Germany"/>
-    <published>2026-12-01T15:57:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf</id>

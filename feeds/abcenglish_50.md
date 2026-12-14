@@ -1,3 +1,15 @@
+### Teen on machete assault charge against pregnant scooter rider denied bail
+
+*2026-12-14 09:00｜Liam McNally*
+
+A teen who is alleged to have threatened a pregnant woman riding an e-scooter with a machete and assaulting her is denied bail.
+
+標籤：Courts
+
+> 原文出處：[Teen on machete assault charge against pregnant scooter rider denied bail](https://www.abc.net.au/news/2026-12-14/teen-on-machete-assault-charge-on-pregnant-woman-denied-bail/107498492)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Great-grandma's Christmas shopping derailed by carjacking and theft of $2,000
 
 *2026-12-14 08:30｜James Elton*
@@ -36,7 +48,7 @@ The Woolworths hack has left some fruits in oversupply, as the ripple effects of
 ---
 ### One Nation candidate refused recount in seat of Melton
 
-*2026-12-14 08:01*
+*2026-12-14 08:01｜Keira Proust*
 
 Matthew Katselis congratulates Liberal MP Jarrod Bingham for his win in Melton, after the electoral commission declined his party's request for a recount in the seat.
 
@@ -283,15 +295,3 @@ An inquest into the death of a 23-year-old Australian man in Bali has been playe
 標籤：Courts
 
 > 原文出處：[Australian man died in Bali after drug-fuelled party, inquest hears](https://www.abc.net.au/news/2026-12-14/qld-inquest-into-death-of-australian-in-bali/107497724)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Main stage or sideshow? These salads work for any gathering
-
-*2026-12-14 05:00｜Gemma Breen*
-
-From standalone meals to versatile sides, we've rounded up five salads you can bring to any gathering this festive season.
-
-標籤：Recipes
-
-> 原文出處：[Main stage or sideshow? These salads work for any gathering](https://www.abc.net.au/news/2026-12-14/festive-salad-wrap/107452746)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

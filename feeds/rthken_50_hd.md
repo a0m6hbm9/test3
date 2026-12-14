@@ -1,3 +1,43 @@
+### UK accuses Russia of cyberattack on energy sector
+
+*2026-12-14 16:49*
+
+UK accuses Russia of cyberattack on energy sector
+
+2026-12-14 HKT 16:49
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881472_1_20261214164941.jpg&q=75" alt="British PM Andy Burnham says his government was &#x27;almost certain&#x27; Russia&#x27;s security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
+
+British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters
+
+Britain on Monday accused Russia of being behind a cyberattack on Britain's energy sector in June, as it announced sanctions against Moscow's FSB security services. British Prime Minister Andy Burnham's office said in a statement the FSB "almost certainly carried out an offensive cyber-attack against a target in Britain's energy sector". The attack was "the first known of its kind by the Russian state against the UK", the statement said. The impact was "limited", it said, and at no point threatened the country's energy supply. London attributed the targeting of its energy sector to the the FSB's Centre 16. The same Russian unit was behind an offensive cyber operation against Poland's energy grid in December 2025, it added. "The UK has sanctioned FSB Centre 16 in response. The government also took immediate action following the attack, to brief energy sector CEOs on what they need to do to protect their systems," the statement said. According to the UK government Russia is continuing to target the UK, European partners and Nato allies who support Ukraine through "hybrid activity including cyber, sabotage, arson, information manipulation and targeted lethal operations". "Russian aggression doesn't stop at Ukraine's borders. This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to," Burnham said in the statement. "We will not tolerate state-backed attacks on our critical infrastructure or on our allies," he added. Moscow's embassy in London said Russia had "no plans, reasons or intentions to attack the UK". The allegations comes as warnings also grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems. (Agencies)
+
+Edited by Tony Sabine
+
+> 原文出處：[UK accuses Russia of cyberattack on energy sector](https://news.rthk.hk/rthk/en/component/k2/1881472-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Three injured in Tsuen Wan food facility blast
+
+*2026-12-14 16:44*
+
+Three injured in Tsuen Wan food facility blast
+
+2026-12-14 HKT 16:44
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881470_1_20261214163504.jpg&q=75" alt="Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK"></div>
+
+Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK
+
+Police said at least three people were taken to hospital after a suspected explosion at a food production facility in Tsuen Wan on Monday afternoon. At around 3pm, officers received reports of an explosion at 88 Kwok Shui Road. The building, Sun Fung Centre, is an industrial building that supports food production, processing and wholesale operations. Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. Three women working in the building were injured. Two were unconscious when taken to hospital for emergency treatment, while the third remained conscious during transport. Firefighters arrived at the scene and largely extinguished the blaze, though smoke could still be seen emerging from the building.
+
+Edited by Tony Sabine
+
+> 原文出處：[Three injured in Tsuen Wan food facility blast](https://news.rthk.hk/rthk/en/component/k2/1881470-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### National academy vows full support for HK's I&T push
 
 *2026-12-14 16:03*
@@ -925,37 +965,3 @@ Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 
 Secretary for Transport and Logistics Mable Chan described the upcoming bus fare increases as a difficult but necessary step to keep operators financially viable and services stable. Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares by 7.3 percent to nine percent starting January 3. Speaking on a television programme on Saturday, Chan said passenger numbers had not shown clear growth and that two years of wage increases and higher fuel costs had left bus companies under financial pressures. "If fares are not reasonably adjusted at an appropriate time, you will see them facing in the coming year or two a situation where they cannot make ends meet," she said. "This will also greatly affect bus companies’ investment in maintaining stable, reliable and efficient service performance in the future as well as affect the public’s riding experience." Chan said handling fare increase applications has always made for relatively difficult decisions. "When we consider them, especially looking ahead, we very much hope to have some changes and optimisation in a broader direction," she said. Regarding suggestions that a fuel fund be set up for bus companies, or that a fuel surcharge adjustable up or down be levied, Chan pointed out that the government had already implemented a Franchised Bus Toll Exemption Fund - a financial account maintained by each franchised bus operator to hold money saved from government tunnel and road toll waivers. "If bus companies’ routes pass through some tolled tunnels or trunk roads, the tunnel fees we collect are placed with their respective bus companies," she said. "In fact, in the past, when handling bus companies’ fare increase applications, when we approved an increase, we would first use this toll-exemption fund to provide relief and reduction, as well as play a role in stabilising fare increases." She also urged the companies to expand non-fare revenue, such as developing more sightseeing routes and subletting depot charging facilities to other commercial vehicles for daytime charging.
 
 > 原文出處：[Mable Chan says bus fare hikes 'difficult but needed'](https://news.rthk.hk/rthk/en/component/k2/1881271-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Two die in 'targeted' gun attack at Milwaukee mosque
-
-*2026-12-12 12:36*
-
-Two die in 'targeted' gun attack at Milwaukee mosque
-
-2026-12-12 HKT 12:36
-
-A 19-year-old man armed with multiple weapons and wearing ballistic armour with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a “targeted attack” on the Muslim community, police said. The suspect wounded one person and fatally shot another in a parking lot outside the Milwaukee Islamic Dawah Center on Friday before he was shot by an observer and died of his injuries, Milwaukee police chief Jeffrey Norman said. Authorities have identified the shooter as Kaiden Fitterer. The attack occurred during Friday afternoon prayers. Ahmed Quereshi, a board member of the Islamic Society of Milwaukee, said over 200 people typically attend the weekly gathering, which features a sermon, or khutbah, followed by a congregational prayer. A document created before the attack by a writer identifying himself as Fitterer contains a litany of race-based grievances over what the man says are demographic changes in the United States harming the “white race”/ Fitterer, who writes that he grew up in rural Wisconsin, said he planned the attack for months and had quietly quit his job, been stockpiling weapons and planned to livestream his attack. The suspect had multiple firearms, Norman said. Authorities said they were aware of a video posted to social media purporting to show the shooting. The video begins with the person inside a car putting on a body camera and then driving and parking on a street near the mosque. The person gets out of the vehicle carrying a rifle. The shooter fires several times at someone sitting outside the mosque and then quickly moves to the front of the mosque and fires more rounds at an another person, who tries to take cover behind a brick column. Shortly after, the shooter falls to the ground and groans. Until the stream ends, people can be heard frantically calling for passersby to call 911. Norman called the person who shot the suspect “heroic,” saying they protected others from harm. Quereshi said the Dawah Center is one of the oldest mosques in the county. About half of the congregants at the centre, located on the north side of Milwaukee, are African-American, he said. Wisconsin governor-elect David Crowley, who lives in Milwaukee where he currently serves as county executive, said in a statement that he was “keeping the victims, their families, and the entire community” in his prayers. He also thanked first responders for their “swift response.” Police were increasing patrols at mosques across the country in response to the shooting, including in San Diego, where two teenagers shot and killed three people at a mosque earlier this year. (AP)
-
-Edited by Robert Kemp
-
-> 原文出處：[Two die in 'targeted' gun attack at Milwaukee mosque](https://news.rthk.hk/rthk/en/component/k2/1881247-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### New drug-approval system 'brings faster, cheaper care'
-
-*2026-12-12 12:31*
-
-The first approval under Hong Kong's primary evaluation system for drugs and medical products could come within the...
-
-New drug-approval system 'brings faster, cheaper care'
-
-2026-12-12 HKT 12:31
-
-The first approval under Hong Kong's primary evaluation system for drugs and medical products could come within the next couple of months, Secretary for Health Lo Chung-mau said on Saturday. The approval system, run by the newly opened Centre for Medical Products Regulation, is being introduced in phases. It currently covers new uses and forms of chemical drugs already registered in Hong Kong and aims to cover all drugs, including new chemical drugs and therapies, by 2030. Speaking on Commercial Radio, Lo said faster approvals would mean earlier access to new treatments, more choices, and eventually lower costs. Lo said he is confident that as Hong Kong builds up its drug development ecosystem, both international and mainland drugmakers will find the city an attractive place to register and seek approval for their products. "I'm quite confident that... the international pharma industry will find Hong Kong a very attractive place for its drug registration and approval," he said, adding that the system will also make Hong Kong a launchpad for the many innovative drugs, especially for cancer treatments, that the booming mainland is coming up with. Lo noted that Hong Kong's approval process for drugs and medical devices used to be passive, relying broadly on secondary evaluations based on overseas approvals. Through primary evaluations, the city aims to not only raise medical standards but also bring in more innovative treatments, especially new cancer therapies, Lo said. Historically, Hong Kong's secondary evaluation system required prior clearance from at least two overseas regulatory authorities before medicines could be used locally. In 2023, the city introduced the "1+" mechanism, which allows registrations to be made with approval from just one reference authority alongside local clinical data. Now, the primary evaluation process will allow local regulators to assess clinical data directly from scratch. "Now, it's not just earlier and better treatment for the patients. With more drug and device registration, there are more choices for our patients, and at the same time for our healthcare professionals," Lo said.
-
-Edited by Robert Kemp
-
-> 原文出處：[New drug-approval system 'brings faster, cheaper care'](https://news.rthk.hk/rthk/en/component/k2/1881264-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

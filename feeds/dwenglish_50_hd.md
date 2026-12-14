@@ -1,3 +1,15 @@
+### UK blames Russia for energy sector cyberattack, sanctions spy unit
+
+*2026-12-14 08:50*
+
+A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.
+
+標籤：News
+
+> 原文出處：[UK blames Russia for energy sector cyberattack, sanctions spy unit](https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Germany news: Merz calls on Xi to help end Ukraine conflict
 
 *2026-12-14 07:32*
@@ -583,15 +595,3 @@ Reports of a complete breakdown in the Russia-North Korea relationship may be ov
 標籤：World
 
 > 原文出處：[Are Russia and North Korea no longer partners?](https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### AfD in charge: What will change in Saxony-Anhalt?
-
-*2026-12-08 14:48*
-
-The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. Here's what the far-right party has in store.
-
-標籤：Germany
-
-> 原文出處：[AfD in charge: What will change in Saxony-Anhalt?](https://www.dw.com/en/afd-in-charge-what-will-change-in-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準

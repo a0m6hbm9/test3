@@ -30,7 +30,7 @@ The prime minister says he will demand an immediate ceasefire in Ukraine in any 
 ---
 ### BP agrees $3.6bn deal to exit North Sea after 60 years
 
-*2026-12-14 07:54*
+*2026-12-14 08:45*
 
 The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
 
@@ -58,6 +58,16 @@ The national inquiry is beginning a week of hearings - but continues to face sce
 
 
 ---
+### Man City appeal against financial breaches verdict set to start
+
+*2026-12-14 08:44*
+
+Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.
+
+> 原文出處：[Man City appeal against financial breaches verdict set to start](https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma
 
 *2026-12-14 01:09*
@@ -78,16 +88,6 @@ Dozens are believed to be trapped as the quake in Gansu collapsed buildings and 
 
 
 ---
-### Defensive shambles and missed chances - Man Utd survival in serious doubt
-
-*2026-12-13 23:23*
-
-Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.
-
-> 原文出處：[Defensive shambles and missed chances - Man Utd survival in serious doubt](https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Anthropic boss says 'we don't know how' AI models work
 
 *2026-12-14 04:45*
@@ -98,13 +98,23 @@ Manchester United are facing up to the real prospect of being bottom of the Prem
 
 
 ---
-### 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
+### Should I ask my family to pay towards Christmas dinner?
 
 *2026-12-14 00:01*
 
 Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
 
-> 原文出處：['There's no stigma in asking': How to split the cost of Christmas dinner without falling out](https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Should I ask my family to pay towards Christmas dinner?](https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Defensive shambles and missed chances - Man Utd survival in serious doubt
+
+*2026-12-13 23:23*
+
+Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.
+
+> 原文出處：[Defensive shambles and missed chances - Man Utd survival in serious doubt](https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -145,6 +155,16 @@ Archie Goodburn is presented the Helen Rollason Award after his impassioned plea
 Find out who was honoured at the BBC Sports Personality of the Year 2026 awards show.
 
 > 原文出處：[All of the winners from Sports Personality 2026](https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Andy was given HIV from infected blood aged seven – now he's got weeks to live
+
+*2026-12-14 06:21*
+
+The musician and campaigner was given infected blood at a children's hospital when he was aged seven.
+
+> 原文出處：[Andy was given HIV from infected blood aged seven – now he's got weeks to live](https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -295,13 +315,3 @@ The Buffalo Bills bounce back to beat the Green Bay Packers while the San Franci
 Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.
 
 > 原文出處：[Aston Martin ditch sponsor that supplies Israeli army](https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 'Brain team & the professor' - how Hull City are defying the odds
-
-*2026-12-14 06:41*
-
-As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.
-
-> 原文出處：['Brain team & the professor' - how Hull City are defying the odds](https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

@@ -78,6 +78,22 @@
 
 
 ---
+### 胡志明市加强与新加坡、马来西亚合作
+
+*2026-12-14 16:00｜方南*
+
+12月14日上午，党中央政治局委员、胡志明市市委书记陈留光会见访越并开展工作的新加坡国防部政务部长朱倍庆 （Desmond Choo Pey Ching）；同时会见任期届满、前来辞行的马来西亚驻胡志明市总领事菲尔道兹·本·奥斯曼（Firdauz Bin Othman）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：胡志明市、新加坡、马来西亚、越新合作关系、越马全面战略伙伴关系、陈留光、朱倍庆、菲尔道兹·本·奥斯曼、数字化转型合作、胡志明市外国投资
+
+> 原文出處：[胡志明市加强与新加坡、马来西亚合作](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%8A%A0%E5%BC%BA%E4%B8%8E%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E5%90%88%E4%BD%9C-post147692.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 政府总理黎明兴出席2027年医疗卫生工作部署会议
 
 *2026-12-14 13:00｜玉蓉*
@@ -91,22 +107,6 @@
 標籤：政府总理、黎明兴、2027年医疗卫生工作部署会议、卫生部长、陶红兰、党“十四大”决议、基层医疗网络、定期健康检查计划、数字化转型、西贡解放日报
 
 > 原文出處：[政府总理黎明兴出席2027年医疗卫生工作部署会议](https://cn.sggp.org.vn/%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E5%87%BA%E5%B8%AD2027%E5%B9%B4%E5%8C%BB%E7%96%97%E5%8D%AB%E7%94%9F%E5%B7%A5%E4%BD%9C%E9%83%A8%E7%BD%B2%E4%BC%9A%E8%AE%AE-post147675.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-*2026-12-14 10:36｜更新：2026-12-14 10:51*
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fpotal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-6517-2855.jpg&q=75" alt="越南外交部原副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南外交部原副部长、前驻美国大使范光荣。图自越通社</em></p>
-
-越南党中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
-
-標籤：苏林、总书记、国家主席、迈阿密、Jadestone Energy、阿德尔·沙乌奇、Carlyle Aviation Partners、亚历山大·拉斯纳瓦德、西贡解放日报
-
-> 原文出處：[党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%9C%A8%E7%BE%8E%E5%9B%BD%E4%BC%9A%E8%A7%81jadestone-energy%E5%92%8Ccarlyle-aviation-partners%E5%85%AC%E5%8F%B8%E8%B4%9F%E8%B4%A3%E4%BA%BA-post147674.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -254,6 +254,22 @@
 
 
 ---
+### 越南国内咖啡价格大幅下跌，失守每公斤7万元关口。
+
+*2026-12-14 11:33｜更新：2026-12-14 16:02｜碧红、明恆*
+
+越南国内咖啡价格跟随国际市场走低，越南和巴西供应充足的预期进一步加大价格下行压力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：越南咖啡、咖啡价格、德乐省、嘉莱省、林同省、西原地区、巴西咖啡、阿拉比卡咖啡、罗布斯塔咖啡、咖啡出口
+
+> 原文出處：[越南国内咖啡价格大幅下跌，失守每公斤7万元关口。](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E5%86%85%E5%92%96%E5%95%A1%E4%BB%B7%E6%A0%BC%E5%A4%A7%E5%B9%85%E4%B8%8B%E8%B7%8C%E5%A4%B1%E5%AE%88%E6%AF%8F%E5%85%AC%E6%96%A47%E4%B8%87%E5%85%83%E5%85%B3%E5%8F%A3-post147669.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 12月14日汇率：美元汇率一律上涨
 
 *2026-12-14 10:07｜更新：2026-12-14 14:21｜黎芳／越通社*
@@ -318,22 +334,6 @@
 
 
 ---
-### 慈裕医院启用400张医保服务病床
-
-*2026-12-13 11:04｜更新：2026-12-13 17:02｜诚山*
-
-12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
-
-越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
-
-標籤：慈裕医院、医保服务病床、医疗保险、医院改造升级、诊疗质量、现代化医疗设施、医疗服务公平性、卫生部长陶红兰、医院管理效能、患者护理质量
-
-> 原文出處：[慈裕医院启用400张医保服务病床](https://cn.sggp.org.vn/%E6%85%88%E8%A3%95%E5%8C%BB%E9%99%A2%E5%90%AF%E7%94%A8400%E5%BC%A0%E5%8C%BB%E4%BF%9D%E6%9C%8D%E5%8A%A1%E7%97%85%E5%BA%8A-post147636.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### SIU大学第三届“东方之行”文化节精彩纷呈
 
 *2026-12-13 14:08｜更新：2026-12-13 14:51｜小宇*
@@ -366,35 +366,19 @@
 
 
 ---
-### 越南河粉荟萃 南北风味开启香飘世界新征程
+### 慈裕医院启用400张医保服务病床
 
-*2026-12-13 08:40｜更新：2026-12-13 12:24*
+*2026-12-13 11:04｜更新：2026-12-13 17:02｜诚山*
 
-从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
+12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_03%2Fvf-5924-4316.jpg&q=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div><p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
-《绽放 VI——从实验到现实》展览再现科学知识向现实生活应用转化的历程
+越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
-標籤：2026年越南河粉日、越南河粉文化、南北河粉风味、越南美食国际推广、全球河粉地图、美食旅游数字化、新定坊数字化美食旅游地图、百万碗河粉活动、传统餐饮数字化转型、全国越南河粉周
+標籤：慈裕医院、医保服务病床、医疗保险、医院改造升级、诊疗质量、现代化医疗设施、医疗服务公平性、卫生部长陶红兰、医院管理效能、患者护理质量
 
-> 原文出處：[越南河粉荟萃 南北风味开启香飘世界新征程](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%B2%B3%E7%B2%89%E8%8D%9F%E8%90%83-%E5%8D%97%E5%8C%97%E9%A3%8E%E5%91%B3%E5%BC%80%E5%90%AF%E9%A6%99%E9%A3%98%E4%B8%96%E7%95%8C%E6%96%B0%E5%BE%81%E7%A8%8B-post147631.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南国内咖啡价格大幅下跌，失守每公斤7万元关口。
-
-*2026-12-14 11:33｜碧红、明恆*
-
-越南国内咖啡价格跟随国际市场走低，越南和巴西供应充足的预期进一步加大价格下行压力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：越南咖啡、咖啡价格、德乐省、嘉莱省、林同省、西原地区、巴西咖啡、阿拉比卡咖啡、罗布斯塔咖啡、咖啡出口
-
-> 原文出處：[越南国内咖啡价格大幅下跌，失守每公斤7万元关口。](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E5%86%85%E5%92%96%E5%95%A1%E4%BB%B7%E6%A0%BC%E5%A4%A7%E5%B9%85%E4%B8%8B%E8%B7%8C%E5%A4%B1%E5%AE%88%E6%AF%8F%E5%85%AC%E6%96%A47%E4%B8%87%E5%85%83%E5%85%B3%E5%8F%A3-post147669.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[慈裕医院启用400张医保服务病床](https://cn.sggp.org.vn/%E6%85%88%E8%A3%95%E5%8C%BB%E9%99%A2%E5%90%AF%E7%94%A8400%E5%BC%A0%E5%8C%BB%E4%BF%9D%E6%9C%8D%E5%8A%A1%E7%97%85%E5%BA%8A-post147636.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -791,3 +775,19 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 標籤：越南、国际防务展、河内、嘉林机场、欧越、全面战略伙伴关系、欧盟、法国驻越南大使、意大利驻越南大使、国防工业合作
 
 > 原文出處：[越南2026年国际防务展赢得国际合作伙伴好评](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%972026%E5%B9%B4%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B5%A2%E5%BE%97%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%A5%BD%E8%AF%84-post147625.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 手机充电时发生爆炸 12岁男童痛失右眼球
+
+*2026-12-13 18:42｜玉蓉*
+
+手机在充电过程中突然爆炸，导致一名男童双眼及双手严重受伤。患儿被迫接受右眼球摘除手术，一节手指断离，其余手指亦遭受重创。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+
+越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
+
+標籤：老街省全科医院、中央眼科医院、眼球、眼角膜、充电、易燃物品、发生爆炸、摘除手术
+
+> 原文出處：[手机充电时发生爆炸 12岁男童痛失右眼球](https://cn.sggp.org.vn/%E6%89%8B%E6%9C%BA%E5%85%85%E7%94%B5%E6%97%B6%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8-12%E5%B2%81%E7%94%B7%E7%AB%A5%E7%97%9B%E5%A4%B1%E5%8F%B3%E7%9C%BC%E7%90%83-post147656.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準

@@ -1,3 +1,43 @@
+### UK accuses Russia of cyberattack on energy sector
+
+*2026-12-14 16:49*
+
+UK accuses Russia of cyberattack on energy sector
+
+2026-12-14 HKT 16:49
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881472_1_20261214164941.jpg&q=75" alt="British PM Andy Burnham says his government was &#x27;almost certain&#x27; Russia&#x27;s security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
+
+British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters
+
+Britain on Monday accused Russia of being behind a cyberattack on Britain's energy sector in June, as it announced sanctions against Moscow's FSB security services. British Prime Minister Andy Burnham's office said in a statement the FSB "almost certainly carried out an offensive cyber-attack against a target in Britain's energy sector". The attack was "the first known of its kind by the Russian state against the UK", the statement said. The impact was "limited", it said, and at no point threatened the country's energy supply. London attributed the targeting of its energy sector to the the FSB's Centre 16. The same Russian unit was behind an offensive cyber operation against Poland's energy grid in December 2025, it added. "The UK has sanctioned FSB Centre 16 in response. The government also took immediate action following the attack, to brief energy sector CEOs on what they need to do to protect their systems," the statement said. According to the UK government Russia is continuing to target the UK, European partners and Nato allies who support Ukraine through "hybrid activity including cyber, sabotage, arson, information manipulation and targeted lethal operations". "Russian aggression doesn't stop at Ukraine's borders. This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to," Burnham said in the statement. "We will not tolerate state-backed attacks on our critical infrastructure or on our allies," he added. Moscow's embassy in London said Russia had "no plans, reasons or intentions to attack the UK". The allegations comes as warnings also grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems. (Agencies)
+
+Edited by Tony Sabine
+
+> 原文出處：[UK accuses Russia of cyberattack on energy sector](https://news.rthk.hk/rthk/en/component/k2/1881472-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Three injured in Tsuen Wan food facility blast
+
+*2026-12-14 16:44*
+
+Three injured in Tsuen Wan food facility blast
+
+2026-12-14 HKT 16:44
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881470_1_20261214163504.jpg&q=75" alt="Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK"></div>
+
+Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK
+
+Police said at least three people were taken to hospital after a suspected explosion at a food production facility in Tsuen Wan on Monday afternoon. At around 3pm, officers received reports of an explosion at 88 Kwok Shui Road. The building, Sun Fung Centre, is an industrial building that supports food production, processing and wholesale operations. Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. Three women working in the building were injured. Two were unconscious when taken to hospital for emergency treatment, while the third remained conscious during transport. Firefighters arrived at the scene and largely extinguished the blaze, though smoke could still be seen emerging from the building.
+
+Edited by Tony Sabine
+
+> 原文出處：[Three injured in Tsuen Wan food facility blast](https://news.rthk.hk/rthk/en/component/k2/1881470-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### National academy vows full support for HK's I&T push
 
 *2026-12-14 16:03*
@@ -1985,43 +2025,3 @@ Mainland stocks rose on Thursday as investors shrugged off US rate hikes and int
 Edited by Edmond Fong
 
 > 原文出處：[HK stocks slip as mainland shrugs off new tech curbs](https://news.rthk.hk/rthk/en/component/k2/1881045-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Eight held over alleged HK$18m card-laundering ring
-
-*2026-12-10 16:48*
-
-Eight held over alleged HK$18m card-laundering ring
-
-2026-12-10 HKT 16:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881027_1_20261210143720.jpg&q=75" alt="Police say credit card data was transmitted remotely to the scammers. Photo: RTHK"></div>
-
-Police say credit card data was transmitted remotely to the scammers. Photo: RTHK
-
-Police said eight people have been arrested after officers dismantled a money-laundering syndicate suspected of processing over HK$18 million in crime proceeds obtained through stolen credit card information. The six men and two women are suspected of conspiracy to defraud and money laundering. They are made up of two alleged syndicate masterminds, four holders of fake merchant accounts and two people responsible for recruitment, officers said. Senior Inspector Choi Ho-yin, of the Hong Kong Island regional intelligence unit, said the police had received reports from multiple victims whose credit cards had not been lost but were suspected of being misused, involving more than HK$2 million. Investigators found that scammers posing as customer service or bank staff persuaded victims to download unknown mobile apps and enable the near-field communication function on their phones, then got them to place their credit cards near the scammers’ phones to enable malware to read the card data. "This data was then transmitted remotely to the scammers over the network," Choi said. "At the other end, in the money-laundering centre, the scammers used simulation devices to perform transaction verification on point-of-sale terminals. The whole method was like remote card swiping." The syndicate also recruited "mule" account holders and rented shop premises and made them look operational, deceiving financial institutions into issuing payment terminals for purported business use. The stolen card data was then used to conduct remote transactions, police said. Michael Chan, security and risk director at electronic payment platform AsiaPay, called on the industry to ensure terminals are issued only to contracted merchants and handed over to appropriate personnel. He said banks should watch out for inconsistencies in merchants’ operating patterns, transaction amounts and business hours. Chan also urged the public not to disclose personal information or respond to unknown text messages or emails.
-
-Edited by Edmond Fong
-
-> 原文出處：[Eight held over alleged HK$18m card-laundering ring](https://news.rthk.hk/rthk/en/component/k2/1881027-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Media reps get to nation's roots with Sun Yat-sen tour
-
-*2026-12-10 16:40*
-
-Media reps get to nation's roots with Sun Yat-sen tour
-
-2026-12-10 HKT 16:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881038_1_20261210164025.jpg&q=75" alt="Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen&#x27;s studies and revolutionary thinking. Photo: RTHK"></div>
-
-Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen's studies and revolutionary thinking. Photo: RTHK
-
-A delegation of Hong Kong media representatives visited Zhongshan on Thursday in a trip organised by the government's Working Group on Patriotic Education as part of events marking the 160th anniversary of the birth of Sun Yat-sen. The delegation visited the Memorial Hall of Sun Yat-sen's Former Residence and the Sun Yat-sen Memorial Hall. The working group said the trip was intended to deepen the patriotic sentiment of frontline journalists and to strengthen Hong Kong society's sense of national identity. Eliza Chan, convenor of the working group and an Executive Council member, said Sun had devoted his life to revitalising China and made outstanding contributions to the Chinese people and the nation. She noted that Zhongshan is Sun's hometown and preserves rich and precious historical relics and sites. Hong Kong has deep ties with Sun – it provided an important base for his studies and his revolutionary thinking, she pointed out, reflecting the city's shared destiny with the motherland. Chan said she hoped the media delegation would encourage more Hong Kong residents, teachers, students and organisations to travel to the Greater Bay Area and other mainland cities to gain a full understanding of the country's history and development achievements. She said the working group would continue to closely follow the national development agenda and to arrange educational study routes around important historical and cultural themes. Director of Information Services John Tse said the SAR government had held a number of commemorative events this year for Sun's birth anniversary and that the Zhongshan media delegation echoed those local activities. He said many schools and groups plan to hold one-day Greater Bay Area study trips at weekends to experience patriotic education and national history and culture, and that the media's own one-day trip could serve as a reference for their itineraries.
-
-Edited by Edmond Fong
-
-> 原文出處：[Media reps get to nation's roots with Sun Yat-sen tour](https://news.rthk.hk/rthk/en/component/k2/1881038-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
