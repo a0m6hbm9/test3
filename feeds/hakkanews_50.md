@@ -1,3 +1,83 @@
+### 《吳濁流全集》發表與朱宥勳對談　吳佩珍：注重將客語詞彙翻譯出來
+
+*2026-12-14 08:11｜李宥妍*
+
+![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-13-mom08382.webp?w=800&ssl=1&quality=75)
+
+【李宥妍／台北報導】《吳濁流全集》問世，《文訊》出版社13日邀請政治大學台灣文學研究所副教授吳佩珍、作家朱宥勳在台北紀州庵文學森林對談，提及鐵血詩人吳濁流在創作中看重「記錄歷史事件」更勝文學成就的取捨，並帶領參與者從私人書簡看吳老與台灣文學之母鍾肇政的互動及其背後時代意義。
+
+《吳濁流全集》計11卷23冊，分中文、日文兩部分，收錄吳濁流自1919年至1976年間作品，包含已出版的小說、散文、漢詩、評論及書簡、未發表手稿。擔任主編之一及日文翻譯的吳佩珍說明，其中收錄十篇未曾以日文出版的短篇小說，並且在翻譯上，特別注重將吳濁流以舊日文假名狀聲的客語標示出來，以客語羅馬字呈現。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-18-file-1794995466.webp?w=800&ssl=1&quality=75" alt="見證台灣歷史記憶！《吳濁流全集》問世 卓榮泰：補上客家文學重要拼圖"></div><p align="center"><em>見證台灣歷史記憶！《吳濁流全集》問世 卓榮泰：補上客家文學重要拼圖</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-13-mom08384.webp?w=800&ssl=1&quality=75" alt="《吳濁流全集》主編之一兼日文翻譯吳佩珍說明，本次在翻譯上，特別注重將吳濁流以舊日文假名狀聲的客語標示出來。"></div><p align="center"><em>《吳濁流全集》主編之一兼日文翻譯吳佩珍說明，本次在翻譯上，特別注重將吳濁流以舊日文假名狀聲的客語標示出來。</em></p>
+
+談及經典的《亞細亞的孤兒》，為書簡撰寫導讀的朱宥勳表示，該作的意象至今仍精準表達當代台灣的處境，在歷史和精神上的高度無庸置疑，但在小說的技藝上，吳濁流卻寧願記錄愈多歷史事件愈好，為了更大的目標犧牲藝術成就。「吳濁流也許覺得，少寫一件就少一件事被人記得！」
+
+吳佩珍則表示，閱讀《亞細亞的孤兒》1973年版的新中譯本，感覺寫得非常匆忙，原因是吳濁流在自序提到，有責任為下一代留下些什麼，因此甚至抓緊空襲來臨期間寫作，寫完幾章就藏在廚房，之後再運到其他地方保存；了解時代背景再讀文字，就能諒解為何章節安排看來潦草。
+
+朱宥勳說，《胡志明》、《亞細亞的孤兒》、《無花果》、《台灣連翹》其實是同一本書。其中《台灣連翹》跟《無花果》非常像，但二二八比例大幅提高，考慮言論審查等原因，吳濁流囑咐要在他去世十年後才能出版。
+
+作為「鐵血詩人」吳濁流不只批判外來的日本殖民政府，對台灣知識分子的批判力道絲毫不減。吳佩珍說，吳老是一個辛辣的人，大家可以去讀他的評論，他不太包裝言詞。「比如他會說你們（台灣知識分子）誰家沒有童養媳、嫁女兒不收聘金？」
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-13-mom08387.webp?w=800&ssl=1&quality=75" alt="作家朱宥勳為《吳濁流全集》的書簡卷撰寫導讀，帶領讀者看見時代意義。李宥妍攝"></div><p align="center"><em>作家朱宥勳為《吳濁流全集》的書簡卷撰寫導讀，帶領讀者看見時代意義。李宥妍攝</em></p>
+
+朱宥勳也談及吳濁流與與後輩鍾肇政的相遇相知，從書信中可知，吳濁流和鍾肇政討論後來對台灣文學影響至深的《台灣文藝》命名時，起初想取名為「青年文藝」，後來大膽採用鍾肇政的意見，直接叫做《台灣文藝》以彰顯台灣的主體性以及推廣台灣文學的企圖。
+
+朱宥勳指出，這樣的命名其實很有風險，「當時（國民政府）的言論審查並非全有全無，而是你不知道紅線在哪，就像如今的中國。」朱宥勳說，或許是因為這樣，《台灣文藝》的封面聰明地使用龍的圖騰，試圖淡化本土的意識形態，取得某種平衡。
+
+兩人的相識之所以傳為美談，朱宥勳說，吳濁流作為前輩連結了日治時期用日文寫作的作家，而鍾肇政則連結了戰後的本土作家。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-13-mom08397.webp?w=800&ssl=1&quality=75" alt="吳濁流創辦的《台灣文藝》，封面使用龍的圖騰，聰明地淡化本土的意識形態，取得平衡。李宥妍攝"></div><p align="center"><em>吳濁流創辦的《台灣文藝》，封面使用龍的圖騰，聰明地淡化本土的意識形態，取得平衡。李宥妍攝</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=800&ssl=1&quality=75" alt="客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-2026-1.webp?w=800&ssl=1&quality=75" alt="楊國鑫／竹塹城東的人，怎麼這麼愛打來打去"></div><p align="center"><em>楊國鑫／竹塹城東的人，怎麼這麼愛打來打去</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-1-1.webp?w=800&ssl=1&quality=75" alt="楊國鑫／吳濁流的小說，愈讀愈有味道"></div><p align="center"><em>楊國鑫／吳濁流的小說，愈讀愈有味道</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-28-05012026-e1795602509141.webp?w=800&ssl=1&quality=75" alt="「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出"></div><p align="center"><em>「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-23-20262026-1-0.webp?w=800&ssl=1&quality=75" alt="2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主"></div><p align="center"><em>2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-17-1.webp?w=800&ssl=1&quality=70" alt="楊國鑫／吳濁流的不朽文學 《亞細亞的孤兒》、《無花果》與《台灣連翹》"></div><p align="center"><em>楊國鑫／吳濁流的不朽文學 《亞細亞的孤兒》、《無花果》與《台灣連翹》</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-13-2026.webp?w=800&ssl=1&quality=75" alt="何來美／民主選舉打破省籍、族群籓籬"></div><p align="center"><em>何來美／民主選舉打破省籍、族群籓籬</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-09-1-1.webp?w=800&ssl=1&quality=70" alt="楊國鑫／吳濁流小說〈狡猿〉刻劃人性 六句俗諺道盡人情世故"></div><p align="center"><em>楊國鑫／吳濁流小說〈狡猿〉刻劃人性 六句俗諺道盡人情世故</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-09-1.webp?w=800&ssl=1&quality=75" alt="《焗腦人》描寫苗栗樟腦產業 奪鍾肇政文學獎長篇小說首獎"></div><p align="center"><em>《焗腦人》描寫苗栗樟腦產業 奪鍾肇政文學獎長篇小說首獎</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-1-2.webp?w=800&ssl=1&quality=75" alt="甘耀明《我的鴉鵲公主》獲金典獎 評審肯定母語書寫"></div><p align="center"><em>甘耀明《我的鴉鵲公主》獲金典獎 評審肯定母語書寫</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-1.webp?w=800&ssl=1&quality=75" alt="楊國鑫／吳濁流小說〈狡猿〉的鄉土智慧——十個道地詞彙的文化記憶"></div><p align="center"><em>楊國鑫／吳濁流小說〈狡猿〉的鄉土智慧——十個道地詞彙的文化記憶</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-5.webp?w=800&ssl=1&quality=75" alt="林生祥開唱揪淺堤、9m88、Leo王 高雄場將端「塵封隱藏歌單」"></div><p align="center"><em>林生祥開唱揪淺堤、9m88、Leo王 高雄場將端「塵封隱藏歌單」</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-4.webp?w=800&ssl=1&quality=75" alt="動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱"></div><p align="center"><em>動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2027fb.webp?w=800&ssl=1&quality=75" alt="台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾"></div><p align="center"><em>台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1796728479651.webp?w=800&ssl=1&quality=75" alt="A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】"></div><p align="center"><em>A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796629780.webp?w=800&ssl=1&quality=75" alt="全國嘻哈擂台賽在新竹！YoungWhite &amp; ZUBO 封王抱走5萬獎金"></div><p align="center"><em>全國嘻哈擂台賽在新竹！YoungWhite &amp; ZUBO 封王抱走5萬獎金</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796388761.webp?w=800&ssl=1&quality=75" alt="陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天"></div><p align="center"><em>陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796387843.webp?w=800&ssl=1&quality=75" alt="語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路"></div><p align="center"><em>語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-emma.webp?w=800&ssl=1&quality=75" alt="胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡"></div><p align="center"><em>胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-1-1.webp?w=800&ssl=1&quality=75" alt="黃珮舒專輯《其島》大膽丟譜突破自我 手風琴大師助唱「四海大平安」"></div><p align="center"><em>黃珮舒專輯《其島》大膽丟譜突破自我 手風琴大師助唱「四海大平安」</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-2026pokemon-go-tour2-1.webp?w=800&ssl=1&quality=70" alt="Pokémon GO Tour明年重返高雄 異色毒貝比初登場"></div><p align="center"><em>Pokémon GO Tour明年重返高雄 異色毒貝比初登場</em></p>
+
+標籤：亞細亞的孤兒、台灣連翹、吳佩珍、吳濁流、吳濁流全集、國民政府、小說、戰後、戰後本土作家、散文
+
+> 原文出處：[《吳濁流全集》發表與朱宥勳對談　吳佩珍：注重將客語詞彙翻譯出來](https://hakkanews.tw/2026/12/14/317475/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【寫客文】馬陵小海
 
 *2026-12-13 08:01｜李宥妍*
@@ -424,6 +504,8 @@
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div><p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-13-mom08382.webp?w=800&ssl=1&quality=75" alt="《吳濁流全集》發表與朱宥勳對談 吳佩珍：注重將客語詞彙翻譯出來"></div><p align="center"><em>《吳濁流全集》發表與朱宥勳對談 吳佩珍：注重將客語詞彙翻譯出來</em></p>
+
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-acca.webp?w=800&ssl=1&quality=1" alt="中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝"></div><p align="center"><em>中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-2.webp?w=800&ssl=1&quality=60" alt="全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠"></div><p align="center"><em>全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠</em></p>
@@ -439,8 +521,6 @@
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-0-2.webp?w=800&ssl=1&quality=75" alt="客座教授安烈炫／廖玉嬋：全球化下的客家認同"></div><p align="center"><em>客座教授安烈炫／廖玉嬋：全球化下的客家認同</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-4.webp?w=800&ssl=1&quality=75" alt="伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容"></div><p align="center"><em>伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796972130.webp?w=800&ssl=1&quality=75" alt="你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
 
@@ -630,6 +710,8 @@
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-04-2026-1.webp?w=800&ssl=1&quality=75" alt="「講客號」開進屏東狂客音樂祭 羅時豐、周蕙、韋禮安週末飆唱"></div><p align="center"><em>「講客號」開進屏東狂客音樂祭 羅時豐、周蕙、韋禮安週末飆唱</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-13-mom08382.webp?w=800&ssl=1&quality=75" alt="《吳濁流全集》發表與朱宥勳對談 吳佩珍：注重將客語詞彙翻譯出來"></div><p align="center"><em>《吳濁流全集》發表與朱宥勳對談 吳佩珍：注重將客語詞彙翻譯出來</em></p>
+
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2027fb.webp?w=800&ssl=1&quality=75" alt="台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾"></div><p align="center"><em>台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1796728479651.webp?w=800&ssl=1&quality=75" alt="A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】"></div><p align="center"><em>A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】</em></p>
@@ -647,8 +729,6 @@
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-2026pokemon-go-tour2-1.webp?w=800&ssl=1&quality=70" alt="Pokémon GO Tour明年重返高雄 異色毒貝比初登場"></div><p align="center"><em>Pokémon GO Tour明年重返高雄 異色毒貝比初登場</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-a16-1.webp?w=800&ssl=1&quality=70" alt="桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊"></div><p align="center"><em>桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-202611-1-0.webp?w=800&ssl=1&quality=75" alt="胡瓜當年借11萬趕辦婚禮 小禎意外揭爸媽婚姻秘辛"></div><p align="center"><em>胡瓜當年借11萬趕辦婚禮 小禎意外揭爸媽婚姻秘辛</em></p>
 
 標籤：9m88、Leo王、MC JJ、交工樂隊、人生如電、張耀仁、林生祥、楊大正、淺堤、演唱會
 
@@ -1480,88 +1560,6 @@
 
 
 ---
-### 台灣11月新生兒7923人　總人口連35個月負成長
-
-*2026-12-10 15:31｜蔡依璇*
-
-![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=800&ssl=1&quality=70)
-
-【生活中心／綜合報導】內政部統計，截至今年11月底，台灣人口數為2319萬7511人，總人口數較10月減少6489人，人口連續35個月負成長；11月新生兒為7923人，較10月減少112人，今年1至11月的新生兒共8萬5404人。
-
-內政部今（10）天公布2026年11月戶口統計資料，11月底人口數為2319萬7511人，與去年同月比較減少10萬8574人，平均每天減少297.46人，與上月比較減少6489人。
-
-新生兒方面，11月出生數為7923人，約每5.5分鐘出生一個嬰兒，折合年粗出生率為千分之4.15，較去年同月減少23人，較上月減少112人。
-
-就縣市別言，粗出生率最高為台東縣千分之6.46，其次為澎湖縣千分之6.39，再其次為雲林縣千分之5.41；最低為基隆市千分之2.28，其次為嘉義縣千分之3.20，再其次為台南市千分之3.65。
-
-死亡數部分，11月人口死亡數為1萬6676人，平均約每2.6分鐘1人死亡，折合年粗死亡率為千分之8.75，較去年同月增加1905人，較上月減少717人。就縣市別言，粗死亡率最高為嘉義縣千分之12.74，其次為台東縣千分之12.62，再其次為屏東縣千分之12.27；最低為連江縣千分之2.68，其次為新竹縣千分之7.14，再其次為桃園市千分之7.19。
-
-以今年前11月累積數字來看，死亡數18萬2879人，出生數8萬5404人，死亡人數超過出生數的2倍。
-
-攸關社會增加的遷入遷出人口部分，11月遷入人口數為5萬1835人，較去年同月減少7861人，較上月增加1276人；遷出人口數為4萬9571人，較去年同月減少8068人，較上月減少881人，淨遷入人口數為2264人。
-
-出生人數減死亡人數後，可計算出「人口自然增加」，台灣11月人口自然增加為負8753人（出生7923人減死亡1萬6676人）。
-
-此外，根據世界衛生組織定義，65歲以上老年人口占總人口比率達到7%時稱為「高齡化社會」，達到14%是「高齡社會」，若達20%稱為「超高齡社會」。
-
-就台灣人口數年齡層而言，11月底0至14歲人口數為258萬5546人，占總人口比率11.15%；15至64歲人口數為1576萬9367人，占67.98%；65歲以上人口數為484萬2598人，占20.88%。
-
-就縣市別言，0至14歲人口比率最高為新竹市14.61%，最低為金門縣7.48%；15至64歲人口比率最高為連江縣73.00%，最低為台北市63.44%；65歲以上人口比率最高為台北市25.04%，最低為新竹縣15.66%。
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-4.webp?w=800&ssl=1&quality=75" alt="伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容"></div><p align="center"><em>伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-2.webp?w=800&ssl=1&quality=75" alt="全越僅3000人！台灣媳婦返鄉尋母語 搶救「布依族」文化危機"></div><p align="center"><em>全越僅3000人！台灣媳婦返鄉尋母語 搶救「布依族」文化危機</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-2.webp?w=800&ssl=1&quality=75" alt="何來美／親生子毋當荷包錢"></div><p align="center"><em>何來美／親生子毋當荷包錢</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/04/2026-04-22-pregnant-woman-holds-hands-on-belly-pregnancy-ma-2026-03-19-23-01-35-utc.webp?w=800&ssl=1&quality=75" alt="勞動部提產假12週加產檢假10天 拚明年初上路"></div><p align="center"><em>勞動部提產假12週加產檢假10天 拚明年初上路</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-30-1-1.webp?w=800&ssl=1&quality=75" alt="【寫客文】高齡化社會个看法"></div><p align="center"><em>【寫客文】高齡化社會个看法</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-16-file-1792139187-e1792140161701.webp?w=800&ssl=1&quality=75" alt="台東健康關懷導入AR互動、Switch體感遊戲 首創健身教練陪獨居長者訓練"></div><p align="center"><em>台東健康關懷導入AR互動、Switch體感遊戲 首創健身教練陪獨居長者訓練</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-08-file-1791440406.webp?w=800&ssl=1&quality=75" alt="全台人口連33個月負成長 高齡人口破480萬"></div><p align="center"><em>全台人口連33個月負成長 高齡人口破480萬</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-25-1-3.webp?w=800&ssl=1&quality=45" alt="衛福部大幅度組改 新增兒家署、社照署與2行政法人"></div><p align="center"><em>衛福部大幅度組改 新增兒家署、社照署與2行政法人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-24-1-3.webp?w=800&ssl=1&quality=70" alt="2025年國人平均壽命81.27歲！女比男多活近7年、台北人最長壽"></div><p align="center"><em>2025年國人平均壽命81.27歲！女比男多活近7年、台北人最長壽</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-19-202620-12-1.webp?w=800&ssl=1&quality=75" alt="高鐵通車20年造就「高鐵市」！青埔、竹北掀嬰兒潮 翻轉全台12站風貌"></div><p align="center"><em>高鐵通車20年造就「高鐵市」！青埔、竹北掀嬰兒潮 翻轉全台12站風貌</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-10-202631-2-1.webp?w=800&ssl=1&quality=70" alt="台灣人口連31個月負成長 死亡人數已超過出生數2倍"></div><p align="center"><em>台灣人口連31個月負成長 死亡人數已超過出生數2倍</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-31-2026-1-4.webp?w=800&ssl=1&quality=75" alt="李慧宜／老吾老以及幼無幼"></div><p align="center"><em>李慧宜／老吾老以及幼無幼</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=800&ssl=1&quality=75" alt="客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796972130.webp?w=800&ssl=1&quality=75" alt="你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=800&ssl=1&quality=75" alt="美麗島47週年 蕭美琴：台灣人將自由民主抱更緊"></div><p align="center"><em>美麗島47週年 蕭美琴：台灣人將自由民主抱更緊</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65" alt="雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐"></div><p align="center"><em>雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796385697.webp?w=800&ssl=1&quality=75" alt="徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」"></div><p align="center"><em>徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75" alt="普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律"></div><p align="center"><em>普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-8.webp?w=800&ssl=1&quality=75" alt="客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施"></div><p align="center"><em>客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/03/2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp?w=800&ssl=1&quality=75" alt="選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢"></div><p align="center"><em>選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-03-ncc-3.webp?w=800&ssl=1&quality=75" alt="來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165"></div><p align="center"><em>來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165</em></p>
-
-標籤：11月新生兒、人口、人口統計、人口自然增加、人口遷徙、內政部統計、出生人數、台灣人口、少子化、死亡人數
-
-> 原文出處：[台灣11月新生兒7923人　總人口連35個月負成長](https://hakkanews.tw/2026/12/10/317188/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 台灣紅龍果登上日本小學營養午餐　茨城縣590名師生讚清甜爽口
 
 *2026-12-11 14:25｜廖文琪*
@@ -2308,6 +2306,8 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-0.webp?w=800&ssl=1&quality=75" alt="海拔近2千公尺！台中梨山最高耶誕樹12/5點燈"></div><p align="center"><em>海拔近2千公尺！台中梨山最高耶誕樹12/5點燈</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-13-mom08382.webp?w=800&ssl=1&quality=75" alt="《吳濁流全集》發表與朱宥勳對談 吳佩珍：注重將客語詞彙翻譯出來"></div><p align="center"><em>《吳濁流全集》發表與朱宥勳對談 吳佩珍：注重將客語詞彙翻譯出來</em></p>
+
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-5.webp?w=800&ssl=1&quality=75" alt="林生祥開唱揪淺堤、9m88、Leo王 高雄場將端「塵封隱藏歌單」"></div><p align="center"><em>林生祥開唱揪淺堤、9m88、Leo王 高雄場將端「塵封隱藏歌單」</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796629780.webp?w=800&ssl=1&quality=75" alt="全國嘻哈擂台賽在新竹！YoungWhite &amp; ZUBO 封王抱走5萬獎金"></div><p align="center"><em>全國嘻哈擂台賽在新竹！YoungWhite &amp; ZUBO 封王抱走5萬獎金</em></p>
@@ -2325,8 +2325,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-27-1-3.webp?w=800&ssl=1&quality=75" alt="張惠妹新歌〈不情之請〉曝光 明年唱進台積電"></div><p align="center"><em>張惠妹新歌〈不情之請〉曝光 明年唱進台積電</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-202611-1-0.webp?w=800&ssl=1&quality=75" alt="胡瓜當年借11萬趕辦婚禮 小禎意外揭爸媽婚姻秘辛"></div><p align="center"><em>胡瓜當年借11萬趕辦婚禮 小禎意外揭爸媽婚姻秘辛</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-momo-1.webp?w=800&ssl=1&quality=75" alt="頭戴笠嫲、開口就是客家味 社群創作者Momo靠「客家國語」闖新路"></div><p align="center"><em>頭戴笠嫲、開口就是客家味 社群創作者Momo靠「客家國語」闖新路</em></p>
 
 標籤：icyball冰球樂團、偶像男團ARKis、公館青少年、卡司、台中、台中市、周湯豪、水湳中央公園、演出、理想混蛋
 
@@ -2492,83 +2490,85 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 
 ---
-### 全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金
+### 台灣11月新生兒7923人　總人口連35個月負成長
 
-*2026-12-07 15:49｜洪藝晅*
+*2026-12-10 15:31｜蔡依璇*
 
-![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796629780.webp?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=800&ssl=1&quality=70)
 
-【生活中心／綜合報導】由新竹縣政府教育局主辦的新竹縣第三屆全國嘻哈擂台賽《Mic Check：開麥即戰》，上週六（5日）在遠東百貨竹北店1樓戶外廣場熱烈開戰，近200位創作者歷經嚴格海選後，最終由單人賽道14位選手及團體賽道8組團隊進入總決賽舞台。單人賽道由郭鎮源／OneTake奪得冠軍寶座，抱回獎金3萬5000元；團體賽道由YoungWhite & ZUBO強勢封王，抱回5萬元獎金，冠軍除了獲得豐厚獎金，還有專屬原創歌曲MV拍攝全額資助。
+【生活中心／綜合報導】內政部統計，截至今年11月底，台灣人口數為2319萬7511人，總人口數較10月減少6489人，人口連續35個月負成長；11月新生兒為7923人，較10月減少112人，今年1至11月的新生兒共8萬5404人。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-e1d079dc-53f5-41db-9ce4-944926e2b205.webp?w=800&ssl=1&quality=75" alt="單人賽道、團體賽道及「未來之聲獎」得獎者齊聚舞台合影，共享獲獎榮耀。新竹縣政府提供"></div><p align="center"><em>單人賽道、團體賽道及「未來之聲獎」得獎者齊聚舞台合影，共享獲獎榮耀。新竹縣政府提供</em></p>
+內政部今（10）天公布2026年11月戶口統計資料，11月底人口數為2319萬7511人，與去年同月比較減少10萬8574人，平均每天減少297.46人，與上月比較減少6489人。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-e7b007f7-8e3b-4c9a-a997-0cc8ed616a4f.webp?w=800&ssl=1&quality=75" alt="本屆賽事邀集三位重量級嘻哈音樂人擔任評審，從歌詞創作、饒舌技巧及舞台表現等面向進行專業評選，發掘具潛力的新生代嘻哈人才。新竹縣政府提供"></div><p align="center"><em>本屆賽事邀集三位重量級嘻哈音樂人擔任評審，從歌詞創作、饒舌技巧及舞台表現等面向進行專業評選，發掘具潛力的新生代嘻哈人才。新竹縣政府提供</em></p>
+新生兒方面，11月出生數為7923人，約每5.5分鐘出生一個嬰兒，折合年粗出生率為千分之4.15，較去年同月減少23人，較上月減少112人。
 
-本屆決賽選手背景橫跨多元領域，創作題材與曲風更展現極高成熟度。賽場上有擅長West Coast與G-Funk律動、曾自發創作籃球應援曲將饒舌融入運動文化的創作者，也有排灣族青年以族名作為藝名、自幼投入創作並發行個人Mixtape；此外，更有斜槓跨足音樂創作與手作甜點品牌的創作者，以及首度站上實戰舞台累積經驗的大學生新秀。今年參賽年齡層跨度極廣，甚至有年僅11歲及12歲的青少年組團闖進決賽，展現新世代對嘻哈音樂的純粹熱愛與無限創作潛能。
+就縣市別言，粗出生率最高為台東縣千分之6.46，其次為澎湖縣千分之6.39，再其次為雲林縣千分之5.41；最低為基隆市千分之2.28，其次為嘉義縣千分之3.20，再其次為台南市千分之3.65。
 
-本屆決賽邀集三位台灣嘻哈指標性評審坐鎮並帶來震撼演出。由嘻哈學院派先驅「老莫 ILL MO」、Multiverse Music主理人「Macdella」，以及被譽為風格教科書的實力派饒舌歌手「BG8LOCC 蛋頭」接力登台，展現截然不同的音樂張力；其中，老莫與蛋頭更首度在現場攜手演繹為本屆賽事量身打造的主題曲《DROP》，也將現場氣氛推向最高潮。
+死亡數部分，11月人口死亡數為1萬6676人，平均約每2.6分鐘1人死亡，折合年粗死亡率為千分之8.75，較去年同月增加1905人，較上月減少717人。就縣市別言，粗死亡率最高為嘉義縣千分之12.74，其次為台東縣千分之12.62，再其次為屏東縣千分之12.27；最低為連江縣千分之2.68，其次為新竹縣千分之7.14，再其次為桃園市千分之7.19。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-fa0a7ac0-147c-4dc3-ac68-db44d174ea56.webp?w=800&ssl=1&quality=75" alt="本屆賽事邀集三位重量級嘻哈音樂人擔任評審，從歌詞創作、饒舌技巧及舞台表現等面向進行專業評選，發掘具潛力的新生代嘻哈人才。新竹縣政府提供"></div>
+以今年前11月累積數字來看，死亡數18萬2879人，出生數8萬5404人，死亡人數超過出生數的2倍。
 
-經過評審團從歌詞深度、Flow 技巧、創作完整度與舞台感染力等維度審慎評選後，本屆得獎名單正式出爐。單人賽道由郭鎮源／OneTake奪得冠軍寶座，抱回獎金3萬5000元，其演出展現出色的舞台掌控力，無論歌詞創作、節奏掌握或饒舌技巧皆有亮眼表現，亞軍4ever米豪及季軍謙信分別獲得2萬元與1萬5000元獎金；團體賽道由YoungWhite&ZUBO強勢封王，抱回5萬元最高獎金，其團隊成員展現高度默契，整體演出富有舞台張力，兼具表演層次與完整性，亞軍山海組與季軍NTD新台幣製造分別獲得3萬元與2萬元獎金。
+攸關社會增加的遷入遷出人口部分，11月遷入人口數為5萬1835人，較去年同月減少7861人，較上月增加1276人；遷出人口數為4萬9571人，較去年同月減少8068人，較上月減少881人，淨遷入人口數為2264人。
 
-此外，象徵鼓勵新世代創作潛力的「未來之聲獎」，則由年僅12歲的李宓恩／Mira獲得1萬元獎金肯定。
+出生人數減死亡人數後，可計算出「人口自然增加」，台灣11月人口自然增加為負8753人（出生7923人減死亡1萬6676人）。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-bebd1c42-9231-43a7-a765-27112fd72620.webp?w=800&ssl=1&quality=75" alt="參賽團隊 YoungWhite &amp; ZUBO 展現絕佳默契與饒舌技巧，以富有張力的舞台演出，展現青年嘻哈創作的多元風貌。新竹縣政府提供"></div><p align="center"><em>參賽團隊 YoungWhite &amp; ZUBO 展現絕佳默契與饒舌技巧，以富有張力的舞台演出，展現青年嘻哈創作的多元風貌。新竹縣政府提供</em></p>
+此外，根據世界衛生組織定義，65歲以上老年人口占總人口比率達到7%時稱為「高齡化社會」，達到14%是「高齡社會」，若達20%稱為「超高齡社會」。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-d362ac41-74f0-4f46-9f68-87bc51dc7011.webp?w=800&ssl=1&quality=75" alt="本屆賽事最年輕的參賽者年僅11歲，以自信的舞台表現及充滿活力的饒舌演出，展現新生代嘻哈創作的無限潛力。新竹縣政府提供"></div><p align="center"><em>本屆賽事最年輕的參賽者年僅11歲，以自信的舞台表現及充滿活力的饒舌演出，展現新生代嘻哈創作的無限潛力。新竹縣政府提供</em></p>
+就台灣人口數年齡層而言，11月底0至14歲人口數為258萬5546人，占總人口比率11.15%；15至64歲人口數為1576萬9367人，占67.98%；65歲以上人口數為484萬2598人，占20.88%。
 
-新竹縣教育局副局長沈靜濤指出，今年賽事全面升級為陪伴創作者成長的孵化平台，所有晉級決賽的選手在賽前皆透過首創的「線上大師門診」接受專業導師一對一指導，將作品打磨至最佳狀態；賽後更首度加碼冠軍專屬 MV 拍攝，期望協助優秀原創音樂轉化為影像作品。
+就縣市別言，0至14歲人口比率最高為新竹市14.61%，最低為金門縣7.48%；15至64歲人口比率最高為連江縣73.00%，最低為台北市63.44%；65歲以上人口比率最高為台北市25.04%，最低為新竹縣15.66%。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-47621dc9-4b24-4a27-81f9-b4ee6971c4bf.webp?w=800&ssl=1&quality=75" alt="決賽現場與會貴賓、參賽選手及民眾熱情合影，共同見證青年嘻哈創作能量。新竹縣政府提供"></div><p align="center"><em>決賽現場與會貴賓、參賽選手及民眾熱情合影，共同見證青年嘻哈創作能量。新竹縣政府提供</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-4.webp?w=800&ssl=1&quality=75" alt="伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容"></div><p align="center"><em>伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2026-1.webp?w=800&ssl=1&quality=75" alt="何來美／鄭永金、鄭朝方父子的參政傳奇"></div><p align="center"><em>何來美／鄭永金、鄭朝方父子的參政傳奇</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-2.webp?w=800&ssl=1&quality=75" alt="全越僅3000人！台灣媳婦返鄉尋母語 搶救「布依族」文化危機"></div><p align="center"><em>全越僅3000人！台灣媳婦返鄉尋母語 搶救「布依族」文化危機</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-1.webp?w=800&ssl=1&quality=75" alt="芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集"></div><p align="center"><em>芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-2.webp?w=800&ssl=1&quality=75" alt="何來美／親生子毋當荷包錢"></div><p align="center"><em>何來美／親生子毋當荷包錢</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-file-1796113133.webp?w=800&ssl=1&quality=75" alt="竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織"></div><p align="center"><em>竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/04/2026-04-22-pregnant-woman-holds-hands-on-belly-pregnancy-ma-2026-03-19-23-01-35-utc.webp?w=800&ssl=1&quality=75" alt="勞動部提產假12週加產檢假10天 拚明年初上路"></div><p align="center"><em>勞動部提產假12週加產檢假10天 拚明年初上路</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-file-1796096096.webp?w=800&ssl=1&quality=70" alt="竹縣敬老愛心卡再擴大156據點 涵蓋農會、藥局及醫療院所"></div><p align="center"><em>竹縣敬老愛心卡再擴大156據點 涵蓋農會、藥局及醫療院所</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-30-1-1.webp?w=800&ssl=1&quality=75" alt="【寫客文】高齡化社會个看法"></div><p align="center"><em>【寫客文】高齡化社會个看法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1.webp?w=800&ssl=1&quality=75" alt="何來美／從藍綠白競合看今年選局"></div><p align="center"><em>何來美／從藍綠白競合看今年選局</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-16-file-1792139187-e1792140161701.webp?w=800&ssl=1&quality=75" alt="台東健康關懷導入AR互動、Switch體感遊戲 首創健身教練陪獨居長者訓練"></div><p align="center"><em>台東健康關懷導入AR互動、Switch體感遊戲 首創健身教練陪獨居長者訓練</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-24-1-5.webp?w=800&ssl=1&quality=65" alt="賞花海、品仙草！救援小英雄波力亮相 關西仙草節12/12登場"></div><p align="center"><em>賞花海、品仙草！救援小英雄波力亮相 關西仙草節12/12登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-08-file-1791440406.webp?w=800&ssl=1&quality=75" alt="全台人口連33個月負成長 高齡人口破480萬"></div><p align="center"><em>全台人口連33個月負成長 高齡人口破480萬</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-24-2026-1.webp?w=800&ssl=1&quality=75" alt="楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶"></div><p align="center"><em>楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-25-1-3.webp?w=800&ssl=1&quality=45" alt="衛福部大幅度組改 新增兒家署、社照署與2行政法人"></div><p align="center"><em>衛福部大幅度組改 新增兒家署、社照署與2行政法人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-23-1-2.webp?w=800&ssl=1&quality=70" alt="溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會"></div><p align="center"><em>溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-24-1-3.webp?w=800&ssl=1&quality=70" alt="2025年國人平均壽命81.27歲！女比男多活近7年、台北人最長壽"></div><p align="center"><em>2025年國人平均壽命81.27歲！女比男多活近7年、台北人最長壽</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-21-1-1.webp?w=800&ssl=1&quality=75" alt="彭莉惠／濃度最高客家縣為何客語仍流失？從搶救到設計：竹縣翻轉的六根支柱"></div><p align="center"><em>彭莉惠／濃度最高客家縣為何客語仍流失？從搶救到設計：竹縣翻轉的六根支柱</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-19-202620-12-1.webp?w=800&ssl=1&quality=75" alt="高鐵通車20年造就「高鐵市」！青埔、竹北掀嬰兒潮 翻轉全台12站風貌"></div><p align="center"><em>高鐵通車20年造就「高鐵市」！青埔、竹北掀嬰兒潮 翻轉全台12站風貌</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-19-1-4.webp?w=800&ssl=1&quality=75" alt="新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗"></div><p align="center"><em>新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-10-202631-2-1.webp?w=800&ssl=1&quality=70" alt="台灣人口連31個月負成長 死亡人數已超過出生數2倍"></div><p align="center"><em>台灣人口連31個月負成長 死亡人數已超過出生數2倍</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-19-2026-1.webp?w=800&ssl=1&quality=75" alt="竹北市長選舉政見會 藍綠白攻防交通與社福"></div><p align="center"><em>竹北市長選舉政見會 藍綠白攻防交通與社福</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-31-2026-1-4.webp?w=800&ssl=1&quality=75" alt="李慧宜／老吾老以及幼無幼"></div><p align="center"><em>李慧宜／老吾老以及幼無幼</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-18-file-1794995466.webp?w=800&ssl=1&quality=75" alt="見證台灣歷史記憶！《吳濁流全集》問世 卓榮泰：補上客家文學重要拼圖"></div><p align="center"><em>見證台灣歷史記憶！《吳濁流全集》問世 卓榮泰：補上客家文學重要拼圖</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=800&ssl=1&quality=75" alt="客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-5.webp?w=800&ssl=1&quality=75" alt="林生祥開唱揪淺堤、9m88、Leo王 高雄場將端「塵封隱藏歌單」"></div><p align="center"><em>林生祥開唱揪淺堤、9m88、Leo王 高雄場將端「塵封隱藏歌單」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796972130.webp?w=800&ssl=1&quality=75" alt="你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-4.webp?w=800&ssl=1&quality=75" alt="動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱"></div><p align="center"><em>動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=800&ssl=1&quality=75" alt="美麗島47週年 蕭美琴：台灣人將自由民主抱更緊"></div><p align="center"><em>美麗島47週年 蕭美琴：台灣人將自由民主抱更緊</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2027fb.webp?w=800&ssl=1&quality=75" alt="台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾"></div><p align="center"><em>台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1796728479651.webp?w=800&ssl=1&quality=75" alt="A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】"></div><p align="center"><em>A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796388761.webp?w=800&ssl=1&quality=75" alt="陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天"></div><p align="center"><em>陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65" alt="雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐"></div><p align="center"><em>雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796387843.webp?w=800&ssl=1&quality=75" alt="語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路"></div><p align="center"><em>語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796385697.webp?w=800&ssl=1&quality=75" alt="徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」"></div><p align="center"><em>徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-emma.webp?w=800&ssl=1&quality=75" alt="胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡"></div><p align="center"><em>胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75" alt="普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律"></div><p align="center"><em>普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-1-1.webp?w=800&ssl=1&quality=75" alt="黃珮舒專輯《其島》大膽丟譜突破自我 手風琴大師助唱「四海大平安」"></div><p align="center"><em>黃珮舒專輯《其島》大膽丟譜突破自我 手風琴大師助唱「四海大平安」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-8.webp?w=800&ssl=1&quality=75" alt="客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施"></div><p align="center"><em>客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-2026pokemon-go-tour2-1.webp?w=800&ssl=1&quality=70" alt="Pokémon GO Tour明年重返高雄 異色毒貝比初登場"></div><p align="center"><em>Pokémon GO Tour明年重返高雄 異色毒貝比初登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-a16-1.webp?w=800&ssl=1&quality=70" alt="桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊"></div><p align="center"><em>桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/03/2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp?w=800&ssl=1&quality=75" alt="選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢"></div><p align="center"><em>選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢</em></p>
 
-標籤：Mic Check、MV、OneTake、YoungWhite、ZUBO、全國總決賽、創作者、原創歌曲、單人賽道、嘻哈
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-03-ncc-3.webp?w=800&ssl=1&quality=75" alt="來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165"></div><p align="center"><em>來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165</em></p>
 
-> 原文出處：[全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://hakkanews.tw/2026/12/07/316403/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
+標籤：11月新生兒、人口、人口統計、人口自然增加、人口遷徙、內政部統計、出生人數、台灣人口、少子化、死亡人數
+
+> 原文出處：[台灣11月新生兒7923人　總人口連35個月負成長](https://hakkanews.tw/2026/12/10/317188/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2908,6 +2908,86 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 
 ---
+### 苗栗台灣燈會13大燈區揭曉　《動物方城市》可愛現身
+
+*2026-12-09 11:25｜蔡依璇*
+
+![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-file-1796786723.webp?w=800&ssl=1&quality=75)
+
+【客庄中心／綜合報導】睽違16年重返苗栗的2027台灣燈會將以迪士尼動畫電影《動物方城市》（Zootopia）打造主題親子燈區，更規劃模擬車道讓大小朋友駕駛主題電動車穿梭其中，走入動畫世界；中央燈區主燈「昂首飛揚」以台灣長鬃山羊為主角並呼應羊年、兩座副燈分別為象徵苗栗生態的石虎「貓裏尋光」以及結合媽祖信仰與白海豚的「豚躍逐浪」。
+
+2027台灣燈會預計於2027年2月20日至3月7日在苗栗後龍高鐵特定區舉行，展期共16天。以「山海之間．慢城光苗」為主題，苗栗縣政府發布燈會形象影片，揭曉13個地方特色燈區，包括客家親子劇區、18鄉鎮市、宗教、企業、智慧城市、農業及農村再生、新住民、原住民、地方職人、藝術燈區、地方團隊表演區、「動物方城市」主題親子燈區及風味苗栗館。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1600x900-wmkn-0-c20261208003009.webp?w=800&ssl=1&quality=75" alt="2027台灣燈會主題親子燈區結合迪士尼動畫《動物方城市》，規劃互動體驗，邀請大小朋友走入動畫世界。"></div><p align="center"><em>2027台灣燈會主題親子燈區結合迪士尼動畫《動物方城市》，規劃互動體驗，邀請大小朋友走入動畫世界。</em></p>
+
+其中，以迪士尼動畫電影《動物方城市》為主題的親子燈區結合企業與國際IP，打破傳統燈藝觀賞模式，將靜態地標轉化為夜間展演舞台，並以電影人氣角色「志羚姊姊」為主角，象徵自信、閃耀與多元包容，也呼應羊年生肖節慶。
+
+此外，現場規劃模擬車道「光城萌趣巡邏隊」，大小朋友都能駕駛《動物方城市》主題電動車，穿梭結合交通標誌與主題燈飾的道路，增添互動體驗。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-f504cd1d-8b4f-4388-a7ba-b78cdf7f4065.webp?w=800&ssl=1&quality=75" alt="2027台灣燈會規劃13個地方特色燈區，包含客家親子劇區、原住民、新住民、農村再生及地方職人等主題。苗縣府提供"></div><p align="center"><em>2027台灣燈會規劃13個地方特色燈區，包含客家親子劇區、原住民、新住民、農村再生及地方職人等主題。苗縣府提供</em></p>
+
+交通部觀光署主任秘書湯文琦表示，2027台灣燈會分為中央與地方展區，中央展區由觀光署主責，以「山、海、人」為策展篇章。主燈以長鬃山羊為意象，象徵台灣人堅毅、韌性及迎難而上的精神；兩座副燈則以苗栗在地生態特色石虎、白海豚（媽祖魚）為主題，另規劃6個主題燈區，結合傳統燈藝與科技展演。
+
+湯文琦表示，從形象影片中看見苗栗的山鑾、海洋、茶園、農田，還有木雕、藺草及火旁龍都非常的吸引人，也非常的感動。她認為苗栗就是這麼一個特殊、迷人的地方，尤其這次觀光署與苗栗縣政府攜手，帶來錦繡苗栗、繽紛璀璨的台灣燈會。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-5fdfeb51-a4dc-4e97-b238-e34a64076ba0.webp?w=800&ssl=1&quality=75" alt="交通部觀光署主任秘書湯文琦邀請國人參加2027台灣燈會。苗縣府提供"></div><p align="center"><em>交通部觀光署主任秘書湯文琦邀請國人參加2027台灣燈會。苗縣府提供</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-f4202300-d52e-46a3-95a4-83a316ac5ca5.webp?w=800&ssl=1&quality=75" alt="苗栗縣政府8日舉辦「光啟山海・驚艷苗栗－2027台灣燈會形象影片暨燈區亮點揭曉記者會」，發布本次燈會形象影片，並搶先揭曉13個特色燈區亮點。苗縣府提供"></div><p align="center"><em>苗栗縣政府8日舉辦「光啟山海・驚艷苗栗－2027台灣燈會形象影片暨燈區亮點揭曉記者會」，發布本次燈會形象影片，並搶先揭曉13個特色燈區亮點。苗縣府提供</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-02dc7905-43ee-48d8-a362-787677f02a22.webp?w=800&ssl=1&quality=75" alt="2027台灣燈會規劃13個地方特色燈區，包含客家親子劇區、原住民、新住民、農村再生及地方職人等主題。苗縣府提供"></div>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp?w=800&ssl=1&quality=75" alt="漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」"></div><p align="center"><em>漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2027.webp?w=800&ssl=1&quality=75" alt="2027台灣燈會在苗栗 「石虎穿雨靴」燈組藏千歲巡守隊農村故事"></div><p align="center"><em>2027台灣燈會在苗栗 「石虎穿雨靴」燈組藏千歲巡守隊農村故事</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-13-ee2467cf-1a06-4ae1-95fd-88cc607f8fb4.webp?w=800&ssl=1&quality=75" alt="拉拉熊、角落小夥伴進駐！苗栗耶誕城11/20登場"></div><p align="center"><em>拉拉熊、角落小夥伴進駐！苗栗耶誕城11/20登場</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-27-1.webp?w=800&ssl=1&quality=60" alt="風搓攪局大茅埔龍神山水祭 庇護石虎的咬人貓茶亮相"></div><p align="center"><em>風搓攪局大茅埔龍神山水祭 庇護石虎的咬人貓茶亮相</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-11-file-1789112596.webp?w=800&ssl=1&quality=75" alt="客家親子劇《燈怪》首登嘉義連演3場！「千支螢光棒」打造兒童演唱會"></div><p align="center"><em>客家親子劇《燈怪》首登嘉義連演3場！「千支螢光棒」打造兒童演唱會</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-06-file-1785990176.webp?w=800&ssl=1&quality=75" alt="「白海豚」逼近 吳德榮：北轉角度是對台威脅大小關鍵"></div><p align="center"><em>「白海豚」逼近 吳德榮：北轉角度是對台威脅大小關鍵</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-05-1-3.webp?w=800&ssl=1&quality=75" alt="颱風白海豚最快7日發海警 中部以北週末雨勢最明顯"></div><p align="center"><em>颱風白海豚最快7日發海警 中部以北週末雨勢最明顯</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-file-1785827208.webp?w=800&ssl=1&quality=75" alt="中颱「白海豚」各國模擬路徑大不同 週五起雨勢增大"></div><p align="center"><em>中颱「白海豚」各國模擬路徑大不同 週五起雨勢增大</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-31-2026-1-1.webp?w=800&ssl=1&quality=65" alt="守護石虎棲地 林保署與台中新社農民共推改良式獵具"></div><p align="center"><em>守護石虎棲地 林保署與台中新社農民共推改良式獵具</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-27-0-1.webp?w=800&ssl=1&quality=75" alt="「白海豚」颱風最快今生成 估撲向日本、對台無威脅"></div><p align="center"><em>「白海豚」颱風最快今生成 估撲向日本、對台無威脅</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-09-1-1.webp?w=800&ssl=1&quality=75" alt="銅鑼民眾抗議大矽谷土資場 憂衝擊地下水、保育動物"></div><p align="center"><em>銅鑼民眾抗議大矽谷土資場 憂衝擊地下水、保育動物</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-07-2026-1.webp?w=800&ssl=1&quality=60" alt="苗栗學童走入淺山農田 體驗保護石虎棲地"></div><p align="center"><em>苗栗學童走入淺山農田 體驗保護石虎棲地</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-6.webp?w=800&ssl=1&quality=60" alt="關心文資保存看過來！苗栗文資審議12/18登場 民眾可申請旁聽"></div><p align="center"><em>關心文資保存看過來！苗栗文資審議12/18登場 民眾可申請旁聽</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-4.webp?w=800&ssl=1&quality=75" alt="免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請"></div><p align="center"><em>免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-acca.webp?w=800&ssl=1&quality=1" alt="中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝"></div><p align="center"><em>中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=800&ssl=1&quality=55" alt="捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎"></div><p align="center"><em>捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=800&ssl=1&quality=75" alt="火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊"></div><p align="center"><em>火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=800&ssl=1&quality=75" alt="新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶"></div><p align="center"><em>新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-202619-fenix-1.webp?w=800&ssl=1&quality=75" alt="桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱"></div><p align="center"><em>桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-file-1796802070.webp?w=800&ssl=1&quality=75" alt="竹市定點臨托明年起費用減半！每小時100元、東區平日免3日前預約"></div><p align="center"><em>竹市定點臨托明年起費用減半！每小時100元、東區平日免3日前預約</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-file-1796782236-1.webp?w=800&ssl=1&quality=75" alt="影像傳遞敬天惜地精神 「餞影」典藏攝影展走入台南南瀛客家會館"></div><p align="center"><em>影像傳遞敬天惜地精神 「餞影」典藏攝影展走入台南南瀛客家會館</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-202950-1.webp?w=800&ssl=1&quality=75" alt="信邦電子斥資45億苗栗銅科新廠動土 預計2029年產能增5成"></div><p align="center"><em>信邦電子斥資45億苗栗銅科新廠動土 預計2029年產能增5成</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796700539.webp?w=800&ssl=1&quality=75" alt="客庄老屋修繕添新血！客委會培育15名人才傳承瓦作"></div><p align="center"><em>客庄老屋修繕添新血！客委會培育15名人才傳承瓦作</em></p>
+
+標籤：13大特色燈區、2027台灣燈會、光城萌趣巡邏隊、動物方城市、客家親子劇區、山海之間慢城光苗、志羚姊姊、昂首飛揚、春節、燈會
+
+> 原文出處：[苗栗台灣燈會13大燈區揭曉　《動物方城市》可愛現身](https://hakkanews.tw/2026/12/09/316781/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 火炎山惡地奇景藏生機！林保署空拍揭林相演替　籲登山勿靠崖邊
 
 *2026-12-10 15:32｜廖文琪*
@@ -3065,86 +3145,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 標籤：健康、健身房、全民運動館、幼兒、收費、游泳池、花蓮、花蓮縣、花蓮縣政府、課程
 
 > 原文出處：[花蓮全民運動館啟用　溫水泳池、健身房收費一次看](https://hakkanews.tw/2026/12/02/315478/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 苗栗台灣燈會13大燈區揭曉　《動物方城市》可愛現身
-
-*2026-12-09 11:25｜蔡依璇*
-
-![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-file-1796786723.webp?w=800&ssl=1&quality=75)
-
-【客庄中心／綜合報導】睽違16年重返苗栗的2027台灣燈會將以迪士尼動畫電影《動物方城市》（Zootopia）打造主題親子燈區，更規劃模擬車道讓大小朋友駕駛主題電動車穿梭其中，走入動畫世界；中央燈區主燈「昂首飛揚」以台灣長鬃山羊為主角並呼應羊年、兩座副燈分別為象徵苗栗生態的石虎「貓裏尋光」以及結合媽祖信仰與白海豚的「豚躍逐浪」。
-
-2027台灣燈會預計於2027年2月20日至3月7日在苗栗後龍高鐵特定區舉行，展期共16天。以「山海之間．慢城光苗」為主題，苗栗縣政府發布燈會形象影片，揭曉13個地方特色燈區，包括客家親子劇區、18鄉鎮市、宗教、企業、智慧城市、農業及農村再生、新住民、原住民、地方職人、藝術燈區、地方團隊表演區、「動物方城市」主題親子燈區及風味苗栗館。
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1600x900-wmkn-0-c20261208003009.webp?w=800&ssl=1&quality=75" alt="2027台灣燈會主題親子燈區結合迪士尼動畫《動物方城市》，規劃互動體驗，邀請大小朋友走入動畫世界。"></div><p align="center"><em>2027台灣燈會主題親子燈區結合迪士尼動畫《動物方城市》，規劃互動體驗，邀請大小朋友走入動畫世界。</em></p>
-
-其中，以迪士尼動畫電影《動物方城市》為主題的親子燈區結合企業與國際IP，打破傳統燈藝觀賞模式，將靜態地標轉化為夜間展演舞台，並以電影人氣角色「志羚姊姊」為主角，象徵自信、閃耀與多元包容，也呼應羊年生肖節慶。
-
-此外，現場規劃模擬車道「光城萌趣巡邏隊」，大小朋友都能駕駛《動物方城市》主題電動車，穿梭結合交通標誌與主題燈飾的道路，增添互動體驗。
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-f504cd1d-8b4f-4388-a7ba-b78cdf7f4065.webp?w=800&ssl=1&quality=75" alt="2027台灣燈會規劃13個地方特色燈區，包含客家親子劇區、原住民、新住民、農村再生及地方職人等主題。苗縣府提供"></div><p align="center"><em>2027台灣燈會規劃13個地方特色燈區，包含客家親子劇區、原住民、新住民、農村再生及地方職人等主題。苗縣府提供</em></p>
-
-交通部觀光署主任秘書湯文琦表示，2027台灣燈會分為中央與地方展區，中央展區由觀光署主責，以「山、海、人」為策展篇章。主燈以長鬃山羊為意象，象徵台灣人堅毅、韌性及迎難而上的精神；兩座副燈則以苗栗在地生態特色石虎、白海豚（媽祖魚）為主題，另規劃6個主題燈區，結合傳統燈藝與科技展演。
-
-湯文琦表示，從形象影片中看見苗栗的山鑾、海洋、茶園、農田，還有木雕、藺草及火旁龍都非常的吸引人，也非常的感動。她認為苗栗就是這麼一個特殊、迷人的地方，尤其這次觀光署與苗栗縣政府攜手，帶來錦繡苗栗、繽紛璀璨的台灣燈會。
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-5fdfeb51-a4dc-4e97-b238-e34a64076ba0.webp?w=800&ssl=1&quality=75" alt="交通部觀光署主任秘書湯文琦邀請國人參加2027台灣燈會。苗縣府提供"></div><p align="center"><em>交通部觀光署主任秘書湯文琦邀請國人參加2027台灣燈會。苗縣府提供</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-f4202300-d52e-46a3-95a4-83a316ac5ca5.webp?w=800&ssl=1&quality=75" alt="苗栗縣政府8日舉辦「光啟山海・驚艷苗栗－2027台灣燈會形象影片暨燈區亮點揭曉記者會」，發布本次燈會形象影片，並搶先揭曉13個特色燈區亮點。苗縣府提供"></div><p align="center"><em>苗栗縣政府8日舉辦「光啟山海・驚艷苗栗－2027台灣燈會形象影片暨燈區亮點揭曉記者會」，發布本次燈會形象影片，並搶先揭曉13個特色燈區亮點。苗縣府提供</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-02dc7905-43ee-48d8-a362-787677f02a22.webp?w=800&ssl=1&quality=75" alt="2027台灣燈會規劃13個地方特色燈區，包含客家親子劇區、原住民、新住民、農村再生及地方職人等主題。苗縣府提供"></div>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp?w=800&ssl=1&quality=75" alt="漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」"></div><p align="center"><em>漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2027.webp?w=800&ssl=1&quality=75" alt="2027台灣燈會在苗栗 「石虎穿雨靴」燈組藏千歲巡守隊農村故事"></div><p align="center"><em>2027台灣燈會在苗栗 「石虎穿雨靴」燈組藏千歲巡守隊農村故事</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-13-ee2467cf-1a06-4ae1-95fd-88cc607f8fb4.webp?w=800&ssl=1&quality=75" alt="拉拉熊、角落小夥伴進駐！苗栗耶誕城11/20登場"></div><p align="center"><em>拉拉熊、角落小夥伴進駐！苗栗耶誕城11/20登場</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-27-1.webp?w=800&ssl=1&quality=60" alt="風搓攪局大茅埔龍神山水祭 庇護石虎的咬人貓茶亮相"></div><p align="center"><em>風搓攪局大茅埔龍神山水祭 庇護石虎的咬人貓茶亮相</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-11-file-1789112596.webp?w=800&ssl=1&quality=75" alt="客家親子劇《燈怪》首登嘉義連演3場！「千支螢光棒」打造兒童演唱會"></div><p align="center"><em>客家親子劇《燈怪》首登嘉義連演3場！「千支螢光棒」打造兒童演唱會</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-06-file-1785990176.webp?w=800&ssl=1&quality=75" alt="「白海豚」逼近 吳德榮：北轉角度是對台威脅大小關鍵"></div><p align="center"><em>「白海豚」逼近 吳德榮：北轉角度是對台威脅大小關鍵</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-05-1-3.webp?w=800&ssl=1&quality=75" alt="颱風白海豚最快7日發海警 中部以北週末雨勢最明顯"></div><p align="center"><em>颱風白海豚最快7日發海警 中部以北週末雨勢最明顯</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-file-1785827208.webp?w=800&ssl=1&quality=75" alt="中颱「白海豚」各國模擬路徑大不同 週五起雨勢增大"></div><p align="center"><em>中颱「白海豚」各國模擬路徑大不同 週五起雨勢增大</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-31-2026-1-1.webp?w=800&ssl=1&quality=65" alt="守護石虎棲地 林保署與台中新社農民共推改良式獵具"></div><p align="center"><em>守護石虎棲地 林保署與台中新社農民共推改良式獵具</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-27-0-1.webp?w=800&ssl=1&quality=75" alt="「白海豚」颱風最快今生成 估撲向日本、對台無威脅"></div><p align="center"><em>「白海豚」颱風最快今生成 估撲向日本、對台無威脅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-09-1-1.webp?w=800&ssl=1&quality=75" alt="銅鑼民眾抗議大矽谷土資場 憂衝擊地下水、保育動物"></div><p align="center"><em>銅鑼民眾抗議大矽谷土資場 憂衝擊地下水、保育動物</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-07-2026-1.webp?w=800&ssl=1&quality=60" alt="苗栗學童走入淺山農田 體驗保護石虎棲地"></div><p align="center"><em>苗栗學童走入淺山農田 體驗保護石虎棲地</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-6.webp?w=800&ssl=1&quality=60" alt="關心文資保存看過來！苗栗文資審議12/18登場 民眾可申請旁聽"></div><p align="center"><em>關心文資保存看過來！苗栗文資審議12/18登場 民眾可申請旁聽</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-4.webp?w=800&ssl=1&quality=75" alt="免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請"></div><p align="center"><em>免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-acca.webp?w=800&ssl=1&quality=1" alt="中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝"></div><p align="center"><em>中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=800&ssl=1&quality=55" alt="捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎"></div><p align="center"><em>捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=800&ssl=1&quality=75" alt="火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊"></div><p align="center"><em>火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=800&ssl=1&quality=75" alt="新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶"></div><p align="center"><em>新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-202619-fenix-1.webp?w=800&ssl=1&quality=75" alt="桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱"></div><p align="center"><em>桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-file-1796802070.webp?w=800&ssl=1&quality=75" alt="竹市定點臨托明年起費用減半！每小時100元、東區平日免3日前預約"></div><p align="center"><em>竹市定點臨托明年起費用減半！每小時100元、東區平日免3日前預約</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-file-1796782236-1.webp?w=800&ssl=1&quality=75" alt="影像傳遞敬天惜地精神 「餞影」典藏攝影展走入台南南瀛客家會館"></div><p align="center"><em>影像傳遞敬天惜地精神 「餞影」典藏攝影展走入台南南瀛客家會館</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-202950-1.webp?w=800&ssl=1&quality=75" alt="信邦電子斥資45億苗栗銅科新廠動土 預計2029年產能增5成"></div><p align="center"><em>信邦電子斥資45億苗栗銅科新廠動土 預計2029年產能增5成</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796700539.webp?w=800&ssl=1&quality=75" alt="客庄老屋修繕添新血！客委會培育15名人才傳承瓦作"></div><p align="center"><em>客庄老屋修繕添新血！客委會培育15名人才傳承瓦作</em></p>
-
-標籤：13大特色燈區、2027台灣燈會、光城萌趣巡邏隊、動物方城市、客家親子劇區、山海之間慢城光苗、志羚姊姊、昂首飛揚、春節、燈會
-
-> 原文出處：[苗栗台灣燈會13大燈區揭曉　《動物方城市》可愛現身](https://hakkanews.tw/2026/12/09/316781/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

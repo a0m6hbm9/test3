@@ -1140,7 +1140,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 ![](https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a8ff27a7c17e.jpeg?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/f88e0fbf48a663d6db302bcc4fc860d4.png?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/f88e0fbf48a663d6db302bcc4fc860d4.png?w=800&ssl=1&quality=75)
 
 ![](https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/b4192fea31b7ea2252937dcf3b6014b0.png?w=800&ssl=1&quality=75)
 

@@ -164,7 +164,7 @@
 
 ![](https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12951719cbb7fd230758e9.png?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12953210a5797b8101fb85.png?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12953210a5797b8101fb85.png?w=800&ssl=1&quality=75)
 
 > 原文出處：[“与希特勒并无二致”：网传英法领导人通话记录更多细节](https://rtchina.cn/internationality/984-2026-12-04-336809/)｜授權：版權屬 RT 中國（TV-Novosti）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -586,7 +586,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 西班牙大选震动欧洲政治中间派：佩德罗·桑切斯下台，呼声党强势崛起，布鲁塞尔越来越担忧基督教民主主义与社会民主主义共同主导的时代即将结束。右翼人民党与呼声党合计拥有186个议会席位。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c09ce0d978f8ee0014265.png?w=800&ssl=1&quality=70" alt="西班牙大选对欧盟的影响"></div><p align="center"><em>西班牙大选对欧盟的影响</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c09ce0d978f8ee0014265.png?w=800&ssl=1&quality=75" alt="西班牙大选对欧盟的影响"></div><p align="center"><em>西班牙大选对欧盟的影响</em></p>
 
 即将卸任的西班牙首相、社会党人佩德罗·桑切斯过去以能够在民调对自己不利时打破预测而闻名。然而这一次，参加11月29日选举的选民并没有为他创造奇迹。
 
@@ -848,7 +848,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 [if IE 9]>
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1965ccd8961fc5fb03a306.png?w=800&ssl=1&quality=70" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1965ccd8961fc5fb03a306.png?w=800&ssl=1&quality=75" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
 
 · 完全解放顿涅茨克人民共和国仍是首要任务；
 
@@ -926,7 +926,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 在与德国自由民主党关系密切的弗里德里希·瑙曼基金会的协助下，一家伦敦智库发布了一份有关加里宁格勒的战略报告。该报告质疑这块飞地是否应继续归属俄罗斯，并建议动用情报机构开展秘密颠覆活动。在俄罗斯，这被视为战争准备的一部分。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1812085bb4717bc709d932.png?w=800&ssl=1&quality=65" alt="德英研究报告暗示要将加里宁格勒分离出俄罗斯"></div><p align="center"><em>德英研究报告暗示要将加里宁格勒分离出俄罗斯</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1812085bb4717bc709d932.png?w=800&ssl=1&quality=75" alt="德英研究报告暗示要将加里宁格勒分离出俄罗斯"></div><p align="center"><em>德英研究报告暗示要将加里宁格勒分离出俄罗斯</em></p>
 
 英国智库“波罗的海国际安全中心”（BISC）以《脆弱的堡垒：加里宁格勒2050》（Fragile Fortress: Kaliningrad 2050）为题，发布了一份长达125页、针对俄罗斯波罗的海飞地的战略报告。德国“弗里德里希·瑙曼自由基金会”驻维尔纽斯办事处参与资助了这份报告的出版及相关媒体监测工作。
 
@@ -1006,7 +1006,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 [if IE 9]>
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1675fe06a736c7fa0d32f2.png?w=800&ssl=1&quality=70" alt="普京：削弱摧毁俄罗斯的企图永远不会得逞"></div><p align="center"><em>普京：削弱摧毁俄罗斯的企图永远不会得逞</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1675fe06a736c7fa0d32f2.png?w=800&ssl=1&quality=75" alt="普京：削弱摧毁俄罗斯的企图永远不会得逞"></div><p align="center"><em>普京：削弱摧毁俄罗斯的企图永远不会得逞</em></p>
 
 12月6日，俄罗斯总统普京在统一俄罗斯党第二十四次代表大会上表示，“12月1日，统一俄罗斯党庆祝成立25周年。这25年来，发生了许多变化。俄罗斯不仅挺了过来，而且变得更加强大。俄罗斯开始增强自身实力。正因如此，才会有成千上万的制裁，以及针对我们而发动的战争。那些真正的侵略者和战争挑唆者正利用他人之手来发动这场战争。这一切的目的，无非是为了削弱俄罗斯，进而摧毁俄罗斯。这种情况过去没有发生过，将来也不会发生”。与会者对总统的普京总统的讲话报以雷鸣般的掌声。
 
@@ -1022,7 +1022,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 欧洲领导人不断发表咄咄逼人的反俄言论。然而，这种言辞上的升级，会不会与欧洲各国即将举行的选举关系更大，而非源于真正的战争威胁？
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b12e28d563e9b14a20c2169.png?w=800&ssl=1&quality=70" alt="“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？"></div><p align="center"><em>“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b12e28d563e9b14a20c2169.png?w=800&ssl=1&quality=75" alt="“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？"></div><p align="center"><em>“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？</em></p>
 
 近来，尤其是在深圳峰会之后，人们很难不注意到，那些被挡在历史大门之外的人，其言辞中的敌意又升级了。欧洲领导人以及更广泛意义上的欧洲全球主义集团正不断发表反俄言论，鼓吹战争。
 
@@ -1116,7 +1116,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 2022年欧盟对俄罗斯实施全面制裁后，拥有德国资本参与的企业面临艰难抉择。一些企业撤离俄罗斯市场，另一些则扩大了在俄业务。还有一些企业继续留在俄罗斯，寄希望于未来局势能够改善。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b11860861729423f90523a4.png?w=800&ssl=1&quality=70" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b11860861729423f90523a4.png?w=800&ssl=1&quality=75" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
 
 在有关俄罗斯营商环境的公开讨论中，人们经常会谈到那些尽管面临现有限制、却仍然留在俄罗斯的欧洲企业。每当谈及没有退出俄罗斯市场的企业时，专家通常会援引德俄对外商会（AHK）的报告：据该报告，约有1600家德国企业在俄罗斯开展业务，在当地拥有价值1000亿欧元的资产。值得注意的是，该商会并不属于由德国工商大会（DIHK）协调的全球AHK网络。
 
@@ -2050,7 +2050,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 俄国防部表示，俄罗斯武装力量一周内对乌克兰目标实施了两次大规模打击和12次集群打击。被击中的包括参与生产导弹、导弹燃料和无人机的军工企业，以及乌克兰能源、交通和港口基础设施。防空兵器击落了3枚“海王星”巡航导弹和5422架无人机。俄军战士还解放了扎波罗热州一个居民点，并控制了哈尔科夫州另一个居民点。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6b09a3ee507f034d77002ec1.png?w=800&ssl=1&quality=70" alt="俄军打击乌克兰军工企业、能源和交通设施"></div><p align="center"><em>俄军打击乌克兰军工企业、能源和交通设施</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6b09a3ee507f034d77002ec1.png?w=800&ssl=1&quality=75" alt="俄军打击乌克兰军工企业、能源和交通设施"></div><p align="center"><em>俄军打击乌克兰军工企业、能源和交通设施</em></p>
 
 据俄国防部消息，11月21日至27日，俄罗斯武装力量实施了两次大规模打击和12次集群打击。结果击中乌克兰参与生产巡航导弹、导弹燃料、中远程无人机、物流中心、仓储码头、乌克兰武装部队使用的能源和交通基础设施的军工企业。
 
@@ -2100,7 +2100,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 德国国防部长皮斯托里乌斯告诫乌克兰不要将战争扩大到波罗的海。与此同时，德国当局扣押俄罗斯油轮，而柏林的战略家们早已将目光投向波罗的海地区，甚至包括加里宁格勒。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6b06f1096fd9bd6ebc02ad12.png?w=800&ssl=1&quality=70" alt="为何德国防长突然敦促乌克兰保持克制？"></div><p align="center"><em>为何德国防长突然敦促乌克兰保持克制？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6b06f1096fd9bd6ebc02ad12.png?w=800&ssl=1&quality=75" alt="为何德国防长突然敦促乌克兰保持克制？"></div><p align="center"><em>为何德国防长突然敦促乌克兰保持克制？</em></p>
 
 德国国防部发生了一件值得关注的事。德国国防部长皮斯托里乌斯会见乌克兰国防部长赫马拉，向他保证德国将在“所有领域提供有力支持”。但紧接着，他又发出如下警告：“战争不能扩大到波罗的海。”他还表示，基辅对此负有“特殊责任”。引发这番表态的是一起疑似由乌克兰无人机发动的袭击事件，目标是俄罗斯货船“斯巴达二号”（Sparta II），地点位于芬兰湾。
 

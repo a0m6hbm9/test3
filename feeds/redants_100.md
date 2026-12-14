@@ -4318,7 +4318,7 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 他强调，不同阶层与族群应当住在同一个社区，而不是被隔离开来。城市空间，本身就可以成为促进社会融合的工具。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/931430377031a447d6d00eacec655f24adc96fa35a237ee85cd818cdc978abb6?w=800&ssl=1&quality=60" alt="刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。"></div><p align="center"><em>刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/931430377031a447d6d00eacec655f24adc96fa35a237ee85cd818cdc978abb6?w=800&ssl=1&quality=65" alt="刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。"></div><p align="center"><em>刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。</em></p>
 
 刘太格常用一句话概括他的规划理念：要有“科学家的脑、艺术家的眼、人文家的心。”
 

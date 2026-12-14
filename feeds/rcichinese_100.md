@@ -270,7 +270,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她希望人們記住，梁杰財的遭遇并非孤例。它令人痛苦地提醒我們，許多亞裔和移民群體每天都背負著一種恐懼：可能遭遇的騷擾、暴力和仇恨。盡管現在人們的意識已有所提高，但僅有意識是不夠的，霸凌、騷擾和暴力依然存在。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=800&ssl=1&quality=70" alt="poster"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=800&ssl=1&quality=75" alt="poster"></div><p align="center"><em>poster</em></p>
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
@@ -5598,7 +5598,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 2006年6月22日，星島日報報道總理哈珀正式就人頭稅向華裔社區道歉。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/060623-world-news.JPG?w=800&ssl=1&quality=70" alt="0623 world news"></div><p align="center"><em>0623 world news</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/060623-world-news.JPG?w=800&ssl=1&quality=75" alt="0623 world news"></div><p align="center"><em>0623 world news</em></p>
 
 2006年6月23日，《世界日報》報道溫哥華800華裔人士聚集，觀看總理哈珀正式道歉直播，“淚中帶笑”。
 

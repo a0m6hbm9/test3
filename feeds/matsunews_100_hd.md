@@ -1,12 +1,12 @@
 ### 首次閩東語認證考試　馬祖、桃園同步登場
 
-*2026-12-14*
+*2026-12-14｜馮紹夫*
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213233556_15.jpg?w=1200&ssl=1&quality=75)
+![](https://www.matsu-news.gov.tw/uploads/news/thumb/20261213233556_15.jpg)
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213233556_38.jpg?w=1200&ssl=1&quality=75" alt="文化部首次馬祖閩東語認證考試13日在馬祖、桃園兩地同步考試，共有223人報名考試。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/news/thumb/20261213233556_38.jpg" alt="文化部首次馬祖閩東語認證考試13日在馬祖、桃園兩地同步考試，共有223人報名考試。（圖／文：馮紹夫）"></div>
 
 文化部首次馬祖閩東語認證考試13日在馬祖、桃園兩地同步考試，共有223人報名考試。（圖／文：馮紹夫）
 
@@ -20,7 +20,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -58,7 +58,7 @@
 ---
 ### 縣長王忠銘赴莒光頒發當選證書
 
-*2026-12-14*
+*2026-12-14｜蔡夢玲*
 
 南竿雲高 800呎 能見度 5000公尺 北竿雲高 700呎 能見度 10公里以上
 
@@ -86,7 +86,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -130,7 +130,7 @@ ShareThis BEGIN ShareThis END
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213233843_59.jpg?w=1200&ssl=1&quality=75)
+![](https://www.matsu-news.gov.tw/uploads/news/thumb/20261213233843_59.jpg)
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213233843_94.jpg?w=1200&ssl=1&quality=75" alt="2026中國國際旅遊交易會12日至14日登場，金馬攜手推廣離島風光，爭取更多交流合作機會。（圖：交旅局）"></div>
 
@@ -146,7 +146,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -188,7 +188,7 @@ ShareThis BEGIN ShareThis END
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=1200&ssl=1&quality=75)
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213234016_11.JPG?w=1200&ssl=1&quality=75" alt="新臺馬輪停航4天後，13日清晨載運旅客及民生物資抵達東引中柱港，紓解連日停航造成的交通及物資補給需求。（圖／文：陳其敏）"></div>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/news/thumb/20261213234016_11.JPG" alt="新臺馬輪停航4天後，13日清晨載運旅客及民生物資抵達東引中柱港，紓解連日停航造成的交通及物資補給需求。（圖／文：陳其敏）"></div>
 
 新臺馬輪停航4天後，13日清晨載運旅客及民生物資抵達東引中柱港，紓解連日停航造成的交通及物資補給需求。（圖／文：陳其敏）
 
@@ -202,7 +202,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -240,7 +240,7 @@ ShareThis BEGIN ShareThis END
 ---
 ### 連江縣老花眼鏡配置最高補助一千元
 
-*2026-12-13*
+*2026-12-13｜鄭綿綿*
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=1200&ssl=1&quality=75)
 
@@ -256,7 +256,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -312,7 +312,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -368,7 +368,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -430,7 +430,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -470,7 +470,7 @@ ShareThis BEGIN ShareThis END
 ---
 ### 天冷吃鍋暖身　衛生局：慎防一氧化碳中毒
 
-*2026-12-13*
+*2026-12-13｜鄭綿綿*
 
 南竿雲高 800呎 能見度 5000公尺 北竿雲高 700呎 能見度 10公里以上
 
@@ -496,7 +496,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -554,7 +554,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -610,7 +610,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -666,7 +666,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -704,7 +704,7 @@ https://www.nfa.gov.tw/
 ---
 ### 全國語文競賽週日登場　14位學子赴台爭取佳績
 
-*2026-12-12*
+*2026-12-12｜鄭綿綿*
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=1200&ssl=1&quality=75)
 
@@ -722,7 +722,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -760,7 +760,7 @@ https://www.nfa.gov.tw/
 ---
 ### 春節遊藝活動籌備啟動　大年初一介壽廣場登場
 
-*2026-12-11*
+*2026-12-11｜鄭綿綿*
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=1200&ssl=1&quality=75)
 
@@ -778,7 +778,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -816,7 +816,7 @@ https://www.nfa.gov.tw/
 ---
 ### 復興村曹起榕歡慶93歲生日　縣長溫馨祝壽
 
-*2026-12-11*
+*2026-12-11｜鄭綿綿*
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=1200&ssl=1&quality=75)
 
@@ -834,7 +834,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -890,7 +890,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -946,7 +946,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1000,7 +1000,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1054,7 +1054,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1092,7 +1092,7 @@ https://www.nfa.gov.tw/
 ---
 ### 臺馬之星展開年度歲修　東引航線南北之星2號代航
 
-*2026-12-10*
+*2026-12-10｜馮紹夫*
 
 南竿雲高 800呎 能見度 5000公尺 北竿雲高 700呎 能見度 10公里以上
 
@@ -1122,7 +1122,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1162,7 +1162,7 @@ ShareThis BEGIN ShareThis END
 ---
 ### 北竿白沙平水尊王廟前涼亭完成修繕
 
-*2026-12-10*
+*2026-12-10｜鄭禮頤*
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=1200&ssl=1&quality=75)
 
@@ -1182,7 +1182,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1234,7 +1234,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1272,7 +1272,7 @@ ShareThis BEGIN ShareThis END
 ---
 ### 王忠銘：加速改善交通設施、小三通航班銜接
 
-*2026-12-09*
+*2026-12-09｜鄭綿綿*
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=1200&ssl=1&quality=75)
 
@@ -1290,7 +1290,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1344,7 +1344,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1400,7 +1400,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1452,7 +1452,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1504,7 +1504,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1556,7 +1556,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1608,7 +1608,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1660,7 +1660,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1712,7 +1712,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1764,7 +1764,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1816,7 +1816,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1868,7 +1868,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1920,7 +1920,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -1972,7 +1972,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2024,7 +2024,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2076,7 +2076,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2128,7 +2128,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2180,7 +2180,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2232,7 +2232,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2284,7 +2284,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2336,7 +2336,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2388,7 +2388,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2440,7 +2440,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2492,7 +2492,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2544,7 +2544,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2596,7 +2596,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2648,7 +2648,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2700,7 +2700,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2738,7 +2738,7 @@ ShareThis BEGIN ShareThis END
 ---
 ### 縣長王忠銘赴莒光　頒發當選證書
 
-*2026-12-13*
+*2026-12-13｜蔡夢玲*
 
 南竿雲高 800呎 能見度 5000公尺 北竿雲高 700呎 能見度 10公里以上
 
@@ -2764,7 +2764,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2832,7 +2832,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2900,7 +2900,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -2964,7 +2964,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3032,7 +3032,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3098,7 +3098,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3180,7 +3180,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3248,7 +3248,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3308,7 +3308,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3378,7 +3378,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3446,7 +3446,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3512,7 +3512,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3596,7 +3596,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3634,7 +3634,7 @@ ShareThis BEGIN ShareThis END
 ---
 ### 莒光海域罕見漁獲　船老大新哥手釣7馬斤龍膽石斑
 
-*2026-12-07*
+*2026-12-07｜蔡夢玲*
 
 南竿雲高 800呎 能見度 5000公尺 北竿雲高 700呎 能見度 10公里以上
 
@@ -3662,7 +3662,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3730,7 +3730,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3796,7 +3796,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3866,7 +3866,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -3936,7 +3936,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -4000,7 +4000,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -4068,7 +4068,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -4108,7 +4108,7 @@ ShareThis BEGIN ShareThis END
 ---
 ### 過癮!西莒傳出大魚捷報
 
-*2026-12-05*
+*2026-12-05｜宋幸儒*
 
 南竿雲高 800呎 能見度 5000公尺 北竿雲高 700呎 能見度 10公里以上
 
@@ -4134,7 +4134,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -4204,7 +4204,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -4266,7 +4266,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -4304,7 +4304,7 @@ ShareThis BEGIN ShareThis END
 ---
 ### 橋仔海釣大豐收　30馬斤大海鱺吸睛
 
-*2026-12-03*
+*2026-12-03｜鄭禮頤*
 
 南竿雲高 800呎 能見度 5000公尺 北竿雲高 700呎 能見度 10公里以上
 
@@ -4334,7 +4334,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
@@ -4396,7 +4396,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=1200&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=1200&ssl=1&quality=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=1200&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 

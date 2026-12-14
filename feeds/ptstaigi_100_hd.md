@@ -1,3 +1,81 @@
+### 塞爾維亞軍工廠半暝爆炸 上無14死、超過千傷
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+塞爾維亞軍工廠半暝爆炸 上無14死、超過千傷
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+塞爾維亞首都，半暝一間軍工炸藥工廠發生大爆炸，到今上無造成14人死亡、超過1770人著傷。官方表示，無排除有刁工破壞的可能，下令全國軍事設施全面提升戒備，宣佈全國哀悼3日。
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+> 原文出處：[塞爾維亞軍工廠半暝爆炸 上無14死、超過千傷](https://www.taigitv.org.tw/news/32579)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 臺北車頭查埔人食酒起花 佮過路人冤家衝突
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+臺北車頭查埔人食酒起花 佮過路人冤家衝突
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+臺北車站地下一樓昨昏（12/13）傳出有酒醉鬧事的事件，一个查埔人食酒了後情緒激動，和過路人起冤家，予鐵路警察壓制、保護管束。雖然當事人暫時無提告，這个查埔人猶是會予人依照《社維法》罰1萬8以下罰款。
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+> 原文出處：[臺北車頭查埔人食酒起花 佮過路人冤家衝突](https://www.taigitv.org.tw/news/32577)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 血路尾循環藥「優庫利暖」欠貨 食藥署欲討論
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+血路尾循環藥「優庫利暖」欠貨 食藥署欲討論
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+「優庫利暖」這个藥仔是食來通血筋尾，最近藥房咧欠貨。針對這件代誌，食藥署這禮拜會開會，針對藥仔供應做討論。
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+> 原文出處：[血路尾循環藥「優庫利暖」欠貨 食藥署欲討論](https://www.taigitv.org.tw/news/32578)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 連結AI助理Muse 社群口座被偷引資安疑慮
 
 *2026-12-13｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
@@ -929,81 +1007,3 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 > 原文出處：[花蓮搜救犬Wilson死因惹憢疑 領犬員5萬交保](https://www.taigitv.org.tw/news/32537)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 臺師大學思競賽 鼓勵學生用台語探討公共議題
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-臺師大學思競賽 鼓勵學生用台語探討公共議題
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-臺灣過去咧欠缺台語文研究資源的時，臺師大的校友吳守禮教授，在生的時就堅心投入台語文研究，有真濟貢獻。家屬捐獎學金予臺師大臺文系，校方嘛運用這筆錢舉辦「吳守禮全國高中職台語學思競賽」，鼓勵高中生投稿，希望學生用台語來思考、探討公共議題。 今年有選出前三名佮一个佳作，議題就包括台語欲按怎繼續湠、文化部預算予人刣減等等。主辦方表示，今年有真濟優秀的投稿作品。
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[臺師大學思競賽 鼓勵學生用台語探討公共議題](https://www.taigitv.org.tw/news/32549)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 受大雨佮風颱影響 屏東蓮霧大細重量差一半
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-受大雨佮風颱影響 屏東蓮霧大細重量差一半
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-屏東今年8月落大水雨，10月做風颱，亂操操的天氣予誠濟農作物的生長攏受著影響。 農民講，原本10月底就會當開始收的早生蓮霧，毋但產期延到11月初，粒頭嘛變細，而且愈挽愈細粒，佮頭水挽的蓮霧比起來，重量差一半。因為大細粒實在差傷濟，農民嘛當咧頭疼欲按怎賣。
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[受大雨佮風颱影響 屏東蓮霧大細重量差一半](https://www.taigitv.org.tw/news/32548)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 8立委補選 藍無排除徵召友黨、綠協調小組徵詢
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-8立委補選 藍無排除徵召友黨、綠協調小組徵詢
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-2026九合一地方大選結束了後，有「8个縣市」愛進行立委補選，藍綠陣營今仔日（12/9）攏通過相關作業辦法。國民黨講會用「徵召」方式，嘛共無黨、友黨的意願列入來。 民進黨方面，是成立協調小組揣人才，嘛講8區立委補選若「當選」，就會當繼續選2028年的立委。
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[8立委補選 藍無排除徵召友黨、綠協調小組徵詢](https://www.taigitv.org.tw/news/32547)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準

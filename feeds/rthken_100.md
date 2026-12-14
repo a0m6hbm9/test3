@@ -1,3 +1,25 @@
+### At least 14 dead in Gansu quake
+
+*2026-12-14 09:18｜Tony Sabine*
+
+At least 14 dead in Gansu quake
+
+2026-12-14 HKT 09:18
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881409_2_20261214095240.jpg?w=800&ssl=1&quality=75" alt="Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua"></div>
+
+Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua
+
+At least 14 people were killed after a magnitude 5.8 earthquake struck Gansu province on Monday in the country's northwest region. According to the China Earthquake Networks Centre (CENC), the quake jolted Huining County in Baiyin City at 5.13am at a depth of 10 kilometres. Multiple witnesses said the quake had caused houses to collapse or sustain damage, leaving some people trapped. A Xinhua News Agency report said two people were killed and another injured in Xiji County in the neighboring Ningxia Hui Autonomous Region, some 37 kilometres away from the quake's epicentre. Local authorities are conducting rescue operations, and local authorities have activated a level III emergency response. (Reporting by Xinhua) _____________________________
+
+Last updated: 2026-12-14 HKT 09:58
+
+Edited by Cecil Wong
+
+> 原文出處：[At least 14 dead in Gansu quake](https://news.rthk.hk/rthk/en/component/k2/1881409-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Real Madrid rout Osasuna to stay in Liga title fight
 
 *2026-12-14 07:41*
@@ -134,7 +156,7 @@ Serbia tightens security as blast toll rises to 14
 
 2026-12-14 HKT 06:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=65" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=70" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
 
 A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP
 
@@ -1997,23 +2019,3 @@ The European Central Bank must make its encryption systems "as threat-proof as p
 Edited by Cecil Wong
 
 > 原文出處：[ECB's Lagarde urges ramping up of security over AI](https://news.rthk.hk/rthk/en/component/k2/1880946-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### US House votes to avert shutdown
-
-*2026-12-10 07:43*
-
-US House votes to avert shutdown
-
-2026-12-10 HKT 07:43
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880974_1_20261210074334.jpg?w=800&ssl=1&quality=75" alt="While the House has passed legislation to continue funding the majority of the US federal government into late March, the Senate has postponed its vote as it works on a larger package. File photo: Reuters"></div>
-
-While the House has passed legislation to continue funding the majority of the US federal government into late March, the Senate has postponed its vote as it works on a larger package. File photo: Reuters
-
-The US House of Representatives overwhelmingly approved a spending bill on Wednesday to avert a weekend government shutdown, but the Senate postponed its own vote as lawmakers struggled to assemble a competing package that would wrap in other items. The different approaches in the two chambers, both controlled by Republicans, raised questions about whether Congress would be able to keep the government running past a midnight Friday deadline, or stumble into the fourth shutdown since President Donald Trump returned to office in January 2025. The House voted 344-74 to extend funding through March 19, 2027, drawing support from Republicans and Democrats alike. Such broad support could be hard to ignore in the Senate, where lawmakers are trying to put together a broader package that could limit funding for the Iran war and tackle other items from Congress' year-end to-do list. "It probably makes getting the bigger deal over here more challenging, I would say. But we'll see," Senate Majority Leader John Thune told reporters after the House vote. Senate Republicans were forced to postpone a procedural vote for a second time on Wednesday, when it became clear that they lacked the votes to move forward. Democrats said they would not back the effort until the actual text of the package had been released. Thune, a South Dakota Republican, held out hope that Democrats wanted to make a broader deal. But he added: "Our goal, as I've said all along, is to make sure that we fund the government." Senate negotiations appear to have hit a hurdle over Democratic demands to limit funding for the Iran war. The unpopular conflict has spiked energy costs and helped Democrats to win control of Congress in last month's midterm elections. Democrats will take over the House and Senate in January. Senator Tim Kaine, Democrat of Virginia, said Senate negotiators were nearing a potential deal. “The other side was not interested in this months ago. They’re very interested in it now,” he told reporters. Aside from the broader issues that the Senate is trying to incorporate, both the House and Senate would largely continue funding at current levels, with additional money for Navy shipbuilding and military cyber and AI programmes. The Senate bill adds US$12.5 billion for the Federal Aviation Administration, which sought additional funds after a national ground stop last month. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：[US House votes to avert shutdown](https://news.rthk.hk/rthk/en/component/k2/1880974-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

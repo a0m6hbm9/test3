@@ -104,6 +104,60 @@
 
 
 ---
+### 《至2035年、展望2045年文化外交战略》获批
+
+*2026-12-14 09:25｜更新：2026-12-14 09:29｜Vietnam+ (VietnamPlus)*
+
+越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+標籤：文化外交战略、国家软实力、范氏清茶副总理、文化产业合作协定、文化遗产保护、联合国教科文组织、全球软实力前30强、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+> 原文出處：[《至2035年、展望2045年文化外交战略》获批](https://zh.vietnamplus.vn/article-post272554.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### ☀️ 越通社早安咖啡（2026.12.14）
+
+*2026-12-14 08:48｜更新：2026-12-14 08:57｜Vietnam+ (VietnamPlus)*
+
+越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5kLBmpfAYRORKaxY47a5LalARrDw2HTiIkqhkEvsqcsodj1K-Dqff6pzUSlIjO3HSd8hBwrEEjCRStMmseGnpTZChaIZv0AeaVJoAZAIj8DoVt5ODOZnp0PQAT-G2zd3B4/vnanet_potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-8507846.jpg.avif?w=800&ssl=1&quality=75" alt="越南前外交部副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南前外交部副部长、前驻美国大使范光荣。图自越通社</em></p>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
+
+標籤：越通社新闻、简讯、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+> 原文出處：[☀️ 越通社早安咖啡（2026.12.14）](https://zh.vietnamplus.vn/article-post272552.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 同奈市近2万亿越盾的明兴工业区正式动工建设
+
+*2026-12-14 08:39｜更新：2026-12-14 08:48｜Vietnam+ (VietnamPlus)*
+
+越共中央政治局委员、政府常务副总理范家足日前出席在同奈市明兴坊举行的明兴工业区开工仪式。该项目占地面积484.65公顷，总投资近2万亿越盾，由成方房地产投资股份公司担任投资方。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg/vnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif?w=800&ssl=1&quality=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
+
+越南为海外侨胞知识分子掌握核心技术创造便利条件
+
+第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+
+標籤：同奈市、明兴工业区、动工建设、Kinh tế tư nhân、NQ 68
+
+> 原文出處：[同奈市近2万亿越盾的明兴工业区正式动工建设](https://zh.vietnamplus.vn/article-post272551.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 越南与2027年APEC的新纪元连接使命
 
 *2026-12-14 06:00｜Vietnam+ (VietnamPlus)*
@@ -140,21 +194,21 @@
 
 
 ---
-### 林同省为90多年历史铁路线焕新旅游体验
+### 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
-*2026-12-13 14:30｜更新：2026-12-13 18:26｜Vietnam+ (VietnamPlus)*
+*2026-10-14 09:20｜更新：2026-10-14 09:35｜Vietnam+ (VietnamPlus)*
 
-越南国家铁路集团近日发起了“铁路线——花卉线”运动，同时在“大叻——凉寨”线路上举行了“黄昏列车”打卡点揭牌仪式。
+人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg/170042-gear00000000.jpg.avif?w=800&ssl=1&quality=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5kLBmpfAYRORKaxY47a5LalARrDw2HTiIkqhkEvsqcsodj1K-Dqff6pzUSlIjO3HSd8hBwrEEjCRStMmseGnpTZChaIZv0AeaVJoAZAIj8DoVt5ODOZnp0PQAT-G2zd3B4/vnanet_potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-8507846.jpg.avif?w=800&ssl=1&quality=75" alt="越南前外交部副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南前外交部副部长、前驻美国大使范光荣。图自越通社</em></p>
 
-从最细微之处实现自主：越南自研护具产品亮相防务展
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
-这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
 
-標籤：林同省、铁路线、黄昏列车、打卡点、揭牌仪式
+標籤：越南人才战略、越共十四届四中全会、苏林、人才引进、人才重用、东盟前三、国家战略、HNTW 4
 
-> 原文出處：[林同省为90多年历史铁路线焕新旅游体验](https://zh.vietnamplus.vn/article-post272255.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -176,6 +230,40 @@
 
 
 ---
+### 一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相
+
+*2026-12-11 06:00｜Vietnam+ (VietnamPlus)*
+
+本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/hsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy/images.jpg.avif?w=800&ssl=1&quality=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
+
+在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
+
+標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
+
+> 原文出處：[一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相](https://zh.vietnamplus.vn/article-post272411.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 林同省为90多年历史铁路线焕新旅游体验
+
+*2026-12-13 14:30｜更新：2026-12-13 18:26｜Vietnam+ (VietnamPlus)*
+
+越南国家铁路集团近日发起了“铁路线——花卉线”运动，同时在“大叻——凉寨”线路上举行了“黄昏列车”打卡点揭牌仪式。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg/170042-gear00000000.jpg.avif?w=800&ssl=1&quality=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
+
+从最细微之处实现自主：越南自研护具产品亮相防务展
+
+这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
+
+標籤：林同省、铁路线、黄昏列车、打卡点、揭牌仪式
+
+> 原文出處：[林同省为90多年历史铁路线焕新旅游体验](https://zh.vietnamplus.vn/article-post272255.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### ☕️ 越通社新闻下午茶（2026.12.13）
 
 *2026-12-13 18:09｜更新：2026-12-13 18:16｜Vietnam+ (VietnamPlus)*
@@ -191,40 +279,6 @@
 標籤：越通社新闻、简讯、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 > 原文出處：[☕️ 越通社新闻下午茶（2026.12.13）](https://zh.vietnamplus.vn/article-post272544.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
-
-*2026-10-14 09:20｜更新：2026-10-14 09:35｜Vietnam+ (VietnamPlus)*
-
-人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5kLBmpfAYRORKaxY47a5LalARrDw2HTiIkqhkEvsqcsodj1K-Dqff6pzUSlIjO3HSd8hBwrEEjCRStMmseGnpTZChaIZv0AeaVJoAZAIj8DoVt5ODOZnp0PQAT-G2zd3B4/vnanet_potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-8507846.jpg.avif?w=800&ssl=1&quality=75" alt="越南前外交部副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南前外交部副部长、前驻美国大使范光荣。图自越通社</em></p>
-
-越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
-
-应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
-
-標籤：越南人才战略、越共十四届四中全会、苏林、人才引进、人才重用、东盟前三、国家战略、HNTW 4
-
-> 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相
-
-*2026-12-11 06:00｜Vietnam+ (VietnamPlus)*
-
-本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/hsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy/images.jpg.avif?w=800&ssl=1&quality=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
-
-在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
-
-標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
-
-> 原文出處：[一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相](https://zh.vietnamplus.vn/article-post272411.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -315,58 +369,6 @@
 標籤：苏林、G20峰会、发展空间、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 > 原文出處：[越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间](https://zh.vietnamplus.vn/article-post272534.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-*2026-12-13 15:47｜Vietnam+ (VietnamPlus)*
-
-当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团峰会并开展双边活动。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kHpkfDs1HCUtht-DhR6j3Ln0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=800&ssl=1&quality=75" alt="越南外交部发言人范秋姮。图自越通社"></div><p align="center"><em>越南外交部发言人范秋姮。图自越通社</em></p>
-
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
-
-標籤：越共中央总书记、国家主席、苏林、迈阿密、二十国集团
-
-> 原文出處：[越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程](https://zh.vietnamplus.vn/article-post272537.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
-
-*2026-12-13 13:46｜更新：2026-12-13 15:29｜Vietnam+ (VietnamPlus)*
-
-2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg/vnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif?w=800&ssl=1&quality=75" alt="河内市代表团和越南驻新西兰大使馆代表合影。图自越通社"></div><p align="center"><em>河内市代表团和越南驻新西兰大使馆代表合影。图自越通社</em></p>
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-標籤：黎氏秋姮副部长、访问成果、越哈关系、越俄合作、双边法律框架、议会外交协调、破除机制政策障碍、重点合作项目、CPTPP、NQ 59
-
-> 原文出處：[巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊](https://zh.vietnamplus.vn/article-post272533.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南留华青年知识分子网络正式成立
-
-*2026-12-13 11:51｜更新：2026-12-13 12:00｜Vietnam+ (VietnamPlus)*
-
-越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A/vnanet-ha-noi2.jpg.avif?w=800&ssl=1&quality=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
-
-河内市启动科学技术与创新发展基金 推出两个新数字平台
-
-12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。
-
-標籤：越南留华青年知识分子、VYSC、越南驻中国大使馆、范清平大使、海外智力资源、学术科研协作、Nghị quyết 79、Kinh tế nhà nước、NQ79
-
-> 原文出處：[越南留华青年知识分子网络正式成立](https://zh.vietnamplus.vn/article-post272532.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -593,24 +595,6 @@
 標籤：同塔省、海洋经济、发展空间
 
 > 原文出處：[同塔省拓展海洋经济发展空间](https://zh.vietnamplus.vn/article-post272525.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南与保加利亚分享核电和灵活电力系统经验
-
-*2026-12-12 16:17｜更新：2026-12-12 17:51｜Vietnam+ (VietnamPlus)*
-
-12月11日，100多名代表出席了题为“越南—保加利亚：核电与灵活电力系统经验交流及合作机遇”的研讨会。在研讨会框架内，保加利亚国家与世界经济大学（UNWE）同越南大叻大学签署了合作谅解备忘录，为两校开展人才培养、科学研究和学术交流开辟了新机遇。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg/vnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif?w=800&ssl=1&quality=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
-
-越南为海外侨胞知识分子掌握核心技术创造便利条件
-
-第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
-
-標籤：越南、保加利亚、核电、灵活电力、核能、能源安全、电力、第70号决议、An ninh năng lượng、NQ 70
-
-> 原文出處：[越南与保加利亚分享核电和灵活电力系统经验](https://zh.vietnamplus.vn/article-post272512.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -942,21 +926,21 @@
 
 
 ---
-### 2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
+### 越南留华青年知识分子网络正式成立
 
-*2026-12-12 10:44｜更新：2026-12-12 11:02｜Vietnam+ (VietnamPlus)*
+*2026-12-13 11:51｜更新：2026-12-13 12:00｜Vietnam+ (VietnamPlus)*
 
-12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
+越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A/vnanet-ha-noi2.jpg.avif?w=800&ssl=1&quality=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
 
-国际合作在顺化遗产保护工作中发挥重要作用
+河内市启动科学技术与创新发展基金 推出两个新数字平台
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。
 
-標籤：越南数字内容创作奖、数字内容创作、越南文化、文化之光、第57号决议、数字化、第80号决议、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+標籤：越南留华青年知识分子、VYSC、越南驻中国大使馆、范清平大使、海外智力资源、学术科研协作、Nghị quyết 79、Kinh tế nhà nước、NQ79
 
-> 原文出處：[2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值](https://zh.vietnamplus.vn/article-post272506.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[越南留华青年知识分子网络正式成立](https://zh.vietnamplus.vn/article-post272532.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -975,6 +959,24 @@
 標籤：国际合作伙伴、越南、国际防务展、国防工业、科技、防务合作、融入国际、第57号决议、Nghị quyết 57、NQ 57
 
 > 原文出處：[越南2026年国际防务展赢得国际合作伙伴好评](https://zh.vietnamplus.vn/article-post272515.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越南与保加利亚分享核电和灵活电力系统经验
+
+*2026-12-12 16:17｜更新：2026-12-12 17:51｜Vietnam+ (VietnamPlus)*
+
+12月11日，100多名代表出席了题为“越南—保加利亚：核电与灵活电力系统经验交流及合作机遇”的研讨会。在研讨会框架内，保加利亚国家与世界经济大学（UNWE）同越南大叻大学签署了合作谅解备忘录，为两校开展人才培养、科学研究和学术交流开辟了新机遇。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg/vnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif?w=800&ssl=1&quality=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
+
+越南为海外侨胞知识分子掌握核心技术创造便利条件
+
+第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+
+標籤：越南、保加利亚、核电、灵活电力、核能、能源安全、电力、第70号决议、An ninh năng lượng、NQ 70
+
+> 原文出處：[越南与保加利亚分享核电和灵活电力系统经验](https://zh.vietnamplus.vn/article-post272512.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1061,6 +1063,24 @@
 標籤：日本政策投资银行、淡马锡控股、东南亚企业并购、投资基金、医疗健康与IT、经济安全保障、供应链韧性合作、CPTPP、NQ 59、HNNG 33_2
 
 > 原文出處：[日本与新加坡合作在东盟设立投资基金](https://zh.vietnamplus.vn/article-post272259.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
+
+*2026-12-12 10:44｜更新：2026-12-12 11:02｜Vietnam+ (VietnamPlus)*
+
+12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+標籤：越南数字内容创作奖、数字内容创作、越南文化、文化之光、第57号决议、数字化、第80号决议、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+> 原文出處：[2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值](https://zh.vietnamplus.vn/article-post272506.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1550,6 +1570,42 @@
 
 
 ---
+### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+
+*2026-12-13 15:47｜Vietnam+ (VietnamPlus)*
+
+当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团峰会并开展双边活动。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kHpkfDs1HCUtht-DhR6j3Ln0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=800&ssl=1&quality=75" alt="越南外交部发言人范秋姮。图自越通社"></div><p align="center"><em>越南外交部发言人范秋姮。图自越通社</em></p>
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+標籤：越共中央总书记、国家主席、苏林、迈阿密、二十国集团
+
+> 原文出處：[越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程](https://zh.vietnamplus.vn/article-post272537.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
+
+*2026-12-13 13:46｜更新：2026-12-13 15:29｜Vietnam+ (VietnamPlus)*
+
+2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5kLBmpfAYRORKaxY47a5LalARrDw2HTiIkqhkEvsqcsodj1K-Dqff6pzUSlIjO3HSd8hBwrEEjCRStMmseGnpTZChaIZv0AeaVJoAZAIj8DoVt5ODOZnp0PQAT-G2zd3B4/vnanet_potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-8507846.jpg.avif?w=800&ssl=1&quality=75" alt="越南前外交部副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南前外交部副部长、前驻美国大使范光荣。图自越通社</em></p>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
+
+標籤：黎氏秋姮副部长、访问成果、越哈关系、越俄合作、双边法律框架、议会外交协调、破除机制政策障碍、重点合作项目、CPTPP、NQ 59
+
+> 原文出處：[巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊](https://zh.vietnamplus.vn/article-post272533.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 越南出席二十国集团协调人会议
 
 *2026-12-13 11:31｜更新：2026-12-13 11:55｜Vietnam+ (VietnamPlus)*
@@ -1601,42 +1657,6 @@
 標籤：陈青敏主席访俄、越俄议会合作、友谊勋章、全面战略伙伴、量子与人工智能、俄罗斯文化季、地方务实合作、CPTPP、NQ 59、HNNG 33_2
 
 > 原文出處：[越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问](https://zh.vietnamplus.vn/article-post272527.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 国会主席陈青敏会见俄越友好组织代表
-
-*2026-12-12 21:12｜Vietnam+ (VietnamPlus)*
-
-当地时间12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏会见了由俄罗斯越南友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫率领的俄罗斯越南友好协会和俄罗斯退伍军人协会代表团。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg/170042-gear00000000.jpg.avif?w=800&ssl=1&quality=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
-
-从最细微之处实现自主：越南自研护具产品亮相防务展
-
-这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
-
-標籤：国会主席陈青敏、会见、俄越友好组织代表、俄罗斯退伍军人协会代表团、越俄关系
-
-> 原文出處：[国会主席陈青敏会见俄越友好组织代表](https://zh.vietnamplus.vn/article-post272524.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南国际防务展首日向公众开放，数万民众涌向嘉林机场
-
-*2026-12-12 20:40｜Vietnam+ (VietnamPlus)*
-
-12月12日上午9时起，2026年越南国际防务展开始向民众开放参观各展区。河内清晨有雨且寒冷，但数千人早已抵达嘉林机场。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg/170042-gear00000000.jpg.avif?w=800&ssl=1&quality=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
-
-从最细微之处实现自主：越南自研护具产品亮相防务展
-
-这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
-
-標籤：2026年越南国际防务展、嘉林机场、数字化转型、游客
-
-> 原文出處：[2026年越南国际防务展首日向公众开放，数万民众涌向嘉林机场](https://zh.vietnamplus.vn/article-post272523.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1745,21 +1765,3 @@
 標籤：500个昼夜行动、烈士遗骸样本、采样任务、烈士陵园、DNA鉴定、500 ngày đêm、Liệt sĩ
 
 > 原文出處：[500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务](https://zh.vietnamplus.vn/article-post272328.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### Online Friday 2026线上购物周：促进网络消费，推广越南国货
-
-*2026-12-09 11:32｜更新：2026-12-09 11:34｜Vietnam+ (VietnamPlus)*
-
-12月10日至16日，越南电子商务周（Online Friday 2026）暨12·12国家电子商务日将在全国范围内举行，期间将推出多项科技体验、越南国货推广及线上消费刺激活动。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kHpkfDs1HCUtht-DhR6j3L6Lll9cpsiNsX6KeFiku1wkXJbiTtQrGyirHKbWQoTs/hoi-cho1-10226.jpg.avif?w=800&ssl=1&quality=75" alt="2026年春季博览会：春节期间丰富多彩、方便快捷的购物天堂。图自越通社"></div><p align="center"><em>2026年春季博览会：春节期间丰富多彩、方便快捷的购物天堂。图自越通社</em></p>
-
-2026年春季博览会：春节期间丰富多彩、方便快捷的购物天堂
-
-在越南展览中心（河内市东英乡）举办的2026年春季博览会正成为春节前夕吸引大量民众和游客前来参观购物的热门目的地。凭借庞大的规模、丰富的商品、合理的价格以及一系列精彩的文化体验活动，博览会有助于打造便捷、文明的春节购物空间，同时促进供需对接、支持企业发展并推广优质越南商品。
-
-標籤：越南电子商务周、Online Friday、国家电子商务日、科技体验、越南国货、Nghị quyết 57、NQ 57
-
-> 原文出處：[Online Friday 2026线上购物周：促进网络消费，推广越南国货](https://zh.vietnamplus.vn/article-post272317.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準

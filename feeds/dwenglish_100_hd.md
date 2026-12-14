@@ -1,3 +1,15 @@
+### World leaders prepare for G20 summit in Miami
+
+*2026-12-14 01:51*
+
+US President Donald Trump is hosting world leaders for the G20 summit in Miami. The agenda is to steer it as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.
+
+標籤：News
+
+> 原文出處：[World leaders prepare for G20 summit in Miami](https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Somali Airlines back in the sky after 35-year break
 
 *2026-12-13 23:29*
@@ -223,18 +235,6 @@ Donald Trump and Xi Jinping are set to meet for the fourth time this year on Tue
 標籤：News
 
 > 原文出處：[G20 summit: US downplays expectations for Trump-Xi dinner](https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Rallies and recrimination in wake of brutal NY killing of Asian cook
-
-*2026-12-12 23:35*
-
-"National Jacky Liang Day" rallies are underway in the US in the wake of a brutal attack in New York City.
-
-標籤：News
-
-> 原文出處：[Rallies and recrimination in wake of brutal NY killing of Asian cook](https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

@@ -1,3 +1,23 @@
+### 澳洲零售巨头伍尔沃斯遭网攻　销售额减少1.8亿澳元
+
+*2026-12-14 01:50｜更新：2026-12-14 02:05｜SWI swissinfo.ch*
+
+澳洲零售巨头伍尔沃斯遭网攻 销售额减少1.8亿澳元
+
+（法新社雪梨14日电） 澳洲零售业龙头伍尔沃斯（Woolworths）今天表示，自从遭遇一场备受瞩目的网路攻击以来，公司销售额受到重创。这起网攻波及数百万名顾客，并迫使公司关闭网站与应用程式。
+
+伍尔沃斯向澳洲证券交易所提交的文件指出，自12月8日发生第2起事件以来，销售额已损失约1.8亿澳元（约新台币40亿元），其中超市部门损失1.4亿澳元。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[澳洲零售巨头伍尔沃斯遭网攻　销售额减少1.8亿澳元](https://www.swissinfo.ch/chi/%e6%be%b3%e6%b4%b2%e9%9b%b6%e5%94%ae%e5%b7%a8%e5%a4%b4%e4%bc%8d%e5%b0%94%e6%b2%83%e6%96%af%e9%81%ad%e7%bd%91%e6%94%bb%e3%80%80%e9%94%80%e5%94%ae%e9%a2%9d%e5%87%8f%e5%b0%911%2e8%e4%ba%bf%e6%be%b3%e5%85%83/92535791)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 否认退出OPEC传言　伊拉克称正协商增产以抵销中东战争冲击
 
 *2026-12-14 00:05｜更新：2026-12-14 00:35｜SWI swissinfo.ch*
@@ -186,6 +206,8 @@
 
 「禁止生物武器公约」（Biological Weapons Convention，BWC）是首个针对某类别大规模毁灭性武器要求全面禁止的多边裁军条约，目前有189个缔约国，但始终缺乏查核机制。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 1个工作小组过去4年来持续讨论强化这份公约的方法，并于7日起在瑞士日内瓦召开最后1次会议，为工作画下句点。
 
 小组提出的最终报告今天在联合国获得共识通过，当中赞成成立1个不限名额工作小组（OEWG）来强化遵约与查核。
@@ -213,6 +235,8 @@
 （法新社华盛顿13日综合外电报导）美国11月期中选举最后两场决选均由共和党籍候选人胜出，仍难以扭转美国总统川普所属的共和党遭遇的败局。
 
 民主党在这次期中选举赢得胜利后一阵子，路易斯安那州第5选区与第6选区的决选结果稍早才出炉。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 由于路易斯安那州第5选区与第6选区，没有候选人在首轮取得过半票数，因此在今天举办第二轮决选投票。
 

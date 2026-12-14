@@ -482,7 +482,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 要讓年輕人覺得：使用族語不只是學習義務，而是一件「酷的事」；只有讓語言成為生活的一部分，才能把它真正地延續下去
 
-![](https://i3.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986-1200x800.jpeg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986.jpeg?w=1200&ssl=1&quality=75)
 
 泰雅 族語工作者 Pasang Teru（照片提供：Pasang Teru；經同意使用）
 
@@ -798,7 +798,7 @@ To further enhance the regulation of the application of drones, the Transport an
 
 沒有國籍，通常也意味著你沒有辦法在銀行開戶、無法進行財產登記，不能找工作、結婚、讓孩子上學，更無法就醫。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/10/agus-dietrich-eUjufrdx_bM-unsplash.jpg?w=1200&ssl=1&quality=75)
+![](https://globalvoices.org/wp-content/uploads/2024/10/agus-dietrich-eUjufrdx_bM-unsplash-800x533.jpg)
 
 圖片 ： Agus Dietrich ／ Unsplash （依 Unsplash 授權 使用）
 
@@ -1466,7 +1466,7 @@ Ao decretar emergência climática, você pode ter ações que sejam continuadas
 
 不願捲入戰爭的不只是婦女、兒童和老人。許多不能／不願參戰的烏克蘭役齡男性，也都紛紛上網搜尋：如何從烏克蘭逃往摩爾多瓦？
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/03/photo-1485286162995-aa63d31c06cb.jpeg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/03/photo-1485286162995-aa63d31c06cb-800x533.jpeg?w=1200&ssl=1&quality=75)
 
 （ 圖片 ： Tina Hartung / Unsplash / Unsplash license 授權）
 
@@ -1522,7 +1522,7 @@ Fesenko 認為，戰爭期間，對於〔個人〕權利和自由的限縮，都
 
 ![](https://i3.wp.com/fr.globalvoicesonline.org/wp-content/uploads/2014/05/Bulli_BTE_CreditBaptisteCogitore.jpg?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/globalvoicesonline.org/wp-content/uploads/2013/04/tr.png?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoicesonline.org/wp-content/uploads/2013/04/tr-120x120.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[烏克蘭：房間裡的大象──役齡男性逃避動員](https://zht.globalvoices.org/2024/04/30/36424/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
@@ -1562,7 +1562,7 @@ Rowan-Campbell的職業生涯大部分時間都在牙買加和加拿大從事新
 
 1987年，Rowan-Campbell回到牙買加。她開始擔任顧問，處理與婦女、性別、政策、環境和變革管理有關的問題。五年後，由於她的父母都移居到加拿大，她繼承了她父親牙買加狹小且失修的咖啡種植園，開啟建立有機農場的漫長之路。如今，她是 牙買加咖啡種植者協會（Jamaica Coffee Growers Association） 的副主席。她不僅代表著小型生產者，還將其農場作為對咖啡種植有興趣的農民的培訓基地，特別培訓婦女和年輕人。她也是唯一一個通過美國農業部國家有機計畫（National Organic Program of USDA，簡稱NOP）法規、歐盟EC標準、加拿大有機認證標準（Canada Organic Regime，簡稱COR）和日本農林規格（Japanese Agricultural Standards，簡稱JAS）的牙買加藍山咖啡（Jamaica Blue Mountain coffee）有機生產商。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/05/dorienne-for-website.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/05/dorienne-for-website-800x591.jpg?w=1200&ssl=1&quality=75)
 
 來自牙買加的有機農民——Dorienne Rowan-Campbell。（照片：Rowan Royale Farms／經許可使用）
 
@@ -2016,7 +2016,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28 06:00｜更新：2024-01-29 14:28｜Nurbek Bekmurzaev*
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180324-scaled.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180324.jpg?w=1200&ssl=1&quality=75)
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 

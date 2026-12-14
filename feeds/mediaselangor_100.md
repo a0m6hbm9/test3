@@ -1,3 +1,113 @@
+### 沟渠惊现人类头骨及骨骸 失踪者父亲认出部分物品
+
+*2026-12-14 02:16｜雪兰莪媒体团队*
+
+岭嘉一条沟渠发现人类头骨及多块骨骸，现场寻获个人物品，警方暂列猝死案处理。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1e25c3657961db1eb4497ecc77036ea9.jpg?w=800&ssl=1&quality=75" alt="沟渠惊现人类头骨及骨骸 失踪者父亲认出部分物品"></div><p align="center"><em>沟渠惊现人类头骨及骨骸 失踪者父亲认出部分物品</em></p>
+
+（麻坡14日讯）岭嘉靠近惹兰梁峇株-岭章路（Jalan Liang Batu-Renchong）一条沟渠内昨日发现人类头骨及多块骨骸，现场还寻获衣物、拖鞋及背包等个人物品。
+
+麻坡警区主任拉益慕克里兹助理总监今日发文告指出，警方于上午11时55分接获公众来电称发现人类骸骨，并于中午12时33分接获正式投报。
+
+“警方到场检查后，确认现场有一个人类头骨及数块骨骸，同时发现上述个人物品。”
+
+他说，警方也向一名早前报案指孩子失踪的父亲录取口供，对方认出部分现场寻获的物品，相信属于其孩子。
+
+“头骨及骨骸已送往麻坡苏丹娜法蒂玛专科医院（HPSF），预计今日进行解剖，以确认死者身份及死因。”
+
+他说，在等待解剖报告期间，警方暂将此案列为猝死案（SDR）处理。
+
+甲蓄水池惊现人类骨骸 州政府承诺确保水源安全
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/04c760f9e8d5c33a9095327661bf9d81.jpg?w=800&ssl=1&quality=75" alt="甲蓄水池惊现人类骨骸 州政府承诺确保水源安全"></div>
+
+一个月内第二宗！草丛现人体骨骸 警方以谋杀罪调查
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/32ffc8580383bda5bf0a4326e5e23688.png?w=800&ssl=1&quality=75" alt="一个月内第二宗！草丛现人体骨骸 警方以谋杀罪调查"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/d4a3dc9dc27d0507d1a1491fe7928090.webp?w=800&ssl=1&quality=75" alt="菜园惊现疑似人类骨骸麻袋 警方展开调查"></div><p align="center"><em>菜园惊现疑似人类骨骸麻袋 警方展开调查</em></p>
+
+【尼泊尔山洪】奇迹还在！一失踪者今确认安全回国
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/5735ed7392daddf94e0b5ed51e72a84c.jpg?w=800&ssl=1&quality=75" alt="【尼泊尔山洪】奇迹还在！一失踪者今确认安全回国"></div>
+
+標籤：头骨、骨骸、岭嘉、失踪者
+
+> 原文出處：[沟渠惊现人类头骨及骨骸 失踪者父亲认出部分物品](https://mediaselangor.com/zh/2026/12/412700)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 与友人结伴出游戏水酿悲剧 41岁电召车司机溺毙
+
+*2026-12-14 02:10｜雪兰莪媒体团队*
+
+41岁电召车司机在马兰鲁布尤生态公园戏水时疑溺毙，遗体于傍晚5时50分寻获。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd8d43c2557e1560c19248e227fb9277.webp?w=800&ssl=1&quality=70" alt="与友人结伴出游戏水酿悲剧 41岁电召车司机溺毙"></div><p align="center"><em>与友人结伴出游戏水酿悲剧 41岁电召车司机溺毙</em></p>
+
+（莎阿南14日讯）一名41岁电召车司机昨日傍晚在马兰鲁布尤生态公园（Taman Eko Rimba Lubuk Yu）戏水时疑溺毙，救援人员于傍晚5时50分寻获其遗体。
+
+死者是来自雪州巴生港口甘榜拉惹乌达的沙米努哈迪。
+
+立卑警区主任依斯迈曼警监指出，警方于下午4时30分通过MERS 999紧急热线接获通报。
+
+他说，初步调查显示，死者与11名友人结伴骑摩托车从巴生出发，途中曾在淡马鲁享用午餐。
+
+“众人随后前往马兰与一名来自而连突垦殖区（Jengka）的友人会合，过后决定到鲁布尤生态公园戏水。”
+
+依斯迈曼表示，死者当时从河流上游往下游游去，途中突然在水中挣扎，随后沉入水中。
+
+死者的友人曾尝试施救，但未能成功，于是拨打999紧急热线求助。
+
+他指出，垦殖区第二健康诊所的医护人员随后证实死者已身亡。遗体已送往垦殖区医院法医组进行解剖，以确定死因。
+
+此次搜救行动由警方、消拯局、马来西亚民防部队（APM）及卫生部人员联合展开。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/91cea954d2426a5140738419fd8fe351.jpg?w=800&ssl=1&quality=75" alt="疑独自在人工湖戏水 15岁少年溺毙"></div><p align="center"><em>疑独自在人工湖戏水 15岁少年溺毙</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75" alt="疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙"></div><p align="center"><em>疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/80b8b07d730e7dd0f47535bd3567b8cf.webp?w=800&ssl=1&quality=75" alt="怡保九洞峰瀑布山洪 3人获救一女溺毙"></div><p align="center"><em>怡保九洞峰瀑布山洪 3人获救一女溺毙</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/b18732c98d3946f09c03686f6f713f07.webp?w=800&ssl=1&quality=75" alt="河中寻蛤蜊失踪 少年遗体深夜寻获"></div><p align="center"><em>河中寻蛤蜊失踪 少年遗体深夜寻获</em></p>
+
+標籤：溺毙、戏水、生态公园
+
+> 原文出處：[与友人结伴出游戏水酿悲剧 41岁电召车司机溺毙](https://mediaselangor.com/zh/2026/12/412703)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 维也纳街头袭击7人伤 22岁嫌犯遭警击毙
+
+*2026-12-14 01:56｜雪兰莪媒体团队*
+
+维也纳周末街头袭击造成7人受伤，包括一名警员及一只警犬，22岁嫌犯遭警方开枪击毙。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fd9b48ca2b658b1c4d1448fcde065b23.webp?w=800&ssl=1&quality=75" alt="维也纳街头袭击7人伤 22岁嫌犯遭警击毙"></div><p align="center"><em>维也纳街头袭击7人伤 22岁嫌犯遭警击毙</em></p>
+
+（维也纳14日讯）奥地利首都维也纳周末发生街头袭击事件，共造成7人受伤，包括一名警员及一只警犬，伤者人数比早前通报的4人增加。
+
+德国新闻社（dpa）报道，维也纳警方星期日指出，警方已于星期六开枪击毙一名相信涉及袭击案的22岁男子。
+
+警方指出，嫌犯袭击了6名年龄介于23岁至63岁的男子、一名警员及一只警犬，其中一名伤者因伤势严重送往医院接受治疗。
+
+警方发言人向德国新闻社表示，目前仍无法确定袭击动机，至今也没有迹象显示事件涉及极端主义动机。
+
+这起事件发生在距离维也纳市中心数公里的多瑙河附近，男嫌犯起初持长形钝器袭击数名公众，随后又威胁一名女子及其孩子，之后逃离现场。
+
+警方随即展开追捕行动，并在不久后通过警犬队锁定嫌犯。
+
+警方展开逮捕行动时，嫌犯突然持木棍袭击一名警员及警犬，即使警方使用胡椒喷雾、警犬及鸣枪示警，嫌犯仍持续表现出攻击性。
+
+最终，一名警员开枪制止嫌犯，导致这名22岁男子重伤当场毙命。
+
+標籤：维也纳、街头袭击
+
+> 原文出處：[维也纳街头袭击7人伤 22岁嫌犯遭警击毙](https://mediaselangor.com/zh/2026/12/412687)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 班登英达电竞赛吸引350人 明年拟扩展至跨州联赛
 
 *2026-12-14 01:42｜Suhaila Shahrul Annuar*
@@ -266,13 +376,13 @@
 
 他强调，工程品质与居民安全同样重要，他将持续跟进工程进度及施工安全，并呼吁公众给予配合。
 
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b30bb19747a291fe6c7dbad049430c1e.jpg?w=800&ssl=1&quality=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
+
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=800&ssl=1&quality=75" alt="安荣美食中心完成提升 改善商贩访客用餐环境"></div><p align="center"><em>安荣美食中心完成提升 改善商贩访客用餐环境</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/463fdd156eed92615db694fa9effd94b.jpg?w=800&ssl=1&quality=75" alt="雪州提升峇克里路至哥本路沟渠 依兹汉：加强排水缓解水患"></div><p align="center"><em>雪州提升峇克里路至哥本路沟渠 依兹汉：加强排水缓解水患</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/02/b0f93107cb9aedb0d06bae2703af44c6.jpg?w=800&ssl=1&quality=75" alt="DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月"></div><p align="center"><em>DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/a970457ef74385fb5ac879ff6bbc6df8.jpg?w=800&ssl=1&quality=75" alt="巴当爪哇水灾情况改善 末拉吉路仍列重点关注区"></div><p align="center"><em>巴当爪哇水灾情况改善 末拉吉路仍列重点关注区</em></p>
 
 標籤：哥打哥文宁湖滨公园、步道、湿滑、提升、黄智荣
 
@@ -1044,122 +1154,6 @@ Siti Rohaizah Zainal
 
 
 ---
-### 坠入电话诈骗陷阱 菜农树下交款痛失69万
-
-*2026-12-13 07:27｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/ccc4292464b687035adb00df790415b4.png?w=800&ssl=1&quality=75" alt="坠入电话诈骗陷阱 菜农树下交款痛失69万"></div><p align="center"><em>坠入电话诈骗陷阱 菜农树下交款痛失69万</em></p>
-
-（东甲13日讯）一名57岁菜农坠入电话诈骗陷阱，在诈骗集团指示下，分3次将现金放置在树下交款，另汇款至钱骡户头，最终痛失69万8000令吉。
-
-东甲警区主任罗斯兰警监今日发文告指出，警方调查发现，受害者接获自称银行职员及假冒警员的来电，对方声称他涉及一宗诈骗及洗黑钱案件。
-
-他说，诈骗集团随后以国家银行审计为由，要求受害者交付款项，成功诱骗他按指示转账及交付现金。
-
-“受害者分别于11月19日、24日及12月10日，分3次将总额60万令吉现金放置在玉射（Grisek）坤兰乌汝（Kundang Ulu）一所学校附近的树下。”
-
-他指出，受害者也于11月17日，将另外9万8000令吉汇入一个相信属于钱骡的银行户头。
-
-受害者已于昨日向警方报案，此案目前援引刑事法典第420条文（诈骗）展开调查。
-
-冒充中国警员指涉洗黑钱 78岁老妇被骗86万令吉
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/a438b1b0be571765e941e3f351a2a515.jpg?w=800&ssl=1&quality=75" alt="冒充中国警员指涉洗黑钱 78岁老妇被骗86万令吉"></div>
-
-通讯部：2022年起 下架逾41万诈骗内容
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2017/11/a20d8ecf0673c83e37579828d37aa7a5.jpg?w=800&ssl=1&quality=75" alt="通讯部：2022年起 下架逾41万诈骗内容"></div>
-
-雪兰莪平台否认收摊位费 吁商贩核实身份防诈骗
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/baf7a48d4a622906eb8927ed60b8c2a0.jpg?w=800&ssl=1&quality=75" alt="雪兰莪平台否认收摊位费 吁商贩核实身份防诈骗"></div>
-
-MyDigital ID明年拓至金融电讯领域 遏制网络诈骗
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/5b2e80c3ee242d54b2a7510f2c078e75.jpg?w=800&ssl=1&quality=75" alt="MyDigital ID明年拓至金融电讯领域 遏制网络诈骗"></div>
-
-標籤：诈骗、菜农、假冒警员、洗黑钱
-
-> 原文出處：[坠入电话诈骗陷阱 菜农树下交款痛失69万](https://mediaselangor.com/zh/2026/12/412599)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款
-
-*2026-12-13 07:17｜马新社*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/291ce9e73312cd6c74752b47a5fbdc60.jpg?w=800&ssl=1&quality=75" alt="联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款"></div><p align="center"><em>联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款</em></p>
-
-（吧巴13日讯）首相拿督斯里安华指出，联邦政府与沙巴州政府保持良好关系及紧密合作，不仅简化行政事务，也带动发展拨款增加及加快落实延误项目。
-
-他说，良好的合作也促成发展拨款的获批，包括经过漫长等待后获批的15亿令吉临时拨款，以及年度拨款从2022年的130亿令吉，增加至2027年的187亿令吉，增幅达43.8%。
-
-“州政府给予的合作让我们更容易处理事务，正因为双方关系良好，数十年来，昌明政府终于批准这笔15亿令吉拨款。”
-
-安华今日主持2026年沙巴昌明信心计划闭幕仪式时，这么说。这项计划于11月28日至12月13日在全国5个地点举行，沙巴是最后一站。
-
-安华提到，发展拨款逐年增加，反映政府有意平衡发展开销，满足全国各地人民的需求。
-
-他说，政府正加快落实出现问题及延误的项目，包括泛婆罗洲大道，因为人民已无法再继续等待。
-
-他说，这些努力也涵盖改善水电供应、道路基础设施，包括乡村道路、小路及坑洞路面。
-
-他感谢州政府、州秘书及地方领导层给予合作，齐心推动发展事务。
-
-他认为，全民需要对国家经济状况有全面了解，以便共同取得进步。
-
-他坦言，并非所有问题都能在短时间内解决，尽管目前持续采取措施应对这些问题。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/af0fe2a67f3fd28818a4bbfed5d54725.jpg?w=800&ssl=1&quality=75" alt="【2027年财案】安华：沙砂拨款继续加码 启动谈判敲定诗巫特区奖掖"></div><p align="center"><em>【2027年财案】安华：沙砂拨款继续加码 启动谈判敲定诗巫特区奖掖</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/07/0e0fffb49152ca20cb32bcb5410a7127.jpg?w=800&ssl=1&quality=75" alt="森州若无法年底前通过财案 安华：联邦准备协助"></div><p align="center"><em>森州若无法年底前通过财案 安华：联邦准备协助</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/94b0594b135c73a7d020b162576b3b84.jpg?w=800&ssl=1&quality=75" alt="安华近期会晤砂总理加强双方合作"></div><p align="center"><em>安华近期会晤砂总理加强双方合作</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/32175c8b6d92c6baff78f896c14eab19.jpg?w=800&ssl=1&quality=75" alt="扩大柴油补贴至慈善宗教组织 安华：执法津贴增至300令吉"></div><p align="center"><em>扩大柴油补贴至慈善宗教组织 安华：执法津贴增至300令吉</em></p>
-
-標籤：安华、联邦政府、沙巴
-
-> 原文出處：[联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款](https://mediaselangor.com/zh/2026/12/412605)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 西马多州包括雪隆布 有雷雨预警至下午5时
-
-*2026-12-13 07:08｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/9d04e97a462dd232f04a99aa22c83bd8.jpg?w=800&ssl=1&quality=75" alt="西马多州包括雪隆布 有雷雨预警至下午5时"></div><p align="center"><em>西马多州包括雪隆布 有雷雨预警至下午5时</em></p>
-
-（莎阿南13日讯）马来西亚气象局发布雷雨预警，国内多个州属及地区预计出现雷雨、豪雨及强风天气，预警持续至今日下午5时。
-
-根据气象局发布的预警，雪兰莪州受影响地区包括八打灵、雪邦、乌鲁雪兰莪及鹅唛，吉隆坡及布城联邦直辖区也列入预警范围。
-
-吉打： 古邦巴素、巴东得腊、锡、华玲、居林及万拉峇鲁。
-
-<div align="center"><img src="https://scontent.fkul2-4.fna.fbcdn.net/v/t39.30808-6/961465845_1669553495214958_6663821831696506439_n.jpg?stp=dst-jpg_tt6&cstp=mx1100x732&ctp=s1100x732&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeF4F7pKFO03M5UZ7jUD8aJ_vCelD72rJeW8J6UPvasl5c2O9O4IPdc4mx3U3cHg9DU&_nc_ohc=7Z9gSHuRTb8Q7kNvwEKjoh5&_nc_oc=AdqXCWzxX1Xjf2F5qKq-QvOsdVrmgK_jLrL1nFVTAPsI50e-2sS4qz17CiFfCQfCJlq9h3goBS_-E8ii8r7RvBln&_nc_zt=23&_nc_ht=scontent.fkul2-4.fna&_nc_gid=OUcj93fw0kKarAYg3wQS0Q&_nc_ss=7b3a8&oh=00_AQWZdqR_praBAopYtvHgz8AyF_smBgVqOHniQ6EZsKrp8w&oe=6B241EF0" alt="可能是包含下列内容的涂鸦：地图和文字"></div><p align="center"><em>可能是包含下列内容的涂鸦：地图和文字</em></p>
-
-气象局指出，当气象监测显示雷雨即将发生，或预计持续超过一小时，且降雨强度超过每小时20毫米时，便会发出雷雨预警。
-
-气象局补充，雷雨预警属于短期天气预警，每次发布的有效期限不超过6小时。
-
-雪隆布城等多州料有雷雨强风 气象局发预警至今晚7时
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f8591c8524946708169c80662411bc96.webp?w=800&ssl=1&quality=75" alt="雪隆布城等多州料有雷雨强风 气象局发预警至今晚7时"></div>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/01396a5312e4d2a344fa7774ed725a48.png?w=800&ssl=1&quality=75" alt="雪8县隆布等多区 料迎雷雨强风至5pm"></div><p align="center"><em>雪8县隆布等多区 料迎雷雨强风至5pm</em></p>
-
-砂州投票日上午料天晴 古晋等七省午后有雷雨
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/564e88f5f5628d5f6e7cdff8d291146d.png?w=800&ssl=1&quality=75" alt="砂州投票日上午料天晴 古晋等七省午后有雷雨"></div>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/ca3117b463b348ca90ddef06928a4dcc.jpg?w=800&ssl=1&quality=75" alt="雪森甲柔彭登多个地区 料有雷雨至6pm"></div><p align="center"><em>雪森甲柔彭登多个地区 料有雷雨至6pm</em></p>
-
-標籤：气象局
-
-> 原文出處：[西马多州包括雪隆布 有雷雨预警至下午5时](https://mediaselangor.com/zh/2026/12/412603)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 【垃圾变电2】雪州放眼成东盟垃圾发电技术先锋
 
 *2026-12-13 09:34｜Sofia Nasir*
@@ -1342,7 +1336,7 @@ Worldwide Holdings集团总执行长阿末扎基指出，而榄的第一及第�
 
 他希望，园区恢复运作后，当地居民也能参与相关商业、就业及管理活动，让旅游复苏带来的发展成果惠及社区。
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/52c171ad33d23df2e840e759ab31f763.jpg?w=800&ssl=1&quality=65)
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/52c171ad33d23df2e840e759ab31f763.jpg?w=800&ssl=1&quality=70)
 
 甘拜瀑布复苏计划也将着重提升各项基础设施，以改善游客体验，重新吸引人潮到访。其中一项重点工作是重新规划小贩区，为商贩提供更整齐、有序及舒适的营业空间。
 
@@ -1690,7 +1684,7 @@ MPAJ响应国际反贪日 强调廉洁施政与透明治理
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3cca6245210a80f38e4fb8e1af6b58e1.png?w=800&ssl=1&quality=75" alt="我们的雪州救护车 为B40群开出的生命之车"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/30fe1c8a740d57ff60bb87df8cb1a6ea.png?w=800&ssl=1&quality=70" alt="我们的雪州救护车 为B40群开出的生命之车"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/30fe1c8a740d57ff60bb87df8cb1a6ea.png?w=800&ssl=1&quality=75" alt="我们的雪州救护车 为B40群开出的生命之车"></div>
 
 当病痛来袭，能否及时送医，往往决定了生与死的距离。对低收入群体（B40）而言，这段距离，过去有时太昂贵、太遥远。如今，一项称为 “我们的雪兰莪救护车”（Ambulans Kita Selangor） 的计划，正为他们拉近这段生与死之间的距离。
 
@@ -1726,7 +1720,7 @@ MPAJ响应国际反贪日 强调廉洁施政与透明治理
 
 提交支持文件给服务中心，包括申请者身份证副本、医院预约信/出院信、收入表/收入证明信
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/f80003dd9b42907d060d469cba4a8953.png?w=800&ssl=1&quality=70" alt="雪州免费救护车服务扩至全州"></div><p align="center"><em>雪州免费救护车服务扩至全州</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/f80003dd9b42907d060d469cba4a8953.png?w=800&ssl=1&quality=75" alt="雪州免费救护车服务扩至全州"></div><p align="center"><em>雪州免费救护车服务扩至全州</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/338dc58c8bc9dc245d0ffaae384970b0.jpg?w=800&ssl=1&quality=75" alt="雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗"></div><p align="center"><em>雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗</em></p>
 
@@ -2024,7 +2018,7 @@ MPAJ响应国际反贪日 强调廉洁施政与透明治理
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/5e11c6a016504abbbedd087320d7b0dd.png?w=800&ssl=1&quality=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div><p align="center"><em>在医院走廊守护尊严：带你认识陪诊员</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/effe3555638384bfcf8376b3449a0f79.png?w=800&ssl=1&quality=70" alt="在医院走廊守护尊严：带你认识陪诊员"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/effe3555638384bfcf8376b3449a0f79.png?w=800&ssl=1&quality=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9a382160cf62cbf11f2309e8902b88d0.png?w=800&ssl=1&quality=65" alt="在医院走廊守护尊严：带你认识陪诊员"></div>
 
@@ -2228,7 +2222,7 @@ MPAJ响应国际反贪日 强调廉洁施政与透明治理
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/37269773b09ee50e83fd654c75eb885d.png?w=800&ssl=1&quality=75" alt="🚢 雪州推动第三港口计划 预计2028年动工"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/7a92c656cbb6092d73b84c003da2387d.png?w=800&ssl=1&quality=70" alt="巴生港口全球十大 真正的考验，才刚开始！"></div><p align="center"><em>巴生港口全球十大 真正的考验，才刚开始！</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/7a92c656cbb6092d73b84c003da2387d.png?w=800&ssl=1&quality=75" alt="巴生港口全球十大 真正的考验，才刚开始！"></div><p align="center"><em>巴生港口全球十大 真正的考验，才刚开始！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/fc62501b40817cd577e1e493c8c50917.png?w=800&ssl=1&quality=75" alt="🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
@@ -2522,7 +2516,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 不少车主抱着“等一下”或“嫌麻烦”的心态，将损坏或报废车辆弃置路旁，令雪兰莪废车问题日益恶化。地方政府在却申诉陷入“拖不动、处理不了”的困境，车库更长期塞满废车！
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b0d0dd20084dc31e2ee9d32080a99f53.png?w=800&ssl=1&quality=70" alt="【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府"></div><p align="center"><em>【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b0d0dd20084dc31e2ee9d32080a99f53.png?w=800&ssl=1&quality=75" alt="【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府"></div><p align="center"><em>【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/d08b9bf83fe0a42304bb15fc10c64db7.png?w=800&ssl=1&quality=75" alt="【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府"></div>
 
@@ -3236,7 +3230,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/05/826c11bc39d252f5b17307055759c36f.jpg?w=800&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】养不起、不想生、不敢生？ 华裔不婚不育背后的真相"></div><p align="center"><em>【婚育渐远.人口新局专题】养不起、不想生、不敢生？ 华裔不婚不育背后的真相</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/ae294cc615ce29eacd13886509683dc9.png?w=800&ssl=1&quality=70" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div><p align="center"><em>【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/ae294cc615ce29eacd13886509683dc9.png?w=800&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div><p align="center"><em>【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/8f057f23c471988fab8e4d4b956cd7b5.jpg?w=800&ssl=1&quality=75" alt="【雪州议会】王诗棋建议按选区人口 分配BINGKAS名额"></div><p align="center"><em>【雪州议会】王诗棋建议按选区人口 分配BINGKAS名额</em></p>
 
@@ -3252,7 +3246,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 *2025-09-14 02:00｜刘淑美*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/ae294cc615ce29eacd13886509683dc9.png?w=800&ssl=1&quality=70" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div><p align="center"><em>【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/ae294cc615ce29eacd13886509683dc9.png?w=800&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div><p align="center"><em>【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/f81e42772bdf35624dbcf19ae5f74b78.png?w=800&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div>
 
@@ -3338,7 +3332,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 这一观点也与第15届全国大选结果吻合，当时提倡多元主义的希盟（PH），就在雪兰莪、槟城和吉隆坡等城市和混合选区取得胜利。
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/628f23aa60e1a73f169d6aa7f3ec02e1.png?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/628f23aa60e1a73f169d6aa7f3ec02e1.png?w=800&ssl=1&quality=75)
 
 群策战略研究院（Nusantara Academy for Strategic Research）高级研究员阿兹米哈山认为，人口结构转变还伴随着老龄化趋势，未来将影响选民投票行为。
 
@@ -3354,7 +3348,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/d16af316b7dce2a60416150c812ed57b.png?w=800&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】专家：政策需兼顾各族群 人口变迁不损国民团结"></div><p align="center"><em>【婚育渐远.人口新局专题】专家：政策需兼顾各族群 人口变迁不损国民团结</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b0d0dd20084dc31e2ee9d32080a99f53.png?w=800&ssl=1&quality=70" alt="【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府"></div><p align="center"><em>【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b0d0dd20084dc31e2ee9d32080a99f53.png?w=800&ssl=1&quality=75" alt="【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府"></div><p align="center"><em>【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/57887d3ddaf55b37c91b4dafabf4ed4b.jpg?w=800&ssl=1&quality=75" alt="2026年统计法令下周生效 统计局更名配合职能强化"></div><p align="center"><em>2026年统计法令下周生效 统计局更名配合职能强化</em></p>
 
@@ -3432,7 +3426,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 ![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9682fb8b247742e15492bd0c66a59557.jpg?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/242cdf1fc9799663d4ec45abe32bbd52.jpg?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/242cdf1fc9799663d4ec45abe32bbd52.jpg?w=800&ssl=1&quality=75)
 
 百年老庙师爷宫 坐落于加影市中心的师爷宫已有129年历史，是加影最古老的神庙。1870年，香火自嘉坑千古庙迎来加影流古镇（Reko），至1892年迁至现址，延续至今。庙中仍保留不少历史装置，包括锡制烛台，都是值得打卡的文化遗产。
 
@@ -3452,7 +3446,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 ![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/02d73d92fa946c71a8f2acabaf9c6690.jpg?w=800&ssl=1&quality=75)
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=800&ssl=1&quality=70" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75" alt="金店劫案掠走28万财物 3嫌犯落网延扣5天"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
 
@@ -4170,7 +4164,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/QgNTn1X1SgU/maxresdefault.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！"></div><p align="center"><em>【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=800&ssl=1&quality=70" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
 
@@ -4234,7 +4228,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_23.jpg?w=800&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_24.jpg?w=800&ssl=1&quality=70" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_24.jpg?w=800&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_25.jpeg?w=800&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
@@ -4502,7 +4496,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-13.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-18.jpeg?w=800&ssl=1&quality=70" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-18.jpeg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-16.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
@@ -4614,7 +4608,7 @@ klang_tourism_19&20：
 
 [caption id="attachment_607952" align="aligncenter" width="500"] 最畅销的摇摇冰是酸梅和煎蕊口味。（摄影：HARUN TAJUDIN / MEDIA SELANGOR）[/caption]
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=800&ssl=1&quality=70" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
 
@@ -4756,7 +4750,7 @@ klang_tourism_19&20：
 
 鸣谢斯里肯邦安区州议员王诗棋带队吃喝玩乐
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=800&ssl=1&quality=70" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
 
@@ -4952,11 +4946,11 @@ klang_tourism_19&20：
 
 新村的小贩多由本地人经营，不少更已传承至第二代，继续守护那份浓厚的人情味。
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/5fcdc169e1864f11ccb002387f6660d6.png?w=800&ssl=1&quality=55)
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/5fcdc169e1864f11ccb002387f6660d6.png?w=800&ssl=1&quality=75)
 
 ![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/5c23e3b2111f6af4b7822c96bd0fd1cb.png?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c2b52304d45fb129635dfa10a7276223.png?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c2b52304d45fb129635dfa10a7276223.png?w=800&ssl=1&quality=75)
 
 村长陈有才是深受村民敬重的人物。他不仅是新村的带头人，更是推动双溪威历史文物馆建设的重要推手。
 
@@ -4986,7 +4980,7 @@ klang_tourism_19&20：
 
 遗憾的是，这座戏院先后经历两次火灾，如今已荒废，只剩斑驳的外墙还在诉说往日的辉煌。对老一辈来说，戏院不仅是一栋建筑，更是青春与社区情感的寄托。
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7fe90301224b3f3d7c91d251c7fd01b6.png?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7fe90301224b3f3d7c91d251c7fd01b6.png?w=800&ssl=1&quality=75)
 
 ![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/41864a4df07497fac06f069c502c0cc1.png?w=800&ssl=1&quality=75)
 
@@ -5014,7 +5008,7 @@ klang_tourism_19&20：
 
 祖屋在80年代被大火烧毁，后来才重建。如今新村周围已被高楼与工厂包围，但这里的人情味与自豪感，始终未曾改变。
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b0b13c09133f67029c1f4a35f891665c.png?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b0b13c09133f67029c1f4a35f891665c.png?w=800&ssl=1&quality=75)
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/07/2ee054ffd9cb0e84f27a35f09cbc04ff.jpg?w=800&ssl=1&quality=75" alt="面对数码时代学生 教师教学需更创新"></div><p align="center"><em>面对数码时代学生 教师教学需更创新</em></p>
 
@@ -5168,7 +5162,7 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 雪兰莪州千百家村，不仅是数千户家庭落地生根的见证，更是一段关于迁徙、适应与团结的集体记忆。 对村民而言，这里不仅是“家”，更是人生轨迹的重要起点，承载着浓浓人情与身份认同。
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.23.jpeg?w=800&ssl=1&quality=55" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div><p align="center"><em>【新村志】从迁徙到扎根 千百家村的半世纪故事</em></p>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.23.jpeg?w=800&ssl=1&quality=60" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div><p align="center"><em>【新村志】从迁徙到扎根 千百家村的半世纪故事</em></p>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-3-1-500x333.jpg?w=800&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
 

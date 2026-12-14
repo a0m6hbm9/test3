@@ -82,7 +82,7 @@
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 
@@ -346,7 +346,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/113-23-53-57.png?w=800&ssl=1&quality=1" alt="2026年前11月越南国际游客到访量达2160万人次"></div><p align="center"><em>2026年前11月越南国际游客到访量达2160万人次</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/13-0-21-34.jpg?w=800&ssl=1&quality=65" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div><p align="center"><em>北宁市在2026年水果节期间推出93条免费旅游线路</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/13-0-21-34.jpg?w=800&ssl=1&quality=70" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div><p align="center"><em>北宁市在2026年水果节期间推出93条免费旅游线路</em></p>
 
 標籤：越南在韩国大力推进旅游推介与商贸对接
 
@@ -436,7 +436,7 @@
 
 2026年前11月越南国际游客到访量达2160万人次
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/13-0-21-34.jpg?w=800&ssl=1&quality=65" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/13-0-21-34.jpg?w=800&ssl=1&quality=70" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div>
 
 北宁市在2026年水果节期间推出93条免费旅游线路
 
@@ -484,7 +484,7 @@
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 
@@ -650,7 +650,7 @@ TP-150是一款双座下单翼飞机，机身结构采用航空铝合金打造�
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/213-22-17-34.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/513-22-17-39.png?w=800&ssl=1&quality=1" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
 
@@ -718,7 +718,7 @@ TP-150是一款双座下单翼飞机，机身结构采用航空铝合金打造�
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 
@@ -788,7 +788,7 @@ TP-150是一款双座下单翼飞机，机身结构采用航空铝合金打造�
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/413-22-17-37.png?w=800&ssl=1&quality=1" alt="2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁"></div><p align="center"><em>2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/513-22-17-39.png?w=800&ssl=1&quality=1" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
 
@@ -906,7 +906,7 @@ TP-150是一款双座下单翼飞机，机身结构采用航空铝合金打造�
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 
@@ -1002,7 +1002,7 @@ TP-150是一款双座下单翼飞机，机身结构采用航空铝合金打造�
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 
@@ -1072,7 +1072,7 @@ TP-150是一款双座下单翼飞机，机身结构采用航空铝合金打造�
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 
@@ -1138,7 +1138,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/213-22-17-34.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/513-22-17-39.png?w=800&ssl=1&quality=1" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
 
@@ -1192,7 +1192,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 
@@ -1278,7 +1278,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 
@@ -1368,7 +1368,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 
@@ -1432,7 +1432,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/213-22-17-34.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/513-22-17-39.png?w=800&ssl=1&quality=1" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
 
@@ -1508,7 +1508,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 
@@ -1870,7 +1870,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 文化活动增强旅游目的地吸引力 据越南文化体育与旅游部报告，2026年前11月，越南接待国际游客约达2160万人次，同比增长12.5%，完成全年目标的86.4%；国内游客1.42亿人次，增长8.8%，完成计划的94.6%。旅游总收入预计超过1万亿越盾，同比增长11%，完成既定目标的91.2%。
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/12/1012-8-44-1.png?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/12/1012-8-44-1.png?w=800&ssl=1&quality=75)
 
 越南文化体育与旅游部副部长阮辉勇表示，凭借丰富的文化和自然资源、不断提升的服务质量，越南旅游品牌的国际影响力持续增强。2026年，越南被世界旅游大奖（World Travel Awards）评选为“亚洲最佳旅游目的地和亚洲最佳遗产旅游目的地”，知名美食指南书籍《米其林指南》（Guide Michelin）则遴选出越南193家餐厅。这些优势为越南吸引高消费客群创造了有利条件。 在全国旅游业持续发展的背景下，河内凭借一系列融合文化、遗产资源和大型艺术活动的旅游产品，进一步彰显其吸引力。2026年11月，河内接待游客约302万人次，同比增长17.8%。前11月，接待游客累计达3355万人次，其中国际游客857万人次，国内游客2498万人次；旅游总收入达139.18万亿越盾。 河内市文化体育与旅游局副局长陈忠孝表示，以挖掘遗产价值和城市空间为基础的系列文化、艺术及娱乐活动，是吸引游客的重要动力。11月举办的重点活动包括2026年河内创意设计节、第八届河内国际电影节和2026年河内国际美食文化节等。
 
@@ -1890,7 +1890,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/113-23-53-57.png?w=800&ssl=1&quality=1" alt="2026年前11月越南国际游客到访量达2160万人次"></div><p align="center"><em>2026年前11月越南国际游客到访量达2160万人次</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/13-0-21-34.jpg?w=800&ssl=1&quality=65" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div><p align="center"><em>北宁市在2026年水果节期间推出93条免费旅游线路</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/13-0-21-34.jpg?w=800&ssl=1&quality=70" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div><p align="center"><em>北宁市在2026年水果节期间推出93条免费旅游线路</em></p>
 
 標籤：越南旅游业力争在2027年实现新突破
 
@@ -1962,7 +1962,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/113-23-53-57.png?w=800&ssl=1&quality=1" alt="2026年前11月越南国际游客到访量达2160万人次"></div><p align="center"><em>2026年前11月越南国际游客到访量达2160万人次</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/13-0-21-34.jpg?w=800&ssl=1&quality=65" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div><p align="center"><em>北宁市在2026年水果节期间推出93条免费旅游线路</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/13-0-21-34.jpg?w=800&ssl=1&quality=70" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div><p align="center"><em>北宁市在2026年水果节期间推出93条免费旅游线路</em></p>
 
 標籤：加大旅游推广力度 深挖越印旅游合作潜力
 
@@ -2396,7 +2396,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 越通社驻北京记者报道，该网络的成立是贯彻落实越南党和国家关于发挥海外越南人智力资源、吸引和重用人才等方针政策的切实举措，同时也是具体落实越共中央总书记、国家主席苏林于2026年4月对中国进行国事访问期间，在北京会见越南使馆工作人员及旅居中国越南人社群代表时所作指示精神的重要一步。
 
-![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/13/813-22-25-20.png?w=800&ssl=1&quality=65)
+![](https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/13/813-22-25-20.png?w=800&ssl=1&quality=75)
 
 越南留华青年知识分子网络正式成立。图自越通社
 
@@ -2424,7 +2424,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 越中海警携手建设和平、稳定、尊重法律的海域
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/18/potal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png?w=800&ssl=1&quality=70" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/18/potal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png?w=800&ssl=1&quality=75" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg?w=800&ssl=1&quality=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
 
@@ -2476,7 +2476,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 越中海警携手建设和平、稳定、尊重法律的海域
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/18/potal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png?w=800&ssl=1&quality=70" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/18/potal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png?w=800&ssl=1&quality=75" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg?w=800&ssl=1&quality=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
 
@@ -2644,7 +2644,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越中海警携手建设和平、稳定、尊重法律的海域
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/18/potal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png?w=800&ssl=1&quality=70" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/18/potal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png?w=800&ssl=1&quality=75" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg?w=800&ssl=1&quality=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
 
@@ -2688,7 +2688,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/213-22-17-34.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/513-22-17-39.png?w=800&ssl=1&quality=1" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
 
@@ -2734,7 +2734,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/213-22-17-34.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀"></div><p align="center"><em>越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div><p align="center"><em>越南希望美国及国际友人继续在新时代新征程上给予支持</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/513-22-17-39.png?w=800&ssl=1&quality=1" alt="2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔"></div><p align="center"><em>2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔</em></p>
 
@@ -2796,7 +2796,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=70" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-22-17-40.png?w=800&ssl=1&quality=75" alt="越南希望美国及国际友人继续在新时代新征程上给予支持"></div>
 
 越南希望美国及国际友人继续在新时代新征程上给予支持
 

@@ -1,3 +1,25 @@
+### At least 14 dead in Gansu quake
+
+*2026-12-14 09:18｜Tony Sabine*
+
+At least 14 dead in Gansu quake
+
+2026-12-14 HKT 09:18
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881409_2_20261214095240.jpg?w=1200&ssl=1&quality=75" alt="Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua"></div>
+
+Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua
+
+At least 14 people were killed after a magnitude 5.8 earthquake struck Gansu province on Monday in the country's northwest region. According to the China Earthquake Networks Centre (CENC), the quake jolted Huining County in Baiyin City at 5.13am at a depth of 10 kilometres. Multiple witnesses said the quake had caused houses to collapse or sustain damage, leaving some people trapped. A Xinhua News Agency report said two people were killed and another injured in Xiji County in the neighboring Ningxia Hui Autonomous Region, some 37 kilometres away from the quake's epicentre. Local authorities are conducting rescue operations, and local authorities have activated a level III emergency response. (Reporting by Xinhua) _____________________________
+
+Last updated: 2026-12-14 HKT 09:58
+
+Edited by Cecil Wong
+
+> 原文出處：[At least 14 dead in Gansu quake](https://news.rthk.hk/rthk/en/component/k2/1881409-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Real Madrid rout Osasuna to stay in Liga title fight
 
 *2026-12-14 07:41*
@@ -929,21 +951,3 @@ The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Fri
 Mainland stocks fell on Friday as renewed financing concerns over the US AI sector fuelled a fresh selloff in Asia. In Hong Kong, the benchmark Hang Seng Index ended trading for the day down 197 points, or 0.9 percent, to 22,227 on turnover of HK$214.3 billion. The tech index rose 11 points, or 0.3 percent, to 3,560 while the China Enterprises Index inched seven points, or 0.1 percent, down to 7,533. On the mainland, the Shanghai Composite Index fell 37 points, or 1.02 percent, to 3,615 on turnover of 464.94 billion yuan. The Shenzhen Component Index fell 205 points, or 1.91 percent, to 10,589 on turnover of 510.27 billion yuan while the ChiNext Index fell 50 points, or 2.14 percent, to 2,289 on turnover of 223.14 billion yuan. The CSI AI Index slid 2.4 percent while the semiconductor industry index declined four percent. Shanghai's tech-focused Star50 index dropped 2.8 percent. "Markets are looking for signs that the fundamentals behind the AI trade remain intact," analysts at Founders Securities said in a note to clients. "Indicators to watch include cloud providers' capex guidance and whether their free cash flow is improving." Before that happens, the market will lack clear directions to trade on and investors will shift to companies with stronger cash flow, attractive valuations, and less crowded trades, they added. Meanwhile, mainland AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering, lending some support to sentiment. The startup aims to file documents for the planned Shanghai listing by early February, Reuters reported on Thursday. In Tokyo, the Nikkei share average finished just below its low for the day to be 2,249 points, or 3.8 percent, down at 57,564, with 207 of its 225 component shares declining and losses of 9.9 percent for semiconductor materials maker Resonac, 8.2 percent for chipmaker Kioxia and 4.1 percent for AI-focused startup investor SoftBank Group. The 225 benchmark ended the week down four percent. The broader Topix shed 115 points, or 2.96 percent, at 3,779. In Seoul, the Kospi plunged 286 points, or 5.36 percent, to end the day at 5,064 and the week down 3.8 percent, with falls of 5.89 percent for Samsung Electronics and 8.12 percent for SK hynix. (Agencies)
 
 > 原文出處：[HSI slips as US AI concerns fuel Asia selloff](https://news.rthk.hk/rthk/en/component/k2/1881179-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### US Senate in race to avoid government shutdown
-
-*2026-12-11 15:55*
-
-US Senate in race to avoid government shutdown
-
-2026-12-11 HKT 15:55
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881176_1_20261211154750.jpg?w=1200&ssl=1&quality=75" alt="US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters"></div>
-
-US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters
-
-US senators scrambled on Friday to avert a holiday-season government shutdown, with a funding deal within reach but procedural hurdles threatening to push final approval past a midnight deadline. The Senate was preparing to vote on a House-passed bill to keep most federal agencies funded until March 19, after Republican leaders abandoned efforts to assemble a sweeping year-end spending package. But the first vote is only a procedural step, requiring 60 votes to advance the legislation. Even if successful, Senate rules allow up to 30 hours of further debate, potentially pushing final passage into the weekend unless lawmakers reach a unanimous agreement to speed up proceedings. The legislation must also receive President Donald Trump's signature before funding expires at midnight Friday to prevent a government shutdown beginning Saturday. Without a deal, hundreds of thousands of federal workers could be put on unpaid leave or required to work without pay, with airport security and other essential personnel particularly exposed during the busy holiday travel period. Public services could also be disrupted, although a brief funding lapse over the weekend would not necessarily trigger widespread closures. The White House budget office can delay ordering agencies to begin shutdown procedures if a funding agreement appears imminent. Senate Majority Leader John Thune turned on Thursday to the narrower House legislation after his own ambitions for a much larger package – which he said was backed by the White House – collapsed against a backdrop of Republican divisions and disagreements with Democrats. The House approved the bill on Wednesday by an overwhelming 344 votes to 74, with support from both parties. It includes full-year funding for veterans' programs, military construction and congressional operations, while extending most other government funding at existing levels through March 19. Democratic Senate leader Chuck Schumer urged colleagues to support the measure. "While far from perfect," he said, the House bill "is a viable solution to avert a shutdown." Trump also signaled his willingness to accept the legislation. "The House version is very simple," he said on Thursday. "It's an extension, and maybe that will have to be used." "I think we'll avert it," he added. (AFP)
-
-> 原文出處：[US Senate in race to avoid government shutdown](https://news.rthk.hk/rthk/en/component/k2/1881176-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

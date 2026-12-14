@@ -1,3 +1,51 @@
+### Man charged with allegedly planning terrorist act, child abuse offences
+
+*2026-12-14 02:23*
+
+The 18-year-old is alleged to have drafted a manifesto and discussed carrying out a "mass-casualty" attack as well as soliciting child exploitation material.
+
+標籤：Crime
+
+> 原文出處：[Man charged with allegedly planning terrorist act, child abuse offences](https://www.abc.net.au/news/2026-12-14/qld-man-charged-with-298-more-offences/107496486)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### AI threat will test G20 as Trump prepares to play host
+
+*2026-12-14 02:16｜John Lyons*
+
+While wars rage, tariffs wreak havoc on trade relationships and climate disruption causes growing problems, a different issue of great urgency will hover over the upcoming G20 meeting: artificial intelligence.
+
+標籤：World Politics、AI
+
+> 原文出處：[AI threat will test G20 as Trump prepares to play host](https://www.abc.net.au/news/2026-12-14/ai-threat-looms-large-as-trump-prepares-to-host-world-powers/107492130)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### PM discusses response to cyber attacks with AI CEOs
+
+*2026-12-14 02:16｜Tom Lowrey*
+
+The prime minister has used the meeting with AI company bosses to press the issue of Australia's access to frontier AI models.
+
+標籤：AI、Federal Government、Government and Politics、Federal Parliament、Cyber Security
+
+> 原文出處：[PM discusses response to cyber attacks with AI CEOs](https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Queensland government considers renaming K'gari to dual name
+
+*2026-12-14 02:11｜Nikki Sorbello and Grace Whiteside*
+
+The state government opens consultation to change the island's name to Fraser Island (K'gari), which would be its second name change in three years.
+
+標籤：Indigenous Culture、Tourism and Leisure Industry、Travel and Tourism、State and Territory Government
+
+> 原文出處：[Queensland government considers renaming K'gari to dual name](https://www.abc.net.au/news/2026-12-14/qld-gov-considers-renaming-kgari-to-dual-name/107495692)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Stefano Utoikamanu latest player to announce departure from Melbourne Storm
 
 *2026-12-14 01:04*
@@ -194,7 +242,7 @@ Australia's newest boxing world champion has detailed the extent of his rough up
 
 *2026-12-13 20:00｜Stephen Letts*
 
-Supply disruptions continue across Woolworths in the wake of a cyber attack. The ASX is set to follow Wall Street's lead higher after oil prices and global interest rates fell. Follow live.
+Supply disruptions continue across Woolworths in the wake of a cyber attack. The ASX slips dragged down by Woolworths and the banks. Follow live.
 
 標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
 
@@ -247,51 +295,3 @@ Operators in the regions rely on summer tourism, but financial strain is leading
 標籤：Tourism and Leisure Industry、Travel and Tourism、Regional Communities
 
 > 原文出處：[As inflation hits, country towns urge tourists to keep visiting](https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Residents tell of catastrophe after blasts at Serbian defence plant flatten towns
-
-*2026-12-13 19:32｜Elias Clure*
-
-A Belgrade resident thought his country was under attack when a series of massive blasts levelled an explosives and munitions factory on the weekend.
-
-標籤：Explosions
-
-> 原文出處：[Residents tell of catastrophe after blasts at Serbian defence plant flatten towns](https://www.abc.net.au/news/2026-12-14/belgrade-prva-iskra-explosives-factory-blast-aftermath/107494664)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Columnist quits over rejected piece on Tasmania's $1.5b stadium
-
-*2026-12-13 19:32｜Josh Duggan*
-
-A Hobart barrister ends his weekly column in The Mercury after 24 years, saying the newspaper has rejected his piece criticising the financial burden imposed by the Macquarie Point stadium project.
-
-標籤：Print Media、Media Industry、Media、State and Territory Government、Infrastructure、AFL
-
-> 原文出處：[Columnist quits over rejected piece on Tasmania's $1.5b stadium](https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### People at Bondi during terror attack say trauma still 'raw'
-
-*2026-12-13 19:19｜Pablo Viñales*
-
-A year on from Australia's worst terrorist attack, those affected by Bondi say the tragedy has shown the best of human nature.
-
-標籤：Terrorism、Community and Society、Religion
-
-> 原文出處：[People at Bondi during terror attack say trauma still 'raw'](https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-community-reflects/107475960)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Man on the run after Melbourne crime spree
-
-*2026-12-13 18:57*
-
-The offender is accused of robbery, assault and stealing a car while an 82-year-old woman was still inside.
-
-標籤：Crime、Police
-
-> 原文出處：[Man on the run after Melbourne crime spree](https://www.abc.net.au/news/2026-12-14/melbourne-crime-spree-suspect-on-run/107495166)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

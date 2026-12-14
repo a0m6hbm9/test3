@@ -80,7 +80,7 @@ Tokyo University of Agriculture and Technology Professor Shimmura Tsuyoshi said 
 ---
 ### Zelenskyy cautions G20 against embracing Russia | NHK WORLD-JAPAN News
 
-*2026-12-14 09:21*
+*2026-12-14 11:09*
 
 ![](https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91042_E0000271352_L.jpg?w=800&ssl=1&quality=75)
 
@@ -190,6 +190,28 @@ Supporters of the new government also held a rally a short distance away. One of
 
 
 ---
+### ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News
+
+*2026-12-13 17:13*
+
+![](https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90823_E0000270168_L.jpg?w=800&ssl=1&quality=75)
+
+All Nippon Airways has suspended some services for members of its mileage program after detecting what it described as unauthorized access attempts targeting parts of its systems on Saturday.
+
+As a result, online check-in and mileage crediting through members' accounts at the time of booking or boarding are currently unavailable. The airline said, however, that flight operation systems have not been affected.
+
+ANA is advising passengers to use airport check-in kiosks or other available methods to complete the boarding process. As of Sunday morning, it said there had been no major flight delays or cancellations linked to the issue.
+
+The company is investigating whether personal information belonging to mileage program members or other data may have been compromised. It added that it remains unclear when the affected services will be fully restored.
+
+ANA and other airlines experienced cancellations and delays on Wednesday due to system failures. ANA says that involved other systems than those affected in the latest incident.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+> 原文出處：[ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90823/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Many visit zoo to mourn death of popular monkey Punch | NHK WORLD-JAPAN News
 
 *2026-12-12 22:20*
@@ -221,28 +243,6 @@ Zoo officials say the floral tribute stand will remain in place for the time bei
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[Many visit zoo to mourn death of popular monkey Punch | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261212de90711/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News
-
-*2026-12-13 17:13*
-
-![](https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90823_E0000270168_L.jpg?w=800&ssl=1&quality=75)
-
-All Nippon Airways has suspended some services for members of its mileage program after detecting what it described as unauthorized access attempts targeting parts of its systems on Saturday.
-
-As a result, online check-in and mileage crediting through members' accounts at the time of booking or boarding are currently unavailable. The airline said, however, that flight operation systems have not been affected.
-
-ANA is advising passengers to use airport check-in kiosks or other available methods to complete the boarding process. As of Sunday morning, it said there had been no major flight delays or cancellations linked to the issue.
-
-The company is investigating whether personal information belonging to mileage program members or other data may have been compromised. It added that it remains unclear when the affected services will be fully restored.
-
-ANA and other airlines experienced cancellations and delays on Wednesday due to system failures. ANA says that involved other systems than those affected in the latest incident.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-> 原文出處：[ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90823/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -712,7 +712,7 @@ Taira says posts about foreigners may spread more easily because many are design
 
 *2026-12-01 19:33｜NHK (Japan Broadcasting Corporation)*
 
-![](https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=65)
+![](https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=70)
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 

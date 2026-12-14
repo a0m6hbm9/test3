@@ -1,3 +1,261 @@
+### 马国东铁车票热卖 搭乘体验平稳舒适但三方面待改善
+
+*2026-12-14 09:20｜8world*
+
+摘要：马来西亚东海岸铁路第一阶段上周末通车，CNA试乘鹅唛至哥打峇鲁5小时车程，整体平稳舒适。
+
+东铁网络覆盖率仅约52%，车上没有WiFi；部分车站远离市中心，交通接驳仍待改善。
+
+车票本月5日开售已卖出逾10万张；采用动态票价，开斋节返乡高峰需求料增加。
+
+车上餐饮供应不足，热食开车不到两小时售罄，目前只接受现金付款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/dongtie.jpg?w=1200&ssl=1&quality=75)
+
+东铁预计将吸引投资者沿线设厂，带动旅游和经济发展，惠及当地居民。（图：CNA)
+
+马来西亚东海岸铁路（ECRL）第一阶段上周末正式通车，乘车体验平稳舒适，沿途风景宜人，不过，网络信号时断时续，车上热食不到两小时便售罄。
+
+新传媒亚洲新闻台CNA记者乘搭东铁，从吉隆坡附近的鹅唛（Gombak）前往吉兰丹州哥打峇鲁（Kota Bharu），亲身体验这趟长达五个小时的铁路之旅。
+
+CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，沿途城市街景逐渐被山林取代，驶入全长16公里的云顶隧道后，手机完全失去信号，网络也时断时续。
+
+当局透露网络覆盖率仅约52%，而东铁上也没有无线网络（WiFi）服务。
+
+尚未有网络覆盖的路段大多位于人烟稀少的地区，面对电力供应问题，也需要增设电信设备。
+
+经济舱采用三加二的座位布局，座椅可倾斜和旋转，并设有充电设施，即使列车时速达150公里，行驶依然平稳安静。
+
+座位除了配备充电设施，也设有折叠式小桌板，可供乘客用餐或放置平板电脑。车厢内的温度大部分时间维持在摄氏19至20度。
+
+记者表示，即使列车时速达到150公里，行驶依然平稳安静。
+
+普通列车经济舱单程票价从125令吉（约39新元）起，快速列车则从147令吉（约46新元）起，商务舱票价从263令吉（约82新元）起。
+
+普通列车沿途停靠现阶段16个车站中的绝大部分车站，车程约五个小时；快速列车则仅停靠四个车站，车程可缩短至四个小时。
+
+部分班次也提供商务舱服务，除了座位更宽敞，乘客也可享用免费餐食。
+
+东铁采用动态票价机制，票价会随市场需求、座位供应及预订时间等因素调整。
+
+自本月5日开放售票以来，已售出超过10万张车票，预计开斋节返乡高峰期间，需求将进一步增加。
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/east.jpg?w=1200&ssl=1&quality=75)
+
+东铁采用动态票价机制，票价会随市场需求等因素调整。（图：CNA)
+
+家住吉兰丹巴西富地（Pasir Puteh）的49岁卡莉扎（Khaliza Abdul Kadir）则在网上等候超过七个小时才买到车票。
+
+相比得先到吉隆坡国际机场搭飞机返乡，她认为乘搭东铁更为方便，日后或成为她返乡的主要交通方式。
+
+42岁公务员莫哈末法依扎（Muhammad Faizal Ramli）为了抢先体验东铁，特地安排这趟行程，并在网上排队近四个小时购票。
+
+他认为，尽管淡季从吉隆坡飞往哥打峇鲁的机票可能不到100令吉（约31新元），比火车票便宜，但旺季机票价格可能大涨，加上乘搭东铁还能欣赏沿途风景，因此票价仍可接受。
+
+卡莉扎认为，列车仅设一个餐饮区，难以应付大批乘客的需求，乘客得大排长龙才能买到食物。
+
+车上供应的餐食包括售价15.9令吉（约5新元）的玫瑰鸡配牛油饭，以及售价5.9令吉（约1.80新元）的蜂蜜烤腰果等零食，目前只接受现金付款。
+
+然而，五个小时的车程还未过半，车上热食就在列车出发不到两个小时后售罄，仅剩坚果和饼干。
+
+列车驶入登嘉楼州后，沿途可见乡村房屋、成片稻田，以及在田野间吃草的牛群。
+
+不过，报道指出，部分东铁车站距离市中心较远，交通接驳也成为一大挑战。
+
+有网民反映，瓜拉登嘉楼站昨天（13日）早上因私召车供应不足，导致部分乘客滞留车站。
+
+从鹅唛延伸至西海岸巴生港的路段将增设四个车站，预计于2028年1月投入运营。马国也计划将东铁向北延伸至泰国边境，最终与泰国铁路系统衔接。
+
+东铁预计将吸引投资者到沿线地区设厂，同时方便游客往返东海岸各城镇，带动当地经济发展。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+標籤：马来西亚、East Coast Railway Link、东铁、体验、网络覆盖率
+
+> 原文出處：[马国东铁车票热卖 搭乘体验平稳舒适但三方面待改善](https://www.8world.com/southeast-asia/first-ride-on-malaysias-east-coast-rail-link-3369066)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 对70岁妇过度执法引议 美国俄州小镇四警员集体辞职
+
+*2026-12-14 09:43｜8world*
+
+摘要：美国俄克拉荷马州豪伊镇一名警员6日交通拦查70岁老妇时，向她喷胡椒喷雾并使用电击枪，引发舆论批评。
+
+涉事警员7日停职、9日辞职；警察局长和另两名警员11日辞职，使成立不到一年的小镇警局已无警员。
+
+警方准备以过度使用武力追究涉事警员；案件因双方属乔克托族成员，已交部落和联邦当局审查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/b8bed11f-3db6-4525-9fcd-23a58da5a1a0.png?w=1200&ssl=1&quality=75)
+
+美国俄州70岁老妇涉嫌超速驾驶被过度执法引发争议。（图：KNWA-FOX24/YouTube）
+
+美国俄克拉荷马州（Oklahoma）有一名警员，在进行交通拦查时，对一名70岁老妇喷射胡椒喷雾并使用电击枪，引发舆论强烈批评，当地警察局四名警员随后集体辞职。
+
+根据《新闻周刊》（Newsweek）报道，这起事件发生在12月6日，地点在俄克拉荷马州的豪伊镇（Howe）。涉事警员洛根·埃斯特（Logan Ester）当时拦下一名涉嫌超速驾驶的老妇琳达·马托克斯（Linda Mattox）。
+
+根据警方随身摄像机拍下的画面显示，马托克斯拒绝下车，并表示需要先打电话给儿子，让儿子来接走车辆。埃斯特随后向她喷射胡椒喷雾，再使用电击枪，导致她数分钟内失去意识。
+
+老妇随后被送往医疗机构接受检查，并因涉嫌驾照被吊销期间驾驶、抗拒逮捕和超速等投诉被拘留。
+
+事件在网上流传后引发广泛批评，警员埃斯特于12月7日被停职，两天后（12月9日）辞职。警察局长基思·托尼（Keith Toney）及另外两名警员则于11日辞职。
+
+据报道，此次四警员包括局长集体辞职，使这个小镇在警察局今年1月成立不到一年后，便失去了所有警力，如今已没有任何警员。
+
+该警察局长托尼此前已公开向老妇及家属道歉，并表示当局正准备以警员过度使用武力的罪名追究埃斯特。
+
+由于双方都是乔克托族（Choctaw Nation）成员，案件已转交部落及联邦当局审查，联邦调查局（FBI）也将接获相关资料。
+
+目前，豪伊镇的紧急及非紧急求助电话，暂由邻近警局和郡警长办公室处理。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+標籤：美国俄克拉荷马州、警员、胡椒喷雾、电击枪、集体辞职
+
+> 原文出處：[对70岁妇过度执法引议 美国俄州小镇四警员集体辞职](https://www.8world.com/world/entire-police-force-resigns-after-70-year-old-woman-pepper-sprayed-tasered-3369061)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会
+
+*2026-12-14 09:34｜8world*
+
+摘要：丰城电器在淡滨尼北5道开设大型旗舰店，并计划将十层楼建筑打造成集零售、餐饮、自动化仓库、培训学院、研发实验室和企业总部于一体的综合商业零售中心。
+
+新建筑融入多项节能环保设计，包括太阳能板、冷凝水循环利用和垂直绿化设施，整体绿化覆盖率超过30%。
+
+配合业务扩展，丰城电器提供超过300个就业机会，涵盖零售、餐饮、技术服务和营运等领域，目前超过一半的职位已填补。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75)
+
+家电零售商丰城电器在淡滨尼的全新大型旗舰店。（图：丰城电器）
+
+本地家电零售商丰城电器（Gain City）在淡滨尼的全新大型旗舰店正式开幕，公司计划将所在的十层楼建筑发展成集零售、餐饮、自动化仓库、培训学院、研发实验室和企业总部于一体的综合商业零售中心。 配合业务扩展，公司也提供超过300个就业机会，目前超过一半的职位已填补。 丰城电器发表声明说，位于淡滨尼北5道的新综合发展项目，总建筑面积超过80万平方英尺，其中超过10万平方英尺是零售、餐饮和体验空间，当中包括三家餐饮概念店。 除了零售和餐饮设施，公司也将分阶段启用自动化仓库、培训学院、研发实验室和企业总部。自动化仓库将协助公司改善库存管理，提高订单处理效率，并加快送货安排。新设立的培训设施也配备实训实验室，让员工通过实际操作提升技能。公司希望接下来能进一步加强员工培训、产品创新和业务营运能力。
+
+新建筑也融入多项环保设计，包括安装太阳能板、双层玻璃窗，以及采用建筑管理系统监测和管理水电消耗。 建筑也将收集和循环利用冷气系统产生的冷凝水，用于灌溉植物和水景设施。公司也落实厨余管理措施，减少废弃物。 文告指出，新发展项目的绿化覆盖率超过30%，包括屋顶花园和垂直绿化设施。
+
+公司表示，早前在双溪加株开设的大型旗舰店取得成功，因此希望在淡滨尼扩大业务规模，满足东部居民的需求。 为了筹备新店开业，丰城电器同东北社区发展理事会及终身学习学院合作，通过邻里就业计划提供超过300个就业机会。 公司今年6月在淡滨尼尚育民众俱乐部举办招聘活动，招聘岗位包括零售、餐饮、技术服务和营运等领域。目前，超过一半的职位已成功填补，公司仍在积极招聘员工，以应付业务扩展需求。 另一方面，配合新店开业，丰城电器推出12%折扣优惠，不设最低消费额和折扣上限，消费者还可获得高达12%的购物回扣券。 公司也同信用卡发行商联名推出信用卡，为持卡人提供高达3%的综合奖励。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+標籤：丰城电器公司、Gain city
+
+> 原文出處：[丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会](https://www.8world.com/singapore/opening-of-gain-city-megastore-at-tampines-3369056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 曼谷渡轮撞码头致24人受伤 包括五名新加坡人
 
 *2026-12-14 08:47｜8world*
@@ -48,7 +306,7 @@
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -110,6 +368,8 @@
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：跨境烟霾污染法令、国家环境局、调查、haze
@@ -121,6 +381,16 @@
 ### 特朗普：相信出席G20领导人会尊重视讯与会的普京
 
 *2026-12-14 08:42｜8world*
+
+摘要：特朗普称，相信二十国集团峰会各国领导人会尊重以视讯与会的俄罗斯总统普京。
+
+普京视讯参会引发部分欧洲国家不安；英国首相伯纳姆表示将在峰会上公开谴责俄罗斯入侵乌克兰。
+
+伯纳姆称英国明年在曼彻斯特主办峰会时，不会邀请普京出席。
+
+本摘要由AI辅助生成，仅供参考
+
+---
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-14T003552Z_1919430687_RC2C7PALH474_RTRMADP_3_G20-SUMMIT-TRUMP.JPG?w=1200&ssl=1&quality=75)
 
@@ -158,7 +428,7 @@
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -220,7 +490,7 @@
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -282,7 +552,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -342,7 +612,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -404,7 +674,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -466,7 +736,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -528,169 +798,13 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：塞尔维亚、Serbia、explosion、blast、爆炸
 
 > 原文出處：[塞尔维亚炸药厂连环爆炸增至14死 当局加强国防设施保安](https://www.8world.com/world/serbia-explosives-factory-blast-death-toll-3368991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 西甲：马德里竞技队遭巴伦西亚以2比2逼和
-
-*2026-12-14 07:19｜8world*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t135310z_1306915706_up1emcd12kka6_rtrmadp_3_soccer-spain-atm-val.jpg?w=1200&ssl=1&quality=75)
-
-马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）
-
-西班牙甲组足球联赛消息：马德里竞技队遭巴伦西亚以2比2逼和。拉科鲁尼亚以1比1，踢和毕尔巴鄂。皇家社会以2比0，击败赫塔费。皇家马德里队以5比0，轻取奥萨苏纳。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-標籤：西班牙甲组足球联赛、La Liga、西班牙马德里竞技队、巴伦西亚、Atlético Madrid、Valencia
-
-> 原文出處：[西甲：马德里竞技队遭巴伦西亚以2比2逼和](https://www.8world.com/sports/la-liga-atletico-madrid-v-valencia-3368986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 意甲： 拉齐奥2比1击败罗马
-
-*2026-12-14 07:12｜8world*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t131032z_2014203384_up1emcd10lj7g_rtrmadp_3_soccer-italy-laz-rom.jpg?w=1200&ssl=1&quality=75)
-
-拉齐奥以2比1，击败罗马。（图：路透社）
-
-意大利甲组足球联赛消息：拉齐奥以2比1，击败罗马。国际米兰遭都灵以3比3逼和。帕尔马以1比0，击退菲奥伦蒂那。那波利和体育米兰以1比1，打成平手。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-標籤：意大利甲组足球联赛、拉齐奥、Lazio、罗马、Roma
-
-> 原文出處：[意甲： 拉齐奥2比1击败罗马](https://www.8world.com/sports/serie-a-lazio-roma-3368981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 德甲：拜仁慕尼黑不敌霍芬海姆 赛季首败跌至第四位
-
-*2026-12-14 07:09｜8world*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t175154z_1608416804_up1emcd1dmhrk_rtrmadp_3_soccer-germany-tsg-fcb_1.jpg?w=1200&ssl=1&quality=75)
-
-拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）
-
-德国甲组足球联赛消息：拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。美因茨以1比4，惨败给弗赖堡。不来梅以0比3，输给莱沃库森。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-標籤：德国甲组足球联赛、拜仁慕尼黑、霍芬海姆、Bayern Munich、Bundesliga、Hoffenheim
-
-> 原文出處：[德甲：拜仁慕尼黑不敌霍芬海姆 赛季首败跌至第四位](https://www.8world.com/sports/bundesliga-bayern-munich-hoffenheim-3368976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -762,7 +876,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -842,7 +956,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -904,7 +1018,7 @@ CNN引述官员称，特朗普近日已至少两次同艾森科特通电话，�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -984,7 +1098,7 @@ Sgcarmart表示，公司在发现事件后立即采取措施控制事态，并�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1054,7 +1168,7 @@ Punggol Digital District
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1126,7 +1240,7 @@ Punggol Digital District
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1198,7 +1312,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1262,7 +1376,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1332,7 +1446,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1440,73 +1554,13 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：新加坡全国商联总会、FMAS、Bishan Merchants Association、碧山商联会、邻里探索路线、Heartland Trails
 
 > 原文出處：[熟悉邻里有新发现 碧山邻里导览爆满再增两场](https://www.8world.com/singapore/fmas-bishan-heartland-trail-3368631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 56岁男子下落不明 最后现身宏茂桥10道
-
-*2026-12-13 18:42｜8world*
-
-一名56岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。警方今天（13日）发文告说，56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。他当时身穿黑色T恤和黑色裤子，脚穿黑色鞋子，头戴黑色帽子。知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/rosli_bin_hakim_missing_man.png?w=1200&ssl=1&quality=75)
-
-56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。（图：新加坡警察部队）
-
-一名56岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。
-
-警方今天（13日）发文告说，56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。
-
-他当时身穿黑色T恤和黑色裤子，脚穿黑色鞋子，头戴黑色帽子。
-
-知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-標籤：失踪人口、missing person、宏茂桥、警方
-
-> 原文出處：[56岁男子下落不明 最后现身宏茂桥10道](https://www.8world.com/singapore/missing-man-rosli-bin-hakim-ang-mo-kio-3368621)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1562,7 +1616,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1634,7 +1688,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1750,7 +1804,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1822,7 +1876,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1892,7 +1946,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -1966,7 +2020,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -2052,7 +2106,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -2154,7 +2208,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -2218,7 +2272,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -2302,85 +2356,13 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：泰国芭堤雅、高级公寓、韩国女子遗体、红色通缉令、驾车逃跑、被警方逮捕
 
 > 原文出處：[芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网](https://www.8world.com/southeast-asia/korean-held-after-decaying-female-body-found-in-pattaya-condo-3368526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务
-
-*2026-12-13 16:12｜8world*
-
-摘要：新马跨境德士配额已从每国300辆增至500辆。
-
-马国目前仅200辆德士提供跨境服务，另50辆申请获批、正办理执照。
-
-马国当局称会优先考虑大型和高级德士，并将评估新措施对司机收入和福利的影响。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75)
-
-马来西亚跨境德士在万山街德士站等候载客。（图：叶衍娴）
-
-马来西亚和新加坡已将跨境德士配额增加到每国500辆，但目前只有200辆马国德士提供往返新加坡的跨境服务，另外有50辆德士的申请获得批准，正在办理执照手续。
-
-新马两国是从上个月16日起，将跨境德士的配额从每国300辆，增加到500辆。
-
-马国陆路公共交通机构总监阿末拉迪接受《马新社》访问时表示，当局不会限制新增德士的车型，但会优先考虑大型和高级德士，让乘客有更多选择。
-
-另外，针对德士司机担心增加配额会加剧竞争、影响收入，阿末拉迪说，当局作出决定前已征询业界意见，今后也会继续收集反馈。
-
-至于新措施对司机收入和福利的影响，当局还需要根据实际营运数据做进一步评估。
-
-柔佛新山—新加坡跨境德士协会主席莫哈末苏海米早前指出，不少乘客选择乘搭巴士或非法德士，导致德士司机在新山拉庆德士站等候载客的时间越来越长。他担心，增加配额会进一步延长司机的等候时间。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-標籤：跨境德士、cross border taxi、配额
-
-> 原文出處：[新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务](https://www.8world.com/southeast-asia/malaysia-cross-border-taxi-3368531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2436,7 +2418,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -2506,7 +2488,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -2570,7 +2552,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -2644,7 +2626,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -2732,97 +2714,13 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：大爆炸、军工炸药厂、塞尔维亚、explosion、Serbia
 
 > 原文出處：[塞尔维亚军工厂爆炸再寻获两具遗体 死亡人数增至13人](https://www.8world.com/world/serbia-blast-3368746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停
-
-*2026-12-13 18:17｜8world*
-
-摘要：中国厨师梁杰财在纽约布鲁克林地铁站被多名青少年打死。
-
-亲友和民众12日在案发地附近举行哀悼仪式，献花点烛并唱歌悼念。
-
-梁杰财11岁儿子及家人11日从中国抵美；儿子因悲伤和疲惫留在车内痛哭。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_181708.png?w=1200&ssl=1&quality=75)
-
-梁杰财的家人从中国抵达美国。（图：极目新闻）
-
-中国厨师梁杰财在美国纽约地铁站被多名青少年打死，他的11岁儿子已经抵达美国，一直在布鲁克林案发地点附近的车内哭不停。
-
-美国有线电视新闻网（CNN） 报道，梁杰财的亲友与家人星期六（12日）在布鲁克林地铁站附近举行哀悼仪式，现场挤满民众，手持鲜花、在梁杰财的黑白照片前点燃蜡烛，并唱歌悼念这名热爱歌唱的厨师与父亲。
-
-梁杰财的家人，包括11岁儿子及兄弟姐妹，星期五（11日）从中国抵达美国，部分亲友也前往他遭到攻击的地铁月台致意。
-
-根据报道，儿子因为悲伤、疲惫，加上长途飞行的时差影响，始终没有下车，而是留在车厢内悲伤哭泣。
-
-Chinese chef subway murder
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停
-
-华裔厨师遇袭不治 美国逾百城市民众集会悼念
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div>
-
-华裔厨师遇袭身亡 家属获逾1200万美元捐款
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div>
-
-华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212china.jpeg?w=1200&ssl=1&quality=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-標籤：华裔厨师遇袭、Chinese chef subway murder、梁杰财、Jacky Liang Jie Cai、地铁袭击、Subway Attack
-
-> 原文出處：[梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停](https://www.8world.com/world/chinese-chef-subway-murder-3368611)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2878,7 +2776,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -2942,7 +2840,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3004,7 +2902,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3112,7 +3010,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3192,7 +3090,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3264,7 +3162,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3330,7 +3228,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3404,7 +3302,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3482,7 +3380,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3558,7 +3456,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3634,7 +3532,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3720,7 +3618,7 @@ Chinese chef subway murder
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3786,7 +3684,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3848,7 +3746,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3910,7 +3808,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -3958,7 +3856,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4008,7 +3906,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4070,7 +3968,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4156,7 +4054,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4214,7 +4112,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4274,7 +4172,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4332,7 +4230,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4392,13 +4290,169 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：二手房屋销量、美国、us housing
 
 > 原文出處：[美国二手房屋销量创近16年半来新低](https://www.8world.com/finance/us-housing-3365771)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 西甲：马德里竞技队遭巴伦西亚以2比2逼和
+
+*2026-12-14 07:19｜8world*
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t135310z_1306915706_up1emcd12kka6_rtrmadp_3_soccer-spain-atm-val.jpg?w=1200&ssl=1&quality=75)
+
+马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）
+
+西班牙甲组足球联赛消息：马德里竞技队遭巴伦西亚以2比2逼和。拉科鲁尼亚以1比1，踢和毕尔巴鄂。皇家社会以2比0，击败赫塔费。皇家马德里队以5比0，轻取奥萨苏纳。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+標籤：西班牙甲组足球联赛、La Liga、西班牙马德里竞技队、巴伦西亚、Atlético Madrid、Valencia
+
+> 原文出處：[西甲：马德里竞技队遭巴伦西亚以2比2逼和](https://www.8world.com/sports/la-liga-atletico-madrid-v-valencia-3368986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 意甲： 拉齐奥2比1击败罗马
+
+*2026-12-14 07:12｜8world*
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t131032z_2014203384_up1emcd10lj7g_rtrmadp_3_soccer-italy-laz-rom.jpg?w=1200&ssl=1&quality=75)
+
+拉齐奥以2比1，击败罗马。（图：路透社）
+
+意大利甲组足球联赛消息：拉齐奥以2比1，击败罗马。国际米兰遭都灵以3比3逼和。帕尔马以1比0，击退菲奥伦蒂那。那波利和体育米兰以1比1，打成平手。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+標籤：意大利甲组足球联赛、拉齐奥、Lazio、罗马、Roma
+
+> 原文出處：[意甲： 拉齐奥2比1击败罗马](https://www.8world.com/sports/serie-a-lazio-roma-3368981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 德甲：拜仁慕尼黑不敌霍芬海姆 赛季首败跌至第四位
+
+*2026-12-14 07:09｜8world*
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t175154z_1608416804_up1emcd1dmhrk_rtrmadp_3_soccer-germany-tsg-fcb_1.jpg?w=1200&ssl=1&quality=75)
+
+拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）
+
+德国甲组足球联赛消息：拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。美因茨以1比4，惨败给弗赖堡。不来梅以0比3，输给莱沃库森。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/sarawak_election_explainer_tt.00_00_01_14.still003.jpg?w=1200&ssl=1&quality=75" alt="20261214 Sarawak"></div><p align="center"><em>20261214 Sarawak</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797177016-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_spf_housebreaking"></div><p align="center"><em>20261213_spf_housebreaking</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797172240-image.jpg?w=1200&ssl=1&quality=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797160820-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+標籤：德国甲组足球联赛、拜仁慕尼黑、霍芬海姆、Bayern Munich、Bundesliga、Hoffenheim
+
+> 原文出處：[德甲：拜仁慕尼黑不敌霍芬海姆 赛季首败跌至第四位](https://www.8world.com/sports/bundesliga-bayern-munich-hoffenheim-3368976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4446,7 +4500,7 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4500,7 +4554,7 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4578,7 +4632,7 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4640,7 +4694,7 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4706,7 +4760,7 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4776,7 +4830,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4828,7 +4882,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4878,7 +4932,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -4948,7 +5002,7 @@ BWF World Tour Finals
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=1200&ssl=1&quality=75" alt="曼谷渡轮撞码头致24人受伤 包括五名新加坡人"></div><p align="center"><em>曼谷渡轮撞码头致24人受伤 包括五名新加坡人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从"></div><p align="center"><em>环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=1200&ssl=1&quality=75" alt="丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会"></div><p align="center"><em>丰城电器淡滨尼开设大型旗舰店 业务扩展提供逾300个就业机会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
@@ -5000,13 +5054,13 @@ BWF World Tour Finals
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/10/20260410_ent_singapore_police_taiwan_benjamin_cheah.jpg?w=1200&ssl=1&quality=75" alt="后港防诈骗视频红到台湾，台警全剧本照抄引发争议"></div><p align="center"><em>后港防诈骗视频红到台湾，台警全剧本照抄引发争议</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5084,13 +5138,13 @@ BWF World Tour Finals
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/27/20260727_ent_e-news_the-real-surname-of-hannah-quinlivan.png?w=1200&ssl=1&quality=75" alt="昆凌不姓“昆”，竟和唐朝一代女皇同姓！"></div><p align="center"><em>昆凌不姓“昆”，竟和唐朝一代女皇同姓！</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5152,13 +5206,13 @@ Punch过去因为紧抱人猿玩偶当作妈妈、努力想融入猴群的模样
 
 由于“小袋虫症”具有传染给人类与其他猴只的风险，园方目前正针对园内其他动物进行粪便采检。安永崇强调，截至目前尚未接获其他个体检出超出预期数量寄生虫的报告，园方将会全力防范感染扩大。市川市动植物园也已在园内设置悼念Punch的献花台，昨天早上便有大批不舍的粉丝前来献花，送这只陪伴无数人的可爱小猴最后一程。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5226,13 +5280,13 @@ Punch过去因为紧抱人猿玩偶当作妈妈、努力想融入猴群的模样
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/27/20250527_ent_roy-ng.jpg?w=1200&ssl=1&quality=75" alt="吴卓羲率领王浩信、欧阳震华、郭晋安等“组男团”跳舞，挨批“尴尬得看不下去”、“好像在做复健”！"></div><p align="center"><em>吴卓羲率领王浩信、欧阳震华、郭晋安等“组男团”跳舞，挨批“尴尬得看不下去”、“好像在做复健”！</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5312,13 +5366,13 @@ Punch过去因为紧抱人猿玩偶当作妈妈、努力想融入猴群的模样
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/15/20251115entlindachung.jpg?w=1200&ssl=1&quality=75" alt="被爆在加拿大起诉老公，钟嘉欣回应离婚传闻！"></div>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5398,13 +5452,13 @@ Azealia Banks其后宣布纽约演唱会延期，但继续发文嘲讽。Carl Wi
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_chef_jackyliang_azealiabanks_2.jpg?w=1200&ssl=1&quality=75" alt="美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒"></div><p align="center"><em>美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5433,6 +5487,186 @@ Azealia Banks其后宣布纽约演唱会延期，但继续发文嘲讽。Carl Wi
 標籤：梁杰财、Jacky Liang Jie Cai、Azealia Banks
 
 > 原文出處：[辱骂梁杰财“炒锅奴隶” 美国女歌手遭30名纽约政要联署抵制，演唱会急喊卡](https://www.8world.com/e-news/azealia-banks-concert-postponed-after-racist-comments-about-man-killed-3368341)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶
+
+*2026-12-14 09:56｜vibes by 8world*
+
+（综合讯）凭中国电影《封神》系列中“苏妲己”一角走红的俄罗斯与蒙古混血女星娜然，于12月12日与香港豪门第三代霍启山在香港举行婚宴酒会。娜然在婚礼当天身穿一袭象牙白素缎婚纱，简约设计尽显优雅气质。有网民发现，该款婚纱疑似出自澳大利亚品牌Elly Sofoclí于2024年秋冬推出的成衣系列，并非高级订制礼服，售价据指仅为1万7000人民币（约3100新元）。相较之下，霍启山的大嫂郭晶晶当年嫁给霍启刚时，主婚纱估价高达22万港元（约3万7000新元），两者价差超过10倍。不过，也有时尚博主指出，娜然身上的婚纱售价应为1万2500美元（约1万6000新元），实际价格众说纷纭。除了婚纱，婚宴伴手礼也引起外界关注。据报道，霍启山与娜然的婚宴共邀请800名宾客，有传送给宾客的伴手礼为两盒价值近百人民币（约18新元）的普洱茶，相较霍启刚与郭晶晶当年的婚礼，显得较为低调。
+
+摘要：凭《封神》“苏妲己”走红的娜然，12月12日与霍启山在香港举行婚宴酒会，婚礼造型与宴会细节成为关注焦点。
+
+娜然身穿简约象牙白婚纱，网民指礼服或出自Elly Sofoclí 2024年秋冬成衣系列，价格传为1万7000人民币，也有说法称为1万2500美元。
+
+婚礼共邀800名宾客，伴手礼传为两盒普洱茶；相比霍启刚与郭晶晶当年婚礼，这场婚宴整体风格更为低调。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+网红帅警察谢福荣求婚成功，写诗深情告白未婚妻
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=1200&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div>
+
+王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=1200&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div>
+
+日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_punch-1.jpg?w=1200&ssl=1&quality=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_ericfok_naranaerdyneeva.jpg?w=1200&ssl=1&quality=75)
+
+凭中国电影《封神》系列中“苏妲己”一角走红的俄罗斯与蒙古混血女星娜然，于12月12日与香港豪门第三代霍启山在香港举行婚宴酒会。
+
+娜然在婚礼当天身穿一袭象牙白素缎婚纱，简约设计尽显优雅气质。有网民发现，该款婚纱疑似出自澳大利亚品牌Elly Sofoclí于2024年秋冬推出的成衣系列，并非高级订制礼服，售价据指仅为1万7000人民币（约3100新元）。
+
+相较之下，霍启山的大嫂郭晶晶当年嫁给霍启刚时，主婚纱估价高达22万港元（约3万7000新元），两者价差超过10倍。
+
+不过，也有时尚博主指出，娜然身上的婚纱售价应为1万2500美元（约1万6000新元），实际价格众说纷纭。
+
+除了婚纱，婚宴伴手礼也引起外界关注。据报道，霍启山与娜然的婚宴共邀请800名宾客，有传送给宾客的伴手礼为两盒价值近百人民币（约18新元）的普洱茶，相较霍启刚与郭晶晶当年的婚礼，显得较为低调。
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_ericfok_naranaerdyneeva_2.jpg?w=1200&ssl=1&quality=75)
+
+一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_jeremy-fok-1.jpg?w=1200&ssl=1&quality=75" alt="一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_na-ran-eric-fok_01.jpg?w=1200&ssl=1&quality=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div><p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
+
+霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ent_eric-fok-narana-erdyneeva-1.jpg?w=1200&ssl=1&quality=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
+
+IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market2.jpg?w=1200&ssl=1&quality=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div>
+
+佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div>
+
+意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：霍启山、Eric Fok、娜然、Narana Erdyneeva
+
+> 原文出處：[娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶](https://www.8world.com/e-news/narana-wedding-dress-sparks-debate-door-gift-rumored-2-boxes-pu-er-tea-3369071)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 翁清海率武术学员赴成都集训，获惊喜庆祝51岁生日
+
+*2026-12-14 09:15｜陈祎婷*
+
+摘要：前艺人、武术冠军翁清海在中国四川成都率领武坊（Wufang Singapore）学员集训时，迎来51岁生日，并获学员与家长惊喜庆生。
+
+翁清海表示，这趟旅程不只围绕武术训练，也包括探索、新体验与共同成长，留下许多难忘回忆。
+
+翁清海感谢所有祝福，形容生日的意义在于感恩经历、珍惜陪伴；妻子美玲和8岁儿子Zander也一同随行。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=1200&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=1200&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_punch-1.jpg?w=1200&ssl=1&quality=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div><p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_vincentng_wufang.jpg?w=1200&ssl=1&quality=75)
+
+本地前艺人、武术冠军翁清海迎来51岁生日！他日前率领武术学员到中国四川成都集训，意外获安排惊喜庆生，让他度过一个难忘又别具意义的生日。
+
+翁清海在社媒发文分享庆生感想，透露这次与武坊（Wufang Singapore）的学员及家长一同到成都展开训练之旅，原本已是一趟特别的旅程，没想到大家竟提前为他安排惊喜生日庆祝活动，让他措手不及，也倍感温馨。
+
+他感性表示，生日不仅是庆祝自己又长了一岁，也是一个回顾过去、感恩一路走来的历程，以及珍惜生命中所遇见的人与事的好时机。
+
+多年来，翁清海始终相信，自己所做的事情不仅限于武术教学与训练，更在于建立友谊、分享经历、共同成长，以及创造即使旅程结束后依然值得回味的美好回忆。
+
+他也分享，这趟成都之旅除了武术训练，还有探索、新体验、欢笑，以及许多值得铭记的时刻。
+
+迎来人生新一岁，翁清海有感而发：“人生不只是我们取得的成就，或是抵达的目的地。有时候，最重要的是那些简单的时刻、意想不到的惊喜，以及陪伴在身边的人。”
+
+他也感谢所有为他庆生及送上生日祝福的人，并感性写道：“最好的生日礼物，不一定是我们收到的东西，而是我们共同创造的回忆，以及与我们分享这些回忆的人。”
+
+翁清海也期盼未来能继续展开更多旅程、累积更多人生体验及美好回忆。
+
+从照片中可见，翁清海的老婆和儿子也一起同行，为此趟旅程增添更多回忆。
+
+翁清海2017年与圈外人美玲结婚，两人育有8岁儿子Zander。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/07/20260507_ent_capital_958_sam-loh_vincent-ng_01.jpg?w=1200&ssl=1&quality=75" alt="动作微短剧《刽子手》上线！罗胜曝拍摄挑战、翁清海看好张嘉轩"></div><p align="center"><em>动作微短剧《刽子手》上线！罗胜曝拍摄挑战、翁清海看好张嘉轩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market2.jpg?w=1200&ssl=1&quality=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div><p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：翁清海、Vincent Ng
+
+> 原文出處：[翁清海率武术学员赴成都集训，获惊喜庆祝51岁生日](https://www.8world.com/e-news/vincent-ng-surprise-birthday-chengdu-training-trip-martial-arts-students-3369046)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5498,13 +5732,13 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 今年1月起，东京迪士尼也将这项服务扩大至“Beauty and the Beast”、“Frozen”、“Peter Pan”等3大热门设施。只要愿意跟同伴分开坐，就有机会免费缩短排队时间。不过单人通道不一定全天开放，建议先向现场工作人员查询，再决定要不要买快速通关票，把钱花在刀口上。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5574,13 +5808,13 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/09/20260409_ent_lee_jung-jae_jennie_01.jpg?w=1200&ssl=1&quality=75" alt="替妈妈圆追星梦，Jennie和李政宰惊喜同框！"></div><p align="center"><em>替妈妈圆追星梦，Jennie和李政宰惊喜同框！</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5656,13 +5890,13 @@ SAUNA MOTHER收费（120分钟包场，须预约） 1人：¥8,500（约S$69） 
 
 地址 ：7-10-30 Roppongi, Minato-ku, Tokyo, Keepers Roppongi B1F 官网 ： https://saunamother.jp
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5732,13 +5966,13 @@ SAUNA MOTHER收费（120分钟包场，须预约） 1人：¥8,500（约S$69） 
 
 罐装高汤热饮和腐皮冰淇淋在日本7-Eleven限量发售，售价分别为¥158（约S$1.30）及¥228（约S$1.85）。年底去日本旅游，不妨挑战一下这一冷一热的奇葩组合。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5884,13 +6118,13 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 从台江的湿地、四草的红树林，到安平的古堡与港口，这一趟走的其实是一条不断改变的海岸线。当港口亮起灯火，古老的历史与眼前的城市交叠在一起，才发现所谓沧海桑田，并不是历史书里的故事，而是台南直到今天仍在发生的变化。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -5919,228 +6153,6 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 標籤：台南、台湾
 
 > 原文出處：[台南海线：沧海桑田之间](https://www.8world.com/travel/taiwan-tainan-3368536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 全美百场集会悼念梁杰财 郑爽戴口罩现身游行，同一段视频连发3次
-
-*2026-12-13 15:29｜vibes by 8world*
-
-摘要：42岁华裔厨师梁杰财11月25日在纽约地铁站遇袭，抢救后于12月4日不治；全美多地昨天（12日）举行逾百场悼念集会，民众呼吁追责并改善公共安全。
-
-常居美国的郑爽低调现身游行，手举“我们都是梁杰财”看板，并3次分享同一段现场视频，明确表达声援立场。
-
-杨紫琼、王力宏、周杰伦、胡宇威等艺人也发声关注此事；陈宇镇则透露曾在LA超市偶遇郑爽，祝她好好生活。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=1200&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=1200&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_punch-1.jpg?w=1200&ssl=1&quality=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div><p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_zheng-shuang-jacky-liang-jie-cai-1.jpg?w=1200&ssl=1&quality=75)
-
-（综合讯）人群里，一个戴着帽子、口罩，穿着轻便休闲装的身影，手里举着一块大大的“我们都是梁杰财”看板。画面传开后，大家才认出来：是郑爽。她目前常居美国，这回没有发文说明，也没有多写一个字，只把同一段游行视频分享了3次。低调归低调，该站出来的意思，已经很清楚了。
-
-这场集会，为的是42岁华裔厨师梁杰财。他11月25日在纽约地铁站遭3名未成年人攻击，送医抢救多日后，仍于12月4日不治，震惊美国与华裔社会。昨天（12日），全美多地同步举行超过百场悼念集会，民众高喊“我们都是梁杰财”（We Are Jacky），要求司法究责、改善公共安全。 杨紫琼 、 王力宏、周杰伦 、胡宇威等艺人也纷纷发声声援，而郑爽现身游行的画面，成了这波声援里最让人意外的一幕。毕竟她因代孕风波淡出大陆演艺圈后，一直相当低调。
-
-不仅如此，过去曾开设YouTube频道“陈老师来了”在台湾活动的中国网红陈宇镇也表示自己在LA的某个超市巧遇郑爽，写下：“好好保护自己、好好生活”。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_azealia-banks-1.jpg?w=1200&ssl=1&quality=75" alt="辱骂梁杰财“炒锅奴隶” 美国女歌手遭30名纽约政要联署抵制，演唱会急喊卡"></div><p align="center"><em>辱骂梁杰财“炒锅奴隶” 美国女歌手遭30名纽约政要联署抵制，演唱会急喊卡</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_simu-liu-1.jpg?w=1200&ssl=1&quality=75" alt="刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利"></div><p align="center"><em>刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_jimny-wong_01.jpg?w=1200&ssl=1&quality=75" alt="《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！"></div><p align="center"><em>《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_chef_jackyliang_azealiabanks_2.jpg?w=1200&ssl=1&quality=75" alt="美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒"></div><p align="center"><em>美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market2.jpg?w=1200&ssl=1&quality=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div><p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：梁杰财、Jacky Liang Jie Cai、郑爽、Zheng Shuang
-
-> 原文出處：[全美百场集会悼念梁杰财 郑爽戴口罩现身游行，同一段视频连发3次](https://www.8world.com/e-news/zheng-shuang-jacky-liang-jie-cai-3368521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 泰国凉季限定景点：走访金汤普森农场
-
-*2026-12-13 15:15｜黄匡宁*
-
-摘要：Jim Thompson Farm位于呵叻府，1988年由泰国丝绸公司设立，原本负责桑树种植、蚕种培育与原料供应，支撑泰丝生产链。
-
-农场自2001年起开放季节性参观，逐步发展成结合农业、文化、艺术与旅游的园区；2025年暂停开放，改为双年展模式，预计2026年冬季重开。
-
-园区涵盖花海、稻田、Isan村和编织村，游客可了解稻米文化、东北传统生活与泰丝织造工艺，也能体验凉季限定的田园景观与在地美食。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=1200&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=1200&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_punch-1.jpg?w=1200&ssl=1&quality=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div><p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_01.jpg?w=1200&ssl=1&quality=75" alt="金汤普森农场迎来花开的季节。（图：黄匡宁）"></div><p align="center"><em>金汤普森农场迎来花开的季节。（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_02.jpg?w=1200&ssl=1&quality=75" alt="大型装置艺术等着与你合照。（图：黄匡宁）"></div><p align="center"><em>大型装置艺术等着与你合照。（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_02a.jpg?w=1200&ssl=1&quality=75" alt="大型装置艺术等着与你合照。（图：黄匡宁）"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_03.jpg?w=1200&ssl=1&quality=75" alt="坐上游园车游览农场。（图：黄匡宁）"></div><p align="center"><em>坐上游园车游览农场。（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_04.jpg?w=1200&ssl=1&quality=75" alt="园区幅员辽阔，分成好几个区域。（图：黄匡宁）"></div><p align="center"><em>园区幅员辽阔，分成好几个区域。（图：黄匡宁）</em></p>
-
-提起金汤普森（Jim Thompson），马上就想到泰国丝绸，以及商场里处处可见的品牌专店。说到相关景点，很多人都知道曼谷的汤普森故居（Jim Thompson House），创办人的故居。相对少为人知的是金汤普森农场（Jim Thompson Farm），品牌在呵叻府（Nakhon Ratchasima）经营的一座广阔农场。由于地点偏远，又不是全年开放，在国际游客之间相对鲜为人知。对于泰国人来说，却是岁末凉季颇具特色的季节性旅游景点。12月到泰国自驾游的话，从考艾一路慢慢玩过去，农场本身就可以玩一整天。
-
-汤普森Jim Thompson本身是个传奇，上世纪的美国建筑师，二战时期加入美国战略情报局，派往东南亚执行任务，战后留在泰国，对当地传统丝绸产生浓厚兴趣，积极推动泰国丝绸产业发展，并将泰丝带上国际舞台，让这个原本以传统手工艺为主的行业逐渐受到世界关注。
-
-汤普森1967年在金马仑度假时失踪，成为东南亚历史上最著名的悬案之一，说起来又是另一个故事。我们关注的汤普森农场，并非由他本人亲自创立的，而是由他留下的泰国丝绸公司在1988年设立。
-
-农场最初的设立目的，是为了供应丝绸生产所需的原料。这片占地约96公顷的土地，主要用作桑树种植园和蚕种培育基地，培育优质蚕种，再供应给泰国东北部（Isan）的签约农户饲养，并向农户收购蚕茧及生丝，从源头确保丝绸原料的品质与供应。
-
-农场原本并非旅游景点，2001年首次举办Farm Tour，向公众开放，让人们有机会认识桑蚕养殖、蚕丝生产及泰丝制造的过程。活动逐渐发展起来，后来固定在每年凉季开放一段时间，通常只有一个月左右。随着时间推移，农场也加入了大片花海、巨型南瓜田、泰国东北部传统村落及当代艺术展览，逐渐发展成结合农业、文化、艺术与旅游的综合园区。
-
-2024年12月，我和泰国朋友相约在曼谷周边自驾游，特地安排到这里走走。整个地方比预期中丰富，回来后分享照片，在社交媒体上吸引了一些关注。此后一直留意农场下一次的开放消息，却发现2025年暂停了年度开放季，直到2026年才计划重新开放。
-
-据官网指出，农场开放季从每年一次，改为每两年举办一次的双年展。停办期间，进行基础设施改善与生态环境更新，同时安排艺术家驻留创作，进一步加强艺术、文化与农业之间的联系。2026年冬季再次开放，将迎来一批全新委托制作的户外大型装置艺术，带来升级后的展览和体验。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_12.jpg?w=1200&ssl=1&quality=75" alt="认识稻米文化（图：黄匡宁）"></div><p align="center"><em>认识稻米文化（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_05.jpg?w=1200&ssl=1&quality=75" alt="置身大片花海中（图：黄匡宁）"></div><p align="center"><em>置身大片花海中（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_07.jpg?w=1200&ssl=1&quality=75" alt="万寿菊一片亮黄（图：黄匡宁）"></div><p align="center"><em>万寿菊一片亮黄（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_06.jpg?w=1200&ssl=1&quality=75" alt="波斯菊姹紫嫣红（图：黄匡宁）"></div><p align="center"><em>波斯菊姹紫嫣红（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_08.jpg?w=1200&ssl=1&quality=75" alt="花海边的艺术品（图：黄匡宁）"></div><p align="center"><em>花海边的艺术品（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_09.jpg?w=1200&ssl=1&quality=75" alt="艺术家作品（图：黄匡宁）"></div><p align="center"><em>艺术家作品（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_10.jpg?w=1200&ssl=1&quality=75" alt="稻田区（图：黄匡宁）"></div><p align="center"><em>稻田区（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_11.jpg?w=1200&ssl=1&quality=75" alt="稻米城堡（图：黄匡宁）"></div><p align="center"><em>稻米城堡（图：黄匡宁）</em></p>
-
-农场每年只在天气转凉的月份开放约一个月，一方面是因为凉季气候宜人，适合户外游园，另一方面也是配合当地的花卉季节。每逢开放季节，园区都会以不同主题安排花卉景观和文化活动，将装置艺术融入花海与田园风光之中。游客除了可以置身大片花海拍照打卡，也有机会认识泰国东北部的传统生活方式与工艺文化。
-
-整座农场幅员辽阔，主要划分为花海、稻田、Isan村和编织村几个区域，分别呈现自然景观、稻米文化、东北部传统生活，以及泰丝的制作工艺。每一届的展览都会配合主题展示不同花卉，也会邀请不同艺术家参与创作，为农场带来不一样的面貌。
-
-由于园区范围广阔，农场安排游园车穿梭各个区域，沿途设有多个停靠站点，游客可以自由上下车，按照自己的兴趣和时间安排参观。
-
-坐上游园车通常直接来到第一站的花海，农场的核心景观。园区种植了各种泰国东北部常见的花卉，花田随着季节和每届活动主题呈现不同的色彩。我们到访时，大片波斯菊姹紫嫣红，万寿菊点缀着一片亮黄。开阔花田间设置大型装置艺术，与周围的自然景观相互映衬。花海背后有松树林和山峦作为背景，配上凉季晴朗的天空，构成一幅开阔的田园景致。加上造型各异的装置艺术，每个角落都是拍照留念的打卡点。
-
-稻田区域不只是供游客欣赏田园风光，也通过展览介绍泰国稻米文化。稻米主题展览展示来自泰国各地的不同稻米品种，并介绍稻米的风味、口感、香气，以及从稻谷加工成白米的过程。展区设有传统碾米设施，旁边有一座大型稻米城堡艺术品，以艺术形式呈现稻米在东北部生活中的重要地位。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_19.jpg?w=1200&ssl=1&quality=75" alt="大卡车上的美国民谣（图：黄匡宁）"></div><p align="center"><em>大卡车上的美国民谣（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_14.jpg?w=1200&ssl=1&quality=75" alt="来自泰国东北部的传统建筑（图：黄匡宁）"></div><p align="center"><em>来自泰国东北部的传统建筑（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_15.jpg?w=1200&ssl=1&quality=75" alt="传统染布（图：黄匡宁）"></div><p align="center"><em>传统染布（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_16.jpg?w=1200&ssl=1&quality=75" alt="养蚕吐丝（图：黄匡宁）"></div><p align="center"><em>养蚕吐丝（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_17.jpg?w=1200&ssl=1&quality=75" alt="认识生产流程（图：黄匡宁）"></div><p align="center"><em>认识生产流程（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_18.jpg?w=1200&ssl=1&quality=75" alt="American Isan美国村（图：黄匡宁）"></div><p align="center"><em>American Isan美国村（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_13.jpg?w=1200&ssl=1&quality=75" alt="Isan村（图：黄匡宁）"></div><p align="center"><em>Isan村（图：黄匡宁）</em></p>
-
-沿着景区步道走，来到村落部分。Isan村主要展示泰国东北部的传统建筑与生活文化，农场与东北部农村有密切联系，多年来从当地搜集具有代表性的传统房屋和建筑构件，经过整理与重组，在园区内还原成一个传统村落。
-
-目前这里汇集约40栋房屋，涵盖民居、临时建筑、公共建筑、谷仓、碾米房，以及供村民聚会和进行宗教活动的场所。除了建筑本身，村内也设有不同主题的文化展览，并安排传统技艺示范和相关手作活动，如编织、染布等等，让游客进一步认识Isan地区的生活方式、传统智慧与民俗文化。还有介绍丝绸生产过程的展区，从蚕宝宝吐丝结茧，到抽丝、染色和织布，让人了解一匹泰丝是如何制作出来的。
-
-在村落间走着走着，忽然出现一片美国风情，原来这里还有一个American Isan展区。越战时期，泰国东北部曾设有美军基地，呵叻府就是其中一个重要据点。美军进驻除了带来就业机会，也加速当地基础设施和商业发展，美式饮食、音乐及娱乐文化也随之传入。农场以这个特殊的历史时期为主题，将传统泰式木建筑与美国西部牛仔风情结合，经营着一家美式酒吧，售卖比萨、汉堡等西餐。旁边的大卡车改造成演出舞台，现场乐手演唱怀旧美国乡村音乐，营造出与泰式村落截然不同的气氛。
-
-来到Isan村，当然也不能错过东北传统美食。园区内设有正式餐馆，供应当地特色菜肴，口味地道，价格也没有比外面的餐馆贵。餐馆配合开园季，只在活动期间营业，每年（或每两年）限定一个月。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_21.jpg?w=1200&ssl=1&quality=75" alt="适合拍照的大树（图：黄匡宁）"></div><p align="center"><em>适合拍照的大树（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_20.jpg?w=1200&ssl=1&quality=75" alt="实际运作的生产空间（图：黄匡宁）"></div><p align="center"><em>实际运作的生产空间（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_22.jpg?w=1200&ssl=1&quality=75" alt="大片的向日葵田 （图：黄匡宁）"></div><p align="center"><em>大片的向日葵田 （图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_23.jpg?w=1200&ssl=1&quality=75" alt="随便坐下来都是风景（图：黄匡宁）"></div><p align="center"><em>随便坐下来都是风景（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_25.jpg?w=1200&ssl=1&quality=75" alt="金汤普森农场出品（图：黄匡宁）"></div><p align="center"><em>金汤普森农场出品（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_24.jpg?w=1200&ssl=1&quality=75" alt="金汤普森泰丝产品（图：黄匡宁）"></div><p align="center"><em>金汤普森泰丝产品（图：黄匡宁）</em></p>
-
-最后一区是编织村，也是农场实际运作的生产空间，与金汤普森品牌最具代表性的泰丝直接相关。游客可以近距离了解泰丝的手工织造过程。工厂车间里成排摆放着传统织机，工作日到访时，还能看到织工坐在织机前，熟练地将丝线逐步织成布料。相比在商店里欣赏完成品，亲眼看看制作过程，更能体会一匹泰丝背后的工艺与心血。
-
-园区里各个区域都可以慢慢游玩，沿途有不少值得停下来拍照的角落。12月的泰国天气凉爽，很适合在田园间散步，尤其是经过用心设计的农村景观，大片向日葵田黄澄澄地随风摇曳，木麻黄树夹道的小径形成天然的拍照背景，大树下还挂着秋千，可以坐下来享受片刻悠闲。
-
-回到景区出口再看礼品店，除了市区门店里常见的金汤普森泰丝产品，也有农家市集售卖农场出产的水果、甜瓜、果酱、零食、糕饼等等，打上了金汤普森农场招牌。高端泰丝品牌，也有贴近土地、充满乡土气息的一面。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market2.jpg?w=1200&ssl=1&quality=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div><p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：泰国、金汤普森农场、Jim Thompson
-
-> 原文出處：[泰国凉季限定景点：走访金汤普森农场](https://www.8world.com/travel/jim-thompson-3368511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6194,13 +6206,13 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=1200&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -6304,13 +6316,13 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -6396,13 +6408,13 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=1200&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -6431,86 +6443,6 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 標籤：BTS、防弹少年团、BTS THE CITY ARIRANG SINGAPORE、BTS POP-UP ARIRANG、BTS热浪
 
 > 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 河正宇今娶小11岁车贞媛 喜帖曝光才知爱情长跑10年，婚礼阵容超狂
-
-*2026-12-13 14:36｜vibes by 8world*
-
-摘要：河正宇与车贞媛13日在首尔新罗酒店举行非公开婚礼，正式结为夫妻；两人相差11岁，今年2月认爱、10月公布婚讯。
-
-喜帖透露“两人一起迎来第10个冬天”，显示这段恋情实际比外界原先认知的约6年更长。
-
-婚礼风格低调简约，主办方请宾客勿上传照片与视频，并婉拒祝贺花篮，着重保护新人隐私。
-
-婚礼星光熠熠，金南佶、朱智勋担任司仪，成始璄与JANNABI到场献唱，阵容备受关注。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=1200&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=1200&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_punch-1.jpg?w=1200&ssl=1&quality=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div><p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_ha-jung-woo-cha-jung-won-1.jpg?w=1200&ssl=1&quality=75)
-
-（综合讯）河正宇（13日）今天结婚了，新娘是小他11岁的车贞媛。 两人今年2月认爱 、 10月宣布婚讯 ，外界 原先以为这段感情走了约6年 ，直到近日喜帖曝光，才发现故事比大家知道的更长，一起迎来的第10个冬天，他们才终于要许下一生的承诺。
-
-婚礼今天在首尔新罗酒店以非公开形式举行。喜帖走简约风格，没有放任何婚纱照，除了事先向宾客说明因场地安排不得不将座位分散于不同厅内，也特别提出3项注意事项：请宾客体谅分厅安排、为守护新郎新娘珍贵的时刻勿将婚礼照片及视频上传社交媒体、以及婉拒祝贺花篮。喜帖上那段浪漫告白写着：“一起迎来的第10个冬天，终于要许下一生的承诺，请与我们一同见证全新的开始。”一句话，把低调多年的恋情全说了出来。
-
-更让人津津乐道的，是这场婚礼的阵容。司仪由河正宇的两位演艺圈挚友金南佶、朱智勋共同担任，金南佶11月底在自己举办的公益演出中，就曾亲自透露将与朱智勋一起主持河正宇的婚礼，引起粉丝热烈欢呼；情歌王子成始璄及人气乐团JANNABI也将到场献唱，豪华程度宛如颁奖典礼。
-
-河正宇与车贞媛相差11岁，今年2月正式承认恋情时，面对外界盛传的婚讯，双方仅低调表示尚未有具体安排，直到10月才正式对外宣布结婚消息。先前传出小俩口于2020年结识，从同事发展成恋人，交往约6年，如今喜帖上的“第10个冬天”，意外揭开这段感情真正的长度。
-
-河正宇2003年出道，凭《追击者》、《黄海追缉》、《柏林谍变》、《下女的诱惑》等电影奠定影坛地位，今年更睽违19年重返电视剧领域，目前仍忙于电影拍摄。车贞媛则于2012年以电影《恐怖故事》出道，曾出演《武法律师》、《绝对达令》等戏剧作品，近年也凭独特的时尚品味在社群平台累积高人气。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/14/20261014_ent_ha-jung-woo-cha-jung-won_01.jpg?w=1200&ssl=1&quality=75" alt="秘密交往6年，韩国男星河正宇12月娶小11岁女星！"></div><p align="center"><em>秘密交往6年，韩国男星河正宇12月娶小11岁女星！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_ent_ha-jung-woo-cha-jung-won-1.jpg?w=1200&ssl=1&quality=75" alt="47岁韩国影帝河正宇认爱！与小11岁女星车贞媛交往中，传7月婚讯"></div><p align="center"><em>47岁韩国影帝河正宇认爱！与小11岁女星车贞媛交往中，传7月婚讯</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/01/20251201_ent_ha-jung-woo_01.jpg?w=1200&ssl=1&quality=75" alt="传闻中逾8千万新元的海景房！河正宇在夏威夷豪宅意外被黄宝拉曝光"></div><p align="center"><em>传闻中逾8千万新元的海景房！河正宇在夏威夷豪宅意外被黄宝拉曝光</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/22/20250722_ent_hajungwoo.jpg?w=1200&ssl=1&quality=75" alt="给女粉丝取绰号“春药”挨轰，河正宇道歉"></div><p align="center"><em>给女粉丝取绰号“春药”挨轰，河正宇道歉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market2.jpg?w=1200&ssl=1&quality=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div><p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：河正宇、Ha Jung Woo、车贞媛、Cha Jung Won
-
-> 原文出處：[河正宇今娶小11岁车贞媛 喜帖曝光才知爱情长跑10年，婚礼阵容超狂](https://www.8world.com/jk-zone/ha-jung-woo-marries-cha-jeong-won-in-private-seoul-ceremony-3368481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6568,13 +6500,13 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 “当你有一个真心的朋友的时候，他会在你最需要的时候出现。”曹瑞原感慨，自己身边的朋友虽然不多，但每一位都有着举足轻重的分量。他也将这份真诚融入创作理念，认为无论做人、交友还是演戏，真诚都是最重要的条件。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -6650,13 +6582,13 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 《星期二特写：海岛岁月》将于 2027年1月在8频道及 meWATCH 登场。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -6734,13 +6666,13 @@ Lee Washington Jr. （Samuel L. Jackson饰）招募了一位雄心勃勃的门�
 
 12月19日，星期六，Prime Video上线。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -6844,13 +6776,13 @@ Lee Washington Jr. （Samuel L. Jackson饰）招募了一位雄心勃勃的门�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/12/20240912_ent_micappella.jpg?w=1200&ssl=1&quality=75" alt="庆祝成军15周年 MICappella办特别演唱会"></div><p align="center"><em>庆祝成军15周年 MICappella办特别演唱会</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -6926,13 +6858,13 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/20260114_ent_sunshinewomenschoir_01.jpg?w=1200&ssl=1&quality=75" alt="20260114 ent sunshinewomenschoir 01"></div><p align="center"><em>20260114 ent sunshinewomenschoir 01</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -7006,13 +6938,13 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 日期： 2027年2月13日（星期六） 地点： 新传媒剧院（The Theatre at Mediacorp） 票价： S$148至S$308（未含订票手续费） 售票： www.ticketmaster.sg 、+65 6018 7645
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -7080,13 +7012,13 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -7234,13 +7166,13 @@ Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 5288
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_kfc-doom-menu.jpg?w=1200&ssl=1&quality=75" alt="KFC联手漫威推出Doctor Doom限定美食，绿化炸鸡超邪恶！肯德基爷爷也玩Cosplay"></div><p align="center"><em>KFC联手漫威推出Doctor Doom限定美食，绿化炸鸡超邪恶！肯德基爷爷也玩Cosplay</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -7308,13 +7240,13 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 地址： ION Orchard #B2-19 营业时间： 每日10am-10pm
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -7394,13 +7326,13 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 新加坡华乐团行政总监何伟山表示，新加坡华乐比赛不仅旨在发掘优秀的演奏人才，更希望为他们提供持续学习、成长与突破自我的机会，并通过赛事、专业交流及本地创作的推广，让新加坡华乐艺术薪火相传、蓬勃发展。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -7494,13 +7426,13 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg?w=1200&ssl=1&quality=75" alt="公共场合避免招惹是非，3道防线助你躲过无妄之灾"></div><p align="center"><em>公共场合避免招惹是非，3道防线助你躲过无妄之灾</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
 
@@ -7529,3 +7461,151 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 標籤：心理、心理学、犯罪心理、社会安全、人身安全、防身意识、街头冲突、危机意识、自我保护、自卫
 
 > 原文出處：[3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理](https://www.8world.com/bodysos/three-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 泰国凉季限定景点：走访金汤普森农场
+
+*2026-12-13 15:15｜黄匡宁*
+
+摘要：Jim Thompson Farm位于呵叻府，1988年由泰国丝绸公司设立，原本负责桑树种植、蚕种培育与原料供应，支撑泰丝生产链。
+
+农场自2001年起开放季节性参观，逐步发展成结合农业、文化、艺术与旅游的园区；2025年暂停开放，改为双年展模式，预计2026年冬季重开。
+
+园区涵盖花海、稻田、Isan村和编织村，游客可了解稻米文化、东北传统生活与泰丝织造工艺，也能体验凉季限定的田园景观与在地美食。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=1200&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=1200&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_punch-1.jpg?w=1200&ssl=1&quality=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div><p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_01.jpg?w=1200&ssl=1&quality=75" alt="金汤普森农场迎来花开的季节。（图：黄匡宁）"></div><p align="center"><em>金汤普森农场迎来花开的季节。（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_02.jpg?w=1200&ssl=1&quality=75" alt="大型装置艺术等着与你合照。（图：黄匡宁）"></div><p align="center"><em>大型装置艺术等着与你合照。（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_02a.jpg?w=1200&ssl=1&quality=75" alt="大型装置艺术等着与你合照。（图：黄匡宁）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_03.jpg?w=1200&ssl=1&quality=75" alt="坐上游园车游览农场。（图：黄匡宁）"></div><p align="center"><em>坐上游园车游览农场。（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_04.jpg?w=1200&ssl=1&quality=75" alt="园区幅员辽阔，分成好几个区域。（图：黄匡宁）"></div><p align="center"><em>园区幅员辽阔，分成好几个区域。（图：黄匡宁）</em></p>
+
+提起金汤普森（Jim Thompson），马上就想到泰国丝绸，以及商场里处处可见的品牌专店。说到相关景点，很多人都知道曼谷的汤普森故居（Jim Thompson House），创办人的故居。相对少为人知的是金汤普森农场（Jim Thompson Farm），品牌在呵叻府（Nakhon Ratchasima）经营的一座广阔农场。由于地点偏远，又不是全年开放，在国际游客之间相对鲜为人知。对于泰国人来说，却是岁末凉季颇具特色的季节性旅游景点。12月到泰国自驾游的话，从考艾一路慢慢玩过去，农场本身就可以玩一整天。
+
+汤普森Jim Thompson本身是个传奇，上世纪的美国建筑师，二战时期加入美国战略情报局，派往东南亚执行任务，战后留在泰国，对当地传统丝绸产生浓厚兴趣，积极推动泰国丝绸产业发展，并将泰丝带上国际舞台，让这个原本以传统手工艺为主的行业逐渐受到世界关注。
+
+汤普森1967年在金马仑度假时失踪，成为东南亚历史上最著名的悬案之一，说起来又是另一个故事。我们关注的汤普森农场，并非由他本人亲自创立的，而是由他留下的泰国丝绸公司在1988年设立。
+
+农场最初的设立目的，是为了供应丝绸生产所需的原料。这片占地约96公顷的土地，主要用作桑树种植园和蚕种培育基地，培育优质蚕种，再供应给泰国东北部（Isan）的签约农户饲养，并向农户收购蚕茧及生丝，从源头确保丝绸原料的品质与供应。
+
+农场原本并非旅游景点，2001年首次举办Farm Tour，向公众开放，让人们有机会认识桑蚕养殖、蚕丝生产及泰丝制造的过程。活动逐渐发展起来，后来固定在每年凉季开放一段时间，通常只有一个月左右。随着时间推移，农场也加入了大片花海、巨型南瓜田、泰国东北部传统村落及当代艺术展览，逐渐发展成结合农业、文化、艺术与旅游的综合园区。
+
+2024年12月，我和泰国朋友相约在曼谷周边自驾游，特地安排到这里走走。整个地方比预期中丰富，回来后分享照片，在社交媒体上吸引了一些关注。此后一直留意农场下一次的开放消息，却发现2025年暂停了年度开放季，直到2026年才计划重新开放。
+
+据官网指出，农场开放季从每年一次，改为每两年举办一次的双年展。停办期间，进行基础设施改善与生态环境更新，同时安排艺术家驻留创作，进一步加强艺术、文化与农业之间的联系。2026年冬季再次开放，将迎来一批全新委托制作的户外大型装置艺术，带来升级后的展览和体验。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_12.jpg?w=1200&ssl=1&quality=75" alt="认识稻米文化（图：黄匡宁）"></div><p align="center"><em>认识稻米文化（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_05.jpg?w=1200&ssl=1&quality=75" alt="置身大片花海中（图：黄匡宁）"></div><p align="center"><em>置身大片花海中（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_07.jpg?w=1200&ssl=1&quality=75" alt="万寿菊一片亮黄（图：黄匡宁）"></div><p align="center"><em>万寿菊一片亮黄（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_06.jpg?w=1200&ssl=1&quality=75" alt="波斯菊姹紫嫣红（图：黄匡宁）"></div><p align="center"><em>波斯菊姹紫嫣红（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_08.jpg?w=1200&ssl=1&quality=75" alt="花海边的艺术品（图：黄匡宁）"></div><p align="center"><em>花海边的艺术品（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_09.jpg?w=1200&ssl=1&quality=75" alt="艺术家作品（图：黄匡宁）"></div><p align="center"><em>艺术家作品（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_10.jpg?w=1200&ssl=1&quality=75" alt="稻田区（图：黄匡宁）"></div><p align="center"><em>稻田区（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_11.jpg?w=1200&ssl=1&quality=75" alt="稻米城堡（图：黄匡宁）"></div><p align="center"><em>稻米城堡（图：黄匡宁）</em></p>
+
+农场每年只在天气转凉的月份开放约一个月，一方面是因为凉季气候宜人，适合户外游园，另一方面也是配合当地的花卉季节。每逢开放季节，园区都会以不同主题安排花卉景观和文化活动，将装置艺术融入花海与田园风光之中。游客除了可以置身大片花海拍照打卡，也有机会认识泰国东北部的传统生活方式与工艺文化。
+
+整座农场幅员辽阔，主要划分为花海、稻田、Isan村和编织村几个区域，分别呈现自然景观、稻米文化、东北部传统生活，以及泰丝的制作工艺。每一届的展览都会配合主题展示不同花卉，也会邀请不同艺术家参与创作，为农场带来不一样的面貌。
+
+由于园区范围广阔，农场安排游园车穿梭各个区域，沿途设有多个停靠站点，游客可以自由上下车，按照自己的兴趣和时间安排参观。
+
+坐上游园车通常直接来到第一站的花海，农场的核心景观。园区种植了各种泰国东北部常见的花卉，花田随着季节和每届活动主题呈现不同的色彩。我们到访时，大片波斯菊姹紫嫣红，万寿菊点缀着一片亮黄。开阔花田间设置大型装置艺术，与周围的自然景观相互映衬。花海背后有松树林和山峦作为背景，配上凉季晴朗的天空，构成一幅开阔的田园景致。加上造型各异的装置艺术，每个角落都是拍照留念的打卡点。
+
+稻田区域不只是供游客欣赏田园风光，也通过展览介绍泰国稻米文化。稻米主题展览展示来自泰国各地的不同稻米品种，并介绍稻米的风味、口感、香气，以及从稻谷加工成白米的过程。展区设有传统碾米设施，旁边有一座大型稻米城堡艺术品，以艺术形式呈现稻米在东北部生活中的重要地位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_19.jpg?w=1200&ssl=1&quality=75" alt="大卡车上的美国民谣（图：黄匡宁）"></div><p align="center"><em>大卡车上的美国民谣（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_14.jpg?w=1200&ssl=1&quality=75" alt="来自泰国东北部的传统建筑（图：黄匡宁）"></div><p align="center"><em>来自泰国东北部的传统建筑（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_15.jpg?w=1200&ssl=1&quality=75" alt="传统染布（图：黄匡宁）"></div><p align="center"><em>传统染布（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_16.jpg?w=1200&ssl=1&quality=75" alt="养蚕吐丝（图：黄匡宁）"></div><p align="center"><em>养蚕吐丝（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_17.jpg?w=1200&ssl=1&quality=75" alt="认识生产流程（图：黄匡宁）"></div><p align="center"><em>认识生产流程（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_18.jpg?w=1200&ssl=1&quality=75" alt="American Isan美国村（图：黄匡宁）"></div><p align="center"><em>American Isan美国村（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_13.jpg?w=1200&ssl=1&quality=75" alt="Isan村（图：黄匡宁）"></div><p align="center"><em>Isan村（图：黄匡宁）</em></p>
+
+沿着景区步道走，来到村落部分。Isan村主要展示泰国东北部的传统建筑与生活文化，农场与东北部农村有密切联系，多年来从当地搜集具有代表性的传统房屋和建筑构件，经过整理与重组，在园区内还原成一个传统村落。
+
+目前这里汇集约40栋房屋，涵盖民居、临时建筑、公共建筑、谷仓、碾米房，以及供村民聚会和进行宗教活动的场所。除了建筑本身，村内也设有不同主题的文化展览，并安排传统技艺示范和相关手作活动，如编织、染布等等，让游客进一步认识Isan地区的生活方式、传统智慧与民俗文化。还有介绍丝绸生产过程的展区，从蚕宝宝吐丝结茧，到抽丝、染色和织布，让人了解一匹泰丝是如何制作出来的。
+
+在村落间走着走着，忽然出现一片美国风情，原来这里还有一个American Isan展区。越战时期，泰国东北部曾设有美军基地，呵叻府就是其中一个重要据点。美军进驻除了带来就业机会，也加速当地基础设施和商业发展，美式饮食、音乐及娱乐文化也随之传入。农场以这个特殊的历史时期为主题，将传统泰式木建筑与美国西部牛仔风情结合，经营着一家美式酒吧，售卖比萨、汉堡等西餐。旁边的大卡车改造成演出舞台，现场乐手演唱怀旧美国乡村音乐，营造出与泰式村落截然不同的气氛。
+
+来到Isan村，当然也不能错过东北传统美食。园区内设有正式餐馆，供应当地特色菜肴，口味地道，价格也没有比外面的餐馆贵。餐馆配合开园季，只在活动期间营业，每年（或每两年）限定一个月。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_21.jpg?w=1200&ssl=1&quality=75" alt="适合拍照的大树（图：黄匡宁）"></div><p align="center"><em>适合拍照的大树（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_20.jpg?w=1200&ssl=1&quality=75" alt="实际运作的生产空间（图：黄匡宁）"></div><p align="center"><em>实际运作的生产空间（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_22.jpg?w=1200&ssl=1&quality=75" alt="大片的向日葵田 （图：黄匡宁）"></div><p align="center"><em>大片的向日葵田 （图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_23.jpg?w=1200&ssl=1&quality=75" alt="随便坐下来都是风景（图：黄匡宁）"></div><p align="center"><em>随便坐下来都是风景（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_25.jpg?w=1200&ssl=1&quality=75" alt="金汤普森农场出品（图：黄匡宁）"></div><p align="center"><em>金汤普森农场出品（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_24.jpg?w=1200&ssl=1&quality=75" alt="金汤普森泰丝产品（图：黄匡宁）"></div><p align="center"><em>金汤普森泰丝产品（图：黄匡宁）</em></p>
+
+最后一区是编织村，也是农场实际运作的生产空间，与金汤普森品牌最具代表性的泰丝直接相关。游客可以近距离了解泰丝的手工织造过程。工厂车间里成排摆放着传统织机，工作日到访时，还能看到织工坐在织机前，熟练地将丝线逐步织成布料。相比在商店里欣赏完成品，亲眼看看制作过程，更能体会一匹泰丝背后的工艺与心血。
+
+园区里各个区域都可以慢慢游玩，沿途有不少值得停下来拍照的角落。12月的泰国天气凉爽，很适合在田园间散步，尤其是经过用心设计的农村景观，大片向日葵田黄澄澄地随风摇曳，木麻黄树夹道的小径形成天然的拍照背景，大树下还挂着秋千，可以坐下来享受片刻悠闲。
+
+回到景区出口再看礼品店，除了市区门店里常见的金汤普森泰丝产品，也有农家市集售卖农场出产的水果、甜瓜、果酱、零食、糕饼等等，打上了金汤普森农场招牌。高端泰丝品牌，也有贴近土地、充满乡土气息的一面。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1797000939-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_micappella_vod"></div><p align="center"><em>20261211_ent_micappella_vod</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797165020-image.jpg?w=1200&ssl=1&quality=75" alt="20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01"></div><p align="center"><em>20261214_ENT_Desmond-Tan-and-Carrie-Wong-Interview_vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market2.jpg?w=1200&ssl=1&quality=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div><p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：泰国、金汤普森农场、Jim Thompson
+
+> 原文出處：[泰国凉季限定景点：走访金汤普森农场](https://www.8world.com/travel/jim-thompson-3368511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準

@@ -982,7 +982,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 太原省人委会今日颁行了2026-2030年阶段的农村旅游发展计划，旨在创造就业机会、提高人民的收入、为建设可持续的新农村做出贡献。
 
-<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-04/3770ef57-ec4f-4d9a-b6c2-05b47370022e_khai-thac1-20251205191617.jpg?w=800&ssl=1&quality=55" alt="推进农村旅游的发展。"></div><p align="center"><em>推进农村旅游的发展。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-04/3770ef57-ec4f-4d9a-b6c2-05b47370022e_khai-thac1-20251205191617.jpg?w=800&ssl=1&quality=60" alt="推进农村旅游的发展。"></div><p align="center"><em>推进农村旅游的发展。</em></p>
 
 本省制定了社区旅游、生态旅游和农业体验旅游的发展；形成与茶文化、茶区、“一乡一品”
 

@@ -8,23 +8,33 @@ The prime minister says he will demand an immediate ceasefire in Ukraine in any 
 
 
 ---
-### Serbia explosion death toll rises to 14 as thousands still displaced
+### 16 dead in earthquake in north-west China - state media
 
-*2026-12-13 20:59*
+*2026-12-14 02:22*
 
-The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
+Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.
 
-> 原文出處：[Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[16 dead in earthquake in north-west China - state media](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Widespread damage seen in town of Baric after factory explosion
+### Survivors to address grooming gangs inquiry as public hearings begin
 
-*2026-12-13 12:57*
+*2026-12-14 02:09*
 
-Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.
+The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.
 
-> 原文出處：[Widespread damage seen in town of Baric after factory explosion](https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Survivors to address grooming gangs inquiry as public hearings begin](https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### MPs urge home secretary to 'urgently review' Prince Harry's family security
+
+*2026-12-14 01:44*
+
+The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
+
+> 原文出處：[MPs urge home secretary to 'urgently review' Prince Harry's family security](https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -38,13 +48,13 @@ Some Europeans dream of not relying on the US to reach the stars - but that come
 
 
 ---
-### Kane wins BBC Sports Personality of the Year 2026
+### Serbia explosion death toll rises to 14 as thousands still displaced
 
-*2026-12-13 19:42*
+*2026-12-13 20:59*
 
-England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.
+The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
 
-> 原文出處：[Kane wins BBC Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -58,6 +68,26 @@ In his first major speech, Yair Lapid says the plight of Palestinians in the Str
 
 
 ---
+### Kane wins BBC Sports Personality of the Year 2026
+
+*2026-12-13 19:42*
+
+England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.
+
+> 原文出處：[Kane wins BBC Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Temperatures could touch 17C in unseasonably mild spell
+
+*2026-12-14 01:31*
+
+Temperatures could reach 17C this week with exceptionally mild air from the sub-tropics moving in across the UK, as Simon King explains.
+
+> 原文出處：[Temperatures could touch 17C in unseasonably mild spell](https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### TV actor Lee Majors dies aged 87
 
 *2026-12-13 16:43*
@@ -68,36 +98,6 @@ Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy 
 
 
 ---
-### Burnham rejects claims his Man City dealings look 'dodgy'
-
-*2026-12-13 21:00*
-
-The PM says he has acted with "full transparency" in declaring the events he attended during his time as Mayor of Greater Manchester.
-
-> 原文出處：[Burnham rejects claims his Man City dealings look 'dodgy'](https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Merit in BBC being funded by everyone but council tax idea not 'great', director general says
-
-*2026-12-13 22:00*
-
-The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
-
-> 原文出處：[Merit in BBC being funded by everyone but council tax idea not 'great', director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Buckingham Palace issued warning over Andrew bankers’ North Korea links
-
-*2026-12-13 06:01*
-
-The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
-
-> 原文出處：[Buckingham Palace issued warning over Andrew bankers’ North Korea links](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Lacey Turner quit Strictly with suspected broken rib
 
 *2026-12-13 16:28*
@@ -105,6 +105,16 @@ The Palace relayed information about ex-Prince Andrew's business associates to a
 The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
 
 > 原文出處：[Lacey Turner quit Strictly with suspected broken rib](https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Burnham rejects claims his Man City dealings look 'dodgy'
+
+*2026-12-13 21:00*
+
+The PM says he has acted with "full transparency" in declaring the events he attended during his time as Mayor of Greater Manchester.
+
+> 原文出處：[Burnham rejects claims his Man City dealings look 'dodgy'](https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
