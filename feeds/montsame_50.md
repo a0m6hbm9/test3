@@ -92,7 +92,7 @@
 
 *2026-12-14 10:22｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FLLlhT7Xwr4Wia2elo66uw932201609_1601485602025440_8266085832246035777_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F0LqwVpl5xhQdOYNuHhpPIUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 据蒙古国海关总署消息，蒙古国已将公民从自由贸易区免税购买酒精饮料并携带入境的频次，从每月5次调整为每月1次。此举旨在遏制酒精饮料的倒卖行为和非法经营活动。此外，相关部门提议，应在相关法律修正案中明确规定，今后禁止在自由贸易区销售酒精饮料。
 
@@ -186,7 +186,7 @@
 
 *2026-12-14 03:27｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FNmSevwOzh1X7P7b2JG5Y2Untitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FjQdNpwne1usnzzLNM2TUAimages%2B%284%29.jpeg&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 为确保自2027年1月1日起对含糖饮料、含代糖饮料及饮用水征收特别税的相关措施顺利实施，蒙古国近日召开跨部门协调会议，重点评估各项准备工作的落实情况，加强部门间协调配合，并研究解决政策实施过程中可能出现的问题。
 
@@ -220,7 +220,7 @@
 
 *2026-12-12 04:37｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fkb3vkngGPtrUlLD7nrsR0%E4%B8%B0%E5%AF%8C.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月12日电， 蒙古国社会保险总局局长巴·巴特扎尔嘎勒与韩国国民年金公团理事长金成柱签署了谅解备忘录，旨在建立个人信息核实及政府机构间官方信息交换机制，以简化蒙古国公民从韩国国民年金公团领取养老金的相关手续。
 
@@ -292,7 +292,7 @@
 
 *2026-12-11 05:25｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FjQdNpwne1usnzzLNM2TUAimages%2B%284%29.jpeg&q=75"></div>
 
 蒙通社乌兰巴托12月11日电， 在12月10日召开的国家大呼拉尔会议上，蒙古国总理尼·乌其日勒介绍《关于批准国有企业所有权政策》国家大呼拉尔决议案并发表讲话。
 
@@ -318,7 +318,7 @@
 
 蒙通社乌兰巴托12月11日电，根据蒙古国总理第233号令，成立了负责巴彦660兆瓦电站项目投资谈判的工作组，由第一副总理扎·恩赫巴亚尔牵头开展工作。 12月9日，投资协议工作组首次会议在经济发展部举...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwyiMoTLlc80RnUa7kib6Z349006-13122026-1797142810-129277808-r0ibrn1QrQ6ZuHy3tf0n.jpg&q=75"></div>
 
 巴彦电站660兆瓦电厂投资协议谈判正式启动
 
@@ -338,7 +338,7 @@
 
 *2026-12-09 07:20｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FTehoUBesvpgY1yjAdK4vM111111.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwyiMoTLlc80RnUa7kib6Z349006-13122026-1797142810-129277808-r0ibrn1QrQ6ZuHy3tf0n.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
 
@@ -358,7 +358,7 @@
 
 *2026-12-01 12:12｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwyiMoTLlc80RnUa7kib6Z349006-13122026-1797142810-129277808-r0ibrn1QrQ6ZuHy3tf0n.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月1日电， 蒙古国科学院中国研究中心揭牌仪式今日在该科学院所属研究机构新综合大楼举行。
 
@@ -388,7 +388,7 @@
 
 *2026-11-30 03:47｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwyiMoTLlc80RnUa7kib6Z349006-13122026-1797142810-129277808-r0ibrn1QrQ6ZuHy3tf0n.jpg&q=75"></div>
 
 蒙通社乌兰巴托11月30日电， 据成吉思汗国家博物馆消息，在“散落世界各地的蒙古文化遗产”项目框架下，蒙方对俄罗斯国立东方艺术博物馆收藏的蒙古艺术品进行了系统研究，并出版了《俄罗斯国立东方艺术博物馆藏蒙古艺术品》一书。
 
@@ -422,7 +422,7 @@
 
 *2026-12-05 06:21｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwyiMoTLlc80RnUa7kib6Z349006-13122026-1797142810-129277808-r0ibrn1QrQ6ZuHy3tf0n.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 
@@ -440,7 +440,7 @@
 
 蒙通社乌兰巴托12月2日电，蒙古国功勋运动员额·索德诺木皮勒杰在巴林首都麦纳麦举行的世界残疾人力量举锦标赛中夺得了冠军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FjQdNpwne1usnzzLNM2TUAimages%2B%284%29.jpeg&q=75"></div>
 
 蒙古国功勋运动员额·索德诺木皮勒杰成为两届世界冠军
 
@@ -580,7 +580,7 @@
 
 *2026-12-03 02:35｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FVL8wPnSdk4fOb3HptYnGqUntitled.png&q=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月3日电， 我是一名护士。2019年春天，为了远离城市的空气污染和喧嚣，我们家搬到了布尔干省杭嘎勒县生活。我的丈夫是一名蒙古语言文学教师。我们决定搬到草原生活，最主要的原因是为了孩子们的健康。
 
@@ -602,7 +602,7 @@
 
 *2026-12-01 07:11｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FVL8wPnSdk4fOb3HptYnGqUntitled.png&q=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月1日电， 有时候，人们会对自己选择的道路产生怀疑。我也曾一度怀疑，自己是否选择了正确的职业。然而，在世界热点地区——南苏丹执行联合国维和行动期间，担任维和部队新闻代表这一职务时，我重新意识到了自己所选择职业的价值，也再次明白了自己当初为何想成为一名记者。
 
@@ -622,7 +622,7 @@
 
 *2026-11-30 10:55｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FVL8wPnSdk4fOb3HptYnGqUntitled.png&q=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托11月30日电， 蒙古国冒险摩托车俱乐部的五名成员近日结束了一场为期一个月的中国骑行之旅，累计行驶约14,500公里。以下为本社对该俱乐部成员、旅行家兼数学家达·乌勒吉额尔登的专访。
 
@@ -866,7 +866,7 @@ COP 17 时装秀
 
 *2026-12-03 02:18｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FVL8wPnSdk4fOb3HptYnGqUntitled.png&q=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月3日电， 蒙古国科学院考古研究所12月2日在“成吉思汗”国家博物馆举办了一场特别展览。展览以首次根据被列入联合国教科文组织《世界遗产名录》的诺彦乌拉山匈奴贵族墓葬群中出土的120余件纺织品样本为基础，向公众展示了距今约2000年的珍贵纺织文物。
 

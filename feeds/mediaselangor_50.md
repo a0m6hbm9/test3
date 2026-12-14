@@ -684,13 +684,13 @@ SS15商业区将增设18个电动滑板车停车点，方便公共交通使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F633ce7528583b957e7546232b0134d41.jpg&q=75" alt="加拿大冀2035前出口翻倍 合作涵盖能源矿业与国防"></div>
 
+安华：多元团结是国家优势 促新生代摒弃狭隘种族主义
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F55136b977317ccda59e549e03b5aeaa3.png&q=75" alt="安华：多元团结是国家优势 促新生代摒弃狭隘种族主义"></div>
+
 安华：基设老化用水需求增加 促联邦各州携手加强水务管理
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe959292c0c0bad073587812d23c1836b.jpg&q=75" alt="安华：基设老化用水需求增加 促联邦各州携手加强水务管理"></div>
-
-所有领袖须申报财产确保廉正 安华：政治地位不能谋取私利
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75" alt="所有领袖须申报财产确保廉正 安华：政治地位不能谋取私利"></div>
 
 標籤：安华、加拿大、保罗马丁
 
@@ -906,6 +906,8 @@ MHO的律师诺法兹林（Nur Fazrin Ahmad）指出，警方已针对受害者�
 
 有鉴于此，他向大型贪污宣战，并呼吁年轻人共同打击可能破坏制度及摧毁民族文明的贪腐行为。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F55136b977317ccda59e549e03b5aeaa3.png&q=75" alt="安华：多元团结是国家优势 促新生代摒弃狭隘种族主义"></div><p align="center"><em>安华：多元团结是国家优势 促新生代摒弃狭隘种族主义</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe959292c0c0bad073587812d23c1836b.jpg&q=75" alt="安华：基设老化用水需求增加 促联邦各州携手加强水务管理"></div><p align="center"><em>安华：基设老化用水需求增加 促联邦各州携手加强水务管理</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c58bdb8632a9eb0f9776ba2dfed18e3.jpg&q=75" alt="安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家"></div><p align="center"><em>安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家</em></p>
@@ -988,7 +990,7 @@ MHO的律师诺法兹林（Nur Fazrin Ahmad）指出，警方已针对受害者�
 
 鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5e83f15a73b494d2e9da1086e17640c2.jpg&q=65" alt="鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5e83f15a73b494d2e9da1086e17640c2.jpg&q=60" alt="鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者"></div>
 
 乌雪市议会数字技术试点见效 万挠克南嘉公寓土崩问题解决
 
@@ -1522,7 +1524,7 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5b4b0791a41a6822472c215ebdd8e810.jpg&q=15" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7a36b5fab491e2c0e2651726cd8ce8af.jpg&q=70" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7a36b5fab491e2c0e2651726cd8ce8af.jpg&q=75" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
 
 （莎阿南14日讯）为改善哥打哥文宁湖滨公园（Taman Tasik Kota Kemuning）步道湿滑及积水问题，莎阿南市政厅（MBSA）耗资20万7000令吉展开步道提升工程，施工期间部分路段将暂时关闭，以保障公众安全。
 

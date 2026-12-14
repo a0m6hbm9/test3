@@ -684,13 +684,13 @@ SS15商业区将增设18个电动滑板车停车点，方便公共交通使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F633ce7528583b957e7546232b0134d41.jpg&q=75" alt="加拿大冀2035前出口翻倍 合作涵盖能源矿业与国防"></div>
 
+安华：多元团结是国家优势 促新生代摒弃狭隘种族主义
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F55136b977317ccda59e549e03b5aeaa3.png&q=75" alt="安华：多元团结是国家优势 促新生代摒弃狭隘种族主义"></div>
+
 安华：基设老化用水需求增加 促联邦各州携手加强水务管理
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe959292c0c0bad073587812d23c1836b.jpg&q=75" alt="安华：基设老化用水需求增加 促联邦各州携手加强水务管理"></div>
-
-所有领袖须申报财产确保廉正 安华：政治地位不能谋取私利
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75" alt="所有领袖须申报财产确保廉正 安华：政治地位不能谋取私利"></div>
 
 標籤：安华、加拿大、保罗马丁
 
@@ -905,6 +905,8 @@ MHO的律师诺法兹林（Nur Fazrin Ahmad）指出，警方已针对受害者�
 他说，打击贪污不能单靠政府采取行动或执法，还需要全民转变思维方式及提高醒觉意识。
 
 有鉴于此，他向大型贪污宣战，并呼吁年轻人共同打击可能破坏制度及摧毁民族文明的贪腐行为。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F55136b977317ccda59e549e03b5aeaa3.png&q=75" alt="安华：多元团结是国家优势 促新生代摒弃狭隘种族主义"></div><p align="center"><em>安华：多元团结是国家优势 促新生代摒弃狭隘种族主义</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe959292c0c0bad073587812d23c1836b.jpg&q=75" alt="安华：基设老化用水需求增加 促联邦各州携手加强水务管理"></div><p align="center"><em>安华：基设老化用水需求增加 促联邦各州携手加强水务管理</em></p>
 

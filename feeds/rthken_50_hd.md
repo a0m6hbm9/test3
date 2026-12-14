@@ -1,3 +1,35 @@
+### Rescuers race to reach 57 trapped in India mine
+
+*2026-12-14 22:42*
+
+Rescuers race to reach 57 trapped in India mine
+
+2026-12-14 HKT 22:42
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881505_1_20261214224235.jpg&q=75" alt="Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div>
+
+Relatives of trapped coal miners react as they wait for updates. Photo: Reuters
+
+Rescuers in India navigated a maze of tunnels filled with toxic methane gas on Monday as they tried to reach 57 workers feared trapped after a deadly coal mine explosion. Two workers were killed, officials said, after the blast at the Chinakuri coal mine in West Bengal state on Sunday. Hundreds of people gathered at the mine on Monday, demanding news of their loved ones as disaster response teams tried to reach the workers. "We are waiting for information about those trapped inside, but authorities are avoiding us," said Simran Das, 27, whose husband was among the missing. "They are offering us food, drink and shelter. But I want to know if my husband is alive or not," she said while clutching her two-year-old son. Nearby, Sunita Devi, 60, fainted repeatedly as she waited for news of her son, Montu Tanti. The mine near the industrial city of Asansol, about 230 kilometres from the state capital Kolkata, is owned by the state-run Eastern Coalfields Limited but operated by a private company. Chief Minister Suvendu Adhikari said two employees of the private company that ran the mine had been arrested. Angry protesters ransacked the mine office, smashing furniture and throwing stones, prompting police to use batons to disperse the crowd. Police appealed over loudspeakers for calm, urging demonstrators to allow rescue teams to continue their search. "Out of the five rescued, two have died," state minister Ajay Poddar had said, although Adhikari confirmed only one. Agnimitra Paul, another state minister, said "57 people are still inside". Girish Kumar, a member of the Coal India Limited safety board, said their "chances of survival are believed to be extremely slim". "The explosion generated an intense pressure wave within the confined underground space. The force was reportedly so powerful that it damaged the drifter [drill] above, including the reinforced cement concrete structure," he said. (AFP)
+
+
+---
+### LCSD vows accountability after venue death
+
+*2026-12-14 21:30*
+
+LCSD vows accountability after venue death
+
+2026-12-14 HKT 21:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881496_1_20261214204650.jpg&q=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
+
+Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK
+
+The Leisure and Cultural Services Department (LCSD) on Monday said it will not outsource responsibility to others when it comes to venue management, after a 45-year-old man was found dead at one of its facilities last week. The man's body was discovered in a toilet cubicle at Sham Shui Po Sports Ground about three days after he went for a run. Speaking to reporters at an event, Manda Chan, the department's director, said that as a responsible department, the LCSD had an "unshirkable responsibility" for venue management. "We will not outsource all responsibility to others. Regarding this incident, we will shoulder our responsibility," she said. Chan said the department had immediately improved venue management in light of the issues exposed by the incident, particularly arrangements at closing time. "We will not rely solely on outsourced staff to check whether anyone is still inside the toilet. Our own staff will conduct a second inspection to ensure that all users have left the venue before we close it," she said. She added that if users leave behind personal belongings such as phones, identity cards or wallets, venue staff will now immediately check whether the owner is still on the premises and handle the situation appropriately. The department is also conducting a comprehensive review of its venue management guidelines, such as assigning staff to inspect certain facilities and to supervise communication between the LCSD and outsourced workers. Chan said an investigation is under way. If negligence is found among civil servants, it will be handled seriously in accordance with government procedures, and disciplinary action will be taken where necessary.
+
+
+---
 ### EU sanctions Iran Guards over fridge hacks
 
 *2026-12-14 20:52*
@@ -96,9 +128,9 @@ Three injured in Tsuen Wan food facility blast
 
 Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK
 
-Police said at least three people were taken to hospital after a suspected explosion at a food production facility in Tsuen Wan on Monday afternoon. At around 3pm, officers received reports of an explosion at 88 Kwok Shui Road. The building, Sun Fung Centre, is an industrial building that supports food production, processing and wholesale operations. Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. Three women working in the building were injured. Two were unconscious when taken to hospital for emergency treatment, while the third remained conscious during transport. Firefighters arrived at the scene and largely extinguished the blaze, though smoke could still be seen emerging from the building. A woman surnamed Cheng, who works in another unit on the same floor, said the explosion was very powerful. “Our door was completely destroyed. They are fire doors that fully comply with safety standards, yet even the door frames were wrecked,” she said. “Most of the doors on the eighth floor, where we are, were broken. The blast was so strong that even the windows and air conditioners were sent flying.” Another staff member from a different unit on the same floor, surnamed Ng, said he saw smoke billowing out. He added that one of the walls collapsed and that he saw people who had been injured. _____________________________
+Police said at least three people were taken to hospital after a suspected explosion at a food production facility in Tsuen Wan on Monday afternoon. At around 3pm, officers received reports of an explosion at 88 Kwok Shui Road. The building, Sun Fung Centre, is an industrial building that supports food production, processing and wholesale operations. Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. Three women working in the building were injured. Officers said a 42-year-old woman suffered severe burns all over her body, while a 52-year-old woman suffered burns to her leg. Both were unconscious when sent to Princess Margaret Hospital and were later transferred to Queen Mary Hospital. Meanwhile, a 63-year-old woman sprained her ankle and was conscious when she was sent to Yan Chai Hospital. Firefighters arrived at the scene and largely extinguished the blaze, though smoke could still be seen emerging from the building. A woman surnamed Cheng, who works in another unit on the same floor, said the explosion was very powerful. “Our door was completely destroyed. They are fire doors that fully comply with safety standards, yet even the door frames were wrecked,” she said. “Most of the doors on the eighth floor, where we are, were broken. The blast was so strong that even the windows and air conditioners were sent flying.” Another staff member from a different unit on the same floor, surnamed Ng, said he saw smoke billowing out. He added that one of the walls collapsed and that he saw people who had been injured. _____________________________
 
-Last updated: 2026-12-14 HKT 18:38
+Last updated: 2026-12-14 HKT 22:12
 
 Edited by Tony Sabine
 
@@ -288,9 +320,9 @@ Gansu quake death toll rises to 62
 
 Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua
 
-The death toll from a 5.8-magnitude earthquake that struck northwest China on Monday morning has risen to 62, local authorities reported, with 60 fatalities in Gansu province and two in the Ningxia Hui Autonomous Region. Rescue workers are racing to extricate people from collapsed buildings. President Xi Jinping, who is in the United States for the G20 summit, has ordered all-out rescue and disaster relief efforts to minimise casualties. He also said authorities should closely monitor seismic activity for signs of aftershocks and keep a close eye on weather conditions. The China Earthquake Networks Centre (CENC) said the 5.8-magnitude quake jolted Huining County of Baiyin City in Gansu at 5.13am. The quake was felt across several cities in Gansu, including Baiyin, Lanzhou and Dingxi. Residents said they witnessed houses collapsing or sustaining damage, as indoor lights swayed visibly. Some 900 firefighters have been deployed to the disaster area, working through heavy snow to reach the victims. Xinhua News Agency reports that several people who were trapped have been rescued. State broadcaster CCTV showed rescuers lifting one person from a pile of rubble in a village in Huining, covered by a blanket. In other footage, snow partly covers the rubble as rescuers walk through one of the areas hit by the quake. Four power lines had failed as an apparent result of the earthquake, but authorities had restored power to three lines within around half an hour, while one remains offline due to snow. The China Earthquake Administration (CEA) has activated a Level III emergency response. It ordered tighter seismic monitoring and analysis, plus timely gathering and sharing of disaster updates. (Agencies) _____________________________
+The death toll from a 5.8-magnitude earthquake that struck northwest China on Monday morning has risen to 62, local authorities reported, with 60 fatalities in Gansu province and two in the Ningxia Hui Autonomous Region. Rescue workers are racing to extricate people from collapsed buildings. President Xi Jinping, who is in the United States for the G20 summit, has ordered all-out rescue and disaster relief efforts to minimise casualties. He also said authorities should closely monitor seismic activity for signs of aftershocks and keep a close eye on weather conditions. The China Earthquake Networks Centre (CENC) said the 5.8-magnitude quake jolted Huining County of Baiyin City in Gansu at 5.13am. The quake was felt across several cities in Gansu, including Baiyin, Lanzhou and Dingxi. Residents said they witnessed houses collapsing or sustaining damage, as indoor lights swayed visibly. Some 900 firefighters have been deployed to the disaster area, working through heavy snow to reach the victims. Xinhua News Agency reports that several people who were trapped have been rescued. State broadcaster CCTV showed rescuers lifting one person from a pile of rubble in a village in Huining, covered by a blanket. In other footage, snow partly covers the rubble as rescuers walk through one of the areas hit by the quake. Four power lines had failed as an apparent result of the earthquake, but authorities had restored power to three lines within around half an hour, while one remains offline due to snow. The China Earthquake Administration (CEA) has activated a Level III emergency response. It ordered tighter seismic monitoring and analysis, plus timely gathering and sharing of disaster updates. Chief Executive John Lee on Monday expressed his condolences to those who lost their lives in the earthquake that struck Gansu. He also extended his sympathies to their families and wished the injured a quick recovery. Lee said relevant departments are closely monitoring the situation and maintaining communication with mainland authorities. So far, no requests for assistance from Hong Kong residents have been received. (Agencies) _____________________________
 
-Last updated: 2026-12-14 HKT 20:24
+Last updated: 2026-12-14 HKT 22:27
 
 Edited by Cecil Wong
 
@@ -835,31 +867,3 @@ Man found dead in sports ground toilet days after jog
 2026-12-12 HKT 17:48
 
 The Leisure and Cultural Services Department has launched an investigation after a 45-year-old man was found dead inside a toilet cubicle in Cheung Sha Wan. The man, surnamed Au Yeung, is believed to have gone running at Sham Shui Po Sports Ground on Tuesday night before he was found dead in the cubicle about three days later. Police said uniformed officers were carrying out duties at the venue when they found him at around 2.30pm on Friday. He was suspected to have fainted or collapsed inside the cubicle. He was certified dead at the scene, and the cause of death is pending an autopsy. Officers said the man’s belongings were found in the sports ground’s changing room earlier this week and sent to police as lost property. In response to enquiries, the LCSD said it was deeply saddened by the incident and offered its deepest condolences to the man’s family. The department said it has launched an in-depth internal investigation and will seriously handle any violations or negligence that it finds. It said there are guidelines in place requiring venue staff to conduct regular, scheduled inspections of facilities under their management and to report any abnormalities to superiors immediately for follow-up action. The LCSD added that it is highly concerned about the incident, has immediately reviewed and strengthened inspections at the venue, and is fully cooperating with the police investigation.
-
-
----
-### Hung Shui Kiu 'drawing strong interest from unis'
-
-*2026-12-12 16:45*
-
-Hung Shui Kiu 'drawing strong interest from unis'
-
-2026-12-12 HKT 16:45
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881282_1_20261212163057.jpg&q=75" alt="Christine Choi says universities with more diversified and stable funding plans will score higher in assessments. Photo: RTHK"></div>
-
-Christine Choi says universities with more diversified and stable funding plans will score higher in assessments. Photo: RTHK
-
-Secretary for Education Christine Choi said bids for the three sites in the Hung Shui Kiu University Town show strong interest from institutions. Speaking on Commercial Radio on Saturday, she said bids for the three campus sites at Hung Shui Kiu, the first of the Northern Metropolis university towns to be launched, would be closely evaluated by a vetting panel led by Chief Secretary Eric Chan. Choi said the panel would assess each institution's reputation as well as academic research track record, alongside its development phasing and how well its timeline aligns with local industrial development. She stressed that financing would be key and that institutions with more diversified and stable funding plans would score higher in assessments. "They cannot rely solely on government funding," Choi stressed. "We view our support as an encouragement, so in the long run, institutions really need to have diversified sources." The government is offering loans of up to HK$10 billion to help cover campus construction costs. Choi added that the vetting panel wants institutions to offer programmes tailored to the broader interests of the tech hub, supporting "industry-education integration and the alignment of industry, academia, and research". A total of around 26 hectares are up for grabs in the three Hung Shui Kiu University Town sites, with allocation results expected early next year.
-
-
----
-### Brands and products expo opens with 'rich rewards' vow
-
-*2026-12-12 15:54*
-
-Brands and products expo opens with 'rich rewards' vow
-
-2026-12-12 HKT 15:54
-
-Crowds gathered at Victoria Park on Saturday for the opening of the annual Hong Kong Brands and Products Expo, a 24-day event featuring 11 themed zones and more than 900 booths. Organised by the Chinese Manufacturers’ Association of Hong Kong, this year’s expo includes zones dedicated to ginseng, dried seafood and soup packs; beauty and healthcare; and living and household goods. The first day featured the expo’s diamond jubilee lucky bag promotion, with limited HK$1 lucky bags – including abalone, lingzhi or hairy crab sets – going on sale in small quantities on a first-come, first-served basis. Among those waiting was a visitor, Wan, who said she had been queuing since Friday night in the hope of snagging one of the limited HK$1 lucky bags. "I only brought a small cart so I won't be able to buy too much," she said. Another visitor, Hung, said he arrived around 7am just for fun to see whether he could grab a lucky bag. "I also want to buy a gas water heater. It is the Brands and Products Expo so I decided to check it out," he said. "I checked the prices and it should be about HK$10,000." Speaking at the opening ceremony, association president Wingco Lo said exhibitors had prepared a wide range of discounts and special offers. "To give back to the public, exhibitors have prepared massive discounts and offers this year, and organisers have arranged rich rewards worth more than HK$4 million in total, using real offers to thank everyone for their support over the years," he said. Lo added that this year’s expo also introduces new technology, including three artificial intelligence robots that will interact with visitors. Chief Executive John Lee also officiated at the opening ceremony and later visited the stalls, buying more than HK$3,400 worth of goods. Lee said he had purchased items including noodles, dried shiitake mushrooms and meatballs at his wife’s request. He described his shopping trip as fruitful and said the expo marked the beginning of a series of festive events in the city, including WinterFest and the New Year countdown show. The expo is open daily from 11am to 9pm, with the final day on January 4 closing an hour earlier at 8pm.

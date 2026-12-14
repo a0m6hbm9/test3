@@ -144,7 +144,7 @@ https://sputniknews.cn/20261214/1074649968.html
 
 2026-12-14T17:55+0800
 
-https://cdn.sputniknews.cn/img/07e9/07/19/1066559662_0:0:3072:1728_1920x0_80_0_0_7bbcd758dff2b1a7b5d3bc8d6346945a.jpg
+https://cdn.sputniknews.cn/img/07e9/07/19/1066559662_0:0:3072:1728_1920x0_80_0_0_c8cb4b935ec897acec4048ff0eabf587.jpg.webp
 
 他解释称，俄罗斯在解决极其复杂和综合性的乌克兰危机所愿接受的要求和条件方面，秉持灵活但强硬的立场。他认为，俄罗斯对开启与欧洲人的谈判渠道持开放态度。他还称，至于俄罗斯与美国和乌克兰的三方轨道，显然它将继续以这种形式进行；而如果有人想加入，并与这三个谈判代表团一起坐到谈判桌前，那么只有当这三方清楚欧洲人想带着什么来到这张谈判桌前时，才有可能。
 
@@ -154,13 +154,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e9/07/19/1066559662_11:0:2742:2048_1920x0_80_0_0_e79cce4b1bd7452df61fbfa3262576a6.jpg
+https://cdn.sputniknews.cn/img/07e9/07/19/1066559662_11:0:2742:2048_1920x0_80_0_0_4b4a78b9df5903d74874458697b280e5.jpg.webp
 
 © Sputnik / Anastasia Petrova
 
 俄罗斯科学院欧洲研究院院长阿列克谢·格罗梅科
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F19%2F1066559662_0%3A0%3A3072%3A1728_1920x0_80_0_0_7bbcd758dff2b1a7b5d3bc8d6346945a.jpg&q=75" alt="俄罗斯科学院欧洲研究院院长阿列克谢·格罗梅科 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯科学院欧洲研究院院长阿列克谢·格罗梅科 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F19%2F1066559662_0%3A0%3A3072%3A1728_1920x0_80_0_0_c8cb4b935ec897acec4048ff0eabf587.jpg.webp&q=75" alt="俄罗斯科学院欧洲研究院院长阿列克谢·格罗梅科 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯科学院欧洲研究院院长阿列克谢·格罗梅科 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯科学院欧洲研究院院长阿列克谢·格罗梅科在“今日俄罗斯”国际媒体集团举行的新闻发布会上表示：“我认为，未来几周和几个月内，我们将见证非常重要的事件。”
 
@@ -172,7 +172,7 @@ https://cdn.sputniknews.cn/img/07e9/07/19/1066559662_11:0:2742:2048_1920x0_80_0_
 
 他还称，至于俄罗斯与美国和乌克兰的三方轨道，显然它将继续以这种形式进行；而如果有人想加入，并与这三个谈判代表团一起坐到谈判桌前，那么只有当这三方清楚欧洲人想带着什么来到这张谈判桌前时，才有可能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102806%2F57%2F1028065746_0%3A600%3A4512%3A2405_1920x0_80_0_0_0d4333e1f56d8f49272c19ea8b7303f4.jpg&q=75" alt="俄外交部：俄方极其严肃对待乌克兰和平问题 - 俄罗斯卫星通讯社, 1920, 06.12.2026"></div><p align="center"><em>俄外交部：俄方极其严肃对待乌克兰和平问题 - 俄罗斯卫星通讯社, 1920, 06.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102806%2F57%2F1028065746_0%3A600%3A4512%3A2405_1920x0_80_0_0_187d7872934358e8474a86acf5ccf69e.jpg.webp&q=75" alt="俄外交部：俄方极其严肃对待乌克兰和平问题 - 俄罗斯卫星通讯社, 1920, 06.12.2026"></div><p align="center"><em>俄外交部：俄方极其严肃对待乌克兰和平问题 - 俄罗斯卫星通讯社, 1920, 06.12.2026</em></p>
 
 俄外交部：俄方极其严肃对待乌克兰和平问题
 
@@ -206,7 +206,7 @@ https://sputniknews.cn/20261214/1074648475.html
 
 2026-12-14T15:51+0800
 
-https://cdn.sputniknews.cn/img/102979/70/1029797050_0:160:3073:1888_1920x0_80_0_0_d726a2f2149b4eac126cae14fc60ad3f.jpg.webp
+https://cdn.sputniknews.cn/img/102979/70/1029797050_0:160:3073:1888_1920x0_80_0_0_ad1794c49a324f54a3d20ebe47c737f8.jpg
 
 这份报告历时九个月完成，由十名议员参与——从极右翼到左翼均有代表——此外还有专家、学术界人士以及欧盟委员会联合研究中心共同参与。欧洲议会领导层将于今日对其进行讨论。情景一：​ 美国退出北约，约一半乌克兰领土落入俄罗斯控制之下，同时对布鲁塞尔的质疑不断升温——批评者认为它过度干涉成员国内政，却又解决不了经济问题。为防止个别国家退出欧盟，联盟修改条约，蜕变为一个松散的国家联合体。各国退出共同政策，自行签订贸易协定，欧盟预算缩水约一半。情景二：​ 受中国房地产市场崩盘冲击，欧盟陷入深度衰退。作为回应，联盟加强经济协调与中央集权，接纳乌克兰、摩尔多瓦以及三个西巴尔干国家入盟。欧盟委员会主席与欧洲理事会主席两职合并，设立单一的"欧盟总统"职位。情景三：​ 美国退出北约、乌克兰丧失领土，危机长期化。欧洲各国越来越倾向于绕开全欧机制、彼此私下达成协议；欧盟在对华技术依赖上越陷越深，甚至连海底数据中心都要仰仗中国。情景四：​ 英国在新一轮公投后于2037年重返欧盟；欧洲议会与欧洲理事会权限扩大，欧盟委员会则被削弱。
 
@@ -216,11 +216,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/102979/70/1029797050_170:0:2901:2048_1920x0_80_0_0_b713cc1ced26a0204a48c72f67067b47.jpg.webp
+https://cdn.sputniknews.cn/img/102979/70/1029797050_170:0:2901:2048_1920x0_80_0_0_5d291dbda2755a3c7b22488becab1d90.jpg
 
 © Sputnik / Alexey Vitvitsky
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102979%2F70%2F1029797050_0%3A160%3A3073%3A1888_1920x0_80_0_0_d726a2f2149b4eac126cae14fc60ad3f.jpg.webp&q=75" alt="欧洲热议欧盟2040年四种前景：联盟解体、超级中央集权、英国回归皆在列 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲热议欧盟2040年四种前景：联盟解体、超级中央集权、英国回归皆在列 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102979%2F70%2F1029797050_0%3A160%3A3073%3A1888_1920x0_80_0_0_ad1794c49a324f54a3d20ebe47c737f8.jpg&q=75" alt="欧洲热议欧盟2040年四种前景：联盟解体、超级中央集权、英国回归皆在列 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲热议欧盟2040年四种前景：联盟解体、超级中央集权、英国回归皆在列 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据西方媒体报道，欧洲议会起草了一份报告，提出欧盟到2040年发展的四种情景，其中一种情景下，联盟将失去原有机构架构，把权力交还各成员国首都。
 
@@ -236,7 +236,7 @@ https://cdn.sputniknews.cn/img/102979/70/1029797050_170:0:2901:2048_1920x0_80_0_
 
 欧洲议会副议长维克多·内格雷斯库表示："这些情景并非预测，现实很可能是其中几种情景要素的混合体。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0a%2F19%2F1054388171_0%3A410%3A3070%3A1638_1920x0_80_0_0_d65ffe861149e3e9ad50bfc5b4bdcf23.jpg.webp&q=75" alt="欧洲议员：乌克兰距离加入欧盟还很遥远 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：乌克兰距离加入欧盟还很遥远 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0a%2F19%2F1054388171_0%3A410%3A3070%3A1638_1920x0_80_0_0_2d9f20d40c52357196c7de15d1dc2546.jpg&q=75" alt="欧洲议员：乌克兰距离加入欧盟还很遥远 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：乌克兰距离加入欧盟还很遥远 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -1024,7 +1024,7 @@ G20迈阿密峰会：中方聚焦稳定经济合作，中美元首年内第四�
 
 2026-12-14T16:21+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_b5dd2fa4f06208ef638001876703203d.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_e8de78faf8ef0de4b3b783987b0fc2bd.jpg
 
 中方期待：促合作、控分歧，为世界经济提供稳定预期龚洪烈指出，在全球经济处于变乱交织背景下，中方出席迈阿密峰会旨在促进经济合作，使全球经济增长不被冲突和争执困扰。习近平主席抵达迈阿密后，已会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。双方就中欧关系和各领域双边和多边合作展开了讨论。龚洪烈认为，这一安排体现了中方对中欧经济合作的高度重视。中美元首年内第四次会晤：贸易休战与战略稳定或成焦点此次峰会期间，中美元首将举行年内第四次会晤。龚洪烈分析认为，考虑到中美贸易休战协议即将于2027年1月到期，双方可能会在该议题上达成一些共识，推动贸易休战延续。此外，龚洪烈指出，岁末年初之际可能需对2027年的中美关系作出基本展望，双方可能会在一些需要推进的议程上，通过峰会为总体政策框架作出铺垫。本次G20峰会将于12月14日至15日举行，并将结束美国2026年担任“二十国集团”主席国的任期。美国将峰会基调定为“回归基础”，强调聚焦核心经济议题。在全球经济面临多重挑战的背景下，迈阿密峰会能否在稳定经济合作、管控经贸分歧方面取得实质进展，中美元首会晤又将为两国关系注入怎样的稳定性，备受国际社会关注。
 
@@ -1036,13 +1036,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_143:0:1280:853_1920x0_80_0_0_130f22e672921f7a9e1a124b3492160d.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_143:0:1280:853_1920x0_80_0_0_5ec4728afbfc7f1334a146777a54381f.jpg
 
 评论, g20峰会, 中国, 美国, 经济
 
 Cotton candy downtown miami florida
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074638058_0%3A133%3A1280%3A853_1920x0_80_0_0_b5dd2fa4f06208ef638001876703203d.jpg.webp&q=75" alt="迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074638058_0%3A133%3A1280%3A853_1920x0_80_0_0_e8de78faf8ef0de4b3b783987b0fc2bd.jpg&q=75" alt="迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 二十国集团（G20）领导人第二十一次峰会于12月14日至15日在美国佛罗里达州迈阿密举行。作为轮值主席国，美国将本次峰会基调定为“回归基础”。中国国家主席习近平应邀将于12月13日至16日赴迈阿密出席此次峰会，并将与美方举行双边会晤。南京大学国际关系研究院副教授龚洪烈在接受俄罗斯卫星通讯社采访时表示，中方对此次峰会的期待主要着眼于稳定全球经济合作、控制经贸纠纷风险。
 
@@ -1054,7 +1054,7 @@ Cotton candy downtown miami florida
 
 他具体指出：“欧盟是中国重要的贸易伙伴，经济合作对稳定中国在全球的经济合作格局具有重要作用。在美国关税政策的冲击下，中欧有着维护国际经济秩序的共同愿望。从这一角度来看，中方在此次峰会上可能期待在动荡的国际经济背景下促进合作、管控分歧，为世界经济和中国经济在岁末年初提供更好的出发点。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F12%2F1074178642_0%3A367%3A2759%3A1471_1920x0_80_0_0_8d74428f1264ace583c9f94351eb61f8.jpg.webp&q=75" alt="习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F12%2F1074178642_0%3A367%3A2759%3A1471_1920x0_80_0_0_9cf5c38ba92d0279965c69654200eb94.jpg&q=75" alt="习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 中美元首年内第四次会晤：贸易休战与战略稳定或成焦点
 
@@ -1068,7 +1068,7 @@ Cotton candy downtown miami florida
 
 本次将于12月14日至15日举行，并将结束美国2026年担任“二十国集团”主席国的任期。美国将峰会基调定为“回归基础”，强调聚焦核心经济议题。在全球经济面临多重挑战的背景下，迈阿密峰会能否在稳定经济合作、管控经贸分歧方面取得实质进展，中美元首会晤又将为两国关系注入怎样的稳定性，备受国际社会关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F05%2F1064359689_0%3A236%3A3072%3A1465_1920x0_80_0_0_492a5e5076de43e82e39e6d753f02c3d.jpg.webp&q=75" alt="俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F05%2F1064359689_0%3A236%3A3072%3A1465_1920x0_80_0_0_15669881835f0a64a6f218555a24ff43.jpg&q=75" alt="俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄总统新闻秘书：迈阿密G20峰会将聚焦全球经济进程
 
@@ -1260,7 +1260,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/04/1074487818_237:0:2966:2047_1920x0_80_0
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -1274,7 +1274,7 @@ https://sputniknews.cn/20261213/1074634263.html
 
 2026-12-13T18:06+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/04/1074486883_0:0:3071:1728_1920x0_80_0_0_047728ffd420019885eacc928cd68d71.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/04/1074486883_0:0:3071:1728_1920x0_80_0_0_76ea48646bc99d333a43a3959b46b47a.jpg
 
 根据战报，俄军“中部”集团军部队改善了战术态势。乌军损失超过345名军人、1辆步兵战车、5辆装甲战车、8辆汽车和3座电子战站。战报显示，俄军“西部”集团军部队占据了更有利的阵地。乌军损失达200名军人、7辆装甲战车、10辆汽车、3门火炮和2座电子战站。战报指出，俄军“东部”集团军部队继续向敌军防御纵深推进。乌军损失达195名军人和4辆汽车。根据战报，俄军“北部”集团军部队改善了前沿态势。乌军损失达90名军人、1辆装甲运输车、2辆汽车和1门野战炮。战报显示，俄军“南部”集团军部队继续积极推进。乌军损失超过170名军人、2辆美制HMMWV装甲战车、30辆汽车、2门野战炮、1辆“冰雹”多管火箭炮系统发射车、3座电子战站和1座反炮兵雷达站。战报指出，俄军“第聂伯”集团军部队改善了前沿态势。乌军损失达20名军人、16辆汽车和1座电子战站。
 
@@ -1284,11 +1284,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/04/1074486883_175:0:2904:2047_1920x0_80_0_0_b5c87a070fddec27aa1fbb7ea419afc5.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/04/1074486883_175:0:2904:2047_1920x0_80_0_0_755dfb3b606b1eb24f32ef7cf1ba2991.jpg
 
 © Sputnik / Stanislav Krasilnikov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074486883_0%3A0%3A3071%3A1728_1920x0_80_0_0_047728ffd420019885eacc928cd68d71.jpg.webp&q=75" alt="俄国防部：乌军一天在特别军事行动中损失约1020名军人 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄国防部：乌军一天在特别军事行动中损失约1020名军人 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074486883_0%3A0%3A3071%3A1728_1920x0_80_0_0_76ea48646bc99d333a43a3959b46b47a.jpg&q=75" alt="俄国防部：乌军一天在特别军事行动中损失约1020名军人 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄国防部：乌军一天在特别军事行动中损失约1020名军人 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月13日电 据俄罗斯国防部12月13日发布的战报，过去一天，乌军在特别军事行动中损失约1020名军人。
 
@@ -1304,7 +1304,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/04/1074486883_175:0:2904:2047_1920x0_80_0
 
 战报指出，俄军“第聂伯”集团军部队改善了前沿态势。损失达20名军人、16辆汽车和1座电子战站。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F03%2F1071653459_0%3A780%3A3028%3A1991_1920x0_80_0_0_b5e24b06131aaf1031a3bc0823149a45.jpg.webp&q=75" alt="俄罗斯别尔哥罗德州遭乌军袭击，致2死20伤 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄罗斯别尔哥罗德州遭乌军袭击，致2死20伤 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F03%2F1071653459_0%3A780%3A3028%3A1991_1920x0_80_0_0_6e568b01dd80ed4a7a6e0be7cbbe373d.jpg&q=75" alt="俄罗斯别尔哥罗德州遭乌军袭击，致2死20伤 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄罗斯别尔哥罗德州遭乌军袭击，致2死20伤 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯别尔哥罗德州遭乌军袭击，致2死20伤
 
@@ -1330,7 +1330,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/04/1074486883_175:0:2904:2047_1920x0_80_0
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -1344,7 +1344,7 @@ https://sputniknews.cn/20261213/1074633496.html
 
 2026-12-13T16:16+0800
 
-https://cdn.sputniknews.cn/img/07ea/06/03/1071653459_0:345:3028:2048_1920x0_80_0_0_3c914789a19a548bbf11f3a14937b71e.jpg
+https://cdn.sputniknews.cn/img/07ea/06/03/1071653459_0:345:3028:2048_1920x0_80_0_0_79ed2ffc9c353d94b9717f54b5139ce4.jpg.webp
 
 此前，舒瓦耶夫称，在别尔哥罗德州瓦卢伊基，乌军发动的大规模无人机袭击造成16人受伤。 舒瓦耶夫还称，乌军对瓦卢伊基区的袭击造成一名平民死亡。在舍别基诺区，另有一名男子丧生。他还向死者亲属表示了哀悼。舒瓦耶夫还指出，过去一天，乌军对别尔哥罗德州发动了59次袭击。全天当地有7个地区遭到袭击，击落和压制114架无人机。敌方还发动了4次炮击。此外，还有一架无人机上投下了一个爆炸装置。自2022年4月11日起，俄罗斯别尔哥罗德州将恐怖主义威胁等级提高到“黄色”级别，这是由于俄乌边境局势恶化以及乌军在边境地区活动增加。别尔哥罗德州与乌克兰的边界长达350公里。自2024年8月9日起，该州开始实行反恐行动制度，自8月15日起，该州局势被认定为联邦紧急状态。俄罗斯各联邦主体一般将恐怖威胁等级定为较高（“蓝色”）、高度（“黄色”）、极高（“红色”）三个等级。
 
@@ -1354,11 +1354,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/06/03/1071653459_0:0:2732:2048_1920x0_80_0_0_656a1e47ee2fce32fda51eab9a88dbe2.jpg
+https://cdn.sputniknews.cn/img/07ea/06/03/1071653459_0:0:2732:2048_1920x0_80_0_0_20693eed047e0b81d6d73b4b509bba03.jpg.webp
 
 © Sputnik . Natalia Seliverstova
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F03%2F1071653459_0%3A345%3A3028%3A2048_1920x0_80_0_0_3c914789a19a548bbf11f3a14937b71e.jpg&q=75" alt="俄罗斯别尔哥罗德州遭乌军袭击，致2死20伤 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄罗斯别尔哥罗德州遭乌军袭击，致2死20伤 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F03%2F1071653459_0%3A345%3A3028%3A2048_1920x0_80_0_0_79ed2ffc9c353d94b9717f54b5139ce4.jpg.webp&q=75" alt="俄罗斯别尔哥罗德州遭乌军袭击，致2死20伤 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄罗斯别尔哥罗德州遭乌军袭击，致2死20伤 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯别尔哥罗德州州长亚历山大·舒瓦耶夫表示，乌军对鲍里索夫卡区、瓦卢伊基区和舍别基诺区的袭击造成4名平民受伤。过去24小时内，该地区共有20人受伤。
 
@@ -1376,7 +1376,7 @@ https://cdn.sputniknews.cn/img/07ea/06/03/1071653459_0:0:2732:2048_1920x0_80_0_0
 
 俄罗斯各联邦主体一般将恐怖威胁等级定为较高（“蓝色”）、高度（“黄色”）、极高（“红色”）三个等级。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F02%2F1074445879_0%3A62%3A3072%3A1291_1920x0_80_0_0_713e77eb9309d60f0e63dbc9e6995b1e.jpg&q=75" alt="俄国防部：乌军一天在特别军事行动中损失约1095名军人 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄国防部：乌军一天在特别军事行动中损失约1095名军人 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F02%2F1074445879_0%3A62%3A3072%3A1291_1920x0_80_0_0_f9fedb84d512d60226859833e67f3109.jpg.webp&q=75" alt="俄国防部：乌军一天在特别军事行动中损失约1095名军人 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄国防部：乌军一天在特别军事行动中损失约1095名军人 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄国防部：乌军一天在特别军事行动中损失约1095名军人
 
@@ -2894,6 +2894,236 @@ https://cdn.sputniknews.cn/img/07e9/05/15/1065599546_282:0:1989:1280_1920x0_80_0
 
 
 ---
+### 俄外交部告知欧盟驻俄代表将资产收益援助乌克兰基辅的做法不可接受
+
+*2026-12-14 23:28｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074654749.html
+
+俄外交部告知欧盟驻俄代表将资产收益援助乌克兰基辅的做法不可接受
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯外交部向欧盟驻俄罗斯代表团团长表示，欧盟计划利用被冻结资产产生的收益援助乌克兰的做法不可接受。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T23:28+0800
+
+https://cdn.sputniknews.cn/img/07e9/03/07/1064401565_0:0:3197:1799_1920x0_80_0_0_ee8889eadeab08b10b13c0236f0d1a28.jpg
+
+消息还指出，俄罗斯将采取一切必要措施，维护自身合法利益。
+
+https://sputniknews.cn/20261213/1074635856.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e9/03/07/1064401565_287:0:3018:2048_1920x0_80_0_0_d53e39aceee857d10346d6481fcfe56a.jpg
+
+俄罗斯, 欧盟, 乌克兰, 乌克兰冲突, 国际
+
+© Sputnik / Ekaterina Chesnokova
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F07%2F1064401565_0%3A0%3A3197%3A1799_1920x0_80_0_0_ee8889eadeab08b10b13c0236f0d1a28.jpg&q=75" alt="俄外交部告知欧盟驻俄代表将资产收益援助乌克兰基辅的做法不可接受 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄外交部告知欧盟驻俄代表将资产收益援助乌克兰基辅的做法不可接受 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯外交部向欧盟驻俄罗斯代表团团长表示，欧盟计划利用被冻结资产产生的收益援助乌克兰的做法不可接受。
+
+俄罗斯外交部网站发布消息表示：“委员会就欧盟计划继续非法使用在欧盟境内被非法‘冻结’的俄罗斯央行资产所产生的收益，向基辅政权提供财政援助一事发表声明。12月14日，俄罗斯外交部就这一情况召见了欧盟驻俄罗斯联邦代表团团长马尔德（Malena Mard）女士。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0c%2F08%2F1046168799_0%3A97%3A3195%3A1375_1920x0_80_0_0_26d9e09f54703a579561d41d1d06a43d.jpg&q=75" alt="欧盟 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>欧盟 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+
+欧盟在2026年成为乌克兰预算的主要资金来源
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：俄罗斯、欧盟、乌克兰、乌克兰冲突、国际
+
+
+---
+### 俄专家：“萨尔马特”导弹降低第三次世界大战爆发的风险
+
+*2026-12-14 23:12｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074654603.html
+
+俄专家：“萨尔马特”导弹降低第三次世界大战爆发的风险
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯军事分析人士、《国防》杂志主编伊戈尔·科罗琴科向卫星通讯社表示，装备“萨尔马特”洲际弹道导弹的导弹团开始执行战斗值班任务，将降低第三次世界大战爆发的风险。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T23:12+0800
+
+https://cdn.sputniknews.cn/img/102489/62/1024896221_0:0:1067:600_1920x0_80_0_0_8345ad7af9f8b6e9fda3dcae62f34958.jpg
+
+12月13日，俄罗斯总统普京表示，“萨尔马特”导弹系统已投入战斗值班。普京表示，“萨尔马特”是最强大的导弹系统，能够经由北极或南极方向飞行。他还指出，该系统的部分组件未来仍将继续改进。 5月，俄罗斯战略火箭军司令谢尔盖·卡拉卡耶夫向俄罗斯总统报告，最新型重型液体燃料洲际弹道导弹“萨尔马特”已成功完成试射。 科罗琴科指出，装备“萨尔马特”重型液体燃料洲际弹道导弹的导弹团开始执行战斗值班任务，是增强俄罗斯战略核力量集群实力的重要因素，同时也是对那些对俄罗斯抱有侵略计划和企图的北约国家发出的警告，尤其针对英国和法国。 科罗琴科强调，“萨尔马特”配备了10枚威力增强型独立目标分导核弹头，以及先进的反导突防系统，能够使俄罗斯对手制定的任何先进反导系统建设计划“化为乌有”。 科罗琴科表示，俄罗斯战略火箭军的装备更新率已超过90%，其发展正在多个方向推进，包括部署“亚尔斯RS－24”等固体燃料机动式地面导弹系统。这类系统由于部署位置具有隐蔽性，可用于实施反击。 “萨尔马特RS-28”是一种井基战略导弹系统，配备重型多级液体燃料洲际弹道导弹，旨在取代苏联时期的R-36M2“部队长官”导弹系统。“萨马尔特”导弹发射重量为208.1吨，弹头重量最高可达10吨，射程可达1.8万公里。
+
+https://sputniknews.cn/20261214/1074654371.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/102489/62/1024896221_134:0:934:600_1920x0_80_0_0_06f411d868f5ef75d7e12948352f69cd.jpg
+
+© 照片 : Ministry of Defense of Russian Federation
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102489%2F62%2F1024896221_0%3A0%3A1067%3A600_1920x0_80_0_0_8345ad7af9f8b6e9fda3dcae62f34958.jpg&q=75" alt="俄专家：“萨尔马特”导弹降低第三次世界大战爆发的风险 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄专家：“萨尔马特”导弹降低第三次世界大战爆发的风险 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯军事分析人士、《国防》杂志主编伊戈尔·科罗琴科向卫星通讯社表示，装备“萨尔马特”洲际弹道导弹的导弹团开始执行战斗值班任务，将降低第三次世界大战爆发的风险。
+
+12月13日，俄罗斯总统普京表示，“萨尔马特”导弹系统已投入战斗值班。普京表示，“萨尔马特”是最强大的导弹系统，能够经由北极或南极方向飞行。他还指出，该系统的部分组件未来仍将继续改进。
+
+5月，俄罗斯战略火箭军司令谢尔盖·卡拉卡耶夫向俄罗斯总统报告，最新型重型液体燃料洲际弹道导弹“萨尔马特”已成功完成试射。
+
+科罗琴科指出，装备“重型液体燃料洲际弹道导弹的导弹团开始执行战斗值班任务，是增强俄罗斯战略核力量集群实力的重要因素，同时也是对那些对俄罗斯抱有侵略计划和企图的北约国家发出的警告，尤其针对英国和法国。
+
+科罗琴科强调，“萨尔马特”配备了10枚威力增强型独立目标分导核弹头，以及先进的反导突防系统，能够使俄罗斯对手制定的任何先进反导系统建设计划“化为乌有”。
+
+科罗琴科表示，俄罗斯战略火箭军的装备更新率已超过90%，其发展正在多个方向推进，包括部署“亚尔斯RS－24”等固体燃料机动式地面导弹系统。这类系统由于部署位置具有隐蔽性，可用于实施反击。
+
+“萨尔马特RS-28”是一种井基战略导弹系统，配备重型多级液体燃料洲际弹道导弹，旨在取代苏联时期的R-36M2“部队长官”导弹系统。“萨马尔特”导弹发射重量为208.1吨，弹头重量最高可达10吨，射程可达1.8万公里。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102994%2F85%2F1029948588_0%3A175%3A1909%3A939_1920x0_80_0_0_6324b0f17d4ed0123a129567c14e893b.jpg&q=75" alt="新重型导弹的“萨尔马特”系统 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>新重型导弹的“萨尔马特”系统 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄军事专家：“萨尔马特”战略导弹系统性能独特，潜在敌人对它束手无策
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：俄罗斯、国际、导弹
+
+
+---
+### 俄国防部：若乌军违反停火制度 俄军将作出相应回应
+
+*2026-12-14 21:54｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074654171.html
+
+俄国防部：若乌军违反停火制度 俄军将作出相应回应
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯国防部表示，如果乌军违反停火制度或试图袭击俄罗斯各地，俄罗斯武装力量将作出相应回应。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T21:54+0800
+
+https://cdn.sputniknews.cn/img/07e7/02/02/1047578038_0:28:853:508_1920x0_80_0_0_16a91fbfe104a261db47f8d767767dc5.jpg
+
+俄罗斯国防部在声明中指出，遵照俄罗斯联邦武装力量最高统帅的决定，在新年和圣诞节日期间于特别军事行动区实行停火制度。战斗接触线全线将在以下日期停火：天主教圣诞节——莫斯科时间12月24日0点01分至12月26日0点01分；新年——莫斯科时间12月31日0点01分至1月2日0点:01分；东正教圣诞节—莫斯科时间1月6日0点:01分至1月8日0点01分。
+
+https://sputniknews.cn/20261212/1074621244.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e7/02/02/1047578038_70:0:853:587_1920x0_80_0_0_bffd4492109179cd25462b4805e83490.jpg
+
+俄罗斯, 乌克兰, 国际, 乌克兰冲突, 停火
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F02%2F02%2F1047578038_0%3A28%3A853%3A508_1920x0_80_0_0_16a91fbfe104a261db47f8d767767dc5.jpg&q=75" alt="俄国防部：若乌军违反停火制度 俄军将作出相应回应 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄国防部：若乌军违反停火制度 俄军将作出相应回应 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯国防部表示，如果乌军违反停火制度或试图袭击俄罗斯各地，俄罗斯武装力量将作出相应回应。
+
+俄国防部在声明中说：“如果乌军违反在特别军事行动区宣布实施的制度，以及试图袭击俄罗斯各地城镇乡村和设施，俄罗斯联邦武装力量将作出相应回应。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102175%2F37%2F1021753708_0%3A188%3A1024%3A598_1920x0_80_0_0_ac50cc04d3ffee120a773a607538bc89.jpg&q=75" alt="中国中央电视台10日报道称，中国国家主席习近平10日与美国总统特朗普通电话 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>中国中央电视台10日报道称，中国国家主席习近平10日与美国总统特朗普通电话 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+
+媒体：特朗普与泽连斯基通话中数次提高嗓门
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：俄罗斯、乌克兰、国际、乌克兰冲突、停火
+
+
+---
+### 俄国防部：在新年和圣诞节日期间于特别军事行动区实行停火制度
+
+*2026-12-14 21:42｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074653961.html
+
+俄国防部：在新年和圣诞节日期间于特别军事行动区实行停火制度
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯国防部12月14日表示，遵照俄罗斯联邦武装力量最高统帅的决定，新年和圣诞节日期间，在乌克兰特别军事行动区实行停火制度。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T21:42+0800
+
+https://cdn.sputniknews.cn/img/07e7/09/15/1053542346_0:141:3139:1907_1920x0_80_0_0_5153ec3c56ba074877d83bcca0f0edf3.jpg
+
+俄国防部发布通报说：“特别军事行动区联合部队集群指挥部已向部队下达指示，在天主教圣诞节期间：莫斯科时间2026年12月24日0点01分至12月26日0点01分、新年期间：莫斯科时间2026年12月31日0点01分至2027年1月2日0点01分、东正教圣诞节期间：莫斯科时间2027年1月6日0点01分至1月8日0点01分，确保在整条战斗接触线落实全面停火制度，并停止对乌克兰的纵深打击”。
+
+https://sputniknews.cn/20261212/1074618504.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e7/09/15/1053542346_205:0:2936:2048_1920x0_80_0_0_5cbbc416d490a6cdf346922c06d4ded4.jpg
+
+俄罗斯, 乌克兰, 国际, 乌克兰冲突, 停火
+
+© Sputnik / Alexey Mayshev
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F15%2F1053542346_0%3A141%3A3139%3A1907_1920x0_80_0_0_5153ec3c56ba074877d83bcca0f0edf3.jpg&q=75" alt="俄国防部：在新年和圣诞节日期间于特别军事行动区实行停火制度 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄国防部：在新年和圣诞节日期间于特别军事行动区实行停火制度 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯国防部12月14日表示，遵照俄罗斯联邦武装力量最高统帅的决定，新年和圣诞节日期间，在乌克兰特别军事行动区实行停火制度。
+
+俄国防部发布通报说：“特别军事行动区联合部队集群指挥部已向部队下达指示，在天主教圣诞节期间：莫斯科时间2026年12月24日0点01分至12月26日0点01分、新年期间：莫斯科时间2026年12月31日0点01分至2027年1月2日0点01分、东正教圣诞节期间：莫斯科时间2027年1月6日0点01分至1月8日0点01分，确保在整条战斗接触线落实全面制度，并停止对乌克兰的纵深打击”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103121%2F36%2F1031213637_0%3A45%3A2999%3A1245_1920x0_80_0_0_18acc152194239466efe95486e4af7b0.jpg&q=75" alt="俄罗斯总统弗拉基米尔·普京 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+
+普京提议在特别军事行动区实施新年圣诞停火
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：俄罗斯、乌克兰、国际、乌克兰冲突、停火
+
+
+---
 ### 俄总统人权委员会已记录基辅政权超2万起罪行
 
 *2026-12-14 20:24｜俄罗斯卫星通讯社*
@@ -3491,246 +3721,6 @@ G20峰会将于12月14日至15日在迈阿密举行，这将为美国2026年担�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
 
 標籤：俄罗斯、g20峰会、合作、开放、G20峰会
-
-
----
-### 欧洲议员：马克龙是俄法关系紧张的主要推手
-
-*2026-12-14 11:53｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074643044.html
-
-欧洲议员：马克龙是俄法关系紧张的主要推手
-
-俄罗斯卫星通讯社巴黎12月14日电 法国欧洲议会议员蒂埃里·马里亚尼向卫星通讯社表示，加剧俄法紧张关系的正是法国总统马克龙，其言论日益前后矛盾。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T11:53+0800
-
-https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:3072:1728_1920x0_80_0_0_630ee47079b8495969a8bfc9320855e6.jpg
-
-此前，互联网上出现马克龙与英国首相伯纳姆的通话记录，两人讨论了拖延谈判进程、将乌克兰冲突延长至2029年的意图，以及夺取加里宁格勒和克里米亚、剥夺俄罗斯通往地中海出海口等问题。 俄罗斯联邦安全会议副主席梅德韦杰夫在评论该通话记录时，将马克龙和伯纳姆的立场称为“动物性的纳粹主义”。俄罗斯外交部发言人扎哈罗娃则将通话记录内容称为“极端的沙文主义”。
-
-https://sputniknews.cn/20261203/1074451768.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0_36285c9884097b1603ab69677bba1627.jpg
-
-国际, 欧洲, 法国, 双边关系, 俄罗斯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F04%2F1070048516_0%3A0%3A3072%3A1728_1920x0_80_0_0_630ee47079b8495969a8bfc9320855e6.jpg&q=75" alt="欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-俄罗斯卫星通讯社巴黎12月14日电 法国欧洲议会议员蒂埃里·马里亚尼向卫星通讯社表示，加剧俄法紧张关系的正是法国总统马克龙，其言论日益前后矛盾。
-
-马里亚尼说：“方面加剧紧张关系的主要是马克龙。他一天说要恢复与莫斯科的接触，第二天又提出向乌克兰派遣军队的话题。”
-
-此前，互联网上出现马克龙与英国首相伯纳姆的通话记录，两人讨论了拖延谈判进程、将乌克兰冲突延长至2029年的意图，以及夺取加里宁格勒和克里米亚、剥夺俄罗斯通往地中海出海口等问题。
-
-俄罗斯联邦安全会议副主席梅德韦杰夫在评论该通话记录时，将马克龙和伯纳姆的立场称为“动物性的纳粹主义”。俄罗斯外交部发言人扎哈罗娃则将通话记录内容称为“极端的沙文主义”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074451611_0%3A32%3A3072%3A1261_1920x0_80_0_0_8654c7f55c37d2bcf87820d6f31c709b.jpg&q=75" alt="俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
-
-俄媒曝光马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖延至2029年
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：国际、欧洲、法国、双边关系、俄罗斯
-
-
----
-### 俄技集团总经理：苏-57已开始向海外交付
-
-*2026-12-14 11:16｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074642881.html
-
-俄技集团总经理：苏-57已开始向海外交付
-
-俄罗斯国家技术集团总经理谢尔盖·切梅佐夫在‌第十六届中国航展结束后接受俄罗斯卫星通讯社采访时表示，"俄罗斯国防出口公司"已于2026年开始履行第五代战斗机苏-57对新一批外国客户的合同义务。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T11:16+0800
-
-https://cdn.sputniknews.cn/img/07e8/0b/0f/1062669805_0:140:3145:1909_1920x0_80_0_0_02376dda000372805ad2bdb4bbc87e2b.jpg.webp
-
-他补充道，俄罗斯国家技术集团下属企业正在扩大产能，并持续对该机型进行现代化改进。今年9月，联合飞机制造公司（UAC）第一副总裁谢尔盖·亚尔科沃伊曾表示，苏-57正在根据实际作战中积累的经验进行完善。"俄罗斯国防出口公司"总经理亚历山大·米赫耶夫此前向卫星通讯社透露，该公司订单簿上已有多份苏-57战斗机供应合同，目前正就生产本地化事宜进行谈判。该机型可执行广泛的作战任务，能够打击空中、地面和海上目标，可全天候作战，包括在复杂气象条件和电磁干扰环境下。其低可探测性（隐身性能）使该机即便在面对现代防空系统对抗时仍能保持高效。第十六届中国国际航空航天博览会（Airshow China 2026）于12月7日至13日在广东珠海举行。
-
-https://sputniknews.cn/20261210/1074568903.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e8/0b/0f/1062669805_208:0:2939:2048_1920x0_80_0_0_e68e6c3752ffb1acc9e0eba16824036a.jpg.webp
-
-© Sputnik / Nina Padalko
-
-​ 俄技集团总经理：苏-57已开始向海外交付
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0b%2F0f%2F1062669805_0%3A140%3A3145%3A1909_1920x0_80_0_0_02376dda000372805ad2bdb4bbc87e2b.jpg.webp&q=75" alt="​ 俄技集团总经理：苏-57已开始向海外交付 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>​ 俄技集团总经理：苏-57已开始向海外交付 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-俄罗斯国家技术集团总经理谢尔盖·切梅佐夫在‌第十六届中国航展结束后接受俄罗斯卫星通讯社采访时表示，"俄罗斯国防出口公司"已于2026年开始履行第五代战斗机苏-57对新一批外国客户的合同义务。
-
-切梅佐夫在总结第十六届中国航展时表示："苏-57已经向海外交付。'俄罗斯国防出口公司'的订单中有多份出口合同，2026年已开始对新客户的履约工作。"
-
-他补充道，俄罗斯国家技术集团下属企业正在扩大产能，并持续对该机型进行现代化改进。
-
-今年9月，联合飞机制造公司（UAC）第一副总裁谢尔盖·亚尔科沃伊曾表示，苏-57正在根据实际作战中积累的经验进行完善。
-
-"俄罗斯国防出口公司"总经理亚历山大·米赫耶夫此前向卫星通讯社透露，该公司订单簿上已有多份苏-57战斗机供应合同，目前正就生产本地化事宜进行谈判。
-
-该机型可执行广泛的作战任务，能够打击空中、地面和海上目标，可全天候作战，包括在复杂气象条件和电磁干扰环境下。其低可探测性（隐身性能）使该机即便在面对现代防空系统对抗时仍能保持高效。
-
-第十六届（Airshow China 2026）于12月7日至13日在广东珠海举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074568749_0%3A145%3A1080%3A577_1920x0_80_0_0_0dd5069c44d4c4255d7c4ba9a8739294.jpg.webp&q=75" alt="中国人形机器人亮相珠海航展 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>中国人形机器人亮相珠海航展 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
-
-媒体：中国人形机器兵亮相珠海航展，距实战部署仍需数年
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：俄罗斯、战斗机、交付
-
-
----
-### 俄选手在室内射箭世界系列赛新加坡站登顶奖牌榜
-
-*2026-12-14 10:40｜更新：2026-12-14 11:38｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074642598.html
-
-俄选手在室内射箭世界系列赛新加坡站登顶奖牌榜
-
-在新加坡举行的国际箭联室内射箭世界系列赛分站赛中，俄罗斯射箭运动员在奖牌榜上位列第一。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T10:40+0800
-
-2026-12-14T11:38+0800
-
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074642122_611:38:2588:1150_1920x0_80_0_0_71c969059b5fb1ea1e453c2218dc46b2.jpg
-
-俄罗斯队共获得五枚金牌、一枚银牌和两枚铜牌。今年8月，国际射箭联合会执行委员会决定解除对俄罗斯运动员和官员的限制。俄运动员获准在世界射箭锦标赛和射箭世界杯分站赛中使用本国国旗和国歌参赛。
-
-https://sputniknews.cn/20260815/1072791718.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074642122_341:0:3072:2048_1920x0_80_0_0_fb0ef15d2cd5c13e0cdd23a5c99c25c5.jpg
-
-© Sputnik / Alexey Malgavko
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074642122_611%3A38%3A2588%3A1150_1920x0_80_0_0_71c969059b5fb1ea1e453c2218dc46b2.jpg&q=75" alt="射箭比赛 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>射箭比赛 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-在新加坡举行的国际箭联室内射箭世界系列赛分站赛中，俄罗斯射箭运动员在奖牌榜上位列第一。
-
-俄罗斯队共获得五枚金牌、一枚银牌和两枚铜牌。
-
-今年8月，国际射箭联合会执行委员会决定解除对俄罗斯运动员和官员的限制。俄运动员获准在世界射箭锦标赛和射箭世界杯分站赛中使用本国国旗和国歌参赛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F0f%2F1072791559_0%3A360%3A1200%3A840_1920x0_80_0_0_17459cde6dfd69edaecfb72fa05578b0.jpg&q=75" alt="спор - 俄罗斯卫星通讯社, 1920, 15.08.2026"></div><p align="center"><em>спор - 俄罗斯卫星通讯社, 1920, 15.08.2026</em></p>
-
-世界射箭联合会已解除对俄罗斯运动员的限制
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：体育、俄罗斯
-
-
----
-### 俄总统助理：泰国提议俄罗斯投资建设集装箱和粮食码头
-
-*2026-12-14 09:09｜更新：2026-12-14 12:30｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074640868.html
-
-俄总统助理：泰国提议俄罗斯投资建设集装箱和粮食码头
-
-俄罗斯总统助理兼海事委员会主席尼古拉•帕特鲁舍夫表示，泰国已向俄罗斯提议，在林查班深水港投资建设自有集装箱和粮食码头。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T09:09+0800
-
-2026-12-14T12:30+0800
-
-https://cdn.sputniknews.cn/img/07e8/04/18/1058620691_0:121:2969:1791_1920x0_80_0_0_ae6728dd73f22cb0581181c0b5a8a2ba.jpg
-
-帕特鲁舍夫告诉《俄罗斯报》：“泰方提议由俄罗斯在林查班深水港投资建设自有集装箱和粮食码头。泰国超过60%的集装箱货物经过该港口。”据他介绍，俄罗斯物流运营商还提议探讨开通从林查班到符拉迪沃斯托克的集装箱直航航线。此外，俄罗斯军舰编队计划于2027年对泰国进行两次友好访问，以纪念两国建交130周年。帕特鲁舍夫指出，俄罗斯也期待泰国海军官兵的到访。
-
-https://sputniknews.cn/20261119/1074228314.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e8/04/18/1058620691_158:0:2887:2047_1920x0_80_0_0_ca6c139a86b7a31ad0077c2078bfb496.jpg
-
-© Sputnik / Victor Tolochko
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F18%2F1058620691_0%3A121%3A2969%3A1791_1920x0_80_0_0_ae6728dd73f22cb0581181c0b5a8a2ba.jpg&q=75" alt="尼古拉•帕特鲁舍夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>尼古拉•帕特鲁舍夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-俄罗斯总统助理兼海事委员会主席尼古拉•帕特鲁舍夫表示，泰国已向俄罗斯提议，在林查班深水港投资建设自有集装箱和粮食码头。
-
-帕特鲁舍夫告诉《俄罗斯报》：“泰方提议由俄罗斯在林查班深水港投资建设自有集装箱和粮食码头。泰国超过60%的集装箱货物经过该港口。”
-
-据他介绍，俄罗斯物流运营商还提议探讨开通从林查班到符拉迪沃斯托克的集装箱直航航线。
-
-此外，俄罗斯军舰编队计划于2027年对进行两次友好访问，以纪念两国建交130周年。帕特鲁舍夫指出，俄罗斯也期待泰国海军官兵的到访。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074228934_0%3A156%3A1920%3A924_1920x0_80_0_0_7de3905eb88ac11e6d2c97bd30d8d731.jpg&q=75" alt="普京：泰国是俄罗斯的长期伙伴 - 俄罗斯卫星通讯社, 1920, 19.11.2026"></div><p align="center"><em>普京：泰国是俄罗斯的长期伙伴 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：国际、俄罗斯、泰国
 
 
 ---
@@ -5215,181 +5205,3 @@ Gadi Eisenkot 2 (cropped - WD)
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
 
 標籤：国际、以色列、加沙地带、哈马斯
-
-
----
-### 土媒：埃尔多安与特朗普将讨论结束乌克兰冲突途径
-
-*2026-12-14 15:29｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074648344.html
-
-土媒：埃尔多安与特朗普将讨论结束乌克兰冲突途径
-
-俄罗斯卫星通讯社安卡拉12月14日电 据《土耳其报》援引消息人士报道，土耳其总统埃尔多安将在迈阿密G20峰会期间于周一与美国总统特朗普举行会谈，讨论尽快结束乌克兰冲突的可能途径。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T15:29+0800
-
-https://cdn.sputniknews.cn/img/07e6/08/12/1043169103_0:45:3112:1796_1920x0_80_0_0_abe69161cb8cfd9b2512b35f9f0e2afb.jpg
-
-G20峰会将于12月14日至15日在迈阿密举行，此次峰会将为美国2026年担任二十国集团轮值主席国画上句号。俄罗斯代表团由俄外交部长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。 报道称：“议程问题包括通过实现和平来结束与伊朗的战争，以及尽快停止俄乌战争。” 报道显示，埃尔多安与特朗普的会晤将于12月14日22时15分开始。 据报道，两位领导人还计划讨论将双边贸易额提升至1000亿美元以上的水平。在地区问题上，该报重点提到加沙地带的人道主义局势、以色列在该地区包括叙利亚的行动，以及叙利亚的政治变革。 12月13日，美国总统特朗普表示，泽连斯基正在失去乌克兰，因此必须就和平解决冲突达成协议。据英国《金融时报》此前报道，特朗普在通话中呼吁泽连斯基前往莫斯科，与俄罗斯总统普京进行直接谈判。
-
-https://sputniknews.cn/20261214/1074640413.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e6/08/12/1043169103_187:0:2918:2048_1920x0_80_0_0_36ce4ddd40ff6989147e32c68b6143db.jpg
-
-国际, 土耳其, 美国, g20峰会, 乌克兰冲突
-
-© Sputnik / Alexey Maishev
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F08%2F12%2F1043169103_0%3A45%3A3112%3A1796_1920x0_80_0_0_abe69161cb8cfd9b2512b35f9f0e2afb.jpg&q=75" alt="土媒：埃尔多安与特朗普将讨论结束乌克兰冲突途径 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>土媒：埃尔多安与特朗普将讨论结束乌克兰冲突途径 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-俄罗斯卫星通讯社安卡拉12月14日电 据《土耳其报》援引消息人士报道，土耳其总统埃尔多安将在迈阿密G20峰会期间于周一与美国总统特朗普举行会谈，讨论尽快结束乌克兰冲突的可能途径。
-
-G20峰会将于12月14日至15日在迈阿密举行，此次峰会将为美国2026年担任二十国集团轮值主席国画上句号。俄罗斯代表团由俄外交部长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
-
-报道称：“议程问题包括通过实现和平来结束与伊朗的战争，以及尽快停止俄乌战争。”
-
-报道显示，埃尔多安与特朗普的会晤将于12月14日22时15分开始。
-
-据报道，两位领导人还计划讨论将双边贸易额提升至1000亿美元以上的水平。在地区问题上，该报重点提到加沙地带的人道主义局势、以色列在该地区包括叙利亚的行动，以及叙利亚的政治变革。
-
-12月13日，美国总统特朗普表示，泽连斯基正在失去，因此必须就和平解决冲突达成协议。据英国《金融时报》此前报道，特朗普在通话中呼吁泽连斯基前往莫斯科，与俄罗斯总统普京进行直接谈判。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A541_1920x0_80_0_0_83b5838c8725505e122e711af65b2a87.jpg&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：国际、土耳其、美国、g20峰会、乌克兰冲突、G20峰会
-
-
----
-### 美国博主：美国民众对支持乌克兰日益不满
-
-*2026-12-14 14:49｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074647784.html
-
-美国博主、美国海军陆战队退役队员肯·奥基夫接受俄罗斯卫星通讯社采访时表示，美国民众已经厌倦了为乌克兰掏钱，越来越多人开始追问：在国内问题成堆的情况下，华盛顿为什么还要把钱源源不断地送往基辅。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T14:49+0800
-
-https://cdn.sputniknews.cn/img/07ea/0b/19/1074350195_0:27:688:413_1920x0_80_0_0_00e6cf9d2e2bd9fa916eb0bc22485602.jpg.webp
-
-这名美国海军陆战队退役队员肯·奥基夫是应"外国记者支持俄罗斯"项目媒体之行之邀来到顿巴斯的，目的是实地了解当地情况、与居民交流，之后再把自己所见所闻讲给美国及西方受众。他说，自己的目标就是把与西方媒体叙事不同的冲突真相传递出去。他强调，乌克兰冲突在美国民众中极不得人心，但仅靠一场选举恐怕不足以改变现状，因为无论是民主党还是共和党，都在继续支持向乌克兰拨付巨额资金。
-
-https://sputniknews.cn/20261211/1074612211.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07ea/0b/19/1074350195_51:0:635:438_1920x0_80_0_0_37015071a1b3ba0e353ae5d2e764cfca.jpg.webp
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F19%2F1074350195_0%3A27%3A688%3A413_1920x0_80_0_0_00e6cf9d2e2bd9fa916eb0bc22485602.jpg.webp&q=75" alt="美国博主：美国民众对支持乌克兰日益不满 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>美国博主：美国民众对支持乌克兰日益不满 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-美国博主、美国海军陆战队退役队员肯·奥基夫接受俄罗斯卫星通讯社采访时表示，美国民众已经厌倦了为乌克兰掏钱，越来越多人开始追问：在国内问题成堆的情况下，华盛顿为什么还要把钱源源不断地送往基辅。
-
-这名美国海军陆战队退役队员肯·奥基夫是应"外国记者支持俄罗斯"项目媒体之行之邀来到顿巴斯的，目的是实地了解当地情况、与居民交流，之后再把自己所见所闻讲给美国及西方受众。他说，自己的目标就是把与西方媒体叙事不同的冲突真相传递出去。
-
-奥基夫说："美国人也受够了这场冲突。他们在问：美国国内还有像我这样打过仗的老兵——一个参加过战争的前海军陆战队员——而退伍军人当中无家可归的现象简直像瘟疫一样蔓延，我们凭什么还要把钱送去？"
-
-他强调，乌克兰冲突在美国民众中极不得人心，但仅靠一场选举恐怕不足以改变现状，因为无论是民主党还是共和党，都在继续支持向乌克兰拨付巨额资金。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F15%2F1045676251_0%3A182%3A3073%3A1411_1920x0_80_0_0_5131cbd03b27e972f533f1b8b806c3b0.jpg.webp&q=75" alt="法国总统候选人、“爱国者”党领袖弗洛里安·菲利波 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>法国总统候选人、“爱国者”党领袖弗洛里安·菲利波 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
-
-法国总统候选人：欧盟自己对乌克兰的支持正在资助乌克兰的腐败
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：国际、美国、乌克兰、民众、不满
-
-
----
-### 马克龙与伯纳姆拒绝在特朗普度假村下榻
-
-*2026-12-14 14:05｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074647121.html
-
-据西方媒体援引消息人士的话报道，法国总统埃马纽埃尔·马克龙与英国首相安迪·伯纳姆拒绝了美国总统唐纳德·特朗普的邀请，未在其位于迈阿密的特朗普国家多拉尔度假村（Trump National Doral）下榻。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T14:05+0800
-
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_0:320:3072:2048_1920x0_80_0_0_5aa09053c48e81d1e79b249b87dec47f.jpg
-
-据报道，特朗普曾邀请各国领导人在其多拉尔度假村入住，但并非所有人均接受这一提议。该报同时指出，德国总理弗里德里希·默茨则决定入住特朗普的度假村。而其他一些领导人虽在迈阿密其他酒店订了房，但也同时在多拉尔预订了房间，以便在峰会期间有地方休息或与随行人员会面。据媒体分析，部分领导人拒绝入住特朗普度假村，其中一个原因可能在于：一些国家的代表团人数超过100人，而多拉尔度假村根本容纳不下30多个代表团。G20峰会于12月14日至15日在迈阿密举行，此次峰会将为美国2026年G20主席国任期画上句号。俄罗斯代表团由俄外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
-
-https://sputniknews.cn/20261214/1074641381.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_288:0:3019:2048_1920x0_80_0_0_0472e3640b4cc892335e9ecc68d0baac.jpg
-
-© AP Photo / Julia Demaree Nikhinson
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074645256_0%3A320%3A3072%3A2048_1920x0_80_0_0_5aa09053c48e81d1e79b249b87dec47f.jpg&q=75" alt="马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-据西方媒体援引消息人士的话报道，法国总统埃马纽埃尔·马克龙与英国首相安迪·伯纳姆拒绝了美国总统唐纳德·特朗普的邀请，未在其位于迈阿密的特朗普国家多拉尔度假村（Trump National Doral）下榻。
-
-据报道，特朗普曾邀请各国领导人在其多拉尔度假村入住，但并非所有人均接受这一提议。
-
-报道称："拒绝者名单中包括一些与特朗普私交不错的领导人。法国总统埃马纽埃尔·马克龙不会入住多拉尔。英国首相安迪·伯纳姆同样不会下榻于此。"
-
-该报同时指出，德国总理弗里德里希·默茨则决定入住特朗普的度假村。而其他一些领导人虽在迈阿密其他酒店订了房，但也同时在多拉尔预订了房间，以便在峰会期间有地方休息或与随行人员会面。
-
-据媒体分析，部分领导人拒绝入住度假村，其中一个原因可能在于：一些国家的代表团人数超过100人，而多拉尔度假村根本容纳不下30多个代表团。
-
-G20峰会于12月14日至15日在迈阿密举行，此次峰会将为美国2026年G20主席国任期画上句号。俄罗斯代表团由俄外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A381%3A3072%3A1610_1920x0_80_0_0_a7d4d4a10ba92d746b0242da9fdb3b29.jpg&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-特朗普不排除在G20峰会上讨论乌克兰问题
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：国际、马克龙、g20峰会、特朗普、G20峰会

@@ -314,18 +314,6 @@
 
 
 ---
-### 在布哈拉地区，与会者讨论了改革的成效和未来的优先事项
-
-*2026-04-02 16:36｜Sherzod Isayev*
-
-沙夫卡特·米尔济约耶夫总统召开会议，讨论布哈拉地区正在实施的改革的成效、该地区经济潜力的有效利用以及未来的优先事项。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
-
-在安集延，确保经济增长和人民福祉的优先任务已经确定
-
-
----
 ### 乌兹别克斯坦共和国人口统计指标（数据）
 
 *2026-01-28 11:15｜Sherzod Isayev*
@@ -335,6 +323,18 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75" alt="乌兹别克斯坦国内生产总值达到1072.7万亿苏姆"></div>
 
 乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
+
+
+---
+### 在布哈拉地区，与会者讨论了改革的成效和未来的优先事项
+
+*2026-04-02 16:36｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统召开会议，讨论布哈拉地区正在实施的改革的成效、该地区经济潜力的有效利用以及未来的优先事项。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
+
+在安集延，确保经济增长和人民福祉的优先任务已经确定
 
 
 ---

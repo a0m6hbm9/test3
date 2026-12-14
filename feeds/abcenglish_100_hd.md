@@ -1,3 +1,23 @@
+### New Israeli government announces inquiry into October 7 attacks
+
+*2026-12-14 15:22｜Matthew Doran*
+
+The inquiry will look into alleged intelligence and security failures that occurred in the lead up to the October 7 attacks by Hamas, which claimed the lives of around 1,200 people in 2023.
+
+標籤：War
+
+
+---
+### British MPs call for review after Prince Harry denied police protection
+
+*2026-12-14 14:20*
+
+The royal was denied security and has had to pay for his own arrangements after he returned to the UK with his wife Meghan and children earlier this year.
+
+標籤：Royalty、Human Interest、World Politics、Government and Politics
+
+
+---
 ### Ferrari F1 boss Fred Vasseur quits with immediate effect
 
 *2026-12-14 10:13｜Michael Doyle*
@@ -225,23 +245,3 @@ Police say members of the public intervened to take the car keys off a Canberra 
 The CFMEU's administrator has created a new unit to screen all candidates for union leadership roles, with the power to veto those who have criminal records.
 
 標籤：Royal Commissions、Corruption
-
-
----
-### News Corp staff call out 'censorship' after long-time writer's column refused
-
-*2026-12-14 06:10｜Paddy Manning*
-
-The journalists have expressed their solidarity with a long-time regular columnist, who quit after the Hobart newspaper refused to run his latest piece, which was critical of the Macquarie Point stadium.
-
-標籤：Media、Print Media、Media Industry、Information and Communication
-
-
----
-### Watchdog accuses former aged care pricing boss of 'serious corrupt conduct'
-
-*2026-12-14 05:42｜Jack McKay*
-
-The federal corruption watchdog has alleged former aged care pricing commissioner John Dicer signed off on a $77,000 contract for a woman he had a close personal relationship with.
-
-標籤：Federal Government、Government and Politics、Federal Parliament

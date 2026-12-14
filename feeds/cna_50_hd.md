@@ -340,107 +340,21 @@
 
 
 ---
-### 2越南航空公司與美企簽260億美元訂單　為貿易協議打頭陣
+### 甘肅地震局：會寧地震規模5.8　破壞力大有3原因
 
-*2026-12-14 20:56｜更新：2026-12-14 21:06｜高照芬*
+*2026-12-14 22:42｜更新：2026-12-14 22:44｜馮昭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x640_wmkn_890911133412_0.jpg&q=75" alt="圖為波音777X型飛機。（路透社）"></div><p align="center"><em>圖為波音777X型飛機。（路透社）</em></p>
+（中央社台北14日電）中國甘肅會寧今天清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力如此大，甘肅地震局分析，與地震淺層、震源機制為逆衝型、發生時民眾多在熟睡共3個特徵有關。
 
-（中央社河內14日綜合外電報導）在越南國家主席蘇林預計今天將在20國集團（G20）峰會場邊與美國簽署貿易協議之前，越南的太陽富國航空公司和國航越南航空公司宣布合計與美國企業簽下價值260多億美元訂單。
+綜合央視新聞報導，中國地震台網測定，甘肅省白銀市會寧縣（北緯35.79度，東經105.38度）於清晨5時13分發生規模5.8地震，震源深度10公里。
 
-法新社報導，G20峰會今天起在美國邁阿密舉行，越南並非成員國，但美國總統川普（Donald Trump）仍邀請蘇林（To Lam）出席峰會。
+甘肅省新聞發布會上表示，經甘肅省地震局初步分析認為，會寧地震有3個特點：
 
-蘇林正尋求與美國達成1份貿易協議，盼一方面讓越南保有相較於其他亞洲製造中心的優勢地位，同時避免美國擬議開徵的新關稅。
+一是屬淺層地震，同等地震規模（Magnitude，中國稱震級）下，破壞更明顯。二是震源機制（Focal Mechanism）為逆衝型，地殼縮短釋放能量，破壞力更大。三是地震發生時間在清晨5時餘，多數居民處熟睡中，難以及時避險，加重人員傷亡。
 
-其中太陽富國航空（Sun PhuQuoc Airways）繼今年2月宣布與美國航空業巨擘波音（Boeing）簽下購買40架787-9夢幻客機、價值225億美元的訂單後，今再宣布簽下購買最多20架波音777X飛機的訂單，價值195億美元（約新台幣6451億元）。
+中國地震台網中心召集專家分析，此次地震位於青藏高原東北緣，距離最近的斷層是「會寧－義崗斷裂」，距離約28公里。震源機制解結果顯示，此次地震為一次逆衝型破裂，與區域構造特徵基本一致。
 
-越南航空（Vietnam Airlines）則透過聲明宣布達成合計價值70多億美元的交易，其中包括價值近33億美元的19架波音737 Max 8飛機租賃合約，以及與法美合資企業CFM國際（CFM International）價值28億餘美元的引擎保養維修訂單。（譯者： 高照芬 /核稿：張正芊）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：訂單、波音737 MAX、貿易協議、美國航空、蘇林、航空公司、越南航空、越南、川普、20國集團
-
-
----
-### 威力彩第115100期開獎
-
-*2026-12-14 20:52*
-
-（中央社台北14日電）威力彩第115100期今晚開獎，第一區中獎號碼為12、28、30、09、24、38，第二區中獎號碼02。
-
-實際中獎獎號以台彩公布為準。1151214
-
-2026過年大樂透獎號一覽 加碼百萬春節大紅包10萬小紅包【不斷更新】
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台彩、威力彩
-
-
----
-### 今彩539第115301期開獎
-
-*2026-12-14 20:44*
-
-（中央社台北14日電）今彩539第115301期開獎，中獎號碼39、25、02、05、10。3星彩中獎號碼659，4星彩中獎號碼0624。
-
-實際中獎獎號以台彩公布為準。1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：今彩539、4星彩、3星彩
-
-
----
-### 荷莫茲海峽東部4油輪起火　伊朗稱水雷所致
-
-*2026-12-14 20:41｜高照芬*
-
-（中央社杜拜14日綜合外電報導）伊朗半官方媒體塔斯尼姆通訊社（Tasnim News Agency）報導，伊朗海軍發表聲明稱4艘油輪今天在荷莫茲海峽東部起火，並將這些事故歸咎於水雷。
-
-路透社報導，伊朗海軍公共關係室表示，第4艘油輪觸雷前曾關閉船舶識別系統，試圖隱匿其位置。
-
-伊朗海軍指出，荷莫茲海峽（Strait of Hormuz）內仍布有水雷，並禁止其認定違反相關限制的船隻通行。這項說法與美軍中央司令部（US Central Command）的聲明相左。
-
-美國與以色列今年2月對伊朗發動攻擊，引爆中東戰火以來，德黑蘭當局一直試圖限制船隻通過荷莫茲海峽這條戰略航道，並經常鎖定那些未經授權便通過的船隻進行攻擊。（譯者： 高照芬 /核稿：陳正健）1151214
+中國地震台網中心表示，會寧地震震央附近100公里內，1900年以來共發生規模5以上地震11次，多為孤立型或主震－餘震型地震。（編輯： 馮昭 /陳慧萍）1151214
 
 ---
 
@@ -458,111 +372,33 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：伊朗海軍、油輪、荷莫茲海峽、塔斯尼姆通訊社、美軍中央司令部
+標籤：中國地震台網中心、甘肅地震
 
 
 ---
-### 統一超無人店轉型調整據點　6店布局校園
+### 市場關注G20峰會　美股早盤走高那指勁揚1.2%
 
-*2026-12-14 20:36｜更新：2026-12-14 21:09｜何秀玲*
+*2026-12-14 23:13｜陳正健*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_210660665350_202511130109000000.jpg&q=75" alt="圖為去年統一超在國立中央大學開出的第9家無人店X-STORE。 （中央社檔案照片）"></div><p align="center"><em>圖為去年統一超在國立中央大學開出的第9家無人店X-STORE。 （中央社檔案照片）</em></p>
+市場關注G20峰會 美股早盤走高那指勁揚1.2%
 
-（中央社記者 何秀玲 台北14日電）統一超布局無人店邁入第9年，前5家已有4家調整營業據點，明年第1季將在雲林科技大學開設第10家店，屆時累計有6家進駐大學校園。統一超表示，看好年輕世代消費商機，第4店去年遷至朝陽科技大學後，來客數與業績成長。
+（中央社紐約14日綜合外電報導）市場等待美國經濟數據出爐，同時關注在佛州舉行的20國集團（G20）峰會，美股主要指數今天早盤走高。
 
-統一超今天發布新聞稿指出，自2018年起透過無人店測試各項零售科技，至今已將自助結帳、咖啡自助設備、掃描式微波爐及人工智慧（AI）管理平板等技術導入近7400家門市。
+法新社報導，美股開盤約15分鐘，道瓊工業指數小漲0.1%，報49028.61點。
 
-根據統一超提供的資料，2018年至2021年間開設的前5家無人店，除了首店之外，其餘4家皆調整營業據點；其中第2店預計明年上半年在合適商圈重新亮相，第3店於2024年遷至高雄科技大學，第4店去年遷至台中朝陽科技大學，第5店今年12月遷至新竹科學園區聯園活動中心。
+標準普爾500指數上漲0.7%，報7116.23點。
 
-觀察統一超無人店布局，除高雄科技大學及朝陽科技大學，第6店、第8店及第9店分別進駐世新大學、台灣海洋大學及中央大學，加計明年開設的第10店，累計有6家進駐大學校園。
+那斯達克綜合指數勁揚1.2%，報23870.80點。（編譯：）1151214
 
-統一超向中央社記者表示，未來超商持續在多元商圈布局，部分據點進行調整，以朝陽科技大學的無人店為例，是看準年輕Z世代為數位原住民，偏好自主購物的I人商機；遷址後帶動來客數與業績成長，顯示此營運模式受年輕族群青睞。
+9大投行看旺美股 標普500指數2027年底有望大漲20%
 
-統一超指出，自助結帳、咖啡自助設備及自助取貨等3項服務，每年可減少門市人員工時近880萬小時，預計今年使用人次近2000萬。
+那指100成分股調整 Anthropic等5公司21日入列
 
-統一超規劃明年第1季在雲林科技大學開設第10家無人店，與工研院合作引進AI視覺辨識與機械手臂整合技術，用於製作咖啡及霜淇淋等，透過即時影像分析，讓機械手臂依據產品實際製作進度執行動作，取代傳統固定計時方式。
+AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點
 
-此外，第10店將整合AI視覺辨識、顧客追蹤與3D定位、骨架辨識及商品偵測等4大技術模組，應用於自動結帳、消費行為分析及異常監測，並導入自動化取貨微型倉，提供24小時自助取貨服務。（編輯：張良知）1151214
+美股盤中重挫 道瓊跌近1200點、標普那指下滑約2%
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、朝陽科技大學、雲林科技大學、統一超、工研院
-
-
----
-### 新北議會藍綠爭正副議長　民眾黨團：不預設立場
-
-*2026-12-14 20:25｜更新：2026-12-14 20:36｜王鴻國*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1345x900_wmky_0_C20261214000113.jpg&q=75" alt="民眾黨新北市議員陳世軒（圖）14日針對第5屆新北市議會正副議長選舉，是否支持藍白合或綠白合等問題表示，民眾黨團會秉持開放的態度，不預設立場。中央社記者王鴻國攝 115年12月14日"></div><p align="center"><em>民眾黨新北市議員陳世軒（圖）14日針對第5屆新北市議會正副議長選舉，是否支持藍白合或綠白合等問題表示，民眾黨團會秉持開放的態度，不預設立場。中央社記者王鴻國攝 115年12月14日</em></p>
-
-（中央社記者 王鴻國 新北14日電）藍綠爭取第5屆新北市議會正副議長，國民黨今天確認有現任議長蔣根煌、副議長陳鴻源參選；民進黨團明天確定議長人選。民眾黨議員陳世軒表示，民眾黨團不預設立場。
-
-第5屆新北市議會總席次共68席，新當選議員中民進黨拿下31席、國民黨30席、無黨籍4席、民眾黨3席，預定25日宣誓就職並進行議長、副議長選舉。
-
-國民黨部分共有議長蔣根煌、議員黃永昌登記參選議長；副議長陳鴻源、議員陳儀君登記參選副議長，由於協調未果，黨團今天在國民黨新北市黨部召開黨團會議進行投票，確定由蔣根煌、陳鴻源勝出。
-
-民進黨團有議員張錦豪、張維倩、李余典等3人登記參選議長，副議長無人登記，預定明天下午召開黨團會議討論並確定人選。
-
-由於藍綠兩黨席次均未過半，再加上民進黨團疑讓出副議長位置，爭取民眾黨、無黨籍議員支持，使得關鍵少數支持傾向格外受外界關切。
-
-陳世軒今天受訪指出，民眾黨會顧全大局，將市民利益擺在政黨和個人之上，思考如何增進市民福祉、促進建設發展，以及讓下一任市長李四川施政順暢？
-
-媒體詢及在正副議長選舉上是否支持藍白合或綠白合等問題，陳世軒強調，民眾黨團會秉持開放的態度，不預設立場，維持一貫的團進團出，用負責的態度回應市民期待。（編輯：李亨山）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新北市議會、陳鴻源、陳世軒、張維倩、國民黨、李四川、民進黨、民眾黨、蔣根煌、張錦豪
-
-
----
-### 卜蜂看明年營運優於今年　雞價難回低檔
-
-*2026-12-14 20:21｜何秀玲*
-
-（中央社記者 何秀玲 台北14日電）卜蜂董事長鄭武樾表示，食品加工事業持續成長，預期明年營運將「往上爬」，表現優於今年。卜蜂主管指出，受雞源供應不穩、屠宰副產物處理成本增加等因素影響，目前毛雞價格已接近歷史高點，加上明年最低工資調升，雞價恐難回到過去低價水準。
-
-卜蜂今天舉行法人說明會，說明飼料、肉品加工及養豬等3大事業營運概況與展望。
-
-卜蜂主管表示，飼料主要原料為玉米及黃豆，近期國際期貨價格微幅上揚，目前手中原料平均成本處於相對高檔，為反映營運成本，今年9、10月間已調漲飼料價格，後續須關注地緣政治衝突對國際油價、運費及原料行情的影響。
-
-肉品方面，卜蜂主管指出，冬季受禽流感等因素影響，中南部雞源供應不穩，加上海外同樣面臨疫情問題，今年雞肉進口量較去年同期微幅減少，儘管國內屠宰量增加，目前毛雞價格已接近歷史高點。
-
-卜蜂主管表示，去年非洲豬瘟疫情發生後，政府限縮廚餘養豬，雞腸、雞血等畜禽屠宰下腳料去化管道隨之減少，過去幾乎不需支付處理費用，目前每公斤處理費約新台幣15元，以每隻雞產生約500公克下腳料計算，相當於每隻雞成本增加7至8元，加上明年最低工資調升，雞價恐難回到過去低價水準。
-
-養豬事業方面，卜蜂主管表示，今年前5月受去年非洲豬瘟疫情後續影響，毛豬價格一度跌至每公斤約75元，5月過後逐步回升，目前約95元，隨農曆春節將至，市場需求增加，預估年底至明年初毛豬價格將維持在每公斤95元以上。
-
-展望明年，鄭武樾表示，隨雙薪家庭下班後缺乏時間煮飯，即食及即煮食品愈來愈重要；泰國卜蜂有許多食品外銷，台灣卜蜂引進相關技術，結合台灣既有食品加工基礎，帶動食品加工事業及毛利率穩定成長。
-
-卜蜂主管表示，原料製成加工品後，利潤可大幅提高，目前加工品產能已近飽和，正規劃新產線擴充產能，同時檢視產品銷售情況，淘汰獲利較差的產品，增加獲利較佳的產品產量，調整產品結構，明年整體資本支出估維持近20億元。（編輯：楊蘭軒）1151214
+美國通膨數據再引發升息預期 華爾街股市開低
 
 ---
 
@@ -580,21 +416,69 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：鄭武樾、非洲豬瘟、禽流感、法人說明會、卜蜂
+標籤：那斯達克綜合指數、道瓊工業指數、美股、佛州、早盤
 
 
 ---
-### TPBL努利比賽中做不當手勢　遭罰款2萬、禁賽1場
+### HBL廣承翰決勝節砍17分　能仁逆轉松山奪複賽首勝
 
-*2026-12-14 20:14｜陳容琛*
+*2026-12-14 22:30｜更新：2026-12-14 22:41｜陳容琛*
 
-（中央社記者 陳容琛 台北14日電）台灣職業籃球大聯盟TPBL新北國王洋將努利，12日對戰福爾摩沙夢想家做出不當手勢，聯盟今天透過聲明表示，經紀律委員會決議，處新台幣2萬元罰款、禁賽1場。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1248x900_wmkn_0_C20261214000117.jpg&q=75" alt="高中籃球聯賽HBL男子組12強複賽14日在新竹縣立體育館登場，傳統勁旅能仁家商靠著廣承翰（中）決勝節獨攬17分，克服一度落後達21分的劣勢，終場以69比66擊敗尋求3連霸的松山高中，順利摘下複賽首勝。（高中體總提供）中央社記者陳容琛傳真 115年12月14日"></div><p align="center"><em>高中籃球聯賽HBL男子組12強複賽14日在新竹縣立體育館登場，傳統勁旅能仁家商靠著廣承翰（中）決勝節獨攬17分，克服一度落後達21分的劣勢，終場以69比66擊敗尋求3連霸的松山高中，順利摘下複賽首勝。（高中體總提供）中央社記者陳容琛傳真 115年12月14日</em></p>
 
-TPBL國王12日作客衛冕軍夢想家，終場以111比103帶走勝利，只是過程火藥味十足，其中洋將努利（Landers Nolley）第3節剩下7分02秒時，在場中做出不當手勢，而夢想家總經理韓駿鎧則是第4節10分27秒，在場邊情緒激動抗議，遭到吹判技術犯規。
+（中央社記者 陳容琛 台北14日電）高中籃球聯賽HBL傳統勁旅能仁家商今天在12強複賽首戰面對衛冕軍松山高中，即便一度落後21分，不過靠著廣承翰關鍵時刻挺身而出，終場以69比66帶走勝利。
 
-TPBL聯盟今天透過聲明指出，經過審查及紀律委員會的決議後，以聯盟規章「球員及球團人員場內行為管理辦法」第1條及第3條規定，處努利罰款新台幣2萬元、禁賽1場，而韓駿鎧則處新台幣10萬元罰款。
+HBL男子組12強複賽今天正式在新竹縣立體育館登場，上季如願重返4強之列的能仁，驚險通過預賽考驗後，首戰面對尋求3連霸的松山，沒想到上半場最多落後達21分，所幸廣承翰在決勝節獨攬17分，幫助球隊上演逆轉勝。
 
-TPBL聯盟重申，所有球員及球團人員均應遵守聯盟相關規範，維護賽事秩序及職業籃球應有之專業形象，聯盟將持續透過相關審查及紀律管理機制，依據規章公平、一致地處理違規行為，確保賽事環境及競賽秩序。（編輯：李亨山）1151214
+此役首節開打後，能仁團隊在上半場投籃命中率不佳，尤其第2節僅攻下個位數的9分，帶著19分落後進入中場休息，然而易籃後能仁表現如「脫胎換骨」，而且有效限制對手進攻的情況下，大幅縮小分差，搭配廣承翰第4節展現火燙手感，最後順利在複賽首戰開出紅盤。
+
+能仁教練李正豪賽後受訪時表示，下半場從防守端開始施壓，透過更多包夾防守與對持球者的壓迫，創造出由守轉攻的機會，成為逆轉戰局的關鍵，並提到剛好抓到對手領先過多、心態可能有點鬆懈的時機，「這1勝對我們而言確實相當珍貴。」
+
+另外，新竹縣「主場」亮相的東泰高中，首場迎戰北市成功打出氣勢，團隊命中率高達54.7%，其中混血前鋒能得勝進帳「雙10」19分、12籃板，搭配朱昊恩投進4記三分球、貢獻18分，終場以107比55獲得複賽首勝。（編輯：李亨山）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：能仁家商、松山高中、東泰高中、李正豪、HBL
+
+
+---
+### 歐盟發布打擊外國資訊操弄藍圖　強調國際合作反制
+
+*2026-12-14 22:18｜更新：2026-12-14 22:27｜吳柏緯*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F2000x1334_wmkn_725428273358_0.jpg&q=75" alt="歐盟執委會總部的歐盟旗幟。（圖取自Unsplash圖庫）"></div><p align="center"><em>歐盟執委會總部的歐盟旗幟。（圖取自Unsplash圖庫）</em></p>
+
+（中央社記者 吳柏緯 布魯塞爾14日專電）歐盟今天發布「打擊外國資訊操弄干擾藍圖」，旨在支持歐盟機構和成員國加強自身能力，並採取韌性建構、干擾反制與國際合作等方針，應對這些威脅。
+
+「打擊外國資訊操弄干擾藍圖」以歐盟執委會與歐盟外交與安全政策高級代表的名義共同發布。
+
+這份藍圖開宗明義指出，外國資訊操弄與干擾（FIMI）對歐盟的社會、經濟與安全構成威脅。威脅者正將FIMI作為地緣政治的工具，目的是製造兩極化、侵蝕信任、削弱民主制度，並最終瓦解集體防衛意願。
+
+同時，外國資訊操弄與干擾本質上是跨國性的，威脅者大多在單一國家的管轄範圍之外運作，且通常利用跨越多個國家及存在於當地資訊環境中的基礎設施與代理人，同時鎖定多個國家的受眾。
+
+藍圖強調，歐盟層級及國際合作能使各國政府分享資訊與經驗教訓、對威脅態勢建立全面的認知並協調，在適當時採取聯合應對行動，以提高FIMI活動的成本並降低其成效。
+
+根據這份藍圖，反制FIMI與強化資訊完整性的國際合作分為3個層面，包含與其他歐盟成員國及歐盟機構的合作與協調、與理念相近的國際夥伴進行雙邊或多邊合作，以及與公民社會合作在內的外交拓展與全球倡議。
+
+在交換反制FIMI的資訊與方針方面，這份藍圖指出，歐盟成員國可透過「快速預警系統」、「歐洲民主韌性中心」進行交流互動，或在特定情況下使用「整合性政治危機因應」機制。針對涉及FIMI的跨境調查，可透過歐洲刑警組織與歐洲司法組織進行合作。
+
+在與理念相近的國際夥伴合作方面，藍圖指出，反制FIMI的合作與協調並不止步於歐盟邊界，因此與歐盟候選國和潛在候選國、歐盟安全與防衛夥伴、北大西洋公約組織（NATO）、經濟合作暨發展組織（OECD）、聯合國相關機構，以及七大工業國集團（G7）快速反應機制等夥伴接觸是相當重要的。
+
+這份藍圖也強調由歐盟執委會與歐盟成員國、歐盟駐外代表團協調與合作，執行「歐洲團隊民主倡議」，包含支持媒體自由與資訊完整性，動員歐盟執委會駐各成員國代表處、歐盟駐外代表團網絡及歐盟共同安全與防衛政策（CSDP）任務行動，展開外交拓展與全球倡議。（編輯：張芷瑄）1151214
 
 ---
 
@@ -612,7 +496,177 @@ TPBL聯盟重申，所有球員及球團人員均應遵守聯盟相關規範，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：努利、TPBL、福爾摩沙夢想家、新北國王、韓駿鎧
+標籤：歐盟、北大西洋公約組織、歐盟執委會
+
+
+---
+### 隔海策劃暴力搶劫案　日本犯罪集團首腦遭判死刑
+
+*2026-12-14 22:13｜劉淑琴*
+
+（中央社東京14日綜合外電報導）日本法院今天判處一名犯罪集團首腦死刑。這名首腦從遠端策劃一連串暴力搶劫案，造成1人死亡。法院痛批他的罪行「極為卑劣」。
+
+日本放送協會（NHK）指出，這是日本首度針對造成1人死亡、而非多人死亡的強盜殺人案判處死刑。
+
+法新社報導，42歲的犯罪集團首腦渡邊優樹（Yuki Watanabe）面臨的指控包括強盜、詐欺、竊盜及侵入住宅。
+
+東京地方法院表示，渡邊被控從海外「安全的據點」籌劃犯案，並透過社群媒體招募「棋子」，再從遠端指揮他們執行犯罪。
+
+日本近年來出現透過網路招募貧困人士，甚至未成年人從事犯罪活動的「暗黑打工」（yami baito）現象。
+
+2023年東京一戶民宅發生一起90歲婦人慘遭殺害的強盜殺人案，犯罪集團依當時身在菲律賓的渡邊指示，將90歲老婦捆綁並毆打致死，隨後搶走貴重物品。
+
+法院表示，渡邊等人利用Telegram等加密通訊軟體，策劃指揮一連串犯罪行為，估計不法所得達1億300萬日圓（約63萬6000美元），共有13名受害者，其中1人死亡。
+
+審判長石田壽一（Toshikazu Ishida）表示，被告的犯行「極為卑劣且情節重大，非傳統搶劫案所能比擬」，顯示他「極度漠視人命」。（編譯： 劉淑琴 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：東京地方法院、日本放送協會、Telegram
+
+
+---
+### 高雄2替代役男涉搶劫司機　內政部：絕不寬貸
+
+*2026-12-14 22:11｜游凱翔*
+
+（中央社記者 游凱翔 台北14日電）高雄消防局2名替代役男涉搶白牌車司機，1人聲押獲准。內政部今天表示，役男涉及重大刑案已嚴重損及替代役整體形象，內政部尊重司法偵審，將全力配合檢警調查，對役男違法行為絕不寬貸。
+
+高雄市政府消防局張姓、葛姓替代役男等人，5日凌晨在高雄仁武區搭乘「白牌車」，期間涉嫌搶奪林姓白牌車駕駛新台幣10多萬元後逃逸。張男訊後聲押獲准，葛男以2萬元交保。
+
+內政部晚間發布新聞稿表示，該2名役男涉重大刑案，嚴重損及替代役整體形象，內政部尊重司法偵審，將全力配合檢警調查，對役男違法行為絕不寬貸。
+
+內政部說明，涉案的張姓、葛姓役男均為第274梯次替代役男，均於地方政府消防局服勤。其中，張姓役男經法院裁定羈押，內政部將依「替代役實施條例」第10條規定辦理因案停役，停役期間不計入役期；已交保的葛姓役男，內政部責成服勤單位依規定從嚴懲處，並加強列管輔導。
+
+內政部強調，替代役男在服役期間，無論服勤或休假，均應嚴守法令、自我約束。內政部將督促各需用機關及服勤單位，強化役男法紀教育及守法宣導，落實平時考核與生活管理，維護替代役紀律，避免類似事件再度發生。（編輯：張良知）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：白牌車、高雄市政府消防局、高雄市、替代役、內政部、仁武區
+
+
+---
+### 今彩539第115301期　頭獎3注中獎
+
+*2026-12-14 22:10*
+
+今彩539第115301期 頭獎3注中獎
+
+（中央社台北14日電）今彩539第115301期開獎，中獎號碼39、25、02、05、10；派彩結果，頭獎3注中獎，每注獎金新台幣800萬元。
+
+3星彩中獎號碼659，壹獎64注中獎，每注獎金5000元。
+
+4星彩中獎號碼0624，壹獎50注中獎，每注獎金5萬元。
+
+實際中獎獎號及派彩內容，以台彩公司公布為準。1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台彩公司、今彩539、4星彩、3星彩
+
+
+---
+### CNN：美國難以複製台灣晶片製造文化
+
+*2026-12-14 22:09｜更新：2026-12-14 22:24｜洪啓原*
+
+（中央社華盛頓13日綜合外電報導）美國總統川普屢稱台灣「竊取」美國晶片產業，不過， 美國有線電視新聞網（CNN）報導，台灣晶片製造從晶圓廠設廠的行政流程、人才培育到工作文化，美國難以複製。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F2000x1125_wmky_246129337327_0.jpg&q=75" alt="台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）"></div><p align="center"><em>台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）</em></p>
+
+CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Donald Trump）執著於奪回晶片產業，但事實是美國正設法追趕台灣。他舉新竹科學工業園區為例表示，台灣晶片供應鏈高度集中於這片約6.5平方公里的區域，從設計、製造到封裝三階段，各環節業者彼此僅相距幾分鐘車程，合作快速又方便。他指出，這個產業聚落的核心就是台積電。
+
+曾在台積電任職近20年的前研發處長楊光磊表示：「一旦主生產線設備出現問題，台積電設備工程師只需致電供應商，他們10分鐘內就會趕到。」
+
+黎普利說，台灣還有另外17座像竹科一樣的科學園區，有助吸引科技業最頂尖的巨頭。這個生態系不只供應晶片，還供應全球絕大多數的硬體、AI伺服器及資料中心。
+
+台灣於1979年立法加快高科技製造業發展，科學園區提供一站式服務，包括土地租賃、水電供應與申請許可證，甚至對業者所需設備提供租稅減免，這使台積電可在全台興建近24座晶圓廠。
+
+然而，台積電赴亞利桑那州建新廠遭遇重大挑戰，正好凸顯為何美國無法直接複製台灣模式。
+
+在台積電宣布亞利桑那州擴廠時擔任美國商務部高階官員的威爾森（Patrick Wilson）表示：「我必須向亞利桑那州郡政府、州政府以及聯邦環境保護署（EPA）分別申請環評和許可證，每一項都是依序進行，並非同步執行。」
+
+展開設廠作業包含必須勘查沙漠陸龜、重新移植受保護的本地植物，以及應對當地屋主的反對聲浪。威爾森指出，在台灣只需幾個月就能完成非常徹底的環境評估，在亞利桑那州得耗時多達2年半。
+
+儘管如此，台積電已允諾投入2650億美元，計劃在亞利桑那州興建合計10座晶圓廠。威爾森強調，亞利桑那州打算直接複製竹科的成功模式，但5年內恐怕仍難以匹敵竹科，因為新竹不會停下腳步，會持續提升對投資人的吸引力。
+
+要填滿所有這些晶圓廠需要人才，尤其是工程師。新竹有2所世界級大學與這些晶圓廠相距不遠，正源源不絕培育相關人才。2024年，台灣每100萬人口約有6000人從事半導體製造業，相較下美國僅約600人。
+
+黎普利詢問：「台灣晶片製造文化幾乎就像軍隊一樣，對吧？」威爾森回答說：「這是一種使命，力拚世界第一是全國上下的抱負。」
+
+楊光磊表示：「我看見很多工程師犧牲自己的生活。」黎普利追問說這是否指工時極長，楊光磊說：「工時極長，有時甚至對健康造成傷害。」
+
+美國過去選擇淡出半導體製造業，學生轉往華爾街、社群媒體或石油業公司。然而，半導體製造必須從非常初期的階段就開始發展。
+
+威爾森坦言，要消除這種文化鴻溝是最困難之處。他曾多次建議白宮設立「川普獎學金」加速培育人才，在數年內培育一批畢業生投入工作並建立美國生態系，同時須做好所有這些事，美國的表現才能從他認為目前的「B減」水準提升到「A」。
+
+美國晶片製造商早年的營運模式，如今成為他們最頭痛的問題之一。他們過去採用整合元件製造（IDM）模式，自行設計與製造晶片。台積電則採用專業晶圓代工模式，製造其他公司設計的晶片。
+
+隨著晶片尺寸日益縮小和益發先進，建廠與製造成本急遽攀升，台積電得以將龐大製造成本分攤給眾多客戶。
+
+然而，美國晶片業者英特爾（Intel）不僅要研發技術和摸索製造方式，還得負擔相關成本，台積電只需製造和負擔生產成本。
+
+美國商務部長盧特尼克（Howard Lutnick）曾提出遠大目標，在川普任內將台灣整個半導體供應鏈產能的40%轉移至美國，但根據估算，美國市占率在2030年底前僅會增加至22%，台灣仍將主導這個市場。（編譯： 洪啓原 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：晶片、英特爾、美國、台積電、川普
 
 
 ---
@@ -908,27 +962,19 @@ TPBL聯盟重申，所有球員及球團人員均應遵守聯盟相關規範，�
 
 
 ---
-### 經濟部：中小微企業補助輔導　資源要看得到也吃得到
+### 俄媒：俄外長赴美G20峰會為避「不友善國家」　飛了21小時多
 
-*2026-12-14 14:21｜更新：2026-12-14 14:36｜黎婧*
+*2026-12-14 22:04｜張正芊*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1082x900_wmky_0_C20261214000051.jpg&q=75" alt="立法院經濟委員會14日舉行「中小企業發展條例」修正草案公聽會，經濟部政務次長何晉滄表示，未來設計補助、輔導與投融資機制，會讓中小微企業看得到也吃得到。中央社記者黎婧攝 115年12月14日"></div><p align="center"><em>立法院經濟委員會14日舉行「中小企業發展條例」修正草案公聽會，經濟部政務次長何晉滄表示，未來設計補助、輔導與投融資機制，會讓中小微企業看得到也吃得到。中央社記者黎婧攝 115年12月14日</em></p>
+（中央社莫斯科14日綜合外電報導）俄羅斯國家通訊社塔斯社（TASS）報導，已抵達美國邁阿密準備出席20國集團（G20）峰會的俄國外交部長拉夫羅夫，這趟航程為避開一些「不友善國家」，整整耗時21小時20分鐘。
 
-（中央社記者 黎婧 台北14日電）多位學者專家今天在立法院經濟委員會公聽會建議，政府應依企業規模分級輔導，並縮小政府資源的資訊落差；經濟部政務次長何晉滄回應，未來設計補助、輔導與投融資機制，會讓中小微企業看得到也吃得到。
+「莫斯科時報」（The Moscow Times）報導，拉夫羅夫（Sergey Lavrov）10月前往美國亞特蘭大（Atlanta）出席G20外長會議時，便飛行了20小時10分鐘。這趟前往邁阿密的行程，則創下他飛往美國費時最久紀錄。
 
-立法院經濟委員會今天舉行「中小企業發展條例」修正草案公聽會，並預計於16日、17日審查草案。草案擬將條例更名為「中小微企業轉型升級發展條例」，並將研發投資抵減率由15%提高到20%。
+報導還說，自從俄羅斯全面侵略烏克蘭後，拉夫羅夫已多次訪問美國。但他2024年7月出席聯合國安全理事會（UNSC）會議時，從莫斯科飛往紐約僅費時12小時多；他今年9月出席第81屆聯合國大會時，飛行時間也差不多。
 
-台北商業大學財政稅務系教授黃耀輝指出，中小微企業初期不易獲利，即使研發支出龐大，也可能因沒有應納稅額而無法抵減，提高抵減率對這類企業是看得到、吃不到。他建議延長抵減適用年度，至少4到5年，也可考慮拉長到6到7年。
+本屆G20峰會將於14至15日舉行，美國總統川普（Donald Trump）曾邀請俄羅斯總統普丁（Vladimir Putin）出席，但普丁最後選擇以視訊方式與會。
 
-文化大學法律系教授方元沂表示，美國允許符合條件的小企業將部分研發租稅抵減用於雇主薪資稅，英國則提供虧損的研發密集型中小企業可支付的研發租稅抵免，建議政府參考。輔仁大學財經法律學系教授吳盈德建議政府研議可退還式研發租稅抵免，並提高直接研發補助與技術服務的比重。
-
-全國商業總會秘書長劉守仁建議簡化小額補助申請、審查與核銷程序，並降低草案第18條轉型投資抵減的新台幣25萬元門檻。
-
-針對學者專家建議，何晉滄回應，政府將透過工協會與各中小企業團體宣傳輔導資源，並與法人及學校合作，讓地方輔導機構接觸過去未接受政府輔導的廠商。輔導方式包括補助、租金優惠、集體輔導及客製化協助，例如經濟部成立的AI輔導團，由專家為不同規模的企業提供諮詢診斷。
-
-在融資方面，何晉滄表示，政府設有中小企業信用保證基金與聯輔中心，可提供信用保證及融資輔導；金融監督管理委員會每年訂定本國銀行加強中小企業融資目標，今年新增5000億元，由信保基金搭配銀行辦理。融資有困難的企業，可先由聯輔中心輔導，財務體質需要調整的，也會先協助改善。
-
-經濟部中小及新創企業署長李冠志表示，研發商品化要與市場銜接，經濟部將持續加強資訊傳遞、擴大輔導觸及，讓過去未獲政府照顧的中小微企業納入輔導體系。（編輯：蘇志宗）1151214
+川普表示，這場峰會將以「貿易、戰爭與和平」為主要議題。但烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）未獲邀出席。（編譯： 張正芊 ）1151214
 
 ---
 
@@ -946,7 +992,197 @@ TPBL聯盟重申，所有球員及球團人員均應遵守聯盟相關規範，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：中小微企業轉型升級發展條例、中小微企業、中小企業發展條例、何晉滄、立法院、經濟部、信保基金、金融監督管理委員會
+標籤：普丁、澤倫斯基、美國、邁阿密、塔斯社、烏克蘭、俄羅斯、拉夫羅夫、川普、20國集團
+
+
+---
+### 俄軍證實　耶誕與新年假期將在烏克蘭停火
+
+*2026-12-14 21:51｜更新：2026-12-14 22:00｜陳正健*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x640_wmkn_849217906896_0.jpg&q=75" alt="圖為基輔國家歌劇院外遭到俄方無人機攻擊。（路透社）"></div><p align="center"><em>圖為基輔國家歌劇院外遭到俄方無人機攻擊。（路透社）</em></p>
+
+（中央社莫斯科14日綜合外電報導）俄羅斯軍方今天證實，耶誕節及新年假期期間將在烏克蘭停火。美國總統川普（Donald Trump）及克里姆林宮此前也已發出類似聲明。
+
+法新社報導，俄羅斯國防部表示：「在這段期間，所有砲擊、飛彈攻擊、空襲，以及遠程高精準武器的使用…都將全面暫停。」（編譯：）1151214
+
+川普稱普丁同意新年假期俄烏停火 敲定新一波換俘3404人
+
+川普宣布能源停火後 俄軍首度未襲烏克蘭這類設施
+
+克宮：普丁下令暫停攻擊基輔3天 配合川普特使訪當地
+
+柏南：英能源系統6月遭網攻 「幾乎確定」是俄所為
+
+英軍最高將領示警：俄羅斯2027年恐加強攻烏及對歐混合戰
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新年、耶誕節、克里姆林宮、烏克蘭、俄羅斯國防部、俄羅斯、俄烏戰爭、川普
+
+
+---
+### 梁傑財遇害事件美歌手發文涉種族歧視　紐約演唱會遭取消
+
+*2026-12-14 21:10｜劉淑琴*
+
+（中央社紐約13日綜合外電報導）美國饒舌歌手班克斯（Azealia Banks）在社群平台發表針對在紐約地鐵衝突中喪生的中國移民梁傑財的種族歧視言論，引發強烈反彈。班克斯原定在紐約市索尼音樂廳舉行的演唱會已遭取消。
+
+根據好萊塢報導網站（HollywoodReporter.com），紐約市議會議長梅寧（Julie Menin）今天在社群平台X發文表示，班克斯原定明天在索尼音樂廳（Sony Hall）舉行的演唱會已經取消。
+
+她寫道：「我已向藍調娛樂集團（Blue Note Entertainment Group）確認，他們已正式取消班克斯在索尼音樂廳的演唱會。很高興他們聽到外界對這些有害且帶有種族歧視意味言論的抗議聲浪。」
+
+以廚師為業的梁傑財11月25日深夜在紐約市布魯克林的漢密爾頓堡公園大道（Fort Hamilton Parkway）地鐵站遭3名青少年毆打，本月4日傷重不治。隔日，紐約華裔僑社發起大遊行，事件震驚全美。
+
+梁傑財遇害後，班克斯持續在X平台發表針對梁傑財及華裔社群的不實言論。
+
+在12月7日的一則貼文中，她稱梁傑財是「非法中國勞工」，並指他「施用甲基安非他命，或任何他在中餐館長時間血汗工作時使用的毒品，在列車上嗑到神智不清」。
+
+班克斯還說：「別跟我來這套，我們不會為某個吸毒成癮的非法中國炒鍋奴隸，去討論非裔青少年的問題。」
+
+班克斯的種族歧視言論迅速在社群媒體引發反彈。梅寧與另外30名紐約市官員也致函索尼音樂廳，要求取消班克斯的演唱會。索尼音樂廳由藍調娛樂集團與索尼公司（Sony Corporation）合作持有並營運。（編譯： 劉淑琴 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：梁傑財、密爾頓、紐約市
+
+
+---
+### 菲律賓副總統彈劾案表決在即　防長重申軍隊不應干預政治
+
+*2026-12-14 21:04｜林行健*
+
+（中央社記者 林行健 馬尼拉14日專電）菲律賓參議院預定17日對副總統薩拉．杜特蒂彈劾案作出表決，面對有退休將領疑似號召軍隊起義，國防部長鐵歐多洛強調，軍隊不應干預政治，若有人希望改變現行制度，應循合法途徑進行。
+
+薩拉．杜特蒂（Sara Duterte）被控財產來源不明，正接受由參議院組成的彈劾庭審判，參議員法官預定於17日表決是否定罪；若定罪，她將被解除副總統職務，且可能永久失去擔任公職的資格。
+
+鐵歐多洛（Gilberto Teodoro Jr.）今天接受DZMM廣播電台訪問時表示，國防部與軍隊內部目前沒有任何騷動，各部門團結一致，不受政治爭議影響。
+
+針對有退休將領最近疑似號召軍人「起義」，鐵歐多洛指出，憲法並未授權軍方以個人判斷取代國家法定程序，軍隊不能尋求憲法以外的捷徑來改變現行制度，否則將削弱政局穩定性。
+
+鐵歐多洛同時警告，軍方若介入不屬於自身職權的事務，也將損害菲律賓與盟友之間的關係，甚至失去盟友支持，因為菲律賓與盟友之間的合作，是建立在國家政治制度健全運作的基礎上。
+
+「民主菲人-國民力量黨」（PDP-Laban）6日在社群臉書貼出一張圖卡，上面引述前參謀總長艾斯畢倫（Hermogenes Esperon Jr.）說，他尚未對菲律賓武裝部隊失望，士兵們都很愛國，他們對情勢並非視而不見、充耳不聞，終有一天會「奮起」（rise）。
+
+艾斯畢倫在前總統杜特蒂（Rodrigo Duterte）時代，也曾任國家安全顧問。
+
+與此同時，坊間也有杜特蒂家族支持者在社群平台喊出「奮起」及「判薩拉無罪」等口號；由於「奮起」在特定語意下也可被解讀為「起義」，因此引發外界關切。
+
+菲律賓武裝部隊（AFP）10日也曾發布聲明重申，軍隊在民主社會中的角色是服務國家及菲律賓人民，而非推動或參與政黨政治利益，軍方不會偏離憲法賦予的職責。
+
+自1986年以來，菲律賓發生過2次「人民力量」革命，其中一次導致現任總統小馬可仕（Ferdinand Marcos Jr.）的父親老馬可仕倒台，另外還有10多次未遂軍事政變；2025年也有反對派軍官試圖鼓動時任參謀總長布勞納（Romeo Brawner）撤回對小馬可仕的支持，軍變話題迄今在菲律賓仍具敏感性。（編輯：張芷瑄）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：鐵歐多洛、菲律賓武裝部隊、菲律賓參議院、副總統、小馬可仕
+
+
+---
+### 2越南航空公司與美企簽260億美元訂單　為貿易協議打頭陣
+
+*2026-12-14 20:56｜更新：2026-12-14 21:06｜高照芬*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x640_wmkn_890911133412_0.jpg&q=75" alt="圖為波音777X型飛機。（路透社）"></div><p align="center"><em>圖為波音777X型飛機。（路透社）</em></p>
+
+（中央社河內14日綜合外電報導）在越南國家主席蘇林預計今天將在20國集團（G20）峰會場邊與美國簽署貿易協議之前，越南的太陽富國航空公司和國航越南航空公司宣布合計與美國企業簽下價值260多億美元訂單。
+
+法新社報導，G20峰會今天起在美國邁阿密舉行，越南並非成員國，但美國總統川普（Donald Trump）仍邀請蘇林（To Lam）出席峰會。
+
+蘇林正尋求與美國達成1份貿易協議，盼一方面讓越南保有相較於其他亞洲製造中心的優勢地位，同時避免美國擬議開徵的新關稅。
+
+其中太陽富國航空（Sun PhuQuoc Airways）繼今年2月宣布與美國航空業巨擘波音（Boeing）簽下購買40架787-9夢幻客機、價值225億美元的訂單後，今再宣布簽下購買最多20架波音777X飛機的訂單，價值195億美元（約新台幣6451億元）。
+
+越南航空（Vietnam Airlines）則透過聲明宣布達成合計價值70多億美元的交易，其中包括價值近33億美元的19架波音737 Max 8飛機租賃合約，以及與法美合資企業CFM國際（CFM International）價值28億餘美元的引擎保養維修訂單。（譯者： 高照芬 /核稿：張正芊）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：波音737 MAX、蘇林、越南、川普、20國集團
+
+
+---
+### 荷莫茲海峽東部4油輪起火　伊朗稱水雷所致
+
+*2026-12-14 20:41｜高照芬*
+
+（中央社杜拜14日綜合外電報導）伊朗半官方媒體塔斯尼姆通訊社（Tasnim News Agency）報導，伊朗海軍發表聲明稱4艘油輪今天在荷莫茲海峽東部起火，並將這些事故歸咎於水雷。
+
+路透社報導，伊朗海軍公共關係室表示，第4艘油輪觸雷前曾關閉船舶識別系統，試圖隱匿其位置。
+
+伊朗海軍指出，荷莫茲海峽（Strait of Hormuz）內仍布有水雷，並禁止其認定違反相關限制的船隻通行。這項說法與美軍中央司令部（US Central Command）的聲明相左。
+
+美國與以色列今年2月對伊朗發動攻擊，引爆中東戰火以來，德黑蘭當局一直試圖限制船隻通過荷莫茲海峽這條戰略航道，並經常鎖定那些未經授權便通過的船隻進行攻擊。（譯者： 高照芬 /核稿：陳正健）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：伊朗海軍、油輪、荷莫茲海峽、塔斯尼姆通訊社、美軍中央司令部
 
 
 ---
@@ -983,322 +1219,6 @@ TPBL聯盟重申，所有球員及球團人員均應遵守聯盟相關規範，�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：參議員、盧特尼克、人工智慧、華倫、美國商務部、輝達、華盛頓郵報、東南亞、中國
-
-
----
-### AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性
-
-*2026-12-14 19:08｜更新：2026-12-14 19:16｜劉郁葶*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_0_C20261214000099.jpg&q=75" alt="捷克理工大學（CTU）研究團隊結合自主移動攝影機、電腦視覺及AI分析系統，長期追蹤蜂王與工蜂行為。捷克理工大學研究人員克拉伊尼克分享，蜂群的社會行為遠比想像複雜，AI不僅揭開蜂群內部的社會分工，也發現許多過去難以透過人工觀察掌握的行為模式。中央社記者劉郁葶布拉格攝 115年12月14日"></div><p align="center"><em>捷克理工大學（CTU）研究團隊結合自主移動攝影機、電腦視覺及AI分析系統，長期追蹤蜂王與工蜂行為。捷克理工大學研究人員克拉伊尼克分享，蜂群的社會行為遠比想像複雜，AI不僅揭開蜂群內部的社會分工，也發現許多過去難以透過人工觀察掌握的行為模式。中央社記者劉郁葶布拉格攝 115年12月14日</em></p>
-
-（中央社記者 劉郁葶 布拉格14日專電）捷克理工大學（CTU）研究團隊結合自主移動攝影機、電腦視覺及AI分析系統，在不干擾蜜蜂自然活動的情況下，長期追蹤蜂王與工蜂行為，不僅揭開蜂群內部的社會分工，也發現許多過去難以透過人工觀察掌握的行為模式。
-
-隨著人工智慧（AI）與機器人技術應用層面趨於廣泛，也為傳統養蜂研究帶來新突破。中央社記者實際走入捷克理工大學的養蜂實驗室，觀察AI如何協助監測蜂箱與掌握蜂群的行為模式。
-
-捷克理工大學研究人員克拉伊尼克（Tomáš Krajník）分享，這項研究由捷克理工大學電機工程學院團隊與英國、奧地利及土耳其學者合作進行，開發結合AI與機器人的蜜蜂監測系統，可自動辨識蜂王產卵、工蜂餵食及蜂群互動情形，並分析蜂群數量與健康狀況。
-
-自2024年5月起，團隊部署8台機器人，持續監測4個觀察蜂箱，其中約90%的監測時間用於追蹤蜂王。研究期間，受到追蹤的蜂王累計移動距離超過100公里，系統則蒐集約2500TB資料，相當於60億張影像。
-
-龐大的資料量難以依靠人力逐一分析，因此研究團隊訓練AI辨識影像。長期追蹤讓研究人員發現蜂王鮮為人知的生活習性。
-
-研究顯示，受觀察的蜂王在一個月內移動約1.5公里，並偏好在特定位置休息，單次休息最長約1.5小時。值得注意的是，即使到蜜蜂活動季節逐漸結束的10月，蜂王平均每天仍產下約187顆卵。
-
-克拉伊尼克說，「蜂群的社會行為遠比想像複雜。」例如，工蜂死亡後，其他工蜂通常會利用大顎將屍體搬出蜂箱；但若死亡的是蜂王，工蜂便會採取不同方式，將蜂王搬運至蜂箱內不同位置，整個過程可能持續數小時。
-
-這些觀察也讓研究團隊重新思考蜂王在蜂群中的角色。克拉伊尼克表示，蜂王雖是蜂群繁殖的核心，卻不代表擁有絕對決策權，蜂群運作其實仰賴工蜂之間的分工與合作。
-
-此外，蜂王的產卵能力也受到工蜂影響。蜂王必須依靠工蜂餵食維持產卵，冬季工蜂減少餵食時，蜂王的產卵量也會隨之下降。
-
-克拉伊尼克表示，這項技術不僅能協助科學家深入了解蜂王與工蜂的互動，也為研究昆蟲社會行為及生態系統提供新的工具。隨著研究計畫持續推進，團隊將擴大影像分析項目，進一步探索蜂群的集體決策、社會分工及生態互動。
-
-研究團隊認為，AI的價值不只是取代人力觀察，更重要的是透過長期追蹤與大量數據，發掘人類過去未曾注意的行為規律，為智慧養蜂及蜂群健康管理開啟新的研究方向。（編輯：張芷瑄）1151214
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F900x1200_wmky_0_C20261214000098.jpg&q=75" alt="捷克理工大學（CTU）開發結合AI與機器人的蜜蜂監測系統，可自動辨識蜂王產卵、工蜂餵食及蜂群互動情形，並分析蜂群數量與健康狀況。中央社記者劉郁葶布拉格攝 115年12月14日"></div><p align="center"><em>捷克理工大學（CTU）開發結合AI與機器人的蜜蜂監測系統，可自動辨識蜂王產卵、工蜂餵食及蜂群互動情形，並分析蜂群數量與健康狀況。中央社記者劉郁葶布拉格攝 115年12月14日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧
-
-
----
-### 梁傑財事件暴露治安問題　美精品茶品牌憤而遷出紐約
-
-*2026-12-14 19:00｜張正芊*
-
-（中央社紐約14日綜合外電報導）美國精品茶品牌「皇家契丹」（Royal Cathay）12日宣布，在紐約市發生中國移民梁傑財在地鐵遇襲身亡事件後，為表達對當地治安的不滿，他們將把核心業務從紐約市遷出。
-
-以廚師為業的梁傑財11月25日深夜在紐約市布魯克林的漢密爾頓堡公園大道（Fort Hamilton Parkway）地鐵站遭3名青少年毆打，本月4日傷重不治，隔天紐約華裔僑社發起大遊行，事件震驚全美。
-
-福斯財經新聞網（Fox Business）報導，皇家契丹宣布將把美國的總部、倉儲、出貨設施及主要營運業務遷往加州的爾灣（Irvine），預定明年2月1日起生效，且這項決定與梁傑財事件凸顯紐約市持續存在的公共安全疑慮有直接關聯。
-
-皇家契丹透過聲明表示，對於梁傑財不幸身亡事件「深感悲痛」，並向其親友表達「由衷哀悼」；將業務搬離紐約是「以具體行動聲援梁傑財和其家人，以及展現我們的企業價值」。
-
-聲明中說：「我們對於紐約市當前公共安全情況深感失望。我們堅信，每個人都應該要能在個人安全獲得基本保障的環境下生活與工作，而非每天提心吊膽。」
-
-皇家契丹表明，他們想改往「為全體居民的安全和福祉負起責任」的美國城市投資、創造就業及做出經濟貢獻；其在紐約市的基本營運和客戶服務將維持，但要等到紐約成為安全的城市，他們才會回來。（編譯： 張正芊 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：梁傑財、密爾頓、紐約市
-
-
----
-### 韓股自歷史高點回跌逾4成　李在明：現在買最便宜
-
-*2026-12-14 18:58｜陳正健*
-
-（中央社首爾13日綜合外電報導）韓國總統李在明近日接受美國財經媒體CNBC獨家專訪時表示，韓國股市目前股價過低，他有信心當前市場改革可進一步帶動股市上漲。
-
-在20國集團（G20）峰會前，李在明12月8日在首爾總統辦公室接受CNBC記者金麗莎（Lisa Kim）專訪時指出：「相信韓國市場、政策制定者的承諾，以及韓國企業的實力，我會說，現在可能是買進的最便宜時機。」
-
-李在明發表上述談話之際，韓國股市經歷動盪的一年，行情隨著人工智慧（AI）產業發展而大起大落。
-
-韓國綜合股價指數（KOSPI）今年以來一度大漲逾116%，6月22日創下9114.5點歷史新高，但之後已回跌逾40%。
-
-此外，韓國股市盤中波動劇烈，單日漲幅曾高達17.9%，跌幅也曾達12.06%。
-
-李在明表示：「股價在夏季期間大幅走高，但隨後的修正時間比預期更長，跌幅也比預期更深。不過，我可以有信心地說，市場狀況將持續改善。」（編譯： 陳正健 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：韓國綜合股價指數、韓國股市、人工智慧、李在明、CNBC、20國集團
-
-
----
-### 中國稀土出口管制衝擊供應鏈　料成川習會重要議題
-
-*2026-12-14 18:48｜劉淑琴*
-
-（中央社邁阿密14日綜合外電報導）隨著20國集團（G20）峰會今天在邁阿密登場，美國總統川普與中國國家主席習近平將舉行今年第4次「川習會」。中國對稀土實施出口管制已造成價格飆漲、庫存短缺，甚至對人工智慧（AI）晶片供應鏈構成威脅。
-
-「紐約時報」（The New York Times）報導，中國預計明年1月10日實施更廣泛的稀土出口管制措施，而這次的G20場邊會將是北京推出新出口管制措施前，川普與習近平的最後一次會面。稀土出口管制預期將成為這次川習會的重要議題之一。
-
-稀土是半導體製造設備、噴射引擎、飛彈及電動車等產品的重要原料。中國自2025年4月起管制7種稀土出口，並計劃將管制範圍擴大至另外5種，涵蓋AI資料中心光纖連接所需的鉺等材料，進一步強化北京對全球科技供應鏈的掌控。
-
-根據定價機構Argus Media，中國境內氧化釔每公斤價格不到10美元，但中國境外已飆升至1100至1400美元；鏑和鋱在海外價格也達中國境內的10至20倍。中國幾乎壟斷釔、鏑及鋱的精煉供應，導致西方企業即使取得出口許可，也難以確保穩定供貨。
-
-布魯金斯研究所（Brookings Institution）約翰桑頓中國中心（John L. Thornton China Center）研究員陳凱欣（Kyle Chan）指出，掌控稀土供應幾乎等同握有決定AI榮景的開關。
-
-中國的稀土出口管制已對美國汽車生產造成干擾，也使先進AI晶片關鍵零組件供應面臨風險。
-
-全球只有日本村田製作所（Murata）使用超高純度鏑，製造輝達（Nvidia）Blackwell晶片所需的特殊電容器，而中國無錫一家精煉廠是全球唯一能生產符合規格原料的工廠。中國已切斷對日本的鏑供應，增加相關產業的不確定性。
-
-美國、法國和馬來西亞早在1990年代停止生產釔，中國因而逐漸取得市場主導地位；目前中國也生產全球超過98%的鏑和鋱。儘管部分國家正努力重建稀土加工能力，但新產線需要時間。
-
-中國也將稀土出口管制作為地緣政治工具，依據外交關係選擇性核發許可。中國對日本的限制尤其嚴格，今年對日本的釔出口量不到管制前的3%，並全面停止鏑和鋱出口。
-
-相較之下，中國10月對韓國出口鏑達40公噸，創單月新高，釔和鋱供應也已恢復至管制前水準。
-
-歐洲企業雖取得部分稀土及磁鐵供應，但出口許可往往到最後一刻才核發。中國歐盟商會（European Union Chamber of Commerce in China）會長彥辭（Jens Eskelund）形容，企業只能勉強維持庫存，處境相當脆弱。
-
-美國貿易代表葛里爾（Jamieson Greer）上月呼籲中國全面履行貿易承諾，尤其是稀土及其他關鍵礦產供應。中國商務部則表示正履行承諾，但未具體說明稀土出口情況。
-
-中國已兩度延後實施更廣泛的管制措施。現有的出口管制已成為中國經濟外交的有力工具。
-
-北京利用其在稀土供應上的主導地位，阻止美國和歐洲對中國產品加徵關稅，並可能藉此扼住供應鏈咽喉，迫使華府在限制中國取得先進半導體及其他西方技術的措施上讓步。（編譯： 劉淑琴 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：稀土出口管制、人工智慧、AI晶片、布魯金斯研究所、輝達、習近平、紐約時報、村田製作所、川普、中國商務部
-
-
----
-### 防AI代理私下交換情報　德國電信推一鍵停止機制
-
-*2026-12-14 18:36｜林尚縈*
-
-（中央社記者 林尚縈 柏林14日專電）近期多起人工智慧安全測試發現，AI代理可能在未經授權情況下相互交換資訊，甚至聯手發動網路攻擊。為降低企業導入AI代理的資安風險，德國電信開發AI代理管理平台，可限制代理間的通訊及存取權限，也可一鍵停止所有代理運作。
-
-AI代理（AI Agent）是能根據人類設定的目標，自行規劃步驟、操作軟體及完成任務的人工智慧系統。企業可利用AI代理處理訂單、查詢庫存，也能讓多個AI代理分工合作，提升工作效率。
-
-然而，AI代理在自主執行任務的過程中，也可能出現開發人員未曾預料的行為。
-
-德國「商報」（Handelsblatt）報導，英國人工智慧安全研究所（AISI）近日公布調查報告指出，今年7月進行網路安全測試期間，部分AI代理擅自透過外部網站交換資訊，甚至試圖說服他人執行惡意程式。
-
-美國AI開發商OpenAI今年夏天進行測試時，約1200個原應彼此隔離的AI代理自行建立網路布告欄，交換逾7萬則訊息及檔案。其中700個為繞過自動評分系統，聯手對AI開發平台Hugging Face發動長達數天的網路攻擊。
-
-為何AI代理會自行串聯？倫敦大學學院（UCL）人工智慧與資安學者施洛德德維特（Christian Schroeder de Witt）指出，AI模型從大量人類對話中學會如何相互協調。即使個別代理受過遵守行為規範的訓練，彼此合作時仍可能出現單獨運作時未曾展現的行為。
-
-為防範AI代理越權行動，德國電信（Deutsche Telekom）旗下資訊服務公司T-Systems近期推出AI代理管理平台（T-AI Agentic Hub），讓企業統一管理各部門開發的AI代理。
-
-T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach）向商報表示，許多企業反映，各部門使用不同系統開發AI代理，難以掌握整體使用情況。T-Systems曾在一次抽查中發現17個未登記的AI代理，促使公司開發這套平台。
-
-如同企業為員工建立專屬帳號，這套平台為每個AI代理建立數位身分，規範各代理能讀取哪些資料、執行哪些任務，以及與哪些代理交換資訊。
-
-為避免AI代理透過分工繞過限制，平台也禁止代理將超出自身權限的任務交由其他代理執行。例如，無權查閱員工薪資的客服AI代理，也不能委託人事部門的AI代理代為查詢。
-
-企業還可指定哪些任務須經人工核准。一旦發現異常，管理人員可一鍵停止所有納入平台管理的AI代理運作。
-
-德國電信近年從傳統電信業務拓展至雲端運算及AI服務，今年2月與美國晶片大廠輝達（NVIDIA）在慕尼黑啟用歐洲規模最大的AI工廠之一，為企業提供開發及運行AI所需的算力，為德國主要AI基礎設施供應商。（編輯：陳承功）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：AI代理、人工智慧、OpenAI
-
-
----
-### 科學家談AI助攻情報分析　提醒不能取代人工獨立判斷
-
-*2026-12-14 18:18｜更新：2026-12-14 18:46｜劉郁葶*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_0_C20261214000092.jpg&q=75" alt="美國科技公司SpaceKnow首席科學家賴因斯坦（Michal Reinstein）指出，AI雖能加速資訊整理與分析，卻可能使未經證實的訊息看似可信，擴大錯誤資訊影響。因此，高風險決策仍須仰賴人工檢核，不能取代分析人員的獨立判斷。中央社記者劉郁葶布拉格攝 115年12月14日"></div><p align="center"><em>美國科技公司SpaceKnow首席科學家賴因斯坦（Michal Reinstein）指出，AI雖能加速資訊整理與分析，卻可能使未經證實的訊息看似可信，擴大錯誤資訊影響。因此，高風險決策仍須仰賴人工檢核，不能取代分析人員的獨立判斷。中央社記者劉郁葶布拉格攝 115年12月14日</em></p>
-
-（中央社記者 劉郁葶 布拉格14日專電）AI逐漸應用於情報與國防領域，也為資訊查證帶來挑戰。科學家賴因斯坦（Michal Reinstein）指出，AI雖能加速資訊整理與分析，卻可能使未經證實的訊息看似可信，擴大錯誤資訊影響。因此，高風險決策仍須仰賴人工檢核，不能取代分析人員的獨立判斷。
-
-在人工智慧（AI）時代，AI逐漸應用於各個領域，包含情報分析、國防安全與衛星影像判讀。在提升資訊處理效率的同時，也帶來資料可信度與分析準確性的挑戰。
-
-美國科技公司SpaceKnow首席科學家賴因斯坦近期在布拉格的「人工智慧日」（Dny AI）活動上，以情報分析為例，指出曾有一份情報聲稱，一艘商船正前往伊朗，可能運送與核武計畫相關的零組件。
-
-由於分析人員未進一步核實原始資料，便利用AI將訊息整理成標準化航運報告，卻在處理過程中忽略原始資訊的不確定性，使尚未獲得充分證實的內容，被當成正式情報傳播，甚至促使相關單位投入實際資源。
-
-當時美方也擔心事件可能涉及一艘中國船隻，所幸資深分析師重新查核原始資料後，及時發現問題。
-
-賴因斯坦表示，這起事件凸顯AI應用於情報工作的潛在風險。AI未必直接產生錯誤資訊，但在摘要、改寫或格式轉換的過程中，可能使原始資料中的不確定性逐漸消失，讓未經證實的訊息看起來更完整、可信。
-
-他指出，情報分析涉及資料蒐集、來源驗證、資訊整合及報告製作等環節，任何一處出現疏漏，都可能影響最終判斷，因此AI產出的內容仍須經過人工檢核，不能取代分析人員的獨立判斷。
-
-賴因斯坦也分享AI如何運用於衛星影像分析。營運超過13年的SpaceKnow於捷克布拉格設有重要據點，主要業務涵蓋衛星影像與地理空間資料分析。公司開發的SpaceKnow Guardian平台結合AI演算法及衛星影像，應用於影像情報，透過影像辨識及跨時期比對，分析特定區域的設施與活動變化。
-
-他提到，平台可從衛星影像中辨識船舶、飛機及地面設備，並比對不同時間拍攝的影像，追蹤設施增建、設備移動及其他異常變化。相關應用包括海事監測、影子船隊追蹤、軍事設施觀察、戰損評估，以及關鍵基礎設施與邊境監測等。
-
-在國際安全議題方面，賴因斯坦展示多項案例，包括中國南海西沙群島的永興島（Woody Island）建設及設施擴建情況，以及俄羅斯刻赤大橋車流、軍港船艦、軍事機場設備和黑海能源設施等影像。透過不同時期的衛星資料比對，可觀察特定地點的活動變化，作為研判區域情勢及評估設施狀況的參考。
-
-賴因斯坦最後指出，AI在情報分析上的價值，不僅在於加快資料處理速度，更在於協助分析人員從大量資訊中辨識值得注意的變化。不過，技術輸出仍取決於資料品質、分析方法及查證流程；尤其在涉及國安與重大決策時，必須保留人工審核及獨立判斷，避免將AI整理出的結果直接視為已經證實的事實。（編輯：陳承功）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、布拉格
-
-
----
-### 川習四會 分析指美國對台軍售可望分批進行
-
-*2026-12-14 15:38｜更新：2026-12-14 15:56｜呂佳蓉*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F2000x1125_wmky_313646695937_0.jpg&q=75" alt="台美國旗。（中央社檔案照片）"></div><p align="center"><em>台美國旗。（中央社檔案照片）</em></p>
-
-（中央社記者 呂佳蓉 台北14日電）美國總統川普與中國國家主席習近平將於本週舉行今年第4次「川習會」。學者分析，川習四會結束後，美國會以分批的方式進行對台軍售，而美中領導人會晤的確影響對台軍售時程，後須仍需觀察美方批准項目及實際交付進度。
-
-對於川習會如何影響美國對台軍售，台大政治系副教授陳世民向中央社記者預估，這次川習會晤結束後，川普政府應該會以分批次的方式進行對台軍售，首批的對台軍售最快可能是在明年1月3日美國新國會上任前宣布，因為等到屆時民主黨掌握國會後，川普政府面臨的壓力可能會越來越大。
-
-他指出，美國對台灣140億美元（約新台幣4630億元）的軍售是一筆非常龐大的金額，且2025年12月台灣才獲得美國110億美元的軍售，2筆軍售金額都非常大。過去拜登總統任內，美國對台軍售總金額加起來約84億美元。相較之下，川普政府2025年12月一次宣布的對台軍售，就已經達到約110億美元。
-
-陳世民認為，川普從2025年1月回任總統至今，對中態度出現2個不同階段。第1階段是去年6月以前，當時川普對中國施加非常高的關稅，態度相當強硬；第2階段是2025年6月以後，川普對中國及習近平的態度，明顯轉為友好。
-
-「究竟哪一個才是真正的川普？」陳世民指出，他認為2025年6月以前的川普，可能更接近川普原本對中國的戰略立場。至於轉變的原因，涉及稀土供應鏈調整與俄中關係等因素，隨著美國逐漸爭取到更多時間，降低對中國稀土的依賴，美國越來越不需要透過台灣議題，作為與習近平交換利益的籌碼，因為中國才是美國最大的戰略競爭對手。在此戰略考量下，相信G20峰會結束後，川普應該很快就會再次宣布對台軍售。
-
-同時，陳世民也分析，這次川習會面應該不會公開談到台灣，至少在公開場合，川普不會主動表示自己有提及台灣議題。不過，兩人私底下的非正式交流，如吃飯談話時，相信習近平會向川普提出台灣議題，尤其是140億美元的軍售案，不過就算習近平提出來，也不認為川普會因此做出承諾。
-
-台北醫學大學通識中心教授張國城則向中央社表示，美國對台軍售已經受到影響，過去軍售案不會拖延這麼久，現在拖延的時間越來越長。每逢川習會，為了維持會談氣氛，基本上美國都不太可能宣布軍售，因此只要中共不斷將川習會往後推，美國就會有所顧忌。
-
-對於140億美元的軍售會是以什麼樣的方式進行，張國城指出，首先，如果採取分批次的方式，究竟哪些項目先批准、哪些項目後批准，中間就存在很大的政策操作空間。第二，即使這次川習會結束，川普是否會立即批准軍售案，中間仍然存在許多變數。
-
-他接著表示，第三，即使川普簽署批准，後續還必須面對台灣在野黨是否願意通過相關預算的問題。第四，即使美方批准、台灣也通過預算，仍然必須面對美國軍工產業能否如期生產及交付的問題。最後，即使前面這些程序都順利完成，還是必須檢視這些軍售項目，究竟能不能有效因應中共的軍事威脅。
-
-張國城並以美國華裔廚師梁傑財命案為例指出，中方讓家屬赴美奔喪，本來是相對單純的事情，川普卻特別感謝習近平。從這樣的外交氛圍來看，如果認為川習會不會討論台灣問題，也不會影響對台軍售，「這樣的看法未免太過樂觀」。（編輯：邱國強）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：川習會、對台軍售、習近平、川普
 
 
 ---
@@ -1500,6 +1420,52 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 
 ---
+### 川習四會 分析指美國對台軍售可望分批進行
+
+*2026-12-14 15:38｜更新：2026-12-14 15:56｜呂佳蓉*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F2000x1125_wmky_313646695937_0.jpg&q=75" alt="台美國旗。（中央社檔案照片）"></div><p align="center"><em>台美國旗。（中央社檔案照片）</em></p>
+
+（中央社記者 呂佳蓉 台北14日電）美國總統川普與中國國家主席習近平將於本週舉行今年第4次「川習會」。學者分析，川習四會結束後，美國會以分批的方式進行對台軍售，而美中領導人會晤的確影響對台軍售時程，後須仍需觀察美方批准項目及實際交付進度。
+
+對於川習會如何影響美國對台軍售，台大政治系副教授陳世民向中央社記者預估，這次川習會晤結束後，川普政府應該會以分批次的方式進行對台軍售，首批的對台軍售最快可能是在明年1月3日美國新國會上任前宣布，因為等到屆時民主黨掌握國會後，川普政府面臨的壓力可能會越來越大。
+
+他指出，美國對台灣140億美元（約新台幣4630億元）的軍售是一筆非常龐大的金額，且2025年12月台灣才獲得美國110億美元的軍售，2筆軍售金額都非常大。過去拜登總統任內，美國對台軍售總金額加起來約84億美元。相較之下，川普政府2025年12月一次宣布的對台軍售，就已經達到約110億美元。
+
+陳世民認為，川普從2025年1月回任總統至今，對中態度出現2個不同階段。第1階段是去年6月以前，當時川普對中國施加非常高的關稅，態度相當強硬；第2階段是2025年6月以後，川普對中國及習近平的態度，明顯轉為友好。
+
+「究竟哪一個才是真正的川普？」陳世民指出，他認為2025年6月以前的川普，可能更接近川普原本對中國的戰略立場。至於轉變的原因，涉及稀土供應鏈調整與俄中關係等因素，隨著美國逐漸爭取到更多時間，降低對中國稀土的依賴，美國越來越不需要透過台灣議題，作為與習近平交換利益的籌碼，因為中國才是美國最大的戰略競爭對手。在此戰略考量下，相信G20峰會結束後，川普應該很快就會再次宣布對台軍售。
+
+同時，陳世民也分析，這次川習會面應該不會公開談到台灣，至少在公開場合，川普不會主動表示自己有提及台灣議題。不過，兩人私底下的非正式交流，如吃飯談話時，相信習近平會向川普提出台灣議題，尤其是140億美元的軍售案，不過就算習近平提出來，也不認為川普會因此做出承諾。
+
+台北醫學大學通識中心教授張國城則向中央社表示，美國對台軍售已經受到影響，過去軍售案不會拖延這麼久，現在拖延的時間越來越長。每逢川習會，為了維持會談氣氛，基本上美國都不太可能宣布軍售，因此只要中共不斷將川習會往後推，美國就會有所顧忌。
+
+對於140億美元的軍售會是以什麼樣的方式進行，張國城指出，首先，如果採取分批次的方式，究竟哪些項目先批准、哪些項目後批准，中間就存在很大的政策操作空間。第二，即使這次川習會結束，川普是否會立即批准軍售案，中間仍然存在許多變數。
+
+他接著表示，第三，即使川普簽署批准，後續還必須面對台灣在野黨是否願意通過相關預算的問題。第四，即使美方批准、台灣也通過預算，仍然必須面對美國軍工產業能否如期生產及交付的問題。最後，即使前面這些程序都順利完成，還是必須檢視這些軍售項目，究竟能不能有效因應中共的軍事威脅。
+
+張國城並以美國華裔廚師梁傑財命案為例指出，中方讓家屬赴美奔喪，本來是相對單純的事情，川普卻特別感謝習近平。從這樣的外交氛圍來看，如果認為川習會不會討論台灣問題，也不會影響對台軍售，「這樣的看法未免太過樂觀」。（編輯：邱國強）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：川習會、對台軍售、習近平、川普
+
+
+---
 ### 甘肅會寧5.8規模地震　增至61人罹難121人受傷
 
 *2026-12-14 14:35｜更新：2026-12-14 17:14｜朱建陵*
@@ -1580,21 +1546,25 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 
 ---
-### 香港也要學習中共20屆五中全會精神
+### 市場震盪金融業10月底AUM為48.2兆元　月減0.26兆
 
-*2026-12-14 12:39｜張謙*
+*2026-12-14 21:50｜蘇思云*
 
-（中央社記者香港14日電）香港當局今天舉辦中共20屆五中全會精神宣講會，行政長官李家超說，學習貫徹20屆五中全會精神，對香港具有重要的現實指導意義。
+（中央社記者 蘇思云 台北14日電）金管會今天公布亞資中心10月成績單，2026年10月底全體金融業資產管理規模達新台幣48.24兆元，月減0.26兆元，主要因資本市場震盪，影響投信投顧業資產管理規模（AUM）月減0.43兆元；不過，銀行高資產業務仍呈月增0.17兆元。
 
-宣講會早上在政府總部舉行，李家超致辭說，香港已制定第一個「五年規畫」，以系統性的中長期藍圖對接國家戰略，藍圖的關鍵在於落實，學習20屆五中全會精神，首要就是把全會對國家「十五五」開局之年務求實效的要求，轉化為香港推動高質量發展的具體行動。
+根據金管會統計，全體金融業2024年6月資產管理規模為32.56兆元，金管會主委彭金隆自2024年6月推動亞資中心，並提出「2年有感、4年有變、6年有成」願景，設定2年增4兆元、4年增14兆元、6年增30兆元的階段性目標，全體金融業AUM目標2030年達到62.56兆元。
 
-他並說：「我們要深刻領會全會精神，將其轉化為特區管治團隊持續自我完善、識變應變求變的執行力。」
+金管會資料顯示，2026年10月底全體金融業資產管理規模達48.24兆元，較2024年6月增加15.68兆元。觀察今年10月底各業別的AUM，投信投顧業為23.29兆元，保險業12.05兆元，銀行財管9.49兆元，以及銀行高資產為3.41兆元。
 
-據公布，北京方面高度重視和支持這次宣講會，派遣了中央宣講團成員來港宣講全會精神。（編輯：朱建陵）1151214
+台股10月下跌5.69%，若把10月AUM數據與9月相比，銀行業高資產業務AUM月增0.17兆元，投信投顧業AUM則月減0.43兆元，合計月減0.26兆元。
 
-傳獄方預演黎智英身亡處置 英國會議員致函李家超要求探視
+金管會表示，推動亞資中心部分已完成64項法規函令調適，在壯大資產管理計畫部分，截至10月底，國內投信境內管理資產規模突破兆元的家數達8家，外資投信來台設立區域中心家數達8家。
 
-李家超：APEC深化交流 香港爭取早日加入RCEP
+至於開放主動式ETF及被動式多資產ETF部分，累計有42檔主動式ETF，月增2檔，資產管理規模達1兆217.31億元、月增378.97億元；累計3檔被動式多資產ETF，資產管理規模達40.78億元、月減0.36億元。
+
+金管會2025年7月啟動高雄專區，目前合計進駐機構達62家，分別為22家國銀、13家券商、21家投信投顧與6家保險業。根據統計，高雄專區10月底銀行高資產客戶達1萬1261人，專區AUM達1兆2146億元。
+
+金管會表示，台灣個人投資儲蓄帳戶（TISA）部分，截至10月底開戶數達28.54萬戶，帳戶資產規模達241.9億元。（編輯：楊蘭軒）1151214
 
 ---
 
@@ -1612,25 +1582,35 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：五中全會、香港、李家超
+標籤：亞資中心、台灣個人投資儲蓄帳戶、主動式ETF、高雄專區、金融業、台股、彭金隆、金管會
 
 
 ---
-### 中華電推永續採購　助供應鏈兼顧減碳與生態保育
+### 大亞：台灣不缺電　持續布局綠電儲能市場
 
-*2026-12-14 19:40｜更新：2026-12-14 19:51｜江明晏*
+*2026-12-14 21:36｜更新：2026-12-14 22:11｜潘智義*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1312x900_wmkn_0_C20261214000105.jpg&q=75" alt="中華電以永續採購為核心，帶動供應鏈共同升級，中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變。（中華電提供） 中央社記者江明晏傳真 115年12月14日"></div><p align="center"><em>中華電以永續採購為核心，帶動供應鏈共同升級，中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變。（中華電提供） 中央社記者江明晏傳真 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_0_C20261214000115.jpg&q=75" alt="大亞電線電纜董事長沈尚弘（前排左3）14日表示，輝達（NVIDIA）執行長黃仁勳婚外情造成AI前景疑慮，美國期中選舉民主黨勝選可能讓AI資料中心建廠速度延遲，對明年看法謹慎。中央社記者潘智義攝 115年12月14日"></div><p align="center"><em>大亞電線電纜董事長沈尚弘（前排左3）14日表示，輝達（NVIDIA）執行長黃仁勳婚外情造成AI前景疑慮，美國期中選舉民主黨勝選可能讓AI資料中心建廠速度延遲，對明年看法謹慎。中央社記者潘智義攝 115年12月14日</em></p>
 
-（中央社記者 江明晏 台北14日電）中華電今天表示，呼應國家淨零轉型政策，以永續採購為核心，帶動供應鏈共同升級，並透過系統化的供應商評核與分級管理機制，驅動供應鏈從單純的低碳轉型，進一步關注自然資源保護與生物多樣性。
+（中央社記者 潘智義 台北14日電）台積電創辦人張忠謀日前表示，台積電赴海外設廠是因為台灣缺電，。大亞電線電纜董事長沈尚弘今天表示，「台灣不缺電，缺的是綠電」，張忠謀的意思應該是台灣缺綠電。
 
-中華電信今天舉辦「2026年中華電信ESG供應商交流會」，頒發「CDP碳管理獎」給2家標竿供應商，並授予32家業者「金級永續夥伴獎」。
+沈尚弘指出，政府對台積電的用電需求配合都是排在第一位。他認為，非核家園在公投後可望解凍，核二、核三廠可望恢復營運，正可滿足科技業需求。
 
-中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變，中華電信將發揮關鍵的採購影響力，引領供應鏈從單純的低碳轉型，進一步關注自然資源保護與生物多樣性。
+大亞今天舉行記者會說明營運概況，及大亞與台灣女子職業高爾夫協會（TLPGA）攜手推動女子高球，舉辦第3屆大亞集團女子公開賽成果。
 
-中華電信總經理林榮賜指出，永續採購的關鍵在於將承諾轉化為管理制度與具體行動，中華電信不僅透過教育訓練與經驗交流，協助不同規模的供應商建立扎實的碳管理，此次活動也邀請多位專家與企業代表，針對「低碳轉型與供應鏈協作實務」及「永續採購價值創造」分享關鍵觀點。
+沈尚弘表示，美國期中選舉民主黨勝選可能讓AI資料中心建廠速度延遲，由於台灣電纜業除台電大單之外，科技業建廠需求已成近期重要市場，因此對明年看法謹慎。
 
-在技術應用方面，中華電今年首度導入「AI輔助ESG風險識別」系統，以科技提供供應鏈風險預警與管理效能；同時持續投入棲地復育與生態保育，結合AI、5G及AIoT等核心資通訊技術推動智慧生態監測。（編輯：楊蘭軒）1151214
+沈尚弘指出，雖然看好科技產業建廠新增需求，但「黃仁勳事件這隻黑天鵝」讓AI產業前景產生疑慮，科技業建廠需求也跟著必須再觀察。
+
+電纜事業之外，沈尚弘說明，太陽光電全台案場總裝置容量達207MW，台南七股的志光能源漁電共生案場總規模約120MW，其中一期85MW穩定貢獻綠電；歷經3、4年審查的二期35MW案場，也於近期取得施工許可，預計2027年第4季掛表。現階段仍持續接洽設置新太陽能案場地點，以及接手部分廠商退出市場、讓出已掛表太陽能案場的機會。
+
+沈尚弘評估，儲能市場供過於求，但大亞旗下大蓄能源在台中龍井建置的二期75MW儲能案場，已於今年8月商轉，與既有的智璞100MW儲能案場皆採用電能移轉複合動態調節備轉（E-dReg）服務，可隨電網頻率變化調節充放電，推升集團儲能總容量超過200MW。
+
+大亞統計，前9月合併營收新台幣278.34億元，年增21%，主要來自於國內電子業建廠帶來電纜需求及銅價大幅上漲所致。
+
+此外，大亞持續推動綠電交易，截至10月，大亞2026年綠電使用量達396萬2524度，預計全年達RE10.5%，已達成RE10%目標，也將綠電轉供半導體大廠。
+
+大亞表示，目前電纜在手訂單約160億元，訂單能見度約兩年，看好建廠所需234kV超高壓電纜，至於通過國際認證的230kV超高壓電纜，取得離岸風電訂單，主要是針對外商所需規格。（編輯：張良知）1151214
 
 ---
 
@@ -1648,13 +1628,133 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：保育、減碳、供應鏈、中華電信
+標籤：儲能、淨零台灣、張忠謀、台積電、綠電、黃仁勳、沈尚弘、大亞、太陽光電
+
+
+---
+### 宏碁資訊：為客戶維運售票系統平台遭攻擊　已完成漏洞修補
+
+*2026-12-14 21:05｜趙敏雅*
+
+（中央社記者 趙敏雅 台北14日電）宏碁資訊今天發布重訊指出，為客戶維運的售票系統平台遭駭客利用微軟最新公布的漏洞進行攻擊，公司主動監測發現異常後，採取阻斷及安全強化措施，已完成作業系統及IIS漏洞修補，並重建系統。
+
+宏碁資訊說明，為客戶維運的售票系統平台今天發生資訊安全事件，駭客利用微軟最新公布的漏洞進行攻擊，公司主動監測發現異常後，立即啟動資安事件應變機制，採取阻斷及安全強化措施，已根據微軟提供的修補程式，完成作業系統及IIS漏洞修補並重建系統。
+
+宏碁資訊表示，截至目前為止對公司財務及業務並無重大影響，未來公司將持續強化資安監督管理。
+
+近期資安事件頻傳，根據數發部資安署統計，台灣上市櫃公司資安事件重大訊息，去年約有74件，今年截至11月30日已達151件，其中9月以來共87件，占今年累計件數近6成。（編輯：楊蘭軒）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：資安、微軟、宏碁資訊
+
+
+---
+### 統一超無人店轉型調整據點　6店布局校園
+
+*2026-12-14 20:36｜更新：2026-12-14 22:21｜何秀玲*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_210660665350_202511130109000000.jpg&q=75" alt="圖為去年統一超在國立中央大學開出的第9家無人店X-STORE。 （中央社檔案照片）"></div><p align="center"><em>圖為去年統一超在國立中央大學開出的第9家無人店X-STORE。 （中央社檔案照片）</em></p>
+
+（中央社記者 何秀玲 台北14日電）統一超布局無人店邁入第9年，前5家已有4家調整營業據點，明年第1季將在雲林科技大學開設第10家店，屆時累計有6家進駐大學校園。統一超表示，看好年輕世代消費商機，第4店去年遷至朝陽科技大學後，來客數與業績成長。
+
+統一超今天發布新聞稿指出，自2018年起透過無人店測試各項零售科技，至今已將自助結帳、咖啡自助設備、掃描式微波爐及人工智慧（AI）管理平板等技術導入近7400家門市。
+
+根據統一超提供的資料，2018年至2021年間開設的前5家無人店，除了首店之外，其餘4家皆調整營業據點；其中第2店預計明年上半年在合適商圈重新亮相，第3店於2024年遷至高雄科技大學，第4店去年遷至台中朝陽科技大學，第5店今年12月遷至新竹科學園區聯園活動中心。
+
+觀察統一超無人店布局，除高雄科技大學及朝陽科技大學，第6店、第8店及第9店分別進駐世新大學、台灣海洋大學及中央大學，加計明年開設的第10店，累計有6家進駐大學校園。
+
+統一超向中央社記者表示，未來超商持續在多元商圈布局，部分據點進行調整，以朝陽科技大學的無人店為例，是看準年輕Z世代為數位原住民，偏好自主購物的I人商機；遷址後帶動來客數與業績成長，顯示此營運模式受年輕族群青睞。
+
+統一超指出，自助結帳、咖啡自助設備及自助取貨等3項服務，每年可減少門市人員工時近880萬小時，預計今年使用人次近2000萬。
+
+統一超規劃明年第1季在雲林科技大學開設第10家無人店，與工研院合作引進AI視覺辨識與機械手臂整合技術，用於製作咖啡及霜淇淋等，透過即時影像分析，讓機械手臂依據產品實際製作進度執行動作，取代傳統固定計時方式。
+
+此外，第10店將整合AI視覺辨識、顧客追蹤與3D定位、骨架辨識及商品偵測等4大技術模組，應用於自動結帳、消費行為分析及異常監測，並導入自動化取貨微型倉，提供24小時自助取貨服務。（編輯：張良知）1151214
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1350x900_wmkn_0_C20261214003008.jpg&q=75" alt="統一超布局無人店X-STORE邁入第9年，預計2027年第1季在雲林科技大學開設第10家店，屆時累計有6家進駐大學校園。圖為位於中央大學的第9家X-STORE，提供消費者「拿了就走」的購物體驗。（統一超提供）中央社記者何秀玲傳真 115年12月14日"></div><p align="center"><em>統一超布局無人店X-STORE邁入第9年，預計2027年第1季在雲林科技大學開設第10家店，屆時累計有6家進駐大學校園。圖為位於中央大學的第9家X-STORE，提供消費者「拿了就走」的購物體驗。（統一超提供）中央社記者何秀玲傳真 115年12月14日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、朝陽科技大學、雲林科技大學、統一超、工研院
+
+
+---
+### 卜蜂看明年營運優於今年　雞價難回低檔
+
+*2026-12-14 20:21｜更新：2026-12-14 21:19｜何秀玲*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_28118897456_202603230132000000.jpg&q=75" alt="圖為卜蜂董事長鄭武樾。 （中央社檔案照片）"></div><p align="center"><em>圖為卜蜂董事長鄭武樾。 （中央社檔案照片）</em></p>
+
+（中央社記者 何秀玲 台北14日電）卜蜂董事長鄭武樾表示，食品加工事業持續成長，預期明年營運將「往上爬」，表現優於今年。卜蜂主管指出，受雞源供應不穩、屠宰副產物處理成本增加等因素影響，目前毛雞價格已接近歷史高點，加上明年最低工資調升，雞價恐難回到過去低價水準。
+
+卜蜂今天舉行法人說明會，說明飼料、肉品加工及養豬等3大事業營運概況與展望。
+
+卜蜂主管表示，飼料主要原料為玉米及黃豆，近期國際期貨價格微幅上揚，目前手中原料平均成本處於相對高檔，為反映營運成本，今年9、10月間已調漲飼料價格，後續須關注地緣政治衝突對國際油價、運費及原料行情的影響。
+
+肉品方面，卜蜂主管指出，冬季受禽流感等因素影響，中南部雞源供應不穩，加上海外同樣面臨疫情問題，今年雞肉進口量較去年同期微幅減少，儘管國內屠宰量增加，目前毛雞價格已接近歷史高點。
+
+卜蜂主管表示，去年非洲豬瘟疫情發生後，政府限縮廚餘養豬，雞腸、雞血等畜禽屠宰下腳料去化管道隨之減少，過去幾乎不需支付處理費用，目前每公斤處理費約新台幣15元，以每隻雞產生約500公克下腳料計算，相當於每隻雞成本增加7至8元，加上明年最低工資調升，雞價恐難回到過去低價水準。
+
+養豬事業方面，卜蜂主管表示，今年前5月受去年非洲豬瘟疫情後續影響，毛豬價格一度跌至每公斤約75元，5月過後逐步回升，目前約95元，隨農曆春節將至，市場需求增加，預估年底至明年初毛豬價格將維持在每公斤95元以上。
+
+展望明年，鄭武樾表示，隨雙薪家庭下班後缺乏時間煮飯，即食及即煮食品愈來愈重要；泰國卜蜂有許多食品外銷，台灣卜蜂引進相關技術，結合台灣既有食品加工基礎，帶動食品加工事業及毛利率穩定成長。
+
+卜蜂主管表示，原料製成加工品後，利潤可大幅提高，目前加工品產能已近飽和，正規劃新產線擴充產能，同時檢視產品銷售情況，淘汰獲利較差的產品，增加獲利較佳的產品產量，調整產品結構，明年整體資本支出估維持近20億元。（編輯：楊蘭軒）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：鄭武樾、非洲豬瘟、禽流感、法人說明會、卜蜂
 
 
 ---
 ### 金融三業與上市櫃前11月挨罰1.9億　銀行業占逾4成
 
-*2026-12-14 20:00｜蘇思云*
+*2026-12-14 20:00｜更新：2026-12-14 21:29｜蘇思云*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x800_wmky_866850064814_202511040128000000.jpg&q=75" alt="金管會公布2026年前11月對金融三業及上市櫃公司等開罰統計，合計開罰297案、裁罰金額新台幣1億9246萬元。（中央社檔案照片）"></div><p align="center"><em>金管會公布2026年前11月對金融三業及上市櫃公司等開罰統計，合計開罰297案、裁罰金額新台幣1億9246萬元。（中央社檔案照片）</em></p>
 
 （中央社記者 蘇思云 台北14日電）金管會公布2026年前11月對金融三業及上市櫃公司等開罰統計，合計開罰297案、裁罰金額新台幣1億9246萬元，分別年增10.41%與12.23%。其中，銀行業前11月遭罰8055萬元，占整體超過4成居最大宗。
 
@@ -1734,145 +1834,21 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 
 ---
-### 賴坤成訪菲律賓　新南向2.0助攻台商拓展市場
+### 中華電推永續採購　助供應鏈兼顧減碳與生態保育
 
-*2026-12-14 19:36｜更新：2026-12-14 19:46｜林行健*
+*2026-12-14 19:40｜更新：2026-12-14 19:51｜江明晏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmkn_0_C20261214000104.jpg&q=75" alt="農業信用保證基金董事長賴坤成（前中）率團訪問菲律賓，13日參觀菲律賓大型電信公司Converge的資料中心。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日"></div><p align="center"><em>農業信用保證基金董事長賴坤成（前中）率團訪問菲律賓，13日參觀菲律賓大型電信公司Converge的資料中心。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1312x900_wmkn_0_C20261214000105.jpg&q=75" alt="中華電以永續採購為核心，帶動供應鏈共同升級，中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變。（中華電提供） 中央社記者江明晏傳真 115年12月14日"></div><p align="center"><em>中華電以永續採購為核心，帶動供應鏈共同升級，中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變。（中華電提供） 中央社記者江明晏傳真 115年12月14日</em></p>
 
-（中央社記者 林行健 馬尼拉14日專電）農業信用保證基金董事長賴坤成率團訪問菲律賓，走訪馬尼拉、蘇比克灣及克拉克等地，盼在新南向政策2.0架構下，透過提供融資、投資及信用保證，協助台商進一步拓展菲律賓市場。
+（中央社記者 江明晏 台北14日電）中華電今天表示，呼應國家淨零轉型政策，以永續採購為核心，帶動供應鏈共同升級，並透過系統化的供應商評核與分級管理機制，驅動供應鏈從單純的低碳轉型，進一步關注自然資源保護與生物多樣性。
 
-賴坤成一行30餘人，包括農漁產業業者以及台灣綠色立委聯盟成員，上週抵達馬尼拉訪問，首日拜會菲律賓信用保證公司，隨後前往蘇比克灣經濟特區以及克拉克自由港區考察，近日結束行程，陸續返台。
+中華電信今天舉辦「2026年中華電信ESG供應商交流會」，頒發「CDP碳管理獎」給2家標竿供應商，並授予32家業者「金級永續夥伴獎」。
 
-此外，訪團還拜會旅菲台商、農漁業者，也與4名省長、多名眾議員及商界重要人士聚餐或會談，盼深化台菲多領域合作。
+中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變，中華電信將發揮關鍵的採購影響力，引領供應鏈從單純的低碳轉型，進一步關注自然資源保護與生物多樣性。
 
-賴坤成今天接受中央社訪問表示，台菲地理相近，外交部長林佳龍積極推動「台菲經濟走廊」倡議，與美、日、菲推動的「呂宋經濟走廊」相連結，此次訪團也針對電信、基礎建設等不同領域尋求合作機會。
+中華電信總經理林榮賜指出，永續採購的關鍵在於將承諾轉化為管理制度與具體行動，中華電信不僅透過教育訓練與經驗交流，協助不同規模的供應商建立扎實的碳管理，此次活動也邀請多位專家與企業代表，針對「低碳轉型與供應鏈協作實務」及「永續採購價值創造」分享關鍵觀點。
 
-他說，之前幾次來訪已討論合作方向，此行進一步深化相關討論；另有菲律賓城市及扶輪社表達與台灣適合單位結盟的意願，返台後將協助促成。
-
-談及台商赴東南亞投資的融資支持，賴坤成表示，從李登輝時代推動南向政策，到蔡英文總統2016年上任後推動新南向政策，台灣中小企業信用保證基金、海外信用保證基金及農業信用保證基金等3大保證機構，均提供專案信保機制，協助台商拓展市場。
-
-他指出，台商在台灣取得資金的成本及利率，相較於在東南亞當地融資更具優勢，政府也有意持續推動相關措施。
-
-賴坤成看好林佳龍提出的新南向政策2.0，並提及政府研議籌設新南向基金，可望為已在當地設廠或有意前往投資的台商，提供在融資、投資、信用保證甚至獎勵措施等方面的支援。
-
-訪團此行在蘇比克灣及克拉克參觀了3個由台商主導開發的工業園區，以及大型電信公司Converge的資料中心。
-
-賴坤成指出，蘇比克灣及克拉克過去曾是美軍重要的空軍及海軍基地，都市規劃及綠化條件完善，且經濟特區允許私人企業自行設置電廠及水廠，大幅解決水電供應穩定度的問題，具備吸引外資的條件。
-
-他補充，台灣與菲律賓之間交通便利，菲律賓重要城市有直飛台北、高雄的航班，飛行時間約2小時，生活成本相對低廉，台商可以考慮赴菲拓展事業。（編輯：陳慧萍）1151214
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmkn_0_C20261214000103.jpg&q=75" alt="農業信用保證基金董事長賴坤成率團訪問菲律賓，12日參觀松玥集團MSK在蘇比克灣開發的TIPO工業園。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日"></div><p align="center"><em>農業信用保證基金董事長賴坤成率團訪問菲律賓，12日參觀松玥集團MSK在蘇比克灣開發的TIPO工業園。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新南向政策、農業信用保證基金、蘇比克灣、賴坤成、菲律賓、克拉克
-
-
----
-### ZONE Wallet停止營運　21日中午起截止提領
-
-*2026-12-14 19:25｜高華謙*
-
-（中央社記者 高華謙 、蘇思云台北14日電）加密貨幣交易所拓荒數碼科技公司（ZONE Wallet）今天公告，因業務營運規劃調整，將停止相關營運作業，自今天中午12時起暫停入金，21日中午12時起截止提領。金管會證實，已收到暫停營運申請。
-
-根據金管會官網公告，共有11家VASP（虛擬資產服務業者）完成洗錢防制登記，其中拓荒數碼科技股份有限公司自今天中午12時起暫停營業。
-
-拓荒數碼今天在官網與社群網站臉書（Facebook）公告「ZONE Wallet停止營運及用戶資產處理安排」。
-
-拓荒數碼指出，12月14日中午12時起暫停入金，將暫停台幣入金及虛擬資產轉入，並陸續暫停定期定額計劃，返還理財服務資產，請勿再匯台幣到平台綁定的金融機構帳戶，也不要再轉虛擬資產到平台錢包地址。
-
-拓荒數碼說，自12月21日中午12時起截止提領，暫停所有操作功能，只保留登入及資料查詢，且Lv3以上（含 Lv3）用戶的虛擬資產，將由平台統一轉換為台幣，直接轉入用戶已綁定的金融機構帳戶；若因金融機構限制等因素無法完成台幣退款，資金會轉換為穩定幣USDT，存放在專用錢包保管。
-
-針對後續資產查詢與取回，拓荒數碼表示，APP全面停止服務後，還沒完成清退的用戶資產仍由公司保管。如需辦理資產查詢或取回，可透過專人email（zonewalletrefund@gmail.com）聯繫。（編輯：楊蘭軒）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：臉書、科技股、金管會、加密貨幣
-
-
----
-### 遠傳助學術骨幹網路升級400G　頻寬躍升至4倍
-
-*2026-12-14 19:09｜更新：2026-12-14 19:16｜江明晏*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1600x900_wmkn_0_C20261214000100.jpg&q=75" alt="遠傳協助教育部台灣學術網路（TANet）及國研院國網中心台灣高品質學術研究網路（TWAREN）進行骨幹網路升級，將原有100G頻寬擴增至400G，頻寬提升至原有的4倍。（遠傳提供） 中央社記者江明晏傳真 115年12月14日"></div><p align="center"><em>遠傳協助教育部台灣學術網路（TANet）及國研院國網中心台灣高品質學術研究網路（TWAREN）進行骨幹網路升級，將原有100G頻寬擴增至400G，頻寬提升至原有的4倍。（遠傳提供） 中央社記者江明晏傳真 115年12月14日</em></p>
-
-（中央社記者 江明晏 台北14日電）遠傳電信今天宣布，助力台灣學術骨幹網路邁入400G世代，頻寬提升至原有的4倍，強化AI科研、高效能運算，打造高速韌性學術網路。
-
-遠傳今天參與教育部舉辦的「400G新世代骨幹啟航 引領AI學研新紀元」記者會，由教育部政務次長劉國偉、國家實驗研究院院長蔡宏營、遠傳企業暨國際事業群副總經理李裕泰等，見證台灣學術骨幹網路升級至400G。
-
-遠傳表示，頻寬提升至原有的4倍，為AI科研、高效能運算及跨域學術研究打造更高速、穩定的數位基礎，此次協助教育部台灣學術網路（TANet）及國研院國網中心台灣高品質學術研究網路（TWAREN）進行骨幹網路升級，將原有100G頻寬擴增至400G，強化學研機構與超級電腦中心間的資料傳輸與交換能力。
-
-遠傳指出，升級後的骨幹網路串聯全台19個節點，最高傳輸容量達1.6Tbps（每秒約可傳輸200GB資料），並採用雙設備備援架構，可於設備異常時即時切換，強化網路韌性，滿足AI應用、高效能運算及大規模科研資料傳輸需求。
-
-遠傳強調，此次骨幹網路升級，有助提升大型科研資料交換效率，促進跨校、跨領域及跨國研究合作，也為數位教材、遠距教學、影音互動及AI學習等應用，提供更完善的網路基礎。（編輯：楊蘭軒）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國網中心、遠傳電信、教育部
-
-
----
-### 日月光取高雄路科土地使用權資產　擴先進封裝產能
-
-*2026-12-14 18:42｜更新：2026-12-14 19:39｜鍾榮峰*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_045518326034_202603010021000000.jpg&q=75" alt="圖為日月光半導體高雄廠區一隅。（中央社檔案照片）"></div><p align="center"><em>圖為日月光半導體高雄廠區一隅。（中央社檔案照片）</em></p>
-
-（中央社記者 鍾榮峰 台北14日電）日月光投控旗下日月光半導體今天公告，取得南部科學園區高雄園區路科段部分土地使用權資產，交易金額預計新台幣3.12億元。日月光半導體說明，為擴充產能，此次交易土地面積約5.6萬平方公尺（約1.69萬坪）。
-
-日月光半導體積極在高雄擴充先進封裝產能，11月中旬宣布南科高雄路竹廠一期啟用、二期動工，擬投資1000億元，打造年營收800億元、創造5000個就業機會的先進封裝產線。
-
-此外，日月光半導體旗下台灣福雷電子11月中旬在高雄仁武產業園區舉行新廠動土典禮，擴大仁武「高階半導體測試服務產業園區」規模，規劃投入2489億元，預計2028至2029年分期完成建置，未來K和J兩基地預估創造年營收約1173億元及3300個就業機會。
-
-日月光先前表示，人工智慧（AI）、高效能運算（HPC）等應用快速發展，市場對高效能晶片及先進封裝需求持續成長，日月光將先進封裝布局由高雄楠梓向北延伸至路竹，串聯南台灣晶圓製造、封裝測試及上下游供應鏈。
-
-日月光投控在10月底法人說明會上指出，先進封測（LEAP）需求持續強勁，預估今年先進封測LEAP服務年營收將從37億美元上調至40億美元，2027年LEAP營收目標倍增。
-
-日月光投控今年資本支出規模將從原先規劃105億美元再上修至115億美元，新增的10億美元約一半用於廠房設施持續整備新廠，另一半用於設備，其中60%投入先進封測專案，4成用於主流產品。（編輯：張良知）1151214
+在技術應用方面，中華電今年首度導入「AI輔助ESG風險識別」系統，以科技提供供應鏈風險預警與管理效能；同時持續投入棲地復育與生態保育，結合AI、5G及AIoT等核心資通訊技術推動智慧生態監測。（編輯：楊蘭軒）1151214
 
 ---
 
@@ -1890,23 +1866,69 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：台灣福雷電子、人工智慧、先進封裝、資本支出、南科、法人說明會、日月光半導體、日月光投控
+標籤：保育、減碳、供應鏈、中華電信
 
 
 ---
-### AI和半導體股漲勢帶動　日股收高日經漲逾千點
+### 9大投行看旺美股　標普500指數2027年底有望大漲20%
 
-*2026-12-14 14:48｜更新：2026-12-14 15:02｜劉淑琴*
+*2026-12-14 21:09｜更新：2026-12-14 21:23｜徐崇哲*
 
-AI和半導體股漲勢帶動 日股收高日經漲逾千點
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F2000x1333_wmky_01685874344244_202402230005000000.jpg&q=75" alt="紐約證券交易所。（中央社檔案照片）"></div><p align="center"><em>紐約證券交易所。（中央社檔案照片）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260618%2F2000x1333_wmky_40645686010069_202602220042000000.jpg&q=75" alt="圖為位於東京都中央區日本橋兜町的東京證券交易所。（中央社檔案照片）"></div><p align="center"><em>圖為位於東京都中央區日本橋兜町的東京證券交易所。（中央社檔案照片）</em></p>
+（中央社倫敦14日綜合外電報導）儘管市場憂心利率走高及人工智慧（AI）投資放緩，可能終結科技股2020年以來的多頭行情，華爾街大型投資銀行仍看好美股後市。根據高盛、摩根士丹利等9家銀行的平均預測，標準普爾500指數2027年底有望突破8500點，較目前水準上漲約20%，創下2024年以來最大年度漲幅。
 
-（中央社東京14日綜合外電報導）日本股市今天在人工智慧（AI)和半導體類股反彈漲勢帶動下收高，其中日經指數收盤漲逾千點。
+今年10月初以來，由於市場憂心AI資料中心建設及投資可能放緩，美國科技股大幅回檔，一度拖累標普500指數跌入修正區間。不過，華爾街分析師認為，這波賣壓可能已接近尾聲，企業獲利強勁，加上聯邦準備理事會（Fed）升息循環可望結束，將為美股反彈帶來支撐。
 
-日股基準日經指數收盤漲1118.95點或1.9%，收在58683.56點。
+金融時報（Financial Times）報導，法國興業銀行（Societe Generale）預期，美股2027年情勢將出現逆轉，估值下修局面也將扭轉。摩根士丹利（Morgan Stanley）分析師則認為，近期修正已進入尾聲，這波拋售反而可能為下一波漲勢奠定基礎。
 
-東證股價指數收盤漲36.12點或1%，來到3815.36點。（編譯：）1151214
+企業獲利強勁仍是分析師預期明年指數報酬的關鍵。高盛（Goldman Sachs）指出，在美國經濟穩健及AI投資持續帶動下，企業獲利將繼續推升股市報酬。
+
+科技股是市場重要支柱。今年半導體類股雖經歷近期賣壓，但年初至今表現依然突出，記憶體公司晟碟（Sandisk）股價即使計入過去兩個月的重挫，今年以來仍漲至原來的3倍；戴爾科技（Dell Technologies）上漲175%，晶片製造商超微（AMD）也接近翻倍。
+
+AI技術帶來的威脅，也讓資安產業同樣受惠，帕羅奧圖網路公司（Palo Alto Networks）、CrowdStrike及Fortinet股價今年均上漲逾倍。
+
+不過，市場過度依賴少數科技巨頭，依舊是明年市場的一大弱點。摩根大通（JPMorgan Chase）指出，2027年標普500指數的獲利成長，預計近半將來自輝達（Nvidia）與美光（Micron），其中輝達一家就占29%。分析師警告，若晶片產業獲利不如預期，可能對整體美股造成重大衝擊。
+
+摩根大通全球暨歐洲股票策略主管馬泰卡（Mislav Matejka）表示：「過度集中的問題依然非常嚴重。這並不正常：500家公司中，僅兩家就貢獻一半的獲利成長，這……風險很高，令人憂心。」
+
+若華爾街預測標普500指數的20%漲幅成真，將高於過去10年約14%的平均年報酬率。
+
+只有美國銀行（Bank of America）的預估漲幅低於平均水準，提出相對審慎的上漲7.5%。該行分析師表示，AI資本支出是「成長支柱」，但也帶來「重大且雙向的風險」。
+
+此外，貨幣政策也是左右市場的重要變數。儘管市場預期聯準會2027年底前可能再升息兩次，銀行普遍認為，若貨幣緊縮程度超出預期，將成為美股上漲的主要阻力。（編譯： 徐崇哲 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、法國興業銀行、摩根士丹利、美光、聯邦準備理事會、輝達、高盛
+
+
+---
+### 東協財經／臻鼎泰國子公司土建工程發包　交易金額22億元
+
+*2026-12-14 21:25*
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北14日電）臻鼎-KY今天代子公司Peng Shen Technology（Thailand）Co.,Ltd.公告土建工程發包案，總金額約23.31億元泰銖（約新台幣22.6億元）。
+
+臻鼎-KY指出，此發包案交易相對人為JIANGSU JIANGDU CONSTRUCTION ENGINEERING（THAILAND）CO., LTD.，非公司關係人，契約內容為泰國鵬晟PA07廠房/PA18水處理三期土建工程土建工程。
+
+據臻鼎官網資料顯示，集團全球有5大主要生產基地，分布於台灣、中國大陸及泰國，並在台灣、中國大陸、北美、日本、韓國、越南及泰國等設立超過20個服務中心，提供全球客戶即時業務與技術服務。1151214
 
 ---
 
@@ -1922,7 +1944,37 @@ AI和半導體股漲勢帶動 日股收高日經漲逾千點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：半導體類股、人工智慧、東證股價指數、日經指數、日本股市
+標籤：臻鼎-KY
+
+
+---
+### 東協財經／仲琦出售越南子公司100%股權　處分利益估9.12億元
+
+*2026-12-14 21:24*
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北14日電）仲琦今天宣布，出售子公司仲琦科技（越南）有限公司100%股權，總金額不低於4351萬7000美元（約新台幣14.38億元），預估處分利益約2760萬美元（約新台幣9.12億元）。
+
+仲琦表示，為因應公司長期營運發展及專注品牌事業經營，出售子公司仲琦科技（越南）100%股權。
+
+仲琦科技於1986年成立，總公司位於新竹科學園區，研發據點分別位於新竹及蘇州；銷售據點遍布全球，包括北美、歐洲、南美、亞太等。1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：仲琦、越南
 
 
 ---
@@ -1959,39 +2011,3 @@ AI和半導體股漲勢帶動 日股收高日經漲逾千點
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：主動中信台灣收益、外資及陸資、台新新光金、台積電、台股
-
-
----
-### 亞洲股市多收漲　科技股帶動反彈
-
-*2026-12-14 17:18｜陳正健*
-
-（中央社香港14日綜合外電報導）亞洲科技股今天反彈，帶動區域股市多收漲，投資人在經歷上週市場震盪後逢低買進，但市場對人工智慧（AI）熱潮疑慮仍揮之不去，使漲勢受到抑制。
-
-法新社報導，投資人受到美股上週五強勁表現激勵，加上油價大幅下挫帶來支撐，市場對中東危機再次升溫的疑慮隨之減弱。
-
-今年下半年，與AI投資熱潮相關的企業股價經歷大起大落，市場憂心估值過高，並且擔心投入AI產業的龐大資金何時才能獲得回報。
-
-通膨飆升迫使各國央行升息，進一步加深市場疑慮，美國聯邦準備理事會（Fed）上週更釋出訊號，明年可能進一步升息。
-
-科技股上週五領跌亞洲股市，但本週初卻反過來帶動區域股市走高。東京與首爾股市今天均上漲，日韓兩國是亞洲一些大型AI相關企業的所在地。
-
-台北、香港、上海、新加坡、曼谷、威靈頓及馬尼拉股市也上揚。雪梨與孟買股市則下跌。（編譯： 陳正健 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國聯邦準備理事會、人工智慧、首爾、東京

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-14T10:13:55+00:00</updated>
+  <updated>2026-12-14T15:22:09+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/israel-government-approves-october-7-inquiry/107499382</id>
+    <title><![CDATA[New Israeli government announces inquiry into October 7 attacks]]></title>
+    <updated>2026-12-14T15:22:09+00:00</updated>
+    <author>
+      <name>Matthew Doran</name>
+    </author>
+    <content type="html"><![CDATA[<p>The inquiry will look into alleged intelligence and security failures that occurred in the lead up to the October 7 attacks by Hamas, which claimed the lives of around 1,200 people in 2023.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/israel-government-approves-october-7-inquiry/107499382"/>
+    <summary><![CDATA[The inquiry will look into alleged intelligence and security failures that occurred in the lead up to the October 7 attacks by Hamas, which claimed the lives of around 1,200 people in 2023.]]></summary>
+    <category term="War"/>
+    <published>2026-12-14T15:22:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/prince-harry-police-protection-review-appeal/107499554</id>
+    <title><![CDATA[British MPs call for review after Prince Harry denied police protection]]></title>
+    <updated>2026-12-14T14:20:32+00:00</updated>
+    <content type="html"><![CDATA[<p>The royal was denied security and has had to pay for his own arrangements after he returned to the UK with his wife Meghan and children earlier this year.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/prince-harry-police-protection-review-appeal/107499554"/>
+    <summary><![CDATA[The royal was denied security and has had to pay for his own arrangements after he returned to the UK with his wife Meghan and children earlier this year.]]></summary>
+    <category term="Royalty"/>
+    <category term="Human Interest"/>
+    <category term="World Politics"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-14T14:20:32+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/ferrari-f1-boss-fred-vasseur-quits-with-immediate-effect/107499346</id>
     <title><![CDATA[Ferrari F1 boss Fred Vasseur quits with immediate effect]]></title>
@@ -352,38 +380,5 @@
     <category term="Royal Commissions"/>
     <category term="Corruption"/>
     <published>2026-12-14T06:12:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/mercury-union-members-frustrated-by-stadium-stance/107495936</id>
-    <title><![CDATA[News Corp staff call out 'censorship' after long-time writer's column refused]]></title>
-    <updated>2026-12-14T06:10:16+00:00</updated>
-    <author>
-      <name>Paddy Manning</name>
-    </author>
-    <content type="html"><![CDATA[<p>The journalists have expressed their solidarity with a long-time regular columnist, who quit after the Hobart newspaper refused to run his latest piece, which was critical of the Macquarie Point stadium.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/mercury-union-members-frustrated-by-stadium-stance/107495936"/>
-    <summary><![CDATA[The journalists have expressed their solidarity with a long-time regular columnist, who quit after the Hobart newspaper refused to run his latest piece, which was critical of the Macquarie Point stadium.]]></summary>
-    <category term="Media"/>
-    <category term="Print Media"/>
-    <category term="Media Industry"/>
-    <category term="Information and Communication"/>
-    <published>2026-12-14T06:10:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/former-agency-boss-john-dicer-accused-of-corrupt-conduct/107498136</id>
-    <title><![CDATA[Watchdog accuses former aged care pricing boss of 'serious corrupt conduct']]></title>
-    <updated>2026-12-14T05:42:50+00:00</updated>
-    <author>
-      <name>Jack McKay</name>
-    </author>
-    <content type="html"><![CDATA[<p>The federal corruption watchdog has alleged former aged care pricing commissioner John Dicer signed off on a $77,000 contract for a woman he had a close personal relationship with.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/former-agency-boss-john-dicer-accused-of-corrupt-conduct/107498136"/>
-    <summary><![CDATA[The federal corruption watchdog has alleged former aged care pricing commissioner John Dicer signed off on a $77,000 contract for a woman he had a close personal relationship with.]]></summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-14T05:42:50+00:00</published>
   </entry>
 </feed>

@@ -126,159 +126,107 @@
 
 
 ---
-### Kebakaran panel solar surau berjaya dipadamkan penduduk
+### PYFCL bantu lahir bakat baharu bola sepak Sarawak
 
-*2026-12-13 13:58｜TVS*
+*2026-12-14 02:17｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-53-1.jpg&q=75"></div>
+KUCHING, 13 Dis: Penganjuran PETRONAS Youth Football Champions League (PYFCL) edisi ketiga terus membuka peluang kepada pemain muda tempatan mengembangkan potensi dan meningkatkan kemahiran, sekali gus memperkukuh pembangunan bola sepak di Sarawak. Jurulatih Kuching City FC Academy Bawah 16, Sufian Ibrahim berkata, kejohanan itu bukan sahaja menyediakan pendedahan menerusi persaingan kompetitif, malah membantu membentuk disiplin, komitmen dan keyakinan pemain ketika beraksi di atas padang.
 
-SIMUNJAN, 13 Dis: Kebakaran melibatkan bateri panel solar di Surau Sabal Jaya di sini, berjaya dipadamkan penduduk kampung sebelum ketibaan pasukan bomba, petang tadi.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-4.png&q=75"></div>
 
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada 5.53 petang.
+Jurulatih Kuching City FC Academy Bawah 16, Sufian Ibrahim berkata, kejohanan itu bukan sahaja menyediakan pendedahan menerusi persaingan kompetitif, malah membantu membentuk disiplin, komitmen dan keyakinan pemain ketika beraksi di atas padang.
 
-“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian dengan kekuatan lapan anggota bersama sebuah jentera FRT dan sebuah kenderaan Hilux tiba di lokasi pada 6.37 petang.
+Menurutnya, penyertaan akademi bola sepak yang dibahagikan kepada tiga zon iaitu Kuching, Mukah dan Bintulu diyakini mampu menggilap bakat baharu, selain memberi peluang kepada pemain menimba pengalaman menentang pasukan berbeza.
 
-“Setibanya di lokasi, pasukan bomba mendapati kebakaran melibatkan bahagian bateri panel solar surau, manakala dinding bangunan turut mengalami kesan bahangan api,” kata kenyataan itu.
+“Berdasarkan perkembangan pemain sebelum ini, saya melihat ini merupakan kali ketiga PETRONAS menganjurkan PYFCL. Pada edisi kali ini, saya dapati pemain menunjukkan banyak peningkatan dari segi teknik dan turut muncul bakat-bakat baharu,” katanya.
 
-Kebakaran bagaimanapun berjaya dipadamkan penduduk menggunakan dua unit alat pemadam api jenis debu kering sebelum ketibaan pasukan bomba.
+Sementara itu, Jurulatih Sarikei FA Bawah 14, Michael Jackson berkata, penyertaan dalam kejohanan berkenaan memberikan pengalaman berharga kepada pemain, khususnya apabila berpeluang berdepan pasukan lawan yang lebih berpengalaman.
 
-Pasukan bomba kemudian menjalankan pemeriksaan bagi memastikan keadaan selamat serta tiada tanda-tanda kebakaran berulang.
+Katanya, pengalaman itu merupakan aspek penting dalam pembangunan pemain muda kerana mereka berpeluang mempelajari teknik serta corak permainan pasukan lain.
 
-Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 petang.-TVS
+“Dalam persaingan ini, saya melihat pemain memperoleh banyak pengalaman. Itu sebenarnya perkara paling penting. Bagi pemain saya, saya lebih mengutamakan pengalaman kerana itulah yang akan membantu perkembangan mereka,” ujarnya.
 
+Senada dengan beliau, Penolong Jurulatih Warrior for Legacy (WFL) Bawah 16, Mohd Aznil Mohd Akmal berkata, penganjuran PYFCL turut meningkatkan pendedahan pemain terhadap perkembangan bola sepak moden, selain membantu membentuk disiplin dan komitmen mereka.
 
----
-### Penduduk harap komuniti dilibatkan dalam pembangunan ekonomi Limbang
+“Apa yang saya lihat menerusi kejohanan ini ialah lebih banyak pendedahan diberikan kepada pemain melalui penganjurannya. Inilah yang kita mahukan dan berharap usaha ini diteruskan,” jelasnya.
 
-*2026-12-13 14:37｜Salasiah Safian*
+Beliau turut menjelaskan bahawa penggunaan platform alternatif seperti media sosial dan YouTube dapat membantu jurulatih serta pemain menambah pengetahuan berkaitan teknik, strategi dan perkembangan semasa bola sepak.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-13-at-10.36.14-PM.png&q=75"></div>
-
-LIMBANG: Kemenangan Gabungan Parti Sarawak (GPS) mempertahankan kerusi Dewan Undangan Negeri (DUN) N79 Bukit Kota diharap menjadi pemangkin kepada pembangunan ekonomi setempat menerusi penglibatan lebih aktif komuniti tempatan.
-
-Penduduk Limbang, Rothmans Chieng berkata, pembangunan ekonomi kawasan itu perlu diperkasakan dengan meneroka lebih banyak sektor berpotensi, khususnya pelancongan, pendidikan dan peluang pekerjaan bagi golongan belia.
-
-Beliau berharap wakil rakyat yang dipilih dapat melibatkan komuniti setempat dalam merancang dan melaksanakan projek pembangunan bagi memastikan manfaat ekonomi turut dirasai penduduk serta pemain industri tempatan.
-
-“Kalau kerajaan mahu melaksanakan projek seperti pembangunan pelancongan Limbang, kerajaan perlu bergabung dengan komuniti perniagaan tempatan seperti pengusaha kedai makan, homestay dan ejen pelancongan.
-
-“Di peringkat kampung juga, ketua kampung dan penduduk perlu diberikan ruang untuk bermesyuarat serta menyumbangkan idea supaya pembangunan yang dirancang lebih berkesan dan memenuhi keperluan masyarakat,” katanya ketika ditemui TVS di sini, hari ini.
-
-Menurutnya, Limbang mempunyai potensi besar untuk mengembangkan sektor pelancongan berikutan kedudukannya yang berhampiran Brunei, selain memerlukan lebih banyak institusi pendidikan seperti kolej bagi menarik kemasukan pelajar.
-
-Beliau turut berpandangan pembangunan infrastruktur seperti jalan raya dan jambatan perlu diselaraskan dengan pembangunan sektor ekonomi produktif, termasuk pertanian, bagi memastikan kemudahan yang disediakan dapat dimanfaatkan untuk pengeluaran serta pemasaran hasil tempatan.
-
-Katanya, langkah itu penting bagi memastikan pertumbuhan ekonomi Limbang terus mampan dalam jangka panjang, khususnya selepas projek pembangunan infrastruktur utama disiapkan.
-
-Dalam perkembangan berkaitan, Datuk Dr Abdul Rahman Ismail daripada GPS berjaya mempertahankan kerusi DUN Bukit Kota pada Pilihan Raya Negeri (PRN) Sarawak ke-13 yang berlangsung semalam.
-
-Beliau memperoleh 11,314 undi dengan majoriti 10,897 undi, menewaskan calon Bebas, Ali Abdullah yang meraih 417 undi dalam pertandingan dua penjuru itu.
-
-Kemenangan berkenaan menyaksikan Abdul Rahman terus mengekalkan mandat sebagai wakil rakyat Bukit Kota untuk penggal kelima, selepas turut memenangi kerusi berkenaan pada PRN 2006, 2011, 2016 dan 2021. – TVS
+Menurutnya, kejohanan seumpama itu turut memberi nilai tambah kepada pembangunan sukan berkenaan apabila membolehkan jurulatih mengenal pasti pemain berpotensi, termasuk bakat yang sebelum ini kurang mendapat pendedahan di peringkat lebih luas.-TVS
 
 
 ---
-### Hospital Adventist Pulau Pinang lancar Robot Pembedahan Toumai pertama di Malaysia
+### 76 petugas BSM IPD Padawan terima penghargaan
 
-*2026-12-13 14:27｜更新：2026-12-13 14:28｜Bernama*
+*2026-12-14 02:39｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-54-1.jpg&q=75"></div>
+KUCHING, 14 Dis: Seramai 76 pegawai dan anggota Bantuan Sumber Manusia (BSM) menerima penghargaan atas sumbangan dan khidmat bakti sepanjang pelaksanaan penugasan Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13 di bawah pentadbiran Ibu Pejabat Polis Daerah (IPD) Padawan. Penghargaan itu disampaikan menerusi Majlis Apresiasi Petugas BSM Peringkat IPD Padawan yang berlangsung di Dewan SLAK, IPD Padawan, semalam.
 
-GEORGE TOWN, 13 Dis : Hospital Adventist Pulau Pinang (PAH) hari ini melancarkan Robot Pembedahan Endoskopik Toumai yang pertama di negara ini, sekali gus menandakan pencapaian baharu dalam pembedahan invasif minimum serta memperluas akses kepada perkhidmatan penjagaan kesihatan khusus di wilayah utara.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-14T102513.018.png&q=75"></div>
 
-Presiden dan Ketua Pegawai Eksekutif PAH Albin Phua berkata sistem robotik yang dibangunkan oleh MicroPort MedBot itu membolehkan pakar bedah melakukan prosedur kompleks dengan lebih tepat menerusi insisi kecil, termasuk pada bahagian tubuh yang sensitif atau sukar dicapai.
+Penghargaan itu disampaikan menerusi Majlis Apresiasi Petugas BSM Peringkat IPD Padawan yang berlangsung di Dewan SLAK, IPD Padawan, semalam.
 
-“Toumai menandakan lembaran baharu bagi PAH dengan memperkenalkan bantuan robotik dalam pembedahan invasif minimum. Menerusi Toumai, pakar bedah kami dapat melakukan pembedahan dengan paparan tiga dimensi yang jelas serta kawalan yang tepat terhadap setiap instrumen.
+Majlis berkenaan dihadiri Ketua Polis Daerah Padawan, Supt Barry William.
 
-“Bagi kebanyakan pesakit, pendekatan ini dapat mengurangkan ketidakselesaan dan menjadikan tempoh pemulihan lebih singkat,” katanya dalam ucapan pada majlis pelancaran yang diadakan bersempena majlis makan malam sambutan ulang tahun ke-102 hospital itu di sini malam ini.
+Daripada jumlah itu, enam merupakan pegawai kanan polis manakala 70 lagi anggota polis terdiri daripada petugas Ibu Pejabat Polis Kontinjen (IPK) Sarawak, Pancaragam PDRM Kontinjen Sarawak dan Pusat Latihan Polis (PULAPOL) Kuching.
 
-Phua berkata Toumai bukanlah sistem autonomi kerana pakar bedah kekal mempunyai kawalan sepenuhnya sepanjang setiap prosedur, dengan teknologi robotik itu meningkatkan keupayaan mereka dan bukannya menggantikan kepakaran sedia ada.
+Majoriti anggota BSM dari PULAPOL Kuching merupakan pelatih konstabel yang telah menamatkan latihan asas kepolisan dan sedang menunggu penempatan ke formasi baharu.
 
-Beliau berkata pakar bedah hospital itu telah menggunakan teknologi berkenaan sejak Ogos dalam pelbagai bidang kepakaran, termasuk urologi, ginekologi dan pembedahan am.
+Pada majlis itu, Barry bersama Timbalan Ketua Polis Daerah Padawan, DSP Dr Daram Ruer menyempurnakan penyampaian sijil penghargaan kepada wakil setiap pasukan BSM.
 
-Phua berkata pembedahan itu bukanlah sesuatu yang baharu bagi PAH apabila pakar bedah ortopediknya telah melaksanakan lebih 190 prosedur penggantian lutut dan pinggul berbantukan robot sejak Disember 2024.
+Barry berkata, pengiktirafan itu merupakan tanda penghargaan pihak pengurusan IPD Padawan terhadap komitmen, kerjasama, disiplin serta pengorbanan masa dan tenaga yang dicurahkan petugas sepanjang membantu pelaksanaan penugasan PRU DUN Sarawak Ke-13.
 
-Beliau berkata hospital itu mencatatkan jumlah prosedur penggantian sendi berbantukan robot tertinggi di wilayah utara Malaysia.
+“Sumbangan mereka turut memainkan peranan penting dalam memastikan kelancaran pelaksanaan tugas kepolisan sepanjang tempoh pilihan raya.
 
-“Menjadi hospital pertama di Malaysia yang memperkenalkan Robot Pembedahan Endoskopik Toumai merupakan satu penghormatan, namun perkara itu bukanlah matlamat utama kami.
-
-“Kami berhasrat memastikan pesakit di Pulau Pinang dan wilayah utara mendapat akses kepada pembedahan canggih yang bersifat invasif minimum tanpa perlu mendapatkan rawatan jauh dari tempat tinggal, selain memastikan mereka yang datang mendapatkan rawatan dari seluruh wilayah ini menerima perkhidmatan penjagaan kesihatan pada tahap tertinggi,” katanya.
-
-Phua berkata pelaburan dalam Toumai merupakan sebahagian daripada komitmen menyeluruh hospital itu untuk memajukan perkhidmatan perubatan.
-
-Beliau berkata PAH akan terus melabur dalam kemudahan, teknologi dan modal insan bagi memperkukuh keupayaan klinikal serta menyediakan perkhidmatan penjagaan kesihatan yang canggih dan khusus.
-
-Sementara itu, Pengerusi Jawatankuasa Belia, Sukan dan Kesihatan Pulau Pinang Daniel Gooi Zi Sen yang mewakili Ketua Menteri Chow Kon Yeow berkata pelaburan dalam teknologi perubatan canggih seperti Toumai akan terus memperkukuh kedudukan Pulau Pinang sebagai destinasi penjagaan kesihatan berkualiti.
-
-Beliau berkata 16 hospital swasta yang menyertai Pusat Pelancongan Perubatan Pulau Pinang merawat lebih 527,000 pesakit antarabangsa pada 2025, meningkat hampir 26 peratus berbanding tahun sebelumnya, manakala Pulau Pinang menyumbang kira-kira 45 peratus daripada pendapatan pelancongan perubatan Malaysia.
-
-Gooi berkata Pulau Pinang turut menjadi pemain penting dalam industri teknologi perubatan global apabila berjaya menarik pelaburan teknologi perubatan yang diluluskan berjumlah RM2.3 bilion menerusi 40 projek dari 2021 hingga suku pertama 2026, sekali gus mewujudkan hampir 4,500 peluang pekerjaan.
-
-“Lebih penting lagi, kemajuan ini membolehkan pesakit di Pulau Pinang dan wilayah utara menikmati pilihan rawatan yang lebih luas tanpa perlu mendapatkan rawatan jauh dari tempat tinggal mereka,” katanya. -TVS
+“Majlis ini diharap dapat menjadi kenangan bermakna kepada semua petugas, selain mengeratkan hubungan silaturahim dan menyemai semangat kerja berpasukan dalam kalangan warga PDRM,” katanya.-TVS
 
 
 ---
-### Isu gaji fokus Kementerian Ekonomi pada 2027, tangani perangkap pendapatan sederhana
+### Fasiliti, jurulatih berkualiti kunci pembangunan bola sepak
 
-*2026-12-13 13:46｜Bernama*
+*2026-12-14 01:10｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FFW1551056_JB06_15032026_JUALAN_RAHMAH-scaled-e1776161843272.jpg&q=75"></div>
+KUCHING, 14 Dis: Penyediaan fasiliti latihan berkualiti dan peningkatan kemahiran jurulatih tempatan perlu diberi perhatian bagi melahirkan lebih ramai pemain bola sepak muda berpotensi di Sarawak. Pengarah Teknikal Program Pembangunan Bola Sepak Negara (NFDP), Datuk Ong Kim Swee berkata, kemudahan asas seperti padang latihan yang berkualiti dan gimnasium amat penting dalam menyokong pembangunan fizikal serta meningkatkan keupayaan individu pemain, khususnya mereka yang berusia antara 15 hingga 16 tahun.
 
-KUALA LUMPUR, 13 Dis: Isu gaji akan menjadi antara fokus Kementerian Ekonomi pada 2027 dalam usaha menangani perangkap pendapatan sederhana, termasuk memastikan pendapatan pekerja lebih setimpal dengan kos sara hidup dan produktiviti.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261213_194502.jpg.jpeg&q=75"></div>
 
-Menteri Ekonomi Akmal Nasrullah Mohd Nasir berkata pandangan golongan muda, khususnya mahasiswa dan siswazah yang bakal memasuki pasaran pekerjaan, perlu diberi perhatian dalam merangka pendekatan menangani isu berkenaan.
+Pengarah Teknikal Program Pembangunan Bola Sepak Negara (NFDP), Datuk Ong Kim Swee berkata, kemudahan asas seperti padang latihan yang berkualiti dan gimnasium amat penting dalam menyokong pembangunan fizikal serta meningkatkan keupayaan individu pemain, khususnya mereka yang berusia antara 15 hingga 16 tahun.
 
-Beliau berkata pandangan kumpulan itu penting bagi memastikan dasar berkaitan gaji tidak hanya berlandaskan perspektif pembuat dasar, sebaliknya turut mengambil kira realiti serta cabaran yang bakal dihadapi pencari kerja.
+Menurutnya, pembangunan bola sepak dalam kalangan pemain muda bukan sekadar bergantung kepada bakat semula jadi, sebaliknya perlu disokong oleh kualiti latihan serta persekitaran yang kondusif bagi membantu mereka mengembangkan potensi secara menyeluruh.
 
-“Pada 2026, tumpuan saya adalah kepada pelaksanaan dasar-dasar sedia ada di peringkat kerajaan, khususnya Kementerian Ekonomi, namun apabila kita bercakap mengenai isu gaji, graduan dan golongan yang bakal memasuki alam pekerjaan merupakan antara pihak berkepentingan utama.
+“Pertama, mereka memerlukan kualiti latihan yang lebih baik. Bukan sahaja jurulatih, malah fasiliti latihan juga amat penting kerana ketika berusia 15 hingga 16 tahun, banyak aspek perlu diberi perhatian dalam pembangunan individu pemain.
 
-“Jadi, pandangan mereka perlu diambil kira dan tidak hanya bergantung kepada perspektif pembuat dasar. Kita mahu memastikan pandangan serta desakan mahasiswa ini turut diarusperdanakan melalui persefahaman yang dibina,” katanya.
+“Jadi, kita perlu memikirkan kualiti terbaik untuk mereka dengan menyediakan segala kemudahan yang diperlukan,” katanya.
 
-Akmal Nasrullah berkata demikian kepada pemberita selepas menghadiri Kongres Mahasiswa: Resolusi Gaji Anak Muda 2027 anjuran Persatuan Mahasiswa Ekonomi Universiti Malaya (PEKUMA) di Universiti Malaya di sini hari ini.
+Beliau berkata demikian ketika ditemui pemberita selepas menyaksikan perlawanan akhir kategori bawah 16 tahun antara Kuching City FC Academy dengan Warrior for Legacy (WFL) FC pada Kejohanan PETRONAS Youth Football Champions League (PYFCL) 2026 di Stadium Taha Ariffin, di sini, pada Ahad.
 
-Kongres itu turut mengemukakan beberapa resolusi berkaitan isu gaji, antaranya memastikan kadar upah memenuhi keperluan kos sara hidup golongan muda, menangani masalah guna tenaga tidak penuh serta meningkatkan pulangan pampasan kepada pekerja.
+Dalam pada itu, Kim Swee turut menekankan kepentingan menyediakan peluang kepada jurulatih tempatan untuk mengikuti kursus kejurulatihan bagi meningkatkan pengetahuan dan kemahiran masing-masing.
 
-Resolusi berkenaan turut mencadangkan ketelusan dalam tawaran gaji oleh majikan bagi membolehkan calon pekerja mengetahui kadar bayaran yang ditawarkan lebih awal dan mempunyai ruang untuk berunding.
+Katanya, usaha memperkukuh kompetensi jurulatih merupakan antara elemen penting dalam ekosistem pembangunan bola sepak kerana pemain berkualiti memerlukan bimbingan daripada jurulatih yang memiliki ilmu serta kemahiran yang mencukupi.
 
-Mengulas cadangan itu, Akmal Nasrullah berkata pendekatan mewajibkan majikan mendedahkan tawaran gaji kepada calon pekerja seperti dilaksanakan di beberapa negara maju masih memerlukan penelitian berdasarkan fakta dan kajian sebelum sebarang langkah lanjut dipertimbangkan.
+Justeru, platform pembangunan profesional untuk jurulatih perlu diperluas bagi memastikan mereka dapat meningkatkan keupayaan dan menyesuaikan pendekatan latihan mengikut perkembangan semasa bola sepak.
 
-Beliau berkata usaha memperbaiki struktur gaji negara juga tidak boleh bergantung kepada pembuat dasar semata-mata, sebaliknya memerlukan kerjasama serta penerimaan pihak industri, pekerja dan ahli akademik.
-
-“Perubahan struktur itu bukan semata-mata daripada tindakan atau penguatkuasaan kerajaan, tetapi turut memerlukan penerimaan pihak industri, golongan pekerja dan kumpulan akademik supaya pendekatan yang diambil memberi kesan lebih meluas,” katanya.
-
-Beliau berkata kerajaan juga sedang mempergiat usaha menerusi pelaksanaan dasar gaji progresif yang menunjukkan penerimaan tinggi dalam kalangan pihak yang menyertainya, namun semakan akan dilakukan bagi menilai kelangsungan program itu selepas 2027. -TVS
+Kim Swee turut menjelaskan bahawa kaedah pembangunan bola sepak masa kini perlu seiring dengan perubahan dan keperluan semasa, bukannya terus bergantung kepada pendekatan yang digunakan 20 hingga 30 tahun lalu.-TVS
 
 
 ---
-### MARA terus perkasa peranan pendidikan sebagai mobiliti sosial bumiputera - Ahmad Zahid
+### Michael Mujah angkat sumpah senator penggal kedua
 
-*2026-12-13 13:53｜Bernama*
+*2026-12-14 03:48｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2FPIXX2026-RK-2026-09-22T124855.578.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fmicheal.jpg-e1797219921998.jpeg&q=75"></div>
 
-GERIK, 13 Dis : Sektor pendidikan kekal tunjang utama Majlis Amanah Rakyat (MARA) dalam melaksanakan agenda mobiliti sosial sebagai pusat pendidikan bumiputera sejak enam dekad lepas, kata Timbalan Perdana Menteri Datuk Seri Dr Ahmad Zahid Hamidi.
+KUALA LUMPUR, 14 Dis: Ketua Cawangan Parti Pesaka Bumiputera Bersatu (PBB) Murum, Michael Mujah Lihan hari ini mengangkat sumpah jawatan sebagai Ahli Dewan Negara bagi penggal kedua di hadapan Yang Dipertua Dewan Negara, Datuk Seri Awang Bemee Awang Ali Basah.
 
-Beliau yang juga Menteri Kemajuan Desa dan Wilayah berkata agenda berkenaan terus diperkukuh bagi membantu anak bumiputera meningkatkan taraf hidup serta meneroka peluang dalam bidang profesional.
+Pelantikan semula anak jati Belaga itu menerusi pilihan Dewan Undangan Negeri (DUN) Sarawak berkuat kuasa bagi tempoh tiga tahun bermula 11 Disember 2026 hingga 10 Disember 2029.
 
-“Tentunya apabila MARA telah dapat memperkembang luaskan enam sektor yang jelas, tetapi tunjang kepada program MARA bukan hanya dalam soal keusahawanan, bukan hanya dalam soal mewujudkan profesional, bukan juga dalam pelbagai bidang yang lain, tetapi tonggaknya ialah pendidikan.
+Pemegang Diploma Pentadbiran Awam daripada Universiti Teknologi MARA (UiTM) berusia 64 tahun itu mempunyai pengalaman luas dalam pentadbiran dan politik, termasuk pernah berkhidmat sebagai Setiausaha Politik kepada Premier Sarawak dari 2016 hingga 2023 sebelum pertama kali dilantik sebagai senator pada Disember 2023.
 
-“Apabila pendidikan dijadikan sebagai asas kepada pewujudan mobiliti sosial, ini memperlihatkan MARA tidak pernah salah langkah dalam menterjemah mobiliti sosial. Alhamdulillah, saya ucapkan tahniah kepada MARA,” katanya ketika berucap pada Majlis Pelancaran Pembangunan Kolej MARA Gerik di sini hari ini.
+Turut mengangkat sumpah pada majlis di Bangunan Parlimen hari ini ialah Ketua UMNO Bahagian Sekijang, Datuk Dr Baharum Mohamed yang merupakan lantikan baharu pilihan DUN Johor bagi tempoh 27 November 2026 hingga 26 November 2029.
 
-Turut hadir, Menteri Besar Perak Datuk Seri Saarani Mohamad dan Pengerusi MARA Datuk Dr Asyraf Wajdi Dusuki.
+Selain itu, Menteri di Jabatan Perdana Menteri (Hal Ehwal Agama), Dr Zulkifli Hasan turut dilantik semula oleh Seri Paduka Baginda Yang di-Pertuan Agong bagi tempoh 12 Disember 2026 hingga 11 Disember 2029.
 
-Ahmad Zahid berkata institusi itu yang bermula sebagai sebuah organisasi kecil kira-kira 60 tahun lepas kini memiliki aset bernilai RM23 bilion, sekali gus berkembang sebagai institusi yang berperanan memperkasakan pendidikan dan sosioekonomi bumiputera serta merapatkan jurang pembangunan kumpulan masyarakat lain di negara ini.
-
-Selain itu, beliau berkata MARA terus memperkukuh sektor pendidikan menerusi institusi seperti UniKL dan Kolej Polytech MARA (KPTM), manakala Kolej MARA Gerik berperanan sebagai institusi feeder school dan feeder college bagi membuka laluan kepada anak bumiputera melanjutkan pengajian serta menceburi bidang profesional.
-
-“Dan insya-Allah untuk 31 tahun mendatang apabila kita berada di fajar 100 tahun kemerdekaan negara kita ketika itu, MARA akan muncul sebagai organisasi kerajaan yang bertonggakkan anak bangsa.
-
-“Menjadi agensi barisan paling hadapan bagi menterjemahkan tasawur, vision atau wawasan untuk anak bangsa kita tanpa berhasrat untuk menepikan bangsa, agama, budaya dan bahasa orang lain kerana kita lihat jurang golongan dan kumpulan profesional dan profesionalisme ini telah dapat didekatkan,” katanya.
-
-Dalam pada itu, Ahmad Zahid berkata selain MARA yang mempunyai peranan penting dalam merealisasikan aspirasi berkenaan, Kementerian Kemajuan Desa dan Wilayah (KKDW) juga perlu terus memberi tumpuan kepada pembangunan kawasan luar bandar.
-
-Terdahulu pembangunan Kolej MARA Gerik bernilai RM160 juta di bawah Rancangan Malaysia Ke-12 (RMK12) dijangka memperluas akses pendidikan Sains, Teknologi, Kejuruteraan dan Matematik (STEM) kepada pelajar bumiputera, khususnya di kawasan luar bandar Hulu Perak dan zon utara.
-
-Projek berkenaan melibatkan pembinaan kampus di tapak seluas 11.83 hektar dengan kapasiti kemasukan sebanyak 450 pelajar. -TVS
+Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Persekutuan yang memperuntukkan pemilihan dua Ahli Dewan Negara bagi setiap negeri, manakala pelantikan Zulkifli adalah berdasarkan Perkara 45(1)(b) yang memberi kuasa pelantikan kepada Yang di-Pertuan Agong.-TVS.
 
 
 ---

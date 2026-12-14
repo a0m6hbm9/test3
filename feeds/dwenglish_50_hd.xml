@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-14T12:43:00+00:00</updated>
+  <updated>2026-12-14T15:12:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[When dialogue takes courage: DW in Tanzania]]></title>
+    <updated>2026-12-14T15:12:00+00:00</updated>
+    <content type="html"><![CDATA[<p>DW and Star TV have launched a new format to bring together different views while supporting and encouraging free speech. "Convince Me" explores how compromise and understanding can actually emerge from disagreement.
+</p>]]></content>
+    <link href="https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[DW and Star TV have launched a new format to bring together different views while supporting and encouraging free speech. "Convince Me" explores how compromise and understanding can actually emerge from disagreement.]]></summary>
+    <category term="World"/>
+    <published>2026-12-14T15:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[India's young traders are betting on quick money, big risks]]></title>
+    <updated>2026-12-14T14:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way.]]></summary>
+    <category term="World"/>
+    <published>2026-12-14T14:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[EU targets Iranian unit over French supermarket hacks]]></title>
+    <updated>2026-12-14T14:24:00+00:00</updated>
+    <content type="html"><![CDATA[<p>French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials
+</p>]]></content>
+    <link href="https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials]]></summary>
+    <category term="News"/>
+    <published>2026-12-14T14:24:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan]]></title>
@@ -69,10 +102,10 @@
     <id>https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[India news: Modi arrives in Miami for G20]]></title>
     <updated>2026-12-14T06:27:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.
+    <content type="html"><![CDATA[<p>Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering.
 </p>]]></content>
     <link href="https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.]]></summary>
+    <summary><![CDATA[Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering.]]></summary>
     <category term="News"/>
     <published>2026-12-14T06:27:00+00:00</published>
   </entry>
@@ -198,39 +231,6 @@
     <published>2026-12-13T14:33:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[As Trump welcomes Russia to G20, Zelenskyy appeals to Ukraine's allies]]></title>
-    <updated>2026-12-13T13:55:00+00:00</updated>
-    <content type="html"><![CDATA[<p>On the eve of the G20 summit in Miami, President Volodymyr Zelenskyy has called on allies not to overlook Russia's continued attacks on Ukraine. He also urged them to remember that Russia started the war.
-</p>]]></content>
-    <link href="https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[On the eve of the G20 summit in Miami, President Volodymyr Zelenskyy has called on allies not to overlook Russia's continued attacks on Ukraine. He also urged them to remember that Russia started the war.]]></summary>
-    <category term="News"/>
-    <published>2026-12-13T13:55:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Pope Leo XIV appoints 7 new cardinals in first papal picks]]></title>
-    <updated>2026-12-13T13:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under Leo's papacy.
-</p>]]></content>
-    <link href="https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under Leo's papacy.]]></summary>
-    <category term="News"/>
-    <published>2026-12-13T13:24:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[France's hard left hails Greens' backing of Melenchon for president]]></title>
-    <updated>2026-12-13T11:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The backing from France's Greens gives hard-left politician Jean-Luc Melenchon a boost in his bid to reach next year's presidential runoff. Far-right leader Marine Le Pen is currently topping the polls.
-</p>]]></content>
-    <link href="https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[The backing from France's Greens gives hard-left politician Jean-Luc Melenchon a boost in his bid to reach next year's presidential runoff. Far-right leader Marine Le Pen is currently topping the polls.]]></summary>
-    <category term="News"/>
-    <published>2026-12-13T11:59:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Germany news: Anti-AfD protests take place nationwide]]></title>
     <updated>2026-12-13T08:27:00+00:00</updated>
@@ -311,10 +311,10 @@
     <id>https://www.dw.com/en/homeless-eu-citizens-in-germany-face-deportation-push/a-80204424?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Homeless EU citizens in Germany face deportation push]]></title>
     <updated>2026-12-12T14:56:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from EU states are disproportionately represented among those living rough.
+    <content type="html"><![CDATA[<p>The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from within the EU are disproportionately represented among the people forced to sleep on Germany's streets.
 </p>]]></content>
     <link href="https://www.dw.com/en/homeless-eu-citizens-in-germany-face-deportation-push/a-80204424?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from EU states are disproportionately represented among those living rough.]]></summary>
+    <summary><![CDATA[The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from within the EU are disproportionately represented among the people forced to sleep on Germany's streets.]]></summary>
     <category term="Germany"/>
     <published>2026-12-12T14:56:00+00:00</published>
   </entry>

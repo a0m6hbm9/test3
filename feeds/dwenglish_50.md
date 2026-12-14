@@ -1,3 +1,33 @@
+### When dialogue takes courage: DW in Tanzania
+
+*2026-12-14 15:12*
+
+DW and Star TV have launched a new format to bring together different views while supporting and encouraging free speech. "Convince Me" explores how compromise and understanding can actually emerge from disagreement.
+
+標籤：World
+
+
+---
+### India's young traders are betting on quick money, big risks
+
+*2026-12-14 14:30*
+
+As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way.
+
+標籤：World
+
+
+---
+### EU targets Iranian unit over French supermarket hacks
+
+*2026-12-14 14:24*
+
+French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials
+
+標籤：News
+
+
+---
 ### Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan
 
 *2026-12-14 12:43*
@@ -52,7 +82,7 @@ Ahead of the G20 summit, the chancellor has urged the Chinese president to use h
 
 *2026-12-14 06:27*
 
-Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.
+Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering.
 
 標籤：News
 
@@ -168,36 +198,6 @@ India has the mineral resources but lacks China's processing capacity. New Delhi
 
 
 ---
-### As Trump welcomes Russia to G20, Zelenskyy appeals to Ukraine's allies
-
-*2026-12-13 13:55*
-
-On the eve of the G20 summit in Miami, President Volodymyr Zelenskyy has called on allies not to overlook Russia's continued attacks on Ukraine. He also urged them to remember that Russia started the war.
-
-標籤：News
-
-
----
-### Pope Leo XIV appoints 7 new cardinals in first papal picks
-
-*2026-12-13 13:24*
-
-The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under Leo's papacy.
-
-標籤：News
-
-
----
-### France's hard left hails Greens' backing of Melenchon for president
-
-*2026-12-13 11:59*
-
-The backing from France's Greens gives hard-left politician Jean-Luc Melenchon a boost in his bid to reach next year's presidential runoff. Far-right leader Marine Le Pen is currently topping the polls.
-
-標籤：News
-
-
----
 ### Germany news: Anti-AfD protests take place nationwide
 
 *2026-12-13 08:27*
@@ -272,7 +272,7 @@ Migrants and refugees have long been targets of the far-right Alternative for Ge
 
 *2026-12-12 14:56*
 
-The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from EU states are disproportionately represented among those living rough.
+The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from within the EU are disproportionately represented among the people forced to sleep on Germany's streets.
 
 標籤：Germany
 

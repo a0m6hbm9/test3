@@ -54,6 +54,48 @@
 
 
 ---
+### 胡志明市与澳大利亚达尔文市推进贸易与投资合作
+
+*2026-12-14 22:00｜明春*
+
+12月14日下午，澳大利亚达尔文市政府在胡志明市举行了两地企业交流对接活动，旨在拓展贸易、投资、基础设施建设、物流及人力资源培训等领域的合作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：胡志明市、澳大利亚、达尔文市、彼得·斯泰尔斯、胡志明市人委会副主席、阮功荣、越澳全面战略伙伴关系、澳大利亚驻胡志明市总领事、凯特·华莱士、两地企业交流对接活动
+
+
+---
+### 越南国会常委会就第十六届国会第三次会议筹备工作发表意见
+
+*2026-12-14 21:05*
+
+据越通社报道，越南国会办公厅12月14日表示，按预计，国会常委会第九次会议将于12月15日下午在国会大厦新朝会议室举行，为期半天。国会主席陈青敏致开幕词，并与各位国会副主席轮流主持各项内容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：国会常委会、越南、第十六届国会第二次会议、第十六届国会第三次会议、筹备工作、国会办公厅、新朝会议室、国会主席、陈青敏
+
+
+---
+### 越南政府常务副总理：制定自2028年起每年举办春季博览会的方案
+
+*2026-12-14 20:45*
+
+据越通社报道，12月14日，党中央政治局委员、政府常务副总理范家足主持与各部委、河内市及企业代表的会议，重点讨论春季博览会组织工作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：越南、政府常务副总理、范家足、春季博览会、国家博览会、工商部
+
+
+---
 ### 越南党和国家领导人就中国甘肃地震致慰问电
 
 *2026-12-14 20:09｜更新：2026-12-14 20:11｜明维*
@@ -82,48 +124,6 @@
 
 
 ---
-### 胡志明市加强与新加坡、马来西亚合作
-
-*2026-12-14 16:00｜方南*
-
-12月14日上午，党中央政治局委员、胡志明市市委书记陈留光会见访越并开展工作的新加坡国防部政务部长朱倍庆 （Desmond Choo Pey Ching）；同时会见任期届满、前来辞行的马来西亚驻胡志明市总领事菲尔道兹·本·奥斯曼（Firdauz Bin Othman）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：胡志明市、新加坡、马来西亚、越新合作关系、越马全面战略伙伴关系、陈留光、朱倍庆、菲尔道兹·本·奥斯曼、数字化转型合作、胡志明市外国投资
-
-
----
-### 越南党中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
-
-*2026-12-14 15:30*
-
-据越通社报道，在出席二十国集团（G20）峰会并在美国开展双边活动期间，越南党中央总书记、国家主席苏林会见了美国多家领先集团、投资基金负责人以及部分国际合作伙伴代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：苏林、特朗普集团、埃里克特朗普、美国企业、美国投资基金、越美合作、越美关系、能源与矿产集团、达马克集团、凯雷投资集团
-
-
----
-### 政府总理黎明兴出席2027年医疗卫生工作部署会议
-
-*2026-12-14 13:00｜玉蓉*
-
-12月14日上午，卫生部召开2027年医疗卫生工作部署会议。政府总理黎明兴出席会议并发表执导讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：政府总理、黎明兴、2027年医疗卫生工作部署会议、卫生部长、陶红兰、党“十四大”决议、基层医疗网络、定期健康检查计划、数字化转型、西贡解放日报
-
-
----
 ### 胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
 
 *2026-12-13 17:40｜更新：2026-12-13 19:20｜高歌*
@@ -138,15 +138,85 @@
 
 
 ---
+### 宁平迎来数千名体育舞蹈选手参赛
+
+*2026-12-14 22:02*
+
+12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
+
+数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
+
+標籤：国际体育舞蹈赛事、宁平、世界体育舞蹈联合会（WDSF）、WDSF拉丁秀舞世界锦标赛、拉丁舞与标准舞青年亚洲锦标赛、体育舞蹈选手、潘显、邓秋香、越南体育舞蹈、华闾古都文化推广
+
+
+---
+### 数字化转型使13个部委及机关每年减少130万个劳动工时
+
+*2026-12-14 21:38*
+
+预计应用数字化转型每年可减少约130万个劳动工时，相当于按照标准工作时间定额计算的683.4名工作人员。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
+
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
+
+標籤：越南、数字化转型、标准工作时间、公安部工作岗位审查指导工作组、公安部、数据库、数字平台、工时、工商部、建设部
+
+
+---
+### 丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
+
+*2026-12-14 21:21*
+
+据越通社援引胡志明市人委会12月13日的消息，将有约1500名代表参加由胡志明市人委会于2027年1月25日至26日举办的“海外越南人迎丁未新春见面会”系列活动。主要活动将于1月26日在统一大会堂举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fpotal-phu-tho-hoan-thanh-100-co-so-du-lieu-vi-tri-viec-lam-8079-1284.jpg&q=75" alt="富寿省黄安乡制定工作岗位方案以有效发挥工作效能。图自越通社"></div><p align="center"><em>富寿省黄安乡制定工作岗位方案以有效发挥工作效能。图自越通社</em></p>
+
+数字化转型使13个部委及机关每年减少130万个劳动工时
+
+標籤：胡志明市、市人委会、海外越南人、“海外越南人迎丁未新春见面会”系列活动、统一大会堂、知识分子、企业家
+
+
+---
+### 越南政府总理黎明兴就塞尔维亚巴里奇镇爆炸事件向塞总理马楚特致慰问电
+
+*2026-12-14 21:03*
+
+获悉2026年12月12日塞尔维亚共和国巴里奇镇发生爆炸，造成多人死亡和受伤，2026年12月14日，越南政府总理黎明兴向塞尔维亚总理久罗·马楚特致慰问电。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：越南政府总理、黎明兴、塞尔维亚、巴里奇镇、爆炸事件、多人死亡、多人受伤、慰问电、久罗·马楚特、塞尔维亚总理
+
+
+---
+### 吉海特区党委书记、人民议会主席被开除党籍纪律处分
+
+*2026-12-14 20:30｜嘉庆*
+
+海防市市委常务处近日对违反法律的吉海特区党委书记、人民议会主席陈文方作出开除党籍纪律处分的《决定》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：海防市市委检查委员会、海防市、陈文方、吉海特区党委、开除党籍纪律处分、受贿、党中央执委会、党中央书记处、党员
+
+
+---
 ### 《西贡解放报》向顺化市赠送越南行政区划地图
 
 *2026-12-14 19:45｜文胜*
 
 12月14日下午，由《西贡解放报》采编部副主任阮战勇新闻工作者率领的工作团已向顺化市赠送了25幅越南地图——省级行政单位地图。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：胡志明市、越南农业与农村发展银行（Agribank）、《西贡解放报》、越南地图、省级行政区划地图、顺化市人委会、陈友垂江、阮战勇、饮水思源、缅怀英雄烈士
 
@@ -177,76 +247,6 @@
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
 標籤：国际能源署（IEA）、全球石油市场、俄罗斯、美国、中国、霍尔木兹海峡、美国中央司令部、布伦特原油、期货价格、美国西得克萨斯中间基原油（WTI）
-
-
----
-### 越南航空公司与CFM国际公司签署LEAP发动机合作协议
-
-*2026-12-14 18:38｜TH*
-
-越南航空公司（Vietnam Airlines）与CFM国际公司（CFM International）近日正式签署协议，将为越航波音737 MAX机队（包括50架订购飞机及19架租赁飞机）提供LEAP-1B型航空发动机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：越南航空公司（Vietnam Airlines）、CFM国际公司（CFM International）、越航波音737 MAX机队、LEAP-1B型航空发动机、反向引气系统（RBS）
-
-
----
-### 越南女子五人制足球队位居世界第11位
-
-*2026-12-14 18:18｜南霜 / 越通社*
-
-据來自越南足球联合会（VFF）消息，在国际足联（FIFA）近日公布的2026年12月五人制足球世界排名中，越南女子五人制足球队继续稳居世界第11位，而越南男子五人制足球队则位列第24位（较2026年9月最近一次更新下降4位）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
-
-数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
-
-標籤：越南男子五人制足球队、越南女子五人制足球队、越南足球联合会（VFF）、国际足联（FIFA）、东南亚地区、亚洲地区、第34届东南亚运动会（SEA Games 34）、马来西亚、沙特阿拉伯、利雅得
-
-
----
-### 胡志明市交警力争将交通事故至少减5%
-
-*2026-12-14 18:01｜阮新*
-
-2027年，胡志明市公安厅交警科（PC08）的目标是防控发生特别严重的交通事故，力争使事故起数、死亡和受伤人数比 2026 年至少减 5%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
-
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
-
-標籤：胡志明市公安厅交警科、PC08、交通事故防控、酒驾、毒驾、交通安全、交通巡逻检查与管控、交通违法、交通指挥
-
-
----
-### 8930万民众接受定期健康体检和筛查
-
-*2026-12-14 17:37*
-
-截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
-
-越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
-
-標籤：越南、人口老龄化、非传染性疾病、卫生部、陶红兰、医疗就诊管理局、何英德、定期健康体检和筛查、公立医院、私立医院
-
-
----
-### 每个地方都必须主动加速 以创造显著转变
-
-*2026-12-14 17:17｜草阮*
-
-12月14日，富安坊党委召开2025—2030年任期第一届党部执委会第14次会议。胡志明市市委常务处委员、市委宣教处主任裴青仁出席并主持会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：胡志明市、富安坊、裴青仁、财政预算总收入、市委宣教处、行政审批卷宗、优抚政策对象、社会辅助对象、老年人、儿童
 
 
 ---
@@ -298,9 +298,9 @@
 
 12月14日上午，南部气象水文台预报，未来3天，南部地区和胡志明市天气普遍晴朗，云量较少，局部地区出现高温。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：南部地区、胡志明市、南部东区、南部气象水文台、国家气象水文预报中心、高温天气、强烈阳光、空气湿度、反季节雷雨、冷空气
 
@@ -348,6 +348,76 @@
 
 
 ---
+### 越南航空公司与CFM国际公司签署LEAP发动机合作协议
+
+*2026-12-14 18:38｜TH*
+
+越南航空公司（Vietnam Airlines）与CFM国际公司（CFM International）近日正式签署协议，将为越航波音737 MAX机队（包括50架订购飞机及19架租赁飞机）提供LEAP-1B型航空发动机。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：越南航空公司（Vietnam Airlines）、CFM国际公司（CFM International）、越航波音737 MAX机队、LEAP-1B型航空发动机、反向引气系统（RBS）
+
+
+---
+### 越南女子五人制足球队位居世界第11位
+
+*2026-12-14 18:18｜南霜 / 越通社*
+
+据來自越南足球联合会（VFF）消息，在国际足联（FIFA）近日公布的2026年12月五人制足球世界排名中，越南女子五人制足球队继续稳居世界第11位，而越南男子五人制足球队则位列第24位（较2026年9月最近一次更新下降4位）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
+
+数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
+
+標籤：越南男子五人制足球队、越南女子五人制足球队、越南足球联合会（VFF）、国际足联（FIFA）、东南亚地区、亚洲地区、第34届东南亚运动会（SEA Games 34）、马来西亚、沙特阿拉伯、利雅得
+
+
+---
+### 胡志明市交警力争将交通事故至少减5%
+
+*2026-12-14 18:01｜阮新*
+
+2027年，胡志明市公安厅交警科（PC08）的目标是防控发生特别严重的交通事故，力争使事故起数、死亡和受伤人数比 2026 年至少减 5%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
+
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
+
+標籤：胡志明市公安厅交警科、PC08、交通事故防控、酒驾、毒驾、交通安全、交通巡逻检查与管控、交通违法、交通指挥
+
+
+---
+### 8930万民众接受定期健康体检和筛查
+
+*2026-12-14 17:37*
+
+截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+
+越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
+
+標籤：越南、人口老龄化、非传染性疾病、卫生部、陶红兰、医疗就诊管理局、何英德、定期健康体检和筛查、公立医院、私立医院
+
+
+---
+### 每个地方都必须主动加速 以创造显著转变
+
+*2026-12-14 17:17｜草阮*
+
+12月14日，富安坊党委召开2025—2030年任期第一届党部执委会第14次会议。胡志明市市委常务处委员、市委宣教处主任裴青仁出席并主持会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：胡志明市、富安坊、裴青仁、财政预算总收入、市委宣教处、行政审批卷宗、优抚政策对象、社会辅助对象、老年人、儿童
+
+
+---
 ### 600克早产儿经过3个月治疗后康复出院
 
 *2026-12-14 16:59｜文胜*
@@ -387,76 +457,6 @@
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
 標籤：中国、国家主席、习近平、甘肃省、消防救援队伍、白银市、会宁县、发生地震、房屋倒塌、美国
-
-
----
-### 2026年越南国家创新创业节圆满落幕
-
-*2026-12-14 15:40*
-
-经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
-
-党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
-
-標籤：创新创业、TECHFEST、越南科技部、政府总理、黎明兴、范鸿桔、还剑湖、步行街、西贡解放日报
-
-
----
-### 胡志明市市委副书记阮生日新：安富坊须集中解决土地方面的困难与障碍
-
-*2026-12-14 15:10｜草原*
-
-12月14日上午，2025—2030年任期第一届安富坊党部执委会召开第十二次（扩大）会议，总结2026年党建、政权、越南祖国阵线及各政治社会组织工作，并讨论和决定2027年的工作方向及重点任务。胡志明市市委副书记阮生日新出席会议并作指导讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：胡志明市、安富坊、阮生日新、胡志明市委、安富坊党部、党部执委会、土地问题、土地管理、城市规划、城市建设
-
-
----
-### 从英国看2027年APEC：越南知识分子的“大使”使命
-
-*2026-12-14 14:07*
-
-2027年，越南将第三次担任亚太经济合作组织（APEC）会议东道主。对于海外越南人而言，这一里程碑唤起了一个既熟悉又富有意义的形象：日常生活中的“大使”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：2027年APEC、越南年、富国、海外越南知识分子、西贡解放日报
-
-
----
-### 纪念全国抗战日80周年电视联播节目 连接6个会场
-
-*2026-12-14 13:37｜永春*
-
-值此全国抗战日80周年（1946.12.19—2026.12.19）之际，越南电视台（VTV）联合6个省市的党部、政府和人民举办特别政论艺术电视联播节目《胜利的信念》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：全国抗战日80周年、胜利的信念、电视联播节目、越南电视台、VTV、河内、胡志明市、海防、岘港、德乐
-
-
----
-### 摩洛哥与东盟同意制定深化经济合作路线图
-
-*2026-12-14 13:18*
-
-据越通社报道，摩洛哥与东盟近日一致同意制定合作路线图，推动在多个领域开展合作，其中优先聚焦贸易、投资、互联互通、能源及粮食安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：摩洛哥、东盟、雅加达、经济合作、合作路线图、贸易合作、投资合作、互联互通、能源安全、粮食安全
 
 
 ---
@@ -614,20 +614,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一
-
-*2026-12-13 13:49｜更新：2026-12-13 16:16｜阮英—黄潮*
-
-12月12日，2026年第十届全国体育运动会闭幕仪式在胡志明市富寿马戏团和多功能表演剧场（富寿坊）隆重举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
-
-数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
-
-標籤：第十届全国体育运动会、胡志明市体育代表团、团体总成绩第一、197枚金牌、河内体育代表团、军队体育代表团、36个体育代表团、文化体育旅游部奖励旗帜、岘港市承办2030年运动会、会旗交接仪式
-
-
----
 ### 纪念越南荣军烈士节：赓续民族“饮水思源、报恩答义”优良传统
 
 *2026-07-27 09:26*
@@ -648,9 +634,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 胡志明市正进入加快都市整饬的阶段，决心到2030年完成迁移逾4万间在河涌与沿涌住房的目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2Fnang-8181-6758-7628-3319.jpeg&q=75" alt="胡志明市多地出现高温天气，气温达36摄氏度。资料图"></div><p align="center"><em>胡志明市多地出现高温天气，气温达36摄氏度。资料图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-胡志明市及南部东区多地出现高温天气，气温达36摄氏度
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：都市整饬、河涌、迁移住房、穿心涌、双涌、环术河、饶禄-氏艺涌、绿色空间、胡志明市
 
@@ -662,11 +648,25 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 7月1日上午，正在委内瑞拉执行国际救援任务的越南公安部工作组通报称，救援力量已抵达位于拉瓜伊拉州一栋倒塌的9层居民楼现场。目前，仍有15名居民被困在废墟之中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2Fnang-8181-6758-7628-3319.jpeg&q=75" alt="胡志明市多地出现高温天气，气温达36摄氏度。资料图"></div><p align="center"><em>胡志明市多地出现高温天气，气温达36摄氏度。资料图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-胡志明市及南部东区多地出现高温天气，气温达36摄氏度
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：公安部救援队、15名被困人员、所在区域、灾区、救援工作、执行任务人员、越南公安部、一栋倒塌居民楼、委内瑞拉拉瓜伊拉州
+
+
+---
+### 2026年越南国家创新创业节圆满落幕
+
+*2026-12-14 15:40*
+
+经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+
+党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
+
+標籤：创新创业、TECHFEST、越南科技部、政府总理、黎明兴、范鸿桔、还剑湖、步行街、西贡解放日报
 
 
 ---
@@ -695,6 +695,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 
 標籤：越南、国际防务展、河内、嘉林机场、欧越、全面战略伙伴关系、欧盟、法国驻越南大使、意大利驻越南大使、国防工业合作
+
+
+---
+### 政府总理黎明兴出席2027年医疗卫生工作部署会议
+
+*2026-12-14 13:00｜玉蓉*
+
+12月14日上午，卫生部召开2027年医疗卫生工作部署会议。政府总理黎明兴出席会议并发表执导讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：政府总理、黎明兴、2027年医疗卫生工作部署会议、卫生部长、陶红兰、党“十四大”决议、基层医疗网络、定期健康检查计划、数字化转型、西贡解放日报
 
 
 ---
@@ -746,9 +760,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月12日上午，“为了山区和海岛青少年”基金（前身为“韦阿英”助学基金）配合胡志明市广播电视台共同举办了2026年“上山下海迎新春之旅”电视直播文艺节目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：胡志明市、市委常务副书记、阮文得、张美华、原国家副主席、“为了山区和海洋海岛青少年”基金、“为了亲爱的黄沙—长沙”俱乐部、范正直、苏氏碧珠、黄原营
 
@@ -1400,9 +1414,9 @@ quangcaohoavan09@gmail.com;
 
 距离圣诞节仅剩十余天，胡志明市多条街道、教堂及教区已张灯结彩、璀璨夺目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：胡志明市、2026—2027年旱季、高温天气、资源与环境大学、气象与气候变化系、冷空气、烈日炎炎、少云闷热、圣诞节
 
@@ -1414,9 +1428,9 @@ quangcaohoavan09@gmail.com;
 
 12月13日，胡志明市司法厅与市律师团配合举办2026年律师执业相关法律专题培训会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：胡志明市、胡志明市律师团、越南律师联团、阮海南、市司法厅、阮氏红幸、市人民议会、《律师法》、《刑法》、《刑事诉讼法》
 
@@ -1428,9 +1442,9 @@ quangcaohoavan09@gmail.com;
 
 12月13日上午，胡志明市人民议会联合胡志明市新闻与广播电视机构举办2026年12月“市民提问-政府回答”节目，主题为“2027丁未年春节：安乐、情义”，介绍春节关怀政策、市场稳定方案及食品安全保障措施等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：胡志明市、春节民生保障、2027丁未年春节关怀政策、市场稳定方案、食品安全保障、有功者、政策对象、市劳动联团、工会会员、业团会员
 
@@ -1442,9 +1456,9 @@ quangcaohoavan09@gmail.com;
 
 由于订单稳定，越南宝元有限公司（胡志明市新造坊）拨出1万亿元，为4万650多名工人发放工资及2027丁未年春节奖金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：越南宝元有限公司、胡志明市最大用工企业、2027年丁未春节奖金、工龄奖金制度、返乡交通补助、新年开工红包、基本工资上调、员工福利保障
 
@@ -1456,9 +1470,9 @@ quangcaohoavan09@gmail.com;
 
 12月12日上午，胡志明市福海乡越南祖国阵线委员会与越南CJ食品股份公司（越南CJ Foods）和头顿蓝海俱乐部配合举行海岸环境卫生清洁行动启动仪式，并向当地捐赠社会民生项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：清洁海岸、福海乡、越南祖国阵线委员会、越南CJ食品股份公司、CJ Foods、头顿蓝海俱乐部、大团结住房、光武、西贡解放日报
 
@@ -1470,9 +1484,9 @@ quangcaohoavan09@gmail.com;
 
 据南部气象水文台消息，12月12日，南部东区大范围出现高温天气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：胡志明市、高温天气、东南部、南部气象水文台、新山一机场、同奈市、METAR航空气象数据、体感温度、西贡解放日报
 
@@ -1484,22 +1498,8 @@ quangcaohoavan09@gmail.com;
 
 12月12日上午，胡志明市新平坊人委会举行两项巷道小区改造升级工程动工仪式，总投资额为396亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fkieu-bao-421-1244.jpg&q=75" alt="资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社"></div><p align="center"><em>资料图：由胡志明市举办的2026年海外越南优秀人士迎丙午新春见面会。图自越通社</em></p>
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
 
 標籤：胡志明市、新平坊、巷道、改造升级、工程、阮克元、黄花探街、长征街、居民区、基础设施
-
-
----
-### 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
-
-*2026-12-12 16:21｜更新：2026-12-12 16:25*
-
-2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
-
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
-
-標籤：欠税暂缓出境规定、2027年丁未年春节、海外越南人、回国过年、财政部、税务局副局长梅山、政府2026年第252号议定、绿色通道机制、西贡解放日报

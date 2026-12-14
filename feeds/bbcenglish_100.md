@@ -2,7 +2,7 @@
 
 *2026-12-14 12:36*
 
-Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is "very clear" Putin wants to avoid a war with Nato.
+Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.
 
 
 ---
@@ -22,51 +22,27 @@ The mother tells BBC Newsnight she never suspected her husband's sexual abuse, a
 
 
 ---
-### BP agrees $3.6bn deal to exit North Sea after 60 years
-
-*2026-12-14 12:31*
-
-The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
-
-
----
 ### Israel's new cabinet approves inquiry into 7 October 2023 attack
 
-*2026-12-14 11:03*
+*2026-12-14 14:14*
 
 It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
 
 
 ---
-### MPs urge home secretary to 'urgently review' Prince Harry's family security
+### Investment firm AJ Bell latest to be hit by suspected cyber-attack
 
-*2026-12-14 01:44*
+*2026-12-14 13:31*
 
-The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
-
-
----
-### Scores killed as earthquake strikes mountainous Chinese region
-
-*2026-12-14 09:19*
-
-Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.
+The firm says it has "identified a security incident" and is contacting affected customers.
 
 
 ---
-### Defensive shambles and missed chances - Man Utd survival in serious doubt
+### Eamonn Holmes remembered as 'titan of broadcasting' at his funeral
 
-*2026-12-13 23:23*
+*2026-12-14 15:08*
 
-Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.
-
-
----
-### What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma
-
-*2026-12-14 01:09*
-
-Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.
+The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.
 
 
 ---
@@ -78,6 +54,30 @@ The far-right activist is accused of failing to hand over his Pin code after bei
 
 
 ---
+### BP agrees $3.6bn deal to exit North Sea after 60 years
+
+*2026-12-14 12:31*
+
+The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
+
+
+---
+### Scores killed as earthquake strikes mountainous Chinese region
+
+*2026-12-14 09:19*
+
+Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.
+
+
+---
+### MPs urge home secretary to 'urgently review' Prince Harry's family security
+
+*2026-12-14 01:44*
+
+The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
+
+
+---
 ### Should I ask my family to pay towards Christmas dinner?
 
 *2026-12-14 00:01*
@@ -86,11 +86,19 @@ Sharing the cost can ease the financial burden, but asking guests to chip in may
 
 
 ---
-### Burnham says he will call out Putin if he joins G20 via video
+### What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma
 
-*2026-12-14 09:15*
+*2026-12-14 01:09*
 
-The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
+Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.
+
+
+---
+### US dictionary picks 'agency' as word of year, inspired by AI anxiety
+
+*2026-12-14 14:20*
+
+As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say.
 
 
 ---
@@ -110,14 +118,6 @@ Find out who was honoured at the BBC Sports Personality of the Year 2026 awards 
 
 
 ---
-### Watch: Bondi surf lifesavers reflect on first anniversary of shooting
-
-*2026-12-14 01:45*
-
-The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.
-
-
----
 ### Anthropic boss says 'we don't know how' AI models work
 
 *2026-12-14 04:45*
@@ -126,11 +126,11 @@ The attack on 14 December 2025, which was Australia's worst mass shooting in alm
 
 
 ---
-### Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners
+### Defensive shambles and missed chances - Man Utd survival in serious doubt
 
-*2026-12-14 13:02*
+*2026-12-13 23:23*
 
-The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.
+Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.
 
 
 ---
@@ -144,9 +144,9 @@ Manchester City's appeal against an independent commission's verdict that they b
 ---
 ### Man guilty of raping woman on Brighton beach
 
-*2026-12-14 13:02*
+*2026-12-14 14:56*
 
-Bilal Alkadour has been found guilty of raping a 21-year-old woman on Brighton seafront on 3 May.
+Bilal Alkadour is found guilty of raping a 21-year-old woman on Brighton seafront on 3 May.
 
 
 ---
@@ -198,6 +198,22 @@ Frederic Vasseur resigns as Ferrari team principal with immediate effect.
 
 
 ---
+### How Man Utd defence has got worse - and a dilemma for January
+
+*2026-12-14 13:07*
+
+Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.
+
+
+---
+### Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79
+
+*2026-12-14 13:07*
+
+Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.
+
+
+---
 ### Itauma to fight Makhmudov in February in London
 
 *2026-12-14 10:01*
@@ -206,24 +222,16 @@ British heavyweight Moses Itauma will look to bounce back from defeat last time 
 
 
 ---
+### Afghan players may be barred from English cricket
+
+*2026-12-14 14:28*
+
+Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board’s stance on the Afghanistan Premier League.
+
+
+---
 ### Battles England must win to have any chance of beating SA
 
 *2026-12-14 07:32*
 
 The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.
-
-
----
-### New Zealand superstar Barrett to join Bristol
-
-*2026-12-14 08:12*
-
-Bristol Bears announce a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season.
-
-
----
-### Bills deny Packers as 49ers book play-off spot - NFL week 14
-
-*2026-12-14 07:12*
-
-The Buffalo Bills bounce back to beat the Green Bay Packers while the San Francisco 49ers become the first team to book their spot in the NFL play-offs.

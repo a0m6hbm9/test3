@@ -1,120 +1,38 @@
-### 小商人點名「來亂一下」　江和樹：把時間留給市政 - 政治
+### 被中國控從事間諜行動　日製藥公司員工刑滿獲釋 - 國際
 
-*2026-12-14 19:15｜華視新聞網*
+*2026-12-14 21:30｜華視新聞網*
 
-小商人點名「來亂一下」 江和樹：把時間留給市政
+被中國控從事間諜行動 日製藥公司員工刑滿獲釋
 
-民進黨立委何欣純當選台中市長後，留下的第七選區立委缺額即將面臨補選。民眾黨有意讓台中市議員江和樹披掛上陣，不過消息曝光後卻引來網紅「小商人」翻出舊帳，揚言要「來亂一下」。對此，江和樹低調表示，尊重評論，把時間留給市政。
+日本製藥公司「安斯泰來」一名男性員工，在中國涉嫌從事間諜活動而遭判刑，這名男子近日已經獲得中方釋放。
 
-民眾黨創黨主席柯文哲VS.台中市議員(眾)江和樹(12.13)說：「你說大里，你有什麼想法嗎，(沒有想法)。」受訪到一半民眾黨創黨主席柯文哲，突然轉頭點名，身旁的台中市議員江和樹，緊接著直接爆料黨秘書長周榆修，將找江和樹密談備戰台中立委補選，只是消息一出網紅「小商人」立刻發文開戰。
+根據路透社報導，這名男子2023年3月時因為涉嫌從事間諜活動，而被中國政府拘留，男子2024年被起訴，2025年7月遭到判刑。日本內閣官房長官木原稔今天表示，男子健康狀況無虞，並呼籲目前仍遭中國拘留的其他公民，所受到的相關司法程序應保持透明。對此，中國外交部發言人郭嘉昆回應，北京當局是依法調查並處理違法犯罪活動。
 
-看到民眾黨說要徵召江和樹出來選立委，上次嘉義縣選舉我跟林國慶有恩怨，八竿子打不著關係的江和樹卻跑來挺林國慶，前陣子還在想哪時有機會來亂一下，沒想到現在看到機會。
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-2020年林國慶立委落選時，小商人就曾連續兩天，在嘉義市發送450份免費雞排慶祝，到了2023年小商人再緊咬林國慶，還一度遭到對方提告妨害名譽，儘管小商人從未親自參選，但他擅長用非典型手法操盤選戰。
+荷莫茲海峽東部4油輪起火 伊朗稱水雷所致
 
-2022年找來實況主顏翎熹，改名為「顏色不分藍綠支持性專區顏色田慎節」，成功當選嘉義市議員，2026年更推派網紅寶7，改名「王妃天崩開局穿越整頓霸凌者佀廣洋」，一舉奪下桃園區議員第一高票。
+華郵：美參議員擬要求商務部長 撤銷輝達對中出口許可
 
-立委陳清龍說：「整個選舉，不是只有藍，綠，白，有熱忱的候選人，參選人，都可以一併來參與，藍白合作的前提之下，不排除以民調，來決定最強的一位候選人。」
+中國2027年經濟政策 中財辦：財政支出只增不減
 
-至於遭到小商人點名的江和樹，低調回應與其陷入口水戰，不如把時間留給市政工作，補選還沒正式鳴槍，網紅先放話攪局，也讓江和樹的參選之路，提前飄出煙硝味。
+德車評試駕中國車落淚 嘆西方車業走向終結
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+菲律賓副總統彈劾案表決在即 防長重申軍隊不應干預政治
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+哥倫比亞無人機攻擊猖獗 黑幫運毒.掛砲彈作案
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
+中國A股震盪 人民幣千元股票只剩貴州茅台
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+楊立微率團征戰義大利達人秀 高喊「我來自台灣」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111927.jpg&q=75"></div>
+陳吉寧落馬不只因貪腐？ 美媒：上海AI發展悖離中央
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111928.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111926.jpg&q=75"></div>
-
-標籤：立委、補選、何欣純、小商人、江和樹
-
-
----
-### 請產假「考績乙」！　副理控遭冷處理　金控證券：向勞動部提審議 - 綜合
-
-*2026-12-14 19:10｜華視新聞網*
-
-請產假「考績乙」！ 副理控遭冷處理 金控證券：向勞動部提審議
-
-台中一名任職於金控證券公司的資深女副理，去年因為懷孕安胎請產假，考績被公司評為乙等，她曾向公司內部申訴，指控頻頻遭總督導言語施壓，後續轉向勞工局申訴，結果出爐，勞工局認定公司違反性別平等工作法，在上個月5日對這間金控證券公司裁罰20萬元。但當事人依舊相當不滿，今(14)日出面受訪，認為距離市府裁罰過了1個多月，公司依舊冷處理。對此金控證券公司也發出聲明，強調案件已向勞動部性別平等工作會提出審議申請，後續將就審議結果進行妥適處理。
-
-她是台中一位金控證券公司資深女副理，因為懷孕安胎請產假考績被評為乙等，當事人向勞工局申訴，結果出爐，勞工局認定公司違反性別平等工作法，在上個月5號對金控證券公司裁罰20萬元。
-
-勞工局勞動基準科長洪佩如說：「如果當事人認為公司未依法補償或賠償，仍可依法尋求民事訴訟程序。」秀出勞工局的回函，強調裁罰事實明確，當事人依舊相當不滿，認為公司明明被罰了，但針對事情依舊冷處理，同時再曝光跟當時疑似施壓的主管的通話錄音。
-
-黃姓總督導VS.當事人說：「（說真的對著幹對妳沒好處啊保證沒好處我接觸這個案子之多啊）。」更讓她無法接受的是，這位總督導還是繼續工作，而且在今年5月，還成了公司升等名單中的人選。
-
-對此被指控的金控證券公司，發文字聲明回應，強調公司一向重視員工權益及職場平等，對於相關案件，秉持客觀、公正及審慎負責的態度處理，金控證券公司也說，這起案件已經依規定，向勞動部性別平等工作會提出審議申請，後續將就審議結果進行妥適處理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609173079788.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609173079642.jpg&q=75"></div>
-
-標籤：產假、冷處理、勞動部、金控證券
-
-
----
-### 剴剴案定讞！　劉彩萱.劉若琳發監執行　再涉虐2嬰兒 - 社會
-
-*2026-12-14 19:10｜華視新聞網*
-
-剴剴案定讞！ 劉彩萱.劉若琳發監執行 再涉虐2嬰兒
-
-1歲男童「剴剴」遭到虐死案，加害的兩名保母劉彩萱和劉若琳姊妹，各被法院判處無期徒刑及18年徒刑，全案定讞。檢方調查，兩人另外涉及凌虐兩名幼童，台北地方法院今(14)日再開準備程序庭。是否需要再度傳喚證人？檢方強調劉彩萱始終不認罪，認為仍有必要傳喚方姓小兒科醫師作證。
-
-單手上銬踩著拖鞋，緩步走上囚車，保母劉彩萱劉若琳，因虐死1歲男童剴剴，遭重判並已發監執行，如今另外涉嫌凌虐兩名幼童，今日再被提訊出庭。
-
-三個小孩排排坐，在剴剴旁邊的，就是疑似遭凌虐的另外兩名孩童，檢方指控，劉彩萱將蔡姓幼童手腳綁在餐椅上，還讓另一名潘姓幼童，跨椅蹲馬步，加上沒定時更換尿布，造成他臀部紅腫潰爛，劉若琳則在一旁冷眼錄影，但兩人都否認凌虐。
-
-護童行動聯盟說：「重判劉彩萱，劉若琳，(重判劉彩萱，劉若琳)。」高喊重判保母姊妹花，護童行動聯盟也到場聲援，準備程序中檢方希望傳喚，小兒科方姓醫師作證，劉彩萱的律師認為，證據充足沒有必要，劉若琳的律師則表示，對傳喚沒有意見，但檢方強調即使證據足夠，劉彩萱始終不認罪，仍須請醫師到庭說明。
-
-護童行動聯盟志工王小姐說：「因為他們現在就是一直在用拖延術，然後想要看能不能判輕一點，她現在還有另外虐兩個童，所以我覺得他們真的是很可惡，對，沒有人性。」儘管兩姊妹已因剴剴案入監服刑，但其他孩童遭受的不人道對待，不應該被抹去，該負的責任一個都不能少。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111926.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111904.jpg&q=75"></div>
-
-標籤：判刑、虐童、剴剴案
-
-
----
-### 感動！　在台日籍髮型師　「髮絲作畫」悼小猴Panchi - 國際
-
-*2026-12-14 19:05｜華視新聞網*
+中共官方：2026年經濟成長估4.6% 2027年重政策連續
 
 感動！ 在台日籍髮型師 「髮絲作畫」悼小猴Panchi
 
-日本超人氣小獼猴Panchi過世，讓全球的粉絲非常不捨，就有一位在台灣開店的日本籍髮型設計師，為了悼念Panchi，特別用髮絲作畫，勾勒牠和布偶媽媽的輪廓，不少粉絲看了直說太傳神！設計師回憶，其實上個月回日本時，才正巧去了趟動物園看了Panchi，沒想到竟然會是最後一面。
-
-髮廊地板上一團髮絲，如同被施了魔法拼湊成形，3、40分鐘過去，小猴子Panchi的輪廓，越來越清晰，這幅別具意義的「碎髮畫」，出自日籍髮型師的一雙巧手。
-
-在台日籍髮型師小林直紀說：「滑Instagram的時候，看到大家都在提Panchi，所以我也是跟大家一樣，用我自己的方式表達追悼。」因為喜歡台灣，髮型師辭去原本工作，11月才在台北市天母開了個人沙龍，來台前還正好，在日本見過Panchi一面，沒想到緊接著得知牠離世消息，除了震驚還有滿滿不捨。
-
-在台日籍髮型師小林直紀說：「一方面是一直被小Panchi療癒，被媽媽拋棄還獨自堅強長大的模樣，這樣的孩子居然這麼早就離世了，還是覺得有點難過。」其實家住千葉縣的髮型師，和Panchi還有著鄰居的緣分，因此用創作表達想念向他告別。
-
-在台日籍髮型師小林直紀說：「大概開車20-30分鐘的距離，就可以到Panchi所在的動物園。」橫跨國界卻像在咫尺之間，日本市川市動植物園內，近期再湧入大批人潮，捧著花束或是「布偶媽媽」，親自前來向Panchi致意，感謝他的生命力鼓舞全球粉絲，來自各地的思念，想必還會持續蔓延。
+梁傑財事件暴露治安問題 美精品茶品牌憤而遷出紐約
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -124,29 +42,37 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111587.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612123111283.jpg&q=75"></div>
+新北議會藍綠爭正副議長 民眾黨團：不預設立場
 
-標籤：日本、作畫、髮絲、悼念、Panchi
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111961.jpg&q=75"></div>
+
+律師告張國華涉內線交易 盼北檢儘速搜索扣押
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111960.jpg&q=75"></div>
+
+境外勢力威脅加劇 最高檢：國安案件新收139件超越去年
+
+標籤：日本、中國、間諜、釋放、製藥公司
 
 
 ---
-### 天團魔力紅2027高雄演唱會　「不可抗力因素」取消 - 娛樂
+### 陳亭妃首波小內閣人事公布　葉澤山回鍋接掌文化局 - 政治
 
-*2026-12-14 18:50｜華視新聞網*
+*2026-12-14 19:55｜華視新聞網*
 
-天團魔力紅2027高雄演唱會 「不可抗力因素」取消
+陳亭妃首波小內閣人事公布 葉澤山回鍋接掌文化局
 
-知名天團魔力紅，原定明年1月24日登上高雄世運主場館，但售票系統今(14)日貼出演出異動公告，寫著因不可抗力因素取消，消息一出引發討論。先前魔力紅才在臉書宣布2027年亞洲巡演，選定高雄世運作為第一站，如今演出取消，魔力紅臉書及官網在截稿前沒有更多消息，售票系統也列出退票退費方式，道歉之餘也感謝大家的理解與體諒。
+台南市長當選人陳亭妃今(14)日公布小內閣首波人事，文化局長將由曾任台南市文化局長、副市長的現任副祕書長葉澤山回鍋接任，至於副市長人選，陳亭妃曾說未來的副市長中有兩位具有城市發展和社會福利專業，傳出預計23日壓軸公布3位副市長。
 
-知名天團魔力紅，去年2月14日情人節當天，登上高雄世運主場館開唱，歌迷這一等等了6年，原本宣布明年1月24日，還要強勢重返高雄，臉書，魔力紅先前宣布2027年，在亞洲巡演首站就在高雄，再一路唱到首爾東京印尼雅加達，不過現在高雄場取消了。
+開心握手，台南市長當選人陳亭妃公布首波小內閣人事，邀請現任副祕書長葉澤山，回鍋接任文化局長，準台南市文化局長葉澤山說：「公務生涯當中有20年的時間，一直是在文化工作的領域當中。」
 
-售票系統網頁寫著演出異動，演唱會因不可抗力因素取消，魔力紅官網高雄的欄位，現在點進去也寫著大大的取消，2019年魔力紅首次將，世界級巡演帶到高雄世運主場館，2025年是第二次，原定2027年將三度站上這個舞台，要創下「史上首支，三度登上世運開唱的西洋樂團」紀錄，現在無預警取消，售票系統顯示，已購票的消費者，將透過原付款方式退費，深感抱歉也感謝大家的理解與體諒。
+陳亭妃認為台南底氣就是文化，葉澤山具20年文化工作歷練，曾任台南市文化局長、副局長、副市長，因此相當看重他，只是當時致電給曾任副市長的葉澤山拜託時，相當不好意思。
 
-民眾VS.記者說：「就是要有相對應的措施，(相對應的措施)才對得起粉絲吧。」民眾說：「不可抗力因素有很多嘛，所以是哪一方面的問題，我們沒有辦法確認，但就是，我覺得他們可能需要給一個解釋吧。」
+台南市長當選人陳亭妃說：「真的比較不好意思，從副市長到副祕書長，我相信他的歷練非常非常的深，我就打了電話拜託了葉副市長，我真的沒有想到說，他說為文化一起打拚不論什麼樣的位置他都願意。」
 
-魔力紅主唱Adam(10.30)說：「這裡是魔力紅的Adam，我們很期待見到你們。」魔力紅主唱Adam，10月底還在臉書宣傳演出行程，如今取消歌迷從期望變失望，至於售票系統及樂團官網，截稿前都沒有進一步說明。
+至於小內閣其他人事，陳亭妃採1天公布1名局處首長方式，預計23日壓軸公布3位副市長，而日前陳亭妃參加活動時曾透露，未來的副市長中有兩位具有城市發展和社會福利專業，目前現任社會局長郭乃文確定卸任，到底誰會接下重要左右手之位，外界持續關注。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -156,33 +82,35 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6d%2F2a%2F57%2Fc4%2F6d2a57c43105a5cbda9245c030c6eae7.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111887.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609293084057.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111740.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111904.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611293106595.jpg&q=75"></div>
 
-標籤：高雄、演唱會、取消、魔力紅
+標籤：台南、陳亭妃、葉澤山、小內閣
 
 
 ---
-### 彰化衛生局抽驗32家手搖飲9成違規　半糖竟有9.5分糖 - 綜合
+### 綠營轟盧將10名首長轉任「卡位」　人事處：均依法辦理 - 政治
 
-*2026-12-14 18:50｜華視新聞網*
+*2026-12-14 19:50｜華視新聞網*
 
-彰化衛生局抽驗32家手搖飲9成違規 半糖竟有9.5分糖
+綠營轟盧將10名首長轉任「卡位」 人事處：均依法辦理
 
-彰化縣衛生局抽驗32家手搖飲業者、共70件飲品，有29家業者、38件飲品含糖量與宣稱不符。其中可不可熟成紅茶的半糖白玉歐蕾，實際含糖量高達9.3分糖，麻古茶坊的3分糖柳橙果粒茶，也驗出8.3分糖，就連人氣手搖飲UG的1分糖奶茶，含糖量也是宣稱的3倍多。衛生局認定涉及廣告不實，依法最高可開罰400萬元。
+台中市政府即將要進行政權交接，不過民進黨市議員抨擊，現任市長盧秀燕卸任前，將10位一級主管轉任參事和參議等職務，再代理局處首長，質疑是提前替卸任首長卡位，對此台中市人事處強調，首長職務調整與人事任用都依相關法規辦理，而市長當選人何欣純則說，會來和10位一級主管詳談，了解他們能為市政提供的專長，希望適材適用。
 
-人手一杯手搖飲想喝又怕攝取太多糖分，不少民眾會選擇半糖微糖甚至是無糖，但實際喝下肚的糖，恐怕比想像中還多。彰化縣衛生局稽查人員，走進多家手搖飲料店，針對不同甜度的飲品採樣檢驗，要確認業者標榜的甜度是否與實際含糖量相符，首波抽驗32家手搖飲業者，就有29家違規比例超過9成，70件抽驗飲品中，有38件含糖量與宣稱不符。
+穿著白上衣黑色裙子，走在台中市長盧秀燕後面的，是現在擔任參議的前秘書處長顏迺倫，綠營抨擊盧秀燕卸任前，將10位市府一級主管轉任參事及參議再代理局處首長，除了跟著盧秀燕入府顏迺倫現在擔任參議，因為非洲豬瘟下台的前環保局長陳宏益擔任技監，經發局長張峯源出任顧問。
 
-彰化衛生局食品衛生科長林毓芬說：「半糖的含糖量，應該要為全糖的一半，這樣才有符合廣告上一個宣稱。」檢驗結果顯示，宣稱半糖的飲品近9成違規，含糖量落在6到9.5分糖，至於3分糖及1分糖飲品，抽驗結果全數不合格，最高分別達到8.3及7.5分糖，就連標榜無糖的飲品，也有一件驗出含糖量將近3分糖。
+另外還有，運動局長游志祥，都發局長李正偉，農業局長李逸安，文化局長陳佳君，和原民會主委楊馨怡都出任參事，水利局長范世億出任顧問，還有建設局長陳大田出任技監。
 
-一般消費者說：「對，還是希望說標示上面，還是可以再更清楚一點。」而違規名單中有多間知名連鎖品牌，像是可不可熟成紅茶的白玉歐蕾，以及非連鎖飲料店泰冰涼的泰式奶茶，點的是半糖含糖量卻都超過9分糖，麻古茶坊的3分糖柳橙果粒茶，實際含糖量高達8.3分糖，人氣手搖飲UG的1分糖奶茶，含糖量也是宣稱的3倍多。
+綠營抨擊，這10位一級主管，轉任參事或參議還是以代理的方式，卡首長職務，卸任首長後他們在市府裡還是有幕僚職位，台中市議員(民)周永鴻說：「(這些局處首長)要知所進退，卡了人家的位子，領了那樣的薪水，用了那樣的特支費，然後還要繼續卡在那樣的位置。」
 
-彰化衛生局食品衛生科長林毓芬說：「已經違反食品安全衛生管理法，將依法處於4萬元以上400萬元以下罰鍰。」衛生局認定涉及廣告不實將依法開罰，對此UG回應原先採用自家計算方式標示甜度，目前已依照規定修正並將更換菜單。
+綠營批盧秀燕把市府人事，卡好卡滿，對此人事處說，人事任用和職務調整都依相關法令辦理，台中市長當選人(民)何欣純說：「會一一的跟他們詳談，可以提供他們過去的專長也好，或者是他們未來的展望。」
 
-麻古茶坊則表示原先甜度設定是考量原料特性及風味平衡，後續將全面檢視各品項的甜度標示，讓消費者能掌握含糖量放心選購。
+何欣純即將上任，強調適才適用，首波小內閣名單也出爐，兩位副市長分別由，教育部政務次長張廖萬堅，以及前行政院國土安全辦公室主任林傑出任，中華職棒副秘書長蔡克斯接掌運動局，曾擔任何欣純競總發言人的林俊裕出任新聞局長，年僅28歲是這波名單中最年輕首長，另外現任地方稅務局沈政安則是獲得留任。
+
+台中市長當選人(民)何欣純說：「我說我要組成最強的台中隊，延攬的還有不分黨派的人才。」何欣純首波小內閣，跨縣市攬才也啟用年輕世代，她也預告第二波局處名單，將在下週陸續公布。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -192,65 +120,33 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609173079822.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611283106363.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7a%2Ff6%2F7e%2Fc5%2F7af67ec51d82b4bf441f37f4172a54f2.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111940.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111904.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111938.jpg&q=75"></div>
 
-標籤：彰化、衛生局、抽驗、超標、手搖飲
+標籤：台中、民進黨、盧秀燕、卸任
 
 
 ---
-### 百元有找早餐吃飽飽！　漢堡.蛋餅.豬血湯統統銅板價 - 綜合
+### 陳吉寧落馬不只因貪腐？　美媒：上海AI發展悖離中央 - 國際
 
-*2026-12-14 18:50｜華視新聞網*
+*2026-12-14 19:50｜華視新聞網*
 
-百元有找早餐吃飽飽！ 漢堡.蛋餅.豬血湯統統銅板價
+陳吉寧落馬不只因貪腐？ 美媒：上海AI發展悖離中央
 
-物價上漲，早餐也能吃得省！嘉義市的早餐店有超佛心的價格，兩個漢堡再搭配兩杯飲料只要75元，讓民眾直呼真的好便宜，另外嘉義市還有另一家早餐店，豬血湯只要25元，搭配蛋餅、碗粿，整桌也只要85元，而在屏東縣內埔鄉同樣有平價早餐，豐盛餐點不到百元就能吃得飽。
+前上海市委書記陳吉寧在11月下旬落馬，引發國際媒體熱烈討論，這起事件一般認為，又是一起中國國家主席習近平整肅大官的案件，不過華爾街日報報導，背後疑似和上海的AI產業發展也有關係，因為陳吉寧在上海主政期間，大力扶植當地的AI企業，而且還引進外資，這個做法被認為，和中共中央偏好的，由上而下統一布局路線背道而馳。
 
-吐司鋪上小黃瓜，擠上番茄醬，再放上一顆煎蛋，最後鋪上肉片，一份料超滿的美味吐司就完成了，嘉義這間在地早餐店，營業時間老闆娘忙不停，因為實在賣得很便宜。
+中國官媒報導(2026.7.17)說：「對上海居民和訪客而言，WAIC城市漫步是看見AI的表現，我們設置8個特色打卡點，提供各有不同的未來體驗。」中國上海今年7月，舉行世界人工智能大會，官媒報導大力將上海，捧成AI科技之城，但在中國國家主席，習近平的眼中，上海的AI成就，似乎沒那麼讓他滿意。
 
-民眾說：「這裡便宜又好吃，賣給國小生，這樣對小孩子也不錯，也沒壓力，也可以吃飽一點。」民眾說：「外面的原味蛋餅都要30(元)起跳了，你看他(賣)15元。」
+今年11月下旬，前上海市委書記陳吉寧，被中共官宣落馬，理由是接受反腐調查，但華爾街日報中國記者，魏玲靈刊出獨家報導，指出陳吉寧落馬，背後與上海的，AI發展路線有關。
 
-看看這一整桌，香雞堡25元，鮪魚堡30元，紅茶10元豆漿10元，全部只要75元，佛心價格，累積不少忠實顧客，高CP值的餐點，照顧學生族群，嘉義市早餐店業者說：「孩子都大了，自己加減做，這都好的(食材)不是壞的，賣便宜還是要好吃。」
+報導指出習近平，出席世界人工智能大會時，認為上海的表現，比DeepSeek等新創企業，所在的杭州遜色，同時他又擔心，上海的AI產業，未來可能發展到，足以擺脫中共監管，關鍵就是陳吉寧，推動相關政策的路線。
 
-同樣在嘉義很便宜的還有這家早餐店，一大碗豬血湯，滿滿都是料，搭配粉漿蛋餅，再來一份碗粿，都是30元，豬血湯更只要25元，整桌只要85元，讓民眾吃得飽又不傷荷包。
+時任上海市委書記陳吉寧(2023.10.7)說：「上海作為一個地方政府，它也是一個美資企業，高度聚集的一個重鎮，我們有5640家美資企業。」陳吉寧在上海主政期間，積極推動與西方開放交流，並大力扶植上海AI企業，不僅尋求創投資金，甚至引進外資，而這條路線似乎和，習近平的偏好背道而馳，報導稱陳吉寧曾為此，和中國國務院副總理，丁薛祥發生衝突。
 
-民眾說：「這(一桌)60，70元，很便宜。」另外在屏東內埔也有超便宜早餐店，吐司裹上金黃蛋液煎得香噴噴，搭配酥脆薯餅，一旁還有熱騰騰的鍋燒意麵，整份餐點85元，超便宜銅板價，照顧民眾的荷包君，是許多人的省錢小確幸。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111902.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111903.jpg&q=75"></div>
-
-標籤：嘉義、早餐、銅板價
-
-
----
-### 路面施工被引導至分隔島攔公車　乘客批：沒配套 - 綜合
-
-*2026-12-14 18:45｜華視新聞網*
-
-路面施工被引導至分隔島攔公車 乘客批：沒配套
-
-搭公車代步是很多人的生活日常，但有民眾昨(13)日想搭公車卻直呼太危險，因為在台北市松山路，當時正在進行鋪設柏油路工程，她竟然被義交引導到中央分隔島上攔車，由於松山路車流量大，讓她質疑有安全疑慮。她也表示事前沒有任何公告，也沒有設置臨時站牌，一開始還差點攔不到公車。對此，北市府公運處回應，事前工程單位併未通知施工時間，依規定臨時站牌應該要設置在分隔島破口處，將會進行檢討。
-
-一看到公車即將進站，趕緊揮手攔車，但這地點怎麼怪怪的？仔細看乘客四周沒有站牌，只能站在草叢旁攔車，當事民眾施小姐說：「路被封起來之後，那個義交就叫我去那個分隔島上等公車，然後這時候我就開始有點傻眼，因為那邊完全沒有任何一個可以上下車的地方。」
-
-當事乘客拍下影片，左側馬路正在施工，右側變成雙向通車，她也表示，原本在人行道上的公車站牌因為施工，只能臨時到分隔島上下車，相當危險。當事民眾施小姐說：「在中間分隔島那邊就完全沒有配套啊，你要在一個比較正常的地方，就是有一個臨時設定的站牌，附近沒有任何的標示，司機也是一頭霧水，然後乘客也是一頭霧水，然後就大家都不知道那邊發生什麼一回事。」
-
-實際回到現場，柏油路面已經鋪設完畢，但松山路上車流量大，公車班次密集，短短一分鐘內，就有許多台車進站，乘客質疑北市府作業上，是否有瑕疵。北市府公運處一般運輸科長洪瑜敏說：「沒有收到(工程單位)真正施工的時間，以至於其實我們還沒有通知業者，去做站位調整配合，通案的處理可能是會在，中央分隔島的適當開口處，去做一個公車臨時停靠的位置。」
-
-針對這起個案，公運處將針對施工臨時站位設定，以及乘客候車安全問題，做通盤檢討，避免再讓乘客暴露危險中。
+中國國務院副總理丁薛祥說：「科技進步是世界性時代性問題，唯有開放合作才是正道。」相較陳吉寧的作法，丁薛祥主張從中共中央，由上而下統一布局的路線，也就是所謂的，「全國一盤棋」模式，更接近習近平想要的，華爾街日報還透露，負責調查陳吉寧案的人員，已經陸續約談上海，代表性AI企業的高層，同時檢視陳吉寧任內，關於AI的施政，有部分分析認為，這可能是中國準備，整頓AI產業的開端。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -260,87 +156,13 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612043108561.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610153090231.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7c%2F96%2F04%2Fc9%2F7c9604c9a5f01713b566f15a519f68f8.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610133089482.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610043086075.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2Fb8%2Fa9%2F21%2Fd2b8a92137fcf127e5d568f64eb48809.webp&q=75"></div>
 
-標籤：台北、公車、施工、分隔島
-
-
----
-### 公車車門突故障！　全車乘客受困　司機跳窗解圍 - 綜合
-
-*2026-12-14 18:45｜華視新聞網*
-
-公車車門突故障！ 全車乘客受困 司機跳窗解圍
-
-今(14)日上午，一輛262路公車行經新北市永和，車門突然故障，全車乘客受困。沒想到司機竟然直接打開車窗，冒險跳車替乘客開門，但一旁車流不斷，讓人替他捏把冷汗。事後客運公司也出面回應，車內其實設有緊急洩壓閥，無須冒險跳窗，將會加強員工的教育訓練。
-
-乘客說：「太危險了吧。」公車幾得滿滿滿，司機打開窗戶，一隻腳跨出車窗，外頭車輛不斷呼嘯而過，司機直接往下跳，司機走到車門用力打開，乘客陸續下車，原來是車門故障了。
-
-公車是都會地區，重要交通工具之一，今日上午九點多，一班262從民生社區往返中和，乘客說：「我們在裡面他們聽不到啦。」擁擠的公車上，乘客你一言我一語，因為大家全下不了車，原來行經福和里站時，有乘客背包被夾住，司機嘗試開車門沒反應，到下一站一樣打不開，與乘客協商後，繼續開到捷運頂溪站再試一次，實在沒辦法，最後乾脆冒險跳窗開門。
-
-民眾說：「他自己能顧好自己的話，我覺得滿不錯的啦，捨身這樣跳窗還是顧及到這個乘客。」客運公司業務部協理魏光男說：「如果要從車門出去可以打開這個車內的洩壓閥。」
-
-可以打開這個車內的洩壓閥，但只要轉動車內的緊急洩壓閥，就能解除車門氣壓讓車門手動開啟，司機其實沒必要冒險跳車，客運公司業務部協理魏光男說：「正常應該要把就是車內就可以開洩壓閥，讓乘客下去，因為有女性乘客，駕駛長也沒有多餘的空間可以操作，所以他必須從外面把洩壓閥打開。」
-
-司機熱心的舉動，也是不希望占用大家的寶貴時間，但門打不開全車受困，萬一發生緊急狀況，民眾怎能不擔心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610053086278.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F76%2F43%2F27%2F1d%2F7643271d4a646881af3e62b58d1c47b3.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111895.jpg&q=75"></div>
-
-標籤：公車、故障、受困
-
-
----
-### 結夥強盜搶逾10萬！　2替代役涉案　警衝消防分隊逮 - 綜合
-
-*2026-12-14 18:20｜華視新聞網*
-
-結夥強盜搶逾10萬！ 2替代役涉案 警衝消防分隊逮
-
-高雄街頭驚傳搶案，有民眾開車時，將車輛停在路邊，突然遭到五名惡煞搶劫，身上十萬元現金被奪走，警方獲報後循線追查，發現其中兩人竟是消防分隊的替代役男，立刻到分隊抓人，根據了解，兩名役男疑似各分得兩萬元贓款，其中一人已經遭到羈押。
-
-灰色轎車停在路邊，幾名少年看似要搭車，但其中一人遲遲沒上車，在駕駛旁似乎在交談，兩人突然發生拉扯，這時後座乘客也下車，總共三個人圍著駕駛，伸手搶了東西後拔腿狂奔，被害人驚魂未定趕緊開車去報案。
-
-這起搶案發生在高雄街頭，5日凌晨4點多駕駛當街，被3名嫌犯包圍，搶走約14萬元現金，警方循線追查一共抓到5人，沒想到其中2人竟是現役消防替代役男。
-
-還原事發經過，當時林姓駕駛，遭到3名少年鎖定，疑似故意叫車假裝要搭乘，等駕駛到場直接搶走車內，大約14萬元的現金，得手後立刻拔腿狂奔，張姓和葛姓共犯，開車在現場接應，警方獲報後追查，才得知這兩人竟然是，正在服役中的替代役。
-
-兩人服役的地點，分別是高雄阿蓮消防隊，以及十全消防分隊，警方鎖定身分之後，直接到隊上拘提，同仁看見員警來抓人，才知道兩人竟涉嫌結夥犯案。
-
-仁武分局偵查隊副隊長吳秉勳說：「持拘票將2名犯嫌，3名少年等5人，全數查緝到案，全案訊後依妨害自由，恐嚇取財，加重強盜罪嫌，移送橋頭地檢署，及高雄少年法院偵辦。」
-
-根據了解5人落網後和警方供稱，是因為過去曾搭過被害人的車，發現他車內放有大量現金，才會動歪腦筋結夥搶劫，兩名替代役男疑似各分得2萬元，張姓役男遭羈押葛姓役男則是2萬交保，針對替代役涉嫌搶劫，高雄市消防局表示他們是休假期間犯案，會尊重司法偵辦，但除了刑責兩人還是服役身分，恐怕還得面臨相關懲處，甚至可能延後退役。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611163101697.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111896.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111895.jpg&q=75"></div>
-
-標籤：高雄、替代役、強盜
+標籤：中國、貪腐、AI、落馬、陳吉寧
 
 
 ---
@@ -422,6 +244,38 @@
 
 
 ---
+### 蔡依林演唱會開搶爆災情　主辦公布重新釋票時間 - 娛樂
+
+*2026-12-14 17:01｜華視新聞網*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F86%2Fe8%2F78%2Fac86e878d093b4c737c5eb19c2761ff6.webp&q=75" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
+
+天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
+
+遠大售票系統表示，JOLIN 蔡依林 PLEASURE 世界巡迴演唱會 TAIPEI 2027今日售票時，有部分訂單未順利完成付款。已用簡訊及 Email 個別通知受影響的消費者。付款期限延長至今日 12/14（一）18:00。
+
+遠大售票系統指出，請登入遠大售票「會員專區＞我的訂單」，重新刷卡完成付款。逾時未付款，訂單將自動取消。實際付款結果，請以訂單頁面顯示為主。遠大售票同時也提醒，他們不會以電話或私訊要求提供信用卡資料，請小心詐騙。不過該則貼文曝光後隨即湧入不少網友留言，質疑搶票當下已經刷卡成功，但後續出現被刷退、票被取消、付款失敗等情形。
+
+而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103340.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2Fa4%2F64%2F9a%2F84a4649a2a519814ce58cf030f197623.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
+
+標籤：蔡依林、演唱會、搶票
+
+
+---
 ### 紅毛港百桌「烏魚饗宴」　吸千人吃辦桌.看大船入港 - 生活
 
 *2026-12-13 12:10｜華視新聞網*
@@ -454,110 +308,6 @@
 
 
 ---
-### 造價5.5億！南投「玄天上帝麥克風」限時開放登塔 - 綜合
-
-*2026-12-13 18:20｜華視新聞網*
-
-造價5.5億！南投「玄天上帝麥克風」限時開放登塔
-
-南投縣府斥資5.5億元，在名間鄉設置58公尺高的新地標「松嶺之星」，由於本身的外型設計，加上坐落位置緊鄰主祀玄天上帝的松柏嶺受天宮，因此經常被稱作是玄天上帝的麥克風，13號上午縣府搶先開放1天，讓300位民眾登塔體驗，站在塔的頂端能遠眺彰化平原、濁水溪的景致，不過縣府說「松嶺之星」還在招標階段，後續將等廠商得標進駐後，才會正式對外開放。
-
-南投名間鄉松柏嶺上，有一座高塔佇立，塔身黑白雙螺旋階梯設計，加上頂端有一顆黑色圓球，拉遠一看就像是一支麥克風，這是南投縣在地的新景點「松嶺之星」，縣府斥資5.5億元興建，塔高58公尺，站在塔的頂端向下俯瞰，可以欣賞360度環景，除了能遠眺彰化平原及濁水溪的景致，而這座「松嶺之星」，坐落的位置緊鄰主祀玄天上帝的松柏嶺受天宮，因此也被稱作是玄天上帝的麥克風。
-
-南投縣府副秘書長簡育民說：「大家來這邊可以去頂樓，如果有一些心聲要跟玄天上帝祈禱，可以透過麥克風上達天聽。」，南投縣府今(13)日這天，搶先開放300人登塔體驗，遊客們邊爬邊欣賞風景，不過來到50公尺高的位置，這裡是特別搭設的透明玻璃步道。
-
-參觀民眾說：「會怕，踩下來先不要看底下，先看旁邊。」，民眾嚇得不敢踏出第一步，畢竟往下一看，完全是透明的，呈現強烈的視覺與感官落差，參觀民眾說：「很漂亮，但是一看到地上就會頭暈，就不要看，看上面或前面比較好，不要往下看，不然越看越怕。」
-
-走著走著民眾逐漸適應，也開始樂在其中，不過今日這天只是暫時開放，縣府說目前仍在招標階段，後續要等民間廠商進駐後，才會正式對外開放。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111961.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111960.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111959.jpg&q=75"></div>
-
-標籤：南投、玄天上帝麥克風、登塔
-
-
----
-### 陳亭妃首波小內閣人事公布　葉澤山回鍋接掌文化局 - 政治
-
-*2026-12-14 19:55｜華視新聞網*
-
-陳亭妃首波小內閣人事公布 葉澤山回鍋接掌文化局
-
-台南市長當選人陳亭妃今(14)日公布小內閣首波人事，文化局長將由曾任台南市文化局長、副市長的現任副祕書長葉澤山回鍋接任，至於副市長人選，陳亭妃曾說未來的副市長中有兩位具有城市發展和社會福利專業，傳出預計23日壓軸公布3位副市長。
-
-開心握手，台南市長當選人陳亭妃公布首波小內閣人事，邀請現任副祕書長葉澤山，回鍋接任文化局長，準台南市文化局長葉澤山說：「公務生涯當中有20年的時間，一直是在文化工作的領域當中。」
-
-陳亭妃認為台南底氣就是文化，葉澤山具20年文化工作歷練，曾任台南市文化局長、副局長、副市長，因此相當看重他，只是當時致電給曾任副市長的葉澤山拜託時，相當不好意思。
-
-台南市長當選人陳亭妃說：「真的比較不好意思，從副市長到副祕書長，我相信他的歷練非常非常的深，我就打了電話拜託了葉副市長，我真的沒有想到說，他說為文化一起打拚不論什麼樣的位置他都願意。」
-
-至於小內閣其他人事，陳亭妃採1天公布1名局處首長方式，預計23日壓軸公布3位副市長，而日前陳亭妃參加活動時曾透露，未來的副市長中有兩位具有城市發展和社會福利專業，目前現任社會局長郭乃文確定卸任，到底誰會接下重要左右手之位，外界持續關注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111887.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111740.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611293106595.jpg&q=75"></div>
-
-標籤：台南、陳亭妃、葉澤山、小內閣
-
-
----
-### 陳吉寧落馬不只因貪腐？　美媒：上海AI發展悖離中央 - 國際
-
-*2026-12-14 19:50｜華視新聞網*
-
-陳吉寧落馬不只因貪腐？ 美媒：上海AI發展悖離中央
-
-前上海市委書記陳吉寧在11月下旬落馬，引發國際媒體熱烈討論，這起事件一般認為，又是一起中國國家主席習近平整肅大官的案件，不過華爾街日報報導，背後疑似和上海的AI產業發展也有關係，因為陳吉寧在上海主政期間，大力扶植當地的AI企業，而且還引進外資，這個做法被認為，和中共中央偏好的，由上而下統一布局路線背道而馳。
-
-中國官媒報導(2026.7.17)說：「對上海居民和訪客而言，WAIC城市漫步是看見AI的表現，我們設置8個特色打卡點，提供各有不同的未來體驗。」中國上海今年7月，舉行世界人工智能大會，官媒報導大力將上海，捧成AI科技之城，但在中國國家主席，習近平的眼中，上海的AI成就，似乎沒那麼讓他滿意。
-
-今年11月下旬，前上海市委書記陳吉寧，被中共官宣落馬，理由是接受反腐調查，但華爾街日報中國記者，魏玲靈刊出獨家報導，指出陳吉寧落馬，背後與上海的，AI發展路線有關。
-
-報導指出習近平，出席世界人工智能大會時，認為上海的表現，比DeepSeek等新創企業，所在的杭州遜色，同時他又擔心，上海的AI產業，未來可能發展到，足以擺脫中共監管，關鍵就是陳吉寧，推動相關政策的路線。
-
-時任上海市委書記陳吉寧(2023.10.7)說：「上海作為一個地方政府，它也是一個美資企業，高度聚集的一個重鎮，我們有5640家美資企業。」陳吉寧在上海主政期間，積極推動與西方開放交流，並大力扶植上海AI企業，不僅尋求創投資金，甚至引進外資，而這條路線似乎和，習近平的偏好背道而馳，報導稱陳吉寧曾為此，和中國國務院副總理，丁薛祥發生衝突。
-
-中國國務院副總理丁薛祥說：「科技進步是世界性時代性問題，唯有開放合作才是正道。」相較陳吉寧的作法，丁薛祥主張從中共中央，由上而下統一布局的路線，也就是所謂的，「全國一盤棋」模式，更接近習近平想要的，華爾街日報還透露，負責調查陳吉寧案的人員，已經陸續約談上海，代表性AI企業的高層，同時檢視陳吉寧任內，關於AI的施政，有部分分析認為，這可能是中國準備，整頓AI產業的開端。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610153090231.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610133089482.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2Fb8%2Fa9%2F21%2Fd2b8a92137fcf127e5d568f64eb48809.webp&q=75"></div>
-
-標籤：中國、貪腐、AI、落馬、陳吉寧
-
-
----
 ### 內線交易案延燒長榮鋼鐵　張國華夫妻再遭告發 - 綜合
 
 *2026-12-14 19:35｜華視新聞網*
@@ -586,11 +336,45 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111931.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111932.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111932.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111930.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111930.jpg&q=75"></div>
 
 標籤：張國華、長榮集團、告發
+
+
+---
+### 天團魔力紅2027高雄演唱會　「不可抗力因素」取消 - 娛樂
+
+*2026-12-14 18:50｜華視新聞網*
+
+天團魔力紅2027高雄演唱會 「不可抗力因素」取消
+
+知名天團魔力紅，原定明年1月24日登上高雄世運主場館，但售票系統今(14)日貼出演出異動公告，寫著因不可抗力因素取消，消息一出引發討論。先前魔力紅才在臉書宣布2027年亞洲巡演，選定高雄世運作為第一站，如今演出取消，魔力紅臉書及官網在截稿前沒有更多消息，售票系統也列出退票退費方式，道歉之餘也感謝大家的理解與體諒。
+
+知名天團魔力紅，去年2月14日情人節當天，登上高雄世運主場館開唱，歌迷這一等等了6年，原本宣布明年1月24日，還要強勢重返高雄，臉書，魔力紅先前宣布2027年，在亞洲巡演首站就在高雄，再一路唱到首爾東京印尼雅加達，不過現在高雄場取消了。
+
+售票系統網頁寫著演出異動，演唱會因不可抗力因素取消，魔力紅官網高雄的欄位，現在點進去也寫著大大的取消，2019年魔力紅首次將，世界級巡演帶到高雄世運主場館，2025年是第二次，原定2027年將三度站上這個舞台，要創下「史上首支，三度登上世運開唱的西洋樂團」紀錄，現在無預警取消，售票系統顯示，已購票的消費者，將透過原付款方式退費，深感抱歉也感謝大家的理解與體諒。
+
+民眾VS.記者說：「就是要有相對應的措施，(相對應的措施)才對得起粉絲吧。」民眾說：「不可抗力因素有很多嘛，所以是哪一方面的問題，我們沒有辦法確認，但就是，我覺得他們可能需要給一個解釋吧。」
+
+魔力紅主唱Adam(10.30)說：「這裡是魔力紅的Adam，我們很期待見到你們。」魔力紅主唱Adam，10月底還在臉書宣傳演出行程，如今取消歌迷從期望變失望，至於售票系統及樂團官網，截稿前都沒有進一步說明。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6d%2F2a%2F57%2Fc4%2F6d2a57c43105a5cbda9245c030c6eae7.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609293084057.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111904.jpg&q=75"></div>
+
+標籤：高雄、演唱會、取消、魔力紅
 
 
 ---
@@ -664,7 +448,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111931.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111930.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111930.jpg&q=75"></div>
 
 標籤：番茄醬、起司、章魚燒、雞蛋沙拉
 
@@ -934,9 +718,9 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111602.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111980.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
