@@ -70,6 +70,18 @@
 
 
 ---
+### 乌兹别克斯坦可能引入西班牙的模块化农业技术
+
+*2026-12-14 18:13｜Sherzod Isayev*
+
+今天，在农业中合理利用水和自然资源、提高产量和生产效率、广泛引入现代技术已成为优先任务之一。特别是能够在受控人工环境中种植作物的创新解决方案，为农业发展开辟了新机遇。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F13%2F10%2F00%2F9PBtaJuGJfdLJEkUZokGCjPssxlw9iRl_low.jpg&q=75" alt="乌兹别克斯坦和马来西亚将在农业领域开展合作"></div>
+
+乌兹别克斯坦和马来西亚将在农业领域开展合作
+
+
+---
 ### 中国地震造成至少61人死亡
 
 *2026-12-14 14:24｜Sherzod Isayev*
@@ -196,18 +208,6 @@
 
 
 ---
-### U-17世界杯决赛将由乌兹别克斯坦裁判执法
-
-*2026-12-12 10:25｜Sherzod Isayev*
-
-卡塔尔U-17世界杯正在进行中。众所周知，在半决赛阶段，西班牙和意大利国家队获胜并晋级决赛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F15%2F10%2F57%2FGUIWwcd3ETQWsWT3uHTSbUqxYiAUFt2b_low.jpg&q=75" alt="安东尼·泰勒被指定为乌兹别克斯坦对阵哥伦比亚比赛的裁判"></div>
-
-安东尼·泰勒被指定为乌兹别克斯坦对阵哥伦比亚比赛的裁判
-
-
----
 ### 辛多罗夫—古克什：第8轮双方选择和棋
 
 *2026-12-03 22:00｜Sherzod Isayev*
@@ -320,7 +320,7 @@
 
 沙夫卡特·米尔济约耶夫总统召开会议，讨论布哈拉地区正在实施的改革的成效、该地区经济潜力的有效利用以及未来的优先事项。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/24/15/43/eiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg?w=800&ssl=1&quality=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
 
 在安集延，确保经济增长和人民福祉的优先任务已经确定
 

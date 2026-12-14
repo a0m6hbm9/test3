@@ -70,6 +70,18 @@
 
 
 ---
+### 乌兹别克斯坦可能引入西班牙的模块化农业技术
+
+*2026-12-14 18:13｜Sherzod Isayev*
+
+今天，在农业中合理利用水和自然资源、提高产量和生产效率、广泛引入现代技术已成为优先任务之一。特别是能够在受控人工环境中种植作物的创新解决方案，为农业发展开辟了新机遇。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F13%2F10%2F00%2F9PBtaJuGJfdLJEkUZokGCjPssxlw9iRl_low.jpg&q=75" alt="乌兹别克斯坦和马来西亚将在农业领域开展合作"></div>
+
+乌兹别克斯坦和马来西亚将在农业领域开展合作
+
+
+---
 ### 中国地震造成至少61人死亡
 
 *2026-12-14 14:24｜Sherzod Isayev*
@@ -193,18 +205,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
 
 贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
-
-
----
-### U-17世界杯决赛将由乌兹别克斯坦裁判执法
-
-*2026-12-12 10:25｜Sherzod Isayev*
-
-卡塔尔U-17世界杯正在进行中。众所周知，在半决赛阶段，西班牙和意大利国家队获胜并晋级决赛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F15%2F10%2F57%2FGUIWwcd3ETQWsWT3uHTSbUqxYiAUFt2b_low.jpg&q=75" alt="安东尼·泰勒被指定为乌兹别克斯坦对阵哥伦比亚比赛的裁判"></div>
-
-安东尼·泰勒被指定为乌兹别克斯坦对阵哥伦比亚比赛的裁判
 
 
 ---

@@ -1,3 +1,189 @@
+### 金管局简化保险咨询框架 消费者购买基本保险更便捷
+
+*2026-12-14 20:54｜8world*
+
+摘要：金融管理局推出简化保险咨询框架，让消费者在购买基本保险产品时，更便捷地获取专业建议。
+
+金管局今天（14日）发布文告说，新框架即日起生效，涵盖简单且具成本效益的保险产品，为消费者在面对死亡、永久残疾或重病等情况时提供经济保障。
+
+此前，金融机构向客户推荐投资产品时，必须向客户收集九项信息。如今只需收集四项消费者资料，包括保险保障需求、现有保险保障、年收入及健康状况。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fmas_2.PNG%3Fitok%3DEm_21Rqt&q=75" alt="金融管理局。 图: 路透社"></div><p align="center"><em>金融管理局。 图: 路透社</em></p>
+
+金融管理局推出简化保险咨询框架，让消费者在购买基本保险产品时，更便捷地获取专业建议。
+
+在新框架下，金融机构只需根据全国财务教育计划“理财有方”（MoneySense）的《基本理财规划指南》（Your Financial Basics）的建议，获得消费者的保险保障需求、现有保险保障、年收入及健康状况这四项资料，就可向消费者推荐保险产品。
+
+此前，金融机构向客户推荐投资产品时，一般向客户收集九项信息，包括：财务目标、风险承受能力、就业状况、资产、负债、收入及现金流等信息。
+
+文告指出，尽管框架有所简化，但仍会保留消费者保障措施。
+
+金融机构必须向消费者解释指南的内容，并在推荐保险产品时将消费者现有的保单纳入考量，披露相关风险。
+
+如果消费者选择不遵循指南的建议，金融机构必须明确说明消费者的选择与指南建议之间的差异，并在继续办理手续前取得消费者的确认
+
+文告也指出，简化框架不适用于弱势消费者，包括缺乏金融知识、患有身体残疾或认知能力受损的人士。
+
+金融管理局助理局长（资本市场）林端利说：“基本保险保障是实现财务稳健的重要基础。简化后的框架能帮助新加坡人积极采取行动，确保自己及挚爱亲人在遭遇人生突发不测时获得保障。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F02%2F1706873455-image.jpg%3Fitok%3DRyrtQY5r&q=75" alt="金管局建议减少金融机构推荐保险产品时所收集资料"></div><p align="center"><em>金管局建议减少金融机构推荐保险产品时所收集资料</em></p>
+
+標籤：MAS、金融管理局、保险、insurance、保险产品、金融机构
+
+
+---
+### 黑客利用人工智能发动网络攻击 美国约80个政府机构受影响
+
+*2026-12-14 20:51｜8world*
+
+摘要：黑客利用AI技术和微软IIS软件漏洞，攻击美国约80个政府机构。
+
+受影响机构涵盖联邦、州和地方层级，包括美国宇航局、能源部、联邦法院等；攻击影响程度未明。
+
+美国宇航局登录凭证和电邮文件遭窃；能源部称正评估网络活动并加强系统防护。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dk7UwtGeA&q=75" alt="示意图。（图：路透社/Dado Ruvic）"></div>
+
+示意图。（图：路透社/Dado Ruvic）
+
+黑客利用人工智能技术，对美国大约80个政府机构发动网络攻击，包括美国宇航局和能源部。
+
+《路透社》报道，黑客利用微软互联网信息服务软件（IIS）近期被揭露的安全漏洞发动攻击。这款软件广泛用于运行网站和其他网络服务。
+
+受影响的包括美国联邦、州和地方政府机构。目前还不清楚这些网络攻击造成的影响有多严重。
+
+《路透社》查阅的数据显示，受影响的机构包括美国专利局、国家公园管理局、联邦法院，以及设有核研究和超级电脑设施的橡树岭国家实验室等。其中，美国宇航局的登录凭证和电子邮箱文件遭窃取。
+
+美国能源部表示，当局已得知微软软件存在安全漏洞，正评估相关网络活动，并已采取措施保护部门的系统。
+
+网络安全专家对黑客利用单一软件漏洞迅速发动大规模网络攻击表示担忧，并指出，人工智能可让黑客发动攻击的速度比过去快多达100倍。
+
+標籤：黑客、AI 人工智能、美国
+
+
+---
+### 杨莉明同马国通讯部长会面 探讨加强儿童网络安全
+
+*2026-12-14 19:11｜8world*
+
+摘要：数码发展及新闻部长杨莉明与马来西亚通讯部长法米法兹（Fahmi Fadzil）会面。
+
+杨莉明今天（14日）在Facebook发文表示，两人就各自加强网络安全的做法进行了富有成果的交流，包括如何为儿童打造更安全的数码环境。
+
+杨莉明表示尽管两国采取的做法可能不同，但两国有着共同的目标，就是保障儿童的网络安全，因此有许多经验值得相互借鉴。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fjosephine_teo_fahmi_fadzil_20261214.jpg%3Fitok%3D1nUc9sSR&q=75" alt="新加坡数码发展及新闻部长杨莉明（右）会见到访我国的马来西亚通讯部长法米法兹（Fahmi Fadzil）。（图：Facebook/杨莉明）"></div>
+
+新加坡数码发展及新闻部长杨莉明（右）会见到访我国的马来西亚通讯部长法米法兹（Fahmi Fadzil）。（图：Facebook/杨莉明）
+
+数码发展及新闻部长杨莉明与马来西亚通讯部长法米法兹（Fahmi Fadzil）会面，两人就如何加强网络安全，为孩童打造更安全的数码环境交换意见。 杨莉明今天（14日）在Facebook发文表示，很高兴在法米访问我国期间同他会面，两人进行了富有成果的交流。 杨莉明说保障儿童和青少年的网络安全，是两国共同关心的课题。 “我分享了新加坡考虑按年龄分级开放社交媒体使用权限的理念。我们希望儿童和青少年能够从数码科技中受益，同时获得符合他们年龄和成长需要的保护。” 杨莉明指出，这意味着社媒平台须承担更大责任，从设计层面提高平台的安全性。 法米则分享了马国在这方面的努力，包括如何落实对16岁以下少儿使用社媒的年龄验证措施，以及如何与各大社媒平台进一步探讨网络安全问题。 杨莉明表示尽管两国采取的做法可能不同，但两国有着共同的目标，就是保障儿童的网络安全，因此有许多经验值得相互借鉴。 “我国将在2027年担任亚细安轮值主席国，届时也将迎来亚细安成立60周年。我期待进一步深化同马来西亚及其他亚细安成员国的交流，相互学习，共同应对网络安全及其他领域的挑战。”
+
+標籤：数码发展及新闻部、杨莉明、josephine teo、网络安全、child online safety、马来西亚、部长
+
+
+---
+### 黄廷方综合医院急诊部人潮涌现 等候就诊长达五小时
+
+*2026-12-14 20:32｜8world*
+
+摘要：黄廷方综合医院急诊部出现求诊人潮，截至晚上8点，仍有37名病患等待就诊，预计等候时间长达五个小时。
+
+院方将优先为病情危重或需要紧急医疗护理的病患提供治疗，非紧急病患可能需要等候更长时间。
+
+院方建议非紧急病患到全科医生诊所求诊，或拨打NurseFirst护士咨询热线6262 6262寻求专业意见。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F22%2Fphoto1703238195.jpeg%3Fitok%3DPAXwuNdC&q=75" alt="黄廷方综合医院急诊部。（图：CNA/Javier Lim）"></div>
+
+黄廷方综合医院急诊部。（图：CNA/Javier Lim）
+
+黄廷方综合医院急诊部今天（14日）出现求诊人潮，截至晚上8点，仍有37名病患等待就诊，预计等候时间长达五个小时，等候入院床位的时间则约25小时。。
+
+负责管理该院的裕廊保健集团（JurongHealth）今天下午4点在Facebook发文指出，急诊部正接诊大量病患，院方将优先为病情危重或需要紧急医疗护理的病患提供治疗，病情较轻或非紧急的病患可能需要等候更长时间。
+
+根据国立大学医学组织（NUHS）网站截至晚上8时的实时数据，该院急诊部目前有37名病患候诊，预计等候就诊时间为五小时，预计等候病床时间约25小时。
+
+院方建议，病情较轻或无需紧急医疗护理的公众，可考虑到全科医生诊所（GP）求诊。如果不确定自身病情是否需要紧急治疗，可拨打NurseFirst护士咨询热线6262 6262寻求专业意见。
+
+公众也可浏览国立大学医学组织网站，查询旗下各急诊部及紧急护理中心的 预计等候时间 。
+
+標籤：黄廷方综合医院、急诊部门、等候时间、Ng Teng Fong General Hospital、emergency、waiting time
+
+
+---
+### 柔佛展开新柔地铁交通疏散测试 检视武吉查卡站周边转乘安排
+
+*2026-12-14 20:33｜8world*
+
+摘要：新柔地铁投入运作后预计每小时单向载客1万人次，柔佛州政府已展开交通疏散测试。
+
+测试重点检视武吉查卡站周边交通和转乘安排，柔佛州务大臣翁哈菲兹实地参与试跑。
+
+当局规划停车场、接驳巴士、电召车区、巴士与德士转乘，以及新山中央车站衔接铁路和商场通道。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DxdXgpqmG&q=75" alt="一列新柔地铁列车进行试运行。（图：叶衍娴）"></div>
+
+一列新柔地铁列车进行试运行。（图：叶衍娴）
+
+新柔地铁系统投入运作后，预计每小时单向载客量可达1万人次，为妥善疏导人潮及车流，马来西亚柔佛州政府已经展开交通疏散测试，以检视武吉查卡站周边交通和转乘安排。
+
+《东方日报》报道，柔佛州务大臣翁哈菲兹日前亲自乘搭柔佛和谐巴士，从亚逸摩烈监狱城前往武吉查卡捷运站，实地参与交通疏导试跑，以评估交通疏散安排的准备情况，并找出五项主要交通安排中有待改善之处。
+
+翁哈菲兹今天（14日）在社交媒体发文透露，武吉查卡多层停车场可提供1550个轿车停车位及超过1000个摩哆停车位；监狱城则设有300个停车位，并提供往返捷运站的接驳巴士服务。此外，敦阿都拉萨路也设有专属电召车区，供乘客上下车。仁贵路将提供巴士及德士转乘配套，方便乘客衔接德士、BAS.MY及柔佛团结巴士服务。
+
+至于新山中央车站，则将加强交通衔接，方便乘客转乘马来亚铁道公司火车服务，并可通过有盖行人通道前往新山城中坊和城中城。其中，新山城中坊设有1250个停车位，城中城则提供1700个停车位。
+
+他希望新柔地铁系统能成为推动柔佛州公共交通系统全面发展的催化剂，进一步带动地方经济、创造更多就业及经商机会，提升柔佛人民的生活素质。
+
+標籤：新柔地铁
+
+
+---
+### 新山罗厘沿途掉落泰国香米 民众停车搬走引热议
+
+*2026-12-14 20:33｜8world*
+
+摘要：柔佛新山一辆罗厘14日下午疑沿途掉落多箱泰国香米，白米散落路面。
+
+不少路过民众停车捡拾，甚至搬走整箱白米；画面上网后引发热议。
+
+事故造成一条车道受阻、交通缓慢；起因未明，媒体已向警方查询。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412jb.jpeg%3Fitok%3DoFEYzhpR&q=75" alt="多箱白米散落一地，有路过民众停下车捡拾。（图：网络）"></div>
+
+多箱白米散落一地，有路过民众停下车捡拾。（图：网络）
+
+马来西亚柔佛州新山一辆罗厘运载的泰国香米，据信在行驶途中沿途掉落，多箱白米散落一地。路过民众见状纷纷停车捡拾，甚至有人直接搬走整箱白米，相关画面在网上流传后引发热议。 综合马国《中国报》及《东方日报》报道，这起事件相信于今天（14日）下午约3点，发生在新山内环公路高架桥出口处，靠近新山大钟楼广场。事发路段通往士姑来方向。 根据网上流传的视频，从罗厘掉落的一箱箱泰国香米散布在路面上，部分米袋包装仍然完好，另有一些已经破裂，导致香米散落满地。 事发路段有一条车道通行受阻，导致交通行驶缓慢。 画面也显示，不少路过的驾车人士停车，下车捡走散落的香米，有人甚至直接搬走整箱白米。
+
+网上对事件的起因有不同说法，有指涉事罗厘疑遭警车追逐，导致车上的香米沿途掉落；另有说法指，罗厘车门可能没有拴紧，才造成货物散落。 事件引起网民热议，有网民质疑民众未经允许便拿走香米是否涉及违法行为，并认为货物所属公司有权追究责任。 也有网民认为，捡走散落路面的白米是否构成偷窃，仍有争议。 当地媒体已向新山南区警区查询事件详情。
+
+標籤：白米、散落、新山、捡拾、罗厘
+
+
+---
 ### 以军再袭卡萨致七人死亡 以新总理誓言一年半内摧毁哈马斯作战能力
 
 *2026-12-14 19:00｜8world*
@@ -38,7 +224,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_175624.png?w=800&ssl=1&quality=75" alt="男子握紧拳头。（图：iStock）"></div><p align="center"><em>男子握紧拳头。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_175624.png%3Fitok%3Dz5KoNHVP&q=75" alt="男子握紧拳头。（图：iStock）"></div><p align="center"><em>男子握紧拳头。（图：iStock）</em></p>
 
 42岁男子外出工作时，通过家中闭路电视看到女友十岁的儿子朝自己的亲儿子丢球，一怒之下赶回家，揪住男童的头发施暴长达约45秒。男子今天（14日）被判坐牢两个星期。
 
@@ -70,10 +256,6 @@
 
 根据我国法律，蓄意伤人罪一旦成立，可被判坐牢长达三年，或罚款高达5000元，或两者兼施。如果受害者是未成年人，刑罚可加倍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：施暴、蓄意伤人、voluntarily causing hurt、家庭暴力、domestic violence、判监、jailed
 
 
@@ -92,19 +274,13 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412car.jpg?w=800&ssl=1&quality=75" alt="两岁幼童在路口处跌出车外后，不幸遭母亲开车辗毙。（图：People）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412car.jpg%3Fitok%3DXzi-kVb_&q=75" alt="两岁幼童在路口处跌出车外后，不幸遭母亲开车辗毙。（图：People）"></div>
 
 两岁幼童在路口处跌出车外后，不幸遭母亲开车辗毙。（图：People）
 
 美国田纳西州（Tennessee）一名两岁幼童疑未系安全带，自行打开汽车后座车门跌出车外，随后遭不知情的母亲开车辗过，当场身亡。 美国杂志《人物》（People）报道，这起令人痛心的悲剧于上周二（8日）在田纳西州汉考克县（Hancock County），靠近凯尼谷路（Caney Valley Road）与波特约翰斯路（Porter Johns Road）的交界处发生。 据报道，幼童的36岁母亲当时正在校车站接送另外三名分别为七岁、六岁及四岁的孩子，车内的幼童疑自行打开后座车门，跌出车外后遭汽车辗过，当场丧命。 当地媒体援引田纳西州公路巡警（Tennessee Highway Patrol）的消息指出，事发时幼童没有系上安全带。 涉案母亲目前尚未面对任何刑事指控，警方仍在调查，调查结果将交予地方检察官办公室处理。
 
 事故发生数小时后，汉考克县中学/高中（Hancock County Middle/High School）宣布，将为可能目睹或受到这起事故影响的学生及家长提供辅导服务，协助他们应对情绪创伤。 校方在社媒Facebook发文指出，目睹创伤事件可能对孩子造成影响，因此希望确保学生能在安全、受支持的环境中表达情绪，并获得适当的关怀与协助。 校方两天后进一步透露，共有四名学生及一名校车司机目睹这起意外。 校方负责人夏洛特·穆林斯（Charlotte Mullins）说，学区辅导员已于事发当晚联系有关学生及校车司机，并于隔天到两所学校提供进一步支援。 校方也呼吁社区人士尊重所有受影响者的隐私。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：辗毙、安全带、开车、幼童、美国田纳西州、Tennessee
 
@@ -124,7 +300,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_at_6.36.52_pm.png?w=800&ssl=1&quality=75" alt="渡边由纪被判死刑。（图：《日本时报》）"></div><p align="center"><em>渡边由纪被判死刑。（图：《日本时报》）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_at_6.36.52_pm.png%3Fitok%3D_fbvtTUw&q=75" alt="渡边由纪被判死刑。（图：《日本时报》）"></div><p align="center"><em>渡边由纪被判死刑。（图：《日本时报》）</em></p>
 
 日本东京法院判处一名犯罪团伙的首领死刑，他从菲律宾遥控策划在日本境内的七起抢劫案，其中一起导致一名90岁的老妇死亡。这是日本首宗在法庭未认定被告具有杀人意图的情况下，仅以抢劫致人死亡罪判处死刑的案件。
 
@@ -146,12 +322,6 @@
 
 法官指出，鉴于罪行性质及渡边由纪的涉案程度，此案不能与过往案件相提并论。 “ 路飞” 犯罪团伙另两名首领已分别被判 20 年监禁和无期徒刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：盗窃、死刑、日本、殴打致死
 
 
@@ -170,7 +340,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/000_1PA5IQ.jpg?w=800&ssl=1&quality=75" alt="科威特。（图：法新社）"></div><p align="center"><em>科威特。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_1PA5IQ.jpg%3Fitok%3DpoaPJYm7&q=75" alt="科威特。（图：法新社）"></div><p align="center"><em>科威特。（图：法新社）</em></p>
 
 伊朗打击科威特空军基地内一个用于引导美国无人机的通讯中心，这也是伊朗自上个月来，再次袭击科威特。
 
@@ -179,12 +349,6 @@
 科威特外交部说，伊朗是在黎明时分展开袭击，并强烈谴责伊朗一再发动的犯罪性袭击。
 
 声明说，伊朗的袭击行动导致局势危险升级，威胁到地区安全和稳定，并破坏了旨在缓和局势、缓解紧张的外交努力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：伊朗、科威特、Iran、Kuwait
 
@@ -204,7 +368,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_183555.png?w=800&ssl=1&quality=75" alt="万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_183555.png%3Fitok%3Dz-z5RQZI&q=75" alt="万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）"></div>
 
 万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）
 
@@ -217,12 +381,6 @@
 他也提醒公众妥善保管随身物品，避免动物误食异物。他透露，万态野生动物世界近期还发生另外两起类似事件，分别有 毛绒玩具被科莫多巨蜥吞下 ，以及玩具被海狮吞食，兽医团队之后都需要介入取出异物。
 
 他说，兽医团队近期越来越擅长为动物取出异物，但并不希望再发生这类事件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：新加坡、Singapore、万态野生动物集团、鳄鱼
 
@@ -274,10 +432,6 @@
 
 制造商总会在今年10月20日至11月1日期间，针对来自旗下十大行业组别的超过100家会员企业展开调查，以了解企业对2027年经济前景的看法，以及对财政预算案的期望。受访企业中，56%是员工少于50人的小型企业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：新加坡制造商总会、营运成本、招聘、投资、业务前景
 
 
@@ -296,17 +450,11 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/untitled_design_13.png?w=800&ssl=1&quality=75" alt="一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Funtitled_design_13.png%3Fitok%3DiaIlOWIS&q=75" alt="一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）"></div>
 
 一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）
 
 一名88岁老翁过世，警方正在寻找死者的亲属。警方今天（14日）发文告表示，Lee Men Wat生前住在武吉巴督老人院，于本月7日去世，警方希望找到他的亲属。如果有任何相关信息，公众可拨打警方热线1800-255-0000，或上网www.police.gov.sg/iwitness提供资料给警方。所有资料将保密。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：寻人启事、新加坡警察部队
 
@@ -325,6 +473,8 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fhero_image_-_2026-12-14t180721.810.jpg%3Fitok%3DAUkZZVfS&q=75" alt="十包软糖和十个电子烟烟弹在一个包裹中被查获，两者均疑似含有大麻成分。（图：中央肃毒局）"></div>
 
 十包软糖和十个电子烟烟弹在一个包裹中被查获，两者均疑似含有大麻成分。（图：中央肃毒局）
 
@@ -362,49 +512,7 @@
 
 掌握毒品相关线索的公众，则可拨打肃毒局热线1800-325-6666举报。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：中央肃毒局、包裹、毒品、移民与关卡局、网购、大麻
-
-
----
-### 英国指俄罗斯对英能源领域发动网络攻击 宣布实施制裁
-
-*2026-12-14 18:02｜8world*
-
-摘要：英国指责俄罗斯6月攻击英国能源领域，并制裁俄罗斯联邦安全局旗下部门。
-
-英国称几乎可确定攻击由俄联邦安全局第16中心发动；影响有限，能源供应未受威胁。
-
-英国国防参谋长预计14日警告，俄罗斯明年可能加大对北约成员国的混合式攻击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--XWLXPmGy--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/29/w_1.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-英国指责俄罗斯在今年6月对英国能源领域发动网络攻击，并宣布对俄罗斯联邦安全局旗下一个部门实施制裁。
-
-《法新社》报道，英国首相伯纳姆的办公室发表声明说，英国几乎可以确定，这起网络攻击是由俄罗斯联邦安全局第16中心发动的。
-
-声明指出，攻击造成的影响有限，英国的能源供应没有受到威胁。当局也在事发后立即采取行动，指导能源企业如何加强系统的安全防护。
-
-英国政府也指，俄罗斯联邦安全局去年12月也曾对波兰电网发动网络攻击。
-
-伯纳姆表示，俄罗斯的侵略行为并不局限于乌克兰境内，英国绝不会容忍有国家撑腰、针对英国关键基础设施或盟友发动的攻击。
-
-与此同时，英国国防参谋长奈顿（Richard Knighton）预计将在今天（14日）较迟时候发表演讲，警告俄罗斯明年可能加大对北大西公约洋组织成员国发动混合式攻击的力度，以削弱和分化北约。这类攻击包括网络攻击、破坏活动、纵火和操纵信息等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：网络攻击、制裁、英国、俄罗斯
 
 
 ---
@@ -422,7 +530,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/hero_image_-_2026-12-14t164647.875.jpg?w=800&ssl=1&quality=75" alt="卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fhero_image_-_2026-12-14t164647.875.jpg%3Fitok%3D6QQ7b8ha&q=75" alt="卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）"></div>
 
 卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）
 
@@ -462,43 +570,9 @@
 
 鉴于犯罪行动规模庞大，加上被告是幕后主谋，法官认为，被告不应因认罪而获得最高30%的减刑。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/09/istock-1415564652.jpg?w=800&ssl=1&quality=75" alt="数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物"></div><p align="center"><em>数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F09%2Fistock-1415564652.jpg%3Fitok%3D6N-y2-o8&q=75" alt="数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物"></div><p align="center"><em>数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物</em></p>
 
 標籤：走私电子烟、坐牢、卫生科学局、HSA、电子烟
-
-
----
-### 声援遇害梁杰财 高端茶企宣布总部迁离纽约
-
-*2026-12-14 17:49｜8world*
-
-摘要：华裔厨师梁杰财在纽约地铁遇袭身亡后，皇家国泰宣布2027年2月1日起将美国总部及主要营运部门迁离纽约。
-
-公司称搬迁是声援死者家属，并表达对纽约公共安全状况的不满；新地点为加州尔湾市。
-
-皇家国泰强调纽约业务和顾客服务不受影响；事件也引发对纽约亚裔居民安全的关注。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412ny.jpg?w=800&ssl=1&quality=75" alt="华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）"></div>
-
-华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）
-
-华裔厨师梁杰财在美国纽约地铁遇袭身亡事件引起关注，高端茶叶品牌“皇家国泰“（Royal Cathay）宣布，将美国总部、仓储设施及主要营运部门迁离纽约，以声援死者及其家属，并对当地治安状况表达不满。 美国福克斯商业新闻网（Fox Business）报道，皇家国泰星期六（12日）发表声明，对梁杰财的不幸离世表达深切哀悼。 公司宣布，从2027年2月1日起，将把美国总部、仓储、物流设施及主要营运部门迁往加利福尼亚州尔湾市（Irvine）。
-
-皇家国泰指出，公司对纽约市目前的公共安全状况深感失望，认为每个人都应该享有安全的生活与工作环境，而不是每天对人身安全感到担忧。 公司声明，此次搬迁是为了声援梁杰财及其家属，并体现企业价值观，公司希望把投资、就业机会及经济贡献转向重视居民安全与福祉的美国城市。 不过，皇家国泰强调，迁移主要营运部门不会影响纽约市的业务及顾客服务，公司仍会继续为当地消费者提供产品及服务。 公司也表示，当纽约成为安全的城市时，公司就会回来。 梁杰财遇害事件引起社区领袖及民选官员关注，呼吁加强保护措施及追究责任，尤其是针对纽约亚裔居民的安全问题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、皇家国泰、Royal Cathay、纽约
 
 
 ---
@@ -518,7 +592,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/08b3bf66-dd21-4a92-b803-b52000ae233a/image.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08b3bf66-dd21-4a92-b803-b52000ae233a%2Fimage.jpg%3Ft%3D1797244511%26size%3DMedium&q=75"></div>
 
 本地近来频频发生网络安全事件，个人资料接连外泄。受访专家预计，随着佳节来临，未来三个星期可能发生更多网络安全事件。（图：iStock）
 
@@ -598,7 +672,7 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 *2026-12-14 17:22｜8world*
 
-一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。网民分享在Telegram群组SGRoad Blacks/Traffic News的照片显示，发生车祸的是一辆新捷运27号巴士，巴士车头损坏，还有部分碎片掉落在路上。警方答复《8视界新闻网》询问时表示，警方在今天早上6点左右接获通报，指一辆巴士在淡滨尼4道朝淡滨尼41街方向行驶时，疑似自行打滑，随后发生事故。警方指出，一名56岁的男巴士司机正在协助调查。民防部队受询时表示，一人在事故中受到轻伤，但拒绝送院。《8视界新闻网》已联系新捷运了解更多详情。
+一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。网民分享在Telegram群组SGRoad Blacks/Traffic News的照片显示，发生车祸的是一辆新捷运27号巴士，巴士车头损坏，还有部分碎片掉落在路上。警方答复《8视界新闻网》询问时表示，警方在今天早上6点左右接获通报，指一辆巴士在淡滨尼4道朝淡滨尼41街方向行驶时，疑似自行打滑，随后发生事故。警方指出，一名56岁的男巴士司机正在协助调查。民防部队受询时表示，一人在事故中受到轻伤，但拒绝送院。新捷运发言人吴秀贤晚间回复《8视界新闻网》表示，包括巴士车长在内，事件中无人送院治疗。“我们对受影响的乘客和驾车人士所蒙受的不便表示歉意。我们正协助警方调查。”
 
 摘要：淡滨尼一带发生一起巴士交通事故。一辆新捷运27号巴士疑似自行打滑，撞上中央分界堤，导致车头严重损毁，部分碎片散落在路面。
 
@@ -610,7 +684,7 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_15.17.17.jpeg?w=800&ssl=1&quality=70" alt="一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_15.17.17.jpeg%3Fitok%3DOMPrbtnW&q=75" alt="一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）"></div>
 
 一辆新捷运巴士疑自行打滑，在淡滨尼一带撞上中央分界堤，导致车头损毁。（图：Telegram/bananatcgsg）
 
@@ -624,133 +698,9 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 民防部队受询时表示，一人在事故中受到轻伤，但拒绝送院。
 
-《8视界新闻网》已联系新捷运了解更多详情。
+新捷运发言人吴秀贤晚间回复《8视界新闻网》表示，包括巴士车长在内，事件中无人送院治疗。
 
 標籤：新加坡、Singapore、新捷运、自行打滑
-
-
----
-### 称“肚子饿”三度偷外卖 67岁男惯犯判监十个月
-
-*2026-12-14 16:25｜8world*
-
-摘要：一名67岁男子趁送餐员送餐时，三度偷走他们留在组屋底层电梯口保温袋内的外卖餐点，被判坐牢十个月。
-
-67岁的被告是新加坡籍男子Neo Sea Koon。被告自1990年代起已有40多项定罪记录，大部分涉及偷窃，最近一次被定罪是在去年。
-
-被告称自己当时肚子饿，法官提醒他寻求温饱还有其他方式，并安排辅导员了解他是否面对经济困难。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/DSC_7572.jpg?w=800&ssl=1&quality=75" alt="被告Neo Sea Koon今天（14日）在国家法院两项偷窃罪。（图：亚洲新闻台CNA/Syamil Sapari）"></div>
-
-被告Neo Sea Koon今天（14日）在国家法院两项偷窃罪。（图：亚洲新闻台CNA/Syamil Sapari）
-
-一名67岁男子趁送餐员送餐时，三度偷走他们留在组屋底层电梯口的外卖餐点，被判坐牢十个月。男子再庭上称自己当时“肚子饿”，法官则提醒他，寻求温饱还有其它方式。 据亚洲新闻台CNA报道，被告是67岁的新加坡籍男子Neo Sea Koon。他面对三项偷窃控状，承认其中两项，另一项交由法官量刑时一并考虑。 他自1990年代起已有40多项定罪记录，大部分涉及偷窃，最近一次被定罪是在去年。 庭上揭露，被告在今年10月和11月间的三个夜晚，趁送餐员送餐时，从他们留在组屋底层电梯口的电动脚踏车或脚踏车上的保温袋偷走餐点。 其中一晚，被告在裕廊西71街第711座组屋楼下偷取一份价值43.20元的餐点，内有八块双层芝士鸡肉韩式饭团，以及一份18块装的鸡腿和鸡翅。 另一次，被告在裕廊西81街第825座组屋底层的电梯口，偷走价值25元的两杯星巴克饮料。 三名送餐员发现餐点不翼而飞后报警，被告随后被逮捕。至今未作出任何赔偿。 检控官指出，被告从1990年代起犯下40多项罪行，其中大多为偷窃罪案。他曾被罚款、监禁，也曾被判接受强制治疗。
-
-没有聘请代表律师的被告今天（14日）在国家法院自行应讯。他用华语通过法庭通译员向法官表示，自己患有关节炎，腿部经常疼痛。 他求情说，自己已经有七、八年没有工作，自己也曾在心理卫生学院（IMH）求医，但不清楚自己患上什么疾病。 被告说，他育有四名孩子，希望出狱后能找到工作，供最年幼的一对双胞胎孩子上大学。他的孩子并不知道他涉及这起案件。 法官提醒被告，不能随意拿走不属于自己的东西。 被告回应说：“法官大人，我当时肚子饿。” 法官则回说：“寻求温饱还有其他方式。” 法官指出，被告多次被定罪，显示有必要通过刑法起到阻吓作用。法官也安排男子接受辅导，了解他是否面对经济困难。 每项偷窃罪一旦定罪，可被判监禁最长三年、罚款，或两者兼施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：偷窃、送餐、偷外卖、food delivery、Theft、court case、国家法院、state courts
-
-
----
-### 经发局与亚马逊云科技签备忘录 拟增100兆瓦数据中心容量
-
-*2026-12-14 16:01｜8world*
-
-摘要：我国拟向亚马逊云科技（AWS）分配额外100兆瓦的数据中心容量，以满足日益增长的云端和人工智能服务需求
-
-新加坡经济发展局和亚马逊云科技已签署合作备忘录，双方也将探讨如何加快人工智能的应用、壮大本地人工智能生态系统，以及培养相关人才。
-
-亚马逊截至2028年在本地云端基础设施的投资总额将超过230亿元，相关投资预计为我国国内生产总值贡献237亿元，并每年为本地企业提供超过1万2300个全职工作岗位。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-我国拟向亚马逊云科技（Amazon Web Services，简称AWS）分配额外100兆瓦的数据中心容量，以满足日益增长的云端和人工智能服务需求，进一步巩固我国作为先进人工智能和晶片科技应用枢纽的地位。
-
-新加坡经济发展局和亚马逊云科技今天（14日）发表联合文告说，双方已签署合作备忘录，目前正敲定容量分配的具体条款。
-
-额外的数据中心容量将满足本地企业、公共部门机构，以及服务区域市场的企业对云端和人工智能服务日益增长的需求。
-
-根据备忘录，双方也将探讨如何加快人工智能的应用、壮大本地人工智能生态系统，以及培养相关人才，助力我国实现人工智能发展目标。
-
-主管能源与工业事务的能源、贸易及工业部长陈诗龙医生今天在Facebook贴文说，他在访问美国和加拿大的第一天，同美国副国务卿兰道在迈阿密见证了双方签署合作备忘录。
-
-他表示：“亚马逊云科技等长期合作伙伴在我国投资，反映企业对新加坡这个值得信赖和可靠的投资与发展地点持续抱有信心。”
-
-亚马逊云科技亚太区数据中心交付与规划总监埃文斯（Cameron Evans）说，新加坡一直是公司全球基础设施和创新网络的重要一环。随着人工智能需求持续增长，新加坡具备有利条件，成为亚洲值得信赖的先进人工智能技术应用枢纽。
-
-额外的数据中心容量将有助于满足日益增长的需求，让更多机构展开创新，并让区域各地的社区从人工智能技术中受惠。
-
-经济发展局副局长彭明光则说，当局欢迎亚马逊云科技在本地的最新投资，并期待进一步深化双方长期以来的合作，提升我国的人工智能能力，以及壮大相关人才库。
-
-亚马逊云科技2010年在新加坡设立亚洲首个云端服务区域。
-
-截至2023年，亚马逊已在本地云端基础设施投资115亿元，并在2024年至2028年间追加投资120亿元，使投资总额超过230亿元。
-
-相关投资预计为我国国内生产总值贡献237亿元，并在2028年底之前，每年为本地企业提供相当于超过1万2300个全职工作岗位的就业机会。
-
-亚马逊云科技去年也在新加坡设立首个亚太区创新中心，协助区域企业将人工智能技术转化为实际商业效益。
-
-在人才培养方面，亚马逊云科技同工艺教育学院和其他高等学府合作，计划在今年底之前，每年为5000人提供人工智能技能培训。自2017年以来，公司也已为本地超过40万人提供云端技术培训。
-
-在环境可持续发展方面，亚马逊云科技在本地营运的所有数据中心都使用新生水，而非饮用水降温。
-
-公司去年在本地的数据中心平均电源使用效率（power usage effectiveness，简称PUE）为1.3，低于前年的1.32；用水效率指标也从前年每千瓦时1.68公升，降至去年的1.57公升。
-
-此外，亚马逊也是本地两个太阳能项目的主要电力购买方。这两个项目每年生产的可再生能源，足以供近2万个本地家庭使用一年。
-
-文告指出，我国将继续投资和推动数码基础设施的发展，以满足全球对云端和人工智能技术日益增长的需求。这包括扩大数据中心容量和人工智能算力、加强国际数码互联互通，以及培养科技人才等。
-
-標籤：亚马逊云科技、Amazon Web Services、新加坡经济发展局、economic development board、数据中心、data centre、合作备忘录、MOU
-
-
----
-### 街头邮筒将升级 未来可接收鞋盒般大小的包裹
-
-*2026-12-14 15:18｜8world*
-
-摘要：我国全岛街头邮筒将在接下来的三到六个月内进行升级，未来不仅能接收信件，也能接收鞋盒般大小的包裹。
-
-全岛超过700个邮筒中，约300个将在这个月展开的首阶段计划中进行升级。
-
-升级后，邮筒的其中一个投寄口，将让公众投入信件，另一个则投寄包裹。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-我国全岛街头邮筒将在接下来的三到六个月内进行升级，未来不仅能接收信件，也能接收鞋盒般大小的包裹。
-
-新加坡邮政今天（14日）发文告表示，我国全岛有超过700个邮筒。在这个月展开的首阶段计划中，约300个街头邮筒将加装更宽的包裹投寄口。
-
-新的投寄口可容纳长26公分、宽13公分的包裹，相当于鞋盒大小。
-
-升级后，邮筒的其中一个投寄口将让公众投寄国内和国际信件，另一个投寄口则接收包裹。
-
-加宽后的包裹投寄口可接收各类包裹，包括已填写地址的包裹、商家退货、SmartPac包裹，以及贴有预付邮资标签的包裹。
-
-新邮政首席运营官梁舒云（Neo Su Yin）表示：“包裹寄送与退货现已成为日常生活的一部分，而顾客希望在投递这些物品时能享有便利。”
-
-她指出，升级街边邮筒是为了更好地满足公众日益变化的需求。
-
-“我们相信，凭借我们广泛分布的街头邮筒网络，再加上遍布各地的邮局及代理网点，无论是公众还是企业，在寄送包裹或办理退货时都将享受到极大的便利。”
-
-升级工作将在下来三到六个月内，分阶段进行。部分邮筒的改造工作可能需要较长时间，因为根据具体所在位置，可能还需申请相关许可或获得批准。
-
-没有同新邮政签订企业合同的顾客，也可使用“ezy2ship”服务，在投寄符合条件的包裹前，完成申报、支付费用并贴上带有追踪功能的寄件标签。
-
-若要登记包裹并为符合条件的寄件启用追踪功能，客户可在投递包裹前，使用新邮政应用程序扫描邮筒上的二维码，随后扫描包裹上的寄件条形码。
-
-標籤：新加坡邮政、SingPost、邮筒、posting box
 
 
 ---
@@ -1184,51 +1134,61 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 
 ---
-### 曼谷渡轮撞码头致24人受伤 包括五名新加坡人
+### 英国指俄罗斯对英能源领域发动网络攻击 宣布实施制裁
 
-*2026-12-14 08:47｜8world*
+*2026-12-14 18:02｜8world*
 
-摘要：曼谷13日发生渡轮撞码头事故，造成24人受伤，包括5名新加坡人。
+摘要：英国指责俄罗斯6月攻击英国能源领域，并制裁俄罗斯联邦安全局旗下部门。
 
-初步调查显示，渡轮变速系统突然故障，船只失控后在早上11点35分左右撞上码头。
+英国称几乎可确定攻击由俄联邦安全局第16中心发动；影响有限，能源供应未受威胁。
 
-警方正问话并查看闭路电视厘清原因和责任；船公司承诺赔偿伤者损失。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_084729.png%3Fitok%3D7LMzL9tF&q=75" alt="涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。（图：Khaosod）"></div>
-
-涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。（图：Khaosod）
-
-泰国首都曼谷发生渡轮撞码头事故，造成24人受伤，包括五名新加坡人。泰国媒体警方的话说，事故发生在昨天（13日）。涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。初步调查显示，渡轮的变速系统突然发生故障，导致船只失控，在早上11点35分左右，撞上四号码头。伤者包括五名新加坡人、五名日本人、五名泰国人、四名韩国人、两名马来西亚人，以及法国、缅甸和中国公民各一人。警方已向伤者和其他涉事人员问话，并查看闭路电视画面，以查明事发原因和厘清责任。警方说，渡轮所属的苏帕特拉船运公司（Supatra Boat Co）已承诺赔偿受伤乘客的损失。
-
-標籤：泰国、渡轮、Thailand、ferry、ICONSIAM、码头
-
-
----
-### 涉网诈且逾期未整改 柬埔寨22家赌场执照被吊销
-
-*2026-12-13 23:51｜8world*
-
-摘要：截至11月30日，柬埔寨吊销22家赌场执照，并暂停27家赌场营业。
-
-执法检查发现，涉事赌场涉及网络诈骗，并未在限期内完成整改，严重违反牌照规定。
-
-柬埔寨商业博彩管理委员会称，将加强博彩业监管，严禁网络诈骗、非法拘禁、人口贩运等违法活动。
+英国国防参谋长预计14日警告，俄罗斯明年可能加大对北约成员国的混合式攻击。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312casino.jpg%3Fitok%3D4mn1k1lA&q=75" alt="截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。这些赌场被指涉及网络诈骗活动。（图：柬华日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XWLXPmGy--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F29%2Fw_1.jpg%3Fitok%3DWZzMkgww&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
-截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。这些赌场被指涉及网络诈骗活动。（图：柬华日报）
+英国指责俄罗斯在今年6月对英国能源领域发动网络攻击，并宣布对俄罗斯联邦安全局旗下一个部门实施制裁。
 
-截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。执法检查发现，涉事赌场涉及网络诈骗活动，且未在规定期限内完成整改。《柬华日报》报道，柬埔寨商业博彩管理委员会（CGMC）根据《商业博彩管理法》及相关法律法规展开整治行动。执法检查发现，涉事赌场严重违反牌照管理规定，除了涉及参与网络诈骗活动，也在规定期限内未按要求落实整改。委员会表示，此次行动体现柬埔寨政府加强商业博彩业监管、预防和打击相关犯罪的决心，以维护国家安全、社会秩序及国家声誉。委员会提醒商业博彩场所业者，必须严格遵守当地法律法规及牌照运营条件。当局重申，严禁在场所内从事或涉及网络诈骗、非法拘禁、人口贩运、非法持有及使用武器，以及毒品相关犯罪等违法活动。
+《法新社》报道，英国首相伯纳姆的办公室发表声明说，英国几乎可以确定，这起网络攻击是由俄罗斯联邦安全局第16中心发动的。
 
-標籤：赌场、吊销执照、网络诈骗、柬埔寨
+声明指出，攻击造成的影响有限，英国的能源供应没有受到威胁。当局也在事发后立即采取行动，指导能源企业如何加强系统的安全防护。
+
+英国政府也指，俄罗斯联邦安全局去年12月也曾对波兰电网发动网络攻击。
+
+伯纳姆表示，俄罗斯的侵略行为并不局限于乌克兰境内，英国绝不会容忍有国家撑腰、针对英国关键基础设施或盟友发动的攻击。
+
+与此同时，英国国防参谋长奈顿（Richard Knighton）预计将在今天（14日）较迟时候发表演讲，警告俄罗斯明年可能加大对北大西公约洋组织成员国发动混合式攻击的力度，以削弱和分化北约。这类攻击包括网络攻击、破坏活动、纵火和操纵信息等。
+
+標籤：网络攻击、制裁、英国、俄罗斯
+
+
+---
+### 声援遇害梁杰财 高端茶企宣布总部迁离纽约
+
+*2026-12-14 17:49｜8world*
+
+摘要：华裔厨师梁杰财在纽约地铁遇袭身亡后，皇家国泰宣布2027年2月1日起将美国总部及主要营运部门迁离纽约。
+
+公司称搬迁是声援死者家属，并表达对纽约公共安全状况的不满；新地点为加州尔湾市。
+
+皇家国泰强调纽约业务和顾客服务不受影响；事件也引发对纽约亚裔居民安全的关注。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412ny.jpg%3Fitok%3DmbJ6TuN2&q=75" alt="华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）"></div>
+
+华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）
+
+华裔厨师梁杰财在美国纽约地铁遇袭身亡事件引起关注，高端茶叶品牌“皇家国泰“（Royal Cathay）宣布，将美国总部、仓储设施及主要营运部门迁离纽约，以声援死者及其家属，并对当地治安状况表达不满。 美国福克斯商业新闻网（Fox Business）报道，皇家国泰星期六（12日）发表声明，对梁杰财的不幸离世表达深切哀悼。 公司宣布，从2027年2月1日起，将把美国总部、仓储、物流设施及主要营运部门迁往加利福尼亚州尔湾市（Irvine）。
+
+皇家国泰指出，公司对纽约市目前的公共安全状况深感失望，认为每个人都应该享有安全的生活与工作环境，而不是每天对人身安全感到担忧。 公司声明，此次搬迁是为了声援梁杰财及其家属，并体现企业价值观，公司希望把投资、就业机会及经济贡献转向重视居民安全与福祉的美国城市。 不过，皇家国泰强调，迁移主要营运部门不会影响纽约市的业务及顾客服务，公司仍会继续为当地消费者提供产品及服务。 公司也表示，当纽约成为安全的城市时，公司就会回来。 梁杰财遇害事件引起社区领袖及民选官员关注，呼吁加强保护措施及追究责任，尤其是针对纽约亚裔居民的安全问题。
+
+標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、皇家国泰、Royal Cathay、纽约
 
 
 ---
@@ -1411,70 +1371,6 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 据报道，济州国际机场除了供民航飞机使用，也供韩国空军使用，因此被列为国家重要设施及最高级别的国家保安设施。根据韩国《军事基地及设施保护法》，未经授权的拍摄、描绘、记录及测量军事基地或设施均被禁止。
 
 標籤：济州岛、偷拍、军机、被逮捕、济州国际机场
-
-
----
-### 曾发表贬低新加坡人言论 韩俊镐获任韩国行政安全部长
-
-*2026-12-14 15:37｜8world*
-
-摘要：曾发表贬低新加坡人言论的韩俊镐14日获正式任命为韩国行政安全部长。
-
-韩俊镐虽已在国会人事听证会上道歉，公众反对声浪仍强烈。
-
-韩国盖洛普民调显示，54%受访者认为他不适合担任该职。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fkorea.jpg%3Fitok%3DriBc1oIh&q=75" alt="韩国总统李在明正式任命韩俊镐为行政安全部长。（图：韩国先驱报）"></div>
-
-韩国总统李在明正式任命韩俊镐为行政安全部长。（图：韩国先驱报）
-
-因曾经发表贬低新加坡人言论而引发争议的韩俊镐，今天（14日）被正式任命为韩国行政安全部长。
-
-法新社报道，韩国总统府今天发表声明，宣布总统李在明已正式批准韩俊镐的任命。
-
-尽管韩俊镐上星期已在国会人事听证会上为争议言论道歉，公众反对声浪仍然强烈。
-
-韩国盖洛普（Gallup Korea）上星期公布的民调显示，54%的受访者认为他不适合担任这一职务。
-
-现年52岁的韩俊镐上任后，将负责监督支援外籍居民的相关政策，以及一个新成立、负责调查贪污和金融犯罪等严重罪案的机构。
-
-標籤：South korea、李在明、任命、部长、韩俊镐
-
-
----
-### 李在明：朝美领导人认为有必要再次会晤
-
-*2026-12-14 15:38｜8world*
-
-韩国总统李在明表示，朝鲜和美国领导人都认为有必要再会面。到美国出席二十国集团峰会的李在明接受《美国全国广播公司财经频道CNBC》访问时说，虽然很难准确确定具体时间，但他认为，从非常客观的角度来看，特朗普总统和金正恩都觉得有必要进行会晤。关于实现朝鲜无核化，李在明表示，这是首尔“绝不能放弃”的目标，但韩国目前所能做的就是阻止朝鲜进一步推进核计划和导弹计划，他认为这值得通过谈判来争取。特朗普在第一总统任期期间，曾同金正恩会面三次，但自两位领导人2019年在越南河内举行的第二次峰会没有达到任何协议后，朝鲜就加速发展核计划。特朗普上个月访华之前曾多次向金正恩发出橄榄枝，但都没有得到回应。
-
-摘要：韩国总统李在明说，特朗普和金正恩都认为有必要再次会面，但时间难以确定。
-
-李在明表示，朝鲜无核化是首尔“绝不能放弃”的目标。
-
-他认为韩国当前应通过谈判阻止朝鲜进一步推进核计划和导弹计划。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_5aB5gQy--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F01%2Fw_5_0.jpg%3Fitok%3Dj9sxmcwI&q=75" alt="韩国总统李在明。（图：首尔经济日报）"></div><p align="center"><em>韩国总统李在明。（图：首尔经济日报）</em></p>
-
-韩国总统李在明表示，朝鲜和美国领导人都认为有必要再会面。
-
-到美国出席二十国集团峰会的李在明接受《美国全国广播公司财经频道CNBC》访问时说，虽然很难准确确定具体时间，但他认为，从非常客观的角度来看，特朗普总统和金正恩都觉得有必要进行会晤。
-
-关于实现朝鲜无核化，李在明表示，这是首尔“绝不能放弃”的目标，但韩国目前所能做的就是阻止朝鲜进一步推进核计划和导弹计划，他认为这值得通过谈判来争取。
-
-特朗普在第一总统任期期间，曾同金正恩会面三次，但自两位领导人2019年在越南河内举行的第二次峰会没有达到任何协议后，朝鲜就加速发展核计划。
-
-特朗普上个月访华之前曾多次向金正恩发出橄榄枝，但都没有得到回应。
-
-標籤：李在明、朝鲜、美国、韩国
 
 
 ---
@@ -1865,3 +1761,31 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 他预计，澳洲央行将在较长一段时间内维持利率不变，直到明年第四季才会启动降息。
 
 標籤：新元、澳元、澳大利亚、SGD、AUD、Australia
+
+
+---
+### 华尔街股市起落参半 半导体指数和英伟达股价反弹
+
+*2026-12-12 06:40｜8world*
+
+美国华尔街股市起落参半。道琼斯工商指数跌155点，报4万8993点；标准与普尔500指数上涨20点，报7066点；反映科技股走势的纳斯达克指数起254点，报2万3588点。交易员说，晶片股回升，费城半导体指数和人工智能晶片巨头英伟达的股价双双反弹，但仍未能收复过去一个星期的失地。另外，获得英伟达支持的人工智能云端服务公司Nscale较早前宣布，暂停在美国西弗吉尼亚州兴建数据中心的计划，引发市场对人工智能项目债务融资的进一步担忧。美国国会议员也正在调查英伟达是否遵守出口管制规定，加剧了市场的不安情绪。
+
+摘要：美国华尔街股市起落参半：道指跌155点，标普500指数涨20点，纳指涨254点。
+
+晶片股回升，费城半导体指数和英伟达股价反弹，但仍未收复过去一周失地。
+
+Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达出口管制合规，加剧市场不安。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F063_1076544194.jpg%3Fitok%3DliIH4HCz&q=75" alt="纽约证券交易所。（图：法新社）"></div><p align="center"><em>纽约证券交易所。（图：法新社）</em></p>
+
+道琼斯工商指数跌155点，报4万8993点；标准与普尔500指数上涨20点，报7066点；反映科技股走势的纳斯达克指数起254点，报2万3588点。
+
+交易员说，晶片股回升，费城半导体指数和人工智能晶片巨头英伟达的股价双双反弹，但仍未能收复过去一个星期的失地。
+
+另外，获得英伟达支持的人工智能云端服务公司Nscale较早前宣布，暂停在美国西弗吉尼亚州兴建数据中心的计划，引发市场对人工智能项目债务融资的进一步担忧。美国国会议员也正在调查英伟达是否遵守出口管制规定，加剧了市场的不安情绪。
+
+標籤：华尔街股市

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-14T10:06:00+00:00</updated>
+  <updated>2026-12-14T12:43:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan]]></title>
+    <updated>2026-12-14T12:43:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The attack was the second since the vaccination campaign kicked off. Misinformation around polio is common in rural Pakistan, where Islamist militants falsely claim the vaccine aims to sterilize Muslims.
+</p>]]></content>
+    <link href="https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[The attack was the second since the vaccination campaign kicked off. Misinformation around polio is common in rural Pakistan, where Islamist militants falsely claim the vaccine aims to sterilize Muslims.]]></summary>
+    <category term="News"/>
+    <published>2026-12-14T12:43:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Nigeria records over 15,000 conflict deaths, only Ukraine more]]></title>
+    <updated>2026-12-14T12:25:00+00:00</updated>
+    <content type="html"><![CDATA[<p>From Islamist insurgencies to mass kidnappings, Nigeria faces several security crises at once, and has seen over 15,000 deaths from conflict this last year.
+</p>]]></content>
+    <link href="https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[From Islamist insurgencies to mass kidnappings, Nigeria faces several security crises at once, and has seen over 15,000 deaths from conflict this last year.]]></summary>
+    <category term="News"/>
+    <published>2026-12-14T12:25:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Dozens feared trapped after deadly coal mine explosion in India]]></title>
@@ -102,10 +124,10 @@
     <id>https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[G20: World leaders double down on diplomacy before summit begins]]></title>
     <updated>2026-12-14T01:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>US President Donald Trump is hosting world leaders for the G20 summit in Miami. The agenda is to steer it as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.
+    <content type="html"><![CDATA[<p>US President Donald Trump is hosting world leaders for the G20 summit in Miami. It's intended as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.
 </p>]]></content>
     <link href="https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[US President Donald Trump is hosting world leaders for the G20 summit in Miami. The agenda is to steer it as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.]]></summary>
+    <summary><![CDATA[US President Donald Trump is hosting world leaders for the G20 summit in Miami. It's intended as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.]]></summary>
     <category term="News"/>
     <published>2026-12-14T01:51:00+00:00</published>
   </entry>
@@ -209,17 +231,6 @@
     <published>2026-12-13T11:59:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Trump plays down reports of possible US military action against Cuba]]></title>
-    <updated>2026-12-13T09:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses.
-</p>]]></content>
-    <link href="https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses.]]></summary>
-    <category term="News"/>
-    <published>2026-12-13T09:19:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Germany news: Anti-AfD protests take place nationwide]]></title>
     <updated>2026-12-13T08:27:00+00:00</updated>
@@ -232,12 +243,12 @@
   </entry>
   <entry>
     <id>https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Friedrich Merz has low expectations for Trump's G20-Summit in Miami]]></title>
+    <title><![CDATA[Friedrich Merz has low expectations for Trump's G20 summit in Miami]]></title>
     <updated>2026-12-13T07:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The guest list and agenda for the G20 summit in Florida are sources of concern for German Chancellor Friedrich Merz. And, to top it all off, Donald Trump has again spoken out in favor of Germany's far-right AfD.
+    <content type="html"><![CDATA[<p>The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his renewed support for Germany's far-right AfD concern Chancellor Friedrich Merz.
 </p>]]></content>
     <link href="https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[The guest list and agenda for the G20 summit in Florida are sources of concern for German Chancellor Friedrich Merz. And, to top it all off, Donald Trump has again spoken out in favor of Germany's far-right AfD.]]></summary>
+    <summary><![CDATA[The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his renewed support for Germany's far-right AfD concern Chancellor Friedrich Merz.]]></summary>
     <category term="Germany"/>
     <published>2026-12-13T07:25:00+00:00</published>
   </entry>
@@ -1021,17 +1032,6 @@
     <summary><![CDATA[Looksmaxxing starts with skin care and the gym. For some young men, it ends with starvation, steroids and hitting their own faces. A researcher explains why they do it — and when it turns dangerous.]]></summary>
     <category term="Science"/>
     <published>2026-12-02T12:59:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-s-plans-for-rwanda-deportations-face-criticism/a-80117312?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Germany's plans for Rwanda deportations face criticism]]></title>
-    <updated>2026-12-02T12:49:00+00:00</updated>
-    <content type="html"><![CDATA[<p>It's only a pilot project, but Germany's plan to send asylum-seekers to deportation centers in Rwanda has already sparked strong opposition.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-s-plans-for-rwanda-deportations-face-criticism/a-80117312?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[It's only a pilot project, but Germany's plan to send asylum-seekers to deportation centers in Rwanda has already sparked strong opposition.]]></summary>
-    <category term="Germany"/>
-    <published>2026-12-02T12:49:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/a-lesson-for-netflix-why-ancient-statues-have-small-penises/a-65151780?maca=en-rss-en-all-1573-rdf</id>

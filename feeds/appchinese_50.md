@@ -42,13 +42,13 @@
 
 在讲话的最后，她表示，通过对话、机构合作和民间交流加强巴中友谊是两国的共同责任。她重申，巴基斯坦和中国之间历久弥新的友谊仍然是地区稳定和经济合作的坚实支柱，并在讲话结束时强调了这一点。
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
 
@@ -108,7 +108,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-14*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月14日电 巴基斯坦总统阿西夫·阿里·扎尔达里周一就中国甘肃省地震造成的宝贵生命损失和巨大破坏表示深切哀悼。
 
@@ -124,15 +124,15 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 Sherry Rehman：巴中友谊是互信与战略合作的典范
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
 
 中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
 
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
@@ -152,7 +152,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-14*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
 
 巴通社北京12月12日电 9月21日，一辆比亚迪Atto 3在泰国东海岸的罗勇府下线。这是这家中国汽车制造商在两年多一点的时间里，在泰国生产的第10万辆汽车。
 
@@ -186,17 +186,17 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
 
@@ -206,7 +206,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-14*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
 
 2026年中国徐州国际武术大赛于12月10日至13日在徐州体育中心举行，来自世界各地的4,068名武术运动员齐聚一堂，共同参与这场中国武术国际盛会。
 
@@ -228,13 +228,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 Sherry Rehman：巴中友谊是互信与战略合作的典范
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
 
@@ -280,7 +280,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
@@ -300,7 +300,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-11*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
 
 巴通社迪拜12月11日电 巴基斯坦技术和电信部长莎扎·法蒂玛·哈瓦贾(Shaza Fatima Khawaja)会见了由华为全球网络安全与隐私保护总裁王杰夫(Jeff Wang)率领的华为高级代表团，双方就人工智能(AI)、网络安全、数字基础设施、互联互通、创新和技能发展等领域的合作进行了探讨。
 
@@ -326,11 +326,11 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
 
@@ -346,7 +346,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-11*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
 
 巴通社伊斯兰堡12月11日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周五向商界领袖保证，政府将全力支持他们应对贸易相关挑战，并指示有关部门在他们赴新加坡开展业务之前解决运输、认证和其他问题。
 
@@ -370,15 +370,15 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 Sherry Rehman：巴中友谊是互信与战略合作的典范
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
 
 中国电动汽车制造商助力东南亚构建本地供应链
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
 
 中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
 
@@ -392,81 +392,143 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 
 ---
-### 中巴经济走廊下的经济特区将进一步促进巴基斯坦的工业增长
+### 总统扎尔达里与总理李强讨论贸易合作和人文交流
 
-*2022-10-04*
+*2025-02-06 15:30*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/10/round-696x486-1.jpg?w=800&ssl=1&quality=75" alt="SEZs under CPEC to further augment Pakistan’s industrial growth: President"></div><p align="center"><em>SEZs under CPEC to further augment Pakistan’s industrial growth: President</em></p>
+image content A generated by theme end A
 
-巴通社伊斯兰堡10月4日电 巴基斯坦总统阿里夫·阿尔维周二表示，根据中巴经济走廊(CPEC)第二阶段在全国范围内发展的经济特区(SEZ)将进一步促进巴基斯坦的工业增长，提升交通、基础设施和能源行业。 总统在巴基斯坦总统府举行的第三次圆桌会议上发表讲话，主题为“巴基斯坦投资天堂和中巴经济走廊-2030：从喀什到瓜达尔及其他地方的经济革命”，他表示，中巴经济走廊正在开发的五个经济特区将拥有最先进的基础设施。 他说，巴基斯坦政府将提供一切必要的便利，在经济特区建立该行业。他敦促当地和外国投资者充分受益于该国改善的经商便利性，并利用该国的商业和投资友好政策提供的机会。 中国驻巴基斯坦大使农融和巴基斯坦观察家报总编辑Faisal Zahid Malik也在会上致辞，外交界人士、媒体和商界人士出席了会议。 总统强调，巴基斯坦的投资友好政策已经开始产生效果，鼓励著名手机品牌在巴基斯坦投资制造和组装手机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
+巴通社北京2月6日电 周四阿西夫·阿里·扎尔达里总统与中华人民共和国国务院总理李强举行双边会晤，两国领导人讨论了通过B2B和私营部门联系加强贸易和经济合作的机会。 他重申巴基斯坦致力于进一步加强双边关系，强调两国之间久经考验、根深蒂固、持久的伙伴关系。总统和李总理讨论贸易合作、人文联系 扎尔达里总统强调了中巴经济走廊（CPEC）在促进地区互联互通和经济增长方面的关键作用，并对中国继续支持巴基斯坦发展议程表示赞赏。 双方探讨了CPEC 2.0下的高质量发展，重点深化可再生能源、科技、基础设施、农业等领域合作，进一步促进共同进步、共同繁荣。 双方强调扩大人文交流，构建新时代更加紧密的中巴命运共同体的重要性。
 
 
 ---
-### 中巴经济走廊能源项目创造4.6万个就业机会
+### 巴基斯坦和中国同意加强反恐和中巴经济走廊建设合作
 
-*2022-10-04*
+*2025-02-06 15:20*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/10/image-16.png?w=800&ssl=1&quality=75" alt="CPEC energy projects generate 46,000 job opportunities"></div><p align="center"><em>CPEC energy projects generate 46,000 job opportunities</em></p>
+巴通社北京 2 月 6 日电 巴基斯坦和中国已同意加强在反恐、国防、农业、信息技术等多个领域的双边合作，并重申破坏或破坏双边关系的企图注定会失败。在总统阿西夫·阿里·扎尔达里对中国进行为期五天的国事访问期间，两国会见了国家习主席、国务院总理李强和全国人大常委会委员长赵乐际，讨论了双边关系与合作。
 
-巴通社伊斯兰堡10月4日电 到目前为止，已有46,500名巴基斯坦人受雇于中巴经济走廊(CPEC)下的能源项目(已建成和在建)。 中国三峡国际最近发布的一份题为《巴基斯坦电力行业概况及其未来展望》的报告称，考虑到巴基斯坦普遍存在的各种经济裂痕(即不公平的欠发达、低能源获取、低人力资本以及伴随而来的低生产率)，中巴经济走廊发电厂在提高整个巴基斯坦当地的总体直接就业(4.65万人)方面表现良好。 报告称，大约4.6万个家庭的总体社会经济人口得到了提高，因此熟练劳动力享受到了当地和国际专业人员的现场培训，专业的工作环境远远超过了他们在当地其他项目中受雇时得到的那种工作环境。 它说，所有中巴经济走廊发电厂都是根据GOP政策2002、2015以及AEDB政策2006和2019年作为独立发电商(IPP)安装的，都是纯粹的国际直接投资(FDI)。所有股权和私人债务都由各自的项目公司安排。 煤基中巴经济走廊项目基于超临界煤炭技术。目前工程学毕业生的技能不足以满足对技术人员的要求。因此，中国管理层开始关注巴基斯坦特定大学毕业生的就业问题。 第一批完全是从卡拉奇的NED工程技术大学和伊斯兰堡的巴基斯坦国立科技大学(NUST)聘请的。600名年轻而充满活力的工程师被选中，并被派往中国进行为期6个月的技术和管理培训。训练结束后，他们回到项目现场，负责重要的作业工作。招聘后不久，工程人员被派往中国进行为期6个月的技术培训，以完成专门为这些发电厂的运营阶段设计的模块计划。报告补充说，目前，外国工人大多受雇于维修部门，并有三年的退出巴基斯坦劳动力市场的窗口。 该公司表示，根据公司领导层的愿景和方向，巴基斯坦劳动力的份额将在未来五年内从目前的68%提高到80%。此外，在未来十年，工厂将完全(100%)由巴基斯坦劳动力运营。从调查中可以明显看出，这一阶段雇用的外国工人将在5-10年内返回本国，因为他们的合同期限很长，而且作为工地本身的做法，还有持续的人力资源开发。考虑到这一点，在这一阶段采用的雇用劳动力的有利办法包括一项政策，要求所有家政工人都是来自巴基斯坦境内许多工程大学的新获得资格的工程师。 此外，计划在园区内开设新的高级技术培训机构，为国内工人提供免费的技术培训，例如中国三峡南亚投资有限公司(CSAIL)与当地政府合作，为当地居民建立技术培训学校。 为了满足卡洛特水电项目的技术人力需求，该公司从当地挑选学生，并根据深思熟虑的国际奖学金计划授予他们电气工程学位。报告补充说，这些学生已经完成了他们的学位，并在卡洛特水电站找到了工作。
+声明称：“尽管百年未有之大变局正在加速，但中巴关系仍然具有战略意义，任何破坏或破坏这一关系的企图都注定会失败……双方一致认为，中巴全天候战略合作伙伴关系是历史和人民的选择，得到两国各界的广泛支持。”双方签署了十余份合作文件，涉及中巴经济走廊、贸易、科技、民生、媒体等领域。访华期间，扎尔达里总统还将出席第九届亚冬会开幕式。 双方同意加强信息技术和人工智能、大数据、通信技术等新兴领域合作，拓展教育、媒体、智库、青年、影视等领域合作，增进两国人民感情，促进文明互鉴。 中巴双方同意在中巴自贸协定第二阶段框架下就贸易自由化问题进一步磋商，并本着互利共赢的精神，积极探讨双边减让安排。 双方还同意推动在巴基斯坦落实高质量共建“一带一路”八大举措，共同建设增长走廊、民生走廊、创新走廊、绿色走廊、开放走廊，打造中巴经济走廊升级版，对接巴基斯坦“五大走廊”框架。 双方重申将分阶段、安全推进中巴1号公路升级改造，重申喀喇昆仑公路（莱科特—塔科特）改建项目对中巴陆地互联互通具有重要意义，同意就该项目实施和融资问题尽早达成共识。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+双方一致认为，中巴关系历经国际风云变幻的考验，历久弥坚、铁杆友谊超越地缘政治利益。双方始终相互理解、相互支持，战略互信与务实合作不断深化。中方重申，中巴关系是中巴外交优先方向，在中国外交政策中具有特殊重要性。巴方强调，中巴关系是巴外交政策的基石。巴方高度评价并大力支持习主席提出的“全球发展倡议”、“全球安全倡议”和“全球文明倡议”。双方同意加强国际合作，共同应对全球挑战，构建人类命运共同体。扎尔达里总统高度评价中国人民取得的伟大发展成就，坚定支持中方推进全面建设社会主义现代化强国伟大事业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+中方高兴地注意到巴基斯坦《uraan》，积极评价巴基斯坦经济改革和国家发展取得的新成就，祝愿巴基斯坦稳定、安全、发展、繁荣。巴方重申坚定奉行一个中国原则，台湾是中国领土不可分割的一部分，台湾问题是中国核心利益的核心。中方重申坚定支持巴基斯坦维护国家主权、独立和领土完整，支持巴方为维护国家安全、稳定、发展、繁荣所做的努力。双方认为，一个和平、繁荣的南亚符合各方共同利益，重申维护南亚和平稳定、解决所有悬而未决的争端的重要性，反对任何单方面行动。巴方向中方领导人通报了查谟和克什米尔局势最新进展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
+中方重申，克什米尔问题属于历史遗留问题，应根据《联合国宪章》、联合国安理会有关决议和双边协议予以妥善、和平解决。中巴同意加强高层交往，加强中央政府、地方、立法机构、政党间各部门、各层级交流合作，深入开展治国理政经验交流。巴方再次对巴基斯坦发生涉及中方人员的恐怖袭击事件予以最强烈谴责，重申作为中国全天候战略合作伙伴和东道国，保障在巴中方人员、项目和机构安全是巴政府的首要责任。
 
 
 ---
-### 巴基斯坦气候引发洪水最严重的受害者：马苏德·汗
+### 巴基斯坦和中国重申致力于将双边关系提升到新高度
 
-*2022-10-05*
+*2025-01-28 14:44*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/10/image-17.png?w=800&ssl=1&quality=75"></div>
+image content A generated by theme end A
 
-巴通社华盛顿10月5日电 马苏德·汗大使在一次筹款活动上表示，妇女和儿童在临时避难所遭受的痛苦最大，这突显了巴基斯坦数百万人流离失所的洪水浩劫。 根据巴基斯坦大使馆的一份新闻稿，巴基斯坦大使表示，这些气候难民被迫在临时避难所面临各种困难，经历着数不清的苦难，他们需要国际社会的紧急关注和长期承诺。 马苏德·汗是在全球难民女孩组织（RGW）组织的活动上发表上述讲话。RGW组织是一个非营利性慈善组织，致力于改善土耳其、巴勒斯坦、乌克兰、巴基斯坦和加拿大的难民女孩。 出席会议的有散居海外的著名巴基斯坦人、慈善家以及美国国务院和巴基斯坦大使馆的官员。 马苏德·汗说，在3300万受洪灾影响的人口中，妇女和儿童占70%以上。每天有2000名妇女在不安全和不卫生的条件下分娩。他说，胃肠道感染和其他通过水传播的疾病，包括登革热和疟疾，已经造成了“灾难中的灾难”。 大使在感谢美国政府、公民社会、慈善家，特别是巴基斯坦裔美国人在救援行动中的慷慨捐助的同时，呼吁国际社会为重建阶段做出长期承诺。 美国国务院的Christopher Jester在会上谈到了美国对洪灾影响的援助，并表示需要创新的方式来帮助洪灾灾民进行重建和恢复。
+巴通社伊斯兰堡1月28日电 中国驻伊斯兰堡大使姜再冬周二会见了副总理兼外交部长参议员穆罕默德·伊沙克·达尔，双方均表示致力于将双边关系提升到新高度，进一步巩固战略伙伴关系。 他们在会晤中重申了巴中全天候战略伙伴关系，这是两国双边关系的基石。 他们回顾了CPEC 2.0的进展，称其为一个旨在加强经济合作和区域互联互通的重大项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
+---
+### 规划部长：赞扬中国工人顺利完成CPEC第一阶段项目
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
+*2025-01-22 15:30*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=800&ssl=1&quality=75"></div>
+巴通社伊斯兰堡1月22日电 规划部长Ahsan Iqbal教授周三感谢中国工人、技术人员和工程师与巴基斯坦劳动力合作成功完成CPEC第一阶段项目的服务。 他表示，位于巴基斯坦部分地区的CPEC一期项目的成功完成，象征着巴基斯坦和中国之间永恒的友谊，与日俱增。 他指出，随着中巴经济走廊进入第二阶段，两国之间的合作与协调将会更加加强，不仅造福巴基斯坦人民，也造福整个地区。 部长强调，在CPEC第二阶段，将特别关注包括农业在内的多维领域，通过采用技术进步、建立经济特区（SEZ）和信息技术领域的合作，这将帮助巴基斯坦增加出口。 他表示，总理的愿景是受益于来自世界各地，特别是中国的信息技术专家的专业知识，并为巴基斯坦年轻人提供所有与IT相关的技能，使他们能够满足当代世界的需求。 在评论采矿部门的合作时，部长表示私营部门将增加企业对企业的合作和投资。 他指出，喀喇昆仑公路二期和巴基斯坦铁路干线一号线（ML-I）两个大型项目将于今年（2025年）开工，扩大和深化这两个兄弟国家之间现有的合作。 阿赫桑·伊克巴尔发誓。
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
+---
+### 规划部长：指导瓜达尔港协调贸易路线的发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
+*2025-01-08 18:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
+image content A generated by theme end A
+
+巴通社伊斯兰堡1 月 8 日电 规划部长 Ahsan Iqbal 教授周三指示有关部门准备营销模板和方案，展示瓜达尔深水港具有成本效益的贸易路线和对国际企业的潜在激励措施。部长强调了瓜达尔港作为巴基斯坦最宝贵资产之一的战略意义。他强调，瓜达尔港是通往土库曼斯坦、塔吉克斯坦和吉尔吉斯斯坦等海湾和中亚国家的最短贸易路线，具有成为主要区域转运枢纽的巨大潜力。部长指出，瓜达尔港缺乏商业分析和全面的运营计划，呼吁立即努力释放其潜力。部长敦促俾路支省矿业部制定出口成品白色大理石而不是原材料的提案，强调增值对提高巴基斯坦矿产出口的重要性。
+
+
+---
+### 中国大学通过青少年职业培训加强中巴教育联系
+
+*2024-12-31 15:40*
+
+image content A generated by theme end A
+
+巴通社北京12月31日电 中国云南国土资源职业学院与巴基斯坦旁遮普职业培训委员会（PVTC）合作，于12月16日至20日在巴基斯坦资源与环境国际学院成功举办了5期短期职业培训课程，培训人数超过400人，这是巴基斯坦联合双学位职业教育项目的一部分。据中国经济网（CEN）周二报道，这一举措进一步加强了中巴在职业教育和人才发展方面的合作。巴基斯坦资源与环境国际学院自2023年成立以来，已招收地质调查和矿产勘探专业国际学生24名，工程测量专业国际学生17名。此次培训是学院中巴项目海外青年人才在线职业培训的第二阶段，使培训人员总数接近800人。这些项目利用国际云教育平台，旨在培养兼具理论和实践技能的本土人才，为国际企业服务。
+
+
+---
+### 总理：巴基斯坦与中国的伙伴关系是地区稳定和繁荣的支柱
+
+*2024-12-26 16:55*
+
+巴通社伊斯兰堡12月26日电 总理穆罕默德·夏巴兹·谢里夫周四强调了巴基斯坦和中国之间全天候战略伙伴关系的重要性，称其为“地区稳定的支柱”和“全球和平与繁荣的希望灯塔”。 总理在总理府举行的穆罕默德·阿里·真纳和中国领导人毛泽东雕塑揭幕活动上发表讲话时表示：“我们为我们在从中巴经济走廊（CPEC）到文化交流、教育、国防生产等各个领域的合作感到自豪。” 毛泽东主席的侄女毛小青也为活动增光添彩。 他表示，巴基斯坦和中国几十年来的历史性纽带证明了我们共同的价值观，即相互尊重、信任与合作。 总理强调，两国领导人都认识到了巴中关系的巨大潜力，“今天，我们的全天候战略伙伴关系是在这些充满挑战的全球环境下地区稳定的支柱”。 巴基斯坦的创始人是穆斯林的杰出领导，通过他们的伟大牺牲，为巴基斯坦从次大陆中脱颖而出发挥了决定性作用。 总理在欣赏中国著名艺术家兼雕塑家袁熙坤为伟大领导人制作雕塑作品时表示，他出色地捕捉到了这两位标志性领导人的精髓。他说到：“今天的仪式非常特别和独特，我们尊重我们创始人的愿景和遗产。
+
+
+---
+### 计划部长重申巴基斯坦和中国的发展合作
+
+*2024-12-17 13:29*
+
+image content A generated by theme end A
+
+巴通社北京12月17日电 计划部长阿赫桑·伊克巴尔确认巴基斯坦致力于在“一带一路”和“全球发展倡议”框架下加强与中国在各领域的发展合作，共同目标是在新时代建立更加紧密的巴中命运共同体。部长此次去中国参加了第三届中国-印度洋地区蓝色经济合作论坛，并在昆明会见中国国家国际发展合作署（CIDCA）署长罗照辉时发表了上述讲话。罗照辉对巴基斯坦连续三年派遣高级别代表团访华出席论坛表示感谢。
+
+
+---
+### 中国大使馆举行CPEC巴基斯坦优秀员工颁奖典礼
+
+*2024-12-14 00:19*
+
+巴通社伊斯兰堡12月14日电 中国驻巴基斯坦大使馆周五为中巴经济走廊（CPEC）项目优秀巴基斯坦员工举办颁奖仪式，表彰来自不同项目的43名为CPEC建设做出贡献的人员。 中国大使姜再冬强调，我们要着眼现实、趋势、前景，坚定对两国务实合作特别是CPEC建设的信心。 他说：“两国发展面临着有利机遇。两国经济持续复苏，为我们推进务实合作特别是CPEC建设创造了新机遇、注入了新动力。” 大使表示：“我们得到了两国的高层战略指导。两国领导人的重要指示和共识为我们推动高质量共同建设CPEC提供了根本指导，增强了信心。” 他指出：“我们两国合作有着坚实的基础。 两国合作特别是CPEC取得的丰硕成果，为打造CPEC升级版奠定了坚实基础和重要支撑。” 他说，“我们愿与巴基斯坦一道，将CPEC蓝图画到底，协调高质量发展与高水平安全，协调数量增长与质量提升，协调重大标志性项目的推进与“小而美”民生项目建设，协调传统领域合作与新兴领域合作，打造CPEC“升级版”，书写务实合作新篇章。”
+
+
+---
+### 计划部长：中国请求在巴基斯坦开发两个示范工业区
+
+*2024-12-06 18:59*
+
+巴通社伊斯兰堡12 月 6 日电 计划部长 Ahsan Iqbal 教授周五表示，巴基斯坦已要求中国以交钥匙方式开发两个示范工业区，以便在巴基斯坦其他地区复制该模式。 他在主持中巴经济走廊进展审查会议时表示：“这些示范区将成为全国其他工业区的标杆。” 部长还指示投资委员会 (BOI) 最终确定伊斯兰堡经济特区开发的土地供应。 会议审查了能源、基础设施、食品和农业以及经济特区 (SEZ) 等关键领域的进展情况。 铁道部和通信部更新了 ML-1 和喀喇昆仑公路 (KKH) 项目的最新进展，并概述了未来的行动方针。 在讨论 ML-1 项目时，阿赫桑·伊克巴尔指出，中国总理承诺派中国技术专家团队访问巴基斯坦。 在最近与中国大使的会晤中，双方还同意派出一个金融专家团队陪同他们，以确保同时高效地解决与项目有关的所有问题。 关于喀喇昆仑公路，部长指示国家公路管理局 (NHA) 加快与中方的协调进度，确保按时完成，因为这是中巴经济走廊第二阶段的一个战略项目。 他们表示已经向相关部门发出通知，确认在瓜达尔运营的经济特区企业没有营业税。 他重申了农业部门在巴基斯坦发展中的重要作用，并指出总理将很快宣布5Es国家经济转型计划框架，这是巴基斯坦自己制定的。“该框架将纳入五年发展计划，随后将制定全面的国家农业和工业政策，以在结构化的政策框架下推动农业部门的发展”。
+
+
+---
+### 习主席强调全面推进高质量“一带一路”合作
+
+*2024-12-04 13:30*
+
+image content A generated by theme end A
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20250917171924im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F09%2Fimage-90.png&q=75" alt="习主席强调全面推进高质量“一带一路”合作"></div><p align="center"><em>习主席强调全面推进高质量“一带一路”合作</em></p>
+
+中国国家主席习主席强调全面推进“一带一路”倡议下的高质量合作。他表示，必须坚定战略自信，保持战略聚焦，以责任感勇敢行动，共创“一带一路”合作更加光明的未来。习主席指出，自2013年以来，“一带一路”合作取得重大成果，为增进中国与参与国的友谊、促进各国经济社会发展做出了贡献。他表示，要妥善处理增强参与国成就感与确保中国利益的关系，并呼吁采取具体措施维护中国海外利益。迄今为止，中国已与150多个国家和30多个国际组织签署了“一带一路”合作文件。
+
+
+---
+### CPEC辣椒项目在CISCE中获奖
+
+*2024-11-29 14:59*
+
+image content A generated by theme end A
+
+巴通社北京 中巴经济走廊辣椒项目在11月26日正式开幕的第二届中国国际供应链博览会（CISCE）上获奖。在获奖作品中，由四川大学巴基斯坦研究中心宋志辉教授和中国农业大学刘雅静博士共同撰写的题为《提升中巴经济走廊下绿色农业供应链质量：巴基斯坦-中国辣椒项目案例研究》的报告脱颖而出，荣获商业倡导奖类别三等奖。
+
+
+---
+### 巴基斯坦与中国就培育动物饲料、水果、蔬菜加工行业合资企业签署13项谅解备忘录
+
+*2024-11-27 15:24*
+
+image content A generated by theme end A
+
+巴通社北京11月26日电 巴基斯坦和中国公司周二签署了13份价值2.5亿美元的谅解备忘录（MoUs），旨在促进动物饲料和水果蔬菜加工行业的合资企业和投资伙伴关系。为期一天的动物饲料和水果蔬菜B2B对接会结束时，巴基斯坦驻华大使哈利勒·哈希米见证了签约仪式的举行。这是巴基斯坦驻北京大使馆与投资委员会（BOI）合作，成功举办的一系列特定行业B2B配对会议中的第三场。
+
+
+---
+### 中国和巴基斯坦启动新的“一带一路”联合实验室，应对健康和食品安全挑战
+
+*2024-11-14 15:02*
+
+image content A generated by theme end A
+
+巴通社北京11月14日电 “一带一路”健康与食品安全国际联合实验室由中国浙江农工大学（ZAFU）和巴基斯坦霍乱兽医大学（CUPAS）在中国浙江正式成立。此次签约和揭幕仪式标志着国际学术合作的一个重要里程碑。据中国经济网（CEN）周四报道，该实验室的成立标志着学术合作的新阶段，丰富学术探索，促进信息交流，应对全球挑战，改善全球社会福利。该实验室以ZAFU的“中澳动物健康大数据分析联合实验室”为基础，与巴基斯坦、俄罗斯、埃及、伊朗、泰国、澳大利亚、意大利等国家的大学和研究机构合作。ZAFU动物科学与兽医学院院长强调，联合实验室将重点关注未来阶段的人才培养、教职员工和学生交流以及科学研究。
 
 
 ---
@@ -495,6 +557,20 @@ image content A generated by theme end A
 他说，减轻发展中国家的经济负担将有助于提高他们的人民。总理对在巴基斯坦运营的德国公司和非政府组织的服务表示赞赏。
 
 这位德国总理对会见巴基斯坦总理表示高兴，并转达了对巴基斯坦政府和人民的良好祝愿。
+
+
+---
+### 巴基斯坦外长为探险潜艇遇难者表示悲痛
+
+*2023-06-23 15:19*
+
+image content A generated by theme end A
+
+<div align="center"><img src="http://web.archive.org/web/20250428120813im_/https://chinese.app.com.pk/wp-content/uploads/2023/06/image-187.png"></div>
+
+巴通社卡拉奇6月23日电 巴基斯坦外交部长比拉瓦尔·布托·扎尔达里对周五的泰坦潜艇事件中失去宝贵生命表示悲痛。
+
+他同情失去亲人的巴基斯坦国民家属以及其他死者。
 
 
 ---
@@ -608,7 +684,7 @@ image content A generated by theme end A
 
 image content A generated by theme end A
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20230701191612im_/https:/chinese.app.com.pk/wp-content/uploads/2023/06/image-178.png?w=800&quality=50"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20230701191612im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2023%2F06%2Fimage-178.png&q=75"></div>
 
 巴通社巴黎6月22日电 巴基斯坦总理夏巴兹·谢里夫周四在这里举行的新全球融资协定峰会期间会见了沙特阿拉伯王国的王储兼首相穆罕默德·本·萨勒曼亲王。
 
@@ -786,7 +862,7 @@ image content A generated by theme end A
 
 image content A generated by theme end A
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260219133015im_/https:/chinese.app.com.pk/wp-content/uploads/2026/02/image-57.png?w=800&quality=1" alt="PM expresses grief over loss of lives in building collapse incident in Karachi"></div><p align="center"><em>PM expresses grief over loss of lives in building collapse incident in Karachi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260219133015im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F02%2Fimage-57.png&q=75" alt="PM expresses grief over loss of lives in building collapse incident in Karachi"></div><p align="center"><em>PM expresses grief over loss of lives in building collapse incident in Karachi</em></p>
 
 巴通社伊斯兰堡2月19日电巴基斯坦总理夏巴兹·谢里夫周四对卡拉奇士兵集市地区建筑物倒塌造成的生命损失表示深切哀悼。
 
@@ -866,178 +942,40 @@ image content A generated by theme end A
 
 
 ---
-### 乌兹别克斯坦部长:巴基斯坦-乌兹别克斯坦将开始阿富汗的贸易走廊工作
+### 巴基斯坦黄金价格打破以往所有纪录
 
-*2024-05-08 19:26*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250214104218im_/https://chinese.app.com.pk/wp-content/uploads/2024/05/image-33-696x653.png?w=800&quality=75" alt="Pak-Uzbekistan to start work on trade corridor with Afghanistan: Uzbek Minister"></div><p align="center"><em>Pak-Uzbekistan to start work on trade corridor with Afghanistan: Uzbek Minister</em></p>
-
-巴通社伊斯兰堡5月8日电 乌兹别克斯坦交通和航空部副部长Jasurbek Choriev表示，巴基斯坦和乌兹别克斯坦已经决定开始与阿富汗就对区域经济一体化具有重要意义的三边贸易走廊展开合作。
-
-部长在塔什干国际投资论坛上接受APP采访时表示，包括阿富汗在内的三方都愿意建成这条贸易走廊，它的建成将增加地区贸易，促进地区国家的经济活动。
-
-这位部长提出，巴基斯坦在过去和未来都是我们最优先的经济伙伴，我们正在经济和贸易层面的许多领域进行合作。
-
-他说，巴基斯坦和乌兹别克斯坦的伙伴关系在地区经贸一体化中非常重要，乌兹别克斯坦认为巴基斯坦在这方面将是一个重要的合作伙伴。
-
-他说，巴基斯坦和乌兹别克斯坦之间的航空、铁路和公路联通对于增加两国之间的双边贸易至关重要。巴基斯坦和乌兹别克斯坦之间的直航将于今年10月开通。
-
-他表示，巴基斯坦和乌兹别克斯坦在全球和地区贸易中发挥着核心作用，两国的战略伙伴关系可以开创该地区经济繁荣的新时代。
-
-在回答记者提问时，他说，两国经贸关系始于历史悠久的丝绸之路，两国决心重振这条古老的丝绸之路。
-
-
----
-### 土库曼斯坦大使和巴基斯坦部长讨论双边贸易战略
-
-*2024-04-03 14:54*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250810030908im_/https://chinese.app.com.pk/wp-content/uploads/2024/04/image-14-696x461.png?w=800&quality=75" alt="Turkmenistan Ambassador, Pakistan’s minister discuss bilateral trade strategies"></div><p align="center"><em>Turkmenistan Ambassador, Pakistan’s minister discuss bilateral trade strategies</em></p>
-
-巴通社伊斯兰堡4月3日电 土库曼斯坦驻巴基斯坦大使阿塔季扬·莫夫拉莫夫（Atadjan Movlamov）祝贺联邦商务部长贾姆·卡迈勒·汗担任部长，并参与了旨在加强两国贸易关系的讨论。
-
-在会议期间，贾姆·卡迈勒部长强调，巴基斯坦致力于加强与土库曼斯坦的双边关系，特别是在贸易方面的关系，以造福于两国。
-
-讨论集中在土库曼斯坦和巴基斯坦关系的各个方面，强调在相互尊重和平等原则的基础上进行合作。双方都表达了增加贸易额的兴趣，重点是探索新的航线和过境贸易协定。
-
-莫夫拉莫夫大使指出，与巴基斯坦当地生产的电力相比，土库曼斯坦提供具有成本效益的电力的潜力很大，同时也强调了液化石油气和电力等能源部门的合作机会。
-
-贾姆·卡迈勒部长对两国即将签署的过境贸易协定（TTA）表示乐观，该协定已进入最后阶段，将在伊斯兰堡或土库曼斯坦首都阿什哈巴德签署。
-
-两位官员都认可交流代表团的重要性，以便更顺利地协调和加快TTA的敲定，最终促进土库曼斯坦和巴基斯坦之间的贸易。
-
-
----
-### 阿联酋特使拜访了商务部长贾姆·卡迈勒
-
-*2024-04-03 01:04*
+*2024-08-19 16:11*
 
 image content A generated by theme end A
 
-巴通社伊斯兰堡4月2日电 阿拉伯联合酋长国驻巴基斯坦大使哈马德·奥贝德·扎比与巴基斯坦联邦商务部长进行了富有成果的讨论。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20250321204031im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F08%2Fimage-155.png&q=75" alt="巴基斯坦黄金价格打破以往所有纪录"></div><p align="center"><em>巴基斯坦黄金价格打破以往所有纪录</em></p>
 
-会议重点讨论了双方共同关心的问题和加强双边贸易的战略。
+一托拉黄金的价格飙升至260200卢比的历史新高，超过了8月13日创下的257700卢比的纪录。
 
-在会议期间，联邦商务部长贾姆·卡迈勒(Jam Kamal)强调了两国之间牢固的兄弟关系，这种关系随着时间的推移不断加强。
+巴基斯坦黄金价格打破以往所有纪录黄金价格打破以往所有纪录比前一天每托拉增加了2500卢比。
 
-他强调有必要在商业方面进一步加强这些关系。
-
-两位政要表示将致力于探索加强双边各领域贸易和合作的途径。
+10克黄金的价格也创下历史新高，在大幅上涨2144卢比后达到223080卢比，超过了之前的220936卢比的峰值。
 
 
 ---
-### 法尔哈多夫誓言促进阿巴贸易关系
+### 阿沙德·纳迪姆 (Arshad Nadeem) 成为国家首位奥运金牌获得者
 
-*2024-02-20 20:08*
-
-巴通社拉合尔2月20日电 阿塞拜疆大使哈扎尔·法尔哈多夫（Khazar Farhadov）周二在拉合尔工商会(LCCI)与商界会面时强调了阿塞拜疆对促进与巴基斯坦双边贸易关系的坚定承诺。
-
-他强调，自去年以来，AZAL和PIA开通了两国之间的直航，并希望扩大航班连接，最终目标是开通两国间每天从不同城市起飞的航班。大使强调了私营部门在推动经济联系方面的关键作用。
-
-LCCI主席Kashif Anwar对大使的到来表示热烈欢迎，并肯定了巴基斯坦和阿塞拜疆之间持久的外交、历史和文化联系。
-
-哈扎尔·法尔哈多夫大使对阿塞拜疆和巴基斯坦之间的贸易额大幅增涨表示乐观，这归因于直航的引入。
-
-他指出，在阿塞拜疆学习的巴基斯坦学生人数大幅增加，强调了私营部门参与促进牢固经济联系的重要性。
-
-大使强调，巴基斯坦和阿塞拜疆之间需要开拓市场、建立伙伴关系和相互投资。
-
-阿塞拜疆大使馆表示，阿塞拜疆考虑参加同样由巴基斯坦特别投资促进委员会资助的可能的联合项目。
-
-
----
-### 昆杰拉布山口证将一直开放到1月16日
-
-*2024-01-06 15:15*
+*2024-08-09 12:30*
 
 image content A generated by theme end A
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250318143658im_/https://chinese.app.com.pk/wp-content/uploads/2024/01/image-47-696x577.png?w=800&quality=75" alt="Khunjerab Pass to stay open till Jan 16"></div><p align="center"><em>Khunjerab Pass to stay open till Jan 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20250206173758im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F08%2Fimage-66.png&q=75" alt="Arshad Nadeem becomes country’s first Olympic gold medal winner"></div><p align="center"><em>Arshad Nadeem becomes country’s first Olympic gold medal winner</em></p>
 
-巴通社伊斯兰堡1月6日电 作为促进贸易联系的战略举措，昆杰拉布山口将一直开放到1月16日，为巴基斯坦和中国之间的贸易提供一个重要的门户。
-
-据巴基斯坦电台报道，这条连接吉尔吉特-巴尔蒂斯坦和中国所在的新疆地区的这条山口是铺设的最高国际边境线，巩固了两国之间至关重要的纽带。
-
-由于极端寒冷的天气条件，该通行证通常在11月至3月关闭，本周暂时重新开放，专门为贸易活动提供便利。
-
-这一发展预计将进一步加强巴基斯坦和中国之间的经济合作，利用昆杰拉布山口作为跨境贸易关键渠道的重要意义。
+巴通社木尔坦8月9日电 巴基斯坦少年投掷运动员阿尔沙德·纳迪姆在巴黎奥运会男子标枪决赛中创造奥运纪录，并获得金牌，成为巴基斯坦40年来首位奥运冠军。
 
 
 ---
-### 中国代表团访问ICCI探讨在巴基斯坦的合资企业和投资前景
+### 塔拉尔：阿尔沙德·纳迪姆在奥运会上的胜利激励年轻人
 
-*2024-01-05 17:30*
+*2024-08-09 11:50*
 
 image content A generated by theme end A
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250324005320im_/https:/chinese.app.com.pk/wp-content/uploads/2024/01/image-44.png?w=800&quality=75" alt="Chinese delegation visits ICCI to explore JVs and investment prospects in Pakistan"></div><p align="center"><em>Chinese delegation visits ICCI to explore JVs and investment prospects in Pakistan</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20250220012906im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F08%2Fimage-64.png&q=75" alt="Victory of Arshad Nadeem in Olympics to inspire youngsters: Tarar"></div><p align="center"><em>Victory of Arshad Nadeem in Olympics to inspire youngsters: Tarar</em></p>
 
-巴通社伊斯兰堡1月5日电 由长江实业(巴基斯坦)有限公司董事长、重庆市工商联会长张阳率领的中国商务代表团访问了伊斯兰堡工商会（ICCI），探讨了在巴基斯坦建立合资企业和投资的可能性。
-
-中国Li Ting国际和艺海文化传播有限公司的代表也在代表团中，周五在这里发布的一份新闻稿说。
-
-伊斯兰堡工商会（ICCI）代理会长阿兹哈尔·乌尔·伊斯拉姆·扎法尔向代表团介绍了巴基斯坦经济各领域潜在的投资机会。
-
-他说，巴基斯坦提供了自由的投资制度，对外国投资者有吸引力的激励措施，并强调希望中国公司带来技术，并在巴基斯坦建立制造工厂，以获得丰厚的回报。
-
-他说，代表团成员认为巴基斯坦是一个有前途的投资目的地，愿意为其经济发展做出贡献。双方讨论了加强巴基斯坦私营部门与中国合作的各种方案，以进一步改善两国的双边经贸关系。
-
-
----
-### 沙姆沙德根据合作伙伴国家的经济背景定制国际货币基金组织计划
-
-*2023-10-14 14:09*
-
-image content A generated by theme end A
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250219211351im_/https:/chinese.app.com.pk/wp-content/uploads/2023/10/image-93.png?w=800&quality=75" alt="Shamshad for customizing IMF program in economic contexts of partnering countries"></div><p align="center"><em>Shamshad for customizing IMF program in economic contexts of partnering countries</em></p>
-
-巴通社伊斯兰堡10 月 14 日电 看守财政部长沙姆沙德·阿赫塔尔博士（Dr Shamshad Akhtar）周六强调，有必要根据伙伴国独特的经济背景定制国际货币基金组织（IMF）的计划。
-
-在马拉喀什举行的世界银行和国际货币基金组织年会期间，部长出席了以“使国际货币基金组织支持的方案发挥作用”为主题的重要活动。
-
-基于她在金融事务方面的丰富经验和她在经济事务方面的领导能力，阿赫塔尔博士分享了她在确保政府和国际金融机构之间有效合作方面的宝贵见解和观点。
-
-
----
-### 巴基斯坦国家银行: 2023财年农业融资达到创纪录的1.78万亿卢比
-
-*2023-08-09 17:55*
-
-<div align="center"><img src="http://web.archive.org/web/20250322035032im_/https://chinese.app.com.pk/wp-content/uploads/2023/08/image-45.png" alt="Agriculture financing hits record Rs1.78 trillion in FY23:SBP"></div><p align="center"><em>Agriculture financing hits record Rs1.78 trillion in FY23:SBP</em></p>
-
-巴通社伊斯兰堡8月9日电 在2023财年，金融机构在农业融资项下支付了1.776万亿卢比，实现了巴基斯坦国家银行(SBP)设定的1.819万亿卢比农业信贷目标的97.6%。
-
-SBP周三发布的新闻稿称，与上一财年同期的1.4190亿卢比相比，信贷支出实现了高达25%以上的增长。农业信贷组合也增长10%，2023年6月底达到7600亿卢比，而2022年6月底为6910亿卢比。
-
-2023财年的空前表现归功于金融机构的集体努力和在面临挑战的背景下采取的各种举措，包括2022年毁灭性的洪水、不断上升的投入成本和近年来的货币紧缩。在各种举措中，SBP的冠军银行模式和农业信贷评分模式在支持金融机构扩大农业融资方面发挥了关键作用，特别是在偏远地区，这些地区在本报告所述期间实现了显著增长。
-
-农业信贷咨询委员会(ACAC)的战略指导，加上SBP对融资的严格监测，为加快农业融资提供了进一步的支持。上一次ACAC会议于2022年12月举行，将业界的重点放在了伊斯兰银行满足农民需求的潜力上。因此，伊斯兰银行农业融资在年内也大幅增长。
-
-总理的“基桑计划”进一步改善了SBP的努力，该计划迅速恢复农业资金流动，特别是在受洪灾影响的地区。根据该计划，采取了各种措施来加强受洪灾影响地区的农业部门，其中包括免除未偿还小额贷款的加价、为小农和边缘化农民提供无息贷款以及为银行提供风险保险。
-
-出台农机购置补贴计划，推进机械化，保障国家粮食安全。此外，农业中小企业也被纳入SBP的中小企业现代化再融资机制，总理的青年企业和农业贷款计划，向农业部门提供负担得起的贷款。
-
-SBP还发布了农业信贷评分模型下的银行年度排名，以增加各种农业信贷提供商之间的透明度和竞争。SBP的评分模型根据多维标准来衡量银行的农业信贷表现，特别关注区域和部门的表现。
-
-
----
-### 130多家中国公司将在卡拉奇举行的FoodAg2023上展示产品
-
-*2023-07-30 15:22*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250328091643im_/https:/chinese.app.com.pk/wp-content/uploads/2023/07/3-2.png?w=800&quality=75" alt="Over 130 Chinese companies to exhibit products in FoodAg 2023 in Karachi"></div><p align="center"><em>Over 130 Chinese companies to exhibit products in FoodAg 2023 in Karachi</em></p>
-
-巴通社北京7月30日电 巴基斯坦驻北京大使馆商务参赞Ghulam Qadir周日表示，130多名中国企业家将参加8月10日至12日在卡拉奇举行的首届国际食品和农业展览会。 我们得到了压倒性的反响到目前为止，已有130名中国商人在巴基斯坦大使馆和巴基斯坦贸易发展局(TDAP)登记参展。 FoodAg2023是TDAP组织的第一个国际粮食和农业展览会。展览的主题是可持续的未来，将把国际和当地社区聚集在一起，为建设共同的未来带来希望。 Ghulam Qadir说，TEXPO产生了很大的影响，有大量的中国商人参加。现在，更多的人打算去巴基斯坦探索那里的商机。 夏巴兹·谢里夫总理访问中国后，巴基斯坦和中国敲定了五项合作议定书。这些协议包括煮牛肉、辣椒、乳制品、樱桃和驴皮，这些都吸引了中国商人的兴趣。 他说，草药、海鲜、大米、芝麻和煮肉有很大的潜力来吸引中国市场。 这位商务参赞说，即将到来的食品展将把来自55个国家的数百名外国代表、媒体人员和监管机构与巴基斯坦老牌和新兴的出口商联系起来。
-
-
----
-### 国际货币基金组织向巴基斯坦转移12亿美元
-
-*2023-07-13 15:30*
-
-image content A generated by theme end A
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250219215849im_/https:/chinese.app.com.pk/wp-content/uploads/2023/07/uploads370518imf-pakistan.jpg?w=800&quality=75" alt="IMF transfers $1.2 bln to Pakistan"></div><p align="center"><em>IMF transfers $1.2 bln to Pakistan</em></p>
-
-巴通社伊斯兰堡7月13日电 根据国际货币基金组织董事会前一天批准的备用协议(SBA)，国际货币基金组织(IMF)周四将30亿美元中的12亿美元转移到巴基斯坦国家银行(SBP)。巴基斯坦财政部部长伊沙克·达尔参议员在接受媒体采访时表示，18亿美元的余额将在2023年11月和2024年2月进行两次审查后提供。财政部长说，国际货币基金组织的资金将有助于改善外汇储备，并补充说，本周总共增加了约42亿美元的外汇储备。其中包括来自沙特阿拉伯的20亿美元，来自阿联酋的10亿美元和来自IMF的12亿美元。他说，国家银行将在周五发布确切的数字，并补充说，外汇储备预计将达到130亿至140亿美元。部长感谢夏巴兹·谢里夫总理及其经济团队在过去8个月中为实现该方案所作的不懈努力。该协议的期限为9个月，以使新的民选政府能够为未来做出决定。
+巴通社伊斯兰堡8月9日电 联邦部长阿塔乌拉·塔拉尔祝贺巴基斯坦运动员阿尔沙德·纳迪姆在巴黎奥运会上获得金牌，并表示他的努力、奉献和能力使他成为首屈一指的巴基斯坦运动员。塔拉尔将纳迪姆的胜利称为国家的胜利。

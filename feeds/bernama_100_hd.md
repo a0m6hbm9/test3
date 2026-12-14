@@ -282,7 +282,7 @@ RelatedNews Recommended
 
 *2026-12-14 19:08｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f2852179392cd2874d0747f7e2f5ab346b1f913fb9712?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff2852179392cd2874d0747f7e2f5ab346b1f913fb9712&q=75"></div>
 
 （吉隆坡14日马新社讯）首相兼财长拿督斯里安华指出，所有领袖包括政府首脑，都必须申报各自的财产及财富状况，以确保国家行政管理的廉正与问责。
 
@@ -392,7 +392,7 @@ RelatedNews Recommended
 
 *2026-12-14 11:25｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/e81419e97c60c4ccfadcf8f836048e9a6b1f618752f06"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe81419e97c60c4ccfadcf8f836048e9a6b1f618752f06&q=75"></div>
 
 （吉隆坡14日马新社讯）首相署（宗教事务）部长祖基菲里哈山博士和土保党穆仑区部主席迈克慕扎利汉今天宣誓续任上议员。
 
@@ -422,7 +422,7 @@ RelatedNews Recommended
 
 *2026-12-14 19:57｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/34f769992580158f3ad060b9673e83436b1fd9900384f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
 
 （雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
 
@@ -474,7 +474,7 @@ RelatedNews Recommended
 
 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -502,7 +502,7 @@ RelatedNews Recommended
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -532,7 +532,7 @@ RelatedNews Recommended
 
 *2026-12-14 17:38｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/85db4b63218ebbd80b600131d71ea4576b1f86010ed50"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"></div>
 
 （哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
 
@@ -658,7 +658,7 @@ RelatedNews Recommended
 
 *2026-09-13 16:21｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa&q=75"></div>
 
 （亚罗士打13日马新社讯）吉打反贪污委员会延扣一名肥料供应公司的董事经理，以协助调查稻米额外复合肥料（Baja 3）供应延误案。
 
@@ -690,7 +690,7 @@ RelatedNews Recommended
 
 胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75"></div>
 
 （布城13日马新社讯）选举委员会主席拿督斯里南兰哈伦说，选委会将胥视修宪情况，研究选区重划事宜。
 
@@ -720,7 +720,7 @@ RelatedNews Recommended
 
 *2026-09-13 15:21｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7&q=75"></div>
 
 （哥打峇鲁13日马新社讯）随着砂拉越内陆地区“飞行医生服务”（FDS）暂停以进行直升机事故调查，卫生部启动替代方案，通过4家执法机构协助展开空中医疗任务，为有医疗需求的居民提供援助。
 
@@ -760,7 +760,7 @@ RelatedNews Recommended
 
 房地部拨642万推环境卫生运动 · 艾曼
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0a5457c14ddc0ac8671582fab2255af35e706307a1848?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0a5457c14ddc0ac8671582fab2255af35e706307a1848&q=75"></div>
 
 （甲抛峇底13日马新社讯）自2021年至今年期间，房屋及地方政府部发放642万7000令吉，在635个地方政府管辖地区推行环境卫生运动。
 
@@ -788,7 +788,7 @@ RelatedNews Recommended
 
 *2026-09-13 17:57｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/23c6b1d4c0ebe714966fd0f64a3ef10963450e10568af?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23c6b1d4c0ebe714966fd0f64a3ef10963450e10568af&q=75"></div>
 
 （乔治市13日马新社讯）随着医疗保险费用上涨，卫生部持续针对医疗服务需求进行规划和预测，以应对政府医院病患人数可能增加的情况。
 
@@ -818,7 +818,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 *2026-09-13 18:52｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6a7dcc96f8c2456a0518f54a6c6668266aa6279259121?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6a7dcc96f8c2456a0518f54a6c6668266aa6279259121&q=75"></div>
 
 （布城13日马新社讯）环境局强调，任何使用该局官员姓名、职务或资料处理公务，但并非通过规定的官方渠道和程序发出的信函或文件均属无效，也不会被承认为该局的正式文件。
 
@@ -842,7 +842,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 *2026-09-13 11:03｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7&q=75"></div>
 
 （吉隆坡13日马新社讯）卫生部长拿督斯里祖基菲里阿末博士说，弄勒浪飞行医生服务（FDS）直升机事故5名罹难者的遗体通过脱氧核糖核酸（DNA）分析鉴定身份之后，已于今早在美里医院法医部移交予家属。
 
@@ -874,7 +874,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 飞医直升机事故：5罹难者遗体移交家属 【视频】
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/863d22264acf35e9761e85605dd3c2c46aa52886b1c01?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F863d22264acf35e9761e85605dd3c2c46aa52886b1c01&q=75"></div>
 
 （美里12日马新社讯）弄勒浪飞行医生服务（FDS）直升机事故的5名罹难者遗体，已于今日分别移交予家属。
 
@@ -908,7 +908,7 @@ RelatedNews Recommended
 
 *2026-09-12 18:21｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/00bb1c560b67ab39431c78f381bbac046aa52276c97e6"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F00bb1c560b67ab39431c78f381bbac046aa52276c97e6&q=75"></div>
 
 （江沙12日马新社讯）公共服务委员会至今已填补公共领域逾1000个护士职位空缺，并通过公开面试招募，以加快填补空缺。
 
@@ -940,7 +940,7 @@ RelatedNews Recommended
 
 *2026-09-13 18:52｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/984eff53a2271d3dc65357540c0619e86aa6805acf0bd?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F984eff53a2271d3dc65357540c0619e86aa6805acf0bd&q=75"></div>
 
 （新德里13日马新社讯）首相兼财长拿督斯里安华呼吁建立更公平的全球融资体系，并强调任何国家都不应被迫在偿还债务与履行对人民的责任之间作出取舍。
 
@@ -986,7 +986,7 @@ RelatedNews Recommended
 
 安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e&q=75"></div>
 
 （新德里13日马新社讯）首相兼财长拿督斯里安华在第18届金砖国家领导人峰会结束后，启程前往印度南部的喀拉拉邦，展开其印度工作访问的第二站。
 
@@ -1014,7 +1014,7 @@ RelatedNews Recommended
 
 “Virgo Transport 8”客船失联 · 外交部
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/26b7c351e801802331c3be31eb9cfe3f6899b9eab3039?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F26b7c351e801802331c3be31eb9cfe3f6899b9eab3039&q=75"></div>
 
 （吉隆坡13日马新社讯）大马外交部没接获任何有关大马人涉及“Virgo Transport 8”号客船在爪哇海域失联事件的信息。
 
@@ -1038,19 +1038,9 @@ RelatedNews Recommended
 ---
 ### 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
 
-*2026-12-11 12:54*
+*2026-12-11 12:54｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-更多新闻
-
-11/12/2026 12:54 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -1072,69 +1062,7 @@ RelatedNews Recommended
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 
-KEYWORDS
-
-推荐阅读
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d3970ca85c4f2d8118fa57a3b1095d9a6b1d719ce3db7-medium?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-8h ago
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/41db7278d8a98b4ed533ee116b716dab6b1d6d7634d25-medium?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-9h ago
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/57db8dacc0c24375bf3f4a5ec9307b646b1d64bc2d2a1-medium?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-\###### Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2646733#) helpdesk[at]bernama.com
-
-Share
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/facebook.svg" alt="Image 12: facebook sharing button"></div><p align="center"><em>Image 12: facebook sharing button</em></p>
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg" alt="Image 13: twitter sharing button"></div><p align="center"><em>Image 13: twitter sharing button</em></p>
-
-Share
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/whatsapp.svg" alt="Image 14: whatsapp sharing button"></div><p align="center"><em>Image 14: whatsapp sharing button</em></p>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg" alt="Image 15: arrow_left sharing button"></div><p align="center"><em>Image 15: arrow_left sharing button</em></p>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg" alt="Image 16: arrow_right sharing button"></div><p align="center"><em>Image 16: arrow_right sharing button</em></p>
+標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
 
 ---
@@ -1142,7 +1070,7 @@ Share
 
 *2026-12-11 10:28｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 
@@ -1206,7 +1134,7 @@ Share
 
 *2026-12-10 12:38｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/72544f073a030aebbce248f64e5c88c362b7ed5911e52?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F72544f073a030aebbce248f64e5c88c362b7ed5911e52&q=75"></div>
 
 （布城10日马新社讯）经济部长阿克玛指出，马来西亚不能安于半导体业的现有优势，反而必须进一步巩固在产业链中的地位，包括自主研发晶片，以应对国际产业竞争。
 
@@ -1290,7 +1218,7 @@ Share
 
 *2026-12-09 16:04｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/58348c96414a0906b2ccdc9567647b425eda0418e0b40?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40&q=75"></div>
 
 （吉隆坡9日马新社讯）在2022年至今年9月期间，于投资、贸易及工业部和大马投资发展局（MIDA）监管下的制造业项目，一共创造33万9741个就业机会。
 
@@ -1350,7 +1278,7 @@ Share
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1390,7 +1318,7 @@ Share
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1416,7 +1344,7 @@ Share
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1452,7 +1380,7 @@ Share
 
 *2026-12-10 15:20｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2578b962d7b36fad8538a85ad6adda415e896ac15b01e?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75"></div>
 
 （峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
 
@@ -1480,7 +1408,7 @@ Share
 
 *2026-12-08 13:20｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/56751c987394c553f3933a313daa55d06b1793aa2b415?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415&q=75"></div>
 
 （曼谷8日马新社讯）首相拿督斯里安华与泰国首相阿努廷今日重申，双方致力于加强双边合作，重点是将现有关系转化为惠及两国人民的切实利益。
 

@@ -1,6 +1,6 @@
 ### 花蓮地院公布重新計票結果　游淑貞勝張峻238票
 
-*2026-12-14 17:46｜更新：2026-12-14 19:21｜李先鳳*
+*2026-12-14 17:46｜更新：2026-12-14 20:48｜李先鳳*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_275122540527_0.jpg&q=75" alt="花蓮縣長選舉驗票完成重新計票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，張峻（右）獲有效票6萬2548票，游淑貞（左）獲有效票6萬2786票，以238票差距勝出。（中央社檔案照片）"></div><p align="center"><em>花蓮縣長選舉驗票完成重新計票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，張峻（右）獲有效票6萬2548票，游淑貞（左）獲有效票6萬2786票，以238票差距勝出。（中央社檔案照片）</em></p>
 
@@ -22,7 +22,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -62,7 +62,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -206,7 +206,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -244,7 +244,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -284,7 +284,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -326,7 +326,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -340,21 +340,21 @@
 
 
 ---
-### 華郵：美參議員擬要求商務部長　撤銷輝達對中出口許可
+### 2越南航空公司與美企簽260億美元訂單　為貿易協議打頭陣
 
-*2026-12-14 19:48｜更新：2026-12-14 20:00｜陳正健*
+*2026-12-14 20:56｜更新：2026-12-14 21:06｜高照芬*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/899x600_wmkn_567013411395_0.jpg?w=1200&ssl=1&quality=75" alt="華盛頓郵報報導，美國跨黨派參議員團體計劃要求商務部長盧特尼克，立即嚴格整頓輝達的高效能AI晶片出口。（示意圖／路透社）"></div><p align="center"><em>華盛頓郵報報導，美國跨黨派參議員團體計劃要求商務部長盧特尼克，立即嚴格整頓輝達的高效能AI晶片出口。（示意圖／路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x640_wmkn_890911133412_0.jpg&q=75" alt="圖為波音777X型飛機。（路透社）"></div><p align="center"><em>圖為波音777X型飛機。（路透社）</em></p>
 
-（中央社華盛頓14日綜合外電報導）華盛頓郵報報導，美國跨黨派參議員團體計劃要求商務部長盧特尼克，立即嚴格整頓輝達的高效能AI晶片出口，包括撤銷輝達向中國及東南亞國家銷售相關硬體的許可。
+（中央社河內14日綜合外電報導）在越南國家主席蘇林預計今天將在20國集團（G20）峰會場邊與美國簽署貿易協議之前，越南的太陽富國航空公司和國航越南航空公司宣布合計與美國企業簽下價值260多億美元訂單。
 
-根據華盛頓郵報（The Washington Post）檢視過的一封信函草稿，由麻州民主黨籍聯邦參議員華倫（Elizabeth Warren）領銜的參議員預計將於今天致函盧特尼克（Howard Lutnick），要求他在17日赴聯邦參議院銀行委員會作證前採取一系列措施。
+法新社報導，G20峰會今天起在美國邁阿密舉行，越南並非成員國，但美國總統川普（Donald Trump）仍邀請蘇林（To Lam）出席峰會。
 
-這些參議員在信中寫道：「商務部持續拖延處理已記錄在案的國家安全風險，引發嚴重疑慮。」
+蘇林正尋求與美國達成1份貿易協議，盼一方面讓越南保有相較於其他亞洲製造中心的優勢地位，同時避免美國擬議開徵的新關稅。
 
-上述信函使盧特尼克承受的壓力更加沉重。隨著輝達（Nvidia）晶片走私至中國的情事曝光，盧特尼克正受到外界檢視。
+其中太陽富國航空（Sun PhuQuoc Airways）繼今年2月宣布與美國航空業巨擘波音（Boeing）簽下購買40架787-9夢幻客機、價值225億美元的訂單後，今再宣布簽下購買最多20架波音777X飛機的訂單，價值195億美元（約新台幣6451億元）。
 
-外界也質疑，美國商務部是否未能運用其廣泛職權管制人工智慧（AI）晶片出口，以確保輝達產品未不當流入中國軍方及AI開發業者手中。（編譯： 陳正健 ）1151214
+越南航空（Vietnam Airlines）則透過聲明宣布達成合計價值70多億美元的交易，其中包括價值近33億美元的19架波音737 Max 8飛機租賃合約，以及與法美合資企業CFM國際（CFM International）價值28億餘美元的引擎保養維修訂單。（譯者： 高照芬 /核稿：張正芊）1151214
 
 ---
 
@@ -362,7 +362,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -372,39 +372,25 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：參議員、盧特尼克、人工智慧、華倫、美國商務部、輝達、華盛頓郵報、東南亞、中國
+標籤：訂單、波音737 MAX、貿易協議、美國航空、蘇林、航空公司、越南航空、越南、川普、20國集團
 
 
 ---
-### 金融三業與上市櫃前11月挨罰1.9億　銀行業占逾4成
+### 威力彩第115100期開獎
 
-*2026-12-14 20:00｜蘇思云*
+*2026-12-14 20:52*
 
-（中央社記者 蘇思云 台北14日電）金管會公布2026年前11月對金融三業及上市櫃公司等開罰統計，合計開罰297案、裁罰金額新台幣1億9246萬元，分別年增10.41%與12.23%。其中，銀行業前11月遭罰8055萬元，占整體超過4成居最大宗。
+（中央社台北14日電）威力彩第115100期今晚開獎，第一區中獎號碼為12、28、30、09、24、38，第二區中獎號碼02。
 
-金管會2026年行政罰鍰預算目標2億2211萬元，前11月裁罰達成率86.65%，加上12月銀行業開罰案件較多，全年應超過預算數。金管會統計顯示，金融三業及上市櫃公司今年前11月開罰297案、裁罰金額達新台幣1億9246萬元，件數年增28件，裁罰金額也較去年同期增加2098萬元。
+實際中獎獎號以台彩公布為準。1151214
 
-金管會銀行局副局長王允中表示，銀行業今年前11月裁罰20件、裁罰金額8055萬元，分別較去年同期增加7件與3030萬元。裁罰目的主要是導正行為，希望業者可以完善法遵。
-
-王允中指出，主要因今年前3大重大裁罰案金額都較去年增加，依序分別為台中銀行因辦理存款開戶審查作業、帳戶監控等缺失遭罰3200萬元；其次為台新銀行前理專涉挪用客戶款項罰1400萬元；再來合庫銀行受理客戶信用卡疑義帳款處理，遭罰1200萬元。
-
-保險業今年前11月裁罰30件、裁罰金額3923萬元，較去年同期增加2件，金額則年減777萬元。
-
-金管會保險局主秘劉純斌指出，金額年減主要因2024年保經代有專案檢查，導致2025年裁罰較多，今年相對裁罰金額呈現減少。今年前3大裁罰案分別為台灣人壽懸帳管理未落實內控遭罰960萬元，新光人壽不動產與個資管理缺失罰395萬元，再來為遠雄人壽遭罰300萬元。
-
-金管會證期局統計顯示，證券期貨投信業今年11月開罰件數36件，裁罰金額2536萬元，分別為證券業20件、投信業6件、期貨10件，件數、金額相較去年同期減少。上市櫃公司部分，前11月共裁罰211案、開罰4732萬元，件數、金額較去年同期增加。
-
-金管會證期局主秘王秀玲表示，今年上市櫃公司有些內部人股權申報違規，導致裁罰較多。
-
-證券期貨業今年前3大裁罰案，王秀玲指出，第一是國泰投信未依規定辦理利害關係人申報作業裁罰600萬，二是台新證券下單系統資安事件與通報缺失裁罰360萬元，第三是永誠國際投顧業務人員從事證券投資分析活動與業務招攬使人誤信保證獲利，遭罰120萬元。（編輯：楊蘭軒）1151214
+2026過年大樂透獎號一覽 加碼百萬春節大紅包10萬小紅包【不斷更新】
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -414,33 +400,23 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：金融三業、上市櫃、遠雄人壽、新光人壽、國泰投信、合庫銀行、台灣人壽、台新銀行、金管會、台中銀行
+標籤：台彩、威力彩
 
 
 ---
-### 中共官方：2026年經濟成長估4.6%　2027年重政策連續
+### 今彩539第115301期開獎
 
-*2026-12-14 19:55｜呂佳蓉*
+*2026-12-14 20:44*
 
-（中央社記者 呂佳蓉 台北14日電）中共中央經濟工作會議日前閉幕。根據中共中央財辦官員解讀，預計今年中國經濟成長率約4.6%，明年要召開中共21大，要重視政策的連續性，完成經濟社會發展目標任務。
+（中央社台北14日電）今彩539第115301期開獎，中獎號碼39、25、02、05、10。3星彩中獎號碼659，4星彩中獎號碼0624。
 
-中共中央財經委員會辦公室（中央財辦）是中共黨管經濟的頂層設計機構，負責統籌中國財政經濟決策。新華社今天刊登解讀中央經濟工作會議的長文，由中央財辦官員回應10項問題。
-
-中央財辦官員表示，今年中國經濟運行總體平穩。綜合現有資料和機構觀點，預計今年經濟成長4.6%左右。「物價溫和上漲，就業總體穩定」，新質生產力引領帶動作用增強，新動能對經濟增長的貢獻率超過40%。
-
-官員指出，要「統籌近中遠期問題」。「近期」要穩定經濟成長，明年要召開中共21大，國家大事要事多，要重視政策的連續性，完成好經濟社會發展目標任務。保持合理的經濟增速，防止經濟出現慣性下滑，防範化解風險才有資源。
-
-對於「中期」，中央財辦官員表示，要鎖定2035年基本實現社會主義現代化目標，要經濟轉型發展添動力、增活力，推動實現高水準科技自立自強、新質生產力整體躍升、全體人民共同富裕取得明顯的實質性進展。
-
-官員表示，有關「遠期」，根據本世紀中葉全面建成社會主義現代化強國的目標，把握科技、人口、區域發展等中長期趨勢，在促進人口長期均衡可持續發展、提高區域發展均衡性、協調性等方面採取針對性措施，培育壯大高品質發展增長極和動力源。要把宏偉藍圖轉化為務實可行的施工圖，推動中國式現代化行穩致遠。（編輯：馮昭）1151214
+實際中獎獎號以台彩公布為準。1151214
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -450,31 +426,21 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：中共中央財經委員會辦公室、中共21大、新華社、中共中央經濟工作會議
+標籤：今彩539、4星彩、3星彩
 
 
 ---
-### 新北U18江陳廷偉關鍵長打高雄搶勝　欣賞申皓瑋盼增爆發力
+### 荷莫茲海峽東部4油輪起火　伊朗稱水雷所致
 
-*2026-12-14 19:54｜謝靜雯*
+*2026-12-14 20:41｜高照芬*
 
-（中央社記者 謝靜雯 新北14日電）新北富邦U18棒球賽高雄市隊江陳廷偉關鍵時刻能有表現，今天2局敲出清壘三壘打、再靠失誤跑回分數，單場3安3打點，助隊以5比0擊敗京畿道隊，欣賞球星申皓瑋，希望朝爆發力型打者目標努力。
+（中央社杜拜14日綜合外電報導）伊朗半官方媒體塔斯尼姆通訊社（Tasnim News Agency）報導，伊朗海軍發表聲明稱4艘油輪今天在荷莫茲海峽東部起火，並將這些事故歸咎於水雷。
 
-新北富邦國際城市U18棒球邀請賽高雄市隊今天與韓國京畿道隊交手，高雄市隊2局上有攻勢，靠著觸身球保送、接連四壞保送攻占滿壘，江陳廷偉清壘三壘打、一棒送回3分，再靠著守備失誤，跑回球隊第4分。
+路透社報導，伊朗海軍公共關係室表示，第4艘油輪觸雷前曾關閉船舶識別系統，試圖隱匿其位置。
 
-高雄市隊7局上再靠著觸身球保送、四壞保送、安打、簡紹翔高飛犧牲打，多添1分保險分；預賽前2戰打完，戰績1勝1敗。
+伊朗海軍指出，荷莫茲海峽（Strait of Hormuz）內仍布有水雷，並禁止其認定違反相關限制的船隻通行。這項說法與美軍中央司令部（US Central Command）的聲明相左。
 
-高雄市隊先發投手吳宗祐今天用92球投5局，被敲出3支安打，投出6次三振，陳仕鴻後援投2局，被敲出2支安打，投出2次三振，兩人聯手封鎖京畿道隊打線、1分未失。
-
-高雄市隊教練黃裕翔肯定先發投手吳宗祐的表現，控球好、可以獨當一面，賽前就跟教練團說希望能完投7局，屬於續航力好的投手，可惜今天因為用球數限制沒能完成目標。
-
-至於江陳廷偉表現，黃裕翔評價，「江陳廷偉是能打關鍵比賽的球員」，球棒控制能力很好、想法也很成熟，力量更進步後，球擊出去品質更好。
-
-江陳廷偉去年在新北U18也有好表現，拿下打擊獎和最佳9人外野手獎。他表示，關鍵時刻上場不會想太多，比較放得開，壘上有人追求把球打強打平、不要想要拉大支，把打點送回來最重要。
-
-打擊方面，高三的江陳廷偉自認擊球率好是優勢，把當下事情做好，後面順其自然，有機會也想要挑戰職棒。
-
-江陳廷偉欣賞中職富邦悍將球星申皓瑋打擊爆發力、守備都很好，也希望向其學習，努力成為爆發力型打者。（編輯：張雅淨）1151214
+美國與以色列今年2月對伊朗發動攻擊，引爆中東戰火以來，德黑蘭當局一直試圖限制船隻通過荷莫茲海峽這條戰略航道，並經常鎖定那些未經授權便通過的船隻進行攻擊。（譯者： 高照芬 /核稿：陳正健）1151214
 
 ---
 
@@ -492,29 +458,71 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：富邦悍將、高雄市隊、申皓瑋
+標籤：伊朗海軍、油輪、荷莫茲海峽、塔斯尼姆通訊社、美軍中央司令部
 
 
 ---
-### 地熱發電成效不彰　經部成立專案辦公室擬提高融資保證成數
+### 統一超無人店轉型調整據點　6店布局校園
 
-*2026-12-14 19:42｜梁家柔*
+*2026-12-14 20:36｜更新：2026-12-14 21:09｜何秀玲*
 
-（中央社記者 梁家柔 台北14日電）立委指出台灣地熱發展成效不彰，風險獎勵嚴重錯置，導致民間資金不敢投入。經濟部次長賴建信今天表示，經濟部已研議讓開採成功、開發成本小於躉購費率成本參數的地熱業者，可分期繳回獎勵款項，也希望將融資保證成數從7成調整至8成以上，並已建立專案辦公室，盼提升行政效率。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_210660665350_202511130109000000.jpg&q=75" alt="圖為去年統一超在國立中央大學開出的第9家無人店X-STORE。 （中央社檔案照片）"></div><p align="center"><em>圖為去年統一超在國立中央大學開出的第9家無人店X-STORE。 （中央社檔案照片）</em></p>
 
-立法院教育及文化委員會今天邀請經濟部次長賴建信就「龍科三期開發及台灣高科技產業供電問題影響企業投資布局情形」進行專題報告，並備質詢。
+（中央社記者 何秀玲 台北14日電）統一超布局無人店邁入第9年，前5家已有4家調整營業據點，明年第1季將在雲林科技大學開設第10家店，屆時累計有6家進駐大學校園。統一超表示，看好年輕世代消費商機，第4店去年遷至朝陽科技大學後，來客數與業績成長。
 
-針對地熱發電發展議題，民進黨立委林宜瑾指出，台灣地熱風險獎勵嚴重錯置，地質不確定性與高昂的鑽井成本，造成民間資金不敢投入；而中油擁有最強的鑽井工程團隊，台電有電網與發電經驗，卻受限政府採購法及國營事業防弊制度，難以與國際頂尖人工智慧（AI）技術及次世代鑽井技術對接。
+統一超今天發布新聞稿指出，自2018年起透過無人店測試各項零售科技，至今已將自助結帳、咖啡自助設備、掃描式微波爐及人工智慧（AI）管理平板等技術導入近7400家門市。
 
-林宜瑾提到，行政審查的碎片化，讓審查時程動輒需2、3年，降低業者投資意願。此外，前期的評估手段相當落後，過去高度依賴低解析度的電磁法，但因缺乏地下高精度的影像且經驗不足，導致乾井率逾5成，無法抽出足夠的熱水與蒸氣發電。
+根據統一超提供的資料，2018年至2021年間開設的前5家無人店，除了首店之外，其餘4家皆調整營業據點；其中第2店預計明年上半年在合適商圈重新亮相，第3店於2024年遷至高雄科技大學，第4店去年遷至台中朝陽科技大學，第5店今年12月遷至新竹科學園區聯園活動中心。
 
-賴建信回應，由於地熱發電的不確定性，經濟部已請地質調查所針對地質建模的模型與業者分享，達成去風險化的第一步；獎勵部分，過去若開採成功，且實際開發成本低於躉購費率成本參數，則需一次繳回探勘補助款項，恐造成業者財務負擔，目前經濟部研議讓業者可分期繳回。
+觀察統一超無人店布局，除高雄科技大學及朝陽科技大學，第6店、第8店及第9店分別進駐世新大學、台灣海洋大學及中央大學，加計明年開設的第10店，累計有6家進駐大學校園。
 
-此外，透過國家融資保證與中小企業的信保，希望把保證成數從7成調整至8成以上，以降低廠商的財務風險。
+統一超向中央社記者表示，未來超商持續在多元商圈布局，部分據點進行調整，以朝陽科技大學的無人店為例，是看準年輕Z世代為數位原住民，偏好自主購物的I人商機；遷址後帶動來客數與業績成長，顯示此營運模式受年輕族群青睞。
 
-賴建信指出，中油近期引進國外的鑽井團隊來協助地熱探勘，預估今年12月或明年1月初就會決標，盼擴大台灣地熱探勘的量能；行政效能部分，經濟部已成立專案辦公室，讓廠商可直接對口辦公室，以提升行政效率。
+統一超指出，自助結帳、咖啡自助設備及自助取貨等3項服務，每年可減少門市人員工時近880萬小時，預計今年使用人次近2000萬。
 
-此外，民眾黨立委洪毓祥關注龍科三期水電供應情形，賴建信指出，目前桃園地區的供水能力是每天135萬噸，需求為127萬噸，供水能力已大於需求。在再生水廠未完成前，水利署與台水會透過平鎮淨水廠去調度區域裡餘裕的水源來供應。他強調，會以不排擠到民生、農業用水的需求為原則。（編輯：張良知）1151214
+統一超規劃明年第1季在雲林科技大學開設第10家無人店，與工研院合作引進AI視覺辨識與機械手臂整合技術，用於製作咖啡及霜淇淋等，透過即時影像分析，讓機械手臂依據產品實際製作進度執行動作，取代傳統固定計時方式。
+
+此外，第10店將整合AI視覺辨識、顧客追蹤與3D定位、骨架辨識及商品偵測等4大技術模組，應用於自動結帳、消費行為分析及異常監測，並導入自動化取貨微型倉，提供24小時自助取貨服務。（編輯：張良知）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、朝陽科技大學、雲林科技大學、統一超、工研院
+
+
+---
+### 新北議會藍綠爭正副議長　民眾黨團：不預設立場
+
+*2026-12-14 20:25｜更新：2026-12-14 20:36｜王鴻國*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1345x900_wmky_0_C20261214000113.jpg&q=75" alt="民眾黨新北市議員陳世軒（圖）14日針對第5屆新北市議會正副議長選舉，是否支持藍白合或綠白合等問題表示，民眾黨團會秉持開放的態度，不預設立場。中央社記者王鴻國攝 115年12月14日"></div><p align="center"><em>民眾黨新北市議員陳世軒（圖）14日針對第5屆新北市議會正副議長選舉，是否支持藍白合或綠白合等問題表示，民眾黨團會秉持開放的態度，不預設立場。中央社記者王鴻國攝 115年12月14日</em></p>
+
+（中央社記者 王鴻國 新北14日電）藍綠爭取第5屆新北市議會正副議長，國民黨今天確認有現任議長蔣根煌、副議長陳鴻源參選；民進黨團明天確定議長人選。民眾黨議員陳世軒表示，民眾黨團不預設立場。
+
+第5屆新北市議會總席次共68席，新當選議員中民進黨拿下31席、國民黨30席、無黨籍4席、民眾黨3席，預定25日宣誓就職並進行議長、副議長選舉。
+
+國民黨部分共有議長蔣根煌、議員黃永昌登記參選議長；副議長陳鴻源、議員陳儀君登記參選副議長，由於協調未果，黨團今天在國民黨新北市黨部召開黨團會議進行投票，確定由蔣根煌、陳鴻源勝出。
+
+民進黨團有議員張錦豪、張維倩、李余典等3人登記參選議長，副議長無人登記，預定明天下午召開黨團會議討論並確定人選。
+
+由於藍綠兩黨席次均未過半，再加上民進黨團疑讓出副議長位置，爭取民眾黨、無黨籍議員支持，使得關鍵少數支持傾向格外受外界關切。
+
+陳世軒今天受訪指出，民眾黨會顧全大局，將市民利益擺在政黨和個人之上，思考如何增進市民福祉、促進建設發展，以及讓下一任市長李四川施政順暢？
+
+媒體詢及在正副議長選舉上是否支持藍白合或綠白合等問題，陳世軒強調，民眾黨團會秉持開放的態度，不預設立場，維持一貫的團進團出，用負責的態度回應市民期待。（編輯：李亨山）1151214
 
 ---
 
@@ -532,29 +540,29 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：融資、洪毓祥、人工智慧、龍科、賴建信、林宜瑾、台電、經濟部、中油
+標籤：新北市議會、陳鴻源、陳世軒、張維倩、國民黨、李四川、民進黨、民眾黨、蔣根煌、張錦豪
 
 
 ---
-### 國際大師鋼琴藝術節十年耕耘　新秀頻登國際舞台奪獎
+### 卜蜂看明年營運優於今年　雞價難回低檔
 
-*2026-12-14 19:42｜更新：2026-12-14 19:56｜趙靜瑜*
+*2026-12-14 20:21｜何秀玲*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/900x1200_wmky_0_C20261214000106.jpg?w=1200&ssl=1&quality=75" alt="第8屆國際大師鋼琴藝術節2027年1月將在高雄揭幕，藝術總監嚴俊傑（圖）14日說明活動亮點，分享藝術節創辦10年來的人才培育成果，也預告2028年國際大師鋼琴大賽首獎獎金，可望由1萬提高至3萬美元。中央社記者趙靜瑜攝 115年12月14日"></div><p align="center"><em>第8屆國際大師鋼琴藝術節2027年1月將在高雄揭幕，藝術總監嚴俊傑（圖）14日說明活動亮點，分享藝術節創辦10年來的人才培育成果，也預告2028年國際大師鋼琴大賽首獎獎金，可望由1萬提高至3萬美元。中央社記者趙靜瑜攝 115年12月14日</em></p>
+（中央社記者 何秀玲 台北14日電）卜蜂董事長鄭武樾表示，食品加工事業持續成長，預期明年營運將「往上爬」，表現優於今年。卜蜂主管指出，受雞源供應不穩、屠宰副產物處理成本增加等因素影響，目前毛雞價格已接近歷史高點，加上明年最低工資調升，雞價恐難回到過去低價水準。
 
-（中央社記者 趙靜瑜 台北14日電）國際大師鋼琴藝術節十年有成，新秀頻登國際舞台奪獎。藝術總監嚴俊傑表示，除了持續邀約知名鋼琴家來台授課，2028年舉行國際大師鋼琴大賽首獎獎金可望由1萬提高至3萬美元，吸引好手參賽。
+卜蜂今天舉行法人說明會，說明飼料、肉品加工及養豬等3大事業營運概況與展望。
 
-嚴俊傑表示，藝術節於2017年創辦，多年來年輕學子在國際舞台能見度大幅躍升，像2018年藝術節「明日之星」冠軍、馬來西亞鋼琴家王文升（Vincent Ong）於2025年蕭邦鋼琴大賽奪得第5名，這讓國際大師鋼琴藝術節在持續培育青年音樂學子上更具信心。
+卜蜂主管表示，飼料主要原料為玉米及黃豆，近期國際期貨價格微幅上揚，目前手中原料平均成本處於相對高檔，為反映營運成本，今年9、10月間已調漲飼料價格，後續須關注地緣政治衝突對國際油價、運費及原料行情的影響。
 
-嚴俊傑也分享連續3年都參與藝術節的12歲台灣鋼琴家陳鈞甯，以及在台求學的韓國青年鋼琴家李在鎔，今年8月雙雙包辦德國艾特林根國際青少年鋼琴大賽A、B兩組首獎，表現優異。
+肉品方面，卜蜂主管指出，冬季受禽流感等因素影響，中南部雞源供應不穩，加上海外同樣面臨疫情問題，今年雞肉進口量較去年同期微幅減少，儘管國內屠宰量增加，目前毛雞價格已接近歷史高點。
 
-嚴俊傑表示，第8屆國際大師鋼琴藝術節將於明年1月在高雄揭幕，國際師資包括波蘭蕭邦鋼琴大賽得主海老彰子與波布沃茨卡（Ewa Pobłocka）、旅歐台灣鋼琴家莊雅斐、都柏林國際鋼琴大賽首獎得主納塞西安（Pavel Nersessian），以及哈佛大學榮休講座教授列文（Robert Levin）等。
+卜蜂主管表示，去年非洲豬瘟疫情發生後，政府限縮廚餘養豬，雞腸、雞血等畜禽屠宰下腳料去化管道隨之減少，過去幾乎不需支付處理費用，目前每公斤處理費約新台幣15元，以每隻雞產生約500公克下腳料計算，相當於每隻雞成本增加7至8元，加上明年最低工資調升，雞價恐難回到過去低價水準。
 
-其他師資還包括漢諾威音樂院教授克魯格（Roland Krüger）、首爾大學教授朱喜晟、倫敦皇家音樂學院鍵盤系副主任瓊斯（Ian Jones），以及茱莉亞學院鋼琴系主任卡普林斯基（Yoheved Veda Kaplinsky）等。嚴俊傑表示，每年安排師資都會盡量不要重複，期待讓學子與國際樂壇有更多連結。
+養豬事業方面，卜蜂主管表示，今年前5月受去年非洲豬瘟疫情後續影響，毛豬價格一度跌至每公斤約75元，5月過後逐步回升，目前約95元，隨農曆春節將至，市場需求增加，預估年底至明年初毛豬價格將維持在每公斤95元以上。
 
-嚴俊傑今天在記者會中表示，這屆報名約140件，最後約百名入選，其中15名台灣藝術才能班學員獲教育部支持全額獎學金參與。嚴俊傑與評審團也從140件報名中選出約30名「明日之星」，將在衛武營表演廳舉辦4場音樂會，首獎得主有機會與交響樂團合作演出協奏曲。
+展望明年，鄭武樾表示，隨雙薪家庭下班後缺乏時間煮飯，即食及即煮食品愈來愈重要；泰國卜蜂有許多食品外銷，台灣卜蜂引進相關技術，結合台灣既有食品加工基礎，帶動食品加工事業及毛利率穩定成長。
 
-3年舉辦一次的國際大師鋼琴大賽預計於2028年2月2日至12日舉行，嚴俊傑表示，在各方支持下，目前規劃擴增為2輪獨奏、1輪室內樂及交響樂團合作協奏曲的4輪賽制，首獎獎金也可望從1萬美元提高至3萬美元，透過高規格大賽培育音樂學子進軍更多國際級鋼琴賽事。（編輯：張雅淨）1151214
+卜蜂主管表示，原料製成加工品後，利潤可大幅提高，目前加工品產能已近飽和，正規劃新產線擴充產能，同時檢視產品銷售情況，淘汰獲利較差的產品，增加獲利較佳的產品產量，調整產品結構，明年整體資本支出估維持近20億元。（編輯：楊蘭軒）1151214
 
 ---
 
@@ -562,7 +570,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -572,25 +580,21 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：蕭邦鋼琴大賽、嚴俊傑、李在鎔
+標籤：鄭武樾、非洲豬瘟、禽流感、法人說明會、卜蜂
 
 
 ---
-### 中華電推永續採購　助供應鏈兼顧減碳與生態保育
+### TPBL努利比賽中做不當手勢　遭罰款2萬、禁賽1場
 
-*2026-12-14 19:40｜更新：2026-12-14 19:51｜江明晏*
+*2026-12-14 20:14｜陳容琛*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1312x900_wmkn_0_C20261214000105.jpg?w=1200&ssl=1&quality=75" alt="中華電以永續採購為核心，帶動供應鏈共同升級，中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變。（中華電提供） 中央社記者江明晏傳真 115年12月14日"></div><p align="center"><em>中華電以永續採購為核心，帶動供應鏈共同升級，中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變。（中華電提供） 中央社記者江明晏傳真 115年12月14日</em></p>
+（中央社記者 陳容琛 台北14日電）台灣職業籃球大聯盟TPBL新北國王洋將努利，12日對戰福爾摩沙夢想家做出不當手勢，聯盟今天透過聲明表示，經紀律委員會決議，處新台幣2萬元罰款、禁賽1場。
 
-（中央社記者 江明晏 台北14日電）中華電今天表示，呼應國家淨零轉型政策，以永續採購為核心，帶動供應鏈共同升級，並透過系統化的供應商評核與分級管理機制，驅動供應鏈從單純的低碳轉型，進一步關注自然資源保護與生物多樣性。
+TPBL國王12日作客衛冕軍夢想家，終場以111比103帶走勝利，只是過程火藥味十足，其中洋將努利（Landers Nolley）第3節剩下7分02秒時，在場中做出不當手勢，而夢想家總經理韓駿鎧則是第4節10分27秒，在場邊情緒激動抗議，遭到吹判技術犯規。
 
-中華電信今天舉辦「2026年中華電信ESG供應商交流會」，頒發「CDP碳管理獎」給2家標竿供應商，並授予32家業者「金級永續夥伴獎」。
+TPBL聯盟今天透過聲明指出，經過審查及紀律委員會的決議後，以聯盟規章「球員及球團人員場內行為管理辦法」第1條及第3條規定，處努利罰款新台幣2萬元、禁賽1場，而韓駿鎧則處新台幣10萬元罰款。
 
-中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變，中華電信將發揮關鍵的採購影響力，引領供應鏈從單純的低碳轉型，進一步關注自然資源保護與生物多樣性。
-
-中華電信總經理林榮賜指出，永續採購的關鍵在於將承諾轉化為管理制度與具體行動，中華電信不僅透過教育訓練與經驗交流，協助不同規模的供應商建立扎實的碳管理，此次活動也邀請多位專家與企業代表，針對「低碳轉型與供應鏈協作實務」及「永續採購價值創造」分享關鍵觀點。
-
-在技術應用方面，中華電今年首度導入「AI輔助ESG風險識別」系統，以科技提供供應鏈風險預警與管理效能；同時持續投入棲地復育與生態保育，結合AI、5G及AIoT等核心資通訊技術推動智慧生態監測。（編輯：楊蘭軒）1151214
+TPBL聯盟重申，所有球員及球團人員均應遵守聯盟相關規範，維護賽事秩序及職業籃球應有之專業形象，聯盟將持續透過相關審查及紀律管理機制，依據規章公平、一致地處理違規行為，確保賽事環境及競賽秩序。（編輯：李亨山）1151214
 
 ---
 
@@ -608,57 +612,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：保育、減碳、供應鏈、中華電信
-
-
----
-### 賴坤成訪菲律賓　新南向2.0助攻台商拓展市場
-
-*2026-12-14 19:36｜更新：2026-12-14 19:46｜林行健*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmkn_0_C20261214000104.jpg?w=1200&ssl=1&quality=75" alt="農業信用保證基金董事長賴坤成（前中）率團訪問菲律賓，13日參觀菲律賓大型電信公司Converge的資料中心。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日"></div><p align="center"><em>農業信用保證基金董事長賴坤成（前中）率團訪問菲律賓，13日參觀菲律賓大型電信公司Converge的資料中心。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日</em></p>
-
-（中央社記者 林行健 馬尼拉14日專電）農業信用保證基金董事長賴坤成率團訪問菲律賓，走訪馬尼拉、蘇比克灣及克拉克等地，盼在新南向政策2.0架構下，透過提供融資、投資及信用保證，協助台商進一步拓展菲律賓市場。
-
-賴坤成一行30餘人，包括農漁產業業者以及台灣綠色立委聯盟成員，上週抵達馬尼拉訪問，首日拜會菲律賓信用保證公司，隨後前往蘇比克灣經濟特區以及克拉克自由港區考察，近日結束行程，陸續返台。
-
-此外，訪團還拜會旅菲台商、農漁業者，也與4名省長、多名眾議員及商界重要人士聚餐或會談，盼深化台菲多領域合作。
-
-賴坤成今天接受中央社訪問表示，台菲地理相近，外交部長林佳龍積極推動「台菲經濟走廊」倡議，與美、日、菲推動的「呂宋經濟走廊」相連結，此次訪團也針對電信、基礎建設等不同領域尋求合作機會。
-
-他說，之前幾次來訪已討論合作方向，此行進一步深化相關討論；另有菲律賓城市及扶輪社表達與台灣適合單位結盟的意願，返台後將協助促成。
-
-談及台商赴東南亞投資的融資支持，賴坤成表示，從李登輝時代推動南向政策，到蔡英文總統2016年上任後推動新南向政策，台灣中小企業信用保證基金、海外信用保證基金及農業信用保證基金等3大保證機構，均提供專案信保機制，協助台商拓展市場。
-
-他指出，台商在台灣取得資金的成本及利率，相較於在東南亞當地融資更具優勢，政府也有意持續推動相關措施。
-
-賴坤成看好林佳龍提出的新南向政策2.0，並提及政府研議籌設新南向基金，可望為已在當地設廠或有意前往投資的台商，提供在融資、投資、信用保證甚至獎勵措施等方面的支援。
-
-訪團此行在蘇比克灣及克拉克參觀了3個由台商主導開發的工業園區，以及大型電信公司Converge的資料中心。
-
-賴坤成指出，蘇比克灣及克拉克過去曾是美軍重要的空軍及海軍基地，都市規劃及綠化條件完善，且經濟特區允許私人企業自行設置電廠及水廠，大幅解決水電供應穩定度的問題，具備吸引外資的條件。
-
-他補充，台灣與菲律賓之間交通便利，菲律賓重要城市有直飛台北、高雄的航班，飛行時間約2小時，生活成本相對低廉，台商可以考慮赴菲拓展事業。（編輯：陳慧萍）1151214
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmkn_0_C20261214000103.jpg?w=1200&ssl=1&quality=75" alt="農業信用保證基金董事長賴坤成率團訪問菲律賓，12日參觀松玥集團MSK在蘇比克灣開發的TIPO工業園。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日"></div><p align="center"><em>農業信用保證基金董事長賴坤成率團訪問菲律賓，12日參觀松玥集團MSK在蘇比克灣開發的TIPO工業園。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新南向政策、農業信用保證基金、蘇比克灣、賴坤成、菲律賓、克拉克
+標籤：努利、TPBL、福爾摩沙夢想家、新北國王、韓駿鎧
 
 
 ---
@@ -666,7 +620,7 @@
 
 *2026-12-14 18:44｜更新：2026-12-14 18:59｜劉冠廷*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x746_wmky_38719244988_202609220107000000.jpg?w=1200&ssl=1&quality=75" alt="圖為國民黨中央黨部。（中央社檔案照片）"></div><p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x746_wmky_38719244988_202609220107000000.jpg&q=75" alt="圖為國民黨中央黨部。（中央社檔案照片）"></div><p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em></p>
 
 （中央社記者 劉冠廷 台北14日電）國民黨2028總統人選目前尚未進入討論階段，國民黨立法院黨團書記長許宇甄今天喊話，提名時程不宜再拖，盼農曆年前確定人選，也期待黨主席鄭麗文能夠無私無我地扮演「造王者」的角色，以勝選為最高指導原則。
 
@@ -684,7 +638,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -702,7 +656,7 @@
 
 *2026-12-14 16:52｜更新：2026-12-14 17:16｜謝怡璇*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmkn_0_C20261214000080.jpg?w=1200&ssl=1&quality=75" alt="台大與美國范德堡大學舉辦2026台美國家韌性峰會。外交部13日晚宴峰會與會訪賓。圖為外交部政務次長吳志中（右3）晚宴致詞。（外交部提供）中央社記者謝怡璇傳真 115年12月14日"></div><p align="center"><em>台大與美國范德堡大學舉辦2026台美國家韌性峰會。外交部13日晚宴峰會與會訪賓。圖為外交部政務次長吳志中（右3）晚宴致詞。（外交部提供）中央社記者謝怡璇傳真 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmkn_0_C20261214000080.jpg&q=75" alt="台大與美國范德堡大學舉辦2026台美國家韌性峰會。外交部13日晚宴峰會與會訪賓。圖為外交部政務次長吳志中（右3）晚宴致詞。（外交部提供）中央社記者謝怡璇傳真 115年12月14日"></div><p align="center"><em>台大與美國范德堡大學舉辦2026台美國家韌性峰會。外交部13日晚宴峰會與會訪賓。圖為外交部政務次長吳志中（右3）晚宴致詞。（外交部提供）中央社記者謝怡璇傳真 115年12月14日</em></p>
 
 （中央社記者 謝怡璇 台北14日電）外交部13日晚宴「2026台美國家韌性峰會」訪賓。外交部次長吳志中表示，台海和平穩定已成國際共識，台灣將持續強化自我防衛，與理念相近國家維護區域和平穩定；范德堡大學校長狄爾梅爾肯定台灣民主與經濟成就，盼透過峰會研議因應新興安全挑戰之道。
 
@@ -742,7 +696,7 @@
 
 *2026-12-14 16:41｜更新：2026-12-14 16:51｜吳哲豪*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/900x1200_wmkn_0_C20261214000075.jpg?w=1200&ssl=1&quality=75" alt="代表民進黨參選南投縣長落敗的温世政，14日登記參選民進黨南投縣黨部主委，提出黨內團結、組織深耕、青年參與、黨部活化等6大政見，期盼黨員支持。（温世政提供）中央社記者吳哲豪傳真 115年12月14日"></div><p align="center"><em>代表民進黨參選南投縣長落敗的温世政，14日登記參選民進黨南投縣黨部主委，提出黨內團結、組織深耕、青年參與、黨部活化等6大政見，期盼黨員支持。（温世政提供）中央社記者吳哲豪傳真 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F900x1200_wmkn_0_C20261214000075.jpg&q=75" alt="代表民進黨參選南投縣長落敗的温世政，14日登記參選民進黨南投縣黨部主委，提出黨內團結、組織深耕、青年參與、黨部活化等6大政見，期盼黨員支持。（温世政提供）中央社記者吳哲豪傳真 115年12月14日"></div><p align="center"><em>代表民進黨參選南投縣長落敗的温世政，14日登記參選民進黨南投縣黨部主委，提出黨內團結、組織深耕、青年參與、黨部活化等6大政見，期盼黨員支持。（温世政提供）中央社記者吳哲豪傳真 115年12月14日</em></p>
 
 （中央社記者 吳哲豪 南投14日電）代表民進黨參選南投縣長落敗的温世政，今天登記參選民進黨南投縣黨部主委，他提出黨內團結、組織深耕、青年參與、黨部活化、政策研究及黨務透明等6大政見，盼整合地方力量，強化基層組織。
 
@@ -760,7 +714,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -778,7 +732,7 @@
 
 *2026-12-14 16:40｜更新：2026-12-14 18:44｜曾以寧*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x810_wmky_964337314515_202611120036000000.jpg?w=1200&ssl=1&quality=75" alt="圖為衛生福利部次長呂建德（左）。（中央社檔案照片）"></div><p align="center"><em>圖為衛生福利部次長呂建德（左）。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x810_wmky_964337314515_202611120036000000.jpg&q=75" alt="圖為衛生福利部次長呂建德（左）。（中央社檔案照片）"></div><p align="center"><em>圖為衛生福利部次長呂建德（左）。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 台北14日電）立法院衛環委員會今天舉行社會救助法修法公聽會，民團指現行法規有虛擬所得計算、預設家戶扶養等問題。衛生福利部次長呂建德允檢討，並擬設計階梯式脫貧機制避免福利斷崖。
 
@@ -822,7 +776,7 @@
 
 *2026-12-14 16:29｜更新：2026-12-14 17:06｜許維庭*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1350x900_wmky_0_C20261214000046.jpg?w=1200&ssl=1&quality=75" alt="台灣森那美起亞公司代理銷售的Kia Sportage車款，廣告的安全認證與規格配備表不實，遭公平會開罰新台幣200萬元罰鍰。權益受損車主組成自救會，獲得消保會支持打團體訴訟，民眾黨將陪同協調相關部會讓車主獲得賠償。圖為Kia商標。中央社記者吳家昇攝 115年12月14日"></div><p align="center"><em>台灣森那美起亞公司代理銷售的Kia Sportage車款，廣告的安全認證與規格配備表不實，遭公平會開罰新台幣200萬元罰鍰。權益受損車主組成自救會，獲得消保會支持打團體訴訟，民眾黨將陪同協調相關部會讓車主獲得賠償。圖為Kia商標。中央社記者吳家昇攝 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1350x900_wmky_0_C20261214000046.jpg&q=75" alt="台灣森那美起亞公司代理銷售的Kia Sportage車款，廣告的安全認證與規格配備表不實，遭公平會開罰新台幣200萬元罰鍰。權益受損車主組成自救會，獲得消保會支持打團體訴訟，民眾黨將陪同協調相關部會讓車主獲得賠償。圖為Kia商標。中央社記者吳家昇攝 115年12月14日"></div><p align="center"><em>台灣森那美起亞公司代理銷售的Kia Sportage車款，廣告的安全認證與規格配備表不實，遭公平會開罰新台幣200萬元罰鍰。權益受損車主組成自救會，獲得消保會支持打團體訴訟，民眾黨將陪同協調相關部會讓車主獲得賠償。圖為Kia商標。中央社記者吳家昇攝 115年12月14日</em></p>
 
 （中央社記者 許維庭 台北14日電）台灣森那美起亞公司代理銷售的Kia Sportage車款因廣告不實，遭公平交易委員會開罰新台幣200萬元。台灣消費者保護協會今天表示，對消費者而言，行政裁罰並不等於損害已獲補償，將協助消費者進行團體訴訟，依法向業者主張消費者權益及損害賠償。
 
@@ -840,9 +794,9 @@
 
 消費者保護協會表示，消費者可透過協會官網下載團體訴訟相關文件，收件至116年3月1日止。（編輯：王揚宇、萬淑彰）1151214
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1350x900_wmky_0_C20261214000048.jpg?w=1200&ssl=1&quality=75" alt="台灣森那美起亞公司代理銷售的Kia Sportage車款，廣告的安全認證與規格配備表不實，遭公平會開罰新台幣200萬元罰鍰。權益受損車主組成自救會，獲得消保會支持打團體訴訟，民眾黨將陪同協調相關部會讓車主獲得賠償。圖為Kia展售中心外貼巨幅海報宣傳車款。中央社記者吳家昇攝 115年12月14日"></div><p align="center"><em>台灣森那美起亞公司代理銷售的Kia Sportage車款，廣告的安全認證與規格配備表不實，遭公平會開罰新台幣200萬元罰鍰。權益受損車主組成自救會，獲得消保會支持打團體訴訟，民眾黨將陪同協調相關部會讓車主獲得賠償。圖為Kia展售中心外貼巨幅海報宣傳車款。中央社記者吳家昇攝 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1350x900_wmky_0_C20261214000048.jpg&q=75" alt="台灣森那美起亞公司代理銷售的Kia Sportage車款，廣告的安全認證與規格配備表不實，遭公平會開罰新台幣200萬元罰鍰。權益受損車主組成自救會，獲得消保會支持打團體訴訟，民眾黨將陪同協調相關部會讓車主獲得賠償。圖為Kia展售中心外貼巨幅海報宣傳車款。中央社記者吳家昇攝 115年12月14日"></div><p align="center"><em>台灣森那美起亞公司代理銷售的Kia Sportage車款，廣告的安全認證與規格配備表不實，遭公平會開罰新台幣200萬元罰鍰。權益受損車主組成自救會，獲得消保會支持打團體訴訟，民眾黨將陪同協調相關部會讓車主獲得賠償。圖為Kia展售中心外貼巨幅海報宣傳車款。中央社記者吳家昇攝 115年12月14日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmky_0_C20261214000078.jpg?w=1200&ssl=1&quality=75" alt="台灣消費者保護協會14日開記者會表示，台灣森那美起亞公司因廣告不實遭開罰新台幣200萬元，但行政裁罰並不等於消費者損害已獲補償，因此將協助消費者進行團體訴訟。中央社記者許維庭攝 115年12月14日"></div><p align="center"><em>台灣消費者保護協會14日開記者會表示，台灣森那美起亞公司因廣告不實遭開罰新台幣200萬元，但行政裁罰並不等於消費者損害已獲補償，因此將協助消費者進行團體訴訟。中央社記者許維庭攝 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_0_C20261214000078.jpg&q=75" alt="台灣消費者保護協會14日開記者會表示，台灣森那美起亞公司因廣告不實遭開罰新台幣200萬元，但行政裁罰並不等於消費者損害已獲補償，因此將協助消費者進行團體訴訟。中央社記者許維庭攝 115年12月14日"></div><p align="center"><em>台灣消費者保護協會14日開記者會表示，台灣森那美起亞公司因廣告不實遭開罰新台幣200萬元，但行政裁罰並不等於消費者損害已獲補償，因此將協助消費者進行團體訴訟。中央社記者許維庭攝 115年12月14日</em></p>
 
 ---
 
@@ -868,7 +822,7 @@
 
 *2026-12-14 16:05｜更新：2026-12-14 18:39｜劉冠廷*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x746_wmky_650934903114_202609220107000000.jpg?w=1200&ssl=1&quality=75" alt="圖為國民黨中央黨部。（中央社檔案照片）"></div><p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x746_wmky_650934903114_202609220107000000.jpg&q=75" alt="圖為國民黨中央黨部。（中央社檔案照片）"></div><p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em></p>
 
 （中央社記者 劉冠廷 台北14日電）國民黨桃園市議員凌濤表示，黨主席鄭麗文選後的檢討會議中，有人點名他與國民黨立委黃健豪不一定會獲得2028立委提名。國民黨內人士今天則表示，選後任何愛黨的人員都應該反躬自省，多一分自我檢討，少兩句相互指責。
 
@@ -892,7 +846,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -910,7 +864,7 @@
 
 *2026-12-14 14:47｜更新：2026-12-14 18:49｜林敬殷*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmky_548623272863_202606300096000000.jpg?w=1200&ssl=1&quality=75" alt="圖為交通部觀光署長陳玉秀。（中央社檔案照片）"></div><p align="center"><em>圖為交通部觀光署長陳玉秀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_548623272863_202606300096000000.jpg&q=75" alt="圖為交通部觀光署長陳玉秀。（中央社檔案照片）"></div><p align="center"><em>圖為交通部觀光署長陳玉秀。（中央社檔案照片）</em></p>
 
 （中央社記者 林敬殷 台北14日電）疫後全球觀光市場榮景尚未恢復，今年又遇上中東戰事，針對交通部觀光署116年度預算，有立委質疑觀光署仍編列大陸市場推廣經費，提案要求刪減。觀光署長陳玉秀表示，政府仍需保持微溫狀況，目前每年有50萬至60萬名大陸旅客透過第三方來台。
 
@@ -958,7 +912,7 @@
 
 *2026-12-14 14:21｜更新：2026-12-14 14:36｜黎婧*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1082x900_wmky_0_C20261214000051.jpg?w=1200&ssl=1&quality=75" alt="立法院經濟委員會14日舉行「中小企業發展條例」修正草案公聽會，經濟部政務次長何晉滄表示，未來設計補助、輔導與投融資機制，會讓中小微企業看得到也吃得到。中央社記者黎婧攝 115年12月14日"></div><p align="center"><em>立法院經濟委員會14日舉行「中小企業發展條例」修正草案公聽會，經濟部政務次長何晉滄表示，未來設計補助、輔導與投融資機制，會讓中小微企業看得到也吃得到。中央社記者黎婧攝 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1082x900_wmky_0_C20261214000051.jpg&q=75" alt="立法院經濟委員會14日舉行「中小企業發展條例」修正草案公聽會，經濟部政務次長何晉滄表示，未來設計補助、輔導與投融資機制，會讓中小微企業看得到也吃得到。中央社記者黎婧攝 115年12月14日"></div><p align="center"><em>立法院經濟委員會14日舉行「中小企業發展條例」修正草案公聽會，經濟部政務次長何晉滄表示，未來設計補助、輔導與投融資機制，會讓中小微企業看得到也吃得到。中央社記者黎婧攝 115年12月14日</em></p>
 
 （中央社記者 黎婧 台北14日電）多位學者專家今天在立法院經濟委員會公聽會建議，政府應依企業規模分級輔導，並縮小政府資源的資訊落差；經濟部政務次長何晉滄回應，未來設計補助、輔導與投融資機制，會讓中小微企業看得到也吃得到。
 
@@ -996,11 +950,47 @@
 
 
 ---
+### 華郵：美參議員擬要求商務部長　撤銷輝達對中出口許可
+
+*2026-12-14 19:48｜更新：2026-12-14 20:00｜陳正健*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F899x600_wmkn_567013411395_0.jpg&q=75" alt="華盛頓郵報報導，美國跨黨派參議員團體計劃要求商務部長盧特尼克，立即嚴格整頓輝達的高效能AI晶片出口。（示意圖／路透社）"></div><p align="center"><em>華盛頓郵報報導，美國跨黨派參議員團體計劃要求商務部長盧特尼克，立即嚴格整頓輝達的高效能AI晶片出口。（示意圖／路透社）</em></p>
+
+（中央社華盛頓14日綜合外電報導）華盛頓郵報報導，美國跨黨派參議員團體計劃要求商務部長盧特尼克，立即嚴格整頓輝達的高效能AI晶片出口，包括撤銷輝達向中國及東南亞國家銷售相關硬體的許可。
+
+根據華盛頓郵報（The Washington Post）檢視過的一封信函草稿，由麻州民主黨籍聯邦參議員華倫（Elizabeth Warren）領銜的參議員預計將於今天致函盧特尼克（Howard Lutnick），要求他在17日赴聯邦參議院銀行委員會作證前採取一系列措施。
+
+這些參議員在信中寫道：「商務部持續拖延處理已記錄在案的國家安全風險，引發嚴重疑慮。」
+
+上述信函使盧特尼克承受的壓力更加沉重。隨著輝達（Nvidia）晶片走私至中國的情事曝光，盧特尼克正受到外界檢視。
+
+外界也質疑，美國商務部是否未能運用其廣泛職權管制人工智慧（AI）晶片出口，以確保輝達產品未不當流入中國軍方及AI開發業者手中。（編譯： 陳正健 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：參議員、盧特尼克、人工智慧、華倫、美國商務部、輝達、華盛頓郵報、東南亞、中國
+
+
+---
 ### AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性
 
 *2026-12-14 19:08｜更新：2026-12-14 19:16｜劉郁葶*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmky_0_C20261214000099.jpg?w=1200&ssl=1&quality=75" alt="捷克理工大學（CTU）研究團隊結合自主移動攝影機、電腦視覺及AI分析系統，長期追蹤蜂王與工蜂行為。捷克理工大學研究人員克拉伊尼克分享，蜂群的社會行為遠比想像複雜，AI不僅揭開蜂群內部的社會分工，也發現許多過去難以透過人工觀察掌握的行為模式。中央社記者劉郁葶布拉格攝 115年12月14日"></div><p align="center"><em>捷克理工大學（CTU）研究團隊結合自主移動攝影機、電腦視覺及AI分析系統，長期追蹤蜂王與工蜂行為。捷克理工大學研究人員克拉伊尼克分享，蜂群的社會行為遠比想像複雜，AI不僅揭開蜂群內部的社會分工，也發現許多過去難以透過人工觀察掌握的行為模式。中央社記者劉郁葶布拉格攝 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_0_C20261214000099.jpg&q=75" alt="捷克理工大學（CTU）研究團隊結合自主移動攝影機、電腦視覺及AI分析系統，長期追蹤蜂王與工蜂行為。捷克理工大學研究人員克拉伊尼克分享，蜂群的社會行為遠比想像複雜，AI不僅揭開蜂群內部的社會分工，也發現許多過去難以透過人工觀察掌握的行為模式。中央社記者劉郁葶布拉格攝 115年12月14日"></div><p align="center"><em>捷克理工大學（CTU）研究團隊結合自主移動攝影機、電腦視覺及AI分析系統，長期追蹤蜂王與工蜂行為。捷克理工大學研究人員克拉伊尼克分享，蜂群的社會行為遠比想像複雜，AI不僅揭開蜂群內部的社會分工，也發現許多過去難以透過人工觀察掌握的行為模式。中央社記者劉郁葶布拉格攝 115年12月14日</em></p>
 
 （中央社記者 劉郁葶 布拉格14日專電）捷克理工大學（CTU）研究團隊結合自主移動攝影機、電腦視覺及AI分析系統，在不干擾蜜蜂自然活動的情況下，長期追蹤蜂王與工蜂行為，不僅揭開蜂群內部的社會分工，也發現許多過去難以透過人工觀察掌握的行為模式。
 
@@ -1024,7 +1014,7 @@
 
 研究團隊認為，AI的價值不只是取代人力觀察，更重要的是透過長期追蹤與大量數據，發掘人類過去未曾注意的行為規律，為智慧養蜂及蜂群健康管理開啟新的研究方向。（編輯：張芷瑄）1151214
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/900x1200_wmky_0_C20261214000098.jpg?w=1200&ssl=1&quality=75" alt="捷克理工大學（CTU）開發結合AI與機器人的蜜蜂監測系統，可自動辨識蜂王產卵、工蜂餵食及蜂群互動情形，並分析蜂群數量與健康狀況。中央社記者劉郁葶布拉格攝 115年12月14日"></div><p align="center"><em>捷克理工大學（CTU）開發結合AI與機器人的蜜蜂監測系統，可自動辨識蜂王產卵、工蜂餵食及蜂群互動情形，並分析蜂群數量與健康狀況。中央社記者劉郁葶布拉格攝 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F900x1200_wmky_0_C20261214000098.jpg&q=75" alt="捷克理工大學（CTU）開發結合AI與機器人的蜜蜂監測系統，可自動辨識蜂王產卵、工蜂餵食及蜂群互動情形，並分析蜂群數量與健康狀況。中央社記者劉郁葶布拉格攝 115年12月14日"></div><p align="center"><em>捷克理工大學（CTU）開發結合AI與機器人的蜜蜂監測系統，可自動辨識蜂王產卵、工蜂餵食及蜂群互動情形，並分析蜂群數量與健康狀況。中央社記者劉郁葶布拉格攝 115年12月14日</em></p>
 
 ---
 
@@ -1104,7 +1094,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1204,7 +1194,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1222,7 +1212,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 *2026-12-14 18:18｜更新：2026-12-14 18:46｜劉郁葶*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmky_0_C20261214000092.jpg?w=1200&ssl=1&quality=75" alt="美國科技公司SpaceKnow首席科學家賴因斯坦（Michal Reinstein）指出，AI雖能加速資訊整理與分析，卻可能使未經證實的訊息看似可信，擴大錯誤資訊影響。因此，高風險決策仍須仰賴人工檢核，不能取代分析人員的獨立判斷。中央社記者劉郁葶布拉格攝 115年12月14日"></div><p align="center"><em>美國科技公司SpaceKnow首席科學家賴因斯坦（Michal Reinstein）指出，AI雖能加速資訊整理與分析，卻可能使未經證實的訊息看似可信，擴大錯誤資訊影響。因此，高風險決策仍須仰賴人工檢核，不能取代分析人員的獨立判斷。中央社記者劉郁葶布拉格攝 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_0_C20261214000092.jpg&q=75" alt="美國科技公司SpaceKnow首席科學家賴因斯坦（Michal Reinstein）指出，AI雖能加速資訊整理與分析，卻可能使未經證實的訊息看似可信，擴大錯誤資訊影響。因此，高風險決策仍須仰賴人工檢核，不能取代分析人員的獨立判斷。中央社記者劉郁葶布拉格攝 115年12月14日"></div><p align="center"><em>美國科技公司SpaceKnow首席科學家賴因斯坦（Michal Reinstein）指出，AI雖能加速資訊整理與分析，卻可能使未經證實的訊息看似可信，擴大錯誤資訊影響。因此，高風險決策仍須仰賴人工檢核，不能取代分析人員的獨立判斷。中央社記者劉郁葶布拉格攝 115年12月14日</em></p>
 
 （中央社記者 劉郁葶 布拉格14日專電）AI逐漸應用於情報與國防領域，也為資訊查證帶來挑戰。科學家賴因斯坦（Michal Reinstein）指出，AI雖能加速資訊整理與分析，卻可能使未經證實的訊息看似可信，擴大錯誤資訊影響。因此，高風險決策仍須仰賴人工檢核，不能取代分析人員的獨立判斷。
 
@@ -1263,92 +1253,6 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、布拉格
-
-
----
-### 以色列通過成立調查委員會 追查哈瑪斯恐攻維安疏失
-
-*2026-12-14 18:13｜陳正健*
-
-以色列通過成立調查委員會 追查哈瑪斯恐攻維安疏失
-
-（中央社耶路撒冷14日綜合外電報導）以色列新政府今天一致通過成立國家調查委員會，調查2023年10月7日巴勒斯坦伊斯蘭主義組織哈瑪斯（Hamas）對以色列發動攻擊事件背後的維安疏失。
-
-法新社報導，以色列總理艾森科特（Gadi Eisenkot）表示：「依法成立獨立且專業的國家調查委員會，是開始提供解答的最佳方式。」
-
-他的前任尼坦雅胡（Benjamin Netanyahu）先前曾拒絕進行相關調查。（編譯：）1151214
-
-以色列新政府將啟動調查 追究3年前哈瑪斯恐攻維安疏失
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾森科特、以色列、哈瑪斯、尼坦雅胡
-
-
----
-### 日本消費稅調降前掀漲價潮　專家估減稅效果有限
-
-*2026-12-14 18:08｜更新：2026-12-14 20:12｜楊惟敬*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/2000x1364_wmkn_70702219606404_0.jpg?w=1200&ssl=1&quality=75" alt="日本參議院全體會議14日通過下調食品消費稅以及設立與收入掛鉤的現金補貼制度法案。（共同社）"></div><p align="center"><em>日本參議院全體會議14日通過下調食品消費稅以及設立與收入掛鉤的現金補貼制度法案。（共同社）</em></p>
-
-（中央社東京14日綜合外電報導）日本預計明年4月起調降食品消費稅為1%，為期兩年。日媒今天指出，但民眾實際上未必能依政府所試算一般每人每年因此受惠3萬6000日圓，因為減稅前的漲價潮將抵銷部分效果。
-
-日本參議院全體會議今天通過下調食品消費稅以及設立與收入掛鉤的現金補貼制度法案。這將是日本1989年導入消費稅以來，首度調降稅率。
-
-日本財務大臣片山皋月今年6月在眾議院答詢時表示，食品消費稅率從8%降到1%的話，估計日本國民每人一年的稅額能減少約3萬6000日圓（約新台幣7200元）。
-
-「日本經濟新聞」報導，一名日本大型食品超市負責人表示，「食品製造商每天都在增加漲價通知…漲價商品以零食、罐頭、調味料等加工食品居多」。
-
-根據日本帝國數據銀行（Teikoku Databank）統計，截至今年11月底，預計在2027年1月到3月漲價的飲料與食品多達3674項，約為2026年同期實際數量的2.5倍。其中，光是1月就有1620項商品預計漲價，達前一年同期的27倍。
-
-日本一家大型零食製造商的高層透露，「減稅後才漲價，恐怕會被認為是趁機哄抬價格。」另一家大型食品製造商的高層則表示，已有多家零售業者要求「希望不要選在4月漲價」。
-
-報導指出，然而漲價時機終究只是表面問題。無論早晚，消費者的負擔都將增加。
-
-只要原物料價格持續上漲及人事成本繼續攀升，企業若不將成本反映到售價上，就難以維持經營。商品與服務適度漲價，本來也是經濟正常運作的一環。
-
-東京大學名譽教授渡邊努分析，減稅帶動食品與飲料價格下跌的效果有限。歐洲過去調降相當於消費稅的增值稅（VAT，即加值型營業稅）時，反映在商品價格上的比例約為6成。
-
-根據渡邊努的試算，2027年4月，商品價格只會下降約4%，相當於減稅幅度的6成。另一方面，2029年4月稅率從1%恢復至8%時，增稅幅度將全數反映在價格上，商品價格預計上漲7%。日本過去調高消費稅時，稅額轉嫁率也幾乎達到100%。
-
-簡單來說，降稅時消費者不一定能享受到全部好處，但增稅時卻可能必須承擔全部成本。
-
-渡邊努10月27日受邀出席眾議院財務金融委員會提供專家意見，並直言這項政策「成本效益極差」。這也是專家之間普遍的看法。
-
-日本經濟新聞社與日本經濟研究中心於12月2日至8日，彙整50名經濟學家的意見，公布「經濟學家小組調查」（Economics Panel）結果。其中，高達68%的受訪者認為，食品價格不會因減稅而下跌。
-
-中東局勢持續動盪之際，原物料成本也居高不下。有人認為，製造商可能將部分減稅利益用來因應上漲的成本。（編譯： 楊惟敬 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：食品消費稅、東京大學、日本經濟新聞、日本
 
 
 ---
@@ -1398,6 +1302,42 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 
 ---
+### 中共官方：2026年經濟成長估4.6%　2027年重政策連續
+
+*2026-12-14 19:55｜呂佳蓉*
+
+（中央社記者 呂佳蓉 台北14日電）中共中央經濟工作會議日前閉幕。根據中共中央財辦官員解讀，預計今年中國經濟成長率約4.6%，明年要召開中共21大，要重視政策的連續性，完成經濟社會發展目標任務。
+
+中共中央財經委員會辦公室（中央財辦）是中共黨管經濟的頂層設計機構，負責統籌中國財政經濟決策。新華社今天刊登解讀中央經濟工作會議的長文，由中央財辦官員回應10項問題。
+
+中央財辦官員表示，今年中國經濟運行總體平穩。綜合現有資料和機構觀點，預計今年經濟成長4.6%左右。「物價溫和上漲，就業總體穩定」，新質生產力引領帶動作用增強，新動能對經濟增長的貢獻率超過40%。
+
+官員指出，要「統籌近中遠期問題」。「近期」要穩定經濟成長，明年要召開中共21大，國家大事要事多，要重視政策的連續性，完成好經濟社會發展目標任務。保持合理的經濟增速，防止經濟出現慣性下滑，防範化解風險才有資源。
+
+對於「中期」，中央財辦官員表示，要鎖定2035年基本實現社會主義現代化目標，要經濟轉型發展添動力、增活力，推動實現高水準科技自立自強、新質生產力整體躍升、全體人民共同富裕取得明顯的實質性進展。
+
+官員表示，有關「遠期」，根據本世紀中葉全面建成社會主義現代化強國的目標，把握科技、人口、區域發展等中長期趨勢，在促進人口長期均衡可持續發展、提高區域發展均衡性、協調性等方面採取針對性措施，培育壯大高品質發展增長極和動力源。要把宏偉藍圖轉化為務實可行的施工圖，推動中國式現代化行穩致遠。（編輯：馮昭）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：中共中央財經委員會辦公室、中共21大、新華社、中共中央經濟工作會議
+
+
+---
 ### 中國2027年經濟政策　中財辦：財政支出只增不減
 
 *2026-12-14 19:25｜呂佳蓉*
@@ -1442,7 +1382,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：中國房地產市場、內需、就業、房市、中共中央經濟工作會議、中國、人工智慧、人民幣
+標籤：中共中央財經委員會辦公室、中國房地產市場、內需、就業、房市、中共中央經濟工作會議、中國、人工智慧、人民幣
 
 
 ---
@@ -1466,7 +1406,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1566,7 +1506,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 （中央社台北14日電）中國甘肅省白銀市會寧縣今早發生規模5.8地震，根據甘肅省會寧縣、寧夏回族自治區西吉縣官方消息，目前這場強震已導致甘肅境內59人罹難、116人受傷，現場搜救基本結束；寧夏境內也有2人遇難、5人受傷。總計61人遇難、121人受傷。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1184x674_wmkn_358554792744_0.jpg?w=1200&ssl=1&quality=75" alt="甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）"></div><p align="center"><em>甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1184x674_wmkn_358554792744_0.jpg&q=75" alt="甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）"></div><p align="center"><em>甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）</em></p>
 
 央視網報導，中國紅十字會總會為此啟動3級響應，緊急向受災地區調撥賑濟暖爐、帳篷、棉被等多項救災物資3500套件，並派出工作組赴災區指導受災地區紅十字會，協助做好群眾轉移安置和生活保障工作。
 
@@ -1580,7 +1520,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1626,7 +1566,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1662,7 +1602,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1673,6 +1613,174 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：五中全會、香港、李家超
+
+
+---
+### 中華電推永續採購　助供應鏈兼顧減碳與生態保育
+
+*2026-12-14 19:40｜更新：2026-12-14 19:51｜江明晏*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1312x900_wmkn_0_C20261214000105.jpg&q=75" alt="中華電以永續採購為核心，帶動供應鏈共同升級，中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變。（中華電提供） 中央社記者江明晏傳真 115年12月14日"></div><p align="center"><em>中華電以永續採購為核心，帶動供應鏈共同升級，中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變。（中華電提供） 中央社記者江明晏傳真 115年12月14日</em></p>
+
+（中央社記者 江明晏 台北14日電）中華電今天表示，呼應國家淨零轉型政策，以永續採購為核心，帶動供應鏈共同升級，並透過系統化的供應商評核與分級管理機制，驅動供應鏈從單純的低碳轉型，進一步關注自然資源保護與生物多樣性。
+
+中華電信今天舉辦「2026年中華電信ESG供應商交流會」，頒發「CDP碳管理獎」給2家標竿供應商，並授予32家業者「金級永續夥伴獎」。
+
+中華電信董事長簡志誠表示，企業的永續成果不只在於自身投入，更在於能帶動多少合作夥伴共同改變，中華電信將發揮關鍵的採購影響力，引領供應鏈從單純的低碳轉型，進一步關注自然資源保護與生物多樣性。
+
+中華電信總經理林榮賜指出，永續採購的關鍵在於將承諾轉化為管理制度與具體行動，中華電信不僅透過教育訓練與經驗交流，協助不同規模的供應商建立扎實的碳管理，此次活動也邀請多位專家與企業代表，針對「低碳轉型與供應鏈協作實務」及「永續採購價值創造」分享關鍵觀點。
+
+在技術應用方面，中華電今年首度導入「AI輔助ESG風險識別」系統，以科技提供供應鏈風險預警與管理效能；同時持續投入棲地復育與生態保育，結合AI、5G及AIoT等核心資通訊技術推動智慧生態監測。（編輯：楊蘭軒）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：保育、減碳、供應鏈、中華電信
+
+
+---
+### 金融三業與上市櫃前11月挨罰1.9億　銀行業占逾4成
+
+*2026-12-14 20:00｜蘇思云*
+
+（中央社記者 蘇思云 台北14日電）金管會公布2026年前11月對金融三業及上市櫃公司等開罰統計，合計開罰297案、裁罰金額新台幣1億9246萬元，分別年增10.41%與12.23%。其中，銀行業前11月遭罰8055萬元，占整體超過4成居最大宗。
+
+金管會2026年行政罰鍰預算目標2億2211萬元，前11月裁罰達成率86.65%，加上12月銀行業開罰案件較多，全年應超過預算數。金管會統計顯示，金融三業及上市櫃公司今年前11月開罰297案、裁罰金額達新台幣1億9246萬元，件數年增28件，裁罰金額也較去年同期增加2098萬元。
+
+金管會銀行局副局長王允中表示，銀行業今年前11月裁罰20件、裁罰金額8055萬元，分別較去年同期增加7件與3030萬元。裁罰目的主要是導正行為，希望業者可以完善法遵。
+
+王允中指出，主要因今年前3大重大裁罰案金額都較去年增加，依序分別為台中銀行因辦理存款開戶審查作業、帳戶監控等缺失遭罰3200萬元；其次為台新銀行前理專涉挪用客戶款項罰1400萬元；再來合庫銀行受理客戶信用卡疑義帳款處理，遭罰1200萬元。
+
+保險業今年前11月裁罰30件、裁罰金額3923萬元，較去年同期增加2件，金額則年減777萬元。
+
+金管會保險局主秘劉純斌指出，金額年減主要因2024年保經代有專案檢查，導致2025年裁罰較多，今年相對裁罰金額呈現減少。今年前3大裁罰案分別為台灣人壽懸帳管理未落實內控遭罰960萬元，新光人壽不動產與個資管理缺失罰395萬元，再來為遠雄人壽遭罰300萬元。
+
+金管會證期局統計顯示，證券期貨投信業今年11月開罰件數36件，裁罰金額2536萬元，分別為證券業20件、投信業6件、期貨10件，件數、金額相較去年同期減少。上市櫃公司部分，前11月共裁罰211案、開罰4732萬元，件數、金額較去年同期增加。
+
+金管會證期局主秘王秀玲表示，今年上市櫃公司有些內部人股權申報違規，導致裁罰較多。
+
+證券期貨業今年前3大裁罰案，王秀玲指出，第一是國泰投信未依規定辦理利害關係人申報作業裁罰600萬，二是台新證券下單系統資安事件與通報缺失裁罰360萬元，第三是永誠國際投顧業務人員從事證券投資分析活動與業務招攬使人誤信保證獲利，遭罰120萬元。（編輯：楊蘭軒）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：金融三業、上市櫃、遠雄人壽、新光人壽、國泰投信、合庫銀行、台灣人壽、台新銀行、金管會、台中銀行
+
+
+---
+### 地熱發電成效不彰　經部成立專案辦公室擬提高融資保證成數
+
+*2026-12-14 19:42｜梁家柔*
+
+（中央社記者 梁家柔 台北14日電）立委指出台灣地熱發展成效不彰，風險獎勵嚴重錯置，導致民間資金不敢投入。經濟部次長賴建信今天表示，經濟部已研議讓開採成功、開發成本小於躉購費率成本參數的地熱業者，可分期繳回獎勵款項，也希望將融資保證成數從7成調整至8成以上，並已建立專案辦公室，盼提升行政效率。
+
+立法院教育及文化委員會今天邀請經濟部次長賴建信就「龍科三期開發及台灣高科技產業供電問題影響企業投資布局情形」進行專題報告，並備質詢。
+
+針對地熱發電發展議題，民進黨立委林宜瑾指出，台灣地熱風險獎勵嚴重錯置，地質不確定性與高昂的鑽井成本，造成民間資金不敢投入；而中油擁有最強的鑽井工程團隊，台電有電網與發電經驗，卻受限政府採購法及國營事業防弊制度，難以與國際頂尖人工智慧（AI）技術及次世代鑽井技術對接。
+
+林宜瑾提到，行政審查的碎片化，讓審查時程動輒需2、3年，降低業者投資意願。此外，前期的評估手段相當落後，過去高度依賴低解析度的電磁法，但因缺乏地下高精度的影像且經驗不足，導致乾井率逾5成，無法抽出足夠的熱水與蒸氣發電。
+
+賴建信回應，由於地熱發電的不確定性，經濟部已請地質調查所針對地質建模的模型與業者分享，達成去風險化的第一步；獎勵部分，過去若開採成功，且實際開發成本低於躉購費率成本參數，則需一次繳回探勘補助款項，恐造成業者財務負擔，目前經濟部研議讓業者可分期繳回。
+
+此外，透過國家融資保證與中小企業的信保，希望把保證成數從7成調整至8成以上，以降低廠商的財務風險。
+
+賴建信指出，中油近期引進國外的鑽井團隊來協助地熱探勘，預估今年12月或明年1月初就會決標，盼擴大台灣地熱探勘的量能；行政效能部分，經濟部已成立專案辦公室，讓廠商可直接對口辦公室，以提升行政效率。
+
+此外，民眾黨立委洪毓祥關注龍科三期水電供應情形，賴建信指出，目前桃園地區的供水能力是每天135萬噸，需求為127萬噸，供水能力已大於需求。在再生水廠未完成前，水利署與台水會透過平鎮淨水廠去調度區域裡餘裕的水源來供應。他強調，會以不排擠到民生、農業用水的需求為原則。（編輯：張良知）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：融資、洪毓祥、人工智慧、龍科、賴建信、林宜瑾、台電、經濟部、中油
+
+
+---
+### 賴坤成訪菲律賓　新南向2.0助攻台商拓展市場
+
+*2026-12-14 19:36｜更新：2026-12-14 19:46｜林行健*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmkn_0_C20261214000104.jpg&q=75" alt="農業信用保證基金董事長賴坤成（前中）率團訪問菲律賓，13日參觀菲律賓大型電信公司Converge的資料中心。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日"></div><p align="center"><em>農業信用保證基金董事長賴坤成（前中）率團訪問菲律賓，13日參觀菲律賓大型電信公司Converge的資料中心。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日</em></p>
+
+（中央社記者 林行健 馬尼拉14日專電）農業信用保證基金董事長賴坤成率團訪問菲律賓，走訪馬尼拉、蘇比克灣及克拉克等地，盼在新南向政策2.0架構下，透過提供融資、投資及信用保證，協助台商進一步拓展菲律賓市場。
+
+賴坤成一行30餘人，包括農漁產業業者以及台灣綠色立委聯盟成員，上週抵達馬尼拉訪問，首日拜會菲律賓信用保證公司，隨後前往蘇比克灣經濟特區以及克拉克自由港區考察，近日結束行程，陸續返台。
+
+此外，訪團還拜會旅菲台商、農漁業者，也與4名省長、多名眾議員及商界重要人士聚餐或會談，盼深化台菲多領域合作。
+
+賴坤成今天接受中央社訪問表示，台菲地理相近，外交部長林佳龍積極推動「台菲經濟走廊」倡議，與美、日、菲推動的「呂宋經濟走廊」相連結，此次訪團也針對電信、基礎建設等不同領域尋求合作機會。
+
+他說，之前幾次來訪已討論合作方向，此行進一步深化相關討論；另有菲律賓城市及扶輪社表達與台灣適合單位結盟的意願，返台後將協助促成。
+
+談及台商赴東南亞投資的融資支持，賴坤成表示，從李登輝時代推動南向政策，到蔡英文總統2016年上任後推動新南向政策，台灣中小企業信用保證基金、海外信用保證基金及農業信用保證基金等3大保證機構，均提供專案信保機制，協助台商拓展市場。
+
+他指出，台商在台灣取得資金的成本及利率，相較於在東南亞當地融資更具優勢，政府也有意持續推動相關措施。
+
+賴坤成看好林佳龍提出的新南向政策2.0，並提及政府研議籌設新南向基金，可望為已在當地設廠或有意前往投資的台商，提供在融資、投資、信用保證甚至獎勵措施等方面的支援。
+
+訪團此行在蘇比克灣及克拉克參觀了3個由台商主導開發的工業園區，以及大型電信公司Converge的資料中心。
+
+賴坤成指出，蘇比克灣及克拉克過去曾是美軍重要的空軍及海軍基地，都市規劃及綠化條件完善，且經濟特區允許私人企業自行設置電廠及水廠，大幅解決水電供應穩定度的問題，具備吸引外資的條件。
+
+他補充，台灣與菲律賓之間交通便利，菲律賓重要城市有直飛台北、高雄的航班，飛行時間約2小時，生活成本相對低廉，台商可以考慮赴菲拓展事業。（編輯：陳慧萍）1151214
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmkn_0_C20261214000103.jpg&q=75" alt="農業信用保證基金董事長賴坤成率團訪問菲律賓，12日參觀松玥集團MSK在蘇比克灣開發的TIPO工業園。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日"></div><p align="center"><em>農業信用保證基金董事長賴坤成率團訪問菲律賓，12日參觀松玥集團MSK在蘇比克灣開發的TIPO工業園。（訪團提供）中央社記者林行健馬尼拉傳真 115年12月14日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新南向政策、農業信用保證基金、蘇比克灣、賴坤成、菲律賓、克拉克
 
 
 ---
@@ -1698,7 +1806,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1734,7 +1842,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1752,7 +1860,7 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 *2026-12-14 18:42｜更新：2026-12-14 19:39｜鍾榮峰*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmky_045518326034_202603010021000000.jpg?w=1200&ssl=1&quality=75" alt="圖為日月光半導體高雄廠區一隅。（中央社檔案照片）"></div><p align="center"><em>圖為日月光半導體高雄廠區一隅。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_045518326034_202603010021000000.jpg&q=75" alt="圖為日月光半導體高雄廠區一隅。（中央社檔案照片）"></div><p align="center"><em>圖為日月光半導體高雄廠區一隅。（中央社檔案照片）</em></p>
 
 （中央社記者 鍾榮峰 台北14日電）日月光投控旗下日月光半導體今天公告，取得南部科學園區高雄園區路科段部分土地使用權資產，交易金額預計新台幣3.12億元。日月光半導體說明，為擴充產能，此次交易土地面積約5.6萬平方公尺（約1.69萬坪）。
 
@@ -1786,93 +1894,13 @@ T-Systems人工智慧與數據事業部技術長吉瑟巴赫（Sven Giesselbach�
 
 
 ---
-### 外資回頭股匯雙漲　新台幣午後翻升收33.04元
-
-*2026-12-14 18:30｜趙敏雅*
-
-（中央社記者 趙敏雅 台北14日電）外資上週大砍台股，匯出浪潮帶來貶值壓力，新台幣匯率今天盤中最低貶至33.145元，再創波段新低，午後外資回頭，匯價由貶轉升，收盤收33.04元，升5.6分，台北及元太外匯市場總成交金額為23.68億美元。
-
-美股上週五勁揚，費半指數漲逾4%，激勵亞股走勢，台股今天開高，但市場對人工智慧（AI）前景疑慮未消，早盤一度大漲近千點，隨後漲幅收斂，終場上漲213.78點，收在37028.17點。三大法人買超台股219.96億元，其中，外資終結連6賣，買超249.07億元。
-
-新台幣兌美元今天以33.11元開盤，在消化外資上週五賣股後的匯出需求下，匯價迅速走弱，最低探至33.145元，創近2週盤中新低；隨著出口商陸續進場拋匯，加上午後外資轉為匯入，新台幣匯價反轉走揚，收盤收在今天最高。
-
-外匯交易員表示，雖然外資今天轉為買超，但買盤能否延續仍待觀察，目前新台幣貶至33.1元價位，較能吸引出口商進場拋匯，至於央行的態度，「上週已經放手收盤破33元，接下來可以觀察33.2元關卡」。
-
-外匯交易員指出，全球迎來超級央行週，台灣央行也將於17日召開第4季理監事會議，市場觀望氣氛濃厚；近期國際美元仍維持強勢，新台幣估偏弱震盪，短線匯價為32.9元至33.2元。
-
-根據央行統計，美元指數上漲0.33%，主要亞幣走勢分歧，韓元升值0.26%、新台幣升0.17%；日圓貶0.26%、新加坡幣貶0.13%、人民幣貶0.12%。（編輯：楊蘭軒）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美元指數、人工智慧、新台幣兌美元、貶值、台股、匯市、美股、升值、外資、台灣央行
-
-
----
-### 超秦：餐飲缺工帶動雞肉分切商機　有助提升毛利
-
-*2026-12-14 18:21｜更新：2026-12-14 18:36｜何秀玲*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmky_0_C20261214000089.jpg?w=1200&ssl=1&quality=75" alt="家禽電宰業者超秦企業預計明年1月上旬掛牌上市，14日舉行媒體交流會。圖為超秦董事長卓靖倫。中央社記者何秀玲攝 115年12月14日"></div><p align="center"><em>家禽電宰業者超秦企業預計明年1月上旬掛牌上市，14日舉行媒體交流會。圖為超秦董事長卓靖倫。中央社記者何秀玲攝 115年12月14日</em></p>
-
-（中央社記者 何秀玲 台北14日電）家禽電宰業者超秦企業預計明年1月上旬掛牌上市，董事長卓靖倫表示，受惠餐飲業缺工，明年營運成長動能來自屠宰量增加及雞肉精細分切需求升溫，精細分切雞肉可增加毛利，有望帶動明年營運較今年成長。
-
-超秦今天舉行媒體交流會，超秦表示，目前占國內白肉雞市場供應量約7%，未來以每年增加100萬隻屠宰量為目標，帶動營收成長。
-
-觀察明年雞肉市場供需，卓靖倫指出，今年上半年國內白肉雞供給量大增，影響雞肉價格；第3季供給增幅放緩，第4季進入傳統消費旺季，目前市場供需相對穩定，預期明年上半年雞肉供給及價格將相對平穩。
-
-在產品布局方面，卓靖倫表示，隨消費者購物習慣改變，採買生鮮食品逐漸轉往超市及量販店，將增加精細分切及小包裝雞肉產品，滿足家庭適量採購需求。
-
-此外，外食人口增加，加上連鎖餐飲業面臨缺工，帶動雞肉精細分切商機。卓靖倫指出，過去電宰場多將白肉雞分切為雞胸、雞腿及雞翅等大塊肉品；如今餐飲業者為節省人力，要求供應商將雞胸肉切丁、雞翅分段，甚至指定里肌肉的重量及尺寸。
-
-卓靖倫表示，過去業者考量人力成本，雞肉「以前越切越虧錢，現在人力缺乏，越切越賺錢」，透過設備自動化提升生產效率，精細分切每公斤可增加4至10元毛利，將是明年成長動能之一。
-
-超秦加工營收占比，從2023年的9.54%提高至今年前3季的18.12%，明年預估達20%；超秦主管指出，加工產品毛利優於一般白肉雞，但興建大型加工廠須投入金額高昂，現階段以委外代工為主，依客戶需求開發產品，降低庫存風險。
-
-餐飲布局方面，超秦今年推出自有品牌烤雞，規劃5家門市，明年預計再開2至5家店，以桃園地區為主，優先考量交通樞紐周邊據點。
-
-超秦今年第3季營收11.42億元，年增12.31%，歸屬於母公司淨利為8244萬元，年增93.79%，每股盈餘1.37元；前3季營收31.07億元，年增5.79%，歸屬於母公司淨利為1.34億元，年減10.05%，每股盈餘2.23元。（編輯：張良知）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：毛利、卓靖倫
-
-
----
 ### AI和半導體股漲勢帶動　日股收高日經漲逾千點
 
 *2026-12-14 14:48｜更新：2026-12-14 15:02｜劉淑琴*
 
 AI和半導體股漲勢帶動 日股收高日經漲逾千點
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260618/2000x1333_wmky_40645686010069_202602220042000000.jpg?w=1200&ssl=1&quality=75" alt="圖為位於東京都中央區日本橋兜町的東京證券交易所。（中央社檔案照片）"></div><p align="center"><em>圖為位於東京都中央區日本橋兜町的東京證券交易所。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260618%2F2000x1333_wmky_40645686010069_202602220042000000.jpg&q=75" alt="圖為位於東京都中央區日本橋兜町的東京證券交易所。（中央社檔案照片）"></div><p align="center"><em>圖為位於東京都中央區日本橋兜町的東京證券交易所。（中央社檔案照片）</em></p>
 
 （中央社東京14日綜合外電報導）日本股市今天在人工智慧（AI)和半導體類股反彈漲勢帶動下收高，其中日經指數收盤漲逾千點。
 
@@ -1920,7 +1948,7 @@ AI和半導體股漲勢帶動 日股收高日經漲逾千點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1956,7 +1984,7 @@ AI和半導體股漲勢帶動 日股收高日經漲逾千點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1967,89 +1995,3 @@ AI和半導體股漲勢帶動 日股收高日經漲逾千點
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國聯邦準備理事會、人工智慧、首爾、東京
-
-
----
-### 台股收漲逾200點　投顧：呈弱勢反彈、市場追價意願低
-
-*2026-12-14 15:13｜江明晏*
-
-（中央社記者 江明晏 台北14日電）美股反彈激勵，台股今天開高，但AI前景不明，早盤漲近千點後收斂，終場上漲213.78點，收在37028.17點，櫃買指數翻黑，終場跌逾1%；台積電、鴻海收紅，資安族群走勢搶眼。投顧分析，台股今天呈弱勢反彈，市場追價意願仍低。
-
-美股上週五勁揚，費半指數漲逾4%，激勵亞股走勢，日、韓股均漲超過1%；台股今天以37321點開高，早盤攻上37811點附近，漲近千點，不過隨後漲勢收斂，回測37000點關卡。
-
-加權指數終場收在37028.17點，上漲213.78點，漲幅0.58%，成交值新台幣6153.7億元，電子指數漲1%，金融指數跌0.01%；代表中小型股的櫃買OTC指數跌1.28%。
-
-權值股漲跌互見，台積電撐盤，終場上漲40元，收2050元，漲幅1.99%，鴻海漲1.46%；聯發科下跌1%、台達電下跌1.57%，國巨下跌逾2%。
-
-觀察AI指標股走勢，南亞收盤重挫逾9%，南亞科、南電跌逾5%。PCB股漲跌互見，欣興、台光電收紅；臻鼎-KY跌逾7.5%，華通以跌停183.5元作收。
-
-AI快速發展使全球資安風險升級，各國政府也持續強化包含身分管理、後量子密碼（PQC）等布局，資安股今天走勢搶眼，中華資安、資通、訊連、叡揚、東捷資訊、普鴻，分別以457.5元、83.6元、62.9元、126.5元、58.1元、186元同步收漲停。
-
-受惠油價走低，航空股高飛，華航漲7.51%、虎航漲8.5%，長榮航漲逾5%，星宇航空漲逾3%。
-
-高價股漲跌互見，股王信驊漲2.8%，健策漲逾6%，世芯-KY漲逾7%，力旺收漲停3400元，智邦漲近8%，致茂跌破千元，台股收盤退守31檔千金股。
-
-兆豐國際投顧副總經理黃國偉接受中央社記者訪問表示，台股今天呈現弱勢反彈，儘管盤中一度上漲近千點，但隨漲勢逐步收斂，顯示市場追價意願仍低；由於上週大跌留下長黑K棒，投資人對後市仍偏保守，反彈過程中賣壓持續出籠，市場觀望氣氛濃厚。
-
-黃國偉指出，本週三台指期將結算，不過外資接著進入耶誕假期，預期賣壓有機會減輕，盤勢可望轉由內資主導年終作帳行情。近期AI相關利空已逐步反映，但GPU出貨成長放緩的趨勢已逐漸確立，加上AI基礎建設業者Nscale接連傳出融資及投資計畫受阻，進一步加深市場疑慮。
-
-他分析，AI產業基本面並未出現根本性改變，但明年業績究竟會下修多少，目前仍存在高度不確定性，市場尚未確認利空是否出盡，因此買盤態度相對保守；不過，考量近期融資已大幅減少，籌碼經過一定程度沉澱，台股再度大幅下跌的機率不高。
-
-展望年底行情，黃國偉預估，台股將以區間震盪為主，並在過程中醞釀反彈，指數高點有機會上看4萬2000點。不過，關鍵仍在明年1月初外資歸隊後，能否重新回到買方、帶動指數站穩高檔，若外資歸隊後仍持續賣超，代表市場信心尚未恢復，明年台股行情恐須審慎看待。（編輯：林家嫻）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：費半指數、黃國偉、台積電、台股
-
-
----
-### 掩護性買權ETF成新顯學　統一台股千里馬1/4開募
-
-*2026-12-14 15:07｜曾仁凱*
-
-（中央社記者 曾仁凱 台北14日電）台股近期震盪加劇，主動選股搭配掩護性買權（Covered Call）的ETF產品，可增加操作靈活性，並且透過賣出買權收取權利金，做為每月配息重要來源，成為市場熱門新顯學，除了近期熱度快速竄升的主動中信台灣收益成長（00406A），統一投信今天也宣布推出統一台股千里馬主動式ETF（00428A），將於2027年1月4日開始募集，發行價每股新台幣10元。
-
-統一投信總經理董永寬今天表示，AI故事還沒走完，但相關概念股經過連續大漲，現在碰到一些變數有待釐清，預料2027年是台股的調整年，AI產業可能經歷大吃小、強併弱等整理階段，相關企業也會面臨更加激烈的競爭市場，市場速度會稍微放慢一些。
-
-董永寬強調，在新興科技發展的過程中，市場難免出現一些泡沫，稍微消消風不是壞事，AI產業的長期發展趨勢沒有改變，台灣仍是受惠者。
-
-統一投信今天宣布推出全新ETF 00428A，除了主動選股，精選優質大型股，最大特色是搭配「掩護性買權」等選擇權交易策略，提升資金運用效率，並增加多元收益來源。
-
-統一投信旗下擁有主動統一台股增長（00981A）、主動統一升級50（00403A）等熱門主動式台股ETF，今年上半年曾掀起主動式ETF投資熱潮，此次再度出手，格外受到業界關注。
-
-統一投信多元資產專戶管理部副總經理章錦正補充說明，搭配選擇權的ETF產品在國外行之有年。相較於目前台股ETF主要是現股操作，搭配選擇權，在市場波動的時候可增加操作靈活性，另外台灣投資人喜歡配息，過去配息來源主要來自成分股的股息，以及資本利得，而選擇權賣出買權可收取權利金，增加配息的重要來源，00428A將採取月配息機制。
-
-搭配掩護性買權的ETF產品，成為近期市場熱門的新顯學，今年6月剛掛牌的中信00406A，短短半年已衝進台股ETF規模排行榜前10名，根據證交所統計，00406A最新資產規模為1729億元。（編輯：張均懋）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：統一投信、AI

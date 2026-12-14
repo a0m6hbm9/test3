@@ -126,52 +126,6 @@
 
 
 ---
-### Penduduk mahu Leonard lebih dekat dengan rakyat
-
-*2026-12-13 12:42｜Asmah Adenan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-52-1.jpg&q=75"></div>
-
-SRI AMAN, 13 Dis: Kemenangan tipis Ahli Dewan Undangan Negeri (ADUN) N.32 Simanggang, Leonard Libau Anol pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 semalam disifatkan sebagai peluang untuk beliau membuktikan kemampuan serta menunaikan janji kepada penduduk setempat.
-
-Pesara polis, Rahmat Mohamad Pakir, yang juga penduduk Kampung Muhibbah berkata, walaupun kemenangan Leonard dengan majoriti tipis, keputusan itu tetap memberi ruang kepada wakil rakyat baharu berkenaan untuk membuktikan keupayaannya membawa pembaharuan dan meneruskan pembangunan di kawasan Simanggang.
-
-Menurutnya, jumlah majoriti yang diperoleh bukan perkara utama, sebaliknya keupayaan Leonard melaksanakan tanggungjawab serta menyelesaikan perkara yang masih belum dapat direalisasikan oleh wakil rakyat terdahulu.
-
-“Berapa undi yang dia dapat tidaklah menjadi masalah kerana perkara itu boleh diperbaiki melalui pembaharuan terhadap perkara lama yang terbengkalai dan ada juga yang tidak sempat dilakukan oleh calon terdahulu.
-
-“Ini merupakan satu peluang yang diberikan kepada calon baharu untuk membuktikan legasi yang akan dilakukannya,” katanya kepada TVS.
-
-Rahmat berkata, penduduk khususnya di kawasan N.32 Simanggang berharap pembangunan yang dirancang dapat diteruskan bagi meningkatkan kemajuan kawasan itu, sekali gus memberi manfaat kepada masyarakat setempat.
-
-Rahmat turut mengingatkan penduduk supaya tidak terlalu awal membuat penilaian negatif terhadap kepimpinan baharu, sebaliknya memberikan ruang kepada Leonard untuk melaksanakan tanggungjawab yang diamanahkan.
-
-Katanya, pembangunan bukan sesuatu yang boleh dilaksanakan dalam tempoh singkat kerana memerlukan perancangan teliti, penyelarasan peruntukan serta proses pelaksanaan yang mengambil masa.
-
-“Sebagai rakyat atau warga, kita perlu bersabar menunggu pembangunan disiapkan. Sesuatu pembangunan bukan perkara yang boleh dilakukan dengan mudah dan cepat kerana ia memerlukan perancangan serta peruntukan yang perlu diselaraskan,” katanya.
-
-Sementara itu, bagi pesara kerajaan, Nurul Halim Mohamad Wasli berkata, kemenangan dengan majoriti tipis sebanyak 135 undi itu membuktikan masih terdapat ruang untuk memperkukuh keyakinan penduduk terhadap kepimpinan GPS di Simanggang.
-
-Halim mengakui tidak menjangkakan Leonard mampu memenangi kerusi berkenaan berikutan persaingan sengit dengan calon Bebas, Wilson Entebang.
-
-“Pada mulanya, saya sendiri tidak menduga calon GPS, Encik Leonard akan menang kerana persaingan dengan Wilson amat sengit.
-
-“Namun, alhamdulillah dan syukur kerana penduduk di sini masih memberikan kepercayaan kepada GPS, khususnya kepada Premier Sarawak serta calon yang dipilih untuk meneruskan agenda pembangunan di kawasan ini,” katanya.
-
-Menurutnya, antara perkara yang diharapkan dapat diberikan perhatian oleh wakil rakyat baharu itu ialah menaik taraf kemudahan jalan raya, khususnya memperluaskan jalan serta meningkatkan sistem perparitan bagi memastikan keselesaan dan keselamatan pengguna.
-
-Selain itu, Halim berharap komitmen Leonard dalam memperkukuh sektor pendidikan dan membuka lebih banyak peluang ekonomi serta pekerjaan kepada penduduk setempat dapat direalisasikan termasuk projek pembangunan yang telah dirancang dan diluluskan menerusi inisiatif Projek Transformasi Luar Bandar (RTP) bagi tahun 2027 dapat diteruskan, khususnya projek yang memberi manfaat kepada penduduk Kampung Muhibbah.
-
-Halim turut menyuarakan harapan agar cadangan pembinaan jalan pintas dari kawasan Hospital Sri Aman ke kawasan berhampiran SMK Sri Aman diberikan perhatian bagi melancarkan pergerakan trafik serta mengurangkan kesesakan di kawasan berkenaan.
-
-Dalam pada itu, Halim berpandangan kemenangan tipis tersebut perlu dijadikan peringatan kepada Leonard supaya lebih mendekati masyarakat dan meningkatkan kehadiran dalam program serta aktiviti bersama penduduk.
-
-Katanya, hubungan rapat antara wakil rakyat dengan masyarakat penting bagi membina kepercayaan serta memastikan setiap permasalahan penduduk dapat diketahui dan diberikan perhatian sewajarnya.
-
-Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32 Simanggang dengan memperoleh 5,881 undi, menewaskan calon Bebas Wilson Entebang yang meraih 5,746 undi, manakala calon Parti Bumi Kenyalang (PBK), Peli Aron memperoleh 62 undi. – TVS
-
-
----
 ### Kebakaran panel solar surau berjaya dipadamkan penduduk
 
 *2026-12-13 13:58｜TVS*
@@ -191,42 +145,6 @@ Kebakaran bagaimanapun berjaya dipadamkan penduduk menggunakan dua unit alat pem
 Pasukan bomba kemudian menjalankan pemeriksaan bagi memastikan keadaan selamat serta tiada tanda-tanda kebakaran berulang.
 
 Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 petang.-TVS
-
-
----
-### Pembangunan belia Murum perlu seiring penglibatan anak muda
-
-*2026-12-13 12:37｜Atikah Norman*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-27.jpg&q=75"></div>
-
-MURUM, 13 Dis: Pembangunan golongan belia di kawasan Dewan Undangan Negeri (DUN) N.66 Murum perlu terus diperkasa menerusi program kesukanan dan pendidikan, seiring penglibatan aktif anak muda dalam pembangunan komuniti setempat.
-
-Wakil belia Uma Baha di Sungai Asap, Lidong Adan berkata, pelbagai inisiatif yang dilaksanakan oleh Ahli Dewan Undangan Negeri (ADUN) N.66 Murum, Kennedy Chukpai Ugon sepanjang tempoh perkhidmatannya telah membuka ruang kepada golongan muda untuk melibatkan diri dalam aktiviti pembangunan komuniti.
-
-“Pembangunan belia di kawasan Sungai Asap ini banyak sebenarnya untuk disebut satu per satu jadi saya bagi dua contoh dari segi kesukanan, beliau menganjurkan aktiviti sukan sehingga ke kawasan pedalaman, tidak kira jauh atau dekat.
-
-“Begitu juga dari segi pendidikan apabila terdapat sekolah yang dibaik pulih dan kemudahan baharu yang dibina untuk belia di Sungai Asap,” katanya kepada TVS hari ini.
-
-Jelas beliau, contoh-contoh tersebut sekali gus menepis tanggapan negatif terhadap ADUN N.66 Murum itu, di samping meluahkan rasa terharu apabila mengetahui Kennedy bakal memikul tanggungjawab itu untuk penggal ketiga.
-
-Menurutnya, hasil mesyuarat belia semalam menyaksikan mereka memperkukuh sokongan dan terus bersatu di belakang kepimpinan Kennedy pada masa akan datang.
-
-Sementara itu, Ketua Pemuda Parti Pesaka Bumiputera Bersatu (PBB) N.66 Murum merangkap Exco Pemuda PBB Negeri Sarawak, Balang Ellision Duren menggesa golongan muda agar lebih aktif mengambil bahagian dalam proses pembangunan kawasan sendiri, termasuk menunaikan tanggungjawab sebagai pengundi.
-
-“Harapan saya supaya selepas ini pemuda ataupun belia di kawasan Murum, jangan jadi penonton atau pemerhati kepada pembangunan kawasan sendiri.
-
-“Apabila tiba masa mengundi, turunlah beramai-ramai dan tunaikan tanggungjawab sebagai pengundi kerana belia juga berhak bersuara, jadi saya harap pada pilihan raya akan datang, lebih ramai yang akan menunaikan tanggungjawab berkenaan,” katanya.
-
-Terdahulu, Pegawai Pengurus Pilihan Raya DUN Murum, Robert Liman Deli melaporkan bahawa penyertaan pengundi muda tahun ini agak rendah di beberapa kawasan termasuk Sungai Asap dan Long Urun.
-
-Mengulas berkenaan pembangunan belia, Balang turut berkata, pelbagai program yang dilaksanakan menerusi Pusat Khidmat Wakil Rakyat, khususnya dalam bidang sukan, menjadi antara platform untuk merapatkan hubungan antara pemimpin dan golongan muda.
-
-Antaranya termasuk penubuhan Kelab Belia Asap Koyan (KBAK) yang menjadi saluran kepada penganjuran pertandingan serta aktiviti kesukanan dalam kalangan belia setempat.
-
-Kedua-dua wakil belia itu berharap lebih banyak peluang dapat disediakan bagi mengembangkan potensi anak muda, selain menggalakkan mereka memainkan peranan lebih aktif dalam pembangunan Murum.
-
-Semalam, Kennedy Chukpai Ugon disahkan kekal di DUN N.66 Murum buat penggal ketiga pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 dengan memperoleh 7,019 undi dengan majoriti 4,034 undi. – TVS
 
 
 ---
@@ -260,37 +178,107 @@ Kemenangan berkenaan menyaksikan Abdul Rahman terus mengekalkan mandat sebagai w
 
 
 ---
-### Papar bakal miliki kompleks sukan di Kampung Beringis
+### Hospital Adventist Pulau Pinang lancar Robot Pembedahan Toumai pertama di Malaysia
 
-*2026-12-13 12:49｜TVS*
+*2026-12-13 14:27｜更新：2026-12-13 14:28｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-26-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-54-1.jpg&q=75"></div>
 
-PAPAR, 13 Dis: Pengumuman peruntukan bagi pembinaan sebuah kompleks sukan di Parlimen Papar oleh Perdana Menteri Datuk Seri Anwar Ibrahim memenuhi aspirasi penduduk yang sekian lama mengharapkan kemudahan sukan bertaraf kompleks di daerah itu.
+GEORGE TOWN, 13 Dis : Hospital Adventist Pulau Pinang (PAH) hari ini melancarkan Robot Pembedahan Endoskopik Toumai yang pertama di negara ini, sekali gus menandakan pencapaian baharu dalam pembedahan invasif minimum serta memperluas akses kepada perkhidmatan penjagaan kesihatan khusus di wilayah utara.
 
-Ahli Parlimen Papar, Datuk Armizan Mohd Ali berkata, bagi merealisasikan projek berkenaan, kerajaan negeri sudah mengenal pasti tanah seluas 50 ekar di Kampung Beringis, Papar sebagai lokasi cadangan pembinaan kompleks sukan itu.
+Presiden dan Ketua Pegawai Eksekutif PAH Albin Phua berkata sistem robotik yang dibangunkan oleh MicroPort MedBot itu membolehkan pakar bedah melakukan prosedur kompleks dengan lebih tepat menerusi insisi kecil, termasuk pada bahagian tubuh yang sensitif atau sukar dicapai.
 
-Katanya, keperluan terhadap kemudahan berkenaan amat penting memandangkan Papar masih belum mempunyai kompleks sukan seperti yang terdapat di beberapa daerah lain termasuk Penampang dan Beaufort.
+“Toumai menandakan lembaran baharu bagi PAH dengan memperkenalkan bantuan robotik dalam pembedahan invasif minimum. Menerusi Toumai, pakar bedah kami dapat melakukan pembedahan dengan paparan tiga dimensi yang jelas serta kawalan yang tepat terhadap setiap instrumen.
 
-“Pembinaan kompleks sukan itu bukan sahaja akan memberi manfaat kepada masyarakat setempat, malah turut menyediakan kemudahan sukan dan rekreasi kepada golongan pelajar di institusi pendidikan sekitar daerah berkenaan.
+“Bagi kebanyakan pesakit, pendekatan ini dapat mengurangkan ketidakselesaan dan menjadikan tempoh pemulihan lebih singkat,” katanya dalam ucapan pada majlis pelancaran yang diadakan bersempena majlis makan malam sambutan ulang tahun ke-102 hospital itu di sini malam ini.
 
-“Saya amat berterima kasih kerana ini merupakan aspirasi daripada warga Papar sejak sekian lama untuk kegunaan masyarakat setempat termasuk anak-anak yang sedang belajar di institusi pendidikan,” katanya.
+Phua berkata Toumai bukanlah sistem autonomi kerana pakar bedah kekal mempunyai kawalan sepenuhnya sepanjang setiap prosedur, dengan teknologi robotik itu meningkatkan keupayaan mereka dan bukannya menggantikan kepakaran sedia ada.
 
-Beliau berkata demikian pada sidang media selepas Majlis Perasmian Penutupan Program Yakin Madani di Dewan Masyarakat Papar, di sini, pada Ahad.
+Beliau berkata pakar bedah hospital itu telah menggunakan teknologi berkenaan sejak Ogos dalam pelbagai bidang kepakaran, termasuk urologi, ginekologi dan pembedahan am.
 
-Armizan berkata, beliau akan mengadakan tindakan susulan dengan Kementerian Belia dan Sukan Malaysia (KBS) serta Kementerian Ekonomi Negeri Sabah bagi mempercepatkan proses merealisasikan projek berkenaan.
+Phua berkata pembedahan itu bukanlah sesuatu yang baharu bagi PAH apabila pakar bedah ortopediknya telah melaksanakan lebih 190 prosedur penggantian lutut dan pinggul berbantukan robot sejak Disember 2024.
 
-Katanya, keutamaan pada peringkat awal adalah mendapatkan kelulusan berkaitan tanah dan melaksanakan kerja-kerja persediaan supaya proses awal pembangunan dapat dimulakan pada tahun hadapan.
+Beliau berkata hospital itu mencatatkan jumlah prosedur penggantian sendi berbantukan robot tertinggi di wilayah utara Malaysia.
 
-“Selepas itu, kerajaan akan meneliti anggaran kos pembinaan sebelum meneruskan proses perolehan dan pelaksanaan kerja-kerja fizikal infrastruktur kompleks sukan berkenaan,” katanya.
+“Menjadi hospital pertama di Malaysia yang memperkenalkan Robot Pembedahan Endoskopik Toumai merupakan satu penghormatan, namun perkara itu bukanlah matlamat utama kami.
 
-Sementara itu, mengulas mengenai penambahan bayaran insentif penguat kuasa kepada RM300 sebulan berkuat kuasa Januari depan, Armizan berkata, ia adalah pengiktirafan kepada komitmen lebih anggota penguatkuasa KPDN.
+“Kami berhasrat memastikan pesakit di Pulau Pinang dan wilayah utara mendapat akses kepada pembedahan canggih yang bersifat invasif minimum tanpa perlu mendapatkan rawatan jauh dari tempat tinggal, selain memastikan mereka yang datang mendapatkan rawatan dari seluruh wilayah ini menerima perkhidmatan penjagaan kesihatan pada tahap tertinggi,” katanya.
 
-Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab melaksanakan pelbagai tugas penguatkuasaan bagi memastikan pematuhan undang-undang serta melindungi kepentingan pengguna dan rakyat.
+Phua berkata pelaburan dalam Toumai merupakan sebahagian daripada komitmen menyeluruh hospital itu untuk memajukan perkhidmatan perubatan.
 
-“Bagi pihak Warga KPDN khususnya bahagian penguatkuasa merakamkan ucapan setinggi-tinggi penghargaan dan terima kasih kepada Perdana Menteri, Kerajaan Persekutuan dan Kementerian Kewangan atas persetujuan untuk menaikkan kadar elaun penguatkuasa.
+Beliau berkata PAH akan terus melabur dalam kemudahan, teknologi dan modal insan bagi memperkukuh keupayaan klinikal serta menyediakan perkhidmatan penjagaan kesihatan yang canggih dan khusus.
 
-“KPDN ketika ini mempunyai hampir 2,500 anggota penguatkuasa dan ia merupakan satu bentuk pengiktirafan kepada komitmen tinggi dalam melaksanakan tanggungjawab mereka,” katanya. -TVS
+Sementara itu, Pengerusi Jawatankuasa Belia, Sukan dan Kesihatan Pulau Pinang Daniel Gooi Zi Sen yang mewakili Ketua Menteri Chow Kon Yeow berkata pelaburan dalam teknologi perubatan canggih seperti Toumai akan terus memperkukuh kedudukan Pulau Pinang sebagai destinasi penjagaan kesihatan berkualiti.
+
+Beliau berkata 16 hospital swasta yang menyertai Pusat Pelancongan Perubatan Pulau Pinang merawat lebih 527,000 pesakit antarabangsa pada 2025, meningkat hampir 26 peratus berbanding tahun sebelumnya, manakala Pulau Pinang menyumbang kira-kira 45 peratus daripada pendapatan pelancongan perubatan Malaysia.
+
+Gooi berkata Pulau Pinang turut menjadi pemain penting dalam industri teknologi perubatan global apabila berjaya menarik pelaburan teknologi perubatan yang diluluskan berjumlah RM2.3 bilion menerusi 40 projek dari 2021 hingga suku pertama 2026, sekali gus mewujudkan hampir 4,500 peluang pekerjaan.
+
+“Lebih penting lagi, kemajuan ini membolehkan pesakit di Pulau Pinang dan wilayah utara menikmati pilihan rawatan yang lebih luas tanpa perlu mendapatkan rawatan jauh dari tempat tinggal mereka,” katanya. -TVS
+
+
+---
+### Isu gaji fokus Kementerian Ekonomi pada 2027, tangani perangkap pendapatan sederhana
+
+*2026-12-13 13:46｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FFW1551056_JB06_15032026_JUALAN_RAHMAH-scaled-e1776161843272.jpg&q=75"></div>
+
+KUALA LUMPUR, 13 Dis: Isu gaji akan menjadi antara fokus Kementerian Ekonomi pada 2027 dalam usaha menangani perangkap pendapatan sederhana, termasuk memastikan pendapatan pekerja lebih setimpal dengan kos sara hidup dan produktiviti.
+
+Menteri Ekonomi Akmal Nasrullah Mohd Nasir berkata pandangan golongan muda, khususnya mahasiswa dan siswazah yang bakal memasuki pasaran pekerjaan, perlu diberi perhatian dalam merangka pendekatan menangani isu berkenaan.
+
+Beliau berkata pandangan kumpulan itu penting bagi memastikan dasar berkaitan gaji tidak hanya berlandaskan perspektif pembuat dasar, sebaliknya turut mengambil kira realiti serta cabaran yang bakal dihadapi pencari kerja.
+
+“Pada 2026, tumpuan saya adalah kepada pelaksanaan dasar-dasar sedia ada di peringkat kerajaan, khususnya Kementerian Ekonomi, namun apabila kita bercakap mengenai isu gaji, graduan dan golongan yang bakal memasuki alam pekerjaan merupakan antara pihak berkepentingan utama.
+
+“Jadi, pandangan mereka perlu diambil kira dan tidak hanya bergantung kepada perspektif pembuat dasar. Kita mahu memastikan pandangan serta desakan mahasiswa ini turut diarusperdanakan melalui persefahaman yang dibina,” katanya.
+
+Akmal Nasrullah berkata demikian kepada pemberita selepas menghadiri Kongres Mahasiswa: Resolusi Gaji Anak Muda 2027 anjuran Persatuan Mahasiswa Ekonomi Universiti Malaya (PEKUMA) di Universiti Malaya di sini hari ini.
+
+Kongres itu turut mengemukakan beberapa resolusi berkaitan isu gaji, antaranya memastikan kadar upah memenuhi keperluan kos sara hidup golongan muda, menangani masalah guna tenaga tidak penuh serta meningkatkan pulangan pampasan kepada pekerja.
+
+Resolusi berkenaan turut mencadangkan ketelusan dalam tawaran gaji oleh majikan bagi membolehkan calon pekerja mengetahui kadar bayaran yang ditawarkan lebih awal dan mempunyai ruang untuk berunding.
+
+Mengulas cadangan itu, Akmal Nasrullah berkata pendekatan mewajibkan majikan mendedahkan tawaran gaji kepada calon pekerja seperti dilaksanakan di beberapa negara maju masih memerlukan penelitian berdasarkan fakta dan kajian sebelum sebarang langkah lanjut dipertimbangkan.
+
+Beliau berkata usaha memperbaiki struktur gaji negara juga tidak boleh bergantung kepada pembuat dasar semata-mata, sebaliknya memerlukan kerjasama serta penerimaan pihak industri, pekerja dan ahli akademik.
+
+“Perubahan struktur itu bukan semata-mata daripada tindakan atau penguatkuasaan kerajaan, tetapi turut memerlukan penerimaan pihak industri, golongan pekerja dan kumpulan akademik supaya pendekatan yang diambil memberi kesan lebih meluas,” katanya.
+
+Beliau berkata kerajaan juga sedang mempergiat usaha menerusi pelaksanaan dasar gaji progresif yang menunjukkan penerimaan tinggi dalam kalangan pihak yang menyertainya, namun semakan akan dilakukan bagi menilai kelangsungan program itu selepas 2027. -TVS
+
+
+---
+### MARA terus perkasa peranan pendidikan sebagai mobiliti sosial bumiputera - Ahmad Zahid
+
+*2026-12-13 13:53｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2FPIXX2026-RK-2026-09-22T124855.578.png&q=75"></div>
+
+GERIK, 13 Dis : Sektor pendidikan kekal tunjang utama Majlis Amanah Rakyat (MARA) dalam melaksanakan agenda mobiliti sosial sebagai pusat pendidikan bumiputera sejak enam dekad lepas, kata Timbalan Perdana Menteri Datuk Seri Dr Ahmad Zahid Hamidi.
+
+Beliau yang juga Menteri Kemajuan Desa dan Wilayah berkata agenda berkenaan terus diperkukuh bagi membantu anak bumiputera meningkatkan taraf hidup serta meneroka peluang dalam bidang profesional.
+
+“Tentunya apabila MARA telah dapat memperkembang luaskan enam sektor yang jelas, tetapi tunjang kepada program MARA bukan hanya dalam soal keusahawanan, bukan hanya dalam soal mewujudkan profesional, bukan juga dalam pelbagai bidang yang lain, tetapi tonggaknya ialah pendidikan.
+
+“Apabila pendidikan dijadikan sebagai asas kepada pewujudan mobiliti sosial, ini memperlihatkan MARA tidak pernah salah langkah dalam menterjemah mobiliti sosial. Alhamdulillah, saya ucapkan tahniah kepada MARA,” katanya ketika berucap pada Majlis Pelancaran Pembangunan Kolej MARA Gerik di sini hari ini.
+
+Turut hadir, Menteri Besar Perak Datuk Seri Saarani Mohamad dan Pengerusi MARA Datuk Dr Asyraf Wajdi Dusuki.
+
+Ahmad Zahid berkata institusi itu yang bermula sebagai sebuah organisasi kecil kira-kira 60 tahun lepas kini memiliki aset bernilai RM23 bilion, sekali gus berkembang sebagai institusi yang berperanan memperkasakan pendidikan dan sosioekonomi bumiputera serta merapatkan jurang pembangunan kumpulan masyarakat lain di negara ini.
+
+Selain itu, beliau berkata MARA terus memperkukuh sektor pendidikan menerusi institusi seperti UniKL dan Kolej Polytech MARA (KPTM), manakala Kolej MARA Gerik berperanan sebagai institusi feeder school dan feeder college bagi membuka laluan kepada anak bumiputera melanjutkan pengajian serta menceburi bidang profesional.
+
+“Dan insya-Allah untuk 31 tahun mendatang apabila kita berada di fajar 100 tahun kemerdekaan negara kita ketika itu, MARA akan muncul sebagai organisasi kerajaan yang bertonggakkan anak bangsa.
+
+“Menjadi agensi barisan paling hadapan bagi menterjemahkan tasawur, vision atau wawasan untuk anak bangsa kita tanpa berhasrat untuk menepikan bangsa, agama, budaya dan bahasa orang lain kerana kita lihat jurang golongan dan kumpulan profesional dan profesionalisme ini telah dapat didekatkan,” katanya.
+
+Dalam pada itu, Ahmad Zahid berkata selain MARA yang mempunyai peranan penting dalam merealisasikan aspirasi berkenaan, Kementerian Kemajuan Desa dan Wilayah (KKDW) juga perlu terus memberi tumpuan kepada pembangunan kawasan luar bandar.
+
+Terdahulu pembangunan Kolej MARA Gerik bernilai RM160 juta di bawah Rancangan Malaysia Ke-12 (RMK12) dijangka memperluas akses pendidikan Sains, Teknologi, Kejuruteraan dan Matematik (STEM) kepada pelajar bumiputera, khususnya di kawasan luar bandar Hulu Perak dan zon utara.
+
+Projek berkenaan melibatkan pembinaan kampus di tapak seluas 11.83 hektar dengan kapasiti kemasukan sebanyak 450 pelajar. -TVS
 
 
 ---

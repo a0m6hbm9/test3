@@ -36,15 +36,13 @@
 
 *2026-12-14 16:32｜更新：2026-12-14 16:59｜Nhan Dan Online*
 
-12月14日上午，越南政府总理黎明兴在河内出席卫生部2026年工作总结暨2027年任务部署会议。会议以线上方式与全国各省市进行视频连线。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3Ds1wLUiOgsVlXj0276EuFHkO3i02eaoDnB-9VyY4dbg%2F2-91.jpg.webp&q=75"></div>
 
-2026年12月07日星期一 16:21
+2026年12月14日星期一 16:32
 
-越共中央总书记、国家主席苏林：推动'三最'竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准
 
-越共中央公安党委、越南公安部12月7日在河内隆重召开第82次全国公安会议，总结评估2026年各项公安工作情况与成效，讨论并部署2027年的重点方向、任务、目标及解决方案。越共中央总书记、国家主席苏林出席会议并发表指导性讲话。
+12月14日上午，越南政府总理黎明兴在河内出席卫生部2026年工作总结暨2027年任务部署会议。会议以线上方式与全国各省市进行视频连线。
 
 標籤：黎明兴、陶红兰、卫生部、第72号决议、电子健康手册、'黎明兴、电子健康手册'
 
@@ -58,11 +56,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1eEpyrTQa-Ad9ju0dSCZF81xBbxtNaxwtmv6BfI4oyRA%2F1-1376.jpg.webp&q=75"></div>
 
-2026年12月07日星期一 16:21
+2026年12月14日星期一 16:32
 
-越共中央总书记、国家主席苏林：推动'三最'竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准
 
-越共中央公安党委、越南公安部12月7日在河内隆重召开第82次全国公安会议，总结评估2026年各项公安工作情况与成效，讨论并部署2027年的重点方向、任务、目标及解决方案。越共中央总书记、国家主席苏林出席会议并发表指导性讲话。
+12月14日上午，越南政府总理黎明兴在河内出席卫生部2026年工作总结暨2027年任务部署会议。会议以线上方式与全国各省市进行视频连线。
 
 標籤：APEC“越南年”、多边机制、引领能力、'APEC“越南年”、引领能力'
 
@@ -182,11 +180,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1Ky_Uk6-iU1HZxNpFHU4t4pCk1RNfCdzf9gd5gFU7d6Q%2F1.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 15:36
+2026年12月12日星期六 19:02
 
-越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
+越南与保加利亚分享核电和灵活电力系统经验
 
-在出席二十国集团（G20）峰会并在美国开展双边活动期间，越共中央总书记、国家主席苏林会见了美国多家领先集团、投资基金负责人以及部分国际合作伙伴代表。
+12月11日，100多名代表出席了题为“越南—保加利亚：核电与灵活电力系统经验交流及合作机遇”的研讨会。在研讨会框架内，保加利亚国家与世界经济大学（UNWE）同越南大叻大学签署了合作谅解备忘录，为两校开展人才培养、科学研究和学术交流开辟了新机遇。
 
 標籤：越共中央总书记、国家主席苏林、2026年全球技术论坛、VinFuture、二十国集团、G20峰会、'越共中央总书记、G20峰会'
 
@@ -338,11 +336,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j2OgZJ46hUgOKiFYBviEf7%2F10121.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 10:58
+2026年12月10日星期四 12:56
 
-越南外汇和黄金市场的相关信息【图表新闻】
-
-2026年12月14日上午，越南国家银行所公布的越盾对美元的中心汇率为25704。
+2026年，兴安省坚定将经济增长目标定为11%以上，并力争在未来几年继续保持两位数增长。
 
 標籤：富国机场、安江省、2027年亚太经合组织、'富国机场、2027年亚太经合组织'
 
@@ -400,13 +396,15 @@
 
 *2026-12-14 14:03｜更新：2026-12-14 15:04｜Nhan Dan Online*
 
+第一太平戴维斯（Savills）胡志明市研究与咨询部副总监高氏清香在接受《人民报》记者采访时认为，随着一系列重点基础设施项目为迎接2027年亚太经合组织（APEC）领导人非正式会议而加快推进，富国（安江）正步入全新的发展阶段。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1cNOe9NjOdLKVipgrfwV5U4LCXELfZ9sA8qRgBRUQU1g%2Fbdspq.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 14:03
+2026年12月09日星期三 15:50
 
-2027年APEC会议前夕安江省富国房地产迎增长新机遇
+2026年前9个月全球国际游客人数增长1.3%
 
-第一太平戴维斯（Savills）胡志明市研究与咨询部副总监高氏清香在接受《人民报》记者采访时认为，随着一系列重点基础设施项目为迎接2027年亚太经合组织（APEC）领导人非正式会议而加快推进，富国（安江）正步入全新的发展阶段。
+根据联合国旅游组织（UN Tourism）最新公布的数据，尽管中东地区国际游客人数下降15%，但全球国际游客人数仍估计达12亿人次，同比增长1.3%。
 
 標籤：富国岛、建江、房地产、'富国岛、房地产'
 
@@ -436,9 +434,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULsfP7eqvRN2EGgFhto610LV6x5kih7ovekUyqF8ouvQmYv8WfiV07v7LqtzHAeiYWEs1NaQDvDBsDLfy9cFgyCrMGb6Vn4ld9ZpM9_HABLv1YysKtuxU5ZpeBUyHLFF23DQf6XrocPPfRFAVYE5TsJsD-BcYVvBbaxUjrCqt0MZCKq_mFHLVZN5lCN63annhv4jSNcWTgnS8LzGvvbRUdTpCk1RNfCdzf9gd5gFU7d6Q%2Fvna-potal-trien-lam-quoc-phong-quoc-te-viet-nam-2026-buoc-tien-ve-khoa-hoc-cong-nghe-va-nang-luc-nghien-cuu-san-xuat-trang-thiet-bi-quan-su-cua-viet.jpg.webp&q=75"></div>
 
-2026年12月11日星期五 12:04
+2026年12月14日星期一 13:56
 
-12月10日，在对阿根廷进行工作访问期间，由越南国会经济与财政委员会副主任阮友全率领的越南国会代表团与阿根廷国会议员举行工作会谈，就立法、监督及经济财政政策决策等方面交流经验，探讨深化议会关系和经贸合作。
+从英国看2027年APEC：越南知识分子的'大使'使命
+
+2027年越南将第三次担任亚太经济合作组织（APEC）会议东道主。对于海外越南人而言，这一里程碑唤起了一个既熟悉又富有意义的形象：日常生活中的“大使”。
 
 標籤：越南、国际防务展、科学技术、军事装备研发、'越南、军事装备研发'
 
@@ -452,11 +452,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo341SHYGC8qTs9Dqdi7Jr9XHkO3i02eaoDnB-9VyY4dbg%2F01-6659.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 14:03
+2026年12月09日星期三 20:55
 
-2027年APEC会议前夕安江省富国房地产迎增长新机遇
+从国际游客接待量创新高到保持市场发展势头
 
-第一太平戴维斯（Savills）胡志明市研究与咨询部副总监高氏清香在接受《人民报》记者采访时认为，随着一系列重点基础设施项目为迎接2027年亚太经合组织（APEC）领导人非正式会议而加快推进，富国（安江）正步入全新的发展阶段。
+今年前11个月，越南国际游客接待量创下历史新高，彰显了越南旅游业的吸引力和强劲的突破性增长能力。当前面临的课题是如何充分利用年底旅游旺季，实现增长目标，保持市场发展势头，为下一阶段发展注入可持续动力。
 
 標籤：广宁市、遗产资源、旅游产品、越南文化、第80-NQ/TW号决议、文化产业、'广宁市、文化产业'
 
@@ -470,11 +470,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEIRXErE73JS2OgleRz5aDccovp3sF27imNpbl8pag1wOn8FAKJemmlmE25rRH_ht0eQ7eLTZ5qgOcH71XJjh1u%2F2aoborincfyswlz2zcrj0k0liihcq2mfmdmhwyr2.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 12:14
+2026年12月07日星期一 22:13
 
-《至2035年、展望2045年文化外交战略》获批
-
-越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
+是什么让一位越南年轻设计师的作品集在米兰时装周大放异彩，又是什么让由俄山蔺草编织的手袋随受邀嘉宾登上纽约、伦敦时装周的舞台？答案就在于“文化本色”这一关键词。
 
 標籤：阮氏金德、画家、《未来之壳》、韩国圆佛教、'阮氏金德、韩国圆佛教'
 
@@ -488,11 +486,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo29-2k-l8WzLJPV5JH-yIF4J_qCQ0WvAxDacU64z4HPug%2F01-579.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 10:58
+2026年12月10日星期四 12:56
 
-越南外汇和黄金市场的相关信息【图表新闻】
-
-2026年12月14日上午，越南国家银行所公布的越盾对美元的中心汇率为25704。
+2026年，兴安省坚定将经济增长目标定为11%以上，并力争在未来几年继续保持两位数增长。
 
 標籤：同塔省、海洋经济、第23-NQ/TU号决议、'同塔省、第23-NQ/TU号决议'
 
@@ -506,11 +502,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2hOYfon-2jwQKglQtx2X1AHkO3i02eaoDnB-9VyY4dbg%2F01-8342.jpg.webp&q=75"></div>
 
-2026年12月09日星期三 20:55
+2026年12月14日星期一 14:03
 
-从国际游客接待量创新高到保持市场发展势头
+2027年APEC会议前夕安江省富国房地产迎增长新机遇
 
-今年前11个月，越南国际游客接待量创下历史新高，彰显了越南旅游业的吸引力和强劲的突破性增长能力。当前面临的课题是如何充分利用年底旅游旺季，实现增长目标，保持市场发展势头，为下一阶段发展注入可持续动力。
+第一太平戴维斯（Savills）胡志明市研究与咨询部副总监高氏清香在接受《人民报》记者采访时认为，随着一系列重点基础设施项目为迎接2027年亚太经合组织（APEC）领导人非正式会议而加快推进，富国（安江）正步入全新的发展阶段。
 
 標籤：边境旅游、老街省、旅游、对外关系、跨境旅游、'边境旅游、跨境旅游'
 
@@ -574,11 +570,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 16:39
+2026年12月10日星期四 23:56
 
-2026年越南国际防务展：合同总额较2024年激增逾2.6倍
+发挥海外越南人在保护和推广文化本色以及融入国际社会中的作用
 
-12月14日，据越南人民军总政治局宣训局消息，2026年越南国际防务展组委会表示，在展会举办期间，各参展单位共签署23份商业合同，总金额逾10.4亿美元和4492.5亿越盾，同时达成18项合作协议与合作项目。
+12月9日下午，主题为“海外越南人发挥越南文化、国家和人民形象大使作用，助力巩固民族大团结、提升国家软实力和国际声誉”的专题会议在河内国家会议中心举行。会议提出了多项举措，旨在凝聚海外越南人的力量，共同塑造越南“软实力”。
 
 標籤：广义省、IUU、黄牌、eCDT应用程序、'广义省、eCDT应用程序'
 
@@ -610,11 +606,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
 
-2026年12月13日星期日 16:02
+2026年12月12日星期六 15:53
 
-巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
+社论：积极深化多边外交，吸引国际资源助力国家发展
 
-2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
+应美国总统唐纳德·特朗普邀请，越共中央总书记、越南国家主席苏林于2026年12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
@@ -628,11 +624,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 12:14
+2026年12月08日星期二 14:17
 
-《至2035年、展望2045年文化外交战略》获批
+国际合作在顺化遗产保护工作中发挥重要作用
 
-越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
 
@@ -664,11 +660,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75"></div>
 
-2026年06月01日星期一 22:21
+2026年12月11日星期五 14:51
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
+2027年亚太经合组织标志彰显越南发展愿景【视频】
 
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -700,11 +696,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk%2F1080.jpg.avif&q=75"></div>
 
-2026年12月11日星期五 14:51
+2026年05月14日星期四 18:29
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+越南祖国阵线——凝聚民心、汇聚人民意志与力量的核心平台【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+自5月12日至13日在河内成功召开的越南祖国阵线第十一次全国代表大会（2026—2031年任期）是一次重要的政治社会事件，紧接在越共十四大成功召开以及第十六届国会和2026—2031年任期各级人民议会选举之后举行。
 
 標籤：胡志明主席陵、胡志明主席遗容、游客、'胡志明主席陵、游客'
 
@@ -718,11 +714,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci%2F1080.jpg.avif&q=75"></div>
 
-2026年12月12日星期六 21:25
+2026年11月12日星期四 09:43
 
-广治省推广旅游目的地形象 与2027APEC越南年若干活动衔接
+全新旅游产品“飞越遗产之地”将在2026年广治文化旅游周期间迎接游客
 
-对作为2027年越南国家旅游年的承办地——广治省而言，该活动不仅是一项大型文化旅游活动，更是提升其在越南旅游版图中地位、促进招商引资、拓展市场和推动经济社会发展的重要机遇。
+从11月24日起，前往广治省的游客将有机会在风芽-盖板地区体验滑翔伞项目。这是遗产地区首次推出的空中体验旅游产品，有望让游客从全新视角俯瞰风芽的山林、乡村以及风光旖旎的山河。
 
 標籤：越南、亚洲、旅游、回访、'越南、回访'
 

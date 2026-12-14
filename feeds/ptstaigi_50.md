@@ -1,12 +1,12 @@
-### 花蓮縣長選舉驗票結束 游淑貞贏張峻238票
+### 華信高雄-花蓮明年2/11停飛 運能投入離島
 
 *2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
 
-花蓮縣長選舉驗票結束 游淑貞贏張峻238票
+華信高雄-花蓮明年2/11停飛 運能投入離島
 
 html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
 
-花蓮地方法院今仔日（12/14）公佈縣長選舉重新算票的結果，無黨籍的候選人張峻，提著6萬2千5百48票，國民黨的候選人游淑貞，提著6萬2千7百86票，差238票，仝款是游淑貞選贏，結果無改變。
+華信航空高雄往回花蓮的航線，因為實在無啥人坐，已經確定明年2/11就會停飛。華信航空表示，未來會共運能投入離島航線的服務。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 
@@ -31,6 +31,30 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
 
 彰化抽查70項「手摵茶」，發現有欲九成的飲料，「內底加的糖」攏比標示的閣較濟。有營養師就提醒講，長期食傷甜，恐驚會增加大箍閣有慢性病的風險，呼籲民眾愛注意。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+
+---
+### 花蓮縣長選舉驗票結束 游淑貞贏張峻238票
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+花蓮縣長選舉驗票結束 游淑貞贏張峻238票
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+花蓮地方法院今仔日（12/14）公佈縣長選舉重新算票的結果，無黨籍的候選人張峻，提著6萬2千5百48票，國民黨的候選人游淑貞，提著6萬2千7百86票，差238票，仝款是游淑貞選贏，結果無改變。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 
@@ -79,30 +103,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
 
 今仔日（12/14）早起，臺北一台往民生社區的公車，有乘客的揹仔去予門挾牢咧，車門煞毋知影為啥物，閣拄仔好故障，連司機嘛拍袂開，尾仔是司機跳出去車外來操作開門，才總算解決。佳哉這層意外無造成乘客著傷。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-
----
-### 華信高雄-花蓮明年2/11停飛 運能投入離島
-
-*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-華信高雄-花蓮明年2/11停飛 運能投入離島
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-華信航空高雄往回花蓮的航線，因為實在無啥人坐，已經確定明年2/11就會停飛。華信航空表示，未來會共運能投入離島航線的服務。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 

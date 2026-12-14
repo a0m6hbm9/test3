@@ -1,3 +1,23 @@
+### Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan
+
+*2026-12-14 12:43*
+
+The attack was the second since the vaccination campaign kicked off. Misinformation around polio is common in rural Pakistan, where Islamist militants falsely claim the vaccine aims to sterilize Muslims.
+
+標籤：News
+
+
+---
+### Nigeria records over 15,000 conflict deaths, only Ukraine more
+
+*2026-12-14 12:25*
+
+From Islamist insurgencies to mass kidnappings, Nigeria faces several security crises at once, and has seen over 15,000 deaths from conflict this last year.
+
+標籤：News
+
+
+---
 ### Dozens feared trapped after deadly coal mine explosion in India
 
 *2026-12-14 10:06*
@@ -82,7 +102,7 @@ Paul Martin, who was one of Canada's most important finance ministers, has died 
 
 *2026-12-14 01:51*
 
-US President Donald Trump is hosting world leaders for the G20 summit in Miami. The agenda is to steer it as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.
+US President Donald Trump is hosting world leaders for the G20 summit in Miami. It's intended as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.
 
 標籤：News
 
@@ -178,16 +198,6 @@ The backing from France's Greens gives hard-left politician Jean-Luc Melenchon a
 
 
 ---
-### Trump plays down reports of possible US military action against Cuba
-
-*2026-12-13 09:19*
-
-Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses.
-
-標籤：News
-
-
----
 ### Germany news: Anti-AfD protests take place nationwide
 
 *2026-12-13 08:27*
@@ -198,11 +208,11 @@ Mass nationwide protests have taken place in response to the Saxony-Anhalt legis
 
 
 ---
-### Friedrich Merz has low expectations for Trump's G20-Summit in Miami
+### Friedrich Merz has low expectations for Trump's G20 summit in Miami
 
 *2026-12-13 07:25*
 
-The guest list and agenda for the G20 summit in Florida are sources of concern for German Chancellor Friedrich Merz. And, to top it all off, Donald Trump has again spoken out in favor of Germany's far-right AfD.
+The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his renewed support for Germany's far-right AfD concern Chancellor Friedrich Merz.
 
 標籤：Germany
 
@@ -915,16 +925,6 @@ US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that
 Looksmaxxing starts with skin care and the gym. For some young men, it ends with starvation, steroids and hitting their own faces. A researcher explains why they do it — and when it turns dangerous.
 
 標籤：Science
-
-
----
-### Germany's plans for Rwanda deportations face criticism
-
-*2026-12-02 12:49*
-
-It's only a pilot project, but Germany's plan to send asylum-seekers to deportation centers in Rwanda has already sparked strong opposition.
-
-標籤：Germany
 
 
 ---

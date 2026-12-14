@@ -4,7 +4,7 @@
 
 115學年度HBL男子組12強複賽，錦和高中首戰對上基隆商工。這場比賽不僅攸關八強門票，更上演錦和「前後任教頭」的正面交鋒，現任總教練賴運昌，帶領球隊擊敗前任教練張立杰領軍的基商，終場以89比85驚險搶下首勝，也替接下來的八強卡位戰打出氣勢。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/0NdY6HZYh2M/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0NdY6HZYh2M%2Fhqdefault.jpg&q=75"></div>
 
 115學年度HBL男子組12強複賽登場，錦和高中首戰碰上基隆商工，並以89比85收下第一場勝利。場上除了是攸關八強資格的關鍵賽事，也有一段教練傳承的故事。過去曾帶領錦和打進八強的基隆商工教練張立傑，如今帶著基商與昔日球隊正面交手，再次與前東家站上12強舞臺，心中也有不同感觸。
 
@@ -30,7 +30,7 @@
 
 HBL男子組12強複賽第一天，能仁家商就打出精彩一戰。今年面臨陣容換血的能仁，首戰就碰到上屆衛冕軍松山高中，開賽一度落後超過20分，球隊仍沒有放棄，在傷癒歸隊的葉以勒帶動下，下半場逐步追回比分，終場以69比66逆轉擊敗松山。由於今年A組強隊雲集，能仁這一勝也替接下來拚進八強拿下關鍵的優勢。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UstVIvLeeX4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUstVIvLeeX4%2Fhqdefault.jpg&q=75"></div>
 
 HBL男子組12強複賽，能仁家商面對上屆衛冕軍松山高中，以驚人韌性上演精采的逆轉勝，終場以69比66、3分的領先拿下勝利 。
 
@@ -60,7 +60,7 @@ HBL男子組12強複賽，能仁家商面對上屆衛冕軍松山高中，以驚
 
 U18富邦城市邀請賽在新北市舉行，12/14上午彰化縣代表隊首戰迎戰韓國首爾藍。彰化前半段攻守一度不順，五局上半把握滿壘機會，打下關鍵分數，拿下首勝。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/dyZWOw0mOxU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FdyZWOw0mOxU%2Fhqdefault.jpg&q=75"></div>
 
 滿壘時刻，吳哲愷敲出一壘安打，送回壘上兩名隊友，板凳席的隊友們情緒激動、替隊加油打氣，彰化再添兩分，比數來到5比2。
 
@@ -84,7 +84,7 @@ U18富邦城市邀請賽在新北市舉行，12/14上午彰化縣代表隊首戰
 
 族語傳承不只在課堂，也來自生活中的日常對話。泰雅語推青年團舉辦《linhuyan mrkyas Tayal－青年族語論壇》迴響場次，邀請六位青年以族語分享學習歷程，並從古調、部落故事到AI語料標註及Podcast等面向，交流族語傳承的多元實踐，讓族語在年輕世代的生活中持續延伸。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/KUm577dQbDg/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKUm577dQbDg%2Fhqdefault.jpg&q=75"></div>
 
 臺下觀眾專注聆聽，不時低頭做筆記，紙上除了中文，也記錄著泰雅族語羅馬拼音 。臺上則是青年以泰雅族語分享自身經驗，讓族語不只是討論的主題，更成為現場交流的語言 。這是由泰雅語推青年團、泰雅語推組織及清華大學原住民語言學習中心共同舉辦的《從族語出發，說我們的文化與未來》青年論壇迴響場 。
 
@@ -108,7 +108,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 平埔原住民族群復權歷程持續推進，相關法制化也讓族群身分認定進入新的階段。國立自然科學博物館推出《臺灣平埔原住民族復權特展》，呈現近年各地復權發展，同時舉辦2026平埔論壇，邀集族群代表、學者及民眾交流，從不同角度檢視復權後的實際需求與制度挑戰。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-rp7hTCOt24/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F-rp7hTCOt24%2Fhqdefault.jpg&q=75"></div>
 
 透過歷史文獻、影像與文化資料，帶領民眾認識平埔原住民族群的復權行動，近年逐步從地方倡議延伸至政府政策與公共參與。國立自然科學博物館透過展覽，整理各地近兩年推動過程中的發展，讓民眾從法制面認識平埔原住民族群的復權歷程 。
 
@@ -138,7 +138,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 平埔原住民族群身分法在去年（114）上路之後，相關權益如何落實，仍有不同看法。近期中部平埔族群青年聯盟質疑，政府透過行政函文及預算主決議限縮適用範圍，而原民立委伍麗華、鄭天財也分別從身分認定及立法制度提出不同主張。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Vbu_Ie64hc8/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FVbu_Ie64hc8%2Fhqdefault.jpg&q=75"></div>
 
 寫著「平埔原住民就是原住民，不應再以行政手段製造排除」，中部平埔族群青年聯盟日前發出聲明質疑，政府在平埔族群權益保障上進展有限，卻透過行政函文及預算主決議，要求各部會限縮平埔族群適用現行原住民族相關法規的範圍，形同排除族群權益保障 。
 
@@ -164,7 +164,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 花蓮壽豐鄉臺11線與花蓮大橋西側路口，12/13下午發生逆向對撞車禍，一名男子疑似路況不熟誤闖對向車道，與迎面而來的轎車正面撞上，所幸無人受傷。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/y2bga5xEmY8/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fy2bga5xEmY8%2Fhqdefault.jpg&q=75"></div>
 
 畫面中白色轎車沿路行駛，卻一路開進對向車道，下一秒直接與迎面而來的車輛正面撞上。13日下午4點半左右，花蓮壽豐鄉臺11線與花蓮大橋西側路口，兩輛白色自小客車在橋頭迎面碰撞，車頭緊緊貼在一起，引擎蓋與保險桿受損。
 
@@ -186,7 +186,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 屏東來義鄉義林村近日因遊客尋找停車位，引發溝通誤會。有民眾在網路反映，部落集會所未開放、廁所上鎖，質疑對遊客不友善。對此，義林村長隨即發文說明當晚情況，希望釐清誤解，也呼籲遊客與公部門共同維護部落環境，在尊重部落生活與觀光需求之間取得平衡。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/5obuz8PHpKM/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F5obuz8PHpKM%2Fhqdefault.jpg&q=75"></div>
 
 日前有外地遊客開車前往屏東來義鄉義林村旅遊，事後卻在社群平臺發文反映想在當地停車卻被告知未對外開放，周邊廁所也上鎖，認為對遊客不夠友善，引發網友討論 。對此，來義鄉義林村長隨即發文說明，集會所周邊平時由部落自主管理、並未對外開放；當晚發現有外地休旅車停放，上前關心詢問時雙方溝通出現落差，期間也發現男廁原本固定的鎖頭一度不見，只好先用鐵絲固定門扇 。不過考量山區天色已晚、遊客不熟路況，基於安全最後仍同意讓對方暫停一晚，隔天巡視時鎖頭也已經找回 。
 
@@ -208,7 +208,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 為了建構部落土地利用與管理制度，台東普悠瑪部落與台東縣政府合作，共同推動「Patatallu 共管計畫」，雙方經過了一整年的山林踏查與對話，日前還特別舉辦成果展，還同步發表年度紀實影片，帶領族人從歷史根源出發，一步步建立屬於自己的部落治理模式。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/olFbNsDoCX8/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FolFbNsDoCX8%2Fhqdefault.jpg&q=75"></div>
 
 展場裡一張張珍貴的歷史照片與田調紀錄，訴說著 Patatallu 南王山與普悠瑪部落相關的淵源與故事，由台東縣政府與普悠瑪部落共同舉辦地的 115 年 Patatallu 共管計畫成果展，以「『管』你什麼事？」為主題，希望透過展覽完整呈現部落組織與議事運作機制。
 
@@ -230,7 +230,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 臺灣高科技產業用電需求持續增加，企業對再生能源的需求也日益提高。隨著臺積電等企業加入RE100倡議，地熱等再生能源如何加速開發、突破技術與成本瓶頸，也成為立法院教文委員會12/14的質詢焦點。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RMyDyZV2Eog/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRMyDyZV2Eog%2Fhqdefault.jpg&q=75"></div>
 
 臺灣高科技產業持續發展，用電需求也隨之增加，如何兼顧供電穩定與能源轉型，成為政府面臨的課題 。國際再生能源倡議組織推動的RE100，號召全球企業承諾在2050年前全面使用再生能源，臺積電也是倡議成員之一 。立委伍麗華在立法院質詢時，關注地熱能源開發進度，要求國科會說明如何協助突破相關瓶頸 。
 
@@ -252,7 +252,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 立法院12/14舉行社會救助法修法方向公聽會，由於社會救助法超過十年沒有大修，各團體及學者紛紛表達立場。尤其在判定中低收入戶資格，採家戶計算方式，以及設定虛擬所得等方式，不少與會人士呼籲調整。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/cWeKuKJbbDo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcWeKuKJbbDo%2Fhqdefault.jpg&q=75"></div>
 
 社會救助法超過十年沒有大修過，12/14立法院展開修法方向公聽會。有民間團體及立委鎖定長久以來原保地以及禁伐補償被列入收入，而影響族人中低收入資格問題。
 
@@ -278,7 +278,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 這個月初開放查詢明年度教召資訊，之後網路上一片哀嚎。因為教召制度除了改為每年一召，教召天數也延長14天。但這14天不只一般民眾有疑慮，現在也有許多雇主擔心，這麼長的教召時間，薪資照給但還要重新安排相關人力，恐怕成本費用造成負擔。國防部長顧立雄12/14指出，會再研議。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Y5Ex6RAL870/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FY5Ex6RAL870%2Fhqdefault.jpg&q=75"></div>
 
 國軍教召從兩年一召改為一年一召，且集中四年完成，累計四次後就能解除教召編管。只不過教召一次就是14天，引起各界討論。
 

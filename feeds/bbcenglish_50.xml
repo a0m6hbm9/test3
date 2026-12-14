@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-14T11:24:24+00:00</updated>
+  <updated>2026-12-14T13:02:45+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns]]></title>
+    <updated>2026-12-14T12:36:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is "very clear" Putin wants to avoid a war with Nato.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is "very clear" Putin wants to avoid a war with Nato.]]></summary>
+    <published>2026-12-14T12:36:25+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Woman raped by strangers after husband drugged her tells BBC it could happen to anyone]]></title>
@@ -31,24 +41,24 @@
     <published>2026-12-14T06:02:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Burnham says he will call out Putin if he joins G20 via video]]></title>
-    <updated>2026-12-14T09:15:49+00:00</updated>
-    <content type="html"><![CDATA[<p>The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.]]></summary>
-    <published>2026-12-14T09:15:49+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[BP agrees $3.6bn deal to exit North Sea after 60 years]]></title>
-    <updated>2026-12-14T11:13:21+00:00</updated>
+    <updated>2026-12-14T12:31:22+00:00</updated>
     <content type="html"><![CDATA[<p>The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.]]></summary>
-    <published>2026-12-14T11:13:21+00:00</published>
+    <published>2026-12-14T12:31:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Israel's new cabinet approves inquiry into 7 October 2023 attack]]></title>
+    <updated>2026-12-14T11:03:53+00:00</updated>
+    <content type="html"><![CDATA[<p>It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.]]></summary>
+    <published>2026-12-14T11:03:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -81,16 +91,6 @@
     <published>2026-12-13T23:23:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Meta resolves outage after Instagram, Facebook and WhatsApp go down]]></title>
-    <updated>2026-12-14T09:52:15+00:00</updated>
-    <content type="html"><![CDATA[<p>A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.]]></summary>
-    <published>2026-12-14T09:52:15+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma]]></title>
     <updated>2026-12-14T01:09:17+00:00</updated>
@@ -101,14 +101,14 @@
     <published>2026-12-14T01:09:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Vasseur resigns as Ferrari team boss after difficult season]]></title>
-    <updated>2026-12-14T10:08:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Frederic Vasseur resigns as Ferrari team principal with immediate effect.
+    <id>https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Tommy Robinson denies failing to give phone Pin code to police]]></title>
+    <updated>2026-12-14T12:53:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Frederic Vasseur resigns as Ferrari team principal with immediate effect.]]></summary>
-    <published>2026-12-14T10:08:56+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June.]]></summary>
+    <published>2026-12-14T12:53:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -121,6 +121,16 @@
     <published>2026-12-14T00:01:45+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Burnham says he will call out Putin if he joins G20 via video]]></title>
+    <updated>2026-12-14T09:15:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.]]></summary>
+    <published>2026-12-14T09:15:49+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Andy contracted HIV from infected blood aged seven – now he's got weeks to live]]></title>
     <updated>2026-12-14T06:21:45+00:00</updated>
@@ -129,26 +139,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The musician and campaigner was given infected blood at a children's hospital when he was aged seven.]]></summary>
     <published>2026-12-14T06:21:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[A plea that moved the PM - Archie Goodburn wins Helen Rollason award]]></title>
-    <updated>2026-12-13T20:18:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.]]></summary>
-    <published>2026-12-13T20:18:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Watch: Bondi surf lifesavers reflect on first anniversary of shooting]]></title>
-    <updated>2026-12-14T01:45:17+00:00</updated>
-    <content type="html"><![CDATA[<p>The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.]]></summary>
-    <published>2026-12-14T01:45:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -161,6 +151,16 @@
     <published>2026-12-13T19:44:51+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Watch: Bondi surf lifesavers reflect on first anniversary of shooting]]></title>
+    <updated>2026-12-14T01:45:17+00:00</updated>
+    <content type="html"><![CDATA[<p>The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.]]></summary>
+    <published>2026-12-14T01:45:17+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Anthropic boss says 'we don't know how' AI models work]]></title>
     <updated>2026-12-14T04:45:19+00:00</updated>
@@ -171,44 +171,34 @@
     <published>2026-12-14T04:45:19+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners]]></title>
+    <updated>2026-12-14T13:02:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.]]></summary>
+    <published>2026-12-14T13:02:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Man City appeal against financial breaches verdict under way]]></title>
-    <updated>2026-12-14T08:44:40+00:00</updated>
+    <title><![CDATA[Man City lawyer Pannick 'confident' as appeal begins]]></title>
+    <updated>2026-12-14T12:46:18+00:00</updated>
     <content type="html"><![CDATA[<p>Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.]]></summary>
-    <published>2026-12-14T08:44:40+00:00</published>
+    <published>2026-12-14T12:46:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Israel's new cabinet approves inquiry into 7 October 2023 attack]]></title>
-    <updated>2026-12-14T11:03:53+00:00</updated>
-    <content type="html"><![CDATA[<p>It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
+    <id>https://www.bbc.co.uk/news/articles/cqzjrz1mn8r0o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Man guilty of raping woman on Brighton beach]]></title>
+    <updated>2026-12-14T13:02:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Bilal Alkadour has been found guilty of raping a 21-year-old woman on Brighton seafront on 3 May.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.]]></summary>
-    <published>2026-12-14T11:03:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Eamonn Holmes funeral taking place in Belfast]]></title>
-    <updated>2026-12-14T11:24:24+00:00</updated>
-    <content type="html"><![CDATA[<p>The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.]]></summary>
-    <published>2026-12-14T11:24:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Customers pay thousands for garden rooms that were never built]]></title>
-    <updated>2026-12-14T06:09:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.]]></summary>
-    <published>2026-12-14T06:09:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqzjrz1mn8r0o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Bilal Alkadour has been found guilty of raping a 21-year-old woman on Brighton seafront on 3 May.]]></summary>
+    <published>2026-12-14T13:02:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -221,14 +211,24 @@
     <published>2026-12-14T01:31:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Nigeria is world's second-deadliest conflict nation after Ukraine - report]]></title>
-    <updated>2026-12-14T10:00:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Violence has also raised concerns ahead of the January 2027 presidential election.
+    <id>https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Meta resolves outage after Instagram, Facebook and WhatsApp go down]]></title>
+    <updated>2026-12-14T12:53:07+00:00</updated>
+    <content type="html"><![CDATA[<p>A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Violence has also raised concerns ahead of the January 2027 presidential election.]]></summary>
-    <published>2026-12-14T10:00:36+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.]]></summary>
+    <published>2026-12-14T12:53:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Customers pay thousands for garden rooms that were never built]]></title>
+    <updated>2026-12-14T06:09:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.]]></summary>
+    <published>2026-12-14T06:09:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -251,14 +251,14 @@
     <published>2026-11-27T06:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Carse recalled and in contention for first Test]]></title>
-    <updated>2026-12-14T09:32:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.
+    <id>https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Vasseur resigns as team boss - what next for Ferrari?]]></title>
+    <updated>2026-12-14T10:08:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Frederic Vasseur resigns as Ferrari team principal with immediate effect.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.]]></summary>
-    <published>2026-12-14T09:32:22+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Frederic Vasseur resigns as Ferrari team principal with immediate effect.]]></summary>
+    <published>2026-12-14T10:08:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -269,6 +269,16 @@
     <link href="https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[British heavyweight Moses Itauma will look to bounce back from defeat last time out when he faces Arslanbek Makhmudov in February in London.]]></summary>
     <published>2026-12-14T10:01:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Battles England must win to have any chance of beating SA]]></title>
+    <updated>2026-12-14T07:32:21+00:00</updated>
+    <content type="html"><![CDATA[<p>The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.]]></summary>
+    <published>2026-12-14T07:32:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&amp;at_campaign=rss</id>
