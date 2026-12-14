@@ -187,3 +187,10 @@
 - [x] **I5 clean_feeds 同步遷移**：HTML 無 alt 行唔再轉返 `![](url)`、舊 MD `![](url)` 遷移做新 div 一行，冪等；遷移後跑 parity 抽查（XML 圖說數 vs MD 圖說數）。
 - [x] **I6 Ghost 元素審計收尾**：callout 卡／`<u>`／heading id 喺 extractor 已拍平做段落文字（merge 咗入正文，唔會漏字）；`class=` 保留屬 harmless（見上），唔改 sanitizer。
 - [x] **I7 驗證**：新增測試（figcaption→alt 後備、figcaption 段落、無 alt MD 新格式、XML 無 alt 置中、雙重編碼 alt 解碼）＋煙霧（dwchinese figure 文章、hakkatv 無 alt 圖）＋全套測試＋CI 複驗圖說 parity。
+
+### I 節 CI 驗證結果（2026-12-14，樹 `e87f2fd2`）
+
+- MD 無 alt 圖：新格式 `<div align="center"><img>` 共 2744 行（_50 版全樹）；舊 `![](url)` 只剩 3 行，全部喺 tvbrics——嗰輪 DDoS-Guard 封咗抓取，exit 2 retained 舊 feed，屬設計行為，下個成功 round 會轉新格式。
+- figcaption／圖片來源：DW `圖片來源` MD 78／XML 78；圖說 parity 抽查 dwchinese 78=78、factchecklab 98=98、cna 170=170、sputnikzh 272=272。
+- factchecklab 舊無 alt 行 394 → 0（多數經 I1 figcaption 補返 alt）。
+- 全樹：328 XML、17,956 篇、審計 0 問題、validator ALL OK、150 測試 OK。
