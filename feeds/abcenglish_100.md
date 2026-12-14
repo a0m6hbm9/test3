@@ -1,3 +1,15 @@
+### Breaking: Ferrari F1 boss Fred Vasseur quits with immediate effect
+
+*2026-12-14 10:13｜Michael Doyle*
+
+Ferrari's F1 team has lost its boss, with Fred Vasseur resigning as team principal and general manager with immediate effect.
+
+標籤：Formula 1、Motor Racing、Sport
+
+> 原文出處：[Breaking: Ferrari F1 boss Fred Vasseur quits with immediate effect](https://www.abc.net.au/news/2026-12-14/ferrari-f1-boss-fred-vasseur-quits-with-immediate-effect/107499346)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### UK 'almost certain' Russia behind June energy sector cyber attack
 
 *2026-12-14 09:46*
@@ -22,7 +34,7 @@ Hundreds of nurses and midwives have walked out of several hospitals across the 
 
 
 ---
-### NT teenager charged with terror offences loses second bail bid
+### Judge denies 14yo's bail bid, argues risk of release 'may be catastrophic'
 
 *2026-12-14 09:19｜Olivana Lathouris*
 
@@ -30,7 +42,7 @@ A 14-year-old boy, charged with terror offences, will spend Christmas behind bar
 
 標籤：Courts
 
-> 原文出處：[NT teenager charged with terror offences loses second bail bid](https://www.abc.net.au/news/2026-12-14/teenage-boy-charged-with-terror-offences-loses-bail-bid/107496712)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Judge denies 14yo's bail bid, argues risk of release 'may be catastrophic'](https://www.abc.net.au/news/2026-12-14/teenage-boy-charged-with-terror-offences-loses-bail-bid/107496712)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -283,15 +295,3 @@ The federal corruption watchdog has alleged former aged care pricing commissione
 標籤：Federal Government、Government and Politics、Federal Parliament
 
 > 原文出處：[Watchdog accuses former aged care pricing boss of 'serious corrupt conduct'](https://www.abc.net.au/news/2026-12-14/former-agency-boss-john-dicer-accused-of-corrupt-conduct/107498136)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Former Broncos player Joshua McGuire pleads guilty to assaulting child
-
-*2026-12-14 05:16｜Lucy Loram*
-
-The 35-year-old was arrested in December last year, and charged with one count each of common assault and strangulation following an investigation from child protection officers.
-
-標籤：Courts
-
-> 原文出處：[Former Broncos player Joshua McGuire pleads guilty to assaulting child](https://www.abc.net.au/news/2026-12-14/qld-josh-mcguire-pleads-guilty-to-assaulting-child/107496190)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

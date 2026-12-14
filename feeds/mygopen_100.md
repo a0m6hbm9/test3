@@ -100,6 +100,44 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習
+
+*2026-12-14*
+
+原始謠傳版本（節錄）： 主要在社群平台流傳這樣的影片： 畫面文字描述：欺負雇主鼓勵逃跑 一站服務教壞外勞 查證解釋： 資料來源： 勞動部 - 勞動部勞動力發展署 - 全國法規資料庫 - 延伸閱讀：
+
+（1）一站式講習雖教導權益與申訴管道，但同時宣導失聯的法律責任，介紹申訴並不等於鼓勵逃跑。 （2）勞動部數據顯示，講習開辦後外籍看護失聯率明顯下降，從 2022 年的 3.85% 降至 2025 年的 1.81%。
+
+網傳影片指勞動部的移工一站式講習「鼓勵逃跑」、教移工檢舉雇主。經查核公開課程與法規，講習內容涵蓋聘僱規定與權益申訴管道，同時也會宣導失聯的法律後果。網傳影片將「告知法定申訴管道」曲解為「鼓勵逃跑」，缺乏實際課程內容佐證，屬於誤導訊息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhJckHc_hTCGaswS-JrfRJ0y1pj64fbbc3ZV5FZdGEuKx-U0zHkFAhCD273N9IZImAhyASdpGsWUjf_wjuTkHWrw2lOmRziHC8K9sF2uvxc4nIYY_cq6JpMMiy3ER_Hj-Z8mHKusdgce4cZApFBqEwsmYQFTge63eshuoFmYsKV_cjYxcgR4w8a56kDdE8%2Fs1600%2Fsocial-cover-1797242021322.png&q=75"></div>
+
+移工一站式講習教人「逃跑」、製造勞資糾紛？
+
+勞動部的 #一站式服務 出了很大的問題，這是培訓外勞融入台灣最重要的講習，但演變到現在變成讓外勞知道如何肆無忌憚的逃逸、檢舉雇主、製造勞資糾紛，有必要重新檢討一站式的講習內容：…… 查看更多
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjeQWdE4z4gh4KiMWaLvdc3jXWXmYY07ebNwLhqP9wJAmWl5cAG82RzJHEBng3thTZCESFtxuFbbcuQnKnchB-vUgywrYQQmOnT_Oi4ODx1eoXNIkoAewsKXBOkR9iw_mp0lGtzmPhowf3Kdh3k8L4y3fVmKeXCs6_QpHyfZ40IwBD2jjmXgXqYLLRvwrs%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-14%2520%25E4%25B8%258B%25E5%258D%25885.22.28-stamped.png&q=75"></div>
+
+經查證，網傳短片與描述來自台聯黨 Facebook 短片及貼文。影片以「欺負雇主鼓勵逃跑」為字幕，內容指控一站式講習教移工逃逸、檢舉雇主及製造勞資糾紛。 根據勞動力發展署的，目前入國講習是三天兩夜流程的一部分，課程共 8 小時，內容包含生活適應、衛教與健保、家事工作職業安全、聘僱法令及權益保障。另指出，授課內容也會提醒曠職失聯可能導致聘僱許可被廢止。 （1）受理移工、雇主及一般民眾的諮詢或申訴；申訴案件會轉介權責機關處理。告知申訴管道，不等於鼓勵曠職，也不代表申訴一提出就成立。 （2）依《就業服務法》及，連續曠職三日且失去聯繫時，雇主應依法通報，主管機關依法廢止聘僱許可。若移工遭不實通報，也可向當地主管機關申訴。 依勞動部聲明，。網傳影片中的陳述不足以證明講習內容鼓勵失聯，或導致特定勞資爭議。 可以討論雇主遇到的照顧與人力難題，但把課程介紹申訴管道說成「鼓勵逃跑」，混淆了兩件不同的事，也沒有課程內容佐證，網傳影片描述易造成誤解。
+
+勞動部 2026 年 5 月 21 日聲明
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjmwPEi4dR44IyQajS0hRPFti59tXNG7L73uvq-1h2KKeKZ5e2HqUGKY0EIhYh6ZPcyh95QKs3qPJfVJfmGH4LG7pEDia8CyeGdVmYF6n6Uq8sA4MAMmlpFjMhqlijKRat9XezzLnXwgCLj53LkCHleiw8j0b40wSsu9DI-maZdh1uNg56lzWTrOInc9-Q%2Fs1600%2F%25E9%2599%2584%25E5%259C%2596_%25E5%258B%259E%25E5%258B%2595%25E9%2583%25A8%25E6%25BE%2584%25E6%25B8%2585.png&q=75"></div>
+
+教移工打 1955 就是鼓勵逃跑？「合法申訴」與「曠職失聯」大不同
+
+一站式講習開辦後，失聯問題有明顯改善。一站式講習開辦前，2022 年外籍看護的失聯率是 3.85%，一站式講習開辦後，2025 年外籍看護的失聯率下降到 1.81%
+
+針對近期網路流傳關於失聯移工相關言論的聲明
+
+【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符
+
+【錯誤】網傳外籍人士來台福利數不完？台灣人變次等公民？不實圖卡！多數福利有資格或特定職業限制
+
+> 原文出處：[【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習](https://www.mygopen.com/2026/12/caregiver.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【易誤解】日本店員提醒合利他命EX Plus長期吃會害神經病變？片面解讀！屬指示藥非日常保健品
 
 *2026-12-14*
@@ -4245,39 +4283,3 @@ Angus Dalgleish 的重要經歷
 【錯誤】疫情後出現渦輪癌？許多癌症一診斷就末期？感染科醫師詳解
 
 > 原文出處：[【錯誤】網傳新冠疫苗會導致癌症復發或「渦輪癌」？專家：缺乏科學與臨床依據](https://www.mygopen.com/2026/10/angus-dalgleish.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【錯誤】台灣8月份超多人離婚？比率達92.6%？網傳圖卡數據與邏輯皆錯誤
-
-*2026-10-03*
-
-原始謠傳版本： 並在社群平台流傳這樣的圖卡： 查證解釋： 資料來源：內政部戶政司 -聯合新聞網 -
-
-（1）網傳圖表除了結婚與離婚總數正確，其餘各縣市的數據皆錯誤。 （2）離婚對數的分母可能橫跨數十年，並非當月結婚又馬上離婚，「當月離婚比率」不具統計意義。 （3）結婚會受到月份天數多寡、紀念日、傳統習俗等影響，無法以單月數據計算離婚比率。
-
-網傳「台灣離婚比率超過 9 成」的圖片及訊息，內容聲稱 2026 年 8 月台灣的結婚登記對數為 4,452 對，離婚登記對數為 4,122 對，並列出各縣市的詳細數據，當月離婚比率達 92.6%。經查證，傳言確實與內政部戶政司公布的數據相同，但是各縣市的詳細數據皆錯誤，與實際數字不符。一般來說，8 月登記結婚的夫妻，有明確的時間區段（8 月 1 日至 31 日）；登記離婚的夫妻，結婚時間確有可能 1 年、5 年、10 年甚至 30 年等，並非 8 月結婚又馬上離婚，兩者比較基準不同，所謂「當月離婚比率」，並不具統計意義。此外，結婚會受到月份長短（2 月天數少）、特殊紀念日（5 月 20 日）、傳統習俗（鬼月）等因素影響，只以單月數據計算離婚比率，只會得出錯誤結論，無法反映台灣婚姻市場現況，網傳訊息不正確。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhuGC02rpIHhBFi2zDoP9APDBuTBLvXj1WzOjNrSHPd2oOg8XiPwUq7lSAuuYz46p29yFHEJDU4ojomvCiVAAVzR0xR0Y48HfVFWOrrPGNvEEoypuxvgbN_oa7fQ44-rXjnJdfOjPjF1XW8WSgFnSvvnA1WKacs_Fzi8e8dLxM0xUmPXTmXci5vr-0jKu0%2Fs1600%2Fsocial-cover-1791008219772.png&q=75"></div>
-
-網傳圖卡：台灣 8 月份結離婚比率超過 9 成？
-
-內政部統計數據 115年8月 全台結婚與離婚登記對數表暨比率分析 統計時間:民國115年8月 當月比率：92.6%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjY0vDfNLMYHhpWzUw-xiWNvlXgi4MDQTmpx2o8VZOI_c4e_tm4jkjduAhmhlf01Jg8qiSXD5AVVP-8KERZeRCVsgTBtKR55K9LdQCbymdt5KUPPLW6cdhi1m9B0_WeRCAG8tUeH5dadAdHrW1Qff9-tcuhAkqInkk1Bw7-9WEP3Cgb56oyhJNmq68dUDk%2Fs1600%2Fimage.png&q=75"></div>
-
-MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到社群平台 TikTok 用戶「best.buy5907」於 2026 年 9 月 27 日發布的短片，經檢視後確認即為網傳訊息原始出處。該圖表顯示根據內政部戶政司統計，2026 年 8 月全台結婚登記對數為 4,452 對，離婚登記對數為 4,122 對，當月比例達 92.6%。實際檢視內政部戶政司在「」公布的數據，第二項「歷月人口統計資料」的《05. 縣市出生死亡結婚離婚(按登記)(8701)》，有列出自民國 87 年 1 月以來，台灣的結婚對數與離婚／終止對數。根據 115 年公布的資料顯示，8 月份結婚對數為 4,452 對，離婚／終止對數為 4,122 對，與網傳圖表提供的資訊相同。 雖然傳言提到的結婚與離婚總數，與內政部戶政司公布的數據相同，但圖表列出的各縣市數據，例如新北市 8 月份結婚對數為 796 對，離婚／終止對數為 684 對，網傳圖表卻顯示865 對與 780 對。。 傳言提到 8 月份結婚與離婚比率達 92.6%，這是人口統計學理上的謬誤，因為單月結婚對數屬於特定時間（8 月 1 日至 31 日）新增流量，但單月前往戶政機關登記離婚的夫妻，不可能全部都是 8 月結婚又離婚，他們的結婚時間可能分散於過去 1 年、5 年、10 年甚至 30 年等，兩者之間並無法簡單化為分子與分母的關係，因此所謂「8 月份結婚、離婚比率 92.6%」的說法，在統計學上並不具備意義。舉例來說，以戶政司公布的真實數據來看，8 月份桃園市結婚對數 494 對，離婚對數 517 對，如果以簡單分子、分母相除，便會得出「桃園市離婚率超過 100%」的錯誤結論。此外，今年農曆 7 月始於國曆 8 月 13 日，這意味 8 月份有超過一半以上的日子都在農曆 7 月，傳統民俗觀念中，鬼月不適合結婚，離婚則沒有這類禁忌，因此部分縣市才會呈現離婚對數大於結婚對數的情況。事實上，如果逐月檢視 2026 年的數據，會發現，因此，只看單月的結婚與離婚數，並無法反映台灣的婚姻情況。舉例來說，2 月天數最少，加上遇到春節，結婚與離婚的數量皆最少。5 月則應「520」音近「我愛你」，不少新人會選在這天登記，例如 2026 年 5 月 20 日當天就有 657 對新人登記，創下 4 年來紀錄。 總結來說，網傳圖表只有結婚與離婚總數正確，其餘各縣市詳細數據皆錯誤；結婚會受到月份天數、紀念日、傳統民俗等影響，結婚與離婚比率，並無法以單一個月進行計算，網傳訊息不正確。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjQWH0Bid5fmYtAdivB7o8uIutw1HqtWu1czqxxlD1-uhk5xlDK5obvqzhO4fZgtn8QcV-3veZ57OxJpHYdfLMsxeAP_1I-s5xQlvn3BH6Uo0o2adfVsoZeQezeYBOdCI6RCvQT6RRL0othdYy5PVfrDC5Je1fW59I25ARq6L5sNwO16-YPksG6jLHgJD0&q=75"></div>
-
-圖表中六都及所列縣市，無論是結婚還是離婚對數，皆與實際數據不符
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh2EB09czI5O32uGjN417J9Og-sqSp_th0eUngh0t4yhiyCxJocQ1_ufeRvxNZcp4Ebv9OSTbVDVLELjYxsNRCmM2gZvwvn3giqDSliIfmCnCR344hW1ONXixeLzyJpdaN7HmuLveS7ur1RNV_6yOizKIkuKYf3vVpbTLIFKnpG5o5VDNZrv_7f3HBMx4U&q=75"></div>
-
-除了 8 月以外，每個月的結婚登記對數皆大於離婚登記對數，不過數量多寡，仍會受到月份長短、紀念日等影響
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEiq23i1daTv6wCE_k4MtLAJLNs69BaQySM9E4SWZtVtjil8dWgXRuH1RQjb5qy_HKBP0_G_xw23nGEGz6UYGHGtmAFjJXF0q8UTd7YYQOTK9wlWWj07XjO3T26MDqBkw67O7mT2aLAWx7nQagdneSe_8d7zKr7jU56NHQQguzO3PATq16C0gNUBNJ5SfX0&q=75"></div>
-
-520結婚人數爆棚！台中昨657對新人結婚 台港跨海、隔50年初戀重逢
-
-> 原文出處：[【錯誤】台灣8月份超多人離婚？比率達92.6%？網傳圖卡數據與邏輯皆錯誤](https://www.mygopen.com/2026/10/divorce.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準

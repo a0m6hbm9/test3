@@ -74,10 +74,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
-
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
-
 > 原文出處：[伊朗：霍尔木兹海峡3艘油轮发生爆炸](https://www.trtzhongwen.com/article/e22625e62538)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -792,8 +788,6 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 根据巴勒斯坦方面的数据，自2023年10月以来，随着以军和非法定居者加紧发动袭击，约旦河西岸已有超过1221名巴勒斯坦人遇难，超过26000人被捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
-
 > 原文出處：[埃森科特就任三天 以色列对加沙的致命袭击仍在持续](https://www.trtzhongwen.com/article/aae661b23018)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1025,10 +1019,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 菲丹表示，在总统雷杰普·塔伊普·埃尔多安的坚定领导下，土耳其正努力防止冲突再度爆发。他说：“为此，我们与各方保持接触，奉行平衡的政策，并在必要时毫不犹豫地主动采取行动，以结束乌克兰战争，其中包括恢复黑海航行安全。我们高兴地看到，其他地区和全球行为体也与我国达成共识，认为应为通过外交途径持久解决冲突创造空间。不过，这来得有些晚了。”
 
 菲丹部长谈及对国家利益至关重要、塑造欧洲新安全架构的北约安卡拉峰会时表示：“通过提出具体政策建议并作出贡献，我们表明自己是这一进程中最重要的参与者之一。这里不仅涉及接待和礼宾工作，更重要的是把握这些会议的战略内容。值得庆幸的是，我们也出色地完成了这项工作。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F30%2F6b0d7b115a5bfe531fbe64ac%2Foriginal%2F98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg&q=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div><p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 > 原文出處：[菲丹：土耳其不是一个会被迫接受人为设定选项的国家](https://www.trtzhongwen.com/article/d0c47b09538b)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1452,8 +1442,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 美国总统特朗普也对记者表示：“如果政府停摆，就没有钱给乌克兰或其他任何人了。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
-
 > 原文出處：[英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕](https://www.trtzhongwen.com/article/1dd70324d7b6)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1525,10 +1513,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
-
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
 > 原文出處：[中国一工厂发生火灾](https://www.trtzhongwen.com/article/75c52deef9eb)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1722,6 +1706,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 普京说，俄罗斯计划提高核能在本国能源结构中的占比。他预计，随着人工智能技术推动电力需求增长，全球核能行业将迎来发展。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 > 原文出處：[普京：阿库尤项目正在落实埃尔多安设定的目标](https://www.trtzhongwen.com/article/d7b743e4a985)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1788,10 +1774,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
-
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
-
 > 原文出處：[土耳其表示美国对F-35和F-16的诉求给出了"积极回应"](https://www.trtzhongwen.com/article/2b5e3ac7896b)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1853,8 +1835,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 耶尔德兹对年轻人说：“相信自己，相信自己的好奇心。”
 
 托帕克苏寄语年轻人：“不要失去好奇心，多提问，勤学习。”切尔奇则呼吁年轻人：“追随自己的好奇心，永不放弃，始终保持提问并寻找答案。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
 
 > 原文出處：[四位土耳其物理学家跻身全球百强榜单](https://www.trtzhongwen.com/article/1e53ecdb0726)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1946,6 +1926,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 “今天，人类比以往任何时候都更需要一种以公平和正义为基础、以尊重人的尊严为基本原则、认为人生而平等的理念。土耳其将继续毫不妥协地捍卫人权，并带头推动建设一个更加公正的世界。我希望12月10日世界人权日能为建立这样一个世界创造契机：包括巴勒斯坦人民在内的所有受压迫者都能获得自己的权利和自由，正义与和平得以实现。”
 
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
+
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 日本在紧张局势升级之际于俄附近部署远程导弹
@@ -1961,14 +1943,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
-
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F30%2F6b0d7b115a5bfe531fbe64ac%2Foriginal%2F98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg&q=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
-
-埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
 > 原文出處：[土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息](https://www.trtzhongwen.com/article/c55a6af4e78e)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1994,6 +1968,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 韩国昨天也曾通报，朝鲜向东部海域发射了数枚短程弹道导弹。
 
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
+
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 日本在紧张局势升级之际于俄附近部署远程导弹
@@ -2011,14 +1987,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
-
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F30%2F6b0d7b115a5bfe531fbe64ac%2Foriginal%2F98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg&q=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
-
-埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
 > 原文出處：[韩国和日本称：朝鲜向东海发射导弹](https://www.trtzhongwen.com/article/2212e48fb19a)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -2370,6 +2338,8 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 国旗的每个角还分别代表着“ 突厥 国家组织”的正式成员国和观察员国。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 > 原文出處：[突厥世界的联合组织：突厥国家组织](https://www.trtzhongwen.com/article/6a03562a9eed)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2409,8 +2379,6 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 然而，世界卫生组织（WHO）指定的正确术语是“Covid-19”或“SARS-CoV-2”，特朗普坚持为其命名的做法是错误的、有害的，并且可能是出于政治考虑。长期以来，中美关系一直复杂而艰难，两大经济巨头展开了地缘政治权力和影响力的拉锯战。
 
 然而，《柳叶刀》杂志在2022年12月建议，在“理智的文明”中，社会应对以名称污名化疾病负责，并“严肃谴责这些不可接受的做法”。“采用中性名称是发现病毒及其疾病的第一步，但除非我们改变人类的行为，否则这肯定不会是最终的解决方案。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
 
 > 原文出處：[从“猴痘”到“M痘”：疾病命名中的种族主义黑暗历史](https://www.trtzhongwen.com/article/9d394a486858)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -2689,6 +2657,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 马姆达尼表示，纽约是美国文化最多元的大都市，在支持城市多样性的同时，也应加强维系社会不同群体的纽带。
 
 马姆达尼指出，纽约有超过1.7万名突厥裔居民。他表示，很高兴纽约能够举办电影节开幕活动，并对组织者为推广突厥社群的文化遗产和传统所作的努力表示祝贺。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
 
 > 原文出處：[土耳其语与遗产电影节在纽约开始首映放映](https://www.trtzhongwen.com/article/71255dfdcbc4)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 

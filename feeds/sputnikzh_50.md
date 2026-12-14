@@ -4,7 +4,7 @@
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -16,7 +16,7 @@ https://sputniknews.cn/20261214/1074649756.html
 
 2026-12-14T17:34+0800
 
-https://cdn.sputniknews.cn/img/07ea/05/0b/1071198065_0:160:3074:1889_1920x0_80_0_0_883fb7d604ede286005321e10dd2a100.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/05/0b/1071198065_0:160:3074:1889_1920x0_80_0_0_b314d1b596d55dbfb39d23c0a4b4c9d5.jpg
 
 战报显示，过去一昼夜内，乌军在俄军“中部”集团军责任区内损失超340名军人，在“西部”集团军责任区内损失达210名军人，在“东部”集团军责任区内损失达185名军人，在“北部”集团军责任区内损失达105名军人，在“南部”集团军责任区内损失超150名军人，在“第聂伯”集团军责任区内损失达25名军人。
 
@@ -26,17 +26,17 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/05/0b/1071198065_172:0:2903:2048_1920x0_80_0_0_ad9e6fdb19fdfcf104cec3f476a5d2ab.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/05/0b/1071198065_172:0:2903:2048_1920x0_80_0_0_14c065d0a4cb2934eac019ffa630beae.jpg
 
 © Sputnik / Evgeny Biyatov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0b%2F1071198065_0%3A160%3A3074%3A1889_1920x0_80_0_0_883fb7d604ede286005321e10dd2a100.jpg.webp&q=75" alt="俄国防部：乌军一天在特别军事行动中损失约1015名军人 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄国防部：乌军一天在特别军事行动中损失约1015名军人 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0b%2F1071198065_0%3A160%3A3074%3A1889_1920x0_80_0_0_b314d1b596d55dbfb39d23c0a4b4c9d5.jpg&q=75" alt="俄国防部：乌军一天在特别军事行动中损失约1015名军人 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄国防部：乌军一天在特别军事行动中损失约1015名军人 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月14日电 电据俄罗斯国防部12月14日发布的战报，过去一昼夜内，乌军在特别军事行动中损失约1015名军人。
 
 战报显示，过去一昼夜内，在俄军“中部”集团军责任区内损失超340名军人，在“西部”集团军责任区内损失达210名军人，在“东部”集团军责任区内损失达185名军人，在“北部”集团军责任区内损失达105名军人，在“南部”集团军责任区内损失超150名军人，在“第聂伯”集团军责任区内损失达25名军人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074487818_0%3A0%3A3071%3A1228_1920x0_80_0_0_047606ee5594a3b287eb779bb5bd37c8.jpg.webp&q=75" alt="俄军过去一天打击乌军无人机发射点及军用机场 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄军过去一天打击乌军无人机发射点及军用机场 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074487818_0%3A0%3A3071%3A1228_1920x0_80_0_0_e7269d731df6817f1723a5b00e83c680.jpg&q=75" alt="俄军过去一天打击乌军无人机发射点及军用机场 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄军过去一天打击乌军无人机发射点及军用机场 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄军过去一天打击乌军无人机发射点及军用机场
 
@@ -256,7 +256,7 @@ https://sputniknews.cn/20261214/1074649221.html
 
 2026-12-14T16:34+0800
 
-https://cdn.sputniknews.cn/img/102110/53/1021105352_0:0:3076:1731_1920x0_80_0_0_d2d96ce1c36804a8d1a3489131b49bf5.jpg
+https://cdn.sputniknews.cn/img/102110/53/1021105352_0:0:3076:1731_1920x0_80_0_0_5e579e6c0999e78234f8437330b9a94b.jpg.webp
 
 有记者提问，俄军方此前称北约渲染“俄罗斯和中国威胁”，以此作为该组织在北极增强军事力量的借口。中方对此有何评论？ 郭嘉昆对此表示，北极涉及国际社会的整体利益，中国在北极的活动旨在促进北极和平稳定和可持续发展，符合国际法。中方一贯反对北约翻炒所谓“中国威胁”，在北极渲染紧张，制造对抗。
 
@@ -266,11 +266,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/102110/53/1021105352_299:0:3028:2047_1920x0_80_0_0_18f627936cbc59da8fd78396fdfeccaa.jpg
+https://cdn.sputniknews.cn/img/102110/53/1021105352_299:0:3028:2047_1920x0_80_0_0_128b50c69332e17da797e02a3830ae73.jpg.webp
 
 © Sputnik / Mikhail Voskresenskiy
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102110%2F53%2F1021105352_0%3A0%3A3076%3A1731_1920x0_80_0_0_d2d96ce1c36804a8d1a3489131b49bf5.jpg&q=75" alt="中国外交部：反对北约翻炒所谓“中国威胁” 在北极渲染紧张、制造对抗 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国外交部：反对北约翻炒所谓“中国威胁” 在北极渲染紧张、制造对抗 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102110%2F53%2F1021105352_0%3A0%3A3076%3A1731_1920x0_80_0_0_5e579e6c0999e78234f8437330b9a94b.jpg.webp&q=75" alt="中国外交部：反对北约翻炒所谓“中国威胁” 在北极渲染紧张、制造对抗 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国外交部：反对北约翻炒所谓“中国威胁” 在北极渲染紧张、制造对抗 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月14日电 中国外交部发言人郭嘉昆12月14日在例行记者会上表示，中方一贯反对北约翻炒所谓“中国威胁”，在北极渲染紧张，制造对抗。
 
@@ -278,7 +278,7 @@ https://cdn.sputniknews.cn/img/102110/53/1021105352_299:0:3028:2047_1920x0_80_0_
 
 郭嘉昆对此表示，涉及国际社会的整体利益，中国在北极的活动旨在促进北极和平稳定和可持续发展，符合国际法。中方一贯反对北约翻炒所谓“中国威胁”，在北极渲染紧张，制造对抗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101997%2F15%2F1019971584_0%3A320%3A3076%3A1550_1920x0_80_0_0_d6f24d1140a5509134f783e7f0875a8f.jpg&q=75" alt="俄外交部：北约正迅速扩大在北极地区的军事存在 - 俄罗斯卫星通讯社, 1920, 19.09.2026"></div><p align="center"><em>俄外交部：北约正迅速扩大在北极地区的军事存在 - 俄罗斯卫星通讯社, 1920, 19.09.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101997%2F15%2F1019971584_0%3A320%3A3076%3A1550_1920x0_80_0_0_1cb0769085320837e2f940a5f6280404.jpg.webp&q=75" alt="俄外交部：北约正迅速扩大在北极地区的军事存在 - 俄罗斯卫星通讯社, 1920, 19.09.2026"></div><p align="center"><em>俄外交部：北约正迅速扩大在北极地区的军事存在 - 俄罗斯卫星通讯社, 1920, 19.09.2026</em></p>
 
 俄外交部：北约正迅速扩大在北极地区的军事存在
 
@@ -1034,7 +1034,7 @@ G20迈阿密峰会：中方聚焦稳定经济合作，中美元首年内第四�
 
 2026-12-14T16:21+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_e8de78faf8ef0de4b3b783987b0fc2bd.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_b5dd2fa4f06208ef638001876703203d.jpg.webp
 
 中方期待：促合作、控分歧，为世界经济提供稳定预期龚洪烈指出，在全球经济处于变乱交织背景下，中方出席迈阿密峰会旨在促进经济合作，使全球经济增长不被冲突和争执困扰。习近平主席抵达迈阿密后，已会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。双方就中欧关系和各领域双边和多边合作展开了讨论。龚洪烈认为，这一安排体现了中方对中欧经济合作的高度重视。中美元首年内第四次会晤：贸易休战与战略稳定或成焦点此次峰会期间，中美元首将举行年内第四次会晤。龚洪烈分析认为，考虑到中美贸易休战协议即将于2027年1月到期，双方可能会在该议题上达成一些共识，推动贸易休战延续。此外，龚洪烈指出，岁末年初之际可能需对2027年的中美关系作出基本展望，双方可能会在一些需要推进的议程上，通过峰会为总体政策框架作出铺垫。本次G20峰会将于12月14日至15日举行，并将结束美国2026年担任“二十国集团”主席国的任期。美国将峰会基调定为“回归基础”，强调聚焦核心经济议题。在全球经济面临多重挑战的背景下，迈阿密峰会能否在稳定经济合作、管控经贸分歧方面取得实质进展，中美元首会晤又将为两国关系注入怎样的稳定性，备受国际社会关注。
 
@@ -1046,13 +1046,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_143:0:1280:853_1920x0_80_0_0_5ec4728afbfc7f1334a146777a54381f.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_143:0:1280:853_1920x0_80_0_0_130f22e672921f7a9e1a124b3492160d.jpg.webp
 
 评论, g20峰会, 中国, 美国, 经济
 
 Cotton candy downtown miami florida
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074638058_0%3A133%3A1280%3A853_1920x0_80_0_0_e8de78faf8ef0de4b3b783987b0fc2bd.jpg&q=75" alt="迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074638058_0%3A133%3A1280%3A853_1920x0_80_0_0_b5dd2fa4f06208ef638001876703203d.jpg.webp&q=75" alt="迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 二十国集团（G20）领导人第二十一次峰会于12月14日至15日在美国佛罗里达州迈阿密举行。作为轮值主席国，美国将本次峰会基调定为“回归基础”。中国国家主席习近平应邀将于12月13日至16日赴迈阿密出席此次峰会，并将与美方举行双边会晤。南京大学国际关系研究院副教授龚洪烈在接受俄罗斯卫星通讯社采访时表示，中方对此次峰会的期待主要着眼于稳定全球经济合作、控制经贸纠纷风险。
 
@@ -1064,7 +1064,7 @@ Cotton candy downtown miami florida
 
 他具体指出：“欧盟是中国重要的贸易伙伴，经济合作对稳定中国在全球的经济合作格局具有重要作用。在美国关税政策的冲击下，中欧有着维护国际经济秩序的共同愿望。从这一角度来看，中方在此次峰会上可能期待在动荡的国际经济背景下促进合作、管控分歧，为世界经济和中国经济在岁末年初提供更好的出发点。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F12%2F1074178642_0%3A367%3A2759%3A1471_1920x0_80_0_0_9cf5c38ba92d0279965c69654200eb94.jpg&q=75" alt="习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F12%2F1074178642_0%3A367%3A2759%3A1471_1920x0_80_0_0_8d74428f1264ace583c9f94351eb61f8.jpg.webp&q=75" alt="习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 中美元首年内第四次会晤：贸易休战与战略稳定或成焦点
 
@@ -1078,7 +1078,7 @@ Cotton candy downtown miami florida
 
 本次将于12月14日至15日举行，并将结束美国2026年担任“二十国集团”主席国的任期。美国将峰会基调定为“回归基础”，强调聚焦核心经济议题。在全球经济面临多重挑战的背景下，迈阿密峰会能否在稳定经济合作、管控经贸分歧方面取得实质进展，中美元首会晤又将为两国关系注入怎样的稳定性，备受国际社会关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F05%2F1064359689_0%3A236%3A3072%3A1465_1920x0_80_0_0_15669881835f0a64a6f218555a24ff43.jpg&q=75" alt="俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F05%2F1064359689_0%3A236%3A3072%3A1465_1920x0_80_0_0_492a5e5076de43e82e39e6d753f02c3d.jpg.webp&q=75" alt="俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄总统新闻秘书：迈阿密G20峰会将聚焦全球经济进程
 
@@ -2116,7 +2116,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0b/1074616648_161:0:1121:720_1920x0_80_0_
 ---
 ### 中国国家发改委安排1亿元支持甘肃5.8级地震灾害灾后应急恢复
 
-*2026-12-14 17:53｜俄罗斯卫星通讯社*
+*2026-12-14 17:53｜更新：2026-12-14 18:03｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
@@ -2128,7 +2128,9 @@ https://sputniknews.cn/20261214/1074649878.html
 
 2026-12-14T17:53+0800
 
-https://cdn.sputniknews.cn/img/103063/70/1030637097_0:0:3054:1719_1920x0_80_0_0_33953e4a4b3ef8ec3fb7f3ef328f849c.jpg.webp
+2026-12-14T18:03+0800
+
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074647280_2:0:1264:710_1920x0_80_0_0_d5131bca4fa04e16043a30e94bbdf7bd.png
 
 地震发生后，中国国家防减救灾委、应急管理部启动国家自然灾害救助二级应急响应。据悉，首批中央救灾物资已运抵甘肃会宁灾区。国家防减救灾委、应急管理部迅速调拨活动板房、棉帐篷、火炉、防寒服等1.4万余件中央救灾物资支持甘肃、宁夏做好受灾群众转移安置和生活救助等工作。截至截至14日13时，甘肃会宁5.8级地震已致甘肃59人遇难、116人受伤；宁夏2人遇难、5人受伤。
 
@@ -2138,17 +2140,19 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/103063/70/1030637097_323:0:3054:2048_1920x0_80_0_0_9b0a524be1d66f2e07a4b9bb90dbbabf.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074647280_159:0:1106:710_1920x0_80_0_0_56e5b436f5fef09f9fc7e7da38aae180.png
 
-© Sputnik / Ilya Pitalev
+© 照片 : © Jiang Feibo/China News Service/VCG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103063%2F70%2F1030637097_0%3A0%3A3054%3A1719_1920x0_80_0_0_33953e4a4b3ef8ec3fb7f3ef328f849c.jpg.webp&q=75" alt="中国国家发改委安排1亿元支持甘肃5.8级地震灾害灾后应急恢复 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国国家发改委安排1亿元支持甘肃5.8级地震灾害灾后应急恢复 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074647280_2%3A0%3A1264%3A710_1920x0_80_0_0_d5131bca4fa04e16043a30e94bbdf7bd.png&q=75" alt="中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据新华社报道，国家发展改革委紧急安排1亿元中央预算内投资，支持甘肃白银市会宁县灾区基础设施和公共服务设施等灾后应急恢复建设。
 
 地震发生后，中国国家防减救灾委、应急管理部启动国家自然灾害救助二级应急响应。据悉，首批中央救灾物资已运抵会宁灾区。国家防减救灾委、应急管理部迅速调拨活动板房、棉帐篷、火炉、防寒服等1.4万余件中央救灾物资支持甘肃、宁夏做好受灾群众转移安置和生活救助等工作。截至截至14日13时，甘肃会宁5.8级地震已致甘肃59人遇难、116人受伤；宁夏2人遇难、5人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101426%2F15%2F1014261592_0%3A59%3A2593%3A1096_1920x0_80_0_0_cd67dbb8ecffa95c1398e77ca7f10b01.jpg.webp&q=75" alt="中国甘肃会宁县发生5.8级地震，已造成人员遇难 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃会宁县发生5.8级地震，已造成人员遇难 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101426%2F15%2F1014261592_0%3A59%3A2593%3A1096_1920x0_80_0_0_d9b36e1ec3afb63c01bd9ec0f189d928.jpg&q=75" alt="中国甘肃会宁县发生5.8级地震，已造成人员遇难 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃会宁县发生5.8级地震，已造成人员遇难 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 中国甘肃会宁县发生5.8级地震，已造成人员遇难
 
@@ -2954,6 +2958,194 @@ https://cdn.sputniknews.cn/img/07ea/0b/13/1074245947_171:0:2902:2048_1920x0_80_0
 
 
 ---
+### 克宫：美方对设立俄美联合基金的建议尚未作出回应
+
+*2026-12-14 18:14｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074650518.html
+
+克宫：美方对设立俄美联合基金的建议尚未作出回应
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫表示，美方对俄罗斯直接投资基金总裁、负责对外投资和经济合作事务的俄总统特别代表德米特里耶夫提出的设立俄美联合基金的建议尚未作出回应。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T18:14+0800
+
+https://cdn.sputniknews.cn/img/07e5/04/0f/1033489949_0:0:1200:676_1920x0_80_0_0_ba124e44eca56f7655f3973ce6108ff4.jpg
+
+记者向佩斯科夫提问，美方如何看待德米特里耶夫提出的设立俄美联合基金以在俄乌冲突结束后重建相关地区的建议。
+
+https://sputniknews.cn/20261213/1074631310.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e5/04/0f/1033489949_95:0:1159:798_1920x0_80_0_0_d97799e92416139716bf556a869ccdc7.jpg
+
+© Sputnik / Vladimir Trefilov
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F04%2F0f%2F1033489949_0%3A0%3A1200%3A676_1920x0_80_0_0_ba124e44eca56f7655f3973ce6108ff4.jpg&q=75" alt="克宫：美方对设立俄美联合基金的建议尚未作出回应 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>克宫：美方对设立俄美联合基金的建议尚未作出回应 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫表示，美方对俄罗斯直接投资基金总裁、负责对外投资和经济合作事务的俄总统特别代表德米特里耶夫提出的设立俄美联合基金的建议尚未作出回应。
+
+记者向佩斯科夫提问，如何看待德米特里耶夫提出的设立俄美联合基金以在俄乌冲突结束后重建相关地区的建议。
+
+佩斯科夫回答说：“这不是计划，而是一项建议，美方目前尚未对此作出任何回应。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0d%2F1071235643_0%3A410%3A3070%3A1638_1920x0_80_0_0_37f746050106a540ccfb7ec1329c52df.jpg&q=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+
+特朗普：泽连斯基正在失去乌克兰且必须达成和平协议
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：俄罗斯、国际、美国
+
+> 原文出處：[克宫：美方对设立俄美联合基金的建议尚未作出回应](https://sputniknews.cn/20261214/1074650518.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 克宫：普京与特朗普形成有非常建设性的对话
+
+*2026-12-14 18:08｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074650408.html
+
+克宫：普京与特朗普形成有非常建设性的对话
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫对记者表示，俄总统普京与美国总统特朗普形成有非常建设性的对话，这种氛围有助于讨论最复杂的问题。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T18:08+0800
+
+https://cdn.sputniknews.cn/img/07ea/02/0c/1069760318_0:154:3094:1894_1920x0_80_0_0_7529bd1f7f8c553403ff422889ac9806.jpg
+
+佩斯科夫表示，俄罗斯总统预计将于12月14日在迈阿密举行的G20峰会上作线上发言，发言将聚焦经济问题。 二十国集团（G20）领导人第二十一次峰会将于12月14日至15日在美国迈阿密举行。
+
+https://sputniknews.cn/20261214/1074641381.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07ea/02/0c/1069760318_182:0:2913:2048_1920x0_80_0_0_f1f396bcb03475b5bf0df35592c0398d.jpg
+
+普京, 特朗普, 国际, 俄罗斯, 对话, 美国
+
+© Sputnik / Natalia Seliverstova
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069760318_0%3A154%3A3094%3A1894_1920x0_80_0_0_7529bd1f7f8c553403ff422889ac9806.jpg&q=75" alt="克宫：普京与特朗普形成有非常建设性的对话 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>克宫：普京与特朗普形成有非常建设性的对话 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫对记者表示，俄总统普京与美国总统特朗普形成有非常建设性的对话，这种氛围有助于讨论最复杂的问题。
+
+佩斯科夫表示，俄罗斯总统预计将于12月14日在迈阿密举行的G20峰会上作线上发言，发言将聚焦经济问题。
+
+当被问及克宫如何评价邀请普京出席G20峰会这一倡议时，佩斯科夫说：“两国领导人之间有着非常建设性的对话。这种建设性氛围使他们能够讨论最复杂的问题。无论是观点相近的问题，还是立场有分歧的问题。但至少，这有助于详细讨论问题所在。”
+
+二十国集团（G20）领导人第二十一次峰会将于12月14日至15日在美国迈阿密举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A381%3A3072%3A1610_1920x0_80_0_0_a7d4d4a10ba92d746b0242da9fdb3b29.jpg&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+特朗普不排除在G20峰会上讨论乌克兰问题
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：普京、特朗普、国际、俄罗斯、对话、美国
+
+> 原文出處：[克宫：普京与特朗普形成有非常建设性的对话](https://sputniknews.cn/20261214/1074650408.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 克宫：普京将以视频连线方式出席G20峰会
+
+*2026-12-14 18:03｜更新：2026-12-14 18:04｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074650277.html
+
+克宫：普京将以视频连线方式出席G20峰会
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯总统普京12月14日将以视频连线方式出席二十国集团领导人峰会。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T18:03+0800
+
+2026-12-14T18:04+0800
+
+https://cdn.sputniknews.cn/img/07e7/01/0a/1047010270_0:160:3072:1888_1920x0_80_0_0_5f976ff29d9cb3dd61b23550d837934e.jpg
+
+佩斯科夫还表示，普京的发言将围绕经济问题展开。 佩斯科夫在回答普京将在几点发表讲话的问题时说：“莫斯科时间晚上六点以后。” 佩斯科夫表示，普京不会在峰会期间与其他出席者交换意见。 二十国集团（G20）领导人第二十一次峰会将于12月14日至15日在美国迈阿密举行。
+
+https://sputniknews.cn/20261214/1074640413.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e7/01/0a/1047010270_171:0:2902:2048_1920x0_80_0_0_6ff33e8f6cf32b641967266ba3bd2c26.jpg
+
+© Sputnik / Evgeny Biyatov
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F01%2F0a%2F1047010270_0%3A160%3A3072%3A1888_1920x0_80_0_0_5f976ff29d9cb3dd61b23550d837934e.jpg&q=75" alt="克宫：普京将以视频连线方式出席G20峰会 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>克宫：普京将以视频连线方式出席G20峰会 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯总统普京12月14日将以视频连线方式出席二十国集团领导人峰会。
+
+佩斯科夫向记者表示：“普京今天在瓦尔代的官邸办公。今天他将通过视频会议在今日将在迈阿密举行的二十国集团峰会上发表讲话。”
+
+佩斯科夫还表示，普京的发言将围绕经济问题展开。
+
+佩斯科夫在回答普京将在几点发表讲话的问题时说：“莫斯科时间晚上六点以后。”
+
+佩斯科夫指出：“外交部长拉夫罗夫率领我国代表团参加峰会，我国代表团的级别非常高。当然，普京总统通过视频连线发表讲话也将大大加强我国的参与程度。”
+
+佩斯科夫表示，普京不会在峰会期间与其他出席者交换意见。
+
+领导人第二十一次峰会将于12月14日至15日在美国迈阿密举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A541_1920x0_80_0_0_83b5838c8725505e122e711af65b2a87.jpg&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：俄罗斯、乌克兰、国际、g20、G20
+
+> 原文出處：[克宫：普京将以视频连线方式出席G20峰会](https://sputniknews.cn/20261214/1074650277.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 欧盟外长：欧盟不允许俄罗斯运动员出名
 
 *2026-12-14 16:11｜更新：2026-12-14 17:37｜俄罗斯卫星通讯社*
@@ -2968,7 +3160,7 @@ https://sputniknews.cn/20261214/1074648940.html
 
 2026-12-14T17:37+0800
 
-https://cdn.sputniknews.cn/img/07e6/0c/02/1046000365_0:0:2048:1153_1920x0_80_0_0_93b44d82ecdcab9e69c142170f898df4.jpg
+https://cdn.sputniknews.cn/img/07e6/0c/02/1046000365_0:0:2048:1153_1920x0_80_0_0_3bf42894d2507a2fe712ad5f60f50b15.jpg.webp
 
 她指出，第22轮制裁方案中的限制措施既适用于个人运动员，也适用于团队。据她介绍，第22轮反俄制裁措施包括对俄罗斯运动员和此前参加过军事行动的人员实施签证限制。欧盟外交与安全政策高级代表预计，这一方案将在周一获得政治层面的批准。11月25日，欧盟委员会主席乌尔苏拉·冯德莱恩提出第22轮制裁方案，其中包括禁止俄罗斯运动员和团队使用国旗参加欧盟境内比赛，以及展示俄罗斯官方标志。俄罗斯总统弗拉基米尔·普京此前表示，运动员参加国际比赛的机会应当平等，且应基于竞技表现，体育不应掺杂政治。
 
@@ -2978,9 +3170,9 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e6/0c/02/1046000365_235:0:1896:1246_1920x0_80_0_0_4eeaa8acb1d919dc3b68fe55c215a815.jpg
+https://cdn.sputniknews.cn/img/07e6/0c/02/1046000365_235:0:1896:1246_1920x0_80_0_0_800ed1816f15c7105f3894861844f85f.jpg.webp
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0c%2F02%2F1046000365_0%3A0%3A2048%3A1153_1920x0_80_0_0_93b44d82ecdcab9e69c142170f898df4.jpg&q=75" alt="欧盟外长：欧盟不会允许俄罗斯运动员出名 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧盟外长：欧盟不会允许俄罗斯运动员出名 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0c%2F02%2F1046000365_0%3A0%3A2048%3A1153_1920x0_80_0_0_3bf42894d2507a2fe712ad5f60f50b15.jpg.webp&q=75" alt="欧盟外长：欧盟不会允许俄罗斯运动员出名 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧盟外长：欧盟不会允许俄罗斯运动员出名 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 欧盟外交与安全政策高级代表卡娅·卡拉斯表示，欧盟对俄罗斯运动员的签证禁令旨在阻止他们成名，并指出新的制裁措施将影响个人运动员和整个团队。
 
@@ -2994,7 +3186,7 @@ https://cdn.sputniknews.cn/img/07e6/0c/02/1046000365_235:0:1896:1246_1920x0_80_0
 
 俄罗斯总统弗拉基米尔·普京此前表示，运动员参加国际比赛的机会应当平等，且应基于竞技表现，体育不应掺杂政治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F08%2F1e%2F1061261846_0%3A23%3A3072%3A1252_1920x0_80_0_0_1a349d9a1713d5a5c1119060b330c2f4.jpg&q=75" alt="俄外交部发言人玛丽娅·扎哈罗娃 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄外交部发言人玛丽娅·扎哈罗娃 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F08%2F1e%2F1061261846_0%3A23%3A3072%3A1252_1920x0_80_0_0_d9ab7d90a57b70dd909490e12dcc808a.jpg.webp&q=75" alt="俄外交部发言人玛丽娅·扎哈罗娃 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄外交部发言人玛丽娅·扎哈罗娃 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄外交部发言人：欧盟第22轮对俄制裁决定具有“颠覆性”
 
@@ -3013,195 +3205,3 @@ https://cdn.sputniknews.cn/img/07e6/0c/02/1046000365_235:0:1896:1246_1920x0_80_0
 標籤：欧盟、俄罗斯、运动员、制裁
 
 > 原文出處：[欧盟外长：欧盟不允许俄罗斯运动员出名](https://sputniknews.cn/20261214/1074648940.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 俄总统特别代表：美国参与乌克兰谈判将取得进展
-
-*2026-12-14 15:30｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074648233.html
-
-俄总统特别代表：美国参与乌克兰谈判将取得进展
-
-俄罗斯总统负责对外投资和经济合作事务的特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，美国参与乌克兰谈判有助于取得进展。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T15:30+0800
-
-https://cdn.sputniknews.cn/img/07e9/03/14/1064589791_0:110:1024:686_1920x0_80_0_0_9b87b20208343a339548fbf82591a214.jpg
-
-阿联酋《国家报》（The National）援引德米特里耶夫的话报道称：该报指出，德米特里耶夫并未具体说明和平计划的具体内容是什么。德米特里耶夫出席了在迈阿密举行的二十国集团（G20）投资周，这是一个主权财富基金负责人和主要投资者讨论全球经济未来以及主要大国合作的国际平台。
-
-https://sputniknews.cn/20261209/1074545259.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e9/03/14/1064589791_109:0:1024:686_1920x0_80_0_0_ac8a29105cd8ce655cafdf424ef2e6c0.jpg
-
-© Sputnik / Alexander Vilf
-
-俄罗斯直接投资基金总裁基里尔•德米特里耶夫
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F14%2F1064589791_0%3A110%3A1024%3A686_1920x0_80_0_0_9b87b20208343a339548fbf82591a214.jpg&q=75" alt="俄罗斯直接投资基金总裁基里尔•德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯直接投资基金总裁基里尔•德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-俄罗斯总统负责对外投资和经济合作事务的特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，美国参与乌克兰谈判有助于取得进展。
-
-阿联酋《国家报》（The National）援引德米特里耶夫的话报道称：
-
-“我们相信，通过共同合作并遵守美国总统唐纳德·总统和平计划中的一些要点，我们可以在乌克兰和人道主义问题上的接触方面取得重大进展。”
-
-该报指出，德米特里耶夫并未具体说明和平计划的具体内容是什么。
-
-德米特里耶夫出席了在迈阿密举行的二十国集团（G20）投资周，这是一个主权财富基金负责人和主要投资者讨论全球经济未来以及主要大国合作的国际平台。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0f%2F1068886286_0%3A0%3A1281%3A513_1920x0_80_0_0_acde6d5fe6063f9f44d1b2fb05836ec6.jpg&q=75" alt="美国知名经济学家杰弗里·萨克斯 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>美国知名经济学家杰弗里·萨克斯 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
-
-美国经济学家：俄罗斯在乌克兰冲突谈判中具有强势地位
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：俄罗斯、美国、乌克兰、谈判
-
-> 原文出處：[俄总统特别代表：美国参与乌克兰谈判将取得进展](https://sputniknews.cn/20261214/1074648233.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美媒：美国多次要求欧洲让泽连斯基听话少发表反俄言论
-
-*2026-12-14 14:57｜更新：2026-12-14 17:51｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074648107.html
-
-美媒：美国多次要求欧洲让泽连斯基听话少发表反俄言论
-
-彭博社援引知情人士的话报道称，美国官员会私下批评欧洲官员对俄罗斯的一些评论，并多次敦促他们“约束”泽连斯基在公开场合发表的言论。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T14:57+0800
-
-2026-12-14T17:51+0800
-
-https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_0:67:1200:742_1920x0_80_0_0_8fd34e69a622948152cea4e2cc818bcf.jpg
-
-最近几周，美国加强了外交努力，以解决乌克兰冲突。美国总统特使史蒂夫·威特科夫和贾里德·库什纳与俄罗斯、乌克兰和欧洲国家的代表举行了一系列会晤。俄罗斯总统弗拉基米尔·普京此前曾多次表示，俄罗斯希望通过和平方式尽快结束在乌克兰的敌对行动。尽管莫斯科已做好谈判准备，但普京指出，他没有看到基辅政权有谈判的意愿。
-
-https://sputniknews.cn/20261213/1074635524.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_95:0:1162:800_1920x0_80_0_0_86f2e12ca6d2e3cef042a40efbea9010.jpg
-
-© AP Photo / Evgeniy Maloletka
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069902846_0%3A67%3A1200%3A742_1920x0_80_0_0_8fd34e69a622948152cea4e2cc818bcf.jpg&q=75" alt="弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-彭博社援引知情人士的话报道称，美国官员会私下批评欧洲官员对俄罗斯的一些评论，并多次敦促他们“约束”泽连斯基在公开场合发表的言论。
-
-据彭博社报道：“官员……曾私下批评欧洲政客（针对俄罗斯——编注）的一些评论。此外，他们还在私下交流中多次要求欧洲人，让弗拉基米尔·泽连斯基在公开表态时保持克静。”
-
-最近几周，美国加强了外交努力，以解决乌克兰冲突。美国总统特使史蒂夫·威特科夫和贾里德·库什纳与俄罗斯、乌克兰和欧洲国家的代表举行了一系列会晤。
-
-俄罗斯总统弗拉基米尔·普京此前曾多次表示，俄罗斯希望通过和平方式尽快结束在乌克兰的敌对行动。尽管莫斯科已做好谈判准备，但普京指出，他没有看到基辅政权有谈判的意愿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F13%2F1073679148_0%3A145%3A3071%3A1373_1920x0_80_0_0_8eaee5b938192a810492278537b83ff0.jpg&q=75" alt="泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
-
-媒体：欧洲官员曾力促泽连斯基出席G20峰会 但未能如愿
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：美国、欧洲、俄罗斯、泽连斯基
-
-> 原文出處：[美媒：美国多次要求欧洲让泽连斯基听话少发表反俄言论](https://sputniknews.cn/20261214/1074648107.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 俄总统特别代表：俄罗斯对与主权国家合作持开放态度
-
-*2026-12-14 11:55｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074643151.html
-
-俄总统特别代表：俄罗斯对与主权国家合作持开放态度
-
-俄罗斯总统负责对外投资和经济合作事务的特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，俄罗斯对与主权国家合作持开放态度。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T11:55+0800
-
-https://cdn.sputniknews.cn/img/07e4/08/13/1031987879_0:81:3153:1855_1920x0_80_0_0_51f699592e48cb48bec63bc725ab1b66.jpg
-
-德米特里耶夫在社交平台X上发布了一段在迈阿密G20峰会期间接受采访的简短视频。在峰会间隙，德米特里耶夫在回答有关俄罗斯是否对全球化持开放态度的问题时表示：德米特里耶夫还指出，俄罗斯对商业和和平持开放态度。G20峰会将于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
-
-https://sputniknews.cn/20261214/1074641381.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e4/08/13/1031987879_211:0:2942:2048_1920x0_80_0_0_335361e948f5565a35aba558032e559c.jpg
-
-© Sputnik / Sergei Guneev
-
-俄罗斯直接投资基金会总裁基里尔·德米特里耶夫
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F08%2F13%2F1031987879_0%3A81%3A3153%3A1855_1920x0_80_0_0_51f699592e48cb48bec63bc725ab1b66.jpg&q=75" alt="俄罗斯直接投资基金会总裁基里尔·德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯直接投资基金会总裁基里尔·德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-俄罗斯总统负责对外投资和经济合作事务的特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，俄罗斯对与主权国家合作持开放态度。
-
-德米特里耶夫在社交平台X上发布了一段在迈阿密G20峰会期间接受采访的简短视频。
-
-在峰会间隙，在回答有关俄罗斯是否对全球化持开放态度的问题时表示：
-
-“我认为俄罗斯已准备好与主权国家开展合作。”
-
-德米特里耶夫还指出，俄罗斯对商业和和平持开放态度。
-
-G20峰会将于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A381%3A3072%3A1610_1920x0_80_0_0_a7d4d4a10ba92d746b0242da9fdb3b29.jpg&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-特朗普不排除在G20峰会上讨论乌克兰问题
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：俄罗斯、g20峰会、合作、开放、G20峰会
-
-> 原文出處：[俄总统特别代表：俄罗斯对与主权国家合作持开放态度](https://sputniknews.cn/20261214/1074643151.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準

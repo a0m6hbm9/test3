@@ -100,6 +100,44 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習
+
+*2026-12-14*
+
+原始謠傳版本（節錄）： 主要在社群平台流傳這樣的影片： 畫面文字描述：欺負雇主鼓勵逃跑 一站服務教壞外勞 查證解釋： 資料來源： 勞動部 - 勞動部勞動力發展署 - 全國法規資料庫 - 延伸閱讀：
+
+（1）一站式講習雖教導權益與申訴管道，但同時宣導失聯的法律責任，介紹申訴並不等於鼓勵逃跑。 （2）勞動部數據顯示，講習開辦後外籍看護失聯率明顯下降，從 2022 年的 3.85% 降至 2025 年的 1.81%。
+
+網傳影片指勞動部的移工一站式講習「鼓勵逃跑」、教移工檢舉雇主。經查核公開課程與法規，講習內容涵蓋聘僱規定與權益申訴管道，同時也會宣導失聯的法律後果。網傳影片將「告知法定申訴管道」曲解為「鼓勵逃跑」，缺乏實際課程內容佐證，屬於誤導訊息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhJckHc_hTCGaswS-JrfRJ0y1pj64fbbc3ZV5FZdGEuKx-U0zHkFAhCD273N9IZImAhyASdpGsWUjf_wjuTkHWrw2lOmRziHC8K9sF2uvxc4nIYY_cq6JpMMiy3ER_Hj-Z8mHKusdgce4cZApFBqEwsmYQFTge63eshuoFmYsKV_cjYxcgR4w8a56kDdE8%2Fs1600%2Fsocial-cover-1797242021322.png&q=75"></div>
+
+移工一站式講習教人「逃跑」、製造勞資糾紛？
+
+勞動部的 #一站式服務 出了很大的問題，這是培訓外勞融入台灣最重要的講習，但演變到現在變成讓外勞知道如何肆無忌憚的逃逸、檢舉雇主、製造勞資糾紛，有必要重新檢討一站式的講習內容：…… 查看更多
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjeQWdE4z4gh4KiMWaLvdc3jXWXmYY07ebNwLhqP9wJAmWl5cAG82RzJHEBng3thTZCESFtxuFbbcuQnKnchB-vUgywrYQQmOnT_Oi4ODx1eoXNIkoAewsKXBOkR9iw_mp0lGtzmPhowf3Kdh3k8L4y3fVmKeXCs6_QpHyfZ40IwBD2jjmXgXqYLLRvwrs%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-14%2520%25E4%25B8%258B%25E5%258D%25885.22.28-stamped.png&q=75"></div>
+
+經查證，網傳短片與描述來自台聯黨 Facebook 短片及貼文。影片以「欺負雇主鼓勵逃跑」為字幕，內容指控一站式講習教移工逃逸、檢舉雇主及製造勞資糾紛。 根據勞動力發展署的，目前入國講習是三天兩夜流程的一部分，課程共 8 小時，內容包含生活適應、衛教與健保、家事工作職業安全、聘僱法令及權益保障。另指出，授課內容也會提醒曠職失聯可能導致聘僱許可被廢止。 （1）受理移工、雇主及一般民眾的諮詢或申訴；申訴案件會轉介權責機關處理。告知申訴管道，不等於鼓勵曠職，也不代表申訴一提出就成立。 （2）依《就業服務法》及，連續曠職三日且失去聯繫時，雇主應依法通報，主管機關依法廢止聘僱許可。若移工遭不實通報，也可向當地主管機關申訴。 依勞動部聲明，。網傳影片中的陳述不足以證明講習內容鼓勵失聯，或導致特定勞資爭議。 可以討論雇主遇到的照顧與人力難題，但把課程介紹申訴管道說成「鼓勵逃跑」，混淆了兩件不同的事，也沒有課程內容佐證，網傳影片描述易造成誤解。
+
+勞動部 2026 年 5 月 21 日聲明
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjmwPEi4dR44IyQajS0hRPFti59tXNG7L73uvq-1h2KKeKZ5e2HqUGKY0EIhYh6ZPcyh95QKs3qPJfVJfmGH4LG7pEDia8CyeGdVmYF6n6Uq8sA4MAMmlpFjMhqlijKRat9XezzLnXwgCLj53LkCHleiw8j0b40wSsu9DI-maZdh1uNg56lzWTrOInc9-Q%2Fs1600%2F%25E9%2599%2584%25E5%259C%2596_%25E5%258B%259E%25E5%258B%2595%25E9%2583%25A8%25E6%25BE%2584%25E6%25B8%2585.png&q=75"></div>
+
+教移工打 1955 就是鼓勵逃跑？「合法申訴」與「曠職失聯」大不同
+
+一站式講習開辦後，失聯問題有明顯改善。一站式講習開辦前，2022 年外籍看護的失聯率是 3.85%，一站式講習開辦後，2025 年外籍看護的失聯率下降到 1.81%
+
+針對近期網路流傳關於失聯移工相關言論的聲明
+
+【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符
+
+【錯誤】網傳外籍人士來台福利數不完？台灣人變次等公民？不實圖卡！多數福利有資格或特定職業限制
+
+> 原文出處：[【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習](https://www.mygopen.com/2026/12/caregiver.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【易誤解】日本店員提醒合利他命EX Plus長期吃會害神經病變？片面解讀！屬指示藥非日常保健品
 
 *2026-12-14*
@@ -2149,47 +2187,3 @@ LISTEN: The heartbreaking mayday call of doomed private jet
 【錯誤】以色列正式將中國列為反猶太國家？呼籲政經制裁？兩國關係未變！社群帳號虛構內容
 
 > 原文出處：[【錯誤】網傳以色列宣布佛州空難是伊朗策畫的恐怖攻擊？與事實不符！消息源自X平台假帳號](https://www.mygopen.com/2026/11/florida.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【查證】沈伯洋學歷簡報自稱2006年律師高考榜首？誤植資訊！實為2004年台大法研所刑事組榜首
-
-*2026-11-10*
-
-原始謠傳版本： 主要流傳這張圖片： 並在社群平台流傳： 查證解釋： 資料來源：YouTube - PTT - 總統府 - 你的市長沈伯洋 - 延伸閱讀：
-
-（1）「戒慎恐懼之夜」介紹沈伯洋學經歷時，確實出現「2006 年律師高考榜首」，沈伯洋當下即澄清榜首是陳俊翰律師。 （2）沈伯洋團隊稱相關資訊為誤植，他實際上是「2004 年台大法律學系碩士班丁組（主修刑事法學）」的榜首。
-
-網傳「沈伯洋是律師榜首」的圖片及訊息，提及民進黨主辦「戒慎恐懼之夜」時，簡報聲稱他是 2006 年律師高考榜首，質疑其造謠。經查證，當年榜首確實為已故律師陳俊翰；但沈伯洋在活動當下即做出澄清，後續亦於官網闢謠表示該資訊為誤植。檢視過往榜單，沈伯洋實際上是「2004 年台大法律學系碩士班丁組（主修刑事法學）」正取第一名，並於 2005 年考取律師。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiCOwrX3TPVZSYi3JpGU_-QiL_zIg5JxyNQ6Tb7ZpcilaI93EdCddPLmfeVvEVP0HE08aJ4FFs-4HGF2BmgDSNjXKWOBig7RhkYnk08GcOgN9rdN7e-ArDMfjfY8UTXU4fIgvI9OaxWhvocF0Dn9oBjV3Az2ABeEfexg3fFYRaiy2RJWhAlYzfydoEORk4%2Fs1600%2Fsocial-cover-1794294110145.png&q=75"></div>
-
-沈伯洋學歷簡報自稱2006年律師高考榜首？
-
-沈伯洋，你真的太噁心了！說謊成性！為了選舉可以造謠就算了，你偏偏還選了2006年！ 2006年律師高考榜首是兩年前已故的陳俊翰律師！他患有先天性脊髓性肌肉萎縮症（SMA）且全身癱瘓，甚至曾因意外導致雙腿截肢。但他以驚人的意志力克服身體障礙，拿到臺灣大學法律學系與會計學系雙主修畢業。2006年他以第一次報考律師高考即以第一名的優異成績榮登榜首！不是你這個噁心騙人的沈伯洋！，你這是欺騙也是霸凌！，現在你不只是草包還是個騙子，不用洗人設了啦！騙子
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiXmM6xPNH54PwTwMw7JlUvya_epdZeeHF_ox2vi-7qddEjtVxu_Jf8HHnwTCjcwSNzPs_IQ0dODbSMXJ7vy62HNCDR5q6cCMMYydeytwZ9Zxi8jnOtl_WzMIYUYnZLCqlD3fSlnM9RxqGiFcw-lftXIgajyoNwsaBz-eF1QmcMUbk9NtjKUIrY7ShODpM%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgcBIqiYE4e0v-pkEVfRonSSoXFkICtOvLnHrn-ZpClbCEkFgqdTuZxd3qpAtnj-hmF2rkzRB1MLjEYo4SPAKf0AYibbGgm9eWTOo7fgB8LON4tox_DB6PZGuQ0hrexXh11squaBCPt9irL7D4f5y4jgXtln40Chr7Z_7oJhyphenhyphenIwRN6JA6dB6W2pSdLGREs%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖片於 Facebook、X、Threads 等社群平台皆有流傳，原始出處是 2026 年 11 月 6 日由民進黨雙北市長候選人沈伯洋、蘇巧慧舉辦的「」活動，24：00 秒處出現沈伯洋的學經歷投影片，即為網傳圖片原始出處。 ，表示「大家好，我是沈伯洋，但我還是要更正一下，我不是榜首，榜首是我們那時候的好朋友，叫俊翰，後來走了，俊翰才是榜首，澄清一下，澄清一下。」以「2006 年、律師榜單」等關鍵字進行搜索，可以找到 PTT 論壇「台大法研所95級」板（NTULawR95）的文章，內容是有關 2006 年「專門職業及技術人員高等考試律師 會計師 社會工作師 民間之公證人 不動產估價師考試暨普通考試記帳士考試典試委員會」的榜單，。根據總統府 2006 年 11 月 23 日的，時任副總統呂秀蓮接見該年度律師高考榜首，也是陳俊翰，可以得知沈伯洋的說法並無錯誤。 沈伯洋除了在活動上更正，競選總部網站也有發布，表示「相關內容確為履歷資訊誤植，沈伯洋為台大法研所刑事組榜首，並非 2006 年律師考試榜首。」進一步搜索台大法研所的榜單，可以找到 PTT 論壇「graduate」板於 2004 年 5 月 7 日的文章，內容是台灣大學當年度碩士招生正、備取生名單，。 至於沈伯洋何時通過律師高考，可以參考 PTT 論壇「清華大學科法所 94 級」板（NTHU_LST_94）的文章，當年度有 427 人上榜，沈伯洋排名第 371 名。 總結來說，「戒慎恐懼之夜」活動簡報在介紹沈伯洋學歷時，確實有出現「2006 年律師高考榜首」的字樣，沈伯洋當下有澄清當年榜首是已故律師陳俊翰，他實際上是 2004 年台大「法律學系碩士班丁組（主修刑事法學）」的榜首，並於 2005 年考上律師。
-
-沈伯洋上台後（25：08 秒處），隨即對投影片的資料做出更正
-
-該年度有 448 人上榜，當年由應考編號 90115360 的陳俊翰拿到榜首
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEinwHPVijRRZpeQ8awm4To4PzSKmgLoUE8Eyde96xdL2Q1WR4XgQVE4P_TV8ZkFgh1UC7Qxq3BuegRGtxP0k6knVHkgW3pVa8mPG3L_fFuOGXooF_6xXYKLkdgKh3kj0eBbG0jcFVsU6TFjNnfqwywHLQCki97xbQk71iyrSdqv6Ec_-drHOIoSifDXdd8%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-其中「法律學系碩士班丁組（主修刑事法學）」正取第一名，即為准考證編號 A041199 的沈伯洋，與競選網站上的闢謠文相符
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEixtnIsEpCpWQsUQQdnpoVjKOd3Za5hlmkQb71D6PndyJmURi9W02N5Ure2pDof4Lz_RVeKIj29-6ywfAz3i84oHCnFezL8oVSlDPgSBSM1EGfpdTBetC_g0GPSmcEGzWSEf9CvKXlTpo_V32RZFWUiQQPbfCR8QbYsSzO1-5R2xV214MkQ1wRLHolqSf4%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjdIcHSs1pS2CsPsaYieiqgIomN6F7V8a2QaO_Y2MbLF0WOjThJA8682-VNG8n2V5P1qDof9Yw0p1LqIX5mnm71jN8kD8GPnhkaxdkaoz87QCzAh8ZzM9SSYdmIMz1A5gSZU2aS5lhxy3aqxsErUovXSOLtAZ9ELDYotkn2qOaT3ZMNMb3HsRBBLRc8nnM%2Fs1600%2Fimage.jpeg&q=15"></div>
-
-【闢謠】「戒慎恐懼之夜」履歷誤植，遭影射挪用已故陳俊翰律師的榜首榮譽，與事實不符
-
-【查證】網傳影片「沈伯洋私下錄音」涉及軍購回扣？來源未核實前切勿輕易轉載
-
-【誤導】網傳沈伯洋自稱78歲爺爺打過古寧頭與八二三？混淆發言者！原為網友Threads貼文
-
-> 原文出處：[【查證】沈伯洋學歷簡報自稱2006年律師高考榜首？誤植資訊！實為2004年台大法研所刑事組榜首](https://www.mygopen.com/2026/11/puma-2006.html)｜授權：公益目的無償授權（非標準 CC 條款）｜自動轉載整理，如有出入以原文為準

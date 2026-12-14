@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-14T09:46:07+00:00</updated>
+  <updated>2026-12-14T10:13:55+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,25 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-14/ferrari-f1-boss-fred-vasseur-quits-with-immediate-effect/107499346</id>
+    <title><![CDATA[Breaking: Ferrari F1 boss Fred Vasseur quits with immediate effect]]></title>
+    <updated>2026-12-14T10:13:55+00:00</updated>
+    <author>
+      <name>Michael Doyle</name>
+    </author>
+    <content type="html"><![CDATA[<p>Ferrari's F1 team has lost its boss, with Fred Vasseur resigning as team principal and general manager with immediate effect.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/ferrari-f1-boss-fred-vasseur-quits-with-immediate-effect/107499346">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-14/ferrari-f1-boss-fred-vasseur-quits-with-immediate-effect/107499346"/>
+    <summary><![CDATA[Ferrari's F1 team has lost its boss, with Fred Vasseur resigning as team principal and general manager with immediate effect.]]></summary>
+    <category term="Formula 1"/>
+    <category term="Motor Racing"/>
+    <category term="Sport"/>
+    <published>2026-12-14T10:13:55+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/uk-accuses-russia-of-energy-cyber-attack/107499214</id>
     <title><![CDATA[UK 'almost certain' Russia behind June energy sector cyber attack]]></title>
@@ -48,7 +67,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/teenage-boy-charged-with-terror-offences-loses-bail-bid/107496712</id>
-    <title><![CDATA[NT teenager charged with terror offences loses second bail bid]]></title>
+    <title><![CDATA[Judge denies 14yo's bail bid, argues risk of release 'may be catastrophic']]></title>
     <updated>2026-12-14T09:19:26+00:00</updated>
     <author>
       <name>Olivana Lathouris</name>
@@ -441,22 +460,5 @@
     <category term="Government and Politics"/>
     <category term="Federal Parliament"/>
     <published>2026-12-14T05:42:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/qld-josh-mcguire-pleads-guilty-to-assaulting-child/107496190</id>
-    <title><![CDATA[Former Broncos player Joshua McGuire pleads guilty to assaulting child]]></title>
-    <updated>2026-12-14T05:16:02+00:00</updated>
-    <author>
-      <name>Lucy Loram</name>
-    </author>
-    <content type="html"><![CDATA[<p>The 35-year-old was arrested in December last year, and charged with one count each of common assault and strangulation following an investigation from child protection officers.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/qld-josh-mcguire-pleads-guilty-to-assaulting-child/107496190">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/qld-josh-mcguire-pleads-guilty-to-assaulting-child/107496190"/>
-    <summary><![CDATA[The 35-year-old was arrested in December last year, and charged with one count each of common assault and strangulation following an investigation from child protection officers.]]></summary>
-    <category term="Courts"/>
-    <published>2026-12-14T05:16:02+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,15 @@
+### Dozens feared trapped after deadly coal mine explosion in India
+
+*2026-12-14 10:06*
+
+A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed.
+
+標籤：News
+
+> 原文出處：[Dozens feared trapped after deadly coal mine explosion in India](https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### UK blames Russia for energy sector cyberattack, sanctions spy unit
 
 *2026-12-14 08:50*
@@ -62,7 +74,7 @@ As ever more satellites and debris clutter outer space, calls for stricter rules
 
 *2026-12-14 05:25*
 
-In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it — and are able to save more lives.
+In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it and are able to save more lives.
 
 標籤：World
 
@@ -1135,18 +1147,6 @@ US business magnate Warren Buffett was one of the world's most successful invest
 標籤：Business
 
 > 原文出處：[Warren Buffett: Oracle of Omaha dies](https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Germany: Ford to end Cologne vehicle production
-
-*2026-12-01 20:44*
-
-About 2,300 jobs in the German city of Cologne would be impacted by the decision. The move is the latest setback for Germany's beleaguered auto sector.
-
-標籤：Germany
-
-> 原文出處：[Germany: Ford to end Cologne vehicle production](https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

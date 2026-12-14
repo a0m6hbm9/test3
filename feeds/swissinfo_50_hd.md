@@ -1,3 +1,65 @@
+### 瑞士年轻人度假更青睐熟悉的目的地
+
+*2026-12-14 09:44｜SWI swissinfo.ch*
+
+是追逐热门景点，留下“人生照片”，还是换个城市逛老街小巷、体验当地人的日常？瑞士 年轻人眼中的假期究竟是什么样？旅游运营商Dertour Suisse近日的一项调查显示，他们更愿意故地重游。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fa6bf1906a63be218b3e1965a93bb63f96d05904f-92517531.jpg%3Fver%3D8fe446ba&q=75" alt="调查：瑞士年轻人更倾向于选择熟悉的度假目的地"></div><p align="center"><em>调查：瑞士年轻人更倾向于选择熟悉的度假目的地</em></p>
+
+调查表明，瑞士年轻人更愿意在熟悉的旅游地度过假期。 Keystone-SDA
+
+相比之下，这种现象在年长群体中并不常见。
+
+旅游运营商Dertour Suisse于12月10日发布的相关调查显示，20-29岁受访群体中，经常重返熟悉的旅行目的地度假的人群占比为48%；30-39岁人群中，该比例为45%；而60-69岁群体中，这一比例仅为27%。
+
+整体来看，39%的瑞士人经常重返到访过的旅游目的地，另有46%偶尔会故地重游。只有4%的人表示，通常不会选择去过的地方度假。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F09%2F60d13156b197d8e3c3221523f3bdfc7fc0e208e0-92134959.jpg%3Fver%3De39bee12&q=75" alt="假期预算往往会被超支。"></div><p align="center"><em>假期预算往往会被超支。</em></p>
+
+此内容发布于 2026年10月06日 很多人度假时的花费都会超出原先计划。根据瑞士Cler银行的一项调查，接近一半的受访者在假期中的实际开销超过了自己事先设定的预算。
+
+良好的旅行体验是人们选择故地重游的主要原因。超过半数的受访者表示，曾经留下的美好回忆或旅途中获得的愉悦感受是促使他们再次前往的重要因素。略低于三分之一的受访者则提到，在熟悉的地方度假，行程规划也会更加轻松。
+
+不过，人们对新鲜体验的追求依然存在。约三分之一的故地重游者虽然会再次前往同一个国家，但会选择探索不同的地区或景点。
+
+此次调研由市场调研机构Marketagent受Dertour Suisse委托开展，于10月底-11月初以线上问卷的形式进行，共计1000名年龄在14-75岁之间的瑞士居民参与。该调查具有代表性。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+
+相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
+
+您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
+
+请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
+
+> 原文出處：[瑞士年轻人度假更青睐熟悉的目的地](https://www.swissinfo.ch/chi/%e4%ba%ba%e5%8f%a3%e7%bb%9f%e8%ae%a1/%e7%91%9e%e5%a3%ab%e5%b9%b4%e8%bd%bb%e4%ba%ba%e5%96%9c%e6%ac%a2%e5%8e%bb%e5%93%aa/92526406)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 以色列新总理重申竞选承诺　一年半内消灭哈玛斯
+
+*2026-12-14 08:50｜更新：2026-12-14 09:05｜SWI swissinfo.ch*
+
+以色列新总理重申竞选承诺 一年半内消灭哈玛斯
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92537035.jpg%3Fver%3Dd28b32f3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社耶路撒冷14日电） 以色列新总理艾森科特今天重申竞选承诺，誓言将在一年半内消灭巴勒斯坦武装组织哈玛斯（Hamas）或使其解除武装。
+
+法新社报导，艾森科特（Gadi Eisenkot）于10日晚间就任以色列总理，取代前总理尼坦雅胡（Benjamin Netanyahu）。
+
+艾森科特在内阁会议上表示：「我们曾承诺在一年半内消灭哈玛斯或使其解除武装，现在我们有责任履行这项承诺。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[以色列新总理重申竞选承诺　一年半内消灭哈玛斯](https://www.swissinfo.ch/chi/%e4%bb%a5%e8%89%b2%e5%88%97%e6%96%b0%e6%80%bb%e7%90%86%e9%87%8d%e7%94%b3%e7%ab%9e%e9%80%89%e6%89%bf%e8%af%ba%e3%80%80%e4%b8%80%e5%b9%b4%e5%8d%8a%e5%86%85%e6%b6%88%e7%81%ad%e5%93%88%e7%8e%9b%e6%96%af/92537048)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 楚格州不打算设立弃婴窗
 
 *2026-12-14 08:30｜SWI swissinfo.ch*
@@ -1373,47 +1435,3 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[塞尔维亚炸药厂爆炸案　增至约700伤](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e7%88%86%e7%82%b8%e6%a1%88%e3%80%80%e5%a2%9e%e8%87%b3%e7%ba%a6700%e4%bc%a4/92531767)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 塞尔维亚炸药厂爆炸案　欧盟执委会主席称愿提供必要协助
-
-*2026-12-12 10:50｜更新：2026-12-12 11:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531768.jpg%3Fver%3Dc9a48301&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社贝尔格勒12日电） 塞尔维亚首都贝尔格勒近郊一座炸药厂夜间发生强烈爆炸、造成大范围破坏，紧急救援部门今天通报「约700人受伤、数人丧生」。欧盟执委会主席范德赖恩表示愿向塞尔维亚提供「任何必要的协助」。
-
-法新社报导，塞尔维亚内政部紧急救援部门负责人乔西奇（Luka Causic）表示：「我可以证实有人员丧生，包含1名消防队员殉职。截至目前约700人受伤。」
-
-乔西奇指出，这起爆炸案对炸药厂和周边住宅建筑造成严重损毁，但未说明具体爆炸原因。
-
-距离贝尔格勒（Belgrade）西南方约28公里的炸药工厂在今天凌晨3时30分左右发生巨大爆炸。贝尔格勒紧急医疗中心医师阿尔塞尼耶维奇（Vladimir Arsenijevic）告诉国营的塞尔维亚广播电视台（RTS），该院迄今已收治至少300名伤患。
-
-范德赖恩（Ursula von der Leyen）今天表示愿向塞尔维亚提供「任何必要的协助」。
-
-范德赖恩表示：「对于今晨发生在巴瑞克的毁灭性爆炸，我深感震惊与难过。我的心与罹难者、他们的家属以及所有受影响的人同在。欧洲与塞尔维亚人民完全站在一起，我们随时准备提供任何必要的协助。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[塞尔维亚炸药厂爆炸案　欧盟执委会主席称愿提供必要协助](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e7%88%86%e7%82%b8%e6%a1%88%e3%80%80%e6%ac%a7%e7%9b%9f%e6%89%a7%e5%a7%94%e4%bc%9a%e4%b8%bb%e5%b8%ad%e7%a7%b0%e6%84%bf%e6%8f%90%e4%be%9b%e5%bf%85%e8%a6%81%e5%8d%8f%e5%8a%a9/92531781)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 法新：加泰隆尼亚独立运动流亡领袖返抵西班牙
-
-*2026-12-12 10:20｜更新：2026-12-12 10:35｜SWI swissinfo.ch*
-
-法新：加泰隆尼亚独立运动流亡领袖返抵西班牙
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531665.jpg%3Fver%3Dbbc81133&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴塞隆纳12日电） 获得西班牙法院特赦后，加泰隆尼亚分离主义领袖普伊格蒙特今天搭机返抵巴塞隆纳。他在领导加泰隆尼亚独立行动失败后流亡，离开西班牙9年多后终于重返故土。
-
-普伊格蒙特（Carles Puigdemont）2017年为避免被逮捕而逃往比利时，他今天上午约10时（台湾时间12日下午5时）抵达加泰隆尼亚首府巴塞隆纳，随后前往加泰隆尼亚自治区议会，预计在那里接受支持者的正式欢迎。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[法新：加泰隆尼亚独立运动流亡领袖返抵西班牙](https://www.swissinfo.ch/chi/%e6%b3%95%e6%96%b0%ef%bc%9a%e5%8a%a0%e6%b3%b0%e9%9a%86%e5%b0%bc%e4%ba%9a%e7%8b%ac%e7%ab%8b%e8%bf%90%e5%8a%a8%e6%b5%81%e4%ba%a1%e9%a2%86%e8%a2%96%e8%bf%94%e6%8a%b5%e8%a5%bf%e7%8f%ad%e7%89%99/92531678)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準

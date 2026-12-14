@@ -130,30 +130,6 @@
 
 
 ---
-### NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia
-
-*2026-12-13 09:49｜更新：2026-12-13 09:53｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-48-1.jpg&q=75"></div>
-
-MIRI, 13 Dis: Nurfatin Syafawani Tahamat daripada Gabungan Parti Sarawak (GPS) menjadi calon termuda memenangi Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 apabila menang tanpa bertanding bagi kerusi Dewan Undangan Negeri (DUN) Bekenu.
-
-Berusia 34 tahun, beliau meraih kemenangan itu pada hari penamaan calon, 28 November lepas.
-
-Tan Sri William Mawan Ikom, 77, yang turut mewakili GPS menjadi calon paling berusia memenangi PRN itu selepas menewaskan dua pencabar bagi mempertahankan kerusi DUN Pakan dengan majoriti 904 undi.
-
-Berdasarkan statistik Portal Pilihan Raya Bernama, calon paling berusia yang bertanding ialah John Antau Linggang, 78, daripada Parti Bansa Dayak Sarawak bagi kerusi DUN Krian namun beliau hanya memperoleh 318 undi dalam saingan empat penjuru.
-
-Sementara itu, calon termuda yang bertanding ialah Irene Wong Lee Ting, 24, mewakili DAP bagi kerusi DUN Pelawan meraih 6,374 undi dalam saingan tiga penjuru.
-
-PRN Sarawak ke-13 turut menyaksikan 14 calon wanita bertanding, dengan enam daripadanya memenangi kerusi masing-masing, termasuk Datuk Seri Fatimah Abdullah (GPS) yang menang tanpa bertanding di DUN Dalat dan Violet Yong Wui Wui (DAP) di DUN Pending.
-
-Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majoriti lebih dua pertiga sekali gus mengekalkan kedudukannya sebagai gabungan membentuk kerajaan negeri. – Bernama
-
-> 原文出處：[NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia](https://www.tvsarawak.my/2026/12/13/nurfatin-syafawani-calon-termuda-menang-prn-sarawak-william-mawan-paling-berusia/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Penduduk mahu Leonard lebih dekat dengan rakyat
 
 *2026-12-13 12:42｜Asmah Adenan*
@@ -226,65 +202,109 @@ Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 pet
 
 
 ---
-### Rekod pembangunan Kennedy terus raih kepercayaan penduduk Murum
+### Pembangunan belia Murum perlu seiring penglibatan anak muda
 
-*2026-12-13 09:54｜Atikah Norman*
+*2026-12-13 12:37｜Atikah Norman*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fcombine-rtp.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-27.jpg&q=75"></div>
 
-MURUM, 13 Dis: Kemenangan Kennedy Chukpai Ugon di kerusi Dewan Undangan Negeri (DUN) N.66 Murum disifatkan sebagai bukti kepercayaan rakyat terhadap kepimpinan beliau yang dilihat prihatin serta komited membawa pembangunan ke kawasan berkenaan.
+MURUM, 13 Dis: Pembangunan golongan belia di kawasan Dewan Undangan Negeri (DUN) N.66 Murum perlu terus diperkasa menerusi program kesukanan dan pendidikan, seiring penglibatan aktif anak muda dalam pembangunan komuniti setempat.
 
-Kanselor Majlis Daerah Kapit, Lawing Luat berkata, kepimpinan Kennedy sepanjang 10 tahun lalu memperlihatkan komitmen tinggi dalam memastikan pembangunan diagihkan secara adil tanpa mengira latar belakang kaum.
+Wakil belia Uma Baha di Sungai Asap, Lidong Adan berkata, pelbagai inisiatif yang dilaksanakan oleh Ahli Dewan Undangan Negeri (ADUN) N.66 Murum, Kennedy Chukpai Ugon sepanjang tempoh perkhidmatannya telah membuka ruang kepada golongan muda untuk melibatkan diri dalam aktiviti pembangunan komuniti.
 
-“Inilah satu kebaikan beliau. Seorang yang amat bekerja keras, turun padang bersama-sama dengan Pejabat Daerah dan Residen di Daerah Kapit,” katanya kepada TVS hari ini.
+“Pembangunan belia di kawasan Sungai Asap ini banyak sebenarnya untuk disebut satu per satu jadi saya bagi dua contoh dari segi kesukanan, beliau menganjurkan aktiviti sukan sehingga ke kawasan pedalaman, tidak kira jauh atau dekat.
 
-Menurutnya, pelaksanaan projek melalui peruntukan Program Transformasi Luar Bandar (RTP) dan projek pembangunan lain turut memberi manfaat secara sama rata kepada masyarakat Kayan, Kenyah, Penan dan Iban di kawasan DUN berkenaan.
+“Begitu juga dari segi pendidikan apabila terdapat sekolah yang dibaik pulih dan kemudahan baharu yang dibina untuk belia di Sungai Asap,” katanya kepada TVS hari ini.
 
-Beliau yang mewakili Uma Baha turut menyatakan sokongan terhadap Kennedy dalam memimpin masyarakat Murum sekali gus meneruskan usaha pembangunan di kawasan berkenaan, khususnya melibatkan kemudahan jalan raya ke setiap kampung dan lot penempatan serta sektor pendidikan.
+Jelas beliau, contoh-contoh tersebut sekali gus menepis tanggapan negatif terhadap ADUN N.66 Murum itu, di samping meluahkan rasa terharu apabila mengetahui Kennedy bakal memikul tanggungjawab itu untuk penggal ketiga.
 
-Jelasnya, sokongan terhadap Kennedy di Uma Baha turut meningkat apabila beliau memperoleh 738 undi daripada komuniti berkenaan.
+Menurutnya, hasil mesyuarat belia semalam menyaksikan mereka memperkukuh sokongan dan terus bersatu di belakang kepimpinan Kennedy pada masa akan datang.
 
-Sementara itu, suri rumah dari Uma Daro, Hulo Jalong berkata, kemenangan semula Kennedy amat menggembirakan memandangkan pelbagai kemudahan asas berjaya dibangunkan sepanjang tempoh beliau berkhidmat.
+Sementara itu, Ketua Pemuda Parti Pesaka Bumiputera Bersatu (PBB) N.66 Murum merangkap Exco Pemuda PBB Negeri Sarawak, Balang Ellision Duren menggesa golongan muda agar lebih aktif mengambil bahagian dalam proses pembangunan kawasan sendiri, termasuk menunaikan tanggungjawab sebagai pengundi.
 
-Antara perubahan yang dirasai penduduk termasuk pembinaan Pejabat Daerah di Sungai Asap, pelancaran klinik kesihatan berkonsepkan hospital desa, penambahbaikan jalan raya serta penubuhan Pejabat Pertanian yang memudahkan urusan komuniti petani.
+“Harapan saya supaya selepas ini pemuda ataupun belia di kawasan Murum, jangan jadi penonton atau pemerhati kepada pembangunan kawasan sendiri.
 
-“Harapan saya supaya beliau kekal prihatin kepada setiap penduduk di Sungai Asap.
+“Apabila tiba masa mengundi, turunlah beramai-ramai dan tunaikan tanggungjawab sebagai pengundi kerana belia juga berhak bersuara, jadi saya harap pada pilihan raya akan datang, lebih ramai yang akan menunaikan tanggungjawab berkenaan,” katanya.
 
-“Contohnya, pendawaian elektrik di setiap rumah panjang sewajarnya dibaiki kerana keadaan ini merisaukan penduduk, terutama apabila ada pendawaian yang sudah terputus akibat terlalu lama digunakan,” katanya.
+Terdahulu, Pegawai Pengurus Pilihan Raya DUN Murum, Robert Liman Deli melaporkan bahawa penyertaan pengundi muda tahun ini agak rendah di beberapa kawasan termasuk Sungai Asap dan Long Urun.
 
-Pada masa sama, beliau turut berharap Kennedy memberi perhatian kepada isu kos sara hidup dalam kalangan masyarakat tempatan termasuk usaha mengurangkan beban bil elektrik.
+Mengulas berkenaan pembangunan belia, Balang turut berkata, pelbagai program yang dilaksanakan menerusi Pusat Khidmat Wakil Rakyat, khususnya dalam bidang sukan, menjadi antara platform untuk merapatkan hubungan antara pemimpin dan golongan muda.
 
-Terdahulu, Kennedy berjaya mempertahankan kerusi DUN N.66 Murum buat penggal ketiga pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 dengan memperoleh 7,019 undi dengan majoriti 4,034 undi. – TVS
+Antaranya termasuk penubuhan Kelab Belia Asap Koyan (KBAK) yang menjadi saluran kepada penganjuran pertandingan serta aktiviti kesukanan dalam kalangan belia setempat.
 
-> 原文出處：[Rekod pembangunan Kennedy terus raih kepercayaan penduduk Murum](https://www.tvsarawak.my/2026/12/13/rekod-pembangunan-kennedy-terus-raih-kepercayaan-penduduk-murum/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+Kedua-dua wakil belia itu berharap lebih banyak peluang dapat disediakan bagi mengembangkan potensi anak muda, selain menggalakkan mereka memainkan peranan lebih aktif dalam pembangunan Murum.
+
+Semalam, Kennedy Chukpai Ugon disahkan kekal di DUN N.66 Murum buat penggal ketiga pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 dengan memperoleh 7,019 undi dengan majoriti 4,034 undi. – TVS
+
+> 原文出處：[Pembangunan belia Murum perlu seiring penglibatan anak muda](https://www.tvsarawak.my/2026/12/13/pembangunan-belia-murum-perlu-seiring-penglibatan-anak-muda/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Pembinaan kilang pemprosesan durian dicadang di Limbang
+### Penduduk harap komuniti dilibatkan dalam pembangunan ekonomi Limbang
 
-*2026-12-13 10:12｜Yazid Ibrahim*
+*2026-12-13 14:37｜Salasiah Safian*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fpakcik-ijo-.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-13-at-10.36.14-PM.png&q=75"></div>
 
-LIMBANG, 13 Dis: Pembinaan kilang pemprosesan durian dicadang diwujudkan di Limbang bagi menangani isu lambakan hasil ketika musim durian, selain meningkatkan nilai tambah produk pertanian tempatan.
+LIMBANG: Kemenangan Gabungan Parti Sarawak (GPS) mempertahankan kerusi Dewan Undangan Negeri (DUN) N79 Bukit Kota diharap menjadi pemangkin kepada pembangunan ekonomi setempat menerusi penglibatan lebih aktif komuniti tempatan.
 
-Ketua Kampung Tanjung Darat, Hary Tayang berkata, cadangan itu diharap dapat diberi perhatian di bawah kepimpinan Ahli Dewan Undangan Negeri (ADUN) Batu Danau, Datu Jack Liam yang baharu dipilih pada Pilihan Raya Umum (PRU) Dewan Undangan DUN Sarawak Ke-13.
+Penduduk Limbang, Rothmans Chieng berkata, pembangunan ekonomi kawasan itu perlu diperkasakan dengan meneroka lebih banyak sektor berpotensi, khususnya pelancongan, pendidikan dan peluang pekerjaan bagi golongan belia.
 
-Menurutnya, pembangunan industri hiliran durian mampu memberi manfaat kepada pekebun tempatan, khususnya ketika berlaku lambakan hasil yang menyebabkan harga buah segar merosot.
+Beliau berharap wakil rakyat yang dipilih dapat melibatkan komuniti setempat dalam merancang dan melaksanakan projek pembangunan bagi memastikan manfaat ekonomi turut dirasai penduduk serta pemain industri tempatan.
 
-“Kalau ada kilang, durian boleh diproses menjadi produk seperti aiskrim. Jadi, hasil itu bukan hanya dijual sebagai buah segar, tetapi boleh diproses dan diberi nilai tambah.
+“Kalau kerajaan mahu melaksanakan projek seperti pembangunan pelancongan Limbang, kerajaan perlu bergabung dengan komuniti perniagaan tempatan seperti pengusaha kedai makan, homestay dan ejen pelancongan.
 
-“Sekarang apabila musim durian dan berlaku lambakan, harga boleh jatuh sehingga sekitar RM1 sekilogram. Jadi, kita harap ada kemudahan pemprosesan supaya hasil penduduk tidak terbuang,” katanya.
+“Di peringkat kampung juga, ketua kampung dan penduduk perlu diberikan ruang untuk bermesyuarat serta menyumbangkan idea supaya pembangunan yang dirancang lebih berkesan dan memenuhi keperluan masyarakat,” katanya ketika ditemui TVS di sini, hari ini.
 
-Beliau berkata, kemudahan berkenaan juga berpotensi membuka peluang pekerjaan serta sumber pendapatan baharu kepada penduduk setempat.
+Menurutnya, Limbang mempunyai potensi besar untuk mengembangkan sektor pelancongan berikutan kedudukannya yang berhampiran Brunei, selain memerlukan lebih banyak institusi pendidikan seperti kolej bagi menarik kemasukan pelajar.
 
-Hary berkata, industri pemprosesan durian boleh menjadi antara usaha memperkukuh sektor pertanian dan ekonomi komuniti di Limbang, selain mengurangkan kebergantungan kepada jualan buah segar semata-mata.
+Beliau turut berpandangan pembangunan infrastruktur seperti jalan raya dan jambatan perlu diselaraskan dengan pembangunan sektor ekonomi produktif, termasuk pertanian, bagi memastikan kemudahan yang disediakan dapat dimanfaatkan untuk pengeluaran serta pemasaran hasil tempatan.
 
-Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk hiliran untuk dipasarkan ke luar Limbang, termasuk ke pasaran negara jiran.
+Katanya, langkah itu penting bagi memastikan pertumbuhan ekonomi Limbang terus mampan dalam jangka panjang, khususnya selepas projek pembangunan infrastruktur utama disiapkan.
 
-“Kita berharap dengan wakil rakyat yang baharu ini, perkara seperti ini dapat diteruskan dan diberi perhatian kerana manfaatnya bukan untuk satu kampung sahaja, tetapi boleh memberi kesan kepada komuniti di seluruh Limbang,” katanya. -TVS
+Dalam perkembangan berkaitan, Datuk Dr Abdul Rahman Ismail daripada GPS berjaya mempertahankan kerusi DUN Bukit Kota pada Pilihan Raya Negeri (PRN) Sarawak ke-13 yang berlangsung semalam.
 
-> 原文出處：[Pembinaan kilang pemprosesan durian dicadang di Limbang](https://www.tvsarawak.my/2026/12/13/pembinaan-kilang-pemprosesan-durian-dicadang-di-limbang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+Beliau memperoleh 11,314 undi dengan majoriti 10,897 undi, menewaskan calon Bebas, Ali Abdullah yang meraih 417 undi dalam pertandingan dua penjuru itu.
+
+Kemenangan berkenaan menyaksikan Abdul Rahman terus mengekalkan mandat sebagai wakil rakyat Bukit Kota untuk penggal kelima, selepas turut memenangi kerusi berkenaan pada PRN 2006, 2011, 2016 dan 2021. – TVS
+
+> 原文出處：[Penduduk harap komuniti dilibatkan dalam pembangunan ekonomi Limbang](https://www.tvsarawak.my/2026/12/13/penduduk-harap-komuniti-dilibatkan-dalam-pembangunan-ekonomi-limbang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Papar bakal miliki kompleks sukan di Kampung Beringis
+
+*2026-12-13 12:49｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-26-1.jpg&q=75"></div>
+
+PAPAR, 13 Dis: Pengumuman peruntukan bagi pembinaan sebuah kompleks sukan di Parlimen Papar oleh Perdana Menteri Datuk Seri Anwar Ibrahim memenuhi aspirasi penduduk yang sekian lama mengharapkan kemudahan sukan bertaraf kompleks di daerah itu.
+
+Ahli Parlimen Papar, Datuk Armizan Mohd Ali berkata, bagi merealisasikan projek berkenaan, kerajaan negeri sudah mengenal pasti tanah seluas 50 ekar di Kampung Beringis, Papar sebagai lokasi cadangan pembinaan kompleks sukan itu.
+
+Katanya, keperluan terhadap kemudahan berkenaan amat penting memandangkan Papar masih belum mempunyai kompleks sukan seperti yang terdapat di beberapa daerah lain termasuk Penampang dan Beaufort.
+
+“Pembinaan kompleks sukan itu bukan sahaja akan memberi manfaat kepada masyarakat setempat, malah turut menyediakan kemudahan sukan dan rekreasi kepada golongan pelajar di institusi pendidikan sekitar daerah berkenaan.
+
+“Saya amat berterima kasih kerana ini merupakan aspirasi daripada warga Papar sejak sekian lama untuk kegunaan masyarakat setempat termasuk anak-anak yang sedang belajar di institusi pendidikan,” katanya.
+
+Beliau berkata demikian pada sidang media selepas Majlis Perasmian Penutupan Program Yakin Madani di Dewan Masyarakat Papar, di sini, pada Ahad.
+
+Armizan berkata, beliau akan mengadakan tindakan susulan dengan Kementerian Belia dan Sukan Malaysia (KBS) serta Kementerian Ekonomi Negeri Sabah bagi mempercepatkan proses merealisasikan projek berkenaan.
+
+Katanya, keutamaan pada peringkat awal adalah mendapatkan kelulusan berkaitan tanah dan melaksanakan kerja-kerja persediaan supaya proses awal pembangunan dapat dimulakan pada tahun hadapan.
+
+“Selepas itu, kerajaan akan meneliti anggaran kos pembinaan sebelum meneruskan proses perolehan dan pelaksanaan kerja-kerja fizikal infrastruktur kompleks sukan berkenaan,” katanya.
+
+Sementara itu, mengulas mengenai penambahan bayaran insentif penguat kuasa kepada RM300 sebulan berkuat kuasa Januari depan, Armizan berkata, ia adalah pengiktirafan kepada komitmen lebih anggota penguatkuasa KPDN.
+
+Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab melaksanakan pelbagai tugas penguatkuasaan bagi memastikan pematuhan undang-undang serta melindungi kepentingan pengguna dan rakyat.
+
+“Bagi pihak Warga KPDN khususnya bahagian penguatkuasa merakamkan ucapan setinggi-tinggi penghargaan dan terima kasih kepada Perdana Menteri, Kerajaan Persekutuan dan Kementerian Kewangan atas persetujuan untuk menaikkan kadar elaun penguatkuasa.
+
+“KPDN ketika ini mempunyai hampir 2,500 anggota penguatkuasa dan ia merupakan satu bentuk pengiktirafan kepada komitmen tinggi dalam melaksanakan tanggungjawab mereka,” katanya. -TVS
+
+> 原文出處：[Papar bakal miliki kompleks sukan di Kampung Beringis](https://www.tvsarawak.my/2026/12/13/papar-bakal-miliki-kompleks-sukan-di-kampung-beringis/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -412,73 +432,31 @@ Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk
 
 
 ---
-### Pembangunan belia Murum perlu seiring penglibatan anak muda
+### Pembinaan kilang pemprosesan durian dicadang di Limbang
 
-*2026-12-13 12:37｜Atikah Norman*
+*2026-12-13 10:12｜Yazid Ibrahim*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-27.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fpakcik-ijo-.png&q=75"></div>
 
-MURUM, 13 Dis: Pembangunan golongan belia di kawasan Dewan Undangan Negeri (DUN) N.66 Murum perlu terus diperkasa menerusi program kesukanan dan pendidikan, seiring penglibatan aktif anak muda dalam pembangunan komuniti setempat.
+LIMBANG, 13 Dis: Pembinaan kilang pemprosesan durian dicadang diwujudkan di Limbang bagi menangani isu lambakan hasil ketika musim durian, selain meningkatkan nilai tambah produk pertanian tempatan.
 
-Wakil belia Uma Baha di Sungai Asap, Lidong Adan berkata, pelbagai inisiatif yang dilaksanakan oleh Ahli Dewan Undangan Negeri (ADUN) N.66 Murum, Kennedy Chukpai Ugon sepanjang tempoh perkhidmatannya telah membuka ruang kepada golongan muda untuk melibatkan diri dalam aktiviti pembangunan komuniti.
+Ketua Kampung Tanjung Darat, Hary Tayang berkata, cadangan itu diharap dapat diberi perhatian di bawah kepimpinan Ahli Dewan Undangan Negeri (ADUN) Batu Danau, Datu Jack Liam yang baharu dipilih pada Pilihan Raya Umum (PRU) Dewan Undangan DUN Sarawak Ke-13.
 
-“Pembangunan belia di kawasan Sungai Asap ini banyak sebenarnya untuk disebut satu per satu jadi saya bagi dua contoh dari segi kesukanan, beliau menganjurkan aktiviti sukan sehingga ke kawasan pedalaman, tidak kira jauh atau dekat.
+Menurutnya, pembangunan industri hiliran durian mampu memberi manfaat kepada pekebun tempatan, khususnya ketika berlaku lambakan hasil yang menyebabkan harga buah segar merosot.
 
-“Begitu juga dari segi pendidikan apabila terdapat sekolah yang dibaik pulih dan kemudahan baharu yang dibina untuk belia di Sungai Asap,” katanya kepada TVS hari ini.
+“Kalau ada kilang, durian boleh diproses menjadi produk seperti aiskrim. Jadi, hasil itu bukan hanya dijual sebagai buah segar, tetapi boleh diproses dan diberi nilai tambah.
 
-Jelas beliau, contoh-contoh tersebut sekali gus menepis tanggapan negatif terhadap ADUN N.66 Murum itu, di samping meluahkan rasa terharu apabila mengetahui Kennedy bakal memikul tanggungjawab itu untuk penggal ketiga.
+“Sekarang apabila musim durian dan berlaku lambakan, harga boleh jatuh sehingga sekitar RM1 sekilogram. Jadi, kita harap ada kemudahan pemprosesan supaya hasil penduduk tidak terbuang,” katanya.
 
-Menurutnya, hasil mesyuarat belia semalam menyaksikan mereka memperkukuh sokongan dan terus bersatu di belakang kepimpinan Kennedy pada masa akan datang.
+Beliau berkata, kemudahan berkenaan juga berpotensi membuka peluang pekerjaan serta sumber pendapatan baharu kepada penduduk setempat.
 
-Sementara itu, Ketua Pemuda Parti Pesaka Bumiputera Bersatu (PBB) N.66 Murum merangkap Exco Pemuda PBB Negeri Sarawak, Balang Ellision Duren menggesa golongan muda agar lebih aktif mengambil bahagian dalam proses pembangunan kawasan sendiri, termasuk menunaikan tanggungjawab sebagai pengundi.
+Hary berkata, industri pemprosesan durian boleh menjadi antara usaha memperkukuh sektor pertanian dan ekonomi komuniti di Limbang, selain mengurangkan kebergantungan kepada jualan buah segar semata-mata.
 
-“Harapan saya supaya selepas ini pemuda ataupun belia di kawasan Murum, jangan jadi penonton atau pemerhati kepada pembangunan kawasan sendiri.
+Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk hiliran untuk dipasarkan ke luar Limbang, termasuk ke pasaran negara jiran.
 
-“Apabila tiba masa mengundi, turunlah beramai-ramai dan tunaikan tanggungjawab sebagai pengundi kerana belia juga berhak bersuara, jadi saya harap pada pilihan raya akan datang, lebih ramai yang akan menunaikan tanggungjawab berkenaan,” katanya.
+“Kita berharap dengan wakil rakyat yang baharu ini, perkara seperti ini dapat diteruskan dan diberi perhatian kerana manfaatnya bukan untuk satu kampung sahaja, tetapi boleh memberi kesan kepada komuniti di seluruh Limbang,” katanya. -TVS
 
-Terdahulu, Pegawai Pengurus Pilihan Raya DUN Murum, Robert Liman Deli melaporkan bahawa penyertaan pengundi muda tahun ini agak rendah di beberapa kawasan termasuk Sungai Asap dan Long Urun.
-
-Mengulas berkenaan pembangunan belia, Balang turut berkata, pelbagai program yang dilaksanakan menerusi Pusat Khidmat Wakil Rakyat, khususnya dalam bidang sukan, menjadi antara platform untuk merapatkan hubungan antara pemimpin dan golongan muda.
-
-Antaranya termasuk penubuhan Kelab Belia Asap Koyan (KBAK) yang menjadi saluran kepada penganjuran pertandingan serta aktiviti kesukanan dalam kalangan belia setempat.
-
-Kedua-dua wakil belia itu berharap lebih banyak peluang dapat disediakan bagi mengembangkan potensi anak muda, selain menggalakkan mereka memainkan peranan lebih aktif dalam pembangunan Murum.
-
-Semalam, Kennedy Chukpai Ugon disahkan kekal di DUN N.66 Murum buat penggal ketiga pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 dengan memperoleh 7,019 undi dengan majoriti 4,034 undi. – TVS
-
-> 原文出處：[Pembangunan belia Murum perlu seiring penglibatan anak muda](https://www.tvsarawak.my/2026/12/13/pembangunan-belia-murum-perlu-seiring-penglibatan-anak-muda/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Penduduk harap komuniti dilibatkan dalam pembangunan ekonomi Limbang
-
-*2026-12-13 14:37｜Salasiah Safian*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-13-at-10.36.14-PM.png&q=75"></div>
-
-LIMBANG: Kemenangan Gabungan Parti Sarawak (GPS) mempertahankan kerusi Dewan Undangan Negeri (DUN) N79 Bukit Kota diharap menjadi pemangkin kepada pembangunan ekonomi setempat menerusi penglibatan lebih aktif komuniti tempatan.
-
-Penduduk Limbang, Rothmans Chieng berkata, pembangunan ekonomi kawasan itu perlu diperkasakan dengan meneroka lebih banyak sektor berpotensi, khususnya pelancongan, pendidikan dan peluang pekerjaan bagi golongan belia.
-
-Beliau berharap wakil rakyat yang dipilih dapat melibatkan komuniti setempat dalam merancang dan melaksanakan projek pembangunan bagi memastikan manfaat ekonomi turut dirasai penduduk serta pemain industri tempatan.
-
-“Kalau kerajaan mahu melaksanakan projek seperti pembangunan pelancongan Limbang, kerajaan perlu bergabung dengan komuniti perniagaan tempatan seperti pengusaha kedai makan, homestay dan ejen pelancongan.
-
-“Di peringkat kampung juga, ketua kampung dan penduduk perlu diberikan ruang untuk bermesyuarat serta menyumbangkan idea supaya pembangunan yang dirancang lebih berkesan dan memenuhi keperluan masyarakat,” katanya ketika ditemui TVS di sini, hari ini.
-
-Menurutnya, Limbang mempunyai potensi besar untuk mengembangkan sektor pelancongan berikutan kedudukannya yang berhampiran Brunei, selain memerlukan lebih banyak institusi pendidikan seperti kolej bagi menarik kemasukan pelajar.
-
-Beliau turut berpandangan pembangunan infrastruktur seperti jalan raya dan jambatan perlu diselaraskan dengan pembangunan sektor ekonomi produktif, termasuk pertanian, bagi memastikan kemudahan yang disediakan dapat dimanfaatkan untuk pengeluaran serta pemasaran hasil tempatan.
-
-Katanya, langkah itu penting bagi memastikan pertumbuhan ekonomi Limbang terus mampan dalam jangka panjang, khususnya selepas projek pembangunan infrastruktur utama disiapkan.
-
-Dalam perkembangan berkaitan, Datuk Dr Abdul Rahman Ismail daripada GPS berjaya mempertahankan kerusi DUN Bukit Kota pada Pilihan Raya Negeri (PRN) Sarawak ke-13 yang berlangsung semalam.
-
-Beliau memperoleh 11,314 undi dengan majoriti 10,897 undi, menewaskan calon Bebas, Ali Abdullah yang meraih 417 undi dalam pertandingan dua penjuru itu.
-
-Kemenangan berkenaan menyaksikan Abdul Rahman terus mengekalkan mandat sebagai wakil rakyat Bukit Kota untuk penggal kelima, selepas turut memenangi kerusi berkenaan pada PRN 2006, 2011, 2016 dan 2021. – TVS
-
-> 原文出處：[Penduduk harap komuniti dilibatkan dalam pembangunan ekonomi Limbang](https://www.tvsarawak.my/2026/12/13/penduduk-harap-komuniti-dilibatkan-dalam-pembangunan-ekonomi-limbang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Pembinaan kilang pemprosesan durian dicadang di Limbang](https://www.tvsarawak.my/2026/12/13/pembinaan-kilang-pemprosesan-durian-dicadang-di-limbang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

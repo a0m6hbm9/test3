@@ -30,7 +30,7 @@ The prime minister says he will demand an immediate ceasefire in Ukraine in any 
 ---
 ### BP agrees $3.6bn deal to exit North Sea after 60 years
 
-*2026-12-14 08:45*
+*2026-12-14 10:01*
 
 The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
 
@@ -68,6 +68,16 @@ Manchester United are facing up to the real prospect of being bottom of the Prem
 
 
 ---
+### Meta resolves outage after Instagram, Facebook and WhatsApp go down
+
+*2026-12-14 09:52*
+
+A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.
+
+> 原文出處：[Meta resolves outage after Instagram, Facebook and WhatsApp go down](https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma
 
 *2026-12-14 01:09*
@@ -78,13 +88,13 @@ Some Europeans dream of not relying on the US to reach the stars - but that come
 
 
 ---
-### Vasseur resigns as Ferrari team boss
+### Vasseur resigns as Ferrari team boss after difficult season
 
-*2026-12-14 09:40*
+*2026-12-14 10:08*
 
 Frederic Vasseur resigns as Ferrari team principal with immediate effect.
 
-> 原文出處：[Vasseur resigns as Ferrari team boss](https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Vasseur resigns as Ferrari team boss after difficult season](https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -128,13 +138,13 @@ Find out who was honoured at the BBC Sports Personality of the Year 2026 awards 
 
 
 ---
-### Andy was given HIV from infected blood aged seven – now he's got weeks to live
+### Andy contracted HIV from infected blood aged seven – now he's got weeks to live
 
 *2026-12-14 06:21*
 
 The musician and campaigner was given infected blood at a children's hospital when he was aged seven.
 
-> 原文出處：[Andy was given HIV from infected blood aged seven – now he's got weeks to live](https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Andy contracted HIV from infected blood aged seven – now he's got weeks to live](https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -158,13 +168,13 @@ Manchester City's appeal against an independent commission's verdict that they b
 
 
 ---
-### Kane wins BBC Sports Personality of the Year 2026
+### Israel's new cabinet approves inquiry into 7 October 2023 attack
 
-*2026-12-13 19:42*
+*2026-12-14 09:52*
 
-England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.
+It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
 
-> 原文出處：[Kane wins BBC Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Israel's new cabinet approves inquiry into 7 October 2023 attack](https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -200,7 +210,7 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 ---
 ### Nigeria ranks world's second-deadliest conflict nation after Ukraine
 
-*2026-12-14 06:38*
+*2026-12-14 10:00*
 
 Violence has also raised concerns ahead of the January 2027 presidential election.
 
@@ -255,6 +265,16 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.
 
 > 原文出處：[Carse recalled and in contention for first Test](https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Itauma to fight Makhmudov in February in London
+
+*2026-12-14 10:01*
+
+British heavyweight Moses Itauma will look to bounce back from defeat last time out when he faces Arslanbek Makhmudov in February in London.
+
+> 原文出處：[Itauma to fight Makhmudov in February in London](https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

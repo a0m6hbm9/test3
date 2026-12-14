@@ -126,6 +126,70 @@
 
 
 ---
+### 每个地方都必须主动加速 以创造显著转变
+
+*2026-12-14 17:17｜草阮*
+
+12月14日，富安坊党委召开2025—2030年任期第一届党部执委会第14次会议。胡志明市市委常务处委员、市委宣教处主任裴青仁出席并主持会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：胡志明市、富安坊、裴青仁、财政预算总收入、市委宣教处、行政审批卷宗、优抚政策对象、社会辅助对象、老年人、儿童
+
+> 原文出處：[每个地方都必须主动加速 以创造显著转变](https://cn.sggp.org.vn/%E6%AF%8F%E4%B8%AA%E5%9C%B0%E6%96%B9%E9%83%BD%E5%BF%85%E9%A1%BB%E4%B8%BB%E5%8A%A8%E5%8A%A0%E9%80%9F-%E4%BB%A5%E5%88%9B%E9%80%A0%E6%98%BE%E8%91%97%E8%BD%AC%E5%8F%98-post147698.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 600克早产儿经过3个月治疗后康复出院
+
+*2026-12-14 16:59｜文胜*
+
+在整个治疗过程中，婴儿无需插管，不需要接受有创机械通气，也未患极早产儿常见的支气管肺发育不良。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+
+越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
+
+標籤：顺化中央医院、极早产儿救治、超低出生体重儿、治疗康复、新生儿重症监护、范如协教授、博士、无创呼吸支持、早产儿存活率
+
+> 原文出處：[600克早产儿经过3个月治疗后康复出院](https://cn.sggp.org.vn/600%E5%85%8B%E6%97%A9%E4%BA%A7%E5%84%BF%E7%BB%8F%E8%BF%873%E4%B8%AA%E6%9C%88%E6%B2%BB%E7%96%97%E5%90%8E%E5%BA%B7%E5%A4%8D%E5%87%BA%E9%99%A2-post147697.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### T&T集团与美国合作伙伴在越合作生产生物碳
+
+*2026-12-14 16:40*
+
+当地时间12月13日下午（河内时间12月14日凌晨），在美国佛罗里达州迈阿密市，在越美两国高层领导人的共同见证下，由企业家杜光显执掌的T&T集团（T&T Group）、美国阪和公司（Hanwa American Corp.，隶属于日本阪和兴业集团的成员企业）以及美国国家碳技术公司（National Carbon Technologies，商号为Aymium）正式交换了关于在越南合作建设生物碳（biocarbon）及富氢合成气（hydrogen-rich syngas）生产工厂的谅解备忘录。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：美国、佛罗里达州、迈阿密市、越美两国高层领导人、T&T集团、美国阪和公司（Hanwa American Corp)、美国国家碳技术公司（National Carbon Technologies)、生物碳（biocarbon）、富氢合成气（hydrogen-rich syngas）、二十国集团（G20）峰会
+
+> 原文出處：[T&T集团与美国合作伙伴在越合作生产生物碳](https://cn.sggp.org.vn/tt%E9%9B%86%E5%9B%A2%E4%B8%8E%E7%BE%8E%E5%9B%BD%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%9C%A8%E8%B6%8A%E5%90%88%E4%BD%9C%E7%94%9F%E4%BA%A7%E7%94%9F%E7%89%A9%E7%A2%B3-post147690.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中国甘肃地震：遇难人数增至61人
+
+*2026-12-14 16:20｜庆兴*
+
+12月14日下午，中国官方表示，发生在该国西北部地区的5.8级地震已造成61人死亡，另有120多人受伤，数千栋房屋倒塌或受损。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+標籤：中国、国家主席、习近平、甘肃省、消防救援队伍、白银市、会宁县、发生地震、房屋倒塌、美国
+
+> 原文出處：[中国甘肃地震：遇难人数增至61人](https://cn.sggp.org.vn/%E4%B8%AD%E5%9B%BD%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E9%81%87%E9%9A%BE%E4%BA%BA%E6%95%B0%E5%A2%9E%E8%87%B361%E4%BA%BA-post147691.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 2026年越南国家创新创业节圆满落幕
 
 *2026-12-14 15:40*
@@ -187,54 +251,6 @@
 標籤：全国抗战日80周年、胜利的信念、电视联播节目、越南电视台、VTV、河内、胡志明市、海防、岘港、德乐
 
 > 原文出處：[纪念全国抗战日80周年电视联播节目 连接6个会场](https://cn.sggp.org.vn/%E7%BA%AA%E5%BF%B5%E5%85%A8%E5%9B%BD%E6%8A%97%E6%88%98%E6%97%A580%E5%91%A8%E5%B9%B4%E7%94%B5%E8%A7%86%E8%81%94%E6%92%AD%E8%8A%82%E7%9B%AE-%E8%BF%9E%E6%8E%A56%E4%B8%AA%E4%BC%9A%E5%9C%BA-post147681.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 摩洛哥与东盟同意制定深化经济合作路线图
-
-*2026-12-14 13:18*
-
-据越通社报道，摩洛哥与东盟近日一致同意制定合作路线图，推动在多个领域开展合作，其中优先聚焦贸易、投资、互联互通、能源及粮食安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：摩洛哥、东盟、雅加达、经济合作、合作路线图、贸易合作、投资合作、互联互通、能源安全、粮食安全
-
-> 原文出處：[摩洛哥与东盟同意制定深化经济合作路线图](https://cn.sggp.org.vn/%E6%91%A9%E6%B4%9B%E5%93%A5%E4%B8%8E%E4%B8%9C%E7%9B%9F%E5%90%8C%E6%84%8F%E5%88%B6%E5%AE%9A%E6%B7%B1%E5%8C%96%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E8%B7%AF%E7%BA%BF%E5%9B%BE-post147678.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 同奈市近2万亿元的明兴工业区正式动工建设
-
-*2026-12-14 12:39*
-
-党中央政治局委员、政府常务副总理范家足日前出席在同奈市明兴坊举行的明兴工业区开工仪式。该项目占地面积484.65公顷，总投资近2万亿元，由成方房地产投资股份公司担任投资方。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：同奈市、明兴工业区、政府常务副总理、范家足、明兴坊、成方房地产投资股份公司、484.65公顷、近2万亿越盾、工业区基础设施、西贡解放日报
-
-> 原文出處：[同奈市近2万亿元的明兴工业区正式动工建设](https://cn.sggp.org.vn/%E5%90%8C%E5%A5%88%E5%B8%82%E8%BF%912%E4%B8%87%E4%BA%BF%E5%85%83%E7%9A%84%E6%98%8E%E5%85%B4%E5%B7%A5%E4%B8%9A%E5%8C%BA%E6%AD%A3%E5%BC%8F%E5%8A%A8%E5%B7%A5%E5%BB%BA%E8%AE%BE-post147673.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 高空经济迎来加速腾飞新机遇
-
-*2026-12-14 12:16*
-
-2026年机队扩充竞赛、多条新航线密集开通以及航空港基础设施投资提速，正为越南航空业带来前所未有的发展机遇。高空经济有望为2027年国内生产总值（GDP）增长注入强劲动力，并在未来数十年间开辟全新的发展空间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：高空经济、越南航空业、机队、隆城国际航空港、嘉平国际航空港、富国国际航空港、金瓯航空港、国际航空运输协会、空中客车集团、西贡解放日报
-
-> 原文出處：[高空经济迎来加速腾飞新机遇](https://cn.sggp.org.vn/%E9%AB%98%E7%A9%BA%E7%BB%8F%E6%B5%8E%E8%BF%8E%E6%9D%A5%E5%8A%A0%E9%80%9F%E8%85%BE%E9%A3%9E%E6%96%B0%E6%9C%BA%E9%81%87-post147679.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -366,6 +382,54 @@
 
 
 ---
+### 摩洛哥与东盟同意制定深化经济合作路线图
+
+*2026-12-14 13:18*
+
+据越通社报道，摩洛哥与东盟近日一致同意制定合作路线图，推动在多个领域开展合作，其中优先聚焦贸易、投资、互联互通、能源及粮食安全。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：摩洛哥、东盟、雅加达、经济合作、合作路线图、贸易合作、投资合作、互联互通、能源安全、粮食安全
+
+> 原文出處：[摩洛哥与东盟同意制定深化经济合作路线图](https://cn.sggp.org.vn/%E6%91%A9%E6%B4%9B%E5%93%A5%E4%B8%8E%E4%B8%9C%E7%9B%9F%E5%90%8C%E6%84%8F%E5%88%B6%E5%AE%9A%E6%B7%B1%E5%8C%96%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E8%B7%AF%E7%BA%BF%E5%9B%BE-post147678.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 同奈市近2万亿元的明兴工业区正式动工建设
+
+*2026-12-14 12:39*
+
+党中央政治局委员、政府常务副总理范家足日前出席在同奈市明兴坊举行的明兴工业区开工仪式。该项目占地面积484.65公顷，总投资近2万亿元，由成方房地产投资股份公司担任投资方。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：同奈市、明兴工业区、政府常务副总理、范家足、明兴坊、成方房地产投资股份公司、484.65公顷、近2万亿越盾、工业区基础设施、西贡解放日报
+
+> 原文出處：[同奈市近2万亿元的明兴工业区正式动工建设](https://cn.sggp.org.vn/%E5%90%8C%E5%A5%88%E5%B8%82%E8%BF%912%E4%B8%87%E4%BA%BF%E5%85%83%E7%9A%84%E6%98%8E%E5%85%B4%E5%B7%A5%E4%B8%9A%E5%8C%BA%E6%AD%A3%E5%BC%8F%E5%8A%A8%E5%B7%A5%E5%BB%BA%E8%AE%BE-post147673.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 高空经济迎来加速腾飞新机遇
+
+*2026-12-14 12:16*
+
+2026年机队扩充竞赛、多条新航线密集开通以及航空港基础设施投资提速，正为越南航空业带来前所未有的发展机遇。高空经济有望为2027年国内生产总值（GDP）增长注入强劲动力，并在未来数十年间开辟全新的发展空间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：高空经济、越南航空业、机队、隆城国际航空港、嘉平国际航空港、富国国际航空港、金瓯航空港、国际航空运输协会、空中客车集团、西贡解放日报
+
+> 原文出處：[高空经济迎来加速腾飞新机遇](https://cn.sggp.org.vn/%E9%AB%98%E7%A9%BA%E7%BB%8F%E6%B5%8E%E8%BF%8E%E6%9D%A5%E5%8A%A0%E9%80%9F%E8%85%BE%E9%A3%9E%E6%96%B0%E6%9C%BA%E9%81%87-post147679.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 中国西北部发生地震，至少14人死亡
 
 *2026-12-14 11:06*
@@ -395,66 +459,6 @@
 標籤：菲律宾、马尼拉、直升机、蒙廷卢帕市、5人受伤、菲律宾首都、贝尔505型直升机、西贡解放日报
 
 > 原文出處：[菲律宾马尼拉一直升机坠毁 5人受伤](https://cn.sggp.org.vn/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E9%A9%AC%E5%B0%BC%E6%8B%89%E4%B8%80%E7%9B%B4%E5%8D%87%E6%9C%BA%E5%9D%A0%E6%AF%81-5%E4%BA%BA%E5%8F%97%E4%BC%A4-post147670.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 上周国际经济十大要闻
-
-*2026-12-14 09:39*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：国际经济十大要闻、亚洲开发银行、越南、2026年经济增长、美联储、加息、凯文·沃什、中国、WTO、里奥·阿莫代伊
-
-> 原文出處：[上周国际经济十大要闻](https://cn.sggp.org.vn/%E4%B8%8A%E5%91%A8%E5%9B%BD%E9%99%85%E7%BB%8F%E6%B5%8E%E5%8D%81%E5%A4%A7%E8%A6%81%E9%97%BB-post147668.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南上周经济亮点事件（2026年12月14日）
-
-*2026-12-14 09:22｜《越通社》*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：越南经济、Viettel、空客直升机、国防展、HNX、HOSE、金瓯机场、河内停车、磷灰石、清安工业区
-
-> 原文出處：[越南上周经济亮点事件（2026年12月14日）](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%8A%E5%91%A8%E7%BB%8F%E6%B5%8E%E4%BA%AE%E7%82%B9%E4%BA%8B%E4%BB%B62026%E5%B9%B412%E6%9C%8814%E6%97%A5-post147667.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南国际防务展：越南科学技术及军事装备研发生产能力取得新进展
-
-*2026-12-14 08:45*
-
-据越通社报道，老挝媒体在报道2026年越南国际防务展时称，本届防务展集中展示了越南在自主研发、设计和制造武器及技术装备方面的诸多丰硕成果，其中多款新产品充分折射出越南在科学技术以及军事装备研发、生产能力上的长足进步。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：越南、老挝、党中央总书记、国家主席、苏林、2026年越南国际防务展、嘉林机场、河內、越南人民军建军82周年、全民国防日37周年
-
-> 原文出處：[越南国际防务展：越南科学技术及军事装备研发生产能力取得新进展](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B6%8A%E5%8D%97%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%8F%8A%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87%E7%A0%94%E5%8F%91%E7%94%9F%E4%BA%A7%E8%83%BD%E5%8A%9B%E5%8F%96%E5%BE%97%E6%96%B0%E8%BF%9B%E5%B1%95-post147659.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### APEC 2027：越南塑造区域经济合作优先事项的机遇
-
-*2026-12-14 04:22｜更新：2026-12-14 15:22*
-
-据越通社报道，举办2027年APEC“越南年”为越南继续为亚太经济合作进程作出贡献创造了机遇，同时也有助于推动对区域未来发展具有切实意义的议题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：APEC 2027、越南年、亚太经济合作、区域经济一体化、美国—东盟商务理事会、麦克菲特斯、越南经济、美国企业、供应链韧性、数字化转型
-
-> 原文出處：[APEC 2027：越南塑造区域经济合作优先事项的机遇](https://cn.sggp.org.vn/apec-2027%E8%B6%8A%E5%8D%97%E5%A1%91%E9%80%A0%E5%8C%BA%E5%9F%9F%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E4%BC%98%E5%85%88%E4%BA%8B%E9%A1%B9%E7%9A%84%E6%9C%BA%E9%81%87-post147684.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -538,22 +542,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### T&T集团与美国合作伙伴在越合作生产生物碳
-
-*2026-12-14 16:40*
-
-当地时间12月13日下午（河内时间12月14日凌晨），在美国佛罗里达州迈阿密市，在越美两国高层领导人的共同见证下，由企业家杜光显执掌的T&T集团（T&T Group）、美国阪和公司（Hanwa American Corp.，隶属于日本阪和兴业集团的成员企业）以及美国国家碳技术公司（National Carbon Technologies，商号为Aymium）正式交换了关于在越南合作建设生物碳（biocarbon）及富氢合成气（hydrogen-rich syngas）生产工厂的谅解备忘录。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：美国、佛罗里达州、迈阿密市、越美两国高层领导人、T&T集团、美国阪和公司（Hanwa American Corp)、美国国家碳技术公司（National Carbon Technologies)、生物碳（biocarbon）、富氢合成气（hydrogen-rich syngas）、二十国集团（G20）峰会
-
-> 原文出處：[T&T集团与美国合作伙伴在越合作生产生物碳](https://cn.sggp.org.vn/tt%E9%9B%86%E5%9B%A2%E4%B8%8E%E7%BE%8E%E5%9B%BD%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%9C%A8%E8%B6%8A%E5%90%88%E4%BD%9C%E7%94%9F%E4%BA%A7%E7%94%9F%E7%89%A9%E7%A2%B3-post147690.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味
 
 *2026-12-03 10:01*
@@ -599,22 +587,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 標籤：TWOSIX COFFEE、纸袋滤泡咖啡、便携式咖啡、Robusta咖啡、西原咖啡、越式咖啡、咖啡滤袋、免滤壶咖啡、纯咖啡豆、咖啡冲泡方法
 
 > 原文出處：[TWOSIX COFFEE 推出纸袋咖啡 便捷冲泡新选择](https://cn.sggp.org.vn/twosix-coffee-%E6%8E%A8%E5%87%BA%E7%BA%B8%E8%A2%8B%E5%92%96%E5%95%A1-%E4%BE%BF%E6%8D%B7%E5%86%B2%E6%B3%A1%E6%96%B0%E9%80%89%E6%8B%A9-post146939.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中国甘肃地震：遇难人数增至61人
-
-*2026-12-14 16:20｜庆兴*
-
-12月14日下午，中国官方表示，发生在该国西北部地区的5.8级地震已造成61人死亡，另有120多人受伤，数千栋房屋倒塌或受损。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-標籤：中国、国家主席、习近平、甘肃省、消防救援队伍、白银市、会宁县、发生地震、房屋倒塌、美国
-
-> 原文出處：[中国甘肃地震：遇难人数增至61人](https://cn.sggp.org.vn/%E4%B8%AD%E5%9B%BD%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E9%81%87%E9%9A%BE%E4%BA%BA%E6%95%B0%E5%A2%9E%E8%87%B361%E4%BA%BA-post147691.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -791,3 +763,35 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 標籤：老街省全科医院、中央眼科医院、眼球、眼角膜、充电、易燃物品、发生爆炸、摘除手术
 
 > 原文出處：[手机充电时发生爆炸 12岁男童痛失右眼球](https://cn.sggp.org.vn/%E6%89%8B%E6%9C%BA%E5%85%85%E7%94%B5%E6%97%B6%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8-12%E5%B2%81%E7%94%B7%E7%AB%A5%E7%97%9B%E5%A4%B1%E5%8F%B3%E7%9C%BC%E7%90%83-post147656.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 新马戏成为全球新趋势
+
+*2026-12-13 20:45*
+
+据越通社报道，当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div><p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
+
+贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
+
+標籤：越南、胡志明市、艺术企业Lune Production、《我的村庄》、新马戏、演唱会、音乐剧、马戏艺术、传统民族乐器演奏、德国
+
+> 原文出處：[新马戏成为全球新趋势](https://cn.sggp.org.vn/%E6%96%B0%E9%A9%AC%E6%88%8F%E6%88%90%E4%B8%BA%E5%85%A8%E7%90%83%E6%96%B0%E8%B6%8B%E5%8A%BF-post147661.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越南河粉荟萃 南北风味开启香飘世界新征程
+
+*2026-12-13 08:40｜更新：2026-12-13 12:24*
+
+从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_03%2Fvf-5924-4316.jpg&q=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div><p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
+
+《绽放 VI——从实验到现实》展览再现科学知识向现实生活应用转化的历程
+
+標籤：2026年越南河粉日、越南河粉文化、南北河粉风味、越南美食国际推广、全球河粉地图、美食旅游数字化、新定坊数字化美食旅游地图、百万碗河粉活动、传统餐饮数字化转型、全国越南河粉周
+
+> 原文出處：[越南河粉荟萃 南北风味开启香飘世界新征程](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%B2%B3%E7%B2%89%E8%8D%9F%E8%90%83-%E5%8D%97%E5%8C%97%E9%A3%8E%E5%91%B3%E5%BC%80%E5%90%AF%E9%A6%99%E9%A3%98%E4%B8%96%E7%95%8C%E6%96%B0%E5%BE%81%E7%A8%8B-post147631.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準

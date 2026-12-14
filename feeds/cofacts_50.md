@@ -1,3 +1,13 @@
+### ，🟢【WhatsApp 安全中心】尊敬的用戶您好，請點選以上按鈕【取得安全碼】完成身分驗證，防止帳號因未及時處理而自動凍結。感謝您的體諒與支持！ © 2026 …
+
+*2026-12-14 09:58｜Cofacts 真的假的（社群查核資料）*
+
+，🟢【WhatsApp 安全中心】尊敬的用戶您好，請點選以上按鈕【取得安全碼】完成身分驗證，防止帳號因未及時處理而自動凍結。感謝您的體諒與支持！ © 2026 WhatsApp官方安全驗證流程。 𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩 版權所有
+
+> 原文出處：[，🟢【WhatsApp 安全中心】尊敬的用戶您好，請點選以上按鈕【取得安全碼】完成身分驗證，防止帳號因未及時處理而自動凍結。感謝您的體諒與支持！ © 2026 …](https://cofacts.tw/article/1aoglpzpba20e)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://www.lemaiapp.com/m/oswWASoQ4CbIKmRVJdIC2RpUgGR2
 
 *2026-12-14 09:41｜Cofacts 真的假的（社群查核資料）*
@@ -1109,13 +1119,3 @@ https://www.facebook.com/share/v/1JaXrtrLT5/?mibextid=wwXIfr
 https://liff.line.me/1454987169-1WAXAP3K/v3/article/2DJ2RLP?utm_source=lineshare
 
 > 原文出處：[起床別急著喝水！醫示警：口腔細菌量「比糞便多10倍」 | 三立新聞網 | LINE TODAY](https://cofacts.tw/article/1ebvo61rjchsd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 通 知:本 群 即 將 要 刪 除
-
-*2026-12-13 22:58｜Cofacts 真的假的（社群查核資料）*
-
-通 知:本 群 即 將 要 刪 除
-
-> 原文出處：[通 知:本 群 即 將 要 刪 除](https://cofacts.tw/article/24rcjejiqs2w1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

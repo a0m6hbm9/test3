@@ -1,3 +1,189 @@
+### 英国指俄罗斯对英能源领域发动网络攻击 宣布实施制裁
+
+*2026-12-14 18:02｜8world*
+
+摘要：英国指责俄罗斯6月攻击英国能源领域，并制裁俄罗斯联邦安全局旗下部门。
+
+英国称几乎可确定攻击由俄联邦安全局第16中心发动；影响有限，能源供应未受威胁。
+
+英国国防参谋长预计14日警告，俄罗斯明年可能加大对北约成员国的混合式攻击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XWLXPmGy--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F29%2Fw_1.jpg%3Fitok%3DWZzMkgww&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+英国指责俄罗斯在今年6月对英国能源领域发动网络攻击，并宣布对俄罗斯联邦安全局旗下一个部门实施制裁。
+
+《法新社》报道，英国首相伯纳姆的办公室发表声明说，英国几乎可以确定，这起网络攻击是由俄罗斯联邦安全局第16中心发动的。
+
+声明指出，攻击造成的影响有限，英国的能源供应没有受到威胁。当局也在事发后立即采取行动，指导能源企业如何加强系统的安全防护。
+
+英国政府也指，俄罗斯联邦安全局去年12月也曾对波兰电网发动网络攻击。
+
+伯纳姆表示，俄罗斯的侵略行为并不局限于乌克兰境内，英国绝不会容忍有国家撑腰、针对英国关键基础设施或盟友发动的攻击。
+
+与此同时，英国国防参谋长奈顿（Richard Knighton）预计将在今天（14日）较迟时候发表演讲，警告俄罗斯明年可能加大对北大西公约洋组织成员国发动混合式攻击的力度，以削弱和分化北约。这类攻击包括网络攻击、破坏活动、纵火和操纵信息等。
+
+標籤：网络攻击、制裁、英国、俄罗斯
+
+> 原文出處：[英国指俄罗斯对英能源领域发动网络攻击 宣布实施制裁](https://www.8world.com/world/uk-sanctions-russia-over-cyberattack-on-energy-sector-3369551)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 涉1200万元电子烟案 马国主谋两度雇人偷回货物未遂被判监
+
+*2026-12-14 16:46｜8world*
+
+摘要：一名35岁马来西亚男子策划将总值1200万元的电子烟及相关零件从马国走私到新加坡，在部分货物遭卫生科学局扣押后，还两度派人企图盗回货物，最终被判坐牢四年九个月又八个星期，以及罚款4万3000元。
+
+据亚洲新闻台（CNA）报道，已被还押两年多的被告Chua Wee Ming今天（14日）被判刑。
+
+如果无法缴付罚款，他将额外坐牢四个月又六个星期。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fhero_image_-_2026-12-14t164647.875.jpg%3Fitok%3D6QQ7b8ha&q=75" alt="卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）"></div>
+
+卫生科学局突袭检查一间仓库，并搜出大量电子烟。（图：卫生科学局）
+
+一名35岁马来西亚男子策划将总值1200万元的电子烟及相关零件从马国走私到新加坡，在部分货物遭卫生科学局扣押后，还两度派人企图盗回货物，最终被判坐牢四年九个月又八个星期，以及罚款4万3000元。
+
+据亚洲新闻台CNA报道，已被还押两年多的被告Chua Wee Ming今天（14日）被判刑。如果无法缴付罚款，他将额外坐牢四个月又六个星期。
+
+被告是马来西亚运输公司Golden Class Express的董事，从事电子烟及烟草相关产品的销售生意。
+
+这个月10日公开的法庭文件显示，涉案电子烟及相关配件的总值达1200万元， 高于早前报道的660万元 。
+
+案情显示，被告在2024年3月中旬之前，安排将总值660万元的电子烟产品从马国运入我国，并在本地租下仓库存放货物。
+
+此外，他还在另外两个仓库存放总值超过540万元的电子烟相关产品。
+
+为了经营非法电子烟生意，被告招募人员负责包装、送货及销售等工作，销售人员则通过聊天群组更新订单情况。
+
+运输公司的一名罗厘司机则接获指示，利用车底板下的隐藏夹层空间，将电子烟产品走私入境我国。
+
+2024年3月19日，卫生科学局突击检查存放总值660万元货物的仓库，并扣押所有电子烟相关产品。
+
+不过，由于货物数量庞大，当局无法一次过将所有货物运走，因此暂时将货物扣押在原有仓库，并安排执法人员轮班看守。
+
+被告随后两度派人企图盗回被扣押的货物，但行动均告失败，涉案同伙也先后被捕。
+
+被告后来还协助一名因到仓库监视而被捕、随后获准保释的男子偷渡到马国。
+
+被告早前承认多项与非法电子烟产品有关的控状，包括企图破门行窃、教唆妨碍司法公正，以及持有电子烟以供销售。
+
+控方指出，被告是整个犯罪行动的幕后主脑，因此要求法庭判处较重的监禁刑罚。
+
+检察官也要求法庭判被告罚款4万6000元。
+
+法官下判时指出，案件涉及的电子烟产品价值惊人，被告在货物遭扣押后，仍一再企图将货物盗回，意图妨碍司法公正。
+
+法官也指出，货物一旦遭卫生科学局扣押，就不再属于被告，因此不接受辩方有关被告只是企图取回自己货物的论点。
+
+鉴于犯罪行动规模庞大，加上被告是幕后主谋，法官认为，被告不应因认罪而获得最高30%的减刑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F09%2Fistock-1415564652.jpg%3Fitok%3D6N-y2-o8&q=75" alt="数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物"></div><p align="center"><em>数百万元电子烟被卫科局查扣 马国男子两度雇人企图偷回赃物</em></p>
+
+標籤：走私电子烟、坐牢、卫生科学局、HSA、电子烟
+
+> 原文出處：[涉1200万元电子烟案 马国主谋两度雇人偷回货物未遂被判监](https://www.8world.com/singapore/jail-for-mastermind-behind-12-million-vape-smuggling-operation-3369471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 声援遇害梁杰财 高端茶企宣布总部迁离纽约
+
+*2026-12-14 17:49｜8world*
+
+摘要：华裔厨师梁杰财在纽约地铁遇袭身亡后，皇家国泰宣布2027年2月1日起将美国总部及主要营运部门迁离纽约。
+
+公司称搬迁是声援死者家属，并表达对纽约公共安全状况的不满；新地点为加州尔湾市。
+
+皇家国泰强调纽约业务和顾客服务不受影响；事件也引发对纽约亚裔居民安全的关注。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412ny.jpg%3Fitok%3DmbJ6TuN2&q=75" alt="华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）"></div>
+
+华裔厨师梁杰财遇害事故引起广泛关注。（图：Fox Business）
+
+华裔厨师梁杰财在美国纽约地铁遇袭身亡事件引起关注，高端茶叶品牌“皇家国泰“（Royal Cathay）宣布，将美国总部、仓储设施及主要营运部门迁离纽约，以声援死者及其家属，并对当地治安状况表达不满。 美国福克斯商业新闻网（Fox Business）报道，皇家国泰星期六（12日）发表声明，对梁杰财的不幸离世表达深切哀悼。 公司宣布，从2027年2月1日起，将把美国总部、仓储、物流设施及主要营运部门迁往加利福尼亚州尔湾市（Irvine）。
+
+皇家国泰指出，公司对纽约市目前的公共安全状况深感失望，认为每个人都应该享有安全的生活与工作环境，而不是每天对人身安全感到担忧。 公司声明，此次搬迁是为了声援梁杰财及其家属，并体现企业价值观，公司希望把投资、就业机会及经济贡献转向重视居民安全与福祉的美国城市。 不过，皇家国泰强调，迁移主要营运部门不会影响纽约市的业务及顾客服务，公司仍会继续为当地消费者提供产品及服务。 公司也表示，当纽约成为安全的城市时，公司就会回来。 梁杰财遇害事件引起社区领袖及民选官员关注，呼吁加强保护措施及追究责任，尤其是针对纽约亚裔居民的安全问题。
+
+標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、皇家国泰、Royal Cathay、纽约
+
+> 原文出處：[声援遇害梁杰财 高端茶企宣布总部迁离纽约](https://www.8world.com/world/royal-cathay-leaves-new-york-jacky-liang-killing-3369541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 专家：佳节来临网络攻击料增加 慎防AI钓鱼邮件
+
+*2026-12-14 17:49｜李怡桦*
+
+摘要：随着佳节来临，有专家预计，未来三个星期可能发生更多网络安全事件。
+
+人工智能让黑客能更快入侵系统，不法分子可利用外泄资料制作以假乱真的钓鱼邮件，公众须提高警惕。
+
+人工智能让黑客利用系统漏洞发动攻击的时间，从至少两三个星期缩短至短短几个小时。
+
+专家建议优先加强主要电邮和Singpass账户的保护。公众即使收到含有真实个人资料的信息，也应通过可靠渠道查证。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DNWGpKyV4&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+本地近来发生的网络安全事件频传，个人资料接连外泄。有专家预计，随着佳节来临，未来三个星期可能发生更多网络安全事件。人工智能让黑客能更快入侵系统，不法分子也可利用外泄资料制作以假乱真的钓鱼邮件，公众须提高警惕。
+
+新加坡科技设计大学信息系统科技与设计实务副教授龚君文接受《8视界新闻网》访问时指出，其他黑客成功入侵系统的案例助长了黑客的胆识。借助人工智能，黑客从发现系统漏洞到利用漏洞发动攻击的时间，已从至少两、三个星期缩短至短短几个小时，导致这类攻击激增。
+
+海外已有名人的护照资料外泄，而樟宜机场集团的网络安全事件仍在调查中，目前还不清楚资料外泄的程度。
+
+龚君文建议，如果证实有人的护照个人资料页面，包括护照号码、出生日期和机器可读区等都已外泄，受影响者应更换护照。不法分子可能利用真实的航班和订票资料编写钓鱼邮件。他指出，根据过去的经验，大部分人还是会点击这类电邮中的链接，因此建议公众直接拨电联系相关机构查证。
+
+暗网上也出现据称是本地金融机构大华继显（UOB Kay Hian）的客户资料，包括姓名、交易记录和金额等，资料的真实性尚未获得证实。
+
+龚君文指出，不法分子可利用这些资料冒名开户头、借贷或进行针对性诈骗。黑客窃取企业资料后，一般会先向企业勒索，若勒索不成，才将资料公开或出售，售价不一，有些可卖到四、五百元。
+
+龚君文说：“大多数数据都是投资、投资公司或者买卖房地产，或者是有时候买奢侈品，奢侈品那些会员奖励计划的资料都会在网上售卖，可是不一定每一个数据都是真的，而且很多是把以前泄露过的那些资料重新再卖，所以不可以相信是一定准确的。”
+
+他也指出，身份证号码正逐步不再被视为隐秘资料，而已经在暗网上流传的资料也很难被彻底删除。不过，要准确了解哪些个人资料外泄，最可靠的方式仍是由受影响的机构直接通知客户。
+
+网络安全公司一安亚洲（ONESECURE Asia）高级总监郑广安指出，近期侦测到的网络攻击明显增加，旗下客户都受到影响，其中通过电邮、短信和WhatsApp发动的钓鱼攻击尤为常见。
+
+随着人工智能技术日益成熟、使用成本降低，黑客能自动识别和利用系统漏洞，大规模发动攻击。公司目前也利用人工智能加快评估、调查和分析网络安全事件，再结合专业人员的经验制定防御措施，以人工智能对抗人工智能攻击。
+
+他指出，企业应只收集提供服务所需的个人资料，并安全删除不再需要的资料，同时加强资料加密和访问权限管理。如果公众的密码已经外泄或怀疑被盗，应立即更换，其他使用相同密码的账户也应一并更换。
+
+郑广安说：“我会先保护主要电邮和Singpass。很多网站重设密码时，会把链接寄到电邮。所以电邮一旦被人控制，其他账户也可能受影响。”
+
+他建议公众为重要账户设置通行密钥（Passkey）或开启双重验证，同时开启银行交易和账户登录提醒，以便及时发现异常活动。如果收到要求转账或批准登录的通知，应自行打开官方应用程序查证。
+
+被盗取的个人资料在外泄数个月甚至数年后，仍可能被不法分子利用。新加坡网络安全局答复《8视界新闻网》询问时指出，即使来电者或发件人掌握准确的个人资料，公众也不应轻信，尤其是涉及金钱交易或提供敏感资料的要求，务必通过官方渠道查证。
+
+随着人工智能技术越来越成熟，公众也不应单凭熟悉的声音、照片或视频来确认对方的身份。如果收到亲友提出的不寻常要求，应通过其他可信赖的通讯渠道求证。公众也应减少在网上分享个人资料、照片和视频，并定期检查社交媒体账户的隐私设置。
+
+个人资料保护委员会答复《8视界新闻网》询问时建议，公众可使用备用电邮地址注册电子商务网站，并尽可能减少分享非必要的个人资料。如果收到来历不明、涉及付款、贷款或网上赌博的电话或短信，应向警方举报，不要与对方互动。若不确定是否遇到诈骗，可拨打防诈骗热线1799查询。
+
+委员会也强调，根据《个人资料保护法令》，企业有责任采取合理的安全措施保护客户资料，并应定期检讨资料保护政策，找出及弥补安全漏洞等。
+
+新加坡工商联合总会首席国际商务官兼智慧企业官李一帆指出，中小企业由于资源和网络安全专业知识有限，面对的风险尤其大。
+
+他说，企业应加强系统访问权限管理、及时更新系统，并制定明确的客户资料收集、储存和使用政策。企业也可通过网络韧性中心的网络安全事件求助热线，免费获取初步应对建议和专业支援转介。
+
+標籤：资料外泄、data breach、personal data、CSA、新加坡网络安全局、个人资料保护委员会 PDPC、cyber attack、phishing email、Changi Airport Group、樟宜机场集团
+
+> 原文出處：[专家：佳节来临网络攻击料增加 慎防AI钓鱼邮件](https://www.8world.com/singapore/data-breaches-and-personal-data-leaks-update-3369536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 抛妻弃子30年索赡养费 中国法院判三子女每人每月支付800元
 
 *2026-12-14 17:42｜8world*
@@ -148,8 +334,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 环境与自然资源部表示，将继续与科研机构、海龟专家、相关政府机构和地方政府部门合作，展开全面的科学调查，并确定适当的应对措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
 標籤：海龟、死亡、菲律宾、sea turtle
 
 > 原文出處：[菲律宾至少85只海龟接连死亡 当局：正在调查](https://www.8world.com/southeast-asia/dozens-of-sea-turtles-wash-up-dead-in-philippine-shore-3369511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -293,166 +477,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 標籤：中国、日本、spy 间谍、中日关系
 
 > 原文出處：[中国释放因间谍罪服刑的日本制药公司高管](https://www.8world.com/greater-china/china-releases-japanese-pharmaceutical-executive-jailed-for-espionage-3369486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 厄尔尼诺现象引发暴雨洪灾 厄瓜多尔宣布全国进入90天紧急状态
-
-*2026-12-14 16:50｜8world*
-
-厄瓜多尔宣布全国进入为期90天的紧急状态，以应对厄尔尼诺现象引发的暴雨和洪灾。《法新社》报道，厄瓜多尔国家风险管理秘书处的数据显示，自8月以来，当地已有63人因厄尔尼诺现象相关灾害死亡。基础设施和技术部长卢克（Roberto Luque）在电视讲话中宣布，全国进入紧急状态，授权总统诺沃亚（Daniel Noboa）调动约9亿8000万美元的资金，并加快公共采购程序，以购置应对灾害所需的机械设备和物资，以及建设相关基础设施。应急部门官员告诉《法新社》，厄瓜多尔西南部沿海地区上个周末有三人因暴雨引发的灾害死亡。当地一天内的降雨量几乎相当于平时全年的降雨量。官方数据显示，厄瓜多尔的洪灾至今已摧毁281栋房屋、89公里的道路和17座桥梁。厄尔尼诺是一种导致热带太平洋海水温度上升的气候现象，可造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代观测记录以来最强的一次。
-
-摘要：厄瓜多尔宣布全国进入90天紧急状态，应对厄尔尼诺引发的暴雨和洪灾。
-
-官方数据显示，8月以来相关灾害已造成63人死亡，洪灾摧毁281栋房屋、89公里道路和17座桥梁。
-
-紧急状态授权总统诺沃亚调动约9亿8000万美元资金，加快采购救灾设备、物资和基础设施建设。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-11t214544z_649006074_rc2s5paoz395_rtrmadp_3_ecuador-floods.jpg%3Fitok%3DjbqD-3tV&q=75" alt="厄瓜多尔多地引发的暴雨和洪灾。（图：路透社）"></div>
-
-厄瓜多尔多地引发的暴雨和洪灾。（图：路透社）
-
-厄瓜多尔宣布全国进入为期90天的紧急状态，以应对厄尔尼诺现象引发的暴雨和洪灾。
-
-《法新社》报道，厄瓜多尔国家风险管理秘书处的数据显示，自8月以来，当地已有63人因厄尔尼诺现象相关灾害死亡。
-
-基础设施和技术部长卢克（Roberto Luque）在电视讲话中宣布，全国进入紧急状态，授权总统诺沃亚（Daniel Noboa）调动约9亿8000万美元的资金，并加快公共采购程序，以购置应对灾害所需的机械设备和物资，以及建设相关基础设施。
-
-应急部门官员告诉《法新社》，厄瓜多尔西南部沿海地区上个周末有三人因暴雨引发的灾害死亡。当地一天内的降雨量几乎相当于平时全年的降雨量。
-
-官方数据显示，厄瓜多尔的洪灾至今已摧毁281栋房屋、89公里的道路和17座桥梁。
-
-厄尔尼诺是一种导致热带太平洋海水温度上升的气候现象，可造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。
-
-联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代观测记录以来最强的一次。
-
-標籤：厄瓜多尔、厄尔尼诺、Ecuador、El Niño
-
-> 原文出處：[厄尔尼诺现象引发暴雨洪灾 厄瓜多尔宣布全国进入90天紧急状态](https://www.8world.com/world/ecuador-declares-90-day-emergency-over-el-nino-floods-3369476)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 11岁儿子赴美送别梁杰财 “爸爸去了很远的地方”
-
-*2026-12-14 15:49｜8world*
-
-摘要：华裔厨师梁杰财在纽约地铁站遭围殴身亡，多名亲属12日出席追思会，包括他的11岁儿子。
-
-梁杰财表弟吴继明发文忆述，孩子被问及是否知道父亲遭遇时说：“爸爸去了很远的地方。”
-
-吴继明坦言害怕重返事发地铁站，并呼吁把追思会上的善意化为力量，盼不再有家庭承受丧亲之痛。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fjacky.jpg%3Fitok%3Dz1ucYEU8&q=75" alt="梁杰财家属出席12月12日纽约追思会，泣不成声。（图：香港01）"></div>
-
-梁杰财家属出席12月12日纽约追思会，泣不成声。（图：香港01）
-
-华裔厨师梁杰财在美国纽约地铁站遭围殴身亡，11岁儿子赴美送别父亲。当被问及是否知道父亲发生了什么事时，孩子回答：“爸爸去了很远的地方。
-
-《香港01》报道，梁杰财的多名亲属，包括他11岁的儿子，于当地时间前天（12日）出席在纽约举行的追思会。
-
-连日来多次代表家属发声的梁杰财表弟吴继明（Jimmy Wu），今天（14日）以《星星之火，可以燎原。从悲痛走向希望》为题发表长文，忆述追思会当天与孩子的对话，以及自己重返事发地铁站前的心情。
-
-吴继明坦言，自表哥遇袭身亡后，他一直害怕重返事发地点，在前往追思会的途中更是心跳加速。
-
-他告诉同行的两名探员和好友，两天前开车经过表哥遇袭的地铁站时，已忍不住落泪。
-
-吴继明忆述，追思会当天出发前，他抱着梁杰财的儿子，告诉孩子现场会有很多人，叮嘱他不要害怕，并询问他前一晚是否已得知父亲的遭遇。
-
-孩子回答：“爸爸去了很远的地方，和外公在一起了。”
-
-当吴继明问他是否想念爸爸、是否希望爸爸过得更好时，孩子回答：“想。”
-
-吴继明随后安慰孩子，告诉他前来参加追思会的人都是他们的朋友，大家都是来为爸爸送上祝福，希望爸爸在远方过得更好。
-
-吴继明说，孩子答应了他，没有哭泣。他也再次安慰孩子，告诉他爸爸会收到很多祝福。
-
-吴继明在长文中反复写下“如果“二字，脑海中不断浮现表哥遇袭时的情景，甚至一再问自己：“为什么当时我不在他的身边？”
-
-他多么希望这一切从未发生，自己能够回到从前，继续当那个与表哥一起在街边摆摊的小伙子，每天还能听到表哥的声音。
-
-吴继明表示，尽管无法改变已经发生的悲剧，但大家仍可携手努力，让家人、孩子及下一代生活在一个更加安全、美好的世界。
-
-他希望追思会当天汇聚的善意和关爱，能够成为照亮未来的力量，也希望今后不再有任何一个家庭经历他们如今所承受的痛苦。
-
-吴继明在文末再次写下“我们都是梁杰财“（We Are Jacky），并表示自己会更加坚强，大家也会更加坚强。
-
-標籤：华裔厨师遇袭、纽约、Jacky Liang Jie Cai、梁杰财、儿子、表弟
-
-> 原文出處：[11岁儿子赴美送别梁杰财 “爸爸去了很远的地方”](https://www.8world.com/world/jacky-liangs-11-year-old-son-3369456)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 俄军称在黑海袭击四艘据称用于军事用途的货船
-
-*2026-12-14 16:42｜8world*
-
-俄罗斯军方在乌克兰敖德萨西南方的黑海水域，袭击了四艘据称用于军事用途的货船。路透社报道，俄罗斯国防部在社交平台Telegram发文说，俄军也袭击了乌克兰第聂伯罗彼得罗夫斯克州一个物流中心。当地州长则表示，俄军袭击州首府第聂伯罗市的交通基础设施，造成一人死亡。另一方面，俄罗斯西南部城市沃罗涅日（Voronezh）和坦波夫（Tambov）附近的工业设施遭到无人机袭击，造成一名女子受伤。路透社暂时无法独立核实这些消息。俄罗斯和乌克兰都否认蓄意以平民为攻击目标。
-
-摘要：俄罗斯军方称，在乌克兰敖德萨西南方黑海水域袭击4艘据称用于军事用途的货船。
-
-俄罗斯国防部也称袭击乌克兰第聂伯罗彼得罗夫斯克州一个物流中心；当地州长说第聂伯罗市交通基础设施遇袭，1人死亡。
-
-俄罗斯沃罗涅日和坦波夫附近工业设施遭无人机袭击，1名女子受伤；路透社暂无法独立核实相关消息。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fdownload.jpeg%3Fitok%3DicDz-iNV&q=75" alt="俄罗斯军方袭击了四艘据称用于军事用途的货船。（图：路透社）"></div>
-
-俄罗斯军方袭击了四艘据称用于军事用途的货船。（图：路透社）
-
-俄罗斯军方在乌克兰敖德萨西南方的黑海水域，袭击了四艘据称用于军事用途的货船。
-
-路透社报道，俄罗斯国防部在社交平台Telegram发文说，俄军也袭击了乌克兰第聂伯罗彼得罗夫斯克州一个物流中心。
-
-当地州长则表示，俄军袭击州首府第聂伯罗市的交通基础设施，造成一人死亡。
-
-另一方面，俄罗斯西南部城市沃罗涅日（Voronezh）和坦波夫（Tambov）附近的工业设施遭到无人机袭击，造成一名女子受伤。
-
-路透社暂时无法独立核实这些消息。俄罗斯和乌克兰都否认蓄意以平民为攻击目标。
-
-標籤：俄罗斯、黑海
-
-> 原文出處：[俄军称在黑海袭击四艘据称用于军事用途的货船](https://www.8world.com/world/russia-strikes-four-cargo-ships-in-black-sea-3369466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 安华：所有领导人必须申报个人资产 确保政府廉正与问责
-
-*2026-12-14 16:36｜8world*
-
-摘要：马来西亚首相安华强调，所有领导人包括政府高层都必须申报个人资产。
-
-安华说，资产申报有助追踪财富变化，防止公职人员利用职权谋私。
-
-他强调执法不分种族、官职或地位，并须维护司法独立、避免行政干预。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F10%2Fanwar.jpg%3Fitok%3D5Yhu6gVD&q=75" alt="马来西亚首相安华。（图：东方日报）"></div><p align="center"><em>马来西亚首相安华。（图：东方日报）</em></p>
-
-马来西亚首相安华强调，包括政府高层在内的所有领导人都必须申报个人资产，以确保国家行政体系中的廉正与问责。
-
-《新海峡时报》报道，安华出席吉隆坡正义与信任峰会时表示，资产申报制度有助于追踪领导人财富的变化，并防止公职人员利用职权谋取私利。
-
-在谈到昌明政府秉持的公正原则时，安华强调，执法行动不分种族、官职或社会地位，并驳斥这类执法行动专门针对由马来人领导机构的指控。
-
-他也指出，必须维护司法独立，避免行政机关干预，让法官能够根据事实和法律作出裁决。
-
-標籤：安华、马来西亚、廉洁、贪污
-
-> 原文出處：[安华：所有领导人必须申报个人资产 确保政府廉正与问责](https://www.8world.com/southeast-asia/anwar-all-leaders-must-declare-assets-to-ensure-accountability-3369451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -774,97 +798,33 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 
 ---
-### 七成企业称义工活动有助提高员工投入度 但多数企业缺乏长期规划
+### 安华：所有领导人必须申报个人资产 确保政府廉正与问责
 
-*2026-12-14 12:42｜8world*
+*2026-12-14 16:36｜8world*
 
-摘要：新加坡工商联合总会的一项调查显示，约七成有企业义工活动经验的受访公司认为，义工活动有助提高员工投入度，但65%的企业仍以临时或不定期的方式组织活动。
+摘要：马来西亚首相安华强调，所有领导人包括政府高层都必须申报个人资产。
 
-调查涵盖69家企业，其中只有35%设有系统化的义工计划，尽管67%表示获得管理层支持。
+安华说，资产申报有助追踪财富变化，防止公职人员利用职权谋私。
 
-近半数企业计划在未来一年扩大义工活动，但不少企业仍需要协助寻找合适的社区合作伙伴，以及资金支持。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fpro-z5k6xdho.jpeg%3Fitok%3Dt-Ms3ADX&q=75" alt="新传媒多年来积极支持企业义工活动。（图：谢伟健）"></div>
-
-新传媒多年来积极支持企业义工活动。（图：谢伟健）
-
-新加坡工商联合总会（SBF）的一项调查显示，约七成有企业义工活动经验的受访公司认为，义工活动有助提高员工的工作投入度，但超过六成企业仍以临时或不定期的方式组织义工活动，缺乏长期规划。
-
-工商联合总会同市场研究公司Blackbox Research合作展开的《2026年企业义工活动研究》，调查了69家曾参与企业义工活动的公司，其中81%是中小型企业。
-
-调查发现，约七成企业认为，义工活动有助提高员工投入度。64%的受访企业表示，这类活动能促进团队凝聚力，并强化企业文化和价值观。
-
-在50家认为义工活动有助提高员工投入度的企业中，88%表示员工满意度有所提升，84%认为员工士气改善。另外，66%认为义工活动有助培养员工技能和领导能力，48%则表示员工流失率有所下降。
-
-尽管67%的受访企业表示，管理层支持或参与义工活动，但65%的企业仍以临时或不定期的方式组织活动，只有35%设有系统化的义工计划。
-
-调查也发现，只有46%的企业设有专门负责筹办义工活动的委员会或员工小组，43%为员工提供有薪义工假或休假时间。
-
-此外，仅35%的企业制定长期义工策略，33%拨出专项预算，32%设有追踪或汇报框架。
-
-在义工活动形式方面，多数企业仍以实际服务为主，例如派发食物。提供员工时间或技能参与义工活动的企业中，72%主要参与这类服务活动，只有6%主要贡献专业技能。
-
-调查显示，49%的企业预计在调查后的12个月内增加义工活动，但不少企业仍面对资源和寻找合作伙伴方面的挑战。
-
-54%的企业希望获得协助，寻找合适的义工机会或社区合作伙伴，51%则需要资金支持。
-
-新加坡工商联合总会基金会执行总裁兼首席社会可持续发展官叶苏莹表示，虽然越来越多企业参与义工活动，但持续性、以技能为基础，并获得充分支持的义工服务，仍未成为常态。
-
-她指出，企业应考虑从偶尔举办的活动转向以技能为基础的贡献，并更好地运用员工的专业知识，满足社区需求。
-
-工商联合总会去年7月推出的VolunteerInc.企业义工计划，至今已协助超过130家企业，动员逾1000名义工参与社区服务。
-
-总会鼓励企业在规划2027年的人力资源发展重点时，考虑如何让义工服务发挥更具策略性的作用。
-
-標籤：新加坡工商联合总会、企业、义工活动、2026年企业义工活动研究、VolunteerInc.
-
-> 原文出處：[七成企业称义工活动有助提高员工投入度 但多数企业缺乏长期规划](https://www.8world.com/singapore/sbf-report-on-corporate-volunteering-3369226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 漏税香烟藏蔬菜走私 七男子涉逃税逾49万元被捕
-
-*2026-12-14 12:32｜8world*
-
-摘要：七名男子涉嫌将漏税香烟藏在蔬菜货物中，从马来西亚运入我国，结果遭关税局逮捕，当局起获3150条和6300包漏税香烟。
-
-关税局本月4日在大士景坊展开执法行动，发现五名男子正将标有“新鲜胡萝卜”的纸箱内的漏税香烟重新包装。
-
-七名落网男子包括五名印度籍男子和两名马来西亚籍男子，涉及的逃税金额超过49万元，调查仍在进行中。
+他强调执法不分种族、官职或地位，并须维护司法独立、避免行政干预。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-七名男子涉嫌将漏税香烟藏在蔬菜货物中，从马来西亚运入我国，结果被新加坡关税局识破。当局起获3150条和6300包漏税香烟，涉及的关税和消费税漏税总额约49万元。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F10%2Fanwar.jpg%3Fitok%3D5Yhu6gVD&q=75" alt="马来西亚首相安华。（图：东方日报）"></div><p align="center"><em>马来西亚首相安华。（图：东方日报）</em></p>
 
-关税局今天（14日）发文告说，执法人员本月4日根据情报，在大士景坊（Tuas View Place）一带展开执法行动，发现五名男子在一个储藏单位外，将标有“新鲜胡萝卜”（fresh carrot）字样的纸箱内的漏税香烟，重新装入褐色纸箱。
+马来西亚首相安华强调，包括政府高层在内的所有领导人都必须申报个人资产，以确保国家行政体系中的廉正与问责。
 
-这些标有“新鲜胡萝卜”字样的纸箱，早前由一辆马来西亚注册的罗厘卸下。
+《新海峡时报》报道，安华出席吉隆坡正义与信任峰会时表示，资产申报制度有助于追踪领导人财富的变化，并防止公职人员利用职权谋取私利。
 
-执法人员随后逮捕七名男子，包括五名年龄介于34岁至47岁的印度籍男子，以及两名分别29岁和40岁的马来西亚籍男子。
+在谈到昌明政府秉持的公正原则时，安华强调，执法行动不分种族、官职或社会地位，并驳斥这类执法行动专门针对由马来人领导机构的指控。
 
-初步调查显示，29岁的马来西亚籍罗厘司机涉嫌将藏有漏税香烟的蔬菜货物运入新加坡。
+他也指出，必须维护司法独立，避免行政机关干预，让法官能够根据事实和法律作出裁决。
 
-另一名40岁的马来西亚籍男子则涉嫌受雇协助装卸货盘，五名印度籍男子则涉嫌负责重新包装漏税香烟，以便随后运送。
+標籤：安华、马来西亚、廉洁、贪污
 
-执法人员随后扣押涉案罗厘，调查仍在进行中。
-
-根据关税法令，购买、售卖、运输、交付、储存或持有漏税香烟均属严重罪行。一旦罪成，可被判罚款最高达逃缴关税和消费税总额的40倍，或监禁最长六年，或两者兼施。涉案车辆也可能被充公。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fsingaporecustoms03.jpg%3Fitok%3Dlzr9jkGM&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fsingaporecustoms02.jpg%3Fitok%3D3nRpthUj&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fsingaporecustoms01.jpg%3Fitok%3DamE4Fsi-&q=75"></div>
-
-標籤：漏税香烟、马来西亚、新加坡关税局、大士景坊、新鲜胡萝卜
-
-> 原文出處：[漏税香烟藏蔬菜走私 七男子涉逃税逾49万元被捕](https://www.8world.com/singapore/seven-men-arrested-and-over-3100-cartons-of-duty-unpaid-cigarettes-seized-3369216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[安华：所有领导人必须申报个人资产 确保政府廉正与问责](https://www.8world.com/southeast-asia/anwar-all-leaders-must-declare-assets-to-ensure-accountability-3369451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1300,6 +1260,136 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 
 ---
+### 厄尔尼诺现象引发暴雨洪灾 厄瓜多尔宣布全国进入90天紧急状态
+
+*2026-12-14 16:50｜8world*
+
+厄瓜多尔宣布全国进入为期90天的紧急状态，以应对厄尔尼诺现象引发的暴雨和洪灾。《法新社》报道，厄瓜多尔国家风险管理秘书处的数据显示，自8月以来，当地已有63人因厄尔尼诺现象相关灾害死亡。基础设施和技术部长卢克（Roberto Luque）在电视讲话中宣布，全国进入紧急状态，授权总统诺沃亚（Daniel Noboa）调动约9亿8000万美元的资金，并加快公共采购程序，以购置应对灾害所需的机械设备和物资，以及建设相关基础设施。应急部门官员告诉《法新社》，厄瓜多尔西南部沿海地区上个周末有三人因暴雨引发的灾害死亡。当地一天内的降雨量几乎相当于平时全年的降雨量。官方数据显示，厄瓜多尔的洪灾至今已摧毁281栋房屋、89公里的道路和17座桥梁。厄尔尼诺是一种导致热带太平洋海水温度上升的气候现象，可造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代观测记录以来最强的一次。
+
+摘要：厄瓜多尔宣布全国进入90天紧急状态，应对厄尔尼诺引发的暴雨和洪灾。
+
+官方数据显示，8月以来相关灾害已造成63人死亡，洪灾摧毁281栋房屋、89公里道路和17座桥梁。
+
+紧急状态授权总统诺沃亚调动约9亿8000万美元资金，加快采购救灾设备、物资和基础设施建设。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-11t214544z_649006074_rc2s5paoz395_rtrmadp_3_ecuador-floods.jpg%3Fitok%3DjbqD-3tV&q=75" alt="厄瓜多尔多地引发的暴雨和洪灾。（图：路透社）"></div>
+
+厄瓜多尔多地引发的暴雨和洪灾。（图：路透社）
+
+厄瓜多尔宣布全国进入为期90天的紧急状态，以应对厄尔尼诺现象引发的暴雨和洪灾。
+
+《法新社》报道，厄瓜多尔国家风险管理秘书处的数据显示，自8月以来，当地已有63人因厄尔尼诺现象相关灾害死亡。
+
+基础设施和技术部长卢克（Roberto Luque）在电视讲话中宣布，全国进入紧急状态，授权总统诺沃亚（Daniel Noboa）调动约9亿8000万美元的资金，并加快公共采购程序，以购置应对灾害所需的机械设备和物资，以及建设相关基础设施。
+
+应急部门官员告诉《法新社》，厄瓜多尔西南部沿海地区上个周末有三人因暴雨引发的灾害死亡。当地一天内的降雨量几乎相当于平时全年的降雨量。
+
+官方数据显示，厄瓜多尔的洪灾至今已摧毁281栋房屋、89公里的道路和17座桥梁。
+
+厄尔尼诺是一种导致热带太平洋海水温度上升的气候现象，可造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。
+
+联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代观测记录以来最强的一次。
+
+標籤：厄瓜多尔、厄尔尼诺、Ecuador、El Niño
+
+> 原文出處：[厄尔尼诺现象引发暴雨洪灾 厄瓜多尔宣布全国进入90天紧急状态](https://www.8world.com/world/ecuador-declares-90-day-emergency-over-el-nino-floods-3369476)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 11岁儿子赴美送别梁杰财 “爸爸去了很远的地方”
+
+*2026-12-14 15:49｜8world*
+
+摘要：华裔厨师梁杰财在纽约地铁站遭围殴身亡，多名亲属12日出席追思会，包括他的11岁儿子。
+
+梁杰财表弟吴继明发文忆述，孩子被问及是否知道父亲遭遇时说：“爸爸去了很远的地方。”
+
+吴继明坦言害怕重返事发地铁站，并呼吁把追思会上的善意化为力量，盼不再有家庭承受丧亲之痛。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fjacky.jpg%3Fitok%3Dz1ucYEU8&q=75" alt="梁杰财家属出席12月12日纽约追思会，泣不成声。（图：香港01）"></div>
+
+梁杰财家属出席12月12日纽约追思会，泣不成声。（图：香港01）
+
+华裔厨师梁杰财在美国纽约地铁站遭围殴身亡，11岁儿子赴美送别父亲。当被问及是否知道父亲发生了什么事时，孩子回答：“爸爸去了很远的地方。
+
+《香港01》报道，梁杰财的多名亲属，包括他11岁的儿子，于当地时间前天（12日）出席在纽约举行的追思会。
+
+连日来多次代表家属发声的梁杰财表弟吴继明（Jimmy Wu），今天（14日）以《星星之火，可以燎原。从悲痛走向希望》为题发表长文，忆述追思会当天与孩子的对话，以及自己重返事发地铁站前的心情。
+
+吴继明坦言，自表哥遇袭身亡后，他一直害怕重返事发地点，在前往追思会的途中更是心跳加速。
+
+他告诉同行的两名探员和好友，两天前开车经过表哥遇袭的地铁站时，已忍不住落泪。
+
+吴继明忆述，追思会当天出发前，他抱着梁杰财的儿子，告诉孩子现场会有很多人，叮嘱他不要害怕，并询问他前一晚是否已得知父亲的遭遇。
+
+孩子回答：“爸爸去了很远的地方，和外公在一起了。”
+
+当吴继明问他是否想念爸爸、是否希望爸爸过得更好时，孩子回答：“想。”
+
+吴继明随后安慰孩子，告诉他前来参加追思会的人都是他们的朋友，大家都是来为爸爸送上祝福，希望爸爸在远方过得更好。
+
+吴继明说，孩子答应了他，没有哭泣。他也再次安慰孩子，告诉他爸爸会收到很多祝福。
+
+吴继明在长文中反复写下“如果“二字，脑海中不断浮现表哥遇袭时的情景，甚至一再问自己：“为什么当时我不在他的身边？”
+
+他多么希望这一切从未发生，自己能够回到从前，继续当那个与表哥一起在街边摆摊的小伙子，每天还能听到表哥的声音。
+
+吴继明表示，尽管无法改变已经发生的悲剧，但大家仍可携手努力，让家人、孩子及下一代生活在一个更加安全、美好的世界。
+
+他希望追思会当天汇聚的善意和关爱，能够成为照亮未来的力量，也希望今后不再有任何一个家庭经历他们如今所承受的痛苦。
+
+吴继明在文末再次写下“我们都是梁杰财“（We Are Jacky），并表示自己会更加坚强，大家也会更加坚强。
+
+標籤：华裔厨师遇袭、纽约、Jacky Liang Jie Cai、梁杰财、儿子、表弟
+
+> 原文出處：[11岁儿子赴美送别梁杰财 “爸爸去了很远的地方”](https://www.8world.com/world/jacky-liangs-11-year-old-son-3369456)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 俄军称在黑海袭击四艘据称用于军事用途的货船
+
+*2026-12-14 16:42｜8world*
+
+俄罗斯军方在乌克兰敖德萨西南方的黑海水域，袭击了四艘据称用于军事用途的货船。路透社报道，俄罗斯国防部在社交平台Telegram发文说，俄军也袭击了乌克兰第聂伯罗彼得罗夫斯克州一个物流中心。当地州长则表示，俄军袭击州首府第聂伯罗市的交通基础设施，造成一人死亡。另一方面，俄罗斯西南部城市沃罗涅日（Voronezh）和坦波夫（Tambov）附近的工业设施遭到无人机袭击，造成一名女子受伤。路透社暂时无法独立核实这些消息。俄罗斯和乌克兰都否认蓄意以平民为攻击目标。
+
+摘要：俄罗斯军方称，在乌克兰敖德萨西南方黑海水域袭击4艘据称用于军事用途的货船。
+
+俄罗斯国防部也称袭击乌克兰第聂伯罗彼得罗夫斯克州一个物流中心；当地州长说第聂伯罗市交通基础设施遇袭，1人死亡。
+
+俄罗斯沃罗涅日和坦波夫附近工业设施遭无人机袭击，1名女子受伤；路透社暂无法独立核实相关消息。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fdownload.jpeg%3Fitok%3DicDz-iNV&q=75" alt="俄罗斯军方袭击了四艘据称用于军事用途的货船。（图：路透社）"></div>
+
+俄罗斯军方袭击了四艘据称用于军事用途的货船。（图：路透社）
+
+俄罗斯军方在乌克兰敖德萨西南方的黑海水域，袭击了四艘据称用于军事用途的货船。
+
+路透社报道，俄罗斯国防部在社交平台Telegram发文说，俄军也袭击了乌克兰第聂伯罗彼得罗夫斯克州一个物流中心。
+
+当地州长则表示，俄军袭击州首府第聂伯罗市的交通基础设施，造成一人死亡。
+
+另一方面，俄罗斯西南部城市沃罗涅日（Voronezh）和坦波夫（Tambov）附近的工业设施遭到无人机袭击，造成一名女子受伤。
+
+路透社暂时无法独立核实这些消息。俄罗斯和乌克兰都否认蓄意以平民为攻击目标。
+
+標籤：俄罗斯、黑海
+
+> 原文出處：[俄军称在黑海袭击四艘据称用于军事用途的货船](https://www.8world.com/world/russia-strikes-four-cargo-ships-in-black-sea-3369466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 涉在济州机场偷拍军机 中国籍母子被捕
 
 *2026-12-14 16:15｜8world*
@@ -1483,58 +1573,6 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 標籤：澳大利亚、网络袭击、Australia、Woolworths、伍尔沃斯
 
 > 原文出處：[澳洲伍尔沃斯遭大规模网袭 损失约1.8亿澳元](https://www.8world.com/world/australia-woolworths-cyberattacks-sales-hit-3369346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 英军：俄罗斯明年或加强对欧混合攻击 无意同北约开战
-
-*2026-12-14 13:08｜8world*
-
-摘要：英国军方认为，俄罗斯明年很可能加大对欧洲的混合攻击，但几乎肯定无意同北约开战。
-
-英国国防参谋长奈顿指，普京或对北约成员国采取更挑衅行动，以削弱和分化北约、避免引发战争。
-
-英国情报评估认为，普京明年极可能进一步向乌克兰施压；英国将扩大国防开支协助北约威慑。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fdownload%2520%285%29.jpeg%3Fitok%3Dgi6MMcJX&q=75" alt="英国国防参谋长奈顿。（图：英国国家通讯社）"></div>
-
-英国国防参谋长奈顿。（图：英国国家通讯社）
-
-英国军方认为，俄罗斯明年很可能加大对欧洲的混合攻击力度，但几乎可以肯定俄方无意同北大西洋公约组织开战。《法新社》报道，英国国防参谋长奈顿（Richard Knighton）将在当地时间今天（14日）发表年度演讲。英国国防部事先公布的演讲内容显示，奈顿认为，俄罗斯总统普京可能对北约成员国采取更具挑衅性的行动，在不引发战争的情况下，削弱和分化北约。英国国防情报部门主管琼斯（Matthew Jones）上个月也表示，俄罗斯并不寻求同北约开战，但他最担心的是莫斯科作出严重误判。奈顿也会在演讲中指出，英国将通过冷战以来最大规模的持续国防开支增长，协助北约威慑对手。此外，奈顿会提到英国联合情报委员会的评估。评估认为，普京极有可能在明年进一步向乌克兰施压。奈顿也透露，俄罗斯今年发射的短程弹道导弹数量几乎倍增，出动的攻击型无人机也增加了数千架。
-
-標籤：英国、俄罗斯、欧洲、UK、Russia、北大西洋公约组织、NATO
-
-> 原文出處：[英军：俄罗斯明年或加强对欧混合攻击 无意同北约开战](https://www.8world.com/world/russia-intensify-attacks-hybrid-warfare-2027-uk-military-chief-warn-3369241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用
-
-*2026-12-14 12:57｜8world*
-
-摘要：Meta旗下Facebook、Instagram、Messenger及WhatsApp疑似14日中午后发生服务故障，多国用户受影响。
-
-DownDetector数据显示，相关平台故障通报在中午12点过后不久激增。
-
-用户反映WhatsApp无法发送媒体文件、Facebook无法发文、Instagram动态加载出错；Meta尚未说明原因或恢复时间。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DiJtvUMa1&q=75" alt="Meta旗下多个社交平台宕机。（图：iStock）"></div>
-
-Meta旗下多个社交平台宕机。（图：iStock）
-
-Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来西亚、印度巴西及哈萨克斯坦等地均有用户反映无法正常使用Facebook、Instagram、Messenger及WhatsApp。根据故障追踪网站DownDetector的数据，相关平台的故障通报在今天（14日）中午12点过后不久激增，从用户反馈来看，WhatsApp部分用户无法发送或分享照片及其他媒体文件；Facebook用户则投诉无法发布内容。Instagram方面，有用户尝试加载动态消息（Feed）时，屏幕出现“出了点问题”（Something went wrong）的错误提示。除了新加坡，也有来自马来西亚、印度、巴西及哈萨克斯坦的用户在网上反映平台出现异常。截至目前，Meta尚未公布故障原因，也未说明服务何时能够全面恢复。
-
-標籤：Meta、故障、当机、outage、Facebook、Instagram、WhatsApp
-
-> 原文出處：[Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用](https://www.8world.com/world/meta-outage-3369236)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2430,6 +2468,8 @@ BWF World Tour Finals
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F10%2F20260410_ent_singapore_police_taiwan_benjamin_cheah.jpg%3Fitok%3D353LnS4g&q=75" alt="后港防诈骗视频红到台湾，台警全剧本照抄引发争议"></div><p align="center"><em>后港防诈骗视频红到台湾，台警全剧本照抄引发争议</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
+
 ---
 
 ---
@@ -2498,6 +2538,8 @@ BWF World Tour Finals
 
 这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div>
+
 ---
 
 ---
@@ -2556,9 +2598,7 @@ BWF World Tour Finals
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F27%2F20260727_ent_e-news_the-real-surname-of-hannah-quinlivan.png%3Fitok%3DZjUGOYPO&q=75" alt="昆凌不姓“昆”，竟和唐朝一代女皇同姓！"></div><p align="center"><em>昆凌不姓“昆”，竟和唐朝一代女皇同姓！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -2627,6 +2667,8 @@ BWF World Tour Finals
 萧歆霓形容自己在剧中的角色，是个活泼开朗、对很多事都充满好奇、可可爱爱的女生。她和杨言在剧中擦出火花，戏外两人却不是彼此的菜？观看访问视频。
 
 《我的哥哥是海王》已于 Mediacorp Microdrama TikTok 上线， 每天更新 5 集； 12 月2 4 日起，于 mewatch 及 Mediacorp Drama YouTube 频道播出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -2774,6 +2816,8 @@ The Rose Veranda节庆下午茶迷你自助餐（图：Shangri-la Singapore）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75" alt="圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友"></div><p align="center"><em>圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
 ---
 
 ---
@@ -2807,6 +2851,8 @@ Astons Group主攻“value for money”和团体订单，不盲目打火鸡战�
 ---
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 年底节庆一向是餐饮业冲刺业绩的关键档期，但在成本走高、消费更趋务实的大环境下，2026年的新加坡餐饮市场普遍感受到一股“寒意”。食材价格波动、人手长期吃紧，加上消费者荷包捂得更紧，节日氛围不再自动转化为满座与爆单。
 
@@ -2870,6 +2916,8 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F20261111_ls_paul_xmas2026_01.jpg%3Fitok%3DOUf6IDyX&q=75" alt="芝麻酱香烤火鸡配糯米饭、茶熏火腿……让PAUL圣诞新品抢占你家餐桌C位！"></div><p align="center"><em>芝麻酱香烤火鸡配糯米饭、茶熏火腿……让PAUL圣诞新品抢占你家餐桌C位！</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
 ---
 
 ---
@@ -2885,6 +2933,108 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 標籤：圣诞2026、圣诞节、圣诞大餐、火鸡、火腿、节庆、饮食趋势、中餐、西餐
 
 > 原文出處：[这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！](https://www.8world.com/food/a-chilly-christmas-and-how-fnb-businesses-bring-the-heat-3369091)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾
+
+*2026-12-14 17:56｜陈诗雨*
+
+摘要：Pan Pacific Singapore迎来40周年，以“The Gift of Time”为佳节主题，推出融入本地口味的圣诞菜单，主打咖啡牛小排、亚洲香料炖羊腿等亚洲风味新菜。
+
+甜点方面有抹茶草莓树桐蛋糕、纯巧克力树桐蛋糕及德式圣诞面包等；酒店也备有传统与豪华佳节套餐，方便居家聚餐。
+
+外带美食即日起开放预订至12月26日，需提前3个工作日下单；Edge、Pacific Emporium和Keyaki则同步推出自助餐、下午茶及日式佳节料理。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="（图：Pan Pacific Singapore）"></div>
+
+（图：Pan Pacific Singapore）
+
+今年迎来40周年的新加坡泛太平洋酒店（Pan Pacific Singapore），除了传统烤火鸡，也将咖啡香融入牛小排，以亚洲香料烹煮羊腿，再以抹茶搭配草莓演绎经典树桐蛋糕，为西式佳节盛宴注入贴近本地口味的亚洲风味。
+
+酒店今年以“The Gift of Time”（时间的礼物）为佳节主题，除了推出一系列应节美食。外带佳肴的新面孔之一，是咖啡牛小排（Coffee-infused Beef Short Rib, $290），以咖啡香衬托牛肉的浓郁风味，搭配咖啡牛肉汁、芥末酱及蔬菜，重约2.5至3kg，可供4至6人享用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-takeaways.jpg%3Fitok%3DcBpCcYPr&q=75" alt="咖啡牛小排、亚洲香料炖羊腿（图：Pan Pacific Singapore）"></div>
+
+咖啡牛小排、亚洲香料炖羊腿（图：Pan Pacific Singapore）
+
+另一道颇具南洋风情的新菜，是亚洲香料炖羊腿（Asian-spiced Braised Lamb Shank, $205），搭配蝶豆花南瓜饭，为西式圣诞餐桌增添一抹亚洲色彩，可供4人享用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-takeaways2.jpg%3Fitok%3D9g02K7Lr&q=75" alt="山核桃木烟熏猪肋排、酥皮三文鱼（图：Pan Pacific Singapore）"></div>
+
+山核桃木烟熏猪肋排、酥皮三文鱼（图：Pan Pacific Singapore）
+
+其他新菜包括搭配烧烤酱的山核桃木烟熏猪肋排（Hickory-smoked Barbecued Pork Rib, $170），以及佐以罗勒青酱奶油及柠檬的酥皮三文鱼（Salmon en Croûte, $180），两者皆可供4至6人分享。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-festive-takeaways.jpg%3Fitok%3DgozpsYX7&q=75" alt="（图：Pan Pacific Singapore）"></div>
+
+（图：Pan Pacific Singapore）
+
+新推出的抹茶草莓树桐蛋糕（$88, 1kg）以抹茶海绵蛋糕为基底，结合抹茶香缇奶油、熬煮草莓果酱及打发抹茶甘纳许，搭配草莓巧克力杏仁脆衣。微苦茶韵与酸甜果香相互衬托，红绿配色也呼应圣诞节的经典色彩。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-logcakes.jpg%3Fitok%3DdcbNUUOa&q=55" alt="（图：Pan Pacific Singapore）"></div>
+
+（图：Pan Pacific Singapore）
+
+巧克力爱好者则可选择纯巧克力树桐蛋糕（$88, 1kg），以无面粉巧克力海绵蛋糕搭配不同浓度的巧克力甘纳许及牛奶巧克力榛果脆衣，呈献层次丰富的可可风味。
+
+其他应节甜点包括德式圣诞面包（$54）、朗姆酒水果蛋糕（$62）及姜饼屋（$70起）。
+
+酒店也推出套餐，让大家在家开派对省备餐功夫。传统佳节套餐（$358）包括烤火鸡、酥皮三文鱼及朗姆酒水果蛋糕；豪华佳节套餐（$576）则集合烤火鸡、芝士焗龙虾、咖啡牛小排及纯巧克力树桐蛋糕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-premium-festive-bundle.jpg%3Fitok%3DUpQ0XJWb&q=75" alt="豪华佳节套餐（图：Pan Pacific Singapore）"></div>
+
+豪华佳节套餐（图：Pan Pacific Singapore）
+
+外带美食即日起至12月26日接受订购，须提前3个工作日订购，可在酒店1楼佳节柜台自取。全岛送货费为每个地点$60，消费满$500可享免费送货服务。
+
+可上网 panpacificsingapore.oddle.me 了解详情，并致电6826 8240、电邮specialevents.ppsin@pphg.com以及在官网预定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-edge-buffet.jpg%3Fitok%3DXtzzXvwk&q=75" alt="Edge佳节自助餐（图：Pan Pacific SIngapore）"></div>
+
+Edge佳节自助餐（图：Pan Pacific SIngapore）
+
+酒店自助餐厅Edge除了供应传统烤火鸡、枫糖浆波本威士忌烤火腿及法式慢炖香橙鸭腿，指定佳节日子还可尝到炭烤章鱼及现场香煎鹅肝。甜点则有融入日式酿酒元素的红酒炖梨，搭配清酒酒粕泡沫、意式脆饼碎及马斯卡彭奶酪。
+
+佳节自助餐推出至2027年1月1日，成人午餐$88++起，晚餐$118++起，星期日早午餐$138++起。平安夜晚餐、圣诞节早午餐及晚餐均为$198++起，除夕晚餐$208++起。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-pacific-emporium-festive-afternoon-tea.jpg%3Fitok%3DLu0Zlrsi&q=75" alt="Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）"></div>
+
+Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
+
+如果你更喜欢约上闺密下午享high tea慢聊，Pacific Emporium佳节下午茶除了鱼子酱蟹肉挞、手撕鸭肉泡芙及火龙果洛神花闪电泡芙，还供应咖啡牛小排、酥皮三文鱼及冬季松露火鸡派等主食，周末更以自助餐形式呈献指定主食。
+
+佳节菜单推出至2027年1月1日，平日每人$68++，周末及圣诞节$78++，加$20++可享一杯香槟。
+
+餐厅也推出佳节午餐（$35++起，周末及公共假日除外）及3道式晚餐（$55++，含一杯酒精饮料），菜色包括红酒炖牛尾、油封鸭及佐以伯爵茶冰淇淋的巧克力香橙树桐蛋糕。
+
+想换换口味庆圣诞？日式餐厅Keyaki以冬季限定厨师发办料理迎接佳节，呈献北海道毛蟹佐鲑鱼卵、法国生蚝搭配马粪海胆、帝王蟹舞茸天妇罗等。主菜可选择陶板烧A4级宫崎和牛或Lumina羊排，两者皆刨上意大利阿尔巴新鲜白松露。
+
+供应至12月30日，7道式午餐$250++，8道式晚餐$350++。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：圣诞2026、Pan Pacific Singapore、新加坡泛太平洋酒店、edge、圣诞自助餐
+
+> 原文出處：[圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾](https://www.8world.com/food/pan-pacific-singapore-festive-offerings-3369556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2930,9 +3080,7 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_ent_jacky-wu-kangkang-jason-chung-ju-pao_01.jpg%3Fitok%3D3x2yQS2y&q=75" alt="吴宗宪坦言想淡出演艺圈 有意来新发展事业？"></div><p align="center"><em>吴宗宪坦言想淡出演艺圈 有意来新发展事业？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -3016,6 +3164,8 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F10%2F20241210_ls_goodwoodparkhotel_01.jpg%3Fitok%3DdR5_Fbvt&q=75" alt="到良木园酒店感受节日奢华滋味！"></div><p align="center"><em>到良木园酒店感受节日奢华滋味！</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
 ---
 
 ---
@@ -3068,9 +3218,7 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 除了推动作品在区域市场播出，此次合作也体现新传媒致力于发展原创知识产权（IP），让本地原创内容跨越不同平台、媒介形式及市场，触及更广泛的观众群。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -3127,6 +3275,8 @@ Jonalyn Saxer随即脱下外衣和鞋袜，跳入河中朝小狗游去。她抱�
 Jonalyn Saxer跳河救狗的视频在社媒广泛流传，不仅引起网民关注，也获外媒转载，其演员身份随之曝光。
 
 Jonalyn Saxer借机提醒大众注意安全：“我不建议大家跳进情况不明的水域，而且我想提醒大家，不要默认每个人都会游泳。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -3188,9 +3338,7 @@ Jonalyn Saxer借机提醒大众注意安全：“我不建议大家跳进情况�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ent_perfect-crown.jpg%3Fitok%3D8zw-rMjw&q=55" alt="2026年“最烂韩剧”出炉，IU、边佑锡“Perfect Crown”夺冠！孙艺真、丁海寅新剧也上榜"></div><p align="center"><em>2026年“最烂韩剧”出炉，IU、边佑锡“Perfect Crown”夺冠！孙艺真、丁海寅新剧也上榜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -3246,9 +3394,7 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F17%2F20260317_ent_e-news_bruce-willis.jpeg%3Fitok%3DGzW4Ue5D&q=75" alt="Bruce Willis病情持续恶化！妻子心碎宣布这项计划"></div><p align="center"><em>Bruce Willis病情持续恶化！妻子心碎宣布这项计划</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -3306,9 +3452,7 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_jimny-wong_01.jpg%3Fitok%3DhUfxEfcS&q=75" alt="《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！"></div><p align="center"><em>《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -3368,6 +3512,8 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 邓炫疯发布视频解释吃播争议。（图：视频画面）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
+
 ---
 
 ---
@@ -3383,84 +3529,6 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 標籤：邓炫疯、吃播
 
 > 原文出處：[食物塞进嘴里又吐出，中国大胃王网红邓炫疯回应“假吃”争议](https://www.8world.com/e-news/chinese-mukbang-influencer-deng-xuan-feng-responds-fake-eating-caught-3369221)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 第3届金狮大赏评审阵容预告，檀健次有望来新担任颁奖嘉宾！
-
-*2026-12-14 12:00｜林家豪*
-
-摘要：第3届新加坡金狮大赏已启动筹备，组委会正接洽两位女性国际级影人担任评审主席，评审团维持9人配置，涵盖中国大陆、香港、台湾、新马及好莱坞电影人。
-
-新一届评审阵容预计加入具影响力的资深演员，也会加强年轻化与地域、专业背景多元化，延续奖项的代表性与国际视野。
-
-组委会计划优先邀请本届得奖者回归担任颁奖嘉宾，檀健次等演员未来有机会来新亮相，但实际名单仍视参赛与提名情况而定。
-
-金狮大赏将继续举办金狮论坛，并延续亚洲电影年度推荐，来届或聚焦韩国电影，长期目标是打造最具影响力的华语电影奖项，朝“华语奥斯卡”迈进。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_vincentzhou_01.jpg%3Fitok%3D_pwBkqzf&q=75" alt="（图：武贝提供 &amp; 檀健次IG）"></div><p align="center"><em>（图：武贝提供 &amp; 檀健次IG）</em></p>
-
-第2届新加坡金狮大赏国际华语电影颁奖典礼早前在圣淘沙名胜世界会议中心圆满举行，金狮大赏联合创始人、组委会副主席武贝导演接受vibes专访时，预先透露第3届金狮大赏的筹备方向，包括新一届评审主席的人选、评审阵容及颁奖嘉宾的安排。
-
-继首届邀请甄子丹、第2届由惠英红担任评审主席后，武贝透露，组委会已着手物色第3届评审主席，目前接触的意向人选均为女性。
-
-“我们已经在接洽中了，有两位都是国际级影人，比起我们前两届的主席不遑多让，一定具有全球知名度，而且是可以代表华人电影之光的级别。”
-
-来届评审团将维持9人阵容，汇聚中国大陆、香港、台湾、新马地区及好莱坞的电影人，目前已有数名明确的意向人选。
-
-评审阵容也有望迎来具有广泛影响力的资深演员。武贝形容：“他是代表时代符号的偶像级资深演员，是一个时代的标签式人物。”
-
-他也希望为评审团注入更多年轻力量：“我们会考虑年轻化的选择标准，也会强调地域的多元化、专业背景的多元化。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_vincentzhou_02.jpg%3Fitok%3Dc8CCas7W&q=75" alt="（图：檀健次IG）"></div><p align="center"><em>（图：檀健次IG）</em></p>
-
-本届凭《震耳欲聋》夺得“最佳男主角”的中国演员檀健次，是否有机会在来届金狮大赏以颁奖嘉宾的身份亮相？
-
-武贝透露，除了邀请行业专家及权威人士颁奖，组委会也将优先考虑邀请本届得奖者回归颁奖。首届“最佳男配角”得主朱柏康，今年就以颁奖嘉宾的身份亮相典礼。
-
-“今年的获奖者，很有可能有一些大家喜欢的演员明年会回来，为新一届相关奖项的获奖者颁奖。未来这种传承会成为我们的一个特色。”
-
-至于来届是否会迎来更多顶流明星，武贝对此抱有信心，不过实际出席阵容仍取决于参赛电影的报名及提名情况。
-
-随着金狮大赏的国际影响力逐步扩大，组委会也正积极向好莱坞及欧美地区的华语电影招手，希望为海外新生代电影人提供交流平台。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_vincentzhou_03.jpg%3Fitok%3DfNF9wGEB&q=75" alt="（图：武贝提供）"></div><p align="center"><em>（图：武贝提供）</em></p>
-
-武贝放眼将金狮大赏打造为国际上最具影响力的华语电影奖项，希望有朝一日成为“华语奥斯卡”。“我们还会坚持我们的初衷，不会盲目设立一些单元，会继续做好主竞赛单元。”
-
-今年首次举办的金狮论坛反响良好，明年将继续举行。此外，非华语亚洲电影的年度推荐也将延续，来届有望将焦点转向韩国电影。
-
-武贝希望借此让新加坡观众认识亚洲其他地区兼具口碑与市场表现的优秀电影，同时吸引当地电影人来新交流，进一步认识金狮大赏及华语电影。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_movies_golden_singa_awards_richiekoh_tanjianci.jpg%3Fitok%3DT18Dag37&q=75" alt="【金狮大赏】不敌檀健次封影帝，许瑞奇：下次再接再厉！"></div><p align="center"><em>【金狮大赏】不敌檀健次封影帝，许瑞奇：下次再接再厉！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_movies_golden-singa-awards-2026-best-actor-and-actress-winners.jpeg%3Fitok%3DhYPY6fX2&q=75" alt="【金狮大赏】檀健次首访新加坡封影帝,《给阿嬷的情书》李思潼夺影后"></div><p align="center"><em>【金狮大赏】檀健次首访新加坡封影帝,《给阿嬷的情书》李思潼夺影后</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_movies_golden_singa_awards_6.jpg%3Fitok%3Dcmq3siG4&q=75" alt="【金狮大赏】功夫巨星李小龙获追颁“特别贡献奖”，女儿李香凝感性致敬"></div><p align="center"><em>【金狮大赏】功夫巨星李小龙获追颁“特别贡献奖”，女儿李香凝感性致敬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_golden-singa-awards-3.jpg%3Fitok%3D1ybX5pry&q=75" alt="【金狮大赏】中国演员尹正、刘蕾夺“最佳男、女配角”"></div><p align="center"><em>【金狮大赏】中国演员尹正、刘蕾夺“最佳男、女配角”</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：武贝、Vincent Zhou、金狮大赏、Golden Singa Awards、檀健次、Tan Jianci
-
-> 原文出處：[第3届金狮大赏评审阵容预告，檀健次有望来新担任颁奖嘉宾！](https://www.8world.com/movies-shows/vincent-zhou-3369191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3507,6 +3575,8 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -3592,6 +3662,8 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
+
 ---
 
 ---
@@ -3658,6 +3730,8 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
 ---
 
 ---
@@ -3673,6 +3747,86 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 標籤：BTS、防弹少年团、BTS THE CITY ARIRANG SINGAPORE、BTS POP-UP ARIRANG、BTS热浪
 
 > 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 第3届金狮大赏评审阵容预告，檀健次有望来新担任颁奖嘉宾！
+
+*2026-12-14 12:00｜林家豪*
+
+摘要：第3届新加坡金狮大赏已启动筹备，组委会正接洽两位女性国际级影人担任评审主席，评审团维持9人配置，涵盖中国大陆、香港、台湾、新马及好莱坞电影人。
+
+新一届评审阵容预计加入具影响力的资深演员，也会加强年轻化与地域、专业背景多元化，延续奖项的代表性与国际视野。
+
+组委会计划优先邀请本届得奖者回归担任颁奖嘉宾，檀健次等演员未来有机会来新亮相，但实际名单仍视参赛与提名情况而定。
+
+金狮大赏将继续举办金狮论坛，并延续亚洲电影年度推荐，来届或聚焦韩国电影，长期目标是打造最具影响力的华语电影奖项，朝“华语奥斯卡”迈进。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_vincentzhou_01.jpg%3Fitok%3D_pwBkqzf&q=75" alt="（图：武贝提供 &amp; 檀健次IG）"></div><p align="center"><em>（图：武贝提供 &amp; 檀健次IG）</em></p>
+
+第2届新加坡金狮大赏国际华语电影颁奖典礼早前在圣淘沙名胜世界会议中心圆满举行，金狮大赏联合创始人、组委会副主席武贝导演接受vibes专访时，预先透露第3届金狮大赏的筹备方向，包括新一届评审主席的人选、评审阵容及颁奖嘉宾的安排。
+
+继首届邀请甄子丹、第2届由惠英红担任评审主席后，武贝透露，组委会已着手物色第3届评审主席，目前接触的意向人选均为女性。
+
+“我们已经在接洽中了，有两位都是国际级影人，比起我们前两届的主席不遑多让，一定具有全球知名度，而且是可以代表华人电影之光的级别。”
+
+来届评审团将维持9人阵容，汇聚中国大陆、香港、台湾、新马地区及好莱坞的电影人，目前已有数名明确的意向人选。
+
+评审阵容也有望迎来具有广泛影响力的资深演员。武贝形容：“他是代表时代符号的偶像级资深演员，是一个时代的标签式人物。”
+
+他也希望为评审团注入更多年轻力量：“我们会考虑年轻化的选择标准，也会强调地域的多元化、专业背景的多元化。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_vincentzhou_02.jpg%3Fitok%3Dc8CCas7W&q=75" alt="（图：檀健次IG）"></div><p align="center"><em>（图：檀健次IG）</em></p>
+
+本届凭《震耳欲聋》夺得“最佳男主角”的中国演员檀健次，是否有机会在来届金狮大赏以颁奖嘉宾的身份亮相？
+
+武贝透露，除了邀请行业专家及权威人士颁奖，组委会也将优先考虑邀请本届得奖者回归颁奖。首届“最佳男配角”得主朱柏康，今年就以颁奖嘉宾的身份亮相典礼。
+
+“今年的获奖者，很有可能有一些大家喜欢的演员明年会回来，为新一届相关奖项的获奖者颁奖。未来这种传承会成为我们的一个特色。”
+
+至于来届是否会迎来更多顶流明星，武贝对此抱有信心，不过实际出席阵容仍取决于参赛电影的报名及提名情况。
+
+随着金狮大赏的国际影响力逐步扩大，组委会也正积极向好莱坞及欧美地区的华语电影招手，希望为海外新生代电影人提供交流平台。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_vincentzhou_03.jpg%3Fitok%3DfNF9wGEB&q=75" alt="（图：武贝提供）"></div><p align="center"><em>（图：武贝提供）</em></p>
+
+武贝放眼将金狮大赏打造为国际上最具影响力的华语电影奖项，希望有朝一日成为“华语奥斯卡”。“我们还会坚持我们的初衷，不会盲目设立一些单元，会继续做好主竞赛单元。”
+
+今年首次举办的金狮论坛反响良好，明年将继续举行。此外，非华语亚洲电影的年度推荐也将延续，来届有望将焦点转向韩国电影。
+
+武贝希望借此让新加坡观众认识亚洲其他地区兼具口碑与市场表现的优秀电影，同时吸引当地电影人来新交流，进一步认识金狮大赏及华语电影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_movies_golden_singa_awards_richiekoh_tanjianci.jpg%3Fitok%3DT18Dag37&q=75" alt="【金狮大赏】不敌檀健次封影帝，许瑞奇：下次再接再厉！"></div><p align="center"><em>【金狮大赏】不敌檀健次封影帝，许瑞奇：下次再接再厉！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_movies_golden-singa-awards-2026-best-actor-and-actress-winners.jpeg%3Fitok%3DhYPY6fX2&q=75" alt="【金狮大赏】檀健次首访新加坡封影帝,《给阿嬷的情书》李思潼夺影后"></div><p align="center"><em>【金狮大赏】檀健次首访新加坡封影帝,《给阿嬷的情书》李思潼夺影后</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_movies_golden_singa_awards_6.jpg%3Fitok%3Dcmq3siG4&q=75" alt="【金狮大赏】功夫巨星李小龙获追颁“特别贡献奖”，女儿李香凝感性致敬"></div><p align="center"><em>【金狮大赏】功夫巨星李小龙获追颁“特别贡献奖”，女儿李香凝感性致敬</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_golden-singa-awards-3.jpg%3Fitok%3D1ybX5pry&q=75" alt="【金狮大赏】中国演员尹正、刘蕾夺“最佳男、女配角”"></div><p align="center"><em>【金狮大赏】中国演员尹正、刘蕾夺“最佳男、女配角”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：武贝、Vincent Zhou、金狮大赏、Golden Singa Awards、檀健次、Tan Jianci
+
+> 原文出處：[第3届金狮大赏评审阵容预告，檀健次有望来新担任颁奖嘉宾！](https://www.8world.com/movies-shows/vincent-zhou-3369191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3724,9 +3878,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 “当你有一个真心的朋友的时候，他会在你最需要的时候出现。”曹瑞原感慨，自己身边的朋友虽然不多，但每一位都有着举足轻重的分量。他也将这份真诚融入创作理念，认为无论做人、交友还是演戏，真诚都是最重要的条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797214511-image.jpg%3Fitok%3DINRIbtcZ&q=75" alt="20261214_ent_YAngyan-Xiaoxinnee_vod"></div><p align="center"><em>20261214_ent_YAngyan-Xiaoxinnee_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -3812,6 +3964,8 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F12%2F20240912_ent_micappella.jpg%3Fitok%3DR2C2nasU&q=75" alt="庆祝成军15周年 MICappella办特别演唱会"></div><p align="center"><em>庆祝成军15周年 MICappella办特别演唱会</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
 ---
 
 ---
@@ -3868,6 +4022,8 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2F20260114_ent_sunshinewomenschoir_01.jpg%3Fitok%3DYlAD9MsD&q=75" alt="20260114 ent sunshinewomenschoir 01"></div><p align="center"><em>20260114 ent sunshinewomenschoir 01</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
 ---
 
 ---
@@ -3922,6 +4078,8 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 日期： 2027年2月13日（星期六） 地点： 新传媒剧院（The Theatre at Mediacorp） 票价： S$148至S$308（未含订票手续费） 售票： www.ticketmaster.sg 、+65 6018 7645
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
 ---
 
 ---
@@ -3962,6 +4120,8 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75" alt="食谱：芋头红豆汤"></div><p align="center"><em>食谱：芋头红豆汤</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
+
 ---
 
 ---
@@ -3977,60 +4137,6 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 標籤：食谱大全、食谱、甜品、糖水
 
 > 原文出處：[食谱：八宝清补凉糖水](https://www.8world.com/food/eight-treasure-dessert-soup-recipe-3369181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 食谱：番薯姜糖水
-
-*2026-12-11 23:19｜vibes by 8world*
-
-材料：橙肉番薯/300g黄肉番薯/300g清水/1500ml老姜（洗净切片）/40g斑斓叶/2片黑糖/60g冰糖/40g盐/1小撮做法：1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
-
-网红帅警察谢福荣求婚成功，写诗深情告白未婚妻
-
-娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶
-
-王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUJ5n41ar&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
-
-（食谱、图：Mr. Peter Cooking Show FB）
-
-橙肉番薯/300g黄肉番薯/300g清水/1500ml老姜（洗净切片）/40g斑斓叶/2片黑糖/60g冰糖/40g盐/1小撮
-
-1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75" alt="食谱：芋头红豆汤"></div><p align="center"><em>食谱：芋头红豆汤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75" alt="食谱：红薯甜汤"></div><p align="center"><em>食谱：红薯甜汤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75" alt="食谱：养生陈皮红豆汤"></div><p align="center"><em>食谱：养生陈皮红豆汤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75" alt="食谱：红枣龙眼黑糯米粥"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
-
-良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！
-
-香格里拉酒店端出童趣圣诞甜点，能吃还能玩！泰式烤火鸡、香宫佳节套餐首登场
-
-这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：食谱大全、食谱、番薯、甜品、糖水
-
-> 原文出處：[食谱：番薯姜糖水](https://www.8world.com/food/sweet-potato-ginger-dessert-soup-recipe-3367671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4075,6 +4181,8 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 今年适逢新加坡华乐团成立30周年，这场赛事也别具意义。
 
 新加坡华乐团行政总监何伟山表示，新加坡华乐比赛不仅旨在发掘优秀的演奏人才，更希望为他们提供持续学习、成长与突破自我的机会，并通过赛事、专业交流及本地创作的推广，让新加坡华乐艺术薪火相传、蓬勃发展。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -4150,6 +4258,8 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3DgTIDcYyo&q=75" alt="公共场合避免招惹是非，3道防线助你躲过无妄之灾"></div><p align="center"><em>公共场合避免招惹是非，3道防线助你躲过无妄之灾</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
 ---
 
 ---
@@ -4223,6 +4333,8 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 主题乐园的快速通关票动辄加价，难道不买就得排到天荒地老？其实有窍门！大阪环球影城的Mario Kart、Harry Potter等热门设施设有Single Rider单人通道。
 
 今年1月起，东京迪士尼也将这项服务扩大至“Beauty and the Beast”、“Frozen”、“Peter Pan”等3大热门设施。只要愿意跟同伴分开坐，就有机会免费缩短排队时间。不过单人通道不一定全天开放，建议先向现场工作人员查询，再决定要不要买快速通关票，把钱花在刀口上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -4343,6 +4455,8 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 黄昏时分，在安平港边散步，看夕照与渔火点点。渔人码头可乘船游运河，坐上游船从水上看安平，古老的港口又换了一副面貌。从路面上看，运河暗暗没什么看头，从船上看两岸却灯火通明，光影在河面上波光闪闪。
 
 从台江的湿地、四草的红树林，到安平的古堡与港口，这一趟走的其实是一条不断改变的海岸线。当港口亮起灯火，古老的历史与眼前的城市交叠在一起，才发现所谓沧海桑田，并不是历史书里的故事，而是台南直到今天仍在发生的变化。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 

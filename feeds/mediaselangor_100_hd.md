@@ -1,3 +1,129 @@
+### 雷雨持续至入夜 雪2县料有雨至9pm
+
+*2026-12-14 10:27｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75" alt="雷雨持续至入夜 雪2县料有雨至9pm"></div><p align="center"><em>雷雨持续至入夜 雪2县料有雨至9pm</em></p>
+
+（莎阿南14日讯）雷雨续来袭！雪兰莪州2个县区预计将迎来雷雨天气，直至今日晚上9时。
+
+马来西亚气象局官方脸书于今日傍晚6时更新天气预告时表示，雪州两个地区将迎来雷雨，包括沙白安南喝瓜拉雪兰莪。
+
+此外，吉打、霹雳和彭亨，则有局部地区预计将迎来雷雨天气，直至晚上9时。
+
+当雷暴迹象及降雨量超过每小时20毫米（mm/小时），或预计超过一小时，当局就会发出警告。
+
+气象局提醒民众，可浏览、关注社交媒体，或下载myCuaca应用程式，以获取最新及准确的天气资讯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fceb70d06ccfb5d2d04e71137a60e2677.jpg&q=75"></div>
+
+雷雨又来袭 雪2县与9州料迎雷雨至7pm
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F01396a5312e4d2a344fa7774ed725a48.png&q=75" alt="豪雨持续！ 雪隆与8州续有雨至7pm"></div><p align="center"><em>豪雨持续！ 雪隆与8州续有雨至7pm</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0daa8290a091ccbc711eae13821563bf.png&q=75" alt="气象局发雷雨预告 雪州4县及多州有雷雨"></div><p align="center"><em>气象局发雷雨预告 雪州4县及多州有雷雨</em></p>
+
+標籤：雷雨、天气预报、气象局
+
+> 原文出處：[雷雨持续至入夜 雪2县料有雨至9pm](https://mediaselangor.com/zh/2026/12/412830)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 患抑郁症缺勤214天遭革职 上诉庭令恢复警员职位警阶
+
+*2026-12-14 10:25｜雪兰莪媒体团队*
+
+上诉庭维持高庭原判，撤销患抑郁症累计缺勤214天警员的革职决定，恢复其职位及警阶。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5854d6da6771eb56715422c24a64c9e5.webp&q=75" alt="患抑郁症缺勤214天遭革职 上诉庭令恢复警员职位警阶"></div><p align="center"><em>患抑郁症缺勤214天遭革职 上诉庭令恢复警员职位警阶</em></p>
+
+（吉隆坡14日讯）上诉庭维持高庭原判，撤销一名因患抑郁症而累计缺勤214天的警员的革职决定，并下令恢复其原有职位及警阶。
+
+以法官 林仲峰（Lim Chong Fong，译音） 为首的上诉庭三司，驳回吉隆坡警察总部纪律委员会主席提出的上诉。该上诉旨在推翻高庭此前作出的裁决。
+
+高庭在今年1月29日的判决中指出，纪律委员会未遵守既定程序，因此革除该名警员的决定并不恰当。
+
+此前，高庭批准了38岁警员莫哈末祖法米的司法检讨申请，撤销其革职处分，并下令恢复其警员职位及曹长警阶。
+
+根据记录，莫哈末祖法米在2021年1月至2022年7月期间，间歇性缺勤累计214天。
+
+他随后于2023年5月25日收到通知书，被要求解释缺勤原因。通知书列出24项纪律违规指控，包括20项未经批准缺勤，以及4项不服从指示。
+
+莫哈末祖法米于2023年6月19日提交解释，并附上病假证明书及相关医疗报告，证明自己患有重度抑郁症。
+
+这些医疗文件分别由芙蓉端姑查化医院及加影医院发出，涵盖他从2020年至2022年12月期间的病史。
+
+2023年7月26日，莫哈末祖法米被裁定所有指控成立。其中，20项缺勤违规行为被处以革职处分，另外4项不服从指示的违规行为则受到警告。
+
+上诉庭三司在完整判决理由中说明，未经批准缺勤确实可以构成纪律处分的理由，但吉隆坡警察总部纪律委员会必须遵守《1993年公共服务官员（行为与纪律）条例》第25条规定的程序。
+
+法庭发现，莫哈末祖法米的部门主管并未依照相关条例，及时向纪律当局呈报他的缺勤情况。
+
+尽管缺勤问题早在2021年初便已出现，当局却迟至2023年5月才发出通知书，要求他解释原因。
+
+三司也考虑到，警方早已知悉莫哈末祖法米的出勤及健康问题，却仍允许他继续工作数年。
+
+法官认为，这种做法显示警方似乎已接受他的缺勤情况。因此，吉隆坡警察总部纪律委员会不应再以同样的缺勤问题作为将他革职的理由。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F27c1694cb0075fad5937319733eea43c.png&q=75" alt="男性习惯压抑情绪 专家：突然暴躁或是抑郁征兆"></div><p align="center"><em>男性习惯压抑情绪 专家：突然暴躁或是抑郁征兆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2Fc904fca366356143b4c46dac4c68de5e.jpg&q=75" alt="【砍姐夫案】嫌犯拒吃药治疗 近日出现幻听抑郁症状"></div><p align="center"><em>【砍姐夫案】嫌犯拒吃药治疗 近日出现幻听抑郁症状</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c97d8a4f1bd99d95ab5dde25faf90ed.jpg&q=75" alt="疑因分手陷情绪低谷 莎阿南中一女生坠楼受伤"></div><p align="center"><em>疑因分手陷情绪低谷 莎阿南中一女生坠楼受伤</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2Ffdcfc8f9da0051ea724dbbc598e70102.jpg&q=75" alt="移民局解决994宗官员违纪案 77名官员被革职"></div><p align="center"><em>移民局解决994宗官员违纪案 77名官员被革职</em></p>
+
+標籤：抑郁症、革职、警员、上诉庭
+
+> 原文出處：[患抑郁症缺勤214天遭革职 上诉庭令恢复警员职位警阶](https://mediaselangor.com/zh/2026/12/412819)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 关税局11个月侦破6505宗走私案 起获逾27亿令吉物品
+
+*2026-12-14 10:05｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F11%2F2eada8b2b8b241a410cdfe1763d500aa.jpg&q=75" alt="关税局11个月侦破6505宗走私案 起获逾27亿令吉物品"></div><p align="center"><em>关税局11个月侦破6505宗走私案 起获逾27亿令吉物品</em></p>
+
+（布城14日讯）在今年1月至11月期间，马来西亚皇家关税局录得6505宗走私及逃税案，查获物品包括税款总值高达27亿3000万令吉。
+
+关税局总监拿督斯里安兰阿末指出，这是该局截至上个月展开112次执法行动，以加强守法和打击走私活动，所取得的成果。
+
+他今天发文告表示，香烟在起获物品中的价值居首，高达6亿5923万令吉，涉及2952宗案件；接着是毒品5亿7006万令吉（336宗）、电器及电子产品4亿5030万令吉（83宗），以及交通工具2亿6790万令吉（740宗）。
+
+“共起获7亿6488万支香烟，毒品则达466万克。”
+
+安兰阿末说，起获价值高的其他商品，分别是冷冻产品（7581万令吉）、电子垃圾（6128万令吉）、白米3790万令吉、烟草3450万令吉，以及电子烟2419万令吉。
+
+调查2000辆交通工具 扣押7429吨电子垃圾
+
+他提及，关税局也注重贸易便利的条件及条规的遵守程度，包括援引1967年关税法令第135条文调查2000辆交通工具，以确保在期限内缴清税款。
+
+“在管控电子废料进口方面，随着我国在今年4月1日起全面禁止进口电子垃圾，关税局在同期扣押价值达6128万令吉的7429吨电子垃圾。”
+
+他表示，这项禁令是通过2026年海关（禁止进口）（修正）（第3号）指令执行，在上述日期之前，关税局的职责是确保货物申报符合规定，进口条件则取决于环境局的批准。
+
+他强调，关税局继续以具策略性及目标式的方法，把执法行动锁定在影响重大的案件，包括对售卖违禁品或未完税商品，尤其是香烟及酒精饮料的营业场所采取行动，以阻断直至零售层面的分销链。
+
+他也说，关税局将继续通过执法、运用最新科技，以及采取灵活应对走私手法变化的策略，加大打击走私活动的力度。
+
+另外，安兰阿末说，关税局也于今年11月获得3台移动式背散射X光扫描仪，以加强侦测及防范毒品走私的能力。
+
+他促请民众协助打击走私活动，尤其是涉及香烟、酒精饮料、爆竹、毒品及交通工具的走私活动，知情者可拨打关税局免付费热线1-800-88-8855，或联络邻近的关税局办公室提供情报。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F714c45bb39b9d2be446e6abef9d86362.jpg&q=75" alt="起获市值逾100万走私酒烟 2外籍嫌犯落网"></div><p align="center"><em>起获市值逾100万走私酒烟 2外籍嫌犯落网</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F8aabaebc404fe5387374d7dd2ad3a42e.jpg&q=75" alt="关税局捣破巴生西港两走私活动 起获市值近2000万逃税烟"></div><p align="center"><em>关税局捣破巴生西港两走私活动 起获市值近2000万逃税烟</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F33226b6a9efdb31f377afa151e81d0bb.jpg&q=75" alt="森州关税局捣破烟酒走私活动 起获货物连税值256万"></div><p align="center"><em>森州关税局捣破烟酒走私活动 起获货物连税值256万</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="修车厂藏805箱走私烟 警方“獠牙行动1”捕一人"></div><p align="center"><em>修车厂藏805箱走私烟 警方“獠牙行动1”捕一人</em></p>
+
+標籤：皇家关税局、走私、逃税、香烟、酒类
+
+> 原文出處：[关税局11个月侦破6505宗走私案 起获逾27亿令吉物品](https://mediaselangor.com/zh/2026/12/412817)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗
 
 *2026-12-14 09:48｜马新社*
@@ -812,54 +938,6 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 
 
 ---
-### 圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险
-
-*2026-12-14 05:42｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F53884c37142f7df1962dad77da87ca24.webp&q=75" alt="圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险"></div><p align="center"><em>圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险</em></p>
-
-（莎阿南14日讯）为有效舒缓反复发生的闪电水灾问题，巴生圣淘沙千禧花园（Taman Millenium Sentosa）将兴建一座干式滞洪池，以便在豪雨来袭时发挥储水功能，继而降低水灾风险。
-
-巴生市议员罗伊指出，为顾及居民希望保留现有草场的意愿，巴生皇城市政厅（MBDK）决定在胡鲁巴朗37B路（Jalan Hulubalang 37B）旁的草场，兴建一座占地0.17公顷的干式滞洪池（dry detention pond）。
-
-据《星报》报道，他表示，这项工程将惠及胡鲁巴朗37A路、37B路及胡鲁巴朗37/KS07巷，沿线约800个住宅单位。
-
-“经与当地居民协商后，市政厅决定采用干式滞洪池，而非长期蓄水的蓄水池。”
-
-他日前进行实地考察时解释，干式滞洪池是一种地势较低、铺有草坪的蓄水设施，主要用于在豪雨期间暂时储存地表径流，并在雨后缓慢排水，以此防止下游地区发生水灾。
-
-罗伊提及，选择建设干式滞洪池，旨在避免长期积水所带来的安全隐患，同时减少定期维护的需求。
-
-他保证，只要没有下雨，居民仍可继续使用有关草场，以进行休闲活动。
-
-“豪雨期间，周边排水沟多余的地表径流将被引入该滞洪池，暂时储存雨水，以减轻附近排水系统所承受的负担，并将在水位下降后，逐步排水。”
-
-罗伊表示，该工程乃市政厅改善巴生南区排水系统整体计划的一部分。当地每逢遭遇豪雨来袭，皆会面对频繁发生闪电水灾的问题。
-
-他说，这种做法也有助于应对人口稠密住宅区，缺乏土地兴建防洪设施的挑战。
-
-“将公共草场及游乐场改造成兼具蓄洪功能的空间，不仅能在豪雨期间收集大量地表径流，也能保留原有的休闲空间。”
-
-他续称，作为即时应对措施，当局将指示承包商在胡鲁巴朗37A路、37B路及胡鲁巴朗37/KS07巷，展开清淤工程。
-
-另一方面，巴生皇城市政厅工程局主任莫哈末再迪则透露，将休闲草场改造成临时干式滞洪池，确实是市政厅的防洪策略之一。
-
-他说，这类蓄洪池利用重力原理运作，因此无需安装抽水泵。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F161e29b2aee14d9f446d66d0f5303481.webp&q=75" alt="i-City闪电水灾频发 各造拟建新滞洪池治水"></div><p align="center"><em>i-City闪电水灾频发 各造拟建新滞洪池治水</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fc05fdafb4f8ff20ad359c8cf1d162a7e.jpg&q=75" alt="政府拟永久保留滞洪池 减缓雪隆闪电水灾"></div><p align="center"><em>政府拟永久保留滞洪池 减缓雪隆闪电水灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe8c14ac03d92e8b6ac820dab93cf24d6.jpg&q=75" alt="雪州各地方政府受促 对付未维护滞洪池发展商"></div><p align="center"><em>雪州各地方政府受促 对付未维护滞洪池发展商</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa001b3c59e10782b5fb8b3344f2b0d74.jpg&q=75" alt="圣淘沙管线横跨沟渠卡垃圾 古纳拉促统一纳入专用管道槽"></div><p align="center"><em>圣淘沙管线横跨沟渠卡垃圾 古纳拉促统一纳入专用管道槽</em></p>
-
-標籤：滞洪池、圣淘沙、MBDK、闪电水灾
-
-> 原文出處：[圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险](https://mediaselangor.com/zh/2026/12/412742)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 涉嫌在云顶谋杀本地老翁 2外籍男今面控谋杀罪
 
 *2026-12-14 05:39｜雪兰莪媒体团队*
@@ -1042,119 +1120,51 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 
 
 ---
-### 传美海军直升机降落梳邦滞留 原因及状况待证实
+### 圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险
 
-*2026-12-14 03:53｜雪兰莪媒体团队*
+*2026-12-14 05:42｜雪兰莪媒体团队*
 
-据报一架美国海军MH-60直升机在梳邦降落后滞留，网站称直升机从乔治华盛顿号起飞，降落目的与后续安排仍不明。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F53884c37142f7df1962dad77da87ca24.webp&q=75" alt="圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险"></div><p align="center"><em>圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fba50229917499960af28ad429b2826e2.jpg&q=75" alt="传美海军直升机降落梳邦滞留 原因及状况待证实"></div><p align="center"><em>传美海军直升机降落梳邦滞留 原因及状况待证实</em></p>
+（莎阿南14日讯）为有效舒缓反复发生的闪电水灾问题，巴生圣淘沙千禧花园（Taman Millenium Sentosa）将兴建一座干式滞洪池，以便在豪雨来袭时发挥储水功能，继而降低水灾风险。
 
-（莎阿南14日讯）据报，一架美国海军MH-60型直升机在雪兰莪梳邦降落后滞留当地，其降落目的、滞留原因及目前状况，仍有待有关当局证实。
+巴生市议员罗伊指出，为顾及居民希望保留现有草场的意愿，巴生皇城市政厅（MBDK）决定在胡鲁巴朗37B路（Jalan Hulubalang 37B）旁的草场，兴建一座占地0.17公顷的干式滞洪池（dry detention pond）。
 
-军事航空新闻网站Alert 5昨日在脸书发文称，该直升机从美国海军航空母舰乔治华盛顿号（USS George Washington）起飞。
+据《星报》报道，他表示，这项工程将惠及胡鲁巴朗37A路、37B路及胡鲁巴朗37/KS07巷，沿线约800个住宅单位。
 
-据该网站报道，乔治华盛顿号目前已返回位于日本横须贺的基地，但该直升机为何降落马来西亚并滞留梳邦，以及其后续安排，暂时仍不清楚。
+“经与当地居民协商后，市政厅决定采用干式滞洪池，而非长期蓄水的蓄水池。”
 
-马法签3防务协议 涵盖购直升机设应变中心
+他日前进行实地考察时解释，干式滞洪池是一种地势较低、铺有草坪的蓄水设施，主要用于在豪雨期间暂时储存地表径流，并在雨后缓慢排水，以此防止下游地区发生水灾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F2bc80cf64693f4ea928f3bd3fc315cda.jpg&q=75" alt="马法签3防务协议 涵盖购直升机设应变中心"></div>
+罗伊提及，选择建设干式滞洪池，旨在避免长期积水所带来的安全隐患，同时减少定期维护的需求。
 
-从购买改为租赁节省30亿 28直升机供政府机构使用
+他保证，只要没有下雨，居民仍可继续使用有关草场，以进行休闲活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F28d6ca995f905e189c891b441ed87029.jpg&q=75" alt="从购买改为租赁节省30亿 28直升机供政府机构使用"></div>
+“豪雨期间，周边排水沟多余的地表径流将被引入该滞洪池，暂时储存雨水，以减轻附近排水系统所承受的负担，并将在水位下降后，逐步排水。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Faf18aafb45694324454b040e69be0a2d.png&q=75" alt="卫生总监：重新评估检讨飞行医生服务"></div><p align="center"><em>卫生总监：重新评估检讨飞行医生服务</em></p>
+罗伊表示，该工程乃市政厅改善巴生南区排水系统整体计划的一部分。当地每逢遭遇豪雨来袭，皆会面对频繁发生闪电水灾的问题。
 
-【飞医直升机事故】卫长：5罹难者遗体今早移交家属
+他说，这种做法也有助于应对人口稠密住宅区，缺乏土地兴建防洪设施的挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F8bdd44ae15f32817db5c044727a4ce94.webp&q=75" alt="【飞医直升机事故】卫长：5罹难者遗体今早移交家属"></div>
+“将公共草场及游乐场改造成兼具蓄洪功能的空间，不仅能在豪雨期间收集大量地表径流，也能保留原有的休闲空间。”
 
-標籤：直升机、梳邦、美军
+他续称，作为即时应对措施，当局将指示承包商在胡鲁巴朗37A路、37B路及胡鲁巴朗37/KS07巷，展开清淤工程。
 
-> 原文出處：[传美海军直升机降落梳邦滞留 原因及状况待证实](https://mediaselangor.com/zh/2026/12/412725)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+另一方面，巴生皇城市政厅工程局主任莫哈末再迪则透露，将休闲草场改造成临时干式滞洪池，确实是市政厅的防洪策略之一。
 
+他说，这类蓄洪池利用重力原理运作，因此无需安装抽水泵。
 
----
-### 三人宣誓就任上议员 祖基菲里哈山进入第2届任期
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F161e29b2aee14d9f446d66d0f5303481.webp&q=75" alt="i-City闪电水灾频发 各造拟建新滞洪池治水"></div><p align="center"><em>i-City闪电水灾频发 各造拟建新滞洪池治水</em></p>
 
-*2026-12-14 03:27｜马新社*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fc05fdafb4f8ff20ad359c8cf1d162a7e.jpg&q=75" alt="政府拟永久保留滞洪池 减缓雪隆闪电水灾"></div><p align="center"><em>政府拟永久保留滞洪池 减缓雪隆闪电水灾</em></p>
 
-祖基菲里哈山与迈克慕扎利汉宣誓续任上议员，巴哈伦宣誓出任上议员，三人任期均至2029年。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe8c14ac03d92e8b6ac820dab93cf24d6.jpg&q=75" alt="雪州各地方政府受促 对付未维护滞洪池发展商"></div><p align="center"><em>雪州各地方政府受促 对付未维护滞洪池发展商</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc61bcfe2a668b43dd69bc5a2f2a74065.webp&q=75" alt="三人宣誓就任上议员 祖基菲里哈山进入第2届任期"></div><p align="center"><em>三人宣誓就任上议员 祖基菲里哈山进入第2届任期</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa001b3c59e10782b5fb8b3344f2b0d74.jpg&q=75" alt="圣淘沙管线横跨沟渠卡垃圾 古纳拉促统一纳入专用管道槽"></div><p align="center"><em>圣淘沙管线横跨沟渠卡垃圾 古纳拉促统一纳入专用管道槽</em></p>
 
-（吉隆坡14日讯）首相署（宗教事务）部长祖基菲里哈山博士和土保党穆仑区部主席迈克慕扎利汉今天宣誓续任上议员。
+標籤：滞洪池、圣淘沙、MBDK、闪电水灾
 
-进入第2届任期的祖基菲里和迈克是在上议院主席拿督阿旺比米面前，宣誓就职。
-
-阿旺比米在致词时说，国家元首再度委任祖基菲里为上议员的任期，是从今年12月12日起至2029年12月11日；至于迈克的任期，则从今年12月11日起至2029年12月10日。
-
-另外，巫统士基央区部主席拿督巴哈伦宣誓出任上议员，任期从今年11月27日起至2029年11月26日。
-
-阿旺比米说，此职是宪法赋予的委托，上议员必须秉持廉正、思维敏锐、独立判断及思想成熟，以维护人民和国家的利益。
-
-“事实上，衡量一个立法机构的权威，不仅要看其获赋予的权力范围，更重要的是看其在行使权力时所展现的智慧、廉正及问责精神。”
-
-他也鼓励这3名上议员积极参与遴选委员会的工作，以强化监督与制衡的角色，以及贯彻议会民主。
-
-他提到，2025年国会服务法令于10月1日推行，以恢复国会的自主权，强化权力分立原则，并提高国会更独立、专业及有效地履行立法和监督职能的能力。
-
-然而，他说，这项自主权必须体现在提升机构能力、强化治理、提高辩论质量，以及增强国会监督职能的成效。
-
-“这项改革应该为国会带来实质性的附加价值，而非仅调整行政架构，却依然维持现状。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fe4c225af0b22d432febecdf8b3633c7b.jpg&q=75" alt="13名上议员宣誓就职 包括冯晋哲黄友凤等"></div><p align="center"><em>13名上议员宣誓就职 包括冯晋哲黄友凤等</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F7068cf7db6579372239284d6563b5574.jpg&q=75" alt="聂阿都宣誓续任上议员"></div><p align="center"><em>聂阿都宣誓续任上议员</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227bb4432096a9450d581790e2dda062.jpg&q=75" alt="阿米尔韩沙上议员任期届满 安华：未敲定第二财长人选"></div><p align="center"><em>阿米尔韩沙上议员任期届满 安华：未敲定第二财长人选</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fe078be99d7602b65a9a4c1a306523075.jpg&q=75" alt="2上议员加入国会服务理事会 安华：恢复国会自主权推体制改革"></div><p align="center"><em>2上议员加入国会服务理事会 安华：恢复国会自主权推体制改革</em></p>
-
-標籤：上议员、祖基菲里哈山、上议院、宣誓
-
-> 原文出處：[三人宣誓就任上议员 祖基菲里哈山进入第2届任期](https://mediaselangor.com/zh/2026/12/412719)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 19岁少年过马路遭货车撞死 司机疑打瞌睡失控
-
-*2026-12-14 03:13｜雪兰莪媒体团队*
-
-19岁少年莫哈末阿米鲁阿姆沙在日得拉过马路时遭失控货车撞上，当场身亡，司机尿液筛检呈阴性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F746bc510832e8e2546aa8fd14ee9ca65.webp&q=75" alt="19岁少年过马路遭货车撞死 司机疑打瞌睡失控"></div><p align="center"><em>19岁少年过马路遭货车撞死 司机疑打瞌睡失控</em></p>
-
-(古邦巴素14日讯）一名19岁少年昨晚在日得拉路过Tasik Darul Aman路时，遭一辆疑因司机短暂打瞌睡而失控的货车撞上，当场身亡。
-
-这起意外于昨晚约9时37分发生，死者是莫哈末阿米鲁。
-
-古邦巴素警区主任莫哈末拉兹警监指出，初步调查显示，涉事货车当时从Tasik Darul Aman交通圈驶往日得拉。
-
-他说，货车行经Tasik Darul Aman对面的弯道时，46岁司机疑因陷入微睡状态而失去控制，撞上正在横过马路、当时站在路中央分界堤上的死者。
-
-死者遭猛烈撞击后被抛飞，并被证实当场身亡。遗体已送往亚罗士打苏丹娜峇希雅医院（HSB）法医部解剖。
-
-莫哈末拉兹透露，涉事货车司机的尿液筛检结果呈阴性。
-
-警方目前援引1987年陆路交通法令第41（1）条文调查此案。
-
-车祸后突呼吸困难倒地 75岁老翁死于心脏病
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff749fd79de8cead4fe2b625c1c50197a.webp&q=75" alt="车祸后突呼吸困难倒地 75岁老翁死于心脏病"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75" alt="2岁男童跑向马路遭撞死 警追查逃逸司机"></div><p align="center"><em>2岁男童跑向马路遭撞死 警追查逃逸司机</em></p>
-
-女司机疑打瞌睡驶入对向车道 24岁女工程师当场身亡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F894db6e61fdb308cbc2fa1c684754c5c.jpg&q=75" alt="女司机疑打瞌睡驶入对向车道 24岁女工程师当场身亡"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F96cef2eda1796c0d949310a76771fe5f.webp&q=75" alt="哥打丁宜两车相撞 两名老妇魂断公路"></div><p align="center"><em>哥打丁宜两车相撞 两名老妇魂断公路</em></p>
-
-標籤：古邦巴素、车祸
-
-> 原文出處：[19岁少年过马路遭货车撞死 司机疑打瞌睡失控](https://mediaselangor.com/zh/2026/12/412715)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险](https://mediaselangor.com/zh/2026/12/412742)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

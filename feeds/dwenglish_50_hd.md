@@ -1,3 +1,15 @@
+### Dozens feared trapped after deadly coal mine explosion in India
+
+*2026-12-14 10:06*
+
+A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed.
+
+標籤：News
+
+> 原文出處：[Dozens feared trapped after deadly coal mine explosion in India](https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### UK blames Russia for energy sector cyberattack, sanctions spy unit
 
 *2026-12-14 08:50*
@@ -62,7 +74,7 @@ As ever more satellites and debris clutter outer space, calls for stricter rules
 
 *2026-12-14 05:25*
 
-In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it — and are able to save more lives.
+In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it and are able to save more lives.
 
 標籤：World
 
@@ -583,15 +595,3 @@ As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to t
 標籤：Germany
 
 > 原文出處：[President Steinmeier's Middle East farewell tour: A focus on diplomacy](https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Are Russia and North Korea no longer partners?
-
-*2026-12-08 15:31*
-
-Reports of a complete breakdown in the Russia-North Korea relationship may be overblown, but changes on the battlefield in Ukraine mean the alliance might hold less appeal.
-
-標籤：World
-
-> 原文出處：[Are Russia and North Korea no longer partners?](https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準

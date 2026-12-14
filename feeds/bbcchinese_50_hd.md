@@ -4,8 +4,6 @@
 
 習近平抵美出席G20，特朗普未親自接機。白宮提前降低會晤期待，專家分析接待規格及中美關係難有突破的原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4673%2Flive%2F45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp&q=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
-
 圖像加註文字， G20峰會前席，一群華人民眾站在路邊迎接習近平。
 
 中國國家主席習近平週日（12月13日）抵達美國佛羅里達州邁阿密，出席二十國集團（G20）峰會。與今年9月訪美時不同，美國總統特朗普此次並未親自前往機場迎接。
@@ -20,7 +18,7 @@
 
 「習近平主席抵達佛羅里達州，準備出席明天盛大的G20峰會。很榮幸有他到場！」特朗普寫道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F71c3%2Flive%2F59fde360-f788-11f1-8d5a-a56af8f29de8.jpg.webp&q=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F71c3%2Flive%2F59fde360-f788-11f1-8d5a-a56af8f29de8.jpg.webp&q=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
 
 香港大學哲學系助理教授黃裕舜（Brian Wong）向BBC中文表示，不應過度解讀特朗普沒有親自到機場迎接習近平的安排。
 
@@ -237,8 +235,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fad9a%2Flive%2Fe00bc640-f76d-11f1-a11e-7d1d67700488.png.webp&q=75" alt="顯示甘肅省及會寧縣在中國地圖上位置的地圖"></div><p align="center"><em>顯示甘肅省及會寧縣在中國地圖上位置的地圖</em></p>
 
 正在美國出席二十國集團（G20）領導人峰會的中國國家主席習近平作出指示，要求「全力開展搜救」，「最大限度減少人員傷亡」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2FB3E2%2Fproduction%2F_126605064_xxjpsgc007373_20220905_pepfn0a001.jpg.webp&q=75" alt="9月5日，武警四川總隊甘孜支隊官兵在甘孜州瀘定縣磨西鎮搜救被困群眾"></div><p align="center"><em>9月5日，武警四川總隊甘孜支隊官兵在甘孜州瀘定縣磨西鎮搜救被困群眾</em></p>
 
 救災隊伍正運送活動板房、帳篷、取暖爐及衣物，協助倖存者抵禦嚴寒氣溫。
 
@@ -962,8 +958,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 那年夏天，她是約1,200萬名爭取理想工作的應屆畢業生之一。截至8月，16至24歲青年失業率達到18.9%，創下自2023年調整統計方法、將全日制大學生排除在外以來的新高。網上隨處可見畢業生求職無果的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2FB3E2%2Fproduction%2F_126605064_xxjpsgc007373_20220905_pepfn0a001.jpg.webp&q=75" alt="9月5日，武警四川總隊甘孜支隊官兵在甘孜州瀘定縣磨西鎮搜救被困群眾"></div><p align="center"><em>9月5日，武警四川總隊甘孜支隊官兵在甘孜州瀘定縣磨西鎮搜救被困群眾</em></p>
-
 小張也感受到這種挫折：「很多同齡人都會有同感就是生不逢時，好像自己的努力再也難以撼動，已經既定成事實的，比如說貧富差距、階級差距這些。」
 
 與上一代相比，當時中國憑藉製造業和出口蓬勃發展；踏入21世紀，數以百萬計人的命運因此改變。高速的增長造就了一個力爭上游的中產階級，他們的子女紛紛升讀大學。
@@ -1153,8 +1147,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？
 
 中國乘聯會數據顯示，9月日系品牌在華零售17.2萬輛，同比下跌33.5%。產量的收縮更為劇烈：《日經中文網》統計，今年4至9月，日本四大車企在華產量約102萬輛，較2020年巔峰時期萎縮超過六成。到11月，日系零售份額進一步滑落至9.2%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2FB3E2%2Fproduction%2F_126605064_xxjpsgc007373_20220905_pepfn0a001.jpg.webp&q=75" alt="9月5日，武警四川總隊甘孜支隊官兵在甘孜州瀘定縣磨西鎮搜救被困群眾"></div><p align="center"><em>9月5日，武警四川總隊甘孜支隊官兵在甘孜州瀘定縣磨西鎮搜救被困群眾</em></p>
 
 東南亞是中國車滲透最快的區域。Mobility Global的數據顯示，在泰國，日系份額一年內下降8個百分點至56%，中國品牌上升11個百分點至32%；泰國的電動車市場，七成以上已被中國品牌佔據。印尼和菲律賓的中日份額差距，也分別收窄了16和7個百分點。
 

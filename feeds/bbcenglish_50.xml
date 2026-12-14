@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-14T09:40:34+00:00</updated>
+  <updated>2026-12-14T10:08:56+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -52,7 +52,7 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[BP agrees $3.6bn deal to exit North Sea after 60 years]]></title>
-    <updated>2026-12-14T08:45:52+00:00</updated>
+    <updated>2026-12-14T10:01:31+00:00</updated>
     <content type="html"><![CDATA[<p>The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
 </p>
 <hr/>
@@ -60,7 +60,7 @@
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.]]></summary>
-    <published>2026-12-14T08:45:52+00:00</published>
+    <published>2026-12-14T10:01:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -102,6 +102,19 @@
     <published>2026-12-13T23:23:53+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Meta resolves outage after Instagram, Facebook and WhatsApp go down]]></title>
+    <updated>2026-12-14T09:52:15+00:00</updated>
+    <content type="html"><![CDATA[<p>A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.]]></summary>
+    <published>2026-12-14T09:52:15+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma]]></title>
     <updated>2026-12-14T01:09:17+00:00</updated>
@@ -116,8 +129,8 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Vasseur resigns as Ferrari team boss]]></title>
-    <updated>2026-12-14T09:40:34+00:00</updated>
+    <title><![CDATA[Vasseur resigns as Ferrari team boss after difficult season]]></title>
+    <updated>2026-12-14T10:08:56+00:00</updated>
     <content type="html"><![CDATA[<p>Frederic Vasseur resigns as Ferrari team principal with immediate effect.
 </p>
 <hr/>
@@ -125,7 +138,7 @@
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Frederic Vasseur resigns as Ferrari team principal with immediate effect.]]></summary>
-    <published>2026-12-14T09:40:34+00:00</published>
+    <published>2026-12-14T10:08:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -181,7 +194,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Andy was given HIV from infected blood aged seven – now he's got weeks to live]]></title>
+    <title><![CDATA[Andy contracted HIV from infected blood aged seven – now he's got weeks to live]]></title>
     <updated>2026-12-14T06:21:45+00:00</updated>
     <content type="html"><![CDATA[<p>The musician and campaigner was given infected blood at a children's hospital when he was aged seven.
 </p>
@@ -219,17 +232,17 @@
     <published>2026-12-14T08:44:40+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Kane wins BBC Sports Personality of the Year 2026]]></title>
-    <updated>2026-12-13T19:42:44+00:00</updated>
-    <content type="html"><![CDATA[<p>England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.
+    <id>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Israel's new cabinet approves inquiry into 7 October 2023 attack]]></title>
+    <updated>2026-12-14T09:52:37+00:00</updated>
+    <content type="html"><![CDATA[<p>It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
 </p>
 <hr/>
-<p>原文出處：<a href="https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.]]></summary>
-    <published>2026-12-13T19:42:44+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.]]></summary>
+    <published>2026-12-14T09:52:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -273,7 +286,7 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Nigeria ranks world's second-deadliest conflict nation after Ukraine]]></title>
-    <updated>2026-12-14T06:38:01+00:00</updated>
+    <updated>2026-12-14T10:00:36+00:00</updated>
     <content type="html"><![CDATA[<p>Violence has also raised concerns ahead of the January 2027 presidential election.
 </p>
 <hr/>
@@ -281,7 +294,7 @@
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Violence has also raised concerns ahead of the January 2027 presidential election.]]></summary>
-    <published>2026-12-14T06:38:01+00:00</published>
+    <published>2026-12-14T10:00:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -347,6 +360,19 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.]]></summary>
     <published>2026-12-14T09:32:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Itauma to fight Makhmudov in February in London]]></title>
+    <updated>2026-12-14T10:01:17+00:00</updated>
+    <content type="html"><![CDATA[<p>British heavyweight Moses Itauma will look to bounce back from defeat last time out when he faces Arslanbek Makhmudov in February in London.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[British heavyweight Moses Itauma will look to bounce back from defeat last time out when he faces Arslanbek Makhmudov in February in London.]]></summary>
+    <published>2026-12-14T10:01:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&amp;at_campaign=rss</id>
