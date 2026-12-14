@@ -256,6 +256,30 @@ Operasi melibatkan seramai 11 anggota BBP Lundu dengan bantuan sebuah jentera CF
 
 
 ---
+### NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia
+
+*2026-12-13 09:49｜更新：2026-12-13 09:53｜Bernama*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-48-1.jpg&q=75)
+
+MIRI, 13 Dis: Nurfatin Syafawani Tahamat daripada Gabungan Parti Sarawak (GPS) menjadi calon termuda memenangi Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 apabila menang tanpa bertanding bagi kerusi Dewan Undangan Negeri (DUN) Bekenu.
+
+Berusia 34 tahun, beliau meraih kemenangan itu pada hari penamaan calon, 28 November lepas.
+
+Tan Sri William Mawan Ikom, 77, yang turut mewakili GPS menjadi calon paling berusia memenangi PRN itu selepas menewaskan dua pencabar bagi mempertahankan kerusi DUN Pakan dengan majoriti 904 undi.
+
+Berdasarkan statistik Portal Pilihan Raya Bernama, calon paling berusia yang bertanding ialah John Antau Linggang, 78, daripada Parti Bansa Dayak Sarawak bagi kerusi DUN Krian namun beliau hanya memperoleh 318 undi dalam saingan empat penjuru.
+
+Sementara itu, calon termuda yang bertanding ialah Irene Wong Lee Ting, 24, mewakili DAP bagi kerusi DUN Pelawan meraih 6,374 undi dalam saingan tiga penjuru.
+
+PRN Sarawak ke-13 turut menyaksikan 14 calon wanita bertanding, dengan enam daripadanya memenangi kerusi masing-masing, termasuk Datuk Seri Fatimah Abdullah (GPS) yang menang tanpa bertanding di DUN Dalat dan Violet Yong Wui Wui (DAP) di DUN Pending.
+
+Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majoriti lebih dua pertiga sekali gus mengekalkan kedudukannya sebagai gabungan membentuk kerajaan negeri. – Bernama
+
+> 原文出處：[NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia](https://www.tvsarawak.my/2026/12/13/nurfatin-syafawani-calon-termuda-menang-prn-sarawak-william-mawan-paling-berusia/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 钱进一连任再获委托 武吉阿瑟重建提速
 
 *2026-12-13 08:42｜Jeeridyne*
@@ -415,30 +439,6 @@ Operasi melibatkan seramai 11 anggota BBP Lundu dengan bantuan sebuah jentera CF
 随着砂盟在本届选举中大获全胜，该盟已获得人民赋予的新委托，将继续掌舵砂政权。
 
 > 原文出處：[阿邦佐：砂依法争取权益 携联邦寻求共赢](https://www.tvsarawak.my/2026/12/13/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e7%a0%82%e4%be%9d%e6%b3%95%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a-%e6%90%ba%e8%81%94%e9%82%a6%e5%af%bb%e6%b1%82%e5%85%b1%e8%b5%a2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia
-
-*2026-12-13 09:49｜更新：2026-12-13 09:53｜Bernama*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-48-1.jpg&q=75)
-
-MIRI, 13 Dis: Nurfatin Syafawani Tahamat daripada Gabungan Parti Sarawak (GPS) menjadi calon termuda memenangi Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 apabila menang tanpa bertanding bagi kerusi Dewan Undangan Negeri (DUN) Bekenu.
-
-Berusia 34 tahun, beliau meraih kemenangan itu pada hari penamaan calon, 28 November lepas.
-
-Tan Sri William Mawan Ikom, 77, yang turut mewakili GPS menjadi calon paling berusia memenangi PRN itu selepas menewaskan dua pencabar bagi mempertahankan kerusi DUN Pakan dengan majoriti 904 undi.
-
-Berdasarkan statistik Portal Pilihan Raya Bernama, calon paling berusia yang bertanding ialah John Antau Linggang, 78, daripada Parti Bansa Dayak Sarawak bagi kerusi DUN Krian namun beliau hanya memperoleh 318 undi dalam saingan empat penjuru.
-
-Sementara itu, calon termuda yang bertanding ialah Irene Wong Lee Ting, 24, mewakili DAP bagi kerusi DUN Pelawan meraih 6,374 undi dalam saingan tiga penjuru.
-
-PRN Sarawak ke-13 turut menyaksikan 14 calon wanita bertanding, dengan enam daripadanya memenangi kerusi masing-masing, termasuk Datuk Seri Fatimah Abdullah (GPS) yang menang tanpa bertanding di DUN Dalat dan Violet Yong Wui Wui (DAP) di DUN Pending.
-
-Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majoriti lebih dua pertiga sekali gus mengekalkan kedudukannya sebagai gabungan membentuk kerajaan negeri. – Bernama
-
-> 原文出處：[NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia](https://www.tvsarawak.my/2026/12/13/nurfatin-syafawani-calon-termuda-menang-prn-sarawak-william-mawan-paling-berusia/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

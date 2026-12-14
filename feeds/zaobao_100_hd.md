@@ -594,7 +594,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 报道也提到，此次两人是出席G20峰会，而非进行正式国事访问，礼宾安排通常较为低调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41c7effcb24a43665d638bef261bb0b907fd10917e99d12c40723078378c2dfa&q=75" alt="习近平启程赴美出席G20 分析：“习特四会”难有实质突破 维持关系稳定即达预期"></div><p align="center"><em>习近平启程赴美出席G20 分析：“习特四会”难有实质突破 维持关系稳定即达预期</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cf173ad6741962980ead303c754e023a07bda39ade228343686e1afe3ac3e51&q=75" alt="习近平启程赴美出席G20 分析：“习特四会”难有实质突破 维持关系稳定即达预期"></div><p align="center"><em>习近平启程赴美出席G20 分析：“习特四会”难有实质突破 维持关系稳定即达预期</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3&q=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div><p align="center"><em>中美元首会晤在即 两国AI对话据报陷入停滞</em></p>
 
@@ -841,6 +841,38 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 標籤：卢秀燕、国民党、台湾政治、台海局势
 
 > 原文出處：[卢秀燕据报已向国民党内要角表态有意竞选总统](https://www.zaobao.com.sg/news/china/story20261213-10148306)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 伊朗称五艘油轮在霍尔木兹海峡触雷 美军否认
+
+*2026-12-14 08:30｜联合早报*
+
+伊朗称五艘油轮在霍尔木兹海峡触雷 美军否认
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc3ba50179dfe2a234414bd0343969ca12afd471d243e68886ef28d4d1d5474a8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="伊朗革命卫队称五艘油轮星期天在霍尔木兹海峡触雷起火，美军中央司令部否认有船只遭水雷击中。图为霍尔木兹海峡水域。 （路透社档案照片）"></div>
+
+伊朗革命卫队称五艘油轮星期天在霍尔木兹海峡触雷起火，美军中央司令部否认有船只遭水雷击中。图为霍尔木兹海峡水域。 （路透社档案照片）
+
+伊朗伊斯兰革命卫队海军星期天发表两份声明说，自当天凌晨零时过后，五艘油轮在霍尔木兹海峡触及水雷并起火。美国中央司令部则说，没有船只遭水雷击中。
+
+美军中央司令部星期天（12月13日）在社交媒体X平台发文说，没有船只在通过霍尔木兹海峡国际公认的航道时触雷。司令部补充说，美军今年较早前已清除海峡所有主要通行航道的水雷，目前航道仍然畅通。
+
+伊朗伊斯兰革命卫队称，事故发生时有美国军机护航部分船只。伊朗伊斯兰革命卫队首份声明说，一艘油轮在海峡东部触雷，另两艘在阿曼穆桑代姆半岛外海的加纳姆岛以北触雷。这些船只使用了伊朗认为未经授权的航道。第二份声明则说，另外两艘油轮分别在格什姆岛北部和海峡东部触雷，随后起火爆炸。
+
+伊朗伊斯兰革命卫队还说，美军一架MQ-9无人机夜间失踪，伊朗军方星期天在伊朗格什姆岛上空捕获一架美军MQM-170无人机。五角大楼和美军中央司令部尚未立即回应路透社对此的置评请求。
+
+伊朗称两艘油轮在霍尔木兹海峡触雷爆炸起火
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cce1ad41ed98265949077a2512599218511fb6bec88963470dd17e5b61402b4&q=75" alt="伊朗称两艘油轮在霍尔木兹海峡触雷爆炸起火"></div>
+
+伊朗革命卫队称俘获美军三架“红龙”无人机
+
+塞尔维亚炸药厂爆炸增至14死 当局加强保安
+
+標籤：伊朗、美军、美伊冲突、中东局势、美伊关系
+
+> 原文出處：[伊朗称五艘油轮在霍尔木兹海峡触雷 美军否认](https://www.zaobao.com.sg/news/world/story20261214-10149576)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1127,46 +1159,6 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 標籤：澳洲、热浪、厄尔尼诺现象
 
 > 原文出處：[强厄尔尼诺加剧高温 澳洲入夏两周迎第二波热浪](https://www.zaobao.com.sg/news/world/story20261213-10148732)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 全美举行逾百场集会 悼念遇害华裔厨师
-
-*2026-12-13 19:31｜陈婕洺*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0117056ff962708262b5155df029afffb9b18d66230a18f75fc5f3da5fa1de3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="大批民众星期六（12月12日）在美国首都华盛顿的华盛顿纪念碑前集会，悼念在纽约地铁遇袭身亡的42岁华裔厨师梁杰财。 （法新社）"></div><p align="center"><em>大批民众星期六（12月12日）在美国首都华盛顿的华盛顿纪念碑前集会，悼念在纽约地铁遇袭身亡的42岁华裔厨师梁杰财。 （法新社）</em></p>
-
-（纽约／华盛顿综合电）美国数千名民众举行集会，悼念在纽约地铁遇袭身亡的华裔厨师梁杰财，要求当局依法追究涉案人员的责任，并加强公共交通安全，保障亚裔及移民家庭的安全。
-
-据负责统筹活动的美国华人联合会统计，全美各地星期六（12月12日）共举行超过100场集会、游行和守夜悼念活动。在纽约布鲁克林案发车站，民众手持白花和蜡烛致哀；洛杉矶集会者则默哀42秒，悼念42岁的梁杰财。
-
-来自移民家庭的24岁补习教师安德鲁·郑在波士顿参加集会时说，梁杰财的遭遇引起许多人的共鸣。“这样的悲剧可能发生在我们任何一个人的父母身上，也可能发生在我们自己身上。”
-
-社会各界也踊跃捐款，协助梁杰财的家属渡过难关。截至星期六下午，网上筹款活动已收到近16万笔捐款，总额达1220万美元（约1580万新元），善款将用于支付医疗费用、维持家属生计及安排亲属赴美奔丧。
-
-据美国《侨报》报道，梁杰财11岁的儿子、前妻和胞姐已于星期四（10日）晚抵达纽约处理后事。美国总统特朗普星期六也在社交媒体发文说，梁杰财的家属将出席12月18日举行的葬礼。他此前批准向梁杰财的亲属发放紧急旅行签证。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78&q=75" alt="梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒"></div><p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e6e3cab93ca3f1971e45c8eac99aeda5af7687d661da3f4d19f9b4bf93dbe7b&q=75" alt="梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容"></div><p align="center"><em>梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e471b9705f6ce55a89814b5f56167fa8a963cf73850168ff95a8f2a8428233d&q=75" alt="梁杰财的表弟吴继明（手持麦克风）星期六（12月12日）在纽约参加一场守夜悼念活动。梁杰财在布鲁克林地铁站台遇袭后伤重不治，引发全美多地民众集会抗议。（法新社）"></div><p align="center"><em>梁杰财的表弟吴继明（手持麦克风）星期六（12月12日）在纽约参加一场守夜悼念活动。梁杰财在布鲁克林地铁站台遇袭后伤重不治，引发全美多地民众集会抗议。（法新社）</em></p>
-
-梁杰财11月25日下班后搭地铁回家，在布鲁克林遇袭，送院抢救后于12月4日伤重不治。三名涉案青少年目前均被拘押，其中两名分别为17岁和13岁的少年已被控谋杀，另一名15岁少女则面对较轻控状。当局仍在调查袭击动机。
-
-梁杰财遇害事件再次引发外界对纽约公共交通安全的关注。美联社分析犯罪统计数据发现，截至12月6日，纽约市今年共发生260起谋杀案，全年预计约280起，有望创下1944年以来的最低纪录。
-
-纽约地铁的多数类型犯罪案件虽有所减少，严重袭击案却持续增加，今年首11个月已达633起，远高于2013年全年的198起。
-
-亚裔群体对人身安全的担忧也没有缓解。反仇恨组织“停止仇恨亚太裔”指出，并非所有针对亚裔的骚扰和威胁事件都会向警方或公共交通主管部门通报，统计数据未必能反映问题的全貌。
-
-纽约警方目前每天增派100名警员巡逻地铁系统，纽约州州长也下令加强国民警卫队在主要繁忙车站的部署。
-
-不过，美国司法部长布兰奇致函纽约市长马姆达尼，指增加巡逻人手的做法仍不足以解决问题，“唯一的出路是大幅增派联邦执法资源”。
-
-標籤：美国、纽约、袭击、青少年
-
-> 原文出處：[全美举行逾百场集会 悼念遇害华裔厨师](https://www.zaobao.com.sg/news/world/story20261213-10147822)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2586,7 +2578,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 15:11｜陈秋静*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc21b1d22ea6f31f8b0ca1da11ba83a2ccad5dcff4eb43da918bd87356d0a9c2e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="女骑士遭垃圾车倒车时撞倒并碾过，当场不治。 （纪允贤摄）"></div><p align="center"><em>女骑士遭垃圾车倒车时撞倒并碾过，当场不治。 （纪允贤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc21b1d22ea6f31f8b0ca1da11ba83a2ccad5dcff4eb43da918bd87356d0a9c2e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="女骑士遭垃圾车倒车时撞倒并碾过，当场不治。 （陈秋静摄）"></div><p align="center"><em>女骑士遭垃圾车倒车时撞倒并碾过，当场不治。 （陈秋静摄）</em></p>
 
 七旬嫂骑脚踏车经过组屋楼下时，遭倒车的垃圾车撞倒碾过，肚破肠流丧命。
 
@@ -2596,7 +2588,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 据观察，帐篷与垃圾车之间的地面上，铺着一块约2米长的塑料布，相信是用来遮盖死者的残骸。警方也在现场拉起警戒线，防止公众靠近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F285441252bb0e4067caab5e5fd7508b9294668a2a3fb975d1d5e2d34c2ff96c3&q=75" alt="警方封锁现场调查超过四个小时。（纪允贤摄）"></div><p align="center"><em>警方封锁现场调查超过四个小时。（纪允贤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F285441252bb0e4067caab5e5fd7508b9294668a2a3fb975d1d5e2d34c2ff96c3&q=75" alt="警方封锁现场调查超过四个小时。（陈秋静摄）"></div><p align="center"><em>警方封锁现场调查超过四个小时。（陈秋静摄）</em></p>
 
 附近一名男居民（40岁，销售员）受访时说，事发时垃圾车正在倒车入库，七旬阿嫂在车后方的车道上。“一般相信阿嫂应该是躲闪不及，才被撞倒碾过。”
 
@@ -2606,19 +2598,19 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 记者现场所见，死者身穿粉色上衣和黑色花纹短裤，腹部有大量鲜红的血迹，场面令人触目惊心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7f11bcacac0ec1e481cc8bee8e30633e6170e48dfc9a79fbd43bdf365678a755&q=75" alt="死者留下来的脚踏车。（纪允贤摄）"></div><p align="center"><em>死者留下来的脚踏车。（纪允贤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7f11bcacac0ec1e481cc8bee8e30633e6170e48dfc9a79fbd43bdf365678a755&q=75" alt="死者留下来的脚踏车。（陈秋静摄）"></div><p align="center"><em>死者留下来的脚踏车。（陈秋静摄）</em></p>
 
 新加坡警察部队受询时证实，指上述地点发生一起涉及垃圾车和脚踏车的交通事故。一名72岁女骑士被救护人员当场宣告不治，52岁男垃圾车司机则在清醒的情况下送院，目前协助警方调查。案件在调查中。
 
 新加坡民防部队也证实，一人在现场被宣告不治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F86c91ac4f8cc8f97915c522beef44e7ef52d0000fcd59f15e8577d8e2bd75d7e&q=75" alt="当局事后清理血迹斑斑的现场。（纪允贤摄）"></div><p align="center"><em>当局事后清理血迹斑斑的现场。（纪允贤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F86c91ac4f8cc8f97915c522beef44e7ef52d0000fcd59f15e8577d8e2bd75d7e&q=75" alt="当局事后清理血迹斑斑的现场。（陈秋静摄）"></div><p align="center"><em>当局事后清理血迹斑斑的现场。（陈秋静摄）</em></p>
 
 路人目击撞人一幕，吓得尖叫，赶紧喊司机停车。
 
 男居民也指出，事发时有一名阿叔正在现场，目睹死者遭垃圾车撞倒碾过的一幕，顿时吓得失声尖叫，并赶紧大喊让司机停车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F28715700fa5a1f393665fef58a4b13f01d239a1aa28fb3ccd96fdbd930d5ee4b&q=75" alt="警方在现场展开调查。（纪允贤摄）"></div><p align="center"><em>警方在现场展开调查。（纪允贤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F28715700fa5a1f393665fef58a4b13f01d239a1aa28fb3ccd96fdbd930d5ee4b&q=75" alt="警方在现场展开调查。（陈秋静摄）"></div><p align="center"><em>警方在现场展开调查。（陈秋静摄）</em></p>
 
 根据他描述，阿叔事后疑因受到过度惊吓，没在现场多作逗留，便匆匆离去。
 
@@ -3280,6 +3272,46 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 
 ---
+### 全美举行逾百场集会 悼念遇害华裔厨师
+
+*2026-12-13 19:31｜陈婕洺*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0117056ff962708262b5155df029afffb9b18d66230a18f75fc5f3da5fa1de3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="大批民众星期六（12月12日）在美国首都华盛顿的华盛顿纪念碑前集会，悼念在纽约地铁遇袭身亡的42岁华裔厨师梁杰财。 （法新社）"></div><p align="center"><em>大批民众星期六（12月12日）在美国首都华盛顿的华盛顿纪念碑前集会，悼念在纽约地铁遇袭身亡的42岁华裔厨师梁杰财。 （法新社）</em></p>
+
+（纽约／华盛顿综合电）美国数千名民众举行集会，悼念在纽约地铁遇袭身亡的华裔厨师梁杰财，要求当局依法追究涉案人员的责任，并加强公共交通安全，保障亚裔及移民家庭的安全。
+
+据负责统筹活动的美国华人联合会统计，全美各地星期六（12月12日）共举行超过100场集会、游行和守夜悼念活动。在纽约布鲁克林案发车站，民众手持白花和蜡烛致哀；洛杉矶集会者则默哀42秒，悼念42岁的梁杰财。
+
+来自移民家庭的24岁补习教师安德鲁·郑在波士顿参加集会时说，梁杰财的遭遇引起许多人的共鸣。“这样的悲剧可能发生在我们任何一个人的父母身上，也可能发生在我们自己身上。”
+
+社会各界也踊跃捐款，协助梁杰财的家属渡过难关。截至星期六下午，网上筹款活动已收到近16万笔捐款，总额达1220万美元（约1580万新元），善款将用于支付医疗费用、维持家属生计及安排亲属赴美奔丧。
+
+据美国《侨报》报道，梁杰财11岁的儿子、前妻和胞姐已于星期四（10日）晚抵达纽约处理后事。美国总统特朗普星期六也在社交媒体发文说，梁杰财的家属将出席12月18日举行的葬礼。他此前批准向梁杰财的亲属发放紧急旅行签证。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78&q=75" alt="梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒"></div><p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e6e3cab93ca3f1971e45c8eac99aeda5af7687d661da3f4d19f9b4bf93dbe7b&q=75" alt="梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容"></div><p align="center"><em>梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e471b9705f6ce55a89814b5f56167fa8a963cf73850168ff95a8f2a8428233d&q=75" alt="梁杰财的表弟吴继明（手持麦克风）星期六（12月12日）在纽约参加一场守夜悼念活动。梁杰财在布鲁克林地铁站台遇袭后伤重不治，引发全美多地民众集会抗议。（法新社）"></div><p align="center"><em>梁杰财的表弟吴继明（手持麦克风）星期六（12月12日）在纽约参加一场守夜悼念活动。梁杰财在布鲁克林地铁站台遇袭后伤重不治，引发全美多地民众集会抗议。（法新社）</em></p>
+
+梁杰财11月25日下班后搭地铁回家，在布鲁克林遇袭，送院抢救后于12月4日伤重不治。三名涉案青少年目前均被拘押，其中两名分别为17岁和13岁的少年已被控谋杀，另一名15岁少女则面对较轻控状。当局仍在调查袭击动机。
+
+梁杰财遇害事件再次引发外界对纽约公共交通安全的关注。美联社分析犯罪统计数据发现，截至12月6日，纽约市今年共发生260起谋杀案，全年预计约280起，有望创下1944年以来的最低纪录。
+
+纽约地铁的多数类型犯罪案件虽有所减少，严重袭击案却持续增加，今年首11个月已达633起，远高于2013年全年的198起。
+
+亚裔群体对人身安全的担忧也没有缓解。反仇恨组织“停止仇恨亚太裔”指出，并非所有针对亚裔的骚扰和威胁事件都会向警方或公共交通主管部门通报，统计数据未必能反映问题的全貌。
+
+纽约警方目前每天增派100名警员巡逻地铁系统，纽约州州长也下令加强国民警卫队在主要繁忙车站的部署。
+
+不过，美国司法部长布兰奇致函纽约市长马姆达尼，指增加巡逻人手的做法仍不足以解决问题，“唯一的出路是大幅增派联邦执法资源”。
+
+標籤：美国、纽约、袭击、青少年
+
+> 原文出處：[全美举行逾百场集会 悼念遇害华裔厨师](https://www.zaobao.com.sg/news/world/story20261213-10147822)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 以色列新政府设委员会 彻查哈马斯袭击安全失误
 
 *2026-12-13 19:24｜联合早报*
@@ -3657,39 +3689,3 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 標籤：黑客、斐济
 
 > 原文出處：[道德黑客测试揭漏洞 斐济称已修复移民局门户网站](https://www.zaobao.com.sg/news/world/story20261213-10147837)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 特朗普淡化近期对古巴动武传闻 古巴加强国防戒备
-
-*2026-12-13 15:27｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F625a69196f08e4d4b00d54c574e7f9181b98a5a748a5e96c4cb6d292223729ce%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普指出，在美国实施燃料禁运的情况下，古巴面临严重能源危机。8月3日，古巴全国电网崩溃后，首都哈瓦那的民众为躲避酷热，在哈瓦那大学的户外台阶上睡觉和休息。 （路透社）"></div><p align="center"><em>美国总统特朗普指出，在美国实施燃料禁运的情况下，古巴面临严重能源危机。8月3日，古巴全国电网崩溃后，首都哈瓦那的民众为躲避酷热，在哈瓦那大学的户外台阶上睡觉和休息。 （路透社）</em></p>
-
-美国总统 特朗普 淡化近期对古巴动武的可能性，但古巴总统迪亚斯—卡内尔强调，美国的军事威胁真实存在且日益加剧，古巴正加强国防准备。
-
-美国两家媒体日前报道称，特朗普政府正敦促古巴领导人流亡海外，其中一家媒体还报道称，军事入侵行动可能在年底前展开。
-
-被问及有关推翻古巴政府的报道，特朗普星期六（12日）在佛罗里达州西棕榈滩接受记者采访时说，美国政府“暂时还没有考虑这么做，但古巴的处境非常艰难。”
-
-法新社报道，特朗普指出，在美国实施燃料禁运的情况下，古巴面临严重能源危机。他说：“古巴可能在不久的将来发生一些事情”，但他没有进一步说明。
-
-特朗普政府此前曾暗示可能推翻古巴共产党政权，美国国务卿鲁比奥也曾呼吁古巴民众与美国情报部门合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a2188dda8fd31c51a43670856925d79e8dbf23d3aa9e696a2bc6f268843bd5b&q=75" alt="古巴医疗体系陷入危机 世卫总干事吁美国解除制裁"></div><p align="center"><em>古巴医疗体系陷入危机 世卫总干事吁美国解除制裁</em></p>
-
-美国《大西洋》星期五报道，美军可能在年底前对古巴采取军事行动，相关计划正等待鲁比奥和特朗普批准。
-
-《纽约时报》则报道，特朗普政府已向至少三名、多达六名古巴官员提出到土耳其流亡的安排，包括古巴总统迪亚斯—卡内尔和古巴前总统劳尔·卡斯特罗。
-
-据报道，美国情报机构掌握的情报显示，古巴领导层认为华盛顿缺乏对古巴发动军事行动的意愿及政治支持。
-
-不过，迪亚斯—卡内尔星期六强调，古巴不会低估外来侵略的威胁。
-
-他说：“我们继续把国防准备工作列为重中之重，秉持的原则是，古巴绝不会向任何侵略者屈服，任何攻击古巴的人都必须付出足够沉重的代价。”
-
-迪亚斯卡内尔也驳斥《纽约时报》的报道，指报道“拙劣且具有欺骗性”。
-
-標籤：古巴、美国、特朗普、总统
-
-> 原文出處：[特朗普淡化近期对古巴动武传闻 古巴加强国防戒备](https://www.zaobao.com.sg/news/world/story20261213-10147574)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準

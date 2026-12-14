@@ -1,3 +1,13 @@
+### SBS廣東話新聞（2026 年 12 月 14 日）
+
+*2026-12-14 11:15*
+
+2026 年 12 月 14 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞（2026 年 12 月 14 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261214/aeozhce82)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【41%中國製造】澳洲11月中國製新車銷量按年倍增
 
 *2026-12-14 11:02*
@@ -985,13 +995,3 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 Learn everyday English for asking about accessibility and access needs at an event. Practise asking about access features, explaining what support you may need and arranging help before you arrive. - 學習日常英語，掌握如何用英語查詢無障礙設施和支援服務，包括詢問場地設施、說明自己需要甚麼協助及預先安排所需支援，讓參加活動時更加方便。 Keep practising the phrases from this episode and test what you’ve learned with our quiz https://bit.ly/49aAaSU. #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的測驗，測試你的學習成果。
 
 > 原文出處：[#124 Asking about accessibility (Med) - 【SBS學英語】第 124 集：了解無障礙設施](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/124-asking-about-accessibility-med/i6ett0nfa)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 1 日)
-
-*2026-12-01 19:02*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS 晚間新聞 (2026 年 12 月 1 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261201-sbscantonese-nightly-news/9v2o8lptr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

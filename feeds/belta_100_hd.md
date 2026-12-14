@@ -126,6 +126,8 @@ Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
+
 菜单
 
 显示更多
@@ -206,6 +208,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 [ ](https://chn.belta.by/society/view/-50053-2026/ " \"白俄罗斯能源\"公司介绍电力工作者如何在恶劣天气下消除事故断电 ")["白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电](https://chn.belta.by/society/view/-50053-2026/ " \"白俄罗斯能源\"公司介绍电力工作者如何在恶劣天气下消除事故断电 ")
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797184368_50053_medium.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
@@ -244,6 +248,10 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
 > 原文出處：[白俄罗斯对海湾国家有何吸引力？政治学家观点](https://chn.belta.by/society/view/-50057-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -255,6 +263,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -334,6 +344,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -360,6 +372,12 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话](https://chn.belta.by/politics/view/-50056-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -371,6 +389,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -452,6 +472,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 [ ](https://chn.belta.by/society/view/-50053-2026/ " \"白俄罗斯能源\"公司介绍电力工作者如何在恶劣天气下消除事故断电 ")["白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电](https://chn.belta.by/society/view/-50053-2026/ " \"白俄罗斯能源\"公司介绍电力工作者如何在恶劣天气下消除事故断电 ")
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797184368_50053_medium.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
@@ -489,6 +511,12 @@ Sunday, 13 December 2026
 接受
 
 拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 > 原文出處：[白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽](https://chn.belta.by/society/view/204030-50055-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -704,6 +732,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 [ ](https://chn.belta.by/society/view/1991-50051-2026/ " \"我们不各回各的'民族小院'\"：斯皮岑谈1991年别洛韦日协议如何被呈现 ")["我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现](https://chn.belta.by/society/view/1991-50051-2026/ " \"我们不各回各的'民族小院'\"：斯皮岑谈1991年别洛韦日协议如何被呈现 ")
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797177537_50051_medium.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
@@ -738,6 +768,12 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：["白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电](https://chn.belta.by/society/view/-50053-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -749,6 +785,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 10: Flag"></div><p align="center"><em>Image 10: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 11: BelTA"></div><p align="center"><em>Image 11: BelTA</em></p>
 
 菜单
 
@@ -842,6 +880,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 17: X"></div><p align="center"><em>Image 17: X</em></p>
+
 [ ](https://chn.belta.by/society/view/1991-50051-2026/ " \"我们不各回各的'民族小院'\"：斯皮岑谈1991年别洛韦日协议如何被呈现 ")["我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现](https://chn.belta.by/society/view/1991-50051-2026/ " \"我们不各回各的'民族小院'\"：斯皮岑谈1991年别洛韦日协议如何被呈现 ")
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797177537_50051_medium.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
@@ -876,6 +916,12 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 25: BelTA"></div><p align="center"><em>Image 25: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 26: RSS"></div><p align="center"><em>Image 26: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
+
 > 原文出處：[波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？](https://chn.belta.by/society/view/-50052-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -887,6 +933,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -970,6 +1018,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 [ ](https://chn.belta.by/society/view/-50050-2026/ " \"家庭是最好的教育学校\"：\"布列斯特英雄要塞\"纪念综合体主任谈爱国主义 ")["家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义](https://chn.belta.by/society/view/-50050-2026/ " \"家庭是最好的教育学校\"：\"布列斯特英雄要塞\"纪念综合体主任谈爱国主义 ")
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797173030_50050_medium.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
@@ -999,6 +1049,12 @@ Sunday, 13 December 2026
 接受
 
 拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 > 原文出處：["我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现](https://chn.belta.by/society/view/1991-50051-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1132,6 +1188,8 @@ Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
+
 菜单
 
 显示更多
@@ -1210,6 +1268,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -1235,6 +1295,12 @@ Sunday, 13 December 2026
 接受
 
 拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 > 原文出處：[莫斯科国际关系学院教授：西方政客如今积极谈论核武器扩散而非裁军](https://chn.belta.by/society/view/-50049-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1352,6 +1418,10 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[总统视察与特别嘱托：布列斯特要塞“边境岛”如何向游客敞开大门](https://chn.belta.by/society/view/-50048-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1363,6 +1433,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -1440,6 +1512,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -1465,6 +1539,12 @@ Sunday, 13 December 2026
 接受
 
 拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 > 原文出處：[滑雪运动员托鲁巴罗娃在哈萨克斯坦东欧杯分站赛夺得两枚铜牌](https://chn.belta.by/society/view/-50047-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1598,6 +1678,8 @@ Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
+
 菜单
 
 显示更多
@@ -1676,6 +1758,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -1701,6 +1785,12 @@ Sunday, 13 December 2026
 接受
 
 拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 > 原文出處：[自由式滑雪运动员皮利片科和杰鲁戈在欧洲杯芬兰站获奖](https://chn.belta.by/society/view/-50046-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1926,6 +2016,8 @@ _《总统周》项目面向那些希望与国家元首同步、及时了解白�
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 20: X"></div><p align="center"><em>Image 20: X</em></p>
+
 > 原文出處：[总统工作周报：水事峰会谋共识，阿联酋合作拓新路，外访文集鉴征程，预算审议定全局](https://chn.belta.by/president/view/-50045-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2008,6 +2100,8 @@ _莫吉廖夫州话剧院正在度过第139个演出季。本季以精彩首演�
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 10: X"></div><p align="center"><em>Image 10: X</em></p>
+
 > 原文出處：[莫吉廖夫话剧院院长：年接待观众逾6.5万，文化旅游成新增长点](https://chn.belta.by/society/view/65-50043-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2019,6 +2113,8 @@ _莫吉廖夫州话剧院正在度过第139个演出季。本季以精彩首演�
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -2100,6 +2196,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -2125,6 +2223,12 @@ Sunday, 13 December 2026
 接受
 
 拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 > 原文出處：[白俄罗斯女网球选手夺得埃及国际网联双打冠军](https://chn.belta.by/society/view/-50042-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -2182,6 +2286,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 11: X"></div><p align="center"><em>Image 11: X</em></p>
+
 > 原文出處：[“林间湖泊”疗养院更新医疗基础并开设皮肤病治疗](https://chn.belta.by/society/view/-50041-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2193,6 +2299,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -2276,6 +2384,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -2304,6 +2414,12 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[伊利亚·普罗塔斯进球并当选“华盛顿”获胜比赛第二明星](https://chn.belta.by/society/view/-50040-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2315,6 +2431,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -2400,6 +2518,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -2428,6 +2548,12 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[紧急情况部工作人员帮助被困雪路司机](https://chn.belta.by/society/view/-50039-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2439,6 +2565,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -2520,6 +2648,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -2548,6 +2678,12 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[白俄罗斯组合未进入乌法俄罗斯冬季两项杯单混合接力前十](https://chn.belta.by/society/view/-50038-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2559,6 +2695,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -2644,6 +2782,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -2672,6 +2812,12 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[巴拉诺维奇将开展弹道鉴定，布列斯特将开展视频技术鉴定](https://chn.belta.by/society/view/-50037-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2683,6 +2829,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -2766,6 +2914,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -2794,7 +2944,291 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[白俄罗斯诗人波格丹诺维奇诗歌朗诵会在莫斯科举行，公民与爱情主题交相辉映](https://chn.belta.by/society/view/-50036-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 白俄罗斯新年旅游列车季启动
+
+*2026-12-13 11:00*
+
+Sunday, 13 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
+
+菜单
+
+显示更多
+
+11:00 白俄罗斯新年旅游列车季启动 社会/体育
+
+10:31 国家标准委员会：超前标准化将保障增材制造技术安全发展 社会/体育
+
+10:14 涅斯维日、维也纳、圣彼得堡和伊斯坦布尔的执业经历：萨洛梅娅·鲁谢茨卡娅的病人都是谁？社会/体育
+
+09:48 从养殖虹鳟鱼到自主发电：切尔诺贝利核事故40年后贝霍夫区如何发展 社会/体育
+
+09:32 门票瞬间售罄：现代戏剧的魅力何在？ 社会/体育
+
+08:52 白俄罗斯冰球队员在第一频道杯负于俄罗斯队 社会/体育
+
+12.12.26
+
+12.12.26 22:00 白俄罗斯选手尼古拉耶娃成为跳棋世界杯总冠军 社会/体育
+
+12.12.26 21:14 他们又点燃了民族主义瘟疫的又一场大火：历史学家谈苏联解体过程 社会/体育
+
+12.12.26 20:41 卢卡申科就塞尔维亚军工厂爆炸遇难者表示哀悼 总统
+
+12.12.26 19:26 白俄罗斯与俄罗斯主管部门讨论保护联盟国家市场免受劣质产品侵害 社会/体育
+
+12.12.26 18:05 从互供贸易走向联合生产和技术交流：专家谈白俄罗斯与印度关系 社会/体育
+
+12.12.26 17:17 劳动部介绍如何凭电子病假条办理孕产补助 社会/体育
+
+12.12.26 16:42 不是混乱的，而是被强力操控的过程：历史学家谈苏联解体 社会/体育
+
+12.12.26 15:28 白俄罗斯新年旅游列车季启动 社会/体育
+
+12.12.26 12:32 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项 社会/体育
+
+12.12.26 11:28 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌 社会/体育
+
+12.12.26 10:22 卢卡申科祝贺加迪・艾森科特被批准为以色列总理 总统
+
+12.12.26 10:19 白俄罗斯批准电子孕产假病假条使用程序 社会/体育
+
+12.12.26 09:46 卢卡申科：白俄罗斯高度重视巩固与肯尼亚的关系 总统
+
+12.12.26 09:20 卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年 总统
+
+12.12.26 09:00 卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展 总统
+
+11.12.26
+
+11.12.26 22:00 卢卡申科签署 2027 年主要预算税收文件 总统
+
+11.12.26 21:42 国防部长说明白俄罗斯特种作战部队改组为空降突击部队的原因 社会/体育
+
+11.12.26 21:21 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换 社会/体育
+
+11.12.26 21:04 卢卡申科批准与俄罗斯关于两国军队后勤和医疗保障的协定草案 总统
+
+11.12.26 20:44 白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作 科技/经济
+
+11.12.26 20:27 卢卡申科签署批准与朝鲜、俄罗斯、独联体和乌兹别克斯坦国际条约的法律 总统
+
+11.12.26 19:58 卢卡申科批准两项独联体国际条约草案 总统
+
+11.12.26 19:35 斯克州 28 名妇女被授予母亲勋章 总统
+
+11.12.26 19:20 联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作 科技/经济
+
+2026 十二月 13, 11:00
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797146679_50035_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月13日电 白通社从白俄罗斯铁路新闻处获悉，白俄罗斯新年旅游列车季正式开启。首趟列车12月11日晚从明斯克客运站出发，12日早晨抵达布列斯特。
+
+旅游主要部分将在别洛韦日原始森林国家公园进行。游客将参观圣诞老人庄园，还有礼物、娱乐活动、薄饼和普夏森林草药茶款待。
+
+返程途中，车厢内将举行有铁路圣诞老人参与的互动动画节目。
+
+本季新年旅游列车将开行五趟。
+
+订阅我们：
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
+所有新闻
+
+面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+热门新闻
+
+* 1 * 2 * 3
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+> 原文出處：[白俄罗斯新年旅游列车季启动](https://chn.belta.by/society/view/-50035-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 国家标准委员会：超前标准化将保障增材制造技术安全发展
+
+*2026-12-13 10:31*
+
+Sunday, 13 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 8: Flag"></div><p align="center"><em>Image 8: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 9: BelTA"></div><p align="center"><em>Image 9: BelTA</em></p>
+
+菜单
+
+显示更多
+
+10:31 国家标准委员会：超前标准化将保障增材制造技术安全发展 社会/体育
+
+10:14 涅斯维日、维也纳、圣彼得堡和伊斯坦布尔的执业经历：萨洛梅娅·鲁谢茨卡娅的病人都是谁？社会/体育
+
+09:48 从养殖虹鳟鱼到自主发电：切尔诺贝利核事故40年后贝霍夫区如何发展 社会/体育
+
+09:32 门票瞬间售罄：现代戏剧的魅力何在？ 社会/体育
+
+08:52 白俄罗斯冰球队员在第一频道杯负于俄罗斯队 社会/体育
+
+12.12.26
+
+12.12.26 22:00 白俄罗斯选手尼古拉耶娃成为跳棋世界杯总冠军 社会/体育
+
+12.12.26 21:14 他们又点燃了民族主义瘟疫的又一场大火：历史学家谈苏联解体过程 社会/体育
+
+12.12.26 20:41 卢卡申科就塞尔维亚军工厂爆炸遇难者表示哀悼 总统
+
+12.12.26 19:26 白俄罗斯与俄罗斯主管部门讨论保护联盟国家市场免受劣质产品侵害 社会/体育
+
+12.12.26 18:05 从互供贸易走向联合生产和技术交流：专家谈白俄罗斯与印度关系 社会/体育
+
+12.12.26 17:17 劳动部介绍如何凭电子病假条办理孕产补助 社会/体育
+
+12.12.26 16:42 不是混乱的，而是被强力操控的过程：历史学家谈苏联解体 社会/体育
+
+12.12.26 15:28 白俄罗斯新年旅游列车季启动 社会/体育
+
+12.12.26 12:32 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项 社会/体育
+
+12.12.26 11:28 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌 社会/体育
+
+12.12.26 10:22 卢卡申科祝贺加迪・艾森科特被批准为以色列总理 总统
+
+12.12.26 10:19 白俄罗斯批准电子孕产假病假条使用程序 社会/体育
+
+12.12.26 09:46 卢卡申科：白俄罗斯高度重视巩固与肯尼亚的关系 总统
+
+12.12.26 09:20 卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年 总统
+
+12.12.26 09:00 卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展 总统
+
+11.12.26
+
+11.12.26 22:00 卢卡申科签署 2027 年主要预算税收文件 总统
+
+11.12.26 21:42 国防部长说明白俄罗斯特种作战部队改组为空降突击部队的原因 社会/体育
+
+11.12.26 21:21 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换 社会/体育
+
+11.12.26 21:04 卢卡申科批准与俄罗斯关于两国军队后勤和医疗保障的协定草案 总统
+
+11.12.26 20:44 白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作 科技/经济
+
+11.12.26 20:27 卢卡申科签署批准与朝鲜、俄罗斯、独联体和乌兹别克斯坦国际条约的法律 总统
+
+11.12.26 19:58 卢卡申科批准两项独联体国际条约草案 总统
+
+11.12.26 19:35 斯克州 28 名妇女被授予母亲勋章 总统
+
+11.12.26 19:20 联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作 科技/经济
+
+11.12.26 18:37 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 总统
+
+2026 十二月 13, 10:31
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797146378_50034_big.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+白通社明斯克12月13日电 白通社报道，国家标准委员会第一副主席亚历山大·布拉克在明斯克高科技园“联盟增材制造技术日”全体会议上向与会者表示，超前标准化将成为增材制造技术发展的支撑。
+
+增材制造技术在能源、机械制造、建筑、卫生、教育等领域积极发展。亚历山大·布拉克强调：“因此我们需要利用许多行业正在实践的超前标准化效应。令人欣慰的是，相关规划文件已纳入增材制造技术领域标准的制定。其中四项将于明年完成，另有六项将在2027至2029年制定。这个数量是否足够，值得讨论。规划是开放性文件，可以补充。”
+
+同时他指出，发展增材制造技术领域也应从保护联盟国家市场免受不合格产品影响的角度来看待。亚历山大·布拉克说：“标准化效应在这里同样有需求。”
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/photo_2026-12-12_07-41-16-3_result.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+在白俄罗斯，增材制造领域标准制定由“增材制造”技术委员会协调。今年，白俄罗斯国家标准化与计量研究院、增材制造中心和“白俄罗斯水泥公司”控股公司管理公司负责制定八项国家标准。
+
+亚历山大·布拉克呼吁：“希望这一进程的参与者增多。发展该领域需要材料、设备生产技术、测试和测量方法及后续认证的技术要求，因为必须保障所有流程的安全和可靠。”
+
+目前已与俄罗斯联邦伙伴积累了良好合作实践，俄方标准库有60多份文件。顺便说一句，白俄罗斯专家与技术委员会同事密切合作。
+
+国际实践提供58项标准，13项在制定中。它们涵盖增材制造从数字模型和原料准备到成品质量控制和人员安全的各个阶段和组成部分。相关工作由国际标准化组织“增材制造”技术委员会开展，该委员会由世界40个国家组成。白俄罗斯目前尚不是该技术委员会成员。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/photo_2026-12-12_07-41-16-2_result.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+国家标准委员会第一副主席建议：“我们需要着手这一问题，以有效落实国际实践。最现代的要求正是在这一平台形成。”
+
+“特韦尔”股份公司总裁娜塔莉亚·尼基佩洛娃在谈到结合白俄罗斯工业特点制定增材制造发展战略时强调，建立国家标准、测试方法以及专门认证中心以确认个别产品和技术安全与质量十分迫切。
+
+订阅我们：
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 13: X"></div><p align="center"><em>Image 13: X</em></p>
+
+所有新闻
+
+面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+热门新闻
+
+* 1 * 2 * 3
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 21: BelTA"></div><p align="center"><em>Image 21: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 22: RSS"></div><p align="center"><em>Image 22: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+
+> 原文出處：[国家标准委员会：超前标准化将保障增材制造技术安全发展](https://chn.belta.by/society/view/-50034-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2805,6 +3239,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -2890,6 +3326,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -2917,6 +3355,12 @@ Sunday, 13 December 2026
 接受
 
 拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 > 原文出處：[涅斯维日、维也纳、圣彼得堡和伊斯坦布尔的执业经历：萨洛梅娅·鲁谢茨卡娅的病人都是谁？](https://chn.belta.by/society/view/-50033-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -3020,6 +3464,8 @@ _莫吉廖夫州贝霍夫区近年来成为对投资者和年轻专家有吸引�
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 7: X"></div><p align="center"><em>Image 7: X</em></p>
+
 > 原文出處：[从养殖虹鳟鱼到自主发电：切尔诺贝利核事故40年后贝霍夫区如何发展](https://chn.belta.by/society/view/40-50032-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -3031,6 +3477,8 @@ _莫吉廖夫州贝霍夫区近年来成为对投资者和年轻专家有吸引�
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 7: Flag"></div><p align="center"><em>Image 7: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 8: BelTA"></div><p align="center"><em>Image 8: BelTA</em></p>
 
 菜单
 
@@ -3122,6 +3570,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 11: X"></div><p align="center"><em>Image 11: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -3150,7 +3600,297 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 19: BelTA"></div><p align="center"><em>Image 19: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 20: RSS"></div><p align="center"><em>Image 20: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
 > 原文出處：[门票瞬间售罄：现代戏剧的魅力何在？](https://chn.belta.by/society/view/-50031-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 白俄罗斯冰球队员在第一频道杯负于俄罗斯队
+
+*2026-12-13 08:52*
+
+Sunday, 13 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 20: Flag"></div><p align="center"><em>Image 20: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 21: BelTA"></div><p align="center"><em>Image 21: BelTA</em></p>
+
+菜单
+
+显示更多
+
+08:52 白俄罗斯冰球队员在第一频道杯负于俄罗斯队 社会/体育
+
+12.12.26
+
+12.12.26 22:00 白俄罗斯选手尼古拉耶娃成为跳棋世界杯总冠军 社会/体育
+
+12.12.26 21:14 他们又点燃了民族主义瘟疫的又一场大火：历史学家谈苏联解体过程 社会/体育
+
+12.12.26 20:41 卢卡申科就塞尔维亚军工厂爆炸遇难者表示哀悼 总统
+
+12.12.26 19:26 白俄罗斯与俄罗斯主管部门讨论保护联盟国家市场免受劣质产品侵害 社会/体育
+
+12.12.26 18:05 从互供贸易走向联合生产和技术交流：专家谈白俄罗斯与印度关系 社会/体育
+
+12.12.26 17:17 劳动部介绍如何凭电子病假条办理孕产补助 社会/体育
+
+12.12.26 16:42 不是混乱的，而是被强力操控的过程：历史学家谈苏联解体 社会/体育
+
+12.12.26 15:28 白俄罗斯新年旅游列车季启动 社会/体育
+
+12.12.26 12:32 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项 社会/体育
+
+12.12.26 11:28 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌 社会/体育
+
+12.12.26 10:22 卢卡申科祝贺加迪・艾森科特被批准为以色列总理 总统
+
+12.12.26 10:19 白俄罗斯批准电子孕产假病假条使用程序 社会/体育
+
+12.12.26 09:46 卢卡申科：白俄罗斯高度重视巩固与肯尼亚的关系 总统
+
+12.12.26 09:20 卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年 总统
+
+12.12.26 09:00 卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展 总统
+
+11.12.26
+
+11.12.26 22:00 卢卡申科签署 2027 年主要预算税收文件 总统
+
+11.12.26 21:42 国防部长说明白俄罗斯特种作战部队改组为空降突击部队的原因 社会/体育
+
+11.12.26 21:21 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换 社会/体育
+
+11.12.26 21:04 卢卡申科批准与俄罗斯关于两国军队后勤和医疗保障的协定草案 总统
+
+11.12.26 20:44 白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作 科技/经济
+
+11.12.26 20:27 卢卡申科签署批准与朝鲜、俄罗斯、独联体和乌兹别克斯坦国际条约的法律 总统
+
+11.12.26 19:58 卢卡申科批准两项独联体国际条约草案 总统
+
+11.12.26 19:35 斯克州 28 名妇女被授予母亲勋章 总统
+
+11.12.26 19:20 联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作 科技/经济
+
+11.12.26 18:37 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 总统
+
+11.12.26 18:25 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器 总统
+
+11.12.26 18:00 东方学家谈伊朗冲突中应顾及哪个“灰衣主教” 社会/体育
+
+11.12.26 17:49 美国想要和平吗？卢卡申科对此表示怀疑，但肯定了特朗普 总统
+
+11.12.26 17:42 我们的政策是同所有人对话：卢卡申科谈白俄罗斯与立陶宛外交部代表接触 总统
+
+2026 十二月 13, 08:52
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797141343_50030_big.jpg?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
+白通社明斯克12月13日电 白通社记者报道，白俄罗斯国家冰球队在莫斯科“第一频道杯”国际赛事中失去夺冠机会。
+
+赛事第二场比赛中，谢尔盖·布雷林执教的球队对阵“俄罗斯25”队。东道主在首节中段首开纪录，五分钟后白俄罗斯队由弗拉基米尔·阿利斯特罗夫扳平。第二节罗曼·戈尔布诺夫为我国队反超比分，但在剩余半小时比赛时间内俄罗斯队连入四球。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH6647_result.jpg?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+
+比赛结果为白俄罗斯队2比5失利。前一天我国队加时赛战胜哈萨克斯坦队（3比2）。白俄罗斯冰球队员已失去第一频道杯夺冠机会，奖杯归属将于12月13日在俄罗斯队与哈萨克斯坦队比赛中确定。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH6357_result.jpg?w=1200&ssl=1&quality=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH6277_result.jpg?w=1200&ssl=1&quality=75" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH6298_result.jpg?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH6312_result.jpg?w=1200&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH6622_result.jpg?w=1200&ssl=1&quality=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH6652_result.jpg?w=1200&ssl=1&quality=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH6737_result.jpg?w=1200&ssl=1&quality=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH6798_result.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH7016_result.jpg?w=1200&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH7053_result.jpg?w=1200&ssl=1&quality=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH6997_result.jpg?w=1200&ssl=1&quality=75" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH7139_result.jpg?w=1200&ssl=1&quality=75" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH7176_result.jpg?w=1200&ssl=1&quality=75" alt="Image 36"></div><p align="center"><em>Image 36</em></p>
+
+订阅我们：
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 37: X"></div><p align="center"><em>Image 37: X</em></p>
+
+所有新闻
+
+面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+热门新闻
+
+* 1 * 2 * 3
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 45: BelTA"></div><p align="center"><em>Image 45: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 46: RSS"></div><p align="center"><em>Image 46: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 47"></div><p align="center"><em>Image 47</em></p>
+
+> 原文出處：[白俄罗斯冰球队员在第一频道杯负于俄罗斯队](https://chn.belta.by/society/view/-50030-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 白俄罗斯选手尼古拉耶娃成为跳棋世界杯总冠军
+
+*2026-12-12 22:00*
+
+Saturday, 12 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
+
+菜单
+
+显示更多
+
+22:00 白俄罗斯选手尼古拉耶娃成为跳棋世界杯总冠军 社会/体育
+
+18:05 从互供贸易走向联合生产和技术交流：专家谈白俄罗斯与印度关系 社会/体育
+
+17:17 劳动部介绍如何凭电子病假条办理孕产补助 社会/体育
+
+16:42 不是混乱的，而是被强力操控的过程：历史学家谈苏联解体 社会/体育
+
+15:28 白俄罗斯新年旅游列车季启动 社会/体育
+
+12:32 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项 社会/体育
+
+11:28 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌 社会/体育
+
+10:22 卢卡申科祝贺加迪・艾森科特被批准为以色列总理 总统
+
+10:19 白俄罗斯批准电子孕产假病假条使用程序 社会/体育
+
+09:46 卢卡申科：白俄罗斯高度重视巩固与肯尼亚的关系 总统
+
+09:20 卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年 总统
+
+09:00 卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展 总统
+
+11.12.26
+
+11.12.26 22:00 卢卡申科签署 2027 年主要预算税收文件 总统
+
+11.12.26 21:42 国防部长说明白俄罗斯特种作战部队改组为空降突击部队的原因 社会/体育
+
+11.12.26 21:21 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换 社会/体育
+
+11.12.26 21:04 卢卡申科批准与俄罗斯关于两国军队后勤和医疗保障的协定草案 总统
+
+11.12.26 20:44 白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作 科技/经济
+
+11.12.26 20:27 卢卡申科签署批准与朝鲜、俄罗斯、独联体和乌兹别克斯坦国际条约的法律 总统
+
+11.12.26 19:58 卢卡申科批准两项独联体国际条约草案 总统
+
+11.12.26 19:35 斯克州 28 名妇女被授予母亲勋章 总统
+
+11.12.26 19:20 联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作 科技/经济
+
+11.12.26 18:37 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 总统
+
+11.12.26 18:25 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器 总统
+
+11.12.26 18:00 东方学家谈伊朗冲突中应顾及哪个“灰衣主教” 社会/体育
+
+11.12.26 17:49 美国想要和平吗？卢卡申科对此表示怀疑，但肯定了特朗普 总统
+
+11.12.26 17:42 我们的政策是同所有人对话：卢卡申科谈白俄罗斯与立陶宛外交部代表接触 总统
+
+11.12.26 17:32 戴牙套前需要拔智齿吗？正畸医生解释 社会/体育
+
+11.12.26 17:01 卢卡申科总统支持国家银行外汇监管提议 科技/经济
+
+11.12.26 17:00 卢卡申科：明斯克外科、移植和血液学科学实用中心的成就闻名世界 总统
+
+11.12.26 16:44 卢卡申科披露未来出访计划：非洲、印度等国在列 总统
+
+2026 十二月 12, 22:00
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797107666_50026_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 12 日电 白通社从体育部新闻处报道。白俄罗斯选手维多利亚・尼古拉耶娃在圣彼得堡举行的跳棋世界杯总决赛上夺得三枚个人金牌。
+
+参加本次比赛的是 2026 年世界杯各分站赛的优胜棋手，分站赛分别在土耳其、乌兹别克斯坦和越南举行。白俄罗斯队有七名运动员参加总决赛，其中维多利亚・尼古拉耶娃在女子组的全部项目（慢棋、快棋、超快棋）中均夺冠。
+
+白俄罗斯选手在圣彼得堡世界杯总决赛上共获八枚奖牌（4 金 2 银 2 铜）。阿尔乔姆・季霍诺夫夺得超快棋金牌、慢棋银牌，叶夫根尼娅・什韦德获得两枚铜牌（慢棋、快棋）和一枚银牌（超快棋）。
+
+订阅我们：
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
+所有新闻
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+热门新闻
+
+* 1 * 2 * 3
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+> 原文出處：[白俄罗斯选手尼古拉耶娃成为跳棋世界杯总冠军](https://chn.belta.by/society/view/-50026-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3161,6 +3901,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 10: Flag"></div><p align="center"><em>Image 10: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 11: BelTA"></div><p align="center"><em>Image 11: BelTA</em></p>
 
 菜单
 
@@ -3258,6 +4000,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 17: X"></div><p align="center"><em>Image 17: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -3286,6 +4030,12 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 25: BelTA"></div><p align="center"><em>Image 25: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 26: RSS"></div><p align="center"><em>Image 26: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
+
 > 原文出處：[面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项](https://chn.belta.by/society/view/2030-50020-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -3297,6 +4047,8 @@ Sunday, 13 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -3382,6 +4134,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -3410,6 +4164,12 @@ Sunday, 13 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[劳动部介绍如何凭电子病假条办理孕产补助](https://chn.belta.by/society/view/-50025-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -3421,6 +4181,8 @@ Sunday, 13 December 2026
 Friday, 11 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -3504,6 +4266,8 @@ Friday, 11 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 [ ](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")["运输机械控股"向白俄罗斯发送今年最后一批地铁车厢](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796895515_49940_medium.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
@@ -3536,6 +4300,12 @@ Friday, 11 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[卢卡申科总统支持国家银行外汇监管提议](https://chn.belta.by/economics/view/-49997-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -3547,6 +4317,8 @@ Friday, 11 December 2026
 Sunday, 13 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 7: Flag"></div><p align="center"><em>Image 7: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 8: BelTA"></div><p align="center"><em>Image 8: BelTA</em></p>
 
 菜单
 
@@ -3632,6 +4404,8 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 11: X"></div><p align="center"><em>Image 11: X</em></p>
+
 所有新闻
 
 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
@@ -3659,6 +4433,12 @@ Sunday, 13 December 2026
 接受
 
 拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 19: BelTA"></div><p align="center"><em>Image 19: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 20: RSS"></div><p align="center"><em>Image 20: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 > 原文出處：[卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限](https://chn.belta.by/president/view/-49964-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -3700,7 +4480,437 @@ Sunday, 13 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 6: X"></div><p align="center"><em>Image 6: X</em></p>
+
 > 原文出處：[图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础](https://chn.belta.by/society/view/-49978-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中白工业园开发公司注册资本将增加5500万美元
+
+*2026-12-11 16:00*
+
+Friday, 11 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 8: Flag"></div><p align="center"><em>Image 8: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 9: BelTA"></div><p align="center"><em>Image 9: BelTA</em></p>
+
+菜单
+
+显示更多
+
+16:00 中白工业园开发公司注册资本将增加5500万美元 科技/经济
+
+15:52 卢卡申科给民众的理财建议：千万别把钱藏起来 总统
+
+15:38 卢卡申科评“马克龙-伯纳姆密谈”文本新意：“问题在于本质，其中有何新鲜内容？” 总统
+
+15:24 卢卡申科谈粮食过境白俄罗斯的可能性：“只要不损害俄罗斯利益，我们会做” 总统
+
+15:16 卢卡申科谈白俄罗斯与立陶宛外交接触：“我们的政策是与所有人对话” 总统
+
+15:14 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制 总统
+
+15:07 卢卡申科谈对南方国家休假的看法：“我是冬天的人” 总统
+
+15:00 政治学家格沃尔吉扬解析中东动荡策源地：南高加索局势“极度紧张” 社会/体育
+
+15:00 卢卡申科称关于其海外藏匿个人资产的报道“纯属胡扯”总统
+
+14:42 独联体政府首脑理事会批准约二十份文件一揽子方案 社会/体育
+
+14:26 独联体成员国决定：2027年举办“法律教育年” 社会/体育
+
+14:24 卢卡申科谈白俄罗斯与亚非国家合作“支点”正在形成 总统
+
+14:19 雷任科夫：白俄总统访印筹备工作推进中，双方正探寻合作新思路 政治
+
+14:08 白俄安全专家：波兰与波罗的海国家军事准备“须极其严肃对待” 社会/体育
+
+14:03 卢卡申科预测：2026年白俄罗斯GDP将实现可观增长 总统
+
+14:00 战斗、逃跑还是僵住？心理学家解释人在压力情境下为何表现不同 社会/体育
+
+13:58 独联体决定：“共同体”电影节由各成员国轮流承办 社会/体育
+
+13:55 卢卡申科总结大型外访成果：“此行收获百倍于投入” 总统
+
+13:52 图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础 社会/体育
+
+13:33 “强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色 社会/体育
+
+13:15 四届全白俄罗斯人民大会代表：总统、政府和人民共同锤炼出白俄罗斯发展体系 社会/体育
+
+13:00 谢尔盖延科：白俄罗斯对古巴的支持“始终如一、从未改变” 政治
+
+12:31 在线调查：白俄罗斯人认为第七届全白俄罗斯人民大会第三次会议主要议题应是什么 社会/体育
+
+12:28 独联体政府首脑理事会会议在莫斯科举行：共商经济协作、旅游发展与电影合作 社会/体育
+
+12:01 独联体各国总理参观俄电影拍摄场地：从马雅可夫斯基的莫斯科到奇幻的阿尔卡纳尔 社会/体育
+
+11:45 卢卡申科听取防长赫列宁汇报：聚焦安全形势与军人培训 总统
+
+11:23 卢卡申科：白俄罗斯与非洲国家合作“诚实而公开” 总统
+
+11:22 白俄罗斯拟增加中白工业园“巨石”开发公司法定基金 总统
+
+11:21 卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限 总统
+
+11:20 卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备 总统
+
+2026 十二月 11, 16:00
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796991076_49988_big.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+白通社明斯克12月11日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在对外经济活动现实问题会议上支持增加中白“巨石”工业园开发公司注册资本的建议。第一副总理尼古拉·斯诺普科夫在会后向记者通报了这一消息。
+
+尼古拉·斯诺普科夫解释说：“总统支持增加注册资本。三年内总计将在现有1.95亿美元基础上增加5500万美元。按对等原则，大约一比二。也就是说，我们向注册资本投入一美元，中国股东投入两美元。”
+
+谈到这一必要性的原因时，他指出，“巨石”工业园正按计划、按进度和此前批准的参数发展。他说：“第一阶段815公顷已开发80%。也就是说，我们已建成投资者所需的主要基础设施并填充了入驻企业。今天我们开始第二阶段，即额外400公顷，我们必须继续建设基础设施：道路、电信、雨水排水、电力等等，即投资者前来建厂开工所需的一切。为继续这一计划中的基础设施建设，我们需要增加注册资本。”
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_3122-kopija_result-1-2.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_3723_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+订阅我们：
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 13: X"></div><p align="center"><em>Image 13: X</em></p>
+
+[ ](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")["运输机械控股"向白俄罗斯发送今年最后一批地铁车厢](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796895515_49940_medium.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+[ ](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")["BKM控股"向阿尔泰边疆区提议供应新有轨电车](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796893004_49939_medium.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+所有新闻
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+在线调查：白俄罗斯人认为第七届全白俄罗斯人民大会第三次会议主要议题应是什么
+
+热门新闻
+
+* 1 * 2 * 3
+
+莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感
+
+“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪
+
+专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 21: BelTA"></div><p align="center"><em>Image 21: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 22: RSS"></div><p align="center"><em>Image 22: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+
+> 原文出處：[中白工业园开发公司注册资本将增加5500万美元](https://chn.belta.by/economics/view/5500-49988-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 欧亚经济联盟各国总理采取措施打击不诚信市场参与者
+
+*2026-12-11 10:14*
+
+Friday, 11 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 8: Flag"></div><p align="center"><em>Image 8: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 9: BelTA"></div><p align="center"><em>Image 9: BelTA</em></p>
+
+菜单
+
+显示更多
+
+10:17 普京：卢卡申科为乌克兰危机调解进程作出重要贡献 社会/体育
+
+10:14 欧亚经济联盟各国总理采取措施打击不诚信市场参与者 科技/经济
+
+10:03 图尔钦将参加在莫斯科举行的独联体政府首脑理事会会议 社会/体育
+
+09:23 图尔钦：白俄罗斯致力于深化欧亚一体化方针 科技/经济
+
+09:00 图尔钦：欧亚经济联盟消除壁垒问题依然紧迫 科技/经济
+
+10.12.26
+
+10.12.26 22:00 白俄罗斯通用商品交易所介绍 11 月出口供货价格变化 科技/经济
+
+10.12.26 21:26 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 社会/体育
+
+10.12.26 20:35 特朗普为何重视防止大规模战争？专家解读美国总统动机 社会/体育
+
+10.12.26 19:55 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 社会/体育
+
+[10.12.26 19:00 从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点 总统](https://chn.belta.by/president/view/-49951-2026/ "
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")
+
+10.12.26 18:09 白俄罗斯与俄罗斯就乌克兰问题举行磋商 政治
+
+10.12.26 17:56 白俄罗斯与柬埔寨举行两部间政治磋商 计划 政治
+
+10.12.26 17:31 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 政治
+
+10.12.26 16:32 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 社会/体育
+
+10.12.26 16:10 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 社会/体育
+
+10.12.26 15:53 白俄罗斯大使向巴拿马总统递交国书 政治
+
+10.12.26 15:17 白俄罗斯跻身全球大学前教育三强 社会/体育
+
+10.12.26 14:53 图尔钦赴俄罗斯工作访问 社会/体育
+
+10.12.26 13:17 明斯克结合企业界讨论残疾人权利公约执行情况 社会/体育
+
+[10.12.26 12:58 "运输机械控股"向白俄罗斯发送今年最后一批地铁车厢 科技/经济](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")
+
+[10.12.26 12:39 "BKM控股"向阿尔泰边疆区提议供应新有轨电车 科技/经济](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")
+
+10.12.26 12:15 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 社会/体育
+
+10.12.26 11:51 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 社会/体育
+
+10.12.26 11:36 古城氛围、波列舒克雕像：到访平斯克的几大理由 社会/体育
+
+10.12.26 11:12 共同文化遗产：平斯克犹太遗产的价值何在 社会/体育
+
+10.12.26 10:53 白俄罗斯批准2027年统计工作计划 社会/体育
+
+10.12.26 10:13 经济部副部长：白俄罗斯人非食品类商品支出增加 科技/经济
+
+10.12.26 09:48 2026年白俄罗斯产汽车销量增长近两倍 科技/经济
+
+10.12.26 09:30 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 总统
+
+[10.12.26 09:15 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感 社会/体育](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
+
+2026 十二月 11, 10:14
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796973322_49959_big.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+白通社莫斯科12月11日电 白通社记者报道，欧亚经济联盟各国总理通过一揽子文件，旨在打击不诚信市场参与者活动，保护欧亚经济联盟统一市场免受不安全产品侵害。这一决定在12月10日于莫斯科举行的欧亚政府间理事会会议上作出，白俄罗斯总理亚历山大·图尔钦参加。
+
+据欧亚经济委员会解释，该一揽子文件包括一套专门措施，含12项系统性措施和25项活动，以及关于暂停、终止和恢复合格评定文件效力的统一程序。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/PIV_8711_result.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+欧亚经济委员会解释说：“落实这套措施旨在解决两项战略任务。第一，清除联盟市场上的不安全产品；第二，保护诚信生产商和进口商免受使用不当合格评定文件的公司不正当竞争。这套措施的工作计划持续到2028年底，分为三个板块。紧急板块必须不迟于2027年中期完成，规定启动国家监督和认证机关互动的统一算法，严格认证机构和实验室纳入联盟统一登记册的要求，以及快速交流已发现的违规和不安全产品信息。”
+
+落实这套措施的首要且最受欢迎的实际工具将是已批准的合格评定文件暂停和恢复效力程序，该程序自2027年1月1日起生效。文件为欧亚“五国”所有国家引入统一的违规应对机制：从暂停不当证书和测试报告效力，到对出具它们的机构和实验室采取措施。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/PIV_8454_result.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+决定生效后30个日历日内，成员国将交换官方联络渠道以便快速工作。
+
+欧亚经济委员会将每半年向欧亚政府间理事会报告这套措施执行进展，必要时提出调整建议，结合实际应用情况，快速应对联盟市场参与者新出现的不诚信行为。
+
+订阅我们：
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 13: X"></div><p align="center"><em>Image 13: X</em></p>
+
+[ ](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")["运输机械控股"向白俄罗斯发送今年最后一批地铁车厢](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796895515_49940_medium.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+[ ](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")["BKM控股"向阿尔泰边疆区提议供应新有轨电车](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796893004_49939_medium.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+所有新闻
+
+[ ](https://chn.belta.by/president/view/-49951-2026/ "
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796917476_49951_small.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+")[从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点](https://chn.belta.by/president/view/-49951-2026/ "
+
+图尔钦将参加在莫斯科举行的独联体政府首脑理事会会议
+
+回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件
+
+热门新闻
+
+* 1 * 2 * 3
+
+国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场
+
+“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义
+
+俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决
+
+白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
+
+国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话
+
+“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪
+
+专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年
+
+["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 21: BelTA"></div><p align="center"><em>Image 21: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 22: RSS"></div><p align="center"><em>Image 22: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+
+> 原文出處：[欧亚经济联盟各国总理采取措施打击不诚信市场参与者](https://chn.belta.by/economics/view/-49959-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 白俄罗斯批准电子孕产假病假条使用程序
+
+*2026-12-12 10:19*
+
+Saturday, 12 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
+
+菜单
+
+显示更多
+
+10:19 白俄罗斯批准电子孕产假病假条使用程序 社会/体育
+
+09:46 卢卡申科：白俄罗斯高度重视巩固与肯尼亚的关系 总统
+
+09:20 卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年 总统
+
+09:00 卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展 总统
+
+11.12.26
+
+11.12.26 22:00 卢卡申科签署 2027 年主要预算税收文件 总统
+
+11.12.26 21:42 国防部长说明白俄罗斯特种作战部队改组为空降突击部队的原因 社会/体育
+
+11.12.26 21:21 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换 社会/体育
+
+11.12.26 21:04 卢卡申科批准与俄罗斯关于两国军队后勤和医疗保障的协定草案 总统
+
+11.12.26 20:44 白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作 科技/经济
+
+11.12.26 20:27 卢卡申科签署批准与朝鲜、俄罗斯、独联体和乌兹别克斯坦国际条约的法律 总统
+
+11.12.26 19:58 卢卡申科批准两项独联体国际条约草案 总统
+
+11.12.26 19:35 斯克州 28 名妇女被授予母亲勋章 总统
+
+11.12.26 19:20 联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作 科技/经济
+
+11.12.26 18:37 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 总统
+
+11.12.26 18:25 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器 总统
+
+11.12.26 18:00 东方学家谈伊朗冲突中应顾及哪个“灰衣主教” 社会/体育
+
+11.12.26 17:49 美国想要和平吗？卢卡申科对此表示怀疑，但肯定了特朗普 总统
+
+11.12.26 17:42 我们的政策是同所有人对话：卢卡申科谈白俄罗斯与立陶宛外交部代表接触 总统
+
+11.12.26 17:32 戴牙套前需要拔智齿吗？正畸医生解释 社会/体育
+
+11.12.26 17:01 卢卡申科总统支持国家银行外汇监管提议 科技/经济
+
+11.12.26 17:00 卢卡申科：明斯克外科、移植和血液学科学实用中心的成就闻名世界 总统
+
+11.12.26 16:44 卢卡申科披露未来出访计划：非洲、印度等国在列 总统
+
+11.12.26 16:38 卢卡申科谈是否满意“明斯克迪纳摩”本赛季表现 总统
+
+11.12.26 16:31 国家安全专家：欧洲无意开展和平对话，手中另备“替代方案” 社会/体育
+
+11.12.26 16:00 中白工业园开发公司注册资本将增加5500万美元 科技/经济
+
+11.12.26 15:52 卢卡申科给民众的理财建议：千万别把钱藏起来 总统
+
+11.12.26 15:38 卢卡申科评“马克龙-伯纳姆密谈”文本新意：“问题在于本质，其中有何新鲜内容？” 总统
+
+11.12.26 15:24 卢卡申科谈粮食过境白俄罗斯的可能性：“只要不损害俄罗斯利益，我们会做” 总统
+
+11.12.26 15:14 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制 总统
+
+11.12.26 15:07 卢卡申科谈对南方国家休假的看法：“我是冬天的人” 总统
+
+2026 十二月 12, 10:19
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797059999_50018_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 12 日电 白通社从政府新闻处报道。白俄罗斯批准了电子孕产假病假条的使用程序。总理亚历山大・图尔钦签署了相应决议。
+
+该文件对 2013 年 6 月 28 日政府第 569 号决议批准的《临时丧失劳动能力补助金和孕产补助金发放办法条例》作出修订。
+
+接入电子数据交换的医疗卫生机构，在出具纸质病假条的同时，还将办理电子病假条。雇主将通过居民社会保护基金门户网站的 “缴费人个人账户” 收到电子病假条，还可在该账户查询居民社会保护基金计算的日平均工资，用于核算补助金。传送的电子文件即成为用于支付的完整有效凭证。
+
+该决议自 2027 年 1 月 1 日起生效。
+
+订阅我们：
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
+所有新闻
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+热门新闻
+
+* 1 * 2 * 3
+
+莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+> 原文出處：[白俄罗斯批准电子孕产假病假条使用程序](https://chn.belta.by/society/view/-50018-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3711,6 +4921,8 @@ Sunday, 13 December 2026
 Friday, 11 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 10: Flag"></div><p align="center"><em>Image 10: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 11: BelTA"></div><p align="center"><em>Image 11: BelTA</em></p>
 
 菜单
 
@@ -3812,6 +5024,8 @@ Friday, 11 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 17: X"></div><p align="center"><em>Image 17: X</em></p>
+
 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器
 
 所有新闻
@@ -3842,6 +5056,12 @@ Friday, 11 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 24: BelTA"></div><p align="center"><em>Image 24: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 25: RSS"></div><p align="center"><em>Image 25: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
 > 原文出處：[卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制](https://chn.belta.by/president/view/-49989-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -3853,6 +5073,8 @@ Friday, 11 December 2026
 Saturday, 12 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -3936,6 +5158,8 @@ Saturday, 12 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
@@ -3962,6 +5186,12 @@ Saturday, 12 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[卢卡申科祝贺加迪・艾森科特被批准为以色列总理](https://chn.belta.by/president/view/-50019-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -3973,6 +5203,8 @@ Saturday, 12 December 2026
 Saturday, 12 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -4056,6 +5288,8 @@ Saturday, 12 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
@@ -4084,7 +5318,143 @@ Saturday, 12 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
 > 原文出處：[捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换](https://chn.belta.by/society/view/-50011-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+*2026-12-12 11:28*
+
+Sunday, 13 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
+
+菜单
+
+显示更多
+
+15:00 莫吉廖夫话剧院院长：年接待观众逾6.5万，文化旅游成新增长点 社会/体育
+
+14:31 白俄罗斯女网球选手夺得埃及国际网联双打冠军 社会/体育
+
+14:01 “林间湖泊”疗养院更新医疗基础并开设皮肤病治疗 社会/体育
+
+13:33 伊利亚·普罗塔斯进球并当选“华盛顿”获胜比赛第二明星 社会/体育
+
+13:02 紧急情况部工作人员帮助被困雪路司机 社会/体育
+
+12:30 白俄罗斯组合未进入乌法俄罗斯冬季两项杯单混合接力前十 社会/体育
+
+12:01 巴拉诺维奇将开展弹道鉴定，布列斯特将开展视频技术鉴定 社会/体育
+
+11:26 白俄罗斯诗人波格丹诺维奇诗歌朗诵会在莫斯科举行，公民与爱情主题交相辉映 社会/体育
+
+11:00 白俄罗斯新年旅游列车季启动 社会/体育
+
+10:31 国家标准委员会：超前标准化将保障增材制造技术安全发展 社会/体育
+
+10:14 涅斯维日、维也纳、圣彼得堡和伊斯坦布尔的执业经历：萨洛梅娅·鲁谢茨卡娅的病人都是谁？社会/体育
+
+09:48 从养殖虹鳟鱼到自主发电：切尔诺贝利核事故40年后贝霍夫区如何发展 社会/体育
+
+09:32 门票瞬间售罄：现代戏剧的魅力何在？ 社会/体育
+
+08:52 白俄罗斯冰球队员在第一频道杯负于俄罗斯队 社会/体育
+
+12.12.26
+
+12.12.26 22:00 白俄罗斯选手尼古拉耶娃成为跳棋世界杯总冠军 社会/体育
+
+12.12.26 21:14 他们又点燃了民族主义瘟疫的又一场大火：历史学家谈苏联解体过程 社会/体育
+
+12.12.26 20:41 卢卡申科就塞尔维亚军工厂爆炸遇难者表示哀悼 总统
+
+12.12.26 19:26 白俄罗斯与俄罗斯主管部门讨论保护联盟国家市场免受劣质产品侵害 社会/体育
+
+12.12.26 18:05 从互供贸易走向联合生产和技术交流：专家谈白俄罗斯与印度关系 社会/体育
+
+12.12.26 17:17 劳动部介绍如何凭电子病假条办理孕产补助 社会/体育
+
+12.12.26 16:42 不是混乱的，而是被强力操控的过程：历史学家谈苏联解体 社会/体育
+
+12.12.26 15:28 白俄罗斯新年旅游列车季启动 社会/体育
+
+12.12.26 12:32 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项 社会/体育
+
+12.12.26 11:28 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌 社会/体育
+
+12.12.26 10:22 卢卡申科祝贺加迪・艾森科特被批准为以色列总理 总统
+
+12.12.26 10:19 白俄罗斯批准电子孕产假病假条使用程序 社会/体育
+
+12.12.26 09:46 卢卡申科：白俄罗斯高度重视巩固与肯尼亚的关系 总统
+
+12.12.26 09:20 卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年 总统
+
+12.12.26 09:00 卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展 总统
+
+11.12.26
+
+11.12.26 22:00 卢卡申科签署 2027 年主要预算税收文件 总统
+
+2026 十二月 12, 11:28
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797068541_50021_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 12 日电 白通社从体育部新闻处报道。在埃及沙姆沙伊赫举行的青少年和青年非洲公开杯上，九名白俄罗斯选手登上领奖台。
+
+来自 15 个国家的 125 名柔道运动员参加了 18 岁以下男女组比赛。阿莉西娅・扎尔斯卡娅（52 公斤以下）、索菲娅・亚尔蒙托维奇（70 公斤以下）和阿列克谢・布德克维奇（90 公斤以上）在各自级别夺冠。阿纳斯塔西娅・库里洛获得 70 公斤以上级银牌，斯韦特兰娜・苏斯洛（63 公斤以下）和伊万・布尔杜克维奇（66 公斤以下）获得铜牌。
+
+此外，扎尔斯卡娅在 21 岁以下青年女子组夺得金牌，苏斯洛和亚尔蒙托维奇获得铜牌。亚历山大・阿列伊尼科夫在 81 公斤以下级获得亚军，丹尼尔・诺维科夫（81 公斤以下）和达尼尔・卢卡舍维奇（100 公斤以上）登上第三名领奖台。21 岁以下比赛共有来自 18 个国家的 134 人参加。
+
+12 月 12 日和 13 日，成年运动员将在埃及非洲杯上登场。
+
+订阅我们：
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
+所有新闻
+
+面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+
+热门新闻
+
+* 1 * 2 * 3
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+> 原文出處：[白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌](https://chn.belta.by/society/view/12-50021-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4095,6 +5465,8 @@ Saturday, 12 December 2026
 Friday, 11 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 7: Flag"></div><p align="center"><em>Image 7: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 8: BelTA"></div><p align="center"><em>Image 8: BelTA</em></p>
 
 菜单
 
@@ -4180,6 +5552,8 @@ Friday, 11 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 11: X"></div><p align="center"><em>Image 11: X</em></p>
+
 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器
 
 所有新闻
@@ -4209,6 +5583,12 @@ Friday, 11 December 2026
 接受
 
 拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: BelTA"></div><p align="center"><em>Image 18: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 19: RSS"></div><p align="center"><em>Image 19: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 > 原文出處：[卢卡申科总结大型外访成果：“此行收获百倍于投入”](https://chn.belta.by/president/view/-49979-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -4308,6 +5688,8 @@ _在复杂转折的时代，国家命运在很大程度上取决于其领导人�
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 4: X"></div><p align="center"><em>Image 4: X</em></p>
+
 > 原文出處：[“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色](https://chn.belta.by/society/view/-49966-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -4319,6 +5701,8 @@ _在复杂转折的时代，国家命运在很大程度上取决于其领导人�
 Friday, 11 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 7: Flag"></div><p align="center"><em>Image 7: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 8: BelTA"></div><p align="center"><em>Image 8: BelTA</em></p>
 
 菜单
 
@@ -4404,6 +5788,8 @@ Friday, 11 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 11: X"></div><p align="center"><em>Image 11: X</em></p>
+
 所有新闻
 
 卢卡申科预测2026年白俄罗斯国内生产总值将可观增长
@@ -4434,6 +5820,12 @@ Friday, 11 December 2026
 
 拒绝
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 19: BelTA"></div><p align="center"><em>Image 19: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 20: RSS"></div><p align="center"><em>Image 20: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
 > 原文出處：[卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备](https://chn.belta.by/president/view/-49963-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -4445,6 +5837,8 @@ Friday, 11 December 2026
 Friday, 11 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75" alt="Image 7: BelTA"></div><p align="center"><em>Image 7: BelTA</em></p>
 
 菜单
 
@@ -4520,6 +5914,8 @@ Friday, 11 December 2026
 
 订阅我们：
 
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
+
 所有新闻
 
 卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
@@ -4549,5 +5945,11 @@ Friday, 11 December 2026
 接受
 
 拒绝
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75" alt="Image 17: BelTA"></div><p align="center"><em>Image 17: BelTA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 > 原文出處：[白俄罗斯拟增加中白工业园“巨石”开发公司法定基金](https://chn.belta.by/president/view/-49969-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準

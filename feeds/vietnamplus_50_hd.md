@@ -1,3 +1,21 @@
+### 越共中央总书记、国家主席苏林会见美国企业及跨国集团代表
+
+*2026-12-13 23:56｜更新：2026-12-14 00:01｜Vietnam+ (VietnamPlus)*
+
+当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkKEDl7Pox3xbIitD-jRrr5kLBmpfAYRORKaxY47a5LalARrDw2HTiIkqhkEvsqcsodj1K-Dqff6pzUSlIjO3HSd8hBwrEEjCRStMmseGnpTZChaIZv0AeaVJoAZAIj8DoVt5ODOZnp0PQAT-G2zd3B4%2Fvnanet_potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-8507846.jpg.avif&q=75" alt="越南前外交部副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南前外交部副部长、前驻美国大使范光荣。图自越通社</em></p>
+
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
+
+標籤：CFM国际公司总裁、首席执行官、越共中央总书记、国家主席苏林、美国迈阿密市、美国莫德纳、波音公司、CPTPP、NQ 59、HNNG 33_2
+
+> 原文出處：[越共中央总书记、国家主席苏林会见美国企业及跨国集团代表](https://zh.vietnamplus.vn/article-post272547.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 越共中央总书记、国家主席苏林会见美国企业集团代表
 
 *2026-12-13 23:43｜更新：2026-12-13 23:53｜Vietnam+ (VietnamPlus)*
@@ -32,19 +50,57 @@
 
 
 ---
-### 2026年越南国际防务展收官日：民众纷至沓来
+### 越南“芒巫”仪式——UNESCO急需保护的非物质文化遗产
 
-*2026-12-13 15:33｜Vietnam+ (VietnamPlus)*
+*2026-12-14 07:30｜Vietnam+ (VietnamPlus)*
 
-2026年12月13日，在河内嘉林机场举办的2026年越南国际防务展最后一天，记录了数千人前来参观、体验越南及国际现代武器装备的盛况。
+在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
 
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+岘港入选全球十大圣诞与新年理想旅游目的地
 
-標籤：越南国际防务展、嘉林机场、2026防务展、越南军事装备、Viettel集团、S-125-VT导弹、无人机
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
 
-> 原文出處：[2026年越南国际防务展收官日：民众纷至沓来](https://zh.vietnamplus.vn/article-post272536.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+標籤：芒巫、少数民族、传统文化、信仰活动
+
+> 原文出處：[越南“芒巫”仪式——UNESCO急需保护的非物质文化遗产](https://zh.vietnamplus.vn/article-post272311.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 18项被入选联合国教科文组织非物质文化遗产名录的越南遗产
+
+*2026-12-06 07:30｜Vietnam+ (VietnamPlus)*
+
+联合国教科文组织刚将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+標籤：联合国教科文组织、芒族芒巫仪式、急需保护的非物质文化遗产名录、非物质文化遗产、文化之光
+
+> 原文出處：[18项被入选联合国教科文组织非物质文化遗产名录的越南遗产](https://zh.vietnamplus.vn/article-post272020.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》
+
+*2026-12-04 06:00｜Vietnam+ (VietnamPlus)*
+
+本周，在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过决定，将越南芒族“芒巫仪式”列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-nang-nong-3.jpg.avif&q=75" alt="一周要闻：极端高温来袭 全国用电量连续刷新纪录"></div>
+
+一周要闻：极端高温来袭 全国用电量连续刷新纪录
+
+本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
+
+標籤：一周要闻
+
+> 原文出處：[一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》](https://zh.vietnamplus.vn/article-post272052.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -77,24 +133,6 @@
 標籤：越共中央总书记、国家主席苏林、美国大型集团、美国企业、越美、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 > 原文出處：[越美促进航空、物流、旅游领域合作](https://zh.vietnamplus.vn/article-post272548.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越共中央总书记、国家主席苏林会见美国企业及跨国集团代表
-
-*2026-12-13 23:56｜更新：2026-12-14 00:01｜Vietnam+ (VietnamPlus)*
-
-当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkKEDl7Pox3xbIitD-jRrr5kLBmpfAYRORKaxY47a5LalARrDw2HTiIkqhkEvsqcsodj1K-Dqff6pzUSlIjO3HSd8hBwrEEjCRStMmseGnpTZChaIZv0AeaVJoAZAIj8DoVt5ODOZnp0PQAT-G2zd3B4%2Fvnanet_potal-dai-su-pham-quang-vinh-chia-se-ve-cong-tac-doi-ngoai-nam-2025-8507846.jpg.avif&q=75" alt="越南前外交部副部长、前驻美国大使范光荣。图自越通社"></div><p align="center"><em>越南前外交部副部长、前驻美国大使范光荣。图自越通社</em></p>
-
-越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
-
-应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
-
-標籤：CFM国际公司总裁、首席执行官、越共中央总书记、国家主席苏林、美国迈阿密市、美国莫德纳、波音公司、CPTPP、NQ 59、HNNG 33_2
-
-> 原文出處：[越共中央总书记、国家主席苏林会见美国企业及跨国集团代表](https://zh.vietnamplus.vn/article-post272547.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -203,24 +241,6 @@
 標籤：越南人才战略、越共十四届四中全会、苏林、人才引进、人才重用、东盟前三、国家战略、HNTW 4
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年前11个月货物进出口总额增长 35.2%
-
-*2026-12-13 07:30｜Vietnam+ (VietnamPlus)*
-
-2026年前11个月，越南货物进出口总额达11371.7亿美元，同比增长35.2%；其中，出口同比增长31%，进口同比增长39.5%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-標籤：货物进出口、越南货物
-
-> 原文出處：[2026年前11个月货物进出口总额增长 35.2%](https://zh.vietnamplus.vn/article-post272195.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -642,6 +662,22 @@
 
 
 ---
+### 2026年越南国际防务展收官日：民众纷至沓来
+
+*2026-12-13 15:33｜Vietnam+ (VietnamPlus)*
+
+2026年12月13日，在河内嘉林机场举办的2026年越南国际防务展最后一天，记录了数千人前来参观、体验越南及国际现代武器装备的盛况。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+標籤：越南国际防务展、嘉林机场、2026防务展、越南军事装备、Viettel集团、S-125-VT导弹、无人机
+
+> 原文出處：[2026年越南国际防务展收官日：民众纷至沓来](https://zh.vietnamplus.vn/article-post272536.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 丁礼街——河内爱书人的书香天地
 
 *2026-12-13 08:30｜Vietnam+ (VietnamPlus)*
@@ -831,35 +867,3 @@
 標籤：运动员、报名参加、两国一赛道、河口、国际自行车赛、越中、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 > 原文出處：[数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛](https://zh.vietnamplus.vn/article-post272467.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南车手在国际拉力短道赛中表现亮眼
-
-*2026-12-07 11:25｜更新：2026-12-07 11:39｜Vietnam+ (VietnamPlus)*
-
-12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1aZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I%2Fvnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif&q=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
-
-10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
-
-標籤：越南车手、国际拉力短道赛、2026年越南长山国际越野拉力短道赛、Nghị quyết 72、Sức khỏe、NQ 72
-
-> 原文出處：[越南车手在国际拉力短道赛中表现亮眼](https://zh.vietnamplus.vn/article-post272183.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展
-
-*2026-12-03 11:31｜更新：2026-12-03 12:25｜Vietnam+ (VietnamPlus)*
-
-国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I%2Fvnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif&q=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
-
-10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
-
-標籤：VFF、国际足联主席吉安尼·因凡蒂诺、越南足球协会、足球发展、Nghị quyết 72、Sức khỏe、NQ 72
-
-> 原文出處：[国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展](https://zh.vietnamplus.vn/article-post272036.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準

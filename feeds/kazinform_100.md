@@ -174,7 +174,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjiangzaig20huishangyuzhonghegaoguojiahe-3effd074%2F%3Bh%25u7279%25u6717%25u666E%25u5C06%25u5728G20%25u5CF0%25u4F1A%25u4E0A%25u4E0E%25u4E2D%25u4E9A%25u548C%25u9AD8%25u52A0%25u7D22%25u56FD%25u5BB6%25u7B7E%25u7F72%25u548C%25u5E73%25u5BA3%25u8A00%3B0.24634696671001122&q=75" alt="Image 14: LiveInternet"></div><p align="center"><em>Image 14: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Ffifaqianshi-bcb1c5fa%2F%3BhFIFA%25u5BA4%25u5185%25u8DB3%25u7403%25u6392%25u540D%25uFF1A%25u54C8%25u8428%25u514B%25u65AF%25u5766%25u961F%25u8DFB%25u8EAB%25u524D%25u5341%3B0.4476180742291255&q=75" alt="Image 14: LiveInternet"></div><p align="center"><em>Image 14: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -248,8 +248,6 @@ Photo credit: Akorda
 
 在托卡耶夫总统出席二十国集团峰会前夕，总统府公布一短视频，重点介绍了哈萨克斯坦和美国35年来卓有成效的合作所取得的几项重要成就。
 
-> Presidents @TokayevKZ and @realDonaldTrump are shaping a partnership built on mutual respect&shared interests. 💵 Over $100 billion bilateral investments. 🤝 Joint projects across energy, trade, transport, and digital technologies. Ahead of President Kassym-Jomart Tokayev’s participation in the @g20org Summit, we highlight some of the key achievements of 35 years of productive cooperation between 🇰🇿&🇺🇸 > > — Press Office of the President of Kazakhstan (@aqorda_press) December 13, 2026
-
 > -哈萨克斯坦与美国的关系务实且注重实效。哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和美国总统唐纳德·特朗普将发展基于相互尊重和共同利益的伙伴关系作为优先事项。哈萨克斯坦是美国的重要合作伙伴。两国正在能源、贸易、交通运输和过境以及数字技术领域开展联合项目。哈萨克斯坦与美国之间的投资总额超过1000亿美元。超过600家美国公司在哈萨克斯坦开展业务，双边贸易额已达约170亿美元。-总统府写道。
 
 据此前报道 ，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。
@@ -258,7 +256,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -580,7 +578,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fchengweidi79gedingdeguojia-12af64a7%2F%3Bh%25u767D%25u5BAB%25uFF1A%25u54C8%25u8428%25u514B%25u65AF%25u5766%25u6210%25u4E3A%25u7B2C79%25u4E2A%25u7B7E%25u7F72%25u300A%25u963F%25u5C14%25u5FD2%25u5F25%25u65AF%25u534F%25u5B9A%25u300B%25u7684%25u56FD%25u5BB6%3B0.9709447102058243&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -902,6 +900,186 @@ Photo credit: Olympic.kz
 
 
 ---
+### 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就
+
+*2026-12-08 12:55*
+
+1. 琼布拉克：世界海拔最高的夜间滑雪道
+
+位于阿拉木图市郊的琼布拉克高山滑雪度假区，凭借“世界海拔最高的夜间滑雪道”这一纪录，正式载入《吉尼斯世界纪录大全》。该滑雪道海拔达3200米，相关纪录于2023年正式认证。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-07/355ebc5e-a7e9-41bd-bfb1-d11d722485cb.webp?w=800&ssl=1&quality=75" alt="Image 1: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就"></div><p align="center"><em>Image 1: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就</em></p>
+
+Фото: Александр Павский / Kazinform
+
+据旅游和体育部数据，2024年共有150万人次到访琼布拉克，其中冬季游客80万人次，夏季游客70万人次，全年游客总量同比增长24%。2025年1月至10月，该度假区接待游客110万人次，其中超过45万人次选择在夏季前往山区休闲度假。
+
+放眼全球，除琼布拉克外，奥地利圣安东、俄罗斯罗莎胡桃、芬兰列维以及日本二世古等滑雪度假区也以夜间滑雪道闻名。
+
+2. 阿斯塔纳51个民族代表同台演奏
+
+2022年，一支由51个民族代表组成的乐团在阿斯塔纳登台演出，创造了吉尼斯世界纪录。来自哈萨克斯坦不同民族的代表齐聚一堂，在同一舞台上共同演奏一部音乐作品。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-08/b7da2124-dc52-4503-ab5b-7a4f448e0804.webp?w=800&ssl=1&quality=75" alt="Image 2: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就"></div><p align="center"><em>Image 2: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就</em></p>
+
+Фото: Kazinform
+
+这一活动通过文化项目向国际社会展现了哈萨克斯坦多民族社会的面貌，成为具有代表性的国际文化盛事之一。
+
+3. “哈萨克级别”：四枚奥运金牌与两座瓦尔·巴克奖杯
+
+在哈萨克斯坦拳击史上，男子69公斤级有着特殊地位。2004年雅典奥运会，巴赫提亚尔·阿尔塔耶夫夺金；2008年北京奥运会，巴赫特·萨尔谢克巴耶夫摘金；2012年伦敦奥运会，赛力克·萨皮耶夫登顶；2016年里约热内卢奥运会，达尼亚尔·叶琉斯诺夫再度为哈萨克斯坦夺得该级别金牌。由此，哈萨克斯坦拳击手连续四届奥运会在同一重量级夺金，这一成就也被拳击界称为“哈萨克级别”。
+
+四位奥运冠军各自书写了夺金历程。在雅典，巴赫提亚尔·阿尔塔耶夫先在半决赛中击败俄罗斯两届奥运冠军奥列格·赛义托夫，随后在决赛中战胜古巴选手洛伦索·阿拉贡。在北京，巴赫特·萨尔谢克巴耶夫决赛力克古巴选手卡洛斯·班托·苏亚雷斯，使享誉世界的古巴拳击队首次在奥运会上未能获得金牌。在伦敦，赛力克·萨皮耶夫以两届世界冠军的身份出战，最终在决赛中击败英国选手弗雷德·埃文斯，夺得冠军。在里约热内卢，达尼亚尔·叶琉斯诺夫战胜乌兹别克斯坦选手沙赫拉姆·吉亚索夫，为哈萨克斯坦赢得该级别的第四枚奥运金牌。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-07/e4bcd30d-b20a-424a-a135-baf15449526d.webp?w=800&ssl=1&quality=75" alt="Image 3: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就"></div><p align="center"><em>Image 3: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就</em></p>
+
+Фото: Kazinform / ЖИ
+
+外界曾期待这一连冠纪录在达尼亚尔·叶琉斯诺夫之后继续延续。2020年东京奥运会上，阿布赉汗·朱斯珀夫代表哈萨克斯坦参加69公斤级比赛，但首战便负于美国选手德兰特·约翰逊，无缘后续比赛。2024年巴黎奥运会，男子拳击级别经过调整，69公斤级被71公斤级取代。代表哈萨克斯坦参加该级别比赛的阿斯兰别克·什姆别尔艮诺夫，同样在首场比赛中负于约旦选手齐亚德·伊沙伊什。至此，哈萨克斯坦拳击手连续四届奥运会在同一级别夺金的纪录定格在2016年。
+
+“哈萨克级别”的另一项特殊成就是，该级别的两位奥运冠军曾获颁瓦尔·巴克奖杯（Val Barker Trophy）。这一奖杯旨在表彰奥运会拳击比赛中技术表现突出的选手，2004年授予巴赫提亚尔·阿尔塔耶夫，2012年授予赛力克·萨皮耶夫。哈萨克斯坦拳击手首次获得这一奖项是在1996年亚特兰大奥运会上，当时81公斤级冠军瓦西里·日罗夫获此殊荣。至此，哈萨克斯坦拳击手在奥运会历史上共三次获得瓦尔·巴克奖杯，其中两次来自“哈萨克级别”的选手。
+
+4. 伊曼别克：哈萨克斯坦首位格莱美奖得主
+
+2021年，哈萨克斯坦DJ兼音乐制作人伊曼别克·泽依肯诺夫获得格莱美奖。他凭借为歌手Saint Jhn的歌曲《Roses》制作的混音版本，荣获“最佳混音录音奖”（Best Remixed Recording）。这是哈萨克斯坦历史上获得的首座格莱美奖，也是截至目前唯一一座。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-10-21/63cba484-3985-4744-b4a6-23cd1c76c33a.webp?w=800&ssl=1&quality=75" alt="Image 4: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就"></div><p align="center"><em>Image 4: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就</em></p>
+
+Фото: instagram.com/imanbekmusic
+
+伊曼别克的成名经历颇具传奇色彩。这位出生于巴甫洛达尔州阿克苏市的年轻音乐人，最初学习铁路工程，并曾在铁路系统工作。制作电子音乐起初只是他的业余爱好。2019年，他完成《Roses》的混音版本并上传至网络。此后，该作品在TikTok上迅速走红，登上多个国际音乐榜单，并一度位居英国音乐排行榜榜首。
+
+在2021年格莱美颁奖典礼上，伊曼别克与RAC、摩根·佩奇、路易·维加以及Haywyre等音乐人角逐同一奖项，最终这位哈萨克斯坦制作人胜出。
+
+5. 极限骑手创下双马背上站立疾驰纪录
+
+2025年秋季，在阿拉木图赛马场举行的大型马展上，骑手叶尔纳尔·扎苏扎克完成了一项高难度马术特技，创下世界纪录。他双脚分别站在两匹并排奔跑的马背上，始终保持直立姿势，以每小时60公里的速度骑行2公里。这项纪录被载入Global Best of Records（GBR）国际纪录册和哈萨克斯坦纪录册。其难点在于，骑手必须在两匹并行奔驰的马背上保持平衡，并完成规定距离。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-07/b91b129d-bbb4-41a9-af85-9925e0d48463.webp?w=800&ssl=1&quality=75" alt="Image 5: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就"></div><p align="center"><em>Image 5: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就</em></p>
+
+为完成这项特技，叶尔纳尔进行了三个半月以上的训练。目前，他是“托普扎尔干”民族文化中心的特技骑手。同年，在阿拉木图举行的纳乌鲁兹节庆典上，他又创下一项纪录：在单匹奔马背上保持直立姿势，双手不握缰绳，以每小时43.3公里的速度骑行500米。这项成绩同样被载入GBR国际纪录册。
+
+6. 机器人竞赛四连冠
+
+2022年至2025年，哈萨克斯坦代表队在FIRST Global Challenge国际机器人竞赛中连续四年夺冠，成为该赛事连续四届的冠军队伍。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-08/64fbbe0c-d61c-403f-a398-25bf56b90911.webp?w=800&ssl=1&quality=75" alt="Image 6: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就"></div><p align="center"><em>Image 6: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就</em></p>
+
+Фото: Gov.kz
+
+2025年的赛事在巴拿马首都举行，来自190个国家的学生参赛。哈萨克斯坦队获得Grand Challenge Award类别金牌。比赛中，各参赛队伍需要自行组装机器人并编写程序，使其完成指定任务。赛事主要考验参赛者的工程设计能力、编程水平和团队协作能力。
+
+7. 世界最长的连续陆地边界线
+
+哈萨克斯坦与俄罗斯之间的国界全长7591公里，是世界上最长的连续陆地边界线。若按边界总长度计算，哈俄边界仅次于美国与加拿大之间的边界，位居世界第二。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-07/53bc0a31-511e-4b73-90ba-360b4f6ad79a.webp?w=800&ssl=1&quality=75" alt="Image 7: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就"></div><p align="center"><em>Image 7: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就</em></p>
+
+Фото: wikipedia.org
+
+哈萨克斯坦与俄罗斯于1999年至2005年间就边界划界问题举行谈判。2005年1月18日，两国总统在莫斯科签署《哈俄国界条约》，该条约于2006年1月12日正式生效。
+
+这条边界是两国开展经贸合作和交通运输往来的重要通道，沿线设有多个公路和铁路口岸。值得一提的是，哈萨克斯坦出口的石油有80%以上经由俄罗斯境内运往国际市场。
+
+8. 杰特苏：世界栽培苹果的发源地
+
+如今广泛种植的栽培苹果，其祖先可以追溯到生长在哈萨克斯坦境内的野生塞威氏苹果（Malus sieversii）。这种野生果树主要分布在杰特苏（七河流域）和天山山麓。科学家通过研究其遗传特征，逐步揭示了现代栽培苹果的起源和演化过程。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-07/637ec740-b5c6-4d15-9757-405d2d7d8460.webp?w=800&ssl=1&quality=75" alt="Image 8: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就"></div><p align="center"><em>Image 8: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就</em></p>
+
+Фото: old.aqmeshit-zhastary.kz
+
+2017年，发表于《自然·通讯》（Nature Communications）的一项研究对117份苹果样本的基因组数据进行了分析。研究结果显示，现代栽培苹果均源自生长在哈萨克斯坦境内的塞威氏苹果，随后沿丝绸之路向西传播，并与沿途其他野生苹果种类杂交演化。这一发现表明，哈萨克斯坦的野生苹果林与世界果树栽培史有着密切联系。
+
+9. Alem.Cloud：中亚最强超级计算机
+
+2025年11月，哈萨克斯坦Alem.Cloud超级计算机进入全球超级计算机TOP500榜单，排名第86位；2026年6月，其排名降至第104位。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-07/c585e82a-a450-43c7-a7e2-795667d0399b.webp?w=800&ssl=1&quality=75" alt="Image 9: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就"></div><p align="center"><em>Image 9: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就</em></p>
+
+Фото: Ақорда
+
+该超级计算机配备NVIDIA H200图形加速器，可用于人工智能模型开发、大数据处理、科学计算以及复杂数字项目。Alem.Cloud投入使用后，哈萨克斯坦得以在国内使用高性能计算资源，为科研机构、科技企业和人工智能领域的专业人员提供计算支持。
+
+10. 哈萨克斯坦独有的13种野生郁金香
+
+哈萨克斯坦是世界上郁金香物种多样性最丰富的国家之一。2024年12月23日，发表于科学期刊《PhytoKeys》的一项研究指出，哈萨克斯坦境内共有41种郁金香，其中13种仅自然生长于哈萨克斯坦，在世界其他地方没有自然分布。研究人员通过野外考察和植物标本馆藏研究，绘制了郁金香的分布图，其中包括阿尔伯特郁金香、雷格尔郁金香、图尔盖郁金香、奥利耶科尔郁金香和科尔宾采夫郁金香等。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-04-15/45f90b57-9895-4ed5-8c32-a666e768a06c.webp?w=800&ssl=1&quality=75" alt="Image 10: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就"></div><p align="center"><em>Image 10: 哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就</em></p>
+
+Фото: Мақсат Шағырбаев/ Kazinform
+
+保护这些珍稀植物同样不容忽视。研究指出，哈萨克斯坦有7种郁金香被列入全球灭绝风险等级，其中2种属于极危物种。根据哈萨克斯坦法律，非法采摘列入《红皮书》的郁金香，最高可被处以3000倍按月计算指数的罚款。按2026年标准计算，罚款金额最高可达1297.5万坚戈。
+
+> 原文出處：[哈萨克斯坦独立35周年：盘点十大世界纪录与特殊成就](https://cn.inform.kz/news/35niandianshidayuchengjiu-80e6d1e1/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 从沙皇俄国到独立时代：外国资本如何进入哈萨克斯坦
+
+*2026-11-02 11:11*
+
+11:11, 02 11月 2026
+
+（ 哈萨克国际通讯社讯 ）几个世纪以来，哈萨克草原丰富的自然资源和重要的地缘政治区位，一直吸引着外国商人、国际资本和大型企业的目光。
+
+哈萨克斯坦外国投资和企业的发展历程，大致可以分为两个主要阶段：沙皇俄国和苏联时期的初步发展，以及独立后外国资本的大规模进入。
+
+沙皇俄国时期与首批外国特许经营权（19世纪末至20世纪初）
+
+哈萨克草原完全并入俄罗斯帝国版图后，不仅俄罗斯资本，西欧和美国的大型垄断企业也开始对这一地区表现出浓厚兴趣。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-11-02/71735778-ef0c-463a-ba1a-e7e6b554c99f.webp?w=800&ssl=1&quality=75" alt="Image 1: 从沙皇俄国到独立时代：外国资本如何进入哈萨克斯坦"></div><p align="center"><em>Image 1: 从沙皇俄国到独立时代：外国资本如何进入哈萨克斯坦</em></p>
+
+Фото: Қазақстан тарихы
+
+为了发展工业、缓解资金短缺，沙皇政府开始向外国资本授予在哈萨克土地上开采矿产资源的特许经营权，即有条件地将矿产资源开发权交由外国资本经营。
+
+这一时期，英国、法国和美国资本均较为活跃，其中英国资本占据主导地位。例如，中哈萨克斯坦地区的阿特巴萨尔铜矿（未来杰兹卡兹甘矿区）以及扎伊赫河—里海地区的乌拉尔—里海石油公司（Emba）等大型战略项目，均有英国特许经营资本参与。此外，乌斯彭矿山和斯帕斯克炼铜厂等企业也由外国股份公司管理运营。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-11-02/62231068-78a5-49d7-a15d-eaaa1f78413a.webp?w=800&ssl=1&quality=75" alt="Image 2: 从沙皇俄国到独立时代：外国资本如何进入哈萨克斯坦"></div><p align="center"><em>Image 2: 从沙皇俄国到独立时代：外国资本如何进入哈萨克斯坦</em></p>
+
+这些企业推动了当地第一代产业工人群体的形成。在当地矿山和工厂工作的人员，大多是当地哈萨克人和外来移民。不过，这一进程带有明显的殖民色彩，地区内开采的大量资源被运往境外。
+
+苏联时期
+
+在苏联时期（1920—1991年），随着社会主义经济体制的建立，传统意义上的外国私人企业无法在哈萨克斯坦独立开展经营活动。
+
+不过，到了苏联后期，特别是20世纪80年代末改革时期，为引进外国技术和投资，当地开始尝试组建合资企业。但在苏联解体之前，这一进程尚未形成成熟的市场化机制。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-11-02/67e18ca3-d82b-4358-8304-c42e4c0d9106.webp?w=800&ssl=1&quality=75" alt="Image 3: 从沙皇俄国到独立时代：外国资本如何进入哈萨克斯坦"></div><p align="center"><em>Image 3: 从沙皇俄国到独立时代：外国资本如何进入哈萨克斯坦</em></p>
+
+独立时代与首批全球投资者
+
+1991年哈萨克斯坦共和国独立后，为推动经济向市场经济转型、融入国际社会，哈萨克斯坦向外国投资者敞开大门。政府将吸引外国直接投资（FDI）列为优先发展方向。
+
+油气领域的首批巨头
+
+哈萨克斯坦独立初期最早、规模最大的外国投资协议主要集中在油气领域：
+
+雪佛龙（Chevron，美国）是哈萨克斯坦独立后最早进入该国、规模最大的战略投资者之一。1993年，哈萨克斯坦政府与美国雪佛龙公司签署开发田吉兹油田的历史性协议，并成立“田吉兹雪佛龙”（TCO）合资企业。田吉兹油田是世界大型油田之一。这一举措向国际商业界表明，哈萨克斯坦是一个值得信赖的合作伙伴。
+
+英国石油（BP）、埃尼（Eni）、壳牌（Shell）、道达尔（Total）等国际石油巨头也于20世纪90年代中后期陆续参与哈萨克斯坦油气项目，包括卡沙甘和卡拉沙甘等项目。
+
+矿业与冶金行业
+
+ENRC／欧亚资源集团（ERG）与嘉能可（Glencore）： 国际金融集团和投资者开始涉足哈萨克斯坦有色金属和黑色金属冶金领域。
+
+安赛乐米塔尔（ArcelorMittal）： 20世纪90年代，卡拉干达冶金联合企业交由外国投资者管理，成为哈萨克斯坦大型工业企业私有化和吸引外国资本的典型案例之一。该企业现为“Qarmet”。
+
+金融与消费市场
+
+除了石油和金属行业，独立初期，国际金融机构，如欧洲复兴开发银行（EBRD）、世界银行，以及花旗银行、荷兰银行（ABN AMRO）等外资银行也陆续进入哈萨克斯坦，参与银行体系和市场基础设施建设。
+
+总体而言，沙皇俄国时期，外国企业在哈萨克草原的经营活动以外部资本，尤其是英国资本占据主导地位为主要特征，资源开采带有明显的殖民色彩，大量原材料被运往境外；苏联时期，外国私人企业在当地独立经营受到严格限制。独立后，首批外国投资者，特别是雪佛龙等国际大型企业的进入，为年轻国家恢复经济、融入国际市场和引进现代技术发挥了重要作用。
+
+如今，哈萨克斯坦已与世界数十个国家建立经济联系，投资吸引力也在不断增强。
+
+> 原文出處：[从沙皇俄国到独立时代：外国资本如何进入哈萨克斯坦](https://cn.inform.kz/news/congguodaoshiwaiguobenrujin-0783aa59/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 坐拥中亚两台全球500强超算 哈萨克斯坦加速打造区域人工智能枢纽
 
 *2026-12-11 09:32*
@@ -1170,11 +1348,145 @@ Ranking.kz指出，监管资本规模的持续扩大，不仅有助于巩固哈�
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[国家元首致电普京 积极评价俄总统年度“直播连线”重要表态](https://cn.inform.kz/news/guojia-nianzhongyao-9d09175d/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### “巴尔喀什”核电站野外勘察完成99% 2027年正式启动先期工程
+
+*2026-12-09 11:45*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+11:45, 09 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦政府新闻处消息，政府总理沃勒扎斯·别克帖诺夫日前会见俄罗斯国家原子能公司总经理阿列克谢·利哈乔夫，双方就和平利用核能合作及“巴尔喀什”核电站项目推进情况进行深入讨论。根据规划，该核电站先期建设工程计划于2027年正式启动。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2025-08-09/83cee787-52f9-4cb2-8e5b-00405dbcc0af.webp?w=800&ssl=1&quality=75" alt="Image 8: Олжас Бектенов «Росатом» бас директоры Алексей Лихачёвпен кездесті"></div><p align="center"><em>Image 8: Олжас Бектенов «Росатом» бас директоры Алексей Лихачёвпен кездесті</em></p>
+
+Фото: Үкімет
+
+发展核能是强化国家能源潜力的关键方向之一。建设核电站旨在保障稳定的电力供应，并为哈萨克斯坦的工业与科技发展注入强劲动力。过去一年间，项目所需的法律与制度基础已基本构建完成。
+
+阿列克谢·利哈乔夫介绍了在阿拉木图州江布尔区乌勒肯村一带开展工程勘察的进展情况。目前，野外勘察阶段已完成99%，勘察成果技术文件编制完成度达80%，全部勘察工作计划于2027年初收官。总体而言，俄罗斯国家原子能公司计划在2027年启动先期建设工程。
+
+沃勒扎斯·别克帖诺夫强调，必须严格遵守商定的重大项目实施进度并确保工程高质量推进，同时重点指出要提高哈萨克斯坦本土企业在核电站建设中的参与比例。为此，哈方正在落实《2026—2030年核能行业生产本地化发展综合规划》。
+
+此外，双方还探讨了本土专业人才培养问题。目前，哈萨克斯坦共和国原子能署正在制定“巴尔喀什”核电站国家级人才培养计划。
+
+会谈结束时，双方指出，通过共同、有序落实既定规划，预计将于2030年代中期实现工业级核电站投产运行。俄罗斯国家原子能公司负责人重申，公司已做好充分准备履行项目规定的全部义务；哈萨克斯坦政府也将在项目实际落地过程中提供必要支持。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[“巴尔喀什”核电站野外勘察完成99% 2027年正式启动先期工程](https://cn.inform.kz/news/waicheng99-2027nianzhengdonggong-f2f2fee1/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 卫生部：来哈就医的外国人数量增加近八倍
+
+*2026-12-10 20:47*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+
+20:47, 10 12月 2026
+
+（ 哈萨克国际通讯社讯 ）据卫生部数据，今年前11个月，阿拉木图的医疗机构共为外国公民提供了2661次医疗服务。这些患者主要来自俄罗斯、乌兹别克斯坦和吉尔吉斯斯坦。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-10/e1ec2ee2-8fbb-469a-b97c-a2b28e6417ce.avif?w=800&ssl=1&quality=75" alt="Image 9: Елімізге емделуге келетін шетелдіктер саны 8 есеге жуық артты"></div><p align="center"><em>Image 9: Елімізге емделуге келетін шетелдіктер саны 8 есеге жуық артты</em></p>
+
+Фото: ДСМ
+
+阿拉木图市持续致力于发展医疗旅游。今年前11个月，该市各医疗机构共接待了2661例前来就诊的外国患者。
+
+与2025年同期相比，这一数字增长了7.9倍。
+
+据统计，接受治疗的外国公民主要来自俄罗斯（756例）、乌兹别克斯坦（571例）和吉尔吉斯斯坦（314例）。此外，中国和塔吉克斯坦公民也占了相当大的比例。
+
+因此，上述五个国家公民所接受的医疗服务占所有记录病例的75.8%。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-10/3e2bbdde-b06c-4223-bf1a-371e7a11b59d.webp?w=800&ssl=1&quality=75" alt="Image 10: Елімізге емделуге келетін шетелдіктер саны 8 есеге жуық артты"></div><p align="center"><em>Image 10: Елімізге емделуге келетін шетелдіктер саны 8 есеге жуық артты</em></p>
+
+在外国患者寻求的医疗服务中，妇产科服务最受欢迎。2026年前11个月，共记录了522例针对孕妇及产妇的医疗服务，占总病例数的19.6%。与去年同期相比，该类别的病例数量增长了5.2倍。
+
+卫生部称，其他高需求领域包括成人外科、儿童和成人传染病治疗、创伤学、内科、心脏病学、泌尿外科、神经病学和神经外科。
+
+向外国患者提供医疗服务的机构数量也有所增加。2026 年前 11 个月，这一数字达到 47 家。而上年同期，这一数字为 18 家。
+
+> - 医疗旅游发展的一个具体例子是，2026年8月，第3号城市综合诊所（City Polyclinic No. 3）内开设了“哈萨克斯坦医疗旅游”（Kazakh Med Travel）中心。在三个月内，该中心共接待了25名患者，其中9名为外国公民。-卫生部说。
+
+其中包括来自印度、中国、俄罗斯、阿富汗和菲律宾的公民。患者寻求的服务主要包括全面体检、肿瘤康复以及试管婴儿（IVF）的前期准备。
+
+阿拉木图正通过扩大医疗服务范围并吸引外国患者，不断增强其作为区域医疗旅游枢纽的潜力。
+
+木合塔尔 哈力木拉 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 12: LiveInternet"></div><p align="center"><em>Image 12: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[卫生部：来哈就医的外国人数量增加近八倍](https://cn.inform.kz/news/shengbulaijiudewaiguoren-52e3de89/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 哈萨克斯坦倡议建立亚太地区数字单证互认机制
+
+*2026-12-11 21:25*
+
+21:25, 11 12月 2026
+
+（ 哈萨克国际通讯社讯 ）哈萨克斯坦提议，在亚太地区国家间建立电子单证、数字签名和证书互认机制。
+
+日前，由联合国亚洲及太平洋经济社会委员会（亚太经社会）主办的为期三天的圆桌会议在上海举行，会议围绕制定数字贸易与人工智能领域区域协定展开讨论。
+
+讨论期间，哈萨克斯坦提出，数字贸易治理应从一般性原则转向具体行动。哈方认为，亟需建立有效机制，降低企业经营成本、简化出口手续，并拓宽企业进入国际市场的渠道。
+
+哈萨克斯坦提出的主要倡议之一，是在各国之间建立电子单证、数字签名和证书互认机制。目前，各国信息系统之间缺乏兼容性，给出口商带来了额外的行政壁垒。
+
+哈方还向与会国际专家介绍了本国在外贸数字化方面积累的实践经验。
+
+例如，随着KEDEN统一海关平台投入运行，哈萨克斯坦的海关通关时间已从2024年的11小时缩短至2026年的3.5小时，过境货物通关仅需约10分钟。与此同时，通过CarGoRuqsat电子排队系统预约通行的申请量已超过470万份。
+
+此外，哈萨克斯坦已与乌兹别克斯坦建立植物检疫证书电子交换机制，目前正与塔吉克斯坦推进货物原产地证书电子交换工作。在欧亚经济联盟框架下，国际电子货运单试点项目也在积极筹备中。
+
+圆桌会议还重点讨论了如何扩大中小企业参与数字贸易的机会。
+
+哈萨克斯坦建议在未来的区域协定中纳入支持企业发展的具体措施，包括便利企业进入国际电子商务平台、提高支付和物流服务的可及性、加强企业家数字技能培训，以及推动人工智能技术在出口业务中的应用。
+
+作为区域合作的成功案例，哈萨克斯坦在会上介绍了tradeinfo.kz贸易信息门户网站。该平台汇集了80多种商品的出口、进口及过境运输手续信息。自上线以来，已有近4.9万名用户使用该平台。
+
+随后，该网站被纳入整合中亚五国贸易门户的Central Asia Gateway区域平台。2023年，联合国在Digital Government Awards评选中将其评为全球最佳贸易信息门户。
+
+此外，哈萨克斯坦还提议扩大与中亚国家的联合试点项目范围，建立数字贸易常态化区域对话机制，并在联合国亚太经社会协调下进一步加强技术合作。
+
+为期三天的会议期间，与会代表还就人工智能应用监管、数字交易安全、贸易便利化以及未来区域协定的具体内容等议题展开讨论。
+
+与会代表还实地了解了中国企业在人工智能、机器人技术和大数据处理领域的实践经验。
+
+对哈萨克斯坦而言，发展区域数字贸易有助于推动非资源类产品出口多元化、减少国际贸易壁垒、提升本国企业竞争力，并进一步加强亚欧之间的交通物流联系。
+
+> 原文出處：[哈萨克斯坦倡议建立亚太地区数字单证互认机制](https://cn.inform.kz/news/diji-2401c30a/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1216,11 +1528,45 @@ Ranking.kz指出，监管资本规模的持续扩大，不仅有助于巩固哈�
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[突厥斯坦州工业增长：哪些工厂目前正在运营，未来又有哪些项目即将启动](https://cn.inform.kz/news/gongyechangxiegongqianzhengzailaiyouyouxiejiangdong-da0b690f/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 聚焦投资合作与合规经营 哈中企业交流研讨会在阿拉木图举行
+
+*2026-12-11 10:43*
+
+10:43, 11 12月 2026
+
+（哈萨克国际通讯社讯）12月10日，一场旨在深化哈中经贸与投资合作、帮助中国企业了解哈萨克斯坦法律法规及投资政策的专题研讨会在阿拉木图市举行。
+
+此次研讨会由“友谊之桥”国际企业家联盟在阿拉木图州政府支持下举办。中国驻阿拉木图总领事馆副总领事吕毅、阿拉木图州州长办公厅副主任艾巴尔·塔尔哈特吾勒（Айбар Талғатұлы）出席活动并致辞。政府部门代表、行业专家、法律及税务顾问、投资者和企业代表参加了研讨会。
+
+与会企业主要为已在哈萨克斯坦开展经营活动，以及有意在哈萨克斯坦实施新投资项目的中国企业。
+
+研讨会围绕企业合规经营、投资风险防范及政府扶持政策等议题展开，旨在帮助外国投资者准确了解哈萨克斯坦现行法律法规，加强政府部门与企业之间的沟通，为双边投资合作创造更加有利的条件。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/1a985e6e-d685-4e6b-935a-7d47cee0bfe5.webp?w=800&ssl=1&quality=75" alt="Image 1: Алматыда Қазақстан мен Қытай арасындағы инвестициялық және іскерлік ынтымақтастықты нығайтуға арналған семинар өтті"></div><p align="center"><em>Image 1: Алматыда Қазақстан мен Қытай арасындағы инвестициялық және іскерлік ынтымақтастықты нығайтуға арналған семинар өтті</em></p>
+
+Фото: Kazinform
+
+活动期间，阿拉木图州国家收入局代表就外国投资者税务登记、税收政策、海关手续、关税及外汇业务等问题进行了说明。阿拉木图州警察局移民事务部门代表则介绍了签证办理、移民管理及外国公民合法居留等相关规定。
+
+针对外国企业普遍关注的用工问题，阿拉木图州就业协调与社会事务局副局长叶尔詹·迪尔丹吾勒·拜科尼斯（Ержан Ділданұлы Байқоныс）详细介绍了外国劳动力引进政策、配额管理、工作许可申请及延期手续，以及雇主应履行的法律义务。
+
+此外，劳动监察部门和税务顾问行业组织代表还就劳动安全保障及《税法典》中的新规定进行了说明。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/8f352691-7b61-47da-9276-327e92e6b288.webp?w=800&ssl=1&quality=75" alt="Image 2: Алматыда Қазақстан мен Қытай арасындағы инвестициялық және іскерлік ынтымақтастықты нығайтуға арналған семинар өтті"></div><p align="center"><em>Image 2: Алматыда Қазақстан мен Қытай арасындағы инвестициялық және іскерлік ынтымақтастықты нығайтуға арналған семинар өтті</em></p>
+
+投资合作与企业扶持也是此次研讨会的重要议题。与会人员围绕阿拉木图州投资潜力、区域经济发展机遇、政府扶持政策及投资项目服务保障机制等展开交流，并就外国企业在哈萨克斯坦市场的发展机会和潜在经营风险进行了讨论。
+
+此次研讨会为中国企业直接了解哈萨克斯坦法律法规及投资政策搭建了交流平台，有助于企业防范经营风险、合理规划投资活动，同时为深化哈中经贸合作、推动投资项目落地和促进区域经济发展创造有利条件。
+
+> 原文出處：[聚焦投资合作与合规经营 哈中企业交流研讨会在阿拉木图举行](https://cn.inform.kz/news/zuoyujing-zhongyehuizaixing-9c075f1e/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1350,6 +1696,46 @@ Ranking.kz指出，监管资本规模的持续扩大，不仅有助于巩固哈�
 
 
 ---
+### 托卡耶夫总统飞抵美国 将出席G20峰会
+
+*2026-12-13 06:43*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+
+06:43, 13 12月 2026
+
+（哈萨克国际通讯社讯）据总统府新闻局消息，为出席二十国集团（G20）峰会，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日飞抵美国。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/4d59ae61-36a1-4a3a-a6a8-3fd3fb2119ac.avif?w=800&ssl=1&quality=75" alt="Image 9: Тоқаев"></div><p align="center"><em>Image 9: Тоқаев</em></p>
+
+Фото: Ақорда
+
+在访问期间，国家元首将在经济增长、能源和创新领域专题会议上发表讲话。
+
+峰会期间，托卡耶夫将与多国国家元首及美国大型企业领导人举行会晤。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/733c500f-ff51-4ef4-b243-ac6f0f3b1889.webp?w=800&ssl=1&quality=75" alt="Image 10: Тоқаевни кутиб олиш маросими"></div><p align="center"><em>Image 10: Тоқаевни кутиб олиш маросими</em></p>
+
+据此前报道 ，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 11: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 11: 木合塔尔 哈力木拉</em></p>
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 12: LiveInternet"></div><p align="center"><em>Image 12: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[托卡耶夫总统飞抵美国 将出席G20峰会](https://cn.inform.kz/news/guo-jiangchug20hui-6d42383a/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 哈萨克斯坦总统将赴美出席G20峰会
 
 *2026-12-12 18:13*
@@ -1380,7 +1766,7 @@ Ranking.kz指出，监管资本规模的持续扩大，不仅有助于巩固哈�
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1480,11 +1866,11 @@ Ranking.kz指出，监管资本规模的持续扩大，不仅有助于巩固哈�
 
 *2026-07-27 08:54｜更新：2026-07-27 09:00｜木合塔尔 木拉提*
 
+![](https://i3.wp.com/web.archive.org/web/20260810135256im_/https:/img.inform.kz/kazinform-photobank/media/2024-09-03/3320b980-1073-43ea-917b-7abf6e1e589e.webp?w=800&quality=75)
+
 联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯谴责以色列违反1974年《部队脱离接触协议》的行为，并呼吁以方停止相关行动，全面尊重叙利亚的主权、独立、统一和领土完整。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007154540im_/https:/img.inform.kz/kazinform-photobank/media/2024-09-03/0b308b9c-9a7b-41a3-bdff-4772369bf781.webp?w=800&quality=75" alt="Генеральный секретарь ООН Антониу Гутерриш"></div><p align="center"><em>Генеральный секретарь ООН Антониу Гутерриш</em></p>
 
 Фото: ООН/Э. Шнайдер
 
@@ -1576,7 +1962,7 @@ Legacy multi-author rendering via news.Authors removed
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1632,41 +2018,37 @@ Legacy multi-author rendering via news.Authors removed
 
 
 ---
-### 委内瑞拉地震死亡人数升至5208人
-
-*2026-07-20 15:21｜达娜 努尔巴克提*
-
-![](https://i3.wp.com/web.archive.org/web/20260810141912im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-17/2a374dbc-db4f-412f-8fc8-20db9089dde8.webp?w=800&quality=75)
-
-（哈萨克国际通讯社讯）据塔斯社报道，委内瑞拉国民议会议长豪尔赫·罗德里格斯表示，该国强烈地震造成的死亡人数已升至5208人。
-
-Photo credit: Anadolu Agency
-
-罗德里格斯在社交平台Telegram发布声明称，地震还造成16740人受伤，17907人无家可归。
-
-根据政府发布的最新灾情通报，已有190栋建筑完全倒塌，另有856栋建筑严重受损。搜救人员已救出6462人，另有39935人接受医疗救助。
-
-目前，政府已向128324个家庭提供援助，并将23820人安置在107处临时避难所。受灾地区已累计发放10964.97吨食品。
-
-Legacy multi-author rendering via news.Authors removed
-
-> 原文出處：[委内瑞拉地震死亡人数升至5208人](https://cn.inform.kz/news/diren5208ren-81e199b6/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 美国连续第九晚对伊朗发动打击
 
-*2026-07-20 07:45｜达娜 努尔巴克提*
+*2026-07-20 07:45*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+
+07:45, 20 7月 2026
 
 （哈萨克国际通讯社讯）美国军方已开始对伊朗境内目标实施新一轮打击。美国中央司令部7月19日发布了相关消息。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007171016im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-13/c9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp?w=800&quality=75" alt="США и Иран обменялись новыми ударами"></div><p align="center"><em>США и Иран обменялись новыми ударами</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-13/c9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp?w=800&ssl=1&quality=75" alt="Image 9: США и Иран обменялись новыми ударами"></div><p align="center"><em>Image 9: США и Иран обменялись новыми ударами</em></p>
+
+Фото: CENTCOM
 
 美国中央司令部在社交平台X上发表声明称：“美国东部时间今天19时，中央司令部开始对伊朗发动新一轮打击，这已是连续第九个夜晚。”
 
 声明称，美方希望通过此次行动进一步削弱伊朗用于袭击霍尔木兹海峡商船的军事能力。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 10: 达娜 努尔巴克提"></div><p align="center"><em>Image 10: 达娜 努尔巴克提</em></p>
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
 
 > 原文出處：[美国连续第九晚对伊朗发动打击](https://cn.inform.kz/news/guodiduifadong-5eebe9ac/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1700,9 +2082,21 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级
 
-*2026-07-16 11:05｜更新：2026-07-16 11:06｜木合塔尔 木拉提*
+*2026-07-16 11:05*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+11:05, 16 7月 2026
 
 （哈萨克国际通讯社讯）随着美国与伊朗之间的军事冲突持续升级，紧张局势正向波斯湾地区其他国家蔓延。伊朗方面表示，已向驻扎有美军的科威特和约旦境内军事目标发射导弹和无人机。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-16/8466693a-640b-4e09-971b-f493c7a5f054.webp?w=800&ssl=1&quality=75" alt="Image 8: Иран соққы жасағанын мәлімдеді"></div><p align="center"><em>Image 8: Иран соққы жасағанын мәлімдеді</em></p>
+
+фото: AP
 
 据报道，此次行动是对美国近期对伊朗境内目标实施新一轮空袭的回应。美国中央司令部表示，此次军事行动旨在削弱伊朗威胁霍尔木兹海峡商业航运安全的军事能力。
 
@@ -1715,6 +2109,14 @@ Legacy multi-author rendering via news.Authors removed
 受中东局势升级影响，国际油价已连续第四个交易日上涨。市场普遍担忧，美国与伊朗之间的军事对抗可能导致霍尔木兹海峡的石油运输受到冲击。
 
 截至昨日收盘，布伦特原油（Brent）价格报每桶84.95美元，美国西得克萨斯中质原油（WTI）价格报每桶79.60美元。
+
+木合塔尔 木拉提 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
 
 > 原文出處：[伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级](https://cn.inform.kz/news/hejundi-zhongjinyi-df2f53df/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1754,7 +2156,7 @@ Legacy multi-author rendering via news.Authors removed
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1798,7 +2200,7 @@ Photo credit: Kazinform/AI
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1838,7 +2240,7 @@ Photo credit: Kazinform/AI
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1886,31 +2288,69 @@ Photo credit: Kazinform/AI
 
 
 ---
+### 直播：托卡耶夫总统向全国人民发表2026年度国情咨文
+
+*2026-10-28 10:58*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+10:58, 28 10月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫（Қасым-Жомарт Тоқаев）在库鲁尔泰会议上向全国人民发表国情咨文。国情咨文的主题为《新历史阶段哈萨克斯坦面临的紧迫任务》。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-27/542a732a-1a11-4887-9693-7b0fd99f517b.avif?w=800&ssl=1&quality=75" alt="Image 8: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана"></div><p align="center"><em>Image 8: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана</em></p>
+
+Фото: Kazinform
+
+出席会议的包括库鲁尔泰议员、政府成员、哈萨克斯坦人民理事会成员、中央及地方国家机关负责人、社会各界代表和劳动者代表。
+
+这是哈萨克斯坦通过新宪法并据此组建单院制议会以来，总统首次向全国人民发表国情咨文。
+
+此前，托卡耶夫总统于9月11日宣布，将于10月发表年度国情咨文。
+
+木合塔尔 木拉提 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[直播：托卡耶夫总统向全国人民发表2026年度国情咨文](https://cn.inform.kz/news/fa2026nianguoqingwen-303e8cb7/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 托卡耶夫会见美国总统南亚和中亚事务特使塞尔吉奥·戈尔
 
-*2026-09-12 21:45｜木合塔尔 木拉提*
+*2026-09-12 21:45*
+
+21:45, 12 9月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在出席第十八届金砖国家峰会期间，会见了美国总统南亚和中亚事务特使塞尔吉奥·戈尔。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261111112342im_/https:/img.inform.kz/kazinform-photobank/media/2026-09-12/2cb413fb-f1a7-4570-9eac-6f966c98cf4c.webp?w=800&quality=75" alt="Трамп передал Токаеву личное послание через спецпосланника США"></div><p align="center"><em>Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 会谈开始时，塞尔吉奥·戈尔向托卡耶夫转交了美国总统唐纳德·特朗普在哈萨克斯坦独立35周年前夕发来的贺信。
 
 托卡耶夫对特朗普的良好祝愿表示感谢，并重申邀请美国总统访问哈萨克斯坦。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261111112342im_/https:/img.inform.kz/kazinform-photobank/media/2026-09-12/ae239e9b-0b4a-4f20-b14d-99082d002b4d.webp?w=800&quality=75" alt="Трамп передал Токаеву личное послание через спецпосланника США"></div>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/ae239e9b-0b4a-4f20-b14d-99082d002b4d.webp?w=800&ssl=1&quality=75" alt="Image 1: Трамп передал Токаеву личное послание через спецпосланника США"></div><p align="center"><em>Image 1: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+
+Фото: Акорда
 
 托卡耶夫指出，哈美战略伙伴关系正保持积极发展势头，并强调进一步拓展和深化两国合作的重要性。
 
-“目前，我正在为出席迈阿密二十国集团（G20）峰会做准备。我认为，这将是讨论双边议程相关问题的良好机会。在推动互利合作方面，我们更愿意以实际行动取代空谈。”托卡耶夫说。
+> “目前，我正在为出席迈阿密二十国集团（G20）峰会做准备。我认为，这将是讨论双边议程相关问题的良好机会。在推动互利合作方面，我们更愿意以实际行动取代空谈。”托卡耶夫说。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261111112342im_/https:/img.inform.kz/kazinform-photobank/media/2026-09-12/2d57672d-8c5b-4761-8576-ae8f0287484d.webp?w=800&quality=75" alt="Трамп передал Токаеву личное послание через спецпосланника США"></div>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/2d57672d-8c5b-4761-8576-ae8f0287484d.webp?w=800&ssl=1&quality=75" alt="Image 2: Трамп передал Токаеву личное послание через спецпосланника США"></div><p align="center"><em>Image 2: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 塞尔吉奥·戈尔表示，得益于哈美两国领导人之间密切且建立在相互信任基础上的关系，两国合作已达到前所未有的高水平。
 
-“目前，两国经贸联系与合作正在积极发展。我们的总统高度重视加强与哈萨克斯坦以及整个中亚地区的伙伴关系。”戈尔说。
+> “目前，两国经贸联系与合作正在积极发展。我们的总统高度重视加强与哈萨克斯坦以及整个中亚地区的伙伴关系。”戈尔说。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261111112342im_/https:/img.inform.kz/kazinform-photobank/media/2026-09-12/e556e378-e869-4689-815e-8444a6148f92.webp?w=800&quality=75" alt="Трамп передал Токаеву личное послание через спецпосланника США"></div>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/e556e378-e869-4689-815e-8444a6148f92.webp?w=800&ssl=1&quality=75" alt="Image 3: Трамп передал Токаеву личное послание через спецпосланника США"></div><p align="center"><em>Image 3: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 会谈期间，双方还就共同合作的重要方向交换意见，重点讨论了人工智能和数字技术等优先领域。
 
@@ -1952,7 +2392,7 @@ Photo credit: Kazinform/AI
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2070,7 +2510,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2092,8 +2532,6 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 此外，哈萨克斯坦外长特别强调了进一步完善上合组织，并使其机构适应现代挑战和威胁的必要性。
 
-<div align="center"><img src="http://web.archive.org/web/20261007150934im_/https://img.inform.kz/kazinform-photobank/media/2026-07-24/fa12f2c5-aef0-4a62-b84b-204fed0c83b8.webp" alt="Ермек Көшербаев"></div><p align="center"><em>Ермек Көшербаев</em></p>
-
 他同时还指出，在国际形势快速变化的背景下，确保全球经济稳定和国际贸易安全的问题具有特别重要的意义。
 
 - 地缘政治不稳定，且日益军事化，正严重影响贸易关系的稳定。如今，保障包括哈萨克斯坦在内的供应链安全问题变得愈发重要。不明无人机袭击能源基础设施和用于运输哈萨克斯坦石油的油轮便是明证。在此背景下，共同努力保障贸易路线安全显得尤为重要。-哈萨克斯坦外长说。
@@ -2103,8 +2541,6 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 哈萨克斯坦外长指出，气候变化适应和水资源合理利用是合作的优先领域之一，需要加强在这两个领域的合作。对此，哈方表示相信成员国将支持在联合国框架内建立国际水组织和上海合作组织水资源分析中心的倡议。
 
 根据会议结果，旨在提高上合组织效力的关键文件草案获得批准，其中包括为纪念上合组织成立25周年而制定的《比什凯克宣言》。
-
-<div align="center"><img src="http://web.archive.org/web/20261007150934im_/https://img.inform.kz/kazinform-photobank/media/2026-07-24/1a0be5b4-8fcd-4e81-9db7-f8c8b14393c9.webp" alt="Ермек Көшербаев"></div>
 
 会议框架下，上合组织成员国外交部长集体会见吉尔吉斯斯坦总统萨德尔·扎帕罗夫。
 
@@ -2128,13 +2564,9 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 别克帖诺夫表示，在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和乌兹别克斯坦总统沙夫卡特·米尔济约耶夫的共同推动下，哈乌全方位合作持续深化，已成为中亚地区国家合作的典范。去年11月托卡耶夫总统对乌兹别克斯坦进行国事访问，进一步彰显了两国伙伴关系的高水平和互信基础。
 
-<div align="center"><img src="http://web.archive.org/web/20261007165705im_/https://img.inform.kz/kazinform-photobank/media/2026-07-24/5d6c7781-a95c-430c-a2fb-bfe5c563edb2.webp" alt="Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div>
-
 阿里波夫表示，今年两国元首在布哈拉、阿斯塔纳和突厥斯坦举行会晤期间，为两国政府进一步拓展合作明确了具体任务。乌方愿采取一切必要措施落实相关部署，推动经贸、投资、工业、交通、地方合作及人文交流取得更多成果。
 
 数据显示，2025年哈乌双边贸易额达到48亿美元。2026年前五个月，两国贸易额同比增长37%，达到23亿美元。哈萨克斯坦在冶金、机械制造、石油化工、化工、制药、交通运输装备及建材等领域具有较大出口潜力。
-
-<div align="center"><img src="http://web.archive.org/web/20261007165705im_/https://img.inform.kz/kazinform-photobank/media/2026-07-24/c089346b-e45a-44f0-845b-1355cbac437d.webp" alt="Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div>
 
 别克帖诺夫强调，应高质量落实总金额78亿美元的投资与贸易合作路线图，通过实施相关项目推动贸易结构多元化、扩大双向贸易并吸引更多投资，其中工业合作仍是双方合作的重要方向。
 
@@ -2153,8 +2585,6 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 会议期间，哈萨克斯坦贸易和一体化部长阿尔曼·沙卡利耶夫、交通部长努尔兰·绍兰巴耶夫、水资源和灌溉部副部长塔尔加特·莫梅舍夫，以及乌兹别克斯坦投资、工业和贸易部长拉济兹·库德拉托夫、交通部长伊尔霍姆·马赫卡莫夫、水利部第一副部长佐基尔·伊什普拉托夫分别作专题汇报。
 
 会议结束后，双方一致同意进一步加强工业、交通运输及过境物流等领域合作，并签署了哈乌双边合作联合政府间委员会第二十三次会议议定书。
-
-<div align="center"><img src="http://web.archive.org/web/20261007165705im_/https://img.inform.kz/kazinform-photobank/media/2026-07-24/7c1b9b38-4a61-4c49-bf67-087ec4354512.webp" alt="Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div>
 
 > 原文出處：[哈乌两国正推进80个总值18亿美元合作项目](https://cn.inform.kz/news/liangguozhengjin80ge18zuo-f1a90fa0/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2190,7 +2620,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojialiwen-0e3dd208%2F%3Bh%25u56FD%25u5BB6%25u5143%25u9996%25u5411%25u585E%25u5C14%25u7EF4%25u4E9A%25u4EE3%25u7406%25u603B%25u7EDF%25u81F4%25u6170%25u95EE%25u7535%3B0.9558660011019068&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2200,11 +2630,11 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 ---
 ### 哈萨克斯坦库鲁尔泰选举竞选宣传期启动：媒体、候选人和网络平台需遵守哪些规定？
 
-*2026-07-23 14:19｜更新：2026-07-23 14:24｜木合塔尔 木拉提*
+*2026-07-23 14:19*
+
+14:19, 23 7月 2026
 
 （哈萨克国际通讯社讯）随着哈萨克斯坦库鲁尔泰（Құрылтай）选举竞选宣传期正式开启，哈萨克斯坦总检察院日前发布声明，提醒各政党、候选人、大众媒体及网络平台严格遵守选举宣传相关法律规定。根据现行法律，多项违规行为将面临行政处罚。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007124335im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-23/b9a2df8d-9063-44e2-80f1-08a75766466e.webp?w=800&quality=75" alt="Құрылтай сайлау"></div><p align="center"><em>Құрылтай сайлау</em></p>
 
 本次库鲁尔泰选举将产生145个议员席位，共有来自7个政党的545名候选人参与角逐。竞选宣传期将于7月23日18时01分开始，持续至8月21日，8月22日为“静默日”，选举投票将于8月23日举行。
 
@@ -2216,7 +2646,9 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 候选人及其所属政党可通过合法渠道向选民介绍自身的竞选纲领、政治主张及相关活动内容。
 
-<div align="center"><img src="http://web.archive.org/web/20261007124335im_/https://img.inform.kz/kazinform-photobank/media/2026-07-23/45862105-3cde-410b-925c-9563abf8a7ed.webp" alt="Құрылтай сайлау"></div>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/45862105-3cde-410b-925c-9563abf8a7ed.webp?w=800&ssl=1&quality=75" alt="Image 1: Құрылтай сайлау"></div><p align="center"><em>Image 1: Құрылтай сайлау</em></p>
+
+Фото: Kazinform
 
 总检察院特别提醒，大众媒体在选举期间必须严格遵守相关法律要求。
 
@@ -2242,33 +2674,55 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 与此同时，地方执行机构和地方自治机构还须按照统一、公平的原则，为候选人与选民见面活动提供场地。违反相关规定的，将被处以30个月计算指数罚款。
 
-<div align="center"><img src="http://web.archive.org/web/20261007124335im_/https://img.inform.kz/kazinform-photobank/media/2026-07-23/e442603c-3ed5-45ba-b08d-eef4a2d2b452.webp" alt="Құрылтай сайлау"></div>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/e442603c-3ed5-45ba-b08d-eef4a2d2b452.webp?w=800&ssl=1&quality=75" alt="Image 2: Құрылтай сайлау"></div><p align="center"><em>Image 2: Құрылтай сайлау</em></p>
 
 根据总检察院的声明，所有竞选宣传材料都必须依法公开相关信息，包括：
 
+* 制作单位信息；
+
+* 印刷地点及印刷数量（适用于印刷品）；
+
+* 委托制作人员信息；
+
+* 宣传材料资金来源。
+
+此外，法律还明确禁止：
+
+* 在哈萨克斯坦境外制作竞选宣传材料；
+
+* 发布匿名竞选宣传材料；
+
+* 使用并非为本次选举专门制作的宣传材料。
+
 根据《行政违法法典》的相关规定，不同违规行为将面临相应处罚，包括：
 
-新闻和时事评论节目发布竞选宣传内容：罚款50个月计算指数；
+* 新闻和时事评论节目发布竞选宣传内容：罚款50个月计算指数；
 
-候选人身份记者参与选举报道：罚款20个月计算指数；
+* 候选人身份记者参与选举报道：罚款20个月计算指数；
 
-未平等提供媒体宣传机会：罚款20至50个月计算指数；
+* 未平等提供媒体宣传机会：罚款20至50个月计算指数；
 
-未依法申报有偿宣传服务：罚款30至50个月计算指数；
+* 未依法申报有偿宣传服务：罚款30至50个月计算指数；
 
-制作或传播不符合规定的宣传材料：罚款25个月计算指数；
+* 制作或传播不符合规定的宣传材料：罚款25个月计算指数；
 
-故意损毁合法设置的竞选宣传材料：罚款15个月计算指数。
+* 故意损毁合法设置的竞选宣传材料：罚款15个月计算指数。
 
 据了解，本次库鲁尔泰选举共有545名候选人参与145个议员席位的竞争。其中：
 
-“Adilet（公正）”党：186名候选人；
+* “Adilet（公正）”党：186名候选人；
 
-“Auil（乡村）”人民民主爱国党：69名候选人；
+* Respublica党：75名候选人；
 
-“Ak Zhol（光明之路）”民主党：63名候选人；
+* 哈萨克斯坦人民党：72名候选人；
 
-“Baitaq（拜塔克）”绿党：47名候选人；
+* “Auil（乡村）”人民民主爱国党：69名候选人；
+
+* “Ak Zhol（光明之路）”民主党：63名候选人；
+
+* “Baitaq（拜塔克）”绿党：47名候选人；
+
+* 全国社会民主党：33名候选人。
 
 哈萨克斯坦总检察院呼吁所有竞选活动参与方严格遵守相关法律规定，确保本次库鲁尔泰选举竞选宣传活动依法、公平、有序进行。
 
@@ -2281,8 +2735,6 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 *2026-07-23 12:35｜更新：2026-07-23 12:35｜达娜 努尔巴克提*
 
 （哈萨克国际通讯社讯） 据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月23日向埃及总统阿卜杜勒·法塔赫·塞西致贺电，祝贺埃及阿拉伯共和国国庆——革命日。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007134326im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-23/340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp?w=800&quality=75" alt="Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады"></div><p align="center"><em>Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
 
 托卡耶夫在贺电中表示，相信建立在深厚友谊和相互理解基础上的哈埃关系将继续发展，为两国人民带来更多福祉。
 

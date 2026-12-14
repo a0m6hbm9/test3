@@ -8,15 +8,15 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 Meta推出AI助理Muse，對整理電子批、回覆訊息，到網路訂票，Muse攏會當共使用者做甲好勢；毋過最近煞傳出講Muse連動社群，口座就按呢予人入侵偷用，引起資安疑慮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 

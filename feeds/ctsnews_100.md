@@ -12,7 +12,7 @@
 
 員工在菜園裡忙著採收，車板上堆了滿滿高麗菜，本來要開放給民眾自採，但因土壤太濕擔心安危，才改由員工採收便宜販售，后里區高麗菜園老闆說：「要趕快把它處理掉，我少賺一點，趕快賣給這些鄉親。」高麗菜價跌，農民開放自採或便宜販售，不只省了運送成本，也讓民眾體驗農夫樂趣，一舉兩得。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
@@ -24,7 +24,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111598.jpg)
 
 標籤：高麗菜、價跌、自採
 
@@ -134,11 +134,11 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111597.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111597.jpg)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111588.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111587.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111587.jpg)
 
 標籤：飛彈、北韓、核彈、G20
 
@@ -356,6 +356,98 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 
 ---
+### 日郵輪發電機房突失火　全船停電一度海上漂流 - 國際
+
+*2026-12-14 08:35｜華視新聞網*
+
+日郵輪發電機房突失火 全船停電一度海上漂流
+
+日本郵輪「飛鳥2號」12日傳出主發電機所在的房間發生火災，導致整艘船一度全船停電，甚至引擎停止運作，在海上漂流。
+
+這艘郵輪11日下午從橫濱港出發，繞相模灣1圈，預計13日上午返回橫濱。不過12日晚間，在距離江之島24公里的海域上通報事件發生。最後船員撲滅火勢，電力也在13日上午恢復，全船1341人都沒有受傷。目前飛鳥2號正在調查火災原因，暫停航行。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+伊拉克闢謠無意退出OPEC 持續協商提高產油量因應戰爭衝擊
+
+塞爾維亞炸藥廠爆炸增至14死 當局加強國防設施維安
+
+梁傑財兒子抵紐約才知父親遇害 追悼會上痛哭須人攙扶
+
+以色列新總理擬赴美會川普 外長宣布與西班牙愛爾蘭修復關係
+
+中國官媒：習近平抵達邁阿密 準備出席G20峰會
+
+G20峰會前夕 澤倫斯基籲盟友勿忽視俄軍攻擊
+
+金融時報：川習G20會晤前夕 美中AI對話陷入停滯
+
+「天外奇蹟」真實版 600顆氣球載彩色小屋加州升空
+
+駐南非代表陳瑩莉履新 僑界盼深化雙邊交流
+
+OpenAI中國首家公司 陸媒：具供應鏈和硬體業務色彩
+
+德國地球科學研究中心：中國甘肅發生規模5.6地震
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111617.jpg)
+
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111615.jpg)
+
+賴清德宴請九合一落選戰將 提3方向勉勵找戰鬥位置
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111613.jpg&q=75)
+
+新北耶誕城演唱會第2天 逾4萬人擠爆市民廣場
+
+標籤：日本、停電、火災、郵輪、失火
+
+> 原文出處：[日郵輪發電機房突失火　全船停電一度海上漂流 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111633.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 新北巨星耶誕演唱會嗨唱　玖壹壹壓軸掀最高潮 - 娛樂
+
+*2026-12-14 08:35｜華視新聞網*
+
+新北巨星耶誕演唱會嗨唱 玖壹壹壓軸掀最高潮
+
+2026新北歡樂耶誕城演唱會昨(13)日來到第二天，陳華、陳勢安、Ozone和品冠，多組歌手輪番上陣，本土天團「玖壹壹」壓軸登場，把氣氛推向最高潮。
+
+歌手陳華「想和你看五月的晚霞：夏日續章」說：「想和你看五月的晚霞，六月日落，再一起許七月的流星，八月溫柔，致遠道而來的浪漫，以及你 all about you 。」清亮帶磁性的甜美歌聲，讓台下觀眾聽得如癡如醉，新生代創作女歌手「陳華」帶來點閱突破4000萬的神曲，讓現場變身為大型KTV。
+
+2026新北歡樂耶誕城，第二天演唱會13日登場，一樣是眾星雲集。歌手陳勢安「勢在必行」說：「為愛付出瘋狂，為夢受一點傷，為保護我的信仰，變得更堅強，為執著橫衝直撞，為你說了點謊，別說我一直找不到方向。」熟悉旋律一響起，台下粉絲立刻熱情接唱，情歌王陳勢安，帶來多首經典作品，將現場氣氛推向高潮。
+
+男團Ozone「Unicorn」說：「整個宇宙，圍繞著，雨下過後，天晴了，Make it real real real real Cuz you got me catching feels tonight。」台灣人氣男團Ozone一身粉白色西裝亮相，整齊俐落的唱跳演出，搭配滿滿青春活力，台下粉絲熱情應援，現場尖叫聲和歡呼聲此起彼落。
+
+緊接著「Local天團」玖壹壹壓軸登場。男團玖壹壹「打鐵」說：「喔那個辣妹那麼辣，唉呀，我的媽，今天下班甘未跟咱作伙打鐵，123 Let's Go。」前奏一下瞬間引爆全場歡呼，接連帶來多首膾炙人口的熱門歌曲，以招牌台式電音和在地饒舌席捲現場。一場演唱會集結多組人氣卡司也為新北歡樂耶誕城，增添更多節慶氣氛。
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111613.jpg&q=75)
+
+![](https://www.cts.com.tw/data/images/43/c8/db/ff/43c8dbff0b5f657324690bcf655d353f.webp)
+
+標籤：演唱會、新北耶誕城、玖壹壹
+
+> 原文出處：[新北巨星耶誕演唱會嗨唱　玖壹壹壓軸掀最高潮 - 娛樂](https://news.cts.com.tw/cts/entertain/202612/202612143111634.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 節能補助倒數！小蔡電器48期方案迎換機潮 - 產業
 
 *2026-12-11 18:45｜華視新聞網*
@@ -370,15 +462,15 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 經濟部的「住宅家電汰舊換新節能補助」方案，每台補助 3000 元，購機與舊機回收期限至 2026 年 12 月 31 日 止 ( 申請期限至 2027 年 1 月 31 日止 ) ，搭配財政部貨物稅減徵最高 2000 元，合計最高可享 5000 元補助優惠。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6e%2F39%2F2c%2Fe7%2F6e392ce7504b1a511861dfa975fb18f0.webp&q=1)
+![](https://www.cts.com.tw/data/images/6e/39/2c/e7/6e392ce7504b1a511861dfa975fb18f0.webp)
 
 小蔡電器董事長蔡在隆：「這一次的雙 11 到雙 12 期間，我們大概有 2 成左右的業績成長幅度，冷氣及冰箱部分都可以補助到 5000 元，另外針對其他品牌的指定家電，可以再進行額外補助。」
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa3%2F28%2Fa7%2F63%2Fa328a7633ec4ce25798698ea50ce673d.webp&q=75)
+![](https://www.cts.com.tw/data/images/a3/28/a7/63/a328a7633ec4ce25798698ea50ce673d.webp)
 
 看準年底商機，各大通路紛紛祭出不同優惠，小蔡電器則有「舒服分 48 期」優惠方案，主打降低一次性付款壓力。另外每年 9 月至隔年 2 月只要購買冷氣，安裝費用也有 8 折優惠。業者也提供 3 年保固、終身服務等周邊保障，並提醒民眾購買前先確認資格，趁過年前一次換到位！
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
@@ -386,9 +478,9 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111588.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111588.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111587.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111587.jpg)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111594.jpg&q=75)
 
@@ -422,11 +514,11 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111500.jpg&q=1)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111500.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111501.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111501.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111499.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111499.jpg)
 
 標籤：天氣、氣象、華視生活氣象
 
@@ -460,11 +552,11 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107330.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612013107330.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611103099338.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202611/202611103099338.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611063098242.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202611/202611063098242.jpg)
 
 標籤：刺繡、手工、斗南、謝玉華
 
@@ -514,9 +606,9 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110004.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612093110004.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111557.jpg&q=75)
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111557.jpg)
 
 童畫變身布拉格街燈爆紅 純真夢幻被疑AI造假查核認證還清白
 
@@ -530,19 +622,19 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75)
+![](https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp)
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
@@ -552,9 +644,9 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75)
+![](https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75)
+![](https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111613.jpg&q=75)
 
@@ -614,11 +706,11 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111465.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111465.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111463.jpg&q=75)
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111463.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111460.jpg&q=75)
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111460.jpg)
 
 標籤：藝人、歌曲、歌手、華視新聞雜誌、演唱會、歌后、經典
 
@@ -648,7 +740,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111602.jpg&q=75)
 
@@ -704,15 +796,15 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg)
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75)
+![](https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp)
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg)
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -744,11 +836,11 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110133.jpg&q=75)
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110133.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111523.jpg&q=75)
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111523.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111519.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111519.jpg)
 
 標籤：高雄、音樂、亞洲明星盛典AAA
 

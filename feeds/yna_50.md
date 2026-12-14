@@ -692,6 +692,8 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121401020088100_P2.jpg&q=75" alt="李在明抵美"></div><p align="center"><em>李在明抵美</em></p>
+
 > 原文出處：[韩情报机构负责人人选反驳“亲华倾向”质疑 | 韩联社](https://cn.yna.co.kr/view/ACK20261211001600881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -713,6 +715,8 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121401020088100_P2.jpg&q=75" alt="李在明抵美"></div><p align="center"><em>李在明抵美</em></p>
 
 > 原文出處：[李在明接见捷克副总理共商核电合作 | 韩联社](https://cn.yna.co.kr/view/ACK20261211001500881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -738,6 +742,8 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121401020088100_P2.jpg&q=75" alt="李在明抵美"></div><p align="center"><em>李在明抵美</em></p>
+
 > 原文出處：[韩国安高官：韩美商定尽早重启核能合作磋商 | 韩联社](https://cn.yna.co.kr/view/ACK20261211000200881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -759,6 +765,8 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121401020088100_P2.jpg&q=75" alt="李在明抵美"></div><p align="center"><em>李在明抵美</em></p>
 
 > 原文出處：[韩总统府就国会通过最高院院长弹劾案表态 | 韩联社](https://cn.yna.co.kr/view/ACK20261210006000881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -783,6 +791,8 @@ lizhengyun@yna.co.kr
 资料图片：11月4日，在首尔站候车室，电视播放有关朝鲜射弹的新闻节目。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121401020088100_P2.jpg&q=75" alt="李在明抵美"></div><p align="center"><em>李在明抵美</em></p>
 
 > 原文出處：[朝鲜向东发射多枚短程弹道导弹 飞行超900公里 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005600881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -816,6 +826,8 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121401020088100_P2.jpg&q=75" alt="李在明抵美"></div><p align="center"><em>李在明抵美</em></p>
+
 > 原文出處：[详讯：韩国国会通过最高院院长曹喜大弹劾案 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005700881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -839,6 +851,8 @@ lizhengyun@yna.co.kr
 12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121401020088100_P2.jpg&q=75" alt="李在明抵美"></div><p align="center"><em>李在明抵美</em></p>
 
 > 原文出處：[韩最高院院长曹喜大对弹劾案主张予以驳斥 | 韩联社](https://cn.yna.co.kr/view/ACK20261210005800881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1037,6 +1051,8 @@ lizhengyun@yna.co.kr
 12月10日，在忠清北道清州市，李在明出席2026大韩民国地方时代博览会开幕式并致辞。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121401020088100_P2.jpg&q=75" alt="李在明抵美"></div><p align="center"><em>李在明抵美</em></p>
 
 > 原文出處：[李在明：将推动区域均衡发展 培育新增长动力 | 韩联社](https://cn.yna.co.kr/view/ACK20261210003100881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 

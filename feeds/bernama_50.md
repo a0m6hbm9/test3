@@ -266,44 +266,6 @@ RelatedNews Recommended
 
 
 ---
-### 法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战
-
-*2026-12-13 11:54｜BERNAMA*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd&q=75)
-
-（吉隆坡13日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米明日将前往新加坡进行为期一天的访问，与新加坡及印尼同僚会面，探讨如何加强区域社会的互联网安全。
-
-他说，此次会面旨在分享各国在确保更安全互联网环境方面所采取的各项措施及取得的成果与进展。
-
-他说，讨论也将考量其他国家的政策发展，包括澳洲通过有关社交媒体平台算法使用选择权的法律，以及英国限制16岁以下人士使用社交媒体的措施。
-
-“因此，我们看到许多国家已经开始采取类似的做法。”
-
-法米也是班底谷国会议员，他今早出席班底谷国会议员办公室主办的割礼活动后，向记者这么说。
-
-法米说，在访问新加坡期间，他计划与Meta、TikTok及谷歌等数码平台代表会面，讨论他们在落实有关儿童保护及网络安全的修订守则前的准备情况。
-
-他说，一些平台已展现落实必要调整的决心，而另有一些平台仍需进一步推动，以促使它们采取适当措施，确保遵守相关规定。
-
-“因此，我们希望确保这些平台做好准备，让过程顺利进行。”
-
-法米在11月提到，大马、新加坡及印尼预计于12月中旬举行讨论，以协调应对社交媒体平台不愿全面且自动化处理有害网络内容的问题。
-
-他补充，此次与邻国同僚会面，也旨在讨论数码平台服务提供商在处理相关内容时，缺乏合作所带来的共同挑战。
-
-另一方面，法米认为，应继续培养儿童的阅读习惯，以提高他们的专注力及理解能力。
-
-他说，阅读书本能够训练儿童较长时间专注于同一内容，相比之下，使用数码设备则让用户在不同内容之间轻易切换。
-
-“阅读书本时，书本是静止地放在他们手中。因此，阅读和理解能力的培养同样重要，这有助于训练孩子在进行某项活动时保持专注。”
-
-標籤：法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战、news malaysia
-
-> 原文出處：[法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战](https://bernama.com/man/news.php?id=2647473)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 布拉甲州席成绩今揭晓·砂盟原任议员成功守土
 
 *2026-12-13 11:25｜BERNAMA*
@@ -403,42 +365,6 @@ RelatedNews Recommended
 標籤：安全后勤问题致票箱未能运出·选委会：布拉甲成绩延迟公布、news malaysia
 
 > 原文出處：[安全后勤问题致票箱未能运出·选委会：布拉甲成绩延迟公布](https://bernama.com/man/news.php?id=2647368)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
-
-*2026-12-12 22:50｜BERNAMA*
-
-张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38d7d7fd8aaf79be394139037f3175696b1d5e1eb946b&q=75)
-
-（古晋12日马新社讯）砂拉越民主行动党主席张健仁坦然接受在第13届砂州选举攻打哥打圣淘沙州议席落败的结果，并指担任人民代议士约20年后，如今是时候暂时告别州议会舞台。
-
-他说：“我尊重人民的决定，并将暂时告别州议会舞台，但仍将继续政治斗争，我将专注于在国会的角色。”
-
-他今晚在砂行动党总部观看非正式成绩后，对媒体这么说。
-
-张健仁说，本次败选不会阻碍他继续扮演制衡州政府的角色。
-
-他说：“尽管我无法在州议会发言，但我们拥有方式表达意见，我仍可在外扮演制衡角色。”
-
-代表砂拉越政党联盟（砂盟）出战哥打圣淘沙州席的人联党候选人叶耀星获得1万1925票，以875张多数票击败张健仁（1万1050票）及肯雅兰全民党候选人吕增兴（315票），在三角战中成功守土。
-
-哥打圣淘沙州议席自2006年设立以来，一直由张健仁担任州议员，直至他在上届州选转战浮罗岸，行动党改派江峰年上阵，惟不敌叶耀星。
-
-RelatedNews Recommended
-
-军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
-
-警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
-
-联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
-
-標籤：张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用、news malaysia
-
-> 原文出處：[张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用](https://bernama.com/man/news.php?id=2647365)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -546,9 +472,19 @@ RelatedNews Recommended
 ---
 ### 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
 
-*2026-12-11 12:54｜BERNAMA*
+*2026-12-11 12:54*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75)
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+更多新闻
+
+11/12/2026 12:54 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -570,7 +506,69 @@ RelatedNews Recommended
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 
-標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
+KEYWORDS
+
+推荐阅读
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd3970ca85c4f2d8118fa57a3b1095d9a6b1d719ce3db7-medium&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+8h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41db7278d8a98b4ed533ee116b716dab6b1d6d7634d25-medium&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+9h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57db8dacc0c24375bf3f4a5ec9307b646b1d64bc2d2a1-medium&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+\###### Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2646733#) helpdesk[at]bernama.com
+
+Share
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ffacebook.svg&q=75" alt="Image 12: facebook sharing button"></div><p align="center"><em>Image 12: facebook sharing button</em></p>
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75" alt="Image 13: twitter sharing button"></div><p align="center"><em>Image 13: twitter sharing button</em></p>
+
+Share
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Fwhatsapp.svg&q=75" alt="Image 14: whatsapp sharing button"></div><p align="center"><em>Image 14: whatsapp sharing button</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75" alt="Image 15: arrow_left sharing button"></div><p align="center"><em>Image 15: arrow_left sharing button</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75" alt="Image 16: arrow_right sharing button"></div><p align="center"><em>Image 16: arrow_right sharing button</em></p>
 
 > 原文出處：[安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项](https://bernama.com/man/news.php?id=2646733)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -692,11 +690,19 @@ RelatedNews Recommended
 ---
 ### 第二财长：SJKP自2008年批近13万份申请
 
-*2026-12-09 19:13｜BERNAMA*
+*2026-12-09 19:13*
 
-第二财长：SJKP自2008年批近13万份申请
+|
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+更多新闻
+
+09/12/2026 07:13 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 （吉隆坡9日马新社讯）房屋信贷担保计划（SJKP）自2008年开始运作以来，截至今年10月已在全国批准近13万份房屋融资申请，总额达318亿3000万令吉。
 
@@ -726,7 +732,65 @@ RelatedNews Recommended
 
 “对于LVGT，在12个月内销往大马的低价商品总额超过50万令吉的卖家，必须向大马皇家关税局注册。此义务也涵盖在LVGT条例之下，被视为卖家的平台营运商。”
 
-標籤：第二财长：SJKP自2008年批近13万份申请、news malaysia
+KEYWORDS
+
+推荐阅读
+
+15h ago
+
+16h ago
+
+17h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+\###### Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2645994#) helpdesk[at]bernama.com
+
+Share
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ffacebook.svg&q=75" alt="Image 12: facebook sharing button"></div><p align="center"><em>Image 12: facebook sharing button</em></p>
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75" alt="Image 13: twitter sharing button"></div><p align="center"><em>Image 13: twitter sharing button</em></p>
+
+Share
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Fwhatsapp.svg&q=75" alt="Image 14: whatsapp sharing button"></div><p align="center"><em>Image 14: whatsapp sharing button</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75" alt="Image 15: arrow_left sharing button"></div><p align="center"><em>Image 15: arrow_left sharing button</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75" alt="Image 16: arrow_right sharing button"></div><p align="center"><em>Image 16: arrow_right sharing button</em></p>
 
 > 原文出處：[第二财长：SJKP自2008年批近13万份申请](https://bernama.com/man/news.php?id=2645994)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 

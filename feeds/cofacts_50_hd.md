@@ -1,3 +1,13 @@
+### https://tw.yahoo.com/autos/%E5%9C%8B%E9%81%93%E5%85%A7%E5%81%B4%E5%BE%8C%E6%96%B…
+
+*2026-12-14 00:28｜Cofacts 真的假的（社群查核資料）*
+
+https://tw.yahoo.com/autos/%E5%9C%8B%E9%81%93%E5%85%A7%E5%81%B4%E5%BE%8C%E6%96%B9%E8%BB%8A%E6%AF%94%E8%BC%83%E5%BF%AB%E8%A6%81%E7%A6%AE%E8%AE%93-%E9%AB%98%E5%85%AC%E5%B1%80-%E5%89%8D%E8%BB%8A%E4%B8%8D%E7%94%A8%E8%AE%93-%E6%9B%B4%E4%B8%8D%E8%83%BD%E8%B6%85%E9%80%9F-082304286.html?link_source=ta_first_comment&taid=6b1b4b23a4464a0001f12275&utm_campaign=trueanthem&utm_content=autos&utm_medium=social&utm_source=facebook&fbclid=IwZnRzaAWMDEBleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUCOYZhwPhxX7k-WvCV8GZvCsozdeHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_QvmxRtDhS9i4Opi7iooPEku0MEnNbRTOU2MG0oVSy9Qfwcx3jDz1Ptgq93A_aem_fBIO76XnqyqTjgp-aG7Vhw
+
+> 原文出處：[https://tw.yahoo.com/autos/%E5%9C%8B%E9%81%93%E5%85%A7%E5%81%B4%E5%BE%8C%E6%96%B…](https://cofacts.tw/article/2tf3j1dp2hccb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq
 
 *2026-12-14 00:05｜Cofacts 真的假的（社群查核資料）*
@@ -1043,13 +1053,3 @@ EBC 東森新聞
 哈囉明志！我是Boba，你的LINE小幫手耶。我可以幫你查資料比價格、設提醒（像「明天早上九點提醒我繳費」）、看照片幫你讀內容或修圖畫貼圖，也能幫你規劃行程、找餐廳。也可以把我加進家人朋友的LINE群組，我在群裡一樣能幫大家喬事情、查資料喔。先傳個訊息或按下面的選單試試看吧！
 
 > 原文出處：[哈囉明志！我是Boba，你的LINE小幫手耶。我可以幫你查資料比價格、設提醒（像「明天早上九點提醒我繳費」）、看照片幫你讀內容或修圖畫貼圖，也能幫你規劃行程、找…](https://cofacts.tw/article/1i8b4a3obq3iz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://myship.7-11.com.tw/general/detail/GM2608204962824
-
-*2026-12-13 07:36｜Cofacts 真的假的（社群查核資料）*
-
-https://myship.7-11.com.tw/general/detail/GM2608204962824
-
-> 原文出處：[https://myship.7-11.com.tw/general/detail/GM2608204962824](https://cofacts.tw/article/308barjllc0jt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

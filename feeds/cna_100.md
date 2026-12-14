@@ -362,25 +362,29 @@
 
 
 ---
-### 費半漲逾4%、台指期夜盤彈升　投顧：有利台股反彈
+### 普丁擬遠端出席G20峰會　英相：將當面譴責俄侵烏
 
-*2026-12-14 07:54｜更新：2026-12-14 08:01｜江明晏*
+*2026-12-14 08:19｜更新：2026-12-14 08:23｜劉文瑜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x800_wmky_050019526267_202409230019000000.jpg&q=75" alt="台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20251222%2F960x640_wmkn_03443620094_0.jpg&q=75" alt="俄羅斯總統普丁。（路透社）"></div><p align="center"><em>俄羅斯總統普丁。（路透社）</em></p>
 
-（中央社記者 江明晏 台北14日電）美國聯準會（Fed）升息及AI相關利空接連出現，台股上週重挫4149點，跌幅逾1成。投顧分析，美股費城半導體指數上週五勁揚逾4%、台指期夜盤彈升779點，有利台股反彈行情。
+（中央社邁阿密13日綜合外電報導）英國首相柏南（Andy Burnham）今天矢言，若俄羅斯總統普丁如預期般透過視訊連線參與20國集團（G20）領袖峰會，他將當面譴責俄羅斯非法入侵烏克蘭。
 
-美股上週五勁揚，除了道瓊指數下跌154.71點或0.31%，其餘皆收紅。標準普爾500指數上漲0.28%，那斯達克指數上漲1.09%，費城半導體指數上漲4.24%，收在9167.840點，主要由美光（MU）、艾司摩爾（ASML）與Meta等權值股帶動，分別漲6.62%、5.3%、5.85%。
+綜合法新社和路透社報導，柏南在前往邁阿密（Miami）途中表示，他將藉這場由全球主要經濟體組成的G20峰會，再次展現英國對烏克蘭和其總統澤倫斯基（Volodymyr Zelenskyy）堅定不移的支持。主辦國美國並未邀請澤倫斯基出席此次會議。
 
-此外，台積電ADR漲2.07%，輝達（Nvidia）漲1.56%，也有助於台股醞釀反彈態勢。
+被問及普丁（Vladimir Putin）若透過視訊與會，他是否會離席抗議，柏南在機上對記者說：「我已審慎思考過這個問題，正確做法是留在會場內，明確譴責俄羅斯非法入侵烏克蘭，並呼籲立即停火。」
 
-受到聯準會升息、新興雲端業者融資吃緊及AI晶片出口管制等疑慮干擾，台股上週大跌4149.07點，跌幅10.13%，單週重挫逾1成，上週五收盤為36814.39點。不過，台指期夜盤彈升779點，收在37301點，漲幅2.13%。
+他說：「我將指出，俄羅斯已為此付出數十萬人傷亡的代價…這或許是讓全世界和俄羅斯民眾了解這項事實的機會。」他補充說，相較於離席抗議這種象徵性舉動，這麼做會「更有力量」。
 
-台新投顧總經理黃文清指出，台股前波低點回測至35442點，上週美國Fed升息，輝達（NVIDIA）執行長黃仁勳赴美國會聽證，台股上週下跌1成，且融資水位已下降；看好上週五美國科技股、台指期夜盤彈升，有利台股反彈行情。
+英國長期以來一直堅定力挺烏克蘭，也經常在澤倫斯基面臨困境時給予支持。澤倫斯基上週在倫敦猛烈抨擊普丁，擔心烏克蘭若缺席這場峰會，俄羅斯將主導這場近5年前由其挑起的戰爭論述權。
 
-投顧進一步分析，黃仁勳事件持續延燒，但市場已有反映，美國聯準會（Fed）升息1碼，符合市場預期，明年預期升息2碼或3碼，也上調通膨預期，整體觀點比預期偏鷹，須提防明年資金進一步收緊。
+普丁獲邀出席G20峰會，但俄羅斯將派外交部長拉夫羅夫（Sergei Lavrov）代表參加。
 
-投顧分析，台股震盪築底後，待籌碼沉澱，醞釀初步轉佳跡象，有望迎來一段上漲行情，接著觀察權值股是否站穩，若後續能帶量反攻，有機會帶動較大幅度的反彈行情。（編輯：張均懋）1151214
+柏南承諾會把澤倫斯基的主張帶到邁阿密。此前有報導指出，美國總統川普告訴澤倫斯基應前往莫斯科與普丁會面，柏南認為，未來俄烏若要進行和平談判，應在中立地點舉行。
+
+柏南說：「我們將利用G20峰會，持續展現對烏克蘭最強有力的支持。」
+
+柏南還說，英國明年將在北部城市曼徹斯特（Manchester）主辦G20峰會，屆時不會邀請普丁出席。（編譯： 劉文瑜 ）1151214
 
 ---
 
@@ -388,7 +392,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -398,15 +402,17 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：費城半導體指數、台積電、台股、輝達、黃仁勳、美國聯準會
+標籤：普丁、柏南、澤倫斯基、英國、烏克蘭、俄羅斯、拉夫羅夫、20國集團
 
-> 原文出處：[費半漲逾4%、台指期夜盤彈升　投顧：有利台股反彈](https://www.cna.com.tw/news/afe/202612140010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[普丁擬遠端出席G20峰會　英相：將當面譴責俄侵烏](https://www.cna.com.tw/news/aopl/202612140013.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 美聯準會官員卡西卡里：未見AI產業完全泡沫化跡象
 
-*2026-12-14 08:02｜張曉雯*
+*2026-12-14 08:02｜更新：2026-12-14 08:17｜張曉雯*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1080x720_wmkn_642456846227_0.jpg&q=75" alt="美國明尼阿波利斯聯邦準備銀行總裁卡西卡里。（路透社）"></div><p align="center"><em>美國明尼阿波利斯聯邦準備銀行總裁卡西卡里。（路透社）</em></p>
 
 （中央社華盛頓13日綜合外電報導）美國明尼阿波利斯聯邦準備銀行總裁卡西卡里（Neel Kashkari）今天表示，他目前並未看到人工智慧（AI）產業「完全泡沫化」的跡象。
 
@@ -479,6 +485,48 @@
 標籤：石油輸出國組織、荷莫茲海峽、伊朗、烏克蘭戰爭、伊拉克
 
 > 原文出處：[伊拉克闢謠無意退出OPEC　持續協商提高產油量因應戰爭衝擊](https://www.cna.com.tw/news/aopl/202612140011.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 費半漲逾4%、台指期夜盤彈升　投顧：有利台股反彈
+
+*2026-12-14 07:54｜更新：2026-12-14 08:01｜江明晏*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x800_wmky_050019526267_202409230019000000.jpg&q=75" alt="台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
+
+（中央社記者 江明晏 台北14日電）美國聯準會（Fed）升息及AI相關利空接連出現，台股上週重挫4149點，跌幅逾1成。投顧分析，美股費城半導體指數上週五勁揚逾4%、台指期夜盤彈升779點，有利台股反彈行情。
+
+美股上週五勁揚，除了道瓊指數下跌154.71點或0.31%，其餘皆收紅。標準普爾500指數上漲0.28%，那斯達克指數上漲1.09%，費城半導體指數上漲4.24%，收在9167.840點，主要由美光（MU）、艾司摩爾（ASML）與Meta等權值股帶動，分別漲6.62%、5.3%、5.85%。
+
+此外，台積電ADR漲2.07%，輝達（Nvidia）漲1.56%，也有助於台股醞釀反彈態勢。
+
+受到聯準會升息、新興雲端業者融資吃緊及AI晶片出口管制等疑慮干擾，台股上週大跌4149.07點，跌幅10.13%，單週重挫逾1成，上週五收盤為36814.39點。不過，台指期夜盤彈升779點，收在37301點，漲幅2.13%。
+
+台新投顧總經理黃文清指出，台股前波低點回測至35442點，上週美國Fed升息，輝達（NVIDIA）執行長黃仁勳赴美國會聽證，台股上週下跌1成，且融資水位已下降；看好上週五美國科技股、台指期夜盤彈升，有利台股反彈行情。
+
+投顧進一步分析，黃仁勳事件持續延燒，但市場已有反映，美國聯準會（Fed）升息1碼，符合市場預期，明年預期升息2碼或3碼，也上調通膨預期，整體觀點比預期偏鷹，須提防明年資金進一步收緊。
+
+投顧分析，台股震盪築底後，待籌碼沉澱，醞釀初步轉佳跡象，有望迎來一段上漲行情，接著觀察權值股是否站穩，若後續能帶量反攻，有機會帶動較大幅度的反彈行情。（編輯：張均懋）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：費城半導體指數、台積電、台股、輝達、黃仁勳、美國聯準會
+
+> 原文出處：[費半漲逾4%、台指期夜盤彈升　投顧：有利台股反彈](https://www.cna.com.tw/news/afe/202612140010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -655,44 +703,6 @@ AI產業蓬勃發展帶動台股受到外國投資人關注。金管會統計，
 標籤：德國地球科學研究中心、地震
 
 > 原文出處：[德國地球科學研究中心：中國甘肅發生規模5.6地震](https://www.cna.com.tw/news/acn/202612140007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安
-
-*2026-12-14 05:35｜更新：2026-12-14 06:57｜洪培英*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1080x720_wmkn_659467097597_0.jpg&q=75" alt="塞爾維亞首都貝爾格勒郊區一座炸藥工廠12日發生連環爆炸。（路透社）"></div><p align="center"><em>塞爾維亞首都貝爾格勒郊區一座炸藥工廠12日發生連環爆炸。（路透社）</em></p>
-
-（中央社巴瑞克13日綜合外電報導）塞爾維亞首都貝爾格勒郊區一座炸藥工廠發生連環爆炸，造成14人死亡、逾1700人受傷，並導致數百棟民宅嚴重受損後，當局今天宣布，加強重要國防設施的安全戒備。
-
-路透社報導，這座由國營軍火與化學製造企業經營的工廠發生爆炸，事故原因尚不明朗，但塞爾維亞當局並未排除人為蓄意破壞的可能性，目前已將調查工作移交組織犯罪檢察官辦公室。
-
-安全機構近幾個月來曾警告，提供烏克蘭武器彈藥、支援烏軍對抗俄羅斯的歐洲國防企業正面臨威脅；不過塞爾維亞否認直接向烏克蘭運送武器。
-
-塞爾維亞代理總統丘皮奇（Aleksandar Cupic）與政府、軍方、國安及情報機構的高層官員召開國家安全會議後表示：「其他國防工業設施與電力系統的安全令人感到擔憂。」
-
-他說：「我已下令提高維安層級。」（編譯： 洪培英 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：貝爾格勒、塞爾維亞、烏克蘭、俄羅斯
-
-> 原文出處：[塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安](https://www.cna.com.tw/news/aopl/202612140006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -982,6 +992,44 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 
 ---
+### 塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安
+
+*2026-12-14 05:35｜更新：2026-12-14 06:57｜洪培英*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1080x720_wmkn_659467097597_0.jpg&q=75" alt="塞爾維亞首都貝爾格勒郊區一座炸藥工廠12日發生連環爆炸。（路透社）"></div><p align="center"><em>塞爾維亞首都貝爾格勒郊區一座炸藥工廠12日發生連環爆炸。（路透社）</em></p>
+
+（中央社巴瑞克13日綜合外電報導）塞爾維亞首都貝爾格勒郊區一座炸藥工廠發生連環爆炸，造成14人死亡、逾1700人受傷，並導致數百棟民宅嚴重受損後，當局今天宣布，加強重要國防設施的安全戒備。
+
+路透社報導，這座由國營軍火與化學製造企業經營的工廠發生爆炸，事故原因尚不明朗，但塞爾維亞當局並未排除人為蓄意破壞的可能性，目前已將調查工作移交組織犯罪檢察官辦公室。
+
+安全機構近幾個月來曾警告，提供烏克蘭武器彈藥、支援烏軍對抗俄羅斯的歐洲國防企業正面臨威脅；不過塞爾維亞否認直接向烏克蘭運送武器。
+
+塞爾維亞代理總統丘皮奇（Aleksandar Cupic）與政府、軍方、國安及情報機構的高層官員召開國家安全會議後表示：「其他國防工業設施與電力系統的安全令人感到擔憂。」
+
+他說：「我已下令提高維安層級。」（編譯： 洪培英 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：貝爾格勒、塞爾維亞、烏克蘭、俄羅斯
+
+> 原文出處：[塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安](https://www.cna.com.tw/news/aopl/202612140006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議
 
 *2026-12-14 04:48｜洪培英*
@@ -1099,52 +1147,6 @@ AI對話是川普（Donald Trump）與習近平在這一年的高風險外交角
 標籤：美國商務部工業暨安全局、人工智慧、美國、輝達、黃仁勳、習近平、金融時報、亞太經濟合作會議、川普、中國
 
 > 原文出處：[金融時報：川習G20會晤前夕　美中AI對話陷入停滯](https://www.cna.com.tw/news/aopl/202612140003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 川習會前夕　美貿易代表：不會因中國威脅對晶片管制讓步
-
-*2026-12-14 02:18｜更新：2026-12-14 06:43*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F2000x1325_wmkn_442527028566_0.jpg&q=75" alt="示意圖。（圖取自Unsplash圖庫）"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
-
-（中央社華盛頓13日綜合外電報導）美國貿易代表葛里爾（Jamieson Greer）淡化中國揚言對美方晶片管制採取報復措施的威脅，強調美方即便尋求穩定的對中關係，也絕不犧牲國安。
-
-彭博（Bloomberg News）報導，葛里爾接受美國廣播公司（ABC）節目「本週」（This Week）訪問，被問及中國反制美方出口管制的風險時，他表示：「每當任何國家做了中國不喜歡的事情，中國總是喜歡採取報復措施。」
-
-葛里爾表示，中國是重要國家，美方希望與北京打交道，同時致力「盡量減少報復事件」。
-
-他說：「但我們也必須保護國家安全。因此，針對人工智慧（AI）技術體系最核心的關鍵技術，我們已推進關於走私與遠端存取的規範，這麼做非常重要。」
-
-美國總統川普（Donald Trump）與中國國家主席習近平預計在邁阿密20國集團（G20）領袖峰會期間會晤，並於15日共進晚餐。
-
-美國官員表示，他們預期美國國會對出口管制措施的審查，不會對雙方會談造成任何影響。
-
-葛里爾指出，美中可在農產品等非敏感商品貿易領域找到適合的合作空間，同時避開較敏感的出口商品，以及存在對抗性競爭的領域。
-
-他說：「我們將把重點放在非敏感商品貿易上，而對於敏感商品，我們就會實施管制。」
-
-他還補充，技術管制能採取動態調整，隨著某些技術不再那麼尖端，且隨時間過去變得不那麼敏感，可以逐步放寬管制。（編輯：洪培英）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：葛里爾、美國廣播公司、人工智慧、彭博、習近平、川普、中國、20國集團
-
-> 原文出處：[川習會前夕　美貿易代表：不會因中國威脅對晶片管制讓步](https://www.cna.com.tw/news/aopl/202612143002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

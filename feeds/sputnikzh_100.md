@@ -1,36 +1,46 @@
-### 习近平抵达迈阿密，数百名同胞沿途迎接
+### 习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩
 
-*2026-12-14 02:00｜俄罗斯卫星通讯社*
+*2026-12-14 08:01｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
-https://sputniknews.cn/20261214/1074637364.html
+https://sputniknews.cn/20261214/1074640198.html
 
-据俄罗斯卫星通讯社记者报道，抵达迈阿密出席G20峰会的中国国家主席习近平受到数百名同胞的迎接，他们列队站在其车队经过的道路两旁。 2026年12月14日, 俄罗斯卫星通讯社
+习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩
 
-2026-12-14T02:00+0800
+据央视新闻报道，当地时间12月13日晚，中国国家主席习近平在美国迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。 2026年12月14日, 俄罗斯卫星通讯社
 
-https://cdn.sputniknews.cn/img/07e9/05/08/1065391714_0:183:3168:1965_1920x0_80_0_0_a8fd2ef2550de4665948239ad35afe59.jpg.webp
+2026-12-14T08:01+0800
 
-此前媒体援引白宫消息报道，美国总统唐纳德·特朗普将于12月15日晚G20峰会结束后在迈阿密与习近平会晤。G20峰会将于12月14日至15日在迈阿密举行，将结束美国2026年担任“二十国集团”轮值主席国任期。俄罗斯代表团已组建完毕，将由俄罗斯外长谢尔盖·拉夫罗夫率领。
+https://cdn.sputniknews.cn/img/07e9/07/19/1066558679_0:59:600:397_1920x0_80_0_0_ce4105f7a6aac972f54e9b37a35bf58e.jpg.webp
 
-https://sputniknews.cn/20261213/1074634362.html
+早些时候，据卫星通讯社记者报道，抵达迈阿密出席G20峰会的中国国家主席习近平受到数百名同胞的迎接，他们列队站在其车队经过的道路两旁。此前媒体援引白宫消息报道，美国总统唐纳德·特朗普将于12月15日晚G20峰会结束后在迈阿密与习近平会晤。G20峰会将于12月14日至15日在迈阿密举行，将结束美国2026年担任“二十国集团”轮值主席国任期。俄罗斯代表团由俄外交部长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。预计俄罗斯总统弗拉基米尔·普京将于周一在G20峰会上发表线上致辞。
+
+https://sputniknews.cn/20261214/1074637467.html
 
 feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e9/05/08/1065391714_437:0:3168:2048_1920x0_80_0_0_72ae087fa8ea2515c653582e1b006c04.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/07/19/1066558679_0:3:600:453_1920x0_80_0_0_ebf066b0cb6a89d2478b70e3e98851cc.jpg.webp
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F05%2F08%2F1065391714_0%3A183%3A3168%3A1965_1920x0_80_0_0_a8fd2ef2550de4665948239ad35afe59.jpg.webp&q=75" alt="习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+习近平, g20峰会, 会见, 欧盟, 冯德莱恩
 
-据俄罗斯卫星通讯社记者报道，抵达迈阿密出席G20峰会的中国国家主席习近平受到数百名同胞的迎接，他们列队站在其车队经过的道路两旁。
+2025年习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩（资料图）
 
-此前媒体援引白宫消息报道，美国总统唐纳德·特朗普将于12月15日晚G20峰会结束后在迈阿密与会晤。G20峰会将于12月14日至15日在迈阿密举行，将结束美国2026年担任“二十国集团”轮值主席国任期。俄罗斯代表团已组建完毕，将由俄罗斯外长谢尔盖·拉夫罗夫率领。
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/07/19/1066558679_0:59:600:397_1920x0_80_0_0_ce4105f7a6aac972f54e9b37a35bf58e.jpg.webp?w=800&ssl=1&quality=75" alt="2025年习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩（资料图） - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>2025年习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩（资料图） - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102887%2F09%2F1028870959_0%3A6%3A2754%3A1108_1920x0_80_0_0_ad558a4af07317fbd13b0cffe08217a3.jpg.webp&q=75" alt="俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+据央视新闻报道，当地时间12月13日晚，中国国家主席习近平在美国迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。
 
-俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度
+早些时候，据卫星通讯社记者报道，抵达迈阿密出席G20峰会的中国国家主席习近平受到数百名同胞的迎接，他们列队站在其车队经过的道路两旁。
+
+此前媒体援引白宫消息报道，美国总统唐纳德·特朗普将于12月15日晚G20峰会结束后在迈阿密与习近平会晤。
+
+G20峰会将于12月14日至15日在迈阿密举行，将结束美国2026年担任“二十国集团”轮值主席国任期。俄罗斯代表团由俄外交部长谢尔盖·率领，他已抵达迈阿密。预计俄罗斯总统弗拉基米尔·普京将于周一在G20峰会上发表线上致辞。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102691/64/1026916445_0:277:2962:1462_1920x0_80_0_0_4363027a0bde1161c669c23a7edd6950.jpg.webp?w=800&ssl=1&quality=75" alt="媒体：特朗普将与习近平讨论在华被捕美国科学家的命运 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>媒体：特朗普将与习近平讨论在华被捕美国科学家的命运 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+媒体：特朗普将与习近平讨论在华被捕美国科学家的命运
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -44,55 +54,51 @@ https://cdn.sputniknews.cn/img/07e9/05/08/1065391714_437:0:3168:2048_1920x0_80_0
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75)
 
-標籤：g20、中国、美国、G20
+標籤：习近平、g20峰会、会见、欧盟、冯德莱恩、G20峰会
 
-> 原文出處：[习近平抵达迈阿密，数百名同胞沿途迎接](https://sputniknews.cn/20261214/1074637364.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩](https://sputniknews.cn/20261214/1074640198.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 媒体：以色列新任总理公开反对攻击伊朗
+### 特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
 
-*2026-12-14 02:15｜俄罗斯卫星通讯社*
+*2026-12-14 08:26｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
-https://sputniknews.cn/20261214/1074637257.html
+https://sputniknews.cn/20261214/1074640413.html
 
-俄罗斯卫星通讯社莫斯科12月13日电 以色列第14电视频道援引消息称，以色列新任总理加迪·艾森科特公开反对针对伊朗发动新一轮攻击，这种攻击不仅得到以色列军队的支持，也得到美国的支持。 2026年12月14日, 俄罗斯卫星通讯社
+特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
 
-2026-12-14T02:15+0800
+美国总统唐纳德·特朗普抵达迈阿密后表示，G20峰会期间将讨论包括贸易、战争与和平在内的一系列议题。 2026年12月14日, 俄罗斯卫星通讯社
 
-2026-12-14T01:58+0800
+2026-12-14T08:26+0800
 
-https://cdn.sputniknews.cn/img/07ea/0b/09/1073999430_0:76:960:616_1920x0_80_0_0_762785b5b35fcf04786f92abd6452c72.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_0:0:1351:761_1920x0_80_0_0_ae5383f83534785b2ed7f13cba9db0d5.jpg
 
-周四，以色列议会以多数票通过了由正值党领袖加迪·艾森科特领导的新政府信任票，他宣誓就职，正式成为该国第15任总理。因此，前总理本雅明·内塔尼亚胡领导的阵营转为反对派。 美国与以色列于2月28日开始对伊朗境内目标发动打击，伊朗方面则以打击回应。尽管冲突目前出现平静，但仍未得到解决，依然存在恢复军事行动的风险。
+白宫用于即时发布消息的社交账号"Rapid Response 47"在X平台（原推特）上公布了他与媒体互动的视频。G20峰会于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
 
-https://sputniknews.cn/20261214/1074636805.html
+https://sputniknews.cn/20261214/1074639461.html
 
 feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0b/09/1073999430_0:0:960:720_1920x0_80_0_0_845a593551ff03f41d56d8a350b6d1e5.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_151:0:1351:900_1920x0_80_0_0_ada358167e000cdab2def104142ba0dc.jpg
 
-/ יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) /
+© AP Photo / Evan Vucci
 
-Gadi Eisenkot 2 (cropped - WD)
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/07/1e/1066621354_0:0:1351:761_1920x0_80_0_0_ae5383f83534785b2ed7f13cba9db0d5.jpg?w=800&ssl=1&quality=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1073999430_0%3A76%3A960%3A616_1920x0_80_0_0_762785b5b35fcf04786f92abd6452c72.jpg.webp&q=75" alt="以色列新任总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>以色列新任总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+美国总统唐纳德·特朗普抵达迈阿密后表示，G20峰会期间将讨论包括贸易、战争与和平在内的一系列议题。
 
-俄罗斯卫星通讯社莫斯科12月13日电 以色列第14电视频道援引消息称，以色列新任总理加迪·艾森科特公开反对针对伊朗发动新一轮攻击，这种攻击不仅得到以色列军队的支持，也得到美国的支持。
+特朗普在迈阿密机场对记者说："这将是非常有意思的两天。我想我们会讨论很多不同的事情，特别是贸易，还有战争与和平——我们将聚焦于和平，而非战争。"
 
-第14电视频道援引了新总理周边的消息人士报道：“加迪·艾森科特被告知了近期可能对伊朗发动打击的选项，这些方案得到了以色列国防军总参谋长埃亚尔·扎米尔、美国官员以及以色列军方的支持。不过，艾森科特反对这次袭击”。
+白宫用于即时发布消息的社交账号"Rapid Response 47"在X平台（原推特）上公布了他与媒体互动的视频。
 
-周四，以色列议会以多数票通过了由正值党领袖加迪·艾森科特领导的新政府信任票，他宣誓就职，正式成为该国第15任总理。因此，前总理本雅明·内塔尼亚胡领导的阵营转为反对派。
+于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
 
-美国与以色列于2月28日开始对伊朗境内目标发动打击，伊朗方面则以打击回应。尽管冲突目前出现平静，但仍未得到解决，依然存在恢复军事行动的风险。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F09%2F0a%2F1034445609_0%3A154%3A2973%3A1343_1920x0_80_0_0_98c147a91383f0a21f4d9943f75cf202.jpg.webp&q=75" alt="以色列新任外交部长亚伊尔·拉皮德 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>以色列新任外交部长亚伊尔·拉皮德 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-以色列外长：以色列将致力于同黎巴嫩、叙利亚及巴勒斯坦实现和平
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/03/1073054597_0:64:1024:474_1920x0_80_0_0_c2f6a3a41c024b4ef1f1193a2c66808c.jpg?w=800&ssl=1&quality=75" alt="俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -106,57 +112,49 @@ Gadi Eisenkot 2 (cropped - WD)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75)
 
-標籤：以色列、总理、反对、攻击、伊朗
+標籤：国际、迈阿密、g20峰会、G20峰会
 
-> 原文出處：[媒体：以色列新任总理公开反对攻击伊朗](https://sputniknews.cn/20261214/1074637257.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题](https://sputniknews.cn/20261214/1074640413.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 俄军事专家：一枚“萨尔马特”导弹足以摧毁一个国家的军事设施
+### 中国甘肃会宁县发生5.8级地震，已造成人员遇难
 
-*2026-12-14 01:53｜俄罗斯卫星通讯社*
+*2026-12-14 08:24｜更新：2026-12-14 08:41｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
-https://sputniknews.cn/20261214/1074637023.html
+https://sputniknews.cn/20261214/1074640311.html
 
-俄军事专家：一枚“萨尔马特”导弹足以摧毁一个国家的军事设施
+中国甘肃会宁县发生5.8级地震，已造成人员遇难
 
-俄罗斯总统弗拉基米尔·普京宣布，俄最新型“萨尔马特”战略导弹系统已投入战斗值班。 2026年12月14日, 俄罗斯卫星通讯社
+据新华社报道，12月14日5时13分，中国甘肃白银市会宁县发生5.8级地震，震源深度10千米。当地政府部门称，地震已造成人员遇难。 2026年12月14日, 俄罗斯卫星通讯社
 
-2026-12-14T01:53+0800
+2026-12-14T08:24+0800
 
-2026-12-14T01:40+0800
+2026-12-14T08:41+0800
 
-https://cdn.sputniknews.cn/img/102592/17/1025921785_25:0:1223:674_1920x0_80_0_0_3be3b588b6fa5139fbf1bee64d79de39.jpg.webp
+https://cdn.sputniknews.cn/img/101426/15/1014261592_0:0:2589:1456_1920x0_80_0_0_f2c6c08b683ea97f9612d338736ebd6e.jpg.webp
 
-普京强调，“萨尔马特”是世界上威力最大的导弹系统，其搭载的战斗部总当量超过任何一种西方同类导弹系统的4倍以上。普京还指出，该系统的部分组件将进一步改进。俄罗斯军事专家、防空部队历史学家尤里·克努托夫在对俄罗斯卫星通讯社发表评论时，分析了首个“萨尔马特”导弹团投入战斗值班将如何改变俄罗斯与西方之间的战略力量平衡。他表示，双方核武器运载工具的数量对比并未发生变化。根据已到期的《新削减战略武器条约》（又称《布拉格条约》），双方核弹头运载工具的数量大致相当。克努托夫指出，美国计划用“哨兵” （Sentinel）洲际弹道导弹取代部署在地下发射井中的“民兵-Ⅲ”（Minuteman）洲际弹道导弹。美方最初计划撤出“民兵-Ⅲ”导弹，并在原有发射井中部署“哨兵”导弹，但目前美方表示，很可能为“哨兵”导弹建造新的发射井，这实际上将增强美国的核力量。克努托夫认为，部署“萨尔马特”导弹将在一定程度上抵消美国试图取得领先优势的影响。一枚“萨尔马特”导弹搭载分导式多弹头，最多搭载10枚独立制导弹头，每枚弹头的爆炸当量约为75万吨TNT，总当量可超过700万吨TNT。克努托夫强调，这是一种威力极大的武器，仅一枚此类导弹就足以将一个国家的军事设施夷为平地。
+报道称，地震发生后，甘肃省白银市、兰州市、定西市等均有震感，有居民家的灯出现明显晃动。此外，地震造成房屋倒塌、人员被困。截至目前，抢险救援等工作正在进行，已有被困人员被救出。中国地震局对甘肃白银市会宁县地震启动三级应急响应。甘肃省地震局出动工作队，甘肃消防救援总队、甘肃消防救援机动总队已抽调900人驰援灾区。目前，具体人员伤亡和财产损失情况正在进行排摸。
 
-https://sputniknews.cn/20261213/1074634816.html
+https://sputniknews.cn/20261214/1074639380.html
 
 feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/102592/17/1025921785_174:0:1073:674_1920x0_80_0_0_581f099aacb508f71adccf2c73dcb02a.jpg.webp
+https://cdn.sputniknews.cn/img/101426/15/1014261592_311:0:2252:1456_1920x0_80_0_0_3479cb291394cd4fe927a9753a87bbc2.jpg.webp
 
-俄专家, 俄罗斯, 萨尔马特重型导弹, 摧毁, 军事设施
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101426/15/1014261592_0:0:2589:1456_1920x0_80_0_0_f2c6c08b683ea97f9612d338736ebd6e.jpg.webp?w=800&ssl=1&quality=75" alt="中国甘肃会宁县发生5.8级地震，已造成人员遇难 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃会宁县发生5.8级地震，已造成人员遇难 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
-© Screenshot: Ministry of Defence of the Russian Federation
+据新华社报道，12月14日5时13分，中国甘肃白银市会宁县发生5.8级地震，震源深度10千米。当地政府部门称，地震已造成人员遇难。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102592%2F17%2F1025921785_25%3A0%3A1223%3A674_1920x0_80_0_0_3be3b588b6fa5139fbf1bee64d79de39.jpg.webp&q=75" alt="俄最新型“萨尔马特”战略导弹 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄最新型“萨尔马特”战略导弹 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+报道称，地震发生后，甘肃省白银市、兰州市、定西市等均有震感，有居民家的灯出现明显晃动。此外，造成房屋倒塌、人员被困。截至目前，抢险救援等工作正在进行，已有被困人员被救出。
 
-俄罗斯总统弗拉基米尔·普京宣布，俄最新型“萨尔马特”战略导弹系统已投入战斗值班。
+中国地震局对甘肃白银市会宁县地震启动三级应急响应。甘肃省地震局出动工作队，甘肃消防救援总队、甘肃消防救援机动总队已抽调900人驰援灾区。目前，具体人员伤亡和财产损失情况正在进行排摸。
 
-普京强调，“萨尔马特”是世界上威力最大的导弹系统，其搭载的战斗部总当量超过任何一种西方同类导弹系统的4倍以上。普京还指出，该系统的部分组件将进一步改进。
-
-俄罗斯军事专家、防空部队历史学家尤里·克努托夫在对俄罗斯卫星通讯社发表评论时，分析了首个“萨尔马特”导弹团投入战斗值班将如何改变俄罗斯与西方之间的战略力量平衡。他表示，双方核武器运载工具的数量对比并未发生变化。根据已到期的《新削减战略武器条约》（又称《布拉格条约》），双方核弹头运载工具的数量大致相当。
-
-克努托夫指出，美国计划用“哨兵” （Sentinel）洲际弹道导弹取代部署在地下发射井中的“民兵-Ⅲ”（Minuteman）洲际弹道导弹。美方最初计划撤出“民兵-Ⅲ”导弹，并在原有发射井中部署“哨兵”导弹，但目前美方表示，很可能为“哨兵”导弹建造新的发射井，这实际上将增强美国的核力量。
-
-克努托夫认为，部署“萨尔马特”导弹将在一定程度上抵消美国试图取得领先优势的影响。一枚“萨尔马特”导弹搭载分导式多弹头，最多搭载10枚独立制导弹头，每枚弹头的爆炸当量约为75万吨TNT，总当量可超过700万吨TNT。克努托夫强调，这是一种威力极大的武器，仅一枚此类导弹就足以将一个国家的军事设施夷为平地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103109%2F93%2F1031099310_0%3A380%3A3655%3A1842_1920x0_80_0_0_b3a005cc639741949c0855e2b4dd32b7.jpg.webp&q=75" alt="普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102826/40/1028264047_0:479:2731:1571_1920x0_80_0_0_4386449fe94b3fbd4d8e1034bacfbb72.jpg.webp?w=800&ssl=1&quality=75" alt="地震机构：中国西北部发生5.4级地震 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>地震机构：中国西北部发生5.4级地震 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -170,9 +168,9 @@ https://cdn.sputniknews.cn/img/102592/17/1025921785_174:0:1073:674_1920x0_80_0_0
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75)
 
-標籤：俄专家、俄罗斯、萨尔马特重型导弹、摧毁、军事设施
+標籤：地震、中国、甘肃、伤亡
 
-> 原文出處：[俄军事专家：一枚“萨尔马特”导弹足以摧毁一个国家的军事设施](https://sputniknews.cn/20261214/1074637023.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[中国甘肃会宁县发生5.8级地震，已造成人员遇难](https://sputniknews.cn/20261214/1074640311.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -222,9 +220,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074585825_55:0:970:686_1920x0_80_0_0_
 
 普京：俄罗斯正在对投入战场使用的武器进行改进
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -252,7 +250,7 @@ https://sputniknews.cn/20261213/1074636095.html
 
 2026-12-13T22:59+0800
 
-https://cdn.sputniknews.cn/img/07e5/0c/01/1034887798_0:318:2048:1470_1920x0_80_0_0_c14be3d38f38d9b325016c7f898940e0.jpg.webp
+https://cdn.sputniknews.cn/img/07e5/0c/01/1034887798_0:318:2048:1470_1920x0_80_0_0_734c11a38761a9408b0d2e194b45c0bd.jpg
 
 今年夏天，日本国会批准了一项明确规定皇位仅由男性血统继承的提案。由此，深受日本民众喜爱的爱子公主失去了继承皇位的机会。爱子公主是日本德仁天皇唯一的子女。目前，皇位第一顺位继承人为德仁天皇的弟弟秋筱宫文仁亲王，第二顺位继承人为文仁亲王之子悠仁亲王。
 
@@ -262,11 +260,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e5/0c/01/1034887798_0:126:2048:1662_1920x0_80_0_0_d53a907534b316d0f3f368d318137e32.jpg.webp
+https://cdn.sputniknews.cn/img/07e5/0c/01/1034887798_0:126:2048:1662_1920x0_80_0_0_bb808c03c4438fa7071cc2a763f950a1.jpg
 
 日本, 天皇, 继承, 制度, 改革, 抗议活动
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F01%2F1034887798_0%3A318%3A2048%3A1470_1920x0_80_0_0_c14be3d38f38d9b325016c7f898940e0.jpg.webp&q=75" alt="日本爱子公主 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>日本爱子公主 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/0c/01/1034887798_0:318:2048:1470_1920x0_80_0_0_734c11a38761a9408b0d2e194b45c0bd.jpg?w=800&ssl=1&quality=75" alt="日本爱子公主 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>日本爱子公主 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 据《南华早报》报道，数万名日本爱子公主的支持者在东京举行抗议活动，要求撤销日本首相高市早苗提出的皇位继承制度改革方案。
 
@@ -276,7 +274,7 @@ https://cdn.sputniknews.cn/img/07e5/0c/01/1034887798_0:126:2048:1662_1920x0_80_0
 
 爱子公主是日本德仁天皇唯一的子女。目前，皇位第一顺位继承人为德仁天皇的弟弟秋筱宫文仁亲王，第二顺位继承人为文仁亲王之子悠仁亲王。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F04%2F1c%2F1065211928_0%3A311%3A1921%3A1079_1920x0_80_0_0_3efc6d6670165bd586e74e600c5e6f03.jpg.webp&q=75" alt="超半数日本民众不反对女性登上皇位 - 俄罗斯卫星通讯社, 1920, 11.04.2026"></div><p align="center"><em>超半数日本民众不反对女性登上皇位 - 俄罗斯卫星通讯社, 1920, 11.04.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/04/1c/1065211928_0:311:1921:1079_1920x0_80_0_0_a0dc2a726795b1b5b0566b6b13224cda.jpg?w=800&ssl=1&quality=75" alt="超半数日本民众不反对女性登上皇位 - 俄罗斯卫星通讯社, 1920, 11.04.2026"></div><p align="center"><em>超半数日本民众不反对女性登上皇位 - 俄罗斯卫星通讯社, 1920, 11.04.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -312,7 +310,7 @@ https://sputniknews.cn/20261213/1074635856.html
 
 2026-12-13T22:13+0800
 
-https://cdn.sputniknews.cn/img/07e6/0c/08/1046168799_0:0:3195:1797_1920x0_80_0_0_395f5be29758704bf366ec59c688e2ca.jpg.webp
+https://cdn.sputniknews.cn/img/07e6/0c/08/1046168799_0:0:3195:1797_1920x0_80_0_0_fc9cab68252d62a4d2096adacbc7c534.jpg
 
 近期，基辅政权在政治失败和不断爆发的腐败丑闻背景下，向欧盟监护人要求提供更多资金。 泽连斯基10月在欧洲峰会上声称，尽管欧盟各国已为乌克兰提供了900亿欧元的巨额贷款，但2027年乌克兰预算仍存在700亿欧元的缺口。 根据11月26日发布在财政部官网的数据，今年欧盟向乌克兰预算提供了435亿美元，资助总额应为699亿美元。另外有104.8亿美元通过特别收入加速（ERA）贷款计划获得，计划利用冻结的俄罗斯主权资产收入进行偿还。国际货币基金组织拨款22亿，日本拨款15.8亿。国内政府债券拨款为96.5亿。 乌克兰最高拉达议会预算委员会负责人罗克索拉娜·皮德拉萨于12月2日称，乌克兰预算在今年前11个月的计划收入中少收了851亿格里夫纳（18亿美元）。她指出，由于经济衰退，预算的收入变得越来越困难，没有捐助资金，按计划支出是不可能的。 此前，卫星通讯社援引乌克兰国家银行的数据报道称，2026年1月至9月乌克兰预算收入中有三分之一来自捐助国。 基辅政权试图通过外部融资填补预算缺口。与此同时，西方在长期讨论后才提供新一批援助，伙伴们越来越频繁地警告，乌克兰需要加紧寻找自筹资金来源。
 
@@ -322,11 +320,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e6/0c/08/1046168799_133:0:2864:2048_1920x0_80_0_0_4dfda806e0146fb0b6cdc52b20f51b34.jpg.webp
+https://cdn.sputniknews.cn/img/07e6/0c/08/1046168799_133:0:2864:2048_1920x0_80_0_0_97117915d2dfa0233fc64756f648af2e.jpg
 
 © Sputnik / Aleksei Vitvitskiy
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0c%2F08%2F1046168799_0%3A0%3A3195%3A1797_1920x0_80_0_0_395f5be29758704bf366ec59c688e2ca.jpg.webp&q=75" alt="欧盟 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>欧盟 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/0c/08/1046168799_0:0:3195:1797_1920x0_80_0_0_fc9cab68252d62a4d2096adacbc7c534.jpg?w=800&ssl=1&quality=75" alt="欧盟 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>欧盟 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月13日电 根据乌克兰财政部的数据，欧盟在2026年1月至11月期间成为乌克兰国家预算的主要资金来源。
 
@@ -340,7 +338,7 @@ https://cdn.sputniknews.cn/img/07e6/0c/08/1046168799_133:0:2864:2048_1920x0_80_0
 
 基辅政权试图通过外部融资填补预算缺口。与此同时，西方在长期讨论后才提供新一批援助，伙伴们越来越频繁地警告，乌克兰需要加紧寻找自筹资金来源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F17%2F1068512922_0%3A326%3A2998%3A1525_1920x0_80_0_0_2bc72328811c1ffa83f56bdfe233df24.jpg.webp&q=75" alt="欧盟已批准向乌克兰拨款近30亿欧元，其中三分之二以上为贷款 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>欧盟已批准向乌克兰拨款近30亿欧元，其中三分之二以上为贷款 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0b/17/1068512922_0:326:2998:1525_1920x0_80_0_0_9f35119d9a5e3fdb2584c32a1859ef5a.jpg?w=800&ssl=1&quality=75" alt="欧盟已批准向乌克兰拨款近30亿欧元，其中三分之二以上为贷款 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>欧盟已批准向乌克兰拨款近30亿欧元，其中三分之二以上为贷款 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 欧盟已批准向乌克兰拨款近30亿欧元，其中三分之二以上为贷款
 
@@ -570,7 +568,7 @@ https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_340:0:3071:2048_1920x0_80_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
 
@@ -640,7 +638,7 @@ https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_340:0:3071:2048_1920x0_80_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
 
@@ -758,7 +756,7 @@ https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_340:0:3071:2048_1920x0_80_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
 
@@ -836,7 +834,7 @@ https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_340:0:3071:2048_1920x0_80_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
 
@@ -970,7 +968,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/14/1074276893_33:0:2764:2048_1920x0_80_0_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1006,7 +1004,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/14/1074276893_33:0:2764:2048_1920x0_80_0_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
 
@@ -1038,7 +1036,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/14/1074276893_33:0:2764:2048_1920x0_80_0_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
 
@@ -1390,11 +1388,11 @@ RS-28“萨尔马特”导弹是俄罗斯第五代井基战略弹道导弹系统
 
 _ _ 俄罗斯卫星通讯社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="Image 7: 俄罗斯卫星通讯社"></div><p align="center"><em>Image 7: 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="Image 7: 俄罗斯卫星通讯社"></div><p align="center"><em>Image 7: 俄罗斯卫星通讯社</em></p>
 
 公众号 小程序 WeChat
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="Image 8: 公众号"></div><p align="center"><em>Image 8: 公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="Image 8: 公众号"></div><p align="center"><em>Image 8: 公众号</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsputniknews.cn%2Fi%2Fwechat_qr.svg&q=75" alt="Image 9: 小程序"></div><p align="center"><em>Image 9: 小程序</em></p>
 
@@ -1454,139 +1452,61 @@ _ _ 俄罗斯卫星通讯社
 ---
 ### “北溪”管道遭恐怖袭击
 
-*2025-09-26 23:31*
+*2025-09-26 23:31｜更新：2026-11-11 22:17｜俄罗斯卫星通讯社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F03%2F11%2F1048767085_0%3A0%3A3640%3A2047_600x0_80_0_0_e38c75aa42dc51ef4f55182424e361ef.jpg.webp&q=75" alt="Image 1: “北溪”爆炸 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 1: “北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg?w=800&ssl=1&quality=75" alt="“北溪”爆炸 - 俄罗斯卫星通讯社"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
 
 “北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
 
-* 每条管道均由两条输气线组成，单条年输气能力为550亿立方米。两条管道的总设计年输气能力高达1100亿立方米。 * 项目总投资额约为74亿欧元。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620102.png&q=75" alt="“北溪”管道遭袭事件 - 俄罗斯卫星通讯社"></div><p align="center"><em>“北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620102.png&q=75" alt="Image 2: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 2: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/images/07e9/09/1a/1067620044.png?w=800&ssl=1&quality=1" alt="“北溪”管道遭袭事件 - 俄罗斯卫星通讯社"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/images/07e9/09/1a/1067620044.png?w=800&ssl=1&quality=1" alt="Image 3: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 3: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg?w=800&ssl=1&quality=75" alt="“北溪-2”天然气管道 - 俄罗斯卫星通讯社"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
 
-管道建设历程
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg?w=800&ssl=1&quality=75" alt="铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
 
-* “北溪-1”：建设始于2010年，于2012年投入商业运营。十余年间为欧洲提供了稳定的天然气供应。2022年8月底，因“俄气”发现故障，输气中止。德国西门子公司虽愿意维修，但因西方制裁而无法进行。 * “北溪-2”：于2021年9月建成并完成注气，但因德国暂停认证程序而未能投入运营。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620803_395%3A0%3A901%3A900_600x0_80_0_0_831c6fe613a15e9b51255688636b9280.jpg.webp&q=75" alt="Image 4: “北溪-2”天然气管道 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 4: “北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
-
-“北溪-2”天然气管道
-
-© Nord Stream 2 / Paul Langrock
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_08324ddd7d8d8cac62bf56b768934725.jpg.webp?w=800&ssl=1&quality=75" alt="Image 5: 铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 5: 铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
-
-铺管船“福尔图娜”号离开维斯马港
-
-© Sputnik / Dmitry Lelchuk
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_227bb1627c55cf903d405d7c4bdf3539.jpg.webp?w=800&ssl=1&quality=75" alt="Image 6: 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 6: 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg?w=800&ssl=1&quality=75" alt="员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
 
 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
 
-© Sputnik / Ilya Pitalev
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg?w=800&ssl=1&quality=75" alt="北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
 
-1.
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png?w=800&ssl=1&quality=75" alt="“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
 
-2.
-
-3.
-
-西方对“北溪”项目的反对立场
-
-* 2018年，美国前国务卿雷克斯·蒂勒森就曾反对“北溪-2”项目。他解释称，华盛顿认为该管道的启动将损害欧洲能源安全。这位国务卿认为，莫斯科可能“将能源工具政治化”。蒂勒森表示，美国将通过提供本国液化天然气，帮助欧洲（特别是波兰）实现能源供应来源多样化。 * 早在2022年管道爆炸发生前，乔·拜登就已宣称：“我向你们保证，我们能够做到”（意指若俄罗斯入侵乌克兰，将阻止管道运营）。美国记者西摩·赫什曾撰文称，拜登“将管道视为弗拉基米尔·普京将天然气武器化的工具”。 * 唐纳德·特朗普不仅在2019年对“北溪”项目实施制裁，还指责拜登“批准了俄罗斯通往欧洲的管道”。在2024年接受美国记者塔克·卡尔森采访时，特朗普重申正是他实际上“摧毁了”该管道。 * 与美国不同，安格拉·默克尔领导的德国政府曾支持该项目。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_f494dca0b53f4145b96317dde05c0244.jpg.webp?w=800&ssl=1&quality=75" alt="Image 7: 北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 7: 北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
-
-北溪-2天然气管道施工现场一名工人的安全帽
-
-破坏行动：2022年事件回顾
-
-* 2022年9月26日，“北溪”和“北溪-2”四条管线中的三条在波罗的海80米深处发生爆炸，共发现四处燃气泄漏点。 * 紧急事件发生在丹麦专属经济区内。瑞典地震学家监测到管道沿线发生两次爆炸。 * 丹麦、瑞典和德国当局均不排除人为破坏的可能性。此次爆炸对基础设施造成前所未有的破坏，德国及其他西欧国家依赖该设施数十年获取廉价的俄罗斯天然气。 * 9月28日，俄罗斯联邦总检察院以国际恐怖主义行为立案。 * 9月30日，弗拉基米尔·普京表示，此次爆炸旨在“摧毁整个欧洲的能源基础设施”。 * 袭击的幕后主使至今仍未查明。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_f5834f2d079fc1d2ba9052cf2860d5b0.png.webp?w=800&ssl=1&quality=75" alt="Image 8: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 8: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_07bf10e6a36f6610cb0b8f9f2b3e81d0.png.webp?w=800&ssl=1&quality=75" alt="Image 9: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 9: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
-
-调查进展：官方声明与西方媒体版本
-
-* 德国、丹麦和瑞典于2022年10月启动国家调查，并拒绝俄罗斯参与。瑞典安全部门在现场发现爆炸物痕迹，确认系人为破坏。 * 俄方多次要求参与国际调查并获取材料。俄罗斯外交部称此情况为“操纵”和“骗局”。
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png?w=800&ssl=1&quality=75" alt="“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社"></div>
 
 2022年10月，瑞典《快报》首次发布“北溪”管道受损画面。水下无人机拍摄到管道严重损坏。
 
-Video 5 Video Player is loading.
+若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
 
-Current Time 0:00
-
-/
-
-Duration 0:00
-
-Loaded: 0%
-
-Progress: 0%
-
-Stream Type LIVE
-
-Remaining Time-0:00
-
-1x
-
-* Chapters
-
-* descriptions off, selected
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-“北溪”管道受损后的首批图像曝光
-
-1:57
-
-* 10月31日，俄罗斯总统普京表示，“俄气”已获准勘察“北溪”爆炸现场。据其称，现场形成两个弹坑，一段40米长的管道被炸飞并弯曲90度。总统推测其碎片损坏了邻近的“北溪-2”管线。 * 2022年10月，俄罗斯国防部称，驻扎在乌克兰尼古拉耶夫州奥恰科夫市的英国海军代表参与了管道爆炸的策划与实施。 * 知名德芬企业家、Megaupload创始人金·达康透露，英国前首相利兹·特拉斯在爆炸后立即向美国前国务卿安东尼·布林肯发送“任务完成”短信。 * 俄联邦安全会议秘书尼古拉·帕特鲁舍夫称该通信“证实英国海军参与爆炸”。 * 俄对外情报局局长谢尔盖·纳雷什金亦表示，俄有间接依据认为特拉斯短信与“北溪”爆炸有关。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_f6acd2a27bb205fb96c64fb97756c496.jpg.webp?w=800&ssl=1&quality=75" alt="Image 10: &amp;quot;北溪-2&amp;quot;管道天然气泄漏点。9月26日，&amp;quot;北溪-2&amp;quot;天然气管道公司报告称，&amp;quot;北溪-2&amp;quot;管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 10: &amp;quot;北溪-2&amp;quot;管道天然气泄漏点。9月26日，&amp;quot;北溪-2&amp;quot;天然气管道公司报告称，&amp;quot;北溪-2&amp;quot;管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg?w=800&ssl=1&quality=75" alt="&amp;quot;北溪-2&amp;quot;管道天然气泄漏点。9月26日，&amp;quot;北溪-2&amp;quot;天然气管道公司报告称，&amp;quot;北溪-2&amp;quot;管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社"></div><p align="center"><em>&amp;quot;北溪-2&amp;quot;管道天然气泄漏点。9月26日，&amp;quot;北溪-2&amp;quot;天然气管道公司报告称，&amp;quot;北溪-2&amp;quot;管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
 
 "北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
 
-© Danish Defence
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_ab619d76c59ad2bdc239b628052aa67e.png.webp?w=800&ssl=1&quality=75" alt="Image 11: 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到&amp;quot;北溪&amp;quot;管道泄漏的天然气 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 11: 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到&amp;quot;北溪&amp;quot;管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png?w=800&ssl=1&quality=75" alt="瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到&amp;quot;北溪&amp;quot;管道泄漏的天然气 - 俄罗斯卫星通讯社"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到&amp;quot;北溪&amp;quot;管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
 
-© 照片 : Swedish Coast Guard
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d50ac104579fbe887a2de861386df95a.jpg.webp?w=800&ssl=1&quality=75" alt="Image 12: 瑞典海岸警卫队2022年9月28日提供的照片显示，&amp;quot;北溪-2&amp;quot;管道发生小规模泄漏 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 12: 瑞典海岸警卫队2022年9月28日提供的照片显示，&amp;quot;北溪-2&amp;quot;管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg?w=800&ssl=1&quality=75" alt="瑞典海岸警卫队2022年9月28日提供的照片显示，&amp;quot;北溪-2&amp;quot;管道发生小规模泄漏 - 俄罗斯卫星通讯社"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，&amp;quot;北溪-2&amp;quot;管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
 
-© Swedish Coast Guard
-
-* 美国记者西摩·赫什在2023年的调查中指控，此次破坏是美国海军在挪威支持下、经乔·拜登亲自授权的行动，中央情报局在前局长威廉·伯恩斯指导下制定了方案。据赫什称，潜水员借“波罗的海行动”军演掩护实施了破坏。美挪官方均称此说法“纯属虚构”。 * 自2023年3月起，西方媒体开始大量渲染破坏行动的“乌克兰痕迹”论调。据《华尔街日报》《纽约时报》《明镜周刊》《德国公共广播联盟》《时代周报》等调查称，行动由一群乌克兰军官策划，疑使用“安德罗梅达”号游艇执行，乌武装部队总司令瓦列里·扎卢日内“开绿灯”，泽连斯基总统据称未获知。 * 2024年2月，瑞典和丹麦在未公布公开结果的情况下终止调查。 * 2025年8月，意大利逮捕前乌克兰武装部队军官谢尔盖·库兹涅佐夫，德国检察院认定其为安放爆炸装置小组的协调员。 * 2025年9月16日，意大利博洛尼亚法院裁定将库兹涅佐夫引渡至德国。9月25日，其律师向意大利最高上诉法院提出引渡上诉。 * 2026年11月20日，上诉被驳回。 * 俄罗斯认为仅归因于乌克兰的版本站不住脚，并直接指控美国及其盟友（包括英国）应对爆炸负责。 * 德国调查仍在进行中。2026年7月，德国联邦检察院称，被告“是受乌克兰国家机关指派行事”。 * 对库兹涅佐夫的审判于2026年10月14日在汉堡开始。德国联邦检察院指控他参与战争罪，特别是参与袭击民用设施。庭审计划安排40多场，持续至2027年6月中旬。 * 2026年8月19日，乌克兰公民弗拉基米尔·茹拉夫列夫在克罗地亚被拘留，正等待引渡至德国。他是一名经验丰富的潜水员，据推测曾参与一个参与炸毁“北溪”管道的团伙。一年前，波兰曾应柏林请求拒绝引渡他：法院认为茹拉夫列夫的行为不违反波兰法律。 * 俄罗斯外交部表示，俄方不打算停止在国际平台上查明并惩处组织炸毁“北溪”管道真正责任人的工作。俄外交部发言人玛丽亚·扎哈罗娃指出，因天然气管道被炸而遭受损失的欧洲国家迅速阻挠并中止了本国调查，只有德国的执法和司法机关仍在继续处理此案，而且方式“相当独特”。据扎哈罗娃说，德方只关心被告是如何在物理上实施犯罪的，而德国联邦检察院此前认定该被告是按照乌克兰国家机构的指令行事，这一事实至今仍未进入德国司法机关的视野。
-
-普京谈袭击幕后黑手
-
 弗拉基米尔·普京在2024年2月接受塔克·卡尔森采访时，就谁炸毁了“北溪”管道作出了解释。
-
-塔克：“是谁炸毁了北溪管道？”
-
-普京：“肯定是你们[哈哈哈]。”
 
 塔克：“那天我很忙，我没有炸毁北溪管道。”
 
 普京：“你个人可能有不在场证明，但中情局没有不在场证明。”
 
-Video 6 Video Player is loading.
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-是谁炸毁了北溪管道？
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
-4:38
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
 
-© tuckercarlson.com
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75)
 
-23:31 26.09.2025 (更新: 2026年11月11日, 22:17)
+標籤：北溪、北溪-2、новый лонгрид для белой редактуры、国际、俄罗斯、Новый лонгрид для белой редактуры
 
 > 原文出處：[“北溪”管道遭恐怖袭击](https://sputniknews.cn/20250926/1067619898.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1638,7 +1558,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/04/1074487818_237:0:2966:2047_1920x0_80_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1710,7 +1630,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/04/1074486883_175:0:2904:2047_1920x0_80_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1784,7 +1704,7 @@ https://cdn.sputniknews.cn/img/07ea/06/03/1071653459_0:0:2732:2048_1920x0_80_0_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1842,7 +1762,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/12/1074178575_170:0:2901:2048_1920x0_80_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1900,7 +1820,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/13/1074245947_171:0:2902:2048_1920x0_80_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1958,7 +1878,7 @@ https://cdn.sputniknews.cn/img/103109/93/1031099310_442:0:3173:2048_1920x0_80_0_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2022,7 +1942,7 @@ https://cdn.sputniknews.cn/img/102887/09/1028870959_23:0:2754:2048_1920x0_80_0_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2038,49 +1958,43 @@ https://cdn.sputniknews.cn/img/102887/09/1028870959_23:0:2754:2048_1920x0_80_0_0
 
 
 ---
-### 中国商务部约谈通用汽车等美国车企
+### 习近平抵达迈阿密，数百名同胞沿途迎接
 
-*2026-12-13 08:56｜俄罗斯卫星通讯社*
+*2026-12-14 02:00｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
-https://sputniknews.cn/20261213/1074629991.html
+https://sputniknews.cn/20261214/1074637364.html
 
-中国商务部新闻发言人12月12日表示，商务部近日约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事。 2026年12月13日, 俄罗斯卫星通讯社
+据俄罗斯卫星通讯社记者报道，抵达迈阿密出席G20峰会的中国国家主席习近平受到数百名同胞的迎接，他们列队站在其车队经过的道路两旁。 2026年12月14日, 俄罗斯卫星通讯社
 
-2026-12-13T08:56+0800
+2026-12-14T02:00+0800
 
-https://cdn.sputniknews.cn/img/07e9/08/0d/1066838615_0:256:2730:1792_1920x0_80_0_0_f5c20b8cfcd1e8a64c11c19e08fecb95.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/05/08/1065391714_0:183:3168:1965_1920x0_80_0_0_a8fd2ef2550de4665948239ad35afe59.jpg.webp
 
-发言人称，长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。发言人说，反观美国，近年来保护主义大行其道，对中国汽车加征高额关税、限制参加政府采购、出台歧视性补贴政策、限制网联车软硬件及整车在美国使用，现在又以所谓安全风险等为由，加快推动《2026年网联汽车安全法案》，拟限制中国网联汽车及相关软硬件在美进口、生产和销售。中方对此高度关注，坚决反对。发言人说，中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将密切关注事态后续发展，必要时将采取措施坚决维护中国企业正当合法权益。
+此前媒体援引白宫消息报道，美国总统唐纳德·特朗普将于12月15日晚G20峰会结束后在迈阿密与习近平会晤。G20峰会将于12月14日至15日在迈阿密举行，将结束美国2026年担任“二十国集团”轮值主席国任期。俄罗斯代表团已组建完毕，将由俄罗斯外长谢尔盖·拉夫罗夫率领。
 
-https://sputniknews.cn/20261103/1073927126.html
+https://sputniknews.cn/20261213/1074634362.html
 
 feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e9/08/0d/1066838615_0:0:2730:2048_1920x0_80_0_0_a4e08dd1291bfbb4b22468dbc8f79f2f.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/05/08/1065391714_437:0:3168:2048_1920x0_80_0_0_72ae087fa8ea2515c653582e1b006c04.jpg.webp
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F0d%2F1066838615_0%3A256%3A2730%3A1792_1920x0_80_0_0_f5c20b8cfcd1e8a64c11c19e08fecb95.jpg.webp&q=75" alt="中国商务部 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F05%2F08%2F1065391714_0%3A183%3A3168%3A1965_1920x0_80_0_0_a8fd2ef2550de4665948239ad35afe59.jpg.webp&q=75" alt="习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
-中国商务部新闻发言人12月12日表示，商务部近日约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事。
+据俄罗斯卫星通讯社记者报道，抵达迈阿密出席G20峰会的中国国家主席习近平受到数百名同胞的迎接，他们列队站在其车队经过的道路两旁。
 
-发言人称，长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。
+此前媒体援引白宫消息报道，美国总统唐纳德·特朗普将于12月15日晚G20峰会结束后在迈阿密与会晤。G20峰会将于12月14日至15日在迈阿密举行，将结束美国2026年担任“二十国集团”轮值主席国任期。俄罗斯代表团已组建完毕，将由俄罗斯外长谢尔盖·拉夫罗夫率领。
 
-发言人说，反观美国，近年来保护主义大行其道，对加征高额关税、限制参加政府采购、出台歧视性补贴政策、限制网联车软硬件及整车在美国使用，现在又以所谓安全风险等为由，加快推动《2026年网联汽车安全法案》，拟限制中国网联汽车及相关软硬件在美进口、生产和销售。中方对此高度关注，坚决反对。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102887%2F09%2F1028870959_0%3A6%3A2754%3A1108_1920x0_80_0_0_ad558a4af07317fbd13b0cffe08217a3.jpg.webp&q=75" alt="俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
-“部分企业既在中美汽车合作中受益，又作出不利于汽车领域合作的表态。”发言人表示，近日，商务部约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定。
-
-发言人说，中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将密切关注事态后续发展，必要时将采取措施坚决维护中国企业正当合法权益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F08%2F05%2F1060794019_0%3A144%3A1080%3A576_1920x0_80_0_0_9fb64d29f9377fcadd270f9af08ef9f6.jpg.webp&q=75" alt="主要车企敦促美国国会通过针对中国汽车的永久禁令 - 俄罗斯卫星通讯社, 1920, 03.11.2026"></div><p align="center"><em>主要车企敦促美国国会通过针对中国汽车的永久禁令 - 俄罗斯卫星通讯社, 1920, 03.11.2026</em></p>
-
-主要车企敦促美国国会通过针对中国汽车的永久禁令
+俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2090,9 +2004,9 @@ https://cdn.sputniknews.cn/img/07e9/08/0d/1066838615_0:0:2730:2048_1920x0_80_0_0
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75)
 
-標籤：中国、美国、汽车、贸易
+標籤：g20、中国、美国、G20
 
-> 原文出處：[中国商务部约谈通用汽车等美国车企](https://sputniknews.cn/20261213/1074629991.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[习近平抵达迈阿密，数百名同胞沿途迎接](https://sputniknews.cn/20261214/1074637364.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2140,7 +2054,7 @@ https://cdn.sputniknews.cn/img/102560/74/1025607471_281:0:4725:3333_1920x0_80_0_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2198,7 +2112,7 @@ https://cdn.sputniknews.cn/img/102870/35/1028703582_62:0:938:657_1920x0_80_0_0_5
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2258,9 +2172,9 @@ https://cdn.sputniknews.cn/img/102921/87/1029218725_140:0:861:541_1920x0_80_0_0_
 
 中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2304,7 +2218,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074595735_161:0:1121:720_1920x0_80_0_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2384,9 +2298,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074595735_161:0:1121:720_1920x0_80_0_
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/09/1074554486_0:0:3072:2047_600x0_80_0_1_931d2fa2068e15bb2b5cb662639171c7.jpg?w=800&ssl=1&quality=75" alt="2026年9月3日，意大利威尼斯，第83届威尼斯电影节，约翰·马尔科维奇出席电影《野马九》红毯并合影。 - 俄罗斯卫星通讯社"></div><p align="center"><em>2026年9月3日，意大利威尼斯，第83届威尼斯电影节，约翰·马尔科维奇出席电影《野马九》红毯并合影。 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
 
@@ -2426,7 +2340,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/01/1074421006_161:0:1121:720_1920x0_80_0_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2472,9 +2386,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0b/1074616648_161:0:1121:720_1920x0_80_0_
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/images/07ea/0c/0b/1074616604.png?w=800&ssl=1&quality=75" alt="中美无人机专利授权量差距有多大？ - 俄罗斯卫星通讯社"></div><p align="center"><em>中美无人机专利授权量差距有多大？ - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2487,60 +2401,6 @@ https://cdn.sputniknews.cn/img/07ea/0c/0b/1074616648_161:0:1121:720_1920x0_80_0_
 標籤：信息图表、中国、美国、无人机、инфографика、Инфографика
 
 > 原文出處：[中美无人机专利授权量差距有多大？](https://sputniknews.cn/20261211/1074617069.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中国甘肃会宁县发生5.8级地震，已造成人员遇难
-
-*2026-12-14 08:24｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074640311.html
-
-中国甘肃会宁县发生5.8级地震，已造成人员遇难
-
-据新华社报道，12月14日5时13分，中国甘肃白银市会宁县发生5.8级地震，震源深度10千米。当地政府部门称，地震已造成人员遇难。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T08:24+0800
-
-https://cdn.sputniknews.cn/img/101426/15/1014261592_0:0:2589:1456_1920x0_80_0_0_f2c6c08b683ea97f9612d338736ebd6e.jpg.webp
-
-报道称，地震发生后，甘肃省白银市、兰州市、定西市等均有震感，有居民家的灯出现明显晃动。此外，地震造成房屋倒塌、人员被困。截至目前，抢险救援等工作正在进行，已有被困人员被救出。甘肃省地震局出动工作队，甘肃消防救援总队、甘肃消防救援机动总队已抽调900人驰援灾区。目前，具体人员伤亡和财产损失情况正在进行排摸。
-
-https://sputniknews.cn/20261214/1074639380.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/101426/15/1014261592_311:0:2252:1456_1920x0_80_0_0_3479cb291394cd4fe927a9753a87bbc2.jpg.webp
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101426%2F15%2F1014261592_0%3A0%3A2589%3A1456_1920x0_80_0_0_f2c6c08b683ea97f9612d338736ebd6e.jpg.webp&q=75" alt="中国甘肃会宁县发生5.8级地震，已造成人员遇难 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃会宁县发生5.8级地震，已造成人员遇难 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-据新华社报道，12月14日5时13分，中国甘肃白银市会宁县发生5.8级地震，震源深度10千米。当地政府部门称，地震已造成人员遇难。
-
-报道称，地震发生后，甘肃省白银市、兰州市、定西市等均有震感，有居民家的灯出现明显晃动。此外，造成房屋倒塌、人员被困。截至目前，抢险救援等工作正在进行，已有被困人员被救出。
-
-甘肃省地震局出动工作队，甘肃消防救援总队、甘肃消防救援机动总队已抽调900人驰援灾区。目前，具体人员伤亡和财产损失情况正在进行排摸。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102826%2F40%2F1028264047_0%3A479%3A2731%3A1571_1920x0_80_0_0_4386449fe94b3fbd4d8e1034bacfbb72.jpg.webp&q=75" alt="地震机构：中国西北部发生5.4级地震 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>地震机构：中国西北部发生5.4级地震 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75)
-
-標籤：地震、中国、甘肃、伤亡
-
-> 原文出處：[中国甘肃会宁县发生5.8级地震，已造成人员遇难](https://sputniknews.cn/20261214/1074640311.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2572,7 +2432,7 @@ https://cdn.sputniknews.cn/img/07e6/0b/08/1045321961_240:0:1680:1080_1920x0_80_0
 
 © AP Photo / Ng Han Guan
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F08%2F1045321961_0%3A0%3A1920%3A1080_1920x0_80_0_0_874302c8c35f920426d83c86c0868efe.png.webp&q=75" alt="珠海航展 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>珠海航展 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/0b/08/1045321961_0:0:1920:1080_1920x0_80_0_0_874302c8c35f920426d83c86c0868efe.png.webp?w=800&ssl=1&quality=75" alt="珠海航展 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>珠海航展 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据中国媒体报道，第十六届中国国际航空航天博览会13日在广东珠海落幕，本届中国航展签订总值约2980亿元人民币合作协议，主展区吸引55.4万人参观。
 
@@ -2584,13 +2444,13 @@ https://cdn.sputniknews.cn/img/07e6/0b/08/1045321961_240:0:1680:1080_1920x0_80_0
 
 第十七届中国航展将于2028年11月6日至12日在广东珠海举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074568749_0%3A145%3A1080%3A577_1920x0_80_0_0_0dd5069c44d4c4255d7c4ba9a8739294.jpg.webp&q=75" alt="中国人形机器人亮相珠海航展 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>中国人形机器人亮相珠海航展 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074568749_0:145:1080:577_1920x0_80_0_0_0dd5069c44d4c4255d7c4ba9a8739294.jpg.webp?w=800&ssl=1&quality=75" alt="中国人形机器人亮相珠海航展 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>中国人形机器人亮相珠海航展 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 媒体：中国人形机器兵亮相珠海航展，距实战部署仍需数年
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2630,13 +2490,13 @@ https://cdn.sputniknews.cn/img/102826/40/1028264047_0:0:2731:2048_1920x0_80_0_0_
 
 © Depositphotos.com / Destinacigdem
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102826%2F40%2F1028264047_0%3A257%3A2731%3A1793_1920x0_80_0_0_0bf25fbecccb7bb0e73ddb3168175558.jpg&q=75" alt="地震机构：中国西北部发生5.4级地震 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>地震机构：中国西北部发生5.4级地震 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102826/40/1028264047_0:257:2731:1793_1920x0_80_0_0_0bf25fbecccb7bb0e73ddb3168175558.jpg?w=800&ssl=1&quality=75" alt="地震机构：中国西北部发生5.4级地震 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>地震机构：中国西北部发生5.4级地震 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月14日电 美国地质勘探局（USGS）发布消息称，中国西北部定西市附近发生5.4级地震。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2700,7 +2560,7 @@ https://cdn.sputniknews.cn/img/07e7/05/1a/1050613992_171:0:2902:2048_1920x0_80_0
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2746,7 +2606,7 @@ https://cdn.sputniknews.cn/img/102691/64/1026916445_100:0:2831:2048_1920x0_80_0_
 
 © AP Photo / Alex Brandon
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102691%2F64%2F1026916445_0%3A36%3A2962%3A1702_1920x0_80_0_0_93c0c360bc7f3deb61809d3239302827.jpg.webp&q=75" alt="媒体：特朗普将与习近平讨论在华被捕美国科学家的命运 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>媒体：特朗普将与习近平讨论在华被捕美国科学家的命运 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102691/64/1026916445_0:36:2962:1702_1920x0_80_0_0_93c0c360bc7f3deb61809d3239302827.jpg.webp?w=800&ssl=1&quality=75" alt="媒体：特朗普将与习近平讨论在华被捕美国科学家的命运 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>媒体：特朗普将与习近平讨论在华被捕美国科学家的命运 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 特朗普将在12月14日至15日于迈阿密举行的G20峰会期间与中国国家主席会晤。
 
@@ -2754,11 +2614,11 @@ https://cdn.sputniknews.cn/img/102691/64/1026916445_100:0:2831:2048_1920x0_80_0_
 
 将于12月14日至15日在迈阿密举行，将结束美国2026年担任“二十国集团”轮值主席国任期。俄罗斯代表团已组建完毕，将由俄罗斯外长谢尔盖·拉夫罗夫率领。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F05%2F08%2F1065391714_0%3A505%3A3168%3A1772_1920x0_80_0_0_e48e0c4eba1a3483ee29ba753a68dbe4.jpg.webp&q=75" alt="习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/05/08/1065391714_0:505:3168:1772_1920x0_80_0_0_e48e0c4eba1a3483ee29ba753a68dbe4.jpg.webp?w=800&ssl=1&quality=75" alt="习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2806,7 +2666,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0c/1074625889_171:0:2902:2048_1920x0_80_0
 
 © REUTERS Marko Djurica
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0c%2F1074625889_0%3A160%3A3072%3A1888_1920x0_80_0_0_f58728fb98123d1f8b6c7b913a781f08.jpg&q=75" alt="塞尔维亚贝尔格莱德附近一家企业发生爆炸 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>塞尔维亚贝尔格莱德附近一家企业发生爆炸 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0c/1074625889_0:160:3072:1888_1920x0_80_0_0_f58728fb98123d1f8b6c7b913a781f08.jpg?w=800&ssl=1&quality=75" alt="塞尔维亚贝尔格莱德附近一家企业发生爆炸 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>塞尔维亚贝尔格莱德附近一家企业发生爆炸 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 印度尼西亚驻塞尔维亚大使馆发布消息称，周六，位于塞尔维亚首都贝尔格莱德郊区巴里奇地区的一家军工企业发生爆炸，波及当地一家工厂。至少7名在该厂工作的印度尼西亚公民受伤，目前伤者正在接受治疗。
 
@@ -2826,13 +2686,13 @@ https://cdn.sputniknews.cn/img/07ea/0c/0c/1074625889_171:0:2902:2048_1920x0_80_0
 
 俄罗斯驻塞尔维亚大使馆此前表示，尚未收到有关俄罗斯公民在塞尔维亚军工企业爆炸事故中受伤的消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0c%2F1074625584_0%3A410%3A3072%3A1639_1920x0_80_0_0_ae4ad40d5c492b7e986008629bef571a.jpg&q=75" alt="2026年12月12日，塞尔维亚贝尔格莱德巴里奇地区，一处化工工业区爆炸现场，无人机视角显示受损建筑升起烟雾和火光 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>2026年12月12日，塞尔维亚贝尔格莱德巴里奇地区，一处化工工业区爆炸现场，无人机视角显示受损建筑升起烟雾和火光 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0c/1074625584_0:410:3072:1639_1920x0_80_0_0_ae4ad40d5c492b7e986008629bef571a.jpg?w=800&ssl=1&quality=75" alt="2026年12月12日，塞尔维亚贝尔格莱德巴里奇地区，一处化工工业区爆炸现场，无人机视角显示受损建筑升起烟雾和火光 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>2026年12月12日，塞尔维亚贝尔格莱德巴里奇地区，一处化工工业区爆炸现场，无人机视角显示受损建筑升起烟雾和火光 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 中使馆：20余名中国公民在塞尔维亚军工厂爆炸事故中受伤
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2862,7 +2722,7 @@ https://sputniknews.cn/20261213/1074633652.html
 
 2026-12-13T15:28+0800
 
-https://cdn.sputniknews.cn/img/07e9/05/15/1065599546_0:2:2270:1279_1920x0_80_0_0_974292317ceaa13c63431e9fa390e008.jpg
+https://cdn.sputniknews.cn/img/07e9/05/15/1065599546_0:2:2270:1279_1920x0_80_0_0_cf8712d4021fe5e3c66395fcbadeefb1.jpg.webp
 
 据悉，2024年5月至2025年2月间，Megaspeed与邵树伟控制的中国公司利通电子及其子公司Letact Cloud存在交易或业务安排。2024年11月，Megaspeed曾授权Letact Cloud在东南亚推广和销售其算力服务；Megaspeed前高管黄乐同年曾批准与Letact Cloud的业务安排，但文件未完整列明交易涉及的产品。2025年1月的一项记录还证实，Megaspeed已开始向Letact Cloud提供算力服务。部分记录未明确说明超速国际是直接与利通电子、Letact Cloud，还是同时与两者开展业务。文件未提及邵树伟的名字，但他持有利通电子36%的股份。路透社指出，目前无法确定邵树伟本人是否对上述交易知情，记录也未显示邵树伟或Megaspeed曾违反美国出口管制规定，将英伟达高端芯片走私至中国。超微电脑发布声明称，Megaspeed及任何其他被认定与黄乐有关联的实体，现在和过去都不是超微电脑的客户或终端用户，并称公司已于2025年2月禁止Megaspeed购买公司产品。11月12日，因与Megaspeed公司前首席执行官黄乐关系密切引发丑闻，黄仁勋宣布离职。英伟达在11天后宣布他回归。美国司法部和商务部正在调查Megaspeed可能存在违反出口限制的行为。中国外交部在回应涉英伟达相关问题时表示，所谓“中国间谍”论调纯属捕风捉影、污蔑抹黑。
 
@@ -2872,9 +2732,9 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e9/05/15/1065599546_282:0:1989:1280_1920x0_80_0_0_abb8aa00bd4f23c9fe6039a33bdd3f61.jpg
+https://cdn.sputniknews.cn/img/07e9/05/15/1065599546_282:0:1989:1280_1920x0_80_0_0_2c9b90febffd841d93d6ef4396714a43.jpg.webp
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F05%2F15%2F1065599546_0%3A2%3A2270%3A1279_1920x0_80_0_0_974292317ceaa13c63431e9fa390e008.jpg&q=75" alt="AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/05/15/1065599546_0:2:2270:1279_1920x0_80_0_0_cf8712d4021fe5e3c66395fcbadeefb1.jpg.webp?w=800&ssl=1&quality=75" alt="AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 据路透社报道，总部设在新加坡的云计算服务公司Megaspeed否认与美国司法部起诉的中国商人邵树伟存在任何业务联系，也否认让邵树伟代表公司行事。但记录显示，双方早有往来。
 
@@ -2890,13 +2750,13 @@ https://cdn.sputniknews.cn/img/07e9/05/15/1065599546_282:0:1989:1280_1920x0_80_0
 
 11月12日，因与Megaspeed公司前首席执行官黄乐关系密切引发丑闻，黄仁勋宣布离职。英伟达在11天后宣布他回归。美国司法部和商务部正在调查Megaspeed可能存在违反出口限制的行为。中国外交部在回应涉英伟达相关问题时表示，所谓“中国间谍”论调纯属捕风捉影、污蔑抹黑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F0f%2F1074117588_0%3A104%3A1280%3A616_1920x0_80_0_0_8a70f21ec9566cb85ce1d2513fdd705e.jpg&q=75" alt="英伟达前CEO黄仁勋或重返硅谷担任高管 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>英伟达前CEO黄仁勋或重返硅谷担任高管 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/0f/1074117588_0:104:1280:616_1920x0_80_0_0_7ebbe2a65e859e486d69a9b414d96f2c.jpg.webp?w=800&ssl=1&quality=75" alt="英伟达前CEO黄仁勋或重返硅谷担任高管 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>英伟达前CEO黄仁勋或重返硅谷担任高管 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 美国三个政府机构正调查英伟达和MegaSpeed一案
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2954,7 +2814,7 @@ https://cdn.sputniknews.cn/img/101686/16/1016861659_229:0:2960:2048_1920x0_80_0_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2967,6 +2827,64 @@ https://cdn.sputniknews.cn/img/101686/16/1016861659_229:0:2960:2048_1920x0_80_0_
 標籤：北约、俄罗斯、中国、军事
 
 > 原文出處：[新西兰前部长：一系列北约国家以俄中“威胁”为借口掩盖军备竞赛](https://sputniknews.cn/20261213/1074631205.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中国商务部约谈通用汽车等美国车企
+
+*2026-12-13 08:56｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261213/1074629991.html
+
+中国商务部新闻发言人12月12日表示，商务部近日约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事。 2026年12月13日, 俄罗斯卫星通讯社
+
+2026-12-13T08:56+0800
+
+https://cdn.sputniknews.cn/img/07e9/08/0d/1066838615_0:256:2730:1792_1920x0_80_0_0_196f1fe18b087c42bd34b012d82c87fd.jpg
+
+发言人称，长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。发言人说，反观美国，近年来保护主义大行其道，对中国汽车加征高额关税、限制参加政府采购、出台歧视性补贴政策、限制网联车软硬件及整车在美国使用，现在又以所谓安全风险等为由，加快推动《2026年网联汽车安全法案》，拟限制中国网联汽车及相关软硬件在美进口、生产和销售。中方对此高度关注，坚决反对。发言人说，中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将密切关注事态后续发展，必要时将采取措施坚决维护中国企业正当合法权益。
+
+https://sputniknews.cn/20261103/1073927126.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e9/08/0d/1066838615_0:0:2730:2048_1920x0_80_0_0_5a4961f0ac48f474fef1bb8e0f4e6936.jpg
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/08/0d/1066838615_0:256:2730:1792_1920x0_80_0_0_196f1fe18b087c42bd34b012d82c87fd.jpg?w=800&ssl=1&quality=75" alt="中国商务部 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+
+中国商务部新闻发言人12月12日表示，商务部近日约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事。
+
+发言人称，长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。
+
+发言人说，反观美国，近年来保护主义大行其道，对加征高额关税、限制参加政府采购、出台歧视性补贴政策、限制网联车软硬件及整车在美国使用，现在又以所谓安全风险等为由，加快推动《2026年网联汽车安全法案》，拟限制中国网联汽车及相关软硬件在美进口、生产和销售。中方对此高度关注，坚决反对。
+
+“部分企业既在中美汽车合作中受益，又作出不利于汽车领域合作的表态。”发言人表示，近日，商务部约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定。
+
+发言人说，中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将密切关注事态后续发展，必要时将采取措施坚决维护中国企业正当合法权益。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/08/05/1060794019_0:144:1080:576_1920x0_80_0_0_39c68e52f4da5326e7f86f557097fd4c.jpg?w=800&ssl=1&quality=75" alt="主要车企敦促美国国会通过针对中国汽车的永久禁令 - 俄罗斯卫星通讯社, 1920, 03.11.2026"></div><p align="center"><em>主要车企敦促美国国会通过针对中国汽车的永久禁令 - 俄罗斯卫星通讯社, 1920, 03.11.2026</em></p>
+
+主要车企敦促美国国会通过针对中国汽车的永久禁令
+
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75)
+
+標籤：中国、美国、汽车、贸易
+
+> 原文出處：[中国商务部约谈通用汽车等美国车企](https://sputniknews.cn/20261213/1074629991.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3014,9 +2932,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0c/1074625584_171:0:2902:2048_1920x0_80_0
 
 塞媒：塞尔维亚国防工厂爆炸事件死亡人数升至11人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3072,9 +2990,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0d/1074629183_171:0:2902:2048_1920x0_80_0
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/09/1068790083_0:192:1440:768_1920x0_80_0_0_7989844d1c3e7ff4af874d59cd78fce0.png?w=800&ssl=1&quality=75" alt="特朗普回应梁杰财案：凶手简直是禽兽 - 俄罗斯卫星通讯社, 1920, 08.12.2026"></div><p align="center"><em>特朗普回应梁杰财案：凶手简直是禽兽 - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3130,9 +3048,9 @@ Commerce Building view from Mall 2
 
 中国商务部：坚决反对美国对中国等经济体加征301关税
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3190,9 +3108,9 @@ https://cdn.sputniknews.cn/img/07e8/09/05/1061406910_0:0:2543:1907_1920x0_80_0_0
 
 媒体：马来西亚或将成为首个使用华为AI芯片而非美国芯片的国家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3248,9 +3166,9 @@ https://cdn.sputniknews.cn/img/07ea/05/0e/1071255454_113:0:772:494_1920x0_80_0_0
 
 美国商务部考虑限制进口中国机器人的政府补贴
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3304,9 +3222,9 @@ https://cdn.sputniknews.cn/img/102213/95/1022139502_0:0:888:666_1920x0_80_0_0_12
 
 俄技术集团将在中国航展上展示改进型米-171Sh军用运输直升机
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3380,9 +3298,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0c/1074619774_240:0:1680:1080_1920x0_80_0
 
 梅德韦杰夫警告：大规模非核攻击或触发核回应
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3444,9 +3362,9 @@ https://cdn.sputniknews.cn/img/07e6/02/15/1039458732_0:0:2731:2048_1920x0_80_0_0
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/0b/0b/1034782504_0:292:3072:1644_1920x0_80_0_0_03a120f8e66ad4cf761b2828461f60ca.jpg?w=800&ssl=1&quality=75" alt="На угольной шахте в Пиндиншане, провинция Хэнань, Китай - 俄罗斯卫星通讯社, 1920, 11.11.2021"></div><p align="center"><em>На угольной шахте в Пиндиншане, провинция Хэнань, Китай - 俄罗斯卫星通讯社, 1920, 11.11.2021</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3504,9 +3422,9 @@ https://cdn.sputniknews.cn/img/07ea/09/03/1073054597_0:0:1024:769_1920x0_80_0_0_
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/06/05/1059566410_923:533:3124:1413_1920x0_80_0_0_37ea1fddeef6c3d306dcc5dabe3e3ebb.jpg?w=800&ssl=1&quality=75" alt="俄罗斯外长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3564,9 +3482,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074583703_45:0:981:702_1920x0_80_0_0_
 
 俄总统新闻秘书：迈阿密G20峰会将聚焦全球经济进程
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3622,9 +3540,9 @@ https://cdn.sputniknews.cn/img/07ea/05/15/1071440523_91:0:2822:2048_1920x0_80_0_
 
 俄伊外长强调：波斯湾危机别无选择，只能外交解决
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3680,9 +3598,9 @@ G20峰会将于12月14日至15日在迈阿密举行。此次峰会将标志着�
 
 克宫：普京以视频连线方式参加G20峰会的技术细节正在敲定中
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3738,9 +3656,9 @@ https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_41:0:2772:2048_1920x0_80_0_
 
 俄专家：乌克兰正遭受对俄作战的系统性失败
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3796,9 +3714,9 @@ https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_890:328:3183:2048_1920x0_80
 
 俄外交部：二十国集团峰会或为恢复公平合作提供驱动力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3848,9 +3766,9 @@ https://cdn.sputniknews.cn/img/07e9/0b/06/1068242925_134:0:2275:1606_1920x0_80_0
 
 莫斯科市长索比亚宁：国防部防空部队击落13架飞往莫斯科的无人机
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3904,9 +3822,9 @@ https://cdn.sputniknews.cn/img/07e8/04/05/1058194233_180:0:2911:2048_1920x0_80_0
 
 俄国防部：俄防空系统一天内击落539架无人机和4枚“海玛斯”火箭弹
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3919,6 +3837,70 @@ https://cdn.sputniknews.cn/img/07e8/04/05/1058194233_180:0:2911:2048_1920x0_80_0
 標籤：军事、俄罗斯、莫斯科、无人机
 
 > 原文出處：[莫斯科市长索比亚宁：国防部防空部队击落13架飞往莫斯科的无人机](https://sputniknews.cn/20261214/1074637944.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 俄军事专家：一枚“萨尔马特”导弹足以摧毁一个国家的军事设施
+
+*2026-12-14 01:53｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074637023.html
+
+俄军事专家：一枚“萨尔马特”导弹足以摧毁一个国家的军事设施
+
+俄罗斯总统弗拉基米尔·普京宣布，俄最新型“萨尔马特”战略导弹系统已投入战斗值班。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T01:53+0800
+
+2026-12-14T01:40+0800
+
+https://cdn.sputniknews.cn/img/102592/17/1025921785_25:0:1223:674_1920x0_80_0_0_3be3b588b6fa5139fbf1bee64d79de39.jpg.webp
+
+普京强调，“萨尔马特”是世界上威力最大的导弹系统，其搭载的战斗部总当量超过任何一种西方同类导弹系统的4倍以上。普京还指出，该系统的部分组件将进一步改进。俄罗斯军事专家、防空部队历史学家尤里·克努托夫在对俄罗斯卫星通讯社发表评论时，分析了首个“萨尔马特”导弹团投入战斗值班将如何改变俄罗斯与西方之间的战略力量平衡。他表示，双方核武器运载工具的数量对比并未发生变化。根据已到期的《新削减战略武器条约》（又称《布拉格条约》），双方核弹头运载工具的数量大致相当。克努托夫指出，美国计划用“哨兵” （Sentinel）洲际弹道导弹取代部署在地下发射井中的“民兵-Ⅲ”（Minuteman）洲际弹道导弹。美方最初计划撤出“民兵-Ⅲ”导弹，并在原有发射井中部署“哨兵”导弹，但目前美方表示，很可能为“哨兵”导弹建造新的发射井，这实际上将增强美国的核力量。克努托夫认为，部署“萨尔马特”导弹将在一定程度上抵消美国试图取得领先优势的影响。一枚“萨尔马特”导弹搭载分导式多弹头，最多搭载10枚独立制导弹头，每枚弹头的爆炸当量约为75万吨TNT，总当量可超过700万吨TNT。克努托夫强调，这是一种威力极大的武器，仅一枚此类导弹就足以将一个国家的军事设施夷为平地。
+
+https://sputniknews.cn/20261213/1074634816.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/102592/17/1025921785_174:0:1073:674_1920x0_80_0_0_581f099aacb508f71adccf2c73dcb02a.jpg.webp
+
+俄专家, 俄罗斯, 萨尔马特重型导弹, 摧毁, 军事设施
+
+© Screenshot: Ministry of Defence of the Russian Federation
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102592/17/1025921785_25:0:1223:674_1920x0_80_0_0_3be3b588b6fa5139fbf1bee64d79de39.jpg.webp?w=800&ssl=1&quality=75" alt="俄最新型“萨尔马特”战略导弹 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄最新型“萨尔马特”战略导弹 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯总统弗拉基米尔·普京宣布，俄最新型“萨尔马特”战略导弹系统已投入战斗值班。
+
+普京强调，“萨尔马特”是世界上威力最大的导弹系统，其搭载的战斗部总当量超过任何一种西方同类导弹系统的4倍以上。普京还指出，该系统的部分组件将进一步改进。
+
+俄罗斯军事专家、防空部队历史学家尤里·克努托夫在对俄罗斯卫星通讯社发表评论时，分析了首个“萨尔马特”导弹团投入战斗值班将如何改变俄罗斯与西方之间的战略力量平衡。他表示，双方核武器运载工具的数量对比并未发生变化。根据已到期的《新削减战略武器条约》（又称《布拉格条约》），双方核弹头运载工具的数量大致相当。
+
+克努托夫指出，美国计划用“哨兵” （Sentinel）洲际弹道导弹取代部署在地下发射井中的“民兵-Ⅲ”（Minuteman）洲际弹道导弹。美方最初计划撤出“民兵-Ⅲ”导弹，并在原有发射井中部署“哨兵”导弹，但目前美方表示，很可能为“哨兵”导弹建造新的发射井，这实际上将增强美国的核力量。
+
+克努托夫认为，部署“萨尔马特”导弹将在一定程度上抵消美国试图取得领先优势的影响。一枚“萨尔马特”导弹搭载分导式多弹头，最多搭载10枚独立制导弹头，每枚弹头的爆炸当量约为75万吨TNT，总当量可超过700万吨TNT。克努托夫强调，这是一种威力极大的武器，仅一枚此类导弹就足以将一个国家的军事设施夷为平地。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/103109/93/1031099310_0:380:3655:1842_1920x0_80_0_0_b3a005cc639741949c0855e2b4dd32b7.jpg.webp?w=800&ssl=1&quality=75" alt="普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75)
+
+標籤：俄专家、俄罗斯、萨尔马特重型导弹、摧毁、军事设施
+
+> 原文出處：[俄军事专家：一枚“萨尔马特”导弹足以摧毁一个国家的军事设施](https://sputniknews.cn/20261214/1074637023.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3964,9 +3946,9 @@ https://cdn.sputniknews.cn/img/102483/42/1024834214_56:0:967:683_1920x0_80_0_0_6
 
 “萨尔马特”成功试射：中国专家解读核心特点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4028,9 +4010,9 @@ https://cdn.sputniknews.cn/img/07e9/0c/1e/1069125927_277:0:3008:2048_1920x0_80_0
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:162:3074:1391_1920x0_80_0_0_f13398b12352e052a9f50c25c9720f23.jpg?w=800&ssl=1&quality=75" alt="德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4086,9 +4068,9 @@ https://cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:0:2732:2048_1920x0_80_0_0
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/1e/1070502288_0:143:3089:1379_1920x0_80_0_0_7548e98cc4266d18dda55ab49057575a.jpg?w=800&ssl=1&quality=75" alt="德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 30.11.2026"></div><p align="center"><em>德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4138,11 +4120,11 @@ https://cdn.sputniknews.cn/img/102832/94/1028329491_0:0:1067:800_1920x0_80_0_0_3
 
 普京对俄罗斯电视台记者扎鲁宾说：“我们也在改进其他武器，特别是那些投入到战场中使用的武器。我们有新的巡航导弹-‘班杰罗尔’以及其他‘巡飞弹’。有‘龙卷风-S’多管火箭炮用新火箭弹，新的‘锦葵’火炮，新型无人机，而且是装有‘蜂群’人工智能的无人攻击机。还有同样名为‘蜂群’的无人拦截器。还有一整套‘闪电’系列。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103109%2F93%2F1031099310_0%3A380%3A3655%3A1842_1920x0_80_0_0_b3a005cc639741949c0855e2b4dd32b7.jpg.webp&q=75" alt="普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/103109/93/1031099310_0:380:3655:1842_1920x0_80_0_0_b3a005cc639741949c0855e2b4dd32b7.jpg.webp?w=800&ssl=1&quality=75" alt="普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4198,9 +4180,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074585825_55:0:970:686_1920x0_80_0_0_
 
 普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4230,7 +4212,7 @@ https://sputniknews.cn/20261211/1074614028.html
 
 2026-12-11T22:40+0800
 
-https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_0:80:3130:1842_1920x0_80_0_0_28979350efbc601f62756e6483ac1655.jpg
+https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_0:80:3130:1842_1920x0_80_0_0_892c9473720d77b114b9448dc442db7d.jpg.webp
 
 乘坐该索道仅需2.5分钟即可抵达中国。此外，俄方正在建设一座总面积达2.6万平方米的四层旅客候乘大楼。 该航站楼内将设有索道站、站台、边境检查站、免税店、餐厅以及商业和娱乐设施。
 
@@ -4240,11 +4222,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0_0_d452b8e112efb806a75405e5ffddc588.jpg
+https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0_0_0e9dd98ce200a3bb33f53ffb712f5f61.jpg.webp
 
 © Sputnik / Vladimir Astapkovich
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/09/0d/1061554928_0:80:3130:1842_1920x0_80_0_0_28979350efbc601f62756e6483ac1655.jpg?w=800&ssl=1&quality=75" alt="俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/09/0d/1061554928_0:80:3130:1842_1920x0_80_0_0_892c9473720d77b114b9448dc442db7d.jpg.webp?w=800&ssl=1&quality=75" alt="俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 俄罗斯副总理安德烈·尼基京在口岸建设工作会议上表示，俄中跨境索道项目中的布拉戈维申斯克口岸计划于2027年开放。
 
@@ -4252,13 +4234,13 @@ https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0
 
 此外，正在建设一座总面积达2.6万平方米的四层旅客候乘大楼。 该航站楼内将设有索道站、站台、边境检查站、免税店、餐厅以及商业和娱乐设施。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/09/0d/1061556094_0:413:3055:1635_1920x0_80_0_0_2654a11d61818b0b81c9cadc3cf64d72.jpg?w=800&ssl=1&quality=75" alt="中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026"></div><p align="center"><em>中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/09/0d/1061556094_0:413:3055:1635_1920x0_80_0_0_33ca303def5fec3d4d472d618fe854dd.jpg.webp?w=800&ssl=1&quality=75" alt="中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026"></div><p align="center"><em>中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026</em></p>
 
 中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4318,9 +4300,9 @@ Container-refrigerator
 
 中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4372,9 +4354,9 @@ https://cdn.sputniknews.cn/img/07ea/09/03/1073054604_70:0:955:664_1920x0_80_0_0_
 
 俄远东发展部制定俄罗斯远东及北极地区与越南之间的合作计划
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4436,9 +4418,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074586225_95:0:930:626_1920x0_80_0_0_
 
 中国专家：普京评价习近平“可靠稳重”绝非客套，元首外交是中俄关系定盘星
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4498,9 +4480,9 @@ WePlay Expo展会是11月30日在上海落幕的莫斯科电子游戏节的一�
 
 莫斯科游戏中心亮相WePlay Expo 2026，五家工作室带来12款独立游戏
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4564,9 +4546,9 @@ https://cdn.sputniknews.cn/img/07ea/07/10/1072345715_171:0:2902:2048_1920x0_80_0
 
 第三届俄罗斯—中国跨地区论坛将在符拉迪沃斯托克举行
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4624,9 +4606,9 @@ https://cdn.sputniknews.cn/img/101426/10/1014261034_115:0:1886:1328_1920x0_80_0_
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102752/72/1027527247_0:367:1600:1007_1920x0_80_0_0_eca14ffed4a872befc1645a4f9b59fc3.jpg?w=800&ssl=1&quality=75" alt="媒体：俄罗斯的中国管理人员大幅增加 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>媒体：俄罗斯的中国管理人员大幅增加 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4684,9 +4666,9 @@ https://cdn.sputniknews.cn/img/07e9/07/03/1066247381_455:0:3186:2048_1920x0_80_0
 
 俄花滑选手在西安举行的青年花样滑冰大奖赛双人滑中夺冠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4746,9 +4728,9 @@ https://cdn.sputniknews.cn/img/07ea/0b/14/1074268252_79:0:1002:692_1920x0_80_0_0
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_0:156:1920:924_1920x0_80_0_0_a7ef960b2f93da6a6dfa7948447dfeb8.jpg?w=800&ssl=1&quality=75" alt="普京：俄美中领导人三边会谈或将再次举行 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>普京：俄美中领导人三边会谈或将再次举行 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4810,9 +4792,9 @@ https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_229:0:2960:2048_1920x0_80_0
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102987/86/1029878621_0:347:3388:1702_1920x0_80_0_0_e87f2b52227702fa98fdaf410162bde7.jpg?w=800&ssl=1&quality=75" alt="莫斯科是最受中国游客欢迎的俄罗斯城市 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>莫斯科是最受中国游客欢迎的俄罗斯城市 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4882,9 +4864,9 @@ https://cdn.sputniknews.cn/img/07ea/0b/13/1074238133_166:0:2895:2047_1920x0_80_0
 
 普京出席“年度盘点”活动：发展对华关系是俄罗斯外交优先方向之一
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4942,9 +4924,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_240:0:1680:1080_1920x0_80_0
 
 俄总统特别代表：俄美中三国首脑举行三方会晤意义重大
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5010,9 +4992,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_240:0:1680:1080_1920x0_80_0
 
 普京：俄中关系是俄罗斯外交的优先方向之一
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5070,9 +5052,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_240:0:1680:1080_1920x0_80_0
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074585196_0:0:1281:513_1920x0_80_0_0_2d88490409139db7ee611c2b2c649aee.jpg?w=800&ssl=1&quality=75" alt="普京称与习近平个人关系友好互信 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>普京称与习近平个人关系友好互信 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5128,9 +5110,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074585196_149:0:1109:720_1920x0_80_0_
 
 普京出席“年度盘点”活动：发展对华关系是俄罗斯外交优先方向之一
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5226,9 +5208,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074570887_0:1:2400:1801_1920x0_80_0_0
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/02/1073917922_0:161:1280:673_1920x0_80_0_0_d1450ea41e50ab608ecddffc781de2c2.jpg?w=800&ssl=1&quality=75" alt="俄中医学合作会议在郑州举行 - 俄罗斯卫星通讯社, 1920, 02.11.2026"></div><p align="center"><em>俄中医学合作会议在郑州举行 - 俄罗斯卫星通讯社, 1920, 02.11.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5284,9 +5266,9 @@ Jeland是俄罗斯AGR汽车集团与中国德菲图（Defetoo）公司于2025年
 
 俄罗斯出租车用车名单新增Jetour、Tenet、Omoda、Jeland四个品牌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5299,6 +5281,70 @@ Jeland是俄罗斯AGR汽车集团与中国德菲图（Defetoo）公司于2025年
 標籤：俄中关系、汽车
 
 > 原文出處：[俄罗斯Jeland C5跨界车启售](https://sputniknews.cn/20261210/1074568623.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 研究：欧盟对俄能源支出一年增近两倍
+
+*2026-12-14 08:30｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074640588.html
+
+俄罗斯卫星通讯社布鲁塞尔12月14日电 卫星通讯社查阅芬兰能源与清洁空气研究中心（CREA）数据发现，在布鲁塞尔推进对俄能源“脱钩”政策的背景下，欧盟11月采购俄罗斯能源的支出同比激增近两倍，达到28亿欧元。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T08:30+0800
+
+https://cdn.sputniknews.cn/img/102452/52/1024525238_0:0:1001:563_1920x0_80_0_0_97273d69a19ff6ecfc8c1ade642484cc.jpg.webp
+
+2025年11月相关支出约为10亿欧元。这意味着上个月欧盟国家日均在俄罗斯能源上花费约9300万欧元，几乎是一年前的三倍。 从结构看，11月采购额约90%为管道天然气和液化天然气，其余为石油。 欧盟内部，俄罗斯能源的最大买家为法国、匈牙利、斯洛伐克、西班牙和比利时，五国合计占约21亿欧元。 按计划，欧盟将于2027年1月1日起完全停止进口俄罗斯液化天然气，并于同年秋季停止进口管道天然气。 俄方表示，欧洲国家放弃俄罗斯能源已导致工业生产下降、价格上涨，并削弱欧洲经济竞争力。
+
+https://sputniknews.cn/20260717/1072364933.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/102452/52/1024525238_34:0:921:665_1920x0_80_0_0_6578291185e6f11eef3f359bc0bbdb4f.jpg.webp
+
+国际, 欧盟, 能源, 俄欧关系, 花费
+
+© Sputnik / Evgeny Odinokov
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102452/52/1024525238_0:0:1001:563_1920x0_80_0_0_97273d69a19ff6ecfc8c1ade642484cc.jpg.webp?w=800&ssl=1&quality=75" alt="研究：欧盟对俄能源支出一年增近两倍 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>研究：欧盟对俄能源支出一年增近两倍 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社布鲁塞尔12月14日电 卫星通讯社查阅芬兰能源与清洁空气研究中心（CREA）数据发现，在布鲁塞尔推进对俄能源“脱钩”政策的背景下，欧盟11月采购俄罗斯能源的支出同比激增近两倍，达到28亿欧元。
+
+2025年11月相关支出约为10亿欧元。这意味着上个月欧盟国家日均在俄罗斯能源上花费约9300万欧元，几乎是一年前的三倍。
+
+从结构看，11月采购额约90%为管道天然气和液化天然气，其余为石油。
+
+欧盟内部，俄罗斯的最大买家为法国、匈牙利、斯洛伐克、西班牙和比利时，五国合计占约21亿欧元。
+
+按计划，欧盟将于2027年1月1日起完全停止进口俄罗斯液化天然气，并于同年秋季停止进口管道天然气。
+
+俄方表示，欧洲国家放弃俄罗斯能源已导致工业生产下降、价格上涨，并削弱欧洲经济竞争力。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/11/1072364626_0:218:3070:1446_1920x0_80_0_0_2b16ca6ab180b678fc8d91a7f4e09fda.jpg.webp?w=800&ssl=1&quality=75" alt="马泰奥•萨尔维尼 - 俄罗斯卫星通讯社, 1920, 17.07.2026"></div><p align="center"><em>马泰奥•萨尔维尼 - 俄罗斯卫星通讯社, 1920, 17.07.2026</em></p>
+
+意大利副总理称欧洲永远不会放弃俄罗斯能源
+
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75)
+
+標籤：国际、欧盟、能源、俄欧关系、花费
+
+> 原文出處：[研究：欧盟对俄能源支出一年增近两倍](https://sputniknews.cn/20261214/1074640588.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5350,9 +5396,9 @@ SpaceX方面回应称，美国多数大型航空公司已在免费使用"Cleared
 
 SpaceX 将美国秘密太空侦察卫星送入轨道
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5382,7 +5428,7 @@ https://sputniknews.cn/20261214/1074639970.html
 
 2026-12-14T07:37+0800
 
-https://cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_0:0:3072:1728_1920x0_80_0_0_6988c43d9899c920552b093edb23de4e.jpg
+https://cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_0:0:3072:1728_1920x0_80_0_0_abc7e1f2c97fad0d5153a9a0e22bbc66.jpg.webp
 
 研究显示，72%的受访者对销售业绩表示不满。研究还发现，76%的受访者表示客流量低于2025年的水平。小型企业受低迷情绪的影响尤为严重，其中80%的企业对销售业绩表示不满。 由于销售量低迷，零售商也降低了对未来几天的预期。调查结果显示，61%的受访者对圣诞节前剩余时间的销售前景持悲观态度。 与此同时，德国零售协会预计，德国的礼品支出将与去年持平。该协会报告称，2025年德国人均圣诞礼物支出为263欧元，预计2026年将达到262欧元。 该调查于2026年12月11日至13日进行，调查对象为约300家零售商。该协会未提供误差范围。
 
@@ -5392,11 +5438,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_145:0:2876:2048_1920x0_80_0_0_dfd6a60e5c982971f4bd2301e8e65293.jpg
+https://cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_145:0:2876:2048_1920x0_80_0_0_d5b75156a22b694ab865a2ea0954a201.jpg.webp
 
 © AP Photo / Michael Probst
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_0:0:3072:1728_1920x0_80_0_0_6988c43d9899c920552b093edb23de4e.jpg?w=800&ssl=1&quality=75" alt="德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_0:0:3072:1728_1920x0_80_0_0_abc7e1f2c97fad0d5153a9a0e22bbc66.jpg.webp?w=800&ssl=1&quality=75" alt="德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社柏林电 德国零售协会（HDE）的一项研究显示，超过70%的德国零售商对即将到来的圣诞节前的销售量表示不满。
 
@@ -5408,13 +5454,13 @@ https://cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_145:0:2876:2048_1920x0_80_0
 
 该调查于2026年12月11日至13日进行，调查对象为约300家零售商。该协会未提供误差范围。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/09/1b/1034542267_0:145:3077:1376_1920x0_80_0_0_06f04a2598a42f7b195f1a36459eb86e.jpg?w=800&ssl=1&quality=75" alt="媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026"></div><p align="center"><em>媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/09/1b/1034542267_0:145:3077:1376_1920x0_80_0_0_ac1c580a71be2c7746fb78ae3b85eac7.jpg.webp?w=800&ssl=1&quality=75" alt="媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026"></div><p align="center"><em>媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026</em></p>
 
 媒体：德国工业每月损失近1.5万个工作岗位
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5474,9 +5520,9 @@ The Ministry of Foreign Affairs of the Russian Federation
 
 俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5544,9 +5590,9 @@ https://cdn.sputniknews.cn/img/07ea/06/10/1071866466_280:0:3011:2048_1920x0_80_0
 
 伊朗伊斯兰革命卫队：三艘油轮在霍尔木兹海峡触雷
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5602,9 +5648,9 @@ Kan网站报道称：“与美国总统特朗普下周在海湖庄园的会晤�
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/11/1070283325_0:253:3062:1478_1920x0_80_0_0_090edb65582c8a11fa365086cdf7acc3.jpg?w=800&ssl=1&quality=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5662,9 +5708,9 @@ P-8A“波塞冬”飞机专为海上巡逻、电子侦察以及对水面舰艇�
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/08/04/1072619596_0:179:1356:721_1920x0_80_0_0_70dd1a14a0bfe5c667ef61574c4fe262.jpg?w=800&ssl=1&quality=75" alt="Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5718,9 +5764,9 @@ https://cdn.sputniknews.cn/img/07ea/0c/07/1074511928_72:0:1208:852_1920x0_80_0_0
 
 媒体：美国在打击伊朗期间损失近70架单价2000万美元的无人机
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5776,9 +5822,9 @@ https://cdn.sputniknews.cn/img/102963/69/1029636903_228:0:2959:2048_1920x0_80_0_
 
 <div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/05/08/1065391714_0:505:3168:1772_1920x0_80_0_0_d7cda21f8da5c07b87a8d67c845e619a.jpg?w=800&ssl=1&quality=75" alt="习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5808,7 +5854,7 @@ https://sputniknews.cn/20261214/1074638218.html
 
 2026-12-14T04:47+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_b5dd2fa4f06208ef638001876703203d.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_e8de78faf8ef0de4b3b783987b0fc2bd.jpg
 
 G20峰会将于12月14日至15日在迈阿密举行。届时也将结束美国在2026年G20主席国的任期。出席峰会的俄罗斯代表团将由俄罗斯外长谢尔盖·拉夫罗夫率领。拉夫罗夫已抵达迈阿密。 峰会前夕，会场周围的安全措施大幅加强。不仅竖起围栏，入口处也部署了安保力量。 俄新社的一名记者发现天空中盘旋着直升机和无人机。 由于举行峰会的缘故，该地区许多商店、咖啡馆和餐馆都已暂停营业。
 
@@ -5818,13 +5864,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_143:0:1280:853_1920x0_80_0_0_130f22e672921f7a9e1a124b3492160d.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_143:0:1280:853_1920x0_80_0_0_5ec4728afbfc7f1334a146777a54381f.jpg
 
 国际, 美国, 迈阿密, 峰会, 安保措施
 
 Cotton candy downtown miami florida
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_b5dd2fa4f06208ef638001876703203d.jpg.webp?w=800&ssl=1&quality=75" alt="迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_e8de78faf8ef0de4b3b783987b0fc2bd.jpg?w=800&ssl=1&quality=75" alt="迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密电 俄新社记者从现场发来消息称，美国迈阿密G20峰会会场安保措施严格，周围已竖起围栏，并部署了封锁力量 ，直升机和无人机紧急升空。
 
@@ -5836,11 +5882,11 @@ G20峰会将于12月14日至15日在举行。届时也将结束美国在2026年G
 
 由于举行峰会的缘故，该地区许多商店、咖啡馆和餐馆都已暂停营业。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/02/0e/1064087244_0:0:980:392_1920x0_80_0_0_4b2d3b0b2aada587afcb49c00cd0a6a1.png.webp?w=800&ssl=1&quality=75" alt="万斯将在G20上宣称全球化时代已经终结 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>万斯将在G20上宣称全球化时代已经终结 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/02/0e/1064087244_0:0:980:392_1920x0_80_0_0_6717c7812aee5c6985e376a2569fd70c.png?w=800&ssl=1&quality=75" alt="万斯将在G20上宣称全球化时代已经终结 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>万斯将在G20上宣称全球化时代已经终结 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5902,9 +5948,9 @@ Aleksandar Cupic 19.11.2026
 
 塞尔维亚防长：军工厂爆炸事件不排除蓄意破坏的可能性
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5962,9 +6008,9 @@ Canadian Rockies - the bear at Lake Louise
 
 米舒斯京：不能将全球变暖作为歧视各国的借口
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=800&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -5977,63 +6023,3 @@ Canadian Rockies - the bear at Lake Louise
 標籤：熊、国际、全球变暖
 
 > 原文出處：[专家：熊频繁闯入人类生活区可能与全球变暖有关](https://sputniknews.cn/20261214/1074636344.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 新西兰政治家：日本正在重拾昔日帝国主义野心
-
-*2026-12-13 14:40｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261213/1074633315.html
-
-新西兰政治家：日本正在重拾昔日帝国主义野心
-
-俄罗斯卫星通讯社莫斯科12月13日电 新西兰前副外长、前裁军与军控部长罗布森对卫星通讯社表示，日本以对抗俄罗斯和中国为借口，正在重拾昔日的帝国主义野心。 2026年12月13日, 俄罗斯卫星通讯社
-
-2026-12-13T14:40+0800
-
-https://cdn.sputniknews.cn/img/07e8/06/15/1059986633_0:160:3072:1888_1920x0_80_0_0_2d0b5f3d1635b46b40955d8bc6e647b1.jpg
-
-12月10日，俄罗斯总统普京在“年度盘点”活动期间呼吁尽一切努力防止核武器扩散。与此同时，共同社此前报道称，日本政府正在考虑在更新版的国家安全战略中为“无核三原则”写入一项例外，允许携带核武器的舰艇进入日本港口。 罗布森说：“重新武装的日本没有掩饰日本在重拾自己昔日帝国主义的野心，并为此利用包括新西兰和澳大利亚在内西方政府所支持的对抗中国和俄罗斯侵略的谎言。” 罗布森表示，朝鲜也被编入这一谎言组合，被当成威胁，尽管朝鲜自身长期以来饱受日本和西方的侵略。 罗布森说：“军备竞赛已经在进行。” 日本的军费预算每年都在刷新纪录，军演也在积极进行。与此同时，大多数普通日本民众反对这种军事化路线。 日本的行动引起邻国的合理担忧。俄罗斯驻日本大使诺兹德列夫此前对卫星通讯社表示，日本军事化将招致俄罗斯和地区其他国家的回应措施。
-
-https://sputniknews.cn/20261212/1074619616.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e8/06/15/1059986633_171:0:2902:2048_1920x0_80_0_0_fa7514fcd87dee83531ccb591bcf8e34.jpg
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/06/15/1059986633_0:160:3072:1888_1920x0_80_0_0_2d0b5f3d1635b46b40955d8bc6e647b1.jpg?w=800&ssl=1&quality=75" alt="新西兰政治家：日本正在重拾昔日帝国主义野心 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>新西兰政治家：日本正在重拾昔日帝国主义野心 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月13日电 新西兰前副外长、前裁军与军控部长罗布森对卫星通讯社表示，日本以对抗俄罗斯和中国为借口，正在重拾昔日的帝国主义野心。
-
-12月10日，俄罗斯总统普京在“年度盘点”活动期间呼吁尽一切努力防止核武器扩散。与此同时，共同社此前报道称，日本政府正在考虑在更新版的国家安全战略中为“无核三原则”写入一项例外，允许携带核武器的舰艇进入日本港口。
-
-罗布森说：“重新武装的日本没有掩饰日本在重拾自己昔日的野心，并为此利用包括新西兰和澳大利亚在内西方政府所支持的对抗中国和俄罗斯侵略的谎言。”
-
-罗布森表示，朝鲜也被编入这一谎言组合，被当成威胁，尽管朝鲜自身长期以来饱受日本和西方的侵略。
-
-日本的军费预算每年都在刷新纪录，军演也在积极进行。与此同时，大多数普通日本民众反对这种军事化路线。
-
-日本的行动引起邻国的合理担忧。俄罗斯驻日本大使诺兹德列夫此前对卫星通讯社表示，日本军事化将招致俄罗斯和地区其他国家的回应措施。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0c/1074619461_0:156:1920:924_1920x0_80_0_0_60d5284f4e2975fa86bceacceb8fa485.jpg?w=800&ssl=1&quality=75" alt="梅德韦杰夫警告日本军国主义道路 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>梅德韦杰夫警告日本军国主义道路 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75)
-
-標籤：日本、军事、国际
-
-> 原文出處：[新西兰政治家：日本正在重拾昔日帝国主义野心](https://sputniknews.cn/20261213/1074633315.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準

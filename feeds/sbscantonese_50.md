@@ -1,3 +1,13 @@
+### SBS廣東話新聞（2026 年 12 月 14 日）
+
+*2026-12-14 11:15*
+
+2026 年 12 月 14 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞（2026 年 12 月 14 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261214/aeozhce82)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【41%中國製造】澳洲11月中國製新車銷量按年倍增
 
 *2026-12-14 11:02*
@@ -485,13 +495,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 2026 年 12 月 8 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS廣東話新聞（2026 年 12 月 8 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261208/c1lj8cdvm)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### SBS九點半新聞 (2026 年 12 月 8 日)
-
-*2026-12-08 09:32*
-
-2026 年 12 月 8 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS九點半新聞 (2026 年 12 月 8 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-08122026/l19a5h9r2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

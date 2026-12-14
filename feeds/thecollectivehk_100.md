@@ -1,12 +1,12 @@
-### Just a moment...
+### Robot Challenge Screen
 
 *2026-12-13 17:29*
 
-<div align="center"><img src="https://thecollectivehk.com/favicon.ico" alt="Image 1: Icon for thecollectivehk.com"></div><p align="center"><em>Image 1: Icon for thecollectivehk.com</em></p>
+Checking the site connection security
 
-This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75" alt="Image 1: CDN icon"></div><p align="center"><em>Image 1: CDN icon</em></p>
 
-> 原文出處：[Just a moment...](https://thecollectivehk.com/%e5%bb%81%e6%89%80%e7%8c%9d%e6%ad%bb%ef%bd%9c%e7%94%b7%e5%ad%90%e6%ad%bb%e5%8e%bb%e4%b8%89%e6%97%a5%e7%84%a1%e4%ba%ba%e7%9f%a5%e3%80%80%e5%ba%b7%e6%96%87%e7%bd%b2%e7%82%92%e6%b8%85%e6%bd%94%e5%b7%a5/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Robot Challenge Screen](https://thecollectivehk.com/%e5%bb%81%e6%89%80%e7%8c%9d%e6%ad%bb%ef%bd%9c%e7%94%b7%e5%ad%90%e6%ad%bb%e5%8e%bb%e4%b8%89%e6%97%a5%e7%84%a1%e4%ba%ba%e7%9f%a5%e3%80%80%e5%ba%b7%e6%96%87%e7%bd%b2%e7%82%92%e6%b8%85%e6%bd%94%e5%b7%a5/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準
 
 
 ---
