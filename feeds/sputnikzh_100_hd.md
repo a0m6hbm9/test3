@@ -390,7 +390,7 @@ https://sputniknews.cn/20261214/1074642752.html
 
 2026-12-14T10:48+0800
 
-https://cdn.sputniknews.cn/img/103074/81/1030748165_0:160:3073:1888_1920x0_80_0_0_6789ad6e26b3d7ad92fbbb7b2eb91a6d.jpg
+https://cdn.sputniknews.cn/img/103074/81/1030748165_0:160:3073:1888_1920x0_80_0_0_f10354d4c6fd27dd237ea33dfc655419.jpg.webp
 
 公告称，根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，对德国辛德豪瑟材料有限公司关于移出出口管制管控名单的申请，经审查评估，决定将其移出出口管制管控名单。本公告自公布之日起正式实施。 据中国商务部发言人称，2026年7月24日，中方将德国辛德豪瑟材料有限公司等14家欧盟实体列入出口管制管控名单，并采取相应管制措施。之后，该公司主动采取措施，消除危害后果，按要求作出并履行承诺，在此基础上，向中方提出了移出出口管制管控名单的申请。 发言人强调，中方坚持履行防扩散等国际义务，反对将两用物项用于非和平用途，同时始终致力于维护全球产业链供应链安全稳定，积极促进、便利合规贸易。
 
@@ -400,13 +400,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/103074/81/1030748165_170:0:2901:2048_1920x0_80_0_0_c2153721de067db396195f33ad1b737e.jpg
+https://cdn.sputniknews.cn/img/103074/81/1030748165_170:0:2901:2048_1920x0_80_0_0_5c501a6cb325fa61f97d15077082aae8.jpg.webp
 
 中国, 德国, 中国商务部, 欧盟, 管制
 
 © AP Photo / Oliver Zhang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103074%2F81%2F1030748165_0%3A160%3A3073%3A1888_1920x0_80_0_0_6789ad6e26b3d7ad92fbbb7b2eb91a6d.jpg&q=75" alt="中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103074%2F81%2F1030748165_0%3A160%3A3073%3A1888_1920x0_80_0_0_f10354d4c6fd27dd237ea33dfc655419.jpg.webp&q=75" alt="中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月14日电 中国商务部12月14日发布公告，决定将德国辛德豪瑟材料有限公司移出出口管制管控名单。
 
@@ -416,7 +416,7 @@ https://cdn.sputniknews.cn/img/103074/81/1030748165_170:0:2901:2048_1920x0_80_0_
 
 发言人强调，中方坚持履行防扩散等国际义务，反对将两用物项用于非和平用途，同时始终致力于维护全球产业链供应链安全稳定，积极促进、便利合规贸易。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F0d%2F1066838593_0%3A478%3A2730%3A1570_1920x0_80_0_0_83f0f0d7f62c04ad9a9c1f622fe3a407.jpg&q=75" alt="中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F0d%2F1066838593_0%3A478%3A2730%3A1570_1920x0_80_0_0_be483d0aa9cf1b27e301ab09da87d456.jpg.webp&q=75" alt="中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
 
 中国商务部：将14家欧盟实体列入出口管制管控名单
 
@@ -5002,6 +5002,68 @@ Jeland是俄罗斯AGR汽车集团与中国德菲图（Defetoo）公司于2025年
 
 
 ---
+### 马克龙与伯纳姆拒绝在特朗普度假村下榻
+
+*2026-12-14 14:05｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074647121.html
+
+据西方媒体援引消息人士的话报道，法国总统埃马纽埃尔·马克龙与英国首相安迪·伯纳姆拒绝了美国总统唐纳德·特朗普的邀请，未在其位于迈阿密的特朗普国家多拉尔度假村（Trump National Doral）下榻。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T14:05+0800
+
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_0:320:3072:2048_1920x0_80_0_0_3b15bfa855f5f89b96d856e474cfe761.jpg.webp
+
+据报道，特朗普曾邀请各国领导人在其多拉尔度假村入住，但并非所有人均接受这一提议。该报同时指出，德国总理弗里德里希·默茨则决定入住特朗普的度假村。而其他一些领导人虽在迈阿密其他酒店订了房，但也同时在多拉尔预订了房间，以便在峰会期间有地方休息或与随行人员会面。据媒体分析，部分领导人拒绝入住特朗普度假村，其中一个原因可能在于：一些国家的代表团人数超过100人，而多拉尔度假村根本容纳不下30多个代表团。G20峰会于12月14日至15日在迈阿密举行，此次峰会将为美国2026年G20主席国任期画上句号。俄罗斯代表团由俄外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
+
+https://sputniknews.cn/20261214/1074641381.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_288:0:3019:2048_1920x0_80_0_0_9d3171c2968a06db4d5f969ca3f45410.jpg.webp
+
+© AP Photo / Julia Demaree Nikhinson
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_0:320:3072:2048_1920x0_80_0_0_3b15bfa855f5f89b96d856e474cfe761.jpg.webp?w=1200&ssl=1&quality=75" alt="马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+据西方媒体援引消息人士的话报道，法国总统埃马纽埃尔·马克龙与英国首相安迪·伯纳姆拒绝了美国总统唐纳德·特朗普的邀请，未在其位于迈阿密的特朗普国家多拉尔度假村（Trump National Doral）下榻。
+
+据报道，特朗普曾邀请各国领导人在其多拉尔度假村入住，但并非所有人均接受这一提议。
+
+报道称："拒绝者名单中包括一些与特朗普私交不错的领导人。法国总统埃马纽埃尔·马克龙不会入住多拉尔。英国首相安迪·伯纳姆同样不会下榻于此。"
+
+该报同时指出，德国总理弗里德里希·默茨则决定入住特朗普的度假村。而其他一些领导人虽在迈阿密其他酒店订了房，但也同时在多拉尔预订了房间，以便在峰会期间有地方休息或与随行人员会面。
+
+据媒体分析，部分领导人拒绝入住度假村，其中一个原因可能在于：一些国家的代表团人数超过100人，而多拉尔度假村根本容纳不下30多个代表团。
+
+G20峰会于12月14日至15日在迈阿密举行，此次峰会将为美国2026年G20主席国任期画上句号。俄罗斯代表团由俄外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A381%3A3072%3A1610_1920x0_80_0_0_8c2bf3f0b039580ac3374daeab0361d8.jpg.webp&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+特朗普不排除在G20峰会上讨论乌克兰问题
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：国际、马克龙、g20峰会、特朗普、G20峰会
+
+> 原文出處：[马克龙与伯纳姆拒绝在特朗普度假村下榻](https://sputniknews.cn/20261214/1074647121.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 两艘载有柑橘的土耳其货船在黑海遭无人机袭击
 
 *2026-12-14 10:09｜更新：2026-12-14 10:55｜俄罗斯卫星通讯社*
@@ -5082,7 +5144,7 @@ https://sputniknews.cn/20261214/1074641381.html
 
 2026-12-14T09:46+0800
 
-https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:131:3072:1859_1920x0_80_0_0_7b65031c676924a022047cd1b7e2eb0c.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:131:3072:1859_1920x0_80_0_0_975f70c7fccfd52cce41fbf9c04b5aa9.jpg
 
 此前特朗普曾提醒，俄罗斯是G20成员，而乌克兰不是，以此解释弗拉基米尔·泽连斯基为何缺席这场在迈阿密举行的全球主要经济体"G20"峰会。G20峰会将于12月14日至15日在迈阿密举行。
 
@@ -5092,11 +5154,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0_f2f65aeea5060e8fabc1aebfe72b60ea.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0_e53cb876e5444350b59710c14fb176e3.jpg
 
 © AP Photo / Alex Brandon
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A131%3A3072%3A1859_1920x0_80_0_0_7b65031c676924a022047cd1b7e2eb0c.jpg.webp&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A131%3A3072%3A1859_1920x0_80_0_0_975f70c7fccfd52cce41fbf9c04b5aa9.jpg&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 美国总统唐纳德·特朗普表示，不排除乌克兰议题在即将于迈阿密举行的G20峰会上被提及。
 
@@ -5106,7 +5168,7 @@ https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0
 
 G20峰会将于12月14日至15日在迈阿密举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A541_1920x0_80_0_0_1a65c355c4acacad5da5f41f2e3eb764.jpg.webp&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A541_1920x0_80_0_0_83b5838c8725505e122e711af65b2a87.jpg&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
 
@@ -5142,7 +5204,7 @@ https://sputniknews.cn/20261214/1074641008.html
 
 2026-12-14T09:26+0800
 
-https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:160:3072:1888_1920x0_80_0_0_8e4943e3fa3d197f00bebf7f41698268.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:160:3072:1888_1920x0_80_0_0_496daa04271a786167f283c830e72a16.jpg
 
 文件显示，2023至2024财年用于该平台创建与发展的资金为4130万美元，2025年为2830万美元；2026财年列支3360万美元，2027财年另申请2170万美元。该云平台用于战车的设计及其软件开发，融合了人工智能、机器学习与"数字孪生"技术——即为装备建立虚拟副本，从而在研发早期阶段就发现技术问题。项目还资助了一所虚拟实验室，可在实体原型车造出之前就对战车软件开展测试。XM30步兵战车旨在取代现役"布雷德利"战车。其原型车测试已推迟半年，延至2026财年第四季度启动，量产计划定于2029年。12月初，五角大楼高超声速技术负责人詹姆斯·韦伯曾表示，应用人工智能能够缩短高超声速武器的研发周期、降低成本，其中一点便是加速计算机仿真建模。
 
@@ -5152,9 +5214,9 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_171:0:2902:2048_1920x0_80_0_0_f5d4af9fb091d6ff70427df04ba16126.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_171:0:2902:2048_1920x0_80_0_0_f4f5f02a737a3930b6e99e0dd47b22b7.jpg
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F11%2F1058451712_0%3A160%3A3072%3A1888_1920x0_80_0_0_8e4943e3fa3d197f00bebf7f41698268.jpg.webp&q=75" alt="五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F11%2F1058451712_0%3A160%3A3072%3A1888_1920x0_80_0_0_496daa04271a786167f283c830e72a16.jpg&q=75" alt="五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据俄罗斯卫星通讯社查阅的预算文件显示，五角大楼将总计投入1.249亿美元，用于搭建一套人工智能（AI）数字平台，以研发新型步兵战车XM30。
 
@@ -5168,7 +5230,7 @@ XM30步兵战车旨在取代现役"布雷德利"战车。其原型车测试已�
 
 12月初，五角大楼高超声速技术负责人詹姆斯·韦伯曾表示，应用人工智能能够缩短高超声速武器的研发周期、降低成本，其中一点便是加速计算机仿真建模。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063739592_0%3A142%3A1066%3A568_1920x0_80_0_0_10a463898835d91f7fe0634a2a56e239.jpg.webp&q=75" alt="美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063739592_0%3A142%3A1066%3A568_1920x0_80_0_0_35b4ffdcc73b2c3cfe953f3b62566853.jpg&q=75" alt="美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 美国国债利息的支出已经超过五角大楼的预算
 
@@ -5330,7 +5392,7 @@ https://sputniknews.cn/20261214/1074640413.html
 
 2026-12-14T08:26+0800
 
-https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_0:0:1351:761_1920x0_80_0_0_ae5383f83534785b2ed7f13cba9db0d5.jpg
+https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_0:0:1351:761_1920x0_80_0_0_72c8cf3385ac20a174359c05a6036e8c.jpg.webp
 
 白宫用于即时发布消息的社交账号"Rapid Response 47"在X平台（原推特）上公布了他与媒体互动的视频。G20峰会于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
 
@@ -5340,11 +5402,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_151:0:1351:900_1920x0_80_0_0_ada358167e000cdab2def104142ba0dc.jpg
+https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_151:0:1351:900_1920x0_80_0_0_5087e1691c701a20a99c890d44b5e841.jpg.webp
 
 © AP Photo / Evan Vucci
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A761_1920x0_80_0_0_ae5383f83534785b2ed7f13cba9db0d5.jpg&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A761_1920x0_80_0_0_72c8cf3385ac20a174359c05a6036e8c.jpg.webp&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 美国总统唐纳德·特朗普抵达迈阿密后表示，G20峰会期间将讨论包括贸易、战争与和平在内的一系列议题。
 
@@ -5354,7 +5416,7 @@ https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_151:0:1351:900_1920x0_80_0_
 
 于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F03%2F1073054597_0%3A64%3A1024%3A474_1920x0_80_0_0_c2f6a3a41c024b4ef1f1193a2c66808c.jpg&q=75" alt="俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F03%2F1073054597_0%3A64%3A1024%3A474_1920x0_80_0_0_7dd85d36e8ecaabb079d696b296fd646.jpg.webp&q=75" alt="俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -5388,7 +5450,7 @@ https://sputniknews.cn/20261214/1074639825.html
 
 2026-12-14T08:00+0800
 
-https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:3071:1727_1920x0_80_0_0_2b3f8b0fcc3be41611aef0bdbc3f1a3b.jpg.webp
+https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:3071:1727_1920x0_80_0_0_960225da6010d8ad8ccb1d5292202f60.jpg
 
 IATA指出，航空公司和机场根本无法对火箭发射时间表施加任何影响，导致距离发射点最远2400公里范围内的空域都可能被关闭。他举例称，马斯克旗下"星基地"发射场在上个月进行火箭发射后，牙买加上空领空曾被关闭。SpaceX方面回应称，美国多数大型航空公司已在免费使用"Cleared"服务，该服务可向航司提供即将进行的火箭发射信息；但公司未披露具体接入的航司数量。此前，微软创始人比尔·盖茨在接受西方媒体杂志采访时表示，美国当局应加强对马斯克旗下技术（包括"星链"Starlink卫星互联网系统）的监管。同时他强调，星链卫星互联网以及低成本航天发射能力都具有战略重要性。在他看来，若没有马斯克的公司，这两个领域的发展都要慢得多。
 
@@ -5398,11 +5460,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:2732:2048_1920x0_80_0_0_3ba4b9c7f1f7f1ae065ea3e6c322bc45.jpg.webp
+https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:2732:2048_1920x0_80_0_0_e83d99798cfcf2069099ed49babd6852.jpg
 
 © AP Photo / John Raoux
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F07%2F1c%2F1052129592_0%3A0%3A3071%3A1727_1920x0_80_0_0_2b3f8b0fcc3be41611aef0bdbc3f1a3b.jpg.webp&q=75" alt="国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:3071:1727_1920x0_80_0_0_960225da6010d8ad8ccb1d5292202f60.jpg?w=1200&ssl=1&quality=75" alt="国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据西方媒体报道，国际航空运输协会（IATA）警告称，SpaceX发射卫星可能导致全球机场陷入混乱。
 
@@ -5418,7 +5480,7 @@ SpaceX方面回应称，美国多数大型航空公司已在免费使用"Cleared
 
 此前，微软创始人比尔·盖茨在接受西方媒体杂志采访时表示，美国当局应加强对马斯克旗下技术（包括"星链"Starlink卫星互联网系统）的监管。同时他强调，星链卫星互联网以及低成本航天发射能力都具有战略重要性。在他看来，若没有马斯克的公司，这两个领域的发展都要慢得多。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F1b%2F1045856766_0%3A1565%3A2000%3A2365_1920x0_80_0_0_ea7d4726b68ed57d0229e1273ad8ca11.jpg.webp&q=75" alt="SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/0b/1b/1045856766_0:1565:2000:2365_1920x0_80_0_0_4f30355542e52fd1d92e1836c3e87067.jpg?w=1200&ssl=1&quality=75" alt="SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 SpaceX 将美国秘密太空侦察卫星送入轨道
 
@@ -5468,7 +5530,7 @@ https://cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_145:0:2876:2048_1920x0_80_0
 
 © AP Photo / Michael Probst
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0c%2F0e%2F1055715095_0%3A0%3A3072%3A1728_1920x0_80_0_0_6988c43d9899c920552b093edb23de4e.jpg&q=75" alt="德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_0:0:3072:1728_1920x0_80_0_0_6988c43d9899c920552b093edb23de4e.jpg?w=1200&ssl=1&quality=75" alt="德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社柏林电 德国零售协会（HDE）的一项研究显示，超过70%的德国零售商对即将到来的圣诞节前的销售量表示不满。
 
@@ -5480,7 +5542,7 @@ https://cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_145:0:2876:2048_1920x0_80_0
 
 该调查于2026年12月11日至13日进行，调查对象为约300家零售商。该协会未提供误差范围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F09%2F1b%2F1034542267_0%3A145%3A3077%3A1376_1920x0_80_0_0_06f04a2598a42f7b195f1a36459eb86e.jpg&q=75" alt="媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026"></div><p align="center"><em>媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/09/1b/1034542267_0:145:3077:1376_1920x0_80_0_0_06f04a2598a42f7b195f1a36459eb86e.jpg?w=1200&ssl=1&quality=75" alt="媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026"></div><p align="center"><em>媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026</em></p>
 
 媒体：德国工业每月损失近1.5万个工作岗位
 
@@ -5532,7 +5594,7 @@ The Ministry of Foreign Affairs of the Russian Federation
 
 白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F09%2F1061452212_0%3A0%3A2999%3A1688_1920x0_80_0_0_29ef3fd4882cc43711d8a7929282240b.jpg&q=75" alt="白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/09/09/1061452212_0:0:2999:1688_1920x0_80_0_0_29ef3fd4882cc43711d8a7929282240b.jpg?w=1200&ssl=1&quality=75" alt="白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社明斯克电 白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇表示，欧洲军事化的进程并不利于该地区的和平对话。
 
@@ -5542,7 +5604,7 @@ The Ministry of Foreign Affairs of the Russian Federation
 
 沃尔福维奇还说：“我们看到了这一切，分析它，并处理我们自己的问题，必须解决这些问题，以便在任何环境下做好保卫国家的准备”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F02%2F1071631639_0%3A410%3A3072%3A1639_1920x0_80_0_0_0404f493684e32ba0c890cf07c3822d5.jpg&q=75" alt="俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/06/02/1071631639_0:410:3072:1639_1920x0_80_0_0_0404f493684e32ba0c890cf07c3822d5.jpg?w=1200&ssl=1&quality=75" alt="俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团
 
@@ -5596,7 +5658,7 @@ https://cdn.sputniknews.cn/img/07ea/06/10/1071866466_280:0:3011:2048_1920x0_80_0
 
 © AP Photo / Ebrahim Noroozi
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F10%2F1071866466_0%3A320%3A3072%3A2048_1920x0_80_0_0_c1c128d3815767a5a96b4d27eba90e11.jpg&q=75" alt="霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/06/10/1071866466_0:320:3072:2048_1920x0_80_0_0_c1c128d3815767a5a96b4d27eba90e11.jpg?w=1200&ssl=1&quality=75" alt="霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月14日电 美国军方称伊朗关于在霍尔木兹海峡5艘船只触雷爆炸的说法不实。
 
@@ -5612,7 +5674,7 @@ https://cdn.sputniknews.cn/img/07ea/06/10/1071866466_280:0:3011:2048_1920x0_80_0
 
 尽管仍有个别船只通行，但海峡航运强度仍远低于冲突爆发前水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0b%2F1071197689_0%3A410%3A3072%3A1639_1920x0_80_0_0_509f202ef1fb5d365aa26cd2d79eb262.jpg&q=75" alt="霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/0b/1071197689_0:410:3072:1639_1920x0_80_0_0_509f202ef1fb5d365aa26cd2d79eb262.jpg?w=1200&ssl=1&quality=75" alt="霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 伊朗伊斯兰革命卫队：三艘油轮在霍尔木兹海峡触雷
 
@@ -5664,7 +5726,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/09/1073999430_0:0:960:720_1920x0_80_0_0_2
 
 Gadi Eisenkot 2 (cropped - WD)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1073999430_0%3A76%3A960%3A616_1920x0_80_0_0_af0231a77374a02b49572a479f460b24.jpg&q=75" alt="以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1073999430_0:76:960:616_1920x0_80_0_0_af0231a77374a02b49572a479f460b24.jpg?w=1200&ssl=1&quality=75" alt="以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社特拉维夫电 以色列国家广播公司Kan周日报道称，以色列总理加迪·艾森科特或将于下周访美会见美国总统唐纳德·特朗普。
 
@@ -5672,7 +5734,7 @@ Kan网站报道称：“与美国总统特朗普下周在海湖庄园的会晤�
 
 此前，特朗普与艾森科特通了电话，期间美国领导人表达了希望尽快与这位以色列新任总理会面的愿望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F11%2F1070283325_0%3A253%3A3062%3A1478_1920x0_80_0_0_090edb65582c8a11fa365086cdf7acc3.jpg&q=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/11/1070283325_0:253:3062:1478_1920x0_80_0_0_090edb65582c8a11fa365086cdf7acc3.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -5722,7 +5784,7 @@ Boeing P-8A Poseidon US Navy VX-1
 
 美国海军的波音 P-8A “波塞冬”海上侦察机
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102696%2F27%2F1026962788_0%3A78%3A1500%3A922_1920x0_80_0_0_f9a8d31e11d8817117a0bc5c5dd97354.jpg&q=75" alt="美国海军的波音 P-8A “波塞冬”海上侦察机 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>美国海军的波音 P-8A “波塞冬”海上侦察机 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102696/27/1026962788_0:78:1500:922_1920x0_80_0_0_f9a8d31e11d8817117a0bc5c5dd97354.jpg?w=1200&ssl=1&quality=75" alt="美国海军的波音 P-8A “波塞冬”海上侦察机 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>美国海军的波音 P-8A “波塞冬”海上侦察机 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 根据卫星社分析的飞行数据，一架美国海军波音P-8A“波塞冬”侦察机已在黑海西部上空飞行超过三个小时。
 
@@ -5732,7 +5794,7 @@ P-8A“波塞冬”飞机专为海上巡逻、电子侦察以及对水面舰艇�
 
 近年来，俄罗斯注意到北约在其西部边境出现了前所未有的频繁活动。北约正在扩大相关举措，并称之为“遏制俄罗斯侵略”。莫斯科多次对北约在欧洲的扩张表示担忧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F04%2F1072619596_0%3A179%3A1356%3A721_1920x0_80_0_0_70dd1a14a0bfe5c667ef61574c4fe262.jpg&q=75" alt="Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/08/04/1072619596_0:179:1356:721_1920x0_80_0_0_70dd1a14a0bfe5c667ef61574c4fe262.jpg?w=1200&ssl=1&quality=75" alt="Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -5778,7 +5840,7 @@ MIA „Rossiya Segodnya“
 
 https://cdn.sputniknews.cn/img/07ea/0c/07/1074511928_72:0:1208:852_1920x0_80_0_0_eb243e1b55ff50ef218dbc866dd01e4a.png
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F07%2F1074511928_0%3A54%3A1280%3A774_1920x0_80_0_0_170ef023140395b08074d48afbcef74d.png&q=75" alt="БПЛА MQM-170A - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>БПЛА MQM-170A - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/07/1074511928_0:54:1280:774_1920x0_80_0_0_170ef023140395b08074d48afbcef74d.png?w=1200&ssl=1&quality=75" alt="БПЛА MQM-170A - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>БПЛА MQM-170A - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社德黑兰电 伊朗伊斯兰革命卫队发布消息称，在一次使用最新电子战系统的行动中，拦截并缴获了第12架美国MQM-170无人机。
 
@@ -5786,7 +5848,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/07/1074511928_72:0:1208:852_1920x0_80_0_0
 
 据悉，在拦截无人机后，伊斯兰革命卫队缴获的美国MQM-170总数达到12架。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102475%2F14%2F1024751431_0%3A158%3A1000%3A558_1920x0_80_0_0_fd7d83ba51b439c5252d99b63e42febf.jpg&q=75" alt="美国灰鹰无人攻击机 (MQ-1C Grey Eagle) - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>美国灰鹰无人攻击机 (MQ-1C Grey Eagle) - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102475/14/1024751431_0:158:1000:558_1920x0_80_0_0_fd7d83ba51b439c5252d99b63e42febf.jpg?w=1200&ssl=1&quality=75" alt="美国灰鹰无人攻击机 (MQ-1C Grey Eagle) - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>美国灰鹰无人攻击机 (MQ-1C Grey Eagle) - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
 
 媒体：美国在打击伊朗期间损失近70架单价2000万美元的无人机
 

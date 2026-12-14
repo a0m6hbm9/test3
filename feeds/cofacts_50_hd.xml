@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-14T05:09:15.440000+00:00</updated>
+  <updated>2026-12-14T05:33:11.436000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3cy3x5fbw888w</id>
+    <title><![CDATA[https://www.facebook.com/share/r/1AEKgTYP21/]]></title>
+    <updated>2026-12-14T05:33:11.436000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1AEKgTYP21/
+</p>
+<hr/>
+<p>原文出處：<a href="https://cofacts.tw/article/3cy3x5fbw888w">Cofacts 真的假的</a><br/>授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3cy3x5fbw888w"/>
+    <summary><![CDATA[https://www.facebook.com/share/r/1AEKgTYP21/]]></summary>
+    <published>2026-12-14T05:33:11.436000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/GDn0cqIBEY7yIwhpfqY5</id>
     <title><![CDATA[焦點]]></title>
@@ -1465,29 +1481,5 @@
     <link href="https://cofacts.tw/article/iduhberyztv2"/>
     <summary><![CDATA[🔹 測試完成後分潤：]]></summary>
     <published>2026-12-13T11:22:19.375000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2sbr8emtld1s8</id>
-    <title><![CDATA[跟您說明公司的合作內容 👇]]></title>
-    <updated>2026-12-13T11:22:19.374000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>跟您說明公司的合作內容 👇
-</p>
-<p>我們是專門開發「虛擬貨幣交易程式」的軟體公司。
-</p>
-<p>透過先進的程式數據模型，協助判斷最佳的進出場時機，降低人為情緒影響，提升交易穩定度。
-</p>
-<p>📝 合作目標
-</p>
-<p>公司正在進行新程式開發，想找尋能幫忙測試程式的測試員。
-</p>
-<hr/>
-<p>原文出處：<a href="https://cofacts.tw/article/2sbr8emtld1s8">Cofacts 真的假的</a><br/>授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2sbr8emtld1s8"/>
-    <summary><![CDATA[跟您說明公司的合作內容 👇]]></summary>
-    <published>2026-12-13T11:22:19.374000+00:00</published>
   </entry>
 </feed>

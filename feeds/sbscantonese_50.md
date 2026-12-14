@@ -1,10 +1,20 @@
-### 【宏福苑大火一周年】遺屬創傷未平：賠償換不回至親
+### 【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？
+
+*2026-12-14 16:18*
+
+香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-moon-nelson/vcqjtlenb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【宏福苑大火一年】遺屬創傷未平：賠償換不回至親
 
 *2026-12-14 15:27*
 
-香港大埔宏福苑發生五級大火事隔一周年，一名身在澳洲的死難者家屬憶述失去親人的創傷與挑戰，以及事態發展的無奈。 #sbsaudiopodcast #sbscantonese #cantonese
+香港大埔宏福苑發生五級大火事隔一年，有身在澳洲的死難者家屬，憶述失去親人的創傷與及對事態發展的無奈。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【宏福苑大火一周年】遺屬創傷未平：賠償換不回至親](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-year-after-the-tai-po-inferno-hong-kong-australian-family-member-reflects-on-grief-and-unanswered-questions/0qpdooezs)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[【宏福苑大火一年】遺屬創傷未平：賠償換不回至親](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-year-after-the-tai-po-inferno-hong-kong-australian-family-member-reflects-on-grief-and-unanswered-questions/0qpdooezs)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -485,13 +495,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 信用評分滿分仍遭銀行拒批？基準利率維持在 18 年高位，澳洲按揭壓力測試規定是否需要重新檢討，備受關注。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-prison-08-12-2026/ddy6qediy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【醫家等你Call】白內障手術應該何時做？
-
-*2026-12-08 12:46*
-
-白內障是常見的眼睛疾病，患者因眼睛內的晶狀體逐漸混濁，導致視力模糊，影響日常生活。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【醫家等你Call】白內障手術應該何時做？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/talkback-cataract/4vou7bsz2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

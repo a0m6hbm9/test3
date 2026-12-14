@@ -390,7 +390,7 @@ https://sputniknews.cn/20261214/1074642752.html
 
 2026-12-14T10:48+0800
 
-https://cdn.sputniknews.cn/img/103074/81/1030748165_0:160:3073:1888_1920x0_80_0_0_6789ad6e26b3d7ad92fbbb7b2eb91a6d.jpg
+https://cdn.sputniknews.cn/img/103074/81/1030748165_0:160:3073:1888_1920x0_80_0_0_f10354d4c6fd27dd237ea33dfc655419.jpg.webp
 
 公告称，根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，对德国辛德豪瑟材料有限公司关于移出出口管制管控名单的申请，经审查评估，决定将其移出出口管制管控名单。本公告自公布之日起正式实施。 据中国商务部发言人称，2026年7月24日，中方将德国辛德豪瑟材料有限公司等14家欧盟实体列入出口管制管控名单，并采取相应管制措施。之后，该公司主动采取措施，消除危害后果，按要求作出并履行承诺，在此基础上，向中方提出了移出出口管制管控名单的申请。 发言人强调，中方坚持履行防扩散等国际义务，反对将两用物项用于非和平用途，同时始终致力于维护全球产业链供应链安全稳定，积极促进、便利合规贸易。
 
@@ -400,13 +400,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/103074/81/1030748165_170:0:2901:2048_1920x0_80_0_0_c2153721de067db396195f33ad1b737e.jpg
+https://cdn.sputniknews.cn/img/103074/81/1030748165_170:0:2901:2048_1920x0_80_0_0_5c501a6cb325fa61f97d15077082aae8.jpg.webp
 
 中国, 德国, 中国商务部, 欧盟, 管制
 
 © AP Photo / Oliver Zhang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103074%2F81%2F1030748165_0%3A160%3A3073%3A1888_1920x0_80_0_0_6789ad6e26b3d7ad92fbbb7b2eb91a6d.jpg&q=75" alt="中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103074%2F81%2F1030748165_0%3A160%3A3073%3A1888_1920x0_80_0_0_f10354d4c6fd27dd237ea33dfc655419.jpg.webp&q=75" alt="中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月14日电 中国商务部12月14日发布公告，决定将德国辛德豪瑟材料有限公司移出出口管制管控名单。
 
@@ -416,7 +416,7 @@ https://cdn.sputniknews.cn/img/103074/81/1030748165_170:0:2901:2048_1920x0_80_0_
 
 发言人强调，中方坚持履行防扩散等国际义务，反对将两用物项用于非和平用途，同时始终致力于维护全球产业链供应链安全稳定，积极促进、便利合规贸易。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F0d%2F1066838593_0%3A478%3A2730%3A1570_1920x0_80_0_0_83f0f0d7f62c04ad9a9c1f622fe3a407.jpg&q=75" alt="中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F0d%2F1066838593_0%3A478%3A2730%3A1570_1920x0_80_0_0_be483d0aa9cf1b27e301ab09da87d456.jpg.webp&q=75" alt="中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
 
 中国商务部：将14家欧盟实体列入出口管制管控名单
 

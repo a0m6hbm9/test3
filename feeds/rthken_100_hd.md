@@ -1,3 +1,67 @@
+### Two killed, 48 trapped in Indian coal mine blast
+
+*2026-12-14 13:40*
+
+Two killed, 48 trapped in Indian coal mine blast
+
+2026-12-14 HKT 13:40
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881448_1_20261214133005.jpg&q=75" alt="Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters"></div>
+
+Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters
+
+An explosion ripped through a coal mine in eastern India, killing at least two workers, with 48 feared trapped underground, officials said on Monday. The blast struck the Chinakuri coal mine in West Bengal state on Sunday, damaging a ventilation fan and hampering rescue efforts. "Out of the five rescued, two have died," state minister Ajay Poddar said. "We fear that 48 miners are still trapped inside the Chinakuri mine," he said. The mine, near the industrial city of Asansol, about 230 kilometres from state capital Kolkata, is owned by the state-run Eastern Coalfields, but operated by a private company. A preliminary investigation suggested the explosion may have been caused by a build-up of methane gas during coal extraction, Eastern Coalfields director Satish Jha said. "Rescue teams will have to climb down up to 32 pillars to reach the floor of the mine where miners are trapped," Jha said. Efforts were underway to restore ventilation inside the mine, state industry minister Tapas Roy said, adding that authorities were investigating the cause of the blast. An explosion at the same mine in 1958 killed at least 175 people. (AFP)
+
+Edited by Tony Sabine
+
+> 原文出處：[Two killed, 48 trapped in Indian coal mine blast](https://news.rthk.hk/rthk/en/component/k2/1881448-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Muslim-majority nations slam latest deadly Gaza strike
+
+*2026-12-14 13:32*
+
+Muslim-majority nations slam latest deadly Gaza strike
+
+2026-12-14 HKT 13:32
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881446_1_20261214130728.jpg&q=75" alt="A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters"></div>
+
+A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters
+
+Eight Muslim-majority nations condemned on Monday a fresh Israeli airstrike on Gaza, after emergency responders said seven people, including a young girl, were killed. In a joint statement, the foreign ministers of Indonesia, Egypt, Jordan, Pakistan, Qatar, Saudi Arabia, Türkiye and the United Arab Emirates expressed "grave concern that the strike reflects a persistent pattern of ceasefire violations that is deepening the humanitarian catastrophe in Gaza and fuelling instability". Gaza's civil defence agency, which operates under Hamas authority, reported several strikes throughout the territory on Sunday, saying "a girl aged seven was killed by [Israeli] forces to the east of Deir el-Balah". Another strike killed three Palestinians near facilities of the UN agency for Palestinian refugees, UNRWA, to the south of the same city. The Israeli military said the strike near the UNRWA facilities had targeted a "military operative", with more details to be released later. The ministers' statement, tweeted by the foreign ministry in Jakarta, urged Israel to "cease these attacks immediately, fully respect the ceasefire [and] comply with international law". It called on Israel to honour its commitments under international accords to end the conflict in Gaza, including a plan proposed by US President Donald Trump. The ministers said Israel should do more to protect civilians and ensure humanitarian aid can be distributed throughout Gaza. "They further call on Israel to halt its dangerous escalation in the occupied West Bank and put an end to its illegal practices and settler violence," the statement said. "They underscore that Israel must be held accountable for violations of international law." The eight countries are members of the Organisation of Islamic Cooperation, which supports Palestinian statehood. (AFP)
+
+Edited by Tony Sabine
+
+> 原文出處：[Muslim-majority nations slam latest deadly Gaza strike](https://news.rthk.hk/rthk/en/component/k2/1881446-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Follow party lead on self-improvement, officials urged
+
+*2026-12-14 13:23*
+
+Follow party lead on self-improvement, officials urged
+
+2026-12-14 HKT 13:23
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_1_20261214112336.jpg&q=75" alt="John Lee says SAR officials should be guided by the spirit of the fifth plenary session into concrete action to advance the city&#x27;s prosperity and stability. Photo: RTHK"></div>
+
+John Lee says SAR officials should be guided by the spirit of the fifth plenary session into concrete action to advance the city's prosperity and stability. Photo: RTHK
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_2_20261214112336.jpg&q=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing&#x27;s support and care for the SAR. Photo: RTHK"></div>
+
+Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK
+
+Chief Executive John Lee stressed the importance of studying and implementing the spirit of the fifth plenary session of the 20th Communist Party of China Central Committee on Monday, saying it was crucial for Hong Kong’s development. In his opening speech at a seminar to promote the spirit of the plenary session, he said SAR officials should also be guided by that spirit into coming up with concrete action to help drive the city’s long term prosperity and stability, as well as contribute to the nation’s development. “We must deeply grasp the spirit of the plenary session, and transform it into the SAR governance team’s execution ability for continuous self-improvement, knowing how to change, responding to change as well as pursuing change,” he said. The plenary session emphasises continuous efforts to achieve the Party’s self-purification, self-improvement, self-innovation and self-enhancement, he pointed out, adding that implementing the SAR’s inaugural five-year plan and resolving the deep-rooted conflicts and issues in economic and social development also require the courage to improve and innovate. He thanked Beijing for approving members of the central government’s publicity delegation to host the seminar in the SAR. The director of Beijing’s liaison office in Hong Kong, Zhou Ji, said the Party’s continued strengthening and firm leadership is the foundation that keeps "One Country, Two Systems" advancing steadily. He said the seminar would allow Hong Kong’s governance team to grasp the essence and value of the session's spirit. “I believe everyone present can certainly take the lead to tell the good stories of the Communist Party of China, and the stories of the successful implementation of 'One Country, Two Systems' in Hong Kong, step up the cohesion and influence of patriotic groups dedicated to the nation and Hong Kong, fully implement the principle of patriots administering Hong Kong, better support the SAR government in administering according to the law, driving Hong Kong society to further boost confidence in development, and further step up the awareness and motivation to integrate into and serve the nation’s development,” he said. By holding the seminar at a time when the SAR had just launched its five-year blueprint and ahead of the 30th anniversary of the SAR's establishment, Zhou said it fully shows President Xi Jinping's and the central government’s care and support for Hongkongers and staunch support for the SAR's development. Senior government officials and people from various sectors of the community attended the seminar either at government headquarters or a satellite venue at Sheung Wan Civic Centre.
+
+Edited by Tony Sabine
+
+> 原文出處：[Follow party lead on self-improvement, officials urged](https://news.rthk.hk/rthk/en/component/k2/1881434-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Fifth Plenary Session of great significance: official
 
 *2026-12-14 12:35｜Wallis Wang*
@@ -345,10 +409,6 @@ Edited by Cecil Wong
 President Xi arrives in Miami for G20 summit
 
 2026-12-14 HKT 06:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881391_1_20261214062612.jpg&q=75" alt="Supporters gathered to greet President Xi as he arrived for the G20 summit in Miami. Photo: Xinhua"></div>
-
-Supporters gathered to greet President Xi as he arrived for the G20 summit in Miami. Photo: Xinhua
 
 President Xi Jinping on Sunday arrived in Florida for the G20 summit hosted by Donald Trump. This marks President Xi's second visit to the United States this year and 12th attendance at the G20 summit since 2013. During Xi's previous visit in September, the two leaders agreed to support each other in hosting the Apec Economic Leaders' Meeting and the G20 Summit. When China held the Apec meeting in November, Trump attended the event. Trade tensions and the intractable Ukraine conflict likely to top the agenda in Florida. Weakened at home by the Democratic rout of his Republican party in the US midterms, President Trump is seeking to show he is still a force to be reckoned with on the world stage. But hopes for a breakthrough on Russia's war in Ukraine have receded since the US leader admitted that Russian President Vladimir Putin would not be coming to the talks at a Trump-owned golf resort in Florida. Instead, the Russian leader "will be going through Zoom," Trump told reporters on the tarmac of his namesake airport in West Palm Beach on Saturday night. Hundreds of supporters lined the streets near the airport with red banners to welcome Xi, whom Trump will host for a separate dinner after the summit closes. Mexican President Claudia Sheinbaum arrived on a commercial flight, and was welcomed by supporters at the airport. Putin has not attended a meeting of the Group of 20 leading economies in person since 2019. Ukrainian President Volodymyr Zelensky has notably not been invited, with Trump telling reporters that he "is not a member of the G20... there's a difference." The US leader said on Friday he had negotiated two holiday truces in the conflict. Zelensky said on Sunday world leaders "must not forget who the aggressor really is," referring to Russia. "It is important that our partners do not forget this obvious truth when deciding whether to support Ukraine." Trump is hosting the G20 at his National Doral club, where visiting leaders will be able to see a supersized golden statue of the 80-year-old that was installed this year. The choice of venue has sparked accusations of a conflict of interest between the presidency and billionaire Trump's family businesses. Several foreign delegations have opted not to stay there. US officials have been playing down Trump's "small bilateral dinner" with Xi at the end of the G20 on Tuesday. "The two leaders will continue to set the tone for a fair and reciprocal economic relationship," said White House Deputy Press Secretary Anna Kelly, adding that "we are not expecting any announcements from this event." Their fourth meeting of the year could pave the way for an extension of a trade truce between the world's two largest economies. But specific issues, including the scandal engulfing AI chip giant Nvidia, are unlikely to be discussed, US officials said. Trump, who has declared a "Golden Age of America" despite voter anger over the cost of living, is keen to use the US-hosted summit to focus on the world economy. However, the turbulent global situation will loom over leaders amid the chandeliers and gold decor at Doral. Trump is expected to discuss the Ukraine war with G20 leaders. "The president's working very hard to help get a conclusion to that war," a senior US official told reporters. Trump will sign a trade deal with Vietnam and there is a "good chance" of a US deal with India, although agreements with Mexico and Canada are not expected. The Iran war will also cast a shadow over the summit. Saudi Arabia's Crown Prince Mohammed bin Salman, whose country is a G20 member, cancelled plans to travel to Miami as his country faces near-daily attacks by Iran-backed Houthis. Trump is set to host the traditional summit dinner on Monday night at his Mar-a-Lago seaside home-and-club in Palm Beach, which is 110 kilometres up the coast from Doral, prompting major road closures. "There's going to be a big, long family-like table where people are going to speak," a US official said. (Xinhua/AFP)
 
@@ -1258,7 +1318,7 @@ Tech fears see HK and regional market losses scale up
 
 2026-12-11 HKT 11:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881133_1_20261211104715.jpg&q=75" alt="The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881133_1_20261211104715.jpg?w=1200&ssl=1&quality=75" alt="The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK"></div>
 
 The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK
 
@@ -1390,7 +1450,7 @@ English football cup to trial manager challenge system
 
 2026-12-11 HKT 07:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881095_1_20261211013119.jpg&q=75" alt="Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881095_1_20261211013119.jpg?w=1200&ssl=1&quality=75" alt="Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP"></div>
 
 Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP
 
@@ -1410,7 +1470,7 @@ Villa boss Emery signs new deal until 2031
 
 2026-12-11 HKT 07:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881089_1_20261211003959.jpg&q=75" alt="Unai Emery steered Villa to the Europa League title in May, their first major trophy in 30 years. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881089_1_20261211003959.jpg&q=75" alt="Unai Emery steered Villa to the Europa League title in May, their first major trophy in 30 years. File photo: Reuters"></div>
 
 Unai Emery steered Villa to the Europa League title in May, their first major trophy in 30 years. File photo: Reuters
 
@@ -1470,7 +1530,7 @@ IMF says war taking 'heavy toll' on Iranian economy
 
 2026-12-11 HKT 07:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881097_1_20261211035422.jpg&q=75" alt="Iran declared a nationwide public holiday on Wednesday in an effort to save resources. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881097_1_20261211035422.jpg?w=1200&ssl=1&quality=75" alt="Iran declared a nationwide public holiday on Wednesday in an effort to save resources. File photo: Reuters"></div>
 
 Iran declared a nationwide public holiday on Wednesday in an effort to save resources. File photo: Reuters
 
@@ -1510,7 +1570,7 @@ Nvidia unveils AI chip supply overhaul
 
 2026-12-11 HKT 06:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881107_1_20261211065239.jpg&q=75" alt="Nvidia CEO Jensen Huang leaves the US Capitol after a closed House Intelligence Committee hearing. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881107_1_20261211065239.jpg?w=1200&ssl=1&quality=75" alt="Nvidia CEO Jensen Huang leaves the US Capitol after a closed House Intelligence Committee hearing. Photo: Reuters"></div>
 
 Nvidia CEO Jensen Huang leaves the US Capitol after a closed House Intelligence Committee hearing. Photo: Reuters
 
@@ -1552,7 +1612,7 @@ Eisenkot ousts Netanyahu as PM, promises 'new chapter'
 
 2026-12-11 HKT 05:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881099_1_20261211050915.jpg&q=75" alt="Gadi Eisenkot had aligned with an ultra-Orthodox party in order to cobble together a coalition that parliament would approve. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881099_1_20261211050915.jpg?w=1200&ssl=1&quality=75" alt="Gadi Eisenkot had aligned with an ultra-Orthodox party in order to cobble together a coalition that parliament would approve. Photo: Reuters"></div>
 
 Gadi Eisenkot had aligned with an ultra-Orthodox party in order to cobble together a coalition that parliament would approve. Photo: Reuters
 
@@ -1574,7 +1634,7 @@ Trump says US will extend trade truce with China
 
 2026-12-10 HKT 22:51
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881086_1_20261210225104.jpg&q=75" alt="Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881086_1_20261210225104.jpg?w=1200&ssl=1&quality=75" alt="Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters"></div>
 
 Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters
 
@@ -1596,7 +1656,7 @@ Wang Fuk residents warned of false messaging account
 
 2026-12-10 HKT 22:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881072_1_20261210220032.jpg&q=75" alt="The Social Welfare Department says it has passed the case to the police for follow-up. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881072_1_20261210220032.jpg?w=1200&ssl=1&quality=75" alt="The Social Welfare Department says it has passed the case to the police for follow-up. File photo: RTHK"></div>
 
 The Social Welfare Department says it has passed the case to the police for follow-up. File photo: RTHK
 
@@ -1604,97 +1664,97 @@ The Social Welfare Department (SWD) on Thursday issued a warning about a fraudul
 
 Edited by Edmond Fong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880032_1_20261202123340.jpg&q=75" alt="More Wang Fuk Court residents retrieve belongings"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880032_1_20261202123340.jpg?w=1200&ssl=1&quality=75" alt="More Wang Fuk Court residents retrieve belongings"></div>
 
 More Wang Fuk Court residents retrieve belongings
 
 2026-12-02 HKT 12:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879644_1_20261129113352.jpg&q=75" alt="Tuen Mun scaffolding fire &#x27;likely caused by cigarette&#x27;"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879644_1_20261129113352.jpg?w=1200&ssl=1&quality=75" alt="Tuen Mun scaffolding fire &#x27;likely caused by cigarette&#x27;"></div>
 
 Tuen Mun scaffolding fire 'likely caused by cigarette'
 
 2026-11-29 HKT 11:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879596_1_20261128153713.jpg&q=75" alt="Gold Medal for Bravery for fallen firefighter"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879596_1_20261128153713.jpg?w=1200&ssl=1&quality=75" alt="Gold Medal for Bravery for fallen firefighter"></div>
 
 Gold Medal for Bravery for fallen firefighter
 
 2026-11-28 HKT 16:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879584_1_20261128113838.jpg&q=75" alt="&#x27;Decision on Wang Fuk site&#x27;s future may take years&#x27;"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879584_1_20261128113838.jpg?w=1200&ssl=1&quality=75" alt="&#x27;Decision on Wang Fuk site&#x27;s future may take years&#x27;"></div>
 
 'Decision on Wang Fuk site's future may take years'
 
 2026-11-28 HKT 13:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879412_1_20261126215905.jpg&q=75" alt="Flowers moved to make room at remembrance site: govt"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879412_1_20261126215905.jpg?w=1200&ssl=1&quality=75" alt="Flowers moved to make room at remembrance site: govt"></div>
 
 Flowers moved to make room at remembrance site: govt
 
 2026-11-26 HKT 22:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879360_1_20261126160708.jpg&q=75" alt="Tai Po fire victims remembered, one year on"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879360_1_20261126160708.jpg?w=1200&ssl=1&quality=75" alt="Tai Po fire victims remembered, one year on"></div>
 
 Tai Po fire victims remembered, one year on
 
 2026-11-26 HKT 16:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879336_1_20261126113029.jpg&q=75" alt="Govt pledges continued support for Wang Fuk residents"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879336_1_20261126113029.jpg?w=1200&ssl=1&quality=75" alt="Govt pledges continued support for Wang Fuk residents"></div>
 
 Govt pledges continued support for Wang Fuk residents
 
 2026-11-26 HKT 12:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879235_1_20261125171726.jpg&q=75" alt="CE pledges full support for Wang Fuk Court residents"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879235_1_20261125171726.jpg?w=1200&ssl=1&quality=75" alt="CE pledges full support for Wang Fuk Court residents"></div>
 
 CE pledges full support for Wang Fuk Court residents
 
 2026-11-25 HKT 17:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879181_1_20261125111719.jpg&q=75" alt="&#x27;Bid-rigging task force proves powerful deterrent&#x27;"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879181_1_20261125111719.jpg?w=1200&ssl=1&quality=75" alt="&#x27;Bid-rigging task force proves powerful deterrent&#x27;"></div>
 
 'Bid-rigging task force proves powerful deterrent'
 
 2026-11-25 HKT 11:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879042_1_20261124104204.jpg&q=75" alt="Building-upkeep sector warned bid-rigging days over"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879042_1_20261124104204.jpg?w=1200&ssl=1&quality=75" alt="Building-upkeep sector warned bid-rigging days over"></div>
 
 Building-upkeep sector warned bid-rigging days over
 
 2026-11-24 HKT 11:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879026_1_20261124093714.jpg&q=75" alt="HK$630m new support measures for Wang Fuk Court"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879026_1_20261124093714.jpg?w=1200&ssl=1&quality=75" alt="HK$630m new support measures for Wang Fuk Court"></div>
 
 HK$630m new support measures for Wang Fuk Court
 
 2026-11-24 HKT 09:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878978_1_20261123211559.jpg&q=75" alt="Govt to speed up building maintenance reforms: CE"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1878978_1_20261123211559.jpg?w=1200&ssl=1&quality=75" alt="Govt to speed up building maintenance reforms: CE"></div>
 
 Govt to speed up building maintenance reforms: CE
 
 2026-11-23 HKT 21:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878969_1_20261123192211.jpg&q=75" alt="Govt task force &#x27;dismantles bid-rigging syndicate&#x27;"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1878969_1_20261123192211.jpg?w=1200&ssl=1&quality=75" alt="Govt task force &#x27;dismantles bid-rigging syndicate&#x27;"></div>
 
 Govt task force 'dismantles bid-rigging syndicate'
 
 2026-11-23 HKT 19:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878901_1_20261123105442.jpg&q=75" alt="&#x27;Longer approval time worth it for major projects&#x27;"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1878901_1_20261123105442.jpg?w=1200&ssl=1&quality=75" alt="&#x27;Longer approval time worth it for major projects&#x27;"></div>
 
 'Longer approval time worth it for major projects'
 
 2026-11-23 HKT 11:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878624_1_20261120183331.jpg&q=75" alt="Govt going all out to help Wang Fuk residents: CS"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1878624_1_20261120183331.jpg?w=1200&ssl=1&quality=75" alt="Govt going all out to help Wang Fuk residents: CS"></div>
 
 Govt going all out to help Wang Fuk residents: CS
 
 2026-11-20 HKT 18:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878589_1_20261120141409.jpg&q=75" alt="Stiffer penalties in works in Buildings Ordinance fix"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1878589_1_20261120141409.jpg?w=1200&ssl=1&quality=75" alt="Stiffer penalties in works in Buildings Ordinance fix"></div>
 
 Stiffer penalties in works in Buildings Ordinance fix
 
@@ -1752,7 +1812,7 @@ Putin says no end in sight to Ukraine war
 
 2026-12-10 HKT 19:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881070_1_20261210194312.jpg&q=75" alt="Vladimir Putin did not set a date or aim for when Russia would wind down its five-year offensive in Ukraine in his year-end press conference. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881070_1_20261210194312.jpg?w=1200&ssl=1&quality=75" alt="Vladimir Putin did not set a date or aim for when Russia would wind down its five-year offensive in Ukraine in his year-end press conference. Photo: Reuters"></div>
 
 Vladimir Putin did not set a date or aim for when Russia would wind down its five-year offensive in Ukraine in his year-end press conference. Photo: Reuters
 
@@ -1818,7 +1878,7 @@ China denounces US bill banning auto imports
 
 2026-12-10 HKT 17:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881055_1_20261210173652.jpg&q=75" alt="Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881055_1_20261210173652.jpg?w=1200&ssl=1&quality=75" alt="Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website"></div>
 
 Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website
 
@@ -1838,7 +1898,7 @@ Leading local banks raise interest rates
 
 2026-12-10 HKT 17:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881052_1_20261210171231.jpg&q=75" alt="For the first time since 2023, both the prime lending and savings rates are going up at HSBC. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881052_1_20261210171231.jpg?w=1200&ssl=1&quality=75" alt="For the first time since 2023, both the prime lending and savings rates are going up at HSBC. File photo: RTHK"></div>
 
 For the first time since 2023, both the prime lending and savings rates are going up at HSBC. File photo: RTHK
 
@@ -1858,7 +1918,7 @@ HK stocks slip as mainland shrugs off new tech curbs
 
 2026-12-10 HKT 16:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881045_1_20261210164442.jpg&q=75" alt="The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881045_1_20261210164442.jpg?w=1200&ssl=1&quality=75" alt="The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters"></div>
 
 The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters
 
@@ -1898,7 +1958,7 @@ Media reps get to nation's roots with Sun Yat-sen tour
 
 2026-12-10 HKT 16:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881038_1_20261210164025.jpg&q=75" alt="Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen&#x27;s studies and revolutionary thinking. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881038_1_20261210164025.jpg?w=1200&ssl=1&quality=75" alt="Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen&#x27;s studies and revolutionary thinking. Photo: RTHK"></div>
 
 Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen's studies and revolutionary thinking. Photo: RTHK
 
@@ -1918,7 +1978,7 @@ HKMA 'highly concerned' about AI-driven cyberattacks
 
 2026-12-10 HKT 15:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881033_1_20261210163118.jpg&q=75" alt="The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881033_1_20261210163118.jpg?w=1200&ssl=1&quality=75" alt="The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK"></div>
 
 The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK
 
@@ -1940,7 +2000,7 @@ Cathay set on winning over hearts with cabin upgrade
 
 2026-12-10 HKT 15:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881023_1_20261210135115.jpg&q=75" alt="Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881023_1_20261210135115.jpg?w=1200&ssl=1&quality=75" alt="Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK"></div>
 
 Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK
 
@@ -1965,61 +2025,3 @@ Chief Executive John Lee said Hong Kong aims to help build an international inno
 Edited by Raymond Yeung
 
 > 原文出處：[John Lee says HK to help forge I&T centre in GBA](https://news.rthk.hk/rthk/en/component/k2/1881021-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### HK businesses broadly optimistic on 2027 outlook
-
-*2026-12-10 13:45*
-
-HK businesses broadly optimistic on 2027 outlook
-
-2026-12-10 HKT 13:45
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881012_1_20261210150141.jpg&q=75" alt="The Hong Kong General Chamber of Commerce is predicting a GDP growth of three percent in 2027. Photo: RTHK"></div>
-
-The Hong Kong General Chamber of Commerce is predicting a GDP growth of three percent in 2027. Photo: RTHK
-
-Patrick Yeung speaks to Elvis Yu
-
-Businesses in Hong Kong remain broadly optimistic about the city's economic outlook amid some moderation in its growth potential, with strong turnover expected in the IT and telecommunications sectors, according to an annual survey by the Hong Kong General Chamber of Commerce (HKGCC). The chamber also forecast Hong Kong's GDP to grow by three percent in 2027, moderating from an estimated 4.9 percent in 2026. It also projected a four percent rise in retail sales and a year-end unemployment rate of 3.7 percent. The chamber's director of business policy and research, Xiong Weibo, explained the lower anticipated growth next year. "Now, why three percent for 2027? Why does it look lower than the previous year?" he asked. "Because we believe this year we have an exceptional boom in the export sector and also AI-driven demand. So, against such a high base, three percent is already very solid economic growth. "In fact, if we compare the level of 2027 not to 2026 but to 2025, we still see Hong Kong's economy will grow by about eight percent, which is very impressive." Of 245 companies polled, 42.9 percent expressed confidence in the coming year's economic prospects, versus 20.8 percent holding a negative view. Over 48 percent of firms expressed optimism in the same survey last year. Some 39.2 percent of respondents reported higher turnover over the past year, compared to 28 percent in 2025. Around 46 percent expect higher turnover in 2027, marking the third consecutive year that figure has risen. HKGCC chief executive Patrick Yeung said the chamber expected economic recovery to be uneven with a clear divergence across sectors. "Heading into 2027, the strongest turnover expectation comes from innovation – IT and telecommunications with a net balance of 73.3 percent – followed by financial services at 57.1 percent, (and) consumer-facing businesses at 44.4 percent," he said. "Traditional traders and non-AI manufacturers remain far more cautious, reflecting both the narrow AI-led export boom and tighter cash flow among smaller firms." Yeung noted that high operating costs topped the list of business concerns, followed by a global economic slowdown and geopolitical tensions. Companies, he said, see Asean and the Greater Bay Area as their leading regional expansion destinations, noting that nearly two-thirds of businesses are ramping up AI investment next year to drive productivity. Those investing the most in AI, Yeung pointed out, are also the ones hiring and raising pay the most. Overall, 26 percent of firms are planning to expand their headcount over the next 12 months, compared with 22.5 percent in 2025. Nearly 81 percent expect to either grow or maintain their current workforce.
-
-Edited by Raymond Yeung
-
-> 原文出處：[HK businesses broadly optimistic on 2027 outlook](https://news.rthk.hk/rthk/en/component/k2/1881012-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Cyberattackers stronger than HK's defences: Sun Dong
-
-*2026-12-10 13:09*
-
-Cyberattackers stronger than HK's defences: Sun Dong
-
-2026-12-10 HKT 13:09
-
-Hong Kong is in a very difficult position in terms of fending off AI-driven cyberattacks because the hackers are currently stronger than the city's defences, Secretary for Innovation, Technology and Industry Sun Dong said on Thursday. His comments came as he revealed that 500 small and medium enterprises have so far signed up for a one-off AI cybersecurity scan offered by the government free of charge. The vulnerability scan is one of 18 measures the government announced last month in response to a wave of cyberattacks and data leaks blamed on AI-driven automation. Sun added that a pilot programme designed to help affected SMEs patch technical vulnerabilities would be launched ahead of schedule. Originally planned for after April 1 next year, the programme is being fast-tracked with details to be announced by Cyberport. But the battle is far from over, the IT chief stressed, so longer-term fixes are essential with AI being used to counter AI. Sun said in the meantime, he had asked his team to deploy special AI agents to protect the government's internal systems. "Right now, the overall situation is [that] the attack ability is stronger than our defending ability. This is the situation," he said. "In this regard, I also suggest some organisations... as long as they find out some potential dangers, they may need to adopt immediate action, including temporarily shutting down their online services." Sun said he believed that the AI cybersecurity scans would find that many problems were not high-level technical issues but are rather management problems, including structural flaws that date back to when the IT systems were designed. He urged organisations to act as soon as vulnerabilities are identified, stressing that cybersecurity and personal data protection are a shared responsibility of the government and society.
-
-Edited by Raymond Yeung
-
-> 原文出處：[Cyberattackers stronger than HK's defences: Sun Dong](https://news.rthk.hk/rthk/en/component/k2/1881011-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Ocean Park to keep Water World open this winter
-
-*2026-12-10 12:36*
-
-Ocean Park to keep Water World open this winter
-
-2026-12-10 HKT 12:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881000_1_20261210151036.jpg&q=75" alt="Ocean Park revenue is said to have been hit by 28 days of rainfall in July, one of its traditional peak months. File photo: RTHK"></div>
-
-Ocean Park revenue is said to have been hit by 28 days of rainfall in July, one of its traditional peak months. File photo: RTHK
-
-Ocean Park will keep Water World open this winter after heavy rain in the summer peak season dealt a blow to revenue in the 2025/26 financial year, chairman Paulo Pong said on Thursday. The news came a day after the theme park reported a widening annual deficit of HK$385 million. Pong said July, a crucial part of the peak season when many overseas and local visitors come, saw rain on about 28 days. "Now, that's really, I mean, a massive season for us, summer is," he said during an RTHK programme. "Loads of tourists from elsewhere, or even the locals, are out having fun over the summer holiday. "But unfortunately, whether it's an amber rainstorm, a red rainstorm, or a black rainstorm, for sure it affects our business." Pong cited rainy weather and the broader economic environment for a 7 percent drop in the park's overall income. Many Hong Kong residents, he added, also travelled north to spend weekends and longer holidays, which directly affected the park's business. Local admissions fell 7.7 percent year on year, though overseas arrivals from places such as the United Kingdom, Australia and New Zealand rose significantly, with Japanese visitor numbers also up strongly. Pong attributed the overseas growth to staff promotional efforts targeting the mainland and abroad. The HK$385 million deficit is largely an accounting, non-cash loss, he said, adding that the park in fact recorded an operating surplus of about HK$12.3 million once amortisation, depreciation and impairment are taken into account. Operating loss for Water World narrowed to HK$146 million, from about HK$180 million in 2023/24, helped by popular music events, night activities and sports events. Pong said the park has been looking at ways to cut operating costs for Water World, which opened only in 2021. He noted that the unusually warm recent weather favours the water park's operations. Local musicians and singers will perform at Water World on weekends, while non-water activities and a new carnival concept are in the pipeline for the coming months to lure visitors in winter, Pong said. Ocean Park is also planning new attractions for its 50th anniversary next year, including a third giant panda facility, while there will be collaboration with local intellectual property products such as McDull and Hong Kong Machines.
-
-Edited by Raymond Yeung
-
-> 原文出處：[Ocean Park to keep Water World open this winter](https://news.rthk.hk/rthk/en/component/k2/1881000-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

@@ -196,7 +196,7 @@
 
 *2026-12-13 12:46｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261214005324im_%2Fhttps%3A%2Fgdb.voanews.com%2F7efc5759-a014-4eb6-f017-08df3efe22be_w250_r1_s.jpg&q=75" alt="资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214005324im_%2Fhttps%3A%2Fgdb.voanews.com%2F7efc5759-a014-4eb6-f017-08df3efe22be_w250_r1_s.jpg&q=75" alt="资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)将在迈阿密举行的二十国集团(G20)峰会间隙与中国国家主席习近平举行会谈，超级智能(通常称人工智能或AI)和先进芯片预计将成焦点之一。会谈前许多专家表示，美中可能寻求管控风险，但在如何监管、是否限制技术发展和芯片出口等问题上仍存在分歧，峰会不太可能达成任何协议或重大突破。
 
@@ -328,15 +328,133 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 全美各地举行大规模集会纪念华人厨师梁杰财；特朗普说梁的家人已抵达美国
 
-*2026-12-12 21:21｜美国之音*
+*2026-12-12 21:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261213151543im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa3f2e577-e744-4a1e-8f4f-14e0bfb3528f_w250_r1_s.jpg&q=75" alt="2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。"></div><p align="center"><em>2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。</em></p>
+下一页
 
-全美各地星期六(12月12日)举行声势浩大的集会和游行活动，纪念在纽约市地铁内遭年轻人残忍殴打致死的华人厨师梁杰财，并要求严惩杀害梁杰财的凶手。 美联社援引协调此次活动的倡导组织之一“全美华人协会”(United Chinese Americans)的数字称，从阿拉斯加州的安克雷奇到纽约市的布鲁克林，从西海岸的洛杉矶到美国首都华盛顿，各地社区共计划举办100多场活动。 在华盛顿、芝加哥、休斯顿以及其他数十个城市举行的示威活动也呼吁进行司法改革，以改善公共安全，并保护劳动者家庭及移民家庭。 在纽约曼哈顿下城的一场大型示威活动中，人们举着印有梁杰财照片的标语，呼吁停止暴力。他们在前往市政厅的游行途中，高呼“为梁杰财伸张正义”、“没有正义就没有和平”等口号。 纽约州参议员刘醇逸(John Liu)表示，梁杰财的离世戳到了纽约市亚裔美国人社区中许多人的痛处。 这位来自皇后区的民主党人对美联社说：“我们仿佛能设身处地地想象到，如果自己深夜乘坐地铁，也可能陷入梁杰财当时所遭遇的那种境地。这就是为什么这件事让人如此心痛。” 11月25日深夜，42岁的梁杰财在一家中餐馆做完厨师工作后乘地铁回家，在车厢里遭到几个少年的挑衅和侮辱。 旁观者拍摄的视频显示，梁杰财逃下列车后，两名少年紧追不舍，并在他无助地倒在站台上时对他进行猛烈殴打。其中一名较年幼的少年甚至跳到空中，猛力踩踏已经失去知觉的梁杰财。 他在医院接受了超过一周的救治，但由于伤势过重，最终于12月4日不幸离世。 此次袭击背后的动机仍在调查中。三名年轻嫌疑人目前仍被拘留。 其中年龄最大的一名嫌疑人(17岁)已被控谋杀罪，并将于星期一出庭受审。 年龄最小的一名嫌疑人在袭击发生时为12岁，现已年满13岁；他将在纽约市专门审理未成年人犯罪案件的家庭法院面临指控。 此外，还有一名来自康涅狄格州的15岁女孩。据纽约市检察官称，她加剧了冲突，但并未被指控参与殴打；她也将在家庭法院面临轻罪指控。 特朗普：梁的家人已抵达美国，并将参加他的葬礼 美国总统唐纳德·特朗普(Donald Trump)星期六表示，梁杰财的家人已抵达美国，并将参加定于下星期举行的葬礼。 特朗普在社交媒体“真实社交”(Truth Social)上发文称：“我非常荣幸能促成梁杰财(Jacky Liang)的家人来到美国。他是一位厨师，却被一名12岁的暴徒残忍杀害。他的家人刚刚抵达，并将参加星期五举行的葬礼。”特朗普还写道：“感谢中国国家主席习近平，是他促成了这一切。”
+关闭 上一页 下一页
 
-梁杰财是一位来自中国的新移民，离世时仍是中国公民。他的不幸遇害暴露出美国大都市的治安和犯罪，特别是青少年犯罪的严重社会问题。 特朗普本星期在联邦调查局(FBI)学院发表的演讲中提到了这起袭击事件，并呼吁进行司法改革，允许将未成年人按成年人进行审判，并判处终身监禁。 特朗普在“真实社交”上写道：“难道真的有人认为，那个杀害了华人厨师梁杰财--一位深受大家喜爱的好人--的12岁‘孩子’，将来会成为美国的一名杰出公民吗？” “这绝不可能，一点机会都没有。这个心理扭曲、丧心病狂的暴徒必须受到应有的惩处。针对未成年人的法律规定必须改变，而且要快！” 与此同时，中国政府已要求美国当局“严惩”这些犯罪嫌疑人。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
 
-標籤：法律、美中关系、每日要闻
+<div align="center"><img src="https://www.voachinese.com/a/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212/8234318.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+全美各地举行大规模集会纪念华人厨师梁杰财；特朗普说梁的家人已抵达美国
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 13:57 2026年12月14日 星期一
+
+* 美国之音
+
+2026年12月13日 05:21
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa3f2e577-e744-4a1e-8f4f-14e0bfb3528f_w1023_r1_s.jpg&q=75" alt="Image 8: 2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。"></div><p align="center"><em>Image 8: 2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。</em></p>
+
+2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。
+
+全美各地星期六(12月12日)举行声势浩大的集会和游行活动，纪念在纽约市地铁内遭年轻人残忍殴打致死的华人厨师梁杰财，并要求严惩杀害梁杰财的凶手。
+
+美联社援引协调此次活动的倡导组织之一“全美华人协会”(United Chinese Americans)的数字称，从阿拉斯加州的安克雷奇到纽约市的布鲁克林，从西海岸的洛杉矶到美国首都华盛顿，各地社区共计划举办100多场活动。
+
+在华盛顿、芝加哥、休斯顿以及其他数十个城市举行的示威活动也呼吁进行司法改革，以改善公共安全，并保护劳动者家庭及移民家庭。
+
+在纽约曼哈顿下城的一场大型示威活动中，人们举着印有梁杰财照片的标语，呼吁停止暴力。他们在前往市政厅的游行途中，高呼“为梁杰财伸张正义”、“没有正义就没有和平”等口号。
+
+纽约州参议员刘醇逸(John Liu)表示，梁杰财的离世戳到了纽约市亚裔美国人社区中许多人的痛处。
+
+这位来自皇后区的民主党人对美联社说：“我们仿佛能设身处地地想象到，如果自己深夜乘坐地铁，也可能陷入梁杰财当时所遭遇的那种境地。这就是为什么这件事让人如此心痛。”
+
+11月25日深夜，42岁的梁杰财在一家中餐馆做完厨师工作后乘地铁回家，在车厢里遭到几个少年的挑衅和侮辱。
+
+旁观者拍摄的视频显示，梁杰财逃下列车后，两名少年紧追不舍，并在他无助地倒在站台上时对他进行猛烈殴打。其中一名较年幼的少年甚至跳到空中，猛力踩踏已经失去知觉的梁杰财。
+
+他在医院接受了超过一周的救治，但由于伤势过重，最终于12月4日不幸离世。
+
+此次袭击背后的动机仍在调查中。三名年轻嫌疑人目前仍被拘留。
+
+其中年龄最大的一名嫌疑人(17岁)已被控谋杀罪，并将于星期一出庭受审。
+
+年龄最小的一名嫌疑人在袭击发生时为12岁，现已年满13岁；他将在纽约市专门审理未成年人犯罪案件的家庭法院面临指控。
+
+此外，还有一名来自康涅狄格州的15岁女孩。据纽约市检察官称，她加剧了冲突，但并未被指控参与殴打；她也将在家庭法院面临轻罪指控。
+
+特朗普：梁的家人已抵达美国，并将参加他的葬礼
+
+美国总统唐纳德·特朗普(Donald Trump)星期六表示，梁杰财的家人已抵达美国，并将参加定于下星期举行的葬礼。
+
+特朗普在社交媒体“真实社交”(Truth Social)上发文称：“我非常荣幸能促成梁杰财(Jacky Liang)的家人来到美国。他是一位厨师，却被一名12岁的暴徒残忍杀害。他的家人刚刚抵达，并将参加星期五举行的葬礼。”特朗普还写道：“感谢中国国家主席习近平，是他促成了这一切。”
+
+梁杰财是一位来自中国的新移民，离世时仍是中国公民。他的不幸遇害暴露出美国大都市的治安和犯罪，特别是青少年犯罪的严重社会问题。
+
+特朗普本星期在联邦调查局(FBI)学院发表的演讲中提到了这起袭击事件，并呼吁进行司法改革，允许将未成年人按成年人进行审判，并判处终身监禁。
+
+特朗普在“真实社交”上写道：“难道真的有人认为，那个杀害了华人厨师梁杰财--一位深受大家喜爱的好人--的12岁‘孩子’，将来会成为美国的一名杰出公民吗？”
+
+“这绝不可能，一点机会都没有。这个心理扭曲、丧心病狂的暴徒必须受到应有的惩处。针对未成年人的法律规定必须改变，而且要快！”
+
+与此同时，中国政府已要求美国当局“严惩”这些犯罪嫌疑人。
+
+打印
+
+This item is part of
+
+* #### 特朗普总统就纽约华人厨师遇害与习近平通话；强调严厉打击美国严重刑事犯罪 * #### 特朗普总统称纽约华人厨师遇袭身亡案未成年嫌疑人为“畜生”，并呼吁加重惩罚 * #### 梁杰财家属代理律师：各界帮助“难以置信”，盼案件推动修法 * #### 纽约地铁中国厨师遇袭身亡案，纽约检察官以“谋杀罪”起诉17岁嫌犯 * #### 中国厨师地铁遇袭身亡后，特朗普表示联邦政府愿意协助纽约消除犯罪
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 > 原文出處：[全美各地举行大规模集会纪念华人厨师梁杰财；特朗普说梁的家人已抵达美国](https://www.voachinese.com/a/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212/8234318.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -768,9 +886,9 @@ Stream Type直播
 ---
 ### 美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯
 
-*2026-12-11 21:18｜锺辰芳*
+*2026-12-11 21:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212144537im_%2Fhttps%3A%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+华盛顿 —
 
 由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
 
@@ -793,8 +911,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 此外，萧美琴还告诉美方代表团，台湾期待与国际伙伴讨论如何因应气候变化、环境挑战和其他科学探索等议题，包括为美国的阿尔忒弥斯(Artemis)计划做出贡献的可能性。她说，台湾国家太空中心已经受邀，就台湾如何为该项目做出贡献提出方案。
 
 阿尔忒弥斯是美国国家航空航天局(NASA)主导，有多国参与的载人月球探索计划，此计划旨在将宇航员再度送上月球，建立可持续驻留机制，并探索更多月球的科学奥秘、经济益处，为未来登陆火星的任务积累更多经验，该计划也支持并鼓励私营公司的参与。
-
-標籤：印太、科技、台湾、每日要闻
 
 > 原文出處：[美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯](https://www.voachinese.com/a/us-commercial-space-delegation-visited-taiwan-as-island-viewed-space-as-critical-to-its-national-security-20261211/8234061.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -900,7 +1016,7 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 *2026-12-11 20:45｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212072617im_%2Fhttps%3A%2Fgdb.voanews.com%2F82a4b345-7761-4a0a-b53e-576f6a9490c7_w250_r1_s.jpg&q=75" alt="英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)"></div><p align="center"><em>英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212072617im_%2Fhttps%3A%2Fgdb.voanews.com%2F82a4b345-7761-4a0a-b53e-576f6a9490c7_w250_r1_s.jpg&q=75" alt="英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)"></div><p align="center"><em>英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)</em></p>
 
 英伟达(Nvidia)首席执行官黄仁勋(Jensen Huang)已就个人及安全方面的疏漏致歉，并承诺对公司海外业务运营进行全面整改，以防止先进的超级智能(通常被称为人工智能或AI)芯片被转运至中国。
 
@@ -1086,9 +1202,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[面对美国经济压力，伊朗宣布再次实施全国范围停摆](https://www.voachinese.com/a/iran-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211/8234007.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1324,7 +1440,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D3ee852f6-5b92-4777-8ff2-60d4987e0e2b%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3De86b26d8-6e5c-4b45-b7af-01fe4cf1ac48%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D7%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216400855-705594488%26tw_session_start%3D1%26twpid%3Dtw.1797216400852.875501252298521183%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
@@ -1670,7 +1786,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -1680,7 +1796,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[俄军袭击乌克兰巴士致20人死亡；导弹袭击迫使美国关闭驻基辅大使馆](https://www.voachinese.com/a/russian-attack-on-bus-kills-20-us-embassy-in-kyiv-closes-amid-russian-missile-barrage-20261211/8233967.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1802,7 +1918,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -1954,7 +2070,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
@@ -2090,7 +2206,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
@@ -2100,7 +2216,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 > 原文出處：[【鹰与盾】美军F-16坠海，救人的竟是无人艇！从救人到突袭伊朗港口 揭秘美军在中东的无人舰队](https://www.voachinese.com/a/eagle-and-shield-ep164-20261210/8233805.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2110,7 +2226,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-11 04:00｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211164951im_%2Fhttps%3A%2Fgdb.voanews.com%2F653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w250_r1.jpg&q=75" alt="G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211164951im_%2Fhttps%3A%2Fgdb.voanews.com%2F653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w250_r1.jpg&q=75" alt="G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
 
 研究显示，G20成员国对2025年峰会承诺的履行率跌至2013年开始追踪以来的最低水平。G20峰会承诺越来越多，为什么兑现的却越来越少？特朗普总统将于１２月１４至１５日在迈阿密主持G20峰会。面对地缘政治竞争和成员国利益分歧，美国能否推动G20从会谈转向具体行动？多伦多大学G20研究小组主任约翰·柯顿(John Kirton) 接受美国之音采访时表示，他期待特朗普总统能够“让G20再次伟大”。
 
@@ -2244,7 +2360,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
@@ -2254,7 +2370,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 > 原文出處：[VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤](https://www.voachinese.com/a/voatoday-20261211/8234078.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2392,7 +2508,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 > 原文出處：[VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤](https://www.voachinese.com/a/8234078.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2518,7 +2634,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
@@ -2528,7 +2644,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
 > 原文出處：[美国之音中文广播 (2026年12月11日) 以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台；法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平](https://www.voachinese.com/a/8228862.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2672,9 +2788,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -3022,9 +3138,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -3290,9 +3406,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
@@ -3430,9 +3546,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 > 原文出處：[金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话](https://www.voachinese.com/a/kim-jong-un-to-make-first-state-visit-to-china-ahead-of-miami-g20-20261130/8229593.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3540,7 +3656,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -3550,7 +3666,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[菲律宾前总统杜特尔特在国际刑事法院的庭审中拒绝认罪](https://www.voachinese.com/a/former-philippines-president-duterte-pleads-not-guilty-as-trial-begins-at-international-criminal-court-20261130/8229562.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3730,9 +3846,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[菲律宾：中国“无权也无道德基础”指使菲律宾如何选择防务伙伴](https://www.voachinese.com/a/philippines-no-need-for-beijing-s-permission-to-pursue-defense-ties-20261127/8228643.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3740,9 +3856,59 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 美台海关执法人员举行研讨会，合作打击跨国犯罪
 
-*2026-11-23 16:17｜美国之音*
+*2026-11-23 16:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261205171717im_%2Fhttps%3A%2Fgdb.voanews.com%2F236d7d86-351c-4ab5-e4be-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpeg&q=75" alt="美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。"></div><p align="center"><em>美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。</em></p>
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/us-and-taiwan-customs-enforcement-officers-hold-seminar-to-combat-smuggling-20261123/8226948.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+VOA快讯
+
+中国时间 13:58 2026年12月14日 星期一
+
+* 美国之音
+
+2026年11月24日 00:17
+
+美台海关执法人员举行研讨会，合作打击跨国犯罪
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F236d7d86-351c-4ab5-e4be-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpeg&q=75" alt="Image 8: 美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。"></div><p align="center"><em>Image 8: 美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。</em></p>
+
+美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。
 
 美国国土安全调查局(HSI)证实与台湾关务署共同主办了一次反走私研讨会。国土安全调查局表示，美台正在共同努力打击跨国犯罪并加强地区安全。
 
@@ -3758,7 +3924,33 @@ Your feedback will be used to help improve Google Translate
 
 国土安全调查局在帖文中说：“20年来，美国与台湾共同努力，保护我们的社区并加强地区安全。我们期待在今后的岁月里继续加强这一牢固的伙伴关系！”
 
-標籤：印太、法律、台湾、每日要闻
+打印
+
+This item is part of
+
+* #### 台外长林佳龙访德州会美政要，推Taiwan Tower打造双向投资一站式平台 * #### 美台签署备忘录启动“台湾学人”项目让联邦雇员在台政府部门工作 * #### 台湾国防部高官参加美台国防工业会议，吁美台军工业合作建立印太非红供应链 * #### 台湾海巡署接获美Shield AI首架制垂直起降无人机，加强海域态势感知 * #### 一文看懂：台湾参与阿拉斯加天然气项目 能源交易背后有哪些考量？ * #### 台湾驻美代表处举办“双十酒会”，俞大㵢、蓝莺确认美台牢固关系 * #### 特习会后，台湾驻美代表未见美国对台政策发生变化 * #### 美战争部官员据报将进驻台湾国防部，台防长：美台交流越趋紧密，细节不宜公开
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[美台海关执法人员举行研讨会，合作打击跨国犯罪](https://www.voachinese.com/a/us-and-taiwan-customs-enforcement-officers-hold-seminar-to-combat-smuggling-20261123/8226948.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4012,9 +4204,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[美众议院通过旨在瓦解与中国有关联的诈骗集团的法案](https://www.voachinese.com/a/u-s-house-passes-bill-aimed-at-dismantling-scam-syndicates-linked-to-china-20261119/8225715.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4148,9 +4340,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd2dc458a-445d-43c8-9846-27c8391db1ff%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dd3ca2dbd-92ed-4964-841b-4eb525720ff9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Ffrance-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211%252F8233933.html%26tw_engaged_ms%3D5%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797216364348-875863540%26tw_session_start%3D1%26twpid%3Dtw.1797216364348.943244936749241626%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dea75a5a3-9e47-45e8-baea-9b3039819135%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Dfb441fde-8375-4ee9-9168-d531157a87df%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fburnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213%252F8234552.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797210725480-480053020%26tw_session_start%3D1%26twpid%3Dtw.1797210725480.520316036151768172%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D0646ea65-4386-46f7-b485-e57312f599a3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D1c540de8-8d95-4c82-9f00-094636f198d5%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Froll-the-tape-wang-dan-20261212%252F8234032.html%26tw_engaged_ms%3D3%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797220070823-217275955%26tw_session_start%3D1%26twpid%3Dtw.1797220070823.904051376441704018%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 

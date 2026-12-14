@@ -30,17 +30,17 @@
 
 
 ---
-### 胡萝卜纸箱藏漏税烟 关税局逮捕七人
+### 萝卜纸箱藏漏税烟 关税局逮捕七人
 
 *2026-12-14 12:08｜何家炜*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0cccff223c274d7c4088fba0b34b8a27d6e1051e5e4260f4db9059bfeb695dd2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新加坡关税局在大士展开突击行动，起获3150条及6300包漏税烟，逃税约49万元。 （新加坡关税局提供）"></div><p align="center"><em>新加坡关税局在大士展开突击行动，起获3150条及6300包漏税烟，逃税约49万元。 （新加坡关税局提供）</em></p>
 
-“新鲜胡萝卜”纸箱一打开，里面竟是漏税香烟。新加坡关税局在大士展开突击行动，发现五名男子正把漏税烟从“胡萝卜”纸箱换装到褐色纸箱，当场逮捕七人，起获3150条及6300包漏税烟，逃税约49万零843元。
+“新鲜萝卜”纸箱一打开，里面竟是漏税香烟。新加坡关税局在大士展开突击行动，发现五名男子正把漏税烟从“萝卜”纸箱换装到褐色纸箱，当场逮捕七人，起获3150条及6300包漏税烟，逃税约49万零843元。
 
 关税局星期一（12月14日）发文告说，关税局人员接获情报后，于12月4日在大士景坊（Tuas View Place）一带展开执法行动。
 
-行动中，执法人员发现五名男子在一间储藏单位外，把漏税香烟从印有“新鲜胡萝卜”字样的纸箱，重新装入另外的褐色纸箱。这些“新鲜胡萝卜”纸箱早前从一辆马来西亚注册罗厘卸下。
+行动中，执法人员发现五名男子在一间储藏单位外，把漏税香烟从印有“新鲜萝卜”字样的纸箱，重新装入另外的褐色纸箱。这些“新鲜萝卜”纸箱早前从一辆马来西亚注册罗厘卸下。
 
 关税局人员共逮捕七名男子，其中包括五名年龄介于34岁至47岁的印度籍男子，以及两名分别为29岁和40岁的马来西亚籍男子。
 
@@ -62,7 +62,7 @@
 
 標籤：新加坡关税局、民生民声、大士、漏税香烟
 
-> 原文出處：[胡萝卜纸箱藏漏税烟 关税局逮捕七人](https://www.zaobao.com.sg/news/singapore/story20261214-10150657)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[萝卜纸箱藏漏税烟 关税局逮捕七人](https://www.zaobao.com.sg/news/singapore/story20261214-10150657)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -424,6 +424,58 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 
 ---
+### 甘肃地震致多人死伤 陆委会代表台政府表慰问
+
+*2026-12-14 13:47｜联合早报*
+
+甘肃地震致多人死伤 陆委会代表台政府表慰问
+
+中国甘肃省星期一（12月14日）清晨发生5.8级地震，造成多人死伤。台湾陆委会代表台湾政府向中国大陆有关方面表达诚挚慰问与关怀之意，并吁请在当地的台湾人留意自身安全。
+
+据陆委会官网消息，陆委会星期一称，代表台湾政府向大陆有关方面表达诚挚的慰问与关怀之意，祈愿逝者安息、伤者早日康复，并盼家属能节哀，期盼搜救、后续复原及善后工作一切顺利。
+
+陆委会说，获知信息后已请台湾海基会尽速透过管道掌握当地灾情与台湾人安危；另经检视目前在大陆甘肃省有五名台湾人已于陆委会“赴陆港澳动态登录系统”中进行登录，将持续密切注意当地最新信息与实际情况，并请在当地台湾人留意自身安全。
+
+甘肃白银市会宁县星期一清晨5时13分发生5.8级地震，震源深度10公里。截至目前已造成61人遇难。
+
+甘肃地震致61死 习近平要求最大限度减少人员伤亡
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62d0ae04eb276e0a2d8d8364875f903aeae2105475bb6dfeb86a44a827e6b013?w=1200&ssl=1&quality=75" alt="甘肃地震致61死 习近平要求最大限度减少人员伤亡"></div>
+
+今年前11月韩中民航客运量近2000万人次创新高
+
+標籤：陆委会、地震、甘肃
+
+> 原文出處：[甘肃地震致多人死伤 陆委会代表台政府表慰问](https://www.zaobao.com.sg/news/china/story20261214-10151253)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 今年前11月韩中民航客运量近2000万人次创新高
+
+*2026-12-14 13:33｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/24664f1df422588c66bd6375538b45d7c490fe72fd16c44963f76542aaae1251?w=1200&ssl=1&quality=75" alt="韩国官方统计显示，今年韩中民航旅客运输量接近2000万人次。图为12月8日，中国游客站在韩国洪川一处雪道入口外。 （路透社）"></div><p align="center"><em>韩国官方统计显示，今年韩中民航旅客运输量接近2000万人次。图为12月8日，中国游客站在韩国洪川一处雪道入口外。 （路透社）</em></p>
+
+韩国官方统计显示，今年前11个月，韩中民航旅客运输量接近2000万人次，创韩国有相关统计以来新高。
+
+韩联社报道，韩国国土交通部航空信息官网星期一（12月14日）消息，今年前11个月，韩中民航旅客运输量同比增长23.3%，达1903万人次，创下历年同期最高纪录。
+
+鉴于12月单月客运量将达到150万人次以上，今年全年客运量有望刷新2016年创下的1986万人次最高纪录。
+
+报道说，受2016年“萨德”入韩风波影响，韩中民航客运量在2017年骤降至1394万人次，2019年回升至1843万人次。不过，受冠病疫情影响，客运量持续下降，2023年跌至不足1000万人次。
+
+随着中国2024年11月起对韩国公民实施单方面免签，以及韩国从去年9月起对中国团体游客试行免签，两国人员往来更加便利，客运量随之回升。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9212eb7c798157337e8477b65731168b9d6c764507dc507537e70428905738d9?w=1200&ssl=1&quality=75" alt="下午察：“限韩令”十年，韩流归来还有多远？"></div><p align="center"><em>下午察：“限韩令”十年，韩流归来还有多远？</em></p>
+
+报道引述分析称，中东战事持续不断，导致油价大涨、汇率下跌，更多游客选择短程旅游，也带动韩中民航客运量大增。加上在中日关系持续恶化的背景下，中国赴日游需求下降，在一定程度上拉动韩中民航客运量增长。
+
+標籤：韩中关系、旅游
+
+> 原文出處：[今年前11月韩中民航客运量近2000万人次创新高](https://www.zaobao.com.sg/news/china/story20261214-10150836)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 江西省委：省级领导干部要严格管好配偶子女和身边工作人员
 
 *2026-12-14 13:15｜联合早报*
@@ -438,7 +490,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 会议也提到，省级领导干部要带头严以律己，带头执行廉洁自律各项规定，带头自觉接受监督，带头加强家庭家教家风建设，严格管好配偶、子女和身边工作人员，自觉净化社交圈、生活圈、朋友圈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F738f78dc1f2d7669045af443d1e0f0245f11ad8ceaa53b8c9d5212ae91603848&q=75" alt="江西省前宣传部长卢小青落马 二十大以来江西被查中管干部居各省之首"></div><p align="center"><em>江西省前宣传部长卢小青落马 二十大以来江西被查中管干部居各省之首</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/738f78dc1f2d7669045af443d1e0f0245f11ad8ceaa53b8c9d5212ae91603848?w=1200&ssl=1&quality=75" alt="江西省前宣传部长卢小青落马 二十大以来江西被查中管干部居各省之首"></div><p align="center"><em>江西省前宣传部长卢小青落马 二十大以来江西被查中管干部居各省之首</em></p>
 
 中共中央纪委上星期六（12月12日）通报称，卢小青涉嫌严重违纪违法，目前正接受纪律审查和监察调查。她是今年第64名落马的中管干部，也是中共二十大以来第12名被查的女高官。
 
@@ -472,7 +524,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 不到两周后，上海迎来新任“一把手”，中共政治局委员、国务院副总理张国清兼任上海市委书记。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F860a767b807e7dd38187fc0a0e2131a325739251b7a88eda9fb923ea79dfd98b&q=75" alt="兼掌上海首日 张国清瞻仰中共一大会址"></div><p align="center"><em>兼掌上海首日 张国清瞻仰中共一大会址</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/860a767b807e7dd38187fc0a0e2131a325739251b7a88eda9fb923ea79dfd98b?w=1200&ssl=1&quality=75" alt="兼掌上海首日 张国清瞻仰中共一大会址"></div><p align="center"><em>兼掌上海首日 张国清瞻仰中共一大会址</em></p>
 
 江西省委：省级领导干部要严格管好配偶子女和身边工作人员
 
@@ -496,7 +548,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 日媒：在华获刑的安斯泰来日籍员工预计12月刑满出狱
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9be2aa8f8bd97400f3c42d3120e4337d813d39f209f3855ad643f55bb4a6767f&q=75" alt="日本药企员工在华被控间谍罪 获刑三年半"></div><p align="center"><em>日本药企员工在华被控间谍罪 获刑三年半</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9be2aa8f8bd97400f3c42d3120e4337d813d39f209f3855ad643f55bb4a6767f?w=1200&ssl=1&quality=75" alt="日本药企员工在华被控间谍罪 获刑三年半"></div><p align="center"><em>日本药企员工在华被控间谍罪 获刑三年半</em></p>
 
 標籤：日本、中日关系
 
@@ -508,7 +560,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 *2026-12-14 11:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0cb3e1b1bfb10ca464e2359cdcb00e141bbd3ffb846a2c51a7d9ec257c637e30%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台北上海双城论坛将于星期三（12月16日）在台北登场，上海踩线团约10人，星期天（12月13日）上午10时30分抵达台北松山机场，下午由台北市劳动局长王秋冬（右三）陪同上海市台办联络处长徐皓（右四）参访台北市民生水资源中心 。 （香港中通社）"></div><p align="center"><em>台北上海双城论坛将于星期三（12月16日）在台北登场，上海踩线团约10人，星期天（12月13日）上午10时30分抵达台北松山机场，下午由台北市劳动局长王秋冬（右三）陪同上海市台办联络处长徐皓（右四）参访台北市民生水资源中心 。 （香港中通社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0cb3e1b1bfb10ca464e2359cdcb00e141bbd3ffb846a2c51a7d9ec257c637e30?w=1200&ssl=1&quality=75" alt="台北上海双城论坛将于星期三（12月16日）在台北登场，上海踩线团约10人，星期天（12月13日）上午10时30分抵达台北松山机场，下午由台北市劳动局长王秋冬（右三）陪同上海市台办联络处长徐皓（右四）参访台北市民生水资源中心 。 （香港中通社）"></div><p align="center"><em>台北上海双城论坛将于星期三（12月16日）在台北登场，上海踩线团约10人，星期天（12月13日）上午10时30分抵达台北松山机场，下午由台北市劳动局长王秋冬（右三）陪同上海市台办联络处长徐皓（右四）参访台北市民生水资源中心 。 （香港中通社）</em></p>
 
 今年台北—上海双城论坛将于星期三（12月16日）举行，上海先遣团星期天（12月13日）赴台踩线。
 
@@ -520,7 +572,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 台北市政府原本向陆委会申请的先遣团由上海市台办主任金梅带团，因陆委会封杀台办主任、副主任入台，先遣团改由上海市台办联络处长徐皓带队踩点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a&q=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a?w=1200&ssl=1&quality=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
 
 在星期天下午抵达民生水资源中心时，面对媒体询问“台办主任、副主任无法来台，会不会觉得可惜？”，徐皓未予回应。
 
@@ -538,7 +590,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 *2026-12-14 11:38｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
 
 日本安保文件草案据报写明坚持日中四个基本文件原则
 
@@ -562,13 +614,13 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 
 ---
-### 甘肃地震致39死 习近平要求最大限度减少人员伤亡
+### 甘肃地震致61死 习近平要求最大限度减少人员伤亡
 
 *2026-12-14 10:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5b5197a1c35e67ae3c42e7b939e95c826bfc7677c36cd82368156e914107a72%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国甘肃省会宁县星期一（12月14日）凌晨5时13分发生5.8级地震，截至上午10时已造成39人遇难。抢险救援工作正在紧张进行中。 （中新社）"></div><p align="center"><em>中国甘肃省会宁县星期一（12月14日）凌晨5时13分发生5.8级地震，截至上午10时已造成39人遇难。抢险救援工作正在紧张进行中。 （中新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5b5197a1c35e67ae3c42e7b939e95c826bfc7677c36cd82368156e914107a72?w=1200&ssl=1&quality=75" alt="中国甘肃省会宁县星期一（12月14日）凌晨5时13分发生5.8级地震，截至目前已造成61人遇难。抢险救援工作正在紧张进行中。 （中新社）"></div><p align="center"><em>中国甘肃省会宁县星期一（12月14日）凌晨5时13分发生5.8级地震，截至目前已造成61人遇难。抢险救援工作正在紧张进行中。 （中新社）</em></p>
 
-中国甘肃省会宁县星期一（12月14日）凌晨5时13分发生5.8级地震，截至上午10时已造成39人遇难。中共总书记、中国国家主席、中央军委主席习近平要求最大限度减少人员伤亡。
+中国甘肃省会宁县星期一（12月14日）凌晨5时13分发生5.8级地震，截至目前已造成61人遇难。中共总书记、中国国家主席、中央军委主席习近平要求最大限度减少人员伤亡。
 
 据新华社报道，地震发生后，正在美国出席二十国集团（G20）峰会的习近平立即作出重要指示，提出要全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。密切监测震情和天气变化，防范发生次生灾害。抓紧调拨抢险救援物资，妥善安置受灾群众，确保群众温暖过冬。
 
@@ -576,11 +628,15 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 根据习近平指示和李强要求，中共政治局委员、中国国务院副总理刘国中率有关部门负责人赶赴现场指导救援处置工作，甘肃、宁夏已组织力量全力开展抢险救灾，妥善安置受灾群众。抗震救灾各项工作目前正在紧张有序进行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc7f9fae1518a4bc2b1c6af77178a7ac86c88487bb5d7dd52899b117a0f5617f&q=75" alt="【视频】甘肃5.8级地震已致39人遇难"></div><p align="center"><em>【视频】甘肃5.8级地震已致39人遇难</em></p>
+据央视新闻报道，、中国财政部、应急管理部星期一紧急拨付1.4亿元人民币（2700万新元）中央自然灾害救灾资金，支持甘肃、宁夏重点做好人员搜救、受灾群众转移安置、排危除险等应急处置以及倒损民房修复等工作，最大限度减少灾害损失和人员伤亡。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc7f9fae1518a4bc2b1c6af77178a7ac86c88487bb5d7dd52899b117a0f5617f?w=1200&ssl=1&quality=75" alt="【视频】甘肃5.8级地震死亡人数增至61人"></div><p align="center"><em>【视频】甘肃5.8级地震死亡人数增至61人</em></p>
+
+财政部要求甘肃省、宁夏回族自治区财政厅抓紧将资金拨付灾区，加强救灾资金监管，确保救灾资金全部用于灾区和受灾群众。
 
 標籤：甘肃、地震、习近平
 
-> 原文出處：[甘肃地震致39死 习近平要求最大限度减少人员伤亡](https://www.zaobao.com.sg/news/china/story20261214-10150261)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[甘肃地震致61死 习近平要求最大限度减少人员伤亡](https://www.zaobao.com.sg/news/china/story20261214-10150261)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -598,9 +654,9 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 中国方面经审查评估后，决定将辛德豪瑟材料有移出出口管制管控名单。后续出口经营者向该实体出口两用物项，可根据出口管制相关法律法规，依法向商务部提出申请。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd51adcdddd49b318b415aacb00e48fead56436a760a431e1c463a84b13b26b0a&q=75" alt="习近平：中德要稳定合作预期 拉长成果清单"></div><p align="center"><em>习近平：中德要稳定合作预期 拉长成果清单</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d51adcdddd49b318b415aacb00e48fead56436a760a431e1c463a84b13b26b0a?w=1200&ssl=1&quality=75" alt="习近平：中德要稳定合作预期 拉长成果清单"></div><p align="center"><em>习近平：中德要稳定合作预期 拉长成果清单</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8856bcb11e7c8eb1b3b1ad304c3ac6a873571a3d2e9f1cf626dcf547c8316da&q=75" alt="消息：欧中谈判互撤贸易限制 助阿斯麦德国供应商解困"></div><p align="center"><em>消息：欧中谈判互撤贸易限制 助阿斯麦德国供应商解困</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8856bcb11e7c8eb1b3b1ad304c3ac6a873571a3d2e9f1cf626dcf547c8316da?w=1200&ssl=1&quality=75" alt="消息：欧中谈判互撤贸易限制 助阿斯麦德国供应商解困"></div><p align="center"><em>消息：欧中谈判互撤贸易限制 助阿斯麦德国供应商解困</em></p>
 
 发言人表示，中方坚持履行防扩散等国际义务，反对将两用物项用于非和平用途，同时始终致力于维护全球产业链供应链安全稳定，积极促进、便利合规贸易。
 
@@ -616,7 +672,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 *2026-12-14 10:21｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5914f045a9ba44da36f24087cc258e63b86232b108f85389c7fdf20fd516d29f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（右三）在美国当地时间星期天（12月13日）晚于迈阿密出席二十国集团峰会期间，会见德国总理默茨（左三）。 （新华社）"></div><p align="center"><em>中国国家主席习近平（右三）在美国当地时间星期天（12月13日）晚于迈阿密出席二十国集团峰会期间，会见德国总理默茨（左三）。 （新华社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5914f045a9ba44da36f24087cc258e63b86232b108f85389c7fdf20fd516d29f?w=1200&ssl=1&quality=75" alt="中国国家主席习近平（右三）在美国当地时间星期天（12月13日）晚于迈阿密出席二十国集团峰会期间，会见德国总理默茨（左三）。 （新华社）"></div><p align="center"><em>中国国家主席习近平（右三）在美国当地时间星期天（12月13日）晚于迈阿密出席二十国集团峰会期间，会见德国总理默茨（左三）。 （新华社）</em></p>
 
 中国国家主席习近平在迈阿密与德国总理默茨会面时说，中德合作效能和潜力巨大，双方要稳定合作预期，拉长成果清单。
 
@@ -636,85 +692,33 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 
 ---
-### 珠海航展签约额超2900亿人民币创新高
+### 怕手机被没收 印度少女吞下手机送院手术取出
 
-*2026-12-14 10:07｜联合早报*
+*2026-12-14 13:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cf04a14339e282cf4b5a17d727a7bf0b482f4a7a417ab69bbbc748398971fbc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="上周六（12月12日）是珠海航展第二个公众日。适逢周末，航展现场人头攒动。图为观众观看飞行表演。 （中新社）"></div>
+怕手机被没收 印度少女吞下手机送院手术取出
 
-上周六（12月12日）是珠海航展第二个公众日。适逢周末，航展现场人头攒动。图为观众观看飞行表演。 （中新社）
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e1b50c4e6269f160ba56ea44b6f9110d64d439d2742a5ff61589c995622d31a?w=1200&ssl=1&quality=75" alt="X光片显示，印度少女吞下的按键手机在腹部内。医生通过手术将手机取了出来。 （取自findkitty7账号X平台）"></div>
 
-第十六届中国国际航空航天博览会星期日（12月13日）在广东珠海落幕，期间签订总值约2980亿元人民币（约578.8亿新元）的合作协议，成交额创新高。航展也吸引超过55万人入场参观。
+X光片显示，印度少女吞下的按键手机在腹部内。医生通过手术将手机取了出来。 （取自findkitty7账号X平台）
 
-综合新华社、“星岛头条”等报道，为期七天的珠海航展共有来自50个国家和地区的1146家企业参展，参展飞机超250架，现役舰艇及先进船舶实装约10艘，地面武器装备超100辆（套），举办各类会议论坛活动254场。主展区吸引55.4万人参观。
+印度北方邦戈勒克布尔一名少女在母亲发现她用手机与男友通话后，慌忙把手机吞下。她随后腹痛送院，医生通过手术取出手机，目前情况稳定。
 
-航展期间，空警-600、歼-35、歼-15T三型舰载机首次同框飞行，歼-35A、歼-20A、运-20B等先进战机及解放军陆军多型直升机开展飞行展示。
+《海峡时报》报道，事件发生于12月6日。少女当时担心手机被母亲没收，将约六英寸长的按键手机放入口中，并喝水吞下。当地媒体对她的年龄说法不一，有报道指她15岁，也有报道指她17岁。
 
-与此同时，珠海市依托航展平台开展产业招商推介，累计举办招商活动14场，34个产业项目签约、总投资额约182.95亿元人民币。
+《今日印度》报道，家人隔天将少女送院，X光检查发现手机卡在胃里。医生先尝试用药让手机排出，但未能成功，之后为她动手术。手术顺利，粉红色手机已取出。
 
-中国官方宣布，第十七届中国航展将于2028年11月6日至12日在珠海举行。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3fe00d6e88ef8b203ebe98424f70a8397f0d04c377009f0acb5369cb0914917d?w=1200&ssl=1&quality=75" alt="印尼六米巨蟒成女童“专属滑梯”"></div><p align="center"><em>印尼六米巨蟒成女童“专属滑梯”</em></p>
 
-中国多款先进装备首秀珠海 美空军军官到场观摩
+出动无人机与大象搜寻 印度动物园出逃老虎被麻醉擒回
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F357898adf2bf8559881c1f6bb33d788173ffc607185c45d472516da87caca3f2&q=75" alt="中国多款先进装备首秀珠海 美空军军官到场观摩"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac02f441c92dc6c770333f65ef317cbfda28a81b055add4d56a650e1f3a888bd?w=1200&ssl=1&quality=75" alt="出动无人机与大象搜寻 印度动物园出逃老虎被麻醉擒回"></div>
 
-中国珠海航展展示新型反潜作战能力 力图补齐航母远洋作战短板
+“在大街上别说中文” 东京推轨后在日华人忧排外情绪升温
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9fb1a6c5f0a4f3f8bd688cf35d49a86ac34e85369c49587693dd042faccd8eb&q=75" alt="中国珠海航展展示新型反潜作战能力 力图补齐航母远洋作战短板"></div>
+標籤：印度、医院、手机、手术
 
-习近平：中国是助欧解决问题同路人 多元化不应“去中国化”
-
-习近平：中德要稳定合作预期 拉长成果清单
-
-標籤：珠海、战斗机
-
-> 原文出處：[珠海航展签约额超2900亿人民币创新高](https://www.zaobao.com.sg/news/china/story20261214-10149985)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 习近平：中国是助欧解决问题同路人 多元化不应“去中国化”
-
-*2026-12-14 09:53｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F130357dc505ded186a513ce7e37d71087424598974e12dc38a3968f6c112181b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平当地时间星期天（12月13日）晚在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。习近平说，中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人 （新华社）"></div><p align="center"><em>中国国家主席习近平当地时间星期天（12月13日）晚在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。习近平说，中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人 （新华社）</em></p>
-
-中国国家主席习近平在美国迈阿密会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩时说，中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人。他也说，欧盟“去风险”不应该减合作，多元化不应该“去中国化”。
-
-据央视新闻客户端报道，习近平当地时间星期天（12月13日）晚在迈阿密出席二十国集团（G20）峰会期间会见科斯塔和冯德莱恩。
-
-习近平说，中国一贯高度重视中欧关系，对欧政策保持连续性，始终视欧盟为伙伴，支持欧盟战略自主。
-
-他表示，中欧合作大于竞争、共识大于分歧，一时的困难和矛盾不会阻碍中欧关系向前发展大势。双方要顺应时代潮流和人民期待，加强战略沟通，增进政治互信，拓展务实合作，妥处分歧摩擦，发展更具建设性的中欧全面战略伙伴关系。
-
-习近平就推动中欧关系发展提出三点主张，包括坚持相互尊重、坚定伙伴定位；坚持互利合作、妥处经贸摩擦；坚持多边主义、展现责任担当。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f4a1e45d8cc520e98986e5fa4f1bf7776315788ad0c76a6130183b205f6bf3a&q=75" alt="冯德莱恩：欧中贸易对话取得进展 要转化为切实成果"></div><p align="center"><em>冯德莱恩：欧中贸易对话取得进展 要转化为切实成果</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe884042b5a5e2996827acf46e3c82c33cc06e821a81f97ce93e55fc3eaaf92bf&q=75" alt="G20峰会前欧洲政要密集访华 力求增强谈判筹码避免被边缘化"></div><p align="center"><em>G20峰会前欧洲政要密集访华 力求增强谈判筹码避免被边缘化</em></p>
-
-习近平称，中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人，可以助力欧洲提升经济竞争力、改善民生福祉。中国的发展增强了世界和平稳定力量，符合包括欧盟在内的多方利益。
-
-他强调，欧盟“去风险”不应该减合作，多元化不应该“去中国化”。
-
-谈及经贸摩擦，习近平说，经贸合作是中欧关系的压舱石、推进剂，中欧经贸关系的本质是优势互补、互利共赢，贸易不平衡是发展中的问题，正确解决办法应当是向上平衡、向前发展，推动中欧经贸关系健康稳定发展。
-
-习近平进一步说，双方要把经贸摩擦放到合适位置，通过对话协商找到双赢解决方案。中国正在实施“十五五”规划，将持续扩大内需，大力提振消费，扩大对外开放，促进产业升级，中方愿在此过程中同欧方分享发展机遇，实现中欧经贸关系动态平衡。
-
-习近平也提到，面对世界种种乱象，中欧作为全球两大重要力量，应当坚持真正的多边主义，携手应对全球性挑战。
-
-习近平表示，中国愿同欧盟在发展援助、交通走廊、人工智能等领域开展双边和多边对话合作，推动构建更加公正合理的全球治理体系，为促进世界和平、稳定、繁荣发挥建设性作用。
-
-据报道，双方还就乌克兰危机等交换了意见。
-
-冯德莱恩星期一（14日）在社媒平台X上发文称，欧中贸易对话已经取得进展，现在有必要把这些进展转化为“切实而持久的成果”，尤其是在市场准入、公平竞争环境和供应链可靠性方面。
-
-冯德莱恩指出，在不断变化的地缘政治格局下，欧盟与中国保持持续对话至关重要。欧盟仍致力于在互惠和相互尊重的基础上，与中国保持“建设性关系”。
-
-此次中国与欧盟领导人举行会谈之际，中欧贸易休战局面仍不稳固。
-
-標籤：中欧关系、习近平
-
-> 原文出處：[习近平：中国是助欧解决问题同路人 多元化不应“去中国化”](https://www.zaobao.com.sg/news/china/story20261214-10149910)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[怕手机被没收 印度少女吞下手机送院手术取出](https://www.zaobao.com.sg/news/world/story20261214-10151178)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -722,7 +726,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 *2026-12-14 13:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0eebd8fc36a52cd36a1b79d649c06a73b42d9f2143304fcd6e9422fd181c6d48%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="19岁日本女大学生簗濑遥11月30日在东京马喰町站遭推落铁轨身亡，涉案中国籍留学生张雨轩被捕后，因涉嫌杀人被移送检方。 （路透社档案照片）"></div><p align="center"><em>19岁日本女大学生簗濑遥11月30日在东京马喰町站遭推落铁轨身亡，涉案中国籍留学生张雨轩被捕后，因涉嫌杀人被移送检方。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0eebd8fc36a52cd36a1b79d649c06a73b42d9f2143304fcd6e9422fd181c6d48?w=1200&ssl=1&quality=75" alt="19岁日本女大学生簗濑遥11月30日在东京马喰町站遭推落铁轨身亡，涉案中国籍留学生张雨轩被捕后，因涉嫌杀人被移送检方。 （路透社档案照片）"></div><p align="center"><em>19岁日本女大学生簗濑遥11月30日在东京马喰町站遭推落铁轨身亡，涉案中国籍留学生张雨轩被捕后，因涉嫌杀人被移送检方。 （路透社档案照片）</em></p>
 
 东京一名 日本女大学生疑遭人推落铁轨身亡 后，这类提醒开始在中国留学生的讨论圈中流传。部分在日华人一边悼念死者，一边担忧嫌疑人的中国籍身份会进一步激化当地的排外情绪。
 
@@ -732,9 +736,9 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 案发后，一名日本市议员与民众前往中国驻日大使馆外抗议，要求中方道歉，网络上也涌现反中言论。19岁的中国留学生小李（化名）透露，身边同学已开始互相提醒，外出时切勿说中文，甚至尽量避免使用中文界面的手机系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7e63c3b607dfb7e44d487e9762906515cb1d0dde3c6c6676e6ef44ab59f4215&q=75" alt="《环时》发社评指日本右翼赴中国使馆闹事 东京难辞其咎"></div><p align="center"><em>《环时》发社评指日本右翼赴中国使馆闹事 东京难辞其咎</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b7e63c3b607dfb7e44d487e9762906515cb1d0dde3c6c6676e6ef44ab59f4215?w=1200&ssl=1&quality=75" alt="《环时》发社评指日本右翼赴中国使馆闹事 东京难辞其咎"></div><p align="center"><em>《环时》发社评指日本右翼赴中国使馆闹事 东京难辞其咎</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd74b2ed99336cbc3ae918de0a3393482ff4bb5ff5b4c7658fb9264f2710dc2c5&q=75" alt="东京马喰町站连发两起落轨事件 舆论促加快安装站台门"></div><p align="center"><em>东京马喰町站连发两起落轨事件 舆论促加快安装站台门</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d74b2ed99336cbc3ae918de0a3393482ff4bb5ff5b4c7658fb9264f2710dc2c5?w=1200&ssl=1&quality=75" alt="东京马喰町站连发两起落轨事件 舆论促加快安装站台门"></div><p align="center"><em>东京马喰町站连发两起落轨事件 舆论促加快安装站台门</em></p>
 
 另一名中国留学生海月（化名）则发起静默悼念集会，希望在公共空间表明立场：社会不应将复杂问题归咎于单一因素，任何人的生命也不应因国籍与身份而受轻视。集会期间，不少日本民众主动上前了解活动初衷，令她颇感意外。
 
@@ -752,7 +756,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 *2026-12-14 12:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94c96d35aa0d22fd43eff1db2887cc236d9cfc51904d040e66e5a79126f1bb35%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国前王子安德鲁2月19日因涉嫌公职人员行为失当被捕后，乘车离开英格兰一警察局。 （路透社）"></div><p align="center"><em>英国前王子安德鲁2月19日因涉嫌公职人员行为失当被捕后，乘车离开英格兰一警察局。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/94c96d35aa0d22fd43eff1db2887cc236d9cfc51904d040e66e5a79126f1bb35?w=1200&ssl=1&quality=75" alt="英国前王子安德鲁2月19日因涉嫌公职人员行为失当被捕后，乘车离开英格兰一警察局。 （路透社）"></div><p align="center"><em>英国前王子安德鲁2月19日因涉嫌公职人员行为失当被捕后，乘车离开英格兰一警察局。 （路透社）</em></p>
 
 英国 广播公司（BBC）披露，白金汉宫2019年曾向卢森堡时任首相发出警告，提醒他留意英国前王子安德鲁的金融往来。这是首次有文件显示，英国王室曾向有关当局通报这方面的担忧。
 
@@ -764,9 +768,9 @@ BBC星期天（12月13日）报道，一名举报人提供的电邮显示，白�
 
 另据英国《星期日泰晤士报》报道，警方正调查安德鲁与已故利比亚领导人卡达菲的关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4713c0e0771c6bfa3e4d771aca9f923600c586fe9c5092af38b0460feda1b54&q=75" alt="曼市财务风波扩大 英首相伯纳姆公布54项往来记录"></div><p align="center"><em>曼市财务风波扩大 英首相伯纳姆公布54项往来记录</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4713c0e0771c6bfa3e4d771aca9f923600c586fe9c5092af38b0460feda1b54?w=1200&ssl=1&quality=75" alt="曼市财务风波扩大 英首相伯纳姆公布54项往来记录"></div><p align="center"><em>曼市财务风波扩大 英首相伯纳姆公布54项往来记录</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe7356618253378f7704055763599c95cf55c738dcc94e6099a4533782f9e6e14&q=75" alt="美众议院通过法案 要求公开更多爱泼斯坦档案"></div><p align="center"><em>美众议院通过法案 要求公开更多爱泼斯坦档案</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e7356618253378f7704055763599c95cf55c738dcc94e6099a4533782f9e6e14?w=1200&ssl=1&quality=75" alt="美众议院通过法案 要求公开更多爱泼斯坦档案"></div><p align="center"><em>美众议院通过法案 要求公开更多爱泼斯坦档案</em></p>
 
 报章刊登的电邮显示，安德鲁2010年似乎曾提议，为美国性罪犯爱泼斯坦（Jeffrey Epstein）引荐卡达菲，但没有迹象显示会面最终成行。警方也在调查他与突尼斯前总统本阿里的女婿之间的往来。
 
@@ -786,7 +790,7 @@ BBC星期天（12月13日）报道，一名举报人提供的电邮显示，白�
 
 Anthropic首席执行长坦言：难预测AI模型内部运作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27f87b823e0cc35189c929b8ad17a217792f0628e0ea2e2bc6c027f3fd141515%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="11月19日，Anthropic首席执行长阿莫代伊在纽约纳斯达克市场现场讲话。当天Anthropic举行首次公开募股。 （路透社档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/27f87b823e0cc35189c929b8ad17a217792f0628e0ea2e2bc6c027f3fd141515?w=1200&ssl=1&quality=75" alt="11月19日，Anthropic首席执行长阿莫代伊在纽约纳斯达克市场现场讲话。当天Anthropic举行首次公开募股。 （路透社档案照片）"></div>
 
 11月19日，Anthropic首席执行长阿莫代伊在纽约纳斯达克市场现场讲话。当天Anthropic举行首次公开募股。 （路透社档案照片）
 
@@ -802,11 +806,11 @@ Anthropic星期四（12月11日）为尚未发布的Model 7公布风险评估。
 
 Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdd343a31feb00e2845ed30eb7ae6892d4f49dfdb74c016969619fd1cf427204&q=75" alt="Anthropic首席执行官阿莫代伊获选《时代》年度人物"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdd343a31feb00e2845ed30eb7ae6892d4f49dfdb74c016969619fd1cf427204?w=1200&ssl=1&quality=75" alt="Anthropic首席执行官阿莫代伊获选《时代》年度人物"></div>
 
 中美元首会晤在即 两国AI对话据报陷入停滞
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3&q=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3?w=1200&ssl=1&quality=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div>
 
 迈阿密G20多名政要缺席 学者：如今“仪式多、实质少”
 
@@ -822,7 +826,7 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 *2026-12-14 11:48｜陈婕洺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc551a1c517b0be8550bf23bcca76c493623aac221a4825126944ef5683f1453c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="本届G20峰会在美国总统特朗普位于迈阿密的多拉尔高尔夫俱乐部举行，议程聚焦经济增长、能源供应和科技创新。 （法新社）"></div><p align="center"><em>本届G20峰会在美国总统特朗普位于迈阿密的多拉尔高尔夫俱乐部举行，议程聚焦经济增长、能源供应和科技创新。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c551a1c517b0be8550bf23bcca76c493623aac221a4825126944ef5683f1453c?w=1200&ssl=1&quality=75" alt="本届G20峰会在美国总统特朗普位于迈阿密的多拉尔高尔夫俱乐部举行，议程聚焦经济增长、能源供应和科技创新。 （法新社）"></div><p align="center"><em>本届G20峰会在美国总统特朗普位于迈阿密的多拉尔高尔夫俱乐部举行，议程聚焦经济增长、能源供应和科技创新。 （法新社）</em></p>
 
 二十国集团（G20） 峰会当地时间星期一在美国迈阿密开幕，但多名重要领导人缺席，外界对各方达成共识的预期也不高。受访学者指出，G20早已失去全球金融危机时期迅速协调各国行动的作用，但仍是 主要经济体领导人对话的平台 。
 
@@ -1022,33 +1026,47 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 
 ---
-### 英防参谋长：俄明年或加大对北约混合攻击
+### AWS与经发局签谅解备忘录 拟在本地增100兆瓦数据中心容量
 
-*2026-12-14 09:36｜联合早报*
+*2026-12-14 13:47｜黄丽芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb25044683661a6693ad4499c45d5c9c32978a6f1ee9219ec6490bc1e4045c7d4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="11月8日，英国国防参谋长、空军上将理查德·奈顿星期天在伦敦接受英国广播公司（BBC）记者采访。 （路透社）"></div><p align="center"><em>11月8日，英国国防参谋长、空军上将理查德·奈顿星期天在伦敦接受英国广播公司（BBC）记者采访。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/56d682cb6b3b78a6f37ecf410f74ddca61afa4276390ea15ad0d386298092261?w=1200&ssl=1&quality=75" alt="能源贸工部长（能源与工业）陈诗龙医生（左起）、新加坡经济发展局（EDB）执行副总裁彭明光、亚马逊公共政策总监普莱斯考特市（Jennifer Prescott）和美国常务副国务卿兰道（Christopher Landau）一起见证谅解备忘录的签署。亚马逊云科技拟在新加坡新增100兆瓦（MW）的数据中心容量。 （经发局提供）"></div><p align="center"><em>能源贸工部长（能源与工业）陈诗龙医生（左起）、新加坡经济发展局（EDB）执行副总裁彭明光、亚马逊公共政策总监普莱斯考特市（Jennifer Prescott）和美国常务副国务卿兰道（Christopher Landau）一起见证谅解备忘录的签署。亚马逊云科技拟在新加坡新增100兆瓦（MW）的数据中心容量。 （经发局提供）</em></p>
 
-英国情报人员指出， 俄罗斯 明年可能加大对欧洲的混合攻击，但几乎肯定不希望与 北约 开战。
+亚马逊 云科技（AWS）与 新加坡经济发展局 （EDB）签署谅解备忘录，拟在新加坡新增100兆瓦（MW）的数据中心容量，以满足本地及区域企业、公共部门机构对云端与人工智能（AI）服务日益增长的需求。
 
-英国 国防部星期一（12月14日）在国防参谋长奈顿发表年度演讲前，公布了演讲引述。奈顿将说，俄罗斯总统 普京 可能对北约成员国采取更强硬的“门槛以下”行动，试图削弱并分化北约。
+两方星期一（12月14日）在新加坡发布文告作出以上宣布，双方目前正致力敲定容量分配条款。
 
-奈顿将说，英国情报人员评估，俄罗斯几乎肯定不想与北约开战。
+亚马逊云科技与经发局是在能源贸工部长（能源与工业） 陈诗龙医生 和美国常务副国务卿兰道（Christopher Landau）的见证下，于美国迈阿密签署这份备忘录。
 
-英国国防情报局局长琼斯上个月也说，他有相当把握认为俄罗斯并不主动寻求与北约开战，但他最担心莫斯科发生重大误判，并以 莱比锡机场疑似遭无人机袭击为例 。
+根据文告，新增数据中心容量将巩固新加坡作为部署先进AI与晶片技术的可信枢纽地位。根据谅解备忘录，双方也将探讨加快AI采用、壮大本地AI生态及培养AI人才，以支持全国人工智能发展愿景（National AI Missions）。
 
-奈顿也将引述英国联合情报委员会的评估说，普京2027年“极有可能”加大对乌克兰施压。
+自2010年在新加坡设立亚太区首个区域以来，亚马逊截至2023年已在本地云端基础设施投入115亿元，2024年至2028年还将再投资120亿元，使总投资额超过230亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a372486c92fd64bee909c969e9bc35033fd1c907a0b58583e86d97fd40cd91b&q=75" alt="吕特：俄军死亡人数或达70万 每月伤亡约5万人"></div><p align="center"><em>吕特：俄军死亡人数或达70万 每月伤亡约5万人</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c53fd1b551f989f6d037b7c2e575afd3fc7ec80f9ac7eb6a78fcdde06e95c6ce?w=1200&ssl=1&quality=75" alt="科技巨头改进冷却技术 AI数据中心耗水有望降低"></div><p align="center"><em>科技巨头改进冷却技术 AI数据中心耗水有望降低</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87fc522d51a2194442450e5cbe6b0d8b9341242bdaa053cdaafad335e859f247&q=75" alt="分析：欧洲已到战争边缘 却无人愿意承认"></div><p align="center"><em>分析：欧洲已到战争边缘 却无人愿意承认</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0be071e5c2135322654c2d8123d1e9252543a7c464a73eedd1915c478132939b?w=1200&ssl=1&quality=75" alt="亚马逊资本开支飙升 电商业务增速放缓至三年最低"></div><p align="center"><em>亚马逊资本开支飙升 电商业务增速放缓至三年最低</em></p>
 
-俄军 今年发射的短程弹道导弹几乎增加一倍 ，攻击型无人机增加数千架，并发射120枚锆石高超音速导弹。2025年发射量则“勉强达到两位数”。
+文告估计，这项投资有望在2028年前为每年的新加坡国内生产总值贡献237亿元，并在本地企业支持超过1万2300个全职等同工作岗位。
 
-奈顿预计还会说，英国将以冷战以来 最大规模的持续增幅增加国防开支 ，以威慑北约的对手。北约盟友也期待英国发挥领导作用。
+陈诗龙星期一在脸书贴文说：“这份谅解备忘录是一项重要举措，它将支持对新加坡数据中心网络的进一步投资，巩固新加坡作为部署先进人工智能技术基地的地位，并深化合作以发展我们的人工智能生态系统和培养人工智能人才。”
 
-標籤：英国、国防部、北约、欧洲、普京、俄乌战争、无人机、俄罗斯
+他也说，与AWS等长期合作伙伴开展的投资，体现了企业对新加坡作为值得信赖且可靠的投资与发展之地的持续信心。​
 
-> 原文出處：[英防参谋长：俄明年或加大对北约混合攻击](https://www.zaobao.com.sg/news/world/story20261214-10149667)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+AWS在2025年于本地开设亚太区首个创新中心，并与政府在2024年推出“AI Spring Singapore”，从公共部门、劳动力、企业、初创公司、社群及研发六大支柱推动AI普及。
+
+在人才培养方面，AWS自2017年以来已在本地培训逾40万人掌握云端技能，并与工艺教育学院及高等学府合作，在2026年前每年为5000人提供AI技能培训。AI Singapore也在AWS上构建了东南亚大型语言模型系列SEA-LION。
+
+本地机构也积极采用AWS技术，包括Synapxe与AWS共同开发的人工智能代理平台AgentSea，自2026年5月推出以来，已让逾8万名公共医疗专业人员用自然语言创建超过1万8000个AI代理。
+
+此外，政府科技局（GovTech）与AWS合作开发整合多套工作系统的AI代理助手GovTech Desk，新加坡航空公司也在扩大生成式与代理式AI的应用。
+
+AWS在本地运营的数据中心全面采用新生水（NEWater）冷却而非饮用水，并在2026年获公用事业局颁发用水效率奖、用水效率项目奖，以及新加坡水标奖。
+
+亚马逊也是本地两个太阳能项目的最大承购商，分别与全球第四大可再生能源公司EDP Renewables（62兆瓦）及胜科（17.6兆瓦）合作，每年可为近2万户组屋提供可再生能源。
+
+標籤：经济发展局、亚马逊、谅解备忘录、人工智能、再生能源
+
+> 原文出處：[AWS与经发局签谅解备忘录 拟在本地增100兆瓦数据中心容量](https://www.zaobao.com.sg/finance/singapore/story20261214-10150794)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1058,7 +1076,7 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 海指早盘反弹走高 本地三大银行股全线回升
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52f01fce275d13c80b11525ac6ef2380198239d08b7fd376f8085a7cc6388bcc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="海峡时报指数星期一（12月14日）早盘反弹走高，本地三大银行股早盘全线回升。 （档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/52f01fce275d13c80b11525ac6ef2380198239d08b7fd376f8085a7cc6388bcc?w=1200&ssl=1&quality=75" alt="海峡时报指数星期一（12月14日）早盘反弹走高，本地三大银行股早盘全线回升。 （档案照片）"></div>
 
 海峡时报指数星期一（12月14日）早盘反弹走高，本地三大银行股早盘全线回升。 （档案照片）
 
@@ -1070,13 +1088,15 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 华侨银行报24.97元，涨0.17元或0.69%，而大华银行报34.64元，扬升0.84元或2.49%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11aac0b385aea0db49545b8ffe24f7e6a353b12f3c71e80746e458972df04cc7&q=75" alt="黄丽芳：银行避风港为何也难挡外部寒流？"></div><p align="center"><em>黄丽芳：银行避风港为何也难挡外部寒流？</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/11aac0b385aea0db49545b8ffe24f7e6a353b12f3c71e80746e458972df04cc7?w=1200&ssl=1&quality=75" alt="黄丽芳：银行避风港为何也难挡外部寒流？"></div><p align="center"><em>黄丽芳：银行避风港为何也难挡外部寒流？</em></p>
 
 新加坡股市反弹 海指星期一开市重返4800点
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374&q=75" alt="新加坡股市反弹 海指星期一开市重返4800点"></div>
 
 三企业接环境局通知交烟霾污染调查所需资料 有企业股价涨逾2%
+
+AWS与经发局签谅解备忘录 拟在本地增100兆瓦数据中心容量
 
 標籤：海峡时报指数、银行股
 
@@ -1088,7 +1108,7 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 *2026-12-14 10:41｜萧维旸*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdbf37c0f981a322cf6c1bb015bd55011c3c45db4c0584768d33978cb51187230%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="丰益国际、益资源、肯卡纳农业均收到新加坡国家环境局通知，要求在星期五（12月18日）前，提交涉跨境烟霾污染调查所需的部分文件和资料。 （档案照片）"></div><p align="center"><em>丰益国际、益资源、肯卡纳农业均收到新加坡国家环境局通知，要求在星期五（12月18日）前，提交涉跨境烟霾污染调查所需的部分文件和资料。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dbf37c0f981a322cf6c1bb015bd55011c3c45db4c0584768d33978cb51187230?w=1200&ssl=1&quality=75" alt="丰益国际、益资源、肯卡纳农业均收到新加坡国家环境局通知，要求在星期五（12月18日）前，提交涉跨境烟霾污染调查所需的部分文件和资料。 （档案照片）"></div><p align="center"><em>丰益国际、益资源、肯卡纳农业均收到新加坡国家环境局通知，要求在星期五（12月18日）前，提交涉跨境烟霾污染调查所需的部分文件和资料。 （档案照片）</em></p>
 
 丰益国际（Wilmar International）、益资源（First Resources）、肯卡纳农业（Kencana Agri）均收到新加坡国家环境局（NEA）通知，要求在星期五（12月18日）前，提交涉跨境烟霾污染调查所需的部分文件和资料。
 
@@ -1100,9 +1120,9 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 若丰益国际认为，据印度尼西亚法律或法规，部分文件及资料不能对外提供，须列出相关文件，并注明所依据的具体法律条文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa5c75a5824b4d28ea282fc78dd82492893df2a5e8c03d2621a659fbd12e54da&q=75" alt="丰益国际须向环境局补交烟霾调查资料 称原以为评估机构会转交"></div><p align="center"><em>丰益国际须向环境局补交烟霾调查资料 称原以为评估机构会转交</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa5c75a5824b4d28ea282fc78dd82492893df2a5e8c03d2621a659fbd12e54da?w=1200&ssl=1&quality=75" alt="丰益国际须向环境局补交烟霾调查资料 称原以为评估机构会转交"></div><p align="center"><em>丰益国际须向环境局补交烟霾调查资料 称原以为评估机构会转交</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef75447a017a3349e5516027e892418ac20b996e45e9c9d416601a53284121b0&q=75" alt="收到环境局“后续通知” 布米达马农业被调查是否违反烟霾规定"></div><p align="center"><em>收到环境局“后续通知” 布米达马农业被调查是否违反烟霾规定</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef75447a017a3349e5516027e892418ac20b996e45e9c9d416601a53284121b0?w=1200&ssl=1&quality=75" alt="收到环境局“后续通知” 布米达马农业被调查是否违反烟霾规定"></div><p align="center"><em>收到环境局“后续通知” 布米达马农业被调查是否违反烟霾规定</em></p>
 
 益资源和肯卡纳农业同样接到国家环境局的通知，须在18日前提交国家环境局要求的文件及资料。
 
@@ -1118,7 +1138,7 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 *2026-12-14 10:13｜萧梓卉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e2d995f96a1dfcbf57ddce0804d8817915c337cd3292d83877e9574c2aa8eaa%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="德力祺集团说，订单总额持续增长，目前超过4亿5910万元，由于现有设施已接近满负荷，因此决定扩充在马来西亚的营运设施。图为集团在新加坡的生产设施。 （档案照片）"></div><p align="center"><em>德力祺集团说，订单总额持续增长，目前超过4亿5910万元，由于现有设施已接近满负荷，因此决定扩充在马来西亚的营运设施。图为集团在新加坡的生产设施。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e2d995f96a1dfcbf57ddce0804d8817915c337cd3292d83877e9574c2aa8eaa?w=1200&ssl=1&quality=75" alt="德力祺集团说，订单总额持续增长，目前超过4亿5910万元，由于现有设施已接近满负荷，因此决定扩充在马来西亚的营运设施。图为集团在新加坡的生产设施。 （档案照片）"></div><p align="center"><em>德力祺集团说，订单总额持续增长，目前超过4亿5910万元，由于现有设施已接近满负荷，因此决定扩充在马来西亚的营运设施。图为集团在新加坡的生产设施。 （档案照片）</em></p>
 
 本地最大的消防探测与防护系统承包商德力祺集团（Deluge Corporation）计划收购马来西亚柔佛州两幅相邻的工业用地，总收购价约1117万令吉（约349万新元）。
 
@@ -1130,9 +1150,9 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 扩建后的营运中心将加强公司承接新加坡和马来西亚项目的能力。集团也在拓展马来西亚的业务版图，除了柔佛州和吉隆坡，近期成功取得槟城的数据中心项目合约。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb76c6c630cee80286102d517debf01aa936c53d4abe34c978dda0573997dfd8c&q=75" alt="德力祺集团上市首日涨逾6% 收报0.64元"></div><p align="center"><em>德力祺集团上市首日涨逾6% 收报0.64元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b76c6c630cee80286102d517debf01aa936c53d4abe34c978dda0573997dfd8c?w=1200&ssl=1&quality=75" alt="德力祺集团上市首日涨逾6% 收报0.64元"></div><p align="center"><em>德力祺集团上市首日涨逾6% 收报0.64元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F014d94014c3d9012774319c6da553806fee9dc93fb691f71b359b4261e687195&q=75" alt="德力祺集团拟登新交所主板 发行价0.60元集资2340万元"></div><p align="center"><em>德力祺集团拟登新交所主板 发行价0.60元集资2340万元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/014d94014c3d9012774319c6da553806fee9dc93fb691f71b359b4261e687195?w=1200&ssl=1&quality=75" alt="德力祺集团拟登新交所主板 发行价0.60元集资2340万元"></div><p align="center"><em>德力祺集团拟登新交所主板 发行价0.60元集资2340万元</em></p>
 
 除了扩大产能，这项投资也会加强新马两地业务整合，提升集团的成本竞争力和营运效率。同时让集团能更好地把握 柔佛—新加坡经济特区 带来的商机。
 
@@ -1150,7 +1170,7 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 *2026-12-14 09:25｜萧梓卉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="截至星期一（12月14日）上午9时10分，海指上涨0.59%，报4805.56点。 （何家俊摄）"></div><p align="center"><em>截至星期一（12月14日）上午9时10分，海指上涨0.59%，报4805.56点。 （何家俊摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=1200&ssl=1&quality=75" alt="截至星期一（12月14日）上午9时10分，海指上涨0.59%，报4805.56点。 （何家俊摄）"></div><p align="center"><em>截至星期一（12月14日）上午9时10分，海指上涨0.59%，报4805.56点。 （何家俊摄）</em></p>
 
 新加坡海峡时报指数星期一（12月14日）开盘走高。
 
@@ -1164,7 +1184,7 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6165c8575b643ad7a19e47e340d8365747022ed31c2447308c6768e8bc46f1f1&q=75" alt="4.41亿元收购泰电企两业务各33%股权 胜科工业股价起逾3%"></div><p align="center"><em>4.41亿元收购泰电企两业务各33%股权 胜科工业股价起逾3%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F766c8b4186f5bd4749f96289bfa1dee00534d4f03e8a5d56195fb2d0c1218efb&q=75" alt="星期一可关注股票"></div><p align="center"><em>星期一可关注股票</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/766c8b4186f5bd4749f96289bfa1dee00534d4f03e8a5d56195fb2d0c1218efb?w=1200&ssl=1&quality=75" alt="星期一可关注股票"></div><p align="center"><em>星期一可关注股票</em></p>
 
 更多新加坡股市信息，请 点击这里 前往。
 
@@ -1178,7 +1198,7 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 *2026-12-14 09:03｜萧梓卉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01d4d43d173671f2ae852cf40eb941500a697ca12a130892390590984ba9df11%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="此次收购标志着胜科工业进入泰国市场。图为集团位于裕廊岛、装机容量600兆瓦的发电厂。 （胜科工业提供）"></div><p align="center"><em>此次收购标志着胜科工业进入泰国市场。图为集团位于裕廊岛、装机容量600兆瓦的发电厂。 （胜科工业提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/01d4d43d173671f2ae852cf40eb941500a697ca12a130892390590984ba9df11?w=1200&ssl=1&quality=75" alt="此次收购标志着胜科工业进入泰国市场。图为集团位于裕廊岛、装机容量600兆瓦的发电厂。 （胜科工业提供）"></div><p align="center"><em>此次收购标志着胜科工业进入泰国市场。图为集团位于裕廊岛、装机容量600兆瓦的发电厂。 （胜科工业提供）</em></p>
 
 胜科工业 （Sembcorp Industries）子公司与泰国电力公司B.Grimm Power PCL签署股份买卖协议，收购后者旗下B.Grimm Power Holding（BPHL）和B.Grimm LNG（BGLNG）各33%的股权。
 
@@ -1190,9 +1210,9 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 文告指出，集团在天然气采购、发电及综合能源解决方案方面的能力，将与B.Grimm Power成熟的营运平台及客户关系形成互补。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6165c8575b643ad7a19e47e340d8365747022ed31c2447308c6768e8bc46f1f1&q=75" alt="胜科工业与马国国油公司合作 未来可相互买卖液化天然气"></div><p align="center"><em>胜科工业与马国国油公司合作 未来可相互买卖液化天然气</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6165c8575b643ad7a19e47e340d8365747022ed31c2447308c6768e8bc46f1f1?w=1200&ssl=1&quality=75" alt="胜科工业与马国国油公司合作 未来可相互买卖液化天然气"></div><p align="center"><em>胜科工业与马国国油公司合作 未来可相互买卖液化天然气</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6008fcb898607b1b85d6d33f6ec6e142bc364689181a97173a66fb32cd20d59f&q=75" alt="胜科合资企业于越南的4.8亿美元超大规模数据中心园区动土"></div><p align="center"><em>胜科合资企业于越南的4.8亿美元超大规模数据中心园区动土</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6008fcb898607b1b85d6d33f6ec6e142bc364689181a97173a66fb32cd20d59f?w=1200&ssl=1&quality=75" alt="胜科合资企业于越南的4.8亿美元超大规模数据中心园区动土"></div><p align="center"><em>胜科合资企业于越南的4.8亿美元超大规模数据中心园区动土</em></p>
 
 双方将探讨加强液化天然气及燃料采购、分享技术知识，以及为客户开发综合能源解决方案的机会。
 
@@ -1236,7 +1256,7 @@ BGLNG主要从事天然气采购、供应及批发业务，负责采购液化天
 
 *2026-12-14 08:44｜萧梓卉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82aeebf0c48975d92c1a2be4cc30c1c6471842bc150ef4435f139e0b46d40e27%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/82aeebf0c48975d92c1a2be4cc30c1c6471842bc150ef4435f139e0b46d40e27?w=1200&ssl=1&quality=75"></div>
 
 美国科技股止跌反弹，纳斯达克综合指数和标普500指数上星期五（12月11日）收高。不过，美国联邦储备局官员表明央行明年可能进一步加息，两大指数涨幅在尾盘有所收窄。
 
@@ -1248,7 +1268,7 @@ BGLNG主要从事天然气采购、供应及批发业务，负责采购液化天
 
 Forex.com分析师法瓦德·拉扎克扎达（Fawad Razaqzada）说，融资困难及迟迟无法落实资金支持，引发市场更广泛的疑问：投入AI基础设施的巨额资金，究竟能否顺利获得融资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374&q=75" alt="华尔街跌势波及亚太 海指猛挫2.69%跌破4800点"></div><p align="center"><em>华尔街跌势波及亚太 海指猛挫2.69%跌破4800点</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374?w=1200&ssl=1&quality=75" alt="华尔街跌势波及亚太 海指猛挫2.69%跌破4800点"></div><p align="center"><em>华尔街跌势波及亚太 海指猛挫2.69%跌破4800点</em></p>
 
 CFRA Research分析师阿伦·桑达拉姆（Arun Sundaram）指出，尽管股市出现反弹，市场对AI投资热潮的发展现状仍感到“相当不安”，其中包括英伟达卷入丑闻，以及数据中心项目融资出现不确定性。
 
@@ -1306,7 +1326,7 @@ CFRA Research分析师阿伦·桑达拉姆（Arun Sundaram）指出，尽管股�
 
 *2026-12-14 07:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7042b12560e40ab01f042db547c26cf77a822c1bbc2f54a947f237df1c6fef97%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="星展银行中型及中小企业银行集团区域主管陈泽令（左二）在座谈会上指出，企业寻找增长，可从自身核心能力及外部结构性趋势两方面着手。左起为主持人徐秀盈、陈泽令、安防科技企业Oneberry Technologies创办人兼首席执行官肯尼思·佩雷拉（Kenneth Pereira）及银丰金融集团副首席运营官林俊辰。（星展银行提供）"></div><p align="center"><em>星展银行中型及中小企业银行集团区域主管陈泽令（左二）在座谈会上指出，企业寻找增长，可从自身核心能力及外部结构性趋势两方面着手。左起为主持人徐秀盈、陈泽令、安防科技企业Oneberry Technologies创办人兼首席执行官肯尼思·佩雷拉（Kenneth Pereira）及银丰金融集团副首席运营官林俊辰。（星展银行提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7042b12560e40ab01f042db547c26cf77a822c1bbc2f54a947f237df1c6fef97?w=1200&ssl=1&quality=75" alt="星展银行中型及中小企业银行集团区域主管陈泽令（左二）在座谈会上指出，企业寻找增长，可从自身核心能力及外部结构性趋势两方面着手。左起为主持人徐秀盈、陈泽令、安防科技企业Oneberry Technologies创办人兼首席执行官肯尼思·佩雷拉（Kenneth Pereira）及银丰金融集团副首席运营官林俊辰。（星展银行提供）"></div><p align="center"><em>星展银行中型及中小企业银行集团区域主管陈泽令（左二）在座谈会上指出，企业寻找增长，可从自身核心能力及外部结构性趋势两方面着手。左起为主持人徐秀盈、陈泽令、安防科技企业Oneberry Technologies创办人兼首席执行官肯尼思·佩雷拉（Kenneth Pereira）及银丰金融集团副首席运营官林俊辰。（星展银行提供）</em></p>
 
 地缘政治冲突、全球贸易格局转变、人工智能迅速发展，企业经营环境日益复杂，但企业拓展业务的意愿并未减弱。
 
@@ -1314,7 +1334,7 @@ CFRA Research分析师阿伦·桑达拉姆（Arun Sundaram）指出，尽管股�
 
 星展银行中型及中小企业银行集团区域主管陈泽令，在2027年经济展望与市场策略分享会（DBS Market Outlook 2027）的开幕致辞中说：“不确定性很可能成为经商常态。韧性（Resilience）不只是帮助企业渡过难关，而是企业必须主动打造的增长引擎。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa742f58bd6de5d1525c0901ff516252fd689a81acc83d272bb9eb92fdef9552f&q=75" alt="“不确定性很可能成为经商常态。韧性（Resilience）不只是帮助企业渡过难关，而是企业必须主动打造的增长引擎。”——星展银行中型及中小企业银行集团区域主管陈泽令"></div><p align="center"><em>“不确定性很可能成为经商常态。韧性（Resilience）不只是帮助企业渡过难关，而是企业必须主动打造的增长引擎。”——星展银行中型及中小企业银行集团区域主管陈泽令</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a742f58bd6de5d1525c0901ff516252fd689a81acc83d272bb9eb92fdef9552f?w=1200&ssl=1&quality=75" alt="“不确定性很可能成为经商常态。韧性（Resilience）不只是帮助企业渡过难关，而是企业必须主动打造的增长引擎。”——星展银行中型及中小企业银行集团区域主管陈泽令"></div><p align="center"><em>“不确定性很可能成为经商常态。韧性（Resilience）不只是帮助企业渡过难关，而是企业必须主动打造的增长引擎。”——星展银行中型及中小企业银行集团区域主管陈泽令</em></p>
 
 陈泽令指出，在变局中表现良好的企业，未必能准确预判每一次变化，但都能抵御冲击、及时应变。
 
@@ -1350,7 +1370,7 @@ CFRA Research分析师阿伦·桑达拉姆（Arun Sundaram）指出，尽管股�
 
 该计划提供行业AI应用指南，并已为约100家企业举办工作坊，协助企业界定问题、寻找现成方案。需求较复杂的企业，也可获协助拟定招标文件，物色科技供应商。应用案例涵盖潜在客户管理、自动化报价、课程安排及财务处理等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46391416ce84e9dbebe6e081ec67a92fa966b52e1cfc3a77ecf5d0d7acbbf12e&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/46391416ce84e9dbebe6e081ec67a92fa966b52e1cfc3a77ecf5d0d7acbbf12e?w=1200&ssl=1&quality=75"></div>
 
 进军海外市场，未必一开始就要重金砸入。陈泽令建议，企业可先以新加坡为据点，为海外客户提供服务，或通过分销商及数码渠道开拓市场。借助当地合作伙伴的力量，也能加快市场拓展步伐，减少初期资本投入。
 
@@ -1364,7 +1384,7 @@ CFRA Research分析师阿伦·桑达拉姆（Arun Sundaram）指出，尽管股�
 
 林俊辰指出，风险须视具体情况而定，很大程度上取决于企业实际情况和发展阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1539c5c93f1967efb0fca47b112633ca8bf8b293dce74650ee1c19c0da1906df&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1539c5c93f1967efb0fca47b112633ca8bf8b293dce74650ee1c19c0da1906df?w=1200&ssl=1&quality=75"></div>
 
 標籤：特约内容、星展银行、中小企业、人工智能
 
@@ -1376,7 +1396,7 @@ CFRA Research分析师阿伦·桑达拉姆（Arun Sundaram）指出，尽管股�
 
 *2026-12-14 00:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0742affe0071c2fd52438ce7396e46a2afd59311999e29065f3f01059bd68fc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="现货黄金上周初开盘报每安士3786.51美元（约4911新元），受逢低买盘及美债收益率走低支撑，金价震荡上行。在星期三美联储利率决议公布前，现货黄金一度触及3853.87美元的一周高点。 （路透社）"></div><p align="center"><em>现货黄金上周初开盘报每安士3786.51美元（约4911新元），受逢低买盘及美债收益率走低支撑，金价震荡上行。在星期三美联储利率决议公布前，现货黄金一度触及3853.87美元的一周高点。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0742affe0071c2fd52438ce7396e46a2afd59311999e29065f3f01059bd68fc?w=1200&ssl=1&quality=75" alt="现货黄金上周初开盘报每安士3786.51美元（约4911新元），受逢低买盘及美债收益率走低支撑，金价震荡上行。在星期三美联储利率决议公布前，现货黄金一度触及3853.87美元的一周高点。 （路透社）"></div><p align="center"><em>现货黄金上周初开盘报每安士3786.51美元（约4911新元），受逢低买盘及美债收益率走低支撑，金价震荡上行。在星期三美联储利率决议公布前，现货黄金一度触及3853.87美元的一周高点。 （路透社）</em></p>
 
 国际 黄金 市场再度经历了剧烈震荡。美国联邦储备局宣布加息并释放2027年进一步收紧政策的鹰派信号后，金价过去一周遭挫，下跌近2%。
 
@@ -1388,9 +1408,9 @@ CFRA Research分析师阿伦·桑达拉姆（Arun Sundaram）指出，尽管股�
 
 星期四公布的美国11月消费价格指数（CPI）数据进一步加剧了黄金抛售潮。数据显示，11月核心通胀升至2.9%。强劲的通胀数据印证央行的鹰派立场，金价跌破3800美元关口，更下探至每安士3640.90美元的周内低点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30d451deb718d751617689a19aac51606d845d3dd7d1c7d00139a6150144dc46&q=75" alt="金价连跌两日 星期五上午跌0.9%"></div><p align="center"><em>金价连跌两日 星期五上午跌0.9%</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/30d451deb718d751617689a19aac51606d845d3dd7d1c7d00139a6150144dc46?w=1200&ssl=1&quality=75" alt="金价连跌两日 星期五上午跌0.9%"></div><p align="center"><em>金价连跌两日 星期五上午跌0.9%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ceb7d96278d1a89f4d49cf8f285a09ca2fb532e8c3d822d8374954f492fee07&q=75" alt="现货黄金本周收跌近2% 市场静待下周“超级央行周”"></div><p align="center"><em>现货黄金本周收跌近2% 市场静待下周“超级央行周”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ceb7d96278d1a89f4d49cf8f285a09ca2fb532e8c3d822d8374954f492fee07?w=1200&ssl=1&quality=75" alt="现货黄金本周收跌近2% 市场静待下周“超级央行周”"></div><p align="center"><em>现货黄金本周收跌近2% 市场静待下周“超级央行周”</em></p>
 
 总结一周黄金表现，现货黄金收报每安士3730.43美元，一周跌幅近2%，最高上探每安士3853.87美元，最低下探每安士3640.90美元。
 
@@ -1422,7 +1442,7 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 分析：2027年房贷利率仍低于2023年高点 私宅市场可保韧性
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F810accdbbf17233716d0dd261c70edc18f70dfee9f353fcb966524f66ab5a8e1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新加坡房贷主要参照的三个月新元隔夜利率（SORA），2026年初处于约1.18%的水平，4月底一度跌至约1%的低点。不过下半年以来它已稳步回升，截至12月11日升至约1.4316%的水平。 （吴先邦摄）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/810accdbbf17233716d0dd261c70edc18f70dfee9f353fcb966524f66ab5a8e1?w=1200&ssl=1&quality=75" alt="新加坡房贷主要参照的三个月新元隔夜利率（SORA），2026年初处于约1.18%的水平，4月底一度跌至约1%的低点。不过下半年以来它已稳步回升，截至12月11日升至约1.4316%的水平。 （吴先邦摄）"></div>
 
 新加坡房贷主要参照的三个月新元隔夜利率（SORA），2026年初处于约1.18%的水平，4月底一度跌至约1%的低点。不过下半年以来它已稳步回升，截至12月11日升至约1.4316%的水平。 （吴先邦摄）
 
@@ -1439,32 +1459,6 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 標籤：房贷、私宅价格、SORA、利率
 
 > 原文出處：[分析：2027年房贷利率仍低于2023年高点 私宅市场可保韧性](https://www.zaobao.com.sg/finance/singapore/story20261213-10145466)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 亚太区执行副总裁许善淞：达索系统要打造“虚拟人体” 助研发新药
-
-*2026-12-13 19:50｜李可爱*
-
-亚太区执行副总裁许善淞：达索系统要打造“虚拟人体” 助研发新药
-
-如果一款新药物，在还没有进入人体前，就能在虚拟世界，先在和患者相同体质的虚拟人体里，进行无数次测试，那么今后的医疗成效将突飞猛进。在研发罕见疑难杂症药品时，制药厂能在虚拟人体“试药”成千上万次，找出救命药方。这听起来有点像科幻电影，但是对法国老字号工业软件企业达索系统（Dassault Systèmes）来说，这已是可能的事。从最初帮助工程师绘图，到模拟产品如何运行，再到让整个产业链进入虚拟世界，如今更进一步让人工智能（AI）参与设计、研发、生产，甚至医疗创新，今天达索系统要打造的就是虚拟人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45d86de21b141a9f66cdf5fff3a85d9183b172b7b00adcbf3a82ea33ca277bb2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="许善淞认为，在本区域，新加坡对达索系统尤其重要与特别，因为在12年前，达索系统就和新加坡国家研究基金会（NRF）合作推动“虚拟新加坡”（Virtual Singapore）计划。 （达索系统提供）"></div>
-
-许善淞认为，在本区域，新加坡对达索系统尤其重要与特别，因为在12年前，达索系统就和新加坡国家研究基金会（NRF）合作推动“虚拟新加坡”（Virtual Singapore）计划。 （达索系统提供）
-
-提到法国达索系统，很多人对它的认识，还停留在它是电脑辅助设计和产品生命周期管理公司。
-
-其实，截至8月，达索系统市值已达303亿欧元（约450亿8000万新元），是一家规模不小的软件集团。1996年，它在巴黎泛欧交易所挂牌上市，目前是法国CAC 40及欧洲蓝筹指数Euro Stoxx 50的成份股。
-
-自1981年从飞机制造商达索航空（Dassault Aviation）分拆出来后，达索系统过去几十年就一直研发并使用旗下软件，包括CATIA、SIMULIA和3DEXPERIENCE平台，来构建虚拟项目，例如各种飞机的虚拟三维模型、仿真，以及“虚拟孪生”（Virtual Twin）。
-
-美联储加息虽挫金价 分析师大多预计来临一周金价回弹
-
-標籤：总裁会客室、人工智能、虚拟世界、虚拟实境技术、医药健康
-
-> 原文出處：[亚太区执行副总裁许善淞：达索系统要打造“虚拟人体” 助研发新药](https://www.zaobao.com.sg/finance/world/story20261213-9779221)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1596,7 +1590,7 @@ AI基建需求抵消关税影响 美10月贸易逆差扩大
 
 *2026-12-13 21:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
 
 印度尼西亚一架军用直升机在爪哇岛进行演习时坠毁，造成六人死亡、一人受伤。
 
@@ -1852,7 +1846,7 @@ AI基建需求抵消关税影响 美10月贸易逆差扩大
 
 目前尚不清楚上诉委员会是否依据“标准程序”召开聆讯；若属实，根据英超规则，听证会时长不得超过五天且须连续审理，最终裁决须在听证会最后一天结束后的30天内通知各方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4713c0e0771c6bfa3e4d771aca9f923600c586fe9c5092af38b0460feda1b54&q=75" alt="曼市财务风波扩大 英首相伯纳姆公布54项往来记录"></div><p align="center"><em>曼市财务风波扩大 英首相伯纳姆公布54项往来记录</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4713c0e0771c6bfa3e4d771aca9f923600c586fe9c5092af38b0460feda1b54?w=1200&ssl=1&quality=75" alt="曼市财务风波扩大 英首相伯纳姆公布54项往来记录"></div><p align="center"><em>曼市财务风波扩大 英首相伯纳姆公布54项往来记录</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c53183bb1d685190b659f598fd66bbc4eb7d9e3cc07cc0f1bc99727a16783b8&q=75" alt="卷入曼市财务丑闻 英首相受促公开与球会老板往来"></div><p align="center"><em>卷入曼市财务丑闻 英首相受促公开与球会老板往来</em></p>
 
@@ -2848,11 +2842,93 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 
 ---
+### 珠海航展签约额超2900亿人民币创新高
+
+*2026-12-14 10:07｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cf04a14339e282cf4b5a17d727a7bf0b482f4a7a417ab69bbbc748398971fbc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="上周六（12月12日）是珠海航展第二个公众日。适逢周末，航展现场人头攒动。图为观众观看飞行表演。 （中新社）"></div>
+
+上周六（12月12日）是珠海航展第二个公众日。适逢周末，航展现场人头攒动。图为观众观看飞行表演。 （中新社）
+
+第十六届中国国际航空航天博览会星期日（12月13日）在广东珠海落幕，期间签订总值约2980亿元人民币（约578.8亿新元）的合作协议，成交额创新高。航展也吸引超过55万人入场参观。
+
+综合新华社、“星岛头条”等报道，为期七天的珠海航展共有来自50个国家和地区的1146家企业参展，参展飞机超250架，现役舰艇及先进船舶实装约10艘，地面武器装备超100辆（套），举办各类会议论坛活动254场。主展区吸引55.4万人参观。
+
+航展期间，空警-600、歼-35、歼-15T三型舰载机首次同框飞行，歼-35A、歼-20A、运-20B等先进战机及解放军陆军多型直升机开展飞行展示。
+
+与此同时，珠海市依托航展平台开展产业招商推介，累计举办招商活动14场，34个产业项目签约、总投资额约182.95亿元人民币。
+
+中国官方宣布，第十七届中国航展将于2028年11月6日至12日在珠海举行。
+
+中国多款先进装备首秀珠海 美空军军官到场观摩
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F357898adf2bf8559881c1f6bb33d788173ffc607185c45d472516da87caca3f2&q=75" alt="中国多款先进装备首秀珠海 美空军军官到场观摩"></div>
+
+中国珠海航展展示新型反潜作战能力 力图补齐航母远洋作战短板
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9fb1a6c5f0a4f3f8bd688cf35d49a86ac34e85369c49587693dd042faccd8eb&q=75" alt="中国珠海航展展示新型反潜作战能力 力图补齐航母远洋作战短板"></div>
+
+习近平：中国是助欧解决问题同路人 多元化不应“去中国化”
+
+习近平：中德要稳定合作预期 拉长成果清单
+
+標籤：珠海、战斗机
+
+> 原文出處：[珠海航展签约额超2900亿人民币创新高](https://www.zaobao.com.sg/news/china/story20261214-10149985)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 习近平：中国是助欧解决问题同路人 多元化不应“去中国化”
+
+*2026-12-14 09:53｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F130357dc505ded186a513ce7e37d71087424598974e12dc38a3968f6c112181b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平当地时间星期天（12月13日）晚在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。习近平说，中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人 （新华社）"></div><p align="center"><em>中国国家主席习近平当地时间星期天（12月13日）晚在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。习近平说，中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人 （新华社）</em></p>
+
+中国国家主席习近平在美国迈阿密会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩时说，中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人。他也说，欧盟“去风险”不应该减合作，多元化不应该“去中国化”。
+
+据央视新闻客户端报道，习近平当地时间星期天（12月13日）晚在迈阿密出席二十国集团（G20）峰会期间会见科斯塔和冯德莱恩。
+
+习近平说，中国一贯高度重视中欧关系，对欧政策保持连续性，始终视欧盟为伙伴，支持欧盟战略自主。
+
+他表示，中欧合作大于竞争、共识大于分歧，一时的困难和矛盾不会阻碍中欧关系向前发展大势。双方要顺应时代潮流和人民期待，加强战略沟通，增进政治互信，拓展务实合作，妥处分歧摩擦，发展更具建设性的中欧全面战略伙伴关系。
+
+习近平就推动中欧关系发展提出三点主张，包括坚持相互尊重、坚定伙伴定位；坚持互利合作、妥处经贸摩擦；坚持多边主义、展现责任担当。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f4a1e45d8cc520e98986e5fa4f1bf7776315788ad0c76a6130183b205f6bf3a&q=75" alt="冯德莱恩：欧中贸易对话取得进展 要转化为切实成果"></div><p align="center"><em>冯德莱恩：欧中贸易对话取得进展 要转化为切实成果</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe884042b5a5e2996827acf46e3c82c33cc06e821a81f97ce93e55fc3eaaf92bf&q=75" alt="G20峰会前欧洲政要密集访华 力求增强谈判筹码避免被边缘化"></div><p align="center"><em>G20峰会前欧洲政要密集访华 力求增强谈判筹码避免被边缘化</em></p>
+
+习近平称，中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人，可以助力欧洲提升经济竞争力、改善民生福祉。中国的发展增强了世界和平稳定力量，符合包括欧盟在内的多方利益。
+
+他强调，欧盟“去风险”不应该减合作，多元化不应该“去中国化”。
+
+谈及经贸摩擦，习近平说，经贸合作是中欧关系的压舱石、推进剂，中欧经贸关系的本质是优势互补、互利共赢，贸易不平衡是发展中的问题，正确解决办法应当是向上平衡、向前发展，推动中欧经贸关系健康稳定发展。
+
+习近平进一步说，双方要把经贸摩擦放到合适位置，通过对话协商找到双赢解决方案。中国正在实施“十五五”规划，将持续扩大内需，大力提振消费，扩大对外开放，促进产业升级，中方愿在此过程中同欧方分享发展机遇，实现中欧经贸关系动态平衡。
+
+习近平也提到，面对世界种种乱象，中欧作为全球两大重要力量，应当坚持真正的多边主义，携手应对全球性挑战。
+
+习近平表示，中国愿同欧盟在发展援助、交通走廊、人工智能等领域开展双边和多边对话合作，推动构建更加公正合理的全球治理体系，为促进世界和平、稳定、繁荣发挥建设性作用。
+
+据报道，双方还就乌克兰危机等交换了意见。
+
+冯德莱恩星期一（14日）在社媒平台X上发文称，欧中贸易对话已经取得进展，现在有必要把这些进展转化为“切实而持久的成果”，尤其是在市场准入、公平竞争环境和供应链可靠性方面。
+
+冯德莱恩指出，在不断变化的地缘政治格局下，欧盟与中国保持持续对话至关重要。欧盟仍致力于在互惠和相互尊重的基础上，与中国保持“建设性关系”。
+
+此次中国与欧盟领导人举行会谈之际，中欧贸易休战局面仍不稳固。
+
+標籤：中欧关系、习近平
+
+> 原文出處：[习近平：中国是助欧解决问题同路人 多元化不应“去中国化”](https://www.zaobao.com.sg/news/china/story20261214-10149910)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 台湾斥1.2亿新台币新建伯利兹使馆 预算未审先招标遭批
 
 *2026-12-14 09:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F043bd4a3f1093668c896061dbe7b89782551be5f536b544e754264c97c9c03bc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台湾拟在邦交国伯利兹（台湾称“贝里斯”）新建大使馆，新台币1.2亿元（下同，约471万新元）的工程未经立法院审议即公开招标，引发在野立委质疑。图为台湾驻伯利兹大使馆现址。 （互联网）"></div><p align="center"><em>台湾拟在邦交国伯利兹（台湾称“贝里斯”）新建大使馆，新台币1.2亿元（下同，约471万新元）的工程未经立法院审议即公开招标，引发在野立委质疑。图为台湾驻伯利兹大使馆现址。 （互联网）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/043bd4a3f1093668c896061dbe7b89782551be5f536b544e754264c97c9c03bc?w=1200&ssl=1&quality=75" alt="台湾拟在邦交国伯利兹（台湾称“贝里斯”）新建大使馆，新台币1.2亿元（下同，约471万新元）的工程未经立法院审议即公开招标，引发在野立委质疑。图为台湾驻伯利兹大使馆现址。 （互联网）"></div><p align="center"><em>台湾拟在邦交国伯利兹（台湾称“贝里斯”）新建大使馆，新台币1.2亿元（下同，约471万新元）的工程未经立法院审议即公开招标，引发在野立委质疑。图为台湾驻伯利兹大使馆现址。 （互联网）</em></p>
 
 台湾拟在邦交国伯利兹（台湾称“贝里斯”）新建大使馆，工程招标金额达新台币1.2亿元（下同，约471万新元），却在立法院审议预算前就公开招标，引发在野党籍立委质疑。台湾外交部称，相关经费因涉及机密，以合并方式列入公开预算书。
 
@@ -2864,7 +2940,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 台湾外交部进一步指出，2026年度外馆馆官舍购建预算共编列2亿3782万3000元，包含驻悉尼办事处、驻波士顿办事处及驻伯利兹大使馆等计划经费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe287b791c5ef3a10bf66e876dbf73367cbe0554d2b64cd59efe62898c45e5885&q=75" alt="从航权施压到制裁政要 北京对台外交施压手段再扩展"></div><p align="center"><em>从航权施压到制裁政要 北京对台外交施压手段再扩展</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e287b791c5ef3a10bf66e876dbf73367cbe0554d2b64cd59efe62898c45e5885?w=1200&ssl=1&quality=75" alt="从航权施压到制裁政要 北京对台外交施压手段再扩展"></div><p align="center"><em>从航权施压到制裁政要 北京对台外交施压手段再扩展</em></p>
 
 驻伯利兹大使馆工程两次招标因全球原物料、运费大幅上涨，公告预算已不符市场行情，均无人投标，至今未决标或签订工程契约，所编列的购建计划预算仍未动支，未来将修订计划报奉行政院核定后，循相关预算程序办理。
 
@@ -2890,11 +2966,9 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 甘肃省卫生健康委已紧急调派省市县42个救护车组126名紧急医疗救援人员，抽调省级、市级35名骨科、重症、神外、急诊等学科专家，第一时间赶赴现场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F426f55849a175c29158815e19654a16547d8fb99fb79a0e5cde79a5eeb18a02a&q=75" alt="甘肃会宁清晨发生5.8级地震 中国地震局启动四级应急响应"></div><p align="center"><em>甘肃会宁清晨发生5.8级地震 中国地震局启动四级应急响应</em></p>
-
 甘肃省人民医院、省中医院、兰大一院、兰大二院已开通绿色通道，组建专家组，随时接收转运伤病员。对于震中发现重症伤员，以及老年人和儿童伤员，第一时间直接转运省级医院救治。
 
-对于目前已发现66名伤员，前方救援人员已按照医疗救援相关预案，开展伤员检伤，并分级分类组织救治。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/426f55849a175c29158815e19654a16547d8fb99fb79a0e5cde79a5eeb18a02a?w=1200&ssl=1&quality=75" alt="甘肃会宁清晨发生5.8级地震 中国地震局启动四级应急响应"></div><p align="center"><em>甘肃会宁清晨发生5.8级地震 中国地震局启动四级应急响应</em></p>
 
 据前方救援人员介绍，地震发生后，会宁县部分房屋倒塌，有多名群众被困。
 
@@ -2948,7 +3022,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-14 07:22｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb654ffdf881597d53bd333c13f710a4c5c05b7d0e9897c2ab738801530c8a927%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（中）于美国当地时间星期天（12月13日）晚，在迈阿密二十国集团（G20）峰会前夕，会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩。 （取自冯德莱恩X账号）"></div><p align="center"><em>中国国家主席习近平（中）于美国当地时间星期天（12月13日）晚，在迈阿密二十国集团（G20）峰会前夕，会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩。 （取自冯德莱恩X账号）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b654ffdf881597d53bd333c13f710a4c5c05b7d0e9897c2ab738801530c8a927?w=1200&ssl=1&quality=75" alt="中国国家主席习近平（中）于美国当地时间星期天（12月13日）晚，在迈阿密二十国集团（G20）峰会前夕，会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩。 （取自冯德莱恩X账号）"></div><p align="center"><em>中国国家主席习近平（中）于美国当地时间星期天（12月13日）晚，在迈阿密二十国集团（G20）峰会前夕，会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩。 （取自冯德莱恩X账号）</em></p>
 
 中国国家主席习近平于美国当地时间星期天（12月13日）晚，在迈阿密出席二十国集团（G20）峰会期间，会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。
 
@@ -2960,7 +3034,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe884042b5a5e2996827acf46e3c82c33cc06e821a81f97ce93e55fc3eaaf92bf&q=75" alt="G20峰会前欧洲政要密集访华 力求增强谈判筹码避免被边缘化"></div><p align="center"><em>G20峰会前欧洲政要密集访华 力求增强谈判筹码避免被边缘化</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88e744471ad6ec891f4e3fc75a59344d29061885e2bdbc751315dd975eefa6c7&q=75" alt="欧盟新措施降低对华供应链依赖 学者：中欧发生全面关税战概率低"></div><p align="center"><em>欧盟新措施降低对华供应链依赖 学者：中欧发生全面关税战概率低</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/88e744471ad6ec891f4e3fc75a59344d29061885e2bdbc751315dd975eefa6c7?w=1200&ssl=1&quality=75" alt="欧盟新措施降低对华供应链依赖 学者：中欧发生全面关税战概率低"></div><p align="center"><em>欧盟新措施降低对华供应链依赖 学者：中欧发生全面关税战概率低</em></p>
 
 德国、波兰及法国政要早前接连访华，就经贸关系及欧洲安全问题与中国展开磋商。
 
@@ -2986,7 +3060,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 甘肃会宁清晨发生5.8级地震 中国地震局启动四级应急响应
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56bad8b42fa528192f1a8757c4cb974f317b14ed2f8785d399309f0641cdf932%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="据中国地震台网正式测定，甘肃白银市会宁县星期一（12月14日）凌晨5时13分发生5.8级地震，震源深度10公里。 （中新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/56bad8b42fa528192f1a8757c4cb974f317b14ed2f8785d399309f0641cdf932?w=1200&ssl=1&quality=75" alt="据中国地震台网正式测定，甘肃白银市会宁县星期一（12月14日）凌晨5时13分发生5.8级地震，震源深度10公里。 （中新社）"></div>
 
 据中国地震台网正式测定，甘肃白银市会宁县星期一（12月14日）凌晨5时13分发生5.8级地震，震源深度10公里。 （中新社）
 
@@ -3002,7 +3076,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 西藏巴青录得逾2000次余震 目前最大余震5.7级
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0965a058c992f422a86754f306e939811d5026b9b2c912374bf9505fecf2225e&q=75" alt="西藏巴青录得逾2000次余震 目前最大余震5.7级"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0965a058c992f422a86754f306e939811d5026b9b2c912374bf9505fecf2225e?w=1200&ssl=1&quality=75" alt="西藏巴青录得逾2000次余震 目前最大余震5.7级"></div>
 
 甘肃甘南州迭部县5.5级地震 多地有震感
 
@@ -3020,7 +3094,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-14 06:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F829811c2ecb2f2af230d0bbd832b00e0f922102381d6a936de47b47bac69374c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平于美国当地时间星期天（12月13日）上午抵达迈阿密。习近平此次是应美国总统特朗普邀请赴美出席二十国集团（G20）峰会。 （新华社）"></div><p align="center"><em>中国国家主席习近平于美国当地时间星期天（12月13日）上午抵达迈阿密。习近平此次是应美国总统特朗普邀请赴美出席二十国集团（G20）峰会。 （新华社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/829811c2ecb2f2af230d0bbd832b00e0f922102381d6a936de47b47bac69374c?w=1200&ssl=1&quality=75" alt="中国国家主席习近平于美国当地时间星期天（12月13日）上午抵达迈阿密。习近平此次是应美国总统特朗普邀请赴美出席二十国集团（G20）峰会。 （新华社）"></div><p align="center"><em>中国国家主席习近平于美国当地时间星期天（12月13日）上午抵达迈阿密。习近平此次是应美国总统特朗普邀请赴美出席二十国集团（G20）峰会。 （新华社）</em></p>
 
 中国国家主席习近平于美国当地时间星期天（12月13日）上午抵达迈阿密，将出席二十国集团（G20）峰会。
 
@@ -3032,13 +3106,13 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 报道也提到，此次两人是出席G20峰会，而非进行正式国事访问，礼宾安排通常较为低调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cf173ad6741962980ead303c754e023a07bda39ade228343686e1afe3ac3e51&q=75" alt="习近平启程赴美出席G20 分析：“习特四会”难有实质突破 维持关系稳定即达预期"></div><p align="center"><em>习近平启程赴美出席G20 分析：“习特四会”难有实质突破 维持关系稳定即达预期</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4cf173ad6741962980ead303c754e023a07bda39ade228343686e1afe3ac3e51?w=1200&ssl=1&quality=75" alt="习近平启程赴美出席G20 分析：“习特四会”难有实质突破 维持关系稳定即达预期"></div><p align="center"><em>习近平启程赴美出席G20 分析：“习特四会”难有实质突破 维持关系稳定即达预期</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3&q=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div><p align="center"><em>中美元首会晤在即 两国AI对话据报陷入停滞</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3?w=1200&ssl=1&quality=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div><p align="center"><em>中美元首会晤在即 两国AI对话据报陷入停滞</em></p>
 
 特朗普在自家社媒平台Truth Social发文欢迎习近平，并分享了一段习近平专机降落的短视频。他写道：“习近平主席抵达佛罗里达，出席明天举行的G20盛会——他的到来让我们深感荣幸！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4eea0dced40ac9dacac2b83ebaeb6789a8faad1bac1199c708ae5100e4be17a8&q=75" alt="特朗普在自家社媒平台Truth Social发文欢迎习近平，他写道：“习近平主席抵达佛罗里达，出席明天举行的G20盛会——他的到来让我们深感荣幸！”（Truth Social截图）"></div><p align="center"><em>特朗普在自家社媒平台Truth Social发文欢迎习近平，他写道：“习近平主席抵达佛罗里达，出席明天举行的G20盛会——他的到来让我们深感荣幸！”（Truth Social截图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4eea0dced40ac9dacac2b83ebaeb6789a8faad1bac1199c708ae5100e4be17a8?w=1200&ssl=1&quality=75" alt="特朗普在自家社媒平台Truth Social发文欢迎习近平，他写道：“习近平主席抵达佛罗里达，出席明天举行的G20盛会——他的到来让我们深感荣幸！”（Truth Social截图）"></div><p align="center"><em>特朗普在自家社媒平台Truth Social发文欢迎习近平，他写道：“习近平主席抵达佛罗里达，出席明天举行的G20盛会——他的到来让我们深感荣幸！”（Truth Social截图）</em></p>
 
 习近平星期天上午乘专机离开北京，开启年内第二次访美行程。陪同他出访的包括中共政治局常委、中央办公厅主任蔡奇，以及中共政治局委员、中国外交部长王毅；中共政治局委员、国务院副总理何立峰等。
 
@@ -3054,7 +3128,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-14 05:00｜戴庆成*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc67b7da2fa8b9b7052c065f60a71efddf9574fa89a4a976b86179a713f5e3486%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港今年首三季实际本地生产总值（GDP）同比增长5.1%，创五年来同期最快增速。图为位于香港中环的交易广场。 （彭博社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c67b7da2fa8b9b7052c065f60a71efddf9574fa89a4a976b86179a713f5e3486?w=1200&ssl=1&quality=75" alt="香港今年首三季实际本地生产总值（GDP）同比增长5.1%，创五年来同期最快增速。图为位于香港中环的交易广场。 （彭博社）"></div>
 
 香港今年首三季实际本地生产总值（GDP）同比增长5.1%，创五年来同期最快增速。图为位于香港中环的交易广场。 （彭博社）
 
@@ -3078,7 +3152,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 23:30｜刘柳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe665073735a4978e2203c74c4ed8a1fac8d3c1c652c5f388eebd32c43364855e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平启程前往美国迈阿密出席二十国集团（G20）峰会，并将与美国总统特朗普进行今年第四次会晤，两人预计将举行小范围晚宴。 （路透社档案照片）"></div><p align="center"><em>中国国家主席习近平启程前往美国迈阿密出席二十国集团（G20）峰会，并将与美国总统特朗普进行今年第四次会晤，两人预计将举行小范围晚宴。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e665073735a4978e2203c74c4ed8a1fac8d3c1c652c5f388eebd32c43364855e?w=1200&ssl=1&quality=75" alt="中国国家主席习近平启程前往美国迈阿密出席二十国集团（G20）峰会，并将与美国总统特朗普进行今年第四次会晤，两人预计将举行小范围晚宴。 （路透社档案照片）"></div><p align="center"><em>中国国家主席习近平启程前往美国迈阿密出席二十国集团（G20）峰会，并将与美国总统特朗普进行今年第四次会晤，两人预计将举行小范围晚宴。 （路透社档案照片）</em></p>
 
 中国国家主席习近平启程前往美国迈阿密出席二十国集团（G20）峰会，并将与美国总统特朗普进行今年第四次会晤，两人预计将举行小范围晚宴。不过，白宫为“习特四会”降低外界预期，称双方不会发布任何声明。
 
@@ -3090,9 +3164,9 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 白宫副新闻秘书凯利说，这场晚宴是特朗普回请习近平，以答谢后者在深圳的友好招待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3&q=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div><p align="center"><em>中美元首会晤在即 两国AI对话据报陷入停滞</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3?w=1200&ssl=1&quality=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div><p align="center"><em>中美元首会晤在即 两国AI对话据报陷入停滞</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbadcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622&q=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/badcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622?w=1200&ssl=1&quality=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
 
 晚宴预计将讨论延长明年1月10日到期的 中美贸易休战协议 。凯利说：“两国领导人将继续为建立公平、互惠的经济关系定调。”但她补充说：“我们预计这次会晤不会有任何声明出炉。”
 
@@ -3128,7 +3202,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 22:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd90aa737cd64599d03425d869edbdd2de712c2a00264bd3b515396bd28970df%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中美元首即将在二十国集团（G20）迈阿密峰会期间再次会晤，但两国在人工智能领域的对话据报陷入停滞。图为美国总统特朗普（左）和中国国家主席习近平今年11月在深圳会晤时的画面。 （路透社档案照片）"></div><p align="center"><em>中美元首即将在二十国集团（G20）迈阿密峰会期间再次会晤，但两国在人工智能领域的对话据报陷入停滞。图为美国总统特朗普（左）和中国国家主席习近平今年11月在深圳会晤时的画面。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd90aa737cd64599d03425d869edbdd2de712c2a00264bd3b515396bd28970df?w=1200&ssl=1&quality=75" alt="中美元首即将在二十国集团（G20）迈阿密峰会期间再次会晤，但两国在人工智能领域的对话据报陷入停滞。图为美国总统特朗普（左）和中国国家主席习近平今年11月在深圳会晤时的画面。 （路透社档案照片）"></div><p align="center"><em>中美元首即将在二十国集团（G20）迈阿密峰会期间再次会晤，但两国在人工智能领域的对话据报陷入停滞。图为美国总统特朗普（左）和中国国家主席习近平今年11月在深圳会晤时的画面。 （路透社档案照片）</em></p>
 
 中美元首即将在二十国集团（G20）迈阿密峰会期间举行今年第四次面对面会晤，但两国在人工智能（AI）领域的对话据报进展甚微，原定在峰会期间举行的正式AI对话也陷入停滞。
 
@@ -3140,7 +3214,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 不过，知情人士称，美国限制中国远程使用先进晶片的新规，以及英伟达首席执行官黄仁勋卷入的争议，使两国AI对话面临更多阻碍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbadcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622&q=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/badcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622?w=1200&ssl=1&quality=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
 
 美国商务部工业与安全局上个月公布限制远程使用先进晶片的新规，但美方事前并未通知中方谈判团队，令北京质疑开展AI对话的价值。
 
@@ -3164,9 +3238,9 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 文章称：“日本右翼在网络空间的猖狂行径，是军国主义野心膨胀的又一缩影。”这种“数字军国主义”扩军备武，靠的是水军、算法、AI和众包，侵略的是国际社会的认知场域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b7ba81ac6cef36df8c53a1739029867c9f0ed00cd1208da3858a088d5a9d7a4&q=75" alt="中日韩文化部长会议重启无期 三国城市间交流仍持续"></div><p align="center"><em>中日韩文化部长会议重启无期 三国城市间交流仍持续</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b7ba81ac6cef36df8c53a1739029867c9f0ed00cd1208da3858a088d5a9d7a4?w=1200&ssl=1&quality=75" alt="中日韩文化部长会议重启无期 三国城市间交流仍持续"></div><p align="center"><em>中日韩文化部长会议重启无期 三国城市间交流仍持续</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8d4cfc881a2133ae88b0c90dd4eb4246150921ce31159382d85efd2c36451ea&q=75" alt="【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”"></div><p align="center"><em>【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8d4cfc881a2133ae88b0c90dd4eb4246150921ce31159382d85efd2c36451ea?w=1200&ssl=1&quality=75" alt="【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”"></div><p align="center"><em>【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”</em></p>
 
 文章也称，值得警惕的是“数字军国主义”与现实中“新型军国主义”的联动，指日本右翼企图通过制造舆论迷雾，为修改和平宪法、摆脱战后国际秩序束缚铺路。
 
@@ -3182,7 +3256,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 21:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4fb7d9b5b272bdf4ff110deb0dcf95dde7bb3530fdaff2b99abc34795ecd1ba4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，用20分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）"></div><p align="center"><em>中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，用20分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4fb7d9b5b272bdf4ff110deb0dcf95dde7bb3530fdaff2b99abc34795ecd1ba4?w=1200&ssl=1&quality=75" alt="中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，用20分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）"></div><p align="center"><em>中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，用20分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）</em></p>
 
 中国互联网企业猎豹移动董事长傅盛称，借助美国人工智能（AI）企业OpenAI最新推出的GPT-6.3模型，仅用20分钟就生成一款类似《王者荣耀》、具备基本战斗功能的网页游戏。但有游戏业界人士指出，这类游戏原型距离商业化成品仍有很大差距。
 
@@ -3210,7 +3284,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 冯骥还呼吁公众不要陷入AI焦虑，而应将AI节省下来的时间用于休息、娱乐及与人交往。他认为，当前最重要的问题仍在于人，即人数越来越少、却因AI掌握越来越大权力的人，将如何看待社会其他成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e8abba4b274bec0fcb2437fd41f6d5a3dca4e71f83d9cbcbaa5b4f3c52994c5&q=75" alt="国产游戏《黑神话：悟空》制作人冯骥星期六（12月12日）在微博分享一段GPT-6.3耗时53分钟自主生成的动画短片，制作过程未经人工反馈或二次修改。图为动画短片的画面截图。（冯骥微博视频截图）"></div><p align="center"><em>国产游戏《黑神话：悟空》制作人冯骥星期六（12月12日）在微博分享一段GPT-6.3耗时53分钟自主生成的动画短片，制作过程未经人工反馈或二次修改。图为动画短片的画面截图。（冯骥微博视频截图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e8abba4b274bec0fcb2437fd41f6d5a3dca4e71f83d9cbcbaa5b4f3c52994c5?w=1200&ssl=1&quality=75" alt="国产游戏《黑神话：悟空》制作人冯骥星期六（12月12日）在微博分享一段GPT-6.3耗时53分钟自主生成的动画短片，制作过程未经人工反馈或二次修改。图为动画短片的画面截图。（冯骥微博视频截图）"></div><p align="center"><em>国产游戏《黑神话：悟空》制作人冯骥星期六（12月12日）在微博分享一段GPT-6.3耗时53分钟自主生成的动画短片，制作过程未经人工反馈或二次修改。图为动画短片的画面截图。（冯骥微博视频截图）</em></p>
 
 OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进一步提升编程、视觉设计及专业工作能力，也是Astra系列首款具备原生音视频理解能力的模型。
 
@@ -3234,9 +3308,9 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 邱毅认为，党内部分人士急于“倒郑”有四大原因：郑丽文不愿听命于这些人、不走亲美反共路线、访问中国大陆时获高规格接待令这些人嫉妒，以及他们担心郑丽文在党内站稳脚跟、掌握党机器后，有意角逐台湾总统大位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F498fd8f39901735b31f5f9cc1b6ea04cd0100440afed4e8ae004c2b3f8c4cf49&q=75" alt="郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志"></div><p align="center"><em>郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/498fd8f39901735b31f5f9cc1b6ea04cd0100440afed4e8ae004c2b3f8c4cf49?w=1200&ssl=1&quality=75" alt="郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志"></div><p align="center"><em>郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782&q=75" alt="新闻人间：国民党火有了，锅呢？"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782?w=1200&ssl=1&quality=75" alt="新闻人间：国民党火有了，锅呢？"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
 
 邱毅称，对这些人而言，九合一选举的输赢并不重要。即使国民党胜选，他们也会因担心郑丽文进一步巩固党内地位而逼她下台；国民党败选，他们则要郑丽文承担败选责任。
 
@@ -3252,65 +3326,33 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 
 ---
-### 卢秀燕据报已向国民党内要角表态有意竞选总统
+### 英防参谋长：俄明年或加大对北约混合攻击
 
-*2026-12-13 19:01｜联合早报*
+*2026-12-14 09:36｜联合早报*
 
-卢秀燕据报已向国民党内要角表态有意竞选总统
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb25044683661a6693ad4499c45d5c9c32978a6f1ee9219ec6490bc1e4045c7d4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="11月8日，英国国防参谋长、空军上将理查德·奈顿星期天在伦敦接受英国广播公司（BBC）记者采访。 （路透社）"></div><p align="center"><em>11月8日，英国国防参谋长、空军上将理查德·奈顿星期天在伦敦接受英国广播公司（BBC）记者采访。 （路透社）</em></p>
 
-国民党在九合一地方选举中失利后，台中市长卢秀燕据报近日密集拜访党内要角，明确表态有意角逐2028年总统大位，并计划在本月25日卸任市长后尽快宣布参选。
+英国情报人员指出， 俄罗斯 明年可能加大对欧洲的混合攻击，但几乎肯定不希望与 北约 开战。
 
-据台湾《联合报》星期天（12月13日）报道，卢秀燕近期接连拜访立法院长韩国瑜、桃园市长张善政、新北市长当选人李四川等人，就党务及台湾政局交换意见。
+英国 国防部星期一（12月14日）在国防参谋长奈顿发表年度演讲前，公布了演讲引述。奈顿将说，俄罗斯总统 普京 可能对北约成员国采取更强硬的“门槛以下”行动，试图削弱并分化北约。
 
-知情人士透露，卢秀燕在与韩国瑜、李四川会面时，直接询问两人是否有意竞选总统，随后表明自己的参选意愿，并争取他们的支持。
+奈顿将说，英国情报人员评估，俄罗斯几乎肯定不想与北约开战。
 
-据报道，卢秀燕幕僚对宣布参选的时机存在分歧。一派认为国民党选后士气低迷，卢秀燕应尽早表态；另一派则认为，她应在完成市长任期后再宣布，以免被质疑不顾市政。
+英国国防情报局局长琼斯上个月也说，他有相当把握认为俄罗斯并不主动寻求与北约开战，但他最担心莫斯科发生重大误判，并以 莱比锡机场疑似遭无人机袭击为例 。
 
-国民党立委：卢秀燕已拜会党内潜在总统人选
+奈顿也将引述英国联合情报委员会的评估说，普京2027年“极有可能”加大对乌克兰施压。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff28a045d3612477f6453f7a4c828e4b7d13a15b13ec63caa97ef972a0149e649&q=75" alt="知情者：卢秀燕参选2028方向不变"></div><p align="center"><em>知情者：卢秀燕参选2028方向不变</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a372486c92fd64bee909c969e9bc35033fd1c907a0b58583e86d97fd40cd91b&q=75" alt="吕特：俄军死亡人数或达70万 每月伤亡约5万人"></div><p align="center"><em>吕特：俄军死亡人数或达70万 每月伤亡约5万人</em></p>
 
-知情人士称，卢秀燕宣布参选的时间可能落在12月26日、明年元旦或农历新年。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87fc522d51a2194442450e5cbe6b0d8b9341242bdaa053cdaafad335e859f247&q=75" alt="分析：欧洲已到战争边缘 却无人愿意承认"></div><p align="center"><em>分析：欧洲已到战争边缘 却无人愿意承认</em></p>
 
-国民党在九合一选举中失守包括台中市在内的六个县市，党内检讨声浪不断。多名国民党立委呼吁卢秀燕尽快表态，以利国民党整合力量，提前布局2028年总统选举。
+俄军 今年发射的短程弹道导弹几乎增加一倍 ，攻击型无人机增加数千架，并发射120枚锆石高超音速导弹。2025年发射量则“勉强达到两位数”。
 
-中国海警编队在黄岩岛海域公祭南京大屠杀死难者
+奈顿预计还会说，英国将以冷战以来 最大规模的持续增幅增加国防开支 ，以威慑北约的对手。北约盟友也期待英国发挥领导作用。
 
-邱毅称国民党内有人不论选举输赢都要逼郑丽文下台
+標籤：英国、国防部、北约、欧洲、普京、俄乌战争、无人机、俄罗斯
 
-標籤：卢秀燕、国民党、台湾政治、台海局势
-
-> 原文出處：[卢秀燕据报已向国民党内要角表态有意竞选总统](https://www.zaobao.com.sg/news/china/story20261213-10148306)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中国海警编队在黄岩岛海域公祭南京大屠杀死难者
-
-*2026-12-13 18:04｜联合早报*
-
-中国海警编队在黄岩岛海域公祭南京大屠杀死难者
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff327425d05fa2ecf5529fe554c152af2a59aebd8e5fd0bfe039aa1b4a273d8b4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国海警达濠舰编队星期天（12月13日）在南中国海黄岩岛海域举行海上公祭活动。图为海警执法人员在舰艇甲板上脱帽肃立，为南京大屠杀死难者默哀。 （央视新闻视频截图）"></div>
-
-中国海警达濠舰编队星期天（12月13日）在南中国海黄岩岛海域举行海上公祭活动。图为海警执法人员在舰艇甲板上脱帽肃立，为南京大屠杀死难者默哀。 （央视新闻视频截图）
-
-今年是南京大屠杀89周年。除了中国多地举行悼念活动，中国海警舰艇编队也在南中国海黄岩岛（菲律宾称斯卡伯勒浅滩）海域举行海上公祭活动。
-
-据央视新闻报道，随着舰船汽笛长鸣，中国海警达濠舰、南域舰和万山舰的执法人员在甲板上脱帽肃立，为南京大屠杀死难者默哀一分钟。中国海警达濠舰执法员姜春雷说：“铭记历史，不是为了延续仇恨，是为了让悲剧不再重演，让和平更有分量。”在中日关系持续紧张的背景下，中共政治局委员、国务院副总理刘国中当天在南京出席国家公祭仪式并讲话，直指“日本军国主义余毒未清，潜滋暗长”，强调要坚决维护战后国际秩序，坚决防止和遏制新型军国主义。
-
-【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8d4cfc881a2133ae88b0c90dd4eb4246150921ce31159382d85efd2c36451ea&q=75" alt="【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”"></div>
-
-中国军方海警同日在黄岩岛开展战备警巡和执法巡查
-
-中国多地密集推出“算力券” 算力政策从建设转向消费端
-
-卢秀燕据报已向国民党内要角表态有意竞选总统
-
-標籤：黄岩岛、南中国海、中国、南京大屠杀、中日关系、中菲关系
-
-> 原文出處：[中国海警编队在黄岩岛海域公祭南京大屠杀死难者](https://www.zaobao.com.sg/news/china/story20261213-10148299)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[英防参谋长：俄明年或加大对北约混合攻击](https://www.zaobao.com.sg/news/world/story20261214-10149667)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3354,7 +3396,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 美国总统特朗普星期天说，他相信出席二十国集团（G20）峰会的各国领导人，在和俄罗斯总统普京通过视频连线参会时，会“尊重”普京。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07a7dd8894aabc601616de16bdc19f3762b99ea77c2e7652b22a069e339aa163%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月13日，特朗普在佛州前往多拉尔国家高尔夫球场途中接受记者采访。该球场是他主持G20峰会的地点。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/07a7dd8894aabc601616de16bdc19f3762b99ea77c2e7652b22a069e339aa163?w=1200&ssl=1&quality=75" alt="12月13日，特朗普在佛州前往多拉尔国家高尔夫球场途中接受记者采访。该球场是他主持G20峰会的地点。 （法新社）"></div>
 
 12月13日，特朗普在佛州前往多拉尔国家高尔夫球场途中接受记者采访。该球场是他主持G20峰会的地点。 （法新社）
 
@@ -3368,7 +3410,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 中美元首会晤在即 两国AI对话据报陷入停滞
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3&q=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3?w=1200&ssl=1&quality=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div>
 
 【视频】习近平抵达美国迈阿密 特朗普发文：深感荣幸
 
@@ -3388,7 +3430,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 伊朗称五艘油轮在霍尔木兹海峡触雷 美军否认
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc3ba50179dfe2a234414bd0343969ca12afd471d243e68886ef28d4d1d5474a8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="伊朗革命卫队称五艘油轮星期天在霍尔木兹海峡触雷起火，美军中央司令部否认有船只遭水雷击中。图为霍尔木兹海峡水域。 （路透社档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c3ba50179dfe2a234414bd0343969ca12afd471d243e68886ef28d4d1d5474a8?w=1200&ssl=1&quality=75" alt="伊朗革命卫队称五艘油轮星期天在霍尔木兹海峡触雷起火，美军中央司令部否认有船只遭水雷击中。图为霍尔木兹海峡水域。 （路透社档案照片）"></div>
 
 伊朗革命卫队称五艘油轮星期天在霍尔木兹海峡触雷起火，美军中央司令部否认有船只遭水雷击中。图为霍尔木兹海峡水域。 （路透社档案照片）
 
@@ -3402,7 +3444,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 伊朗称两艘油轮在霍尔木兹海峡触雷爆炸起火
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cce1ad41ed98265949077a2512599218511fb6bec88963470dd17e5b61402b4&q=75" alt="伊朗称两艘油轮在霍尔木兹海峡触雷爆炸起火"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6cce1ad41ed98265949077a2512599218511fb6bec88963470dd17e5b61402b4?w=1200&ssl=1&quality=75" alt="伊朗称两艘油轮在霍尔木兹海峡触雷爆炸起火"></div>
 
 伊朗革命卫队称俘获美军三架“红龙”无人机
 
@@ -3663,37 +3705,3 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 標籤：以色列、内坦亚胡、艾森科特
 
 > 原文出處：[特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始](https://www.zaobao.com.sg/news/world/story20261213-10148823)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 强厄尔尼诺加剧高温 澳洲入夏两周迎第二波热浪
-
-*2026-12-13 20:52｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc19dbe6f04ebbc5919839c9da2838d7e504656063c7455ef1e75865e08deb95%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="澳大利亚入夏仅两个星期，已接连遭遇两波热浪。气象局指出，受热浪影响的地区，气温预计将比平均水平高出6至15摄氏度。 （路透社）"></div><p align="center"><em>澳大利亚入夏仅两个星期，已接连遭遇两波热浪。气象局指出，受热浪影响的地区，气温预计将比平均水平高出6至15摄氏度。 （路透社）</em></p>
-
-（悉尼讯）太平洋地区正受强厄尔尼诺现象影响，澳大利亚入夏仅两个星期，已遭遇第二波热浪袭击，多地气温预计将突破40摄氏度。
-
-英国《卫报》报道，澳洲所有地区星期天（12月13日）发布热浪警报。其中，布里斯班及昆士兰州东南部、新南威尔士州北部，以及南澳州内陆地区已出现严重热浪。部分地区的气温超过40摄氏度。
-
-气象局说，受热浪影响的地区，气温预计将比平均水平高出6至15摄氏度。
-
-其中，新南威尔士州救护车服务机构星期天针对该州北部河流地区、中北海岸及伊拉瓦拉地区发布极端热浪警报，意味着任何在户外工作或运动的人都可能面临健康风险。
-
-该州另外约12个地区也接获严重热浪警报，包括拥有500万人口的沿海城市悉尼。其中，悉尼以西的彭里斯星期天和星期一（14日）的气温预计将达到40至43摄氏度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F042fcaa1004c07b98a76a2b33c4dfd193f1d3d3b269b364195a9a1e2de95802c&q=75" alt="厄尔尼诺带来暖冬 日本滑雪场苦盼降雪"></div><p align="center"><em>厄尔尼诺带来暖冬 日本滑雪场苦盼降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1caec5a8c986c202920da1843640ce11e8f94171bad282eeff9ace72a2d83678&q=75" alt="全球经历有记录以来最热11月 影响10亿人"></div><p align="center"><em>全球经历有记录以来最热11月 影响10亿人</em></p>
-
-气象局警告，严重热浪范围预计将扩大至新南威尔士州大部分地区，并于星期一迎来更严峻的高温。
-
-尽管气象局预计星期一晚些时候，将有一股冷空气沿新南威尔士州海岸向北推进，但降温作用有限。布里斯班周边地区的严重热浪天气也预计要到星期四或星期五（17日或18日）才会缓解。
-
-这次厄尔尼诺现象可能是数十年来最强的一次，可能对澳洲造成重大影响，不仅加剧干旱，也可能导致农作物减产，并增加林火发生的风险。
-
-2023年至2024年期间，澳洲也曾受到厄尔尼诺现象影响，当时经历了有记录以来最干旱的三个月。
-
-標籤：澳洲、热浪、厄尔尼诺现象
-
-> 原文出處：[强厄尔尼诺加剧高温 澳洲入夏两周迎第二波热浪](https://www.zaobao.com.sg/news/world/story20261213-10148732)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準

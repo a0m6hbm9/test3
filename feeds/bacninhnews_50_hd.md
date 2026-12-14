@@ -472,7 +472,7 @@ SLP园区安丰2C是按照双层现成厂房模式发展，旨在优化同一地
 
 SLP是东南亚工业和物流基础设施开发商，为现代生产业和供应链提供现成厂房（RBF）和现成仓库（RBW）解决方案。SLP园区安丰2C的开发进一步拓展了SLP在北宁市和越南北部地区的专业化工业基础设施网络，巩固其对在越南投资和发展的企业长期并肩同行的承诺。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct4.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75"></div>
 

@@ -126,6 +126,22 @@
 
 
 ---
+### 同奈市近2万亿元的明兴工业区正式动工建设
+
+*2026-12-14 12:39*
+
+党中央政治局委员、政府常务副总理范家足日前出席在同奈市明兴坊举行的明兴工业区开工仪式。该项目占地面积484.65公顷，总投资近2万亿元，由成方房地产投资股份公司担任投资方。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：同奈市、明兴工业区、政府常务副总理、范家足、明兴坊、成方房地产投资股份公司、484.65公顷、近2万亿越盾、工业区基础设施、西贡解放日报
+
+> 原文出處：[同奈市近2万亿元的明兴工业区正式动工建设](https://cn.sggp.org.vn/%E5%90%8C%E5%A5%88%E5%B8%82%E8%BF%912%E4%B8%87%E4%BA%BF%E5%85%83%E7%9A%84%E6%98%8E%E5%85%B4%E5%B7%A5%E4%B8%9A%E5%8C%BA%E6%AD%A3%E5%BC%8F%E5%8A%A8%E5%B7%A5%E5%BB%BA%E8%AE%BE-post147673.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 高空经济迎来加速腾飞新机遇
 
 *2026-12-14 12:16*
@@ -458,19 +474,19 @@
 
 
 ---
-### 2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+### 政府总理黎明兴出席2027年医疗卫生工作部署会议
 
-*2026-12-13 21:10*
+*2026-12-14 13:00｜玉蓉*
 
-据越通社报道，在2026年越南国际防务展框架下，越南与英国、美国、韩国、加拿大、日本等合作伙伴联合举办了系列国防工业合作研讨会，为双方管理机构、科研院所及国防工业企业搭建了面对面直接交流的平台。
+12月14日上午，卫生部召开2027年医疗卫生工作部署会议。政府总理黎明兴出席会议并发表执导讲话。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
 党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
-標籤：越南、韩国、加拿大、日本、2026年越南国际防务展、英国、美国、越美全面战略伙伴关系、越英全面战略伙伴关系、越加全面战略伙伴关系
+標籤：政府总理、黎明兴、2027年医疗卫生工作部署会议、卫生部长、陶红兰、党“十四大”决议、基层医疗网络、定期健康检查计划、数字化转型、西贡解放日报
 
-> 原文出處：[2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E7%B3%BB%E5%88%97%E7%A0%94%E8%AE%A8%E4%BC%9A%E6%90%AD%E5%BB%BA%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E6%96%B0%E6%A1%A5%E6%A2%81-post147658.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[政府总理黎明兴出席2027年医疗卫生工作部署会议](https://cn.sggp.org.vn/%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E5%87%BA%E5%B8%AD2027%E5%B9%B4%E5%8C%BB%E7%96%97%E5%8D%AB%E7%94%9F%E5%B7%A5%E4%BD%9C%E9%83%A8%E7%BD%B2%E4%BC%9A%E8%AE%AE-post147675.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -672,7 +688,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_13%2Fdai-hoi-the-thao-6515-871.jpg&q=75" alt="本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮"></div><p align="center"><em>本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_13/dai-hoi-the-thao-6515-871.jpg?w=1200&ssl=1&quality=75" alt="本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮"></div><p align="center"><em>本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮</em></p>
 
 2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一
 
@@ -736,7 +752,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/yqdxlbjwq/2026_12_05/a0c68e1e008080ded991-4282-5714-340-8962.jpg?w=1200&ssl=1&quality=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
 
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 
@@ -768,7 +784,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实党中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57号《决议》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/yqdxlbjwq/2026_12_05/a0c68e1e008080ded991-4282-5714-340-8962.jpg?w=1200&ssl=1&quality=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
 
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 
@@ -791,22 +807,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 標籤：老街省全科医院、中央眼科医院、眼球、眼角膜、充电、易燃物品、发生爆炸、摘除手术
 
 > 原文出處：[手机充电时发生爆炸 12岁男童痛失右眼球](https://cn.sggp.org.vn/%E6%89%8B%E6%9C%BA%E5%85%85%E7%94%B5%E6%97%B6%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8-12%E5%B2%81%E7%94%B7%E7%AB%A5%E7%97%9B%E5%A4%B1%E5%8F%B3%E7%9C%BC%E7%90%83-post147656.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南近9000万人接受健康检查
-
-*2026-12-10 19:36*
-
-2026年，全国约有8930万人接受定期体检或疾病筛查，占人口总数的87%。2027年，卫生部门力争将这一比例提升至95%以上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
-
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
-
-標籤：健康检查、定期体检、疾病筛查、卫生部、武孟河、第72号决议、参保率、电子健康档案、西贡解放日报
-
-> 原文出處：[2026年越南近9000万人接受健康检查](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E8%BF%919000%E4%B8%87%E4%BA%BA%E6%8E%A5%E5%8F%97%E5%81%A5%E5%BA%B7%E6%A3%80%E6%9F%A5-post147525.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

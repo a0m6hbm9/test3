@@ -1,3 +1,15 @@
+### Watchdog accuses former agency boss of serious corrupt conduct
+
+*2026-12-14 05:42｜Jack McKay*
+
+The federal corruption watchdog has alleged former aged care pricing commissioner John Dicer signed off on a $77,000 contract for a woman he had a close personal relationship with.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+> 原文出處：[Watchdog accuses former agency boss of serious corrupt conduct](https://www.abc.net.au/news/2026-12-14/former-agency-boss-john-dicer-accused-of-corrupt-conduct/107498136)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Former Broncos player Joshua McGuire pleads guilty to assaulting child
 
 *2026-12-14 05:16｜Lucy Loram*
@@ -34,7 +46,7 @@ Gleeson was only appointed to the role in May, after his predecessor Mike Wells 
 
 
 ---
-### Inquest into death of 23yo Australian man in Bali played distressing CCTV audio
+### Australian man died in Bali after drug-fuelled party, inquest hears
 
 *2026-12-14 05:05｜Lottie Twyford*
 
@@ -42,7 +54,7 @@ An inquest into the death of a 23-year-old Australian man in Bali has been playe
 
 標籤：Courts
 
-> 原文出處：[Inquest into death of 23yo Australian man in Bali played distressing CCTV audio](https://www.abc.net.au/news/2026-12-14/qld-inquest-into-death-of-australian-in-bali/107497724)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Australian man died in Bali after drug-fuelled party, inquest hears](https://www.abc.net.au/news/2026-12-14/qld-inquest-into-death-of-australian-in-bali/107497724)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -118,7 +130,7 @@ Beverage company Nippy's says it could lose tens of thousands of dollars a week 
 
 
 ---
-### At least 39 people killed by magnitude-5.8 earthquake in China
+### Magnitude-5.8 earthquake kills at least 61 people in China
 
 *2026-12-14 03:05*
 
@@ -126,7 +138,7 @@ A rescue team of more than 900 people mobilises to help unblock roads and pull t
 
 標籤：Earthquakes
 
-> 原文出處：[At least 39 people killed by magnitude-5.8 earthquake in China](https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Magnitude-5.8 earthquake kills at least 61 people in China](https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -214,7 +226,7 @@ The prime minister has used the meeting with AI company bosses to press the issu
 
 
 ---
-### Queensland government considers renaming K'gari to dual name
+### Government planning to bring back Fraser Island in K'gari naming
 
 *2026-12-14 02:11｜Nikki Sorbello and Grace Whiteside*
 
@@ -222,7 +234,7 @@ The state government opens consultation to change the island's name to Fraser Is
 
 標籤：Indigenous Culture、Tourism and Leisure Industry、Travel and Tourism、State and Territory Government
 
-> 原文出處：[Queensland government considers renaming K'gari to dual name](https://www.abc.net.au/news/2026-12-14/qld-gov-considers-renaming-kgari-to-dual-name/107495692)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Government planning to bring back Fraser Island in K'gari naming](https://www.abc.net.au/news/2026-12-14/qld-gov-considers-renaming-kgari-to-dual-name/107495692)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -283,15 +295,3 @@ The Aston Martin Formula 1 team has ended a partnership with Florida-based Ondas
 標籤：Formula 1、Motor Racing、Sport
 
 > 原文出處：[F1 team ends deal with military drone maker after staff walkout](https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### WA families call for ban to stop power disconnections on 40C days
-
-*2026-12-13 22:59｜Rachel Jackson*
-
-Families on prepaid power systems say automatic disconnections are leaving them without cooling or the ability to run a fridge on days above 40 degrees.
-
-標籤：Heating and Cooling、Regional Communities、Indigenous Australians
-
-> 原文出處：[WA families call for ban to stop power disconnections on 40C days](https://www.abc.net.au/news/2026-12-14/kimberley-power-cuts-prepaid-systems-rising-temepratures/107470550)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

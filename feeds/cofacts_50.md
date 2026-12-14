@@ -1,3 +1,13 @@
+### https://www.facebook.com/share/r/1AEKgTYP21/
+
+*2026-12-14 05:33｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1AEKgTYP21/
+
+> 原文出處：[https://www.facebook.com/share/r/1AEKgTYP21/](https://cofacts.tw/article/3cy3x5fbw888w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 焦點
 
 *2026-12-14 05:09｜Cofacts 真的假的（社群查核資料）*
@@ -1157,21 +1167,3 @@ $357,783
 以上看完後有興趣參與，請直接留言！
 
 > 原文出處：[🔹 測試完成後分潤](https://cofacts.tw/article/iduhberyztv2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 跟您說明公司的合作內容 👇
-
-*2026-12-13 11:22｜Cofacts 真的假的（社群查核資料）*
-
-跟您說明公司的合作內容 👇
-
-我們是專門開發「虛擬貨幣交易程式」的軟體公司。
-
-透過先進的程式數據模型，協助判斷最佳的進出場時機，降低人為情緒影響，提升交易穩定度。
-
-📝 合作目標
-
-公司正在進行新程式開發，想找尋能幫忙測試程式的測試員。
-
-> 原文出處：[跟您說明公司的合作內容 👇](https://cofacts.tw/article/2sbr8emtld1s8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

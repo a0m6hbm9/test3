@@ -132,7 +132,7 @@
 
 台灣羽球與桌球好手，在年終賽場都有精彩表現。桌球混雙搭檔林昀儒與鄭怡靜，在WTT香港年終總決賽，一路過關斬將、闖進決賽；只是面對中國強敵王楚欽與孫穎莎組合，卻先盛後衰以1比3的局數惜敗，奪下亞軍。另外台灣羽球一哥周天成，則在BWF世界巡迴賽年終總決賽四強戰，苦戰3局落敗；雖然止步四強，但仍追平個人在年終賽最佳成績，並寫下賽史男單最年長四強球員紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304790%2Fconversions%2F7TzdyiMseTi1ytbWSv68zdanNYQgLei1Jz6pRENf-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304790/conversions/7TzdyiMseTi1ytbWSv68zdanNYQgLei1Jz6pRENf-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 精彩的大角度調動，讓對手無法回擊，取得6比4領先，WTT香港年終總決賽，林昀儒和鄭怡靜搭檔，在混雙決賽開賽就有不錯發揮，以11比9先搶首局。
 
@@ -838,7 +838,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 衛福部今（12）日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。衛福部說明，考量不同層級醫院及區域護理人力資源差異，將自明（2027）年5月起分階段實施，由醫學中心先上路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304724%2Fconversions%2FDHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp&q=75" alt="衛福部12日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。（圖／資料照）"></div><p align="center"><em>衛福部12日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。（圖／資料照）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304724/conversions/DHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp?w=1200&ssl=1&quality=75" alt="衛福部12日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。（圖／資料照）"></div><p align="center"><em>衛福部12日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。（圖／資料照）</em></p>
 
 衛福部今日表示，已於11日發布修正《醫療機構設置標準》第12條之1及第23條，將2024年3月起推動的各層級醫院急性一般病床 「三班護病比」標準正式納入法規 ，以提升護理人員執業環境及維護醫療品質。
 

@@ -24,7 +24,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -174,7 +174,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -214,7 +214,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -256,7 +256,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -300,7 +300,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -360,17 +360,27 @@
 
 
 ---
-### 日本參議院通過減稅法案　消費稅將首度調降
+### 台股反攻收斂　收漲逾200點站回37000點
 
-*2026-12-14 13:13｜更新：2026-12-14 13:22｜楊惟敬*
+*2026-12-14 13:47｜更新：2026-12-14 13:58｜江明晏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260915%2F1576x921_wmkn_007027498455_0.jpg&q=75" alt="日本超市內陳列的食品價格標示。（共同社）"></div><p align="center"><em>日本超市內陳列的食品價格標示。（共同社）</em></p>
+台股反攻收斂 收漲逾200點站回37000點
 
-（中央社東京14日綜合外電報導）日本參議院全體會議今天通過下調食品消費稅以及設立與收入掛鉤的現金補貼制度法案。這將是日本1989年導入消費稅以來，首度調降稅率。
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x800_wmky_092263491415_202501170058000000.jpg?w=1200&ssl=1&quality=75" alt="台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
 
-「讀賣新聞」報導，這項法案的重點是在2027年4月起，把食品消費稅率調降到1%，限期兩年。而以中低收入戶為對象的現金補貼制度「勞工負擔減輕補助金」，則會在2027年度與2028年度先行實施，接著在2029年度起擴大規模並正式實施。
+（中央社記者台北14日電）美股反彈、日韓股漲逾1%，台股今天開高，早盤漲近千點後收斂，終場上漲213.78點，收在37028.17點，櫃買指數收黑。台積電終場上漲40元，收在2050元，漲幅1.99%；鴻海上漲近1.5%，聯發科收黑，下跌1%，台達電、國巨、聯電收黑。指標股方面，資安族群強勢，中華資安、資通等多檔個股亮燈；世芯-KY勁揚逾7%、健策大漲逾6%，南亞重挫逾9%，華通跌停作收。（編輯：潘羿菁）1151214
 
-共同社中文網報導，這項法案在本月11日的參院特別委員會上被否決，但日本政府和執政黨力爭在全體會議上「逆轉通過」這項法案。這是1979年以來，首度見到日本政府提交的法案在參院委員會被否決之後，在全體會議上獲得批准。（編譯： 楊惟敬 ）1151214
+學者看央行17日升息半碼機率高 房市管制維持審慎基調
+
+先進半導體需求旺 竹科2027年營業額挑戰2.95兆元
+
+外國人也瘋全民買股運動 直擊在台日韓港人看台股魅力
+
+費半漲逾4%、台指期夜盤彈升 投顧：有利台股反彈
+
+AI疑慮衝擊 金融三業10月持有股票市價大減5200億
+
+美股走揚助台股反彈 法人：前波低點不宜跌破待量能回流
 
 ---
 
@@ -386,29 +396,35 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：食品消費稅、日本參議院、日本政府
+標籤：聯發科、華通、台積電、台股、鴻海、南亞、世芯-KY
 
-> 原文出處：[日本參議院通過減稅法案　消費稅將首度調降](https://www.cna.com.tw/news/aopl/202612140102.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[台股反攻收斂　收漲逾200點站回37000點](https://www.cna.com.tw/news/afe/202612140118.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 何欣純公布首波小內閣名單 盧秀燕：給新團隊祝福
+### 澳洲邦代海灘槍擊案滿週年　代理總理誓言根除反猶太主義
 
-*2026-12-14 13:12｜郝雪卿*
+*2026-12-14 13:45｜陳昱婷*
 
-（中央社記者 郝雪卿 台中14日電）台中市長當選人何欣純今天公布第一波小內閣名單，即將卸任的台中市長盧秀燕對此表示非常好，她相信何欣純一定用盡各種心思要做最好的安排，所以她對新的團隊給予高度的祝福。
+（中央社雪梨14日綜合外電報導）澳洲代理總理今天表示，澳洲必須「根除」反猶太主義。去年光明節慶祝活動發生槍擊案，成為澳洲數十年來最嚴重的大規模槍擊事件。
 
-何欣純上午公布第一波小內閣名單，包括副市長為教育部政務次長張廖萬堅及前行政院公共工程委員會主秘林傑，還有秘書長周廷彰、運動局長蔡克斯、新聞局長林俊裕等人事，盧秀燕市府團隊則有地稅局長沈政安留任。
+法新社報導，現場降半旗致哀，救援人員齊聚知名景點邦代海灘（Bondi Beach），在黎明時分向這起攻擊事件罹難者致意。這是自2023年10月7日巴勒斯坦伊斯蘭主義組織哈瑪斯（Hamas）在以色列發動攻擊、造成多人喪生以來，全球猶太人遭遇的最嚴重攻擊事件之一。
 
-盧秀燕今天出席2026台中市產業韌性論壇時，接受媒體聯訪被問到對何欣純小內閣看法表示，非常好，她相信何欣純一定用盡各種心思要做最好的安排，所以她對於新的團隊給予高度的祝福。
+當時一對父子據稱在這場熱鬧的社區聚會開槍掃射，造成15人喪生、數十人受傷，死者包括一名10歲女童及多名年邁的猶太人大屠殺倖存者。
 
-被問到台積電創辦人張忠謀之前提到台灣缺電一事，盧秀燕指出，張忠謀說台灣缺電，這是事實，但是政府卻否認。站在地方政府或是站在人民的立場，希望國家正視缺電的議題，不要掩耳盜鈴，因為這對台灣的經濟發展是會受到影響。
+上個月，一名年長婦人因傷勢引發的併發症不治，成為這起事件第16名罹難者。
 
-對於美國總統川普今年第4度會面中國國家主席習近平，盧秀燕表示，川習四會不是只有美國跟中國的事情，也關係到台灣。希望提醒政府要高度注意川習四會所進行的討論、過程及結論，是不是影響到台灣的國家安全。
+一年過去了，這起槍擊案仍因當局未能保護澳洲猶太人免受傷害，而持續引發外界強烈不滿。
 
-盧秀燕認為，川習四會可能也會提到包括晶片、半導體的發展跟供應鏈的問題。因為美國現在因為輝達（NVIDIA）事件的影響，正在緊縮全世界對半導體，或者是有關於NVIDIA本身的供應鏈問題，這個跟台灣也會息息相關，所以她覺得這次的川習會有關於輝達的問題，會是一個牽動全世界的問題。
+澳洲猶太人執行委員會（Executive Council of Australian Jewry）成員萊維欽（Alex Ryvchin）表示：「人們至今仍有些難以置信。在我們內心深處，仍然很難真正相信這件事竟然發生了。」
 
-被問到是否已拜訪多位藍營諸侯談到有沒有意願參選總統時，盧秀燕未正面回應，只說，今天的論壇市府花了很多時間準備，對城市的發展非常的重要，台中市跟全世界最有名的新聞媒體的智庫進行合作，可以掌握蠻快速的訊息供大家參考。（編輯：張銘坤）1151214
+負責調查這起槍擊案、層級甚高的皇家調查委員會18日將公布最終報告，預料將再度引發外界對反猶太主義、社會包容，以及安全機關原本能採取哪些措施防止這起攻擊的辯論。
+
+總理艾班尼斯（Anthony Albanese）前往邁阿密出席20國集團（G20）年度領袖峰會期間，擔任代理總理的國防部長馬勒斯（Richard Marles）表示，政府將「積極有力」回應這份報告。
+
+他接受澳洲廣播公司（ABC）訪問時表示：「這很重要，因為正如我所說，我們必須在權力範圍內採取一切措施，根除完全令人無法接受的反猶太主義。」
+
+反對黨領袖泰勒（Angus Taylor）表示，他擔心這類攻擊事件可能重演。他受訪時表示：「我認為擔心這種事件會再次發生是非常合理的。我們必須確保這種事不再發生。」（編譯： 陳昱婷 ）1151214
 
 ---
 
@@ -426,9 +442,267 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：盧秀燕、張忠謀、輝達、習近平、張廖萬堅、何欣純、台中市
+標籤：邦代海灘、澳洲廣播公司、艾班尼斯、槍擊案、馬勒斯、哈瑪斯、20國集團
 
-> 原文出處：[何欣純公布首波小內閣名單 盧秀燕：給新團隊祝福](https://www.cna.com.tw/news/aloc/202612140101.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[澳洲邦代海灘槍擊案滿週年　代理總理誓言根除反猶太主義](https://www.cna.com.tw/news/aopl/202612140117.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 南韓戒嚴案首例定讞　前內政部長李祥敏涉內亂罪遭判9年
+
+*2026-12-14 13:44｜施施*
+
+（中央社首爾14日綜合外電報導）南韓大法院（最高法院）今天維持前行政安全部長官（內政部長）李祥敏的9年有期徒刑判決。李祥敏因參與前總統尹錫悅2024年12月實施的緊急戒嚴行動，被控涉及內亂。
+
+綜合法新社及韓聯社報導，尹錫悅（Yoon Suk Yeol）當時宣布戒嚴，短暫中止文人政府運作，使國家陷入混亂，但反對黨議員迅速進行表決，推翻僅持續約6小時的戒嚴令。
+
+今年5月，上訴法院認定原判刑度過輕，將李祥敏（Lee Sang-min）的刑期從7年提高至9年。大法院今天維持原判，表示上訴法院的判決「在事實認定方面，並無違反邏輯及經驗法則的錯誤」。
+
+大法院指出，「可認定被告在內亂中扮演重要角色」，並稱他協助執行戒嚴措施，目的是「顛覆憲政秩序」。
+
+李祥敏被控在尹錫悅宣布戒嚴後，奉命執行相關措施，包括阻止人員進入國會等重要機關，以及下令切斷媒體機構的電力與供水。檢方也指控李祥敏指示前消防廳廳長許石坤配合相關措施。
+
+此外，李祥敏還因去年2月在憲法法院審理尹錫悅彈劾案時作偽證，遭判有罪。當時他否認曾接獲尹錫悅指示，要求切斷相關機構的水電供應。
+
+李祥敏是尹錫悅戒嚴案中，首名內亂罪定讞的被告。其他相關上訴案件仍在審理中，包括尹錫悅本人的案件，他正設法推翻內亂罪判決及無期徒刑的刑罰。
+
+尹錫悅的多名親信也遭重判。曾考慮參選總統的前總理韓悳洙（Han Duck-soo）原遭判15年徒刑，但大法院已撤銷部分判決，將案件發回高等法院更審；前法務部長朴性載（Park Sung-jae）則被判處25年徒刑。（編譯： 施施 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：尹錫悅
+
+> 原文出處：[南韓戒嚴案首例定讞　前內政部長李祥敏涉內亂罪遭判9年](https://www.cna.com.tw/news/aopl/202612140116.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 新北U18史奎爾不畏勁敵先發好投　2歲開始打棒球目標大聯盟
+
+*2026-12-14 13:41｜謝靜雯*
+
+（中央社記者 謝靜雯 新北14日電）新北富邦U18棒球賽澳洲維多利亞今天與衛冕軍新北藍交手，先發投手史奎爾投4局失1分、展現壓制力；史奎爾2歲受爸爸影響開始接觸棒球，目標到美國大學隊打球、挑戰大聯盟。
+
+新北富邦國際城市U18棒球邀請賽澳洲維多利亞隊今天與地主新北藍隊交手，派出史奎爾（Darcy Squire）先發，新北藍隊前3棒打者都是今年亞洲青棒錦標賽台灣隊國手，史奎爾展現壓制力，開賽讓新北藍隊打者9上9下，直到4局才因投出觸身球保送、被敲安打掉分。
+
+史奎爾今天總計用49球投4局，僅被敲出2支安打，投出1次觸身球保送、失掉1分責失分。澳洲隊一度取得領先，但牛棚沒能守成，終場以1比2吞敗，史奎爾無關勝敗。
+
+史奎爾表示，知道新北藍隊在這個比賽已經完成8連霸，但沒有特別研究對方打者，站上投手丘想辦法投給打者打、讓打者打不好，抓下每個出局數。
+
+史奎爾首次出國就是來台灣，表示很喜歡台灣的氛圍，對球場設施印象很深刻，知道棒球是台灣的國球，也會看國際賽，但對台灣棒球沒有什麼特別的印象。
+
+史奎爾的爸爸也有打棒球，受到爸爸影響從2歲開始接觸棒球，9歲開始正式受棒球訓練，之後希望能到美國大學隊打球、目標挑戰美職大聯盟。（編輯：張銘坤）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：亞洲青棒錦標賽、新北藍隊、棒球
+
+> 原文出處：[新北U18史奎爾不畏勁敵先發好投　2歲開始打棒球目標大聯盟](https://www.cna.com.tw/news/aspt/202612140115.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 任滿前視察里長仍捧場　侯友宜：以為你們都不來了
+
+*2026-12-14 13:41｜王鴻國*
+
+（中央社記者 王鴻國 新北14日電）市長侯友宜任期即將屆滿，他今天視察貴子坑抽水站完工啟用，新莊泰山里長仍踴躍出席，讓他感動表示「我本來以為大家都不會來」，強調會做好基礎建設「離開才會比較安心」。
+
+侯友宜任期即將於24日屆滿，但他今天仍排滿「貴子坑抽水站」完工視察、興化市場BOT案開幕及新北市傳統市場競賽評核頒獎典禮等行程。因此，他對今天仍有許多里長及地方人士陪同視察表示感動。
+
+他視察抽水站工程時致詞表示，憑良心講一句話「我本來以為大家都不會來」，但這些基礎建設平常都看不到，只有碰到事情發生才發現有需要，而抽水站工程，因為貴子坑溪沿岸要做11個公園及景觀步道、自行車道，若底下的水沒有處理好，這些建設都無法推動。
+
+他表示，他8年來努力做事，因此，他今天很感動。尤其是塭仔圳是他心目中北部最重要的都市重劃案，若能做好，不僅對新莊好，也對整個新北市都好，他要做好基礎建設，「離開才會比較安心」，未來這些都要交給新市長李四川，因此，他要把基礎工作做好，也真的要謝謝大家。
+
+水利局長宋德仁指出，抽水站是防汛的最後一道防線，市府自108年至今已完成7座抽水站新（改）建，以及11座抽水站共49組抽水機組更新；今年已爭取到中央補助約新台幣25.48億元經費，接續辦理8座抽水站、38組機組更新。
+
+他表示，未來還有9座抽水站、34組機組更新計畫。同時透過抽水站提早溫機啟抽與預抽機制，他相信除了瞬間大雨宣洩不及少量積水外，新北市應該不再會有嚴重淹水災情。（編輯：林恕暉）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新北市水利局、塭仔圳、侯友宜、李四川、宋德仁
+
+> 原文出處：[任滿前視察里長仍捧場　侯友宜：以為你們都不來了](https://www.cna.com.tw/news/aloc/202612140114.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### G20峰會邁阿密登場 川普將在自家俱樂部迎各國領袖
+
+*2026-12-14 13:40｜劉文瑜*
+
+（中央社佛州多羅14日綜合外電報導）美國總統川普今天將在邁阿密自家高爾夫俱樂部接待20國集團（G20）領袖，中國國家主席習近平將出席，俄羅斯總統普丁則預計透過視訊連線與會，引發部份歐洲國家不安。
+
+法新社報導，川普樂於把握機會，在他位於佛羅里達州、極盡奢華的多羅（Doral）度假村，以體面東道主身分款待各國領袖，然而，外界對這場峰會能在各項議題取得突破的期待不高，包括持續升溫的貿易緊張關係與棘手的俄烏戰爭。
+
+川普先前宣布普丁（Vladimir Putin）不會親自出席，但將透過視訊會議軟體平台Zoom參與G20峰會，令部分歐洲國家感到不安。
+
+英國首相柏南（Andy Burnham）在前往佛州途中表示，若普丁真的透過視訊加入會議，他將當面譴責俄羅斯入侵烏克蘭，而非離席抗議。
+
+柏南在機上對記者說：「正確做法是留在會場內，明確譴責俄羅斯非法入侵烏克蘭，並呼籲立即停火。」
+
+法國總統馬克宏（Emmanuel Macron）昨天也告訴記者，他已向川普強調法國的優先事項，包括「對烏克蘭提供支持」。
+
+川普抵達邁阿密時，被問到柏南的說法，他表示相信各國領袖「一定會尊重普丁」。
+
+普丁自2019年來便未親自參與G20領袖會議，這次將由外交部長拉夫羅夫（Sergei Lavrov）代表出席，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）則未獲邀請。
+
+峰會期間，邁阿密將祭出嚴密維安，川普國家多羅高爾夫度假村（Trump National Doral）周邊棕櫚樹林立的大道旁已架起高聳的黑色圍籬。
+
+習近平、馬克宏和印度總理莫迪（Narendra Modi）等多國領袖昨天已陸續抵達邁阿密。
+
+川普表示，峰會開始前，他將「徹夜與各國領袖會面」，首先會晤沙烏地阿拉伯國防部長；與此同時，伊朗問題也為這場峰會蒙上陰影。
+
+鑑於伊朗支持的「青年運動」（Houthis）幾乎每天對沙烏地阿拉伯發動攻擊，沙國王儲王儲穆罕默德．沙爾曼（Mohammed bin Salman）已取消前往邁阿密的計畫。
+
+川普預計明天、G20峰會結束後與習近平共進晚餐，尋求穩定雙邊關係並為延長貿易休戰協議鋪路，但美國官員表示，雙方不太可能討論中國間諜疑雲籠罩人工智慧晶片巨擘輝達（Nvidia）等議題。這將是川習今年第4次會面。
+
+習近平昨天抵達邁阿密後，另與歐盟執委會主席范德賴恩（Ursula von der Leyen）、歐盟理事會主席柯斯塔（Antonio Costa）及德國總理梅爾茨（Friedrich Merz）會面。北京與布魯塞爾正試圖避免雙方貿易戰進一步升級。
+
+法新社記者目擊約有200名支持者在機場附近街道揮舞紅色布條，歡迎習近平到訪，也有些人到場抗議。
+
+此外，支持烏克蘭的抗議人士擺放2萬隻泰迪熊，象徵基輔指控俄羅斯在戰爭期間綁架的烏克蘭兒童。
+
+川普預計今天親自迎接出席G20峰會的各國領袖，他今年稍早在這座高爾夫度假村設置一座巨大的金色個人雕像。批評人士指控川普在自家產業舉辦峰會，涉及利益衝突。
+
+白宮表示，川普接著將主持有關「經濟成長與法規鬆綁」的會談、設午宴款待賓客、會晤土耳其總統，並與越南簽署一項貿易協議。越南本月稍早宣布在河內外交使館區興建86層、高約360公尺的「川普大樓」（Trump Tower）開發案，總投資額約9.2億美元。
+
+川普昨天表示，美國與印度也「很有機會」達成貿易協議。
+
+川普今晚預計在佛州棕櫚灘海湖俱樂部（Mar-a-Lago），與各國領袖共進晚餐。（編譯： 劉文瑜 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：普丁、澤倫斯基、邁阿密、輝達、莫迪、習近平、馬克宏、海湖俱樂部、范德賴恩、俄烏戰爭
+
+> 原文出處：[G20峰會邁阿密登場 川普將在自家俱樂部迎各國領袖](https://www.cna.com.tw/news/aopl/202612140113.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 張惠妹建中歡唱　跳「震胸舞」同慶出道30週年
+
+*2026-12-14 13:38｜更新：2026-12-14 13:56｜洪素津*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1350x900_wmkn_0_C20261214000029.jpg?w=1200&ssl=1&quality=75" alt="歌手張惠妹（圖）13日重返久違的校園舞台，到建國中學128週年校慶舞會演出，並祝福自己和建中生日快樂。（聲動娛樂提供）中央社記者洪素津傳真 115年12月14日"></div><p align="center"><em>歌手張惠妹（圖）13日重返久違的校園舞台，到建國中學128週年校慶舞會演出，並祝福自己和建中生日快樂。（聲動娛樂提供）中央社記者洪素津傳真 115年12月14日</em></p>
+
+（中央社記者 洪素津 台北14日電）歌手張惠妹出道30週年，她久違重返校園舞台，獲邀擔任建中校慶舞會的嘉賓，張惠妹祝福自己和建中生日快樂，除唱「三天三夜」外，還加碼大跳近日最熱門的震胸舞，讓台下的學生嗨到爆。
+
+張惠妹近日恰逢出道30週年，她13日重返久違的校園舞台，到建國中學128週年校慶舞會演出。據新聞稿，看到台下高舉「30週年快樂」的祝賀燈牌，張惠妹感動回應，「學校校慶快樂，然後我也生日快樂，這麼特別的日子跟同學們一起過，我很開心！」
+
+當晚張惠妹接連帶來「跳進來」、「Bad Boy」炒熱氣氛，更熱情與學生互動，隨後有學生點唱「不情之請」，張惠妹笑說，「可是今天是party耶，唱這歌好嗎？」仍拗不過全場熱情，驚喜獻唱副歌寵粉，台下學生也直呼，「像是做夢一樣！」
+
+有趣的是，當「他很壞嘟嘟嘟」迷因音樂響起，張惠妹邀請6名學生上台，大跳韓國人氣團體ATEEZ「BAD」中的招牌「震胸舞」，再次成功炒熱現場氣氛，最後歡唱神曲「三天三夜」，張惠妹和學生們在狂歡氣氛中，為這場特別的校園演出畫下精彩句點。（編輯：張銘坤）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：張惠妹、建國中學
+
+> 原文出處：[張惠妹建中歡唱　跳「震胸舞」同慶出道30週年](https://www.cna.com.tw/news/amov/202612140112.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 境外業者招募導航基準站　綠籲拒絕利誘免成國安破口
+
+*2026-12-14 13:37｜許維庭*
+
+（中央社記者 許維庭 台北14日電）境外業者以報酬招募台灣民眾，在住家設置全球導航衛星系統（GNSS）基準站，引發國安疑慮。民進黨團書記長范雲呼籲民眾拒絕利誘，避免成為國安破口；民進黨立法院黨團幹事長莊瑞雄則認為，對於涉及國安風險的定位基準站，政府應建立登記制度，並釐清業者背景。
+
+境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統基準站；台灣安全官員證實，該設備與中國軍工體系及北斗衛星系統有關，恐被用於提升中共飛彈、無人機的攻擊精準度。
+
+范雲上午在黨團輿情回應記者會表示，業者以每年500美元及免費提供Wi-Fi等條件，吸引民眾在住家屋頂或附近安裝衛星系統基準站，據媒體報導，全台已有47個基準站。
+
+范雲表示，業者被指與中共軍工體系密切往來，設備可能用於無人機導航，也可能成為駭客入侵、竊取機密的管道，造成資安風險，呼籲民眾拒絕利誘。她也提醒民眾，任何涉及導航或無線通訊設備，一定要查明是否為合法業者，因為它可能是中共資訊戰，或潛在武力攻擊的破口。
+
+范雲表示，相關部門已指出裝有相關設備，可能涉及違反電信法，若證實設備是用於中共無人機導航系統，以及背後涉及中國大陸營利事業等，可能也涉及兩岸人民關係條例，呼籲國安單位應盡速釐清並向民眾說明。
+
+莊瑞雄認為，對於涉及國安風險的定位基準站，應建立登記制度，同時也應釐清業者的背景，涉及國安的事情，多一點警惕與防範，都不會違背國人的期待。（編輯：蘇龍麒）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：范雲、立法院、民進黨團、莊瑞雄
+
+> 原文出處：[境外業者招募導航基準站　綠籲拒絕利誘免成國安破口](https://www.cna.com.tw/news/aipl/202612140111.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -436,7 +710,7 @@
 
 *2026-12-14 13:10｜更新：2026-12-14 13:21｜楊堯茹*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1350x900_wmky_0_C20261214000027.jpg&q=75" alt="前總統蔡英文（左）14日於「2026台美國家韌性峰會」發表專題演講，並與范德堡大學校長狄爾梅爾（Daniel Diermeier，右）進行爐邊對談。中央社記者楊堯茹攝 115年12月14日"></div><p align="center"><em>前總統蔡英文（左）14日於「2026台美國家韌性峰會」發表專題演講，並與范德堡大學校長狄爾梅爾（Daniel Diermeier，右）進行爐邊對談。中央社記者楊堯茹攝 115年12月14日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1350x900_wmky_0_C20261214000027.jpg?w=1200&ssl=1&quality=75" alt="前總統蔡英文（左）14日於「2026台美國家韌性峰會」發表專題演講，並與范德堡大學校長狄爾梅爾（Daniel Diermeier，右）進行爐邊對談。中央社記者楊堯茹攝 115年12月14日"></div><p align="center"><em>前總統蔡英文（左）14日於「2026台美國家韌性峰會」發表專題演講，並與范德堡大學校長狄爾梅爾（Daniel Diermeier，右）進行爐邊對談。中央社記者楊堯茹攝 115年12月14日</em></p>
 
 （中央社記者 楊堯茹 台北14日電）前總統蔡英文今天出席台美國家韌性峰會表示，民主韌性不在於沒有歧見，而是制度足以承受歧見；她並指出，連結美國、台灣、日本及菲律賓的海底電纜途經水淺且繁忙的海域，海巡與海軍可進一步合作，加強海纜監控與保護。
 
@@ -462,7 +736,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -475,252 +749,6 @@
 標籤：全球合作暨訓練架構、人工智慧、海底電纜、蔡英文、海軍、海巡、台灣大學
 
 > 原文出處：[台美國家韌性峰會　蔡英文籲海巡海軍合作強化海纜保護](https://www.cna.com.tw/news/aipl/202612140100.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### AI規劃登山頻出包　全球搜救人員籲先問真人
-
-*2026-12-14 13:07｜蔡佳敏*
-
-（中央社華盛頓13日綜合外電報導）英國「衛報」（The Guardian）報導，愈來愈多民眾使用人工智慧（AI）聊天機器人規劃戶外行程，卻因誤信錯誤建議或準備不足而受困野外，各地搜救人員因此接獲相關救援案件。
-
-7月，救難人員從美國加州卡森峰（Carson Peak）救下一名登山客。他沿山坡墜落約7.6公尺，造成半數肋骨骨折。一個月後，搜救隊協助3名大學生下撤加州沙斯塔山（Mount Shasta）。他們原本規劃8小時的登山行程，卻在食物和飲水不足的情況下，受困長達兩天。10月，一支直升機救援隊從加拿大皇冠山（Crown Mountain）救下一名登山客；他未攜帶適當裝備，受困在名為「寡婦製造者」（Widowmaker）的岩棚上。
-
-這幾起事故有個共同點：登山客都曾借助人工智慧（AI）聊天機器人規劃路線。
-
-美國農業部林務署沙斯塔山荒野登山與雪崩中心計畫經理麥爾斯（Nick Meyers）表示：「2026年，與AI有關的事故開始增加。」
-
-他的團隊已記錄3起涉及AI的登山客野外遇險事件。除了8月借助谷歌（Google）Gemini規劃路線而受困沙斯塔山的3名大學生外，這個夏天，他還遇過一名女子，試圖在設有「禁止露營」告示的地方紮營，並稱ChatGPT告訴她那裡是露營地；另有一名男子使用AI生成、具有誤導性的地圖規劃路線。
-
-● 裝備不足、路線出錯 各地搜救隊接獲相關案件
-
-世界各地搜救隊處理的野外事故，愈來愈多涉及AI。5月，一支直升機救援隊從日本一處山坡救下兩名登山客。兩人依照ChatGPT的建議，僅攜帶少量裝備就挑戰這條難度較高的登山路線。
-
-幾個月後的7月4日，一支救援隊從波蘭一座山峰救下兩名立陶宛登山客。他們先前採用了同一款聊天機器人建議的替代路線。
-
-9月，一名男子在加拿大卑詩省（British Columbia）外海划獨木舟時，遇上的海浪比ChatGPT告訴他的預期浪況更強，導致翻船，最後由附近民眾救起。
-
-美國大提頓國家公園（Grand Teton National Park）園長詹金斯（Chip Jenkins）告訴「連線」雜誌（Wired），過去一年，表示曾使用AI規劃行程的遊客比例，已「從零增至26%」。
-
-● AI建議看似權威 專家提醒勿過度依賴
-
-談到他協助下撤沙斯塔山的那幾名大學生，麥爾斯強調，AI並非導致他們受困的「唯一禍首」。
-
-他說：「他們的情況其實就像瑞士乳酪模型，從一開始，各個環節就有許多小漏洞，一連串小小的錯誤決定像滾雪球般累積，最後釀成這起事件。」
-
-他指出，這些學生最關鍵的錯誤是沒有及早折返，導致他們晚間7時30分才登頂，被迫在山腰過夜。不過，他補充說，他們「確實承認，不該如此依賴AI」。
-
-研究人員正開始探討AI在這類野外事故中扮演的角色。加州大學柏克萊分校（UC Berkeley）電腦科學家哈特曼（Björn Hartmann）與塔霍湖地區登山嚮導史密斯（Jason Smith），最近發表一篇論文，探討互動科技在野外事故中的作用。
-
-他們寫道：「AI聊天機器人推薦路線時，不會將不斷變化的環境狀況納入考量。」他們並指出，「聊天機器人等AI應用程式提出的建議，看似權威，卻未依當下實際狀況調整，可能因此產生數位專家光環效應」，誤以為這些建議值得信賴。
-
-麥爾斯也認同這個看法。他說：「AI呈現資訊的方式非常權威。」但他提醒：「要有所保留，不能照單全收。它只是整體判斷的一部分。」
-
-美國國家公園管理局（NPS）也發聲明鼓勵遊客在探險前及過程中，查閱官網與應用程式，或向工作人員詢問以降低風險。麥爾斯也呼應這些安全建議表示：「找真人問問。」他建議詢問公園巡護員，甚至是「登山口那些可能剛下山的人」。
-
-他說：「大自然對人們很重要，我們不希望大家因此錯過親近自然的機會。但我們鼓勵大家像學游泳先從淺水區開始一樣，從簡單的路線起步，審慎思考，一步一步來。」（編譯： 蔡佳敏 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、Gemini、衛報、谷歌、ChatGPT
-
-> 原文出處：[AI規劃登山頻出包　全球搜救人員籲先問真人](https://www.cna.com.tw/news/aopl/202612140099.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 讓生命自主不受離島限制　澎醫獲ACP綠色通道自主領航獎
-
-*2026-12-14 13:07｜更新：2026-12-14 13:16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1452x900_wmkn_0_C20261214000026.jpg&q=75" alt="衛生福利部澎湖醫院推動預立醫療照護諮商，榮獲ACP綠色通道「自主領航獎」，澎湖醫院院長蔡文祥（前右）日前接受衛福部部長石崇良（前左）表揚。（澎湖醫院提供）中央社 115年12月14日"></div><p align="center"><em>衛生福利部澎湖醫院推動預立醫療照護諮商，榮獲ACP綠色通道「自主領航獎」，澎湖醫院院長蔡文祥（前右）日前接受衛福部部長石崇良（前左）表揚。（澎湖醫院提供）中央社 115年12月14日</em></p>
-
-（中央社澎湖縣14日電）衛生福利部澎湖醫院推動預立醫療照護諮商，從一年5人完成簽署到今年單年達211人，8年累計802人，榮獲ACP綠色通道「自主領航獎」，肯定醫院長期推動病人自主、突破離島限制的努力。
-
-澎湖醫院表示，自108年「病人自主權利法」實施後，積極推動預立醫療照護諮商（Advance Care Planning，簡稱ACP），當年只有5人完成預立醫療決定簽署，直到今年有211人完成簽署，8年累計802人完成簽署。
-
-澎湖醫院表示，推動預立醫療照護諮商，初期受到民眾對病人自主權利法認識有限、傳統生死觀念及離島交通等因素影響，一年僅有5人完成預立醫療決定簽署。
-
-澎湖醫院指出，安寧療護團隊持續透過院內服務、社區宣導、偏鄉衛教及長照機構合作，並建立單一服務窗口，提供諮詢、服務資訊及聯繫安排，讓民眾不因居住地區、行動能力或家庭因素，失去自主選擇的機會，逐步提升民眾對ACP的認識與接受度。
-
-澎湖醫院院長蔡文祥表示，醫療的價值不僅在於延續生命，更在於尊重每個人對生命的期待與選擇。ACP不是放棄治療，而是透過充分溝通，讓未來的醫療照護更貼近病人的意願。
-
-蔡文祥說，未來醫院將持續配合衛福部政策，結合健康台灣深耕計畫，深化預立醫療照護諮商、安寧緩和醫療、居家醫療及長期照護服務，積極落實醫院社會責任，讓生命教育深入社區與家庭，讓每位鄉親都能安心生活、自主選擇、尊嚴善終。
-
-澎湖醫院推動預立醫療照護諮商，積極響應為愛前行社會福利基金會推動的ACP綠色通道計畫，今年在基金會8週年年會中，榮獲ACP綠色通道自主領航獎，肯定醫院長期推動病人自主、突破離島限制的努力。（編輯：吳素柔）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：病人自主權利法、衛生福利部澎湖醫院
-
-> 原文出處：[讓生命自主不受離島限制　澎醫獲ACP綠色通道自主領航獎](https://www.cna.com.tw/news/aloc/202612140098.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 張忠謀談台灣供電疑慮　吳誠文：科學園區無廠商反映缺電
-
-*2026-12-14 13:06｜趙敏雅*
-
-（中央社記者 趙敏雅 台北14日電）台積電創辦人張忠謀接受「哈佛商業評論」專訪談及，台積電營運核心仍以台灣為主，但台灣有電力不足等問題。國科會主委吳誠文今天表示，未接獲3大科學園區廠商反映缺電，政府與產業密切聯繫，將未來10年、甚至更長期的用電需求納入規劃，依目前掌握的產業建廠需求，電力規劃沒有問題。
-
-立法院教育及文化委員會今天邀請國科會主委吳誠文就「龍科三期開發及台灣高科技產業供電問題影響企業投資布局情形」進行專題報告，並備質詢。
-
-國民黨立委葛如鈞詢問，3大科學園區是否有廠商反映電力不足的問題，吳誠文回應，「沒有」。葛如鈞提及，外傳台積電曾詢問在南部科學園區設置小型模組化反應爐（SMR）的想法，吳誠文說，未收到相關詢問；國科會鼓勵學界進行SMR、核融合及新型態核能電廠等研究，但相關技術尚未成熟，待技術成熟、有必要進行評估時，國科會將與經濟部合作。
-
-民進黨立委陳培瑜也關注供電問題，吳誠文表示，經濟部與台電非常賣力，政府與產業密切聯繫，將未來10年、甚至更長期的用電需求納入規劃，依目前掌握的產業建廠需求，電力規劃沒有問題。
-
-陳培瑜詢問，台積電赴海外設廠，引發部分聲浪質疑，但「美積電是荒謬的說法，對不對？」吳誠文重申，是荒謬的說法，台積電研發中心設在台灣，所有先進製程開發的母廠一定在台灣，待製程技術發展至可量產、良率達到可獲利的程度，才可能複製到海外，「所有的根都是留在台灣」。
-
-吳誠文表示，多年來政府協助開發科學園區、解決產業面臨的問題，串聯學研界、技術研發及人才培育，對外貿易也協助產業形成國家隊，建立供應鏈與生態系，這是台灣在全球獨一無二的產業發展模式。（編輯：潘羿菁）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：龍科三期、張忠謀、吳誠文、台積電、國科會
-
-> 原文出處：[張忠謀談台灣供電疑慮　吳誠文：科學園區無廠商反映缺電](https://www.cna.com.tw/news/afe/202612140097.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### G20峰會邁阿密登場　美中貿易休戰等5大議題會前一次看
-
-*2026-12-14 13:03｜更新：2026-12-14 13:18｜張茗喧*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x639_wmkn_590612536476_0.jpg&q=75" alt="20國集團（G20）峰會14日起一連2天在美國總統川普的佛州度假村登場（路透社）"></div><p align="center"><em>20國集團（G20）峰會14日起一連2天在美國總統川普的佛州度假村登場（路透社）</em></p>
-
-（中央社邁阿密13日綜合外電報導）20國集團（G20）峰會明天起一連2天在美國總統川普的佛州度假村登場，美中貿易休戰、輝達醜聞、雙邊貿易協議、俄烏和談與AI網攻威脅等5大議題備受關注。
-
-路透社報導，各國領袖將齊聚川普位於佛羅里達州的多羅高爾夫度假村（Doral golf resort），峰會在動盪的地緣政治局勢中舉行，包括烏克蘭和伊朗戰火未歇，川普所屬的共和黨在11月的選舉中挫敗，全球最大先進晶片製造商輝達（Nvidia）的醜聞也持續擴大。
-
-川普與中國國家主席習近平將在G20中展開今年第4度會面。然而，隨著美國國會對美中政策的監督日趨嚴格，加上地緣政治緊張局勢升溫，恐令兩國領袖的友好關係生變。
-
-兩人議程的首要任務，是延長將於明年1月10日到期的貿易休戰協議。
-
-川普已表示將尋求延長協議，但延長期程與具體條件仍不明朗。貿易專家指出，任何延長都將是短期的，可能與上一次一樣僅延長2個月，藉此持續向北京施壓，要求中國交付稀土、關鍵礦產與磁鐵；美國官員表示，中方交付的數量至今仍未達到協議水準。
-
-輝達執行長黃仁勳的醜聞為美中關係增添複雜變數，促使美國對遠端使用輝達高階人工智慧（AI）晶片祭出新的許可限制，引發北京揚言採取反制措施。
-
-黃仁勳已坦承與總部位於新加坡的Megaspeed公司前高層黃樂（Alice Huang）發生婚外情，部分美國官員懷疑她與中國情報單位有關；北京否認相關指控，路透社也無法聯繫上黃樂置評。
-
-這起婚外情登上新聞頭條後不久，白宮隨即下令嚴查AI晶片出貨，限制向馬來西亞、新加坡、印尼、泰國等東南亞國家以及巴西銷售先進晶片。美方指出，中國企業一直利用這些國家取得算力來訓練AI模型。美國同時對海外資料中心祭出新規定，凡是向總部設於中國的企業提供「大量算力」者，皆納入管制。
-
-川普上月宣布對美國14個主要貿易夥伴的商品加徵新一輪關稅，引發各國爭相洽談新的雙邊貿易協議。
-
-多個國家在G20峰會前積極尋求與美國達成協議，為輸美商品的關稅設定上限。貿易專家表示，印度和越南可能在峰會期間與川普舉行領袖簽約儀式。泰國總理阿努廷（Anutin Charnvirakul）和川普上月在馬尼拉舉行的東南亞國家協會（ASEAN）峰會上，已宣布雙方談判達成「實質結論」，但最終細節留待日後敲定。
-
-這些協議可能將美國對印度商品的關稅上限訂在17%、對越南設在20%，藉此避免因產能過剩而面臨更高稅率。
-
-獲邀出席峰會的俄羅斯總統普丁（Vladimir Putin）將以視訊方式參加；烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）則未獲邀請，也不會與會。
-
-美方近幾週試圖為俄烏談判創造動能，美國特使庫許納（Jared Kushner）和魏科夫（Steve Witkoff）已與俄羅斯、烏克蘭及歐洲各方多次會談，力求敲定實質上等同「以土地換和平」的方案，其中也包括對烏克蘭的安全保證。
-
-川普11日宣布，俄羅斯已同意在新年期間停火，雙方也談妥換囚，但外界預期峰會上不會達成全面終戰協議。
-
-AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具可能傷害人類，這些議題很可能成為本屆峰會的討論焦點。
-
-在澳洲多家知名企業、一個政府機構和一個州的司法部門接連遭駭後，澳洲總理艾班尼斯（Anthony Albanese）上週呼籲全球共同因應AI輔助的資料外洩事件。
-
-英國首相柏南（Andy Burnham）希望英國在因應最先進AI模型帶來的風險上扮演主導角色，並將此列為英國明年擔任G20輪值主席國的重點工作；不過，要說服美國與中國這2個全球AI超級大國買單，恐怕並不容易。（編譯： 張茗喧 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：張茗喧、普丁、川習會、人工智慧、澤倫斯基、艾班尼斯、輝達、黃仁勳、習近平、川普
-
-> 原文出處：[G20峰會邁阿密登場　美中貿易休戰等5大議題會前一次看](https://www.cna.com.tw/news/aopl/202612140096.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 日籍男子涉百貨公司試衣間偷拍被逮　台中地院裁定羈押
-
-*2026-12-14 13:03｜更新：2026-12-14 13:11｜趙麗妍*
-
-日籍男子涉百貨公司試衣間偷拍被逮 台中地院裁定羈押
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260319%2F1200x904_wmky_173311204918_202501100091000000.jpg&q=75" alt="圖為台灣台中地方法院。（中央社檔案照片）"></div><p align="center"><em>圖為台灣台中地方法院。（中央社檔案照片）</em></p>
-
-（中央社記者台中14日電）台中市西屯區某百貨公司試衣間有日籍男子涉偷拍被察覺報警，警方到場發現男子已遭民眾壓制，全案移送台中地檢署，檢方昨晚已向地院聲請羈押，台中地院今天裁定羈押。
-
-台中市第六警分局13日下午5時許，接獲民眾報案指稱，有女子在轄區商場試衣間疑遭男子偷拍，經民眾發現上前制止後報警處理，員警到場將涉案男子逮捕到案，發現男子是日籍人士，全案依法移送台中地檢署偵辦。
-
-台中地檢署檢察官漏夜訊問後，認為男子涉犯刑法無故竊錄他人非公開的活動，以及無故攝錄性影像未遂等罪嫌，犯罪嫌疑重大，且事實足認為有逃亡、反覆實行同一犯罪之虞，向台中地院申請羈押。台中地院14日裁定羈押。（編輯：林恕暉）1151214
-
-日籍男來台3度偷拍女子裙底 二審判刑1年定讞
-
-日本岩手縣男職員來台旅遊偷拍裙底遭捕 縣府開記者會鞠躬致歉[影]
-
-日籍男子北捷中山站偷拍女子裙底 判刑4月
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台中市西屯區、羈押、台中地檢署、台中地院、台中地方法院、偷拍、台中市第六警分局
-
-> 原文出處：[日籍男子涉百貨公司試衣間偷拍被逮　台中地院裁定羈押](https://www.cna.com.tw/news/asoc/202612140095.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -788,7 +816,7 @@ AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -798,7 +826,7 @@ AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：青年百億海外圓夢基金計畫、潘孟安、陳駿季、吳志中、賴清德、聖文森
+標籤：農業青年大使交流計畫、青年百億海外圓夢基金計畫、潘孟安、陳駿季、吳志中、賴清德、聖文森
 
 > 原文出處：[賴總統接見青年大使　盼世界看見台灣年輕人實力](https://www.cna.com.tw/news/aipl/202612140090.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -806,7 +834,9 @@ AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具�
 ---
 ### 談延續洋流　沈伯洋：先陪伴、未來活動不侷限政治
 
-*2026-12-14 12:06｜許維庭*
+*2026-12-14 12:06｜更新：2026-12-14 13:39｜許維庭*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x933_wmky_189829717316_202612100028000000.jpg?w=1200&ssl=1&quality=75" alt="圖為民進黨立委沈伯洋。（中央社檔案照片）"></div><p align="center"><em>圖為民進黨立委沈伯洋。（中央社檔案照片）</em></p>
 
 （中央社記者 許維庭 台北14日電）九合一選舉落幕，各界關注民進黨立委沈伯洋的支持力量「洋流」如何延續。沈伯洋今天表示，「小水滴」都是獨立的個體，選後大家會有情緒波動，現階段會先接住大家的情緒、陪伴大家，至於未來要做的事情不一定需要跟政治有關。
 
@@ -826,7 +856,7 @@ AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -868,7 +898,7 @@ AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -906,7 +936,7 @@ AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -964,31 +994,169 @@ AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具�
 
 
 ---
-### 國安人士：中國介選規模創新高　AI精準操弄議題影響投票意向
+### Meta旗下IG、臉書及Muse等在美故障　大批台灣用戶也通報災情
 
-*2026-12-14 11:01｜更新：2026-12-14 11:50｜謝怡璇*
+*2026-12-14 13:33｜更新：2026-12-14 13:54｜蔡佳敏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261120%2F1024x788_wmkn_469328977310_0.jpg&q=75" alt="示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>示意圖。（圖取自Pixabay圖庫）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1162x809_wmkn_330156764181_0.jpg?w=1200&ssl=1&quality=75" alt="IG顯示發生錯誤，無法正常載入。（圖取自IG頁面instagram.com）"></div><p align="center"><em>IG顯示發生錯誤，無法正常載入。（圖取自IG頁面instagram.com）</em></p>
 
-（中央社記者溫貴香、 謝怡璇 台北14日電）國安人士指出，今年中國對台認知作戰與介選規模創高，除了解放軍官媒首度介入台灣議題，中國更結合AI技術建立大量假帳號、分析受眾習慣，透過客製化投放民生與價值觀爭議內容，精準分化台灣社會，企圖從根本鬆動選民投票意向。
+（中央社華盛頓13日綜合外電報導）網路故障監測網站Downdetector.com顯示，Meta Platforms旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp今天在美國發生故障，大批用戶受到影響。
 
-國安人士近期在一場內部簡報會議指出，中國對台認知作戰與介選規模在今年創新高。中國媒體針對六都市長候選人的報導量一年間暴增7倍，單在10月就有超過900篇報導。此外，過去僅在領導人逝世或中國國慶閱兵時製作長專題的央視，這次在選前之夜也罕見推出7至8分鐘專題，攻擊特定台北市長候選人為美國代理人。
+路透社引述Downdetector資料顯示，截至美東時間13日晚間11時36分（台灣時間14日中午12時36分），已有超過3萬2900名用戶通報IG出現問題。Downdetector彙整多個來源的狀態通報，包括用戶回報的錯誤，以追蹤服務中斷情形。
 
-除了官方媒體直接點名，國安人士也注意到，過去僅針對美日或國際軍事戰略發聲的中國解放軍官媒「鈞正平工作室」，首度介入台灣選舉議題，發文定調特定藝人為「兩面人」。雖然文中未指名道姓，但隨即引發中國官媒與自媒體對該藝人的全面圍剿。
+Meta未立即回應非辦公時間提出的置評請求。
 
-在假帳號運作方面，國安人士說明，這次主戰場Threads上出現超過200個境外協同帳號，今年累計發布逾2000支中國製AI生成影片，並同步跨平台轉發至Facebook與TikTok。
+台灣也有不少用戶發現，IG、臉書及Threads等平台無法發文及正常載入等問題。（編譯： 蔡佳敏 ）1151214
 
-國安人士表示，進一步觀察這些帳號的背景可發現，為規避平台查緝，大量帳號刻意租用波蘭、菲律賓等境外門號註冊，但部分帳號作息仍符合中國十一連假與週末補班節奏，暴露境外操控痕跡。
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1806x896_wmkn_091316315466_0.jpg?w=1200&ssl=1&quality=75" alt="（圖取自Threads網頁threads.com）"></div><p align="center"><em>（圖取自Threads網頁threads.com）</em></p>
 
-除了掩飾帳號來源，AI技術也被大規模應用於內容產製與精準投放。國安人士指出，中方借鏡中科天璣（GoLaxy）系統概念，利用AI分析台灣網友的社群使用習慣，針對不同受眾客製化敘事與用詞，投放相應的圖文與影片。
+---
 
-國安人士說，在議題設定上，鎖定「攻擊候選人」、「質疑選舉公正性」及「特定議題擴大社會對立」等3大面向，企圖挑起群體衝突、鬆動選民投票意向。
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-具體操作議題上，國安人士指出，移工議題成為這次認知作戰重點之一。有境外帳號使用相同IP，分別在立場對立的PTT政黑板發文力挺包容移工、又在八卦板發文鄙視移工，點燃台灣族群與勞資對立。這類操作更透過扭曲事實來煽動仇恨，散播「穿短裙會遭外勞性侵滅口」、「去北車抓外勞領賞金」等謠言，破壞台灣與東南亞等國的關係。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-國安人士分析，中國的訊息操弄，最無效的是生硬的政治宣傳，最有效的則是切入台灣內部的價值觀差異與民生議題。討論本地議題不僅較不易讓民眾對帳號來源起疑，價值觀衝突也更容易觸發情緒、在爭議中製造對立；只要成功將台灣社會分化為不同群體，並投放挑起矛盾的敘事，就能達到操弄效果。
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
-不過，國安人士指出，這類認知作戰在實際擴散時也面臨消長。有報告顯示，由於台灣民眾具備初步事實查核能力，加上國安單位提前預警，此次境外假訊息在公開社群的互動數大幅下降；但LINE等封閉式親友群組，則受限於人際信任與社交壓力，民眾在私密群組中較不會主動查核，使錯假訊息成為影響搖擺選民投票決定的關鍵破口。（編輯：蘇龍麒）1151214
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Muse、臉書、WhatsApp、Instagram
+
+> 原文出處：[Meta旗下IG、臉書及Muse等在美故障　大批台灣用戶也通報災情](https://www.cna.com.tw/news/aopl/202612140108.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 川普稱美國可能對伊朗發動攻勢　徹底解決這一切
+
+*2026-12-14 13:36｜張曉雯*
+
+（中央社華盛頓13日綜合外電報導）美國總統川普今天表示，美國可能會對伊朗採取「攻勢」，同時暗示他將否決一項限制美軍對德黑蘭採取軍事行動的國防法案。
+
+美國財經媒體CNBC報導，川普在20國集團（G20）峰會召開前夕，與沙烏地阿拉伯國防部長哈立德親王（Prince Khalid bin Salman）一同在佛羅里達州多羅（Doral）發表談話。川普表示，他將「不得不否決」一項包含限制軍事行動的國防法案。他說：「因為我們可能發動攻勢，徹底解決這一切。」
+
+川普並未宣布決定恢復打擊，但他表示，在這場曠日持久的衝突中，任何企圖限制軍事能力的做法都是「不愛國的」。他說：「民主黨人為什麼會希望我們輸掉一場幾乎不可能輸的戰爭呢？」
+
+美伊戰爭現在已進入第10個月，川普這番言論讓這場戰爭的下一階段發展，成為美國年度國防法案攻防的焦點。伊利諾州民主黨聯邦參議員達克沃斯（Tammy Duckworth）今天稍早接受哥倫比亞廣播公司（CBS）「面對全國」（Face the Nation）節目訪問時表示，她希望在國防法案中納入對進攻行動的限制，若未納入便會投下反對票。
+
+川普昨天簽署一項避免政府關門的臨時開支法案，這項法案未納入民主黨主張的修正條款，也就是停止提供對伊朗發動進攻式軍事行動的經費。
+
+聯邦眾議員10日以213票贊成、208票反對，通過一項戰爭權力決議案，指示川普除非獲得國會授權，否則必須撤回參與對伊朗敵對行動的美軍。有4名共和黨人加入支持這項決議案。川普政府反對這項決議案，表示這將對「美軍及任務，以及盟友和夥伴的部隊及任務，構成立即且實質的風險」。
+
+美國新聞網站Axios報導，一名沙烏地資深官員指出，川普與沙烏地國防部長見面之際，正值利雅德當局尋求避免局勢進一步升高。與伊朗結盟的青年運動（Houthi）正鎖定沙烏地的能源與民用基礎設施發動攻擊。
+
+川普本週也將在他的海湖俱樂部（Mar-a-Lago）接待以色列新任總理艾森科特（Gadi Eisenkot），雙方會談預期將涵蓋持續進行的中東戰爭。
+
+在美國國會議員試圖限制未經國會批准的進一步進攻行動之際，美軍仍持續對伊朗港口實施海上封鎖。
+
+由於全球能源運輸關鍵航道荷莫茲海峽（Strait of Hormuz）的船舶通行量大幅萎縮，能源價格居高不下，和平協議的外交談判也似乎陷入僵局。
+
+英國海事貿易行動辦公室（United Kingdom Maritime Trade Operations）通報，一艘油輪在行經荷莫茲海峽時在阿曼外海遇襲，船上起火。根據英國海事貿易行動辦公室的貼文，這使得荷莫茲海峽與阿曼灣本月已知的船隻遇襲事件增至至少10起。
+
+伊朗伊斯蘭革命衛隊（Islamic Revolutionary Guard Corps）海軍今天聲稱，有5艘油輪觸雷起火，高於先前公布的3艘。美軍中央司令部（U.S. Central Command）隨後反駁這項說法，表示沒有船隻在國際公認的航道上觸雷，「美軍今年稍早已清除海峽所有主要航道的水雷，至今仍維持暢通」。
+
+另外，聯合海事資訊中心（Joint Maritime Information Center）表示，據報的觸雷事件尚未獲得證實，並確認11日在阿曼附近遭不明拋射物擊中的油輪為「李昂船長號」（Captain Leon），船員均平安無恙。（編譯： 張曉雯 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美伊戰爭、青年運動、荷莫茲海峽、哥倫比亞廣播公司、伊朗、國會、海湖俱樂部、伊斯蘭革命衛隊、川普、20國集團
+
+> 原文出處：[川普稱美國可能對伊朗發動攻勢　徹底解決這一切](https://www.cna.com.tw/news/aopl/202612140110.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 日本參議院通過減稅法案　消費稅將首度調降
+
+*2026-12-14 13:13｜更新：2026-12-14 13:22｜楊惟敬*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260915/1576x921_wmkn_007027498455_0.jpg?w=1200&ssl=1&quality=75" alt="日本超市內陳列的食品價格標示。（共同社）"></div><p align="center"><em>日本超市內陳列的食品價格標示。（共同社）</em></p>
+
+（中央社東京14日綜合外電報導）日本參議院全體會議今天通過下調食品消費稅以及設立與收入掛鉤的現金補貼制度法案。這將是日本1989年導入消費稅以來，首度調降稅率。
+
+「讀賣新聞」報導，這項法案的重點是在2027年4月起，把食品消費稅率調降到1%，限期兩年。而以中低收入戶為對象的現金補貼制度「勞工負擔減輕補助金」，則會在2027年度與2028年度先行實施，接著在2029年度起擴大規模並正式實施。
+
+共同社中文網報導，這項法案在本月11日的參院特別委員會上被否決，但日本政府和執政黨力爭在全體會議上「逆轉通過」這項法案。這是1979年以來，首度見到日本政府提交的法案在參院委員會被否決之後，在全體會議上獲得批准。（編譯： 楊惟敬 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：食品消費稅、日本參議院、日本政府
+
+> 原文出處：[日本參議院通過減稅法案　消費稅將首度調降](https://www.cna.com.tw/news/aopl/202612140102.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### AI規劃登山頻出包　全球搜救人員籲先問真人
+
+*2026-12-14 13:07｜蔡佳敏*
+
+（中央社華盛頓13日綜合外電報導）英國「衛報」（The Guardian）報導，愈來愈多民眾使用人工智慧（AI）聊天機器人規劃戶外行程，卻因誤信錯誤建議或準備不足而受困野外，各地搜救人員因此接獲相關救援案件。
+
+7月，救難人員從美國加州卡森峰（Carson Peak）救下一名登山客。他沿山坡墜落約7.6公尺，造成半數肋骨骨折。一個月後，搜救隊協助3名大學生下撤加州沙斯塔山（Mount Shasta）。他們原本規劃8小時的登山行程，卻在食物和飲水不足的情況下，受困長達兩天。10月，一支直升機救援隊從加拿大皇冠山（Crown Mountain）救下一名登山客；他未攜帶適當裝備，受困在名為「寡婦製造者」（Widowmaker）的岩棚上。
+
+這幾起事故有個共同點：登山客都曾借助人工智慧（AI）聊天機器人規劃路線。
+
+美國農業部林務署沙斯塔山荒野登山與雪崩中心計畫經理麥爾斯（Nick Meyers）表示：「2026年，與AI有關的事故開始增加。」
+
+他的團隊已記錄3起涉及AI的登山客野外遇險事件。除了8月借助谷歌（Google）Gemini規劃路線而受困沙斯塔山的3名大學生外，這個夏天，他還遇過一名女子，試圖在設有「禁止露營」告示的地方紮營，並稱ChatGPT告訴她那裡是露營地；另有一名男子使用AI生成、具有誤導性的地圖規劃路線。
+
+● 裝備不足、路線出錯 各地搜救隊接獲相關案件
+
+世界各地搜救隊處理的野外事故，愈來愈多涉及AI。5月，一支直升機救援隊從日本一處山坡救下兩名登山客。兩人依照ChatGPT的建議，僅攜帶少量裝備就挑戰這條難度較高的登山路線。
+
+幾個月後的7月4日，一支救援隊從波蘭一座山峰救下兩名立陶宛登山客。他們先前採用了同一款聊天機器人建議的替代路線。
+
+9月，一名男子在加拿大卑詩省（British Columbia）外海划獨木舟時，遇上的海浪比ChatGPT告訴他的預期浪況更強，導致翻船，最後由附近民眾救起。
+
+美國大提頓國家公園（Grand Teton National Park）園長詹金斯（Chip Jenkins）告訴「連線」雜誌（Wired），過去一年，表示曾使用AI規劃行程的遊客比例，已「從零增至26%」。
+
+● AI建議看似權威 專家提醒勿過度依賴
+
+談到他協助下撤沙斯塔山的那幾名大學生，麥爾斯強調，AI並非導致他們受困的「唯一禍首」。
+
+他說：「他們的情況其實就像瑞士乳酪模型，從一開始，各個環節就有許多小漏洞，一連串小小的錯誤決定像滾雪球般累積，最後釀成這起事件。」
+
+他指出，這些學生最關鍵的錯誤是沒有及早折返，導致他們晚間7時30分才登頂，被迫在山腰過夜。不過，他補充說，他們「確實承認，不該如此依賴AI」。
+
+研究人員正開始探討AI在這類野外事故中扮演的角色。加州大學柏克萊分校（UC Berkeley）電腦科學家哈特曼（Björn Hartmann）與塔霍湖地區登山嚮導史密斯（Jason Smith），最近發表一篇論文，探討互動科技在野外事故中的作用。
+
+他們寫道：「AI聊天機器人推薦路線時，不會將不斷變化的環境狀況納入考量。」他們並指出，「聊天機器人等AI應用程式提出的建議，看似權威，卻未依當下實際狀況調整，可能因此產生數位專家光環效應」，誤以為這些建議值得信賴。
+
+麥爾斯也認同這個看法。他說：「AI呈現資訊的方式非常權威。」但他提醒：「要有所保留，不能照單全收。它只是整體判斷的一部分。」
+
+美國國家公園管理局（NPS）也發聲明鼓勵遊客在探險前及過程中，查閱官網與應用程式，或向工作人員詢問以降低風險。麥爾斯也呼應這些安全建議表示：「找真人問問。」他建議詢問公園巡護員，甚至是「登山口那些可能剛下山的人」。
+
+他說：「大自然對人們很重要，我們不希望大家因此錯過親近自然的機會。但我們鼓勵大家像學游泳先從淺水區開始一樣，從簡單的路線起步，審慎思考，一步一步來。」（編譯： 蔡佳敏 ）1151214
 
 ---
 
@@ -1006,9 +1174,71 @@ AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：台灣選舉、介選、解放軍、投票、央視、中國、Threads、PTT、AI
+標籤：人工智慧、Gemini、衛報、谷歌、ChatGPT
 
-> 原文出處：[國安人士：中國介選規模創新高　AI精準操弄議題影響投票意向](https://www.cna.com.tw/news/aipl/202612140041.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[AI規劃登山頻出包　全球搜救人員籲先問真人](https://www.cna.com.tw/news/aopl/202612140099.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### G20峰會邁阿密登場　美中貿易休戰等5大議題會前一次看
+
+*2026-12-14 13:03｜更新：2026-12-14 13:29｜張茗喧*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/960x639_wmkn_590612536476_0.jpg?w=1200&ssl=1&quality=75" alt="20國集團（G20）峰會14日起一連2天在美國總統川普的佛州度假村登場。（路透社）"></div><p align="center"><em>20國集團（G20）峰會14日起一連2天在美國總統川普的佛州度假村登場。（路透社）</em></p>
+
+（中央社邁阿密13日綜合外電報導）20國集團（G20）峰會明天起一連2天在美國總統川普的佛州度假村登場，美中貿易休戰、輝達醜聞、雙邊貿易協議、俄烏和談與AI網攻威脅等5大議題備受關注。
+
+路透社報導，各國領袖將齊聚川普位於佛羅里達州的多羅高爾夫度假村（Doral golf resort），峰會在動盪的地緣政治局勢中舉行，包括烏克蘭和伊朗戰火未歇，川普所屬的共和黨在11月的選舉中挫敗，全球最大先進晶片製造商輝達（Nvidia）的醜聞也持續擴大。
+
+川普與中國國家主席習近平將在G20中展開今年第4度會面。然而，隨著美國國會對美中政策的監督日趨嚴格，加上地緣政治緊張局勢升溫，恐令兩國領袖的友好關係生變。
+
+兩人議程的首要任務，是延長將於明年1月10日到期的貿易休戰協議。
+
+川普已表示將尋求延長協議，但延長期程與具體條件仍不明朗。貿易專家指出，任何延長都將是短期的，可能與上一次一樣僅延長2個月，藉此持續向北京施壓，要求中國交付稀土、關鍵礦產與磁鐵；美國官員表示，中方交付的數量至今仍未達到協議水準。
+
+輝達執行長黃仁勳的醜聞為美中關係增添複雜變數，促使美國對遠端使用輝達高階人工智慧（AI）晶片祭出新的許可限制，引發北京揚言採取反制措施。
+
+黃仁勳已坦承與總部位於新加坡的Megaspeed公司前高層黃樂（Alice Huang）發生婚外情，部分美國官員懷疑她與中國情報單位有關；北京否認相關指控，路透社也無法聯繫上黃樂置評。
+
+這起婚外情登上新聞頭條後不久，白宮隨即下令嚴查AI晶片出貨，限制向馬來西亞、新加坡、印尼、泰國等東南亞國家以及巴西銷售先進晶片。美方指出，中國企業一直利用這些國家取得算力來訓練AI模型。美國同時對海外資料中心祭出新規定，凡是向總部設於中國的企業提供「大量算力」者，皆納入管制。
+
+川普上月宣布對美國14個主要貿易夥伴的商品加徵新一輪關稅，引發各國爭相洽談新的雙邊貿易協議。
+
+多個國家在G20峰會前積極尋求與美國達成協議，為輸美商品的關稅設定上限。貿易專家表示，印度和越南可能在峰會期間與川普舉行領袖簽約儀式。泰國總理阿努廷（Anutin Charnvirakul）和川普上月在馬尼拉舉行的東南亞國家協會（ASEAN）峰會上，已宣布雙方談判達成「實質結論」，但最終細節留待日後敲定。
+
+這些協議可能將美國對印度商品的關稅上限訂在17%、對越南設在20%，藉此避免因產能過剩而面臨更高稅率。
+
+獲邀出席峰會的俄羅斯總統普丁（Vladimir Putin）將以視訊方式參加；烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）則未獲邀請，也不會與會。
+
+美方近幾週試圖為俄烏談判創造動能，美國特使庫許納（Jared Kushner）和魏科夫（Steve Witkoff）已與俄羅斯、烏克蘭及歐洲各方多次會談，力求敲定實質上等同「以土地換和平」的方案，其中也包括對烏克蘭的安全保證。
+
+川普11日宣布，俄羅斯已同意在新年期間停火，雙方也談妥換囚，但外界預期峰會上不會達成全面終戰協議。
+
+AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具可能傷害人類，這些議題很可能成為本屆峰會的討論焦點。
+
+在澳洲多家知名企業、一個政府機構和一個州的司法部門接連遭駭後，澳洲總理艾班尼斯（Anthony Albanese）上週呼籲全球共同因應AI輔助的資料外洩事件。
+
+英國首相柏南（Andy Burnham）希望英國在因應最先進AI模型帶來的風險上扮演主導角色，並將此列為英國明年擔任G20輪值主席國的重點工作；不過，要說服美國與中國這2個全球AI超級大國買單，恐怕並不容易。（編譯： 張茗喧 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：張茗喧、普丁、川習會、人工智慧、澤倫斯基、艾班尼斯、輝達、黃仁勳、習近平、川普
+
+> 原文出處：[G20峰會邁阿密登場　美中貿易休戰等5大議題會前一次看](https://www.cna.com.tw/news/aopl/202612140096.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1018,7 +1248,7 @@ AI驅動的網路攻擊激增，外界也愈來愈擔心失控的AI代理工具�
 
 （中央社華盛頓13日綜合外電報導）人工智慧（AI）巨頭Anthropic執行長阿莫戴表示，Anthropic並不了解AI模型內部的運作情況，並直言這項技術「難以預測」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x800_wmkn_987656251423_0.jpg&q=75" alt="Anthropic企業標誌。（路透社）"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x800_wmkn_987656251423_0.jpg?w=1200&ssl=1&quality=75" alt="Anthropic企業標誌。（路透社）"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
 
 法新社報導，阿莫戴（Dario Amodei）接受美國哥倫比亞廣播公司新聞網（CBS News）節目「60分鐘」（60 Minutes）專訪時表示，AI的開發過程更像是培育植物，而非設計橋梁。
 
@@ -1061,216 +1291,6 @@ Anthropic 10日公布的下一代模型風險評估報告指出，公司無法�
 標籤：阿莫戴、Anthropic、人工智慧、哥倫比亞廣播公司新聞網、美國、中國
 
 > 原文出處：[AI模型難以預測　Anthropic執行長坦言連專家也未必懂](https://www.cna.com.tw/news/aopl/202612140073.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 英國石油公司出售北海業務　交易金額上看1200億
-
-*2026-12-14 11:59｜劉文瑜*
-
-（中央社倫敦13日綜合外電報導）能源巨擘英國石油公司（BP）今天發布聲明表示，已同意將其北海業務出售給石油和天然氣生產商Serica Energy，交易金額最高可達36億美元（約新台幣1200億元）。
-
-法新社報導，BP表示，已同意將其北海業務出售給總部位於英國的Serica Energy，交易總額上看36億美元，包括基本款項與額外款項，預計2027年底前完成交易。
-
-這家石油巨擘今年7月宣布有意出售其北海業務，這是執行長歐尼爾（Meg O'Neill）今年4月上任後，啟動大規模全球資產組合精簡計畫的一環。
-
-歐尼爾今天表示：「這項出售案是落實我們優先事項的重要一步。我們正在精簡BP業務，審慎決定投資方向，並將資金集中投入最具潛力創造價值的機會。」
-
-她補充說：「北海在英國能源體系扮演重要角色，但以BP目前的全球資產組合來看，這項業務並非最具資本競爭力的投資選項。」
-
-這筆交易將包括約24.5億美元的基本款項，以及最高達11.5億美元的後續款項，具體金額將「視未來生產情況與專案里程碑」而定。
-
-這項出售案仍須取得監管機關批准，預計明年底前完成。（編譯： 劉文瑜 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：英國石油公司
-
-> 原文出處：[英國石油公司出售北海業務　交易金額上看1200億](https://www.cna.com.tw/news/aopl/202612140072.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韓總統李在明支持率跌至任內新低　執政黨彈劾大法院長引爭議
-
-*2026-12-14 11:50｜更新：2026-12-14 12:03｜施施*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x800_wmkn_6496888618_0.jpg&q=75" alt="民調機構Realmeter14日公布民調顯示，南韓總統李在明支持率創下就任以來新低，降至33.2%。（路透社）"></div><p align="center"><em>民調機構Realmeter14日公布民調顯示，南韓總統李在明支持率創下就任以來新低，降至33.2%。（路透社）</em></p>
-
-（中央社首爾14日綜合外電報導）今天公布的民調顯示，南韓總統李在明（Lee Jae Myung）支持率創下就任以來的新低。此前他所屬政黨推動彈劾大法院（最高法院）院長曹喜大（Jo Hee-dae），創韓國憲政史上首例。聯合國專家形容這項行動「帶有政治色彩」。
-
-法新社報導，李在明所屬的共同民主黨10日主導國會通過彈劾曹喜大，指控他違反憲法、破壞司法獨立。然而，在野陣營譴責這項行動是針對大法院2025年對李在明做出不利裁決的政治報復，一名聯合國法律專家也對此表達憂慮。
-
-李在明本週赴美出席20國集團（G20）峰會。民調機構Realmeter今天公布的調查顯示，李在明的支持率降至33.2%，創下他去年6月就任以來新低。
-
-Realmeter在新聞稿中表示，支持率下滑「可歸因於接連遭遇政治挫折，包括與司法機關的緊張關係，以及推動彈劾曹院長所引發的政治僵局」。
-
-2025年5月，也就是李在明贏得總統大選約1個月前，大法院撤銷他在1宗違反選舉法案件中的無罪判決，此後曹喜大持續遭到共同民主黨批評。當時大法院下令重審，可能危及李在明的總統競選之路，因為一旦遭判有罪、且被判處至少100萬韓元罰金，他就會失去參選資格。
-
-聯合國法官與律師獨立性特別報告員沙特斯威特（Margaret Satterthwaite）曾表示，她對帶有政治色彩、試圖彈劾曹喜大的行動「感到震驚」。
-
-她指出，「國家的政治部門不得利用職權推翻司法機關的裁決，也不得因法官的司法行為而對其施加懲戒。」
-
-Realmeter還表示，李在明提名國會議員韓俊鎬（Han Jun-ho）出任內政部長，也引發批評。韓俊鎬因2011年曾稱新加坡是「最骯髒種族居住地」，因而招致批評。韓俊鎬事後公開道歉，但仍拒絕接受外界要求他退出部長提名的呼聲。（編譯： 施施 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：李在明、彈劾、韓國、共同民主黨、民調、Realmeter、20國集團
-
-> 原文出處：[韓總統李在明支持率跌至任內新低　執政黨彈劾大法院長引爭議](https://www.cna.com.tw/news/aopl/202612140069.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### BBC財源改革　英相柏南：不對串流用戶課徵Netflix稅
-
-*2026-12-14 11:49｜張茗喧*
-
-（中央社邁阿密13日綜合外電報導）英國首相柏南今天表示，不會對串流影音服務用戶課徵所謂的「Netflix稅」來資助英國廣播公司（BBC）；英國政府正面臨嚴峻成本壓力，必須為BBC決定未來的財源模式。
-
-法新社報導，工黨（Labour Party）黨魁柏南（Andy Burnham）在前往美國邁阿密出席20國集團（G20）峰會途中告訴記者：「其他政黨營造出一種印象，認為政府將在電視執照費之外再加徵額外稅金，也就是所謂Netflix稅。我可以明確表示，這類做法已被完全排除。」
-
-BBC目前的財源主要來自每年180英鎊（約新台幣7700元）的電視執照費（licence fee），凡收看電視直播的民眾都須繳納；即使不看BBC，只要收看其他頻道的直播節目，包括在串流平台上看體育賽事直播，也須繳費。
-
-不過，柏南直言現行制度並不公平，「有80%的民眾繳交電視執照費，但卻有95%的人都在使用BBC的服務」。
-
-BBC總裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服務用戶不看BBC節目，要他們為BBC付費仍有其道理。
-
-美國總統川普（Donald Trump）政府曾批評這種做法，稱這將損害美國串流巨頭的利益。
-
-布里廷今天上午抨擊英國政府在這個議題上推諉拖延。他接受BBC電視訪問時說，這項決定「完全取決於政府，而過去幾週的情況並無太大幫助」。
-
-柏南已宣布，政府下週將公布屬意的財源方案。
-
-布里廷今天說，他認為政府傾向採取一種調降電視執照費金額、但改為「全民」繳納的制度；不過，他也表示，將這筆費用併入現有的地方房屋稅，並非「好主意」。
-
-柏南今天強調，即便這項決定可能招致民怨，他仍會「基於國家利益」做出決定。（編譯： 張茗喧 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：張茗喧、布里廷、柏南、英國政府、英國廣播公司、工黨、川普、20國集團
-
-> 原文出處：[BBC財源改革　英相柏南：不對串流用戶課徵Netflix稅](https://www.cna.com.tw/news/aopl/202612140068.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 日藥廠員工被判間諜罪　服刑期滿在北京出獄
-
-*2026-12-14 11:45｜楊惟敬*
-
-（中央社東京14日綜合外電報導）日本安斯泰來製藥（Astellas Pharma）一名60多歲日籍員工遭控在中國從事間諜活動，而被法院判處3年6個月有期徒刑。日媒報導，這名日本人今天服刑期滿，在北京出獄。
-
-日本電視台（Nippon TV）今天引述消息人士披露，這名安斯泰來製藥的員工被指控在中國從事間諜行為，而入獄服刑。他今天上午從北京市內一座監獄出獄，已踏上返回日本的旅程。
-
-這名男性長年派駐中國，2023年3月因為公司人事異動準備返回日本前，被中國國安當局以涉入間諜行為為由，在北京被拘留，接著於2024年8月被依觸犯間諜罪遭到起訴。2025年7月，北京市第二中級人民法院判處他有期徒刑3年6個月，該男子並未上訴，判決因此定讞。
-
-日本政府過去一段時間持續要求中方儘早釋放這名男性，不過未獲中方回應。
-
-中國2014年實施反間諜法以來，迄今共17名日本人被拘留，若不算這起案件的安斯泰來製藥員工，目前仍有4名日本人未獲釋。（編譯： 楊惟敬 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：北京市第二中級人民法院、日本電視台、反間諜法、日本政府
-
-> 原文出處：[日藥廠員工被判間諜罪　服刑期滿在北京出獄](https://www.cna.com.tw/news/aopl/202612140064.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 川普：國防授權法案若限制對伊朗動武　恐動用否決權
-
-*2026-12-14 11:36｜更新：2026-12-14 11:42｜屈享平*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260513%2F960x640_wmkn_267453970943_0.jpg&q=75" alt="美國總統川普13日表示，若國防授權法案包含對伊朗動武的限制條文，他可能會動用否決權。（路透社）"></div><p align="center"><em>美國總統川普13日表示，若國防授權法案包含對伊朗動武的限制條文，他可能會動用否決權。（路透社）</em></p>
-
-（中央社佛州多羅13日綜合外電報導）美國總統川普今天表示，若國防授權法案（NDAA）包含對伊朗動武的限制條文，他可能會予以否決。
-
-路透社報導，美國聯邦眾議院民主黨籍議員日前提案，若未經國會授權對伊朗採取軍事行動，不得動用國防授權法案准允的經費。
-
-針對此點，川普今天表示，如果國防授權法案包含這類條文，他可能會動用否決權。
-
-川普先前曾呼籲大幅增加五角大廈預算，今年的國防授權法案核准前所未有的1兆1500億美元軍事支出，金額相當於瑞士的年度國內生產毛額（GDP）。
-
-聯邦眾議院民主黨人上週針對這項法案提出修正案，禁止在未經國會授權或正式宣戰的情況下，將經費用於對伊朗作戰。
-
-被問及若法案納入這類限制條文是否會予以否決時，川普表示他可能會這麼做。「我看非否決不可，因為我們可能會主動出擊，一次把事情徹底了結。」
-
-川普抵達20國集團（G20）峰會現場，隨後向媒體發表上述談話，伊朗預計將是峰會議題之一。
-
-民主黨籍的眾議院軍事委員會首席史密斯（Adam Smith）以及外交委員會首席米克斯（Gregory Meeks），均未立即回應置評請求。（編譯： 屈享平 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國防授權法案、美國聯邦眾議院、伊朗、川普、20國集團
-
-> 原文出處：[川普：國防授權法案若限制對伊朗動武　恐動用否決權](https://www.cna.com.tw/news/aopl/202612140062.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1336,7 +1356,7 @@ BBC總裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服務�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1460,7 +1480,7 @@ BBC總裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服務�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1554,7 +1574,7 @@ BBC總裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服務�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1602,7 +1622,7 @@ BBC總裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服務�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1705,6 +1725,44 @@ BBC總裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服務�
 標籤：伊朗戰爭、人工智慧、歐洲中央銀行、美國聯準會、升息、台灣央行
 
 > 原文出處：[全球年終迎超級央行週　英歐日料接力升息抗通膨](https://www.cna.com.tw/news/afe/202612143005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 張忠謀談台灣供電疑慮　吳誠文：科學園區無廠商反映缺電
+
+*2026-12-14 13:06｜趙敏雅*
+
+（中央社記者 趙敏雅 台北14日電）台積電創辦人張忠謀接受「哈佛商業評論」專訪談及，台積電營運核心仍以台灣為主，但台灣有電力不足等問題。國科會主委吳誠文今天表示，未接獲3大科學園區廠商反映缺電，政府與產業密切聯繫，將未來10年、甚至更長期的用電需求納入規劃，依目前掌握的產業建廠需求，電力規劃沒有問題。
+
+立法院教育及文化委員會今天邀請國科會主委吳誠文就「龍科三期開發及台灣高科技產業供電問題影響企業投資布局情形」進行專題報告，並備質詢。
+
+國民黨立委葛如鈞詢問，3大科學園區是否有廠商反映電力不足的問題，吳誠文回應，「沒有」。葛如鈞提及，外傳台積電曾詢問在南部科學園區設置小型模組化反應爐（SMR）的想法，吳誠文說，未收到相關詢問；國科會鼓勵學界進行SMR、核融合及新型態核能電廠等研究，但相關技術尚未成熟，待技術成熟、有必要進行評估時，國科會將與經濟部合作。
+
+民進黨立委陳培瑜也關注供電問題，吳誠文表示，經濟部與台電非常賣力，政府與產業密切聯繫，將未來10年、甚至更長期的用電需求納入規劃，依目前掌握的產業建廠需求，電力規劃沒有問題。
+
+陳培瑜詢問，台積電赴海外設廠，引發部分聲浪質疑，但「美積電是荒謬的說法，對不對？」吳誠文重申，是荒謬的說法，台積電研發中心設在台灣，所有先進製程開發的母廠一定在台灣，待製程技術發展至可量產、良率達到可獲利的程度，才可能複製到海外，「所有的根都是留在台灣」。
+
+吳誠文表示，多年來政府協助開發科學園區、解決產業面臨的問題，串聯學研界、技術研發及人才培育，對外貿易也協助產業形成國家隊，建立供應鏈與生態系，這是台灣在全球獨一無二的產業發展模式。（編輯：潘羿菁）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：龍科三期、張忠謀、吳誠文、台積電、國科會
+
+> 原文出處：[張忠謀談台灣供電疑慮　吳誠文：科學園區無廠商反映缺電](https://www.cna.com.tw/news/afe/202612140097.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1840,7 +1898,7 @@ BBC總裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服務�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1858,35 +1916,17 @@ BBC總裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服務�
 ---
 ### 吳誠文：台積電明確表達進駐龍科三期意願　電力沒問題
 
-*2026-12-14 11:38｜更新：2026-12-14 11:49｜趙敏雅*
+*2026-12-14 11:38｜更新：2026-12-14 13:33｜趙敏雅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261203%2F1244x700_wmkn_244537501765_0.jpg&q=75" alt="龍潭科學園區南側鳥瞰圖。（圖取自新竹科學園區網頁sipa.gov.tw）"></div><p align="center"><em>龍潭科學園區南側鳥瞰圖。（圖取自新竹科學園區網頁sipa.gov.tw）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261203/1244x700_wmkn_244537501765_0.jpg?w=1200&ssl=1&quality=75" alt="龍潭科學園區南側鳥瞰圖。（圖取自新竹科學園區網頁sipa.gov.tw）"></div><p align="center"><em>龍潭科學園區南側鳥瞰圖。（圖取自新竹科學園區網頁sipa.gov.tw）</em></p>
 
-（中央社記者 趙敏雅 台北14日電）行政院日前核定龍潭科學園區擴建計畫（龍科三期），國科會主委吳誠文今天表示，台積電有明確表達進駐龍科三期意願。針對開發時程，吳誠文回應，龍科三期要開始啟動二期環評，預估需約2年時間；電力方面，經濟部已妥善解決，「在桃園龍潭各個區，這部分沒有問題」。
-
-立法院教育及文化委員會今天邀請國科會主委吳誠文就「龍科三期開發及台灣高科技產業供電問題影響企業投資布局情形」進行專題報告，並備質詢。
-
-吳誠文受訪表示，當初啟動龍科三期開發，主要是因應半導體產業用地需求，電力方面，經濟部已妥善解決。
-
-吳誠文指出，台積電有表達明確進駐龍科三期的意願，但仍須視後續環評進度及相關問題能否解決而定；至於未來將導入何種先進製程，要經過台積電董事會討論後才會確定。
-
-吳誠文說明，龍科三期開始要進入二階環評階段，竹科管理局正積極展開籌備工作，預估進入二階環評後，需約2年解決相關問題。
-
-根據國科會書面報告，龍科三期擴建計畫已於今年12月2日獲行政院核定，整體開發面積約104.65公頃，預估可創造新台幣5500億元年產值，帶動4500個就業機會。竹科管理局將採取平行作業方式，同步推動環境影響評估、非都市土地開發許可及用地取得等工作，並與桃園市政府持續協調土地取得、居民補償及安置措施，目標2028年底陸續取得用地，提供高科技廠商進駐建廠，以加速園區開發及產業投資落地。
-
-外界關注供電問題，國科會表示，根據推估，龍科三期終期需用電量約645MW（百萬瓦），台電已完成園區整體供電規劃，相關工程正依階段性需求排程執行，目前園區供電無虞，後續將視實際用電需求、開發期程及廠商進駐進度滾動調整，確保供電建設與產業發展同步到位。
-
-國科會指出，目前龍潭園區廠商有台積電營運的12吋晶圓整合型扇出層疊封裝技術服務、艾克爾的半導體先進封測製程，以及專注於AI ASIC高階測試的欣銓科技龍潭分公司，未來可望於龍潭園區興建下世代先進製程晶圓廠，形成「晶圓製造加先進封裝」的整合聚落，進一步鞏固台灣在全球先進半導體製造的核心地位。
-
-國科會表示，龍潭三期擴建計畫不僅是單一園區的土地開發，更是台灣維繫半導體全球領先地位、落實「桃竹苗大矽谷計畫」的關鍵拼圖。面對用地取得與穩定供電的雙重挑戰，將攜手經濟部與台電公司落實各項水電基礎設施及綠電配套，在兼顧環境永續與居民權益的前提下，如期如質完成園區開發。（編輯：潘羿菁）1151214
+（中央社記者 趙敏雅 、梁家柔台北14日電）行政院日前核定龍潭科學園區擴建計畫（龍科三期），國科會主委吳誠文今天表示，台積電有明確表達進駐龍科三期意願。針對開發時程，吳誠文回應，龍科三期要開始啟動二期環評，預估需約2年時間；電力方面，經濟部已妥善解決，「在桃園龍潭各個區，這部分沒有問題」。 立法院教育及文化委員會今天邀請國科會主委吳誠文就「龍科三期開發及台灣高科技產業供電問題影響企業投資布局情形」進行專題報告，並備質詢。 吳誠文受訪表示，當初啟動龍科三期開發，主要是因應半導體產業用地需求，電力方面，經濟部已妥善解決。 台電董事長曾文生以台積電於高雄楠梓園區新增6座晶圓廠為例，為配合台積電提前完成建廠時程，台電必須在今年8月完成供電。為達成此目標，台電使用「蚯蚓幹線」的特殊工法，中間先以345kV電纜作為主幹，兩端以較細的161kV電纜作為現階段供電線路，成功減少約2年的施工時間。 曾文生指出，高雄～雄積三、四線提前逾2年完工，是台電與科學園區管理局、高雄市政府、經濟部，以及台積電通力合作的成果。他表示，台電與3個園管局保持密切聯繫，當科技廠商報編園區時，台電就已同步規劃電網，甚至新建可扮演電網強韌功能的相關工程。 吳誠文指出，台積電有表達明確進駐龍科三期的意願，但仍須視後續環評進度及相關問題能否解決而定；至於未來將導入何種先進製程，要經過台積電董事會討論後才會確定。 吳誠文說明，龍科三期開始要進入二階環評階段，竹科管理局正積極展開籌備工作，預估進入二階環評後，需約2年解決相關問題。 根據國科會書面報告，龍科三期擴建計畫已於今年12月2日獲行政院核定，整體開發面積約104.65公頃，預估可創造新台幣5500億元年產值，帶動4500個就業機會。竹科管理局將採取平行作業方式，同步推動環境影響評估、非都市土地開發許可及用地取得等工作，並與桃園市政府持續協調土地取得、居民補償及安置措施，目標2028年底陸續取得用地，提供高科技廠商進駐建廠，以加速園區開發及產業投資落地。 外界關注供電問題，國科會表示，根據推估，龍科三期終期需用電量約645MW（百萬瓦），台電已完成園區整體供電規劃，相關工程正依階段性需求排程執行，目前園區供電無虞，後續將視實際用電需求、開發期程及廠商進駐進度滾動調整，確保供電建設與產業發展同步到位。 國科會指出，目前龍潭園區廠商有台積電營運的12吋晶圓整合型扇出層疊封裝技術服務、艾克爾的半導體先進封測製程，以及專注於AI ASIC高階測試的欣銓科技龍潭分公司，未來可望於龍潭園區興建下世代先進製程晶圓廠，形成「晶圓製造加先進封裝」的整合聚落，進一步鞏固台灣在全球先進半導體製造的核心地位。 國科會表示，龍潭三期擴建計畫不僅是單一園區的土地開發，更是台灣維繫半導體全球領先地位、落實「桃竹苗大矽谷計畫」的關鍵拼圖。面對用地取得與穩定供電的雙重挑戰，將攜手經濟部與台電公司落實各項水電基礎設施及綠電配套，在兼顧環境永續與居民權益的前提下，如期如質完成園區開發。（編輯：潘羿菁）1151214
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1974,42 +2014,6 @@ BBC總裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服務�
 
 
 ---
-### 台股早盤漲逾800點　台積電漲65元
-
-*2026-12-14 09:12｜更新：2026-12-14 09:17｜江明晏*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x800_wmky_117453966809_202408120109000000.jpg&q=75" alt="台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
-
-（中央社記者台北14日電）美股反彈，日韓股勁揚，台股今天開高，早盤漲逾800點，站回37600點之上；台積電上漲65元，至2075元。
-
-觀察其他權值股，聯發科、國巨漲逾2%，台達電、聯電漲3%；指標股方面，欣興、景碩漲逾3%。（編輯：張均懋）1151214
-
-費半漲逾4%、台指期夜盤彈升 投顧：有利台股反彈
-
-AI疑慮衝擊 金融三業10月持有股票市價大減5200億
-
-外籍散戶買台股遇隱形關卡 在台港日韓投資人點3痛點
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聯電、聯發科、景碩、台積電、台達電、台股、國巨、欣興、早盤
-
-> 原文出處：[台股早盤漲逾800點　台積電漲65元](https://www.cna.com.tw/news/afe/202612140020.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 台股漲近千點後拉回　航空與資安股強勢
 
 *2026-12-14 11:20｜江明晏*
@@ -2050,6 +2054,42 @@ AI指標股走勢分歧，南亞重挫逾7%，南亞科、南電疲軟，PCB股�
 
 
 ---
+### 台股早盤漲逾800點　台積電漲65元
+
+*2026-12-14 09:12｜更新：2026-12-14 09:17｜江明晏*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x800_wmky_117453966809_202408120109000000.jpg?w=1200&ssl=1&quality=75" alt="台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
+
+（中央社記者台北14日電）美股反彈，日韓股勁揚，台股今天開高，早盤漲逾800點，站回37600點之上；台積電上漲65元，至2075元。
+
+觀察其他權值股，聯發科、國巨漲逾2%，台達電、聯電漲3%；指標股方面，欣興、景碩漲逾3%。（編輯：張均懋）1151214
+
+費半漲逾4%、台指期夜盤彈升 投顧：有利台股反彈
+
+AI疑慮衝擊 金融三業10月持有股票市價大減5200億
+
+外籍散戶買台股遇隱形關卡 在台港日韓投資人點3痛點
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：聯電、聯發科、景碩、台積電、台達電、台股、國巨、欣興、早盤
+
+> 原文出處：[台股早盤漲逾800點　台積電漲65元](https://www.cna.com.tw/news/afe/202612140020.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 台股開盤漲507.57點
 
 *2026-12-14 09:03*
@@ -2077,45 +2117,3 @@ AI疑慮衝擊 金融三業10月持有股票市價大減5200億
 標籤：加權股價指數、台北股市、開盤
 
 > 原文出處：[台股開盤漲507.57點](https://www.cna.com.tw/news/afe/202612140017.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 費半漲逾4%、台指期夜盤彈升　投顧：有利台股反彈
-
-*2026-12-14 07:54｜更新：2026-12-14 08:01｜江明晏*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x800_wmky_050019526267_202409230019000000.jpg&q=75" alt="台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
-
-（中央社記者 江明晏 台北14日電）美國聯準會（Fed）升息及AI相關利空接連出現，台股上週重挫4149點，跌幅逾1成。投顧分析，美股費城半導體指數上週五勁揚逾4%、台指期夜盤彈升779點，有利台股反彈行情。
-
-美股上週五勁揚，除了道瓊指數下跌154.71點或0.31%，其餘皆收紅。標準普爾500指數上漲0.28%，那斯達克指數上漲1.09%，費城半導體指數上漲4.24%，收在9167.840點，主要由美光（MU）、艾司摩爾（ASML）與Meta等權值股帶動，分別漲6.62%、5.3%、5.85%。
-
-此外，台積電ADR漲2.07%，輝達（Nvidia）漲1.56%，也有助於台股醞釀反彈態勢。
-
-受到聯準會升息、新興雲端業者融資吃緊及AI晶片出口管制等疑慮干擾，台股上週大跌4149.07點，跌幅10.13%，單週重挫逾1成，上週五收盤為36814.39點。不過，台指期夜盤彈升779點，收在37301點，漲幅2.13%。
-
-台新投顧總經理黃文清指出，台股前波低點回測至35442點，上週美國Fed升息，輝達（NVIDIA）執行長黃仁勳赴美國會聽證，台股上週下跌1成，且融資水位已下降；看好上週五美國科技股、台指期夜盤彈升，有利台股反彈行情。
-
-投顧進一步分析，黃仁勳事件持續延燒，但市場已有反映，美國聯準會（Fed）升息1碼，符合市場預期，明年預期升息2碼或3碼，也上調通膨預期，整體觀點比預期偏鷹，須提防明年資金進一步收緊。
-
-投顧分析，台股震盪築底後，待籌碼沉澱，醞釀初步轉佳跡象，有望迎來一段上漲行情，接著觀察權值股是否站穩，若後續能帶量反攻，有機會帶動較大幅度的反彈行情。（編輯：張均懋）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：費城半導體指數、台積電、台股、輝達、黃仁勳、美國聯準會
-
-> 原文出處：[費半漲逾4%、台指期夜盤彈升　投顧：有利台股反彈](https://www.cna.com.tw/news/afe/202612140010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準

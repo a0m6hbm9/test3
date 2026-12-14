@@ -1,10 +1,20 @@
-### 【宏福苑大火一周年】遺屬創傷未平：賠償換不回至親
+### 【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？
+
+*2026-12-14 16:18*
+
+香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-moon-nelson/vcqjtlenb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【宏福苑大火一年】遺屬創傷未平：賠償換不回至親
 
 *2026-12-14 15:27*
 
-香港大埔宏福苑發生五級大火事隔一周年，一名身在澳洲的死難者家屬憶述失去親人的創傷與挑戰，以及事態發展的無奈。 #sbsaudiopodcast #sbscantonese #cantonese
+香港大埔宏福苑發生五級大火事隔一年，有身在澳洲的死難者家屬，憶述失去親人的創傷與及對事態發展的無奈。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【宏福苑大火一周年】遺屬創傷未平：賠償換不回至親](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-year-after-the-tai-po-inferno-hong-kong-australian-family-member-reflects-on-grief-and-unanswered-questions/0qpdooezs)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[【宏福苑大火一年】遺屬創傷未平：賠償換不回至親](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-year-after-the-tai-po-inferno-hong-kong-australian-family-member-reflects-on-grief-and-unanswered-questions/0qpdooezs)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -985,13 +995,3 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 自 11 月 28 日起，部份在澳洲境內申請指定簽證人士，除原有簽證申請費用外，須額外繳付 1,500 元。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[澳洲境內申請特定簽證費用再加](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/which-visas-will-be-affected-by-australias-new-1-500-visa-fee/bk3a443ny)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### SBS九點半新聞 (2026 年 12 月 2 日)
-
-*2026-12-02 09:43*
-
-2026 年 12 月 2 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS九點半新聞 (2026 年 12 月 2 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-02122026/46pjf923o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

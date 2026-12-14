@@ -1,3 +1,29 @@
+### 東北季風影響 北部.宜蘭.澎湖.金馬地區天氣涼冷
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+東北季風影響 北部.宜蘭.澎湖.金馬地區天氣涼冷
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+今仔日受著東北季風的影響，北部、宜蘭佮澎湖、金門、馬祖有較涼，毋過中南部佮花東就較無啥影響。氣象署講這禮拜有兩波冷空氣，第二波是佇拜六，有可能是冷氣團的等級，時到全臺灣會明顯反冷，各地佮前一工可能會差甲10度，低溫可能才14度爾爾。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+> 原文出處：[東北季風影響 北部.宜蘭.澎湖.金馬地區天氣涼冷](https://www.taigitv.org.tw/news/32580)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 塞爾維亞軍工廠半暝爆炸 上無14死、超過千傷
 
 *2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
@@ -21,6 +47,32 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 > 原文出處：[塞爾維亞軍工廠半暝爆炸 上無14死、超過千傷](https://www.taigitv.org.tw/news/32579)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 血路尾循環藥「優庫利暖」欠貨 食藥署欲討論
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+血路尾循環藥「優庫利暖」欠貨 食藥署欲討論
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+「優庫利暖」這个藥仔是食來通血筋尾，最近藥房咧欠貨。針對這件代誌，食藥署這禮拜會開會，針對藥仔供應做討論。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+> 原文出處：[血路尾循環藥「優庫利暖」欠貨 食藥署欲討論](https://www.taigitv.org.tw/news/32578)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -50,15 +102,15 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 
 ---
-### 血路尾循環藥「優庫利暖」欠貨 食藥署欲討論
+### 教召連4年.一改14日 顧立雄:後備戰力嚇敵人
 
 *2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
 
-血路尾循環藥「優庫利暖」欠貨 食藥署欲討論
+教召連4年.一改14日 顧立雄:後備戰力嚇敵人
 
 html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
 
-「優庫利暖」這个藥仔是食來通血筋尾，最近藥房咧欠貨。針對這件代誌，食藥署這禮拜會開會，針對藥仔供應做討論。
+臺灣軍人教召明年開始一冬一改，愛去14日、連紲教召4冬。國防部長顧立雄強調「後備戰力」誠關鍵，著固定編組敵人才袂烏白亂來；抑若後備軍人因為教召受著影響的問題，伊也承諾會檢討精進、研議補償制度。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 
@@ -72,7 +124,33 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[血路尾循環藥「優庫利暖」欠貨 食藥署欲討論](https://www.taigitv.org.tw/news/32578)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[教召連4年.一改14日 顧立雄:後備戰力嚇敵人](https://www.taigitv.org.tw/news/32581)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### G20開辦 各國領袖會齊.川習今年第4改見面
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+G20開辦 各國領袖會齊.川習今年第4改見面
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+2026年G20峰會佇美國邁阿密舉辦，包括中國在內的濟國領袖攏已經陸續到位，這也會是美國總統川普佮習近平今年第四改見面，外界關注美中貿易停戰佮輝達風波等爭議。抑若露西亞總統蒲亭聽講會用視訊參加，顛倒是烏克蘭總統澤倫斯基無受著邀請。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+> 原文出處：[G20開辦 各國領袖會齊.川習今年第4改見面](https://www.taigitv.org.tw/news/32582)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -929,81 +1007,3 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 > 原文出處：[雙城論壇12/16開辦 上海副市長tshuā團來臺灣](https://www.taigitv.org.tw/news/32542)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 雙城論壇通過審查 同意上海副市長𤆬團訪臺
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-雙城論壇通過審查 同意上海副市長𤆬團訪臺
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-臺北上海雙城論壇，陸委會昨昏(12/8)召開聯合審查會，決定同意上海副市長─盧山𤆬團來訪問。另外一方面，中國發佈懲獨22條影響兩岸交流，陸委會表示，咱原則上照慣例，禁止上海台辦派人綴來。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[雙城論壇通過審查 同意上海副市長𤆬團訪臺](https://www.taigitv.org.tw/news/32539)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 眾議院情報委員會祕密聽證 黃仁勳12/10出席
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-眾議院情報委員會祕密聽證 黃仁勳12/10出席
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-輝達執行長─黃仁勳針對治理公司的風波，12/10愛閣去美國眾議院情報委員會進行祕密聽證。美國副總統─范斯也閣再公開表示，講美國政府已經有佮黃仁勳講過矣，伊自頭到尾攏無受著司法調查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[眾議院情報委員會祕密聽證 黃仁勳12/10出席](https://www.taigitv.org.tw/news/32538)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 花蓮搜救犬Wilson死因惹憢疑 領犬員5萬交保
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-花蓮搜救犬Wilson死因惹憢疑 領犬員5萬交保
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-花蓮消防搜救犬Wilson佇舊年5月訓練期間死亡，當時已經認定做意外摔死，毋過最近網路頂有相關對話，閣再引起大眾質疑。檢方發動搜查，約談領犬人員，問話了後先以5萬交保。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[花蓮搜救犬Wilson死因惹憢疑 領犬員5萬交保](https://www.taigitv.org.tw/news/32537)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準

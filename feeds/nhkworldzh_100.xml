@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www3.nhk.or.jp/nhkworld/zh/</id>
   <title><![CDATA[NHK WORLD-JAPAN 中文新聞]]></title>
-  <updated>2026-12-14T14:06:21+09:00</updated>
+  <updated>2026-12-14T14:43:48+09:00</updated>
   <author>
     <name>NHK WORLD-JAPAN 中文新聞</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261214de91042/</id>
     <title><![CDATA[泽连斯基在G20峰会前夕牵制各国对俄举措]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>泽连斯基在G20峰会前夕牵制各国对俄举措
 </p>
@@ -42,12 +42,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261214de91037/</id>
     <title><![CDATA[全美各地12日举行华人厨师遇袭身亡事件抗议集会]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>11月，一名40多岁、从事厨师工作的中国男性移民在美国纽约地铁内遇袭并最终身亡，之后，由该事件引发的要求停止对亚裔歧视与暴力的抗议浪潮在美国各地不断扩大。12月12日，全美各地举行抗议集会。
 </p>
@@ -68,12 +68,74 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
+  </entry>
+  <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261214de91035/</id>
+    <title><![CDATA[日本研究团队：家鸡的饲养环境影响鸡蛋风味]]></title>
+    <updated>2026-12-14T14:43:48+09:00</updated>
+    <content type="html"><![CDATA[<html><body>
+<p>日本研究团队：家鸡的饲养环境影响鸡蛋风味
+</p>
+<p>由东京农工大学等组成的研究小组发布研究成果称，即便家鸡的饲料相同，不同的饲养环境也会造成鸡蛋的风味出现差异。 研究小组进行了一项实验，将家鸡分为笼养和室内散养两组，投喂完全相同的饲料，然后用两组家鸡的鸡蛋制作了布丁、日式蒸蛋等食品，并邀请100多人进行品鉴。针对品鉴结果的统计分析显示，用笼养鸡的鸡蛋制作的布丁更加滑嫩，而用散养鸡的鸡蛋制作的日式蒸蛋则更加鲜美。 于是，研究小组对鸡蛋的成分进行了分析。结果显示，笼养鸡鸡蛋的蛋黄中含有更多的脂肪，而散养鸡鸡蛋的蛋白中则含有更多的氨基酸，这种成分差异造成了口感的不同。 研究小组指出，笼养鸡与散养鸡活动空间的不同造成活动量有所差异，由此对鸡蛋中的脂肪和氨基酸含量造成了影响，进而导致风味上呈现出不同的特点。
+</p></body></html>
+<hr/>
+<p>原文出處：<a href="https://www3.nhk.or.jp/nhkworld/zh/news/20261214de91035/">NHK WORLD-JAPAN 中文新聞</a><br/>授權條款：版權屬日本放送協會（NHK）及公眾<br/>NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。<br/>公帑資助聲明：NHK 由日本國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261214de91035/"/>
+    <summary><![CDATA[由东京农工大学等组成的研究小组发布研究成果称，即便家鸡的饲料相同，不同的饲养环境也会造成鸡蛋的风味出现差异。]]></summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-14T14:43:48+09:00</published>
+  </entry>
+  <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261214_ML02/</id>
+    <title><![CDATA[小猴子「Punch」驟逝 多家海外媒體報導]]></title>
+    <updated>2026-12-14T14:28:15+09:00</updated>
+    <content type="html"><![CDATA[<html><body>
+<p>因將絨毛玩具當作母親而受到矚目的日本獼猴Punch，在12月11日過世。千葉縣市川市動植物園於12日上午設立獻花台，許多人對牠突然離世表示哀悼。
+</p>
+<p>一位從東京都來訪的50多歲女性說： 「看到牠小小的身軀努力融入猴群的樣子，讓我獲得了勇氣。」
+</p>
+<p>此外，一位千葉縣船橋市的60多歲男性說：「這孩子給大家帶來勇氣，是個勇敢又可愛的存在。希望牠安息。」
+</p>
+<p>海外媒體也紛紛報導這則消息。美國廣播公司新聞網（ABC News）在新聞中報導稱：「受到全球矚目和喜愛的可愛猴子Punch死亡。」攝影棚中的主播也表示：「聽到這個消息真的非常難過。」
+</p>
+<p>此外，路透社也在11日的快報中報導：「Punch死亡。」
+</p>
+<p>印度媒體「今日印度（India Today）」則報導，社群媒體上大量出現追悼Punch的投稿，並稱：「這對從牠被母親棄養的幼崽時期開始，便一路追蹤到牠在猴群中找到歸屬感的人來說，這則新聞實在令人難以接受。」
+</p>
+<p>台灣、香港和泰國等地的媒體也報導了這則新聞，顯示Punch在全球各地都受到喜愛。
+</p></body></html>
+<hr/>
+<p>原文出處：<a href="https://www3.nhk.or.jp/nhkworld/zt/news/20261214_ML02/">NHK WORLD-JAPAN 中文新聞</a><br/>授權條款：版權屬日本放送協會（NHK）及公眾<br/>NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。<br/>公帑資助聲明：NHK 由日本國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261214_ML02/"/>
+    <summary><![CDATA[因將絨毛玩具當作母親而受到矚目的日本獼猴Punch，在12月11日過世。千葉縣市川市動植物園於12日上午設立獻花台，許多人對牠突然離世表示哀悼。]]></summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90960/</id>
     <title><![CDATA[高市飞抵美国迈阿密出席G20峰会]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>二十国集团（G20）峰会从12月14日起在美国南部佛罗里达州迈阿密举行，会议为期两天，预计各国将围绕AI、能源以及乌克兰局势等议题展开外交博弈。日本首相高市早苗已于日本时间14日8时左右乘坐政府专机飞抵迈阿密。 各国领导人计划于14日就“经济增长与放宽管制”进行讨论，15日则将聚焦“能源”和“AI”等议题。此外，预计各方还将围绕乌克兰和伊朗局势等问题展开外交博弈。 访美期间，高市还将出席多场会议，强调维护并加强基于规则的自由、公正的国际经济秩序的重要性，并阐明日本在能源和AI等领域所持的立场。 此外，高市还计划与其他参会领导人举行双边会谈。
 </p></body></html>
@@ -92,12 +154,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261213_RS19/</id>
     <title><![CDATA[北朝鲜称不得不把日方部署远程导弹地区指定为重要目标]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>北朝鲜称不得不把日方部署远程导弹地区指定为重要目标
 </p>
@@ -118,12 +180,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90961/</id>
     <title><![CDATA[中马合作建设的马东铁部分路段开通运营]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>中国倡导的巨大经济圈构想“一带一路”的合作项目之一、“马来西亚东海岸铁路”的部分路段在开工建设约9年后于12月12日正式开通运营。
 </p>
@@ -152,12 +214,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261213_RS10/</id>
     <title><![CDATA[高市首相将在赴美出席G20峰会期间与欧盟委员会主席冯德莱恩举行会谈]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>高市首相将在赴美出席G20峰会期间与欧盟委员会主席冯德莱恩举行会谈
 </p>
@@ -190,12 +252,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90746/</id>
     <title><![CDATA[白宫称美中首脑将于15日以共进晚餐的形式举行会谈]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>白宫称美中首脑将于15日以共进晚餐的形式举行会谈
 </p>
@@ -216,12 +278,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90732/</id>
     <title><![CDATA[乌克兰能源设施遭袭击加剧 儿童生命今冬将遭到最严重威胁]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>乌克兰能源设施遭袭击加剧 儿童生命今冬将遭到最严重威胁
 </p>
@@ -250,12 +312,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90739/</id>
     <title><![CDATA[塞尔维亚军工厂大爆炸已致11人身亡]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>在塞尔维亚首都贝尔格莱德市中心西南方向20多公里处的巴里奇镇，一家军工厂于12月12日发生了大爆炸，目前已有11人死亡，1700多人受伤。 这家工厂生产军方也使用的高性能爆炸物。目前，当地已宣布进入紧急状态，并疏散居民。 现场拍摄的视频显示，工厂附近许多住宅的屋顶被掀翻，窗户玻璃被震碎，可见爆炸产生的冲击波威力巨大。 在首都贝尔格莱德的医院，伤者接连不断地被送来接受救治。 一名受伤男子说：“巨大的爆炸把我们像玩偶一样炸飞。门窗等被彻底破坏。”
 </p></body></html>
@@ -274,12 +336,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90729/</id>
     <title><![CDATA[有报道称美国提议向伊朗提供援助但被伊方拒绝]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>有报道称美国提议向伊朗提供援助但被伊方拒绝
 </p>
@@ -310,12 +372,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261212de90703/</id>
     <title><![CDATA[北朝鲜绑架事件受害者家属指出不应放任异常状况持续下去]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>北朝鲜绑架事件受害者家属指出不应放任异常状况持续下去
 </p>
@@ -336,12 +398,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261212de90506/</id>
     <title><![CDATA[国际新闻团体等抗议俄延长《北海道新闻》记者拘留期限]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>国际新闻团体等抗议俄延长《北海道新闻》记者拘留期限
 </p>
@@ -368,12 +430,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261212_ML04/</id>
     <title><![CDATA[中国福建少年儿童访问那霸与当地同龄人开展交流]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>中国福建少年儿童访问那霸与当地同龄人开展交流
 </p>
@@ -404,12 +466,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211de90478/</id>
     <title><![CDATA[日本拟将2027财年起5年期间防卫费增至约66.3万亿日元]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>围绕修改安全保障相关三文件，日本首相高市早苗表明方针，拟将从2027财年起的5年期间的防卫费设定为约66.3万亿日元，在2031财年，使防卫费与安全保障相关经费的总额达到国内生产总值（GDP）的3%左右。
 </p>
@@ -436,12 +498,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211de90452/</id>
     <title><![CDATA[日本银行将在货币政策决策会议上讨论加息]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>日本央行日本银行将从12月17日起召开为期两天的货币政策决策会议。虽然日本银行在上次会议上判断，趋势性通货膨胀率已达到2%的目标，但鉴于金融环境依然宽松，物价面临上行压力，日本银行计划，围绕将政策利率从目前的约1.25%上调至约1.5%展开讨论。
 </p>
@@ -468,12 +530,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211_ML03/</id>
     <title><![CDATA[自民党有意见认为在安保三文件中明确无核三原则方针并无益处]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>自民党有意见认为在安保三文件中明确无核三原则方针并无益处
 </p>
@@ -500,12 +562,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211_ML02/</id>
     <title><![CDATA[英伟达将加强半导体确认措施]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>针对美国半导体巨头英伟达公司的尖端半导体通过违规途径落入中国之手的嫌疑，该公司表示将加强有关应对措施，例如，保留提供给部分客户的半导体的所有权，从而确保能够随时掌握半导体所在位置及使用者信息。 英伟达CEO黄仁勋12月10日在参加美国国会众议院情报特别委员会的一场闭门听证会时所提交的声明中提到了上述应对措施。 声明称：“根据近期的报道，令人遗憾的是，英伟达的半导体似乎的确通过违规途径落入了中国之手。”声明表示，英伟达将采取的主要应对措施有：保留提供给云服务运营商的安装有半导体的系统的所有权，从而构建一个能够随时掌握半导体所在位置及使用者信息的机制；定期开展实地核查；构建能够确认半导体识别信息及安装地点的机制；要求云服务运营商披露最终用户信息。
 </p></body></html>
@@ -524,12 +586,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211_ML01/</id>
     <title><![CDATA[生活问答 寒冬来临！防火基础知识②取暖器使用注意事项]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>生活问答 寒冬来临！防火基础知识②取暖器使用注意事项
 </p>
@@ -558,12 +620,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211_RS01/</id>
     <title><![CDATA[以色列新政府获得议会信任 内塔尼亚胡卸任总理]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>以色列新政府获得议会信任 内塔尼亚胡卸任总理
 </p>
@@ -592,12 +654,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211_RS08/</id>
     <title><![CDATA[普京称俄方有信心控制整个顿涅茨克州]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>俄罗斯总统普京12月10日在莫斯科举行记者会，并回答了来自公众的提问。关于进攻乌克兰，普京表示：“成果良好，俄军正在继续进军，对此充满信心。”
 </p>
@@ -624,12 +686,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211_RS06/</id>
     <title><![CDATA[被俄拘押北海道新闻记者的母亲呼吁早日释放其子]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>被俄拘押北海道新闻记者的母亲呼吁早日释放其子
 </p>
@@ -656,12 +718,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211de89923/</id>
     <title><![CDATA[硖合宪三领取诺贝尔化学奖]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>今年的诺贝尔奖颁奖典礼于12月10日在瑞典斯德哥尔摩举行，诺贝尔化学奖获得者、东京理科大学荣誉教授硖合宪三接受了瑞典国王授予的纪念奖章和奖状。
 </p>
@@ -686,12 +748,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211_RS09/</id>
     <title><![CDATA[特朗普称有意延长美中贸易战“休战”期]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>美国总统特朗普已表示有意将即将于明年1月10日到期的美中贸易摩擦“休战”期予以延长。
 </p>
@@ -718,12 +780,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261211_ML01/</id>
     <title><![CDATA[熊本縣苓北町 色彩鮮豔的「高貴海扇蛤」出貨旺季]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>熊本縣苓北町 色彩鮮豔的「高貴海扇蛤」出貨旺季
 </p>
@@ -752,12 +814,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261210de89357/</id>
     <title><![CDATA[以色列议会将对新政府举行信任投票 内塔尼亚胡卸任可能性增大]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>以色列议会将于当地时间12月10日，对最大在野党党首艾森科特拟定组建的新政府举行信任投票。
 </p>
@@ -786,12 +848,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261210de89524/</id>
     <title><![CDATA[英伟达公布称黄仁勋年度基本工资降至1美元]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>英伟达公布称黄仁勋年度基本工资降至1美元
 </p>
@@ -820,12 +882,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261210_RS19/</id>
     <title><![CDATA[台湾高铁将追加购买12列以新干线为基础的新型列车]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>台湾高铁将追加购买12列以新干线为基础的新型列车
 </p>
@@ -854,12 +916,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261210_ML04/</id>
     <title><![CDATA[生活问答 寒冬来临！防火基础知识①取暖器的检查要点]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>生活问答 寒冬来临！防火基础知识①取暖器的检查要点
 </p>
@@ -886,12 +948,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261210de89352/</id>
     <title><![CDATA[俄法院决定将被拘日本记者的拘留期限延长至明年3月]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>俄法院决定将被拘日本记者的拘留期限延长至明年3月
 </p>
@@ -922,12 +984,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261210_ML01/</id>
     <title><![CDATA[鲁比奥称美中首脑会谈有助于管控双方分歧]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>12月9日，美国国务卿鲁比奥在国务院出席了年终记者会。鲁比奥在记者会上谈及美国总统特朗普与中国国家主席习近平预计下周在美国南部佛罗里达州举行的首脑会谈时表示，会谈至少有助于管控双方分歧，他以此强调举行会谈本身就具有积极意义。
 </p>
@@ -948,12 +1010,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261210de89349/</id>
     <title><![CDATA[美联储决定将政策利率上调0.25个百分点]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>美联储决定将政策利率上调0.25个百分点
 </p>
@@ -974,12 +1036,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261210_ML03/</id>
     <title><![CDATA[日本政府已着手协调在安保三文件中明确写入有关无核三原则的立场]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>围绕安全保障相关三文件的修订，日本政府已着手协调，拟明确写入关于无核三原则的立场。
 </p>
@@ -1008,12 +1070,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML01/</id>
     <title><![CDATA[台灣高鐵將追加採購相當於1240億日圓的日系新幹線新型列車]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>台灣高鐵將追加採購相當於1240億日圓的日系新幹線新型列車
 </p>
@@ -1044,12 +1106,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML04/</id>
     <title><![CDATA[京都市計劃於2027年度內啟動公車票價「雙重價格」制度]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>京都市計劃於2027年度內啟動公車票價「雙重價格」制度
 </p>
@@ -1076,12 +1138,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210de89352/</id>
     <title><![CDATA[俄法院決定將被拘日本記者的拘留期限延長至明年3月]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>俄法院決定將被拘日本記者的拘留期限延長至明年3月
 </p>
@@ -1112,12 +1174,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML05/</id>
     <title><![CDATA[自民黨舉行幹部會議討論是否應擁有核動力潛艦]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>自民黨舉行幹部會議討論是否應擁有核動力潛艦
 </p>
@@ -1146,12 +1208,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML06/</id>
     <title><![CDATA[東京地鐵進行自動駕駛技術測試]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>東京地鐵（Tokyo Metro）正在致力於引進一種新型自動駕駛技術，即使只有未持有駕駛員執照的工作人員，列車也能正常運行。12月8日，該公司公開了這項技術的測試情況。
 </p>
@@ -1178,12 +1240,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML02/</id>
     <title><![CDATA[秋田縣大館市推出智慧型手機自動語音導覽服務]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>秋田縣大館市推出智慧型手機自動語音導覽服務
 </p>
@@ -1214,12 +1276,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML03/</id>
     <title><![CDATA[是木雕還是食物？ 福岡縣北九州市木雕展]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>一場栩栩如生重現食物的木雕藝術作品展，正在福岡縣北九州市舉行。
 </p>
@@ -1242,12 +1304,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261209de89277/</id>
     <title><![CDATA[水产厅就太平洋蓝鳍金枪鱼新增捕捞配额召开会议 谋求公平分配]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>鉴于不久前召开的国际会议敲定了日本对太平洋蓝鳍金枪鱼的新增捕捞配额，日本水产厅从12月9日开始召开相关会议，以便就新增配额的分配问题向各地渔业人员等听取意见。由于新增配额数量有限，在分配过程中，能否确保公平性、征得利益相关方的理解成为关注的焦点。
 </p>
@@ -1276,12 +1338,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261209de89235/</id>
     <title><![CDATA[俄外交部：日本在北海道部署导弹“绝对不能容忍”]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>俄外交部：日本在北海道部署导弹“绝对不能容忍”
 </p>
@@ -1310,12 +1372,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261209_ML06/</id>
     <title><![CDATA[自民党举行干部会议讨论是否应拥有核动力潜艇]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>自民党举行干部会议讨论是否应拥有核动力潜艇
 </p>
@@ -1344,12 +1406,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261209_RS26/</id>
     <title><![CDATA[静冈县政府制定富士山救险直升机收费标准]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>关于富士山封山期间出动防灾直升机救助遇险人员的收费标准，静冈县政府在12月8日的县议会会议上表示，计划根据燃油费等成本进行计算，每飞行5分钟收取1万1800日元。 静冈县政府此前表示，作为防止富士山封山期间发生登山遇险的应对措施，将与山梨县政府共同推行防灾直升机救援收费制度。 在已经实施防灾直升机救援收费制度的埼玉县，每飞行5分钟收取8000日元。静冈县政府参考了这一收费标准，同时考虑到燃油价格上涨以及富士山救援工作的难度，制定了上述收费方案。 此外，静冈县政府还表示，封山期间进入富士山六合目及以上区域的登山者，必须提前提交登山申报表；未提交申报表或提交虚假申报的人员，将被处以最高5万日元的罚款。 静冈县政府计划就上述内容与山梨县政府进一步协调，并于明年2月向县议会提交相关条例草案。
 </p></body></html>
@@ -1368,12 +1430,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261209_ML04/</id>
     <title><![CDATA[生活问答 预防雪地驾车事故⑦确认路况]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>在日本，冬季驾车时，为避免汽车打滑或车辆被困于风雪之中，有些地区的司机需要做好应对冰雪的准备。本期来谈一谈出发前确认路况的重要性。 岐阜县飞驒地区以古老的街道和独特的景观而闻名，是一个颇受欢迎的观光地。2025年2月，当地处于大雪警报发布期间，4名外国游客驾驶未安装冬季轮胎的租赁汽车，被困在路上，其后受到警方救助。 在积雪覆盖的道路上驾车，安装冬季轮胎是必不可少的。但是，即使安装了冬季轮胎，如果外出途中因发生交通事故或道路拥堵而导致通行受阻，也有可能被困在路上。 预计将出现大雪或暴风雪时，应避免非紧急不必要的外出。如果目的地或行驶路线有可能受到冰雪影响，出发前务必确认路况。 在日本国土交通省的日语网站“おしえて！雪ナビ”上，可以查到日本各地冬季的道路信息和气象信息。此外，还有一些网站通过地图标示出道路沿线监控摄像头的位置。点击摄像头图标，就可以近乎实时地了解当地的积雪等情况，确认路面和道路周边的状况。 如果确认上述信息后仍感到不放心，请重新考虑一下这次出行是否真的有必要。决定“不出门”，也是一种恰当的选择。 （以上是截至2026年12月4日的信息）
 </p></body></html>
@@ -1392,12 +1454,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261209_RS16/</id>
     <title><![CDATA[俄法院驳回被拘《北海道新闻》记者的律师提出的不服申诉]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>俄法院驳回被拘《北海道新闻》记者的律师提出的不服申诉
 </p>
@@ -1424,12 +1486,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261209_RS15/</id>
     <title><![CDATA[德国极右翼政党州议员当选州长 二战后尚属首次]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>在德国东部的萨安州、即萨克森-安哈尔特州，德国选择党的一名州议会议员当选州长，该政党在德国部分州被认定为极右翼组织。德国在二战后基于对纳粹时代的反思，一直高度重视包容性与多样性，而被认定为极右翼组织的政党的州议员当选州长在二战后尚属首次。 在今年9月举行的萨安州州议会选举中，主张对移民和难民采取排斥性政策的德国选择党成为州议会第一大党。州议会12月8日举行州长选举投票，德国选择党议员乌尔里希·西格蒙德在第二轮投票中获得了过半数的44票，从而当选为州长。这一票数也超过了德国选择党在州议会的席位总数。 在萨安州州长选举结果出炉后，德国选择党联合领导人魏德尔在接受媒体采访时再次表示，该政党将力争在2029年的下届联邦议会选举中成为执政党，执掌政府。 一直拒绝与德国选择党合作的德国总理默茨则发表声明称，这一选举结果“对我国而言是一个重大转折点”。他强调指出：“今天有许多人感到不安、心怀恐惧，但我们的国家是强大的，我国自由民主主义的精神也是强大的。”
 </p></body></html>
@@ -1448,12 +1510,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261209_RS14/</id>
     <title><![CDATA[中俄高官一致认为要“坚决制止日本再武装图谋” 日方予以反驳]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>中国外交部长王毅12月8日在北京会见了到访的俄罗斯联邦安全会议秘书绍伊古。 据中国外交部消息，“双方一致认为要坚定捍卫二战成果和战后国际秩序，坚决制止日本再武装图谋，决不允许军国主义死灰复燃”。 此外，双方还就亚太及周边地区局势等问题协调了立场，达成了广泛共识。 另一方面，中国外交部发言人毛宁在8日的记者会上，回答中国媒体有关今年是太平洋战争爆发85周年，而原日军袭击美国珍珠港导致战争爆发一事的提问时表示：“中美都是联合国安理会常任理事国，维护战后国际秩序、防止军国主义复活，是两国的共同责任。” 对此，日本内阁官房长官木原稔在9日上午的记者会上表示：“我国在战后始终拥护自由、民主与法治，不仅为亚洲，也为世界的繁荣做出了贡献。” 在此之上，木原还反驳道：“日本专守防卫的基本方针始终没有改变，保持及行使的防卫力也控制在‘必要最小限度’，中方的相关言论完全站不住脚。日本今后也将继续坚持走和平国家道路。”此外，他还表示：“我们期待中俄两国能在国际社会中发挥建设性作用。”
 </p></body></html>
@@ -1472,12 +1534,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261209_RS14/</id>
     <title><![CDATA[中俄一致認為要「堅決制止日本再武裝圖謀」 日方予以反駁]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>中國外交部長王毅於12月8日在北京會見了到訪的俄羅斯聯邦安全會議秘書蕭伊古（Sergei Shoigu）。
 </p>
@@ -1506,12 +1568,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261209_ML01/</id>
     <title><![CDATA[德島縣美波町 幫海龜清洗龜殼迎新年]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>12月7日，在以赤蠵龜產卵地聞名的德島縣美波町，當地博物館在新年來臨之前舉辦了「除垢」活動，幫館中飼養的海龜清洗龜殼。
 </p>
@@ -1538,12 +1600,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261209_ML02/</id>
     <title><![CDATA[大阪海遊館 4隻阿拉斯加州獲救海獺與民眾見面]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>大阪海遊館 4隻阿拉斯加州獲救海獺與民眾見面
 </p>
@@ -1568,12 +1630,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208de88550/</id>
     <title><![CDATA[东京地铁公司进行自动驾驶技术测试]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>东京地铁公司（Tokyo Metro）正在致力于引进一种新型自动驾驶技术，以确保即使只有不持驾驶员执照的工作人员，列车也能正常运行。12月8日，该公司公开了这项技术的测试情况。 测试时，列车驾驶室内的工作人员无需操作操纵杆，列车便能自动驶向下一站。 东京地铁公司目前已实现由系统自动控制列车的加速、减速以及进站停车。如果引进这套自动驾驶技术，将不再需要操作操纵杆，紧急停车等操作也可以通过按下按钮等方式完成。 公司方表示，引进这套技术后，即使只有不持驾驶员执照的工作人员，列车也能正常运行，从而有助于应对今后因人口减少等因素导致的驾驶员短缺问题。 东京地铁公司计划在2027财年年底前，在部分列车上引进该系统。
 </p></body></html>
@@ -1592,12 +1654,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208de88621/</id>
     <title><![CDATA[京都市计划于2027财年内启动公交票价“双重定价”制度]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>京都市计划于2027财年内启动公交票价“双重定价”制度
 </p>
@@ -1624,12 +1686,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208de88623/</id>
     <title><![CDATA[中国今年前11个月贸易顺差达1万1595亿美元]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>中国今年前11个月贸易顺差达1万1595亿美元
 </p>
@@ -1652,12 +1714,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208_RS14/</id>
     <title><![CDATA[珍珠港事件85周年悼念仪式举行 日本自卫队海上幕僚长首次出席]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>引发太平洋战争的原日军对珍珠港的袭击至今已过去85年，当地时间12月7日，一个悼念遇难者的仪式在俯瞰夏威夷珍珠港的纪念公园举行。
 </p>
@@ -1688,12 +1750,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208_RS12/</id>
     <title><![CDATA[ICC缔约国大会决定成立与美国开展对话的联络小组]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>ICC缔约国大会决定成立与美国开展对话的联络小组
 </p>
@@ -1714,12 +1776,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208_RS15/</id>
     <title><![CDATA[高市首相位列2026年全球最具影响力女性榜首]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>高市首相位列2026年全球最具影响力女性榜首
 </p>
@@ -1740,12 +1802,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208_ML04/</id>
     <title><![CDATA[又有中国海警船在冲绳县尖阁诸岛附近侵入日本领海]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>又有中国海警船在冲绳县尖阁诸岛附近侵入日本领海
 </p>
@@ -1774,12 +1836,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208_ML03/</id>
     <title><![CDATA[生活问答 预防雪地驾车事故⑥出行前的准备]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>生活问答 预防雪地驾车事故⑥出行前的准备
 </p>
@@ -1800,12 +1862,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208_ML01/</id>
     <title><![CDATA[中国国务院副总理张国清兼任上海市委书记]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>围绕中国上海市一把手、市委书记陈吉宁被报道因涉嫌严重违纪违法正接受调查一事，中国国营媒体新华社报道称，中国国务院副总理张国清兼任上海市委书记一职。 新华社11月曾报道，上海市委书记陈吉宁因涉嫌严重违纪违法，正在接受审查调查。陈吉宁身为在党内地位仅次于最高领导层的中央政治局委员，外界一度认为其未来有望进入最高领导层。 此后，官方未再发布有关陈吉宁的消息，在此情况下，12月7日，新华社报道称，国务院副总理张国清兼任上海市委书记一职。 据信，陈吉宁已被免职。 张国清现年62岁，与陈吉宁同龄，曾担任辽宁省委书记等职，后跻身中央政治局委员，2023年3月起担任国务院副总理。 上海市委书记是一个十分重要的职务，国家主席习近平、国务院总理李强，以及前国家主席江泽民等都曾担任过这一职务。张国清是否会在明年下半年召开的五年一度的中国共产党全国代表大会上进入最高领导层，成为外界关注的焦点。
 </p></body></html>
@@ -1824,12 +1886,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208de88081/</id>
     <title><![CDATA[中国外交部就JR马喰町站杀人案表示遗憾 称中国没有仇日教育]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>中国外交部就JR马喰町站杀人案表示遗憾 称中国没有仇日教育
 </p>
@@ -1850,12 +1912,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261208_RS04/</id>
     <title><![CDATA[化学诺奖得主硖合宪三鼓励年轻一代创造新事物]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>化学诺奖得主硖合宪三鼓励年轻一代创造新事物
 </p>
@@ -1876,12 +1938,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261208_RS15/</id>
     <title><![CDATA[高市首相位列2026年《富比世》全球最具影響力女性榜首]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>高市首相位列2026年《富比世》全球最具影響力女性榜首
 </p>
@@ -1910,12 +1972,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87966/</id>
     <title><![CDATA[中国举办最大规模航展 或为彰显陆海空综合军事实力]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>中国举办最大规模航展 或为彰显陆海空综合军事实力
 </p>
@@ -1946,12 +2008,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87978/</id>
     <title><![CDATA[进军海外的日本企业超6成认为印度最具发展前景 连续5年第一]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>进军海外的日本企业超6成认为印度最具发展前景 连续5年第一
 </p>
@@ -1972,12 +2034,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87963/</id>
     <title><![CDATA[日本儿童家庭厅就儿童使用SNS问题汇总最终报告大纲]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>针对儿童使用社交媒体（SNS）的问题，日本儿童家庭厅在12月7日召开的有识之士会议上汇总了最终报告大纲。大纲提出暂不设置统一的年龄限制，但同时要求社交媒体平台对用户进行年龄核验等。在海外，由于担心儿童使用社交媒体可能会被卷入犯罪或对身心健康造成影响，已有越来越多的国家设置了年龄限制。
 </p>
@@ -2004,12 +2066,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87684/</id>
     <title><![CDATA[YouTube宣布纯AI音乐不再参与付费订阅收益分成]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>YouTube宣布纯AI音乐不再参与付费订阅收益分成
 </p>
@@ -2030,12 +2092,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261207_RS14/</id>
     <title><![CDATA[Anthropic与OpenAI：部分加密技术有漏洞 加强对策]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 </p>
@@ -2062,12 +2124,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261207_ML03/</id>
     <title><![CDATA[生活问答 预防雪地驾车事故⑤及早更换轮胎]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>生活问答 预防雪地驾车事故⑤及早更换轮胎
 </p>
@@ -2094,12 +2156,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261207_RS08/</id>
     <title><![CDATA[以色列在野第一大党党魁向总统汇报称组建联合政府已成为可能]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>以色列在野第一大党“正直党”党魁艾森科特12月6日晚通过社交媒体平台发布视频声明称，自己向总统作了汇报，表示组建政府已成为可能。艾森科特应总统要求就组建下一届联合政府一直在与其他党派开展协商。 在就组建下一届联合政府进行的协商中，艾森科特与在此前的大选中并肩作战的其他在野党就联手组建政府达成了协议，在此基础上，艾森科特还与同内塔尼亚胡领导的政党联合执政的犹太教宗教政党不断进行协商，希望他们也能成为新的执政联盟一分子。 艾森科特在视频声明中表示：“必须尽快与现任政府实现政权更迭。我们现在要做的是组建新政府，踏上一条虽然艰难、但通往稳定的道路。”他以此强调，要在继续争取宗教政党加入执政联盟的同时，努力组建由自己领导的政府。 以色列议会近期将举行信任投票，如果能获得多数赞成，艾森科特将成为新一任总理、组建新一届政府，现任总理内塔尼亚胡则将卸任。 不过，如果未能成功争取到宗教政党的加入，艾森科特就有必要寻求“第三方势力”阿拉伯裔政党等的支持。由于艾森科特阵营内部有议会议员对此持反对态度，议会的信任投票前景如何，目前尚难预料。
 </p></body></html>
@@ -2118,12 +2180,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261207_RS09/</id>
     <title><![CDATA[内塔尼亚胡呼吁议会议员在信任投票中投反对票]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>内塔尼亚胡呼吁议会议员在信任投票中投反对票
 </p>
@@ -2144,12 +2206,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87457/</id>
     <title><![CDATA[诺贝尔化学奖得主硖合宪三按惯例在诺贝尔博物馆留下签名]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>诺贝尔化学奖得主硖合宪三按惯例在诺贝尔博物馆留下签名
 </p>
@@ -2170,12 +2232,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87458/</id>
     <title><![CDATA[广岛举办活动纪念原爆圆顶屋入选世界遗产名录30周年]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>广岛举办活动纪念原爆圆顶屋入选世界遗产名录30周年
 </p>
@@ -2206,12 +2268,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261207_ML03/</id>
     <title><![CDATA[沖繩今歸仁村舉辦兒童「滑步車」國際大賽 台港等兒童參賽]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>沖繩今歸仁村舉辦兒童「滑步車」國際大賽 台港等兒童參賽
 </p>
@@ -2242,12 +2304,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261207_ML01/</id>
     <title><![CDATA[高知縣夜來祭活動 熱情重回街道]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>隨著冬天正式到來，在天氣越來越冷的時期，街上卻充滿「夜來祭」帶來的熱情。日前在高知縣高知市的商店街，舉辦了名為「Yosakoi Returns」的活動。
 </p>
@@ -2272,12 +2334,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261207_ML02/</id>
     <title><![CDATA[京都上京區京都仙洞御所 秋葉轉紅]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
+    <updated>2026-12-14T14:28:15+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>位於京都府京都市上京區的京都仙洞御所，是江戶時代初期為上皇所打造的住所，當中庭園裡的池塘四周種植的掌葉槭，隨著秋天轉紅，讓遊客欣賞到美麗景色。
 </p>
@@ -2298,12 +2360,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:28:15+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261206_RS22/</id>
     <title><![CDATA[美防长称日本作为当事国应增加防卫开支]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>美国国防部长赫格塞思12月5日在加利福尼亚州出席了一场国防论坛并发表演讲。他表示，日本作为当事国，应该结合当前所面临的严峻的安全环境，增加防卫开支。
 </p>
@@ -2328,12 +2390,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261205_RS22/</id>
     <title><![CDATA[日驻俄大使离任前强调继续保持对话至关重要]]></title>
-    <updated>2026-12-14T14:06:21+09:00</updated>
+    <updated>2026-12-14T14:43:48+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>日驻俄大使离任前强调继续保持对话至关重要
 </p>
@@ -2354,166 +2416,6 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-14T14:06:21+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML03/</id>
-    <title><![CDATA[奈良公園的紅葉點綴晚秋]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
-    <content type="html"><![CDATA[<html><body>
-<p>隨著早晚氣溫變冷，秋意漸濃，奈良縣的奈良公園紅葉進入最佳觀賞期。
-</p>
-<p>奈良公園裡有約800棵的「掌葉槭」，每年到這個時期都會吸引許多人，前往觀賞紅葉美景。
-</p>
-<p>近日隨著早晚氣溫變冷，樹葉逐漸開始變色，於11月下旬進入最佳觀賞期。
-</p>
-<p>其中，在流經公園的吉城川沿岸，可以拍攝到早晨陽光透著楓紅照耀，與公園內的鹿群，成為人氣的攝影景點。
-</p>
-<p>奈良公園的紅葉預估可維持到12月初左右。
-</p></body></html>
-<hr/>
-<p>原文出處：<a href="https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML03/">NHK WORLD-JAPAN 中文新聞</a><br/>授權條款：版權屬日本放送協會（NHK）及公眾<br/>NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。<br/>公帑資助聲明：NHK 由日本國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML03/"/>
-    <summary><![CDATA[隨著早晚氣溫變冷，秋意漸濃，奈良縣的奈良公園紅葉進入最佳觀賞期。]]></summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261204de86029/</id>
-    <title><![CDATA[日美財長會談：對日圓走低保持警戒]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
-    <content type="html"><![CDATA[<html><body>
-<p>日本財務大臣片山Satsuki與美國財政部長貝森特從12月3日晚間11時左右，舉行了線上會談，雙方一致表示，兩國將對外匯等市場動向保持高度警戒、攜手應對。
-</p>
-<p>2日至3日，外匯市場上買入美元拋售日圓的動向增強，日圓匯率一度跌至1美元兌換161日圓中段，是自今年7月日美貨幣當局對市場實施聯合干預以來近4個月的低位。
-</p>
-<p>片山在會談後接受了記者採訪。她透露，雙方一致表示，兩國將對外匯等市場動向保持高度警戒、攜手應對。
-</p>
-<p>在此之上，她說：「我們更為堅定地重申，將毫不猶豫地採取果斷行動，並展開密切合作。兩國領袖也一致表示不希望日圓被低估。」
-</p>
-<p>有記者詢問，會談時是否就日本的防衛費交換了意見？對此，片山回應稱，「完全沒有」。
-</p></body></html>
-<hr/>
-<p>原文出處：<a href="https://www3.nhk.or.jp/nhkworld/zt/news/20261204de86029/">NHK WORLD-JAPAN 中文新聞</a><br/>授權條款：版權屬日本放送協會（NHK）及公眾<br/>NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。<br/>公帑資助聲明：NHK 由日本國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261204de86029/"/>
-    <summary><![CDATA[日本財務大臣片山Satsuki與美國財政部長貝森特從12月3日晚間11時左右，舉行了線上會談，雙方一致表示，兩國將對外匯等市場動向保持高度警戒、攜手應對。]]></summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261204_RS13/</id>
-    <title><![CDATA[《禁止核武器條約》再檢討會議主席稱 將對未加入國加強說服力道]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
-    <content type="html"><![CDATA[<html><body>
-<p>《禁止核武器條約》再檢討會議主席稱 將對未加入國加強說服力道
-</p>
-<p>禁止核武開發、持有和使用等的《禁止核武器條約》首次再檢討會議於11月30日起在紐約聯合國總部舉行，為期5天。大會主席、來自南非的馬宏戈（Xolisa Mabhongo）12月3日接受了本台NHK等媒體的採訪。
-</p>
-<p>馬宏戈稱讚條約生效5年期間已有101個國家和地區對條約進行了批准或簽署等，「對於一項比較新的條約來說是非常重大的進展，它向世界傳遞了一個資訊，即大多數國家都希望實現全面核裁軍」。
-</p>
-<p>他還強調了條約的重要性，稱「當前核武持有國之間局勢緊張、存在對立的地緣政治形勢，對我們敲響了警鐘」。他還稱「核保護傘會帶來風險」，並表示打算對尚未加入條約的國家加強說服力道，其中也包括日本等認為核武嚇阻力不可或缺的國家。
-</p></body></html>
-<hr/>
-<p>原文出處：<a href="https://www3.nhk.or.jp/nhkworld/zt/news/20261204_RS13/">NHK WORLD-JAPAN 中文新聞</a><br/>授權條款：版權屬日本放送協會（NHK）及公眾<br/>NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。<br/>公帑資助聲明：NHK 由日本國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261204_RS13/"/>
-    <summary><![CDATA[禁止核武開發、持有和使用等的《禁止核武器條約》首次再檢討會議於11月30日起在紐約聯合國總部舉行，為期5天。大會主席、來自南非的馬宏戈（Xolisa Mabhongo）12月3日接受了本台NHK等媒體的採訪。]]></summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML01/</id>
-    <title><![CDATA[研究琉球王國時代的國際會議 於琉球大學舉辦]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
-    <content type="html"><![CDATA[<html><body>
-<p>日前在沖繩縣舉辦一場，研究琉球王國時代的國際會議，來自台灣及中國大陸的研究人員也參加。
-</p>
-<p>此會議，是有40年歷史的「琉中歷史關係國際學術會議」，每兩年一次依序在沖繩、中國、台灣舉辦。
-</p>
-<p>配合2026年首里城正殿修復，此會議從11月28日起一連兩天在琉球大學舉辦。
-</p>
-<p>會議當中，於中國福建師範大學「中琉關係研究所」擔任所長的謝必震教授，以生成式人工智慧（AI），透過影像重現琉球與中國過去交流的樣子。
-</p>
-<p>此外，為了讓更多人理解交流的歷史，他也指出以人工智慧打造電影或戲劇，主張影像化的重要性。
-</p>
-<p>另外，台灣中央研究院副研究員林育生表示：「在當前國際區域局勢充滿變化與緊張的情況下，來自不同地區的學者，仍然能夠聚集在這邊，透過研究進行交流與對話，我想這也是非常難得而且很值得珍惜的事情。」指出該學會的意義。
-</p>
-<p>中國近年來，在大學及研究機構，對研究中國與琉球關係的「琉球學」越來越關心，但會議的主辦單位表示，這次在日本首相高市早苗就所謂台灣有事的發言後，受到中國政府反彈的影響，部分中國的研究人員沒有參加。
-</p>
-<p>琉球大學名譽教授赤嶺守說：「我們不是政治人物，最多就是個研究人員而已，我們只是跟過去一樣，一步步累積研究而已。」強調維持學術交流的重要性。
-</p></body></html>
-<hr/>
-<p>原文出處：<a href="https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML01/">NHK WORLD-JAPAN 中文新聞</a><br/>授權條款：版權屬日本放送協會（NHK）及公眾<br/>NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。<br/>公帑資助聲明：NHK 由日本國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML01/"/>
-    <summary><![CDATA[日前在沖繩縣舉辦一場，研究琉球王國時代的國際會議，來自台灣及中國大陸的研究人員也參加。]]></summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML04/</id>
-    <title><![CDATA[三重縣紀北町日本庭園 楓葉正值觀賞期]]></title>
-    <updated>2026-12-12T10:57:14.050715+00:00</updated>
-    <content type="html"><![CDATA[<html><body>
-<p>在三重縣紀北町，日本庭園種植的楓葉已轉紅，進入最佳觀賞期。
-</p>
-<p>位於紀北町便之山，該町所屬的觀光設施「播種權兵衛之里」，有座廣達2萬平方公尺的日本庭園，栽種各種植物隨四季變換景色。
-</p>
-<p>這個庭園裡，有40棵「掌葉槭」從11月底開始轉紅，目前進入最佳觀賞期。
-</p></body></html>
-<hr/>
-<p>原文出處：<a href="https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML04/">NHK WORLD-JAPAN 中文新聞</a><br/>授權條款：版權屬日本放送協會（NHK）及公眾<br/>NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。<br/>公帑資助聲明：NHK 由日本國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML04/"/>
-    <summary><![CDATA[在三重縣紀北町，日本庭園種植的楓葉已轉紅，進入最佳觀賞期。]]></summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-12T00:04:15+09:00</published>
+    <published>2026-12-14T14:43:48+09:00</published>
   </entry>
 </feed>

@@ -1,3 +1,27 @@
+### Why earthlings want new rules to keep companies from cluttering space
+
+*2026-12-14 05:38*
+
+As ever more satellites and debris clutter outer space, calls for stricter rules and regulations are growing. So what are companies and governments permitted to do in space? And what is forbidden?
+
+標籤：Science
+
+> 原文出處：[Why earthlings want new rules to keep companies from cluttering space](https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Organ donation: Why Germany excludes potential donors
+
+*2026-12-14 05:25*
+
+In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it — and are able to save more lives.
+
+標籤：World
+
+> 原文出處：[Organ donation: Why Germany excludes potential donors](https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Former Canadian Prime Minister Paul Martin dies at 88
 
 *2026-12-14 02:54*
@@ -211,30 +235,6 @@ A dayslong search for an escaped tiger using drones and even elephants has been 
 標籤：News
 
 > 原文出處：[India: Escaped tiger recaptured after days on the loose](https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Australia: Two dead, three critical after Sydney music festival
-
-*2026-12-13 05:15*
-
-All five had attended the Epik music festival in Sydney, where police seized MDMA, cocaine and other illicit drugs outside the venue.
-
-標籤：News
-
-> 原文出處：[Australia: Two dead, three critical after Sydney music festival](https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Haiti: Gang violence near capital city sees thousands evacuated
-
-*2026-12-13 03:19*
-
-Thousands of people caught in the violence between international security forces and local gangs in Carrefour were evacuated to safety. The city is right next to Haiti's capital.
-
-標籤：News
-
-> 原文出處：[Haiti: Gang violence near capital city sees thousands evacuated](https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

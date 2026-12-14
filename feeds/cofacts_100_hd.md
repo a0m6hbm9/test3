@@ -1,3 +1,13 @@
+### https://www.facebook.com/share/r/1AEKgTYP21/
+
+*2026-12-14 05:33｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1AEKgTYP21/
+
+> 原文出處：[https://www.facebook.com/share/r/1AEKgTYP21/](https://cofacts.tw/article/3cy3x5fbw888w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 焦點
 
 *2026-12-14 05:09｜Cofacts 真的假的（社群查核資料）*
@@ -1863,15 +1873,3 @@ https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ
 Δί
 
 > 原文出處：[10:23](https://cofacts.tw/article/PTk-baIBEY7yIwhpiZvK)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 換侯，柯正侯副，是奪權的工具
-
-*2026-12-13 02:16｜Cofacts 真的假的（社群查核資料）*
-
-換侯，柯正侯副，是奪權的工具：
-
-在2026年九合一選舉前夕，鄭麗文接受了《鏡週刊》與鏡電視的專訪。由於鏡傳媒體系常被在野陣營視為立場偏綠，且鄭麗文在專訪中提及「國民黨不能靠別人、自立自強很重要」、「選後檢討與友黨合作模式」，甚至脫口說出「跟新潮流、民進黨比較熟」，引發藍白陣營內部對她破壞「藍白合」以及向綠營媒體遞橄欖枝的強烈不滿。
-
-> 原文出處：[換侯，柯正侯副，是奪權的工具](https://cofacts.tw/article/2ssylixalvpkr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

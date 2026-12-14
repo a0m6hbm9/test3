@@ -1,3 +1,39 @@
+### 千萬遮陽傘焊痕滿布爆爭議　市府強調驗收合格才啟用 - 社會
+
+*2026-12-14 14:00｜華視新聞網*
+
+千萬遮陽傘焊痕滿布爆爭議 市府強調驗收合格才啟用
+
+台北市信義區正在興建8座遮陽傘，總共花了將近6000萬元，平均一座就要744萬元！不過有議員接獲民眾陳情，發現現場施工相當粗糙，焊接處凹凸不平還有黑痕，跟原本精美的示意圖簡直天差地遠。對此北市府緊急澄清，目前只是施工過程，未來會再研磨拋光，一定驗收合格才會啟用。
+
+記者李宜蒨說：「台北市政府在信義區打造8座遮陽設施，不過動工至今，卻被質疑和設計圖差很大。」平均一座要價744萬元的遮陽傘，坐落在市中心預計12月底就要完工，不過仔細看，不鏽鋼版焊接處凹凸不平還布滿黑褐色痕跡，被質疑和當初曝光的示意圖天差地遠。
+
+台北市議員(社民)苗博雅說：「未來市府又號稱說要用30年，但是保固只有2年，所以說是不是整整28年的期間，如果這個傘有什麼狀況，又變成我們納稅人要一直花錢來維護它。」台北市工務局新工處工務科中區工務所主任洪辰儒說：「目前的接縫是現場焊接所產生的氧化變色，為正常現象，並非最終施工的樣貌，外觀還會接著進行研磨、拋光、塗裝等工序。」
+
+北市工務局強調，從結構安全到外觀細節，一定會確認驗收合格才會啟用，但台北市社民黨議員苗博雅再揭露，8支遮陽傘將近6000萬元的經費，全數來自北市府的平均地權基金，還將設計監造跟施工費分成兩個項目，以規避動用5000萬以上預算，要送到議會備查的規定。
+
+台北市議員(社民)苗博雅說：「這個基金去年送進來議會審查的時候，並沒有寫到有遮陽傘的這個項目，後來是因為蔣萬安他就把基金，當成他的小金庫，直接來動用，市民看在眼裡，會覺得這個市政府好像就是，鐵了心要買這樣子昂貴華而不實的東西，連到議會審查都不敢。」
+
+對此，北市都發局回應，設計監造費及工程費分別於114年及115年，經平均地權基金管理委員會審議通過，市府也已經於115年5月主動函知議會，絕無以小金庫規避議會監督情事，信義區遮陽傘，從預算審查到施工品質，持續引發市政攻防。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUovTkEGrf9o%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FejLPOH4uj0s%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111775.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111766.jpg"></div>
+
+標籤：北市府、遮陽傘、焊痕
+
+> 原文出處：[千萬遮陽傘焊痕滿布爆爭議　市府強調驗收合格才啟用 - 社會](https://news.cts.com.tw/cts/society/202612/202612143111774.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 中國甘肅清晨規模5.8大地震　39人死.數10傷 - 國際
 
 *2026-12-14 13:00｜華視新聞網*
@@ -18,7 +54,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FejLPOH4uj0s%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2F58%2F31%2F3f%2F1d58313f8dcecb6fc80a0f657105e485.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1d/58/31/3f/1d58313f8dcecb6fc80a0f657105e485.webp"></div>
 
 標籤：中國、地震、死傷、甘肅
 
@@ -50,11 +86,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FejLPOH4uj0s%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111736.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111736.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111730.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111729.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111729.jpg"></div>
 
 標籤：歌手、唱歌、阿妹、新歌、建中舞會
 
@@ -104,15 +140,15 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FejLPOH4uj0s%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111730.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111730.jpg"></div>
 
 何欣純首波小內閣揭曉 蔡其昌2幕僚入市府
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111727.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111727.jpg"></div>
 
 景美溪變「牛奶河」 社區消防泡沫又外溢恐再挨罰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111728.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111728.jpg"></div>
 
 耶誕泡泡秀噴進眼睛刺痛！民眾紅腫流淚 縣府：符合規範
 
@@ -146,11 +182,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FejLPOH4uj0s%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fcd%2Fb9%2F25%2Fafcdb925b9aa9df1459038d58004f9b5.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fcd%2Fb9%2F25%2Fafcdb925b9aa9df1459038d58004f9b5.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111504.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111504.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612123111246.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612123111246.jpg"></div>
 
 標籤：台中市長、內閣、何欣純
 
@@ -184,9 +220,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FejLPOH4uj0s%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111688.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111688.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111465.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111465.jpg"></div>
 
 標籤：烏克蘭、美國、習近平、G20、川普、川習會
 
@@ -218,9 +254,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111727.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111725.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111725.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111724.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111724.jpg"></div>
 
 標籤：眼睛、流淚、泡泡、泡泡秀
 
@@ -256,9 +292,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FejLPOH4uj0s%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fcc%2Fba%2Fbc%2Fa3%2Fccbabca38e285a364922404a6fef87a6.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/cc/ba/bc/a3/ccbabca38e285a364922404a6fef87a6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F87%2Ff9%2F0a%2F7f%2F87f90a7fd59f8a2d5f0d42d66d6fef08.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/87/f9/0a/7f/87f90a7fd59f8a2d5f0d42d66d6fef08.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111723.jpg&q=1"></div>
 
@@ -290,7 +326,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FejLPOH4uj0s%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111724.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111724.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111723.jpg&q=1"></div>
 
@@ -544,7 +580,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FejLPOH4uj0s%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=1"></div>
 
@@ -590,53 +626,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F42%2F9a%2F67%2F56429a67a469d5c515ef49c59bf068b6.webp&q=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F52%2F0b%2F62%2F89520b628c0b337376a3cf5b00a22a9c.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F52%2F0b%2F62%2F89520b628c0b337376a3cf5b00a22a9c.webp&q=1"></div>
 
 標籤：節能補助、小蔡電器、舒服分48期
 
 > 原文出處：[節能補助倒數！小蔡電器48期方案迎換機潮 - 產業](https://news.cts.com.tw/cts/pr/202612/202612143111109.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 一週內第二起！景美溪又被白色泡沫汙染　萬芳里長揭原因 - 地方
-
-*2026-12-14 12:08｜華視新聞網*
-
-一週內第二起！景美溪又被白色泡沫汙染 萬芳里長揭原因
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F87%2Ff9%2F0a%2F7f%2F87f90a7fd59f8a2d5f0d42d66d6fef08.webp&q=75" alt="圖片翻攝自 陳姿秀 臉書"></div><p align="center"><em>圖片翻攝自 陳姿秀 臉書</em></p>
-
-北市文山區萬芳抽水站上週被發現有排出白色泡沫污染景美溪情形，沒想到今（14）日又再次出現白色泡沫污染情形。對此，萬芳里長陳姿秀於臉書上曬出相關照片與影片，並表示，社區前現場水溝現在已經清理好了，機電也把排水管封起來，避免再有泡泡流出。 圖片翻攝自 陳姿秀 臉書
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F5f%2F4c%2F3b%2Fb35f4c3b9a09f395390309022366f844.webp&q=75" alt="圖片翻攝自 陳姿秀 臉書"></div>
-
-景美溪上週傳出遭白色泡沫汙染，台北市環保局10日才發出新聞稿指出，經追蹤可能源頭，查出為北市文山區萬芳路8號信義富境社區消防泡沫原液補充操作不慎，造成泡沫流入側溝，致後續污染景美溪，該局依水污染防治法處以新台幣5萬2,500元罰鍰。
-
-沒想到今日又傳出景美溪遭白色泡沫污染情形，陳姿秀於臉書上發文表示，一早里民就看到道南河濱景美溪河面都浮上一層白沫，一週內第二起，里辦第一時間就通報水利處、環保稽查大隊。 圖片翻攝自 陳姿秀 臉書
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F45%2Fff%2F01%2F3f%2F45ff013ffa81307d2a54c0874701be31.webp&q=75" alt="圖片翻攝自 陳姿秀 臉書"></div>
-
-陳姿秀隨後於留言區補充回應，里辦現場了解，該社區回覆：「之前社區消防檢測不小心把消防泡泡原液滲漏到廢水池內，所以才會產生大量泡泡，流入側溝再排到景美溪，之前還有殘留在管內、水溝的濃縮泡泡，因為昨天下雨溶解，水溝便出現大量泡泡，流入景美溪。」
-
-陳姿秀指出，社區前現場水溝現在已經清理好了，機電也把排水管封起來，避免再有泡泡流出，等環保稽查大隊查明原因會再開罰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUovTkEGrf9o%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FejLPOH4uj0s%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111716.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111722.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111715.jpg&q=75"></div>
-
-標籤：汙染、里長、景美溪
-
-> 原文出處：[一週內第二起！景美溪又被白色泡沫汙染　萬芳里長揭原因 - 地方](https://news.cts.com.tw/cts/local/202612/202612143111714.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

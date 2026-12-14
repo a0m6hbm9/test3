@@ -228,7 +228,7 @@ Photo credit: Akorda
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 04:33, 14 12月 2026
 
@@ -254,7 +254,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fjiangzaig20huishangyuzhonghegaoguojiahe-3effd074%2F%3Bh%25u7279%25u6717%25u666E%25u5C06%25u5728G20%25u5CF0%25u4F1A%25u4E0A%25u4E0E%25u4E2D%25u4E9A%25u548C%25u9AD8%25u52A0%25u7D22%25u56FD%25u5BB6%25u7B7E%25u7F72%25u548C%25u5E73%25u5BA3%25u8A00%3B0.9581033830068817&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -270,7 +270,7 @@ Photo credit: Akorda
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 07:32, 14 12月 2026
 
@@ -290,7 +290,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -306,7 +306,7 @@ Photo credit: Akorda
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 08:30, 14 12月 2026
 
@@ -340,7 +340,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fchengweidi79gedingdeguojia-12af64a7%2F%3Bh%25u767D%25u5BAB%25uFF1A%25u54C8%25u8428%25u514B%25u65AF%25u5766%25u6210%25u4E3A%25u7B2C79%25u4E2A%25u7B7E%25u7F72%25u300A%25u963F%25u5C14%25u5FD2%25u5F25%25u65AF%25u534F%25u5B9A%25u300B%25u7684%25u56FD%25u5BB6%3B0.3261376615690462&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -474,7 +474,7 @@ Photo credit: Akorda
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 02:12, 14 12月 2026
 
@@ -504,7 +504,7 @@ Photo credit: Akorda
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fchengweidi79gedingdeguojia-12af64a7%2F%3Bh%25u767D%25u5BAB%25uFF1A%25u54C8%25u8428%25u514B%25u65AF%25u5766%25u6210%25u4E3A%25u7B2C79%25u4E2A%25u7B7E%25u7F72%25u300A%25u963F%25u5C14%25u5FD2%25u5F25%25u65AF%25u534F%25u5B9A%25u300B%25u7684%25u56FD%25u5BB6%3B0.3261376615690462&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -582,7 +582,7 @@ NASA的主要业务领域包括：
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 10:34, 14 12月 2026
 
@@ -912,7 +912,7 @@ NASA的主要业务领域包括：
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.24220449470481253&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -948,7 +948,7 @@ NASA的主要业务领域包括：
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.24220449470481253&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -964,7 +964,7 @@ NASA的主要业务领域包括：
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 10:41, 13 12月 2026
 
@@ -992,7 +992,7 @@ NASA的主要业务领域包括：
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1036,7 +1036,7 @@ NASA的主要业务领域包括：
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.24220449470481253&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1442,7 +1442,7 @@ G20峰会能为哈萨克斯坦带来什么？
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 15:22, 10 12月 2026
 
@@ -1466,11 +1466,51 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[哈萨克斯坦与俄罗斯签署航天合作新协议 将携手开展月球与深空探测研究](https://cn.inform.kz/news/yutianzuo-jiangkaiyueyu-0d9d42c8/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### “巴尔喀什”核电站野外勘察完成99% 2027年正式启动先期工程
+
+*2026-12-09 11:45*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+11:45, 09 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦政府新闻处消息，政府总理沃勒扎斯·别克帖诺夫日前会见俄罗斯国家原子能公司总经理阿列克谢·利哈乔夫，双方就和平利用核能合作及“巴尔喀什”核电站项目推进情况进行深入讨论。根据规划，该核电站先期建设工程计划于2027年正式启动。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2025-08-09/83cee787-52f9-4cb2-8e5b-00405dbcc0af.webp?w=1200&ssl=1&quality=75" alt="Image 8: Олжас Бектенов «Росатом» бас директоры Алексей Лихачёвпен кездесті"></div><p align="center"><em>Image 8: Олжас Бектенов «Росатом» бас директоры Алексей Лихачёвпен кездесті</em></p>
+
+Фото: Үкімет
+
+发展核能是强化国家能源潜力的关键方向之一。建设核电站旨在保障稳定的电力供应，并为哈萨克斯坦的工业与科技发展注入强劲动力。过去一年间，项目所需的法律与制度基础已基本构建完成。
+
+阿列克谢·利哈乔夫介绍了在阿拉木图州江布尔区乌勒肯村一带开展工程勘察的进展情况。目前，野外勘察阶段已完成99%，勘察成果技术文件编制完成度达80%，全部勘察工作计划于2027年初收官。总体而言，俄罗斯国家原子能公司计划在2027年启动先期建设工程。
+
+沃勒扎斯·别克帖诺夫强调，必须严格遵守商定的重大项目实施进度并确保工程高质量推进，同时重点指出要提高哈萨克斯坦本土企业在核电站建设中的参与比例。为此，哈方正在落实《2026—2030年核能行业生产本地化发展综合规划》。
+
+此外，双方还探讨了本土专业人才培养问题。目前，哈萨克斯坦共和国原子能署正在制定“巴尔喀什”核电站国家级人才培养计划。
+
+会谈结束时，双方指出，通过共同、有序落实既定规划，预计将于2030年代中期实现工业级核电站投产运行。俄罗斯国家原子能公司负责人重申，公司已做好充分准备履行项目规定的全部义务；哈萨克斯坦政府也将在项目实际落地过程中提供必要支持。
+
+达娜 努尔巴克提 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[“巴尔喀什”核电站野外勘察完成99% 2027年正式启动先期工程](https://cn.inform.kz/news/waicheng99-2027nianzhengdonggong-f2f2fee1/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1516,7 +1556,7 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 20:47, 10 12月 2026
 
@@ -1552,11 +1592,59 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 12: LiveInternet"></div><p align="center"><em>Image 12: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 12: LiveInternet"></div><p align="center"><em>Image 12: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[卫生部：来哈就医的外国人数量增加近八倍](https://cn.inform.kz/news/shengbulaijiudewaiguoren-52e3de89/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 阿拉湖与巴尔喀什湖接待游客230万人次 哈萨克斯坦国内游持续升温
+
+*2026-12-09 09:36*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+09:36, 09 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦旅游和体育部消息，2026年哈萨克斯坦共完成15个旅游基础设施建设项目，总投资额达195亿坚戈。相关建设重点围绕海滩环境美化、通往自然景区公路修建、住宿客房规模扩容以及水上安全保障升级等方向推进。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-08/b1b43ef6-a767-4d79-bbc0-214d66445e73.webp?w=1200&ssl=1&quality=75" alt="Image 8: алаколь"></div><p align="center"><em>Image 8: алаколь</em></p>
+
+Фото: Айгерим Коппаева /Kazinform
+
+据该部统计，各地旅游数据充分反映出民众对国内旅游的兴趣持续升温。
+
+在杰特苏州，阿拉湖和巴尔喀什湖沿岸共接待游客230万人次，同比增长28%。其中，阿拉湖景区有偿服务总额增长近一倍，达到140亿坚戈。
+
+在阿拉木图州，卡普恰盖水库沿岸共接待度假游客200万人次；库纳耶夫市完成两处总面积超7.5公顷的海滩美化升级工程。
+
+在巴尔喀什地区，6个总投资达54亿坚戈的新建旅游设施正式投用，当地机场改扩建工程顺利竣工，并开通了政府补贴航线及增开客运列车。
+
+在阿拉木图市，依托民间社会资本新建成35家酒店，新增客房1473间。曼吉斯套州顺利落地3个总投资5.1亿坚戈的旅游项目，包括博兹吉拉峡谷综合服务中心和日之格勒甘洼地观景台。
+
+在休钦斯克—布拉拜度假区，当地新建了8处观景台和45个野餐休闲区，铺设10公里自行车道，并在布拉拜湖正式投入运营电动观光游船。
+
+此外，通往卡因迪湖、“游牧者之城”以及拉赫曼温泉的新建公路也已顺利建成通车。
+
+在阿拉湖、巴尔喀什湖和布赫塔尔马水库沿岸，有关部门新建了多座水上救援站，配备30座瞭望塔和7座码头栈桥，并安装了115台搭载人工智能技术的监控摄像头。同时，阿拉湖沿岸已有150多家度假基地接入高速互联网。
+
+目前，旅游和体育部正联合各地方政府持续推进各度假区建设，重点实施巴尔喀什—托兰加雷克输水管道铺设、阿拉湖沿岸电力保障及护岸加固等大型市政工程。
+
+达娜 努尔巴克提 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[阿拉湖与巴尔喀什湖接待游客230万人次 哈萨克斯坦国内游持续升温](https://cn.inform.kz/news/yu230ren-guo-4f89fa4f/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1754,7 +1842,7 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 16:39, 11 12月 2026
 
@@ -1780,7 +1868,7 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2126,7 +2214,7 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 8: 35"></div><p align="center"><em>Image 8: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 8: 35"></div><p align="center"><em>Image 8: 35</em></p>
 
 01:48, 14 12月 2026
 
@@ -2164,7 +2252,7 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 14: LiveInternet"></div><p align="center"><em>Image 14: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 14: LiveInternet"></div><p align="center"><em>Image 14: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2262,7 +2350,7 @@ NASA负责人深情地回忆起今年夏天访问哈萨克斯坦的经历。当�
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 21:26, 13 12月 2026
 
@@ -2284,7 +2372,7 @@ NASA负责人深情地回忆起今年夏天访问哈萨克斯坦的经历。当�
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2392,7 +2480,7 @@ NASA负责人深情地回忆起今年夏天访问哈萨克斯坦的经历。当�
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 08:54, 27 7月 2026
 
@@ -2418,7 +2506,7 @@ NASA负责人深情地回忆起今年夏天访问哈萨克斯坦的经历。当�
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2496,7 +2584,7 @@ NASA负责人深情地回忆起今年夏天访问哈萨克斯坦的经历。当�
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 14:44, 22 7月 2026
 
@@ -2518,7 +2606,7 @@ NASA负责人深情地回忆起今年夏天访问哈萨克斯坦的经历。当�
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2534,7 +2622,7 @@ NASA负责人深情地回忆起今年夏天访问哈萨克斯坦的经历。当�
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 08:52, 21 7月 2026
 
@@ -2556,66 +2644,12 @@ NASA负责人深情地回忆起今年夏天访问哈萨克斯坦的经历。当�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[伊朗称美军在巴林和科威特的军事设施被摧毁](https://cn.inform.kz/news/junzaihedejunshi-0fe99380/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 委内瑞拉地震死亡人数升至5208人
-
-*2026-07-20 15:21｜达娜 努尔巴克提*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260810141912im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-17%2F2a374dbc-db4f-412f-8fc8-20db9089dde8.webp&q=75"></div>
-
-（哈萨克国际通讯社讯）据塔斯社报道，委内瑞拉国民议会议长豪尔赫·罗德里格斯表示，该国强烈地震造成的死亡人数已升至5208人。
-
-罗德里格斯在社交平台Telegram发布声明称，地震还造成16740人受伤，17907人无家可归。
-
-根据政府发布的最新灾情通报，已有190栋建筑完全倒塌，另有856栋建筑严重受损。搜救人员已救出6462人，另有39935人接受医疗救助。
-
-目前，政府已向128324个家庭提供援助，并将23820人安置在107处临时避难所。受灾地区已累计发放10964.97吨食品。
-
-Legacy multi-author rendering via news.Authors removed
-
-> 原文出處：[委内瑞拉地震死亡人数升至5208人](https://cn.inform.kz/news/diren5208ren-81e199b6/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美国连续第九晚对伊朗发动打击
-
-*2026-07-20 07:45*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
-
-07:45, 20 7月 2026
-
-（哈萨克国际通讯社讯）美国军方已开始对伊朗境内目标实施新一轮打击。美国中央司令部7月19日发布了相关消息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-13%2Fc9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp&q=75" alt="Image 9: США и Иран обменялись новыми ударами"></div><p align="center"><em>Image 9: США и Иран обменялись новыми ударами</em></p>
-
-Фото: CENTCOM
-
-美国中央司令部在社交平台X上发表声明称：“美国东部时间今天19时，中央司令部开始对伊朗发动新一轮打击，这已是连续第九个夜晚。”
-
-声明称，美方希望通过此次行动进一步削弱伊朗用于袭击霍尔木兹海峡商船的军事能力。
-
-达娜 努尔巴克提 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fhewaigong-22e6cf20%2F%3Bh%25u963F%25u65AF%25u5854%25u7EB3%25u548C%25u963F%25u62C9%25u6728%25u56FE%25u6700%25u65B0%25u5916%25u5E01%25u6C47%25u7387%25u516C%25u5E03%3B0.08059442144647788&q=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[美国连续第九晚对伊朗发动打击](https://cn.inform.kz/news/guodiduifadong-5eebe9ac/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準

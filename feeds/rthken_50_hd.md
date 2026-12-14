@@ -1,3 +1,67 @@
+### Two killed, 48 trapped in Indian coal mine blast
+
+*2026-12-14 13:40*
+
+Two killed, 48 trapped in Indian coal mine blast
+
+2026-12-14 HKT 13:40
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881448_1_20261214133005.jpg&q=75" alt="Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters"></div>
+
+Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters
+
+An explosion ripped through a coal mine in eastern India, killing at least two workers, with 48 feared trapped underground, officials said on Monday. The blast struck the Chinakuri coal mine in West Bengal state on Sunday, damaging a ventilation fan and hampering rescue efforts. "Out of the five rescued, two have died," state minister Ajay Poddar said. "We fear that 48 miners are still trapped inside the Chinakuri mine," he said. The mine, near the industrial city of Asansol, about 230 kilometres from state capital Kolkata, is owned by the state-run Eastern Coalfields, but operated by a private company. A preliminary investigation suggested the explosion may have been caused by a build-up of methane gas during coal extraction, Eastern Coalfields director Satish Jha said. "Rescue teams will have to climb down up to 32 pillars to reach the floor of the mine where miners are trapped," Jha said. Efforts were underway to restore ventilation inside the mine, state industry minister Tapas Roy said, adding that authorities were investigating the cause of the blast. An explosion at the same mine in 1958 killed at least 175 people. (AFP)
+
+Edited by Tony Sabine
+
+> 原文出處：[Two killed, 48 trapped in Indian coal mine blast](https://news.rthk.hk/rthk/en/component/k2/1881448-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Muslim-majority nations slam latest deadly Gaza strike
+
+*2026-12-14 13:32*
+
+Muslim-majority nations slam latest deadly Gaza strike
+
+2026-12-14 HKT 13:32
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881446_1_20261214130728.jpg&q=75" alt="A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters"></div>
+
+A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters
+
+Eight Muslim-majority nations condemned on Monday a fresh Israeli airstrike on Gaza, after emergency responders said seven people, including a young girl, were killed. In a joint statement, the foreign ministers of Indonesia, Egypt, Jordan, Pakistan, Qatar, Saudi Arabia, Türkiye and the United Arab Emirates expressed "grave concern that the strike reflects a persistent pattern of ceasefire violations that is deepening the humanitarian catastrophe in Gaza and fuelling instability". Gaza's civil defence agency, which operates under Hamas authority, reported several strikes throughout the territory on Sunday, saying "a girl aged seven was killed by [Israeli] forces to the east of Deir el-Balah". Another strike killed three Palestinians near facilities of the UN agency for Palestinian refugees, UNRWA, to the south of the same city. The Israeli military said the strike near the UNRWA facilities had targeted a "military operative", with more details to be released later. The ministers' statement, tweeted by the foreign ministry in Jakarta, urged Israel to "cease these attacks immediately, fully respect the ceasefire [and] comply with international law". It called on Israel to honour its commitments under international accords to end the conflict in Gaza, including a plan proposed by US President Donald Trump. The ministers said Israel should do more to protect civilians and ensure humanitarian aid can be distributed throughout Gaza. "They further call on Israel to halt its dangerous escalation in the occupied West Bank and put an end to its illegal practices and settler violence," the statement said. "They underscore that Israel must be held accountable for violations of international law." The eight countries are members of the Organisation of Islamic Cooperation, which supports Palestinian statehood. (AFP)
+
+Edited by Tony Sabine
+
+> 原文出處：[Muslim-majority nations slam latest deadly Gaza strike](https://news.rthk.hk/rthk/en/component/k2/1881446-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Follow party lead on self-improvement, officials urged
+
+*2026-12-14 13:23*
+
+Follow party lead on self-improvement, officials urged
+
+2026-12-14 HKT 13:23
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_1_20261214112336.jpg&q=75" alt="John Lee says SAR officials should be guided by the spirit of the fifth plenary session into concrete action to advance the city&#x27;s prosperity and stability. Photo: RTHK"></div>
+
+John Lee says SAR officials should be guided by the spirit of the fifth plenary session into concrete action to advance the city's prosperity and stability. Photo: RTHK
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_2_20261214112336.jpg&q=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing&#x27;s support and care for the SAR. Photo: RTHK"></div>
+
+Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK
+
+Chief Executive John Lee stressed the importance of studying and implementing the spirit of the fifth plenary session of the 20th Communist Party of China Central Committee on Monday, saying it was crucial for Hong Kong’s development. In his opening speech at a seminar to promote the spirit of the plenary session, he said SAR officials should also be guided by that spirit into coming up with concrete action to help drive the city’s long term prosperity and stability, as well as contribute to the nation’s development. “We must deeply grasp the spirit of the plenary session, and transform it into the SAR governance team’s execution ability for continuous self-improvement, knowing how to change, responding to change as well as pursuing change,” he said. The plenary session emphasises continuous efforts to achieve the Party’s self-purification, self-improvement, self-innovation and self-enhancement, he pointed out, adding that implementing the SAR’s inaugural five-year plan and resolving the deep-rooted conflicts and issues in economic and social development also require the courage to improve and innovate. He thanked Beijing for approving members of the central government’s publicity delegation to host the seminar in the SAR. The director of Beijing’s liaison office in Hong Kong, Zhou Ji, said the Party’s continued strengthening and firm leadership is the foundation that keeps "One Country, Two Systems" advancing steadily. He said the seminar would allow Hong Kong’s governance team to grasp the essence and value of the session's spirit. “I believe everyone present can certainly take the lead to tell the good stories of the Communist Party of China, and the stories of the successful implementation of 'One Country, Two Systems' in Hong Kong, step up the cohesion and influence of patriotic groups dedicated to the nation and Hong Kong, fully implement the principle of patriots administering Hong Kong, better support the SAR government in administering according to the law, driving Hong Kong society to further boost confidence in development, and further step up the awareness and motivation to integrate into and serve the nation’s development,” he said. By holding the seminar at a time when the SAR had just launched its five-year blueprint and ahead of the 30th anniversary of the SAR's establishment, Zhou said it fully shows President Xi Jinping's and the central government’s care and support for Hongkongers and staunch support for the SAR's development. Senior government officials and people from various sectors of the community attended the seminar either at government headquarters or a satellite venue at Sheung Wan Civic Centre.
+
+Edited by Tony Sabine
+
+> 原文出處：[Follow party lead on self-improvement, officials urged](https://news.rthk.hk/rthk/en/component/k2/1881434-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Fifth Plenary Session of great significance: official
 
 *2026-12-14 12:35｜Wallis Wang*
@@ -345,10 +409,6 @@ Edited by Cecil Wong
 President Xi arrives in Miami for G20 summit
 
 2026-12-14 HKT 06:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881391_1_20261214062612.jpg&q=75" alt="Supporters gathered to greet President Xi as he arrived for the G20 summit in Miami. Photo: Xinhua"></div>
-
-Supporters gathered to greet President Xi as he arrived for the G20 summit in Miami. Photo: Xinhua
 
 President Xi Jinping on Sunday arrived in Florida for the G20 summit hosted by Donald Trump. This marks President Xi's second visit to the United States this year and 12th attendance at the G20 summit since 2013. During Xi's previous visit in September, the two leaders agreed to support each other in hosting the Apec Economic Leaders' Meeting and the G20 Summit. When China held the Apec meeting in November, Trump attended the event. Trade tensions and the intractable Ukraine conflict likely to top the agenda in Florida. Weakened at home by the Democratic rout of his Republican party in the US midterms, President Trump is seeking to show he is still a force to be reckoned with on the world stage. But hopes for a breakthrough on Russia's war in Ukraine have receded since the US leader admitted that Russian President Vladimir Putin would not be coming to the talks at a Trump-owned golf resort in Florida. Instead, the Russian leader "will be going through Zoom," Trump told reporters on the tarmac of his namesake airport in West Palm Beach on Saturday night. Hundreds of supporters lined the streets near the airport with red banners to welcome Xi, whom Trump will host for a separate dinner after the summit closes. Mexican President Claudia Sheinbaum arrived on a commercial flight, and was welcomed by supporters at the airport. Putin has not attended a meeting of the Group of 20 leading economies in person since 2019. Ukrainian President Volodymyr Zelensky has notably not been invited, with Trump telling reporters that he "is not a member of the G20... there's a difference." The US leader said on Friday he had negotiated two holiday truces in the conflict. Zelensky said on Sunday world leaders "must not forget who the aggressor really is," referring to Russia. "It is important that our partners do not forget this obvious truth when deciding whether to support Ukraine." Trump is hosting the G20 at his National Doral club, where visiting leaders will be able to see a supersized golden statue of the 80-year-old that was installed this year. The choice of venue has sparked accusations of a conflict of interest between the presidency and billionaire Trump's family businesses. Several foreign delegations have opted not to stay there. US officials have been playing down Trump's "small bilateral dinner" with Xi at the end of the G20 on Tuesday. "The two leaders will continue to set the tone for a fair and reciprocal economic relationship," said White House Deputy Press Secretary Anna Kelly, adding that "we are not expecting any announcements from this event." Their fourth meeting of the year could pave the way for an extension of a trade truce between the world's two largest economies. But specific issues, including the scandal engulfing AI chip giant Nvidia, are unlikely to be discussed, US officials said. Trump, who has declared a "Golden Age of America" despite voter anger over the cost of living, is keen to use the US-hosted summit to focus on the world economy. However, the turbulent global situation will loom over leaders amid the chandeliers and gold decor at Doral. Trump is expected to discuss the Ukraine war with G20 leaders. "The president's working very hard to help get a conclusion to that war," a senior US official told reporters. Trump will sign a trade deal with Vietnam and there is a "good chance" of a US deal with India, although agreements with Mexico and Canada are not expected. The Iran war will also cast a shadow over the summit. Saudi Arabia's Crown Prince Mohammed bin Salman, whose country is a G20 member, cancelled plans to travel to Miami as his country faces near-daily attacks by Iran-backed Houthis. Trump is set to host the traditional summit dinner on Monday night at his Mar-a-Lago seaside home-and-club in Palm Beach, which is 110 kilometres up the coast from Doral, prompting major road closures. "There's going to be a big, long family-like table where people are going to speak," a US official said. (Xinhua/AFP)
 
@@ -901,63 +961,3 @@ Hong Kong will anchor its gold market development in internationally recognised 
 Edited by Robert Kemp
 
 > 原文出處：[HK to adopt London bullion market standards](https://news.rthk.hk/rthk/en/component/k2/1881255-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Maresca tight-lipped ahead of return to Chelsea
-
-*2026-12-12 06:21*
-
-Maresca tight-lipped ahead of return to Chelsea
-
-2026-12-12 HKT 06:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881239_1_20261212062203.jpg&q=75" alt="Enzo Maresca says he has no regrets about joining Manchester City despite its legal woes. File photo: Reuters"></div>
-
-Enzo Maresca says he has no regrets about joining Manchester City despite its legal woes. File photo: Reuters
-
-Manchester City boss Enzo Maresca said that he could not give details about his acrimonious Chelsea exit as he prepares to face his former team on Saturday. Maresca's departure from Stamford Bridge was announced on New Year's Day, just weeks after he had complained about his "worst 48 hours" at the club. Tensions had risen after City approached their former assistant coach about succeeding his old boss Pep Guardiola, who stepped down at the end of last season. Following Maresca's appointment in June, City acknowledged the situation had hurt Chelsea's season, while the Italian apologised for the disruption. Chelsea took the unusual step of issuing their own statement at the time, saying Maresca's departure had been a major factor in a "hugely disappointing" season. "In December 2025, our head coach unexpectedly and abruptly resigned from his position," the club said. "Obviously, we felt let down as we believed that his head and heart were focused on another club and another opportunity, despite having just arrived at Chelsea the year before." But Maresca told reporters on Friday that he had no regrets about joining City, who are awaiting the outcome of an appeal against a guilty verdict in their financial breaches case and could face a devastating points deduction. "I think anything we do in life, we need to be happy, or at least we need to try to be happy," Maresca said on Friday. "So in the moment that you are not happy for any reason -- it can be in both cases, in both situations for the manager, for the club -- I think it's correct to take a different decision... "It's like one of my best friends just got divorced. And if you are not happy at all, it's difficult. So you try to change, but at the end you are the same person. As a human being, you don't change. "You can be better or worse, but you don't change. I do believe that because, again, life is just one, you have to be happy." During his stint at Stamford Bridge, Maresca won the Club World Cup and Uefa Conference League. "I spent 18 months at Chelsea, very happy with the experience," he said. "We were the youngest squad in the history of the Premier League. We achieved important things. This is what is with me inside. "The rest, the way we finished, the way things ended with the club, I cannot speak." (AFP)
-
-Edited by Robert Kemp
-
-> 原文出處：[Maresca tight-lipped ahead of return to Chelsea](https://news.rthk.hk/rthk/en/component/k2/1881239-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### US markets end mixed, helped by fall in oil prices
-
-*2026-12-12 06:18*
-
-US markets end mixed, helped by fall in oil prices
-
-2026-12-12 HKT 06:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881237_1_20261212061843.jpg&q=75" alt="Wall Street closed mixed, but regained some lost ground. File photo: Reuters"></div>
-
-Wall Street closed mixed, but regained some lost ground. File photo: Reuters
-
-The US stock market held firmer on Friday, following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of artificial intelligence data centres. The S&P 500 rose 19.60 points, or 0.3 percent, to 7,066.17. The Dow Jones Industrial Average dropped 154.71, or 0.3 percent, to 48,993.88, and the Nasdaq composite climbed 253.62 to 23,587.96. On Wall Street, airlines led the way on hopes for lower fuel costs after the price for a barrel of Brent crude dropped 6 percent to US$84.77. Earlier in the day, it touched its lowest price in four months. Demand for oil may be falling , according to the International Energy Agency. And even with the war with Iran still ongoing, oil continues to flow worldwide. Nvidia climbed 1.4 percent following its 5.5 percent drop from Thursday. Another company that sells AI chips, Broadcom, rallied 8.7 percent and was the strongest single force lifting the S&P 500. Stocks were also lifted by lower yields in the bond market, which could make it more affordable to borrow money. (AP)
-
-Edited by Robert Kemp
-
-> 原文出處：[US markets end mixed, helped by fall in oil prices](https://news.rthk.hk/rthk/en/component/k2/1881237-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Iran to have fresh public holiday to save energy
-
-*2026-12-12 06:12*
-
-Iran to have fresh public holiday to save energy
-
-2026-12-12 HKT 06:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881235_1_20261212061258.jpg&q=75" alt="Customers sit in a darkened cafe in Tehran during a power outage. File photo: Reuters"></div>
-
-Customers sit in a darkened cafe in Tehran during a power outage. File photo: Reuters
-
-Iran said that Saturday - the first day of the working week, will be a public holiday - extending a shutdown aimed at saving fuel as war worsens shortages amid a winter cold snap. Iran had already declared a nationwide public holiday on Wednesday in an effort to save resources, closing government offices, public institutions and schools for the day. "Today we approved the decision to declare Saturday a public holiday, as Wednesday already was, in order to curb fuel consumption and slow the spread of the flu," government spokesperson Fatemeh Mohajerani said on Friday on state TV. Iran has the world's second-largest natural gas reserves, but has long experienced shortages of the fuel, which runs almost all power plants and heating systems in the country. Similar measures to conserve energy in Iran have been rolled out in previous winters, shoring up ageing, inefficient power plants struggling from years of underinvestment caused by Western sanctions. But the energy shortfalls have worsened since war broke out in late February with US and Israeli strikes, which hit critical infrastructure including gas facilities. "We still need to save 20 percent of our energy to get through the winter," Mohajerani added, as the country faces a cold spell that has sent temperatures below 0C in many regions. Winters are harsh in Iran, particularly in the north and the mountainous west. Authorities had repeatedly called on the country's 85 million people in recent days to turn down the heat and wear warmer clothes to save fuel. Iranian President Masoud Pezeshkian had sought to set an example, turning out the lights in his office. When those energy-saving measures failed to produce sufficient results, the authorities put the country on holidays. Under the measure, schools and universities will be closed for at least 10 days nationwide, with classes given online. Gas consumption reached 601 million cubic metres on Thursday, an increase of 41 million cubic metres from the previous day, ISNA news agency said, citing the oil ministry. Schools and universities will be closed for at least 10 days across almost the entire country, with classes held online. (AFP)
-
-Edited by Robert Kemp
-
-> 原文出處：[Iran to have fresh public holiday to save energy](https://news.rthk.hk/rthk/en/component/k2/1881235-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
