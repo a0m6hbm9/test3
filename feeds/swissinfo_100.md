@@ -1,10 +1,38 @@
+### 否认退出OPEC传言　伊拉克称正协商增产以抵销中东战争冲击
+
+*2026-12-14 00:05｜更新：2026-12-14 00:35｜SWI swissinfo.ch*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535737.jpg?w=800&ssl=1&quality=75)
+
+（法新社巴格达13日电） 伊拉克石油部长今天表示，巴格达当局无意退出石油输出国组织（OPEC），并指出，伊拉克正持续协商提高石油产量，以因应中东战争对该国造成的重大冲击。
+
+2月底战争爆发前，伊拉克每天产油量约400万桶，每月出口约1亿500万桶，其中大部分经由荷莫兹海峡（Strait of Hormuz）附近的巴斯拉港（Basra）出口。
+
+然而，伊朗封锁这条重要航道，导致伊拉克在战争爆发后最初几周的石油出口大幅下滑，重创伊拉克经济。伊拉克原油出口占国家总收入逾9成。
+
+伊拉克是OPEC创始成员国，近日要求提高石油生产配额，以抵销战争带来的冲击。
+
+伊拉克石油部长库代尔（Bassem Mohammed Khudair）今天向官方媒体伊拉克通讯社（Iraq News Agency）表示：「有关退出OPEC的传言毫无根据，这个组织符合我国利益，我们将继续留在这个组织的架构下。」
+
+经过上个月密集协商后，OPEC以中东与乌克兰战争引发市场不确定性为由，决定暂缓敲定产量基准。
+
+库代尔还说：「我们目前正与OPEC官员持续协商，以提高伊拉克的产油量与出口率。」
+
+伊拉克总理柴迪（Ali al-Zaidi）多次表示，政府正努力在2030年前将石油日产量提高至1000万桶。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[否认退出OPEC传言　伊拉克称正协商增产以抵销中东战争冲击](https://www.swissinfo.ch/chi/%e5%90%a6%e8%ae%a4%e9%80%80%e5%87%baopec%e4%bc%a0%e8%a8%80%e3%80%80%e4%bc%8a%e6%8b%89%e5%85%8b%e7%a7%b0%e6%ad%a3%e5%8d%8f%e5%95%86%e5%a2%9e%e4%ba%a7%e4%bb%a5%e6%8a%b5%e9%94%80%e4%b8%ad%e4%b8%9c%e6%88%98%e4%ba%89%e5%86%b2%e5%87%bb/92535750)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 欧盟执委会主席：准备好与以色列重启双边关系
 
 *2026-12-13 22:20｜更新：2026-12-13 23:05｜SWI swissinfo.ch*
 
 欧盟执委会主席：准备好与以色列重启双边关系
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535668.jpg%3Fver%3Da6ad3254&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535668.jpg?w=800&ssl=1&quality=75)
 
 （法新社布鲁塞尔13日电） 欧盟执行委员会主席范德赖恩今天向以色列新任总理艾森科特（Gadi Eisenkot）表示，欧洲已准备好「重启」双边关系，并赞扬以色列新政府正着手采取的措施。
 
@@ -26,7 +54,7 @@
 
 *2026-12-13 22:05｜更新：2026-12-13 22:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535636.jpg%3Fver%3Dd583d97a&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535636.jpg?w=800&ssl=1&quality=75)
 
 （法新社迈阿密13日电） 中国中央电视台报导，中国国家主席习近平今天已抵达美国佛罗里达州，准备出席明后天将在迈阿密举行的20国集团（G20）领袖峰会，并与美国总统川普（Donald Trump）会晤。
 
@@ -44,7 +72,7 @@
 
 *2026-12-13 22:05｜更新：2026-12-13 22:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535622.jpg%3Fver%3Df9184e5a&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535622.jpg?w=800&ssl=1&quality=75)
 
 （法新社耶路撒冷13日电） 一名知情人士今天透露，以色列新任总理艾森科特正计划下周前往佛罗里达州，与美国总统川普举行首次会晤。同时，以色列新任外交部长宣布，将与爱尔兰和西班牙恢复全面外交关系。
 
@@ -66,7 +94,7 @@
 
 *2026-12-13 22:05｜更新：2026-12-13 22:36｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535650.jpg%3Fver%3D40524abe&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535650.jpg?w=800&ssl=1&quality=75)
 
 （法新社华盛顿13日电） 美国贸易代表葛里尔今天宣布，根据一项美国与越南预计在20国集团（G20）峰会场边签署的协议，越南将取消对美国多项工业与农产品的关税。
 
@@ -90,7 +118,7 @@
 
 以色列新政府将成立调查委员会 追究3年前哈玛斯恐攻维安疏失
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92534537.jpg%3Fver%3D2660c392&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534537.jpg?w=800&ssl=1&quality=75)
 
 （法新社耶路撒冷13日电） 以色列总理艾森科特（Gadi Eisenkot）表示，新政府将于明天启动调查，查明2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）对以色列发动攻击事件背后的维安疏失。
 
@@ -112,7 +140,7 @@
 
 印度杀人公老虎逃脱数日 挨了镇静剂后最终被捕获
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92534400.jpg%3Fver%3Dc16adeca&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534400.jpg?w=800&ssl=1&quality=75)
 
 （法新社清奈13日电） 印度官员表示，一只从动物园脱逃的老虎，今天凌晨已被捕获。这只老虎脱逃后，当局出动突击队、无人机及大象，展开大规模搜索。
 
@@ -138,7 +166,7 @@
 
 *2026-12-13 10:20｜更新：2026-12-13 10:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92534162.jpg%3Fver%3Dfd65f72e&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534162.jpg?w=800&ssl=1&quality=75)
 
 （法新社日内瓦12日电） 联合国（UN）所有成员国今天开会通过赞成成立1个新的工作小组，来查核1975年生效的「禁止生物武器公约」各缔约国遵守情况，为加强把关生物武器开启大门。
 
@@ -166,7 +194,7 @@
 
 *2026-12-13 08:35｜更新：2026-12-13 09:05｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533784.jpg%3Fver%3D9675b16e&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533784.jpg?w=800&ssl=1&quality=75)
 
 （法新社华盛顿13日综合外电报导）美国11月期中选举最后两场决选均由共和党籍候选人胜出，仍难以扭转美国总统川普所属的共和党遭遇的败局。
 
@@ -198,9 +226,9 @@
 
 世界经济论坛 预测，到2032年全球就业岗位将净增8900万个。人工智能将成为创造和淘汰岗位最重要的驱动力，科技、能源转型等领域增长最快，而收银员、行政助理等职业则面临萎缩。机遇与挑战并存，技能升级已刻不容缓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F478bd59bcb3f143c00fceef46cfcb95ce3cc8fa6-92479649.jpg%3Fver%3D4a14e627&q=75" alt="到2032年，64%的劳动者将需要接受再培训或提升技能。"></div><p align="center"><em>到2032年，64%的劳动者将需要接受再培训或提升技能。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/478bd59bcb3f143c00fceef46cfcb95ce3cc8fa6-92479649.jpg?w=800&ssl=1&quality=75" alt="到2032年，64%的劳动者将需要接受再培训或提升技能。"></div><p align="center"><em>到2032年，64%的劳动者将需要接受再培训或提升技能。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2024%2F11%2Fnewsletter_teaser_press_review_p.jpg%3Fver%3D427c3a6a&q=75" alt="電子報：瑞士媒體裡的中國"></div><p align="center"><em>電子報：瑞士媒體裡的中國</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2024/11/newsletter_teaser_press_review_p.jpg?w=800&ssl=1&quality=75" alt="電子報：瑞士媒體裡的中國"></div><p align="center"><em>電子報：瑞士媒體裡的中國</em></p>
 
 如果你订阅了我们的《瑞士媒体里的中国》时事通讯，每周四你会在你注册的信箱中收到一封免费电子邮件，内容是过去一周瑞士主要媒体关于中国报道的摘要。如果你想了解瑞士媒体对中国大事件的解读，现在就点击订阅。
 
@@ -220,7 +248,7 @@
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -236,7 +264,7 @@
 
 *2026-12-13 06:35｜更新：2026-12-13 07:06｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533534.jpg%3Fver%3D9e893990&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533534.jpg?w=800&ssl=1&quality=75)
 
 （法新社多罗12日电） 美国总统川普准备明天在迈阿密自家的高尔夫俱乐部接待20国集团（G20）领袖出席峰会，乌克兰问题、贸易紧张情势以及与中国领导人习近平共进晚餐，皆列在这位美国总统的议程上。
 
@@ -266,7 +294,7 @@
 
 *2026-12-13 06:35｜更新：2026-12-13 07:05｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533520.jpg%3Fver%3D5baf134a&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533520.jpg?w=800&ssl=1&quality=75)
 
 （法新社耶路撒冷12日电）以色列新任外交部长拉皮德（Yair Lapid）表示，他今天与英国外相米勒班（Ed Miliband）通话，并补充说，近几个月来陷入紧张的两国必须修复关系。
 
@@ -300,7 +328,7 @@
 
 *2026-12-13 06:20｜更新：2026-12-13 06:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533506.jpg%3Fver%3D5467bbae&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533506.jpg?w=800&ssl=1&quality=75)
 
 （法新社多罗12日电） 随着各国领袖齐聚迈阿密出席下周的20国集团（G20）峰会，美国副总统范斯（JD Vance）今天宣示「全球主义时代已经结束」，并敦促美国企业高层优先考量本国劳工而非外籍劳工。
 
@@ -322,7 +350,7 @@
 
 *2026-12-13 04:50｜更新：2026-12-13 05:10｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533433.jpg%3Fver%3Dd1f7386c&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533433.jpg?w=800&ssl=1&quality=75)
 
 （法新社特拉维夫12日电） 数以千计以色列民众今天在特拉维夫（Tel Aviv）举行立场相左的集会，分别表达对新任总理艾森科特（Gadi Eisenkot）政府的支持与反对。前总理尼坦雅胡（Benjamin Netanyahu）则呼吁支持者站出来，「让你们的声音被听见」。
 
@@ -352,7 +380,7 @@
 
 *2026-12-13 04:05｜更新：2026-12-13 04:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533377.jpg%3Fver%3D39c88ace&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533377.jpg?w=800&ssl=1&quality=75)
 
 （法新社西棕榈滩12日电） 美国总统川普今天表示，华府并未计划对古巴采取迫在眉睫的军事行动。媒体先前报导，川普政府已敦促古巴共产党领导人在可能发生的军事入侵前流亡海外。
 
@@ -378,7 +406,7 @@
 
 *2026-12-13 04:05｜更新：2026-12-13 04:36｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533391.jpg%3Fver%3Dd6a575f6&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533391.jpg?w=800&ssl=1&quality=75)
 
 （法新社圣荷西12日电） 尼加拉瓜总统奥蒂嘉（Daniel Ortega）从2007年掌权至今。根据消息人士与流亡尼加拉瓜人所经营的媒体披露，这名81岁强人正面临健康危机。
 
@@ -410,7 +438,7 @@
 
 *2026-12-13 03:50｜更新：2026-12-13 04:05｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533362.jpg%3Fver%3D26018e8d&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533362.jpg?w=800&ssl=1&quality=75)
 
 （法新社多罗12日电） 美国总统川普准备在20国集团（G20）会谈期间，与中国国家主席习近平举行场边会晤之际，双方正寻求在明年局势可能更趋动荡之前，延长贸易休战。
 
@@ -444,7 +472,7 @@
 
 *2026-12-13 03:20｜更新：2026-12-13 03:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533333.jpg%3Fver%3D9830d855&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533333.jpg?w=800&ssl=1&quality=75)
 
 （法新社多罗12日电） 美国总统川普今天表示，俄罗斯总统普丁（Vladimir Putin）将透过视讯方式，参与下周举行的20国集团（G20）峰会。
 
@@ -474,7 +502,7 @@
 
 *2026-12-13 03:20｜更新：2026-12-13 03:36｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533347.jpg%3Fver%3Dcbd9e1e2&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533347.jpg?w=800&ssl=1&quality=75)
 
 （法新社雪梨13日电） 澳洲警方今天表示，有2名男子在雪梨参加音乐节后丧命，另有3人仍在医院接受治疗，情况危急。
 
@@ -502,7 +530,7 @@
 
 *2026-12-13 02:50｜更新：2026-12-13 03:05｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533286.jpg%3Fver%3D9f75bd7e&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533286.jpg?w=800&ssl=1&quality=75)
 
 （法新社柏林13日电） 在德国极右翼另类选择党（AfD）取得邦级政权后，全德16个邦首府出现反极右示威，约13万人上街呼吁联手推动极右翼政党违宪审查。
 
@@ -536,7 +564,7 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 
 *2026-12-13 00:05｜更新：2026-12-13 00:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533233.jpg%3Fver%3D40324edf&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533233.jpg?w=800&ssl=1&quality=75)
 
 （法新社渥太华12日电） 加拿大总理卡尼今天接待印度总理莫迪时表示，加拿大与印度已达成协议，将调降或取消超过95%贸易项目的关税，这也是加拿大推动降低对美国经济依赖的一环。
 
@@ -566,7 +594,7 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 
 *2026-12-12 22:05｜更新：2026-12-12 22:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533122.jpg%3Fver%3D9f299cd9&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533122.jpg?w=800&ssl=1&quality=75)
 
 （法新社纽约12日电） 中国移民厨师梁杰财在美国纽约地铁遭暴力杀害，引发抗议并激起国际社会愤慨。为梁杰财家属发起的网路募款，金额今天达1220万美元。
 
@@ -594,7 +622,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 18:20｜更新：2026-12-12 18:40｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532801.jpg%3Fver%3D090f80ee&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532801.jpg?w=800&ssl=1&quality=75)
 
 （法新社加萨市12日电） 加萨（Gaza）一名孕妇与丈夫在以色列空袭中丧生后，医师团队今天成功从一名已故孕妇腹中救出男婴。
 
@@ -626,7 +654,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 日本部署长程武器 北韩拟列为主要军事目标
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532687.jpg%3Fver%3D121c4336&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532687.jpg?w=800&ssl=1&quality=75)
 
 （法新社首尔12日电） 北韩今天表示，将把日本长程武器部署地点列为主要军事目标，并指控日方寻求扩大先制打击能力。
 
@@ -652,7 +680,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 14:20｜更新：2026-12-12 14:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532305.jpg%3Fver%3D9cdb1140&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532305.jpg?w=800&ssl=1&quality=75)
 
 （法新社巴瑞克12日电） 塞尔维亚首都贝尔格勒（Belgrade）近郊一座炸药制造厂今天凌晨发生连环爆炸，政府初步估计造成11人丧生、逾1600人受伤，工厂周围住宅与建物受到大规模损毁。
 
@@ -680,7 +708,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 14:05｜更新：2026-12-12 14:36｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532319.jpg%3Fver%3Df3d51af1&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532319.jpg?w=800&ssl=1&quality=75)
 
 （法新社札波罗热12日电） 俄军袭击乌克兰两辆巴士，造成25名平民丧命；基辅另发生汽车炸弹爆炸案，造成数名乌克兰高阶军官身亡。另一方面，乌克兰总统泽伦斯基表态支持在年末假期期间实施停火。
 
@@ -706,7 +734,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 13:05｜更新：2026-12-12 13:45｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532192.jpg%3Fver%3D3a8dc7dd&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532192.jpg?w=800&ssl=1&quality=75)
 
 （法新社巴黎12日电） 塞尔维亚首都贝尔格勒近郊一座炸药厂今天凌晨发生爆炸，造成逾1000人受伤、数人丧生后，法国总统马克宏表示准备好提供援助，保加利亚总理拉德夫则提议收治爆炸案伤患。
 
@@ -728,7 +756,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 11:05｜更新：2026-12-12 11:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531898.jpg%3Fver%3Db8520948&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531898.jpg?w=800&ssl=1&quality=75)
 
 （法新社丹林12日电） 法新社记者目击，遭马来西亚经海路遣返的第2批近1500名缅甸移民已抵达母国。外界忧心，他们回到饱受战火蹂躏的缅甸后恐遭遇危险。
 
@@ -754,7 +782,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 10:50｜更新：2026-12-12 11:05｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531754.jpg%3Fver%3D88e43f9a&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531754.jpg?w=800&ssl=1&quality=75)
 
 （法新社贝尔格勒12日电） 塞尔维亚首都贝尔格勒（Belgrade）近郊一座炸药厂夜间发生强烈爆炸、造成大范围破坏，紧急救援部门今天通报「约700人受伤、数人丧生」，罹难者包含1名消防员。 塞尔维亚内政部紧急救援部门负责人乔西奇（Luka Causic）表示：「我可以证实有人员丧生，包含1名消防队员殉职。截至目前约700人受伤。」 乔西奇指出，这起爆炸案对炸药厂和周边住宅建筑造成严重损毁，但未说明具体爆炸原因。
 
@@ -780,7 +808,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 10:50｜更新：2026-12-12 11:06｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531768.jpg%3Fver%3Dc9a48301&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531768.jpg?w=800&ssl=1&quality=75)
 
 （法新社贝尔格勒12日电） 塞尔维亚首都贝尔格勒近郊一座炸药厂夜间发生强烈爆炸、造成大范围破坏，紧急救援部门今天通报「约700人受伤、数人丧生」。欧盟执委会主席范德赖恩表示愿向塞尔维亚提供「任何必要的协助」。
 
@@ -806,7 +834,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 法新：加泰隆尼亚独立运动流亡领袖返抵西班牙
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531665.jpg%3Fver%3Dbbc81133&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531665.jpg?w=800&ssl=1&quality=75)
 
 （法新社巴塞隆纳12日电） 获得西班牙法院特赦后，加泰隆尼亚分离主义领袖普伊格蒙特今天搭机返抵巴塞隆纳。他在领导加泰隆尼亚独立行动失败后流亡，离开西班牙9年多后终于重返故土。
 
@@ -824,7 +852,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 10:20｜更新：2026-12-12 10:36｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531679.jpg%3Fver%3D939451b3&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531679.jpg?w=800&ssl=1&quality=75)
 
 （法新社贝尔格勒12日电） 塞尔维亚石油公司NIS表示，美国再次核发制裁豁免许可证，允许该公司继续营运。
 
@@ -854,7 +882,7 @@ MOL集团策略长巴克萨（Gyorgy Bacsa）本周稍早向中欧媒体「维�
 
 *2026-12-12 09:05｜更新：2026-12-12 09:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531472.jpg%3Fver%3Dc3345227&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531472.jpg?w=800&ssl=1&quality=75)
 
 （法新社市川12日电） 数以百计粉丝今天齐聚日本千叶县市川市动植物园，悼念突然离世的日本猕猴宝宝Panchi君。它生前紧抱绒毛玩偶寻求陪伴、试图融入猴群的故事，感动全球无数人的心。
 
@@ -884,7 +912,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 08:05｜更新：2026-12-12 08:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531320.jpg%3Fver%3D39822dd6&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531320.jpg?w=800&ssl=1&quality=75)
 
 （法新社华盛顿12日电） 根据美国白宫11日公布的备忘录，总统川普要求各个联邦政府非军事机关在90天内评估连网系统面临的资安风险。
 
@@ -914,7 +942,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 07:05｜更新：2026-12-12 07:40｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531059.jpg%3Fver%3Ddf8de84d&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531059.jpg?w=800&ssl=1&quality=75)
 
 （法新社华盛顿11日电） 「纽约时报」与「大西洋月刊」（The Atlantic）今天分别报导，美国总统川普政府以军事干预为威胁，呼吁古巴领导阶层流亡海外；大西洋月刊更指出，美军可能在今年底前采取行动。
 
@@ -948,7 +976,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 塞尔维亚炸药厂传爆炸 当局下令附近居民撤离
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531073.jpg%3Fver%3D736401ef&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531073.jpg?w=800&ssl=1&quality=75)
 
 （法新社塞尔维亚贝尔格勒12日电） 塞尔维亚首都贝尔格勒西南方一座炸药工厂夜间传出多起爆炸声，地方政府今天表示，他们已宣布紧急状态并下令附近居民撤离。根据医护消息人士说法，大约300人受伤。
 
@@ -1004,7 +1032,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 06:05｜更新：2026-12-12 06:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530892.jpg%3Fver%3D4cb5008d&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530892.jpg?w=800&ssl=1&quality=75)
 
 （法新社英国卡地夫12日电） 12日凌晨在威尔斯首府卡地夫（Cardiff）举行的重量级拳王争霸战中，约书亚以多数决击败富里，夺下悬缺的世界拳击协会（WBA）超重量级拳王头衔；然而这场备受期待的「英伦内战」并未擦出预期中的精彩火花。
 
@@ -1030,7 +1058,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 03:20｜更新：2026-12-12 03:35｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530803.jpg%3Fver%3D978838f4&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530803.jpg?w=800&ssl=1&quality=75)
 
 （法新社华盛顿11日电） 白宫今天为川普决定在迈阿密的自家高尔夫俱乐部举办20国集团（G20）峰会辩护，表示这位美国总统不会从这场活动中获取任何私人利益。
 
@@ -1066,7 +1094,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 02:50｜更新：2026-12-12 03:10｜SWI swissinfo.ch*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530727.jpg%3Fver%3D27a71f9d&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530727.jpg?w=800&ssl=1&quality=75)
 
 （法新社华盛顿11日电） 美国威斯康辛州密尔瓦基（Milwaukee）今天发生清真寺枪击案，警方表示犯嫌身上衣服有纳粹「?」字符号，犯嫌开火造成1人丧生、1人受伤，随后遭人还击身亡。
 

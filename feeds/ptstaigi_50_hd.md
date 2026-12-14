@@ -34,15 +34,15 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 雞卵閣開始貴矣！最近民眾食卵變濟，寒人雞卵產量較少，就有賣場開始限制人客一擺干焦通買四盒。面對這个趨勢，農業部表示，明年開始「卵種雞」會增加進口，來拍種生愈濟雞，有愈濟雞就會當生愈濟卵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -60,15 +60,15 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 雲林縣長選舉驗票已經結束矣。當初開票，民進黨當選人劉建國是贏173票。今仔日(12/12)劉建國陣營表示，驗票的結果和當初差不多。雲林地方法院後禮拜一會共驗票的結果，通報予中選會來公佈。敗選的張嘉郡下晡(12/12)表示會接受結果，袂提出選舉無效訴訟。劉建國強調會擔起責任、盡全力落去做。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -114,7 +114,7 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -136,15 +136,15 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 廢除非核家園公投案通過，行政院欲修法共「非核家園」等文字刣掉，煞有環團批評能源轉型根本咧行倒退。行政院長卓榮泰回應：因為公投有結果出來矣，所以政府必須愛有動作，希望大家為臺灣的經濟佮環境做伙拍拚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -214,15 +214,15 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 一个姓李的跨國詐騙主嫌予檢方起訴求刑30年，臺中地方法院煞裁定500萬交保，這馬過2個月重開羈押庭，主嫌煞無出現。佳哉警方已經成功佇臺南掠著人，法院也裁定羈押禁見。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -240,11 +240,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 紐約華裔廚子梁傑財予人揍死，涉案的其中兩位未成年被告出庭，毋過猶閣一个13歲的被告煞毋免出庭，引起民眾不滿。另外，美國總統川普證實有和中國國家主席習近平通電話，欲協助梁傑財的中國親人去美國處理，川普閣呼籲修法加重未成年犯重罪判刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=1200&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -296,7 +296,7 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -346,7 +346,7 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=1200&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 

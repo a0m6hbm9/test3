@@ -4,7 +4,7 @@
 
 [VOVWORLD] - 当地时间12月12日下午，越共中央总书记、国家主席苏林和越南高级代表团抵达美国佛罗里达州迈阿密市迈阿密国际机场，出席2026年二十国集团（G20）峰会并在美国开展双边活动。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F1000308576.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/1000308576.jpg?w=800&ssl=1&quality=75)
 
 出席本次会议期间，苏林将与二十国集团各国元首、领导人和受邀国家领导人深入交流、评估当前世界经济总体图景、全球正在面临的重大问题，寻找推动增长和加强能源、科技、创新等关键领域全球合作的解决方案。
 
@@ -30,7 +30,7 @@
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12%20tsct%20am%20anh%201.jpg?w=800&ssl=1&quality=75)
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -64,7 +64,7 @@
 
 [VOVWORLD] - 河内时间12月13日上午，越南国会主席陈青敏及夫人和越南高级代表团抵达内排机场，圆满结束于12月8日至13日对哈萨克斯坦进行正式访问、对俄罗斯联邦进行正式访问并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F13.12_am_8.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/13.12_am_8.jpg?w=800&ssl=1&quality=75)
 
 访问哈萨克斯期间，陈青敏会见哈萨克斯坦总统托卡耶夫（Kassym-Jomart Tokayev）；与哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜（Aibek Dadebay）举行会谈。
 
@@ -90,7 +90,7 @@
 
 [VOVWORLD] - 在12月10日至13日的4天内，2026年越南国际防务展吸引近70万人次观众前来参观，是2024年上次举办时的两倍。这是13日下午举行的防务展组织结果评估会议上公布的信息。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F13.12%2520am%252014.jpeg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/13.12%20am%2014.jpeg?w=800&ssl=1&quality=75)
 
 据越南人民军副总参谋长、2026年越南国际防务展组委会主任黎光道上将表示，对公众的特殊吸引力是第三届防务展的突出成功之一。为满足民众参观需求，组委会决定将室外展区开放时间延长两小时，至每天17时。12月13日上午，防务展也从7时30分开门，比原计划提前一个半小时，并增设入口，以更好服务民众。
 
@@ -114,7 +114,7 @@
 
 *2026-12-13*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Ftri%25E1%25BB%2583n%2520l%25C3%25A3m%2520qu%25E1%25BB%2591c%2520ph%25C3%25B2ng.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/tri%E1%BB%83n%20l%C3%A3m%20qu%E1%BB%91c%20ph%C3%B2ng.jpg?w=800&ssl=1&quality=75)
 
 星期日, 11:30, 13/12/2026
 
@@ -134,7 +134,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 长期视野和主动扩大合作正助力胡志明市巩固其作为企业和国际伙伴可信赖目的地的地位。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_8_anh_1.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_8_anh_1.jpg?w=800&ssl=1&quality=75)
 
 《胡志明市公布百年愿景规划，迈向全球城市》
 
@@ -184,7 +184,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月10日至12日，越南外交部副部长阮明姮率领由外交部和财政部官员组成的跨部门工作代表团出席在美国佛罗里达州迈阿密市举行的二十国集团（G20）峰会第四次协调人会议（Sherpa）。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F1000308595.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/1000308595.jpg?w=800&ssl=1&quality=75)
 
 这是2026年最后一次协调人会议，目的是完成将于12月14日至15日在迈阿密举行的二十国集团峰会的筹备工作。二十国集团成员国和受邀国家高级官员参加会议，其中包括越南。
 
@@ -208,7 +208,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-12*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_am_20_anh_2.png&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12_am_20_anh_2.png?w=800&ssl=1&quality=75)
 
 2026年越南国际防务展：拓展全球交流与合作
 
@@ -234,7 +234,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12_am_22_anh_1.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12_am_22_anh_1.jpg?w=800&ssl=1&quality=75)
 
 星期五, 18:52, 11/12/2026
 
@@ -280,13 +280,13 @@ Latest Tab Most Popular Tab
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+2026年越南国际防务展开幕式第二次彩排
+
 奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 2026年概览：世界仍在努力应对气候变化
 
 2026年会安国际灯笼节开幕——文化遗产的色彩
-
-2026年越南国际防务展开幕式第二次彩排
 
 標籤：VOV、VOVWORLD
 
@@ -324,13 +324,13 @@ Latest Tab Most Popular Tab
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+2026年越南国际防务展开幕式第二次彩排
+
 奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 2026年概览：世界仍在努力应对气候变化
 
 2026年会安国际灯笼节开幕——文化遗产的色彩
-
-2026年越南国际防务展开幕式第二次彩排
 
 標籤：VOV、VOVWORLD
 
@@ -368,13 +368,13 @@ Latest Tab Most Popular Tab
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+2026年越南国际防务展开幕式第二次彩排
+
 奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 2026年概览：世界仍在努力应对气候变化
 
 2026年会安国际灯笼节开幕——文化遗产的色彩
-
-2026年越南国际防务展开幕式第二次彩排
 
 標籤：VOV、VOVWORLD
 
@@ -388,7 +388,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 在2026年国家创新创业节（TECHFEST Vietnam 2026）框架内，越南外交部海外越南人国家委员会与科学技术部创业与科技企业局12月13日上午在河内联合举办2026年“全球创业顾问网络对接”论坛。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F13.12_am_10.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/13.12_am_10.jpg?w=800&ssl=1&quality=75)
 
 在论坛上，各报告提供了全面、多维的图景，从越南创新生态系统现状及核心成就和挑战；到通过AsiaBerlin论坛经验进入欧洲市场的机会和方式；以及来自澳大利亚和亚太地区海外越南人企业家的实际看法。此外，论坛框架内有专家参加的座谈还深入讨论5组重点问题，包括：扶持政策、国际市场机会、侨胞资源对接、走向全球（go-global）经验和合作解决方案。
 
@@ -408,7 +408,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 来自新加坡的投资者大卫·米勒（David Miller）先生发来邮件表示，他正在了解越南市场。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_4_anh_1.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_4_anh_1.jpg?w=800&ssl=1&quality=75)
 
 在邮件中，大卫·米勒分享说：“我对胡志明市的增长速度印象深刻，正考虑在这里扩大长期投资。得知胡志明市刚刚公布总体规划及百年愿景，其中布局与城市轨道交通网络相连的5大发展极。你们能否更详细介绍每个发展极的功能分区，以及交通基础设施发展路线图，以便像我们这样的外国投资者把握机会？”
 
@@ -430,7 +430,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 越南之声对外部（VOV5）最近收到来自韩国首尔投资者朴智勋（Park Ji-hoon）的提问：“我正在了解越南文化产业投资合作机会。得知胡志明市有发展电影产业的宏大计划，如建设数百公顷的影视城和让电影走入校园。请帮我寻找更多相关信息！”
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_3_anh_1.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_3_anh_1.jpg?w=800&ssl=1&quality=75)
 
 感谢朴智勋先生关注并给我们来信！确实如此，在11月19日举行的韩越经济合作论坛上，胡志明市文化体育局副局长阮氏清翠介绍了多项战略举措，以建设规范的城市电影产业。据此，胡志明市主张研究建设达到国际标准的影视城，预计占地面积250至300公顷，对标印度著名影城罗摩吉（Ramoji），同时成立文化产业风险投资基金。
 
@@ -450,7 +450,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 据印度高端私人旅游礼宾服务平台CREW近日公布的2026年旅游趋势报告，越南位列该国游客消费最多的国际目的地之列。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fan%2520do.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/an%20do.jpg?w=800&ssl=1&quality=75)
 
 据报告显示，印度游客每次赴越南旅游平均消费12.6万卢比（3650万越南盾），是泰国6.6万卢比（1860万越南盾）的两倍。印度游客在越南的消费水平相当于新加坡，高于马来西亚、斯里兰卡、印度尼西亚巴厘岛。
 
@@ -474,7 +474,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 *2026-12-13*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F13.12_am_4.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/13.12_am_4.jpg?w=800&ssl=1&quality=75)
 
 星期日, 15:55, 13/12/2026
 
@@ -498,7 +498,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 在越南国会主席陈青敏对俄罗斯进行正式访问期间，越南国会副主席阮尹英12月12日会见俄罗斯国家杜马国防委员会主席卡萨托诺夫（V.L. Kasatonov）。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F13.12_am_3.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/13.12_am_3.jpg?w=800&ssl=1&quality=75)
 
 会见中，双方一致认为，越俄全面战略伙伴关系发展良好；其中，国防安全合作继续是双边合作整体中的重要支柱，同时已经取得了许多切实成果。双方一致同意加强教育培训、科学研究合作；加强打击恐怖主义、跨国犯罪、高科技犯罪协调；保障网络安全、国际信息安全以及执法机构之间合作。与此同时，双方还承诺维持、推进越南和俄罗斯热带中心合作并发挥其活动效果；继续在国防安全多边合作机制，尤其是在联合国和东盟—俄罗斯框架内保持协调。
 
@@ -522,7 +522,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 2026年是中东地区数十年来地缘政治最动荡的一年。美国和以色列与伊朗之间的冲突于2026年2月底爆发，给该地区造成严重后果，并对全球能源安全产生了重大影响。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F4.12_tsqt_am_anh_1.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/4.12_tsqt_am_anh_1.jpg?w=800&ssl=1&quality=75)
 
 2026年2月28日，美国和以色列对伊朗发动大规模军事进攻。作为回应，伊朗将冲突扩大到整个中东地区，包括封锁具有战略意义的霍尔木兹海峡，造成历史上最严重的能源运输中断。
 
@@ -558,7 +558,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-07*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F07.12_amc_15.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/07.12_amc_15.jpg?w=800&ssl=1&quality=75)
 
 星期一, 19:26, 07/12/2026
 
@@ -602,13 +602,13 @@ Latest Tab Most Popular Tab
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+2026年越南国际防务展开幕式第二次彩排
+
 奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 2026年概览：世界仍在努力应对气候变化
 
 2026年会安国际灯笼节开幕——文化遗产的色彩
-
-2026年越南国际防务展开幕式第二次彩排
 
 標籤：VOV、VOVWORLD
 
@@ -622,7 +622,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 连日来，在河内春梅乡的一处训练场上，战士们正热气腾腾的进行训练。每一个武术动作、每一套编排好的战术动作，以及每一项集体表演，都在精益求精的打磨。特种作战部队的干部战士正倾注全力，为将于12月10日至13日在河内嘉林机场举办的2026年越南国际防务展做准备。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-28.11-pst7-anh_3.jpg&q=65)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-28.11-pst7-anh_3.jpg?w=800&ssl=1&quality=70)
 
 晚上8点，尽管河内气温仅有17摄氏度，特种作战军官学校的训练场上依然回荡着清脆响亮的口令声。经过艰苦的白天，夜间的训练热情依然高昂。平日里习惯操纵枪械的战士们，此刻挥舞着旗帜，动作优雅自如；而女军人则比划着刚劲有力的武术招式。与日常的战备训练不同，大家正全力以赴，力求打造一场既深植于民族特色，又能给国际宾客留下深刻印象的开幕式表演。
 
@@ -645,6 +645,30 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 標籤：VOV、VOVWORLD、训练场、国家、舞台
 
 > 原文出處：[从训练场到国家舞台](https://vovworld.vn/zh-CN/yuenanzhichuang/congxunlianchangdaoguojiawutai-2484937.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 国际社会要求胡塞武装开放通往塔伊兹市的援助通道
+
+*2026-12-04*
+
+[VOVWORLD] - 12月3日，42个国家和组织发表联合声明，呼吁联合国安理会介入，解除对塔伊兹市的限制，并重新开放人员和人道主义援助通道。
+
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/4.12_fms_9.jpg?w=800&ssl=1&quality=75)
+
+该声明是在也门常驻联合国代表团于安理会总部外举办的新闻发布会上发表的。出席发布会的有沙特阿拉伯、美国、英国、法国、德国、日本、阿拉伯联盟、海湾合作委员会和伊斯兰合作组织。
+
+声明要求立即无条件解除对塔伊兹的围困，并重新开放所有连接塔伊兹与其他城市的道路。声明还呼吁确保人道主义援助畅通无阻地送达塔伊兹。声明指出，围困以及对出行和货物流通的限制正在威胁着160万人的生命和生计。
+
+[VOVWORLD] - 除一名菲律宾人和一名尼泊尔人 2名死者外，袭击还造成2人受伤。目前胡塞武装尚未对此发表任何评论。
+
+[VOVWORLD] - 10月19日，也门沙布瓦省政府宣布，胡塞武装对阿拉姆军事基地发动导弹袭击，造成至少53人死亡，200多人受伤。
+
+[VOVWORLD] - 国际货币基金组织（IMF）总裁 格奥尔基耶娃14日警告称，在能源富集地区的冲突正加剧对全球经济担忧的背景下，近期 针对沙特阿拉伯的袭击可能影响世界各地民众。
+
+標籤：VOV、VOVWORLD、国际、社会、胡塞、武装、开放、通往、塔伊兹、援助
+
+> 原文出處：[国际社会要求胡塞武装开放通往塔伊兹市的援助通道](https://vovworld.vn/zh-CN/xinwen/guojishehuiyaoqiuhusaiwuzhuangkaifangtongwangtayizishideyuanzhutongdao-2485257.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -678,13 +702,13 @@ Latest Tab Most Popular Tab
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+2026年越南国际防务展开幕式第二次彩排
+
 奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 2026年概览：世界仍在努力应对气候变化
 
 2026年会安国际灯笼节开幕——文化遗产的色彩
-
-2026年越南国际防务展开幕式第二次彩排
 
 標籤：VOV、VOVWORLD
 
@@ -692,27 +716,23 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 
 ---
-### 国际社会要求胡塞武装开放通往塔伊兹市的援助通道
+### 伊朗愿重新开放霍尔木兹海峡
 
-*2026-12-04*
+*2026-12-08*
 
-[VOVWORLD] - 12月3日，42个国家和组织发表联合声明，呼吁联合国安理会介入，解除对塔伊兹市的限制，并重新开放人员和人道主义援助通道。
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_fms_10.jpg?w=800&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F4.12_fms_9.jpg&q=75)
+星期二, 11:38, 08/12/2026
 
-该声明是在也门常驻联合国代表团于安理会总部外举办的新闻发布会上发表的。出席发布会的有沙特阿拉伯、美国、英国、法国、德国、日本、阿拉伯联盟、海湾合作委员会和伊斯兰合作组织。
+[VOVWORLD] - 伊朗愿重新开放霍尔木兹海峡
 
-声明要求立即无条件解除对塔伊兹的围困，并重新开放所有连接塔伊兹与其他城市的道路。声明还呼吁确保人道主义援助畅通无阻地送达塔伊兹。声明指出，围困以及对出行和货物流通的限制正在威胁着160万人的生命和生计。
+12月7日，伊朗外长阿巴斯·阿拉格奇在接受美国媒体人士塔克·卡尔森采访时表示，如果美国采取双方在6月份达成的一项初步协议中所商定的步骤，伊朗将立即重新开放霍尔木兹海峡，并恢复旨在达成最终协议的谈判。此外，德黑兰方面还可能考虑恢复与负责监督伊朗核活动的机构——国际原子能机构合作。 然而，伊朗原子能组织负责人穆罕默德·埃斯拉米在当天发表的另一项重要声明中指出，伊朗最高领袖阿亚图拉阿里·哈梅内伊尚未授权就核问题与美国进行谈判；而华盛顿方面则坚决主张，核问题必须被纳入任何谈判议程之中。
 
-[VOVWORLD] - 除一名菲律宾人和一名尼泊尔人 2名死者外，袭击还造成2人受伤。目前胡塞武装尚未对此发表任何评论。
+Audio Player Latest Section Popular Section
 
-[VOVWORLD] - 10月19日，也门沙布瓦省政府宣布，胡塞武装对阿拉姆军事基地发动导弹袭击，造成至少53人死亡，200多人受伤。
+標籤：VOV、VOVWORLD、伊朗、重新、开放、霍尔木兹、海峡
 
-[VOVWORLD] - 国际货币基金组织（IMF）总裁 格奥尔基耶娃14日警告称，在能源富集地区的冲突正加剧对全球经济担忧的背景下，近期 针对沙特阿拉伯的袭击可能影响世界各地民众。
-
-標籤：VOV、VOVWORLD、国际、社会、胡塞、武装、开放、通往、塔伊兹、援助
-
-> 原文出處：[国际社会要求胡塞武装开放通往塔伊兹市的援助通道](https://vovworld.vn/zh-CN/xinwen/guojishehuiyaoqiuhusaiwuzhuangkaifangtongwangtayizishideyuanzhutongdao-2485257.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[伊朗愿重新开放霍尔木兹海峡](https://vovworld.vn/zh-CN/xinwen/yilangyuanzhongxinkaifanghuoermuzihaixia-2486201.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -720,7 +740,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 *2026-12-08*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_ams_12.jpeg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_ams_12.jpeg?w=800&ssl=1&quality=75)
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
@@ -742,13 +762,31 @@ Audio Player Latest Section Popular Section
 
 
 ---
+### 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
+
+*2026-12-05*
+
+[VOVWORLD] - 2027年亚太经合组织（APEC）非正式高官会（ISOM）于12月7日至9日在归仁坊举行。作为2027APEC年系列活动的揭幕，此次会议不仅启动21个成员经济体的合作进程，也是越南展现主动、负责任作用以及为亚太合作未来贡献方向的契机。
+
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/05.12_tsct_am_anh1.jpg?w=800&ssl=1&quality=75)
+
+这是越南继2006年和2017年后第三次主办APEC会议。在国家进入新发展阶段，以快速可持续发展为要求，以科学技术、创新创意和数字化转型为动力的背景下，主办2027年APEC不仅是提升国际地位的机会，还能帮助越南通过区域合作推动发展优先事项。 ISOM塑造合作优先方向 预计有近400名代表参加，包括21个成员经济体高官、APEC秘书处代表、企业界、国际组织和专家，本次会议是越南就东道主年的主题、优先方向和合作方向与各伙伴进行磋商、交流的论坛。 越南为2027APEC年提出的三大合作优先方向包括：提升经济生产率；促进区域贸易和投资；增强经济自主性和活力，并与改善人民生活相结合。 通过这些优先方向，越南希望推动合作进入具体领域，为成员经济体创造长期价值。外交部常务副部长阮明武强调： “通过这三大优先方向，越南作为2027年APEC东道主希望与APEC成员深入探讨切实的合作问题和内容、具体倡议和合作，创造长期价值。从而，为实现《2040年亚太经合组织布特拉加亚愿景》作出直接贡献。” 越南不仅着眼于具有方向性的议程，还注重推动有能力实施并产生实际效果的倡议。
+
+从地方推广越南形象 除议程外，选择嘉莱省，以归仁坊会议中心为开幕活动举办地，也具有特别意义。这是越南拓展国家形象推广空间的方式，将大型对外活动带到更具有潜力、文化特色和发展优势的地方。 通过这种方式，越南形象不仅通过大型经济中心得到推广，还通过各地的多样性和丰富特色得到展现。嘉莱省人民委员会副主席阮氏青历说： “通过本次活动，越南和嘉莱介绍和推广国家与人民、文化、经济、潜力和优势，以服务文化外交、经济外交、民间外交和政治外交。我省希望传递的是越南人民和嘉莱人民的好客与重情，让来到嘉莱的游客和代表感到惬意、舒适、非常愉快。” 为使这些推广活动转化为国际友人的美好印象，地方的筹备工作发挥着重要作用。嘉莱省文化中心主任黄协安说：“省领导经常关心、检查、监督，以确保工作进度和质量，用最好的条件服务本次会议，确保会议在嘉莱成功举办。” 本次非正式高官会是首场活动，对地区全年合作具有方向性意义。凭借主动准备、明确合作优先方向和负责任精神，越南正在为成功举办2027APEC年奠定基础，同时再次展现一个积极、可信赖、随时准备为构建自强、创新和共同繁荣的亚太作出贡献的成员形象。
+
+標籤：VOV、VOVWORLD、2027年、APEC、非正式、高官会、（ISOM）.印记
+
+> 原文出處：[2027年APEC非正式高官会（ISOM）：从首场活动便留下印记](https://vovworld.vn/zh-CN/shishipinglun/2027nianapecfeizhengshigaoguanhuiisomcongshouchanghuodongbianliuxiayinji-2485457.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 声入人心•唱响中越情
 
 *2026-12-09*
 
 [VOVWORLD] - 越南音乐家协会与河内中国文化中心12月8日晚在河内妪姬剧院联合举办“声入人心•唱响中越情”的2026年中文歌曲大赛越南全国总决赛暨颁奖典礼。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_fms_7.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_fms_7.jpg?w=800&ssl=1&quality=75)
 
 越南文学艺术联合会主席杜红军在决赛致辞中强调，越中两国是“山连山，水连水”的近邻，拥有悠久的传统文化。两国在历史和文化上的深度相似有利于两国人民、青年和学生的交流与相互了解。
 
@@ -765,44 +803,6 @@ Audio Player Latest Section Popular Section
 標籤：VOV、VOVWORLD、声入人心、唱响、中越情”、中文、歌曲、大赛、越南、全国
 
 > 原文出處：[声入人心•唱响中越情](https://vovworld.vn/zh-CN/xinwen/shengrurenxinchangxiangzhongyueqing-2486476.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
-
-*2026-12-05*
-
-[VOVWORLD] - 2027年亚太经合组织（APEC）非正式高官会（ISOM）于12月7日至9日在归仁坊举行。作为2027APEC年系列活动的揭幕，此次会议不仅启动21个成员经济体的合作进程，也是越南展现主动、负责任作用以及为亚太合作未来贡献方向的契机。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F05.12_tsct_am_anh1.jpg&q=75)
-
-这是越南继2006年和2017年后第三次主办APEC会议。在国家进入新发展阶段，以快速可持续发展为要求，以科学技术、创新创意和数字化转型为动力的背景下，主办2027年APEC不仅是提升国际地位的机会，还能帮助越南通过区域合作推动发展优先事项。 ISOM塑造合作优先方向 预计有近400名代表参加，包括21个成员经济体高官、APEC秘书处代表、企业界、国际组织和专家，本次会议是越南就东道主年的主题、优先方向和合作方向与各伙伴进行磋商、交流的论坛。 越南为2027APEC年提出的三大合作优先方向包括：提升经济生产率；促进区域贸易和投资；增强经济自主性和活力，并与改善人民生活相结合。 通过这些优先方向，越南希望推动合作进入具体领域，为成员经济体创造长期价值。外交部常务副部长阮明武强调： “通过这三大优先方向，越南作为2027年APEC东道主希望与APEC成员深入探讨切实的合作问题和内容、具体倡议和合作，创造长期价值。从而，为实现《2040年亚太经合组织布特拉加亚愿景》作出直接贡献。” 越南不仅着眼于具有方向性的议程，还注重推动有能力实施并产生实际效果的倡议。
-
-从地方推广越南形象 除议程外，选择嘉莱省，以归仁坊会议中心为开幕活动举办地，也具有特别意义。这是越南拓展国家形象推广空间的方式，将大型对外活动带到更具有潜力、文化特色和发展优势的地方。 通过这种方式，越南形象不仅通过大型经济中心得到推广，还通过各地的多样性和丰富特色得到展现。嘉莱省人民委员会副主席阮氏青历说： “通过本次活动，越南和嘉莱介绍和推广国家与人民、文化、经济、潜力和优势，以服务文化外交、经济外交、民间外交和政治外交。我省希望传递的是越南人民和嘉莱人民的好客与重情，让来到嘉莱的游客和代表感到惬意、舒适、非常愉快。” 为使这些推广活动转化为国际友人的美好印象，地方的筹备工作发挥着重要作用。嘉莱省文化中心主任黄协安说：“省领导经常关心、检查、监督，以确保工作进度和质量，用最好的条件服务本次会议，确保会议在嘉莱成功举办。” 本次非正式高官会是首场活动，对地区全年合作具有方向性意义。凭借主动准备、明确合作优先方向和负责任精神，越南正在为成功举办2027APEC年奠定基础，同时再次展现一个积极、可信赖、随时准备为构建自强、创新和共同繁荣的亚太作出贡献的成员形象。
-
-標籤：VOV、VOVWORLD、2027年、APEC、非正式、高官会、（ISOM）.印记
-
-> 原文出處：[2027年APEC非正式高官会（ISOM）：从首场活动便留下印记](https://vovworld.vn/zh-CN/shishipinglun/2027nianapecfeizhengshigaoguanhuiisomcongshouchanghuodongbianliuxiayinji-2485457.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 伊朗愿重新开放霍尔木兹海峡
-
-*2026-12-08*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_fms_10.jpg&q=75)
-
-星期二, 11:38, 08/12/2026
-
-[VOVWORLD] - 伊朗愿重新开放霍尔木兹海峡
-
-12月7日，伊朗外长阿巴斯·阿拉格奇在接受美国媒体人士塔克·卡尔森采访时表示，如果美国采取双方在6月份达成的一项初步协议中所商定的步骤，伊朗将立即重新开放霍尔木兹海峡，并恢复旨在达成最终协议的谈判。此外，德黑兰方面还可能考虑恢复与负责监督伊朗核活动的机构——国际原子能机构合作。 然而，伊朗原子能组织负责人穆罕默德·埃斯拉米在当天发表的另一项重要声明中指出，伊朗最高领袖阿亚图拉阿里·哈梅内伊尚未授权就核问题与美国进行谈判；而华盛顿方面则坚决主张，核问题必须被纳入任何谈判议程之中。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、伊朗、重新、开放、霍尔木兹、海峡
-
-> 原文出處：[伊朗愿重新开放霍尔木兹海峡](https://vovworld.vn/zh-CN/xinwen/yilangyuanzhongxinkaifanghuoermuzihaixia-2486201.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -836,13 +836,13 @@ Latest Tab Most Popular Tab
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+2026年越南国际防务展开幕式第二次彩排
+
 奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 2026年概览：世界仍在努力应对气候变化
 
 2026年会安国际灯笼节开幕——文化遗产的色彩
-
-2026年越南国际防务展开幕式第二次彩排
 
 標籤：VOV、VOVWORLD
 
@@ -856,7 +856,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 2026年越南国际防务展揭幕
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_fms_1_anh_2.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_fms_1_anh_2.jpg?w=800&ssl=1&quality=75)
 
 12月10日上午，2026年越南国际防务展在河内嘉林机场开幕。以“和平、友谊、合作促发展”为主题的本届展会是重要的防务外交活动，旨在彰显越南和平、以自卫为导向的国防政策，同时增进与国际伙伴之间的相互了解和信任。 2026年越南国际防务展总占地面积近12.4万平方米，较2024年增加约2.4万平方米。来自44个国家的80个国际代表团报名参会，其中包括9个由部长级官员率领的代表团。这是越南第三次举办国际防务展。越南人民军总政治局宣训局副局长阮春水少将表示：“本届展会在规模、内容及组织形式上均有诸多创新。除了展示越南及其他国家先进的国防技术与装备外，展会还将举办丰富多彩的活动，包括研讨会、专题讨论、实地演练、现场演示以及企业商务交流对接会。从而促进专业经验交流、深化合作、推动技术交流，并为国内外国防机构、相关单位及企业拓展合作伙伴关系创造机遇”。 2026年越南国际防务展于12月10日至13日在河内嘉林机场举行。其中，12月12日和13日将向公众开放。
 
@@ -872,7 +872,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林同党、国家领导人以及来自44个国家的约80个代表团出席开幕式。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_tin_tieu_diem_anh_1.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_tin_tieu_diem_anh_1.jpg?w=800&ssl=1&quality=75)
 
 苏林在开幕式上致辞表示，和平、稳定与发展日益成为每个国家的迫切需求。这要求国际社会巩固战略信任、加强对话与合作；依据规则、准则、机制和国际法及《联合国宪章》共同协商、解决共同问题。
 
@@ -904,7 +904,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 越南政府常务副总理、2027年亚太经合组织（APEC）国家委员会主席范家足12月7日在嘉莱省归仁坊出席2027 APEC年优先事项国际会议并致开幕辞。这是2027 APEC越南年的开幕活动，在APEC非正式高官会（ISOM）框架内举行。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F07.12_amc_17.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/07.12_amc_17.jpg?w=800&ssl=1&quality=75)
 
 范家足在开幕致辞中强调，第三次担任APEC东道主是越南的荣誉、责任和机会，有助于越南为巩固该论坛的作用与生命力作出更切实贡献。
 
@@ -923,6 +923,60 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 標籤：VOV、VOVWORLD、APEC、2027、共同、构建、繁荣、新合作、阶段
 
 > 原文出處：[APEC 2027：共同构建共同繁荣的新合作阶段](https://vovworld.vn/zh-CN/jinrijiaodian/apec-2027gongtonggoujiangongtongfanrongdexinhezuojieduan-2486042.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 2026年会安国际灯笼节开幕——文化遗产的色彩
+
+*2026-12-04*
+
+[VOVWORLD] - 12月3日晚，2026年会安国际灯笼节——文化遗产的色彩开幕式在岘港市会安古镇怀河广场举行。
+
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/4.12_fms_4.jpg?w=800&ssl=1&quality=75)
+
+驻岘港市的外交使团代表以及来自中国、日本、韩国、泰国、印度尼西亚、菲律宾、老挝和新加坡8个国家的12个代表团的近百名代表、艺人、艺术家和创作者参加活动。
+
+会安灯笼早已超越了传统手工艺品的范畴，成为独具特色的文化符号，承载着会安古城的记忆、灵魂和身份认同。灯笼的光芒不仅美化了城市空间，更点亮了人们对文化遗产的自豪感，连接着过去与现在，拉近了越南文化与国际友人的距离。
+
+会安国际灯笼节为期四天。活动的亮点是30多个各具特色的艺术灯笼展区，这些灯笼在设计、材质、规格和艺术理念上都别具特色。此外，灯笼节还包括“明登达行”游行、“灯笼制作历史展览”、“文化遗产色彩”艺术项目、“会安灯笼印象”摄影比赛以及“摄影与灯笼”实地考察等活动。
+
+[VOVWORLD] - 会安位居《漫游》（Travel + Leisure）杂志于4月1日公布的“隐藏瑰宝城市”（Hidden gem cities）榜单之首。该榜单收录的是那些具有隐世之美、体验丰富且引人入胜的目的地；评选标准基于消费成本、体验密度及天气条件等因素。
+
+[VOVWORLD] - 岘港市2日正式公布以“岘港与世界共迎新年”为主题的2027迎新庆祝活动方案，同时推出2026年末至2027年初旅游促销计划。
+
+[VOVWORLD] - 越南岘港国际金融中心11月28日上午在岘港市举行会员证书颁发仪式，并发布了中心的各项金融产品。
+
+標籤：VOV、VOVWORLD、会安、国际、灯笼、文化、遗产、色彩、开幕
+
+> 原文出處：[2026年会安国际灯笼节开幕——文化遗产的色彩](https://vovworld.vn/zh-CN/xinwen/2026nianhuianguojidenglongjiekaimu-wenhuayichandesecai-2485260.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 奠边省一千多名工人参加“拒绝毒品”运动响应活动
+
+*2026-12-05*
+
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/05.12_ams_14.jpg?w=800&ssl=1&quality=75)
+
+奠边省一千多名工人参加“拒绝毒品”运动响应活动
+
+星期六, 15:55, 05/12/2026
+
+[VOVWORLD] - 越南劳动总联合会与奠边省劳动联合会于12月5日上午在奠边府七·五广场联合启动了“越南工人拒绝毒品：百万颗心，一个决心”运动。活动吸引当地1000名工会会员、共青团员和劳动者参加。
+
+代表们举行仪式，支持“越南工人向毒品说不：百万颗心，一个决心”运动
+
+奠边省拥有455公里边境线，是跨境毒品走私的目标之一。在这种情况下，远离家乡的年轻工人很容易成为犯罪分子的目标。
+
+越南劳动总联合会副主席泰秋昌在启动仪式上发言时强调：“禁毒并不仅仅是某个组织或个人的责任，而是整个政治体系的共同任务。每个公民、每个企业都是共同体的一部分，肩负着共同的责任。企业若想蓬勃发展，就必须与工会有效合作，采取禁毒措施，尤其要构建无毒的商业模式。保护劳动者就是保护企业的资产。”
+
+奠边与西宁省和义安省一起，被选为该运动的试点地区。目标是吸引3000名直接参与者，并向30万名工人普及禁毒知识；力争使工业园区和出口加工区超过10%的工人掌握禁毒技能。（完）
+
+Audio Player Latest Section Popular Section
+
+標籤：VOV、VOVWORLD、奠边省、一千多名、工人、参加、拒绝、毒品、运动、响应
+
+> 原文出處：[奠边省一千多名工人参加“拒绝毒品”运动响应活动](https://vovworld.vn/zh-CN/xinwen/dianbianshengyiqianduominggongrencanjiajujuedupinyundongxiangyinghuodong-2485540.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -956,13 +1010,13 @@ Latest Tab Most Popular Tab
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+2026年越南国际防务展开幕式第二次彩排
+
 奠边省一千多名工人参加“拒绝毒品”运动响应活动
 
 2026年概览：世界仍在努力应对气候变化
 
 2026年会安国际灯笼节开幕——文化遗产的色彩
-
-2026年越南国际防务展开幕式第二次彩排
 
 標籤：VOV、VOVWORLD
 
@@ -970,91 +1024,25 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 
 ---
-### 奠边省一千多名工人参加“拒绝毒品”运动响应活动
+### 2026年越南国际防务展开幕式第二次彩排
 
-*2026-12-05*
+*2026-12-08*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F05.12_ams_14.jpg&q=75)
+[VOVWORLD] - “决心与自豪”。这是演员和战士们12月8日上午在河内嘉林机场举行的2026年第三届越南国际防务展开幕式第二次彩排中所展现出的精神。
 
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_8.12_am_20_anh_2_0.jpg?w=800&ssl=1&quality=75)
 
-星期六, 15:55, 05/12/2026
+每个人都决心为观众和国际友人带来一场精彩绝伦的艺术盛宴，并对能为展会的成功举办贡献力量而感到自豪。
 
-[VOVWORLD] - 越南劳动总联合会与奠边省劳动联合会于12月5日上午在奠边府七·五广场联合启动了“越南工人拒绝毒品：百万颗心，一个决心”运动。活动吸引当地1000名工会会员、共青团员和劳动者参加。
+在近三个月的筹备过程中，各单位、艺术家和官兵们认真开会、排练、调整队形，并确保音响系统在开幕当天准备就绪。来自军事技术学院的潘氏玉儿上士表示：“我很荣幸也很自豪能够成为2026年越南国际防务展艺术演出的礼仪队员。我们竭尽全力，不畏风吹雨打，刻苦训练。能向国际友人展现我国传统文化的魅力和风采，尤其是女兵的风采，我感到非常荣幸。”
 
-代表们举行仪式，支持“越南工人向毒品说不：百万颗心，一个决心”运动
+除了艺术表演，彩排还包括直升机和无人机飞行表演。其中，特种部队的武术表演尤为精彩，充分展现了越南人民军精锐的实力。来自特种部队军官学校的阮清峰中士说：“我们经历了三个月极其艰苦的训练。有时，我们要在37摄氏度的烈日下赤膊训练八小时；有时，我们又要在14摄氏度的严寒中练习武术。我们还要进行长距离跑步训练，每天凌晨4点起床跑5公里，有时甚至10公里。距离收获成果只剩一天了，我非常荣幸和自豪能参与到2026年越南国际防务展的成功举办中。”
 
-奠边省拥有455公里边境线，是跨境毒品走私的目标之一。在这种情况下，远离家乡的年轻工人很容易成为犯罪分子的目标。
+以“和平、友好、合作共赢”为主题的2026年第三届越南国际防务展于12月10日至13日在河内嘉林机场举行。开幕式于12月10日上午举行，演出将十分精彩。（完）
 
-越南劳动总联合会副主席泰秋昌在启动仪式上发言时强调：“禁毒并不仅仅是某个组织或个人的责任，而是整个政治体系的共同任务。每个公民、每个企业都是共同体的一部分，肩负着共同的责任。企业若想蓬勃发展，就必须与工会有效合作，采取禁毒措施，尤其要构建无毒的商业模式。保护劳动者就是保护企业的资产。”
+標籤：VOV、VOVWORLD、2026年、越南、国际、防务展、开幕式、第二次、彩排
 
-奠边与西宁省和义安省一起，被选为该运动的试点地区。目标是吸引3000名直接参与者，并向30万名工人普及禁毒知识；力争使工业园区和出口加工区超过10%的工人掌握禁毒技能。（完）
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、奠边省、一千多名、工人、参加、拒绝、毒品、运动、响应
-
-> 原文出處：[奠边省一千多名工人参加“拒绝毒品”运动响应活动](https://vovworld.vn/zh-CN/xinwen/dianbianshengyiqianduominggongrencanjiajujuedupinyundongxiangyinghuodong-2485540.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 价值300万美元的2026年全球科技奖授予6位海洋研究科学家
-
-*2026-12-05*
-
-[VOVWORLD] -以“启迪科学，创造繁荣”为主题的2026年全球科技奖（VinFuture）颁奖典礼4日在河内举行。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_05.12_fms_1.jpg&q=75)
-
-价值300万美元的主奖授予6位海洋研究科学家。3个特别奖各价值50万美元，分别授予来自发展中国家的科学家以及研究新领域的女科学家。 越共中央总书记、国家主席苏林在颁奖典礼上发表讲话时强调，经过6个评奖季，由越南人发起的全球科技奖倡议连接了多国科学家，为他们与越南同行会面、交流并共同寻找世界共同挑战的解决方案创造了机会。 苏林强调：“越南将科学、技术和创新确定为实现到2045年成为发达、高收入国家目标的动力。我们郑重邀请国际科学家来越南工作，与越南研究院所、大学和企业共同开展项目。越南面对的切实问题，从保障水安全、适应气候变化到照顾人民健康，也是许多国家关心的问题。越南有价值的解决方案可以帮助世界许多地方的人民。我特别希望各位花时间指导越南青年科学家，为他们参与研究并贡献自己的想法创造机会。” 2026年，该奖项收到来自世界各地的1800多项提名，比上一年增加近100项。申报成果涵盖医学、医疗保健、环境、地球科学到能源、交通、农业以及许多先进技术领域。
-
-標籤：VOV、VOVWORLD、300万美元、2026年、全球、科技奖、6位、海洋、研究、科学家
-
-> 原文出處：[价值300万美元的2026年全球科技奖授予6位海洋研究科学家](https://vovworld.vn/zh-CN/jinrijiaodian/jiazhi300wanmeiyuande2026nianquanqiukejijiangshouyu6weihaiyangyanjiukexuejia-2485482.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026/12/10
-
-*2026-12-10*
-
-Thứ năm, 20:30, 10/12/2026
-
-Latest Tab Most Popular Tab
-
-2026年越南国际防务展接待近70万人次观众
-
-海外越南专家助力国内初创企业走向国际市场
-
-胡志明市5大发展极规划——国际投资者新机遇
-
-胡志明市拟建300公顷影视城，让电影走入1500多所学校：国际合作机会
-
-陈青敏圆满结束对哈萨克斯坦和俄罗斯的访问
-
-2026年概要：美伊冲突深刻改变中东格局
-
-国际社会要求胡塞武装开放通往塔伊兹市的援助通道
-
-2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
-
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-APEC 2027：共同构建共同繁荣的新合作阶段
-
-奠边省一千多名工人参加“拒绝毒品”运动响应活动
-
-2026年概览：世界仍在努力应对气候变化
-
-2026年会安国际灯笼节开幕——文化遗产的色彩
-
-2026年越南国际防务展开幕式第二次彩排
-
-標籤：VOV、VOVWORLD
-
-> 原文出處：[2026/12/10](https://vovworld.vn/zh-CN/yizhouyinpin/20261210-2487012.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[2026年越南国际防务展开幕式第二次彩排](https://vovworld.vn/zh-CN/jinrijiaodian/2026nianyuenanguojifangwuzhankaimushidiercicaipai-2486375.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1064,7 +1052,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 2026年，全球气候和环境指标持续恶化，屡创新低，人类也日益遭受极端天气现象带来的严重后果。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_tsqt_am_anh_1_0.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_tsqt_am_anh_1_0.jpg?w=800&ssl=1&quality=75)
 
 2026年，世界多地出现创纪录的高温；尼泊尔遭受严重的自然灾害；数十年来最强的超级厄尔尼诺现象将再次出现；而《联合国气候变化框架公约》第31届缔约方大会（COP31）也以令人失望的失败告终。
 
@@ -1098,7 +1086,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 中东冲突引发的能源冲击，以及人工智能（AI）技术投资浪潮是2026年主导全球经济的主要因素，与此同时，主要经济体之间的贸易冲突和关税问题得到了一定程度的控制。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12%20tsqt%20am%20anh%201.JPG?w=800&ssl=1&quality=75)
 
 在2026年全球经济展望年终报告中，主要经济和金融机构预测2026年全球经济增长率为3.1%至3.2%，低于2025年，但可以避免衰退风险。
 
@@ -1132,7 +1120,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 12月10日至13日在首都河内嘉林机场举行的第三届越南国际防务展吸引数百家国防工业企业和国际代表团参加。展会不仅介绍越南国防工业成就，还为越南扩大合作关系，推介国内研发生产能力，重申对地区和世界和平、稳定的责任创造机会。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75)
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
@@ -1172,7 +1160,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 2026年12月，越南将全力以赴实现既定目标，其中核心任务是加快公共投资资金到位，刺激国内消费。在时间紧迫的情况下，各部委、行业和各地方政府正竭尽所能，挖掘一切机遇和发展潜力，以实现既定的增长目标。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_tsct_am_anh_1.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75)
 
 政府总理黎明兴要求重点促进那些仍有发展潜能或增长未达标的行业、领域和地区的增长；并具体化与资源有效调动、配置和利用相关的增长目标。
 
@@ -1208,7 +1196,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 捷克总理安德烈·巴比什（Andrej Babiš）12月6日至9日对越南进行正式访问。此访在两国关系积极发展，尤其是在2025年1月提升为战略伙伴关系的背景下进行，不仅巩固两国76年的友好基础，还提供机会以挖掘新合作潜力，推动双边关系走向深入、务实和有效。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_07.12_tsct_anh1.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_07.12_tsct_anh1.jpg?w=800&ssl=1&quality=75)
 
 巴比什总理的访问不仅旨在加强政治关系，还着眼于通过具体计划和项目扩大经济合作。
 
@@ -1246,7 +1234,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fpho-viet-nam-tai-trung-quoc-nguoi-trung-quoc-nau-pho-viet-.vov_.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/pho-viet-nam-tai-trung-quoc-nguoi-trung-quoc-nau-pho-viet-.vov_.jpg?w=800&ssl=1&quality=75)
 
 星期三, 09:22, 09/12/2026
 
@@ -1274,7 +1262,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 第十二届全国对外新闻奖颁奖典礼12月2日晚在河内举行。越南之声广播电台对外部（VOV5）记者组荣获广播类别一等奖。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-thong_tin_doi_ngoai_7.png?w=800&ssl=1&quality=1)
 
 今年全国对外新闻奖由中央对外工作与融入国际事务指导委员会、中央宣教部主办，有关机构协办。出席颁奖典礼的有政治局委员、中央书记处书记、中央宣教部部长郑文决，政治局委员、中央书记处书记、越南人民军总政治局局长阮仲义大将。
 
@@ -1302,7 +1290,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-26*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-ngay_vh_1.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-ngay_vh_1.jpg?w=800&ssl=1&quality=75)
 
 Thứ năm, 19:02, 26/11/2026
 
@@ -1354,7 +1342,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-21*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=70)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-dinh_nam_huong_1.jpg?w=800&ssl=1&quality=65)
 
 星期六, 17:00, 21/11/2026
 
@@ -1408,7 +1396,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-18*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F05.6%2520-%2520ANH%2520THEU_LANG%2520SON.png&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/05.6%20-%20ANH%20THEU_LANG%20SON.png?w=800&ssl=1&quality=75)
 
 星期三, 12:14, 18/11/2026
 
@@ -1434,7 +1422,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-15*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=800&ssl=1&quality=70)
 
 文庙—国子监950年：继承越南民族好学传统
 
@@ -1486,7 +1474,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-07*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=800&ssl=1&quality=75)
 
 星期六, 22:37, 07/11/2026
 
@@ -1532,7 +1520,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-01*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=15)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=800&ssl=1&quality=40)
 
 星期日, 11:00, 01/11/2026
 
@@ -1582,7 +1570,7 @@ Audio Player Latest Section Popular Section
 
 *2026-10-24*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F20.10_psa_10_0.jpg&q=75)
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/20.10_psa_10_0.jpg?w=800&ssl=1&quality=75)
 
 VOV Sonata - FM89：拓展高质量音乐欣赏空间
 

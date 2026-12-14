@@ -1,3 +1,13 @@
+### Woolworths 遭網絡攻擊 聖誕前多州貨架缺貨
+
+*2026-12-14 11:42*
+
+受網絡攻擊影響，供應鏈持續受阻，澳洲多間Woolworths超級市場上周出現貨架空空如也的情況，部分商品供應短缺，令消費者未能買到所需貨品。 #sbsaudiopodcast
+
+> 原文出處：[Woolworths 遭網絡攻擊 聖誕前多州貨架缺貨](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolies-cyber-crisis/2kvo3fbor)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 14 日）
 
 *2026-12-14 11:15*
@@ -485,13 +495,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 財長將公布年中經濟及財政展望。面對外界要求政府削減開支、紓緩通脹壓力，查默斯承諾推出 100 項節省開支措施，其中 6 項預計每項可節省至少 10 億元。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/myefo-grim-picture-unemployment-climbs-economic-growth-slow/wue7bjiua)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### SBS廣東話新聞（2026 年 12 月 8 日）
-
-*2026-12-08 11:00*
-
-2026 年 12 月 8 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞（2026 年 12 月 8 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261208/c1lj8cdvm)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

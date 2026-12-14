@@ -1,3 +1,631 @@
+### 南迴線大武-瀧溪電力設備故障　　雙向延誤.列車卡隧道 - 社會
+
+*2026-12-14 09:05｜華視新聞網*
+
+南迴線大武-瀧溪電力設備故障 雙向延誤.列車卡隧道
+
+台鐵南迴線台東大武站到瀧溪站，13日晚間發生電力設備故障，導致路線暫時中斷，一列自強號列車受困在隧道內，車上人員都平安。
+
+事故造成台鐵南迴線雙向列車延誤，相關維修人員已經在第一時間接獲通報並趕赴現場，進行搶修作業。台鐵預估晚間11點30分可以恢復通車。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+宜蘭起重機吊掛超重翻覆奪子命 父判刑4月、緩刑2年
+
+台鐵金崙至瀧溪電車線故障 預計清晨6時搶通
+
+疏運投票旅客 台鐵11月27日至30日加開16列次
+
+重機噪音稽查 桃園大溪警115年至今查獲40件違規
+
+台鐵10/24中午12時起西部、東部幹線陸續復駛
+
+台鐵貨運列車動力異常 南港-汐止一度延20分
+
+台鐵南迴線跳電 EMU3000卡隧道啟動公路接駁
+
+年給500美元誘裝衛星定位站 恐成共軍無人機導航站
+
+新北中和火警釀1死 平房全面燃燒起火原因待查
+
+網路不明APP誘授存取權限 偷手機資料恐嚇取財
+
+台中南屯民宅遭車衝撞、丟鞭炮釀火警 2嫌羈押禁見
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+標籤：故障、台鐵、南迴線
+
+> 原文出處：[南迴線大武-瀧溪電力設備故障　　雙向延誤.列車卡隧道 - 社會](https://news.cts.com.tw/cts/society/202612/202612133111650.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 北大西洋氣旋肆虐　莫斯科降創紀錄暴雪 - 國際
+
+*2026-12-14 09:05｜華視新聞網*
+
+俄羅斯首都莫斯科日前遭到強烈氣旋肆虐、降下暴雪，可能創下當地50年來的、最高降雪紀錄。
+
+路透社報導，莫斯科這場大雪是由北大西洋氣旋所引發的。莫斯科政府發出警告，到當地時間16號為止，部分地區的積雪厚度、可能高達30公分，相當於當地12月平均降雪量的、三分之二以上。根據氣象預報，當地時間13號、會是降雪最猛烈的時候。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+美專家：人口結構影響中國作戰意願 台海戰爭恐損失重大
+
+普丁擬遠端出席G20峰會 英相：將當面譴責俄侵烏
+
+李在明：不放棄朝鮮半島非核化 盼遏止北韓發展核武
+
+印度地下煤礦井爆炸 已知2死逾40人受困
+
+中上班族養「AI貓狗」月賺50萬元 飆逾35億次播放量
+
+甘肅今晨發生規模5.8地震 民眾睡夢中驚醒
+
+以色列新總理擬赴美會川普 外長宣布與西班牙愛爾蘭修復關係
+
+印度公虎逃脫9天後被捕獲 曾咬死至少1人
+
+日郵輪發電機房突失火 全船停電一度海上漂流
+
+伊拉克闢謠無意退出OPEC 持續協商提高產油量因應戰爭衝擊
+
+英媒：美中AI對話無進展 APEC前即難預期舉行會議
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111647.jpg)
+
+年給500美元誘裝衛星定位站 恐成共軍無人機導航站
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111648.jpg)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612143111641.jpg)
+
+標籤：俄羅斯、莫斯科、大雪、暴雪
+
+> 原文出處：[北大西洋氣旋肆虐　莫斯科降創紀錄暴雪 - 國際](https://news.cts.com.tw/cts/international/202612/202612133111649.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 印度公虎逃脫9天後被捕獲　曾咬死至少1人 - 國際
+
+*2026-12-14 09:05｜華視新聞網*
+
+印度公虎逃脫9天後被捕獲 曾咬死至少1人
+
+印度南部一頭12歲公老虎5日從救援中心逃脫，在外遊蕩9天後被重新捕獲。
+
+這隻公老虎，原本被安置在「清奈」附近的「萬達魯爾動物園」，5日脫逃後、曾經咬死至少1人。印度政府出動獸醫團隊、武裝警察和國家安全衛隊，組成搜捕團隊合力搜尋，動用無人機和大象，並以肉類、活山羊來誘捕。最後，獸醫團隊透過施打鎮靜劑，成功安全捕獲這頭公老虎。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+川普發布英男遭老虎咬死影片 白宮跟進轉發挨批
+
+疑曾咬死2人！ 印度動物園虎脫逃 武裝突擊隊搜捕
+
+印度動物園老虎脫逃 出動無人機、活羊誘捕
+
+中共五中全會在即 分析：習近平進一步鞏固權威
+
+太殘忍！中國動物園推「60元活雞」餵老虎血腥撕咬 大批家長孩童看傻眼
+
+英媒：美中AI對話無進展 APEC前即難預期舉行會議
+
+甘肅今晨發生規模5.8地震 民眾睡夢中驚醒
+
+印度地下煤礦井爆炸 已知2死逾40人受困
+
+紅襪交易鄭宗哲到老虎！ 明年與李灝宇當隊友
+
+李灝宇炸裂！ 本季第9轟出爐 並列台將歷史第1
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+標籤：老虎、印度、逃跑、捕獲
+
+> 原文出處：[印度公虎逃脫9天後被捕獲　曾咬死至少1人 - 國際](https://news.cts.com.tw/cts/international/202612/202612133111648.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 年給500美元誘裝衛星定位站　恐成共軍無人機導航站 - 社會
+
+*2026-12-14 09:05｜華視新聞網*
+
+年給500美元誘裝衛星定位站 恐成共軍無人機導航站
+
+近期臉書上出現一則簡體中文廣告，招募台灣民眾在自家屋頂架設「全球導航衛星系統」的基準站，但其實這套設備可以接收中國「北斗衛星」訊號，幫助提高飛彈與無人機的精準度，還可能成為駭客入侵台灣網路的跳板。根據統計，目前全台灣已經設置了47個定位基準站，恐怕會成為共軍滲透台灣的國安破口。
+
+伴隨巨大轟鳴聲，搭載衛星的火箭升空，這是中國的北斗衛星導航系統，如今相關的地面定位設備，疑似悄悄進入台灣。近期臉書上出現簡體中文廣告，標榜只要在自家屋頂架設衛星定位基準站，每年就能領取500美元報酬，還提供免費高精準度定位服務。但其實刊登廣告的這家公司，其核心技術與中國軍工體系有關，公司衛星定位部門主管，更曾任職於由中國兵器工業集團出資成立的公司「千尋時空」，也正是北斗衛星地基增強系統的核心供應商。
+
+淡江大學戰略所副教授林穎佑說：「太空的衛星之外，他地面也要有一些小型的接收站，它有可能是去幫助北斗衛星，去做一個定位的校正點，不會是只有飛彈，甚至像是無人的載具等等這些，它有可能都會透過這些地面的站台，地面的SEOR(感應器)，去做發送訊號。」
+
+這套定位系統採用RTK即時動態定位技術，可接收「北斗衛星」訊號，提高無人載具定位精準度，而根據國安單位已掌握的資料，全台已部署了47個基準站，且大多集中在桃園高雄宜蘭的沿海地區。
+
+淡江大學戰略所副教授林穎佑說：「我們所謂的紅色沙灘，或者說它未來有可能會進行攻擊的地方，機器狼、機器狗或是各式各樣的無人作戰機械載具，機器狼，機器狗，或是各式各樣的無人作戰機械載具等它上岸，這些無人作戰載具，等它上岸，它會不會有可能，就會藉由這些儀器，再去做訊號的傳輸，這也可能是它背後的戰略目的。」
+
+國安單位提醒，這類定位基準站屬於電信管制射頻器材，未經NCC審驗合格就擅自安裝，依法最高可處20萬元罰鍰，提醒民眾別為了賺外快反而荷包失血，更無意間成了中共滲透台灣的破口。
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111518.jpg)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612143111641.jpg)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612143111645.jpg)
+
+標籤：廣告、共軍、國安、衛星定位站
+
+> 原文出處：[年給500美元誘裝衛星定位站　恐成共軍無人機導航站 - 社會](https://news.cts.com.tw/cts/society/202612/202612133111647.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 媽祖情誼橫跨11年　朴子配天宮赴鹿港天后宮參香 - 生活
+
+*2026-12-14 09:00｜華視新聞網*
+
+媽祖情誼橫跨11年 朴子配天宮赴鹿港天后宮參香
+
+彰化縣鹿港鎮大街上13日下午熱熱鬧鬧，原來是來自嘉義縣的朴子配天宮，舉行「天后相會鹿樸馨香」參香活動，由朴子媽祖率領信眾來到鹿港參香。原來早在11年前，彰化鹿港天后宮媽祖首度出巡遶境，地點就選在嘉義縣的朴子，在當年轟動全台、盛況空前，如今在11年後換朴子媽祖回訪鹿港參香，續寫鹿樸兩地媽祖交流的美好篇章。
+
+大型陣頭隊伍還有哨角隊，出現在大街上，沿途信眾擺設香案熱情歡迎，整條街道熱熱鬧鬧，嘉義朴子配天宮時隔11年，選在13日舉行「天后相會鹿樸馨香」鹿港參香活動，由朴子媽祖率領信眾，浩浩蕩蕩前來鹿港。
+
+嘉義朴子配天宮董事長蔡承宗說：「開基聖母開示說，祂要親自出門，要坐上祂的百年骨董轎，親自來到鹿港天后宮，要來平安賜福，這就是我們說的『天后相會』，讓祂們姊妹可以坐下來好好聊一下。」
+
+原來這是一段有淵源的故事，擁有400多年歷史的鹿港天后宮，在11年前首度出巡遶境，就是前往嘉義朴子配天宮，在當年轟動全台盛況空前，11年後換朴子媽祖回訪鹿港。
+
+彰化鹿港天后宮主委張偉東說：「有三千人來到朴子，跟配天宮共同遶境祈福，11年來朴子，也都銘記大家互相的情誼。」信眾說：「特別盛大，睽違11年了，感受到大家很開心，這是一個難得的機會，很熱鬧。」
+
+這次的參香活動，包含吳厝朝興宮以及社口福天宮，也都前往鹿港進行聯合參香，睽違11年的宗教盛事，不只讓信眾們見證深厚的媽祖情誼，也續寫鹿樸兩地媽祖交流的美好篇章。
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202611/202611243104667.jpg)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612143111641.jpg)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612143111645.jpg)
+
+標籤：媽祖、天后宮、參香
+
+> 原文出處：[媽祖情誼橫跨11年　朴子配天宮赴鹿港天后宮參香 - 生活](https://news.cts.com.tw/cts/life/202612/202612133111646.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 鋒面襲+東北季風增強　北東濕涼沿海強陣風 - 氣象
+
+*2026-12-14 09:00｜華視新聞網*
+
+鋒面襲+東北季風增強 北東濕涼沿海強陣風
+
+今(14)日鋒面通過及東北季風增強，迎風面的北部、東半部地區及恆春半島有局部短暫陣雨，中南部山區有零星短暫陣雨，其他地區為局部短暫陣雨後多雲；溫度方面，清晨各地低溫約18至22度，白天北台灣氣溫下降，高溫約20至22度，中部及花東高溫約24至28度，至於南部高溫仍有27至30度。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+週末回溫!東北季風減弱 北東短暫雨 各地多雲到晴
+
+東北季風+華南雲雨區影響 北東整日濕冷！
+
+東北季風逐漸減弱 溫度回升 迎風面仍須留意局部大雨
+
+【東北季風華南雲雨區，北臺濕涼南北溫差大】
+
+今雨緩天氣穩定 北台氣溫回升高溫上看30度
+
+東北季風襲！迎風面大雨 北部濕涼南北溫差大
+
+變涼了！東北季風接力報到 台北低溫下探18度
+
+東北季風減弱高溫飆30度 基.宜花山區防大雨
+
+北部上空現「明顯雨帶」 鄭明典曝：結構上很有「春雨」特徵
+
+東北季風+華南雲雨區影響 今北台灣整日濕涼
+
+今中南部逾30度 北.東部晚起變天轉雨降溫
+
+北海岸.宜花蓮大雨!東北季風今明溼涼 週日好天氣
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612143111641.jpg)
+
+英媒：美中AI對話無進展 APEC前即難預期舉行會議
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612143111639.jpg)
+
+甘肅今晨發生規模5.8地震 民眾睡夢中驚醒
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612143111640.jpg)
+
+印度地下煤礦井爆炸 已知2死逾40人受困
+
+標籤：天氣、氣象、華視生活氣象
+
+> 原文出處：[鋒面襲+東北季風增強　北東濕涼沿海強陣風 - 氣象](https://news.cts.com.tw/cts/weather/202612/202612143111645.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 英媒：美中AI對話無進展　APEC前即難預期舉行會議 - 國際
+
+*2026-12-14 09:00｜華視新聞網*
+
+英媒：美中AI對話無進展 APEC前即難預期舉行會議
+
+英國媒體「金融時報」指出，川普與習近平在G20峰會期間將再度會晤，不過兩國的AI對話卻沒取得進展。
+
+知情人士指出，美中雙方9月有建立AI對話機制，不過APEC領袖峰會之前，雙方就沒能按照預期舉行AI對話會議，最近美國限制中國遠端存取晶片的規定，以及輝達執行長黃仁勳的醜聞，都讓兩國間的AI對話,變得更加複雜。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+普丁擬遠端出席G20峰會 英相：將當面譴責俄侵烏
+
+伊拉克闢謠無意退出OPEC 持續協商提高產油量因應戰爭衝擊
+
+中上班族養「AI貓狗」月賺50萬元 飆逾35億次播放量
+
+美國及盟友簽署舊金山宣言 聯手強化AI供應鏈防堵中國
+
+川習會將登場 張建一：不會改變台美AI合作
+
+以色列新總理擬赴美會川普 外長宣布與西班牙愛爾蘭修復關係
+
+川普：與習近平會晤富有成效 重大事情將發生
+
+日郵輪發電機房突失火 全船停電一度海上漂流
+
+美中爭奪AI霸權仍達共識 川習同意重大軍事決策須有人類把關
+
+甘肅今晨發生規模5.8地震 民眾睡夢中驚醒
+
+印度地下煤礦井爆炸 已知2死逾40人受困
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+標籤：美國、APEC、中國、AI、習近平
+
+> 原文出處：[英媒：美中AI對話無進展　APEC前即難預期舉行會議 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111641.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 印度地下煤礦井爆炸　已知2死逾40人受困 - 國際
+
+*2026-12-14 08:55｜華視新聞網*
+
+印度地下煤礦井爆炸 已知2死逾40人受困
+
+印度西孟加拉邦當地時間13日傍晚，一處地下煤礦發生爆炸，當地媒體指出至少有2人死亡，超過40人受困在礦井內部。
+
+初步報告顯示，爆炸可能是源於開採煤炭過程中，礦井內累積的甲烷氣體導致，因此救援隊全部帶著面罩與氧氣瓶。有一名工人指稱，礦井在進行爆破作業時沒有遵守安全規範，才導致意外發生。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+甘肅今晨發生規模5.8地震 民眾睡夢中驚醒
+
+以色列新總理擬赴美會川普 外長宣布與西班牙愛爾蘭修復關係
+
+金融時報：川習G20會晤前夕 美中AI對話陷入停滯
+
+中國官媒：習近平抵達邁阿密 準備出席G20峰會
+
+德國地球科學研究中心：中國甘肅發生規模5.6地震
+
+普丁擬遠端出席G20峰會 英相：將當面譴責俄侵烏
+
+日郵輪發電機房突失火 全船停電一度海上漂流
+
+塞爾維亞炸藥廠爆炸增至14死 當局加強國防設施維安
+
+中上班族養「AI貓狗」月賺50萬元 飆逾35億次播放量
+
+伊拉克闢謠無意退出OPEC 持續協商提高產油量因應戰爭衝擊
+
+「天外奇蹟」真實版 600顆氣球載彩色小屋加州升空
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612143111639.jpg)
+
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111617.jpg)
+
+駐南非代表陳瑩莉履新 僑界盼深化雙邊交流
+
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111615.jpg)
+
+賴清德宴請九合一落選戰將 提3方向勉勵找戰鬥位置
+
+標籤：爆炸、印度、煤礦、礦井
+
+> 原文出處：[印度地下煤礦井爆炸　已知2死逾40人受困 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111640.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 甘肅今晨發生規模5.8地震　民眾睡夢中驚醒 - 國際
+
+*2026-12-14 08:55｜華視新聞網*
+
+甘肅今晨發生規模5.8地震 民眾睡夢中驚醒
+
+中國甘肅白銀市今(14)日清晨5點多發生芮氏規模5.8地震，震源深度約10公里，屬於極淺層地震。
+
+地震當下，強烈晃動，天花板還有碎屑不斷掉落。這起地震是震央周邊200公里範圍內、近5年來規模最大的一起地震，甘肅與寧夏等多個地方都能感受到劇烈搖晃。當地消防救援隊伍已趕赴震央附近，進行搜救，目前還無法確認是否有建築倒塌或是人員傷亡。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+金融時報：川習G20會晤前夕 美中AI對話陷入停滯
+
+伊拉克闢謠無意退出OPEC 持續協商提高產油量因應戰爭衝擊
+
+塞爾維亞炸藥廠爆炸增至14死 當局加強國防設施維安
+
+土耳其教科書納新疆入突厥斯坦掀爭議 中土網友激辯維吾爾認同
+
+「天外奇蹟」真實版 600顆氣球載彩色小屋加州升空
+
+德國地球科學研究中心：中國甘肅發生規模5.6地震
+
+中上班族養「AI貓狗」月賺50萬元 飆逾35億次播放量
+
+中國官媒：習近平抵達邁阿密 準備出席G20峰會
+
+普丁擬遠端出席G20峰會 英相：將當面譴責俄侵烏
+
+以色列新總理擬赴美會川普 外長宣布與西班牙愛爾蘭修復關係
+
+日郵輪發電機房突失火 全船停電一度海上漂流
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+標籤：地震、甘肅
+
+> 原文出處：[甘肅今晨發生規模5.8地震　民眾睡夢中驚醒 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111639.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 米飛兔提燈暴紅！　網飆1600元　彰縣府：別花冤枉錢 - 生活
+
+*2026-12-14 08:55｜華視新聞網*
+
+米飛兔提燈暴紅！ 網飆1600元 彰縣府：別花冤枉錢
+
+彰化月影燈季今年首度攜手人氣角色米飛兔，推出限定版小提燈。首波限量2千個，一發放就引發[搶領熱潮。不過，網購平台隨即出現轉賣，甚至喊價1600元。對此，縣府表示後續寒假、情人節及元宵節活動，都還有機會免費發放，呼籲民眾不要花錢購買，以免花了冤枉錢。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+賣保時捷遭詐！ 付完訂金騙「須原廠認證」竟開走轉賣
+
+廢棄腹膜透析袋年逾千噸焚燒傷地球 專家籲建立回收減碳
+
+台北40年老店「龍口米苔目米粉湯」熄燈 饕客不捨
+
+跟著米飛兔上八卦山！彰化月影燈季12/12點燈 限量miffy小提燈免費送
+
+台鐵南迴線跳電 EMU3000卡隧道啟動公路接駁
+
+輝達晶片遭3層轉賣輸中 電腦展恐成走私媒合管道
+
+彰化「米飛兔」燈限量2千份超夯 頭香排逾12小時
+
+中部以北14日有雨降溫 北部20日晚間低溫探14度
+
+國家地理影像方舟20週年特展 台灣攝影獲獎作品將同步亮相
+
+兩手腕動刀雙膝換關節 91歲嬤硬舉50公斤挑戰自我
+
+農業部：產蛋量與去年同期相當 下週蛋價持平
+
+防詐不死背公式 台師大推桌遊見人性弱點破解詐騙
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111444.jpg)
+
+![](https://www.cts.com.tw/data/images/8a/1f/9e/68/8a1f9e680c52c52ad86d3c87344c9848.webp)
+
+標籤：轉賣、提燈、彰縣府、米飛兔
+
+> 原文出處：[米飛兔提燈暴紅！　網飆1600元　彰縣府：別花冤枉錢 - 生活](https://news.cts.com.tw/cts/life/202612/202612143111638.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 台北40年老店「龍口米苔目米粉湯」熄燈　饕客不捨 - 生活
+
+*2026-12-14 08:55｜華視新聞網*
+
+台北40年老店「龍口米苔目米粉湯」熄燈 饕客不捨
+
+台北市汀州路上的40年老店「龍口米苔目米粉湯」，傳出已在12月12日結束營業。
+
+「龍口米苔目米粉湯」在地經營歷史悠久，是當地飄香數十年的平價好味道。如今傳出結束營業的消息，讓網友超震撼，還有網友表示前2天才去吃，當時老闆完全沒有透露，甚至有網友表示原本打算過2天要去吃，沒想到再也吃不到了。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+40年油飯老店傳停業.員工資遣？ 業者尚未回應
+
+中部以北14日有雨降溫 北部20日晚間低溫探14度
+
+金紙行傳承三代「找嘸接班人」 百年老店年底熄燈
+
+農業部：產蛋量與去年同期相當 下週蛋價持平
+
+房租漲到16萬吃不消！ 拉麵名店宣布營業至明年3月
+
+無預警倒閉 女裝品牌LOVFEE儲值金退款方式曝
+
+米飛兔提燈暴紅！ 網飆1600元 彰縣府：別花冤枉錢
+
+老店堅持超過一甲子 純米Q彈碗粿辣醬超過癮
+
+台鐵南迴線跳電 EMU3000卡隧道啟動公路接駁
+
+台南名店「金得春捲.江川肉燥飯」年底熄燈！ 雙方因「租約問題」隔空交鋒
+
+基隆30年老店熄燈！ 五層豬腸湯11/8結束營業
+
+始源吃完暴紅！火鍋店訂位滿 花生糖老店電話被打爆
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://www.cts.com.tw/data/images/15/7e/ea/af/157eeaaf20eb31e15d56b9465497c051.webp)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612023107601.jpg)
+
+標籤：老店、米粉湯、結束營業
+
+> 原文出處：[台北40年老店「龍口米苔目米粉湯」熄燈　饕客不捨 - 生活](https://news.cts.com.tw/cts/life/202612/202612143111637.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中上班族養「AI貓狗」月賺50萬元　飆逾35億次播放量 - 國際
+
+*2026-12-14 08:55｜華視新聞網*
+
+中上班族養「AI貓狗」月賺50萬元 飆逾35億次播放量
+
+中國短影音平台近期掀起「AI寵物」吸金潮，靠AI生成的虛擬貓狗，在抖音上有超過35億次的播放量，還成了年輕人的「副業印鈔機」。一名90後上班族利用下班時間打造「電子橘貓」逛街Vlog，吸引將近40萬粉絲，光靠品牌商案副業，月收入就有新台幣50萬元，遠超正職薪水。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+日郵輪發電機房突失火 全船停電一度海上漂流
+
+擔心被AI取代 日人更偏好現場工作類職業
+
+伊拉克闢謠無意退出OPEC 持續協商提高產油量因應戰爭衝擊
+
+中國官媒：習近平抵達邁阿密 準備出席G20峰會
+
+德國地球科學研究中心：中國甘肅發生規模5.6地震
+
+「天外奇蹟」真實版 600顆氣球載彩色小屋加州升空
+
+梁傑財兒子抵紐約才知父親遇害 追悼會上痛哭須人攙扶
+
+金融時報：川習G20會晤前夕 美中AI對話陷入停滯
+
+以色列新總理擬赴美會川普 外長宣布與西班牙愛爾蘭修復關係
+
+普丁擬遠端出席G20峰會 英相：將當面譴責俄侵烏
+
+塞爾維亞炸藥廠爆炸增至14死 當局加強國防設施維安
+
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+
+標籤：工作、AI、短影音、AI寵物
+
+> 原文出處：[中上班族養「AI貓狗」月賺50萬元　飆逾35億次播放量 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111636.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 節能補助倒數！小蔡電器48期方案迎換機潮 - 產業
+
+*2026-12-11 18:30｜華視新聞網*
+
+節能補助倒數！小蔡電器48期方案迎換機潮
+
+平日下午，不少民眾都在挑選和詢問家電。歲末年終正是汰舊換新和尾牙旺季，加上中央的節能補助只到 12 月 31 日，民眾把握最後機會省荷包。
+
+民眾：「我第一個會先看品牌的部分，再來是看節能標章。多方比較各個通路方案的內容，可以省一下荷包。」
+
+民眾：「我想說剛好搭配政府的補助，算下來會蠻便宜的，負擔比較小才來這邊看看。」
+
+經濟部的「住宅家電汰舊換新節能補助」方案，每台補助 3000 元，購機與舊機回收期限至 2026 年 12 月 31 日 止 ( 申請期限至 2027 年 1 月 31 日止 ) ，搭配財政部貨物稅減徵最高 2000 元，合計最高可享 5000 元補助優惠。
+
+小蔡電器董事長蔡在隆：「這一次的雙 11 到雙 12 期間，我們大概有 2 成左右的業績成長幅度，冷氣及冰箱部分都可以補助到 5000 元，另外針對其他品牌的指定家電，可以再進行額外補助。」
+
+看準年底商機，各大通路紛紛祭出不同優惠，小蔡電器則有「舒服分 48 期」優惠方案，主打降低一次性付款壓力。另外每年 9 月至隔年 2 月只要購買冷氣，安裝費用也有 8 折優惠。業者也提供 3 年保固、終身服務等周邊保障，並提醒民眾購買前先確認資格，趁過年前一次換到位！
+
+![](https://i3.wp.com/web.archive.org/web/20261211104707im_/https:/i.ytimg.com/vi/hw76DbxEukw/maxresdefault.jpg?w=800&quality=75)
+
+![](https://i3.wp.com/web.archive.org/web/20261211104707im_/https:/i.ytimg.com/vi/XzLpXtJ208Y/maxresdefault.jpg?w=800&quality=75)
+
+![](https://i3.wp.com/web.archive.org/web/20261211104707im_/https:/i.ytimg.com/vi/ZHkDuDYLMGM/maxresdefault.jpg?w=800&quality=75)
+
+![](https://i3.wp.com/web.archive.org/web/20261211104707im_/https:/i.ytimg.com/vi/3Mj86RbLzgw/maxresdefault.jpg?w=800&quality=75)
+
+![](http://web.archive.org/web/20261211104707im_/https://www.cts.com.tw/data/news/photo/cts/202612/202612113111099.jpg)
+
+![](https://i3.wp.com/web.archive.org/web/20261211104707im_/https:/www.cts.com.tw/data/news/photo/cts/202612/202612113111100.jpg?w=800&quality=75)
+
+![](https://i3.wp.com/web.archive.org/web/20261211104707im_/https:/www.cts.com.tw/data/news/photo/cts/202612/202612113111098.jpg?w=800&quality=75)
+
+標籤：節能補助、小蔡電器、舒服分48期
+
+> 原文出處：[節能補助倒數！小蔡電器48期方案迎換機潮 - 產業](https://news.cts.com.tw/cts/pr/202612/202612143111109.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 高麗菜價跌！菜農開放自採 - 綜合
 
 *2026-12-13 19:40｜華視新聞網*
@@ -14,15 +642,15 @@
 
 ![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=1)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111599.jpg)
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111598.jpg)
 
@@ -50,19 +678,19 @@
 
 不只球迷有福氣，也是Team Taiwan的重要契機。備戰明年11月登場的12強賽，要力拚衛冕，更要爭奧運資格。最強假想敵提前送上眼前，不論前線作戰、後勤情蒐，都得好好把握。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=1)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111599.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111598.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111597.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111597.jpg)
 
 標籤：棒球、主帥、台日國際交流賽
 
@@ -88,19 +716,19 @@
 
 非當事律師黃柏榮說：「有沒有散布的情況下，在精神慰撫金的考量就會不一樣，所以在如果說有散布的情形，通常應該是會判賠比較多。」，偷拍案涉及台北市府多個單位，當事人捍衛自身權益尋求幫助，一次次的說明都得再次揭開傷疤，只希望相關單位給個交代，讓這些傷口慢慢癒合。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111579.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111579.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F86%2F91%2Feb%2F05%2F8691eb05ae7ce451b7152f7a624dff4c.webp&q=75)
+![](https://www.cts.com.tw/data/images/86/91/eb/05/8691eb05ae7ce451b7152f7a624dff4c.webp)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111598.jpg)
 
 標籤：護理長、湮滅證據、醫檢師
 
@@ -126,17 +754,17 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 北韓9日和10日，連續兩天從平壤，朝朝鮮半島東部海域，發射多枚短程彈道飛彈，分析認為，北韓可能是抗議美韓核協商小組，重申北韓無核化原則，也可能是在G20前夕，展現核彈技術能力。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111597.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111588.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111588.jpg)
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111587.jpg)
 
@@ -164,17 +792,17 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 另外賴清德19日，也預計在黨中央舉行策略營，將召集包括台中市新竹縣等，6個縣市的首長當選人，安排現任首長分享施政經驗之餘，也協助新科首長在就職前熟悉市政運作，並藉此強化中央地方的政策協調，九合一選戰落幕幾家歡樂幾家愁，綠營重整旗鼓蓄勢待發。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111594.jpg&q=75)
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111594.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612123111406.jpg&q=1)
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612123111406.jpg)
 
 標籤：賴清德、宴請、落選、沈伯洋
 
@@ -198,17 +826,17 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 吉貝嶼三心石滬，外垵軍事碉堡遺跡西嶼燈塔，都是澎湖代表景點，觀光業者希望能藉此，讓更多美景被看見，澎湖縣旅遊發展協會理事長陳仁和說：「對於地方的觀光，它還是會有一定的助益，就是有一些小眾的這個景點(會被發現)啊。」，影集帶動話題，透過鏡頭走進島嶼生活，感受在地澎湖風情，。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1b%2F20%2F71%2F2b%2F1b20712b6c850018ff5c4927197b4525.webp&q=75)
+![](https://www.cts.com.tw/data/images/1b/20/71/2b/1b20712b6c850018ff5c4927197b4525.webp)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610113088667.jpg&q=1)
+![](https://www.cts.com.tw/data/images/news/photo/cna/202610/202610113088667.jpg)
 
 標籤：澎湖、宣傳片、台劇、觀光署
 
@@ -230,17 +858,17 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 為了紀念牠的離世，Google搜尋引擎打上Panchi，就會發現有卡通Panchi，抱著紅毛猩猩玩偶的愛心圖樣飄落下來，免費線上寵物紀念館Light a Paw，也建立了Panchi專屬空間，已經有4.2萬人次幫牠點燈，加拿大女子職業冰球聯盟賽事中，更特別為PANCHI播出紀念畫面，上面用法文寫著，「永遠留在我們心中」，「渺小的生命，卻留下深刻的印記」，「向逝去的Panchi致上敬意」，Panchi走了，卻永遠留在人們心中。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612123111283.jpg&q=1)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612123111283.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111145.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612113111145.jpg)
 
 標籤：獻花、悼念、Panchi
 
@@ -262,19 +890,19 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 13日同樣也安排一整天的文化體驗活動，開放民眾參加，兩天下來透過傳統辦桌和文化體驗，用不同角度感受獨特人文風情，讓紅毛港不再只是觀光景點，更成為鄉親凝聚情感的重要場域。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611153101264.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202611/202611153101264.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611153101223.jpg&q=1)
+![](https://www.cts.com.tw/data/news/photo/cts/202611/202611153101223.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111502.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111502.jpg)
 
 標籤：辦桌、高雄、紅毛港、烏魚
 
@@ -298,19 +926,19 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 走著走著民眾逐漸適應，也開始樂在其中，不過今日這天只是暫時開放，縣府說目前仍在招標階段，後續要等民間廠商進駐後，才會正式對外開放。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111602.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111602.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=1)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111599.jpg)
 
 標籤：南投、玄天上帝麥克風、登塔
 
@@ -336,100 +964,6 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 雖然撿到門票的女子，最終沒能夠僥倖入場，但這樣的行為已經觸法，戴小姐事後也經到派出所提告侵占，除了幫自己出口氣，也希望撿票賊能記取教訓。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2F17%2F92%2F49%2F9c17924940077429a61e741896d8968d.webp&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100397.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111583.jpg&q=75)
-
-標籤：演唱會、VIP、門票、侵占
-
-> 原文出處：[遺失VIP演唱會門票　女粉絲查序號揪疑似侵占者 - 綜合](https://news.cts.com.tw/cts/general/202612/202612133111576.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 日郵輪發電機房突失火　全船停電一度海上漂流 - 國際
-
-*2026-12-14 08:35｜華視新聞網*
-
-日郵輪發電機房突失火 全船停電一度海上漂流
-
-日本郵輪「飛鳥2號」12日傳出主發電機所在的房間發生火災，導致整艘船一度全船停電，甚至引擎停止運作，在海上漂流。
-
-這艘郵輪11日下午從橫濱港出發，繞相模灣1圈，預計13日上午返回橫濱。不過12日晚間，在距離江之島24公里的海域上通報事件發生。最後船員撲滅火勢，電力也在13日上午恢復，全船1341人都沒有受傷。目前飛鳥2號正在調查火災原因，暫停航行。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-伊拉克闢謠無意退出OPEC 持續協商提高產油量因應戰爭衝擊
-
-塞爾維亞炸藥廠爆炸增至14死 當局加強國防設施維安
-
-梁傑財兒子抵紐約才知父親遇害 追悼會上痛哭須人攙扶
-
-以色列新總理擬赴美會川普 外長宣布與西班牙愛爾蘭修復關係
-
-中國官媒：習近平抵達邁阿密 準備出席G20峰會
-
-G20峰會前夕 澤倫斯基籲盟友勿忽視俄軍攻擊
-
-金融時報：川習G20會晤前夕 美中AI對話陷入停滯
-
-「天外奇蹟」真實版 600顆氣球載彩色小屋加州升空
-
-駐南非代表陳瑩莉履新 僑界盼深化雙邊交流
-
-OpenAI中國首家公司 陸媒：具供應鏈和硬體業務色彩
-
-德國地球科學研究中心：中國甘肅發生規模5.6地震
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
-
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111617.jpg)
-
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111615.jpg)
-
-賴清德宴請九合一落選戰將 提3方向勉勵找戰鬥位置
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111613.jpg&q=75)
-
-新北耶誕城演唱會第2天 逾4萬人擠爆市民廣場
-
-標籤：日本、停電、火災、郵輪、失火
-
-> 原文出處：[日郵輪發電機房突失火　全船停電一度海上漂流 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111633.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 新北巨星耶誕演唱會嗨唱　玖壹壹壓軸掀最高潮 - 娛樂
-
-*2026-12-14 08:35｜華視新聞網*
-
-新北巨星耶誕演唱會嗨唱 玖壹壹壓軸掀最高潮
-
-2026新北歡樂耶誕城演唱會昨(13)日來到第二天，陳華、陳勢安、Ozone和品冠，多組歌手輪番上陣，本土天團「玖壹壹」壓軸登場，把氣氛推向最高潮。
-
-歌手陳華「想和你看五月的晚霞：夏日續章」說：「想和你看五月的晚霞，六月日落，再一起許七月的流星，八月溫柔，致遠道而來的浪漫，以及你 all about you 。」清亮帶磁性的甜美歌聲，讓台下觀眾聽得如癡如醉，新生代創作女歌手「陳華」帶來點閱突破4000萬的神曲，讓現場變身為大型KTV。
-
-2026新北歡樂耶誕城，第二天演唱會13日登場，一樣是眾星雲集。歌手陳勢安「勢在必行」說：「為愛付出瘋狂，為夢受一點傷，為保護我的信仰，變得更堅強，為執著橫衝直撞，為你說了點謊，別說我一直找不到方向。」熟悉旋律一響起，台下粉絲立刻熱情接唱，情歌王陳勢安，帶來多首經典作品，將現場氣氛推向高潮。
-
-男團Ozone「Unicorn」說：「整個宇宙，圍繞著，雨下過後，天晴了，Make it real real real real Cuz you got me catching feels tonight。」台灣人氣男團Ozone一身粉白色西裝亮相，整齊俐落的唱跳演出，搭配滿滿青春活力，台下粉絲熱情應援，現場尖叫聲和歡呼聲此起彼落。
-
-緊接著「Local天團」玖壹壹壓軸登場。男團玖壹壹「打鐵」說：「喔那個辣妹那麼辣，唉呀，我的媽，今天下班甘未跟咱作伙打鐵，123 Let's Go。」前奏一下瞬間引爆全場歡呼，接連帶來多首膾炙人口的熱門歌曲，以招牌台式電音和在地饒舌席捲現場。一場演唱會集結多組人氣卡司也為新北歡樂耶誕城，增添更多節慶氣氛。
-
 ![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
@@ -438,13 +972,15 @@ OpenAI中國首家公司 陸媒：具供應鏈和硬體業務色彩
 
 ![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111613.jpg&q=75)
+![](https://www.cts.com.tw/data/images/9c/17/92/49/9c17924940077429a61e741896d8968d.webp)
 
-![](https://www.cts.com.tw/data/images/43/c8/db/ff/43c8dbff0b5f657324690bcf655d353f.webp)
+![](https://www.cts.com.tw/data/news/photo/cts/202611/202611123100397.jpg)
 
-標籤：演唱會、新北耶誕城、玖壹壹
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111583.jpg)
 
-> 原文出處：[新北巨星耶誕演唱會嗨唱　玖壹壹壓軸掀最高潮 - 娛樂](https://news.cts.com.tw/cts/entertain/202612/202612143111634.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+標籤：演唱會、VIP、門票、侵占
+
+> 原文出處：[遺失VIP演唱會門票　女粉絲查序號揪疑似侵占者 - 綜合](https://news.cts.com.tw/cts/general/202612/202612133111576.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -472,57 +1008,21 @@ OpenAI中國首家公司 陸媒：具供應鏈和硬體業務色彩
 
 ![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111588.jpg)
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111587.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111594.jpg&q=75)
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111594.jpg)
 
 標籤：節能補助、小蔡電器、舒服分48期
 
 > 原文出處：[節能補助倒數！小蔡電器48期方案迎換機潮 - 產業](https://news.cts.com.tw/cts/pr/202612/202612113111113.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 今中南部逾30度　北.東部晚起變天轉雨降溫 - 氣象
-
-*2026-12-13 12:40｜華視新聞網*
-
-今中南部逾30度 北.東部晚起變天轉雨降溫
-
-經過了前兩天天氣的不穩定，北部和東半部的觀眾朋友，今(13)日終於迎來陽光露臉，來看到即時影像是目前台北的景色，因為東北季風減弱，轉吹東南風，今(13)日不只降雨減緩，氣溫也跟著回升，中午時間在戶外，可能還會感覺有點熱。
-
-不過今(13)日白天的好天氣，真的要珍惜了，因為今(13)日夜晚，部分地區就要開始變天了。從今(13)晚的地面天氣圖可以看到，有一道鋒面接近台灣，包括北部、東半部到恆春半島，晚間開始就會有一些零星降雨出現。
-
-從接下來的降雨趨勢來看，明(14)日鋒面通過加上東北季風影響，北部、東半部和恆春半島，都有機會出現局部陣雨，中南部山區也有零星的陣雨。週二東北季風持續影響之下，雖然降雨範圍稍微縮小，但桃園以北、東半部和恆春半島，還是有一些局部降雨。到了週三，東北季風稍微減弱，原本下雨的地方，雨勢明顯緩和下來，包括大台北地區，剩下山區會有一些局部降雨，不過可以看到中南部天氣都是不受影響的。
-
-而週四週五，水氣又要增加，北東地區，還有恆春半島，加上中南部山區，降雨機率又增加了。接著週六還要迎來下一波東北季風，這波降雨範圍會擴大一些，包括中部以北和宜蘭，都會有局部陣雨，南部和台東也會有零星陣雨。
-
-而且氣溫部分也要留意，尤其是紅色線的北部和宜蘭，還有綠色線的花東地區，今(13)日雖然溫度回升，但是明(14)日開始氣溫就會溜滑梯，低溫降到17、18度，而且即便週三開始，稍微回升個幾度，幅度也不大，北部和中部低溫，幾乎都不會超過20度，都會是偏濕涼的天氣，而南部則是要留意日夜溫差會比較大。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
-
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111500.jpg)
-
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111501.jpg)
-
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111499.jpg)
-
-標籤：天氣、氣象、華視生活氣象
-
-> 原文出處：[今中南部逾30度　北.東部晚起變天轉雨降溫 - 氣象](https://news.cts.com.tw/cts/weather/202612/202612133111502.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -544,13 +1044,13 @@ OpenAI中國首家公司 陸媒：具供應鏈和硬體業務色彩
 
 隨著時代轉變，刺繡產業也走向機械化，即便機器刺繡逐漸取代人工，謝玉華沒有放下手中的針線，持續用雙手延續傳統老工藝。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202612/202612013107330.jpg)
 
@@ -598,13 +1098,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 鈴木誠也披教士新戰袍 學長達比修有親眼見證
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202612/202612093110004.jpg)
 
@@ -636,19 +1136,19 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp)
 
 ![](https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111613.jpg&q=75)
+![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111613.jpg)
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -698,19 +1198,19 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111465.jpg)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111649.jpg)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111463.jpg)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111647.jpg)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111460.jpg)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111648.jpg)
 
 標籤：藝人、歌曲、歌手、華視新聞雜誌、演唱會、歌后、經典
 
@@ -732,19 +1232,19 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111602.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111602.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg)
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -788,13 +1288,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 傳施壓幫中國瑞幸咖啡引進台灣？ 鄭正鈐認「收陳情」：從未要求任何機關違法放行
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg)
 
@@ -828,13 +1328,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
 
 ![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110133.jpg)
 

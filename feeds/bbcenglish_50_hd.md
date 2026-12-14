@@ -1,3 +1,13 @@
+### Burnham will call out Putin if he joins G20 via video
+
+*2026-12-14 01:18*
+
+The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
+
+> 原文出處：[Burnham will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Serbia explosion death toll rises to 14 as thousands still displaced
 
 *2026-12-13 20:59*
@@ -18,13 +28,13 @@ Europe correspondent Nick Beake reports from inside Baric a day after a deadly b
 
 
 ---
-### Burnham will call out Putin if he joins G20 via video
+### What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma
 
-*2026-12-13 21:36*
+*2026-12-14 01:09*
 
-The prime minister tells reporters he will stay in meetings to "call out" Russia's invasion of Ukraine.
+Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.
 
-> 原文出處：[Burnham will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma](https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -35,16 +45,6 @@ The prime minister tells reporters he will stay in meetings to "call out" Russia
 England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.
 
 > 原文出處：[Kane wins BBC Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### A year on from Bondi shooting, a divided Australia looks for hope
-
-*2026-12-13 19:02*
-
-Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
-
-> 原文出處：[A year on from Bondi shooting, a divided Australia looks for hope](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -108,6 +108,26 @@ The EastEnders star and her professional dance partner Vito Coppola were due to 
 
 
 ---
+### A year on from Bondi shooting, a divided Australia looks for hope
+
+*2026-12-13 19:02*
+
+Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
+
+> 原文出處：[A year on from Bondi shooting, a divided Australia looks for hope](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
+
+*2026-12-14 00:01*
+
+Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
+
+> 原文出處：['There's no stigma in asking': How to split the cost of Christmas dinner without falling out](https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### A plea that moved the PM - Goodburn wins Helen Rollason award
 
 *2026-12-13 20:18*
@@ -148,16 +168,6 @@ Cocaine deaths now outstrip those related to heroin, with drug charities warning
 
 
 ---
-### Christmas travel and last day for post: Your essential guide to the festive period
-
-*2026-12-13 00:10*
-
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-
-> 原文出處：[Christmas travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### The hunt for missing flight MH370 is back on but will finding it solve the mystery?
 
 *2026-12-13 00:27*
@@ -168,19 +178,9 @@ The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found
 
 
 ---
-### A £22 pigeon cap reveals how Britain's museums are changing and embracing 'vibes'
-
-*2026-12-13 00:03*
-
-Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.
-
-> 原文出處：[A £22 pigeon cap reveals how Britain's museums are changing and embracing 'vibes'](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
 
-*2026-12-13 00:28*
+*2026-12-14 01:07*
 
 The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
 
@@ -190,7 +190,7 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 ---
 ### Canada's former Prime Minister Paul Martin dies aged 88
 
-*2026-12-14 00:37*
+*2026-12-14 01:08*
 
 Prime Minister Mark Carney said Martin "was devoted to his country and leaves an extraordinary legacy of public service".
 

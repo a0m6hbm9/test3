@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-14T00:37:28+00:00</updated>
+  <updated>2026-12-14T01:18:38+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Burnham will call out Putin if he joins G20 via video]]></title>
+    <updated>2026-12-14T01:18:38+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.]]></summary>
+    <published>2026-12-14T01:18:38+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Serbia explosion death toll rises to 14 as thousands still displaced]]></title>
@@ -37,17 +50,17 @@
     <published>2026-12-13T12:57:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Burnham will call out Putin if he joins G20 via video]]></title>
-    <updated>2026-12-13T21:36:18+00:00</updated>
-    <content type="html"><![CDATA[<p>The prime minister tells reporters he will stay in meetings to "call out" Russia's invasion of Ukraine.
+    <id>https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma]]></title>
+    <updated>2026-12-14T01:09:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.
 </p>
 <hr/>
-<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The prime minister tells reporters he will stay in meetings to "call out" Russia's invasion of Ukraine.]]></summary>
-    <published>2026-12-13T21:36:18+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.]]></summary>
+    <published>2026-12-14T01:09:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -61,19 +74,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.]]></summary>
     <published>2026-12-13T19:42:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[A year on from Bondi shooting, a divided Australia looks for hope]]></title>
-    <updated>2026-12-13T19:02:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.]]></summary>
-    <published>2026-12-13T19:02:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss</id>
@@ -154,6 +154,32 @@
     <published>2026-12-13T16:28:26+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[A year on from Bondi shooting, a divided Australia looks for hope]]></title>
+    <updated>2026-12-13T19:02:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.]]></summary>
+    <published>2026-12-13T19:02:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['There's no stigma in asking': How to split the cost of Christmas dinner without falling out]]></title>
+    <updated>2026-12-14T00:01:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.]]></summary>
+    <published>2026-12-14T00:01:45+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[A plea that moved the PM - Goodburn wins Helen Rollason award]]></title>
     <updated>2026-12-13T20:18:05+00:00</updated>
@@ -206,19 +232,6 @@
     <published>2026-12-13T01:08:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Christmas travel and last day for post: Your essential guide to the festive period]]></title>
-    <updated>2026-12-13T00:10:35+00:00</updated>
-    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.]]></summary>
-    <published>2026-12-13T00:10:35+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[The hunt for missing flight MH370 is back on but will finding it solve the mystery?]]></title>
     <updated>2026-12-13T00:27:57+00:00</updated>
@@ -232,22 +245,9 @@
     <published>2026-12-13T00:27:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[A £22 pigeon cap reveals how Britain's museums are changing and embracing 'vibes']]></title>
-    <updated>2026-12-13T00:03:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.]]></summary>
-    <published>2026-12-13T00:03:30+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud]]></title>
-    <updated>2026-12-13T00:28:39+00:00</updated>
+    <updated>2026-12-14T01:07:44+00:00</updated>
     <content type="html"><![CDATA[<p>The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
 </p>
 <hr/>
@@ -255,12 +255,12 @@
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.]]></summary>
-    <published>2026-12-13T00:28:39+00:00</published>
+    <published>2026-12-14T01:07:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Canada's former Prime Minister Paul Martin dies aged 88]]></title>
-    <updated>2026-12-14T00:37:28+00:00</updated>
+    <updated>2026-12-14T01:08:02+00:00</updated>
     <content type="html"><![CDATA[<p>Prime Minister Mark Carney said Martin "was devoted to his country and leaves an extraordinary legacy of public service".
 </p>
 <hr/>
@@ -268,7 +268,7 @@
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Prime Minister Mark Carney said Martin "was devoted to his country and leaves an extraordinary legacy of public service".]]></summary>
-    <published>2026-12-14T00:37:28+00:00</published>
+    <published>2026-12-14T01:08:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&amp;at_campaign=rss</id>

@@ -1,3 +1,13 @@
+### Woolworths 遭網絡攻擊 聖誕前多州貨架缺貨
+
+*2026-12-14 11:42*
+
+受網絡攻擊影響，供應鏈持續受阻，澳洲多間Woolworths超級市場上周出現貨架空空如也的情況，部分商品供應短缺，令消費者未能買到所需貨品。 #sbsaudiopodcast
+
+> 原文出處：[Woolworths 遭網絡攻擊 聖誕前多州貨架缺貨](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolies-cyber-crisis/2kvo3fbor)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 14 日）
 
 *2026-12-14 11:15*
@@ -985,13 +995,3 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 維州政權更替帶來「信心蜜月期」，能否持續及改善營商環境？州債、數據中心與樓市，如何考驗新政府的經濟政策？ #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【維州政權變天】「信心蜜月期」能否持續？投資、營商與樓市迎轉機？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-02122026/tkfv8jr14)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### #124 Asking about accessibility (Med) - 【SBS學英語】第 124 集：了解無障礙設施
-
-*2026-12-02 07:00*
-
-Learn everyday English for asking about accessibility and access needs at an event. Practise asking about access features, explaining what support you may need and arranging help before you arrive. - 學習日常英語，掌握如何用英語查詢無障礙設施和支援服務，包括詢問場地設施、說明自己需要甚麼協助及預先安排所需支援，讓參加活動時更加方便。 Keep practising the phrases from this episode and test what you’ve learned with our quiz https://bit.ly/49aAaSU. #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的測驗，測試你的學習成果。
-
-> 原文出處：[#124 Asking about accessibility (Med) - 【SBS學英語】第 124 集：了解無障礙設施](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/124-asking-about-accessibility-med/i6ett0nfa)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

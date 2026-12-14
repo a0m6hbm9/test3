@@ -4,6 +4,8 @@
 
 发展中国家外债激增至9.4万亿美元再创新高
 
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
+
 https://www.shihang.org/ext/zh/home
 
 https://www.shihang.org/ext/zh/en/news
@@ -36,6 +38,8 @@ https://www.shihang.org/ext/zh/en/news
 
 *2026-10-28 09:30*
 
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
+
 https://www.shihang.org/
 
 https://www.shihang.org/ext/zh/news
@@ -65,6 +69,8 @@ https://www.shihang.org/ext/zh/news
 ### 世界银行集团行长彭安杰在世界银行集团和国际货币基金组织2026年年会全体会上的讲话
 
 *2026-10-16 23:06*
+
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org/
 
@@ -230,6 +236,8 @@ https://www.shihang.org/zh/news/speech/2026/10/16/remarks-by-world-bank-group-pr
 
 Press release regarding the launch of the World Bank World Development Report 2026: The Promise of Artifical Intelligence.
 
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
+
 https://www.shihang.org/ext/zh/home
 
 https://www.shihang.org/ext/zh/news
@@ -272,6 +280,8 @@ https://www.shihang.org/zh/news/press-release/2026/08/04/ai-offers-lifeline-to-d
 
 *2026-10-12 18:13*
 
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
+
 https://www.shihang.org/ext/zh/home
 
 https://www.shihang.org/ext/zh/news
@@ -304,7 +314,7 @@ https://www.shihang.org/zh/news/press-release/2026/10/12/world-bank-group-launch
 
 *2026-10-12 15:01*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F12%2Fmedia_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif%3Foptimize%3Dmedium&q=75)
+![](https://i3.wp.com/www.shihang.org/zh/news/immersive-story/2026/10/12/media_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org
 
@@ -328,7 +338,7 @@ https://www.shihang.org/zh/news/immersive-story/2026/10/12/new-pathways-to-jobs-
 
 从小型人工智能到1120亿美元私人资本，了解2026年年会如何为12亿年轻人解决就业缺口。阅读亮点点。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F18%2Fmedia_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif%3Foptimize%3Dmedium&q=75)
+![](https://i3.wp.com/www.shihang.org/zh/news/immersive-story/2026/10/18/media_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org
 
@@ -351,6 +361,8 @@ https://www.shihang.org/zh/news/immersive-story/2026/10/18/jobs-small-ai-private
 *2026-12-11 17:23*
 
 十个国家宣布达成新契约，加强医疗卫生体系。世界银行集团医疗卫生项目已覆盖7.42亿人，接近到2030年覆盖15亿人目标的一半。
+
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
 
 https://www.worldbank.org/ext/en/home
 
@@ -381,6 +393,8 @@ https://www.worldbank.org/en/news/press-release/2026/12/12/ten-countries-announc
 ### 世界银行集团发布首个数字战略，推动数字利用与就业增长
 
 *2026-10-20 08:00*
+
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org/
 
@@ -418,6 +432,8 @@ https://www.shihang.org/zh/news/press-release/2026/10/20/world-bank-group-launch
 
 *2026-10-17 07:17*
 
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
+
 https://www.shihang.org/ext/zh/home
 
 https://www.shihang.org/ext/zh/news
@@ -450,6 +466,8 @@ https://www.shihang.org/zh/news/press-release/2026/10/17/mongolia-becomes-a-dono
 
 东亚与太平洋地区在全球不确定性中保持稳定增长
 
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
+
 https://www.shihang.org/
 
 https://www.shihangworldbank.org/ext/zh/news
@@ -477,6 +495,8 @@ AI尚未显著影响可自动化的工作，但已经在重新塑造技能需求
 ### 世界银行集团动员创纪录的私人资本投资发展中国家促进就业
 
 *2026-09-17 22:08*
+
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org/ext/zh/home
 
@@ -520,7 +540,7 @@ https://www.shihang.org/zh/news/press-release/2026/09/17/world-bank-group-mobili
 
 *2026-09-16 20:14*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fpress-release%2F2026%2F09%2F16%2Fmedia_12c1a34b821b8eb476e00fff05f9fbec7fa4823a3.avif%3Foptimize%3Dmedium&q=75)
+![](https://i3.wp.com/www.shihang.org/zh/news/press-release/2026/09/16/media_12c1a34b821b8eb476e00fff05f9fbec7fa4823a3.avif?w=1200&ssl=1&quality=75)
 
 https://www.worldbank.org/ext/en/home
 

@@ -2,7 +2,7 @@
 
 *2026-12-13 11:15｜Dawson*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T101504.334.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T101504.334.png?w=1200&ssl=1&quality=75)
 
 （登嘉楼13日讯）乌鲁登嘉楼一名4岁男童疑遭继父虐待，导致肠道破裂，不幸身亡。警方已逮捕涉案的32岁男子，并从今日起将其延扣7天，以协助调查。
 
@@ -26,7 +26,7 @@
 
 *2026-12-13 09:58｜Bong Yi Sien*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-04T215153.383.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-2026-11-04T215153.383.jpg?w=1200&ssl=1&quality=75)
 
 （吉隆坡13日讯）砂盟在第13届砂选举中取得压倒性胜利，通讯部长拿督斯里法米认为，这有助于增强联邦政治稳定的信心，让现有政府能稳定执政至本届任期结束。
 
@@ -54,7 +54,7 @@
 
 *2026-12-13 09:39｜Dawson*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-15-3.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-15-3.png?w=1200&ssl=1&quality=75)
 
 （吉隆坡13日讯）首相拿督斯里安华恭贺砂总理拿督巴丁宜丹斯里阿邦佐哈里，在昨日举行的第13届砂选举中，率领砂盟取得重大胜利。
 
@@ -76,7 +76,7 @@
 
 *2026-12-13 09:32｜Bong Yi Sien*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T090713.964.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T090713.964.png?w=1200&ssl=1&quality=75)
 
 （古晋13日讯）砂森林企业机构从12月7日起，在砂拉越河沿岸展开监测及捕捉行动，至今已成功捕获3跳鳄鱼，并将它们从河域移除。
 
@@ -102,7 +102,7 @@
 
 *2026-12-13 09:18｜Jeeridyne*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F938072622_1091688440607157_3256301379108712363_n.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/938072622_1091688440607157_3256301379108712363_n.jpg?w=1200&ssl=1&quality=75)
 
 （古晋13日讯）砂盟朋岭区候选人拿督黄鸿圣尊重并接受第13届砂选举成绩，同时向成功守住朋岭议席的杨薇讳致以祝贺，并强调选举虽然结束，但为民服务的责任不会因此终止。
 
@@ -140,7 +140,7 @@
 
 *2026-12-13 04:51｜Connie Grace*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T123304.226.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T123304.226.png?w=1200&ssl=1&quality=75)
 
 BELAGA, 13 Dis: Keputusan Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak bagi kawasan DUN Belaga yang ditangguhkan malam tadi akhirnya berjaya diisytiharkan hari ini selepas peti undi terakhir yang sebelum ini terkandas akibat faktor lokasi dan keselamatan petugas Suruhanjaya Pilihan Raya (SPR) selamat tiba di Belaga.
 
@@ -170,7 +170,7 @@ Pada masa sama, Bidah menzahirkan penghargaan kepada petugas Polis Diraja Malays
 
 *2026-12-13 03:45｜Muqri Aziz*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-16-1.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-16-1.png?w=1200&ssl=1&quality=75)
 
 TEBEDU, 13 Dis: Kegagalan Parti Bansa Dayak Sarawak (PBDS) memenangi kesemua 29 kerusi Dewan Undangan Negeri (DUN) yang ditandinginya pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 membuktikan rakyat menolak politik berasaskan kaum.
 
@@ -202,7 +202,7 @@ Dr Simon mempertahankan kerusi DUN Tebedu dengan majoriti 7,221 undi selepas mem
 
 *2026-12-13 02:33｜TVS*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T090713.964.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T090713.964.png?w=1200&ssl=1&quality=75)
 
 KUCHING, 13 Dis: Tiga ekor buaya berjaya ditangkap dan dikeluarkan dari Sungai Sarawak menerusi operasi pemantauan dan penangkapan yang dijalankan Sarawak Forestry Corporation (SFC) sejak 7 Disember lalu.
 
@@ -228,11 +228,35 @@ SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan men
 
 
 ---
+### NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia
+
+*2026-12-13 09:49｜更新：2026-12-13 09:53｜Bernama*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-48-1.jpg?w=1200&ssl=1&quality=75)
+
+MIRI, 13 Dis: Nurfatin Syafawani Tahamat daripada Gabungan Parti Sarawak (GPS) menjadi calon termuda memenangi Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 apabila menang tanpa bertanding bagi kerusi Dewan Undangan Negeri (DUN) Bekenu.
+
+Berusia 34 tahun, beliau meraih kemenangan itu pada hari penamaan calon, 28 November lepas.
+
+Tan Sri William Mawan Ikom, 77, yang turut mewakili GPS menjadi calon paling berusia memenangi PRN itu selepas menewaskan dua pencabar bagi mempertahankan kerusi DUN Pakan dengan majoriti 904 undi.
+
+Berdasarkan statistik Portal Pilihan Raya Bernama, calon paling berusia yang bertanding ialah John Antau Linggang, 78, daripada Parti Bansa Dayak Sarawak bagi kerusi DUN Krian namun beliau hanya memperoleh 318 undi dalam saingan empat penjuru.
+
+Sementara itu, calon termuda yang bertanding ialah Irene Wong Lee Ting, 24, mewakili DAP bagi kerusi DUN Pelawan meraih 6,374 undi dalam saingan tiga penjuru.
+
+PRN Sarawak ke-13 turut menyaksikan 14 calon wanita bertanding, dengan enam daripadanya memenangi kerusi masing-masing, termasuk Datuk Seri Fatimah Abdullah (GPS) yang menang tanpa bertanding di DUN Dalat dan Violet Yong Wui Wui (DAP) di DUN Pending.
+
+Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majoriti lebih dua pertiga sekali gus mengekalkan kedudukannya sebagai gabungan membentuk kerajaan negeri. – Bernama
+
+> 原文出處：[NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia](https://www.tvsarawak.my/2026/12/13/nurfatin-syafawani-calon-termuda-menang-prn-sarawak-william-mawan-paling-berusia/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Wanita ditemukan rentung dalam kebakaran rumah di Lundu
 
 *2026-12-13 04:03｜TVS*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-47.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-47.jpg?w=1200&ssl=1&quality=75)
 
 LUNDU, 13 Dis: Seorang wanita ditemukan rentung dalam kebakaran sebuah rumah di Kampung Jangkar, Jalan Biawak di sini, pagi tadi.
 
@@ -256,35 +280,11 @@ Operasi melibatkan seramai 11 anggota BBP Lundu dengan bantuan sebuah jentera CF
 
 
 ---
-### NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia
-
-*2026-12-13 09:49｜更新：2026-12-13 09:53｜Bernama*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-48-1.jpg&q=75)
-
-MIRI, 13 Dis: Nurfatin Syafawani Tahamat daripada Gabungan Parti Sarawak (GPS) menjadi calon termuda memenangi Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 apabila menang tanpa bertanding bagi kerusi Dewan Undangan Negeri (DUN) Bekenu.
-
-Berusia 34 tahun, beliau meraih kemenangan itu pada hari penamaan calon, 28 November lepas.
-
-Tan Sri William Mawan Ikom, 77, yang turut mewakili GPS menjadi calon paling berusia memenangi PRN itu selepas menewaskan dua pencabar bagi mempertahankan kerusi DUN Pakan dengan majoriti 904 undi.
-
-Berdasarkan statistik Portal Pilihan Raya Bernama, calon paling berusia yang bertanding ialah John Antau Linggang, 78, daripada Parti Bansa Dayak Sarawak bagi kerusi DUN Krian namun beliau hanya memperoleh 318 undi dalam saingan empat penjuru.
-
-Sementara itu, calon termuda yang bertanding ialah Irene Wong Lee Ting, 24, mewakili DAP bagi kerusi DUN Pelawan meraih 6,374 undi dalam saingan tiga penjuru.
-
-PRN Sarawak ke-13 turut menyaksikan 14 calon wanita bertanding, dengan enam daripadanya memenangi kerusi masing-masing, termasuk Datuk Seri Fatimah Abdullah (GPS) yang menang tanpa bertanding di DUN Dalat dan Violet Yong Wui Wui (DAP) di DUN Pending.
-
-Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majoriti lebih dua pertiga sekali gus mengekalkan kedudukannya sebagai gabungan membentuk kerajaan negeri. – Bernama
-
-> 原文出處：[NurFatin Syafawani calon termuda menang PRU DUN Sarawak, William Mawan paling berusia](https://www.tvsarawak.my/2026/12/13/nurfatin-syafawani-calon-termuda-menang-prn-sarawak-william-mawan-paling-berusia/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 钱进一连任再获委托 武吉阿瑟重建提速
 
 *2026-12-13 08:42｜Jeeridyne*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-4.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-12-4.png?w=1200&ssl=1&quality=75)
 
 （诗巫13日讯）钱进一在第13届砂选举中获得选民更强有力的委托，成功连任武吉阿瑟区议员，而加快落实武吉阿瑟重建计划，将是他新一届任期的首要任务。
 
@@ -316,7 +316,7 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 *2026-12-13 08:14｜Jeeridyne*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-11.56.09-AM.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-11.56.09-AM.jpeg?w=1200&ssl=1&quality=75)
 
 （古晋13日讯）石隆门碧湖德教会紫卯阁昨日圆满举行创阁21周年庆典，吸引来自东马31个友阁及友社的同德参与，共襄盛举。
 
@@ -358,7 +358,7 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 *2026-12-13 07:37｜Wee Sing Chia*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fjolok-micheal.jpg.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/jolok-micheal.jpg.jpeg?w=1200&ssl=1&quality=75)
 
 （诗巫13日讯）砂政党联盟（GPS）柏拉旺区议席中选议员拿督程明智表示，未来5年将全力推动诗巫发展，并积极为选区争取更多发展资源，以回应选民给予的强大委托。
 
@@ -394,7 +394,7 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 *2026-12-13 07:26｜Bong Yi Sien*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-47.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-47.jpg?w=1200&ssl=1&quality=75)
 
 （伦乐13日讯）伦乐甘榜Jangkar一间住宅今早发生火灾，一名47岁妇女被发现时已不幸葬身火海。
 
@@ -418,7 +418,7 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 *2026-12-13 05:17｜Bong Yi Sien*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-45-1.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-45-1.jpg?w=1200&ssl=1&quality=75)
 
 （古晋13日讯）第13届砂选举顺利落幕！砂盟成功获得人民授权，继续组成砂政府。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，砂政府将继续依据联邦宪法及《1963年大马建国契约》，争取和捍卫砂应有权益。
 
@@ -446,7 +446,7 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 *2026-12-13 04:51｜Dawson*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-45.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-45.jpg?w=1200&ssl=1&quality=75)
 
 （古晋13日讯）砂盟主席拿督巴丁宜丹斯里阿邦佐哈里今日在砂元首敦旺朱乃迪见证下，正式宣誓就任砂总理，开启其第三个领导任期。
 
@@ -468,7 +468,7 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 *2026-12-13 04:45｜Jeeridyne*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-12.17.55-PM.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-12.17.55-PM.jpeg?w=1200&ssl=1&quality=75)
 
 （美里13日讯）砂盟史纳汀区候任议员拿督斯里李景胜在第13届砂选举中，以1万1274张多数票击败三名对手，成功捍卫史纳汀议席，迎来第七届议员任期。
 
@@ -492,7 +492,7 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 *2026-12-13 04:34｜Kah Joo*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T075253.178.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T075253.178.png?w=1200&ssl=1&quality=75)
 
 （古晋13日讯）副首相拿督阿玛法迪拉尤索夫指出，砂政府与联邦政府保持紧密合作，是推动《1963年大马建国契约》所赋予砂权益得以归还及落实的关键。
 
@@ -516,7 +516,7 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 *2026-12-13 04:26｜Kah Joo*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T075544.105.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T075544.105.png?w=1200&ssl=1&quality=75)
 
 （古晋13日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂土保党宣传主任拿督斯里阿都卡林指出，砂盟不仅扩大整体议席优势，在部分城市选区的得票表现也显著提升，反映城市选民，尤其是华裔选民，对砂盟支持进一步增强。
 
@@ -536,7 +536,7 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 *2026-12-13 04:16｜Jeeridyne*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-12.06.45-PM.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-12.06.45-PM.jpeg?w=1200&ssl=1&quality=75)
 
 （古晋13日讯）砂人联党主席拿督阿玛沈桂贤指出，在本届砂选举竞选期间，部分人士涉嫌利用社交媒体散播虚假信息，试图影响选民判断及左右选情。
 

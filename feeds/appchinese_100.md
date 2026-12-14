@@ -226,7 +226,7 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 *2022-10-04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F10%2Fround-696x486-1.jpg&q=75" alt="SEZs under CPEC to further augment Pakistan’s industrial growth: President"></div><p align="center"><em>SEZs under CPEC to further augment Pakistan’s industrial growth: President</em></p>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/10/round-696x486-1.jpg?w=800&ssl=1&quality=75" alt="SEZs under CPEC to further augment Pakistan’s industrial growth: President"></div><p align="center"><em>SEZs under CPEC to further augment Pakistan’s industrial growth: President</em></p>
 
 巴通社伊斯兰堡10月4日电 巴基斯坦总统阿里夫·阿尔维周二表示，根据中巴经济走廊(CPEC)第二阶段在全国范围内发展的经济特区(SEZ)将进一步促进巴基斯坦的工业增长，提升交通、基础设施和能源行业。 总统在巴基斯坦总统府举行的第三次圆桌会议上发表讲话，主题为“巴基斯坦投资天堂和中巴经济走廊-2030：从喀什到瓜达尔及其他地方的经济革命”，他表示，中巴经济走廊正在开发的五个经济特区将拥有最先进的基础设施。 他说，巴基斯坦政府将提供一切必要的便利，在经济特区建立该行业。他敦促当地和外国投资者充分受益于该国改善的经商便利性，并利用该国的商业和投资友好政策提供的机会。 中国驻巴基斯坦大使农融和巴基斯坦观察家报总编辑Faisal Zahid Malik也在会上致辞，外交界人士、媒体和商界人士出席了会议。 总统强调，巴基斯坦的投资友好政策已经开始产生效果，鼓励著名手机品牌在巴基斯坦投资制造和组装手机。
 
@@ -238,7 +238,7 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 *2022-10-04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F10%2Fimage-16.png&q=75" alt="CPEC energy projects generate 46,000 job opportunities"></div><p align="center"><em>CPEC energy projects generate 46,000 job opportunities</em></p>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/10/image-16.png?w=800&ssl=1&quality=75" alt="CPEC energy projects generate 46,000 job opportunities"></div><p align="center"><em>CPEC energy projects generate 46,000 job opportunities</em></p>
 
 巴通社伊斯兰堡10月4日电 到目前为止，已有46,500名巴基斯坦人受雇于中巴经济走廊(CPEC)下的能源项目(已建成和在建)。 中国三峡国际最近发布的一份题为《巴基斯坦电力行业概况及其未来展望》的报告称，考虑到巴基斯坦普遍存在的各种经济裂痕(即不公平的欠发达、低能源获取、低人力资本以及伴随而来的低生产率)，中巴经济走廊发电厂在提高整个巴基斯坦当地的总体直接就业(4.65万人)方面表现良好。 报告称，大约4.6万个家庭的总体社会经济人口得到了提高，因此熟练劳动力享受到了当地和国际专业人员的现场培训，专业的工作环境远远超过了他们在当地其他项目中受雇时得到的那种工作环境。 它说，所有中巴经济走廊发电厂都是根据GOP政策2002、2015以及AEDB政策2006和2019年作为独立发电商(IPP)安装的，都是纯粹的国际直接投资(FDI)。所有股权和私人债务都由各自的项目公司安排。 煤基中巴经济走廊项目基于超临界煤炭技术。目前工程学毕业生的技能不足以满足对技术人员的要求。因此，中国管理层开始关注巴基斯坦特定大学毕业生的就业问题。 第一批完全是从卡拉奇的NED工程技术大学和伊斯兰堡的巴基斯坦国立科技大学(NUST)聘请的。600名年轻而充满活力的工程师被选中，并被派往中国进行为期6个月的技术和管理培训。训练结束后，他们回到项目现场，负责重要的作业工作。招聘后不久，工程人员被派往中国进行为期6个月的技术培训，以完成专门为这些发电厂的运营阶段设计的模块计划。报告补充说，目前，外国工人大多受雇于维修部门，并有三年的退出巴基斯坦劳动力市场的窗口。 该公司表示，根据公司领导层的愿景和方向，巴基斯坦劳动力的份额将在未来五年内从目前的68%提高到80%。此外，在未来十年，工厂将完全(100%)由巴基斯坦劳动力运营。从调查中可以明显看出，这一阶段雇用的外国工人将在5-10年内返回本国，因为他们的合同期限很长，而且作为工地本身的做法，还有持续的人力资源开发。考虑到这一点，在这一阶段采用的雇用劳动力的有利办法包括一项政策，要求所有家政工人都是来自巴基斯坦境内许多工程大学的新获得资格的工程师。 此外，计划在园区内开设新的高级技术培训机构，为国内工人提供免费的技术培训，例如中国三峡南亚投资有限公司(CSAIL)与当地政府合作，为当地居民建立技术培训学校。 为了满足卡洛特水电项目的技术人力需求，该公司从当地挑选学生，并根据深思熟虑的国际奖学金计划授予他们电气工程学位。报告补充说，这些学生已经完成了他们的学位，并在卡洛特水电站找到了工作。
 
@@ -250,7 +250,7 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 *2022-10-05*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F10%2Fimage-17.png&q=75)
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/10/image-17.png?w=800&ssl=1&quality=75)
 
 巴通社华盛顿10月5日电 马苏德·汗大使在一次筹款活动上表示，妇女和儿童在临时避难所遭受的痛苦最大，这突显了巴基斯坦数百万人流离失所的洪水浩劫。 根据巴基斯坦大使馆的一份新闻稿，巴基斯坦大使表示，这些气候难民被迫在临时避难所面临各种困难，经历着数不清的苦难，他们需要国际社会的紧急关注和长期承诺。 马苏德·汗是在全球难民女孩组织（RGW）组织的活动上发表上述讲话。RGW组织是一个非营利性慈善组织，致力于改善土耳其、巴勒斯坦、乌克兰、巴基斯坦和加拿大的难民女孩。 出席会议的有散居海外的著名巴基斯坦人、慈善家以及美国国务院和巴基斯坦大使馆的官员。 马苏德·汗说，在3300万受洪灾影响的人口中，妇女和儿童占70%以上。每天有2000名妇女在不安全和不卫生的条件下分娩。他说，胃肠道感染和其他通过水传播的疾病，包括登革热和疟疾，已经造成了“灾难中的灾难”。 大使在感谢美国政府、公民社会、慈善家，特别是巴基斯坦裔美国人在救援行动中的慷慨捐助的同时，呼吁国际社会为重建阶段做出长期承诺。 美国国务院的Christopher Jester在会上谈到了美国对洪灾影响的援助，并表示需要创新的方式来帮助洪灾灾民进行重建和恢复。
 
@@ -262,7 +262,7 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 *2023-11-27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2023%2F11%2Fimage-125.png&q=75" alt="MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred &amp; violence"></div><p align="center"><em>MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred &amp; violence</em></p>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2023/11/image-125.png?w=800&ssl=1&quality=75" alt="MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred &amp; violence"></div><p align="center"><em>MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred &amp; violence</em></p>
 
 巴通社吉达11月26日电 伊斯兰世界联盟（MWL）召集了由57个国家组成的伊斯兰会议组织通讯社联盟，以及来自亚洲、欧洲和美洲的最重要的国际通讯社，参加了周日在这里开幕的“媒体在煽动仇恨和暴力中的作用”国际论坛。
 
@@ -338,7 +338,7 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 *2022-09-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F09%2Fimage-102.png&q=75" alt="PM to visit flood-affected areas of Sohbatpur today: Marriyum"></div><p align="center"><em>PM to visit flood-affected areas of Sohbatpur today: Marriyum</em></p>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/09/image-102.png?w=800&ssl=1&quality=75" alt="PM to visit flood-affected areas of Sohbatpur today: Marriyum"></div><p align="center"><em>PM to visit flood-affected areas of Sohbatpur today: Marriyum</em></p>
 
 巴通社伊斯兰堡9月14日电 新闻和广播部部长周三表示，总理夏巴兹·谢里夫将于今日视察俾路支省Sohbatpur区洪灾灾区。她在推特上写道，首席坏秘书俾路支省将就洪灾造成的破、对灾民的援助以及正在进行的修复受损基础设施的努力进行简报。她说，总理将会见该地区的洪灾灾民。
 
@@ -368,7 +368,7 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 *2022-09-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F09%2Fimage-101.png&q=75" alt="PM to visit Balochistan’s flood-hit Sohbatpur today"></div><p align="center"><em>PM to visit Balochistan’s flood-hit Sohbatpur today</em></p>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/09/image-101.png?w=800&ssl=1&quality=75" alt="PM to visit Balochistan’s flood-hit Sohbatpur today"></div><p align="center"><em>PM to visit Balochistan’s flood-hit Sohbatpur today</em></p>
 
 巴通社伊斯兰堡9月14日电 巴基斯坦总理夏巴兹今日将访问俾路支省Sohbatpur地区的洪灾灾区。首席秘书俾路支省将向总理简要介绍目前为应对洪灾造成的破坏所做的努力。总理将审查救灾安排，并将与洪灾灾民进行互动。
 
@@ -398,7 +398,7 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 *2022-09-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2022%2F09%2Fimage-103.png&q=75" alt="PIA offers 22 percent discount for students on flights between Pakistan-China"></div><p align="center"><em>PIA offers 22 percent discount for students on flights between Pakistan-China</em></p>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/09/image-103.png?w=800&ssl=1&quality=75" alt="PIA offers 22 percent discount for students on flights between Pakistan-China"></div><p align="center"><em>PIA offers 22 percent discount for students on flights between Pakistan-China</em></p>
 
 巴通社北京9月14日电 巴基斯坦国际航空公司(PIA)将学生折扣从10%提高到15%，并额外增加了7%的附加费折扣，使巴基斯坦和中国之间的航班总共折扣约22%。航空官员周三在接受巴通社的采访时发布，该公司还将学生的行李限额提高到80公斤。值得一提的是，由于西安和北京的机场因新冠肺炎预防措施而关闭国际航班，巴基斯坦航空公司在中断6个月后恢复了巴基斯坦和中国之间的航班。6月20日，巴基斯坦国际航空公司的一架专机首批巴基斯坦学生从伊斯兰堡送到了中国西安。这些学生因为新冠肺炎而回不了中国。大量因新冠肺炎旅行限制而滞留巴基斯坦的巴基斯坦学生已经开始抵达中国复学。
 

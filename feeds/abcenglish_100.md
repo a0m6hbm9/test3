@@ -1,3 +1,15 @@
+### Stefano Utoikamanu latest player to announce departure from Melbourne Storm
+
+*2026-12-14 01:04*
+
+Stefano Utoikamanu will join the Sydney Roosters in 2028, the latest in a host of big-name exits from the NRL club at the end of 2027.
+
+標籤：NRL、Sport、Rugby League
+
+> 原文出處：[Stefano Utoikamanu latest player to announce departure from Melbourne Storm](https://www.abc.net.au/news/2026-12-14/stefano-utoikamanu-to-leave-melbourne-storm-at-end-of-2027/107496160)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### NFL player restrained by teammates after fight, Bears score wild touchdown
 
 *2026-12-14 00:13*
@@ -34,7 +46,7 @@ The stolen Australia Post database of more than 5 million customer records is be
 
 
 ---
-### F1 team ends deal with military drone maker after staff walk-out
+### F1 team ends deal with military drone maker after staff walkout
 
 *2026-12-13 23:01*
 
@@ -42,19 +54,19 @@ The Aston Martin Formula 1 team has ended a partnership with Florida-based Ondas
 
 標籤：Formula 1、Motor Sports、Sport
 
-> 原文出處：[F1 team ends deal with military drone maker after staff walk-out](https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[F1 team ends deal with military drone maker after staff walkout](https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Advocates say families lack energy security during 'unprecedented heat'
+### WA families call for ban to stop power disconnections on 40C days
 
 *2026-12-13 22:59｜Rachel Jackson*
 
-Prepayment is the default way of paying for electricity in many Kimberley communities. Families say automatic disconnections are leaving them without cooling or a running fridge on days above 40 degrees.
+Prepayment is the default way of paying for electricity in many Kimberley communities. Families say automatic disconnections are leaving them without cooling or a running fridge in heatwave conditions.
 
 標籤：Heating and Cooling、Regional Communities、Indigenous Australians
 
-> 原文出處：[Advocates say families lack energy security during 'unprecedented heat'](https://www.abc.net.au/news/2026-12-14/kimberley-power-cuts-prepaid-systems-rising-temepratures/107470550)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[WA families call for ban to stop power disconnections on 40C days](https://www.abc.net.au/news/2026-12-14/kimberley-power-cuts-prepaid-systems-rising-temepratures/107470550)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -283,15 +295,3 @@ The offender is accused of robbery, assault and stealing a car while an 82-year-
 標籤：Crime、Police
 
 > 原文出處：[Man on the run after Melbourne crime spree](https://www.abc.net.au/news/2026-12-14/melbourne-crime-spree-suspect-on-run/107495166)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Absurdly funny, this twisty-turny time-loop movie will have you in stitches
-
-*2026-12-13 18:30｜Stephen A Russell*
-
-Set on subantarctic Macquarie Island, this new Australian film uses a time-loop concept for maximum comedic effect.
-
-標籤：Comedy Movies、Movies
-
-> 原文出處：[Absurdly funny, this twisty-turny time-loop movie will have you in stitches](https://www.abc.net.au/news/2026-12-14/yesterday-island-ivan-aristeguieta/107484914)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
