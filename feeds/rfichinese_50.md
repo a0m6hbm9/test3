@@ -1,3 +1,183 @@
+### 华裔厨师梁杰财案：17岁被告不认罪，将按成人程序受审
+
+*2026-12-14 20:30｜华盛顿特约记者 陈米亚*
+
+美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死案，17岁被告加迪斯特（Naizaya Gaddist）周一（14日）在布鲁克林法院首次出庭，否认二级谋杀、误杀及袭击等控罪。法官同日裁定，案件不会移交家庭法院，被告将按成人刑事程序受审，并下令不准保释。若谋杀罪名成立，他最高可面临终身监禁。
+
+发表时间： 14/12/2026 - 21:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe990679c-f6c4-11f1-acd2-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-MEI-USA-WDIM-NYJLD-20261212-001-v1-MidRes-NewYorkJackieLiangDemons.jpg&q=75" alt="美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。"></div><p align="center"><em>美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。</em></p>
+
+美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。 © WALID IBRAHIM / Middle East Images via AFP
+
+美国NBC新闻报导，庭审期间，检方播放案发监控影片，指加迪斯特是整宗袭击事件的主要施袭者，涉嫌追赶梁杰财离开地铁车厢，并在他倒地失去意识后继续施袭。法官克雷格．沃克（Craig Walker）听取双方陈述及检视医疗纪录后，认为检方已提出足够证据，证明梁杰财受到严重身体伤害，因而裁定案件留在成人刑事法院审理。
+
+加迪斯特透过代表律师否认全部13项控罪，案件下一次开庭日期定于明年2月8日。布鲁克林地区检察官办公室表示，大陪审团已正式起诉加迪斯特，控罪包括二级谋杀、一级误杀、袭击、企图袭击及逃票等。
+
+检方在庭上指出，加迪斯特是案发时的主要施袭者，涉嫌带头追赶42岁的梁杰财，将他从地铁车厢逼至布鲁克林汉密尔顿堡大道（Fort Hamilton Parkway）地铁站月台。检方称，梁杰财试图逃离冲突，但加迪斯特及另一名年幼被告继续追打，梁杰财倒地后仍遭到攻击。
+
+助理地区检察官罗伯特．施瓦茨（Robert Schwartz）表示，加迪斯特在事件中“处于一切事情的中心”。他认为，被告带头发动袭击，是导致梁杰财死亡的重要原因。他又向法官表示，如果加迪斯特当时停止施袭，今天便不会有这宗案件。
+
+检方在庭上播放11月25日案发的监控影片，并以慢动作展示事发经过。影片显示，梁杰财从地铁车厢跑到月台，涉嫌遭加迪斯特及另一名13岁男被告追赶。检方指，加迪斯特此前曾在车厢内接近梁杰财，模仿向他挥拳，借此挑衅及激怒他，之后冲突演变成肢体袭击。
+
+检方又指，梁杰财倒地后已经失去意识，口部流血，呼吸速度下降至每分钟约8至10次。另一名当时只有12岁的男被告，据称曾在梁杰财失去反应后踩踏其头部。
+
+医疗纪录显示，梁杰财头部及身体至少有10处明显伤势，包括头骨骨折。医疗人员曾尝试抢救，并为他插入呼吸管，但他最终在12月4日伤重不治，距离遇袭相隔9天。
+
+施瓦茨向法官表示，医学证据显示，梁杰财死亡的主要原因，是头部猛烈撞击地铁月台地面。他说：“我们从医疗证据得知，真正夺走Jacky生命的主要原因，是他的头部撞击月台时所受到的巨大力量。这只会发生，是因为他是带头发动袭击的人。”
+
+法官沃克在裁决时表示，检方提交的证据，包括梁杰财的医疗纪录，已按优势证据标准证明死者至少受到严重身体伤害。他并驳回辩方提出加迪斯特已退出冲突的说法。
+
+沃克指出，从影片可以看到，梁杰财当时已经无法移动，也没有能力保护自己。他说：“观看影片时，可以看到梁先生没有移动，他无法保护自己。换句话说，他当时已经处于昏迷状态。”
+
+美国ABC新闻报导，加迪斯特的辩护律师安德鲁．弗里德曼（Andrew Friedman）则反驳，认为检方未能证明其当事人造成梁杰财的致命伤，要求将案件移交家庭法院处理。
+
+弗里德曼表示，辩方并不否认梁杰财受到严重伤害，但争议在于是否能够证明伤势由加迪斯特造成。他又称，车厢内的行为并没有造成严重伤害，形容当时只是“一群活跃而讨人厌的青少年在翻筋斗，并以轻松的方式与不同乘客交谈。”
+
+辩方也主张，加迪斯特在发现梁杰财已经失去意识、无法动弹后便离开月台，并指另一名年幼被告才是涉嫌造成致命伤的人。不过，法官最终不接纳辩方说法，裁定加迪斯特须留在成人刑事法院受审。
+
+案件另外两名被告分别为一名13岁男童及一名15岁少女。由于两人案发时均未达到按成人身分受审的年龄门槛，案件由家庭法院处理。
+
+13岁男童在案发时只有12岁，面对谋杀及误杀等指控。由于年龄限制，即使被裁定须承担责任，初步最多可能被拘留18个月，但当局可按年申请延长拘留，直至他年满21岁。该名男童目前被安置在非高度戒备的青少年拘留设施。
+
+15岁少女则面对较轻的指控，包括未经许可使用公共交通服务、三级企图袭击及三级威吓等。检方曾指她在事件中发挥煽动作用，认为她的行为促成其后的致命袭击。不过，法官此前未有接纳市府方面提出的相关主张。她的审讯原定于本周举行，但因证据及相关文件仍在整理而延期。
+
+布鲁克林地区检察官埃里克．冈萨雷斯（Eric Gonzalez）在声明中形容，梁杰财遭到残暴杀害，事件震撼纽约市及其他地区。他说：“这宗恐怖的暴力事件，令一名辛勤工作的男子遭受残酷对待，而他当时只是在乘搭地铁下班回家，整座城市因此感到震惊。”
+
+冈萨雷斯又表示，大陪审团提出谋杀起诉，是为梁杰财的亲人及社区寻求公义的重要一步，检察官办公室将全力检控，要求涉案人士为死亡事件承担责任。他此前也指出，目前没有证据显示案件涉及仇恨犯罪。
+
+梁杰财的家人代表律师在法院裁决后表示，希望案件留在刑事法院审理。他说：“梁杰财的死应该让整个社会意识到青少年暴力问题。在法律之下，这宗案件应该留在最高法院刑事庭审理……现在是关注安全的时候。”
+
+一名36岁的布鲁克林居民王汉芝（Han Zhi Wang）当天在法院旁听室观看检方播放的影片，期间情绪崩溃落泪。她告诉NBC新闻，事发后一直在网上观看相关片段，但每次看到仍然感到难以接受。她说：“每次看到这些画面，我都无法理解，一个人怎么能够这样对待另一个人。”
+
+標籤：中国、美国、社会、美洲
+
+
+---
+### 巴西亚马逊原住民领袖拉奥尼逝世 享年94岁
+
+*2026-12-14 19:22｜娜塔莎*
+
+巴西亚马逊原住民领袖拉奥尼·梅图库蒂雷(Raoni Metuktire)逝世，终年估约94岁。他长期为捍卫原住民土地权益及保护亚马逊雨林奔走，被视为全球原住民运动和环保运动的重要象征。
+
+发表时间： 14/12/2026 - 20:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb09dadac-f7f3-11f1-b5b8-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T183923Z-893429012-RC21H2AWB3Q8-RTRMADP-3-PEOPLE-RAONI-METUKTIRE.jpg&q=75" alt="资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。"></div><p align="center"><em>资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。</em></p>
+
+资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。 REUTERS - Ueslei Marcelino
+
+美联社报道，以拉奥尼命名的基金会表示，他因癌症接受纾缓治疗，日前因血压过低再次入院，最终在巴西马托格罗索州家乡离世。
+
+拉奥尼是凯亚波族领袖，数十年来带领族人抵抗非法侵占土地和森林开发，积极争取划定原住民保留地，并呼吁国际社会关注亚马逊森林遭砍伐的问题。他曾参与推动巴西1988年宪法保障原住民权益，也因1978年纪录片《拉奥尼：为亚马逊而战》，以及1989年与英国歌手史汀展开国际巡回宣传而广为人知。
+
+近年来，拉奥尼持续反对开发亚马逊雨林，曾批评前总统博索纳罗削弱原住民权益，也曾就大型水坝计划与现任总统卢拉意见相左。不过，卢拉2023年再次执政后，确认承认凯亚波族部分传统领地权益，并亲自探望拉奥尼。多个原住民组织表示，拉奥尼虽然离世，但他守护森林与原住民权利的精神将继续流传。
+
+標籤：巴西、美洲
+
+
+---
+### G20峰会：默茨呼吁习近平向俄施压 同时强调中德经贸合作
+
+*2026-12-14 19:19｜更新：2026-12-14 19:40｜艾娃*
+
+二十国集团（G20）峰会周一在美国迈阿密举行。借此机会，德国总理默茨分别与中国国家主席习近平和印度总理莫迪讨论乌克兰战争，呼吁两国利用对俄罗斯的影响力，推动战争结束。与此同时，经贸合作也是本届峰会的重要议题。
+
+发表时间： 14/12/2026 - 20:19 更改时间： 14/12/2026 - 20:40
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F05782cb4-f7d9-11f1-bac2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T155939Z-1595292631-RC2R7PAZEY3Y-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026."></div><p align="center"><em>Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d&#x27;autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026.</em></p>
+
+Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026. © Jonathan Ernst / Reuters
+
+据德国政府消息人士透露，在与习近平会谈时，默茨指出俄罗斯在乌克兰的战争已经没有出路，并请求习近平发挥影响力，推动莫斯科结束战争。随后他在印度总理莫迪会面时，双方都认为，俄罗斯必须同意与乌克兰展开真正的和平谈判。
+
+英国首相安迪·伯纳姆也表示，欧洲领导人应当利用与俄罗斯总统普京的视频连线机会，明确谴责俄罗斯对乌克兰的军事入侵，并要求立即停火。
+
+不过，乌克兰总统泽连斯基并未获邀出席本次峰会。俄罗斯派遣外长拉夫罗夫出席了会议，普京则通过视频方式参加。
+
+除了乌克兰战争，经济增长和国际贸易也是本届峰会的重点。德国政府主张维护自由贸易和公平竞争，反对扭曲市场的贸易做法，并强调建立以规则为基础的国际贸易秩序。
+
+在与习近平的会谈中，默茨还讨论了中德经贸关系，强调双方应通过可靠的供应链、公平竞争和开放市场，进一步发展经济合作。他表示，德国和中国都希望建立公平、互利的经贸关系。
+
+峰会期间，默茨还与美国企业代表举行商业圆桌会议，进行交流、讨论国际合作带来的经济增长机会和投资前景。
+
+本届二十国集团峰会由美国总统特朗普主持，为期两天，议题包括经济增长、能源和创新。面对国际局势的不确定性，德国希望一方面推动乌克兰和平谈判，另一方面维护全球贸易开放与经济稳定。
+
+標籤：德国、中国、国际
+
+
+---
+### 法国预算案过关在望 政府再避倒阁危机
+
+*2026-12-14 19:17｜娜塔莎*
+
+法国总理塞巴斯蒂安·勒科尔尼星期一成功挺过国会四项不信任动议，为2027年国家预算案和社会保障预算案扫除主要障碍。
+
+发表时间： 14/12/2026 - 20:17
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+
+法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
+
+法新社报道，由于极右翼国民联盟没有支持，左翼阵营提出的四项不信任动议全部未能获得通过。政府随后再次援引宪法第49条第3款，不经表决推进预算案的支出部分，预计预算案最快可于本周五正式通过。
+
+辩论期间，勒科尔尼批评部分反对派以倒阁作政治筹码，强调预算案虽然并不完美，但有助应对干旱、学生抗议等当前挑战。左翼则指责政府与国民联盟达成默契，以换取对方不支持倒阁。
+
+为争取支持，政府同意恢复退休金随通胀调整，并暂缓扩大退休人士的纳税范围。国民联盟表示，这些让步是其施压取得的成果，但也坦言，担心法国陷入金融危机，因此无意推翻政府。
+
+根据最新方案，政府计划透过削减公共开支和增加税收，力争把2027年的财政赤字控制在国内生产总值的百分之五。措施包括削减政府部门及公共机构预算，并提高大型企业税收，以增加财政收入。
+
+標籤：法国
+
+
+---
+### 印度启用首座稀土磁铁工厂 减少依赖中国进口
+
+*2026-12-14 19:00｜娜塔莎*
+
+印度启用首座稀土磁铁工厂 减少依赖中国进口
+
+印度星期一在中部城市海得拉巴启用全国首座稀土磁铁制造工厂，目标是减少对中国进口稀土产品的依赖。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99156060-f7f0-11f1-a657-39a63247833c%2Fw%3A1024%2Fp%3A16x9%2FAP9690048429742680-1.jpg&q=75" alt="美国公司MP Materials位于德克萨斯州沃思堡市的工厂内，一名工作人员正在检查一块稀土磁铁。"></div><p align="center"><em>美国公司MP Materials位于德克萨斯州沃思堡市的工厂内，一名工作人员正在检查一块稀土磁铁。</em></p>
+
+美国公司MP Materials位于德克萨斯州沃思堡市的工厂内，一名工作人员正在检查一块稀土磁铁。 © AP
+
+法新社报道，这座由印度企业Midwest Energy兴建的工厂，投资约2,500万欧元，初期年产能为500吨。稀土磁铁广泛应用于汽车、智能手机和国防工业，是高科技制造的重要零部件。
+
+中国目前仍是全球最大的稀土开采和加工国，并曾限制对部分国家出口稀土，令各国加快建立本土供应链。
+
+虽然印度拥有丰富的稀土资源，但长期开发不足。印度政府预计，到2030年，国内稀土磁铁需求将增加一倍，并已于2025年推出总值8亿1,500万美元的扶持计划，目标把年产能提升至6,000吨，加强供应自主，并推动印度成为全球稀土产业的重要参与者。
+
+標籤：印度、中国、稀土、亚洲
+
+
+---
+### 墨西哥总统称暂不与美国达成关税协议
+
+*2026-12-14 18:34｜娜塔莎*
+
+墨西哥总统辛鲍姆表示，墨西哥暂时不会在二十国集团（G20）峰会期间，与美国达成降低或取消对墨西哥商品关税的协议。
+
+发表时间： 14/12/2026 - 19:34
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F008e206e-f7ed-11f1-9466-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T171913Z-2009294704-RC2T7PA98GKN-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月14日，墨西哥总统克劳迪娅·辛鲍姆在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会上出席全体会议。"></div><p align="center"><em>2026年12月14日，墨西哥总统克劳迪娅·辛鲍姆在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会上出席全体会议。</em></p>
+
+2026年12月14日，墨西哥总统克劳迪娅·辛鲍姆在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会上出席全体会议。 © Jonathan Ernst, Reuters
+
+法新社报道，辛鲍姆在迈阿密出席G20峰会期间接受电视访问时表示，双方已同意暂不签署协议，但会继续就汽车、钢铁和铝产品关税展开谈判。
+
+美国是墨西哥最大的贸易伙伴，吸纳约八成墨西哥出口产品。不过，自美国总统特朗普去年重返白宫以来，美墨加自由贸易协定前景持续充满不确定性。特朗普虽然对墨西哥的态度较加拿大缓和，但仍对墨西哥钢铁、铝材及汽车产品征收50%的关税，并警告如果墨西哥未能有效遏止非法移民及毒品流入美国，将进一步加重贸易制裁。
+
+辛鲍姆在G20会议上形容，美墨贸易关系是全球最重要的双边贸易关系之一，并表示两国近年来在边境安全及执法合作方面取得进展，有利双方共同利益。
+
+標籤：墨西哥、贸易、美国、美洲
+
+
+---
 ### 法国媒体CNews涉偏颇报道及煽动仇恨言论 遭创纪录罚款
 
 *2026-12-14 18:17｜更新：2026-12-14 18:22｜娜塔莎*
@@ -6,7 +186,7 @@
 
 发表时间： 14/12/2026 - 19:17 更改时间： 14/12/2026 - 19:22
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/57eef73e-f7e8-11f1-9a34-c77440bc5c4d/w:1024/p:16x9/2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg?w=800&ssl=1&quality=75" alt="2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57eef73e-f7e8-11f1-9a34-c77440bc5c4d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg&q=75" alt="2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
 
 2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。 © Sarah Meyssonnier, Reuters
 
@@ -20,6 +200,104 @@
 
 
 ---
+### G20峰会 川普称俄乌希望达成协议
+
+*2026-12-14 20:03｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社佛罗里达州多罗14日电） 美国总统川普今天表示，他相信俄罗斯和乌克兰都希望达成和平协议。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+川普在美国佛罗里达州主持G20峰会，俄罗斯外交部长拉夫罗夫（Sergei Lavrov）出席，但乌克兰未获邀请。
+
+川普告诉与会领袖：「在短时间内有3次不同的停火，我认为这两个国家都有意达成协议。」他敦促俄罗斯与乌克兰结束这场「荒谬」的战争。
+
+
+---
+### 川普称希望与习近平达成炼油协议
+
+*2026-12-14 20:03｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社佛罗里达州多罗14日电） 美国总统川普今天在佛罗里达州举行的20国集团（G20）峰会上表示，他希望与中国国家主席习近平达成炼油协议。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+川普说：「我们希望能与习主席达成协议，将石油运往中国提炼。我们期待促成此事，这对两国来说都是一项重大的协议。」
+
+
+---
+### 市场关注G20峰会　美股早盘走高
+
+*2026-12-14 15:35｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社纽约14日电） 市场等待美国经济数据出炉，同时关注在佛州举行的20国集团（G20）峰会，美股主要指数今天早盘走高。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+法新社报导，美股开盘约15分钟，道琼工业指数小涨0.1%，报49028.61点。
+
+标准普尔500指数上涨0.7%，报7116.23点。
+
+那斯达克综合指数劲扬1.2%，报23870.80点。
+
+
+---
+### 俄国军方证实　耶诞与新年假期将在乌克兰停火
+
+*2026-12-14 14:33｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+俄国军方证实 耶诞与新年假期将在乌克兰停火
+
+（法新社莫斯科14日电） 俄罗斯军方今天证实，耶诞节及新年假期期间将在乌克兰停火。美国总统川普（Donald Trump）及克里姆林宫此前也已发出类似声明。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+法新社报导，俄罗斯国防部表示：「在这段期间，所有炮击、飞弹攻击、空袭，以及远程高精准武器的使用…都将全面暂停。」
+
+
+---
+### 隔海策划暴力抢劫案　日本犯罪集团首脑遭判死刑
+
+*2026-12-14 14:33｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社东京14日电） 日本法院今天判处一名犯罪集团首脑死刑。这名首脑从远端策划一连串暴力抢劫案，造成1人死亡。法院痛批他的罪行「极为卑劣」。
+
+发表时间： 14/12/2026 - 15:33
+
+日本放送协会（NHK）指出，这是日本首度针对造成1人死亡、而非多人死亡的强盗杀人案判处死刑。
+
+42岁的犯罪集团首脑渡边优树（Yuki Watanabe）面临的指控包括强盗、诈欺、窃盗及侵入住宅。
+
+东京地方法院表示，渡边被控从海外「安全的据点」筹划犯案，并透过社群媒体招募「棋子」，再从远端指挥他们执行犯罪。
+
+日本近年来出现透过网路招募贫困人士，甚至未成年人从事犯罪活动的「暗黑打工」（yami baito）现象。
+
+2023年东京一户民宅发生一起90岁妇人惨遭杀害的强盗杀人案，犯罪集团依当时身在菲律宾的渡边指示，将90岁老妇捆绑并殴打致死，随后抢走贵重物品。
+
+法院表示，渡边等人利用Telegram等加密通讯软体，策划指挥一连串犯罪行为，估计不法所得达1亿300万日圆（约63万6000美元），共有13名受害者，其中1人死亡。
+
+审判长石田寿一（Toshikazu Ishida）表示，被告的犯行「极为卑劣且情节重大，非传统抢劫案所能比拟」，显示他「极度漠视人命」。
+
+
+---
 ### 欧盟贸易委员指习近平提“贸易不平衡”是重要政治信号
 
 *2026-12-14 17:41｜弗林*
@@ -28,7 +306,7 @@
 
 发表时间： 14/12/2026 - 18:41
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/60bf7c1a-3847-11f0-b2b3-005056bf30b7/w:1024/p:16x9/AP25135277427612.jpg?w=800&ssl=1&quality=75" alt="欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片"></div><p align="center"><em>欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F60bf7c1a-3847-11f0-b2b3-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP25135277427612.jpg&q=75" alt="欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片"></div><p align="center"><em>欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片</em></p>
 
 欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片 © 美联社图片
 
@@ -72,7 +350,7 @@
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f9a0e0ca-f7dd-11f1-a5b2-af8654021c81/w:1024/p:16x9/AP26348596603417.jpg?w=800&ssl=1&quality=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff9a0e0ca-f7dd-11f1-a5b2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26348596603417.jpg&q=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
 
 12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。 © 美联社图片
 
@@ -88,7 +366,7 @@
 
 发表时间： 14/12/2026 - 17:38
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/7957c470-f7dc-11f1-a6cb-2733bb4eb9ba/w:1024/p:16x9/2026-12-14T163448Z-1963319325-RC2S7PAN7FTB-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="12月14日，中国国家主席习近平与英国首相安迪·伯纳姆在美国佛罗里达州出席二十国集团领导人峰会全体会议。"></div><p align="center"><em>12月14日，中国国家主席习近平与英国首相安迪·伯纳姆在美国佛罗里达州出席二十国集团领导人峰会全体会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7957c470-f7dc-11f1-a6cb-2733bb4eb9ba%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T163448Z-1963319325-RC2S7PAN7FTB-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="12月14日，中国国家主席习近平与英国首相安迪·伯纳姆在美国佛罗里达州出席二十国集团领导人峰会全体会议。"></div><p align="center"><em>12月14日，中国国家主席习近平与英国首相安迪·伯纳姆在美国佛罗里达州出席二十国集团领导人峰会全体会议。</em></p>
 
 12月14日，中国国家主席习近平与英国首相安迪·伯纳姆在美国佛罗里达州出席二十国集团领导人峰会全体会议。 © 路透社图片
 
@@ -114,7 +392,7 @@
 
 发表时间： 14/12/2026 - 17:31 更改时间： 14/12/2026 - 17:33
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cf3932c0-5630-11ef-9f1d-005056bfb2b6/w:1024/p:16x9/AP24221252895205-1.jpg?w=800&ssl=1&quality=75" alt="在这张取自俄罗斯国防部于2024年8月7日（星期三）发布的视频截图中，一名俄罗斯士兵正在乌克兰某保密地点用D-30榴弹炮向乌克兰阵地开火。（俄罗斯国防部新闻处经美联社发布）"></div><p align="center"><em>在这张取自俄罗斯国防部于2024年8月7日（星期三）发布的视频截图中，一名俄罗斯士兵正在乌克兰某保密地点用D-30榴弹炮向乌克兰阵地开火。（俄罗斯国防部新闻处经美联社发布）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcf3932c0-5630-11ef-9f1d-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FAP24221252895205-1.jpg&q=75" alt="在这张取自俄罗斯国防部于2024年8月7日（星期三）发布的视频截图中，一名俄罗斯士兵正在乌克兰某保密地点用D-30榴弹炮向乌克兰阵地开火。（俄罗斯国防部新闻处经美联社发布）"></div><p align="center"><em>在这张取自俄罗斯国防部于2024年8月7日（星期三）发布的视频截图中，一名俄罗斯士兵正在乌克兰某保密地点用D-30榴弹炮向乌克兰阵地开火。（俄罗斯国防部新闻处经美联社发布）</em></p>
 
 在这张取自俄罗斯国防部于2024年8月7日（星期三）发布的视频截图中，一名俄罗斯士兵正在乌克兰某保密地点用D-30榴弹炮向乌克兰阵地开火。（俄罗斯国防部新闻处经美联社发布） AP
 
@@ -154,7 +432,7 @@
 
 发表时间： 14/12/2026 - 15:38 更改时间： 14/12/2026 - 17:20
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a2ab00fa-f7cb-11f1-a0e5-79671445f994/w:1024/p:16x9/AP26348287512154.jpg?w=800&ssl=1&quality=75" alt="12月14日星期一，丹麦外交大臣拉斯·洛克·拉斯穆森抵达布鲁塞尔参加欧盟外长会议，并在抵达时接受了媒体采访。"></div><p align="center"><em>12月14日星期一，丹麦外交大臣拉斯·洛克·拉斯穆森抵达布鲁塞尔参加欧盟外长会议，并在抵达时接受了媒体采访。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa2ab00fa-f7cb-11f1-a0e5-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26348287512154.jpg&q=75" alt="12月14日星期一，丹麦外交大臣拉斯·洛克·拉斯穆森抵达布鲁塞尔参加欧盟外长会议，并在抵达时接受了媒体采访。"></div><p align="center"><em>12月14日星期一，丹麦外交大臣拉斯·洛克·拉斯穆森抵达布鲁塞尔参加欧盟外长会议，并在抵达时接受了媒体采访。</em></p>
 
 12月14日星期一，丹麦外交大臣拉斯·洛克·拉斯穆森抵达布鲁塞尔参加欧盟外长会议，并在抵达时接受了媒体采访。 © 美联社图片
 
@@ -232,7 +510,7 @@
 
 发表时间： 14/12/2026 - 17:06 更改时间： 14/12/2026 - 17:11
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ce4c89e4-431e-11f0-b954-005056bf30b7/w:1024/p:16x9/32204210.jpg?w=800&ssl=1&quality=75" alt="中国国旗和元素周期表示意图"></div><p align="center"><em>中国国旗和元素周期表示意图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fce4c89e4-431e-11f0-b954-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F32204210.jpg&q=75" alt="中国国旗和元素周期表示意图"></div><p align="center"><em>中国国旗和元素周期表示意图</em></p>
 
 中国国旗和元素周期表示意图 © 路透社图片
 
@@ -254,101 +532,17 @@
 
 
 ---
-### 市场关注G20峰会　美股早盘走高
-
-*2026-12-14 15:35｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社纽约14日电） 市场等待美国经济数据出炉，同时关注在佛州举行的20国集团（G20）峰会，美股主要指数今天早盘走高。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-法新社报导，美股开盘约15分钟，道琼工业指数小涨0.1%，报49028.61点。
-
-标准普尔500指数上涨0.7%，报7116.23点。
-
-那斯达克综合指数劲扬1.2%，报23870.80点。
-
-
----
-### 俄国军方证实　耶诞与新年假期将在乌克兰停火
-
-*2026-12-14 14:33｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-俄国军方证实 耶诞与新年假期将在乌克兰停火
-
-（法新社莫斯科14日电） 俄罗斯军方今天证实，耶诞节及新年假期期间将在乌克兰停火。美国总统川普（Donald Trump）及克里姆林宫此前也已发出类似声明。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-法新社报导，俄罗斯国防部表示：「在这段期间，所有炮击、飞弹攻击、空袭，以及远程高精准武器的使用…都将全面暂停。」
-
-
----
-### 隔海策划暴力抢劫案　日本犯罪集团首脑遭判死刑
-
-*2026-12-14 14:33｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社东京14日电） 日本法院今天判处一名犯罪集团首脑死刑。这名首脑从远端策划一连串暴力抢劫案，造成1人死亡。法院痛批他的罪行「极为卑劣」。
-
-发表时间： 14/12/2026 - 15:33
-
-日本放送协会（NHK）指出，这是日本首度针对造成1人死亡、而非多人死亡的强盗杀人案判处死刑。
-
-42岁的犯罪集团首脑渡边优树（Yuki Watanabe）面临的指控包括强盗、诈欺、窃盗及侵入住宅。
-
-东京地方法院表示，渡边被控从海外「安全的据点」筹划犯案，并透过社群媒体招募「棋子」，再从远端指挥他们执行犯罪。
-
-日本近年来出现透过网路招募贫困人士，甚至未成年人从事犯罪活动的「暗黑打工」（yami baito）现象。
-
-2023年东京一户民宅发生一起90岁妇人惨遭杀害的强盗杀人案，犯罪集团依当时身在菲律宾的渡边指示，将90岁老妇捆绑并殴打致死，随后抢走贵重物品。
-
-法院表示，渡边等人利用Telegram等加密通讯软体，策划指挥一连串犯罪行为，估计不法所得达1亿300万日圆（约63万6000美元），共有13名受害者，其中1人死亡。
-
-审判长石田寿一（Toshikazu Ishida）表示，被告的犯行「极为卑劣且情节重大，非传统抢劫案所能比拟」，显示他「极度漠视人命」。
-
-
----
-### G20峰会期间　越南公布与波音公司260多亿美元交易案
-
-*2026-12-14 14:33｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社河内14日电） 在越南国家主席苏林预计今天将在20国集团（G20）峰会场边与美国签署贸易协议之前，越南的太阳富国航空公司和国航越南航空公司宣布合计与美国企业签下价值260多亿美元订单。
-
-发表时间： 14/12/2026 - 15:33
-
-法新社报导，G20峰会今天起在美国迈阿密举行，越南并非成员国，但美国总统川普（Donald Trump）仍邀请苏林（To Lam）出席峰会。
-
-苏林正寻求与美国达成1份贸易协议，盼一方面让越南保有相较于其他亚洲制造中心的优势地位，同时避免美国拟议开徵的新关税。
-
-其中太阳富国航空（Sun PhuQuoc Airways）继今年2月宣布与美国航空业巨擘波音（Boeing）签下购买40架787-9梦幻客机、价值225亿美元的订单后，今再宣布签下购买最多20架波音777X飞机的订单，价值195亿美元（约新台币6451亿元）。
-
-越南航空（Vietnam Airlines）则透过声明宣布达成合计价值70多亿美元的交易，其中包括价值近33亿美元的19架波音737 Max 8飞机租赁合约，以及与法美合资企业CFM国际（CFM International）价值28亿余美元的引擎保养维修订单。
-
-
----
 ### 要闻解说 - 欧盟优等生波兰，特朗普的G20新宠儿
 
 *2026-12-14 14:36｜呢喃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 15:36
 
 12月14日，二十国集团峰会在美国佛罗里达州拉开帷幕，美国总统特朗普在其位于迈阿密附近的特朗普国家多拉尔高尔夫度假综合体接待来自世界各地的领导人。为期两天的会议议程密集，预计聚焦贸易、人工智能、全球经济以及俄乌战争等。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a8e6a802-f7cb-11f1-a6ec-79671445f994/w:1024/p:16x9/AP26348508019296.jpg?w=800&ssl=1&quality=75" alt="2026年12月14日星期一，在佛罗里达州多拉尔，二十国集团（G20）峰会召开前夕，特朗普多拉尔迈阿密度假村外景。"></div><p align="center"><em>2026年12月14日星期一，在佛罗里达州多拉尔，二十国集团（G20）峰会召开前夕，特朗普多拉尔迈阿密度假村外景。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa8e6a802-f7cb-11f1-a6ec-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26348508019296.jpg&q=75" alt="2026年12月14日星期一，在佛罗里达州多拉尔，二十国集团（G20）峰会召开前夕，特朗普多拉尔迈阿密度假村外景。"></div><p align="center"><em>2026年12月14日星期一，在佛罗里达州多拉尔，二十国集团（G20）峰会召开前夕，特朗普多拉尔迈阿密度假村外景。</em></p>
 
 2026年12月14日星期一，在佛罗里达州多拉尔，二十国集团（G20）峰会召开前夕，特朗普多拉尔迈阿密度假村外景。 © AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson摄影
 
@@ -408,7 +602,7 @@
 
 发表时间： 14/12/2026 - 13:27 更改时间： 14/12/2026 - 13:34
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8ec92a26-6658-11f1-a870-005056a97e36/w:1024/p:16x9/U-Min-Zin-en-2019.png?w=800&ssl=1&quality=75" alt="美籍缅甸问题学者敏辛资料图片"></div><p align="center"><em>美籍缅甸问题学者敏辛资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8ec92a26-6658-11f1-a870-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FU-Min-Zin-en-2019.png&q=75" alt="美籍缅甸问题学者敏辛资料图片"></div><p align="center"><em>美籍缅甸问题学者敏辛资料图片</em></p>
 
 美籍缅甸问题学者敏辛资料图片 © 网络图片
 
@@ -448,13 +642,13 @@
 
 *2026-12-14 12:11｜罗拉*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:11
 
 法国报纸头版关注国内新闻，《费加罗报》报道中右翼总统候选人利斯纳尔周日在里昂举行的2027年法国总统大选前的首次集会，他把自己定义为“自由之风”，支持者们对他够进入第二轮投票的想法兴奋。对此《解放报》报道利斯纳尔本次竞选集会上重申自己是应对极右翼勒庞和极左翼梅朗雄的最佳候选人，强调他如果进入第二轮决选也可以为法国人提供另一种选择。《回声报》头版报道经过数周的马拉松辩论，法国政府将推出新预算。关于中国方面的消息《费加罗报》报道在迈阿密举行的G20峰会，中美两国领袖努力维持脆弱的缓和关系。对此《回声报》的分析指出西方国家领袖分别与习近平会晤很难取得实质性进展。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e78344b8-f789-11f1-8a1b-2733bb4eb9ba/w:1024/p:16x9/AP26348024381486.jpg?w=800&ssl=1&quality=75" alt="Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride."></div><p align="center"><em>Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe78344b8-f789-11f1-8a1b-2733bb4eb9ba%2Fw%3A1024%2Fp%3A16x9%2FAP26348024381486.jpg&q=75" alt="Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride."></div><p align="center"><em>Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride.</em></p>
 
 Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride. © AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -494,7 +688,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 14/12/2026 - 13:10
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&ssl=1&quality=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片） REUTERS - Tingshu Wang
 
@@ -583,6 +777,154 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 但毫无无疑，围绕婴儿潮一代养老金的激烈预算辩论愈演愈烈，有意角逐明年总统大选的候选人也必须通过就代际财富公平分配展开实质性辩论，来调和各方情绪。
 
 標籤：法国、社会、经济、法国生活
+
+
+---
+### 法国世界报 - 美国：纽约地铁凶杀案再次引发关于青少年司法制度辩论
+
+*2026-12-14 20:29｜更新：2026-12-14 20:30｜艾娃*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 14/12/2026 - 21:29
+
+《市场质疑 OpenAI 的战略》是周一 出版的法国晚报《世界报》头版关注的标题，指出竞争、营收、支出……关于 ChatGPT 母公司未来发展的方向，正在人工智能领域引发广泛的讨论；尽管OpenAI尚未上市，但金融市场已经开始对这家行业巨头商业模式的稳健性产生质疑；OpenAI 预测，其2026 年的支出将达到 450 亿美元，比之前的预期高出 80%，而同期收入预计为 350 亿美元；在短期盈利能力更强的企业级人工智能领域，由萨姆·奥尔特曼（ Sam Altman） 领导的 OpenAI 正被来自 Anthropic公司的竞争，其人工智能助手 Claude 在这一领域已经走在ChatGPT前面。至于面向普通消费者的人工智能助手市场，OpenAI 希望进一步挖掘 ChatGPT 的商业价值，尤其是通过引入网络购物功能，将用户的流量转化为收入。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40cace22-f732-11f1-aa34-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-13T032551Z-1124972183-RC2M6PAPH28I-RTRMADP-3-USA-CRIME-NEW-YORK-PROTESTS.jpg&q=75" alt="2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。"></div><p align="center"><em>2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。</em></p>
+
+2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。 REUTERS - Ed Ou
+
+在国际版面刊登的名为《纽约地铁凶杀案再次引发关于青少年司法制度辩论》的专稿，介绍了华裔厨师梁杰财在纽约地铁里遭袭重伤不治案不仅在纽约亚裔社区引发强烈愤慨，也重新点燃了美国社会有关未成年人刑事责任和司法惩罚的争论。美国总统特朗普借此推动修改相关法律，主张在涉及暴力犯罪时，允许未成年人按照成年人接受审判。
+
+法国《世界报》驻纽约记者的这篇文章详细介绍了梁杰财受害的过程。指出这起案件在纽约亚裔社区引发强烈震动。案件发生后，连续两个周末，美国多个城市的亚裔民众举行集会，悼念这名遇害的华裔男子，并要求司法部门严惩凶手。
+
+一些参加集会的民众表示，这起袭击的暴力程度令人震惊。对他们来说，这不仅是一起孤立的刑事案件，也再次唤起了亚裔社区对自身安全的担忧。
+
+事实上，纽约华人社区此前已经发生过多起针对亚裔人士的致命袭击。新冠疫情期间，针对亚裔的种族歧视和仇恨言行更使这种不安全感加剧。
+
+不过，目前尚无证据证明这次袭击具有种族主义动机。三名行凶者分别为12岁和17岁的两名男孩，以及一名15岁的女孩，这三名青少年均为非洲裔美国人，但案发前双方究竟发生了什么言语冲突，监控录像并未提供明确答案。一些亚裔示威者则认为，社会对针对不同族裔的暴力事件存在不同程度的关注。他们借用美国反警察暴力运动的口号“黑人的命也是命”，要求政治人物同样重视亚裔人的生命安全。
+
+这场愤怒也将矛头指向美国的未成年人司法制度。三名涉案行凶者均已被捕。其中，17岁的男孩因涉嫌谋杀和致命殴打，将面临刑事审判，最高可能被判处25年监禁。而真正引发争议的是年仅12岁的男孩。
+
+根据纽约州现行法律，未满13岁的儿童不能被送交刑事法院审判。这名男孩目前被安置在青少年机构，可能面临最长五年的监管，其中包括18个月的封闭式拘留，之后转入开放式教育机构，相关措施还可能延长至其21岁。
+
+这一处罚安排令不少示威者无法接受。现场有人打出标语：“既然已经到了杀人的年龄，就应该承担坐牢的责任”。并认为，现行法律对严重暴力犯罪的未成年人惩罚过轻。
+
+美国总统特朗普也介入了这场争论。他在社交媒体上要求迅速修改针对未成年人的司法规则，并于12月10日签署行政令，要求司法部与各州合作，推动在涉及严重暴力犯罪时，允许未成年人按照成年人接受审判。特朗普同时感谢中国国家主席习近平协助梁杰财家人赴美。
+
+面对亚裔社区的不满，纽约市长承认，事发后政府最初的反应不够及时，并宣布在地铁系统增派100名警察。纽约州州长则调动国民警卫队，在200多个地铁站加强部署。
+
+《世界报》的文章在最后指出，统计数据令人费解。纽约市的凶杀案数量已降至二战以来的最低水平，地铁也比以往更加安全。但地铁凶杀案的数量仍然令人担忧，尤其是在新冠疫情爆发后，自2020年以来，平均每年发生7起凶杀案，相比之下，1997年至2019年间平均每年发生2起。12月4日，就在梁杰财在医院去世的当天，37岁的迈克尔·布朗（Michael Brown）在同一条地铁线路上因争抢座位而被刺身亡。他是今年的第十名受害者。
+
+標籤：美国、社会、美洲、法国世界报
+
+
+---
+### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月14日第二次播音 北京时间19至20点
+
+*2026-12-14 12:28｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+第二次播音 19:00 - 20:00（北京时间）
+
+法广2026年12月14日第二次播音 北京时间19至20点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbd5893f2-ee4a-11f1-9d1c-f9cf020caef6%2Fw%3A1024%2Fp%3A16x9%2FMicro-Screenshot-2026-12-02-131918.jpg&q=75" alt="法广"></div><p align="center"><em>法广</em></p>
+
+第二次播音 2026年12月12日 北京时间19点-20点
+
+第二次播音 2026年12月11日 北京时间19点-20点
+
+第二次播音 2026年12月10日 北京时间19点-20点
+
+第二次播音 2026年12月8日 北京时间19点-20点
+
+第二次播音 2026年12月6日 北京时间19点-20点
+
+標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
+
+
+---
+### 要闻分析 - G20 ： 习近平等世界领导人陆续抵达佛罗里达州， 俄乌冲突、人工智能管控等议题受关注
+
+*2026-12-13 23:47｜安东尼*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 14/12/2026 - 00:47
+
+周日，中国国家主席习近平及其他世界领导人陆续抵达佛罗里达州，参加由特朗普主办的二十国集团（G20）峰会。棘手的乌克兰冲突及人工智能管控问题，预计都包含在此次峰会的核心议题中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+
+要闻分析 RFI
+
+在美国中期选举中，美国总统特朗普所在的共和党遭遇民主党的重挫，导致他在国内的政治影响力有所减弱；如今，特朗普正试图借此机会向外界展示，自己在国际舞台上依然是一股不可忽视的力量。
+
+预计特朗普将与二十国集团（G20）领导人讨论乌克兰战争问题。一位美国高级官员向记者表示：“总统正竭尽全力，推动这场战争走向终结。”
+
+然而，法新社说，在俄罗斯对乌克兰发动的战争问题上，取得突破的希望已变得渺茫。 之前，特朗普已确认俄罗斯总统普京将不会亲自前往佛罗里达州参加会谈。
+
+特朗普周六晚间在西棕榈滩以他名字命名的机场停机坪上向记者表示，普京将“通过Zoom（视频会议）”参与G20 峰会。
+
+自2019年以来，普京一直没有亲自出席过二十国集团（G20）峰会；自2022年下令全面入侵乌克兰以来，他在国际舞台上也已陷入孤立境地。
+
+值得注意的是，乌克兰总统泽连斯基没有受邀。特朗普在对记者谈到这件事时表示，泽连斯基“并非二十国集团（G20）成员……这两者是有区别的”。
+
+特朗普星期五称，他曾促成了冲突中的两次“节日停火”。
+
+泽连斯基周日表示，世界各国领导人“绝不能忘记真正的侵略者是谁”——他所指的正是俄罗斯。
+
+他说， “我们的伙伴在决定是否支持乌克兰时，务必不能忘记这一显而易见的事实。”
+
+英国首相安迪·伯纳姆于周日抵达迈阿密。路透社报道，伯纳姆表示，他愿意直接向普京提出自己在俄乌战争问题上的观点。
+
+当被问到如果普京通过视频连线加入会议，他是否会选择离场时，伯纳姆对记者说：“我仔细考虑过这个问题。我认为正确的做法是留在会场，明确指出俄罗斯对乌克兰的非法入侵，并呼吁立即停火。”
+
+他说，“我会指出俄罗斯已经造成了数十万人的伤亡……这或许能让全世界——乃至俄罗斯民众——了解到这一点，”他并补充道，与直接离场的姿态相比，这样做“更有力”。
+
+人工智能已成为重点议题。英国首相希望在即将召开的二十国集团（G20）会议上，让英国发挥主导作用，推动各国就加强人工智能（AI）管控达成共识。在这个过程中，他需要争取特朗普的支持， 尽管特朗普本人对加强监管持抵触态度。
+
+伯纳姆这次将携带由英国人工智能安全研究所（UK AI Safety Institute）制定的前沿人工智能安全标准草案。这些标准包括三项原则：在人工智能出现问题时能够及时察觉并进行干预；确保人工智能发展进度透明；以及对风险进行核查与记录。
+
+借英国将于周二接任G20轮值主席国之机，伯纳姆计划就“如何确保人工智能技术始终处于人类掌控之下”这一议题展开讨论，目标是在明年达成相关协议。
+
+伯纳姆是近期对人工智能快速发展（甚至可能超出人类监管范围）发出警告的几位西方领导人之一。不过，要说服全球两大人工智能超级大国——美国和中国——接受他的主张，恐怕并非容易的事情。
+
+另外法新社报道，记者看到，约有200名支持者在机场附近的街道两旁拉起红色横幅，欢迎习近平的到来。峰会结束后，特朗普还将为习近平设宴款待。
+
+美国官员淡化了特朗普与习近平在周二G20峰会结束时举行“小型双边晚宴”可能取得重大突破的预期。
+
+標籤：美国、国际、要闻分析
+
+
+---
+### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月14日第一次播音北京时间6点至7点
+
+*2026-12-13 23:46*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+第一次播音 06:00 - 07:00（北京时间）
+
+法广2026年12月14日第一次播音北京时间6点至7点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84a2951c-7471-11ea-b63e-005056bff430%2Fw%3A1024%2Fp%3A16x9%2F1e%2520tranche.JPG&q=75" alt="第一次播音 北京时间 06:00-07:00"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+
+第一次播音 北京时间 06:00-07:00 © RFI
+
+法广2026年12月13日第一次播音北京时间6点至7点
+
+法广2026年12月7日第一次播音北京时间6点至7点
+
+法广2026年12月6日第一次播音北京时间6点至7点
+
+法广2026年12月5日第一次播音北京时间6点至7点
+
+法广2026年12月4日第一次播音北京时间6点至7点
+
+標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
 
 
 ---
@@ -744,7 +1086,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 14/12/2026 - 11:25
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9b1bde0e-f7a8-11f1-b233-250d84a13695/w:1024/p:16x9/2026-12-10T171403Z-74540400-RC2T4PAIVBXY-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日，加沙城，巴勒斯坦人在损毁后又遭暴雨浸泡的坍塌的住宅楼废墟下搜寻失踪者。"></div><p align="center"><em>2026年12月10日，加沙城，巴勒斯坦人在损毁后又遭暴雨浸泡的坍塌的住宅楼废墟下搜寻失踪者。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b1bde0e-f7a8-11f1-b233-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T171403Z-74540400-RC2T4PAIVBXY-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg&q=75" alt="2026年12月10日，加沙城，巴勒斯坦人在损毁后又遭暴雨浸泡的坍塌的住宅楼废墟下搜寻失踪者。"></div><p align="center"><em>2026年12月10日，加沙城，巴勒斯坦人在损毁后又遭暴雨浸泡的坍塌的住宅楼废墟下搜寻失踪者。</em></p>
 
 2026年12月10日，加沙城，巴勒斯坦人在损毁后又遭暴雨浸泡的坍塌的住宅楼废墟下搜寻失踪者。 © REUTERS - Mahmoud Issa摄影
 
@@ -772,7 +1114,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 14/12/2026 - 11:09
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2205ecec-2bc2-11f1-bb61-005056a97e36/w:1024/p:16x9/CHINE-JAPON-DRAPEAUX.jpg?w=800&ssl=1&quality=75" alt="Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou."></div><p align="center"><em>Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2205ecec-2bc2-11f1-bb61-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCHINE-JAPON-DRAPEAUX.jpg&q=75" alt="Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou."></div><p align="center"><em>Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou.</em></p>
 
 Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou. AP - Eugene Hoshiko
 
@@ -796,7 +1138,7 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 发表时间： 14/12/2026 - 09:55
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f79b56b2-f79b-11f1-b2d9-efe0e62d6892/w:1024/p:16x9/14-12-%E9%A6%99%E6%B8%AF%E4%BB%A3%E8%AE%AE%E5%A3%AB%E6%8F%90%E9%97%AE%E5%92%8C%E6%89%80%E6%8F%90%E8%AE%AE%E6%A1%88-%E4%B8%AD%E5%9B%BD%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%94%BF%E7%AD%96%E5%8D%A0%E6%AF%94%E9%AB%98%E8%BE%BE%E7%BA%A6%E5%9B%9B%E6%88%90-%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%A4%A7%E7%81%AB%E7%9A%84%E7%9B%B8%E5%85%B3%E8%AE%AE%E9%A2%98%E5%8D%A0%E6%AF%94%E4%B8%8D%E8%B6%B34-5-%E7%AC%AC%E5%85%AB%E5%B1%8A%E7%AB%8B%E6%B3%95%E4%BC%9A%E8%AE%AE%E5%91%98%E4%BB%8A%E5%B9%B41%E6%9C%881%E6%97%A5%E5%AE%A3%E8%AA%93%E5%BE%8C%E5%90%88%E7%85%A7.jpg?w=800&ssl=1&quality=75" alt="香港代议士提问和所提议案，中国及相关政策占比高达约四成，宏福苑大火的相关议题占比不足4.5%。"></div><p align="center"><em>香港代议士提问和所提议案，中国及相关政策占比高达约四成，宏福苑大火的相关议题占比不足4.5%。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff79b56b2-f79b-11f1-b2d9-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F14-12-%25E9%25A6%2599%25E6%25B8%25AF%25E4%25BB%25A3%25E8%25AE%25AE%25E5%25A3%25AB%25E6%258F%2590%25E9%2597%25AE%25E5%2592%258C%25E6%2589%2580%25E6%258F%2590%25E8%25AE%25AE%25E6%25A1%2588-%25E4%25B8%25AD%25E5%259B%25BD%25E5%258F%258A%25E7%259B%25B8%25E5%2585%25B3%25E6%2594%25BF%25E7%25AD%2596%25E5%258D%25A0%25E6%25AF%2594%25E9%25AB%2598%25E8%25BE%25BE%25E7%25BA%25A6%25E5%259B%259B%25E6%2588%2590-%25E5%25AE%258F%25E7%25A6%258F%25E8%258B%2591%25E5%25A4%25A7%25E7%2581%25AB%25E7%259A%2584%25E7%259B%25B8%25E5%2585%25B3%25E8%25AE%25AE%25E9%25A2%2598%25E5%258D%25A0%25E6%25AF%2594%25E4%25B8%258D%25E8%25B6%25B34-5-%25E7%25AC%25AC%25E5%2585%25AB%25E5%25B1%258A%25E7%25AB%258B%25E6%25B3%2595%25E4%25BC%259A%25E8%25AE%25AE%25E5%2591%2598%25E4%25BB%258A%25E5%25B9%25B41%25E6%259C%25881%25E6%2597%25A5%25E5%25AE%25A3%25E8%25AA%2593%25E5%25BE%258C%25E5%2590%2588%25E7%2585%25A7.jpg&q=75" alt="香港代议士提问和所提议案，中国及相关政策占比高达约四成，宏福苑大火的相关议题占比不足4.5%。"></div><p align="center"><em>香港代议士提问和所提议案，中国及相关政策占比高达约四成，宏福苑大火的相关议题占比不足4.5%。</em></p>
 
 香港代议士提问和所提议案，中国及相关政策占比高达约四成，宏福苑大火的相关议题占比不足4.5%。 © 第八届立法会议员今年1月1日宣誓後合照
 
@@ -818,13 +1160,13 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 *2026-12-14 09:35｜更新：2026-12-14 09:35｜特约专栏作者:赵越胜*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/80653c80-6ffe-11ed-801c-005056a90284/w:480/p:1x1/carre-3000-%E6%AC%A7%E6%B4%B2%E6%80%9D%E6%83%B3%E6%96%87%E5%8C%96%E9%95%BF%E5%BB%8A-penseesetcultureseuropeennes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F80653c80-6ffe-11ed-801c-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25AC%25A7%25E6%25B4%25B2%25E6%2580%259D%25E6%2583%25B3%25E6%2596%2587%25E5%258C%2596%25E9%2595%25BF%25E5%25BB%258A-penseesetcultureseuropeennes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 10:35
 
 西方政治思想是希腊人首创。政治生活是每一希腊公民必须参与的日常活动，他不仅表明公民身份，还证明一个人的道德品性。只有在希腊，参与政治活动是一种道德要求。 在希腊人眼中，一个逃避政治生活的人是一个有缺陷的人，因为建设和保卫城邦是义务，责 任。正是这样一种认知，产生了政治，因为政治的实质就是处理个人与国家的相互关系。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/138ab518-760d-11f1-aac3-005056a97e36/w:1024/p:16x9/East-Facade-of-the-Parthenon-on-July-23-2019-%E4%BD%8D%E4%BA%8E%E9%9B%85%E5%85%B8%E5%8D%AB%E5%9F%8E%E7%9A%84%E5%B8%95%E7%89%B9%E5%86%9C%E7%A5%9E%E5%BA%99-%E6%98%AF%E4%B8%BA%E5%A5%B3%E7%A5%9E%E9%9B%85%E5%85%B8%E5%A8%9C%E8%80%8C%E5%BB%BA-%E5%AE%83%E6%98%AF%E5%8F%A4%E5%B8%8C%E8%85%8A%E6%96%87%E6%98%8E%E7%9A%84%E6%A0%87%E5%BF%97%E6%80%A7%E7%AC%A6%E5%8F%B7%E4%B9%8B%E4%B8%80.jpg?w=800&ssl=1&quality=75" alt="位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片"></div><p align="center"><em>位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F138ab518-760d-11f1-aac3-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FEast-Facade-of-the-Parthenon-on-July-23-2019-%25E4%25BD%258D%25E4%25BA%258E%25E9%259B%2585%25E5%2585%25B8%25E5%258D%25AB%25E5%259F%258E%25E7%259A%2584%25E5%25B8%2595%25E7%2589%25B9%25E5%2586%259C%25E7%25A5%259E%25E5%25BA%2599-%25E6%2598%25AF%25E4%25B8%25BA%25E5%25A5%25B3%25E7%25A5%259E%25E9%259B%2585%25E5%2585%25B8%25E5%25A8%259C%25E8%2580%258C%25E5%25BB%25BA-%25E5%25AE%2583%25E6%2598%25AF%25E5%258F%25A4%25E5%25B8%258C%25E8%2585%258A%25E6%2596%2587%25E6%2598%258E%25E7%259A%2584%25E6%25A0%2587%25E5%25BF%2597%25E6%2580%25A7%25E7%25AC%25A6%25E5%258F%25B7%25E4%25B9%258B%25E4%25B8%2580.jpg&q=75" alt="位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片"></div><p align="center"><em>位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片</em></p>
 
 位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片 © 维基百科 古希腊文明图片
 
@@ -843,314 +1185,6 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 答：是的。这是因为他把伦理学与政治学区别开来。他写了《政治学》，同时也写了《伦理 学》，而柏拉图却是从伦理学入手谈政治。亚里士多德把政治学当作一门处理社会中人与人 之间政治上和法律上关系的专门学科。他提出“人是有政治本性的动物”，因为人必然生活 在社会中，否则他就是禽兽，而人在社会中的活动必然与政治相关联。他和他的学生研究了 150多个国家、部落、群体的政治制度，通过分类归纳的方法来确定各类政制形式。他的结 论是：只有当一国宪法的目的是追求全体公民的完美生活时，它才是性质纯正的。他总结归 纳的结论是明君政制、贵族政制和共和政制是纯正的政体，而僭主政制、寡头政制和暴民政 制则是腐败的政治。同柏拉图一样，他也不欣赏民主政体，认为这种政体太容易滑向暴民政 制。亚里士多德在他的《政治学》和《雅典政制》中赞赏梭伦建立的政治架构，巴克爵士总结说：“亚里士多德的政治哲学有许多地方让人想起梭伦，像梭伦一样，他相信人民必须普 遍获得最低限度的政治权利，选举官员及质问行政长官的权利。像梭伦一样，亚里士多德珍 视一种中立、温和、调解性的国家概念，这种国家是不同成分恰到好处地混合。它不允许其 中任何一个不公正地占据上风。”亚里士多德提倡中庸政治，认为以贵族集体执政的共和政 体较为优越，因为这种政体能够培养出道德优秀的公民，而这些公民是负责任的公民，他们能推举出有学识、教养和道德的人选执政，从而避免一个独裁的暴政体制。他最早提出构成 国家政权的三要素，即审查、行政与司法三权。简而言之，后世政治学说所面临的问题几乎 都已被亚里士多德讨论过，他是当之无愧的政治科学的奠基人。
 
 標籤：欧洲、希腊、文化、欧洲思想文化长廊
-
-
----
-### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月14日第二次播音 北京时间19至20点
-
-*2026-12-14 12:28｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-第二次播音 19:00 - 20:00（北京时间）
-
-法广2026年12月14日第二次播音 北京时间19至20点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbd5893f2-ee4a-11f1-9d1c-f9cf020caef6%2Fw%3A1024%2Fp%3A16x9%2FMicro-Screenshot-2026-12-02-131918.jpg&q=75" alt="法广"></div><p align="center"><em>法广</em></p>
-
-第二次播音 2026年12月12日 北京时间19点-20点
-
-第二次播音 2026年12月11日 北京时间19点-20点
-
-第二次播音 2026年12月10日 北京时间19点-20点
-
-第二次播音 2026年12月8日 北京时间19点-20点
-
-第二次播音 2026年12月6日 北京时间19点-20点
-
-標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
-
-
----
-### 要闻分析 - G20 ： 习近平等世界领导人陆续抵达佛罗里达州， 俄乌冲突、人工智能管控等议题受关注
-
-*2026-12-13 23:47｜安东尼*
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 14/12/2026 - 00:47
-
-周日，中国国家主席习近平及其他世界领导人陆续抵达佛罗里达州，参加由特朗普主办的二十国集团（G20）峰会。棘手的乌克兰冲突及人工智能管控问题，预计都包含在此次峰会的核心议题中。
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=800&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
-
-要闻分析 RFI
-
-在美国中期选举中，美国总统特朗普所在的共和党遭遇民主党的重挫，导致他在国内的政治影响力有所减弱；如今，特朗普正试图借此机会向外界展示，自己在国际舞台上依然是一股不可忽视的力量。
-
-预计特朗普将与二十国集团（G20）领导人讨论乌克兰战争问题。一位美国高级官员向记者表示：“总统正竭尽全力，推动这场战争走向终结。”
-
-然而，法新社说，在俄罗斯对乌克兰发动的战争问题上，取得突破的希望已变得渺茫。 之前，特朗普已确认俄罗斯总统普京将不会亲自前往佛罗里达州参加会谈。
-
-特朗普周六晚间在西棕榈滩以他名字命名的机场停机坪上向记者表示，普京将“通过Zoom（视频会议）”参与G20 峰会。
-
-自2019年以来，普京一直没有亲自出席过二十国集团（G20）峰会；自2022年下令全面入侵乌克兰以来，他在国际舞台上也已陷入孤立境地。
-
-值得注意的是，乌克兰总统泽连斯基没有受邀。特朗普在对记者谈到这件事时表示，泽连斯基“并非二十国集团（G20）成员……这两者是有区别的”。
-
-特朗普星期五称，他曾促成了冲突中的两次“节日停火”。
-
-泽连斯基周日表示，世界各国领导人“绝不能忘记真正的侵略者是谁”——他所指的正是俄罗斯。
-
-他说， “我们的伙伴在决定是否支持乌克兰时，务必不能忘记这一显而易见的事实。”
-
-英国首相安迪·伯纳姆于周日抵达迈阿密。路透社报道，伯纳姆表示，他愿意直接向普京提出自己在俄乌战争问题上的观点。
-
-当被问到如果普京通过视频连线加入会议，他是否会选择离场时，伯纳姆对记者说：“我仔细考虑过这个问题。我认为正确的做法是留在会场，明确指出俄罗斯对乌克兰的非法入侵，并呼吁立即停火。”
-
-他说，“我会指出俄罗斯已经造成了数十万人的伤亡……这或许能让全世界——乃至俄罗斯民众——了解到这一点，”他并补充道，与直接离场的姿态相比，这样做“更有力”。
-
-人工智能已成为重点议题。英国首相希望在即将召开的二十国集团（G20）会议上，让英国发挥主导作用，推动各国就加强人工智能（AI）管控达成共识。在这个过程中，他需要争取特朗普的支持， 尽管特朗普本人对加强监管持抵触态度。
-
-伯纳姆这次将携带由英国人工智能安全研究所（UK AI Safety Institute）制定的前沿人工智能安全标准草案。这些标准包括三项原则：在人工智能出现问题时能够及时察觉并进行干预；确保人工智能发展进度透明；以及对风险进行核查与记录。
-
-借英国将于周二接任G20轮值主席国之机，伯纳姆计划就“如何确保人工智能技术始终处于人类掌控之下”这一议题展开讨论，目标是在明年达成相关协议。
-
-伯纳姆是近期对人工智能快速发展（甚至可能超出人类监管范围）发出警告的几位西方领导人之一。不过，要说服全球两大人工智能超级大国——美国和中国——接受他的主张，恐怕并非容易的事情。
-
-另外法新社报道，记者看到，约有200名支持者在机场附近的街道两旁拉起红色横幅，欢迎习近平的到来。峰会结束后，特朗普还将为习近平设宴款待。
-
-美国官员淡化了特朗普与习近平在周二G20峰会结束时举行“小型双边晚宴”可能取得重大突破的预期。
-
-標籤：美国、国际、要闻分析
-
-
----
-### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月14日第一次播音北京时间6点至7点
-
-*2026-12-13 23:46*
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-第一次播音 06:00 - 07:00（北京时间）
-
-法广2026年12月14日第一次播音北京时间6点至7点
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/84a2951c-7471-11ea-b63e-005056bff430/w:1024/p:16x9/1e%20tranche.JPG?w=800&ssl=1&quality=75" alt="第一次播音 北京时间 06:00-07:00"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
-
-第一次播音 北京时间 06:00-07:00 © RFI
-
-法广2026年12月13日第一次播音北京时间6点至7点
-
-法广2026年12月7日第一次播音北京时间6点至7点
-
-法广2026年12月6日第一次播音北京时间6点至7点
-
-法广2026年12月5日第一次播音北京时间6点至7点
-
-法广2026年12月4日第一次播音北京时间6点至7点
-
-標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
-
-
----
-### 法国报纸摘要 - 特朗普的G20表演秀场已就绪，高光时刻留给与习近平的双边会晤
-
-*2026-12-13 13:45｜呢喃*
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 13/12/2026 - 14:45
-
-本期法国世界报头版大篇幅聚焦2027年法国大选，各党派目前动向、乌克兰军队逐渐蚕食东线战场领土、法国外交部对马克龙的不满、巴黎公共课外托管丑闻不断、迈阿密为即将举办的二十国集团峰会做最后的准备、挪威对俄罗斯的北极策略表达不满等。本次节目中，我们继续为您选取和中国相关的话题做综述。
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a3c877cc-e80f-11f1-b2ba-81da3ab2acbb/w:1024/p:16x9/2026-11-21T082258Z-620254143-RC29QOA463HN-RTRMADP-3-APEC-SUMMIT-USA-CHINA.jpg?w=800&ssl=1&quality=75" alt="2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。"></div><p align="center"><em>2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。</em></p>
-
-2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。 © via REUTERS - Mark Schiefelbein摄影
-
-世界报在一篇分析文章中指出，在迈阿密峰会召开前，欧洲人对美国总统的意图一无所知。本次二十国集团峰会将于12月14日和15日在距离棕榈滩数公里的迈阿密特朗普国家多拉尔高尔夫俱乐部举行。美国总统并不太在意将个人事务与国家事务区分开来，他向各代表团提出，可以入住其集团旗下的客房。但据世界报了解，法国代表团更倾向于入住附近的诺富特酒店，并将美国政府提供的少量客房留作双边会谈和内部会议之用。
-
-世界报表示，美国主办的这场二十国集团峰会笼罩着一种奇特的气氛：随着峰会临近，巴黎、伦敦和柏林的外交官们，对于特朗普的意图几乎一无所知。选举失利之后，特朗普本应将注意力重新集中到美国外交政策上。欧洲人将见证一个黯淡总统任期终结的第一幕吗？还是必须提防特朗普独特的突然暴怒？目前看来，旧大陆仍然没有人敢公开挑战这位情绪极其不稳定的亿万富翁。
-
-世界报还指出，在一个形象几乎与行动同样重要的世界里，本次二十国集团峰会将成为特朗普展示自我的一次大型表演，他将成为其中的主角。这场表演的高潮，将是特朗普与其竞争对手、中国国家主席习近平之间预定举行的双边会晤。两人将并肩亮相。
-
-似乎是为了提前确保这次会晤顺利进行，特朗普于12月10日宣布，延长与北京之间的贸易休战。他表示：“我们还会做得更好。他们（中国人）将购买更多的大豆和其他产品”。世界报评价称，特朗普假装自己是与中国力量较量中的最大赢家，以此作出表态。在二十国集团峰会的宣传海报上，这位亿万富翁目光直视远方，举起拳头，承诺将实现“在世界各地带来繁荣、安全与力量”。而气候变暖？被忽视。人工智能监管？被遗忘。战争？不在议程之中。
-
-世界报还关注了本次二十国集团峰会受邀国的一些争议。凭借东道国的身份，美国将南非排除在外，尽管南非本身是二十国集团成员国。美国的借口是，西里尔·拉马福萨领导的政府涉嫌犯下所谓的反白人大屠杀罪行。特朗普还邀请了俄罗斯总统弗拉基米尔·普京。普京受到国际刑事法院逮捕令的追缉，但美国并不承认该法院的管辖权。克里姆林宫拒绝了邀请，决定派遣外交部长谢尔盖·拉夫罗夫代为出席。
-
-特朗普本次也没有邀请乌克兰参加会议。世界报认为，特朗普仍然坚信，邀请乌克兰总统泽连斯基参加会议，几乎没有什么意义，也无法借此为这场战争画上句号。泽连斯基近日谴责美国总统看待问题时所持的亲俄视角，对自己竟然受到美国盟友如此对待表示愤慨。然而，他的欧洲支持者中，没有任何人对此表示异议。一名英国外交官解释说：“邀请谁参加峰会，属于二十国集团轮值主席国的职权范围”。
-
-本期世界报与中国相关的报道还有一则，聚焦的是印度与孟加拉国之间恒河水资源分配协议的终结，以及两国尚未能启动谈判，延长协议。这一南亚新的水资源之战，引发了外界对紧张局势的担忧。
-
-世界报指出，12月12日起，印度与孟加拉国之间维系了三十年的恒河水资源分配条约正式失效。根据条约第12条，该条约既不会自动延期，也未规定条约期满后适用临时分水机制；只有双方达成一致，才能续签或延长该条约。
-
-达卡方面声称，曾要求印度启动谈判，但未获回应。印度仅表示，应在两国双边联合河流委员会框架内进行讨论。然而，尽管孟加拉国多次提出要求，该委员会自2012年以来从未召开过部长级会议。
-
-世界报指出，印度已经在印度河流域水资源分配问题上与巴基斯坦陷入了公开的对峙。2025年克什米尔发生恐袭后，新德里单方面暂停了约束两国的国际条约。由于印度位于孟加拉国和巴基斯坦的上游，作为下游国家，后两者面临季风期间河流流量过大、旱季水资源短缺的风险。直到1996年，一项双边条约对旱季水资源分配作出了为期三十年的规定。
-
-对于协议到期而尚未续签，孟加拉国的小麦、水稻业、渔业从业者感到担忧；印度一侧，比哈尔邦和西孟加拉邦的种植者则反对该条约，并要求获得更多水量用于灌溉。
-
-此外，自谢赫·哈西娜被街头运动赶下台、流亡印度以来，两国关系更是不睦。这位前总理因“危害人类罪”被在缺席的情况下判处死刑，此后一直身在德里，抨击孟加拉国政府，呼吁其支持者上街。为此，孟加拉国总理塔里克·拉赫曼于2026年拒绝了印度的访问邀请，而那次访问，原本可能为双方的水资源条约对话奠定基础。
-
-世界报引述瑞典乌普萨拉大学和平与冲突研究系主任阿肖克·斯温的评论，称“在生态危机下，恒河不需要一场新的政治冲突”。
-
-另外，世界报强调，印度虽然面对孟加拉国和巴基斯坦时占据强势地位，但其自身却处于中国的下游，并在布拉马普特拉河和印度河问题上受制于中国。这些亚洲大河的发源，地处中国境内的青藏高原，而印度与中国之间，并不存在任何全面的跨境水资源分配条约。
-
-標籤：中国、美国、G20、国际、法国报纸摘要
-
-
----
-### 海内外港人民调：港人「反送中」行动正确 港府处理三事件不当
-
-*2026-12-14 08:52｜香港特约记者 麦燕庭*
-
-改写香港命运的2019年反对修订逃犯条例运动距今已过去七年，中港政府仍称之为「黑暴」，但一项民意调查显示，绝大部分海内外港人至今仍然觉得，香港政府在三件标志性事件中做法不对。
-
-发表时间： 14/12/2026 - 09:52
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8db13532-f79b-11f1-bcc5-250d84a13695/w:1024/p:16x9/14-12-%E6%B8%AF%E4%BA%BA2019%E5%B9%B4%E5%9C%A8%E7%AB%8B%E6%B3%95%E4%BC%9A%E9%99%84%E8%BF%91%E8%81%9A%E9%9B%86-%E9%98%BB%E7%A2%8D%E8%AE%AE%E5%91%98%E6%81%A2%E5%A4%8D%E4%BA%8C%E8%AF%BB%E9%80%83%E7%8A%AF%E6%9D%A1%E4%BE%8B%E7%9A%84%E4%BF%AE%E8%AE%A2%E8%8D%89%E6%A1%88-%E8%AD%A6%E6%96%B9%E5%8F%91%E5%A4%99%E5%82%AC%E6%B3%AA%E5%BC%B9-%E5%BC%95%E5%8F%91%E5%86%B2%E7%AA%81-%E4%BA%A6%E6%8F%AD%E5%BC%80%E6%97%A5%E7%9B%8A%E6%BF%80%E7%83%88%E7%9A%84%E7%A4%BE%E8%BF%90-%E7%BB%B4%E5%9F%BA2019%E5%B9%B46%E6%9C%8812%E6%97%A5%E8%B5%84%E6%96%99%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75" alt="港人2019年在立法会附近聚集，阻碍议员恢复二读逃犯条例的修订草案，警方发夙催泪弹，引发冲突，亦揭开日益激烈的社运。"></div><p align="center"><em>港人2019年在立法会附近聚集，阻碍议员恢复二读逃犯条例的修订草案，警方发夙催泪弹，引发冲突，亦揭开日益激烈的社运。</em></p>
-
-港人2019年在立法会附近聚集，阻碍议员恢复二读逃犯条例的修订草案，警方发夙催泪弹，引发冲突，亦揭开日益激烈的社运。 © 维基2019年6月12日资料图片
-
-「海内外港人民意研究计划」上周五(11日)晚发布首批最後一次民调结果，在576个有效电邮回应中，受访港人分别来自现居英国(41%)丶香港(28.9%)丶加拿大(12.4%)及澳洲丶美国及台湾等地。
-
-结果发现，在首次触及的2019年社运问题中，88.1%认为，示威者在「612」冲突中「做得啱」(做得对)，逾98%受访者认为港府做得「唔啱」(即不对)。612事件是反修例运动中首个大型警民冲突，事缘在当年6月12日，大批示威者聚集在立法会及夏慤道一带，试图阻止立法会恢复就《逃犯条例》修订草案进行二读辩论，警方随後展开清场行动，并使用催泪弹丶布袋弹及橡胶子弹等武力，结果立法会未能召开会议。
-
-而在改变港人对警方印象的「721」事件中，认为政府做得「唔啱」的，高达 99.5%。事件发生在当年的7月21日，大批白衣人在元朗站及周边地区，持械袭击回到该区的示威者及其他市民，而警员则迟迟不到场，造成至少54人受伤。不少市民认为事件属「乡黑警勾结」；警方否认，其後对14名「白衣人」作出检控，当中13人暴动罪名成立，判囚3年半至7年不等；另又控告8名「非白衣人」，当中包括声称作调解的时任立法会议员林卓廷，全部暴动罪成，判囚25至37个月。民调发现，受访者对白衣人被定罪意见分歧，但对林卓廷等8名非白衣人被定罪，则有逾98%受访者认为做法「唔合理」。
-
-至於在当年8月31日太子地铁站内发生的警民冲突，认为政府处理这「831」事件做得「唔啱」的受访者，亦高达99.3%。事件中有46人受伤，没有死亡人数，但由於警方到场後把记者赶出站外，以致谣言满天飞，包括有人在站内被打死，警方多次否认。
-
-是次民调亦继续就港人对六四事件作出调查，发现有85.4%受访者认为北京学生在六四事件中做得对，认为政府处理不当的有98.6%，结果与去年同一调查相若，计划发起人锺剑华在记者会上预计，如无大变，这看法会维持稳定而持续的趋势。
-
-港警打压「六四」悼念会削纪念动机 但无改判断
-
-另外，绝大部分受访者仍然认为，纪念六四活动有意义，亦支持已被迫解散的支联会(全称是香港市民支援爱国民主运动联合会)，但55.4%受访者认为，香港警方自2020年起，在「六四」纪念日於铜锣湾一带布防并阻止悼念，「会」或「可能会」降低悼念动机；认为「肯定唔会」或「唔会」的受访者则有38%。不过，94.4%受访者表示，禁止悼念的做法不会影响个人对六四事件的判断。
-
-被问及到铜锣湾一带悼念的港人逐年减少丶且变得零星，是否与民调结果有矛盾时，锺剑华说，在警方加大压力下，不能期望太多港人一如往日般悼念，但港人并无退却，仍然坚持三十年来的态度；而且香港虽不能进行悼念，但海外仍有不少人在做，六四亦是华人圈子的热门话题。另外，顾问团成员黄伟国认为，市民现时会用更隐蔽的方法去做，显见当局的行动不能抹杀悼念者的情感表达。
-
-今次将是现阶段最後一次发表调查结果，锺剑华表示，因为早前筹集的资金暂时耗尽，但他们仍希望继续进行，因为现时环境虽有巨大挑战，但毕竟是项计划为过往所作调查提供一个延续的平台，希望大众继续支持。黄伟国则强调民意调查的价值，指这对理解一个国家或地区的政治丶社会丶经济丶文化等趋势变化都非常重要，而市民亦希望他们的声音和意见被听见。
-
-標籤：香港、政治
-
-
----
-### 哈马斯周日指责以色列新任外交部长拉皮德掩盖以色列在巴勒斯坦领土上的“罪行”
-
-*2026-12-13 23:46｜安东尼*
-
-以色列 – 以色列新任外交部长亚伊尔·拉皮德（Yair Lapid）星期天排除了在“未来几年内”建立巴勒斯坦国的可能性，拉皮德承诺以色列将针对约旦河西岸和加沙地带做出“真诚的努力”。拉皮德明确表示，以色列仍将打击哈马斯，并称哈马斯在加沙地带一直保持武装并掌握控制权是“不可想象的”。
-
-发表时间： 14/12/2026 - 00:46
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F83394f32-4ac1-11f0-9c68-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FAP25167444162623.jpg&q=75" alt="以色列外交部长亚伊尔·拉皮德 Yair Lapid"></div><p align="center"><em>以色列外交部长亚伊尔·拉皮德 Yair Lapid</em></p>
-
-以色列外交部长亚伊尔·拉皮德 Yair Lapid AP - Jacquelyn Martin
-
-哈马斯星期天认为，拉皮德拒绝在近期内承认巴勒斯坦建国，并称其立场“不仅无助于解决危机，反而使危机进一步加剧”。
-
-哈马斯星期天发表声明，对拉皮德（Yair Lapid）表达对加沙平民苦难的“同情”的说法不屑一顾，说拉皮德这么说的目的是为了掩盖以色列在巴勒斯坦领土上的“罪行”。
-
-拉皮德发表上述言论的时刻，正值“其犯罪军队在加沙地带持续进行轰炸和杀戮行动”。哈马斯说，这表明他试图“粉饰占领者的形象，并掩盖针对巴勒斯坦人民所犯下的滔天罪行”。
-
-哈马斯的声明指出：“拉皮德的言论无法让（以色列）免于承担历届犹太复国主义政府所犯下的罪行的全部责任，因为这些罪行不受诉讼时效的限制。”
-
-拉皮德在权力交接仪式上发表了广泛的言论，指责下台的总理内塔尼亚胡破坏了以色列的声誉，并承诺将致力于修复与西方国家的关系——此前，这些国家因以色列在加沙和约旦河西岸的行动而感到愤怒。
-
-拉皮德表示，以色列前任政府在同意特朗普提出的加沙停火协议及后续和平计划后，“却竭尽全力将其破坏”。
-
-拉皮德说：“全世界都看在眼里，并意识到以色列已不可信。这是一场信任危机。而从今天起，我们将着手修复这场危机。”
-
-他说， “另一方面，加沙居民所遭受的苦难——140万人住在帐篷里，没有电力、供暖或污水处理系统——是一场人道主义悲剧，且对以色列的安全毫无帮助”。
-
-標籤：以色列、中东
-
-
----
-### 加拿大前总理保罗·马丁去世 享年88岁
-
-*2026-12-13 22:22｜娜塔莎*
-
-据加拿大媒体报道，加拿大前总理、前财政部长及自由党前党魁保罗·马丁去世，享年88岁。其家人发表声明表示，马丁在家人陪伴下安详离世。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb64bc172-f743-11f1-92c4-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAP26347793514833.jpg&q=75" alt="资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。"></div><p align="center"><em>资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。</em></p>
-
-资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。 Jonathan Hayward/The Canadian Pr - Jonathan Hayward
-
-马丁曾于2003年至2006年担任加拿大第21任总理。虽然他的总理任期短暂且充满争议，但他在20世纪90年代担任财政部长期间推动削减赤字、改革公共财政，被视为其政治生涯的重要成就。
-
-任内，马丁政府推动原住民事务、医疗融资改革，并推动同性婚姻合法化。2006年，马丁领导的自由党在大选中败给保守党后，他辞去党魁职务，退出政坛。
-
-卸任后，马丁继续关注原住民权益，并推动教育和健康领域相关项目。
-
-標籤：加拿大、美洲
-
-
----
-### 梁杰财遇袭身亡震撼全美　家属抵美出席丧礼
-
-*2026-12-13 20:17｜华盛顿特约记者 陈米亚*
-
-美国 – 美国纽约华裔移民厨师梁杰财（Jacky Liang）遭青少年暴力攻击，伤重不治，引发全美关注。梁杰财家属周六（12日）抵达美国，并前往他遇袭的布鲁克林地铁站出席烛光悼念活动，数以千计民众到场追思，梁杰财11岁儿子也随家人现身，因悲伤过度一度需要亲属搀扶。
-
-发表时间： 13/12/2026 - 21:17
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40cace22-f732-11f1-aa34-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-13T032551Z-1124972183-RC2M6PAPH28I-RTRMADP-3-USA-CRIME-NEW-YORK-PROTESTS.jpg&q=75" alt="2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。"></div><p align="center"><em>2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。</em></p>
-
-2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。 REUTERS - Ed Ou
-
-美国总统特朗普（Donald Trump）周六在社交平台Truth Social发文表示，梁杰财的家人已抵达美国，将出席下周五举行的丧礼。他形容协助家属赴美是“莫大的荣幸”，并感谢中国国家主席习近平协助促成安排。
-
-周六晚的悼念活动在梁杰财遇袭的地铁站举行，现场约有千人聚集，美国ABC新闻报导，民众手持蜡烛及标语，标语上写着“我们都是Jacky”、“停止暴力”及“我们希望平安回家”，不少人唱歌、默哀，向梁家亲属表达慰问。
-
-梁杰财的表弟吴吉米（Jimmy Wu）在现场向各地前来支持的民众致谢，表示家属在事件发生后收到世界各地的关心，不仅纽约市民站出来，全美各地也有人共同声援。
-
-吴吉米说：“过去几天，自事件发生以来，大家从世界各地给予我们支持。现在每个人都站了出来，不只是纽约市，全国各地都有。我们团结一致，我们是一体的。一根筷子很容易折断，但20根筷子合在一起，就很难折断。”
-
-美国媒体AMNewYork报导，梁家亲属其后前往事发地铁月台，按照广东地区传统佛教习俗举行祭祀仪式。家人焚烧纸扎祭品，并在梁杰财的遗照旁倒酒，向死者作最后告别。仪式期间，多名亲属情绪崩溃，抱着遗照痛哭，有人因悲伤过度，需要其他家人搀扶离开。
-
-梁杰财的11岁儿子也出席悼念活动。现场画面显示，男童身穿黑衣、戴着帽子，因悲伤过度而痛哭，离开时需要两名亲属搀扶。有目击者表示，男童曾返回停在附近的厢型车内独自哭泣。纽约州参议员陈学理则表示，男童刚抵达美国，受到时差及长途旅程影响，身体十分疲累，因此集会期间大部分时间都留在车内休息。
-
-台湾中央社报导，美国华商会（U.S. Chinese Chamber of Commerce，USCCC）会长邓龙表示，梁家起初没有将死讯告诉男童，待他得知父亲已经离世后，便一直哭泣，也不愿意上台发言。梁杰财的另一名女性亲属则在事发地点跪地痛哭，离开时全身颤抖，由吴吉米及另一名家人搀扶。
-
-事件也引起纽约政界关注，多名民选官员出席悼念活动，要求州政府检讨青少年犯罪相关法律，尤其是未成年人涉及严重暴力罪行时的司法处理及刑罚。
-
-代表纽约州第49选区的州众议员莱斯特·张（Lester Chang）表示，计划将一项与地铁犯罪及公共安全有关的法案，以梁杰财的名字重新命名，推动加强公共交通系统安全。他表示，法案主要方向是提高在公共交通场所犯罪人士的刑罚。
-
-梁杰财生前是一名厨师，长期在纽约工作，平日将部分收入寄回中国，供养居于中国的75岁母亲及11岁儿子。他在遇袭当晚只是结束工作后乘搭地铁回家，却不幸丧命。
-
-参与悼念的刘维多利亚（Victoria Liu）向ABC新闻表示，事件令她感到愤怒，也让她再次意识到亚裔社区在美国社会中经常被忽视。她说：“我当时一边喊口号，一边哭泣，真的无法控制自己。我感到愤怒，非常愤怒。我生气不只是因为这宗事件，也因为我们亚裔在这个社区有多么不受重视。我们作出了很多贡献，一直默默工作，也没有打扰任何人。”
-
-標籤：美国、中国
-
-
----
-### 教宗良十四世公布首批七位新枢机主教名单
-
-*2026-12-13 20:20｜娜塔莎*
-
-据美联社报道，天主教教宗良十四世星期天公布上任以来首批七位新枢机主教名单，他们未来将有资格参与选举下一任教宗。
-
-发表时间： 13/12/2026 - 21:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F65ee11de-f6ef-11f1-886e-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2FAP26347415943758.jpg&q=75" alt="2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。"></div><p align="center"><em>2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。</em></p>
-
-2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。 © Alessandra Tarantino / AP
-
-良十四世表示，新枢机主教将于明年2月22日在梵蒂冈举行的枢密会议上正式擢升。他是在主日诵念《三钟经》后宣布这项消息，并呼吁信众为他们祈祷。
-
-七人分别来自美国、法国、意大利、安哥拉、英国、克罗地亚和埃塞俄比亚。其中包括纽约总主教罗纳德·希克斯、巴黎总主教洛朗·乌尔里希，以及目前负责梵蒂冈主教事务部门的菲利波·扬诺内总主教。
-
-现年71岁的良十四世于2025年5月当选教宗。这是他上任一年多以来首次任命新枢机，时间较外界预期为晚。所有新任枢机均未满80岁，因此都将具备未来教宗选举会议的投票资格。
-
-梵蒂冈表示，七人加入后，具有投票资格的枢机人数将增至122人。不过，随着部分枢机明年陆续年满80岁，符合资格的人数预计将再次回落。
-
-其中，巴黎总主教乌尔里希表示，对获任命感到意外，并认为法国正处于充满不确定性的时期，他将肩负新的责任。纽约总主教希克斯则表示，对教宗的信任深感谦卑，并承诺继续忠于教宗及教会。
-
-標籤：梵蒂冈、天主教、欧洲
 
 
 ---
@@ -1398,6 +1432,160 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 
 ---
+### 海内外港人民调：港人「反送中」行动正确 港府处理三事件不当
+
+*2026-12-14 08:52｜香港特约记者 麦燕庭*
+
+改写香港命运的2019年反对修订逃犯条例运动距今已过去七年，中港政府仍称之为「黑暴」，但一项民意调查显示，绝大部分海内外港人至今仍然觉得，香港政府在三件标志性事件中做法不对。
+
+发表时间： 14/12/2026 - 09:52
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8db13532-f79b-11f1-bcc5-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2F14-12-%25E6%25B8%25AF%25E4%25BA%25BA2019%25E5%25B9%25B4%25E5%259C%25A8%25E7%25AB%258B%25E6%25B3%2595%25E4%25BC%259A%25E9%2599%2584%25E8%25BF%2591%25E8%2581%259A%25E9%259B%2586-%25E9%2598%25BB%25E7%25A2%258D%25E8%25AE%25AE%25E5%2591%2598%25E6%2581%25A2%25E5%25A4%258D%25E4%25BA%258C%25E8%25AF%25BB%25E9%2580%2583%25E7%258A%25AF%25E6%259D%25A1%25E4%25BE%258B%25E7%259A%2584%25E4%25BF%25AE%25E8%25AE%25A2%25E8%258D%2589%25E6%25A1%2588-%25E8%25AD%25A6%25E6%2596%25B9%25E5%258F%2591%25E5%25A4%2599%25E5%2582%25AC%25E6%25B3%25AA%25E5%25BC%25B9-%25E5%25BC%2595%25E5%258F%2591%25E5%2586%25B2%25E7%25AA%2581-%25E4%25BA%25A6%25E6%258F%25AD%25E5%25BC%2580%25E6%2597%25A5%25E7%259B%258A%25E6%25BF%2580%25E7%2583%2588%25E7%259A%2584%25E7%25A4%25BE%25E8%25BF%2590-%25E7%25BB%25B4%25E5%259F%25BA2019%25E5%25B9%25B46%25E6%259C%258812%25E6%2597%25A5%25E8%25B5%2584%25E6%2596%2599%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="港人2019年在立法会附近聚集，阻碍议员恢复二读逃犯条例的修订草案，警方发夙催泪弹，引发冲突，亦揭开日益激烈的社运。"></div><p align="center"><em>港人2019年在立法会附近聚集，阻碍议员恢复二读逃犯条例的修订草案，警方发夙催泪弹，引发冲突，亦揭开日益激烈的社运。</em></p>
+
+港人2019年在立法会附近聚集，阻碍议员恢复二读逃犯条例的修订草案，警方发夙催泪弹，引发冲突，亦揭开日益激烈的社运。 © 维基2019年6月12日资料图片
+
+「海内外港人民意研究计划」上周五(11日)晚发布首批最後一次民调结果，在576个有效电邮回应中，受访港人分别来自现居英国(41%)丶香港(28.9%)丶加拿大(12.4%)及澳洲丶美国及台湾等地。
+
+结果发现，在首次触及的2019年社运问题中，88.1%认为，示威者在「612」冲突中「做得啱」(做得对)，逾98%受访者认为港府做得「唔啱」(即不对)。612事件是反修例运动中首个大型警民冲突，事缘在当年6月12日，大批示威者聚集在立法会及夏慤道一带，试图阻止立法会恢复就《逃犯条例》修订草案进行二读辩论，警方随後展开清场行动，并使用催泪弹丶布袋弹及橡胶子弹等武力，结果立法会未能召开会议。
+
+而在改变港人对警方印象的「721」事件中，认为政府做得「唔啱」的，高达 99.5%。事件发生在当年的7月21日，大批白衣人在元朗站及周边地区，持械袭击回到该区的示威者及其他市民，而警员则迟迟不到场，造成至少54人受伤。不少市民认为事件属「乡黑警勾结」；警方否认，其後对14名「白衣人」作出检控，当中13人暴动罪名成立，判囚3年半至7年不等；另又控告8名「非白衣人」，当中包括声称作调解的时任立法会议员林卓廷，全部暴动罪成，判囚25至37个月。民调发现，受访者对白衣人被定罪意见分歧，但对林卓廷等8名非白衣人被定罪，则有逾98%受访者认为做法「唔合理」。
+
+至於在当年8月31日太子地铁站内发生的警民冲突，认为政府处理这「831」事件做得「唔啱」的受访者，亦高达99.3%。事件中有46人受伤，没有死亡人数，但由於警方到场後把记者赶出站外，以致谣言满天飞，包括有人在站内被打死，警方多次否认。
+
+是次民调亦继续就港人对六四事件作出调查，发现有85.4%受访者认为北京学生在六四事件中做得对，认为政府处理不当的有98.6%，结果与去年同一调查相若，计划发起人锺剑华在记者会上预计，如无大变，这看法会维持稳定而持续的趋势。
+
+港警打压「六四」悼念会削纪念动机 但无改判断
+
+另外，绝大部分受访者仍然认为，纪念六四活动有意义，亦支持已被迫解散的支联会(全称是香港市民支援爱国民主运动联合会)，但55.4%受访者认为，香港警方自2020年起，在「六四」纪念日於铜锣湾一带布防并阻止悼念，「会」或「可能会」降低悼念动机；认为「肯定唔会」或「唔会」的受访者则有38%。不过，94.4%受访者表示，禁止悼念的做法不会影响个人对六四事件的判断。
+
+被问及到铜锣湾一带悼念的港人逐年减少丶且变得零星，是否与民调结果有矛盾时，锺剑华说，在警方加大压力下，不能期望太多港人一如往日般悼念，但港人并无退却，仍然坚持三十年来的态度；而且香港虽不能进行悼念，但海外仍有不少人在做，六四亦是华人圈子的热门话题。另外，顾问团成员黄伟国认为，市民现时会用更隐蔽的方法去做，显见当局的行动不能抹杀悼念者的情感表达。
+
+今次将是现阶段最後一次发表调查结果，锺剑华表示，因为早前筹集的资金暂时耗尽，但他们仍希望继续进行，因为现时环境虽有巨大挑战，但毕竟是项计划为过往所作调查提供一个延续的平台，希望大众继续支持。黄伟国则强调民意调查的价值，指这对理解一个国家或地区的政治丶社会丶经济丶文化等趋势变化都非常重要，而市民亦希望他们的声音和意见被听见。
+
+標籤：香港、政治
+
+
+---
+### 哈马斯周日指责以色列新任外交部长拉皮德掩盖以色列在巴勒斯坦领土上的“罪行”
+
+*2026-12-13 23:46｜安东尼*
+
+以色列 – 以色列新任外交部长亚伊尔·拉皮德（Yair Lapid）星期天排除了在“未来几年内”建立巴勒斯坦国的可能性，拉皮德承诺以色列将针对约旦河西岸和加沙地带做出“真诚的努力”。拉皮德明确表示，以色列仍将打击哈马斯，并称哈马斯在加沙地带一直保持武装并掌握控制权是“不可想象的”。
+
+发表时间： 14/12/2026 - 00:46
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F83394f32-4ac1-11f0-9c68-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FAP25167444162623.jpg&q=75" alt="以色列外交部长亚伊尔·拉皮德 Yair Lapid"></div><p align="center"><em>以色列外交部长亚伊尔·拉皮德 Yair Lapid</em></p>
+
+以色列外交部长亚伊尔·拉皮德 Yair Lapid AP - Jacquelyn Martin
+
+哈马斯星期天认为，拉皮德拒绝在近期内承认巴勒斯坦建国，并称其立场“不仅无助于解决危机，反而使危机进一步加剧”。
+
+哈马斯星期天发表声明，对拉皮德（Yair Lapid）表达对加沙平民苦难的“同情”的说法不屑一顾，说拉皮德这么说的目的是为了掩盖以色列在巴勒斯坦领土上的“罪行”。
+
+拉皮德发表上述言论的时刻，正值“其犯罪军队在加沙地带持续进行轰炸和杀戮行动”。哈马斯说，这表明他试图“粉饰占领者的形象，并掩盖针对巴勒斯坦人民所犯下的滔天罪行”。
+
+哈马斯的声明指出：“拉皮德的言论无法让（以色列）免于承担历届犹太复国主义政府所犯下的罪行的全部责任，因为这些罪行不受诉讼时效的限制。”
+
+拉皮德在权力交接仪式上发表了广泛的言论，指责下台的总理内塔尼亚胡破坏了以色列的声誉，并承诺将致力于修复与西方国家的关系——此前，这些国家因以色列在加沙和约旦河西岸的行动而感到愤怒。
+
+拉皮德表示，以色列前任政府在同意特朗普提出的加沙停火协议及后续和平计划后，“却竭尽全力将其破坏”。
+
+拉皮德说：“全世界都看在眼里，并意识到以色列已不可信。这是一场信任危机。而从今天起，我们将着手修复这场危机。”
+
+他说， “另一方面，加沙居民所遭受的苦难——140万人住在帐篷里，没有电力、供暖或污水处理系统——是一场人道主义悲剧，且对以色列的安全毫无帮助”。
+
+標籤：以色列、中东
+
+
+---
+### 加拿大前总理保罗·马丁去世 享年88岁
+
+*2026-12-13 22:22｜娜塔莎*
+
+据加拿大媒体报道，加拿大前总理、前财政部长及自由党前党魁保罗·马丁去世，享年88岁。其家人发表声明表示，马丁在家人陪伴下安详离世。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb64bc172-f743-11f1-92c4-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAP26347793514833.jpg&q=75" alt="资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。"></div><p align="center"><em>资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。</em></p>
+
+资料图片——2006年2月2日星期四，即将离任的总理保罗·马丁在渥太华举行最后一次新闻发布会时面带微笑。 Jonathan Hayward/The Canadian Pr - Jonathan Hayward
+
+马丁曾于2003年至2006年担任加拿大第21任总理。虽然他的总理任期短暂且充满争议，但他在20世纪90年代担任财政部长期间推动削减赤字、改革公共财政，被视为其政治生涯的重要成就。
+
+任内，马丁政府推动原住民事务、医疗融资改革，并推动同性婚姻合法化。2006年，马丁领导的自由党在大选中败给保守党后，他辞去党魁职务，退出政坛。
+
+卸任后，马丁继续关注原住民权益，并推动教育和健康领域相关项目。
+
+標籤：加拿大、美洲
+
+
+---
+### 梁杰财遇袭身亡震撼全美　家属抵美出席丧礼
+
+*2026-12-13 20:17｜华盛顿特约记者 陈米亚*
+
+美国 – 美国纽约华裔移民厨师梁杰财（Jacky Liang）遭青少年暴力攻击，伤重不治，引发全美关注。梁杰财家属周六（12日）抵达美国，并前往他遇袭的布鲁克林地铁站出席烛光悼念活动，数以千计民众到场追思，梁杰财11岁儿子也随家人现身，因悲伤过度一度需要亲属搀扶。
+
+发表时间： 13/12/2026 - 21:17
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40cace22-f732-11f1-aa34-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-13T032551Z-1124972183-RC2M6PAPH28I-RTRMADP-3-USA-CRIME-NEW-YORK-PROTESTS.jpg&q=75" alt="2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。"></div><p align="center"><em>2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。</em></p>
+
+2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。 REUTERS - Ed Ou
+
+美国总统特朗普（Donald Trump）周六在社交平台Truth Social发文表示，梁杰财的家人已抵达美国，将出席下周五举行的丧礼。他形容协助家属赴美是“莫大的荣幸”，并感谢中国国家主席习近平协助促成安排。
+
+周六晚的悼念活动在梁杰财遇袭的地铁站举行，现场约有千人聚集，美国ABC新闻报导，民众手持蜡烛及标语，标语上写着“我们都是Jacky”、“停止暴力”及“我们希望平安回家”，不少人唱歌、默哀，向梁家亲属表达慰问。
+
+梁杰财的表弟吴吉米（Jimmy Wu）在现场向各地前来支持的民众致谢，表示家属在事件发生后收到世界各地的关心，不仅纽约市民站出来，全美各地也有人共同声援。
+
+吴吉米说：“过去几天，自事件发生以来，大家从世界各地给予我们支持。现在每个人都站了出来，不只是纽约市，全国各地都有。我们团结一致，我们是一体的。一根筷子很容易折断，但20根筷子合在一起，就很难折断。”
+
+美国媒体AMNewYork报导，梁家亲属其后前往事发地铁月台，按照广东地区传统佛教习俗举行祭祀仪式。家人焚烧纸扎祭品，并在梁杰财的遗照旁倒酒，向死者作最后告别。仪式期间，多名亲属情绪崩溃，抱着遗照痛哭，有人因悲伤过度，需要其他家人搀扶离开。
+
+梁杰财的11岁儿子也出席悼念活动。现场画面显示，男童身穿黑衣、戴着帽子，因悲伤过度而痛哭，离开时需要两名亲属搀扶。有目击者表示，男童曾返回停在附近的厢型车内独自哭泣。纽约州参议员陈学理则表示，男童刚抵达美国，受到时差及长途旅程影响，身体十分疲累，因此集会期间大部分时间都留在车内休息。
+
+台湾中央社报导，美国华商会（U.S. Chinese Chamber of Commerce，USCCC）会长邓龙表示，梁家起初没有将死讯告诉男童，待他得知父亲已经离世后，便一直哭泣，也不愿意上台发言。梁杰财的另一名女性亲属则在事发地点跪地痛哭，离开时全身颤抖，由吴吉米及另一名家人搀扶。
+
+事件也引起纽约政界关注，多名民选官员出席悼念活动，要求州政府检讨青少年犯罪相关法律，尤其是未成年人涉及严重暴力罪行时的司法处理及刑罚。
+
+代表纽约州第49选区的州众议员莱斯特·张（Lester Chang）表示，计划将一项与地铁犯罪及公共安全有关的法案，以梁杰财的名字重新命名，推动加强公共交通系统安全。他表示，法案主要方向是提高在公共交通场所犯罪人士的刑罚。
+
+梁杰财生前是一名厨师，长期在纽约工作，平日将部分收入寄回中国，供养居于中国的75岁母亲及11岁儿子。他在遇袭当晚只是结束工作后乘搭地铁回家，却不幸丧命。
+
+参与悼念的刘维多利亚（Victoria Liu）向ABC新闻表示，事件令她感到愤怒，也让她再次意识到亚裔社区在美国社会中经常被忽视。她说：“我当时一边喊口号，一边哭泣，真的无法控制自己。我感到愤怒，非常愤怒。我生气不只是因为这宗事件，也因为我们亚裔在这个社区有多么不受重视。我们作出了很多贡献，一直默默工作，也没有打扰任何人。”
+
+標籤：美国、中国
+
+
+---
+### 教宗良十四世公布首批七位新枢机主教名单
+
+*2026-12-13 20:20｜娜塔莎*
+
+据美联社报道，天主教教宗良十四世星期天公布上任以来首批七位新枢机主教名单，他们未来将有资格参与选举下一任教宗。
+
+发表时间： 13/12/2026 - 21:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F65ee11de-f6ef-11f1-886e-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2FAP26347415943758.jpg&q=75" alt="2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。"></div><p align="center"><em>2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。</em></p>
+
+2026年12月13日星期日，教皇良十四世在梵蒂冈圣彼得广场旁的书房窗口，于正午“三钟经”祈祷期间发表讲话。 © Alessandra Tarantino / AP
+
+良十四世表示，新枢机主教将于明年2月22日在梵蒂冈举行的枢密会议上正式擢升。他是在主日诵念《三钟经》后宣布这项消息，并呼吁信众为他们祈祷。
+
+七人分别来自美国、法国、意大利、安哥拉、英国、克罗地亚和埃塞俄比亚。其中包括纽约总主教罗纳德·希克斯、巴黎总主教洛朗·乌尔里希，以及目前负责梵蒂冈主教事务部门的菲利波·扬诺内总主教。
+
+现年71岁的良十四世于2025年5月当选教宗。这是他上任一年多以来首次任命新枢机，时间较外界预期为晚。所有新任枢机均未满80岁，因此都将具备未来教宗选举会议的投票资格。
+
+梵蒂冈表示，七人加入后，具有投票资格的枢机人数将增至122人。不过，随着部分枢机明年陆续年满80岁，符合资格的人数预计将再次回落。
+
+其中，巴黎总主教乌尔里希表示，对获任命感到意外，并认为法国正处于充满不确定性的时期，他将肩负新的责任。纽约总主教希克斯则表示，对教宗的信任深感谦卑，并承诺继续忠于教宗及教会。
+
+標籤：梵蒂冈、天主教、欧洲
+
+
+---
 ### 德国之声：20国峰会令默茨难堪
 
 *2026-12-13 20:20｜柏林特约记者 丹兰*
@@ -1454,183 +1642,49 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 
 ---
-### 法国总统选战升温：右翼候选人利斯纳集会吸引约一万多人
+### 法国报纸摘要 - 特朗普的G20表演秀场已就绪，高光时刻留给与习近平的双边会晤
 
-*2026-12-13 18:13｜更新：2026-12-13 20:42｜娜塔莎*
+*2026-12-13 13:45｜呢喃*
 
-法国右翼总统候选人大卫·利斯纳星期天在里昂举行首次大型竞选集会，吸引约一万五千名支持者出席。他希望借助近期民调支持率上升的势头，在明年春季的总统选举中挑战极右翼领跑者玛丽娜·勒庞。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
-发表时间： 13/12/2026 - 19:13 更改时间： 13/12/2026 - 21:42
+发表时间： 13/12/2026 - 14:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F09a3591e-f71e-11f1-b8fd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
+本期法国世界报头版大篇幅聚焦2027年法国大选，各党派目前动向、乌克兰军队逐渐蚕食东线战场领土、法国外交部对马克龙的不满、巴黎公共课外托管丑闻不断、迈阿密为即将举办的二十国集团峰会做最后的准备、挪威对俄罗斯的北极策略表达不满等。本次节目中，我们继续为您选取和中国相关的话题做综述。
 
-2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。 © Alex Martin, AFP
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa3c877cc-e80f-11f1-b2ba-81da3ab2acbb%2Fw%3A1024%2Fp%3A16x9%2F2026-11-21T082258Z-620254143-RC29QOA463HN-RTRMADP-3-APEC-SUMMIT-USA-CHINA.jpg&q=75" alt="2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。"></div><p align="center"><em>2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。</em></p>
 
-法新社报道，这是法国右翼阵营近十年来规模较大的政治集会之一。现年57岁的利斯纳目前担任法国南部城市戛纳市长。他在演讲中批评极左翼势力，并提出自由市场经济主张。
+2026年11月18日特朗普抵华参加深圳APEC峰会时与习近平的合照。 © via REUTERS - Mark Schiefelbein摄影
 
-利斯纳承诺改革法国战后建立的福利制度、削减官僚机构和政府规模，同时废除每周35小时工作制。他认为，现行工时制度限制了财富创造。
+世界报在一篇分析文章中指出，在迈阿密峰会召开前，欧洲人对美国总统的意图一无所知。本次二十国集团峰会将于12月14日和15日在距离棕榈滩数公里的迈阿密特朗普国家多拉尔高尔夫俱乐部举行。美国总统并不太在意将个人事务与国家事务区分开来，他向各代表团提出，可以入住其集团旗下的客房。但据世界报了解，法国代表团更倾向于入住附近的诺富特酒店，并将美国政府提供的少量客房留作双边会谈和内部会议之用。
 
-利斯纳也将自己定位为极右翼和极左翼之间的另一种选择，并将矛头指向左翼政党“不屈法国”及其领导人梅朗雄。
+世界报表示，美国主办的这场二十国集团峰会笼罩着一种奇特的气氛：随着峰会临近，巴黎、伦敦和柏林的外交官们，对于特朗普的意图几乎一无所知。选举失利之后，特朗普本应将注意力重新集中到美国外交政策上。欧洲人将见证一个黯淡总统任期终结的第一幕吗？还是必须提防特朗普独特的突然暴怒？目前看来，旧大陆仍然没有人敢公开挑战这位情绪极其不稳定的亿万富翁。
 
-法新社指出，星期天的集会被视为利斯纳竞选势头的一次重要考验。他近期在部分民调中支持率明显上升，也借助社交媒体宣传和改革承诺，逐渐在右翼及中间派阵营中受到关注。
+世界报还指出，在一个形象几乎与行动同样重要的世界里，本次二十国集团峰会将成为特朗普展示自我的一次大型表演，他将成为其中的主角。这场表演的高潮，将是特朗普与其竞争对手、中国国家主席习近平之间预定举行的双边会晤。两人将并肩亮相。
 
-標籤：法国、政治、2027法国总统选举
+似乎是为了提前确保这次会晤顺利进行，特朗普于12月10日宣布，延长与北京之间的贸易休战。他表示：“我们还会做得更好。他们（中国人）将购买更多的大豆和其他产品”。世界报评价称，特朗普假装自己是与中国力量较量中的最大赢家，以此作出表态。在二十国集团峰会的宣传海报上，这位亿万富翁目光直视远方，举起拳头，承诺将实现“在世界各地带来繁荣、安全与力量”。而气候变暖？被忽视。人工智能监管？被遗忘。战争？不在议程之中。
 
+世界报还关注了本次二十国集团峰会受邀国的一些争议。凭借东道国的身份，美国将南非排除在外，尽管南非本身是二十国集团成员国。美国的借口是，西里尔·拉马福萨领导的政府涉嫌犯下所谓的反白人大屠杀罪行。特朗普还邀请了俄罗斯总统弗拉基米尔·普京。普京受到国际刑事法院逮捕令的追缉，但美国并不承认该法院的管辖权。克里姆林宫拒绝了邀请，决定派遣外交部长谢尔盖·拉夫罗夫代为出席。
 
----
-### 以色列将调查10月7日袭击前安全漏洞
+特朗普本次也没有邀请乌克兰参加会议。世界报认为，特朗普仍然坚信，邀请乌克兰总统泽连斯基参加会议，几乎没有什么意义，也无法借此为这场战争画上句号。泽连斯基近日谴责美国总统看待问题时所持的亲俄视角，对自己竟然受到美国盟友如此对待表示愤慨。然而，他的欧洲支持者中，没有任何人对此表示异议。一名英国外交官解释说：“邀请谁参加峰会，属于二十国集团轮值主席国的职权范围”。
 
-*2026-12-13 18:07｜更新：2026-12-13 18:08｜娜塔莎*
+本期世界报与中国相关的报道还有一则，聚焦的是印度与孟加拉国之间恒河水资源分配协议的终结，以及两国尚未能启动谈判，延长协议。这一南亚新的水资源之战，引发了外界对紧张局势的担忧。
 
-以色列总理加迪·艾森科特表示，新政府将于本周启动调查，追究2023年10月7号哈马斯袭击事件发生前的安全失误。
+世界报指出，12月12日起，印度与孟加拉国之间维系了三十年的恒河水资源分配条约正式失效。根据条约第12条，该条约既不会自动延期，也未规定条约期满后适用临时分水机制；只有双方达成一致，才能续签或延长该条约。
 
-发表时间： 13/12/2026 - 19:07 更改时间： 13/12/2026 - 19:08
+达卡方面声称，曾要求印度启动谈判，但未获回应。印度仅表示，应在两国双边联合河流委员会框架内进行讨论。然而，尽管孟加拉国多次提出要求，该委员会自2012年以来从未召开过部长级会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9045153e-f552-11f1-933a-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26343396283987.jpg&q=75" alt="2026年12月9日星期三，加迪·艾森科特在耶路撒冷的以色列议会（克内塞特）出席议会会议。"></div><p align="center"><em>2026年12月9日星期三，加迪·艾森科特在耶路撒冷的以色列议会（克内塞特）出席议会会议。</em></p>
+世界报指出，印度已经在印度河流域水资源分配问题上与巴基斯坦陷入了公开的对峙。2025年克什米尔发生恐袭后，新德里单方面暂停了约束两国的国际条约。由于印度位于孟加拉国和巴基斯坦的上游，作为下游国家，后两者面临季风期间河流流量过大、旱季水资源短缺的风险。直到1996年，一项双边条约对旱季水资源分配作出了为期三十年的规定。
 
-2026年12月9日星期三，加迪·艾森科特在耶路撒冷的以色列议会（克内塞特）出席议会会议。 © AP Photo/Ohad Zwigenberg - Ohad Zwigenberg
+对于协议到期而尚未续签，孟加拉国的小麦、水稻业、渔业从业者感到担忧；印度一侧，比哈尔邦和西孟加拉邦的种植者则反对该条约，并要求获得更多水量用于灌溉。
 
-以色列总理办公室星期天表示，艾森科特已告知最高法院首席大法官阿米特，内阁将于星期一批准成立国家调查委员会。
+此外，自谢赫·哈西娜被街头运动赶下台、流亡印度以来，两国关系更是不睦。这位前总理因“危害人类罪”被在缺席的情况下判处死刑，此后一直身在德里，抨击孟加拉国政府，呼吁其支持者上街。为此，孟加拉国总理塔里克·拉赫曼于2026年拒绝了印度的访问邀请，而那次访问，原本可能为双方的水资源条约对话奠定基础。
 
-此前，尽管国内舆论持续要求调查，前总理内塔尼亚胡一直反对启动相关调查。2023年10月7号的袭击造成超过一千两百人死亡，另有251人被扣为人质。
+世界报引述瑞典乌普萨拉大学和平与冲突研究系主任阿肖克·斯温的评论，称“在生态危机下，恒河不需要一场新的政治冲突”。
 
-另一方面，也门胡塞武装方面表示，沙特阿拉伯星期天发动空袭，造成至少九人死亡，其中包括六名儿童。另一场空袭则击中一座水泥厂，造成两人死亡。
+另外，世界报强调，印度虽然面对孟加拉国和巴基斯坦时占据强势地位，但其自身却处于中国的下游，并在布拉马普特拉河和印度河问题上受制于中国。这些亚洲大河的发源，地处中国境内的青藏高原，而印度与中国之间，并不存在任何全面的跨境水资源分配条约。
 
-不过，美联社表示，无法独立核实胡塞武装的说法，沙特方面也尚未回应置评请求。
-
-此外，伊朗外长阿拉格齐访问利比亚，这是伊朗外长十多年来首次正式访问该国。
-
-大西洋理事会研究员、前以色列情报官员西特里诺维奇分析认为，此行旨在打破伊朗的国际孤立，并扩大其在非洲的影响力。
-
-与此同时，路透社引述一名以色列官员报道，艾森科特计划于下周前往美国佛罗里达州，会晤美国总统特朗普。
-
-標籤：以色列、中东
-
-
----
-### 美贸易代表披露协议细节：越南将把所有美国工业品关税降至零
-
-*2026-12-13 16:12｜更新：2026-12-13 16:14｜弗林*
-
-美国贸易代表格里尔（Jamieson Greer）周日在受访时表示，作为两国本周将在二十国集团（G20）峰会期间签署的一项贸易协议的一部分，越南将把所有美国工业品的关税降至零，并取消几乎所有对美国农产品的关税。
-
-发表时间： 13/12/2026 - 17:12 更改时间： 13/12/2026 - 17:14
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F01ad5e76-f70f-11f1-a708-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FCapture-3830.jpg&q=75" alt="越共中央总书记、国家主席苏林和美国总统特朗普资料图片"></div><p align="center"><em>越共中央总书记、国家主席苏林和美国总统特朗普资料图片</em></p>
-
-越共中央总书记、国家主席苏林和美国总统特朗普资料图片 © 法新社图片
-
-格里尔当天在接受福克斯新闻频道采访时，首次披露了该贸易协议的相关细节，并称这将为美国开辟一个“巨大的新市场”。
-
-越南当局与特朗普政府就一项贸易协定已进行了超过一年的谈判。白宫周六宣布，美国总统特朗普将于周一与越南国家主席苏林签署这项备受期待的协议；签署仪式将在迈阿密附近、在特朗普名下的多拉尔高尔夫度假村举办的二十国集团领导人峰会期间进行。
-
-格里尔并未透露美方将对来自越南——一个高度依赖出口的国家——的商品征收何种税率。但特朗普政府此前曾表示，如果越方能与美国达成贸易协定，其商品关税上限将设定为20%；若谈判破裂，关税则会升至35%。
-
-目前尚不清楚该协议是否标志着谈判的终结并确定了大多数越南商品最终的关税税率，还是说后续仍需进一步磋商以敲定具体细节。越南是一个制造业中心，也是对美国贸易顺差最大的国家之一，同时还是美国市场上电子产品、服装和鞋类产品的主要出口国之一。
-
-上周，越南官方宣布在河内建设特朗普大厦的计划，该项目将由特朗普集团的当地合作伙伴负责开发。在这一消息公布​​之前，相关各方曾就该项目举行过会晤，而会晤发生的时间距离华盛顿宣布加征新关税仅过去数小时。
-
-据一位越方官员透露，在二十国集团峰会期间，越南还可能宣布与美国企业达成商业协议，其中包括航空领域的合作。
-
-標籤：美国、越南、贸易、亚洲
-
-
----
-### 迈阿密特习会在即 中美人工智能对话据报陷入停滞
-
-*2026-12-13 15:53｜更新：2026-12-13 15:58｜弗林*
-
-在美中两国领导人即将会晤之际，双方围绕人工智能展开的磋商进展甚微。据英国《金融时报》援引三位知情人士报导称，原计划作为迈阿密二十国集团（G20）峰会一部分的中美人工智能对话安排已陷入停滞。
-
-发表时间： 13/12/2026 - 16:53 更改时间： 13/12/2026 - 16:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc93dfa90-bb19-11f1-9628-8f3418d01115%2Fw%3A1024%2Fp%3A16x9%2F2026-09-25T000810Z-1990009338-RC2ZPNA63J1Y-RTRMADP-3-USA-CHINA.jpg&q=75" alt="中国国家主席习近平和美国总统特朗普资料图片"></div><p align="center"><em>中国国家主席习近平和美国总统特朗普资料图片</em></p>
-
-中国国家主席习近平和美国总统特朗普资料图片 © 路透社图片
-
-在特朗普总统与习近平主席之间这一年的外交互动中，中美人工智能对话是双方取得进展的一个领域。两人在美国佛罗里达州的此次会晤将是他们今年内的第四次面对面会晤——这在美中两国元首交往史上尚属首次。
-
-报导指，困扰中美人工智能对话的问题——该对话于今年9月建立，旨在探讨建立人工智能事件报告机制等议题——折射出双边关系中存在的更大障碍。
-
-据中国外交部介绍，今年9月，习近平对美国进行国事访问。其间，两国元首就中美建设性战略稳定关系及重大国际地区问题深入交换意见，达成八点成果共识，包括“双方同意建立中美人工智能对话，交流人工智能相关风险和惠益。下次对话将于今年11月举行。双方同意建立人工智能事件的沟通渠道”。
-
-四位知情人士称，在上月于深圳举行的亚太经合组织第三十三次领导人非正式会议之前，双方未能如期举行原定的人工智能对话会议。
-
-其中两位知情人士称，作为由美国财政部长贝森特（Scott Bessent）和中国国务院副总理何立峰牵头的双边经贸磋商的一部分，该人工智能对话正因美国出台新规限制中国远程访问最先进人工智能芯片，以及涉及英伟达首席执行官黄仁勋的丑闻等问题而变得复杂。
-
-受英伟达和黄仁勋事件影响，美国商务部工业和安全局（BIS）上月公布了有关远程访问的规定。据一位知情人士称，美方在发布该规定前并未通知中方团队成员，这使北京方面对该人工智能对话的价值产生怀疑。
-
-与此同时，美国国会正酝酿新一轮的管制措施。多位议员正寻求通过一系列法案，其中包括《MATCH法案》；若该法案获得通过，美国将向荷兰阿斯麦公司（ASML）施压，要求其进一步限制向中国出售光刻机——这类设备对于生产最先进的芯片至关重要。中国外交部未立即回应置评请求。
-
-周六，一名白宫官员向媒体表示，特朗普将于周二（15日）晚间，在二十国集团峰会结束时，与习近平共进晚餐。该官员称，举办这场晚宴旨在回请习近平——今年11月，特朗普在深圳出席亚太经合组织峰会期间，曾与习近平共进过一顿友好的午餐。
-
-一位美方高级官员在向记者介绍此次晚宴情况时说道，这场被形容为“相当非照本宣科”的活动预计不会有任何声明发布。该官员表示，预计特朗普与习近平不会就人工智能问题进行详细讨论。他们可能会对美中贸易关系进行评估，并就一系列广泛议题展开讨论。
-
-標籤：美国、中国、科技、国际
-
-
----
-### 美议员指不排除通过传票获取鲁比奥领导撰写的黄仁勋机密备忘录
-
-*2026-12-13 16:44｜更新：2026-12-13 16:46｜弗林*
-
-美国众议院情报委员会民主党首席议员海姆斯（Jim Himes）周日在受访时表示，将寻求获取美国国务卿鲁比奥（Marco Rubio）关于英伟达首席执行官黄仁勋的机密备忘录；若不予提供，他将发出传票。《纽约时报》此前报导称，今年春天，鲁比奥监督起草了一份高度机密的备忘录，向特朗普政府高层发出警告，指出黄仁勋与被美国官员认定是中国情报资产的女商人黄乐关系密切。海姆斯将在明年的下一届美国国会中出任众议院情报委员会主席。
-
-发表时间： 13/12/2026 - 17:44 更改时间： 13/12/2026 - 17:46
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbcf9ac60-e0db-11f1-95d6-3f371022a770%2Fw%3A1024%2Fp%3A16x9%2F2026-11-14T100143Z-149600601-RC2138AXSI4C-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
-
-2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。 © 路透社图片
-
-即将出任美国众议院外交委员会主席的民主党众议员米克斯（Gregory Meeks）周三在接受美国有线电视新闻网（CNN）采访时表示，他计划要求鲁比奥到该委员会作证。
-
-周三早些时候，鲁比奥明确表示，将就此事自愿在国会作证。鲁比奥未透露美国行政当局针对英伟达所展开调查的细节，但他指出，若要对此事进行调查，相关工作将由美国商务部或司法部负责。他并未证实这两个部门中是否有任何一方已正式对英伟达展开调查，也未说明它们是否有此计划。
-
-鲁比奥说，在未来几个月里，人们将能更深入地了解英伟达的行为——他特别提到了目前美国国会正在进行的调查——因此他“宁愿等到相关情况披露后再作判断，而不是预先下定论”。
-
-鲁比奥还表示，“百分之百确信”，他本人、美国国家安全委员会以及国务院已经“履行了各自的义务”，就英伟达相关事宜向政府通报了其中存在的“机遇与危险”。
-
-標籤：美国、科技、政治
-
-
----
-### 德国外长：期待北京终于能向普京发出明确信息
-
-*2026-12-13 13:34｜更新：2026-12-13 13:35｜弗林*
-
-本周曾对中国进行访问的德国外交部长瓦德富尔（Johann Wadephul）在受访时就俄乌战争表示：“中国必须顾及我们的核心利益，这包括俄罗斯结束这场战争。我们期待北京终于能向普京发出一个明确的信息”。
-
-发表时间： 13/12/2026 - 14:34 更改时间： 13/12/2026 - 14:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff17a5ff4-f0dd-11f1-9bee-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg&q=75" alt="2026年12月3日，德国外交部长瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
-
-2026年12月3日，德国外交部长瓦德富尔在柏林举行的新闻发布会上发言。 © 路透社图片
-
-瓦德富尔周六在接受《明镜》采访中指责俄总统普京不愿就结束其对乌克兰的侵略战争进行严肃谈判。他将普京决定不出席即将举行的二十国集团（G20）峰会解读为一种信号，即“普京目前尚未准备好进行谈判”。瓦德富尔续指：“这种会议形式本会迫使他露出真实面目，并不得不参与谈判”。
-
-因此，任何潜在的和平进程都将耗时更长。瓦德富尔警告说，将会出现更多不必要的伤亡。这位德国外长谈到，“对乌克兰而言，这将是一个严峻的冬天；对俄罗斯军队来说，情况同样如此。俄军损失惨重：目前每月有7万名年轻人阵亡或身受重伤”。
-
-与此同时，瓦德富尔仍致力于由美方谈判代表威特科夫和库什纳斡旋的谈判。他说道，“外交从来都不是徒劳的。它未必总能立竿见影。与乌克兰和美国的会谈已取得成果。在如何与莫斯科展开谈判的问题上，我们达成了共识”。
-
-瓦德富尔还强调，为确保乌克兰能够度过寒冬，“我们必须竭尽全力保障人民的日常生活：提供住所、集装箱、电力、用水和取暖。只要是我们能提供的，我们都在提供”。
-
-瓦德富尔亦指，上月在柏林举行的“自愿联盟”峰会对此至关重要，并指“这其中也包括继续提供武器。我们与欧盟委员会和其他国家一道，致力于确保乌克兰保持自卫能力并能够为此提供资金。普京无法通过军事手段改善其谈判地位”。
-
-刚于周一访华并与中方官员举行会谈的瓦德富尔还表示，中国在结束乌克兰战争的努力中扮演着特殊角色。瓦德富尔指出：“与其他任何国家相比，中国拥有更多对俄罗斯施加影响的手段”。他在北京的会谈中强调了这一点。
-
-瓦德富尔说道：“中国理所当然地期望我们以建设性的方式来构建与该人民共和国之间的关系。我们已做好准备这样做，包括在贸易政策领域。然而，这不能是单向的”。
-
-瓦德富尔指出：“中国必须顾及我们的核心利益，这包括俄罗斯结束这场战争。我们期待北京终于能向普京发出一个明确的信息”。
-
-瓦德富尔周一在北京会见了中国外交部长王毅、商务部长王文涛以及中共中央对外联络部部长刘海星。
-
-当被问及中国企业向俄罗斯武器系统交付零部件一事时，瓦德富尔表示，与中方对话的优势在于“双方都非常公开”。他补充道：“我不会回避任何话题。这类讨论最好以保密方式进行。但此类供应显然与我们的利益相悖，这一点很清楚”。
-
-欧盟已对那些助长俄罗斯侵略乌克兰战争的企业实施制裁——无论这些企业总部设在哪里。瓦德富尔表示，仍坚持要与中方就此进行建设性讨论。
-
-瓦德富尔强调称：“我们无意让局势升级。但这场战争已进入第五个年头，我并未看到我们的核心利益得到尊重。我们不能——也不会——继续对此视而不见”。
-
-標籤：德国、中国、俄罗斯、国际
+標籤：中国、美国、G20、国际、法国报纸摘要
 
 
 ---
@@ -1682,13 +1736,13 @@ CECC主席、共和党籍联邦参议员沙利文（Dan Sullivan）表示，政�
 
 *2026-12-12 23:36｜安东尼*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 13/12/2026 - 00:36
 
 美国白宫表示，美国总统特朗普将于周二在G20峰会结束后，于迈阿密设晚宴款待中国国家主席习近平，但预计这次会晤不会有重大声明发布。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=800&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -1816,13 +1870,13 @@ CECC主席、共和党籍联邦参议员沙利文（Dan Sullivan）表示，政�
 
 *2026-12-12 13:41｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 12/12/2026 - 14:41
 
 周六出版的法国各大全国性报纸的头版头条主要关注法国国内新闻。《退休、工作、住房：代际之战》是右派费加罗报关注的重点，指出半个世纪以来，法国年轻人的贫困率翻了一番，而退休人员的贫困率却下降了三分之二。总理勒科尔努刚刚宣布了一项“代际协议”。该报称：法国年轻人指责长辈让他们背上了沉重的债务，购买力也日益下降。而老年人则反驳说，自己当年既无享受现代生活的舒适，也无法环游世界，更无法获得新的社会福利。在年轻的劳动者和婴儿潮一代之间，一场代际之战正在激烈上演。随着总统大选的临近，候选人将无法回避关于代际财富公平分配的根本性辩论。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&ssl=1&quality=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
 
@@ -1847,89 +1901,3 @@ CECC主席、共和党籍联邦参议员沙利文（Dan Sullivan）表示，政�
 《费加罗报》最后指出，在国内加强政治整肃的同时，习近平仍努力在国际舞台上展现稳定和自信。随着2027年中共二十一大临近，中国高层的人事洗牌和权力斗争预计还将持续。如何确保政治忠诚、避免党内分裂，并安排下一届领导层，将成为习近平未来一年面临的重要政治任务。
 
 標籤：中国、法国报纸摘要
-
-
----
-### 陷入战争泥潭的普京设法安慰俄罗斯民众
-
-*2026-12-10 22:32｜安德烈*
-
-俄罗斯总统普京周四举行年度总结会，持续四小时，他利用“直播活动”的机会向俄罗斯人讲述他眼中的真相。记者和提问题的公民都经由克里姆林宫精心挑选，提的问题不少，但没有任何质疑，更像是一场电视独白。普京语调平稳，偶尔显露出一些倦意。一上来就宣布：“我们终将赢得完全的胜利 !”
-
-发表时间： 10/12/2026 - 23:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8cc7c1a4-f4e9-11f1-b109-f11af202405b%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T134247Z-856758035-RC205PAAQXK4-RTRMADP-3-RUSSIA-PUTIN.jpg&q=75" alt="2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。"></div><p align="center"><em>2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。</em></p>
-
-2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。 REUTERS - Ramil Sitdikov
-
-也许这场侵略战争持续太久，普京少了些讽刺，也淡化了说教的语气。与2025年不同，今年的基调似乎是低调克制。往年普京此类大型活动的讲话大多以经济开篇，今年俄罗斯经济更加乏善可陈，普京大谈俄军的胜利。尽管前线战况不利、乌克兰对俄罗斯境内的无人机打击已经造成不小的影响，且俄罗斯民众已显疲态，普京仍坚称其部队将继续推进自2022年启动的大规模攻势，并将夺取顿巴斯东部全境。
-
-从2022年2月24日算起，普京的侵乌战争已经持续了1751天，他的原本计划几周内结束的“特别军事行动”，年复一年，即将进入第六个年头，可谓彻底陷入了战争泥潭。北约秘书长吕特12月7日在布鲁塞尔表示，自俄罗斯全面入侵乌克兰以来，俄军死亡人数估计已达70万。但普京为了实现大俄罗斯梦不计血本，他不会在直播活动中谈论这些扫兴的事情。普京有另外一套数字，比如卢甘斯克早已由俄军控制，顿涅茨克乌军控制区域从年初的18%降至8%，俄军已掌握前线主动权等等。普京称：“最重要的，是我们的武装力量一直在前进，进攻的节奏越来越快。” 然后大肆宣扬俄罗斯核武库的威力。
-
-事实上，俄罗斯军队在前线停滞不前，“战争研究所”（ISW）的数据分析显示，近几个月来，俄军的推进速度已明显放缓，乌克兰军队甚至在某些地区成功收复了失地。
-
-普京却在直播活动大谈俄罗斯的“战略选择”，当被问及何时结束战争时，普京拒绝给出时间，他宣布：“全面解放”顿巴斯是“不可避免的”，俄军正“坚定不移地”朝着这一目标推进。普京语调忽然平缓下来，像自言自语：“问题当然在于需要多长时间”，但他又称：后续情况将取决于“一些因素”，什么因素？“这取决于多种因素”。
-
-谈及与欧洲国家，尤其是法国和英国之间的紧张关系时，这位俄罗斯领导人炫耀俄罗斯的核武库，称其“是所有北约国家总和的数倍”，并能“摧毁任何潜在的侵略者”。他还承诺将“加强军事部署以保卫加里宁格勒”。
-
-普京讲到这里似乎有些兴奋，他对早已被指伪造的所谓法国总统马克龙与英国首相伯纳姆的谈话记录了如指掌。自12月1日该记录在网上发布以来，俄罗斯媒体一直在不断转载。据称，法国总统和英国首相已达成共识，让战争“至少持续到2029年”，并同意让俄罗斯“彻底失去加里宁格勒[位于立陶宛和波兰之间的俄罗斯飞地]以及克里米亚”。
-
-此外，这两位领导人据称蔑视俄罗斯人，声称俄罗斯人“自伊凡雷帝时代[1547年至1584年在位的俄罗斯第一任沙皇]起就被描述为‘亚洲人’”。爱丽舍宫和唐宁街随后均表示，这纯属捏造。但普京却将此言论视为既定且经证实的事实，并解释称欧洲人正在贬低俄罗斯人。他以威胁的语气至少重复了四次：“不要把我们当作二等公民对待。”
-
-普京还找来中国陪绑：“看看中国吧。在他们眼中，亚洲人似乎就是低人一等的。专家认为，中国的文化和国家发展历史已有5000年。” 他还说，中国、印度和伊朗等国家的发展成就并不逊于欧洲。
-
-这些言论完全符合克里姆林宫控制的媒体不断传播的宣传，将俄罗斯塑造成受害者。听完普京总统这些冗长的长篇大论后，会否完全达到克里姆林宫所期待的效果：俄罗斯观众对总统的讲话深信不疑：不是俄罗斯在与西方开战，而是以欧洲为首的西方，正通过乌克兰人对俄罗斯发动代理战争？
-
-普京除了在前面提到中国，以作为他反击英法领导人所谓“蔑视亚洲人”对话的论据，他还在回答在场的新华社记者提问俄中关系时强调：与习近平主席的交往是“我们工作中最重要的一部分”，“我们之间的关系友好、互信”。普京还赞扬了中国的经济成就，并称俄中双边贸易额已从2000年时期的80亿美元，有望达到今年的2900亿美元。
-
-普京在这里确认了一个西方指出的重大事实，没有中国，俄罗斯的战争经济无法支撑到今天。
-
-標籤：俄罗斯、乌克兰、欧洲联盟、中国
-
-
----
-### 民调：近半美国民众认为黄仁勋不应重掌英伟达
-
-*2026-12-10 21:56｜华盛顿特约记者 陈米亚*
-
-美国人工智能芯片巨头英伟达（Nvidia）执行长黄仁勋近期因涉及与一名涉嫌中国间谍有关的关系而受到外界关注。一项最新民意调查显示，近半数美国民众认为，黄仁勋不应在短暂离开公司领导职务后重新掌舵，认为他回任决定正确的受访者则不足三成。此外，过半受访者表示，即使影响美国经济，也应优先维护国家安全。
-
-发表时间： 10/12/2026 - 22:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F87d673b6-f4e4-11f1-b84b-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
-
-2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。 REUTERS - Evelyn Hockstein
-
-根据美国政治新闻网站Politico公布的最新民调，47%的受访者认为黄仁勋不应重新出任英伟达执行长，只有28%认为他回任是正确决定。调查结果显示，在黄仁勋面临政治及安全方面的争议之际，美国社会对他继续领导这家全球重要芯片企业的决定存在明显疑虑。
-
-黄仁勋近期受到外界密切审视，原因是有报道指他涉及多段婚外关系，其中一段关系牵涉一名涉嫌中国间谍活动的女子黄乐。她被指涉嫌非法走私人工智能芯片到中国，相关报道引起美国国会议员对英伟达高层与中国关系，以及先进芯片可能流入中国的关注。
-
-黄仁勋上周出席美国参议院银行委员会听证会时，面对民主、共和两党议员的尖锐质询。由于英伟达在全球人工智能产业及美国科技供应链中具有重要地位，议员关注的不仅是黄仁勋的个人关系，也包括公司在芯片出口管制、国家安全及对华业务方面的责任。他预计还将出席众议院情报委员会听证会，进一步接受议员询问。
-
-美国总统特朗普（Donald Trump）一直公开支持黄仁勋，并曾表示自己曾直接及间接向英伟达董事会施压，促使董事会让黄仁勋重新掌舵。
-
-特朗普谈及黄仁勋回任一事时说：“我一直直接或间接地与董事会沟通，而且我对此事有非常强烈的看法。”
-
-民调也显示，特朗普支持者内部对黄仁勋回任的看法存在分歧，而且是否认同特朗普的政治阵营，似乎影响受访者对事件的判断。
-
-在自认属于“让美国再次伟大”（MAGA）阵营的特朗普支持者中，50%认为黄仁勋重新领导英伟达是正确决定，31%则认为他不应回任。相较之下，在支持特朗普但不认同MAGA身分的选民中，只有35%支持黄仁勋回任，42%认为他不应重新掌舵。
-
-调查结果反映，特朗普的坚定支持者较倾向接受黄仁勋回任的安排，但其他特朗普支持者的看法则较为保留。这也显示，特朗普公开支持黄仁勋，并未完全消除共和党选民对事件的疑虑。
-
-除了黄仁勋的领导地位，民调另一项重要结果是，美国民众对国家安全与经济利益之间的取舍，普遍倾向把国家安全放在首位。
-
-调查发现，51%的受访者认为，即使损害美国经济，也应优先保障国家安全。这种看法并不限于特定政党，民主、共和两党选民均有过半数支持。
-
-其中，在2024年总统大选中投票支持特朗普的受访者，有53%认为国家安全应优先于经济利益；投票支持前副总统贺锦丽（Kamala Harris）的受访者，持相同看法的比例更达56%。
-
-相反，无论政党立场如何，认为应优先维护美国经济，即使因此增加国家安全风险的受访者，不足三分之一。
-
-这项结果显示，在美中科技竞争持续升温之际，芯片出口问题已不再只是企业营运或商业利益之争，也涉及美国社会对国家安全政策的基本取态。尤其人工智能芯片被视为影响未来科技发展及国家竞争力的重要资源，如何在维持企业收益与防止敏感技术外流之间取得平衡，已成为美国政
-
-英伟达是全球主要人工智能芯片供应商之一，其产品在人工智能模型训练、数据中心及高效能运算等领域具有重要地位。美国政府近年持续收紧部分先进芯片对中国的出口限制，目的在于防止中国取得可能用于军事及其他敏感用途的高阶运算能力。在这个背景下，任何涉及芯片流向中国的指控，都可能引起美国国会及监管部门高度关注。
-
-这次民调反映，部分美国民众对大型科技企业高层的信任，可能受到地缘政治及国家安全因素影响。即使企业领导人获得总统支持，也不代表公众必然认同其继续掌舵。对英伟达而言，如何回应国会质询、厘清相关指控，以及维持外界对公司出口管制合规工作的信心，将是未来面对的重要挑战。
-
-这项调查由PF Global于12月6日至8日进行，透过网上方式访问2,017名美国成年人，抽样误差约为正负2个百分点。调查结果由Politico公布。
-
-標籤：美国、中国、芯片

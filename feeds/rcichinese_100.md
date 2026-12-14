@@ -2,7 +2,7 @@
 
 *2026-12-14 18:01*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 2026年12月12日，美國民眾在紐約參加紀念全國梁杰財日（National Jacky Liang Day）的集會活動。 照片：Getty Images / Adam Gray
 
@@ -72,7 +72,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 總理卡尼與印度總理莫迪就全面自由貿易協定完成談判，協議有待眾議院表決通過。 照片：La Presse canadienne / Adrian Wyld
 
@@ -92,7 +92,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 西杜還表示，印度承諾為加拿大豆類作物設立關稅配額——即允許一定數量的進口商品免征關稅——但他尚未透露配額的具體數量。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/piyush-goyal-inde-maninder-sidhu-canada-rencontre-delhi.jpg?w=800&ssl=1&quality=75" alt="加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpiyush-goyal-inde-maninder-sidhu-canada-rencontre-delhi.jpg&q=75" alt="加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。"></div>
 
 加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。 照片：X / Maninder Sidhu
 
@@ -104,7 +104,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 盡管莫迪周五到達多倫多， 受到海量支持者歡迎，但也在渥太華引發了抗議活動 。部分錫克教僑民特別要求卡尼敦促莫迪承認印度在針對加拿大錫克教社區鎮壓活動中所扮演的角色。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-31856.JPG?w=800&ssl=1&quality=75" alt="一名抗議人士撕毀一面印度國旗。"></div><p align="center"><em>一名抗議人士撕毀一面印度國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-31856.JPG&q=75" alt="一名抗議人士撕毀一面印度國旗。"></div><p align="center"><em>一名抗議人士撕毀一面印度國旗。</em></p>
 
 2026年12月11日印度總理莫迪訪問加拿大，一名支持在印度建立“卡利斯坦”（Khalistan）獨立國家的錫克教抗議人士撕毀一面印度國旗。 照片：Radio-Canada / Evan Mitsui
 
@@ -124,7 +124,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Radio-Canada et Benjamin Lopez Steven de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -152,7 +152,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 在全球滅絕的愛斯基摩杓鷸（Eskimo curlew）的藝術復原圖。 照片：Christina Nelson/U.S. Fish and Wildlife Service
 
@@ -168,7 +168,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 愛斯基摩杓鷸的種群數量，一度曾高達數十萬只。它僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會往返阿根廷東部潘帕斯草原（Pampas）的遷徙途中，加拿大幾乎每個省份都曾出現過它的身影。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/eskimo--curlew-don-bleitz.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（Eskimo curlew）照片。"></div><p align="center"><em>愛斯基摩杓鷸（Eskimo curlew）照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Feskimo--curlew-don-bleitz.png&q=75" alt="愛斯基摩杓鷸（Eskimo curlew）照片。"></div><p align="center"><em>愛斯基摩杓鷸（Eskimo curlew）照片。</em></p>
 
 由布萊茨（Don Bleitz）于1962年在得克薩斯州拍攝的愛斯基摩杓鷸（Eskimo curlew）照片。這照片是該物種僅存的少數影像資料之一。 照片：(Don Bleitz/Birds Canada/Facebook)
 
@@ -190,7 +190,11 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Emily Chung de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -206,10 +210,6 @@ Emily Chung de CBC News, adaptation en chinois par Donna Chan.
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利 | RCI
@@ -220,7 +220,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 發起人稱，約4000人參加了游行。人們高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”等口號，從白求恩塑像一直到達唐人街。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang-5.jpeg?w=800&ssl=1&quality=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 蒙特利爾聲援紐約梁杰財活動現場。 照片：Radio-Canada / Steven Shi
 
@@ -232,7 +232,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 發起人Camille Lee告訴記者，有大約四千人參加了下午的游行。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/two-organizers.JPG?w=800&ssl=1&quality=75" alt="two girls"></div><p align="center"><em>two girls</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftwo-organizers.JPG&q=75" alt="two girls"></div><p align="center"><em>two girls</em></p>
 
 蒙特利爾紀念活動的兩位00后發起人：Camille Lee（右）以及Xiyue在現場發言。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -260,7 +260,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她還擔心，殺死梁杰財的人可能僅得到很輕的懲罰，她希望全世界都能聽到我們的聲音。自己要求的公正就是應該以成年人來審判三名肇事者，因為他們犯下的罪行已經和年齡無關。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/a-girl-w-sign.jpg?w=800&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
 一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -270,7 +270,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她感慨說，自己也曾在餐館打過工，同樣遇到不公正，她的感覺是，其他族裔的人會堅定站出來說，這是不對的 —— 但如果是華裔群體的話，有些人就只會保持沉默。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-protest.jpeg?w=800&ssl=1&quality=75" alt="protest"></div><p align="center"><em>protest</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-protest.jpeg&q=75" alt="protest"></div><p align="center"><em>protest</em></p>
 
 蒙特利爾聲援梁杰財游行標語“人人都有安全回家的權力”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -286,7 +286,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 該組織的發言人表示，華裔女性遭遇非常不公正對待，刻板印象的歧視，以致成為暴力受害者，她們站出來，希望女性跨越族裔展現團結。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-mtl.jpeg?w=800&ssl=1&quality=75" alt="a group of women"></div><p align="center"><em>a group of women</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-mtl.jpeg&q=75" alt="a group of women"></div><p align="center"><em>a group of women</em></p>
 
 爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注紐約唐人街的兩位女性死難者。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -296,7 +296,11 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -312,17 +316,13 @@ Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
 
 ---
 ### 卡尼著作再版軟化對華措辭、淡化氣候議題 | RCI
 
 *2026-12-12 17:51*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/carney-climat-environnement-plateforme-livre.jpg?w=800&ssl=1&quality=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 2025年4月9日，卡尼在薩斯卡通（Saskatoon）舉行競選集會時，為一名支持者在其著作《價值》（Value(s)）上簽名。 照片：La Presse canadienne / Sean Kilpatrick
 
@@ -356,7 +356,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 初版的《價值》中有兩段關于中國社會信用體系的內容，卡尼將其描述為一種國家信譽體系。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/carney-xi-jinping-chine-accord-commercial.JPG?w=800&ssl=1&quality=75" alt="中國國家主席習近平迎接總理卡尼。"></div><p align="center"><em>中國國家主席習近平迎接總理卡尼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcarney-xi-jinping-chine-accord-commercial.JPG&q=75" alt="中國國家主席習近平迎接總理卡尼。"></div><p align="center"><em>中國國家主席習近平迎接總理卡尼。</em></p>
 
 加中兩國今年達成了多項貿易協議，關系轉吹和風。 照片：La Presse canadienne / Adrian Wyld
 
@@ -376,7 +376,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 新版中有一段話刪去了 新的企業戰略，如沒有列明公司的凈零排放計劃，就不算完整 的表述。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-climat-changement-climatique-politique-federale-ottawa.JPG?w=800&ssl=1&quality=75" alt="卡尼發表演講。"></div><p align="center"><em>卡尼發表演講。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-climat-changement-climatique-politique-federale-ottawa.JPG&q=75" alt="卡尼發表演講。"></div><p align="center"><em>卡尼發表演講。</em></p>
 
 2020年，卡尼在英國舉行的《聯合國氣候變化框架公約》第26次締約方大會（COP26）籌備會議上發表演講。 照片：Reuters / POOL
 
@@ -402,11 +402,11 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -430,7 +430,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang.jpg?w=800&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 本周一，紐約布魯克林法庭外，抗議者展示梁杰財以及其他暴力事件華裔受害者照片。 照片：ap photo/ted shaffrey / Ted Shaffrey
 
@@ -456,7 +456,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 她說，我們的口號Stop Asian Hate，這個是沒有主語的，我也不認為應該把這個主語加上去，它是對所有人說的。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-3.JPG?w=800&ssl=1&quality=70" alt="poster 2"></div><p align="center"><em>poster 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-3.JPG&q=75" alt="poster 2"></div><p align="center"><em>poster 2</em></p>
 
 蒙特利爾悼念梁杰財海報：他本應該平安回家。 照片：Radio-Canada / WeChat
 
@@ -480,7 +480,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 根據加拿大平權會等機構的統計，自新冠疫情以來，亞裔遭到仇恨歧視的事件大幅上升，當時亞裔民眾也走上街頭進行抗議。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/shaoling-huang.JPG?w=800&ssl=1&quality=75" alt="Shaoliang Huang"></div><p align="center"><em>Shaoliang Huang</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fshaoling-huang.JPG&q=75" alt="Shaoliang Huang"></div><p align="center"><em>Shaoliang Huang</em></p>
 
 在GoFundMe上，為黃紹玲設立的捐款網站。 照片：Radio-Canada / GoFundMe
 
@@ -502,7 +502,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她希望人們記住，梁杰財的遭遇并非孤例。它令人痛苦地提醒我們，許多亞裔和移民群體每天都背負著一種恐懼：可能遭遇的騷擾、暴力和仇恨。盡管現在人們的意識已有所提高，但僅有意識是不夠的，霸凌、騷擾和暴力依然存在。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=800&ssl=1&quality=75" alt="poster"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-1.JPG&q=75" alt="poster"></div><p align="center"><em>poster</em></p>
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。 照片：Radio-Canada / WeChat
 
@@ -510,15 +510,15 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -538,7 +538,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-centre-rogers.JPG?w=800&ssl=1&quality=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
 
 多倫多羅杰斯中心（Rogers Centre）內的集會，慶祝印度總理莫迪（Narendra Modi）正式訪問。 照片：Radio-Canada / Evan Mitsui
 
@@ -548,7 +548,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 印度總理莫迪開啟為期兩天的加拿大訪問，尋求深化貿易關系。他在多倫多羅杰斯中心舉行大型集會，場內三萬人情緒高漲，但同時場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟，雙方一度出現緊張對峙。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/narendra-modi-anita-anand.JPG?w=800&ssl=1&quality=75" alt="印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey"></div><p align="center"><em>印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnarendra-modi-anita-anand.JPG&q=75" alt="印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey"></div><p align="center"><em>印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey</em></p>
 
 印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。 照片：Reuters / Arlyn McAdorey
 
@@ -558,7 +558,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 莫迪這次訪加到達，是 與總理卡尼尋求敲定全面貿易協議 。外交部長阿南德（Anita Anand）、國際貿易部長西杜（Maninder Sidhu）及其他官員到場迎接。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/modi-centre-rogers-74355.JPG?w=800&ssl=1&quality=75" alt="四名身穿傳統服飾的女子正望向舞臺。"></div><p align="center"><em>四名身穿傳統服飾的女子正望向舞臺。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmodi-centre-rogers-74355.JPG&q=75" alt="四名身穿傳統服飾的女子正望向舞臺。"></div><p align="center"><em>四名身穿傳統服飾的女子正望向舞臺。</em></p>
 
 Nritya Spoorthy舞蹈學校的成員正在觀看演出。 照片：Reuters / Carlos Osorio
 
@@ -570,7 +570,7 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 觀眾中，有人穿著印有印度三色旗和 Jai Hind （ 印度萬歲 ）字樣的 T 恤。其他人披著印度國旗或戴著藏紅花色圍巾，許多人則身著傳統印度服飾。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/modi-centre-rogers-6647.JPG?w=800&ssl=1&quality=75" alt="與會者揮舞著印度國旗。"></div><p align="center"><em>與會者揮舞著印度國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmodi-centre-rogers-6647.JPG&q=75" alt="與會者揮舞著印度國旗。"></div><p align="center"><em>與會者揮舞著印度國旗。</em></p>
 
 多倫多羅渣士中心（Rogers Centre），與會者揮舞著印度國旗，等待印度總理莫迪（Narendra Modi）的到來。 照片：Reuters / Carlos Osorio
 
@@ -582,7 +582,7 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 在進入體育場的路上，有抗議者高喊 Dilli banega Khalistan （ 德里將成為卡利斯坦 ），而莫迪支持者則回應 Bharat Mata ki jai （ 印度圣母萬歲 ）。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-4412.jpeg?w=800&ssl=1&quality=75" alt="場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-4412.jpeg&q=75" alt="場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。"></div>
 
 場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。 照片：Radio-Canada / Raphaëlle Simonnot
 
@@ -618,11 +618,11 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -780,11 +780,15 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -795,10 +799,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -1112,15 +1112,15 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -2498,15 +2498,15 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -2928,11 +2928,15 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -2943,10 +2947,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -3334,15 +3334,15 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -3430,11 +3430,11 @@ Le navire Concience (Photo d'archives)
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -3572,11 +3572,11 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -3682,11 +3682,11 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -3814,11 +3814,11 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -3914,15 +3914,15 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4000,15 +4000,15 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 Murray Brewster & Catharine Tunney de CBC News. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4070,15 +4070,15 @@ Murray Brewster & Catharine Tunney de CBC News. Adaptation en chinois par Donna 
 
 Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4156,15 +4156,15 @@ Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 
 Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4268,15 +4268,15 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
 Natalie Stechyson de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4334,15 +4334,15 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4470,15 +4470,15 @@ CBC News, adaptation en chinois par Donna Chan.
 
 Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4558,15 +4558,15 @@ PEQ項目早前曾讓上任政府傷透腦筋。2025年11月宣布關閉該項�
 
 Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4672,15 +4672,15 @@ Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 
 Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4758,15 +4758,15 @@ Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 
 Avec les informations de CBC News et The Canadian Press.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4868,15 +4868,15 @@ Avec les informations de CBC News et The Canadian Press.
 
 Sis'moqon · CBC News， adaptation en chinois par Yan Liang
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4954,15 +4954,15 @@ Sis'moqon · CBC News， adaptation en chinois par Yan Liang
 
 Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5030,15 +5030,15 @@ Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en
 
 Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5108,15 +5108,15 @@ Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en ch
 
 CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5192,15 +5192,15 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5282,15 +5282,15 @@ Megaspeed稱公司是 合法合規經營業務 ，正在進行內部調查。又
 
 The Associated Press, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5352,15 +5352,15 @@ The Associated Press, adaptation en chinois par Donna Chan.
 
 Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5418,15 +5418,15 @@ Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Do
 
 Simon Bérubé et Maggie Wilcox de de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5532,15 +5532,15 @@ You Want It Darker：父子間的最后一次合作
 
 La Presse canadienne，adaptation en chinois par Yan Liang
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5558,7 +5558,7 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 *2026-12-10 16:41*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/geely-vus-canada-auto-chinoise.jpg?w=800&ssl=1&quality=75" alt="吉利E5運動型多用途車（SUV）。"></div><p align="center"><em>吉利E5運動型多用途車（SUV）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgeely-vus-canada-auto-chinoise.jpg&q=75" alt="吉利E5運動型多用途車（SUV）。"></div><p align="center"><em>吉利E5運動型多用途車（SUV）。</em></p>
 
 汽車制造商吉利宣布其E5運動型多用途車（SUV）將于明年進入加拿大。 照片：Radio-Canada
 
@@ -5580,7 +5580,7 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 這批汽車于 今年五月開始陸續運抵加拿大 ，但據總理卡尼透露，首月進口的2910輛中國制造電動汽車大多為特斯拉（Tesla）。今年七月，路特斯（亦稱蓮花 Lotus）成為首個在加拿大銷售的中國汽車品牌，在加拿大設有六家經銷商門店，不過車型是售價11.9萬元的高端Eletre SUV。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/byd-seagull-auto-electrique-chine.jpg?w=800&ssl=1&quality=75" alt="比亞迪（BYD）旗下的“海鷗”（Seagull）電動車。"></div><p align="center"><em>比亞迪（BYD）旗下的“海鷗”（Seagull）電動車。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbyd-seagull-auto-electrique-chine.jpg&q=75" alt="比亞迪（BYD）旗下的“海鷗”（Seagull）電動車。"></div><p align="center"><em>比亞迪（BYD）旗下的“海鷗”（Seagull）電動車。</em></p>
 
 汽車業人士認為，比亞迪（BYD）旗下的城市電動車型“海鷗”（Seagull），在加拿大的售價可能低于3萬元。 照片：Associated Press / Ng Han Guan
 
@@ -5598,15 +5598,15 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5624,7 +5624,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 *2026-12-09 22:32*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/anita-anand-ministre-affaires-etrangeres-85775.JPG?w=800&ssl=1&quality=75" alt="外交部長阿南德（Anita Anand）。"></div><p align="center"><em>外交部長阿南德（Anita Anand）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanita-anand-ministre-affaires-etrangeres-85775.JPG&q=75" alt="外交部長阿南德（Anita Anand）。"></div><p align="center"><em>外交部長阿南德（Anita Anand）。</em></p>
 
 外交部長阿南德（Anita Anand）公布了政府的新外交政策《北極星》（North Star），她表示該文件將被用作“加拿大參與世界事務的指路明燈”。 照片：La Presse canadienne / Justin Tang
 
@@ -5676,15 +5676,15 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5702,7 +5702,7 @@ Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Do
 
 *2026-12-09 15:34*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/epargne-atm-retrait-banque-finances-argent.jpg?w=800&ssl=1&quality=75" alt="一位女士將卡插入自動取款機。"></div><p align="center"><em>一位女士將卡插入自動取款機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fepargne-atm-retrait-banque-finances-argent.jpg&q=75" alt="一位女士將卡插入自動取款機。"></div><p align="center"><em>一位女士將卡插入自動取款機。</em></p>
 
 加息對借款人而言將立即推高浮動利率按揭貸款及信用額度的借貸成本。 照片：Getty Images / zamrznutitonovi
 
@@ -5736,15 +5736,15 @@ Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Do
 
 Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5764,7 +5764,7 @@ Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna C
 
 張碧薇是北約歐洲盟軍最高司令部（Supreme Headquarters Allied Powers Europe，簡稱SHAPE）的實習生。她被控代表第三國從事間諜活動以及身為犯罪組織成員。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/chaines-specialisees/16x9/conservatives-bloc-want-probe-into-canadian-nato-intern-spying-allegations.JPG?w=800&ssl=1&quality=75" alt="疑犯張碧薇（譯自 Biwei Zhang）。"></div><p align="center"><em>疑犯張碧薇（譯自 Biwei Zhang）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fchaines-specialisees%2F16x9%2Fconservatives-bloc-want-probe-into-canadian-nato-intern-spying-allegations.JPG&q=75" alt="疑犯張碧薇（譯自 Biwei Zhang）。"></div><p align="center"><em>疑犯張碧薇（譯自 Biwei Zhang）。</em></p>
 
 法準下令疑犯張碧薇（譯自 Biwei Zhang）在候審期間須重新被關押在監獄中。 照片：Reuters / Catina Zhang/Facebook
 
@@ -5790,15 +5790,15 @@ Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna C
 
 Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5900,15 +5900,15 @@ Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6008,15 +6008,15 @@ Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6140,15 +6140,15 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6254,15 +6254,15 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6510,15 +6510,15 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6612,15 +6612,15 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6714,15 +6714,15 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6856,15 +6856,15 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6978,15 +6978,15 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -7106,15 +7106,15 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：The Canadian Press / Jack Farrell
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -7246,15 +7246,15 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：The Canadian Press / Jack Farrell
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=800&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=800&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 

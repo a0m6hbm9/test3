@@ -2830,7 +2830,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F903f11c44d3482fdb5afd53ba1a374e9.jpg&q=75" alt="【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任"></div><p align="center"><em>【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7b72bc6d86906efaec90fa54ff07069c.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7b72bc6d86906efaec90fa54ff07069c.jpg&q=75" alt="【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F373c77dcba9a3c03635a86ae73dc0ba8.jpg&q=75" alt="【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任"></div>
 
@@ -2972,7 +2972,7 @@ LRT3不仅是一条交通线，更是一条复兴线。对居民，它意味着�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fc2c1ff0748c7ab0d90358989e8944613.jpg&q=75" alt="嘉玛丽雅：LRT3助改变通勤习惯 将与MBPJ商改善周边设施"></div><p align="center"><em>嘉玛丽雅：LRT3助改变通勤习惯 将与MBPJ商改善周边设施</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/576e9fc572aea311eaefe34cd585ad0f.jpg?w=1200&ssl=1&quality=75" alt="LRT3新增5车站预计年底动工 交长：提升巴生谷铁路网络"></div><p align="center"><em>LRT3新增5车站预计年底动工 交长：提升巴生谷铁路网络</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F576e9fc572aea311eaefe34cd585ad0f.jpg&q=75" alt="LRT3新增5车站预计年底动工 交长：提升巴生谷铁路网络"></div><p align="center"><em>LRT3新增5车站预计年底动工 交长：提升巴生谷铁路网络</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff6a81b7b29634b06d95dca23d93a94e4.jpg&q=75" alt="LRT3客流量首年料达6.7万 Prasarana：5年内冲破11.7万"></div><p align="center"><em>LRT3客流量首年料达6.7万 Prasarana：5年内冲破11.7万</em></p>
 
@@ -2988,7 +2988,7 @@ LRT3不仅是一条交通线，更是一条复兴线。对居民，它意味着�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F97cd07f4876aef3a7628597fb9855254.jpg&q=75" alt="【专题1/2】LRT3，盼点亮巴生老区未来！"></div><p align="center"><em>【专题1/2】LRT3，盼点亮巴生老区未来！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/91b086588ee48afbd341d994c69fb3fc.jpg?w=1200&ssl=1&quality=75" alt="【专题1/2】LRT3，盼点亮巴生老区未来！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F91b086588ee48afbd341d994c69fb3fc.jpg&q=75" alt="【专题1/2】LRT3，盼点亮巴生老区未来！"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fe93bb9da468b767500bc303545e735a6.jpg&q=75" alt="【专题1/2】LRT3，盼点亮巴生老区未来！"></div>
 
@@ -3062,7 +3062,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F576e9fc572aea311eaefe34cd585ad0f.jpg&q=75" alt="LRT3新增5车站预计年底动工 交长：提升巴生谷铁路网络"></div><p align="center"><em>LRT3新增5车站预计年底动工 交长：提升巴生谷铁路网络</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/1c777f4a6c837035420b47ef728260cb.jpg?w=1200&ssl=1&quality=75" alt="LRT3成巴生谷西部重要交通枢纽 阿米鲁丁：惠及逾200万居民"></div><p align="center"><em>LRT3成巴生谷西部重要交通枢纽 阿米鲁丁：惠及逾200万居民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F1c777f4a6c837035420b47ef728260cb.jpg&q=75" alt="LRT3成巴生谷西部重要交通枢纽 阿米鲁丁：惠及逾200万居民"></div><p align="center"><em>LRT3成巴生谷西部重要交通枢纽 阿米鲁丁：惠及逾200万居民</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fc2c1ff0748c7ab0d90358989e8944613.jpg&q=75" alt="嘉玛丽雅：LRT3助改变通勤习惯 将与MBPJ商改善周边设施"></div><p align="center"><em>嘉玛丽雅：LRT3助改变通勤习惯 将与MBPJ商改善周边设施</em></p>
 
@@ -3078,7 +3078,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F227e72871839db111b6a6c69620daaa3.jpg&q=75" alt="【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话"></div><p align="center"><em>【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/258255a55a615b492ca77d3af1fe5cb5.jpg?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F258255a55a615b492ca77d3af1fe5cb5.jpg&q=75" alt="【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F06%2F2488faaab5ce3b68f616e865864e66e5.jpg&q=75" alt="【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话"></div>
 
@@ -3168,7 +3168,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fae294cc615ce29eacd13886509683dc9.png&q=75" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div><p align="center"><em>【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/f81e42772bdf35624dbcf19ae5f74b78.png?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Ff81e42772bdf35624dbcf19ae5f74b78.png&q=75" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F1e3c62cfabedccdbac29d78745dbf5b3.png&q=75" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div>
 
@@ -3208,9 +3208,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 她指出，大马女性高等教育普及率不断上升，越来越多女性选择优先发展事业，生育不再是人生规划的首选。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/05/826c11bc39d252f5b17307055759c36f.jpg?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】养不起、不想生、不敢生？ 华裔不婚不育背后的真相"></div><p align="center"><em>【婚育渐远.人口新局专题】养不起、不想生、不敢生？ 华裔不婚不育背后的真相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F05%2F826c11bc39d252f5b17307055759c36f.jpg&q=75" alt="【婚育渐远.人口新局专题】养不起、不想生、不敢生？ 华裔不婚不育背后的真相"></div><p align="center"><em>【婚育渐远.人口新局专题】养不起、不想生、不敢生？ 华裔不婚不育背后的真相</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2F001f6b1b05ec5c7119e28427b570895d.jpg&q=75" alt="迟婚延育加生活成本高 大马总和生育率降至1.6"></div><p align="center"><em>迟婚延育加生活成本高 大马总和生育率降至1.6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2F001f6b1b05ec5c7119e28427b570895d.jpg&q=75" alt="迟婚延育加生活成本高 大马总和生育率降至1.6"></div><p align="center"><em>迟婚延育加生活成本高 大马总和生育率降至1.6</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F227e72871839db111b6a6c69620daaa3.jpg&q=75" alt="【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话"></div><p align="center"><em>【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话</em></p>
 
@@ -3422,9 +3422,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 *2025-07-18 01:16｜Lau Sook May*
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0718-04.jpg?w=1200&ssl=1&quality=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F0718-04.jpg&q=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/05/0509-05.jpg?w=1200&ssl=1&quality=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F05%2F0509-05.jpg&q=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div>
 
 （吉隆坡17日讯）来自中国的豪华邮轮“鼓浪屿号”（Piano Land）将于今年第四季度在马来西亚雪兰莪州巴生港口邮轮码头（PKCT）定期停靠或作为母港（home port），预计将为州內旅游业注入新元素和带来新的增长点！
 
@@ -3446,7 +3446,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/81729723576b07b30d55b808880cad54.jpg?w=1200&ssl=1&quality=75" alt="【RMK13】 助创业与改善小贩设施 安华：提升新村经济地位"></div><p align="center"><em>【RMK13】 助创业与改善小贩设施 安华：提升新村经济地位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F81729723576b07b30d55b808880cad54.jpg&q=75" alt="【RMK13】 助创业与改善小贩设施 安华：提升新村经济地位"></div><p align="center"><em>【RMK13】 助创业与改善小贩设施 安华：提升新村经济地位</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
@@ -3464,7 +3464,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Ftourism-selangor_03.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/05/0509-05.jpg?w=1200&ssl=1&quality=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F05%2F0509-05.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F04%2F2d521f7b-1eeb-45c8-b21d-973edccb96ea.jpeg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div>
 
@@ -4058,13 +4058,13 @@ klang_tourism_19&20：
 
 📍Cai Bao Chium, 250, Jalan Lai, Pandamaran, 42000 Pelabuhan Klang, Selangor.
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/QgNTn1X1SgU/maxresdefault.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！"></div><p align="center"><em>【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQgNTn1X1SgU%2Fmaxresdefault.jpg&q=75" alt="【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！"></div><p align="center"><em>【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F10837f9fd44e5e7ba59ece23441dbb3b.png&q=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F8992edbbdbaa5136517326ad41a18832.jpg&q=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/158aed55b7f9f540ba66688067d31702.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F158aed55b7f9f540ba66688067d31702.jpg&q=75" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
 
 標籤：吃喝玩乐在雪州、班达马兰、多元文化
 
@@ -4498,9 +4498,9 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F8992edbbdbaa5136517326ad41a18832.jpg&q=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/158aed55b7f9f540ba66688067d31702.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F158aed55b7f9f540ba66688067d31702.jpg&q=75" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/QgNTn1X1SgU/maxresdefault.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！"></div><p align="center"><em>【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQgNTn1X1SgU%2Fmaxresdefault.jpg&q=75" alt="【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！"></div><p align="center"><em>【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！</em></p>
 
 標籤：吃喝玩乐在雪州、万挠
 
@@ -4638,9 +4638,9 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F8992edbbdbaa5136517326ad41a18832.jpg&q=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/158aed55b7f9f540ba66688067d31702.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F158aed55b7f9f540ba66688067d31702.jpg&q=75" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/QgNTn1X1SgU/maxresdefault.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！"></div><p align="center"><em>【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQgNTn1X1SgU%2Fmaxresdefault.jpg&q=75" alt="【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！"></div><p align="center"><em>【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！</em></p>
 
 標籤：吃喝玩乐在雪州、沙登
 

@@ -302,26 +302,6 @@
 
 
 ---
-### 乌兹别克斯坦和世界足球中的重要事件
-
-*2026-11-19 14:55｜Sherzod Isayev*
-
-足球界重要事件简述。
-
-
----
-### 共同努力，变革咸海地区的水资源治理
-
-*2026-03-02 14:05｜Sherzod Isayev*
-
-在水资源部举行的签约仪式标志着联合国开发计划署新的里程碑式项目“加强咸海地区水资源治理和应对气候变化的能力”正式启动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F19%2F33%2Fegqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
-
-
----
 ### 乌兹别克斯坦共和国人口统计指标（数据）
 
 *2026-01-28 11:15｜Sherzod Isayev*
@@ -343,6 +323,26 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
 
 在安集延，确保经济增长和人民福祉的优先任务已经确定
+
+
+---
+### 共同努力，变革咸海地区的水资源治理
+
+*2026-03-02 14:05｜Sherzod Isayev*
+
+在水资源部举行的签约仪式标志着联合国开发计划署新的里程碑式项目“加强咸海地区水资源治理和应对气候变化的能力”正式启动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F19%2F33%2Fegqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
+
+
+---
+### 乌兹别克斯坦和世界足球中的重要事件
+
+*2026-11-19 14:55｜Sherzod Isayev*
+
+足球界重要事件简述。
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-14T17:35:00+00:00</updated>
+  <updated>2026-12-14T19:24:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,13 +11,35 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
+    <id>https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[ECB presents new euro banknotes]]></title>
+    <updated>2026-12-14T19:24:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The European Central Bank has unveiled the winning design for its future banknotes. The ECB says the new notes will be harder to counterfeit, more environmentally friendly and easier for the seeing impaired to recognize.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[The European Central Bank has unveiled the winning design for its future banknotes. The ECB says the new notes will be harder to counterfeit, more environmentally friendly and easier for the seeing impaired to recognize.]]></summary>
+    <category term="News"/>
+    <published>2026-12-14T19:24:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/us-midterms-in-charts-democrats-win-republicans-take-last-two-seats/a-79841886?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[US midterms in charts: Democrats win, Republicans take last two seats]]></title>
+    <updated>2026-12-14T18:40:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Republicans have won the last two midterm races in Louisiana, where votes were still being counted. But Democrats won clear majorities in both the House and Senate. Check out DW's data analysis of the election results.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-midterms-in-charts-democrats-win-republicans-take-last-two-seats/a-79841886?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Republicans have won the last two midterm races in Louisiana, where votes were still being counted. But Democrats won clear majorities in both the House and Senate. Check out DW's data analysis of the election results.]]></summary>
+    <category term="TOP STORIES"/>
+    <published>2026-12-14T18:40:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Manuela Schwesig: Can she rebuild Germany's battered SPD?]]></title>
     <updated>2026-12-14T17:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum — and make life difficult for German Chancellor Friedrich Merz.
+    <content type="html"><![CDATA[<p>Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.
 </p>]]></content>
     <link href="https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum — and make life difficult for German Chancellor Friedrich Merz.]]></summary>
+    <summary><![CDATA[Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.]]></summary>
     <category term="Germany"/>
     <published>2026-12-14T17:35:00+00:00</published>
   </entry>
@@ -25,10 +47,10 @@
     <id>https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Trump opens G20 summit, urges peace deals in Iran, Ukraine]]></title>
     <updated>2026-12-14T16:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin said Moscow was ready to work with US and Europe. DW has the latest.
+    <content type="html"><![CDATA[<p>As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin said Moscow was ready to work with the US and Europe. DW has more.
 </p>]]></content>
     <link href="https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin said Moscow was ready to work with US and Europe. DW has the latest.]]></summary>
+    <summary><![CDATA[As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin said Moscow was ready to work with the US and Europe. DW has more.]]></summary>
     <category term="News"/>
     <published>2026-12-14T16:51:00+00:00</published>
   </entry>
@@ -207,17 +229,6 @@
     <summary><![CDATA[Somalia's national carrier has returned to the skies, 35 years after stopping service due to civil war. Televised images showed three Somali Airlines planes touching down at Mogadishu's Aden Adde Airport on Sunday.]]></summary>
     <category term="News"/>
     <published>2026-12-13T23:29:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Foreign Minister Lapid says Israel will reset international relations]]></title>
-    <updated>2026-12-13T20:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Israel's new government has begun reaching out to allies and neighbors in hopes of repairing relations damaged under the Netanyahu administration. The EU praised Prime Minister Gadi Eisenkot's "reset" initiative.
-</p>]]></content>
-    <link href="https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Israel's new government has begun reaching out to allies and neighbors in hopes of repairing relations damaged under the Netanyahu administration. The EU praised Prime Minister Gadi Eisenkot's "reset" initiative.]]></summary>
-    <category term="News"/>
-    <published>2026-12-13T20:51:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary><![CDATA[As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?]]></summary>
     <category term="Business"/>
     <published>2026-12-09T11:26:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Far-right AfD threatens to cut funding for 'modern-thinking' culture]]></title>
-    <updated>2026-12-09T09:22:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.
-</p>]]></content>
-    <link href="https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.]]></summary>
-    <category term="Culture"/>
-    <published>2026-12-09T09:22:00+00:00</published>
   </entry>
 </feed>

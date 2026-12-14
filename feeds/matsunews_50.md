@@ -1124,7 +1124,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Flogo520.png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261210234105_62.jpg?w=800&ssl=1&quality=75" alt="連江縣消防局榮獲消防署消防工作安全衛生績效管考評鑑特優。（圖：連江縣消防局）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261210234105_62.jpg&q=75" alt="連江縣消防局榮獲消防署消防工作安全衛生績效管考評鑑特優。（圖：連江縣消防局）"></div>
 
 連江縣消防局榮獲消防署消防工作安全衛生績效管考評鑑特優。（圖：連江縣消防局）
 

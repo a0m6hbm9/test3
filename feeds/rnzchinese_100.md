@@ -218,48 +218,6 @@ Etū工会总监Amy Hansen呼吁下届政府妥善处理RNZ的预算问题。
 
 
 ---
-### 华裔老人外出钓鱼两周未归，警方呼吁公众提供线索
-
-*2026-12-14 11:57｜RNZ | Te Reo Irirangi o Aotearoa*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--0z49QwZy--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-Caption: 失踪老人Junlin Zhou。 Photo credit: Supplied
-
-警方表示，已经在坎特伯雷Castle Hill区域部署无人机来搜寻一名失踪超过两周的钓鱼爱好者。
-
-11月28日，66岁的基督城居民Junlin Zhou外出钓鱼，至今未归。
-
-警方表示，他们正在使用无人机对一大片地势陡峭、位置偏远的开阔区域进行搜索，同时也投入了全地形车辆UTV进行地面搜索。
-
-目前警方正在比对志愿者此前完成的搜索记录，以确定下一步的搜索方向。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PajjjH0k--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDN2VJ_934771504_4737160896612812_1596535025067252643_n_jpg&q=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div><p align="center"><em>Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9</em></p>
-
-警方搜索工作。 Supplied / Police
-
-"一些钓鱼爱好者也参与了搜救工作，但近期的恶劣天气导致大家无法接近某些水域。"警方说，"我们继续呼吁公众提供Junlin失踪的相关线索。"
-
-警方在上周日表示，他们对于这名失踪老人的境遇表示担忧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--e_p23jFn--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg&q=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
-
-Supplied / Police
-
-据悉，Zhou经常外出钓鱼，不过这次长达两周多未归的情况让家人感到担忧，因为他通常不会如此久出不归。
-
-警方呼吁任何知情人士拨打105报警电话，向警方提供包括监控录像或车辆目击信息在内的各类线索。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
-
-
----
 ### 又到了孩子在海边玩沙的季节，家长请注意洗衣机维护
 
 *2026-12-11 10:48｜RNZ | Te Reo Irirangi o Aotearoa*
@@ -513,6 +471,48 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
+
+
+---
+### 华裔老人外出钓鱼两周未归，警方呼吁公众提供线索
+
+*2026-12-14 11:57｜RNZ | Te Reo Irirangi o Aotearoa*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--0z49QwZy--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+
+Caption: 失踪老人Junlin Zhou。 Photo credit: Supplied
+
+警方表示，已经在坎特伯雷Castle Hill区域部署无人机来搜寻一名失踪超过两周的钓鱼爱好者。
+
+11月28日，66岁的基督城居民Junlin Zhou外出钓鱼，至今未归。
+
+警方表示，他们正在使用无人机对一大片地势陡峭、位置偏远的开阔区域进行搜索，同时也投入了全地形车辆UTV进行地面搜索。
+
+目前警方正在比对志愿者此前完成的搜索记录，以确定下一步的搜索方向。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PajjjH0k--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDN2VJ_934771504_4737160896612812_1596535025067252643_n_jpg&q=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div><p align="center"><em>Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9</em></p>
+
+警方搜索工作。 Supplied / Police
+
+"一些钓鱼爱好者也参与了搜救工作，但近期的恶劣天气导致大家无法接近某些水域。"警方说，"我们继续呼吁公众提供Junlin失踪的相关线索。"
+
+警方在上周日表示，他们对于这名失踪老人的境遇表示担忧。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--e_p23jFn--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg&q=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
+
+Supplied / Police
+
+据悉，Zhou经常外出钓鱼，不过这次长达两周多未归的情况让家人感到担忧，因为他通常不会如此久出不归。
+
+警方呼吁任何知情人士拨打105报警电话，向警方提供包括监控录像或车辆目击信息在内的各类线索。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
 
 
 ---
@@ -1671,76 +1671,6 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
-
-
----
-### RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动
-
-*2026-12-04 16:55｜RNZ | Te Reo Irirangi o Aotearoa*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--f9Kktafz--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_craig_mcculloch_2_profile_tight_2026_png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cYbXtAA--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
-
-Photo credit: RNZ / Samuel Rillstone
-
-尽管有关部长希望对RNZ的财务审计能够在圣诞节前给出结果，但最新进展显示，这份近1200万纽元财务亏损的审计结果预计要等到明年第一季度末才能得出。
-
-RNZ在一份声明中表示，在满足法律要求的情况下，审计结果可以在2027年3月公布。
-
-这份12月4日公布的审计方向显示，审计组的工作是查明导致出现财务问题的关键决策、行动或疏漏，包括有谁在当时知道这些问题以及采取了哪些应对措施。
-
-不过，此次审计工作不会决定或建议具体行为人是否应该面临纪律处分、解职或承担法律责任。
-
-任何可能需要进一步调查的问题都将以非公开形式单独向RNZ董事会提交，以便相关行为人有机会进行回应。
-
-RNZ表示，预计将于12月11日（周五）确认审计组成员构成，之后将尽快开始工作。
-
-财政部副部长David Seymour以及媒体事务部长Paul Goldsmith此前要求采取更严格的审计标准，严查具体责任人和每笔支出。
-
-Seymour上个月对RNZ表示："我们收到的总体反馈是要严查。我希望在圣诞节之前得到结论。"
-
-Goldsmith也希望能在圣诞节前得出结论。
-
-作为一家公共媒体，RNZ在截至6月的一年间预期亏损为47万纽元，但实际亏损1180万纽元，是预期规模的25倍。
-
-RNZ错误地将出售土地所得的200万纽元计入为预算收入；员工成本超支320万纽元；其他运营成本超支640万纽元。
-
-董事会表示，此前的内部财务报告未能如实反映RNZ的财务状况。直到10月份对其年度账目进行审计时，相关问题才被暴露。
-
-根据职权范围，本次审计将至少追溯到2024/25财年，如有必要，还将追溯更长时间。
-
-审计组将审查2025/26年的账目和2026/27年的预算，以及相关的错误报表是如何传达给管理人员、董事会和主管部长的。
-
-此外，审计组还会向高级职员和董事会成员了解情况，看相关人员对这些财务数据是否进行过仔细核验、是否有任何问题、以及是否进行跟进处理。
-
-另外，国库部的监督方面的工作也在审查范围内，包括对高层人员的任命建议，以及基于RNZ的汇报材料是否在适当时间内提出了正确的质疑。
-
-其他审计内容还包括：奥克兰办公室搬迁以及其他固定资产相关的成本；RNZ在预算减少的情况下如何规范人员配备和开支情况；未经部长批准就设立500万纽元透支额度的决定，以及将其信用卡额度提高到100万纽元的原因；RNZ出售设备后再回租的有关交易。
-
-此次调查将就未来如何降低类似失败的风险提出建议，但不会调查RNZ整体的财务可持续性，也不会对避免未来亏损给出建议。
-
-调查将由三名董事会成员组成的小组负责，包括Paula Browning、Angela Busby和Ciara McGuigan。三人均于2026年7月1 日或之后加入董事会，此时相关财政年度已经结束，下一年度的预算也已编制完成，因此不涉及利益冲突。
-
-在审查报告完成前，任何受到批评的人都将有机会做出回应。
-
-由于前任财务主管Hilary Parker在10月初意外辞职，本周，RNZ也开始公开招聘新财务主管。
-
-目前该职务由董事会成员Richard Dellabarca临时受命担任。
-
-RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决于"强大、可靠的财务领导"，同时其自身也在努力应对资金紧张问题。
-
-广告中称，成功的申请人需要加强RNZ的财务系统和控制，支持"成本效益计划"，并对财务报表的完整性负责。
-
-"你将确保RNZ有能力为其战略目标提供充足资金，并确保所有决策都基于准确、及时且清晰的财务信息。"
-
-招聘公司Kerridge & Partners负责此次招聘，申请截止日期为 12 月 23 日下午 5 点。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
 
 ---

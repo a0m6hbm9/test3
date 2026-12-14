@@ -82,7 +82,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111887.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111887.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111740.jpg&q=75"></div>
 
@@ -120,11 +120,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611283106363.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611283106363.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111940.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111938.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111938.jpg&q=75"></div>
 
 標籤：台中、民進黨、盧秀燕、卸任
 
@@ -194,7 +194,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2F54%2Fb4%2F7a%2F5a54b47a3c118cb91dd57fbd45892958.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fad%2F4f%2Fc6%2Fa7%2Fad4fc6a773ef2d80ebdb558887b3f49b.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fad%2F4f%2Fc6%2Fa7%2Fad4fc6a773ef2d80ebdb558887b3f49b.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111647.jpg&q=75"></div>
 
@@ -206,7 +206,7 @@
 
 *2026-12-14 17:01｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F86%2Fe8%2F78%2Fac86e878d093b4c737c5eb19c2761ff6.webp&q=75" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F86%2Fe8%2F78%2Fac86e878d093b4c737c5eb19c2761ff6.webp&q=75" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
 
 天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
 
@@ -234,27 +234,23 @@
 
 
 ---
-### 何欣純首波小內閣名單出爐　張廖萬堅任副市長、最年輕局長僅28歲 - 政治
+### 千萬遮陽傘焊痕滿布爆爭議　市府強調驗收合格才啟用 - 社會
 
-*2026-12-14 10:45｜華視新聞網*
+*2026-12-14 14:00｜華視新聞網*
 
-何欣純首波小內閣名單出爐 張廖萬堅任副市長、最年輕局長僅28歲
+千萬遮陽傘焊痕滿布爆爭議 市府強調驗收合格才啟用
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fcd%2Fb9%2F25%2Fafcdb925b9aa9df1459038d58004f9b5.webp&q=75" alt="(圖/翻攝自 何欣純 臉書)"></div><p align="center"><em>(圖/翻攝自 何欣純 臉書)</em></p>
+台北市信義區正在興建8座遮陽傘，總共花了將近6000萬元，平均一座就要744萬元！不過有議員接獲民眾陳情，發現現場施工相當粗糙，焊接處凹凸不平還有黑痕，跟原本精美的示意圖簡直天差地遠。對此北市府緊急澄清，目前只是施工過程，未來會再研磨拋光，一定驗收合格才會啟用。
 
-台中市長當選人何欣純今(14)日公布首波小內閣13人名單，副市長由教育部政務次長張廖萬堅以及前行政院國土安全辦公室主任林傑出任，秘書長由交通部公路局副局長周廷彰出任，過去柳川、綠川整治即由他推動；另外還有盧市府團隊現任地方稅務局長沈政安，是唯一獲何欣純留任政務官。
+記者李宜蒨說：「台北市政府在信義區打造8座遮陽設施，不過動工至今，卻被質疑和設計圖差很大。」平均一座要價744萬元的遮陽傘，坐落在市中心預計12月底就要完工，不過仔細看，不鏽鋼版焊接處凹凸不平還布滿黑褐色痕跡，被質疑和當初曝光的示意圖天差地遠。
 
-何欣純公布第一波市府小內閣名單如下，副市長由張廖萬堅、林傑出任，秘書長由周廷彰出任、副秘書長李如芳、建設局長由陳永傑出任、教育局長由黃瀞儀、衛生局長由吳欣席出任，秘書處長由朱昌龍出任。
+台北市議員(社民)苗博雅說：「未來市府又號稱說要用30年，但是保固只有2年，所以說是不是整整28年的期間，如果這個傘有什麼狀況，又變成我們納稅人要一直花錢來維護它。」台北市工務局新工處工務科中區工務所主任洪辰儒說：「目前的接縫是現場焊接所產生的氧化變色，為正常現象，並非最終施工的樣貌，外觀還會接著進行研磨、拋光、塗裝等工序。」
 
-而運動局長由中華職棒副秘書長蔡克斯出任，蔡克斯曾任立法院副院長蔡其昌辦公室特別助理，累積豐富的政策規劃、行政協調經驗，並於中華職棒聯盟服務多年，負責賽事經營、企業招商、品牌行銷等工作，領導中華職棒蓬勃發展成績斐然。
+北市工務局強調，從結構安全到外觀細節，一定會確認驗收合格才會啟用，但台北市社民黨議員苗博雅再揭露，8支遮陽傘將近6000萬元的經費，全數來自北市府的平均地權基金，還將設計監造跟施工費分成兩個項目，以規避動用5000萬以上預算，要送到議會備查的規定。
 
-新聞局長由林俊裕出任，年僅28歲，為此波名單中最年輕的首長，他曾任立法院副院長蔡其昌辦公室副執行長，以及在這次選戰中擔任何欣純競選總部發言人。
+台北市議員(社民)苗博雅說：「這個基金去年送進來議會審查的時候，並沒有寫到有遮陽傘的這個項目，後來是因為蔣萬安他就把基金，當成他的小金庫，直接來動用，市民看在眼裡，會覺得這個市政府好像就是，鐵了心要買這樣子昂貴華而不實的東西，連到議會審查都不敢。」
 
-何欣純首波小內閣也實現跨黨派攬才，經濟發展局長何怡明曾任新北市府經發局長，是台中女中、逢甲大學都市計畫學系、建築及都市計畫研究所畢業，熟悉產業政策、工業區發展與招商引資。
-
-地政局長則由現任新竹市府地政處長的何憲棋出任，同為台中出身，歷任台北縣政府地政局視導、台中縣政府地政局科長、內政部地政司視察、台中市政府地政局科長及專門委員，曾獲內政部地政貢獻獎與台中市模範公務人員，可謂經驗豐富。
-
-盧市府現任地方稅務局長沈政安則獲何欣純留任，沈政安為逢甲大學商學博士，歷任地方稅務局副局長、主任秘書、專門委員，推動智慧稅務與便民服務績效卓著，何欣純肯定其專業，期盼延續優質稅務服務，守護市民權益。
+對此，北市都發局回應，設計監造費及工程費分別於114年及115年，經平均地權基金管理委員會審議通過，市府也已經於115年5月主動函知議會，絕無以小金庫規避議會監督情事，信義區遮陽傘，從預算審查到施工品質，持續引發市政攻防。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -264,51 +260,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111504.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111775.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612123111246.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111766.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110935.jpg&q=75"></div>
-
-標籤：台中市長、內閣、何欣純、張廖萬堅
-
-
----
-### 女兒在試衣間遭偷拍！老爸「暴怒壓制」偷拍狼　22歲日籍男遭聲押 - 生活
-
-*2026-12-14 11:00｜華視新聞網*
-
-女兒在試衣間遭偷拍！老爸「暴怒壓制」偷拍狼 22歲日籍男遭聲押
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F93%2F54%2Fd3%2Ff7%2F9354d3f79f2debfe7f9b930e3bcba4fe.webp&q=75" alt="(圖/翻攝自 @shehg_pin Threads)"></div>
-
-台中市某百貨公司內的服飾店，13日傳出偷拍事件，一名22歲日籍男子涉嫌持手機在試衣間偷拍女性，一名18歲的女子看見後立刻告訴父母，其父親與熱心民眾、店員隨即上前壓制該名男子並報警。這名日籍男子被逮還大叫「No！No！No！」警方詢後送辦，檢方認定他有逃亡、反覆實行之虞，向法院聲請羈押。
-
-事發在13日下午5點多，一名18歲的女子與家人在台中某百貨公司內的服飾店內逛街，拿了褲子進到試衣間試穿，沒想到抬頭一看，竟發現一支黑色手機從隔壁間上方伸過來，疑似在偷拍，女子離開試衣間後立刻告訴父母。
-
-女子的父親相當氣憤，上前壓制這名偷拍的日籍男子，一旁熱心民眾及店員也上前幫忙，阻止日男刪除影像滅證並報警處理。男子不斷掙扎試圖逃離，還大喊「OK！OK！OK！I'm sorry I'm sorry」、「NO！NO！NO」，現場一度混亂。
-
-警方獲報到場將這名22歲日籍男子帶回警局，查扣手機並依法移送法辦。台中地檢署認為，該名日籍男涉犯無故竊錄他人非公開之活動、無故攝錄性影像未遂等罪嫌，犯罪嫌疑重大，且有逃亡、反覆實行同一犯罪之虞，向台中地院聲請羈押。
-
-(圖/翻攝自 @shehg_pin Threads)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb6%2F53%2F59%2Ff9%2Fb65359f94f1691a796c44b39ff687b9d.webp&q=75" alt="(圖/翻攝自 @shehg_pin Threads)"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fcd%2Fb9%2F25%2Fafcdb925b9aa9df1459038d58004f9b5.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111674.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F21%2F07%2Ffa%2F9c%2F2107fa9c253243a48a07235b118b7b24.webp&q=75"></div>
-
-標籤：日本、百貨、偷拍、試衣間
+標籤：北市府、遮陽傘、焊痕
 
 
 ---
@@ -376,7 +332,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609293084057.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111904.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111904.jpg&q=75"></div>
 
 標籤：高雄、演唱會、取消、魔力紅
 
@@ -632,7 +588,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -722,7 +678,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111980.jpg&q=75"></div>
 

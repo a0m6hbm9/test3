@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-14T18:03:33+00:00</updated>
+  <updated>2026-12-14T19:37:42+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,34 +31,34 @@
     <published>2026-12-14T18:00:56+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now']]></title>
+    <updated>2026-12-14T19:35:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.]]></summary>
+    <published>2026-12-14T19:35:45+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns]]></title>
-    <updated>2026-12-14T12:36:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.
+    <title><![CDATA[Some UK defence capabilities will soon be at lowest point, military chief warns]]></title>
+    <updated>2026-12-14T19:37:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Air Chief Marshall Sir Richard Knighton said there would be "gaps" as old equipment was retired and replacements were not ready to be deployed.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.]]></summary>
-    <published>2026-12-14T12:36:25+00:00</published>
+    <summary><![CDATA[Air Chief Marshall Sir Richard Knighton said there would be "gaps" as old equipment was retired and replacements were not ready to be deployed.]]></summary>
+    <published>2026-12-14T19:37:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral]]></title>
-    <updated>2026-12-14T16:25:18+00:00</updated>
+    <updated>2026-12-14T18:53:26+00:00</updated>
     <content type="html"><![CDATA[<p>The TV presenter passed away on 10 December at the age of 67, after a career spanning decades
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The TV presenter passed away on 10 December at the age of 67, after a career spanning decades]]></summary>
-    <published>2026-12-14T16:25:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Russia confirms Christmas and New Year ceasefires in Ukraine]]></title>
-    <updated>2026-12-14T16:23:19+00:00</updated>
-    <content type="html"><![CDATA[<p>If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.]]></summary>
-    <published>2026-12-14T16:23:19+00:00</published>
+    <published>2026-12-14T18:53:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -81,16 +81,6 @@
     <published>2026-12-14T17:52:09+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Israel's new cabinet approves inquiry into 7 October 2023 attack]]></title>
-    <updated>2026-12-14T16:03:02+00:00</updated>
-    <content type="html"><![CDATA[<p>It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.]]></summary>
-    <published>2026-12-14T16:03:02+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA['No squeamishness' in grooming gangs inquiry, says chairwoman]]></title>
     <updated>2026-12-14T16:37:46+00:00</updated>
@@ -101,14 +91,34 @@
     <published>2026-12-14T16:37:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[BP agrees $3.6bn deal to exit North Sea after 60 years]]></title>
-    <updated>2026-12-14T12:31:22+00:00</updated>
-    <content type="html"><![CDATA[<p>The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
+    <id>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Russia confirms Christmas and New Year ceasefires in Ukraine]]></title>
+    <updated>2026-12-14T16:23:19+00:00</updated>
+    <content type="html"><![CDATA[<p>If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.]]></summary>
-    <published>2026-12-14T12:31:22+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.]]></summary>
+    <published>2026-12-14T16:23:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Israel's new cabinet approves inquiry into 7 October 2023 attack]]></title>
+    <updated>2026-12-14T16:03:02+00:00</updated>
+    <content type="html"><![CDATA[<p>It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.]]></summary>
+    <published>2026-12-14T16:03:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[No court action over Ann Widdecombe death comments]]></title>
+    <updated>2026-12-14T15:27:14+00:00</updated>
+    <content type="html"><![CDATA[<p>The University of Aberdeen employee was charged over social media comments about the death of the former MP.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The University of Aberdeen employee was charged over social media comments about the death of the former MP.]]></summary>
+    <published>2026-12-14T15:27:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -131,6 +141,16 @@
     <published>2026-12-14T00:01:45+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[In the absence of answers, rumours swirl over deadly Serbian explosion]]></title>
+    <updated>2026-12-14T17:55:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.]]></summary>
+    <published>2026-12-14T17:55:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma]]></title>
     <updated>2026-12-14T01:09:17+00:00</updated>
@@ -139,16 +159,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.]]></summary>
     <published>2026-12-14T01:09:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Trade wars, real wars and the economics of the G20]]></title>
-    <updated>2026-12-14T15:44:55+00:00</updated>
-    <content type="html"><![CDATA[<p>From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.]]></summary>
-    <published>2026-12-14T15:44:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -181,6 +191,36 @@
     <published>2026-12-14T09:19:52+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Transport minister defends using Welsh government car 100 times in six months]]></title>
+    <updated>2026-12-14T19:04:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Plaid Cymru's Mark Hooper previously described private car use as "a massive problem".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Plaid Cymru's Mark Hooper previously described private car use as "a massive problem".]]></summary>
+    <published>2026-12-14T19:04:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[BP agrees $3.6bn deal to exit North Sea after 60 years]]></title>
+    <updated>2026-12-14T12:31:22+00:00</updated>
+    <content type="html"><![CDATA[<p>The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.]]></summary>
+    <published>2026-12-14T12:31:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack]]></title>
+    <updated>2026-12-14T17:53:10+00:00</updated>
+    <content type="html"><![CDATA[<p>A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.]]></summary>
+    <published>2026-12-14T17:53:10+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[MPs urge home secretary to 'urgently review' Prince Harry's family security]]></title>
     <updated>2026-12-14T01:44:41+00:00</updated>
@@ -189,36 +229,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".]]></summary>
     <published>2026-12-14T01:44:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[No court action over Ann Widdecombe death comments]]></title>
-    <updated>2026-12-14T15:27:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The University of Aberdeen employee was charged over social media comments about the death of the former MP.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The University of Aberdeen employee was charged over social media comments about the death of the former MP.]]></summary>
-    <published>2026-12-14T15:27:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Teenager pleads not guilty in murder of Liang Jie Cai in New York subway attack]]></title>
-    <updated>2026-12-14T17:53:10+00:00</updated>
-    <content type="html"><![CDATA[<p>A judge also ruled that Naizaya Gaddist's case would stay in criminal court rather than family court, where sentencing is less severe.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A judge also ruled that Naizaya Gaddist's case would stay in criminal court rather than family court, where sentencing is less severe.]]></summary>
-    <published>2026-12-14T17:53:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Temperatures could touch 17C in unseasonably mild spell]]></title>
-    <updated>2026-12-14T01:31:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Temperatures could reach 17C this week with exceptionally mild air from the sub-tropics moving in across the UK, as Simon King explains.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Temperatures could reach 17C this week with exceptionally mild air from the sub-tropics moving in across the UK, as Simon King explains.]]></summary>
-    <published>2026-12-14T01:31:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&amp;at_campaign=rss</id>
@@ -231,14 +241,14 @@
     <published>2026-12-14T16:49:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Japanese choose 'storm' as nation's word of the year]]></title>
-    <updated>2026-12-14T17:17:00+00:00</updated>
-    <content type="html"><![CDATA[<p>"Arashi" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.
+    <id>https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Thousands dress up as Santa for annual Mexico City race]]></title>
+    <updated>2026-12-14T19:31:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA["Arashi" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.]]></summary>
-    <published>2026-12-14T17:17:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.]]></summary>
+    <published>2026-12-14T19:31:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -271,6 +281,16 @@
     <published>2026-11-27T06:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Fury does not need to fight anymore - Warren]]></title>
+    <updated>2026-12-14T19:03:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.]]></summary>
+    <published>2026-12-14T19:03:29+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Vasseur resigns as Ferrari team boss after difficult season]]></title>
     <updated>2026-12-14T10:08:56+00:00</updated>
@@ -281,16 +301,6 @@
     <published>2026-12-14T10:08:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Man City lawyer Pannick 'confident' as appeal begins]]></title>
-    <updated>2026-12-14T12:46:18+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.]]></summary>
-    <published>2026-12-14T12:46:18+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Six-game ban is sad and weird - Springboks' Erasmus]]></title>
     <updated>2026-12-14T16:25:43+00:00</updated>
@@ -299,16 +309,6 @@
     <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is "sad".]]></summary>
     <published>2026-12-14T16:25:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79]]></title>
-    <updated>2026-12-14T13:07:47+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.]]></summary>
-    <published>2026-12-14T13:07:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&amp;at_campaign=rss</id>

@@ -1,8 +1,28 @@
+### ECB presents new euro banknotes
+
+*2026-12-14 19:24*
+
+The European Central Bank has unveiled the winning design for its future banknotes. The ECB says the new notes will be harder to counterfeit, more environmentally friendly and easier for the seeing impaired to recognize.
+
+標籤：News
+
+
+---
+### US midterms in charts: Democrats win, Republicans take last two seats
+
+*2026-12-14 18:40*
+
+Republicans have won the last two midterm races in Louisiana, where votes were still being counted. But Democrats won clear majorities in both the House and Senate. Check out DW's data analysis of the election results.
+
+標籤：TOP STORIES
+
+
+---
 ### Manuela Schwesig: Can she rebuild Germany's battered SPD?
 
 *2026-12-14 17:35*
 
-Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum — and make life difficult for German Chancellor Friedrich Merz.
+Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.
 
 標籤：Germany
 
@@ -12,7 +32,7 @@ Manuela Schwesig is expected to take over as leader of the center-left Social De
 
 *2026-12-14 16:51*
 
-As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin said Moscow was ready to work with US and Europe. DW has the latest.
+As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin said Moscow was ready to work with the US and Europe. DW has more.
 
 標籤：News
 
@@ -173,16 +193,6 @@ Paul Martin, who was one of Canada's most important finance ministers, has died 
 *2026-12-13 23:29*
 
 Somalia's national carrier has returned to the skies, 35 years after stopping service due to civil war. Televised images showed three Somali Airlines planes touching down at Mogadishu's Aden Adde Airport on Sunday.
-
-標籤：News
-
-
----
-### Foreign Minister Lapid says Israel will reset international relations
-
-*2026-12-13 20:51*
-
-Israel's new government has begun reaching out to allies and neighbors in hopes of repairing relations damaged under the Netanyahu administration. The EU praised Prime Minister Gadi Eisenkot's "reset" initiative.
 
 標籤：News
 
@@ -985,13 +995,3 @@ Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, 
 Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.
 
 標籤：Environment
-
-
----
-### Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh
-
-*2026-11-30 18:29*
-
-Uzbekistan's Javokhir Sindarov has struck a pair of hammer blows on consecutive days in his bid to win chess' top title. Back-to-back wins against defending champ Gukesh Dommaraju could prove an insurmountable advantage.
-
-標籤：News

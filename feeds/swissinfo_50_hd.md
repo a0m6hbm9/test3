@@ -1,3 +1,37 @@
+### G20峰会 川普称俄乌希望达成协议
+
+*2026-12-14 19:35｜更新：2026-12-14 20:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541630.jpg%3Fver%3Dea8f4fba&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社佛罗里达州多罗14日电） 美国总统川普今天表示，他相信俄罗斯和乌克兰都希望达成和平协议。
+
+川普在美国佛罗里达州主持G20峰会，俄罗斯外交部长拉夫罗夫（Sergei Lavrov）出席，但乌克兰未获邀请。
+
+川普告诉与会领袖：「在短时间内有3次不同的停火，我认为这两个国家都有意达成协议。」他敦促俄罗斯与乌克兰结束这场「荒谬」的战争。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 川普称希望与习近平达成炼油协议
+
+*2026-12-14 19:35｜更新：2026-12-14 20:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541644.jpg%3Fver%3Dc67679f0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社佛罗里达州多罗14日电） 美国总统川普今天在佛罗里达州举行的20国集团（G20）峰会上表示，他希望与中国国家主席习近平达成炼油协议。
+
+川普说：「我们希望能与习主席达成协议，将石油运往中国提炼。我们期待促成此事，这对两国来说都是一项重大的协议。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### G20峰会期间　越南公布与波音公司260多亿美元交易案
 
 *2026-12-14 14:20｜更新：2026-12-14 14:36｜SWI swissinfo.ch*
@@ -1247,57 +1281,3 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 被控谋杀梁杰财的两名少年中，年纪较小者在案发时为12岁，已透过律师否认指控。若被判有罪，考量他的年龄，可能先被拘留18个月，但市府可申请延长拘留期限。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 加萨孕妇遭空袭身亡　医师剖腹救出腹中婴孩
-
-*2026-12-12 18:20｜更新：2026-12-12 18:40｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532801.jpg%3Fver%3D090f80ee&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社加萨市12日电） 加萨（Gaza）一名孕妇与丈夫在以色列空袭中丧生后，医师团队今天成功从一名已故孕妇腹中救出男婴。
-
-加萨民防机构表示，这对夫妻是今天以军空袭造成的5名死者中的两人。以色列军方表示，夜间空袭行动击中4名巴勒斯坦伊斯兰主义组织「哈玛斯」（Hamas）成员，今天稍后又攻击另一名「军事人员」。
-
-民防机构表示，今天凌晨，以军轰炸加萨南部汗尤尼斯（Khan Yunis）以西地区，造成一名男子和他怀孕妻子丧生，另有3人受伤。
-
-附近的纳瑟医院（Nasser Hospital）证实，这对夫妻在空袭中受害，两人分别为30多岁的阿布穆沙（Tawfiq Abu Moussa）与拉维雅（Rawiya Abu Moussa）。
-
-纳瑟医院妇产部主任阿布沙尼马（Haider Abu Sanima）表示，怀孕9个月的拉维雅送抵医院时情况危急，随后在急诊室不治。 他说：「我们立即进行紧急剖腹手术。」医师随后成功让男婴恢复生命徵象。
-
-他说：「男婴目前使用呼吸器，情况极为危急。」他补充，男婴「还在母亲腹中时就已受伤」。
-
-法新社在纳瑟医院拍摄的画面显示，这名新生儿连接呼吸器，躺在另一名婴儿旁边。
-
-哈玛斯2023年10月7日突袭以色列，以方旋即攻击哈玛斯控制的加萨走廊，引发长达两年的战争，双方去年10月开始停火，但如今仍经常互相指控对方违反停火协议。
-
-根据法新社汇整加萨卫生部数据，停火以来，加萨已有超过1720名巴勒斯坦人丧生。加萨卫生部由哈玛斯管辖，所公布的数据被联合国视为可靠。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 日本部署长程武器　北韩拟列为主要军事目标
-
-*2026-12-12 17:05｜更新：2026-12-12 17:40｜SWI swissinfo.ch*
-
-日本部署长程武器 北韩拟列为主要军事目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532687.jpg%3Fver%3D121c4336&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社首尔12日电） 北韩今天表示，将把日本长程武器部署地点列为主要军事目标，并指控日方寻求扩大先制打击能力。
-
-日本昨天不顾莫斯科警告将采取「反制措施」，在邻近俄罗斯的北海道部署25式高速滑空弹（HVGP）；此外，日本当天也公布一项支出计画，目标在5年内将年度国防预算提高至国内生产毛额（GDP）的3%。
-
-身为俄罗斯重要盟友的北韩随后发声，指控日本正「为随时对邻国发动先制攻击做准备」。
-
-北韩执政党高层官员金正植（Kim Jong Sik）表示，北韩「别无选择，只能将日本自卫队长程攻击武器的部署地点列为我方主要目标」。
-
-北韩中央通信社（KCNA）刊登金正植的声明指出：「这项措施将在今年内举行的重要会议上通过。」
-
-金正植并表示，北韩将更新战略武器系统的目标资讯，并赋予这些武器新的任务，以维护国家安全与区域和平。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
