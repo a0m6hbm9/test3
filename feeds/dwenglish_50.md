@@ -1,8 +1,18 @@
+### Manuela Schwesig: Can she rebuild Germany's battered SPD?
+
+*2026-12-14 17:35*
+
+Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum — and make life difficult for German Chancellor Friedrich Merz.
+
+標籤：Germany
+
+
+---
 ### Trump opens G20 summit, urges peace deals in Iran, Ukraine
 
 *2026-12-14 16:51*
 
-As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin is expected to join the talks remotely. DW has the latest.
+As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin said Moscow was ready to work with US and Europe. DW has the latest.
 
 標籤：News
 
@@ -138,11 +148,11 @@ As ever more satellites and debris clutter outer space, calls for stricter rules
 
 
 ---
-### Organ donation: Why Germany excludes potential donors
+### How Germany's strict organ donation rules leave patients waiting
 
 *2026-12-14 05:25*
 
-In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it and are able to save more lives.
+Why does Germany prohibit organ donation after circulatory death? Countries like the UK, Italy, France and Spain allow it, resulting in higher organ donation rates.
 
 標籤：World
 
@@ -183,16 +193,6 @@ Israel's new government has begun reaching out to allies and neighbors in hopes 
 *2026-12-13 19:29*
 
 As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.
-
-標籤：News
-
-
----
-### Nigerian opposition leader Atiku decries alleged attack on campaign
-
-*2026-12-13 17:22*
-
-Atiku Abubakar's ADC party said there was a "calculated assassination" attempt prior to the rally in Rivers state, but local police have rejected the claims.
 
 標籤：News
 

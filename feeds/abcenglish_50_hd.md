@@ -1,3 +1,53 @@
+### A year after Bondi, pain lingers as mourners call for rejection of hate
+
+*2026-12-14 18:06｜Dan Harrison*
+
+As people came together to remember the victims of the deadliest terror attack on Australian soil, many expressed a determination not to be cowed by terror, while some said the attack was entirely foreseeable.
+
+標籤：Terrorism
+
+
+---
+### Age pensioners unsure about downsizing's impact on payments
+
+*2026-12-14 18:00｜Lottie Twyford*
+
+Heather Hoare says she didn't realise her age pension payments would be impacted by the sale of her home.
+
+標籤：Housing Policy、Older People
+
+
+---
+### How AI threatens to break the great social compact of our time
+
+*2026-12-14 18:00｜Ian Verrender*
+
+The era where computer geeks get revenge seems to have ended and the economic impact of AI on the workplace looms large.
+
+標籤：AI、Education Policy、Higher Education、Quantum Technology、Society
+
+
+---
+### Rights groups flag 'significant risk' of Australian arms fuelling Sudan war
+
+*2026-12-14 18:00｜Annika Burgess and Caitlin Kelly*
+
+The Australian government is being urged to suspend military exports to the United Arab Emirates, one of its largest weapons markets, over concerns its arms will end up in the hands of militia in Sudan.
+
+標籤：Armed Conflict、Unrest, Conflict and War、Defence Industry
+
+
+---
+### Laundries, accessibility ramps to go in pursuit of cheaper home builds
+
+*2026-12-14 18:00｜Tom Crowley*
+
+The government has released an options paper on ways to simplify the building code, saying the current rules are too complex and costly.
+
+標籤：Federal Government、Government and Politics、Federal Parliament、Economy
+
+
+---
 ### New Israeli government announces inquiry into October 7 attacks
 
 *2026-12-14 15:22｜Matthew Doran*
@@ -195,53 +245,3 @@ When parish priest Father Peter James Porteous arrived at his church on Sunday h
 A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency.
 
 標籤：Coal
-
-
----
-### 'Unpretentious' SA premier Rob Kerin farewelled at state funeral
-
-*2026-12-14 06:36｜George Yankovich*
-
-Former SA premier Rob Kerin has been remembered for his work ethic, "unpretentious" style and love of Australian foods at a state funeral service.
-
-標籤：Funerals and Memorial Services、State and Territory Government、State and Territory Parliament、Death and Dying
-
-
----
-### McDonald speaks on Aussie Test stars' IPL futures
-
-*2026-12-14 06:31*
-
-Australian Test coach Andrew McDonald will encourage his players to appear in the upcoming IPL season so long as it does not drain them amid a gruelling international schedule.
-
-標籤：Cricket、Sport
-
-
----
-### Mother of teen who died of drug overdose 'devastated' over festival fatalities
-
-*2026-12-14 06:28｜Ethan Rix*
-
-The mother who lost her daughter in 2019 says she knows the pain the families are going through after two men died in suspected drug overdoses at the weekend.
-
-標籤：Drugs、Substance Abuse、Drug Education、Crime
-
-
----
-### Canberra man caught drink driving eight times over legal limit
-
-*2026-12-14 06:21｜Charlie Gore*
-
-Police say members of the public intervened to take the car keys off a Canberra man, who was allegedly drink driving, after he ran a red light and crashed into vegetation next to the road.
-
-標籤：Police、Road Accidents and Incidents
-
-
----
-### New CFMEU unit to revert 'bikie club' to a union, royal commission hears
-
-*2026-12-14 06:12｜Costa Haritos and Antonia O'Flaherty*
-
-The CFMEU's administrator has created a new unit to screen all candidates for union leadership roles, with the power to veto those who have criminal records.
-
-標籤：Royal Commissions、Corruption

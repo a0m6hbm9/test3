@@ -370,7 +370,7 @@
 
 主持昏礼讲座后没回家 传教士疑失控坠河亡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F4afead58785429d86219907bd6eb0315.jpg&q=75" alt="主持昏礼讲座后没回家 传教士疑失控坠河亡"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F4afead58785429d86219907bd6eb0315.jpg&q=70" alt="主持昏礼讲座后没回家 传教士疑失控坠河亡"></div>
 
 標籤：坠河、溺毙、消拯局、霹雳
 
@@ -990,7 +990,7 @@ MHO的律师诺法兹林（Nur Fazrin Ahmad）指出，警方已针对受害者�
 
 鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5e83f15a73b494d2e9da1086e17640c2.jpg&q=65" alt="鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5e83f15a73b494d2e9da1086e17640c2.jpg&q=60" alt="鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者"></div>
 
 乌雪市议会数字技术试点见效 万挠克南嘉公寓土崩问题解决
 
@@ -1524,7 +1524,7 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5b4b0791a41a6822472c215ebdd8e810.jpg&q=15" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7a36b5fab491e2c0e2651726cd8ce8af.jpg&q=70" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7a36b5fab491e2c0e2651726cd8ce8af.jpg&q=75" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
 
 （莎阿南14日讯）为改善哥打哥文宁湖滨公园（Taman Tasik Kota Kemuning）步道湿滑及积水问题，莎阿南市政厅（MBSA）耗资20万7000令吉展开步道提升工程，施工期间部分路段将暂时关闭，以保障公众安全。
 

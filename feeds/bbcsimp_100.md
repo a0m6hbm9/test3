@@ -24,7 +24,7 @@
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa61f%2Flive%2Ff17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="穿著紅色上衣的喬安妮（Joanne Young），背景為深色。"></div><p align="center"><em>穿著紅色上衣的喬安妮（Joanne Young），背景為深色。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0c69%2Flive%2F792a4350-f760-11f1-8606-dbcf1cda6cae.jpg.webp&q=75" alt="救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。"></div><p align="center"><em>救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。</em></p>
 
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
@@ -208,6 +208,8 @@
 
 中國西北部甘肅省發生5.8級地震，另有上百人受傷。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0c69%2Flive%2F792a4350-f760-11f1-8606-dbcf1cda6cae.jpg.webp&q=75" alt="救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。"></div><p align="center"><em>救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。</em></p>
+
 圖像加註文字， 當局已派出數百名人員展開救援行動
 
 圖像來源， China's Ministry of Emergency Management
@@ -233,8 +235,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fad9a%2Flive%2Fe00bc640-f76d-11f1-a11e-7d1d67700488.png.webp&q=75" alt="顯示甘肅省及會寧縣在中國地圖上位置的地圖"></div><p align="center"><em>顯示甘肅省及會寧縣在中國地圖上位置的地圖</em></p>
 
 正在美國出席二十國集團（G20）領導人峰會的中國國家主席習近平作出指示，要求「全力開展搜救」，「最大限度減少人員傷亡」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa61f%2Flive%2Ff17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="穿著紅色上衣的喬安妮（Joanne Young），背景為深色。"></div><p align="center"><em>穿著紅色上衣的喬安妮（Joanne Young），背景為深色。</em></p>
 
 救災隊伍正運送活動板房、帳篷、取暖爐及衣物，協助倖存者抵禦嚴寒氣溫。
 
@@ -395,6 +395,8 @@
 菲臘·楊在案件開審前認罪，意味他從未在法庭上被要求交代自己的罪行。
 
 另外四名曾性侵喬安妮的男子則接受審訊，並於今年11月全部被裁定罪成。其中兩人被裁定強姦罪成；第五名男子則早前已承認強姦、以插入方式侵犯他人及性侵犯等控罪。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0c69%2Flive%2F792a4350-f760-11f1-8606-dbcf1cda6cae.jpg.webp&q=75" alt="救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。"></div><p align="center"><em>救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d1c%2Flive%2F9114d480-f57b-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="《新聞之夜》節目訪談截圖：喬安妮身穿紅色上衣、黑色長褲，腳踩紅色高跟鞋；她對面坐著維多利亞·德比希爾，後者身穿黑白格紋洋裝，腳踩黑色高跟鞋。"></div><p align="center"><em>《新聞之夜》節目訪談截圖：喬安妮身穿紅色上衣、黑色長褲，腳踩紅色高跟鞋；她對面坐著維多利亞·德比希爾，後者身穿黑白格紋洋裝，腳踩黑色高跟鞋。</em></p>
 
@@ -772,7 +774,7 @@
 
 被視為代表全球法輪功組織發言的團體「法輪大法信息中心」（FDIC）於週五就事件 發出新聞稿 ，表示據現場多名目擊者說法，聯邦探員「突襲」校園及數處私人住所蒐集文件，稱而這類目的可以透過傳票輕易達成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa61f%2Flive%2Ff17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="穿著紅色上衣的喬安妮（Joanne Young），背景為深色。"></div><p align="center"><em>穿著紅色上衣的喬安妮（Joanne Young），背景為深色。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0c69%2Flive%2F792a4350-f760-11f1-8606-dbcf1cda6cae.jpg.webp&q=75" alt="救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。"></div><p align="center"><em>救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。</em></p>
 
 新聞稿稱，搜查行動令很多在校園內的學生「感到害怕」。
 
@@ -1002,7 +1004,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 那年夏天，她是約1,200萬名爭取理想工作的應屆畢業生之一。截至8月，16至24歲青年失業率達到18.9%，創下自2023年調整統計方法、將全日制大學生排除在外以來的新高。網上隨處可見畢業生求職無果的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa61f%2Flive%2Ff17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="穿著紅色上衣的喬安妮（Joanne Young），背景為深色。"></div><p align="center"><em>穿著紅色上衣的喬安妮（Joanne Young），背景為深色。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0c69%2Flive%2F792a4350-f760-11f1-8606-dbcf1cda6cae.jpg.webp&q=75" alt="救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。"></div><p align="center"><em>救援人員用擔架抬著一名裹著粉紅色毛毯的傷者，跨過瓦礫。</em></p>
 
 小張也感受到這種挫折：「很多同齡人都會有同感就是生不逢時，好像自己的努力再也難以撼動，已經既定成事實的，比如說貧富差距、階級差距這些。」
 

@@ -332,24 +332,6 @@ APEC 2027：越南提出科技合作倡议的契机
 
 
 ---
-### 各国媒体走进广西融安 探索“中国金桔之乡”的发展变迁
-
-*2026-12-11 00:00｜Nhan Dan Online*
-
-本月10日，“世界桔乡•甜蜜融安”——2026境外媒体融安行活动在“中国金桔之乡”广西柳州市融安县正式启动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV38ihhI6Og6iQvXb-CQFSjeoMEc-zrCbFzYD6xRFXKX0jKs_droFzu4Cp6hTftTDDogTFjVhLx0mbVS3RHS8YPVSXqgxW9uRgCeNNmDXBfpom6I9T94suWitj85d7LKKkikKTVE18J3N_2B3mAVTt3p%2F1796912186157-1922091360479653437-2073665216613565270-5a4390b9000b3b6e7178976a6dd8add3.jpg.webp&q=75"></div>
-
-2026年12月13日星期日 22:04
-
-中国容县希望成为广西对接东盟 联通世界的窗口
-
-本月13日，2026境外媒体玉林行活动走进广西壮族自治区玉林市容县，来自越南、老挝、泰国、马来西亚、意大利、瑞典等国家的媒体代表参加容县侨乡国际传播中心揭牌仪式。
-
-標籤：中国、广西、融安、金桔之乡、'中国、金桔之乡'
-
-
----
 ### 近距离探访披上玻璃外衣的富国机场“火凤凰”
 
 *2026-12-13 14:36｜更新：2026-12-14 22:06｜Nhan Dan Online*
@@ -368,38 +350,6 @@ APEC 2027：越南提出科技合作倡议的契机
 
 
 ---
-### 潘文江大将会见出席2026年越南国际防务展的各国国防部长
-
-*2026-12-11 10:43｜Nhan Dan Online*
-
-12月10日下午，越共中央政治局委员、中央军委副书记、政府副总理、国防部长潘文江大将在国防部总部会见了出席2026年越南国际防务展的各国国防部长。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHNM5V0ahKRRzLle7uiseWD5OGsdYeYz0_wOHbP3d5kug%2Fonggiangsua.jpg.webp&q=75"></div>
-
-2026年12月14日星期一 15:36
-
-越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
-
-在出席二十国集团（G20）峰会并在美国开展双边活动期间，越共中央总书记、国家主席苏林会见了美国多家领先集团、投资基金负责人以及部分国际合作伙伴代表。
-
-標籤：国际国防展、潘文江大将、国家利益、国防工业、'国际国防展、国防工业'
-
-
----
-### 从2017年APEC后的岘港发展看富国岛机遇：逾186万亿越盾投资助力跨越式发展
-
-*2026-12-11 19:28｜更新：2026-12-14 22:11｜Nhan Dan Online*
-
-2017年亚太经合组织（APEC）会议在岘港市成功举办。两年后，该市旅游总收入增长近60%。此后，印度尼西亚巴厘岛和韩国庆州也先后举办APEC会议，并呈现类似的发展态势。迈向2027年APEC会议，富国岛拥有更好的发展基础，逾186万亿越盾资金正投入基础设施建设，为当地新一轮发展奠定基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mMkNv78b7K51xsZddziJ_Ou8J-EiPuD2kk4_qeYTS7rkw%2Fdulich.jpg.avif&q=75" alt="越南高山地区的秀丽风光是吸引游客的重要因素之一。（图：武玲 摄）"></div><p align="center"><em>越南高山地区的秀丽风光是吸引游客的重要因素之一。（图：武玲 摄）</em></p>
-
-越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次
-
-標籤：亚太经合组织、富国岛、跨越式发展、旅游、'亚太经合组织、旅游'
-
-
----
 ### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
 *2026-12-13 06:55｜更新：2026-12-13 07:44｜Nhan Dan Online*
@@ -415,6 +365,54 @@ APEC 2027：越南提出科技合作倡议的契机
 当地时间12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了由俄罗斯越南友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫（Vladimir Petrovich Buyanov）率领的俄罗斯越南友好协会和俄罗斯退伍军人协会代表团。
 
 標籤：越共中央总书记、国家主席苏林、迈阿密、访美、美国总统唐纳德·J·特朗普、二十国集团峰会、二十国集团、'越共中央总书记、二十国集团'
+
+
+---
+### 广治省推广旅游目的地形象 与2027APEC越南年若干活动衔接
+
+*2026-12-12 21:25｜更新：2026-12-14 22:14｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEGDYiV2Of-LZbtnyd7iNCnsle3dHiRJ5wD6dqAdtiu9g%2F1000030190.jpg.webp&q=75"></div>
+
+2026年12月12日星期六 21:25
+
+广治省推广旅游目的地形象 与2027APEC越南年若干活动衔接
+
+对作为2027年越南国家旅游年的承办地——广治省而言，该活动不仅是一项大型文化旅游活动，更是提升其在越南旅游版图中地位、促进招商引资、拓展市场和推动经济社会发展的重要机遇。
+
+標籤：广治省、国家旅游年、重点市场、2027年APEC、'广治省、2027年APEC'
+
+
+---
+### 越共中央总书记、国家主席苏林抵达迈阿密 开始出席二十国集团峰会并在美国开展双边活动之行【组图】
+
+*2026-12-13 07:57｜更新：2026-12-13 10:05｜Nhan Dan Online*
+
+当地时间12月12日下午（河内时间12月13日上午），越共中央总书记、国家主席苏林和越南高级代表团抵达美国佛罗里达州迈阿密市，开始应美国总统唐纳德·特朗普的邀请于12月12日至15日出席2026年二十国集团峰会并在美国开展双边活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+
+越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
+
+標籤：越共中央总书记、国家主席苏林、美国总统唐纳德·特朗普、迈阿密市、二十国集团峰会、'越共中央总书记、二十国集团峰会'
+
+
+---
+### 越共中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动
+
+*2026-12-12 08:26｜更新：2026-12-12 12:01｜Nhan Dan Online*
+
+应美国总统唐纳德·特朗普的邀请，2026年12月12日，越共中央总书记、国家主席苏林率领越南高级代表团离开首都河内，启程于12月12日至15日赴美国出席二十国集团（G20）峰会，并在美国开展双边活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhvWmPoNYtrELr0-u7Ucc_rQF5R2dpNEbBtiOt6FL7bg3tLs5mkj25zuRa2Zxohi7l6tYRCc2_th7idTHOy-QARJdhqCibafpnABnQa05MBSyjLyAmLVvj34ETyO0-dRkEn-oJDRa8DENpxTrjPgc-6%2Ftong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-thuong-dinh-g20-tai-hoa-ky.jpg.webp&q=75"></div>
+
+2026年12月14日星期一 21:18
+
+越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
+
+获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
+
+標籤：美国、越共中央总书记、越南国家主席、苏林、二十国集团峰会、'美国、二十国集团峰会'
 
 
 ---
@@ -626,11 +624,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
 
-2026年12月03日星期四 14:04
+2026年12月13日星期日 16:02
 
-社论：为推动越新关系全面高效发展注入新动力
+巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
 
-应越南社会主义共和国政府总理黎明兴邀请，新加坡共和国总理黄循财于2026年12月3日对越南进行工作访问。
+2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
@@ -644,11 +642,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75"></div>
 
-2026年12月08日星期二 14:17
+2026年12月14日星期一 12:14
 
-国际合作在顺化遗产保护工作中发挥重要作用
+《至2035年、展望2045年文化外交战略》获批
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
 
@@ -680,11 +678,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75"></div>
 
-2026年12月14日星期一 20:04
+2026年06月30日星期二 22:53
 
-2026年越南国际防务展接待观众近70万人次【视频】
-
-12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
+越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -698,11 +694,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75"></div>
 
-2026年12月14日星期一 20:04
+2026年06月30日星期二 22:53
 
-2026年越南国际防务展接待观众近70万人次【视频】
-
-12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
+越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -820,11 +814,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw7f1TWWvF4YSjFjuzx_MzjQAnM5iVnjmktZkS0Ju5JXTw%2Faction-dung-30.jpg.webp&q=75"></div>
 
-2026年12月13日星期日 23:45
+2026年10月21日星期三 22:56
 
-2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
+越南文化体育与旅游部领导致信祝贺越南残疾人体育代表团赢得首枚金牌
 
-2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
+据越南文化、体育与旅游部消息，在游泳运动员杜青海为越南残疾人体育代表团在第五届亚残运会上出色夺得首枚金牌后，越共中央委员、文化体育与旅游部部长林氏芳清向他致信表示祝贺。
 
 標籤：第十届全国运动会、运动员、比赛、'第十届全国运动会、比赛'
 

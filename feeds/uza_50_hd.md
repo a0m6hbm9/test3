@@ -302,6 +302,14 @@
 
 
 ---
+### 乌兹别克斯坦和世界足球中的重要事件
+
+*2026-11-19 14:55｜Sherzod Isayev*
+
+足球界重要事件简述。
+
+
+---
 ### 共同努力，变革咸海地区的水资源治理
 
 *2026-03-02 14:05｜Sherzod Isayev*
@@ -347,14 +355,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F23%2F16%2F47%2FtE3jxddv1RkGX7x8kPx2oJXag7iiXGW8_low.jpg&q=75" alt="今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划"></div>
 
 今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划
-
-
----
-### 乌兹别克斯坦和世界足球中的重要事件
-
-*2026-11-19 14:55｜Sherzod Isayev*
-
-足球界重要事件简述。
 
 
 ---

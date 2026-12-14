@@ -340,27 +340,37 @@
 
 
 ---
-### CNN：川習G20峰會後另行會晤　15日共進晚餐
+### 花滑界第2人　劉美賢獲選美聯社年度最佳女運動員
 
-*2026-12-14 23:52｜陳正健*
+*2026-12-15 01:48｜盧映孜*
 
-CNN：川習G20峰會後另行會晤 15日共進晚餐
+（中央社洛杉磯14日綜合外電報導）美國華裔花式滑冰選手劉美賢今年2月在米蘭冬奧逆轉奪金，終結美國花滑女單24年奧運金牌荒，她今天再度締造歷史，獲選美聯社年度最佳女運動員，成為這個獎項設立96年來第2位獲獎的花滑選手。
 
-（中央社華盛頓14日綜合外電報導）美國有線電視新聞網（CNN）報導，在20國集團（G20）峰會後，美國總統川普與中國國家主席習近平將於15日共進晚餐，另外舉行雙邊會晤，地點是川普位於多羅（Doral）的度假村。
+美聯社報導，劉美賢（Alysa Liu）是自奧運金牌得主佛萊明（Peggy Fleming）1968年獲選美聯社年度最佳女運動員以來首位獲此殊榮的花滑選手。
 
-川普本週與習近平的會晤，將是兩人今年最後一次碰面。雙方此前已展開一段密集的面對面外交接觸。川普一向重視與中國領袖的人際關係，認為這有助於緩和全球兩大經濟體之間的關係。
+根據57名美聯社工作人員與會員組成的評選小組投票結果，劉美賢以1票之差險勝去年得主、美國女子職籃WNBA球星威爾森（A'ja Wilson），哈薩克女網好手芮芭奇娜（Elena Rybakina）則再落後1票。劉美賢表示，能與這些對體壇具有重大影響力的女性並列讓她感到不可思議，也深感榮幸。
 
-一名美國高層官員形容，這場會晤將是一場「社交性」晚宴，也是對兩人上月在中國深圳共進午餐的回請。這名官員還說，這將是一場「相當不受事先安排限制的會晤」。（編譯：）1151214
+美聯社年度最佳運動員獎於1931年首度頒發，當時獲選最佳男、女運動員分別是美國職棒大聯盟聖路易紅雀的馬丁（Pepper Martin）和奧運游泳3金得主麥迪遜（Helene Madison）。其他歷屆得主包括女子高球傳奇迪德里克森（Babe Didrikson）、女網球星小威廉絲（Serena Williams）及體操天后拜爾絲（Simone Biles）。
 
-俄媒：俄外長赴美G20峰會為避「不友善國家」 飛了21小時多
+劉美賢說：「我真的很喜歡當運動員。我對這個身分充滿浪漫想像。我覺得運動員做的事很酷，而我每天都能訓練、健身，照顧好自己的身體就是我的工作。我真的很喜歡。能以運動員的身分受到肯定真的很開心。」
 
-2越南航空公司與美企簽260億美元訂單 為貿易協議打頭陣
+劉美賢13歲時就成為美國史上最年輕的全國花滑冠軍，但在2022年北京冬奧獲得第6名後，因身心俱疲而退出競技賽場。她曾坦言，當時甚至憎恨滑冰，之後轉而登山、就讀加州大學洛杉磯分校（UCLA），直到與朋友滑雪時重新感受到運動的樂趣，才萌生復出念頭，並決定按照自己的方式重返賽場。
+
+劉美賢2024年回歸，隔年3月在波士頓舉行的世界錦標賽勇奪冠軍，終結美國19年世錦賽花滑女單冠軍荒。她去年秋天再拿下國際滑冰總會花式滑冰大獎賽美國站（Skate America）和總決賽冠軍。
+
+劉美賢今年2月前往米蘭-科爾蒂納（Milan-Cortina）參加冬季奧運，先協助美國隊在團體賽衛冕金牌，再於女子個人項目奪金。
+
+劉美賢本季暫停參賽，不是再次退休，只是休息，但她的腳步幾乎沒有因此慢下來。她獲頒奧克蘭市鑰、ESPY最佳突破運動員獎，並與耐吉（Nike）、絲芙蘭（Sephora）及路易威登（Louis Vuitton）等品牌合作，也出席紐約大都會博物館慈善晚宴（Met Gala），並在iHeartRadio音樂獎頒發年度藝人獎給泰勒絲（Taylor Swift）。
+
+劉美賢最近已重新展開訓練，計劃明年參加數場滑冰表演，之後將把重心轉向下一個賽季重返競技賽場。她被問到是否想過4年後在法國衛冕奧運金牌時露出招牌笑容說：「我想滑冰滑得更久，但你永遠不知道會發生什麼事。我不抱任何期待。」（編譯： 盧映孜 ）1151215
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -370,7 +380,43 @@ CNN：川習G20峰會後另行會晤 15日共進晚餐
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：習近平、深圳、美國有線電視新聞網、川普、中國、20國集團
+標籤：劉美賢、世界錦標賽、花式滑冰、美國職棒大聯盟、泰勒絲、拜爾絲、美聯社
+
+
+---
+### 川普主持G20峰會登場　俄羅斯外長缺席領袖大合照
+
+*2026-12-15 01:22｜陳彥鈞*
+
+（中央社邁阿密14日綜合外電報導）本屆20國集團（G20）領導人峰會今天於佛羅里達州邁阿密展開，會議開始之前，美國總統川普和其他國家領袖一同拍攝大合照，但俄羅斯外交部長拉夫羅夫缺席了合影。
+
+美國有線電視新聞網（CNN）報導，在G20領袖大合照中，川普（Donald Trump）兩側分別站著中國國家主席習近平以及土耳其總統艾爾段（Recep Tayyip Erdogan）。
+
+川普表示：「非常感謝大家，這將是相當成功的兩天，非常感謝你們。」
+
+領導人大合照結束後，川普要出席G20全體會議。
+
+法新社報導，歐洲國家官員先前曾拒絕跟俄羅斯代表一同亮相，拉夫羅夫（Sergei Lavrov）也沒有出現在這次G20領袖傳統大合照中。
+
+克里姆林宮發言人培斯科夫（Dmitry Peskov）稍早告訴俄羅斯塔斯社（TASS），俄國總統普丁（Vladimir Putin）將透過視訊參與G20峰會。（編譯： 陳彥鈞 ）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：普丁、培斯科夫、邁阿密、習近平、美國有線電視新聞網、俄羅斯塔斯社、拉夫羅夫、艾爾段、川普、G20峰會
 
 
 ---
@@ -744,6 +790,42 @@ CNN：川習G20峰會後另行會晤 15日共進晚餐
 
 
 ---
+### CNN：川習G20峰會後另行會晤　15日共進晚餐
+
+*2026-12-14 23:52｜陳正健*
+
+CNN：川習G20峰會後另行會晤 15日共進晚餐
+
+（中央社華盛頓14日綜合外電報導）美國有線電視新聞網（CNN）報導，在20國集團（G20）峰會後，美國總統川普與中國國家主席習近平將於15日共進晚餐，另外舉行雙邊會晤，地點是川普位於多羅（Doral）的度假村。
+
+川普本週與習近平的會晤，將是兩人今年最後一次碰面。雙方此前已展開一段密集的面對面外交接觸。川普一向重視與中國領袖的人際關係，認為這有助於緩和全球兩大經濟體之間的關係。
+
+一名美國高層官員形容，這場會晤將是一場「社交性」晚宴，也是對兩人上月在中國深圳共進午餐的回請。這名官員還說，這將是一場「相當不受事先安排限制的會晤」。（編譯：）1151214
+
+川普主持G20峰會登場 俄羅斯外長缺席領袖大合照
+
+俄媒：俄外長赴美G20峰會為避「不友善國家」 飛了21小時多
+
+2越南航空公司與美企簽260億美元訂單 為貿易協議打頭陣
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：習近平、深圳、美國有線電視新聞網、川普、中國、20國集團
+
+
+---
 ### 隔海策劃暴力搶劫案　日本犯罪集團首腦遭判死刑
 
 *2026-12-14 22:13｜劉淑琴*
@@ -973,38 +1055,6 @@ CNN：川習G20峰會後另行會晤 15日共進晚餐
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：波音737 MAX、蘇林、越南、川普、20國集團
-
-
----
-### 荷莫茲海峽東部4油輪起火　伊朗稱水雷所致
-
-*2026-12-14 20:41｜高照芬*
-
-（中央社杜拜14日綜合外電報導）伊朗半官方媒體塔斯尼姆通訊社（Tasnim News Agency）報導，伊朗海軍發表聲明稱4艘油輪今天在荷莫茲海峽東部起火，並將這些事故歸咎於水雷。
-
-路透社報導，伊朗海軍公共關係室表示，第4艘油輪觸雷前曾關閉船舶識別系統，試圖隱匿其位置。
-
-伊朗海軍指出，荷莫茲海峽（Strait of Hormuz）內仍布有水雷，並禁止其認定違反相關限制的船隻通行。這項說法與美軍中央司令部（US Central Command）的聲明相左。
-
-美國與以色列今年2月對伊朗發動攻擊，引爆中東戰火以來，德黑蘭當局一直試圖限制船隻通過荷莫茲海峽這條戰略航道，並經常鎖定那些未經授權便通過的船隻進行攻擊。（譯者： 高照芬 /核稿：陳正健）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：伊朗海軍、油輪、荷莫茲海峽、塔斯尼姆通訊社、美軍中央司令部
 
 
 ---
@@ -3963,49 +4013,3 @@ TPBL聯盟重申，所有球員及球團人員均應遵守聯盟相關規範，�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：努利、TPBL、福爾摩沙夢想家、新北國王、韓駿鎧
-
-
----
-### 新北U18江陳廷偉關鍵長打高雄搶勝　欣賞申皓瑋盼增爆發力
-
-*2026-12-14 19:54｜更新：2026-12-14 20:26｜謝靜雯*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_0_C20261214000109.jpg&q=75" alt="2026年新北富邦U18棒球賽高雄市隊江陳廷偉（前）14日單場3安3打點，助隊以5比0擊敗韓國京畿道隊，他說，中職球星申皓瑋打擊爆發力、守備都很好，也希望向其學習，努力成為爆發力型打者。中央社記者謝靜雯攝 115年12月14日"></div><p align="center"><em>2026年新北富邦U18棒球賽高雄市隊江陳廷偉（前）14日單場3安3打點，助隊以5比0擊敗韓國京畿道隊，他說，中職球星申皓瑋打擊爆發力、守備都很好，也希望向其學習，努力成為爆發力型打者。中央社記者謝靜雯攝 115年12月14日</em></p>
-
-（中央社記者 謝靜雯 新北14日電）新北富邦U18棒球賽高雄市隊江陳廷偉關鍵時刻能有表現，今天2局敲出清壘三壘打、再靠失誤跑回分數，單場3安3打點，助隊以5比0擊敗京畿道隊，欣賞球星申皓瑋，希望朝爆發力型打者目標努力。
-
-新北富邦國際城市U18棒球邀請賽高雄市隊今天與韓國京畿道隊交手，高雄市隊2局上有攻勢，靠著觸身球保送、接連四壞保送攻占滿壘，江陳廷偉清壘三壘打、一棒送回3分，再靠著守備失誤，跑回球隊第4分。
-
-高雄市隊7局上再靠著觸身球保送、四壞保送、安打、簡紹翔高飛犧牲打，多添1分保險分；預賽前2戰打完，戰績1勝1敗。
-
-高雄市隊先發投手吳宗祐今天用92球投5局，被敲出3支安打，投出6次三振，陳仕鴻後援投2局，被敲出2支安打，投出2次三振，兩人聯手封鎖京畿道隊打線、1分未失。
-
-高雄市隊教練黃裕翔肯定先發投手吳宗祐的表現，控球好、可以獨當一面，賽前就跟教練團說希望能完投7局，屬於續航力好的投手，可惜今天因為用球數限制沒能完成目標。
-
-至於江陳廷偉表現，黃裕翔評價，「江陳廷偉是能打關鍵比賽的球員」，球棒控制能力很好、想法也很成熟，力量更進步後，球擊出去品質更好。
-
-江陳廷偉去年在新北U18也有好表現，拿下打擊獎和最佳9人外野手獎。他表示，關鍵時刻上場不會想太多，比較放得開，壘上有人追求把球打強打平、不要想要拉大支，把打點送回來最重要。
-
-打擊方面，高三的江陳廷偉自認擊球率好是優勢，把當下事情做好，後面順其自然，有機會也想要挑戰職棒。
-
-江陳廷偉欣賞中職富邦悍將球星申皓瑋打擊爆發力、守備都很好，也希望向其學習，努力成為爆發力型打者。（編輯：張雅淨）1151214
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1350x900_wmky_0_C20261214000110.jpg&q=75" alt="2026年新北富邦U18棒球賽高雄市隊先發投手吳宗祐（中）14日用92球投5局，被敲出3支安打，投出6次三振，無失分，助高雄市隊擊敗韓國京畿道隊。中央社記者謝靜雯攝 115年12月14日"></div><p align="center"><em>2026年新北富邦U18棒球賽高雄市隊先發投手吳宗祐（中）14日用92球投5局，被敲出3支安打，投出6次三振，無失分，助高雄市隊擊敗韓國京畿道隊。中央社記者謝靜雯攝 115年12月14日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：富邦悍將、高雄市隊、申皓瑋

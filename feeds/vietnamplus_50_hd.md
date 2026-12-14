@@ -1,3 +1,19 @@
+### 数字化转型使13个部委及机关每年减少130万个劳动工时
+
+*2026-12-14 15:54｜更新：2026-12-14 16:04｜Vietnam+ (VietnamPlus)*
+
+预计应用数字化转型每年可减少约130万个劳动工时，相当于按照标准工作时间定额计算的683.4名工作人员。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+
+正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
+
+2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
+
+標籤：数字化转型、劳动工时、行政审批事项、阮成永、编制削减、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
+
+
+---
 ### 8930万民众接受定期健康体检和筛查
 
 *2026-12-14 15:46｜更新：2026-12-14 15:50｜Vietnam+ (VietnamPlus)*
@@ -30,19 +46,47 @@
 
 
 ---
-### 越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准
+### 越共中央总书记、国家主席苏林出席2026年二十国集团领导人峰会
 
-*2026-12-14 15:08｜更新：2026-12-14 15:13｜Vietnam+ (VietnamPlus)*
+*2026-12-15 00:41｜Vietnam+ (VietnamPlus)*
 
-12月14日上午，越南政府总理黎明兴在河内出席卫生部2026年工作总结暨2027年任务部署会议。会议以线上方式与全国各省市进行视频连线。
+当地时间2026年12月14日上午（河内时间当晚），第二十一届二十国集团（G20）领导人峰会在美国佛罗里达州迈阿密市开幕。越共中央总书记、国家主席苏林以受邀嘉宾身份出席峰会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
-正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
-2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
+標籤：G20 峰会
 
-標籤：黎明兴、陶红兰、卫生部、第72号决议、电子健康手册、Nghị quyết 71、Giáo Dục、Đào Tạo、NQ 71
+
+---
+### 苏林总书记、国家主席见证越美双方交换多份双边合作文本
+
+*2026-12-14 15:24｜Vietnam+ (VietnamPlus)*
+
+出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fl1FsmNlFDovr0AkG5DNHjDzbJ-1JqdeIItKqDGO4rMTp0X7zb8JEfOrk0CUHHHmAn1wT1HORt0-UfhmcuNu6qQ%2Fgiao-su-lien-hang.jpg.avif&q=75" alt="越南在联合国的多边视野与建设性地位"></div><p align="center"><em>越南在联合国的多边视野与建设性地位</em></p>
+
+值此越共中央总书记、国家主席苏林出席第81届联合国大会高级别周并在美国开展双边活动之际，美国哥伦比亚大学韦瑟黑德东亚研究所所长阮氏莲姮教授认为，此次出访具有双重战略意义：一方面推动越美全面战略伙伴关系取得实质性进展，另一方面继续彰显越南在多边论坛上日益增强的担当、作用和地位。
+
+標籤：苏林总书记、越美关系、双边合作文本、交换、融入国际
+
+
+---
+### 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
+
+*2026-12-14 14:20｜更新：2026-12-14 14:30｜Vietnam+ (VietnamPlus)*
+
+在出席二十国集团（G20）峰会并在美国开展双边活动期间，越共中央总书记、国家主席苏林会见了美国多家领先集团、投资基金负责人以及部分国际合作伙伴代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+
+越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
+
+获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
+
+標籤：苏林总书记、访美、越美全面战略伙伴、人工智能、数据中心、关键矿产、能源合作、越南国际金融中心、特朗普集团、CPTPP
 
 
 ---
@@ -62,38 +106,6 @@
 
 
 ---
-### 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
-
-*2026-12-12 15:36｜更新：2026-12-12 15:47｜Vietnam+ (VietnamPlus)*
-
-2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzW_cHI9CcBNjq7OG0pEMBDwvhS4XIaccV8eMCNJOKUc_%2Fvnanet-thuoc.jpg.avif&q=75" alt="附图。图自越通社"></div><p align="center"><em>附图。图自越通社</em></p>
-
-越南政府监察总署公布药品经营领域多家公司违规行为监察结论
-
-越南政府监察总署近日正式公布关于药品管理与经营工作（重点聚焦进口药品价格）的监察结论。监察组对卫生部药品管理局以及7家药品经营企业进行了现场监察，其中包括大昌华嘉（DKSH）、裕利医药（Zuellig）、皇德（Hoàng Đức）、Delta、Traphaco及其两家子公司。
-
-標籤：越南侨胞、海外越南人、暂缓出境、欠税、税务政策、越南税务局、2027年春节、线上缴税、绿色通道、回国探亲
-
-
----
-### 越南年货礼品市场提前升温
-
-*2026-12-11 17:33｜更新：2026-12-11 18:06｜Vietnam+ (VietnamPlus)*
-
-尽管距离2027丁未年春节还有近两个月时间，但在各大零售商、生产企业及地方特产加工单位的积极参与下，越南年货礼品市场已提前热闹起来。在胡志明市全面促进消费计划的推动下，企业的主动布局正为提升购买力和拓宽越南商品销路创造空间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AsgkpdnMwPpXYYSNmvmN60MK395Px3Ah_mbb7vKpuPLoRE4rKx0RjoRfTIZzZ_RSRmWTIjL1FIAnr5Sae16CBIlJ6iEBCrTxJKwrakirHuNIGp6h4IUEpwbbBqhIvzD9tuwdVtbAfL33vB1uKIIB_H6mjzQBy7JQ1BfhsrgzCq3R%2Fvnanet_vna-potal-san-pham-thu-cong-my-nghe-viet-nam-gay-an-tuong-tai-mega-show-hong-kong-2026-9101369.jpg.avif&q=75" alt="优势出口商品，吸引了大量国际进口商和采购商的关注。图自越通社"></div><p align="center"><em>优势出口商品，吸引了大量国际进口商和采购商的关注。图自越通社</em></p>
-
-越南手工艺品在2026香港 MEGA SHOW 展上令人瞩目
-
-10月20日，2026年香港玩具礼品展暨亚洲赠品及家居用品展一期（Mega Show Part 1）在中国香港特别行政区香港会议展览中心（HKCEC）开幕。展会将持续至10月23日，汇聚数千个国际展位，为越南企业推广产品、寻找合作伙伴和拓展出口市场创造机会。
-
-標籤：越南、年货礼品、春节、特产、礼品、民营、Kinh tế tư nhân、NQ 68
-
-
----
 ### 越南政府常务副总理：制定自2028年起每年举办春季博览会的方案
 
 *2026-12-14 19:18｜更新：2026-12-14 19:28｜Vietnam+ (VietnamPlus)*
@@ -110,19 +122,19 @@
 
 
 ---
-### 数字化转型使13个部委及机关每年减少130万个劳动工时
+### 《至2035年、展望2045年文化外交战略》获批
 
-*2026-12-14 15:54｜更新：2026-12-14 16:04｜Vietnam+ (VietnamPlus)*
+*2026-12-15 01:00｜Vietnam+ (VietnamPlus)*
 
-预计应用数字化转型每年可减少约130万个劳动工时，相当于按照标准工作时间定额计算的683.4名工作人员。
+越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
-正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
+国际合作在顺化遗产保护工作中发挥重要作用
 
-2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
-標籤：数字化转型、劳动工时、行政审批事项、阮成永、编制削减、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
+標籤：文化外交战略、国家软实力、范氏清茶副总理、文化产业合作协定、文化遗产保护、联合国教科文组织、全球软实力前30强、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
 
 
 ---
@@ -187,22 +199,6 @@
 获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
 
 標籤：凝聚全球越南智慧、融入国际、越南全球影响力人士论坛、全球越南科学家和专家协会、海外越南人、DLVN
-
-
----
-### 越南国会常委会就第十六届国会第三次会议筹备工作发表意见
-
-*2026-12-14 19:27｜更新：2026-12-14 19:31｜Vietnam+ (VietnamPlus)*
-
-越南国会办公厅14日表示，按预计，国会常委会第九次会议将于12月15日下午在国会大厦新朝会议室举行，为期半天。国会主席陈青敏致开幕词，并与各位国会副主席轮流主持各项内容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
-
-越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
-
-获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
-
-標籤：越南国会常委会、第十六届国会第三次会议、会议筹备工作、国会、Kỳ họp thứ Hai、Quốc hội khóa XVI
 
 
 ---
@@ -281,6 +277,22 @@
 在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
 
 標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
+
+
+---
+### 越南国会常委会就第十六届国会第三次会议筹备工作发表意见
+
+*2026-12-14 19:27｜更新：2026-12-14 19:31｜Vietnam+ (VietnamPlus)*
+
+越南国会办公厅14日表示，按预计，国会常委会第九次会议将于12月15日下午在国会大厦新朝会议室举行，为期半天。国会主席陈青敏致开幕词，并与各位国会副主席轮流主持各项内容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+
+越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
+
+获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
+
+標籤：越南国会常委会、第十六届国会第三次会议、会议筹备工作、国会、Kỳ họp thứ Hai、Quốc hội khóa XVI
 
 
 ---
@@ -375,22 +387,6 @@
 2025年7月10日晚，越南体操联合会与KTA艺术培训中心（King The Art）在胡志明市第七军区体育馆联合举行“2025年越南体育舞蹈节”（Vietnam Dancesport Festival 2025）。此次赛事吸引了来自37个国家和地区的3000多名运动员参赛。
 
 標籤：宁平省、体育舞蹈、亚洲世界级赛事、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
-
-
----
-### 全民抗战80周年：人民力量铸就1946—1954年抗战胜利
-
-*2026-12-14 12:16｜更新：2026-12-14 16:36｜Vietnam+ (VietnamPlus)*
-
-法国历史学家阿兰·胡斯西奥（Alain Ruscio）指出，人民力量和人民战争路线，是越南在1946年至1954年抗法战争中，尽管双方军事潜力悬殊，仍能取得最终胜利的决定性因素。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
-
-越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
-
-获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
-
-標籤：全民抗战80周年、人民力量、1946—1954年、抗战胜利、DLVN
 
 
 ---
@@ -638,20 +634,6 @@
 
 
 ---
-### 丁礼街——河内爱书人的书香天地
-
-*2026-12-13 08:30｜Vietnam+ (VietnamPlus)*
-
-如今，随着河内城市生活节奏日益加快，丁礼街已不复往日的熙熙攘攘，但依然是爱书之人寻觅书香、驻足流连的好去处。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-標籤：丁礼街、读书文化、还剑湖
-
-
----
 ### 广宁市将遗产资源转化为特色旅游产品
 
 *2026-12-13 12:00｜Vietnam+ (VietnamPlus)*
@@ -769,3 +751,17 @@
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
 標籤：越南车手、国际拉力短道赛、2026年越南长山国际越野拉力短道赛、Nghị quyết 72、Sức khỏe、NQ 72
+
+
+---
+### 国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展
+
+*2026-12-03 11:31｜更新：2026-12-03 12:25｜Vietnam+ (VietnamPlus)*
+
+国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I%2Fvnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif&q=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
+
+10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
+
+標籤：VFF、国际足联主席吉安尼·因凡蒂诺、越南足球协会、足球发展、Nghị quyết 72、Sức khỏe、NQ 72

@@ -210,26 +210,6 @@ Kim Swee turut menjelaskan bahawa kaedah pembangunan bola sepak masa kini perlu 
 
 
 ---
-### Michael Mujah angkat sumpah senator penggal kedua
-
-*2026-12-14 03:48｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fmicheal.jpg-e1797219921998.jpeg&q=75"></div>
-
-KUALA LUMPUR, 14 Dis: Ketua Cawangan Parti Pesaka Bumiputera Bersatu (PBB) Murum, Michael Mujah Lihan hari ini mengangkat sumpah jawatan sebagai Ahli Dewan Negara bagi penggal kedua di hadapan Yang Dipertua Dewan Negara, Datuk Seri Awang Bemee Awang Ali Basah.
-
-Pelantikan semula anak jati Belaga itu menerusi pilihan Dewan Undangan Negeri (DUN) Sarawak berkuat kuasa bagi tempoh tiga tahun bermula 11 Disember 2026 hingga 10 Disember 2029.
-
-Pemegang Diploma Pentadbiran Awam daripada Universiti Teknologi MARA (UiTM) berusia 64 tahun itu mempunyai pengalaman luas dalam pentadbiran dan politik, termasuk pernah berkhidmat sebagai Setiausaha Politik kepada Premier Sarawak dari 2016 hingga 2023 sebelum pertama kali dilantik sebagai senator pada Disember 2023.
-
-Turut mengangkat sumpah pada majlis di Bangunan Parlimen hari ini ialah Ketua UMNO Bahagian Sekijang, Datuk Dr Baharum Mohamed yang merupakan lantikan baharu pilihan DUN Johor bagi tempoh 27 November 2026 hingga 26 November 2029.
-
-Selain itu, Menteri di Jabatan Perdana Menteri (Hal Ehwal Agama), Dr Zulkifli Hasan turut dilantik semula oleh Seri Paduka Baginda Yang di-Pertuan Agong bagi tempoh 12 Disember 2026 hingga 11 Disember 2029.
-
-Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Persekutuan yang memperuntukkan pemilihan dua Ahli Dewan Negara bagi setiap negeri, manakala pelantikan Zulkifli adalah berdasarkan Perkara 45(1)(b) yang memberi kuasa pelantikan kepada Yang di-Pertuan Agong.-TVS.
-
-
----
 ### 关税局反贪会联手执法 截获近400万令吉烟酒
 
 *2026-12-14 09:20｜Jeeridyne*

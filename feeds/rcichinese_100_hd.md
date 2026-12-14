@@ -1,10 +1,78 @@
+### 梁杰財命案：17歲疑犯將在成人法庭受審 | RCI
+
+*2026-12-14 18:01*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+2026年12月12日，美國民眾在紐約參加紀念全國梁杰財日（National Jacky Liang Day）的集會活動。 照片：Getty Images / Adam Gray
+
+2026年12月12日，美國民眾在紐約參加紀念全國梁杰財日（National Jacky Liang Day）的集會活動。
+
+照片：Getty Images / Adam Gray
+
+涉嫌在紐約市地鐵毆打中國移民梁杰財，令其最終不治死亡而面臨謀殺指控的17歲少年，將在成人法庭接受審判。檢察官周一指責他是命案的“主要挑釁者”。
+
+17歲被告加迪斯特（Naizaya Gaddist）周一在布魯克林法庭否認二級謀殺、過失殺人及襲擊等控罪。他與另一名現年13歲的少年，被指于11月25日將梁杰財追下地鐵列車、并在漢密爾頓堡公園大道（Fort Hamilton Parkway） 地鐵站站臺上對其實施毆打導致其死亡。
+
+42歲任職廚師的梁杰財 頭部遭受重創，留醫一九天后，在12月4日不治身亡 。
+
+加迪斯特最初因謀殺未遂及其他罪名被捕，但在梁去世后才被改控二級謀殺。
+
+另一名青少年則在布魯克林家庭法院面臨指控，該法院專門審理因年齡過小而無法承擔刑事責任的未成年人案件。案發時他12歲，現年13歲。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75" alt="人們示威。"></div><p align="center"><em>人們示威。</em></p>
+
+梁杰財的慘劇，除了令外界對非常婉惜外，也對兒童犯下嚴重罪行的刑罰、亞裔在美國受歧視等問題引起激烈討論。 照片：Getty Images / Ryan Murphy
+
+梁杰財的慘劇，除了令外界對非常婉惜外，也對兒童犯下嚴重罪行的刑罰、亞裔在美國受歧視等問題引起激烈討論。
+
+照片：Getty Images / Ryan Murphy
+
+同案被捕的一名來自康涅狄格州的15歲少女，預計將于周一稍後在家庭法院出庭，法官將考慮在候審期間將其交由家人看管。
+
+她未被指控參與致命毆打，但檢方律師認為她升級了引發該事件的沖突。她同時面臨逃票跳過旋轉閘機乘車，以及威脅和企圖襲擊等輕罪指控。
+
+根據州法律，只有這名17歲少年可以在成人法庭受審，一旦定罪，他可能面臨終身監禁。
+
+相比之下，現年13歲的少年如果被裁定負有責任，最初面臨的最高處罰為18個月拘留，不過法官日后仍可下令延長其拘留年限。
+
+周六，數千名示威者參加了美加及世界各地為悼念蔡良杰而舉行的集會、游行和守夜活動。
+
+溫哥華吳姓集會組織者 Moxie Wu 表示： 我們看到了Jacky 的遭遇，我們感到憤怒，感到悲傷，也感到無力。
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+The Associated Press, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+
+Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+
+
+---
 ### 加印完成貿易協定談判，預計95%兩國商品關稅將獲削減或取消 | RCI
 
 *2026-12-14 16:19*
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 總理卡尼與印度總理莫迪就全面自由貿易協定完成談判，協議有待眾議院表決通過。 照片：La Presse canadienne / Adrian Wyld
 
@@ -24,7 +92,7 @@
 
 西杜還表示，印度承諾為加拿大豆類作物設立關稅配額——即允許一定數量的進口商品免征關稅——但他尚未透露配額的具體數量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpiyush-goyal-inde-maninder-sidhu-canada-rencontre-delhi.jpg&q=75" alt="加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/piyush-goyal-inde-maninder-sidhu-canada-rencontre-delhi.jpg?w=1200&ssl=1&quality=75" alt="加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。"></div>
 
 加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。 照片：X / Maninder Sidhu
 
@@ -36,7 +104,7 @@
 
 盡管莫迪周五到達多倫多， 受到海量支持者歡迎，但也在渥太華引發了抗議活動 。部分錫克教僑民特別要求卡尼敦促莫迪承認印度在針對加拿大錫克教社區鎮壓活動中所扮演的角色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-31856.JPG&q=75" alt="一名抗議人士撕毀一面印度國旗。"></div><p align="center"><em>一名抗議人士撕毀一面印度國旗。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-31856.JPG?w=1200&ssl=1&quality=75" alt="一名抗議人士撕毀一面印度國旗。"></div><p align="center"><em>一名抗議人士撕毀一面印度國旗。</em></p>
 
 2026年12月11日印度總理莫迪訪問加拿大，一名支持在印度建立“卡利斯坦”（Khalistan）獨立國家的錫克教抗議人士撕毀一面印度國旗。 照片：Radio-Canada / Evan Mitsui
 
@@ -56,7 +124,11 @@
 
 Radio-Canada et Benjamin Lopez Steven de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -72,10 +144,6 @@ Radio-Canada et Benjamin Lopez Steven de CBC News, adaptation en chinois par Don
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
 
 ---
 ### 百年首次：加拿大宣布一種本土鳥類滅絕 | RCI
@@ -84,7 +152,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 在全球滅絕的愛斯基摩杓鷸（Eskimo curlew）的藝術復原圖。 照片：Christina Nelson/U.S. Fish and Wildlife Service
 
@@ -100,7 +168,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 愛斯基摩杓鷸的種群數量，一度曾高達數十萬只。它僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會往返阿根廷東部潘帕斯草原（Pampas）的遷徙途中，加拿大幾乎每個省份都曾出現過它的身影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Feskimo--curlew-don-bleitz.png&q=75" alt="愛斯基摩杓鷸（Eskimo curlew）照片。"></div><p align="center"><em>愛斯基摩杓鷸（Eskimo curlew）照片。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/eskimo--curlew-don-bleitz.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（Eskimo curlew）照片。"></div><p align="center"><em>愛斯基摩杓鷸（Eskimo curlew）照片。</em></p>
 
 由布萊茨（Don Bleitz）于1962年在得克薩斯州拍攝的愛斯基摩杓鷸（Eskimo curlew）照片。這照片是該物種僅存的少數影像資料之一。 照片：(Don Bleitz/Birds Canada/Facebook)
 
@@ -152,7 +220,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 發起人稱，約4000人參加了游行。人們高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”等口號，從白求恩塑像一直到達唐人街。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang-5.jpeg?w=1200&ssl=1&quality=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 蒙特利爾聲援紐約梁杰財活動現場。 照片：Radio-Canada / Steven Shi
 
@@ -164,7 +232,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 發起人Camille Lee告訴記者，有大約四千人參加了下午的游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftwo-organizers.JPG&q=75" alt="two girls"></div><p align="center"><em>two girls</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/two-organizers.JPG?w=1200&ssl=1&quality=75" alt="two girls"></div><p align="center"><em>two girls</em></p>
 
 蒙特利爾紀念活動的兩位00后發起人：Camille Lee（右）以及Xiyue在現場發言。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -192,7 +260,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她還擔心，殺死梁杰財的人可能僅得到很輕的懲罰，她希望全世界都能聽到我們的聲音。自己要求的公正就是應該以成年人來審判三名肇事者，因為他們犯下的罪行已經和年齡無關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
 一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -202,7 +270,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她感慨說，自己也曾在餐館打過工，同樣遇到不公正，她的感覺是，其他族裔的人會堅定站出來說，這是不對的 —— 但如果是華裔群體的話，有些人就只會保持沉默。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-protest.jpeg&q=75" alt="protest"></div><p align="center"><em>protest</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-protest.jpeg?w=1200&ssl=1&quality=75" alt="protest"></div><p align="center"><em>protest</em></p>
 
 蒙特利爾聲援梁杰財游行標語“人人都有安全回家的權力”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -218,7 +286,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 該組織的發言人表示，華裔女性遭遇非常不公正對待，刻板印象的歧視，以致成為暴力受害者，她們站出來，希望女性跨越族裔展現團結。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-mtl.jpeg&q=75" alt="a group of women"></div><p align="center"><em>a group of women</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-mtl.jpeg?w=1200&ssl=1&quality=75" alt="a group of women"></div><p align="center"><em>a group of women</em></p>
 
 爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注紐約唐人街的兩位女性死難者。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -232,6 +300,10 @@ Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
@@ -244,17 +316,13 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
 
 ---
 ### 卡尼著作再版軟化對華措辭、淡化氣候議題 | RCI
 
 *2026-12-12 17:51*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/carney-climat-environnement-plateforme-livre.jpg?w=1200&ssl=1&quality=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 2025年4月9日，卡尼在薩斯卡通（Saskatoon）舉行競選集會時，為一名支持者在其著作《價值》（Value(s)）上簽名。 照片：La Presse canadienne / Sean Kilpatrick
 
@@ -288,7 +356,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 初版的《價值》中有兩段關于中國社會信用體系的內容，卡尼將其描述為一種國家信譽體系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcarney-xi-jinping-chine-accord-commercial.JPG&q=75" alt="中國國家主席習近平迎接總理卡尼。"></div><p align="center"><em>中國國家主席習近平迎接總理卡尼。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/carney-xi-jinping-chine-accord-commercial.JPG?w=1200&ssl=1&quality=75" alt="中國國家主席習近平迎接總理卡尼。"></div><p align="center"><em>中國國家主席習近平迎接總理卡尼。</em></p>
 
 加中兩國今年達成了多項貿易協議，關系轉吹和風。 照片：La Presse canadienne / Adrian Wyld
 
@@ -308,7 +376,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 新版中有一段話刪去了 新的企業戰略，如沒有列明公司的凈零排放計劃，就不算完整 的表述。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-climat-changement-climatique-politique-federale-ottawa.JPG&q=75" alt="卡尼發表演講。"></div><p align="center"><em>卡尼發表演講。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-climat-changement-climatique-politique-federale-ottawa.JPG?w=1200&ssl=1&quality=75" alt="卡尼發表演講。"></div><p align="center"><em>卡尼發表演講。</em></p>
 
 2020年，卡尼在英國舉行的《聯合國氣候變化框架公約》第26次締約方大會（COP26）籌備會議上發表演講。 照片：Reuters / POOL
 
@@ -334,9 +402,17 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
@@ -346,14 +422,6 @@ Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div><p align="center"><em>斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。</em></p>
-
-安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。
-
 
 ---
 ### 【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會 | RCI
@@ -362,7 +430,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 本周一，紐約布魯克林法庭外，抗議者展示梁杰財以及其他暴力事件華裔受害者照片。 照片：ap photo/ted shaffrey / Ted Shaffrey
 
@@ -388,7 +456,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 她說，我們的口號Stop Asian Hate，這個是沒有主語的，我也不認為應該把這個主語加上去，它是對所有人說的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-3.JPG&q=75" alt="poster 2"></div><p align="center"><em>poster 2</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-3.JPG?w=1200&ssl=1&quality=75" alt="poster 2"></div><p align="center"><em>poster 2</em></p>
 
 蒙特利爾悼念梁杰財海報：他本應該平安回家。 照片：Radio-Canada / WeChat
 
@@ -412,7 +480,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 根據加拿大平權會等機構的統計，自新冠疫情以來，亞裔遭到仇恨歧視的事件大幅上升，當時亞裔民眾也走上街頭進行抗議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fshaoling-huang.JPG&q=75" alt="Shaoliang Huang"></div><p align="center"><em>Shaoliang Huang</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/shaoling-huang.JPG?w=1200&ssl=1&quality=75" alt="Shaoliang Huang"></div><p align="center"><em>Shaoliang Huang</em></p>
 
 在GoFundMe上，為黃紹玲設立的捐款網站。 照片：Radio-Canada / GoFundMe
 
@@ -434,7 +502,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她希望人們記住，梁杰財的遭遇并非孤例。它令人痛苦地提醒我們，許多亞裔和移民群體每天都背負著一種恐懼：可能遭遇的騷擾、暴力和仇恨。盡管現在人們的意識已有所提高，但僅有意識是不夠的，霸凌、騷擾和暴力依然存在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-1.JPG&q=75" alt="poster"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=1200&ssl=1&quality=75" alt="poster"></div><p align="center"><em>poster</em></p>
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。 照片：Radio-Canada / WeChat
 
@@ -442,11 +510,15 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -458,10 +530,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
 
 ---
 ### 印度總理莫迪訪加辦數萬人造勢集會，場外示威者迎以黃色卡利斯坦旗幟 | RCI
@@ -470,7 +538,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-centre-rogers.JPG?w=1200&ssl=1&quality=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
 
 多倫多羅杰斯中心（Rogers Centre）內的集會，慶祝印度總理莫迪（Narendra Modi）正式訪問。 照片：Radio-Canada / Evan Mitsui
 
@@ -480,7 +548,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 印度總理莫迪開啟為期兩天的加拿大訪問，尋求深化貿易關系。他在多倫多羅杰斯中心舉行大型集會，場內三萬人情緒高漲，但同時場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟，雙方一度出現緊張對峙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnarendra-modi-anita-anand.JPG&q=75" alt="印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey"></div><p align="center"><em>印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/narendra-modi-anita-anand.JPG?w=1200&ssl=1&quality=75" alt="印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey"></div><p align="center"><em>印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey</em></p>
 
 印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。 照片：Reuters / Arlyn McAdorey
 
@@ -490,7 +558,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 莫迪這次訪加到達，是 與總理卡尼尋求敲定全面貿易協議 。外交部長阿南德（Anita Anand）、國際貿易部長西杜（Maninder Sidhu）及其他官員到場迎接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmodi-centre-rogers-74355.JPG&q=75" alt="四名身穿傳統服飾的女子正望向舞臺。"></div><p align="center"><em>四名身穿傳統服飾的女子正望向舞臺。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/modi-centre-rogers-74355.JPG?w=1200&ssl=1&quality=75" alt="四名身穿傳統服飾的女子正望向舞臺。"></div><p align="center"><em>四名身穿傳統服飾的女子正望向舞臺。</em></p>
 
 Nritya Spoorthy舞蹈學校的成員正在觀看演出。 照片：Reuters / Carlos Osorio
 
@@ -502,7 +570,7 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 觀眾中，有人穿著印有印度三色旗和 Jai Hind （ 印度萬歲 ）字樣的 T 恤。其他人披著印度國旗或戴著藏紅花色圍巾，許多人則身著傳統印度服飾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmodi-centre-rogers-6647.JPG&q=75" alt="與會者揮舞著印度國旗。"></div><p align="center"><em>與會者揮舞著印度國旗。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/modi-centre-rogers-6647.JPG?w=1200&ssl=1&quality=75" alt="與會者揮舞著印度國旗。"></div><p align="center"><em>與會者揮舞著印度國旗。</em></p>
 
 多倫多羅渣士中心（Rogers Centre），與會者揮舞著印度國旗，等待印度總理莫迪（Narendra Modi）的到來。 照片：Reuters / Carlos Osorio
 
@@ -514,7 +582,7 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 在進入體育場的路上，有抗議者高喊 Dilli banega Khalistan （ 德里將成為卡利斯坦 ），而莫迪支持者則回應 Bharat Mata ki jai （ 印度圣母萬歲 ）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-4412.jpeg&q=75" alt="場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-4412.jpeg?w=1200&ssl=1&quality=75" alt="場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。"></div>
 
 場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。 照片：Radio-Canada / Raphaëlle Simonnot
 
@@ -550,7 +618,11 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -565,80 +637,6 @@ CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-
----
-### 斯泰蘭蒂斯與工會及兩級政府簽署三年協議，重建布蘭普頓汽車廠 | RCI
-
-*2026-12-11 15:21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div>
-
-斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。 照片：Radio-Canada / Patrick Morrell
-
-斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。
-
-照片：Radio-Canada / Patrick Morrell
-
-汽車制造商斯泰蘭蒂斯（Stellantis）已與聯合工人工會（Unifor）、安大略省（Ontario）政府及加拿大聯邦政府攜手簽署一項為期三年的協議，將位于安省布蘭普頓（Brampton）的汽車裝配廠重建為一個多功能工業園區。
-
-聯邦工業部長喬美蘭（Mélanie Joly）周五發聲明表示，協議 為斯泰蘭蒂斯指明了前路 ，讓員工感到安心。
-
-安省政府表示，正為該廠址探索“新的合作伙伴，使該廠可用于電動汽車、國防相關領域、車輛拆解與回收以及先進制造業。
-
-參與談判的消息人士周四向加拿大廣播公司新聞部（CBC News）證實，聯邦和省政府一直努力使該廠繼續留在斯泰蘭蒂斯手中，并叫停此前宣布的向裝甲車制造商羅謝爾（Roshel）出售工廠的計劃。
-
-2023年，布蘭普頓工廠因要改建，以生產吉普指南者（Jeep Compass）車型而停產，當時裁員超過2000人。
-
-但斯泰蘭蒂斯在2025年初又暫停了改造計劃，布蘭普頓工廠的未來一直懸而未決，直到上月，斯泰蘭蒂斯表示將把該設施出售給羅謝爾。
-
-斯泰蘭蒂斯發言人戈瑟蘭（Louann Gosselin）表示，該設施作為多功能工業和汽車園區， 將為先進制造業、電動汽車、國防相關領域以及車輛拆解與回收等領域的工人創造機會 。
-
-戈瑟蘭表示，安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。其中約三分之一的資金將來自安省，其余三分之二由聯邦政府提供，未來還可能追加額外資金。
-
-布蘭普頓市長布朗（Patrick Brown）形容消息為 布蘭普頓汽車工人的好日子 。
-
-布朗說： 我贊揚喬美蘭部長和省長福特堅定立場并促成了今天的宣布。我也感謝聯合工人工會1285地方分會（Unifor Local 1285）的斡旋 。
-
-聯合工人工會全國主席佩恩（Lana Payne）表示，取消出售計劃是向前邁出的重要一步，并 證明抗爭能夠帶來改變 。
-
-數周以來，渥太華方面一直試圖阻止這筆交易，喬美蘭曾表示，如果斯泰蘭蒂斯一意孤行，將面臨 數億元 的賠付責任。
-
-11月9日，斯泰蘭蒂斯宣布將工廠出售給羅謝爾時，佩恩指責斯泰蘭蒂斯背叛了工會成員。
-
-聯邦政府此前表示，出售將違反斯泰蘭蒂斯與渥太華簽署的資助協議，該汽車制造商將因此承擔8.31億元的賠付責任。
-
-斯泰蘭蒂斯方面否認違反了資助協議，只愿意償還2400萬元當年設廠所獲的資助金額。
-
-盡管工廠出售計劃獲得了三年的暫緩期，但喬美蘭警告稱，加拿大經濟仍面臨特朗普政府的威脅。
-
-她說： 前方仍有工作要做。關稅繼續威脅著加拿大各行業，現在必須為布蘭普頓落實新的愿景。
-
-Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -786,7 +784,7 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -1114,11 +1112,15 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -1129,10 +1131,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -2500,11 +2498,15 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -2515,10 +2517,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -2934,7 +2932,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -3336,11 +3334,15 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -3351,10 +3353,6 @@ Le navire Concience (Photo d'archives)
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -3432,7 +3430,11 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -3447,10 +3449,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -3574,11 +3572,15 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -3589,10 +3591,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -3684,7 +3682,11 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -3699,10 +3701,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -3816,7 +3814,11 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -3831,10 +3833,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -3916,11 +3914,15 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -3931,10 +3933,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -4002,77 +4000,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Murray Brewster & Catharine Tunney de CBC News. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-
----
-### 吉利宣布明年首推E5運動型SUV到加拿大 | RCI
-
-*2026-12-10 16:41*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgeely-vus-canada-auto-chinoise.jpg&q=75" alt="吉利E5運動型多用途車（SUV）。"></div><p align="center"><em>吉利E5運動型多用途車（SUV）。</em></p>
-
-汽車制造商吉利宣布其E5運動型多用途車（SUV）將于明年進入加拿大。 照片：Radio-Canada
-
-汽車制造商吉利宣布其E5運動型多用途車（SUV）將于明年進入加拿大。
-
-多家中國電動汽車品牌正籌劃進軍加拿大市場，但大眾期待的低價型號一直未有消息。汽車制造商吉利宣布，其E5運動型多用途車（SUV）將于明年進入加拿大，成為首款相對低價的中國電動汽車車型。
-
-該公司尚未透露E5在加拿大的售價。在澳洲，E5的基本售價為4.19萬澳元（約3.95萬加元）。
-
-總部位于杭州、并持有沃爾沃（Volvo）、極星（Polestar）和路特斯（Lotus）主要股份的吉利，十月宣布進軍加拿大時，表示在推出車型前，先在加拿大建立本地業務和零售網絡。
-
-吉利表示，已于十一月獲得加拿大交通部的進口預許可，并完成加拿大環境部的認證要求。
-
-吉利汽車加拿大公司董事總經理吳宏偉（Bryan Wu） 在新聞稿中表示： 引進吉利E5是我們對加拿大長期承諾的重要里程碑。
-
-他表示，選擇E5作為進軍加拿大的首款車型，是因為該車非常適合加拿大的道路和氣候條件。有關吉利經銷商網絡的細節，將于新年公布。
-
-加拿大對中國制造的電動汽車征收100%的關稅，但于今年一月與中國達成協議，每年允許4.9萬輛中國電動汽車以6.1%的關稅稅率進入加拿大。
-
-這批汽車于 今年五月開始陸續運抵加拿大 ，但據總理卡尼透露，首月進口的2910輛中國制造電動汽車大多為特斯拉（Tesla）。今年七月，路特斯（亦稱蓮花 Lotus）成為首個在加拿大銷售的中國汽車品牌，在加拿大設有六家經銷商門店，不過車型是售價11.9萬元的高端Eletre SUV。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbyd-seagull-auto-electrique-chine.jpg&q=75" alt="比亞迪（BYD）旗下的“海鷗”（Seagull）電動車。"></div><p align="center"><em>比亞迪（BYD）旗下的“海鷗”（Seagull）電動車。</em></p>
-
-汽車業人士認為，比亞迪（BYD）旗下的城市電動車型“海鷗”（Seagull），在加拿大的售價可能低于3萬元。 照片：Associated Press / Ng Han Guan
-
-汽車業人士認為，比亞迪（BYD）旗下的城市電動車型“海鷗”（Seagull），在加拿大的售價可能低于3萬元。
-
-照片：Associated Press / Ng Han Guan
-
-總理辦公室上月表示，自今年三月以來，加拿大累計進口了1.6萬輛中國電動汽車，其中約一半售價在3.5萬元或以下。
-
-上月政府發言人透露，以海鷗（Seagull）等超低價車型聞名的中國主要電動汽車制造商比亞迪（BYD），早在2026年前便已獲得加拿大交通部批準，可向加拿大進口乘用車和客車；而中國制造的極星也已于今年六月獲得進口批準。
-
-部分調查數據顯示，加拿大人對購買中國汽車持開放態度。安格斯·里德研究所（Angus Reid）今年11月對1600名加拿大人進行的調查發現，近半數（48%）受訪者表示，如果有意購買新車，他們愿意選擇中國制造的汽車。
-
-由于美國關稅持續給加拿大汽車業帶來壓力，上述比例超過了表示愿意購買美國車的受訪者比例（44%）。
-
-Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4084,9 +4020,75 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+---
+### 斯泰蘭蒂斯與工會及兩級政府簽署三年協議，重建布蘭普頓汽車廠 | RCI
+
+*2026-12-11 15:21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div>
+
+斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。 照片：Radio-Canada / Patrick Morrell
+
+斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。
+
+照片：Radio-Canada / Patrick Morrell
+
+汽車制造商斯泰蘭蒂斯（Stellantis）已與聯合工人工會（Unifor）、安大略省（Ontario）政府及加拿大聯邦政府攜手簽署一項為期三年的協議，將位于安省布蘭普頓（Brampton）的汽車裝配廠重建為一個多功能工業園區。
+
+聯邦工業部長喬美蘭（Mélanie Joly）周五發聲明表示，協議 為斯泰蘭蒂斯指明了前路 ，讓員工感到安心。
+
+安省政府表示，正為該廠址探索“新的合作伙伴，使該廠可用于電動汽車、國防相關領域、車輛拆解與回收以及先進制造業。
+
+參與談判的消息人士周四向加拿大廣播公司新聞部（CBC News）證實，聯邦和省政府一直努力使該廠繼續留在斯泰蘭蒂斯手中，并叫停此前宣布的向裝甲車制造商羅謝爾（Roshel）出售工廠的計劃。
+
+2023年，布蘭普頓工廠因要改建，以生產吉普指南者（Jeep Compass）車型而停產，當時裁員超過2000人。
+
+但斯泰蘭蒂斯在2025年初又暫停了改造計劃，布蘭普頓工廠的未來一直懸而未決，直到上月，斯泰蘭蒂斯表示將把該設施出售給羅謝爾。
+
+斯泰蘭蒂斯發言人戈瑟蘭（Louann Gosselin）表示，該設施作為多功能工業和汽車園區， 將為先進制造業、電動汽車、國防相關領域以及車輛拆解與回收等領域的工人創造機會 。
+
+戈瑟蘭表示，安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。其中約三分之一的資金將來自安省，其余三分之二由聯邦政府提供，未來還可能追加額外資金。
+
+布蘭普頓市長布朗（Patrick Brown）形容消息為 布蘭普頓汽車工人的好日子 。
+
+布朗說： 我贊揚喬美蘭部長和省長福特堅定立場并促成了今天的宣布。我也感謝聯合工人工會1285地方分會（Unifor Local 1285）的斡旋 。
+
+聯合工人工會全國主席佩恩（Lana Payne）表示，取消出售計劃是向前邁出的重要一步，并 證明抗爭能夠帶來改變 。
+
+數周以來，渥太華方面一直試圖阻止這筆交易，喬美蘭曾表示，如果斯泰蘭蒂斯一意孤行，將面臨 數億元 的賠付責任。
+
+11月9日，斯泰蘭蒂斯宣布將工廠出售給羅謝爾時，佩恩指責斯泰蘭蒂斯背叛了工會成員。
+
+聯邦政府此前表示，出售將違反斯泰蘭蒂斯與渥太華簽署的資助協議，該汽車制造商將因此承擔8.31億元的賠付責任。
+
+斯泰蘭蒂斯方面否認違反了資助協議，只愿意償還2400萬元當年設廠所獲的資助金額。
+
+盡管工廠出售計劃獲得了三年的暫緩期，但喬美蘭警告稱，加拿大經濟仍面臨特朗普政府的威脅。
+
+她說： 前方仍有工作要做。關稅繼續威脅著加拿大各行業，現在必須為布蘭普頓落實新的愿景。
+
+Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -4154,9 +4156,17 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
@@ -4165,14 +4175,6 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
 
 
 ---
@@ -4266,11 +4268,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Natalie Stechyson de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4281,10 +4287,6 @@ Natalie Stechyson de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -4332,11 +4334,15 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4347,10 +4353,6 @@ CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -4468,11 +4470,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4483,10 +4489,6 @@ Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -4556,11 +4558,15 @@ PEQ項目早前曾讓上任政府傷透腦筋。2025年11月宣布關閉該項�
 
 Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4571,10 +4577,6 @@ Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -4670,11 +4672,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4685,10 +4691,6 @@ Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -4756,9 +4758,17 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Avec les informations de CBC News et The Canadian Press.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
@@ -4767,14 +4777,6 @@ Avec les informations de CBC News et The Canadian Press.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
 
 
 ---
@@ -4866,11 +4868,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Sis'moqon · CBC News， adaptation en chinois par Yan Liang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4881,10 +4887,6 @@ Sis'moqon · CBC News， adaptation en chinois par Yan Liang
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -4952,11 +4954,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -4967,10 +4973,6 @@ Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -5028,11 +5030,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5043,10 +5049,6 @@ Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en ch
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -5106,11 +5108,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5121,10 +5127,6 @@ CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -5190,11 +5192,15 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5205,10 +5211,6 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -5280,11 +5282,15 @@ Megaspeed稱公司是 合法合規經營業務 ，正在進行內部調查。又
 
 The Associated Press, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5295,10 +5301,6 @@ The Associated Press, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -5350,11 +5352,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5365,10 +5371,6 @@ Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Do
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -5416,11 +5418,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Simon Bérubé et Maggie Wilcox de de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5431,10 +5437,6 @@ Simon Bérubé et Maggie Wilcox de de Radio-Canada, adaptation en chinois par Do
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -5530,11 +5532,15 @@ You Want It Darker：父子間的最后一次合作
 
 La Presse canadienne，adaptation en chinois par Yan Liang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5546,9 +5552,71 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
+---
+### 吉利宣布明年首推E5運動型SUV到加拿大 | RCI
+
+*2026-12-10 16:41*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/geely-vus-canada-auto-chinoise.jpg?w=1200&ssl=1&quality=75" alt="吉利E5運動型多用途車（SUV）。"></div><p align="center"><em>吉利E5運動型多用途車（SUV）。</em></p>
+
+汽車制造商吉利宣布其E5運動型多用途車（SUV）將于明年進入加拿大。 照片：Radio-Canada
+
+汽車制造商吉利宣布其E5運動型多用途車（SUV）將于明年進入加拿大。
+
+多家中國電動汽車品牌正籌劃進軍加拿大市場，但大眾期待的低價型號一直未有消息。汽車制造商吉利宣布，其E5運動型多用途車（SUV）將于明年進入加拿大，成為首款相對低價的中國電動汽車車型。
+
+該公司尚未透露E5在加拿大的售價。在澳洲，E5的基本售價為4.19萬澳元（約3.95萬加元）。
+
+總部位于杭州、并持有沃爾沃（Volvo）、極星（Polestar）和路特斯（Lotus）主要股份的吉利，十月宣布進軍加拿大時，表示在推出車型前，先在加拿大建立本地業務和零售網絡。
+
+吉利表示，已于十一月獲得加拿大交通部的進口預許可，并完成加拿大環境部的認證要求。
+
+吉利汽車加拿大公司董事總經理吳宏偉（Bryan Wu） 在新聞稿中表示： 引進吉利E5是我們對加拿大長期承諾的重要里程碑。
+
+他表示，選擇E5作為進軍加拿大的首款車型，是因為該車非常適合加拿大的道路和氣候條件。有關吉利經銷商網絡的細節，將于新年公布。
+
+加拿大對中國制造的電動汽車征收100%的關稅，但于今年一月與中國達成協議，每年允許4.9萬輛中國電動汽車以6.1%的關稅稅率進入加拿大。
+
+這批汽車于 今年五月開始陸續運抵加拿大 ，但據總理卡尼透露，首月進口的2910輛中國制造電動汽車大多為特斯拉（Tesla）。今年七月，路特斯（亦稱蓮花 Lotus）成為首個在加拿大銷售的中國汽車品牌，在加拿大設有六家經銷商門店，不過車型是售價11.9萬元的高端Eletre SUV。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/byd-seagull-auto-electrique-chine.jpg?w=1200&ssl=1&quality=75" alt="比亞迪（BYD）旗下的“海鷗”（Seagull）電動車。"></div><p align="center"><em>比亞迪（BYD）旗下的“海鷗”（Seagull）電動車。</em></p>
+
+汽車業人士認為，比亞迪（BYD）旗下的城市電動車型“海鷗”（Seagull），在加拿大的售價可能低于3萬元。 照片：Associated Press / Ng Han Guan
+
+汽車業人士認為，比亞迪（BYD）旗下的城市電動車型“海鷗”（Seagull），在加拿大的售價可能低于3萬元。
+
+照片：Associated Press / Ng Han Guan
+
+總理辦公室上月表示，自今年三月以來，加拿大累計進口了1.6萬輛中國電動汽車，其中約一半售價在3.5萬元或以下。
+
+上月政府發言人透露，以海鷗（Seagull）等超低價車型聞名的中國主要電動汽車制造商比亞迪（BYD），早在2026年前便已獲得加拿大交通部批準，可向加拿大進口乘用車和客車；而中國制造的極星也已于今年六月獲得進口批準。
+
+部分調查數據顯示，加拿大人對購買中國汽車持開放態度。安格斯·里德研究所（Angus Reid）今年11月對1600名加拿大人進行的調查發現，近半數（48%）受訪者表示，如果有意購買新車，他們愿意選擇中國制造的汽車。
+
+由于美國關稅持續給加拿大汽車業帶來壓力，上述比例超過了表示愿意購買美國車的受訪者比例（44%）。
+
+Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+
+愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+
+書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5556,7 +5624,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 *2026-12-09 22:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanita-anand-ministre-affaires-etrangeres-85775.JPG&q=75" alt="外交部長阿南德（Anita Anand）。"></div><p align="center"><em>外交部長阿南德（Anita Anand）。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/anita-anand-ministre-affaires-etrangeres-85775.JPG?w=1200&ssl=1&quality=75" alt="外交部長阿南德（Anita Anand）。"></div><p align="center"><em>外交部長阿南德（Anita Anand）。</em></p>
 
 外交部長阿南德（Anita Anand）公布了政府的新外交政策《北極星》（North Star），她表示該文件將被用作“加拿大參與世界事務的指路明燈”。 照片：La Presse canadienne / Justin Tang
 
@@ -5608,11 +5676,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5624,17 +5696,13 @@ Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Do
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
 
 ---
 ### 加拿大央行連續第二次加息，基準利率上調至2.75% | RCI
 
 *2026-12-09 15:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fepargne-atm-retrait-banque-finances-argent.jpg&q=75" alt="一位女士將卡插入自動取款機。"></div><p align="center"><em>一位女士將卡插入自動取款機。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/epargne-atm-retrait-banque-finances-argent.jpg?w=1200&ssl=1&quality=75" alt="一位女士將卡插入自動取款機。"></div><p align="center"><em>一位女士將卡插入自動取款機。</em></p>
 
 加息對借款人而言將立即推高浮動利率按揭貸款及信用額度的借貸成本。 照片：Getty Images / zamrznutitonovi
 
@@ -5668,11 +5736,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5684,10 +5756,6 @@ Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna C
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
 
 ---
 ### 北約間諜案疑犯張碧薇電子監控令被推翻，須返回羈押所 | RCI
@@ -5696,7 +5764,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 張碧薇是北約歐洲盟軍最高司令部（Supreme Headquarters Allied Powers Europe，簡稱SHAPE）的實習生。她被控代表第三國從事間諜活動以及身為犯罪組織成員。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fchaines-specialisees%2F16x9%2Fconservatives-bloc-want-probe-into-canadian-nato-intern-spying-allegations.JPG&q=75" alt="疑犯張碧薇（譯自 Biwei Zhang）。"></div><p align="center"><em>疑犯張碧薇（譯自 Biwei Zhang）。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/chaines-specialisees/16x9/conservatives-bloc-want-probe-into-canadian-nato-intern-spying-allegations.JPG?w=1200&ssl=1&quality=75" alt="疑犯張碧薇（譯自 Biwei Zhang）。"></div><p align="center"><em>疑犯張碧薇（譯自 Biwei Zhang）。</em></p>
 
 法準下令疑犯張碧薇（譯自 Biwei Zhang）在候審期間須重新被關押在監獄中。 照片：Reuters / Catina Zhang/Facebook
 
@@ -5722,107 +5790,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
-
-在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
-
-
----
-### 補選結果：自由黨奪保守黨和魁人黨團席位，但失一席予新民主黨 | RCI
-
-*2026-12-08 20:08*
-
-然而，自由黨亦非大獲全勝。新民主黨在蒙特利爾的 Laurier—Sainte-Marie 選區，拿下上次大選中由前內閣部長吉爾博（Steven Guilbeault）以壓倒性優勢為自由黨贏取的席位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjoy-odonnell-brantford-brant-sud-mark-carney-70989.jpg&q=75" alt="自由黨在安省西南部 Brantford—Brant South 選區的Joy O'Donnell，擊敗保守黨連續執掌近二十年的席位。"></div><p align="center"><em>自由黨在安省西南部 Brantford—Brant South 選區的Joy O&#x27;Donnell，擊敗保守黨連續執掌近二十年的席位。</em></p>
-
-自由黨的Joy O'Donnell，在安省西南部 Brantford—Brant South 選區擊敗保守黨，奪去其連續執掌近二十年的席位。 照片：La Presse canadienne / Nick Iwanyshyn
-
-自由黨的Joy O'Donnell，在安省西南部 Brantford—Brant South 選區擊敗保守黨，奪去其連續執掌近二十年的席位。
-
-照片：La Presse canadienne / Nick Iwanyshyn
-
-執政自由黨在周一聯邦補選中，從反對黨手中奪得兩個席位，包括保守黨在安大略省的一個票倉，令保守黨黨領博勵治（Pierre Poilievre）的執掌前景備受質疑。
-
-自由黨在安省西南部 Brantford—Brant South 選區擊敗保守黨連續執掌近二十年的席位；同時又在蒙特利爾以東約45分鐘車程、歷史上支持分離主義的 Saint-Hyacinthe—Bagot—Acton 選區戰勝了魁人黨團候選人。這是魁人政團連續第三次在法裔占絕對多數的選區補選中敗陣。
-
-保守黨除了痛失票倉，在其他五個角逐選區中得票率均低于上次大選，博勵治或須反思，其他同被視為穩操勝券的席位，日后會否在自由黨面前變得岌岌可危。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fscarborough-nord-james-li-depute-federal.jpeg&q=75" alt="自由黨候選人李忻洲 (James Li）。"></div><p align="center"><em>自由黨候選人李忻洲 (James Li）。</em></p>
-
-自由黨候選人李忻洲 (James Li）在士嘉堡北（Scarborough North）聯邦補選中勝出，為自由黨守住了該選區原屬陳圣源（Shaun Chen）的席位。 照片：Radio-Canada / Raphaëlle Simonnet
-
-自由黨候選人李忻洲 (James Li）在士嘉堡北（Scarborough North）聯邦補選中勝出，為自由黨守住了該選區原屬陳圣源（Shaun Chen）的席位。
-
-照片：Radio-Canada / Raphaëlle Simonnet
-
-自由黨在其票倉多倫多士嘉堡北選區（Scarborough North）的補選中同樣獲勝，進一步鞏固其議席。
-
-保守黨博勵治周二向記者表示，他對該黨在安省前傳統票倉的失利承擔責任，同時誓言將繼續留任黨魁一職，帶領該黨繼續抗衡執政的自由黨。
-
-新民主黨在蒙特利爾的 Rosemont—La Petite Patrie 選區輕松獲勝，保住其在魁北克省的立足點。
-
-鄰近的 Laurier—Sainte-Marie 選區，新民主黨也拿下上次大選中由 前內閣部長吉爾博（Steven Guilbeault） 以壓倒性優勢為自由黨贏取的席位。
-
-流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）以約6%的優勢，擊敗了自由黨候選人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnima-machouf-93216.png&q=75" alt="新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）。"></div><p align="center"><em>新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）。</em></p>
-
-在蒙特利爾Laurier—Sainte-Marie 選區，新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）以約6%的優勢，擊敗了自由黨候選人。 照片：Radio-Canada
-
-在蒙特利爾Laurier—Sainte-Marie 選區，新民主黨流行病學家兼氣候活動人士馬舒夫（Nimâ Machouf）以約6%的優勢，擊敗了自由黨候選人。
-
-蒙特利爾的結果表明，隨著卡尼向中間路線靠攏，自由黨在這些偏左翼的城市核心選區中的支持率有所下滑。
-
-在被問及自由黨吉爾博的席位被新民主黨取下時，總理卡尼表示，加拿大人在投票時 總有其智慧所在 ，并指出政府在推動國家主權與減低生活成本的過程中，得作出 艱難決定 以作平衡。
-
-Brantford-Brant South（安省）
-
-Laurier-Sainte-Marie（魁省）
-
-Rosemont-La Petite-Patrie （魁省）
-
-Saint-Hyacinthe-Bagot-Acton（魁省）
-
-Scarborough North （安省）
-
-Yorkton-Melville（薩省）
-
-面對與美國的貿易戰，本屆政府淡化了以往的氣候政策，轉而大力推動自然資源開發以促進經濟增長。
-
-政府近期推出的C-39號法案，為加快大型項目審批速度，賦予部長限制勞工罷工的新權力，這可能令自由黨失去了一部分左翼選民的支持。
-
-與此同時，保守黨保住了薩斯喀徹溫省農村選區 Yorkton-Melville ，但勝選優勢較上次大選有所縮小。
-
-這表明，盡管保守黨在草原省份的根基依然深厚，但在卡尼的領導下，自由黨品牌對部分草原省份選民的吸引力已高于前總理特魯多執政時期。
-
-今年迄今為止共舉行了12場聯邦補選，保守黨輸掉了其中的11場。
-
-在所有這些補選中，保守黨候選人的得票率均低于2025年大選時的水平——其中部分選區跌幅巨大，在魁北克省部分選區甚至出現了得票率近乎崩盤的情況。
-
-John Paul Tasker de CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5833,10 +5809,6 @@ John Paul Tasker de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -5928,11 +5900,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -5943,10 +5919,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -6036,11 +6008,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6051,10 +6027,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -6168,11 +6140,15 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6183,10 +6159,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -6282,11 +6254,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6297,10 +6273,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -6538,11 +6510,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6553,10 +6529,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -6640,11 +6612,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6655,10 +6631,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -6742,11 +6714,15 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6757,10 +6733,6 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -6884,11 +6856,15 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -6899,10 +6875,6 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -7006,11 +6978,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -7021,10 +6997,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -7134,11 +7106,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 照片：The Canadian Press / Jack Farrell
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -7149,10 +7125,6 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -7274,11 +7246,15 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 照片：The Canadian Press / Jack Farrell
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Feskimo-curlew.png&q=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/eskimo-curlew.png?w=1200&ssl=1&quality=75" alt="愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
@@ -7289,7 +7265,3 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。

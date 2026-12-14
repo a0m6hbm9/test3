@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-14T15:22:09+00:00</updated>
+  <updated>2026-12-14T18:06:59+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,86 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/mourners-remember-victims-of-bondi-attack-and-reject-hate/107499556</id>
+    <title><![CDATA[A year after Bondi, pain lingers as mourners call for rejection of hate]]></title>
+    <updated>2026-12-14T18:06:59+00:00</updated>
+    <author>
+      <name>Dan Harrison</name>
+    </author>
+    <content type="html"><![CDATA[<p>As people came together to remember the victims of the deadliest terror attack on Australian soil, many expressed a determination not to be cowed by terror, while some said the attack was entirely foreseeable.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/mourners-remember-victims-of-bondi-attack-and-reject-hate/107499556"/>
+    <summary><![CDATA[As people came together to remember the victims of the deadliest terror attack on Australian soil, many expressed a determination not to be cowed by terror, while some said the attack was entirely foreseeable.]]></summary>
+    <category term="Terrorism"/>
+    <published>2026-12-14T18:06:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/qld-impact-of-downsizing-on-age-pension-payments/107320852</id>
+    <title><![CDATA[Age pensioners unsure about downsizing's impact on payments]]></title>
+    <updated>2026-12-14T18:00:00+00:00</updated>
+    <author>
+      <name>Lottie Twyford</name>
+    </author>
+    <content type="html"><![CDATA[<p>Heather Hoare says she didn't realise her age pension payments would be impacted by the sale of her home.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/qld-impact-of-downsizing-on-age-pension-payments/107320852"/>
+    <summary><![CDATA[Heather Hoare says she didn't realise her age pension payments would be impacted by the sale of her home.]]></summary>
+    <category term="Housing Policy"/>
+    <category term="Older People"/>
+    <published>2026-12-14T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/nowhere-to-live-and-now-out-of-work-thanks-to-ai/107497478</id>
+    <title><![CDATA[How AI threatens to break the great social compact of our time]]></title>
+    <updated>2026-12-14T18:00:00+00:00</updated>
+    <author>
+      <name>Ian Verrender</name>
+    </author>
+    <content type="html"><![CDATA[<p>The era where computer geeks get revenge seems to have ended and the economic impact of AI on the workplace looms large.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/nowhere-to-live-and-now-out-of-work-thanks-to-ai/107497478"/>
+    <summary><![CDATA[The era where computer geeks get revenge seems to have ended and the economic impact of AI on the workplace looms large.]]></summary>
+    <category term="AI"/>
+    <category term="Education Policy"/>
+    <category term="Higher Education"/>
+    <category term="Quantum Technology"/>
+    <category term="Society"/>
+    <published>2026-12-14T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/australia-weapons-arms-exports-transfers-uae-sudan-civil-war/107473190</id>
+    <title><![CDATA[Rights groups flag 'significant risk' of Australian arms fuelling Sudan war]]></title>
+    <updated>2026-12-14T18:00:00+00:00</updated>
+    <author>
+      <name>Annika Burgess and Caitlin Kelly</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Australian government is being urged to suspend military exports to the United Arab Emirates, one of its largest weapons markets, over concerns its arms will end up in the hands of militia in Sudan.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/australia-weapons-arms-exports-transfers-uae-sudan-civil-war/107473190"/>
+    <summary><![CDATA[The Australian government is being urged to suspend military exports to the United Arab Emirates, one of its largest weapons markets, over concerns its arms will end up in the hands of militia in Sudan.]]></summary>
+    <category term="Armed Conflict"/>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Defence Industry"/>
+    <published>2026-12-14T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/laundries-ramps-on-chopping-block-as-labor-pursues-cheap-homes/107498578</id>
+    <title><![CDATA[Laundries, accessibility ramps to go in pursuit of cheaper home builds]]></title>
+    <updated>2026-12-14T18:00:00+00:00</updated>
+    <author>
+      <name>Tom Crowley</name>
+    </author>
+    <content type="html"><![CDATA[<p>The government has released an options paper on ways to simplify the building code, saying the current rules are too complex and costly.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/laundries-ramps-on-chopping-block-as-labor-pursues-cheap-homes/107498578"/>
+    <summary><![CDATA[The government has released an options paper on ways to simplify the building code, saying the current rules are too complex and costly.]]></summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <category term="Economy"/>
+    <published>2026-12-14T18:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/israel-government-approves-october-7-inquiry/107499382</id>
     <title><![CDATA[New Israeli government announces inquiry into October 7 attacks]]></title>
@@ -304,81 +384,5 @@
     <summary><![CDATA[A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency.]]></summary>
     <category term="Coal"/>
     <published>2026-12-14T07:09:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/state-funeral-sa-premier-rob-kerin/107498040</id>
-    <title><![CDATA['Unpretentious' SA premier Rob Kerin farewelled at state funeral]]></title>
-    <updated>2026-12-14T06:36:39+00:00</updated>
-    <author>
-      <name>George Yankovich</name>
-    </author>
-    <content type="html"><![CDATA[<p>Former SA premier Rob Kerin has been remembered for his work ethic, "unpretentious" style and love of Australian foods at a state funeral service.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/state-funeral-sa-premier-rob-kerin/107498040"/>
-    <summary><![CDATA[Former SA premier Rob Kerin has been remembered for his work ethic, "unpretentious" style and love of Australian foods at a state funeral service.]]></summary>
-    <category term="Funerals and Memorial Services"/>
-    <category term="State and Territory Government"/>
-    <category term="State and Territory Parliament"/>
-    <category term="Death and Dying"/>
-    <published>2026-12-14T06:36:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/australia-ipl-test-players-cummins-green-marsh-mcdonald/107498570</id>
-    <title><![CDATA[McDonald speaks on Aussie Test stars' IPL futures]]></title>
-    <updated>2026-12-14T06:31:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Australian Test coach Andrew McDonald will encourage his players to appear in the upcoming IPL season so long as it does not drain them amid a gruelling international schedule.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/australia-ipl-test-players-cummins-green-marsh-mcdonald/107498570"/>
-    <summary><![CDATA[Australian Test coach Andrew McDonald will encourage his players to appear in the upcoming IPL season so long as it does not drain them amid a gruelling international schedule.]]></summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-14T06:31:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/mother-devastated-suspected-drug-overdoses-epik-fesitval/107495716</id>
-    <title><![CDATA[Mother of teen who died of drug overdose 'devastated' over festival fatalities]]></title>
-    <updated>2026-12-14T06:28:53+00:00</updated>
-    <author>
-      <name>Ethan Rix</name>
-    </author>
-    <content type="html"><![CDATA[<p>The mother who lost her daughter in 2019 says she knows the pain the families are going through after two men died in suspected drug overdoses at the weekend.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/mother-devastated-suspected-drug-overdoses-epik-fesitval/107495716"/>
-    <summary><![CDATA[The mother who lost her daughter in 2019 says she knows the pain the families are going through after two men died in suspected drug overdoses at the weekend.]]></summary>
-    <category term="Drugs"/>
-    <category term="Substance Abuse"/>
-    <category term="Drug Education"/>
-    <category term="Crime"/>
-    <published>2026-12-14T06:28:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/act-man-caught-drink-driving-8-times-limit-no-current-licence/107498288</id>
-    <title><![CDATA[Canberra man caught drink driving eight times over legal limit]]></title>
-    <updated>2026-12-14T06:21:20+00:00</updated>
-    <author>
-      <name>Charlie Gore</name>
-    </author>
-    <content type="html"><![CDATA[<p>Police say members of the public intervened to take the car keys off a Canberra man, who was allegedly drink driving, after he ran a red light and crashed into vegetation next to the road.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/act-man-caught-drink-driving-8-times-limit-no-current-licence/107498288"/>
-    <summary><![CDATA[Police say members of the public intervened to take the car keys off a Canberra man, who was allegedly drink driving, after he ran a red light and crashed into vegetation next to the road.]]></summary>
-    <category term="Police"/>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-14T06:21:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/royal-commission-big-build-cfmeu-administrator-michael-crosby/107496606</id>
-    <title><![CDATA[New CFMEU unit to revert 'bikie club' to a union, royal commission hears]]></title>
-    <updated>2026-12-14T06:12:52+00:00</updated>
-    <author>
-      <name>Costa Haritos and Antonia O'Flaherty</name>
-    </author>
-    <content type="html"><![CDATA[<p>The CFMEU's administrator has created a new unit to screen all candidates for union leadership roles, with the power to veto those who have criminal records.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/royal-commission-big-build-cfmeu-administrator-michael-crosby/107496606"/>
-    <summary><![CDATA[The CFMEU's administrator has created a new unit to screen all candidates for union leadership roles, with the power to veto those who have criminal records.]]></summary>
-    <category term="Royal Commissions"/>
-    <category term="Corruption"/>
-    <published>2026-12-14T06:12:52+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-14T16:51:00+00:00</updated>
+  <updated>2026-12-14T17:35:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,13 +11,24 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
+    <id>https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Manuela Schwesig: Can she rebuild Germany's battered SPD?]]></title>
+    <updated>2026-12-14T17:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum — and make life difficult for German Chancellor Friedrich Merz.
+</p>]]></content>
+    <link href="https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum — and make life difficult for German Chancellor Friedrich Merz.]]></summary>
+    <category term="Germany"/>
+    <published>2026-12-14T17:35:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Trump opens G20 summit, urges peace deals in Iran, Ukraine]]></title>
     <updated>2026-12-14T16:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin is expected to join the talks remotely. DW has the latest.
+    <content type="html"><![CDATA[<p>As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin said Moscow was ready to work with US and Europe. DW has the latest.
 </p>]]></content>
     <link href="https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin is expected to join the talks remotely. DW has the latest.]]></summary>
+    <summary><![CDATA[As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin said Moscow was ready to work with US and Europe. DW has the latest.]]></summary>
     <category term="News"/>
     <published>2026-12-14T16:51:00+00:00</published>
   </entry>
@@ -165,13 +176,13 @@
     <published>2026-12-14T05:38:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Organ donation: Why Germany excludes potential donors]]></title>
+    <id>https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[How Germany's strict organ donation rules leave patients waiting]]></title>
     <updated>2026-12-14T05:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it and are able to save more lives.
+    <content type="html"><![CDATA[<p>Why does Germany prohibit organ donation after circulatory death? Countries like the UK, Italy, France and Spain allow it, resulting in higher organ donation rates.
 </p>]]></content>
-    <link href="https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it and are able to save more lives.]]></summary>
+    <link href="https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Why does Germany prohibit organ donation after circulatory death? Countries like the UK, Italy, France and Spain allow it, resulting in higher organ donation rates.]]></summary>
     <category term="World"/>
     <published>2026-12-14T05:25:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary><![CDATA[As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.]]></summary>
     <category term="News"/>
     <published>2026-12-13T19:29:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Nigerian opposition leader Atiku decries alleged attack on campaign]]></title>
-    <updated>2026-12-13T17:22:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Atiku Abubakar's ADC party said there was a "calculated assassination" attempt prior to the rally in Rivers state, but local police have rejected the claims.
-</p>]]></content>
-    <link href="https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Atiku Abubakar's ADC party said there was a "calculated assassination" attempt prior to the rally in Rivers state, but local police have rejected the claims.]]></summary>
-    <category term="News"/>
-    <published>2026-12-13T17:22:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf</id>

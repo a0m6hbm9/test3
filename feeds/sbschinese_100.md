@@ -150,7 +150,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 13 December 2026 10:33 am
 
-Updated 14 hrs ago, 2:04 pm
+Updated 15 hrs ago, 2:04 pm
 
 保持全球最長壽在世人士紀錄的英國人瑞卡特姆 (Ethel Caterham) 離世，享年 117 歲。
 
@@ -602,7 +602,7 @@ Share this with family and friends
 
 Published 13 December 2026 9:33 am
 
-Updated 14 hrs ago, 2:09 pm
+Updated 15 hrs ago, 2:09 pm
 
 澳洲大陸大部份地區正受熱浪侵襲，部份地區周末氣溫預料升至攝氏 45 度。
 

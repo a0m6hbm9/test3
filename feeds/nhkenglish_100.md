@@ -2,7 +2,7 @@
 
 *2026-12-14 16:17*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91312_E0000272485_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91312_E0000272485_L.jpg&q=75"></div>
 
 The Tokyo District Court sentenced Watanabe Yuki to death for his involvement in seven robberies, including one that left a woman dead.
 
@@ -24,7 +24,7 @@ This is the first time a robbery resulting in a single death has led to a capita
 
 *2026-12-14 18:01*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91398_E0000272452_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91398_E0000272452_L.jpg&q=75"></div>
 
 Japan will cut the consumption tax on food from the current 8 percent to 1 percent for two years, starting April 1, 2027.
 
@@ -48,23 +48,25 @@ Experts also have differing views on whether the tax cut will help bring down pr
 
 
 ---
-### Magnitude 5.8 quake in northwest China kills at least 61 | NHK WORLD-JAPAN News
+### Sri Lankan family urges Japan to prevent detention deaths | NHK WORLD-JAPAN News
 
-*2026-12-14 17:55*
+*2026-12-14 22:35*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91386_E0000272433_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91519_E0000274898_L.jpg&q=75"></div>
 
-Rescue efforts are underway in northwest China after a strong earthquake struck the inland province of Gansu on Monday morning, killing at least 61 people.
+The family of a Sri Lankan woman who died in detention at an immigration facility in Nagoya, central Japan, has asked the Japanese government to offer an apology and take measures to prevent similar incidents.
 
-China's state-run media reported that the magnitude 5.8 quake hit Baiyin City shortly after 5 a.m.
+Wishma Sandamali died at a facility of the Nagoya Regional Immigration Services Bureau in March 2021 at age 33 after complaining of feeling sick.
 
-Authorities have confirmed 61 deaths so far -- 59 in Gansu Province and two in the neighboring Ningxia Hui Autonomous Region.
+Her bereaved family filed a damages lawsuit against the government. On Friday, the Nagoya District Court ruled that the government must pay more than 26 million yen, or about 160,000 dollars. The court said the immigration authorities failed to fulfill their obligation to seek emergency transport for the woman.
 
-There are many villages in the affected area. Numerous houses are said to have collapsed or have cracked walls. A total of 121 people are reportedly injured in Gansu and Ningxia.
+Sandamali's family and its legal team visited the Justice Ministry on Monday. They presented a letter addressed to the minister and the head of the Immigration Services Agency.
 
-President Xi Jinping has ordered all-out search and rescue operations and support for people affected by the disaster.
+The letter calls on the government to take its responsibility sincerely and offer a heartfelt apology to the family. It also calls for the prompt introduction and public disclosure of effective measures to prevent similar incidents from happening again, including improvements at detention facilities to medical care and information sharing. Wishma's sister Wayomi said she wants the authorities to carefully read the letter and think of the requests without neglecting it.
 
-In December 2023, Gansu Province was struck by a magnitude 6.2 quake, which killed 151 people in Gansu and neighboring Qinghai Province.
+Lawyer Ibusuki Shoichi said the Immigration Services Agency has not changed its stance toward respecting the rights and lives of detainees even after Wishma died. He stated that he had wanted the Justice Minister or equivalent to receive the letter, but it was instead seen by a lower official. He added that he has doubts about whether the government takes the ruling seriously.
+
+The agency says it will look into the ruling closely and respond appropriately. It is not clear whether the decision will be appealed.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -74,7 +76,7 @@ In December 2023, Gansu Province was struck by a magnitude 6.2 quake, which kill
 
 *2026-12-14 17:39*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91237_E0000272189_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91237_E0000272189_L.jpg&q=75"></div>
 
 A Japanese company employee who was detained in China has returned to Japan after serving a prison sentence of three and a half years.
 
@@ -98,11 +100,65 @@ Seventeen Japanese nationals have been detained since then. Four of them are sti
 
 
 ---
+### People write letters to encourage reporter held in Russia | NHK WORLD-JAPAN News
+
+*2026-12-14 17:37*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91383_E0000272438_L.jpg&q=75"></div>
+
+Supporters of a Japanese newspaper reporter detained in Russia have gathered to write him letters of encouragement.
+
+About 40 people took part in the event in Tokyo on Sunday.
+
+Imai Yuki, a reporter for the Hokkaido Shimbun Press, was taken into custody by Russia's Federal Security Service in the far eastern region of Sakhalin in October on suspicion of espionage. Imai's detention was recently extended until March of next year.
+
+A reporter for a major US newspaper who was detained in Russia in 2023 and released about 16 months later says such letters were a great help.
+
+One of the organizers of the event, Shibata Nika, said sending words of support is very important. She said she thinks the messages will give Imai courage and hope and help him find inner strength.
+
+A woman in her 30s said she was saddened by what has happened. She added that doing something is better than doing nothing, so she came to write a letter.
+
+A woman in her 70s said Imai will be spending Christmas and New Year's alone, and wanted to send him a message of support.
+
+The organizers say the letters will be translated into Russian by volunteers and delivered to the detention center by supporters in other countries.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Foreign accounts posing as Japanese flood social media | NHK WORLD-JAPAN News
+
+*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
+
+A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
+
+A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
+
+But the account behind the post listed its location as Africa and had repeatedly shared stories that presented the author as Japanese. They included claims that the car of a colleague's mother was hit by a foreigner, and others involving disputes on a bullet train with a non-Japanese.
+
+These posts began to surge in September and more than 10,000 had appeared by mid-November. NHK analyzed 13 accounts that repeatedly shared such content. Together they posted more than 6,500 times in the month through November 15, and they were reposted more than 145,000 times. Posts containing anti-foreigner or discriminatory content were particularly likely to gain traction. A total of 129 such posts were reposted about 48,000 times. One was reposted more than 12,000 times.
+
+Some posts contained phrases indicating that AI had been used to generate them, such as instructions to shorten the text for X. These accounts appear to have repeatedly posted AI-generated content in an effort to increase views and earn revenue.
+
+Similar cases have occurred before, when overseas-based accounts spread unverified or false information in Japanese. After the Noto Peninsula earthquake in January 2024, accounts listing locations such as Pakistan, India and the United Arab Emirates posted false rescue requests on X. The posts were deemed to be from "impression zombies" - Japanese slang for accounts earning revenue through large numbers of impressions, or views. Some of the posts disrupted rescue efforts and made accurate disaster information harder to find. One Pakistani man told NHK that he had repeatedly posted in Japanese to earn money. Recently, content depicting Japanese family life and everyday experiences has been posted by accounts based in countries including South Korea, Vietnam and India. Those posts are believed to have been generated using AI. Some of the accounts have posted what appear to be manuals on how to create Japanese-language content, while others have shared reports of the revenue they earned from such activity.
+
+NHK reached out to one of the accounts that listed its location as "Africa". It had posted content giving the impression the writer was Japanese and included posts containing discriminatory remarks about foreigners. The account responded by asking what benefit it would gain from speaking to NHK and stopped replying.
+
+Taira Kazuhiro, a professor at J. F. Oberlin University in Tokyo, who specializes in the flow of information on social media, says X has a large user base in Japan compared with many countries, making it an attractive market for people seeking to generate revenue. He says advances in generative AI may be contributing to the rise of a new type of "impression zombie" account. These can produce natural-sounding Japanese posts that are increasingly difficult to distinguish from those of genuine Japanese users.
+
+Taira says posts about foreigners may spread more easily because many are designed to attract attention and provoke anger. He points out that some content creators have realized that posts about foreigners are particularly effective at generating engagement with Japanese users. The professor cautions people against reacting immediately to posts that use emotionally charged language. He advises users to take time to check the source and examine what kind of account is behind the content.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### All hands on cyberdeck! | NHK WORLD-JAPAN News
 
 *2026-12-14 19:32｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273654_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89526_E0000273654_L.jpg&q=75"></div>
 
 A new tech trend is capturing the imagination of young people, especially women. It involves making one-of-a-kind miniature computers customized to their creator’s tastes and needs.
 
@@ -146,59 +202,11 @@ Miyuki Omori NHK World Producer
 
 
 ---
-### People write letters to encourage reporter held in Russia | NHK WORLD-JAPAN News
-
-*2026-12-14 17:37*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91383_E0000272438_L.jpg?w=800&ssl=1&quality=75"></div>
-
-Supporters of a Japanese newspaper reporter detained in Russia have gathered to write him letters of encouragement.
-
-About 40 people took part in the event in Tokyo on Sunday.
-
-Imai Yuki, a reporter for the Hokkaido Shimbun Press, was taken into custody by Russia's Federal Security Service in the far eastern region of Sakhalin in October on suspicion of espionage. Imai's detention was recently extended until March of next year.
-
-A reporter for a major US newspaper who was detained in Russia in 2023 and released about 16 months later says such letters were a great help.
-
-One of the organizers of the event, Shibata Nika, said sending words of support is very important. She said she thinks the messages will give Imai courage and hope and help him find inner strength.
-
-A woman in her 30s said she was saddened by what has happened. She added that doing something is better than doing nothing, so she came to write a letter.
-
-A woman in her 70s said Imai will be spending Christmas and New Year's alone, and wanted to send him a message of support.
-
-The organizers say the letters will be translated into Russian by volunteers and delivered to the detention center by supporters in other countries.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Japan's Diet passes bill to cut consumption tax on food | NHK WORLD-JAPAN News
-
-*2026-12-14 14:23*
-
-Japan's Diet has passed legislation to cut the consumption tax on food to 1 percent for two years starting from April.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91250_E0000272208_L.jpg?w=800&ssl=1&quality=75"></div>
-
-The bill was initially rejected by a majority of opposition lawmakers at an Upper House committee on Friday.
-
-But on Monday, the Upper House approved the legislation at a plenary session with support from the main governing Liberal Democratic Party, coalition partner the Japan Innovation Party, and other lawmakers.
-
-The bill passed by a vote of 126 to 117.
-
-It's the first time in 47 years that government-sponsored legislation rejected by an Upper House committee has passed at a plenary session and become law.
-
-And it will be the first cut to the consumption tax since Japan introduced the levy in 1989.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News
 
 *2026-12-13 17:13*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90823_E0000270168_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90823_E0000270168_L.jpg&q=75"></div>
 
 All Nippon Airways has suspended some services for members of its mileage program after detecting what it described as unauthorized access attempts targeting parts of its systems on Saturday.
 
@@ -218,7 +226,7 @@ ANA and other airlines experienced cancellations and delays on Wednesday due to 
 
 *2026-12-13 22:27*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90960_E0000270937_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90960_E0000270937_L.jpg&q=75"></div>
 
 Japanese Prime Minister Takaichi Sanae has left Tokyo to attend the Group of 20 summit in Miami in the US state of Florida.
 
@@ -244,33 +252,11 @@ Takaichi is also hoping to exchange opinions with US President Donald Trump duri
 
 
 ---
-### N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News
-
-*2026-12-13 20:03*
-
-North Korea has sharply criticized Japan's deployment of long-range missiles at a Ground Self-Defense Force camp in the northern prefecture of Hokkaido, warning that sites hosting the weapons could become key targets for Pyongyang.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90943_E0000270757_L.jpg?w=800&ssl=1&quality=75"></div>
-
-Japan's Defense Ministry began deploying the missiles at Camp Kamifurano on Friday. The ministry says they can serve as counterstrike capabilities.
-
-Kim Jong Sik, first vice department director of the Central Committee of the ruling Workers' Party of Korea, issued a statement through the state-run Korean Central News Agency on Saturday night. He is a central figure in North Korea's ballistic missile development program.
-
-In the statement, Kim said what he described as moves by Japanese "neo-militarists" to strengthen preemptive strike capabilities had "almost reached the red line." He warned that North Korea had no choice but to designate locations hosting long-range weapons as major military targets.
-
-Russia's Foreign Ministry also criticized the deployment, saying Moscow would be forced to take countermeasures to offset the threat.
-
-China's Foreign Ministry likewise condemned the move, saying it clearly exceeds the scope of Japan's exclusively defense-oriented policy.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### US rallies condemn anti-Asian violence after NY killing | NHK WORLD-JAPAN News
 
 *2026-12-14 08:23*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91037_E0000271295_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91037_E0000271295_L.jpg&q=75"></div>
 
 Momentum to condemn anti-Asian discrimination and violence has been building with rallies across the United States since a Chinese immigrant died following an attack on a New York City subway.
 
@@ -292,11 +278,55 @@ People of various races and religions attended the gathering, taking the podium 
 
 
 ---
+### N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News
+
+*2026-12-13 20:03*
+
+North Korea has sharply criticized Japan's deployment of long-range missiles at a Ground Self-Defense Force camp in the northern prefecture of Hokkaido, warning that sites hosting the weapons could become key targets for Pyongyang.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90943_E0000270757_L.jpg&q=75"></div>
+
+Japan's Defense Ministry began deploying the missiles at Camp Kamifurano on Friday. The ministry says they can serve as counterstrike capabilities.
+
+Kim Jong Sik, first vice department director of the Central Committee of the ruling Workers' Party of Korea, issued a statement through the state-run Korean Central News Agency on Saturday night. He is a central figure in North Korea's ballistic missile development program.
+
+In the statement, Kim said what he described as moves by Japanese "neo-militarists" to strengthen preemptive strike capabilities had "almost reached the red line." He warned that North Korea had no choice but to designate locations hosting long-range weapons as major military targets.
+
+Russia's Foreign Ministry also criticized the deployment, saying Moscow would be forced to take countermeasures to offset the threat.
+
+China's Foreign Ministry likewise condemned the move, saying it clearly exceeds the scope of Japan's exclusively defense-oriented policy.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan's Diet passes bill to cut consumption tax on food | NHK WORLD-JAPAN News
+
+*2026-12-14 14:23*
+
+Japan's Diet has passed legislation to cut the consumption tax on food to 1 percent for two years starting from April.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91250_E0000272208_L.jpg&q=75"></div>
+
+The bill was initially rejected by a majority of opposition lawmakers at an Upper House committee on Friday.
+
+But on Monday, the Upper House approved the legislation at a plenary session with support from the main governing Liberal Democratic Party, coalition partner the Japan Innovation Party, and other lawmakers.
+
+The bill passed by a vote of 126 to 117.
+
+It's the first time in 47 years that government-sponsored legislation rejected by an Upper House committee has passed at a plenary session and become law.
+
+And it will be the first cut to the consumption tax since Japan introduced the levy in 1989.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News
 
 *2026-12-13 15:29*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90807_E0000270165_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90807_E0000270165_L.jpg&q=75"></div>
 
 Rare snow grouses have molted into their pure white winter plumage at a zoo in Toyama City, central Japan.
 
@@ -316,11 +346,105 @@ Akiba Yuki of the park said a zoo is the best place to see pure white ptarmigans
 
 
 ---
+### NHK poll: Takaichi Cabinet approval rate down to 51% | NHK WORLD-JAPAN News
+
+*2026-12-14 22:28*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91514_E0000274895_L.jpg&q=75"></div>
+
+An NHK poll shows that the approval rate for Prime Minister Takaichi Sanae's Cabinet is down two percentage points from last month to 51 percent, tying its lowest mark since its inauguration in October last year. The disapproval rate rose two points to 34 percent, the highest for her Cabinet.
+
+NHK conducted the telephone survey between Friday and Sunday. It contacted 2,893 people aged 18 or older, and 1,151 people responded.
+
+Asked why they support the Cabinet, 34 percent said it seems a better alternative to other possible Cabinets, 28 percent said it can get things done, and 14 percent said they expect its policies to work.
+
+Of those who disapprove, 43 percent said they don't expect its policies to work, 25 percent said they cannot trust Takaichi, and 11 percent said it cannot get things done.
+
+The survey asked about a bill that would cut the consumption tax on food from 8 percent to 1 percent for two years starting next April. The bill also includes financial assistance to people based on their income.
+
+Forty percent said they are in favor of the bill, 44 percent said they are against it, and 16 percent said they could not say or did not answer.
+
+The government and ruling coalition are discussing the size of Japan's defense spending as they seek to respond to the changing national security environment.
+
+Twelve percent called for a significant increase, and 41 percent said the budget should be increased to some extent, while 25 percent said the budget can stay at the current level. Meanwhile, 7 percent said they favor a spending cut to some extent, and 5 percent called for a significant cut.
+
+Successive Japanese governments have maintained the Three Non-Nuclear Principles of not possessing, not producing, and not permitting the introduction of nuclear weapons into the country.
+
+Asked about their opinions on the principles, 56 percent said they should be maintained, 35 percent called for a revision, and 9 percent said they could not say or did not answer.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Bangkok ferry crash injures at least 24 | NHK WORLD-JAPAN News
+
+*2026-12-14 21:45*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91505_E0000274845_L.jpg&q=75"></div>
+
+Thai authorities are investigating what caused a ferry accident in Bangkok on Sunday that left at least 24 people injured, including 19 foreign nationals.
+
+Authorities say Japanese, South Koreans, Singaporeans and Malaysians were among the foreign nationals injured when the vessel hit a pier on the Chao Phraya River. None are in serious condition. Officials say the boat's transmission system may have malfunctioned. Local transport authorities have ordered tighter safety checks on passenger boats and piers.
+
+The accident comes just as tourist numbers are expected to surge for the New Year holiday period.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Escaped tiger captured in southern India | NHK WORLD-JAPAN News
+
+*2026-12-14 21:32*
+
+A Bengal tiger that escaped a zoo in India's southern state of Tamil Nadu has been safely captured.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91507_E0000274838_L.jpg&q=75"></div>
+
+The state forestry minister said the tiger was caught early Sunday morning after being tranquilized with a dart. He said it is in good health and is being monitored by veterinarians.
+
+The search for the animal had attracted widespread attention, with social media users nicknaming the 12-year-old male "Tiger Kumar."
+
+The tiger escaped from a wildlife rescue center at Arignar Anna Zoological Park near the city of Chennai on December 5. Schools and roads around the site were closed as a precaution.
+
+A massive search operation involving more than 300 personnel was launched. The team included wildlife trackers and National Security Guard commandos. Officials used drones and thermal cameras to track the animal. Despite being spotted several times, the tiger managed to evade capture for eight days.
+
+Two elephants were also deployed in the operation. They are specially trained to help navigate forests and assist in capturing wild animals.
+
+Local authorities say they are investigating how the tiger escaped.
+
+India is home to the world's largest population of wild tigers, with an estimated 3,700 of the animals.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Magnitude 5.8 quake in northwest China kills at least 61 | NHK WORLD-JAPAN News
+
+*2026-12-14 17:55*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91386_E0000272433_L.jpg&q=75"></div>
+
+Rescue efforts are underway in northwest China after a strong earthquake struck the inland province of Gansu on Monday morning, killing at least 61 people.
+
+China's state-run media reported that the magnitude 5.8 quake hit Baiyin City shortly after 5 a.m.
+
+Authorities have confirmed 61 deaths so far -- 59 in Gansu Province and two in the neighboring Ningxia Hui Autonomous Region.
+
+There are many villages in the affected area. Numerous houses are said to have collapsed or have cracked walls. A total of 121 people are reportedly injured in Gansu and Ningxia.
+
+President Xi Jinping has ordered all-out search and rescue operations and support for people affected by the disaster.
+
+In December 2023, Gansu Province was struck by a magnitude 6.2 quake, which killed 151 people in Gansu and neighboring Qinghai Province.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Malaysia opens part of China-backed railway | NHK WORLD-JAPAN News
 
 *2026-12-13 22:16*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90961_E0000270940_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90961_E0000270940_L.jpg&q=75"></div>
 
 A section of a railway network in Malaysia built with China's help has begun operating for the first time since construction began nine years ago.
 
@@ -342,63 +466,11 @@ The railway is scheduled to be fully operational in January 2028.
 
 
 ---
-### Thailand sees luxury property boom | NHK WORLD-JAPAN News
-
-*2026-12-11 22:33*
-
-Thailand's luxury real estate market is booming as the government rolls out the welcome mat for wealthy foreign buyers.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261211de90457_E0000268379_L.jpg?w=800&ssl=1&quality=75"></div>
-
-One of the key features of the premium SCOPE Thonglor condo tower located in central Bangkok is that there is only one residence on each floor.
-
-Designed by a New York-based architect, the 32-story building has just 18 apartments. Each penthouse occupies an entire floor. Residents have access to exclusive amenities including a pool and gym.
-
-Prices start at around 5.5 million dollars. Since sales began in March last year, two-thirds of the units have already been sold.
-
-The developer, SCOPE, says foreigners bought half the upscale properties it put on the market last year. The company says the relatively low prices of Bangkok's high-end condos are a major draw. Experts say tax breaks and relaxed family visa rules are also helping lure rich overseas buyers.
-
-The CEO, Yongyutt Chaipromprasith, said: "We are competing in a global market. As the market grows, we hope to be among those who can seize the opportunities it creates."
-
-A major real estate firm says new condo supply in central Bangkok nearly tripled year-on-year in the first half of 2026. Developers are betting Bangkok's luxury property market has plenty of room to grow.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Foreign accounts posing as Japanese flood social media | NHK WORLD-JAPAN News
-
-*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=800&ssl=1&quality=75"></div>
-
-A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
-
-A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
-
-But the account behind the post listed its location as Africa and had repeatedly shared stories that presented the author as Japanese. They included claims that the car of a colleague's mother was hit by a foreigner, and others involving disputes on a bullet train with a non-Japanese.
-
-These posts began to surge in September and more than 10,000 had appeared by mid-November. NHK analyzed 13 accounts that repeatedly shared such content. Together they posted more than 6,500 times in the month through November 15, and they were reposted more than 145,000 times. Posts containing anti-foreigner or discriminatory content were particularly likely to gain traction. A total of 129 such posts were reposted about 48,000 times. One was reposted more than 12,000 times.
-
-Some posts contained phrases indicating that AI had been used to generate them, such as instructions to shorten the text for X. These accounts appear to have repeatedly posted AI-generated content in an effort to increase views and earn revenue.
-
-Similar cases have occurred before, when overseas-based accounts spread unverified or false information in Japanese. After the Noto Peninsula earthquake in January 2024, accounts listing locations such as Pakistan, India and the United Arab Emirates posted false rescue requests on X. The posts were deemed to be from "impression zombies" - Japanese slang for accounts earning revenue through large numbers of impressions, or views. Some of the posts disrupted rescue efforts and made accurate disaster information harder to find. One Pakistani man told NHK that he had repeatedly posted in Japanese to earn money. Recently, content depicting Japanese family life and everyday experiences has been posted by accounts based in countries including South Korea, Vietnam and India. Those posts are believed to have been generated using AI. Some of the accounts have posted what appear to be manuals on how to create Japanese-language content, while others have shared reports of the revenue they earned from such activity.
-
-NHK reached out to one of the accounts that listed its location as "Africa". It had posted content giving the impression the writer was Japanese and included posts containing discriminatory remarks about foreigners. The account responded by asking what benefit it would gain from speaking to NHK and stopped replying.
-
-Taira Kazuhiro, a professor at J. F. Oberlin University in Tokyo, who specializes in the flow of information on social media, says X has a large user base in Japan compared with many countries, making it an attractive market for people seeking to generate revenue. He says advances in generative AI may be contributing to the rise of a new type of "impression zombie" account. These can produce natural-sounding Japanese posts that are increasingly difficult to distinguish from those of genuine Japanese users.
-
-Taira says posts about foreigners may spread more easily because many are designed to attract attention and provoke anger. He points out that some content creators have realized that posts about foreigners are particularly effective at generating engagement with Japanese users. The professor cautions people against reacting immediately to posts that use emotionally charged language. He advises users to take time to check the source and examine what kind of account is behind the content.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### From battlefield to summit: Ukrainian soldiers heal wounds | NHK WORLD-JAPAN News
 
 *2026-12-11 20:26｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89817_E0000265811_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89817_E0000265811_L.jpg&q=75"></div>
 
 For some injured Ukrainian soldiers, leaving the battlefield means their struggles have just begun. Physical and psychological wounds from combat can be debilitating. But an effort to heal them is underway that gives these fighters a new mission: reaching the peak of Africa's highest mountain. The documentary "Second Wind" follows wounded warriors as they attempt to scale Mount Kilimanjaro. Their journey is part of a movement to help veterans rebuild their lives through the challenge and community of sport.
 
@@ -442,7 +514,7 @@ Miyamoto Rikuya NHK World Correspondent
 
 *2026-12-11 19:48｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261211de90119_E0000265589_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261211de90119_E0000265589_L.jpg&q=75"></div>
 
 April 6, 2021 The global coronavirus vaccine initiative, COVAX, is facing challenges in Lebanon. Misinformation, vaccine hesitancy, and distrust of the government are just some of the problems dogging its rollout there.
 
@@ -466,7 +538,7 @@ Koyama Shoko NHK World Correspondent
 
 *2026-12-11 21:26*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261211de90452_E0000268340_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261211de90452_E0000268340_L.jpg&q=75"></div>
 
 Sources say the Bank of Japan is likely to raise its key interest rate at a policy meeting next week.
 
@@ -494,7 +566,7 @@ The BOJ's two-day meeting starts on Thursday.
 
 Tokyo's benchmark stock index retreated sharply on Friday as investors offloaded artificial intelligence and semiconductor-related shares.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261211de90450_E0000268338_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261211de90450_E0000268338_L.jpg&q=75"></div>
 
 The Nikkei 225 finished nearly 3.8 percent lower at 57,564. The index dove at the opening and extended its losses toward the close.
 
@@ -512,7 +584,7 @@ The news fanned concern among investors that AI-related firms are struggling to 
 
 Japan's Diet is nearing a final vote on a bill to cut the consumption tax on food items. The bill was rejected by an Upper House committee, but the ruling coalition hopes to secure its passage in a plenary session.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261211de90438_E0000267723_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261211de90438_E0000267723_L.jpg&q=75"></div>
 
 Prime Minister Takaichi Sanae answered questions at an Upper House committee session on Friday afternoon.
 
@@ -536,7 +608,7 @@ The government is considering subsidies to help fund discount coupons for restau
 
 "Shodo," the art of writing characters with a brush and ink is deeply linked to life in Japan. You can find it everywhere. People still use Shodo in letters and many, including kids at school, create the first calligraphy of the new year with it, called Kakizome. Earlier this month, UNESCO decided to add Shodo to its Representative List of the Intangible Cultural Heritage of Humanity. One Tokyo teacher was instrumental in helping the traditional art form grab UNESCO's attention.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000257444_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261209de88766_E0000257444_L.jpg&q=75"></div>
 
 Koike Kasumi has been teaching Shodo for 40 years. About 80 students, mostly neighborhood kids, currently attend Koike's class after school or on weekends. They come to learn the basic brushstrokes, appreciation for the tools, and to strive until practice makes perfect. It all happens in a classroom that's filled with the aroma of sumi, the Japanese word for the ink used in Shodo. A video featuring Koike's students promotes Shodo's values and how the art form is passed through generations. It was included in the application to UNESCO and made an impact on the nominations committee.
 
@@ -562,7 +634,7 @@ Tashiro Kyoko Anchor NHK World
 
 *2026-12-08 18:37｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261208de88187_E0000252982_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261208de88187_E0000252982_L.jpg&q=75"></div>
 
 The vacant desks are a telltale sign. So are the morning rollcalls punctuated by silence. About 4 percent of children at elementary and junior high school age in Japan are absentees. The reasons they don't attend are often highly complex, but support is growing for these young stayaways and their parents.
 
@@ -594,7 +666,7 @@ Katsumata Chieko NHK World Correspondent
 
 *2026-12-04 22:02｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261204de86072_E0000241762_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000241762_L.jpg&q=75"></div>
 
 Imagine witnessing a nuclear bomb explode. Tanaka Terumi knows firsthand what happens when it does. At 94, the co-chair of Japanese atomic bomb survivors group Nihon Hidankyo is going all out to warn the world of the insanity of using nuclear weapons.
 
@@ -636,7 +708,7 @@ Migita Chiyo NHK World Executive Producer
 
 *2026-12-01 19:33｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261130de83980_E0000228726_L.jpg&q=75"></div>
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
@@ -664,7 +736,7 @@ Hirata Miyu NHK World Correspondent
 
 *2026-11-27 18:57｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000216915_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261126de82127_E0000216915_L.jpg&q=75"></div>
 
 The Japanese government is planning to revise the country's three key national security documents by the end of 2026. The move has prompted discussions within the ruling coalition on a range of security issues, as well as pushback from some opposition parties. One of the major points of debate is the Three Non-Nuclear Principles, which state the country shall not possess, produce or permit the introduction of nuclear weapons.
 
@@ -708,7 +780,7 @@ Oikawa Jun NHK World Senior Political Correspondent
 
 *2026-11-25 18:21｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80329_E0000208481_L.jpg&q=75"></div>
 
 Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
 
@@ -742,7 +814,7 @@ Moritani Hinako NHK World Correspondent
 
 *2026-11-24 18:18｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80403_E0000204359_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000204359_L.jpg&q=75"></div>
 
 People are once again flocking to Okinawa Prefecture's most prized architectural gem. Seven years after a devastating fire, the main hall of Shuri Castle in Naha has been meticulously restored and reopened to the public.
 
@@ -772,7 +844,7 @@ Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhk
 
 *2026-11-22 17:45｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261122de79804_E0000200743_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261122de79804_E0000200743_L.jpg&q=75"></div>
 
 Government officials held a ceremony in Okinawa Prefecture on Sunday to mark the reconstruction of Shuri Castle's main hall.
 
@@ -796,7 +868,7 @@ Gold coins depicting the main hall of Shuri Castle went on sale on Sunday to mar
 
 *2026-11-20 18:55｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261120de78833_E0000196044_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261120de78833_E0000196044_L.jpg&q=75"></div>
 
 The APEC summit in Shenzhen has drawn attention not for its formal agenda, but rather for a series of high-profile meetings between world leaders.
 
@@ -848,7 +920,7 @@ For Trump, Xi and Putin, the summit provided a chance to project strength abroad
 
 *2026-11-19 22:53｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78401_E0000192042_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78401_E0000192042_L.jpg&q=75"></div>
 
 The US, Chinese and Russian leaders have held a trilateral summit for the first time ever. The historic talks between Presidents Donald Trump, Xi Jinping and Vladimir Putin took place in Shenzhen, China.
 
@@ -862,7 +934,7 @@ President Trump said: "The historic summit offers us the chance to seek out new 
 
 *2026-11-19 19:28｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000191859_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78298_E0000191859_L.jpg&q=75"></div>
 
 The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts. NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
 
@@ -886,7 +958,7 @@ Endo Yuka NHK World Correspondent
 
 *2026-11-19 10:08｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78158_E0000190937_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78158_E0000190937_L.jpg&q=75"></div>
 
 Asia-Pacific Economic Cooperation summit is underway in the Chinese tech hub of Shenzhen, and China warmly welcomed world leaders. But it gave a different reception to the Japanese Prime Minister Takaichi Sanae.
 
@@ -900,7 +972,7 @@ Chinese President Xi Jinping personally greeted his US counterpart Donald Trump 
 
 *2026-11-19 10:05｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78156_E0000191004_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78156_E0000191004_L.jpg&q=75"></div>
 
 A summit scheduled for Thursday between the leaders of the US, China and Russia has drawn a response from officials in Ukraine. They say no decision about the conflict in their country can be made without them.
 
@@ -914,7 +986,7 @@ The talks are expected to take place on the sidelines of the APEC forum in Shenz
 
 *2026-11-18 18:58｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000187846_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261116de76592_E0000187846_L.jpg&q=75"></div>
 
 More than a year after a ceasefire agreement was reached in Gaza, little has changed. The mass human suffering has not stopped, and the death toll since the conflict began now exceeds 74,000. Moreover, the flow of aid is still being severely restricted. However, many doctors around the world refuse to give up. Some have traveled to Gaza to provide medical care on the ground, while others support those efforts from wherever they are based.
 
@@ -950,7 +1022,7 @@ Omuro Natsumi NHK World Correspondent
 
 The world's eyes are laser focused on southeastern China for a meeting between President Xi Jinping and his US counterpart Donald Trump. The talks take place on the sidelines of the Asia-Pacific Economic Cooperation leaders' summit in Shenzhen, and they come at a crucial time for bilateral ties.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183368_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261117de76922_E0000183368_L.jpg&q=75"></div>
 
 Xi and Trump will meet on Thursday. Doi Kenichi, a senior research fellow at the Institute of Geoeconomics in Tokyo, says trade and economic friction will be high on the agenda.
 
@@ -980,7 +1052,7 @@ Fujie Risa NHK World Correspondent
 
 *2026-11-13 20:32｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75020_E0000172022_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75020_E0000172022_L.jpg&q=75"></div>
 
 Scalping seems to be everywhere these days, from concert tickets to game consoles and sneakers. Scalping is when resellers, or "scalpers," buy up popular products, then resell them at a higher price once they become scarce. The trading card industry has been hit especially hard, and Japanese companies are looking at ways to fight scalping and protect consumers.
 
@@ -1014,7 +1086,7 @@ Igarashi Jun NHK World Correspondent
 
 Nvidia's CEO Jensen Huang has resigned. He stepped down after the AI chip giant was rocked by reports that he had affairs with a suspected Chinese spy and a senior Nvidia executive.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75089_E0000170385_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75089_E0000170385_L.jpg&q=75"></div>
 
 The firm issued a statement announcing his resignation as CEO and from the board of directors on Thursday. The New York Times reported last month that he had a relationship with a woman, who was an executive at a data center company based in Singapore, and had ties to Beijing's intelligence service. Nvidia has named its chief financial officer, Colette Kress, as interim CEO. Huang has been the biggest name behind the AI boom. He co-founded the company and helped turn it into the world's leading AI chipmaker. He also has maintained close ties with US President Donald Trump, taking part in efforts to expand AI deals. Trump reportedly had been warned about Huang's relationship with the Chinese woman, but did not take action. The news sent Nvidia's shares plunging. They fell as much as 14 percent in early trading. Huang has been regarded as "irreplaceable," but he had not named a clear successor, and this has sparked investors' concerns about the company's leadership.
 
@@ -1026,7 +1098,7 @@ The firm issued a statement announcing his resignation as CEO and from the board
 
 *2026-11-11 19:17｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261110de73814_E0000163600_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261110de73814_E0000163600_L.jpg&q=75"></div>
 
 Social media is widely used by people of all ages, but concerns have been growing over its impact on children. As debate over whether to restrict access by introducing age limits in Japan enters its final stage, some are urging caution, saying social media serves as an important source of emotional support for many young people.
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-14T15:31:00.049000+00:00</updated>
+  <updated>2026-12-14T17:34:14.995000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3nigde5tinpwr</id>
+    <title><![CDATA[清代出身宜蘭的舉人李望洋。光緒元年（1875年），他遠赴甘肅蘭州府渭源縣擔任知縣，因為勤政愛民，卸任時當地超過500位士紳百姓與商號（鋪戶）聯名集資，送給他這件…]]></title>
+    <updated>2026-12-14T17:34:14.995000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>清代出身宜蘭的舉人李望洋。光緒元年（1875年），他遠赴甘肅蘭州府渭源縣擔任知縣，因為勤政愛民，卸任時當地超過500位士紳百姓與商號（鋪戶）聯名集資，送給他這件全台目前所知唯一一件、已被指定為縣級古物的「萬民衣」。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3nigde5tinpwr"/>
+    <summary><![CDATA[清代出身宜蘭的舉人李望洋。光緒元年（1875年），他遠赴甘肅蘭州府渭源縣擔任知縣，因為勤政愛民，卸任時當地超過500位士紳百姓與商號（鋪戶）聯名集資，送給他這件全台目前所知唯一一件、已被指定為縣級古物的「萬民衣」。]]></summary>
+    <published>2026-12-14T17:34:14.995000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2t8bybi5rs3qw</id>
     <title><![CDATA[盡量用香皂洗澡]]></title>
@@ -1334,18 +1347,5 @@
     <link href="https://cofacts.tw/article/2l2yjl2gedwda"/>
     <summary><![CDATA[https://www.nippon.com/hk/behind/l00130/]]></summary>
     <published>2026-12-14T03:43:39.280000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1e5xnco2xain9</id>
-    <title><![CDATA[https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr]]></title>
-    <updated>2026-12-14T02:54:05.599000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1e5xnco2xain9"/>
-    <summary><![CDATA[https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr]]></summary>
-    <published>2026-12-14T02:54:05.599000+00:00</published>
   </entry>
 </feed>

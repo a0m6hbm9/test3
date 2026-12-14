@@ -340,27 +340,37 @@
 
 
 ---
-### CNN：川習G20峰會後另行會晤　15日共進晚餐
+### 花滑界第2人　劉美賢獲選美聯社年度最佳女運動員
 
-*2026-12-14 23:52｜陳正健*
+*2026-12-15 01:48｜盧映孜*
 
-CNN：川習G20峰會後另行會晤 15日共進晚餐
+（中央社洛杉磯14日綜合外電報導）美國華裔花式滑冰選手劉美賢今年2月在米蘭冬奧逆轉奪金，終結美國花滑女單24年奧運金牌荒，她今天再度締造歷史，獲選美聯社年度最佳女運動員，成為這個獎項設立96年來第2位獲獎的花滑選手。
 
-（中央社華盛頓14日綜合外電報導）美國有線電視新聞網（CNN）報導，在20國集團（G20）峰會後，美國總統川普與中國國家主席習近平將於15日共進晚餐，另外舉行雙邊會晤，地點是川普位於多羅（Doral）的度假村。
+美聯社報導，劉美賢（Alysa Liu）是自奧運金牌得主佛萊明（Peggy Fleming）1968年獲選美聯社年度最佳女運動員以來首位獲此殊榮的花滑選手。
 
-川普本週與習近平的會晤，將是兩人今年最後一次碰面。雙方此前已展開一段密集的面對面外交接觸。川普一向重視與中國領袖的人際關係，認為這有助於緩和全球兩大經濟體之間的關係。
+根據57名美聯社工作人員與會員組成的評選小組投票結果，劉美賢以1票之差險勝去年得主、美國女子職籃WNBA球星威爾森（A'ja Wilson），哈薩克女網好手芮芭奇娜（Elena Rybakina）則再落後1票。劉美賢表示，能與這些對體壇具有重大影響力的女性並列讓她感到不可思議，也深感榮幸。
 
-一名美國高層官員形容，這場會晤將是一場「社交性」晚宴，也是對兩人上月在中國深圳共進午餐的回請。這名官員還說，這將是一場「相當不受事先安排限制的會晤」。（編譯：）1151214
+美聯社年度最佳運動員獎於1931年首度頒發，當時獲選最佳男、女運動員分別是美國職棒大聯盟聖路易紅雀的馬丁（Pepper Martin）和奧運游泳3金得主麥迪遜（Helene Madison）。其他歷屆得主包括女子高球傳奇迪德里克森（Babe Didrikson）、女網球星小威廉絲（Serena Williams）及體操天后拜爾絲（Simone Biles）。
 
-俄媒：俄外長赴美G20峰會為避「不友善國家」 飛了21小時多
+劉美賢說：「我真的很喜歡當運動員。我對這個身分充滿浪漫想像。我覺得運動員做的事很酷，而我每天都能訓練、健身，照顧好自己的身體就是我的工作。我真的很喜歡。能以運動員的身分受到肯定真的很開心。」
 
-2越南航空公司與美企簽260億美元訂單 為貿易協議打頭陣
+劉美賢13歲時就成為美國史上最年輕的全國花滑冠軍，但在2022年北京冬奧獲得第6名後，因身心俱疲而退出競技賽場。她曾坦言，當時甚至憎恨滑冰，之後轉而登山、就讀加州大學洛杉磯分校（UCLA），直到與朋友滑雪時重新感受到運動的樂趣，才萌生復出念頭，並決定按照自己的方式重返賽場。
+
+劉美賢2024年回歸，隔年3月在波士頓舉行的世界錦標賽勇奪冠軍，終結美國19年世錦賽花滑女單冠軍荒。她去年秋天再拿下國際滑冰總會花式滑冰大獎賽美國站（Skate America）和總決賽冠軍。
+
+劉美賢今年2月前往米蘭-科爾蒂納（Milan-Cortina）參加冬季奧運，先協助美國隊在團體賽衛冕金牌，再於女子個人項目奪金。
+
+劉美賢本季暫停參賽，不是再次退休，只是休息，但她的腳步幾乎沒有因此慢下來。她獲頒奧克蘭市鑰、ESPY最佳突破運動員獎，並與耐吉（Nike）、絲芙蘭（Sephora）及路易威登（Louis Vuitton）等品牌合作，也出席紐約大都會博物館慈善晚宴（Met Gala），並在iHeartRadio音樂獎頒發年度藝人獎給泰勒絲（Taylor Swift）。
+
+劉美賢最近已重新展開訓練，計劃明年參加數場滑冰表演，之後將把重心轉向下一個賽季重返競技賽場。她被問到是否想過4年後在法國衛冕奧運金牌時露出招牌笑容說：「我想滑冰滑得更久，但你永遠不知道會發生什麼事。我不抱任何期待。」（編譯： 盧映孜 ）1151215
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -370,7 +380,43 @@ CNN：川習G20峰會後另行會晤 15日共進晚餐
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：習近平、深圳、美國有線電視新聞網、川普、中國、20國集團
+標籤：劉美賢、世界錦標賽、花式滑冰、美國職棒大聯盟、泰勒絲、拜爾絲、美聯社
+
+
+---
+### 川普主持G20峰會登場　俄羅斯外長缺席領袖大合照
+
+*2026-12-15 01:22｜陳彥鈞*
+
+（中央社邁阿密14日綜合外電報導）本屆20國集團（G20）領導人峰會今天於佛羅里達州邁阿密展開，會議開始之前，美國總統川普和其他國家領袖一同拍攝大合照，但俄羅斯外交部長拉夫羅夫缺席了合影。
+
+美國有線電視新聞網（CNN）報導，在G20領袖大合照中，川普（Donald Trump）兩側分別站著中國國家主席習近平以及土耳其總統艾爾段（Recep Tayyip Erdogan）。
+
+川普表示：「非常感謝大家，這將是相當成功的兩天，非常感謝你們。」
+
+領導人大合照結束後，川普要出席G20全體會議。
+
+法新社報導，歐洲國家官員先前曾拒絕跟俄羅斯代表一同亮相，拉夫羅夫（Sergei Lavrov）也沒有出現在這次G20領袖傳統大合照中。
+
+克里姆林宮發言人培斯科夫（Dmitry Peskov）稍早告訴俄羅斯塔斯社（TASS），俄國總統普丁（Vladimir Putin）將透過視訊參與G20峰會。（編譯： 陳彥鈞 ）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：普丁、培斯科夫、邁阿密、習近平、美國有線電視新聞網、俄羅斯塔斯社、拉夫羅夫、艾爾段、川普、G20峰會
 
 
 ---
@@ -744,6 +790,42 @@ CNN：川習G20峰會後另行會晤 15日共進晚餐
 
 
 ---
+### CNN：川習G20峰會後另行會晤　15日共進晚餐
+
+*2026-12-14 23:52｜陳正健*
+
+CNN：川習G20峰會後另行會晤 15日共進晚餐
+
+（中央社華盛頓14日綜合外電報導）美國有線電視新聞網（CNN）報導，在20國集團（G20）峰會後，美國總統川普與中國國家主席習近平將於15日共進晚餐，另外舉行雙邊會晤，地點是川普位於多羅（Doral）的度假村。
+
+川普本週與習近平的會晤，將是兩人今年最後一次碰面。雙方此前已展開一段密集的面對面外交接觸。川普一向重視與中國領袖的人際關係，認為這有助於緩和全球兩大經濟體之間的關係。
+
+一名美國高層官員形容，這場會晤將是一場「社交性」晚宴，也是對兩人上月在中國深圳共進午餐的回請。這名官員還說，這將是一場「相當不受事先安排限制的會晤」。（編譯：）1151214
+
+川普主持G20峰會登場 俄羅斯外長缺席領袖大合照
+
+俄媒：俄外長赴美G20峰會為避「不友善國家」 飛了21小時多
+
+2越南航空公司與美企簽260億美元訂單 為貿易協議打頭陣
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：習近平、深圳、美國有線電視新聞網、川普、中國、20國集團
+
+
+---
 ### 隔海策劃暴力搶劫案　日本犯罪集團首腦遭判死刑
 
 *2026-12-14 22:13｜劉淑琴*
@@ -973,38 +1055,6 @@ CNN：川習G20峰會後另行會晤 15日共進晚餐
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：波音737 MAX、蘇林、越南、川普、20國集團
-
-
----
-### 荷莫茲海峽東部4油輪起火　伊朗稱水雷所致
-
-*2026-12-14 20:41｜高照芬*
-
-（中央社杜拜14日綜合外電報導）伊朗半官方媒體塔斯尼姆通訊社（Tasnim News Agency）報導，伊朗海軍發表聲明稱4艘油輪今天在荷莫茲海峽東部起火，並將這些事故歸咎於水雷。
-
-路透社報導，伊朗海軍公共關係室表示，第4艘油輪觸雷前曾關閉船舶識別系統，試圖隱匿其位置。
-
-伊朗海軍指出，荷莫茲海峽（Strait of Hormuz）內仍布有水雷，並禁止其認定違反相關限制的船隻通行。這項說法與美軍中央司令部（US Central Command）的聲明相左。
-
-美國與以色列今年2月對伊朗發動攻擊，引爆中東戰火以來，德黑蘭當局一直試圖限制船隻通過荷莫茲海峽這條戰略航道，並經常鎖定那些未經授權便通過的船隻進行攻擊。（譯者： 高照芬 /核稿：陳正健）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：伊朗海軍、油輪、荷莫茲海峽、塔斯尼姆通訊社、美軍中央司令部
 
 
 ---
@@ -1969,51 +2019,3 @@ AI技術帶來的威脅，也讓資安產業同樣受惠，帕羅奧圖網路公
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國聯邦準備理事會、人工智慧、首爾、東京
-
-
----
-### 台股收漲逾200點　投顧：呈弱勢反彈、市場追價意願低
-
-*2026-12-14 15:13｜江明晏*
-
-（中央社記者 江明晏 台北14日電）美股反彈激勵，台股今天開高，但AI前景不明，早盤漲近千點後收斂，終場上漲213.78點，收在37028.17點，櫃買指數翻黑，終場跌逾1%；台積電、鴻海收紅，資安族群走勢搶眼。投顧分析，台股今天呈弱勢反彈，市場追價意願仍低。
-
-美股上週五勁揚，費半指數漲逾4%，激勵亞股走勢，日、韓股均漲超過1%；台股今天以37321點開高，早盤攻上37811點附近，漲近千點，不過隨後漲勢收斂，回測37000點關卡。
-
-加權指數終場收在37028.17點，上漲213.78點，漲幅0.58%，成交值新台幣6153.7億元，電子指數漲1%，金融指數跌0.01%；代表中小型股的櫃買OTC指數跌1.28%。
-
-權值股漲跌互見，台積電撐盤，終場上漲40元，收2050元，漲幅1.99%，鴻海漲1.46%；聯發科下跌1%、台達電下跌1.57%，國巨下跌逾2%。
-
-觀察AI指標股走勢，南亞收盤重挫逾9%，南亞科、南電跌逾5%。PCB股漲跌互見，欣興、台光電收紅；臻鼎-KY跌逾7.5%，華通以跌停183.5元作收。
-
-AI快速發展使全球資安風險升級，各國政府也持續強化包含身分管理、後量子密碼（PQC）等布局，資安股今天走勢搶眼，中華資安、資通、訊連、叡揚、東捷資訊、普鴻，分別以457.5元、83.6元、62.9元、126.5元、58.1元、186元同步收漲停。
-
-受惠油價走低，航空股高飛，華航漲7.51%、虎航漲8.5%，長榮航漲逾5%，星宇航空漲逾3%。
-
-高價股漲跌互見，股王信驊漲2.8%，健策漲逾6%，世芯-KY漲逾7%，力旺收漲停3400元，智邦漲近8%，致茂跌破千元，台股收盤退守31檔千金股。
-
-兆豐國際投顧副總經理黃國偉接受中央社記者訪問表示，台股今天呈現弱勢反彈，儘管盤中一度上漲近千點，但隨漲勢逐步收斂，顯示市場追價意願仍低；由於上週大跌留下長黑K棒，投資人對後市仍偏保守，反彈過程中賣壓持續出籠，市場觀望氣氛濃厚。
-
-黃國偉指出，本週三台指期將結算，不過外資接著進入耶誕假期，預期賣壓有機會減輕，盤勢可望轉由內資主導年終作帳行情。近期AI相關利空已逐步反映，但GPU出貨成長放緩的趨勢已逐漸確立，加上AI基礎建設業者Nscale接連傳出融資及投資計畫受阻，進一步加深市場疑慮。
-
-他分析，AI產業基本面並未出現根本性改變，但明年業績究竟會下修多少，目前仍存在高度不確定性，市場尚未確認利空是否出盡，因此買盤態度相對保守；不過，考量近期融資已大幅減少，籌碼經過一定程度沉澱，台股再度大幅下跌的機率不高。
-
-展望年底行情，黃國偉預估，台股將以區間震盪為主，並在過程中醞釀反彈，指數高點有機會上看4萬2000點。不過，關鍵仍在明年1月初外資歸隊後，能否重新回到買方、帶動指數站穩高檔，若外資歸隊後仍持續賣超，代表市場信心尚未恢復，明年台股行情恐須審慎看待。（編輯：林家嫻）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：費半指數、黃國偉、台積電、台股

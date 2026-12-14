@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-14T16:49:10+00:00</updated>
+  <updated>2026-12-14T18:03:33+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time]]></title>
+    <updated>2026-12-14T18:03:33+00:00</updated>
+    <content type="html"><![CDATA[<p>The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.]]></summary>
+    <published>2026-12-14T18:03:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter]]></title>
+    <updated>2026-12-14T18:00:56+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.]]></summary>
+    <published>2026-12-14T18:00:56+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns]]></title>
@@ -21,44 +41,14 @@
     <published>2026-12-14T12:36:25+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Woman raped by strangers after husband drugged her tells BBC it could happen to anyone]]></title>
-    <updated>2026-12-14T06:00:13+00:00</updated>
-    <content type="html"><![CDATA[<p>In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been "happy".
+    <id>https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral]]></title>
+    <updated>2026-12-14T16:25:18+00:00</updated>
+    <content type="html"><![CDATA[<p>The TV presenter passed away on 10 December at the age of 67, after a career spanning decades
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been "happy".]]></summary>
-    <published>2026-12-14T06:00:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Watch Joanne Young in BBC interview: 'I could have died']]></title>
-    <updated>2026-12-14T06:02:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her "could happen to anybody".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her "could happen to anybody".]]></summary>
-    <published>2026-12-14T06:02:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Israel's new cabinet approves inquiry into 7 October 2023 attack]]></title>
-    <updated>2026-12-14T16:03:02+00:00</updated>
-    <content type="html"><![CDATA[<p>It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.]]></summary>
-    <published>2026-12-14T16:03:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Eamonn Holmes remembered as 'titan of broadcasting' at his funeral]]></title>
-    <updated>2026-12-14T15:08:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.]]></summary>
-    <published>2026-12-14T15:08:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The TV presenter passed away on 10 December at the age of 67, after a career spanning decades]]></summary>
+    <published>2026-12-14T16:25:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -71,24 +61,44 @@
     <published>2026-12-14T16:23:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
-    <updated>2026-12-14T15:57:33+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
-    <published>2026-12-14T15:57:33+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Two men guilty of killing teenage girl in row over boy]]></title>
-    <updated>2026-12-14T16:46:11+00:00</updated>
+    <updated>2026-12-14T17:36:59+00:00</updated>
     <content type="html"><![CDATA[<p>Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.]]></summary>
-    <published>2026-12-14T16:46:11+00:00</published>
+    <published>2026-12-14T17:36:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
+    <updated>2026-12-14T17:52:09+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
+    <published>2026-12-14T17:52:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Israel's new cabinet approves inquiry into 7 October 2023 attack]]></title>
+    <updated>2026-12-14T16:03:02+00:00</updated>
+    <content type="html"><![CDATA[<p>It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.]]></summary>
+    <published>2026-12-14T16:03:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['No squeamishness' in grooming gangs inquiry, says chairwoman]]></title>
+    <updated>2026-12-14T16:37:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Baroness Anne Longfield warns that similar abuse is "still happening now" as the inquiry holds its first hearing.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Baroness Anne Longfield warns that similar abuse is "still happening now" as the inquiry holds its first hearing.]]></summary>
+    <published>2026-12-14T16:37:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -141,6 +151,16 @@
     <published>2026-12-14T15:44:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[How Man Utd defence has got worse - and a dilemma for January]]></title>
+    <updated>2026-12-14T13:07:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.]]></summary>
+    <published>2026-12-14T13:07:01+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Andy contracted HIV from infected blood aged seven – now he's got weeks to live]]></title>
     <updated>2026-12-14T06:21:45+00:00</updated>
@@ -149,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The musician and campaigner was given infected blood at a children's hospital when he was aged seven.]]></summary>
     <published>2026-12-14T06:21:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[All of the winners from Sports Personality 2026]]></title>
-    <updated>2026-12-13T19:44:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Find out who was honoured at the BBC Sports Personality of the Year 2026 awards show.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Find out who was honoured at the BBC Sports Personality of the Year 2026 awards show.]]></summary>
-    <published>2026-12-13T19:44:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -181,14 +191,24 @@
     <published>2026-12-14T01:44:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Tommy Robinson denies failing to give phone Pin code to police]]></title>
-    <updated>2026-12-14T12:53:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June.
+    <id>https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[No court action over Ann Widdecombe death comments]]></title>
+    <updated>2026-12-14T15:27:14+00:00</updated>
+    <content type="html"><![CDATA[<p>The University of Aberdeen employee was charged over social media comments about the death of the former MP.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June.]]></summary>
-    <published>2026-12-14T12:53:39+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The University of Aberdeen employee was charged over social media comments about the death of the former MP.]]></summary>
+    <published>2026-12-14T15:27:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Teenager pleads not guilty in murder of Liang Jie Cai in New York subway attack]]></title>
+    <updated>2026-12-14T17:53:10+00:00</updated>
+    <content type="html"><![CDATA[<p>A judge also ruled that Naizaya Gaddist's case would stay in criminal court rather than family court, where sentencing is less severe.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A judge also ruled that Naizaya Gaddist's case would stay in criminal court rather than family court, where sentencing is less severe.]]></summary>
+    <published>2026-12-14T17:53:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -201,16 +221,6 @@
     <published>2026-12-14T01:31:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[No court action over Ann Widdecombe death comments]]></title>
-    <updated>2026-12-14T15:27:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The University of Aberdeen employee was charged over social media comments about the death of the former MP.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The University of Aberdeen employee was charged over social media comments about the death of the former MP.]]></summary>
-    <published>2026-12-14T15:27:14+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Ukrainian man jailed for Islamophobic attacks on east London mosques]]></title>
     <updated>2026-12-14T16:49:10+00:00</updated>
@@ -221,14 +231,14 @@
     <published>2026-12-14T16:49:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Customers pay thousands for garden rooms that were never built]]></title>
-    <updated>2026-12-14T06:09:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.
+    <id>https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Japanese choose 'storm' as nation's word of the year]]></title>
+    <updated>2026-12-14T17:17:00+00:00</updated>
+    <content type="html"><![CDATA[<p>"Arashi" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.]]></summary>
-    <published>2026-12-14T06:09:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA["Arashi" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.]]></summary>
+    <published>2026-12-14T17:17:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -261,16 +271,6 @@
     <published>2026-11-27T06:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[How Man Utd defence has got worse - and a dilemma for January]]></title>
-    <updated>2026-12-14T13:07:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.]]></summary>
-    <published>2026-12-14T13:07:01+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Vasseur resigns as Ferrari team boss after difficult season]]></title>
     <updated>2026-12-14T10:08:56+00:00</updated>
@@ -291,16 +291,6 @@
     <published>2026-12-14T12:46:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79]]></title>
-    <updated>2026-12-14T13:07:47+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.]]></summary>
-    <published>2026-12-14T13:07:47+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Six-game ban is sad and weird - Springboks' Erasmus]]></title>
     <updated>2026-12-14T16:25:43+00:00</updated>
@@ -311,6 +301,26 @@
     <published>2026-12-14T16:25:43+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79]]></title>
+    <updated>2026-12-14T13:07:47+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.]]></summary>
+    <published>2026-12-14T13:07:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[The English coaches set to battle the Lionesses in Brazil]]></title>
+    <updated>2026-12-14T08:00:26+00:00</updated>
+    <content type="html"><![CDATA[<p>When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.]]></summary>
+    <published>2026-12-14T08:00:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Afghan players may be barred from English cricket]]></title>
     <updated>2026-12-14T14:28:57+00:00</updated>
@@ -319,15 +329,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board’s stance on the Afghanistan Premier League.]]></summary>
     <published>2026-12-14T14:28:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Battles England must win to have any chance of beating SA]]></title>
-    <updated>2026-12-14T07:32:21+00:00</updated>
-    <content type="html"><![CDATA[<p>The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.]]></summary>
-    <published>2026-12-14T07:32:21+00:00</published>
   </entry>
 </feed>
