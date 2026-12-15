@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T13:32:22+00:00</updated>
+  <updated>2026-12-15T15:14:24+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,24 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row]]></title>
+    <updated>2026-12-15T14:50:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
+    <published>2026-12-15T14:50:52+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
-    <updated>2026-12-15T13:32:22+00:00</updated>
+    <updated>2026-12-15T13:58:14+00:00</updated>
     <content type="html"><![CDATA[<p>An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
-    <published>2026-12-15T13:32:22+00:00</published>
+    <published>2026-12-15T13:58:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -29,16 +39,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.]]></summary>
     <published>2026-12-15T10:02:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[UK stance on Ukraine unchanged, Burnham says after Johnson criticism]]></title>
-    <updated>2026-12-15T12:17:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
-    <published>2026-12-15T12:17:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -81,16 +81,6 @@
     <published>2026-12-15T11:00:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time]]></title>
-    <updated>2026-12-14T18:03:33+00:00</updated>
-    <content type="html"><![CDATA[<p>The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.]]></summary>
-    <published>2026-12-14T18:03:33+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Nurses and midwives warned against snooping on patient records]]></title>
     <updated>2026-12-15T11:00:43+00:00</updated>
@@ -99,6 +89,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.]]></summary>
     <published>2026-12-15T11:00:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Sainsbury's hit by data breach as spate of cyber incidents continues]]></title>
+    <updated>2026-12-15T13:07:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.]]></summary>
+    <published>2026-12-15T13:07:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -133,12 +133,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Car finance compensation scheme axed - how does it affect you?]]></title>
-    <updated>2026-12-15T12:12:32+00:00</updated>
+    <updated>2026-12-15T14:30:22+00:00</updated>
     <content type="html"><![CDATA[<p>Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.]]></summary>
-    <published>2026-12-15T12:12:32+00:00</published>
+    <published>2026-12-15T14:30:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -172,13 +172,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving]]></title>
-    <updated>2026-12-15T00:55:35+00:00</updated>
+    <title><![CDATA[Meet the supermarket bargain hunters doing Christmas dinner for under £20]]></title>
+    <updated>2026-12-15T15:14:24+00:00</updated>
     <content type="html"><![CDATA[<p>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.]]></summary>
-    <published>2026-12-15T00:55:35+00:00</published>
+    <published>2026-12-15T15:14:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3qj5p9kq9wwo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -191,8 +191,28 @@
     <published>2026-12-15T06:04:33+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm792p1x25qdo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Patient had three brain surgeries after terminal cancer misdiagnosis]]></title>
+    <updated>2026-12-15T15:10:15+00:00</updated>
+    <content type="html"><![CDATA[<p>A second consultant later told Sine Stirling she had a benign lump in her head and was not dying.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm792p1x25qdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A second consultant later told Sine Stirling she had a benign lump in her head and was not dying.]]></summary>
+    <published>2026-12-15T15:10:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Israel and EU's top diplomats promise to repair strained relations]]></title>
+    <updated>2026-12-15T14:46:47+00:00</updated>
+    <content type="html"><![CDATA[<p>The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.]]></summary>
+    <published>2026-12-15T14:46:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Watch: Massive search operation for 50 miners after explosion in West Bengal]]></title>
+    <title><![CDATA[Watch: Massive search operation for more than 50 miners after explosion in West Bengal]]></title>
     <updated>2026-12-15T11:15:07+00:00</updated>
     <content type="html"><![CDATA[<p>The workers became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.
 </p>]]></content>
@@ -201,14 +221,14 @@
     <published>2026-12-15T11:15:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Sainsbury's hit by data breach as spate of cyber incidents continues]]></title>
-    <updated>2026-12-15T13:07:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
+    <id>https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Water firms to cut bills by £209m over poor performance, Ofwat says]]></title>
+    <updated>2026-12-15T13:46:54+00:00</updated>
+    <content type="html"><![CDATA[<p>Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.]]></summary>
-    <published>2026-12-15T13:07:23+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.]]></summary>
+    <published>2026-12-15T13:46:54+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -231,34 +251,14 @@
     <published>2026-12-15T12:31:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[First major redesign of euro banknotes revealed]]></title>
-    <updated>2026-12-15T02:21:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.]]></summary>
-    <published>2026-12-15T02:21:05+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
-    <updated>2026-12-15T12:06:41+00:00</updated>
+    <updated>2026-12-15T15:06:25+00:00</updated>
     <content type="html"><![CDATA[<p>The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></summary>
-    <published>2026-12-15T12:06:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[US star Dionne Warwick, 86, announces retirement from performing]]></title>
-    <updated>2026-12-15T11:08:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Warwick wrote on social media that, after an almost 66-year career, her feet were getting "a little tired".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Warwick wrote on social media that, after an almost 66-year career, her feet were getting "a little tired".]]></summary>
-    <published>2026-12-15T11:08:09+00:00</published>
+    <published>2026-12-15T15:06:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -279,6 +279,16 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&amp;at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0032v2h&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&amp;at_bbc_team=BBC&amp;at_creation=News"/>
     <summary><![CDATA[How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.]]></summary>
     <published>2026-12-05T06:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Is Man City appeal the beginning of the end or just the end of the beginning?]]></title>
+    <updated>2026-12-15T14:48:37+00:00</updated>
+    <content type="html"><![CDATA[<p>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?]]></summary>
+    <published>2026-12-15T14:48:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -309,16 +319,6 @@
     <link href="https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.]]></summary>
     <published>2026-12-15T13:19:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Hull's winning streak is longest in Premier League - and sums up its unpredictability]]></title>
-    <updated>2026-12-14T23:10:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?]]></summary>
-    <published>2026-12-14T23:10:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss</id>

@@ -2,7 +2,7 @@
 
 *2026-12-15 20:30｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/cb41f3617c999f8a7a2698531e07310e6b2132ca152b6?w=800&ssl=1&quality=1"></div>
 
 （吉隆坡15日马新社讯）在新闻界历经逾41年的峥嵘岁月后，马新社总执行长拿汀巴杜卡努鲁阿菲达今日荣休，她任职期间的经验、领导才能及专业贡献，为其深爱的这家国家新闻社留下宝贵传承。
 
@@ -40,7 +40,7 @@
 
 努鲁阿菲达于1993年取得玛拉工艺大学大众传播学士学位，并于2011年在国立大学修读传播管理硕士课程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：结束41年新闻生涯·努鲁阿菲达今荣休、news malaysia
 
@@ -50,7 +50,7 @@
 
 *2026-12-15 14:51｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec?w=800&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）政府放眼最迟在2027年第2次国会会议前，完成4项治理改革议程，包括将首相任期限制在10年，以及律政司与检控官职能分离。
 
@@ -84,7 +84,7 @@
 
 *2026-12-15 17:02｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d?w=800&ssl=1&quality=1"></div>
 
 （吉隆坡15日马新社讯）16人包括6名女子今天在位于敦拉萨路的反洗黑钱办公室录供，以协助调查斯里士曼丹（Sri Semantan）黄金投资案。
 
@@ -122,7 +122,7 @@
 
 PHB亏损逐年收窄至910万·安华：预计明
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0d404a70ee7ee64e45ffb85e0499a5fc6b20b2d0d2d12&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0d404a70ee7ee64e45ffb85e0499a5fc6b20b2d0d2d12?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）首相兼财长拿督斯里安华指出，土著投资地产公司（PHB）预计最快明年转亏为盈。
 
@@ -152,7 +152,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 17:03｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7b9b23fef36c8638ee49e76fb65d965c66f524f439b87&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87?w=800&ssl=1&quality=75"></div>
 
 （莎阿南15日马新社讯）雪兰莪苏丹沙拉弗丁殿下御准褫夺雪州王室理事会前秘书哈娜菲莎所获颁的3项勋衔，这项决定自12月3日起生效。
 
@@ -178,7 +178,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 16:48｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d?w=800&ssl=1&quality=75"></div>
 
 （乔治市15日马新社讯）槟州行政议员拿督拉希迪将于本月31日辞职，以示尊重党领导层的决定。
 
@@ -204,7 +204,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 15:36｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0448a25968c2bb44e28ee3c3a904b3a06b20ed766c16d&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0448a25968c2bb44e28ee3c3a904b3a06b20ed766c16d?w=800&ssl=1&quality=75"></div>
 
 （古晋15日马新社讯）砂拉越总理丹斯里阿邦佐哈里指出，新内阁阵容仍在评估中，需要经过审慎考虑后才能作出最终决定。
 
@@ -234,7 +234,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 17:01｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F793a19b2b7afbaff2995420d7a0a47106b20ece8508f7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/793a19b2b7afbaff2995420d7a0a47106b20ece8508f7?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）警方将传召斯里士曼丹（Sri Semantan）黄金投资公司的最高管理层，包括被指身在国外的人士，以协助调查疑似无牌的投资计划。
 
@@ -268,7 +268,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 12:55｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）外交部长拿督斯里莫哈末哈山指出，马来西亚计划明年4月举办一场关于耶路撒冷的国际会议，以确保巴勒斯坦人民的斗争持续受到关注，不被国际社会遗忘。
 
@@ -302,7 +302,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 12:45｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）涉嫌利用大马皇家空军设施运毒的不法集团主谋大卫乌丁，预计明天从印尼押返我国。
 
@@ -338,7 +338,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）拿督尤斯尼海军中将获擢升为海军上将，并受委为第20任海军司令，任期于2027年1月18日生效。
 
@@ -364,7 +364,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9a17d85e07549976e7060c11f5b8fc4263edeb87b0e02&q=60"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9a17d85e07549976e7060c11f5b8fc4263edeb87b0e02?w=800&ssl=1&quality=1"></div>
 
 （吉隆坡14日马新社讯）交通部将争取额外拨款解决电动火车服务问题，放眼乘客可在3至6个月内感受到服务获改善。
 
@@ -394,7 +394,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 安华：基设老化用水需求增加 · 促联邦各州携手加强水务管理
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F40e7f2b0a2b2c8dfb325af429d800aa16b1fc0cf52f7e&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/40e7f2b0a2b2c8dfb325af429d800aa16b1fc0cf52f7e?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华敦促联邦政府与州政府同心协力克服水务管理挑战，不受繁文缛节或管辖权限的限制，从而确保尽快解决融资和执行方面的问题。
 
@@ -420,7 +420,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 *2026-12-14 19:57｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/34f769992580158f3ad060b9673e83436b1fd9900384f?w=800&ssl=1&quality=75"></div>
 
 （雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
 
@@ -470,7 +470,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -498,7 +498,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=800&ssl=1&quality=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -522,7 +522,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=800&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -544,7 +544,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
@@ -556,7 +556,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 KTMB明年放眼110趟专列包车·跨境路线
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
 
@@ -580,7 +580,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
 
@@ -636,47 +636,11 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 
 ---
-### 安华：多元团结是国家优势 · 促新生代摒弃狭隘种族主义
-
-*2026-12-14 19:08｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fed655bb7c9ee1073280d810745c669886b1fcde68c6e1&q=75"></div>
-
-（八打灵再也14日马新社讯）首相拿督斯里安华强调，各族和不同宗教信仰人民团结是马来西亚的最大优势，务必加以维护以确保我国能够成为进步和强盛的国家。
-
-他说，大马社会多元化应被视为国家资产，这也符合建国先贤将团结视为建国基石的理念。
-
-“差异不应削弱我们，反而应成为打造强盛国家的力量，汇聚各族人民的优势。
-
-“如果我们希望国家安稳，首先就必须达成共识，团结一致。团结就是我们的力量。”
-
-安华今天在其著作《自我重塑》中文版推介礼上致词说，社会民众有必要互相认识、理解和珍视彼此在种族、宗教和文化方面的差异，并援引阿拉伯语“lita'arafu”的概念，即互相认识和理解。
-
-安华说，年轻一代必须在维护国家和谐方面发挥更大作用，包括摒弃可能破坏族群关系，以及削弱人民对国家共同进步的信心的狭隘种族主义思想。
-
-他说，绝大多数大马人其实都向往和平、拒绝贪污，并以共同利益为重，但这些诉求往往因一小撮人挑拨种族和宗教情绪而受到影响。
-
-“在这本书中，我大量谈及治理不善、系统性贪污、滥权和权力傲慢等问题，并强调绝大多数人民渴望和平、痛恨贪污，希望所有人都能受惠。既然如此，我们为何要屈服于一小撮愚弄我们的人？”
-
-安华说，贪污、滥权和治理不善也给国家留下沉重的财政负担，最终却要由人民和后代承担。
-
-他以一个马来西亚发展有限公司（1MDB）、联邦土地发展局和朝圣基金局等课题为例，指出这些机构管理层过去的舞弊和滥权行为，导致国家被迫背负数十亿令吉的债务。
-
-此外，安华说，大马必须勇于改革，不能继续依赖旧有模式，反而应掌握数码化、人工智能（AI）和量子计算等新兴领域。
-
-他也强调，知识、中庸、仁慈和关怀是构建互相尊重的社会，以及确保国家发展成果惠及各方的重要价值观。
-
-安华也说，《自我重塑》汇集他对国家未来的思考和见解，展现他思想演变的历程，而这些思想源于个人经历、广泛阅读，以及对不同文化和文明的接触与了解。
-
-標籤：安华：多元团结是国家优势 · 促新生代摒弃狭隘种族主义、news malaysia
-
-
----
 ### 东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场
 
 *2026-12-14 17:38｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/85db4b63218ebbd80b600131d71ea4576b1f86010ed50?w=800&ssl=1&quality=75"></div>
 
 （哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
 
@@ -714,7 +678,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-14 18:50｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c1ff602820694b91db0b6372e1d457e96b1f73db2a7f7?w=800&ssl=1&quality=1"></div>
 
 （吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
 
@@ -932,7 +896,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 

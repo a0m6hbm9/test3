@@ -1,478 +1,338 @@
-### 颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式
+### 黄循财总理会晤荷兰首相 两国深化半导体等合作
 
-*2026-12-15 20:39｜联合早报*
+*2026-12-15 23:22*
 
-副总理兼能源贸工部长（贸易）颜金勇将于星期三（12月16日）访问泰国，以总理特使身份代表新加坡出席已故王太后诗丽吉的皇家火葬仪式。
+简
 
-颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式
+繁
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9aa755ae57a2ef8d7360d57907616395293316235c6081c04504120aa93b654%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="诗丽吉是泰国已故国王蒲眉蓬的王后，也是泰王哇集拉隆功的母亲。她去年10月24日病逝，享年93岁。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-诗丽吉是泰国已故国王蒲眉蓬的王后，也是泰王哇集拉隆功的母亲。她去年10月24日病逝，享年93岁。 （法新社）
+订阅
 
-副总理兼能源贸工部长（贸易）将于星期三（12月16日）访问泰国，以总理特使身份代表新加坡出席已故王太后诗丽吉的皇家火葬仪式。
+* * *
 
-外交部星期二（15日）发布文告，宣布有关行程，并指出能源贸工部及外交部官员将随同颜金勇出访。
+以色列大选
 
-诗丽吉是泰国已故国王蒲眉蓬的王后，也是泰王哇集拉隆功的母亲。她去年10月24日病逝，享年93岁。泰王当时下令以最高规格为王太后举行王室葬礼，王室成员及王宫官员从她辞世日起哀悼一年，当局一年后举行盛大的火化仪式。
+发布/2026年12月15日 23:22
 
-新泰非正式峰会推进多领域合作 同意携手为亚细安制定多年期议程
+小 标准 中 大
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d4a4ad79671da6d7d3d2248c72b8e56603b238164c461853be5a27ed45625ad&q=75" alt="新泰非正式峰会推进多领域合作 同意携手为亚细安制定多年期议程"></div>
-
-王太后诗丽吉——泰国人民的母亲 全球最美的王后
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5d083bb5041bf5e60203f4ee149a28210fdc936e34ca94888bb69e6aa372d14&q=75" alt="王太后诗丽吉——泰国人民的母亲 全球最美的王后"></div>
-
-【红蚂蚁】5分钱硬币面值虽小 去留考量却“大过牛车轮”
-
-標籤：泰国、颜金勇
+设为谷歌新闻首选来源
 
 
 ---
-### 【红蚂蚁】5分钱硬币面值虽小 去留考量却“大过牛车轮”
+### 颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式
 
-*2026-12-15 20:29｜许耀泉*
+*2026-12-15 20:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8905ca981ed0694bc3f2dc3f0fb0d6458af168f8bd557fc24acb2d305e20eac2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="1分钱硬币已经停止发行，5分钱硬币是否会步其后尘，恐怕只是时间和使用习惯的问题。但一枚硬币的去留，不只是发行成本或购买力的计算，还牵涉消费者利益、商家的经营成本，以及整个社会的支付习惯。 （档案照片）"></div><p align="center"><em>1分钱硬币已经停止发行，5分钱硬币是否会步其后尘，恐怕只是时间和使用习惯的问题。但一枚硬币的去留，不只是发行成本或购买力的计算，还牵涉消费者利益、商家的经营成本，以及整个社会的支付习惯。 （档案照片）</em></p>
+简
 
-小时候偶尔听到长辈说“5分钱大过牛车轮”，总被其中的反差逗笑。
+繁
 
-在祖父母的年代，两三分钱就能买到一些东西，5分钱自然有分量；时至今日，5分钱可以买到什么，实在不好说。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 5: Zaobao"></div><p align="center"><em>Image 5: Zaobao</em></p>
 
-因此，5分钱硬币是否还有存在的必要，最近在报章上引起一番讨论。
+订阅
 
-《海峡时报》 12月4日刊登一封读者来函，建议当局考虑让5分钱硬币退出流通。读者认为，几十年来通货膨胀已经大幅削弱5分钱的购买力，加上不少商家早已不接受这种硬币，继续发行的意义不大，即使取消后需要把价格四舍五入至最接近的1角钱，对消费者的影响应该也有限。
+* * *
 
-不过， 新加坡金融管理局 在12月10日刊登的 回复 中，提出另一个值得留意的考量：5分钱硬币的使用率虽已下降，但仍有实际用途。例如，超市部分商品仍以5分钱为单位定价，商家也可能收取5分或1角钱的购物袋费用。如果取消5分钱硬币，商家可能需要调整价格，四舍五入后反而增加消费者的开销。
+字述一年2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0671d33f75b61ec0fe13ca9f588996bc9ee5ef948cc473ececd721792987ee20&q=75" alt="5分硬币不会退出流通 金管局过去五年已不铸新钱"></div><p align="center"><em>5分硬币不会退出流通 金管局过去五年已不铸新钱</em></p>
+发布/2026年12月15日 20:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84353ef176ec58624af6bb11b9377dcaf0448418e4c16d2dd696a6247c0fe94b&q=75" alt="交流站：5分钱硬币仍有用途"></div><p align="center"><em>交流站：5分钱硬币仍有用途</em></p>
+小 标准 中 大
 
-一枚小小的硬币，去留之间竟然还得考虑四舍五入，乍听之下或许有些小题大做，但仔细想想，倒也不无道理。
-
-早在2002年，当局便停止发行1分钱硬币。当年的货币局在文告中指出，做出决定前，曾咨询新加坡零售商协会和消费者协会并获得其支持。当时的候任消协主席杨木光甚至呼吁零售业者四舍五入，以造福消费者。
-
-同样是取消小面额硬币，为什么24年后，四舍五入却成了金管局不愿轻易取消5分钱硬币的理由？
-
-两次情况其实有所不同。货币局当年在文告中指出，1分钱硬币已经不再广泛使用，虽然每年发行超过5000万枚1分钱硬币，但只有约300万枚退回给货币局。
-
-至于5分钱硬币，当局今年2月书面答复国会议员询问时透露， 过去五年没有铸造新的5分钱硬币 ，但超市和快餐店等业者的部分标价仍带有5分钱，一些店家也可能把塑料袋的价格定在5分钱或1角钱，因此5分钱硬币在市面上仍有需求。
-
-当然，即使取消5分钱硬币，也不代表四舍五入一定会让消费者吃亏。
-
-如果将来真的取消这种面值，商家可以考虑在整笔账单结算时，才把现金付款金额调整至最接近的十分位，而不是逐件商品分别调整。只要规则一致，未必会让消费者长期蒙受损失。
-
-不过，问题在于，四舍五入的规则由谁制定？商家是否必须遵守统一标准？如果不同商家各行其是，消费者又该如何判断自己有没有多付钱？
-
-除了四舍五入，5分钱硬币的实用性也必须纳入考量。
-
-随着电子支付越来越普及，5分钱硬币的必要性或许会进一步降低，但并非所有人都习惯无现金交易。对仍然依赖现金的年长者和部分小商家来说，5分钱仍然是日常交易的一部分。货币制度在追求效率之余，也不能忽略这些使用者的需要。
-
-然而，5分钱硬币购买力有限，放在钱包里说不定还有人嫌它占空间。
-
-更何况，根据《货币法令》，商家只要在交易前以书面通知顾客，例如在店里显眼处张贴告示，就可以拒绝接受某些面值的硬币或钞票，包括5分钱硬币。
-
-部分原因是，处理这些硬币对商家来说可能得不偿失。
-
-以邮政储蓄银行（POSB）的柜台存款收费为例，每100枚硬币或不足100枚，手续费为1元8角。若通过柜台存入200枚5分钱硬币，便得支付3元6角手续费，这意味着总值10元的存款会立即“缩水”，只剩下6元4角。
-
-虽然银行设有免费的硬币存款机，但仍须花时间清点、整理和运送硬币，不是每个小商家都有这样的条件。
-
-认清其购买力低，又不受商家青睐，便不难理解一些人为什么觉得5分钱硬币应该走入历史。
-
-1分钱硬币已经停止发行，5分钱硬币是否会步其后尘，恐怕只是时间和使用习惯的问题。但一枚硬币的去留，不只是发行成本或购买力的计算，还牵涉消费者利益、商家的经营成本，以及整个社会的支付习惯，说背后的考量“大过牛车轮”，或许也不为过。
-
-標籤：民生民声、红蚂蚁、电子支付、新加坡金融管理局、货币
+设为谷歌新闻首选来源
 
 
 ---
 ### 减低碳足迹 跨岛线地铁站采用低碳混凝土和低碳钢建造
 
-*2026-12-15 18:43｜李静仪*
+*2026-12-15 18:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f81d389e2ac83c658ed4e4410fb244b2026c7f006d710ea24c3eaeff339005a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="除了采用低碳混凝土，跨岛线第二阶段起兴建的地铁站也采用低碳钢，预计将把碳排放强度进一步削减多达40%。 （叶振忠摄）"></div><p align="center"><em>除了采用低碳混凝土，跨岛线第二阶段起兴建的地铁站也采用低碳钢，预计将把碳排放强度进一步削减多达40%。 （叶振忠摄）</em></p>
+简
 
-陆路交通管理局 将在基础设施项目和维修工程中，采用更多低碳和再循环材料，以减少对环境的影响。
+繁
 
-以 跨岛线 （Cross Island Line）为例，第一阶段地铁站采用低碳混凝土兴建，碳排放强度平均减少20%；从第二阶段起建造的地铁站也同时采用低碳钢，预计碳强度可进一步削减多达40%。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-陆交局主席彭建强在本月初出炉的陆交局可持续发展报告中，透露上述数据。
+订阅
 
-这份报告的内容涵盖了2025财政年（2025年4月1日至2026年3月31日），陆交局在公共交通、德士和私召车点对点行业、公路与电动车基础设施、活跃通勤等方面已落实的可持续措施和未来规划项目。
+* * *
 
-陆路交通是我国第三大碳排放来源，仅次于能源和工业领域，排放量在2016年的峰值为852万公吨二氧化碳当量，2024年底降至670万公吨二氧化碳当量，与2023年持平；2022年则为720万公吨。我国的目标是到2040年，将排放量减至2016年峰值的一半以上。
+以色列大选
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57a31b444397ee96c63dac3ded8712f24583976606889b61db3978e15fe34957&q=75" alt="新加坡替代能源潜能有多大？有何局限？一文看懂替代能源选项"></div><p align="center"><em>新加坡替代能源潜能有多大？有何局限？一文看懂替代能源选项</em></p>
+发布/2026年12月15日 18:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80606de8c9655ac471d1b3e1ada1638c661d4018912357baea870bc58c99b44d&q=75" alt="全政府太阳能聚合框架推出 历史建筑屋顶也可装太阳能板"></div><p align="center"><em>全政府太阳能聚合框架推出 历史建筑屋顶也可装太阳能板</em></p>
+小 标准 中 大
 
-随着公共交通网络持续扩大，公交系统及道路基础设施的占比在2024年的排放中，从前一年的17.5%增至18%。不过报告指出，整体陆路交通碳排放继续呈下降趋势。随着公交更加便捷、清洁能源车辆日益普及，加上出行模式和需求改变，越来越多乘客选择乘坐公交而非私家车。
-
-包括私家车、轻型货车、电单车、德士和私召车在内的轻型车辆碳排放占比，从2023年的48.2%下降至47.5%；重型车辆则略增至34.5%。
-
-根据报告，除了基建，陆交局也通过系统更新和翻新，提高现有地铁线的能源效率；例如南北与东西线的列车信号提升工程，就通过优化列车的加速、滑行和刹车，使2025年的牵引能耗降低约10%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb5fb710dfa0ff641a2bf20edc542722d7f19789216f66ec92fa0223249b2a8a&q=75" alt="安行街道的平均车速下降多达25%；95%的受访者反映步行体验改善，超过八成的人表示会多走路。（档案照片）"></div><p align="center"><em>安行街道的平均车速下降多达25%；95%的受访者反映步行体验改善，超过八成的人表示会多走路。（档案照片）</em></p>
-
-此外，陆交局在2025年4月至今年7月间，在武吉班让、白桥（Pek Kio）、三巴旺、中峇鲁—合乐完成了四个新的“安行街道”（Friendly Streets），使全岛的安行街道增至九个，居民在邻里出行更安全。
-
-这些安行街道的平均车速下降多达25%；95%的受访者反映步行体验改善，超过八成的人表示会多走路。
-
-当局也增建10公里的有盖走道，并扩大脚踏车道网络超过50公里；到2030年，全岛的有盖走道将增至350公里，脚踏车道则延长至1300公里。这些措施将让人们可更安全地在街道上骑行和步行。
-
-向清洁能源车辆转型的步伐也加快，在今年7月，电动车占了新车注册量的65%，全岛共有约3万3700个充电点；电动巴士车队也增至480辆，到明年底多660辆电动巴士也会陆续运抵。
-
-標籤：陆路交通管理局、可持续发展、碳排放、能源
-
-
----
-### 新翔集团前副总裁涉受贿逾200万元 与另四人同被控
-
-*2026-12-15 18:22｜姚可嘉*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a9de4066278f3c4561c7bc4c91d86c42e998b639b018334040a1d4b5ae0b99b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="五名被告洪祯隆、苏锦和、梁迪皓、许为栋和邓伟堂，以及涉案公司EMS Global (HK) Ltd星期二（12月15日）在国家法院面控。 （档案照片）"></div><p align="center"><em>五名被告洪祯隆、苏锦和、梁迪皓、许为栋和邓伟堂，以及涉案公司EMS Global (HK) Ltd星期二（12月15日）在国家法院面控。 （档案照片）</em></p>
-
-新翔集团 一名前副总裁涉嫌受贿超过200万元，与涉案四人和一家公司一同被控，部分罪行涉及政府合约。
-
-被告洪祯隆（47岁）、苏锦和（48岁）、梁迪皓（40岁）、许为栋（56岁）和邓伟堂（33岁），以及涉案公司EMS Global (HK) Ltd（简称EMS）星期二（12月15日）一同被控上法庭。
-
-贪污调查局 星期二发文告说，洪祯隆案发时是新翔集团副总裁，同时受雇于集团独资子公司Country Foods私人有限公司（简称CF），许为栋则是CF助理副总裁。
-
-苏锦和案发时是SLK Logistics（简称SLK）和SLK 900 Holdings两家私人有限公司的董事；梁迪皓是EMS董事，邓伟堂则受雇于SLK，也是Emerge Food Trading私人有限公司行政经理。
-
-2022年至2023年间，洪祯隆涉嫌多次向CF隐瞒自己有权分得EMS的一半利润，欺骗CF以至少1100万元出售冷冻食品给EMS，EMS再以至少2600万元转售这批食品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4644e1c69a830f6daa183be771fd57fe86e9d1fbb4364ac46190cb8ebeb6298&q=75" alt="向供应商索贿逾1万8000元 新翔前员工锒铛入狱"></div><p align="center"><em>向供应商索贿逾1万8000元 新翔前员工锒铛入狱</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8828c7805ae4a5f3dfaf66f4218684f8301be5811578db09923d365d9d55502b&q=75" alt="假贷款真行贿 公司董事贿赂新翔集团前职员被罚5000元"></div><p align="center"><em>假贷款真行贿 公司董事贿赂新翔集团前职员被罚5000元</em></p>
-
-洪祯隆也涉嫌收受邓伟堂至少200万元现金的贿赂，以及EMS一半的利润。这些贿赂是洪祯隆在两家公司的交易中偏袒EMS的酬劳。邓伟堂被指与苏锦和、梁迪皓串谋行贿。
-
-2023年5月，苏锦和、梁迪皓还涉嫌教唆EMS把至少100万元非法所得转入SLK 900的银行户头。梁迪皓也被指从EMS转账30万元给邓伟堂，协助转移赃款。
-
-2020年9月30日前后，洪祯隆涉嫌接受苏锦和的贿赂，方式是他无须偿还苏锦和在2019年借给他的2万元贷款。
-
-2020年9月至2023年2月间，苏锦和另涉嫌多次与邓伟堂串谋，向洪祯隆行贿至少34万5000元，以促进商业利益和酬谢后者。其中涉及两份处置合约，以及SLK提供的托盘存储、物流和仓储相关服务。
-
-2022年12月至2023年6月期间，苏锦和涉嫌三次与邓伟堂串谋，向许为栋行贿6万5155元。这些贿赂与一份集装箱仓储合约相关。
-
-2023年8月，邓伟堂则被指企图以5000元贿赂CF的一名主管，但后者拒绝受贿。邓伟堂曾滞留海外，但他随后被捕并被遣返新加坡。他也涉嫌在2024年1月把两台笔记本电脑和一部手机交给他人，以阻止这些设备被当局扣押，涉及妨碍司法公正。
-
-五人和EMS因此各面对1项至20项包括抵触《 防止贪污法令 》《贪污、贩毒和其他严重罪案（没收利益）法令》或 欺骗 等的控状。
-
-文告指部分罪行涉及政府合约，但没有披露细节。
-
-除了邓伟堂不得保释，其余四人获准以5万元至37万元不等的金额保释。案展明年1月19日进行审前会议。
-
-根据《防止贪污法令》第六条，贪污罪若成立，可罚款最高10万元，或监禁最长五年，或两者兼施。若罪行涉及政府或公共机构的合约，每项罪名的最高刑期可达七年。抵触《贪污、贩毒和其他严重罪案（没收利益）法令》第54条，则可被判罚款最高50万元，或坐牢不超过10年，或两者兼施。
-
-欺骗若罪成，可被判坐牢不超过10年，以及罚款。若妨碍司法公正罪成，则可被判坐牢最长七年，或罚款，或两者兼施。
-
-標籤：法庭新闻、贪污、贪污调查局、贿赂、防止贪污法令、欺骗、新翔集团
+设为谷歌新闻首选来源
 
 
 ---
 ### 擅改工序致吸尘机故障率飙升10倍 供应商需赔戴森约1.6亿元
 
-*2026-12-15 17:17｜黄佩玲*
+*2026-12-15 17:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8c6f912b778632292e5981738ba2d25b6aeca556b0cafd2b3dc6a6e0f8475d2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="戴森在2023年1月前后，发现消费者对一款无线吸尘机电力故障的投诉出现“急剧且前所未有的增长”；戴森也陆续发现另外三个型号的吸尘机、与电力相关投诉也显著增加。 （曾坤顺摄）"></div><p align="center"><em>戴森在2023年1月前后，发现消费者对一款无线吸尘机电力故障的投诉出现“急剧且前所未有的增长”；戴森也陆续发现另外三个型号的吸尘机、与电力相关投诉也显著增加。 （曾坤顺摄）</em></p>
+简
 
-为了节省成本和提高生产效率，新加坡供应商擅自更改电子零件生产工序，导致 戴森 （Dyson）旗下四款无线吸尘器的故障率显著攀升；戴森为此起诉供应商，获判约9500万英镑（约1亿6000万新元） 赔偿 。
+繁
 
-戴森集团旗下的马来西亚公司于2024年入禀新加坡国际商事法庭，起诉电子零件供应商新加坡贵弥功（Singapore Chemi-Con）违反合约，索偿超过1亿5500万英镑。案件隔年开审，三司审理案件后，今年9月裁定戴森胜诉。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-根据法庭于星期一（12月14日）发表的判词，出现故障的是戴森V系列的四款无线吸尘机，判词未披露具体型号，仅以“A1”“A2”“A3”和“A4”代称。供应商在贵弥功集团位于日本山形县米泽市的工厂生产电容器，供给戴森的承包商制造无线吸尘机的马达。
+订阅
 
-2023年1月前后，戴森通过内部预警机制发现， 消费者 针对A1无线吸尘机与电力相关故障的投诉，出现“急剧且前所未有的增长”。戴森过后陆续发现有关A2、A3和A4型号吸尘机的电力相关投诉也显著增加。
+* * *
 
-原来，供应商从2021年9月起更改电容器的生产工序，将清洗浸渍槽及更换槽内液体的频率，从每天一次改为每周一次，目的是为了降低成本、减少原材料浪费及提高生产效率。供应商是在2023年7月，才通知戴森有关更改工序一事。
+以色列大选
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F258472ae060aa139eff5ae1a0c403af336b297eec26c2aa5bc3b3a6ddde65d25&q=75" alt="指保险公司以隐藏条款拒赔 女子索偿逾12万元败诉"></div><p align="center"><em>指保险公司以隐藏条款拒赔 女子索偿逾12万元败诉</em></p>
+发布/2026年12月15日 17:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F263f4f299b897a708570ff172958aace56ac4a8a7ddff5a7e5fca92cdb6a082f&q=75" alt="车主诉：20万9000元新车 过去一年竟是展示车"></div><p align="center"><em>车主诉：20万9000元新车 过去一年竟是展示车</em></p>
+小 标准 中 大
 
-戴森通过追查和对比数据发现，使用供应商更改工序后所生产的电容器的四款吸尘机，在消费者购买后两年内，出现电力相关故障的比率显著增加；其中情况最严重的一款，故障率从1.82％增加16.64个百分点，飙升至18.46％，相当于原来的约10倍。
-
-三司指出，证据显示戴森吸尘机电力相关故障率增加，是因为供应商更改生产工序所导致；新生产的部分电容器存在缺陷，内部导电材料填充不足，影响导电性能，最终造成电容器失效。
-
-根据双方签订的合约，供应商承诺所供应的电容器具备令人满意的品质、不存在任何缺陷或工艺瑕疵，并且符合预定用途。三司认为，供应商未经戴森同意擅自更改生产工序，也未采取适当的质量管控措施，加上所供应的部分电容器存在缺陷，这些违约行为导致戴森集团蒙受损失。
-
-戴森在发现吸尘机电容器可能存在缺陷后，从2023年5月起逐步采取不同补救措施，包括把装有涉事电容器的A1款吸尘机隔离封存、指示承包商改用其他供应商的电容器来生产吸尘机，以及制定返工处理方案，尽可能挽救已生产的吸尘机和零件，避免报废。
-
-戴森指出，这些措施一度导致A1款吸尘机供应不足，无法满足市场需求。戴森要求供应商为集团所蒙受的利润损失，以及所须承担的售后服务、额外运输、零件返工和报废等费用作出赔偿。
-
-不过，供应商驳斥，戴森早在2023年1月发现消费者投诉增加，却没有立即全面停止使用涉事电容器，才导致损失进一步扩大，但这番说辞不被三司接受。三司指出，吸尘机故障率攀升是否与电容器有关、零件为何出现问题等，都需要仔细调查，而不是立即打乱吸尘机生产流程；供应商未能证明戴森的应对方式不合理，或没有采取合理的商业措施来减轻损失。
-
-戴森原本索偿超过1亿5500万英镑，但三司认为部分索偿缺乏充分证据，因此只裁定戴森可获赔约9500万英镑，其中部分赔偿款项如部分运输费用的具体金额有待进一步敲定。
-
-標籤：法庭新闻、戴森、消费者、赔偿
+设为谷歌新闻首选来源
 
 
 ---
 ### 全球勒索近5亿元本地涉37案件 警方联手多国打击黑客团伙Akira
 
-*2026-12-15 17:16｜何家炜*
+*2026-12-15 17:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd44c97c5fd2f701194a7337baa0f37fed4cb1ba53347f05a86c87ab58122e8be%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="自2023年3月开始活跃以来，Akira已在全球勒索约3亿5500万欧元（约4亿9600万新元）；在超过1万2000家受害企业中，不到两成曾向警方报案。 （示意图）"></div><p align="center"><em>自2023年3月开始活跃以来，Akira已在全球勒索约3亿5500万欧元（约4亿9600万新元）；在超过1万2000家受害企业中，不到两成曾向警方报案。 （示意图）</em></p>
+简
 
-短短三年多在全球勒索近5亿元，超过1万2000家企业受害；新加坡也有至少37起与它相关的案件。我国警方日前联手多国执法机构打击勒索软件团伙Akira，查封了设在本地、相信为团伙犯罪活动提供支持的网络基础设施。
+繁
 
-新加坡警察部队 星期二（12月15日）发文告说，经过周密策划和准备，我国警方协助欧洲刑警组织（Europol）及国际执法伙伴，于上星期三（9日）针对Akira展开联合执法行动。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-这个跨国网络犯罪团伙的攻击目标遍及亚洲、欧洲和北美洲，包括大中小企业，以及教育机构、医疗机构及政府机构。自2023年以来，本地至少发生37起涉及Akira勒索软件的案件，损失金额至少达183万元。
+订阅
 
-打击行动期间，警方网络指挥处的警员迅速查封设在新加坡、相信曾为这团伙犯罪活动提供支持的网络基础设施，阻止这些设施继续被用于犯罪活动，同时为调查行动保留潜在证据。警方没有透露在本地查封的网络基础设施数量和具体地点。
+* * *
 
-这次由欧洲刑警组织及欧洲检察署（Eurojust）协调的行动，共有13个国家参与，包括新加坡、美国、英国、日本、德国及法国等。各国执法人员共查封或阻断超过300个服务器和域名，并在罗马尼亚逮捕一名嫌犯。
+以色列大选
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8bec0f2e5d69c39fd7e12eff57429a93f0c27a2b070002b73a87c90dbab5958&q=75" alt="杨莉明：网安事故大增 加强防御刻不容缓"></div><p align="center"><em>杨莉明：网安事故大增 加强防御刻不容缓</em></p>
+发布/2026年12月15日 17:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9049921d08cd2407b7f06143ef3612ed08318b4576f68e5eb854d8cea5f02fef&q=75" alt="杨莉明：去年全球勒索软件个案增逾五成 AI加剧威胁"></div><p align="center"><em>杨莉明：去年全球勒索软件个案增逾五成 AI加剧威胁</em></p>
+小 标准 中 大
 
-据网络安全新闻网站BleepingComputer报道，在罗马尼亚落网的是一名25岁乌克兰籍男子，他涉嫌为Akira及其他网络犯罪团伙提供网络托管服务，协助犯罪分子逃避执法机构追查。
-
-欧洲刑警组织星期一（14日）发文告说，这是国际执法机构首次针对Akira展开大规模协调行动。执法人员也起获总值超过300万欧元（约419万新元）的加密货币和法定货币，以及与团伙运作有关的通信记录等证据。
-
-经过长达三年的调查，执法机构发现，这个相信以俄罗斯为据点的犯罪团伙犹如一家企业般运作，内部不仅设有负责制定战略和挑选攻击目标的核心管理层，还有软件开发、网络入侵及勒索谈判等专门团队。
-
-团伙甚至设立专门网站，公开点名受害机构，并拍卖窃取的数据。
-
-自2023年3月开始活跃以来，Akira已在全球勒索约3亿5500万欧元（约4亿9600万新元）；在超过1万2000家受害企业中，不到两成曾向警方报案。
-
-据路透社引述英国国家犯罪调查局报道，一些企业甚至因遭到这个团伙的攻击而倒闭。
-
-Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭龄及穆（Shook Lin & Bok）就曾遭勒索软件攻击。
-
-《海峡时报》当时引述专门关注勒索软件犯罪活动的独立网站SuspectFile报道，Akira最初向律师事务所索取200万美元赎金，后来降至140万美元（当时约189万新元），律师事务所据称分三次以比特币支付赎金。
-
-新加坡网络安全局、警察部队及个人资料保护委员会也 曾于2024年6月联合发出警告 ，提醒企业提防Akira勒索软件，并呼吁受害机构不要支付赎金，因为即使付钱，也无法保证被加密的数据能够恢复，或被窃取的资料不会遭到滥用。
-
-警方强调，将继续与国际执法伙伴紧密合作，打击以新加坡为目标的网络犯罪分子，无论他们身处何地，都将追究他们的法律责任。
-
-標籤：民生民声、勒索软件、网络犯罪
+设为谷歌新闻首选来源
 
 
 ---
 ### 趁女服务员离桌往酒杯下药 警员判监11个月
 
-*2026-12-15 16:48｜姚可嘉*
+*2026-12-15 16:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee76d299e6fb19ef6e869768c7dc8ea5c7fe71ac7d5cf69e855827d692b7181c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="被告莫哈默乌马在酒廊喝酒时，趁女服务员离开往酒里下药，他12月15日在国家法院被治罪。 （海峡时报）"></div><p align="center"><em>被告莫哈默乌马在酒廊喝酒时，趁女服务员离开往酒里下药，他12月15日在国家法院被治罪。 （海峡时报）</em></p>
+简
 
-一名警员到酒廊喝酒，竟趁女服务员离桌招待其他顾客时，往她的酒杯里下药。女服务员及时发现杯中掺了药丸，令警员阴谋败露，被判坐牢11个月。
+繁
 
-被告莫哈默乌马（Mohammad Umar bin Sulaiman，24岁）面对一项企图以毒药伤人和一项妨碍司法公正的控状，星期二（12月15日）在国家法院认罪后被判刑。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-根据案情，案发地点在克拉码头一家 酒廊 ，受害人是酒廊一名27岁的缅甸籍服务员。被告当时是 新加坡警察部队 特别行动指挥处的一名警曹。
+订阅
 
-2025年2月11日晚上，被告与一名表亲和一名友人相约聚会。表亲离开后，被告邀友人陪他去喝酒。友人虽然不喝酒，但知道被告正为私事烦恼，便答应相陪。
+* * *
 
-两人晚上11时许抵达酒廊，被告点了一瓶威士忌，边喝边与友人聊天。这名女服务员负责招待被告这桌，不时与两人交谈并斟酒。
+以色列大选
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22789308bcc5668cabe07617cd0cc9f08b26aea67e1259532abd2aa8b71e6252&q=75" alt="女子组屋附近遭陌生男非礼 警方凭电眼同日捕37岁男"></div><p align="center"><em>女子组屋附近遭陌生男非礼 警方凭电眼同日捕37岁男</em></p>
+发布/2026年12月15日 16:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde02bf71a3eefd2e1b67843e85e735921e4212de9f31e1a5cc29bbbfe27954e8&q=75" alt="下午入境晚上破门 34岁中国籍男子押回现场重组"></div><p align="center"><em>下午入境晚上破门 34岁中国籍男子押回现场重组</em></p>
+小 标准 中 大
 
-两人在午夜过后离开酒廊，但被告在大约20分钟后独自返回，邀那名女服务员喝一杯。服务员征得经理同意后，趁招待其他顾客的间隙陪被告喝酒。期间，被告向她倾诉私事，并透露自己是警员。
-
-后来，被告趁她离桌招待其他客人时，将一颗黄色药丸投入她的酒杯，再把酒倒满。受害人回桌后，与被告碰杯，喝了一口。
-
-她放下酒杯时，注意到杯中有沉淀物，捞起来发现是一颗黄色药丸。她立刻质问被告，但他佯装不知，还以警员身份向她保证“会处理此事”，让她把药丸交给他，再倒掉剩下的酒。
-
-受害人当时不疑有他，于是照做，但把事情告诉经理和酒廊外的保安，经理得知后报警。
-
-警员到场后，从被告身上搜出三颗黄色药丸。卫生科学局的化验发现，这些药丸均含有阿普唑仑（Alprazolam），属于处方药，用于治疗焦虑症等，常见副作用包括镇静、嗜睡、记忆力受损、头晕、头痛、疲劳和易怒等。
-
-被告承认通过Telegram购买这些药丸，也知晓把药投入受害人杯中可能对她造成伤害。
-
-被告2月12日被拘捕，因他自称有自杀倾向，被转介到心理卫生学院，当天被调离前线职务。他在2026年4月14日被控。
-
-控方指出，被告趁受害人离桌时往她的酒杯里下药，过后又利用她对警员的信任，让她交出药丸并倒掉剩酒。阿普唑仑具有镇静作用，与酒精同服可能增强效果，对人体造成伤害，受害人没受伤害是因她及时发现，而不是被告阻止。控方因此促请法官判被告坐牢12个月至16个月。
-
-被告的代表律师求情时说，当事人的行为没造成实际伤害，案中药丸是他个人服用的抑郁药物，并非预谋犯案。被告已知错，并对自己的行为感到羞愧，也很可能因此失去工作，恳求法官轻判。
-
-新加坡警察部队答复《联合早报》询问时说，警方事后立刻对被告展开调查，并把他从前线调往行政岗位。他目前已被停职，当局将对他采取内部纪律处分。
-
-警方强调，所有警务人员都必须奉公守法，维持最高的纪律标准。对于犯法的警员，警方将严厉惩罚，包括将他们控上法庭。
-
-標籤：法庭新闻、酒廊、新加坡警察部队、抑郁症
+设为谷歌新闻首选来源
 
 
 ---
 ### 陆交局上月查处184违规行为 整治青少年滋扰骑行
 
-*2026-12-15 16:17｜联合早报*
+*2026-12-15 16:17*
 
-陆路交通管理局执法人员11月在全岛展开执法行动，共查处184起违规行为，并扣押84台个人代步工具。
+简
 
-陆交局上月查处184违规行为 整治青少年滋扰骑行
+繁
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff434a72f9bd1403da908e04ce82613aad7269822a26479fa587730b676704fff%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="陆路交通管理局执法人员11月在全岛展开执法行动，针对盛港和榜鹅等地频繁出现、造成滋扰的青少年骑行群体进行整治。 （取自陆交局脸书）"></div>
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 5: Zaobao"></div><p align="center"><em>Image 5: Zaobao</em></p>
 
-陆路交通管理局执法人员11月在全岛展开执法行动，针对盛港和榜鹅等地频繁出现、造成滋扰的青少年骑行群体进行整治。 （取自陆交局脸书）
+订阅
 
-执法人员11月在全岛展开执法行动，共查处184起违规行为，并扣押84台个人代步工具。
+* * *
 
-陆交局星期二（12月15日）在脸书发文透露，上述执法行动包括针对西海岸弯和西海岸大道沿线违规骑行者的联合执法行动，以及针对盛港和榜鹅等地频繁出现、造成滋扰的青少年骑行群体进行整治。
+以色列大选
 
-陆交局呼吁，保障通行安全，人人有责。“让我们负责任地骑行，相互关照，确保每一次出行都安全。”
+发布/2026年12月15日 16:17
 
-逾50青少年夜骑占四车道 陆交局截查扣车引争议
+小 标准 中 大
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe39f2582afad742ea78372ed14f8389e4a9f9bbd942c17d3b1494d102a791c9c&q=75" alt="逾50青少年夜骑占四车道 陆交局截查扣车引争议"></div>
-
-50名青少年深夜结伴骑行占据四车道 网民忧安全
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb23d6dcf895e56e417ca34eda37773794c96b05027d1319efa07d55fac442513&q=75" alt="50名青少年深夜结伴骑行占据四车道 网民忧安全"></div>
-
-趁女服务员离桌往酒杯下药 警员判监11个月
-
-標籤：陆路交通管理局、个人代步工具
+设为谷歌新闻首选来源
 
 
 ---
-### 疑打滑撞分界堤 巴士车头损毁
+### 双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”
 
-*2026-12-15 15:49｜曾薪机*
+*2026-12-15 22:42*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd64f937060149c79da2a9704386d02898222b8dcf1beecdefeb8b7be09ceb154%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新捷运巴士疑自行打滑后撞上分界堤。 （取自Telegram）"></div>
+简
 
-新捷运巴士疑自行打滑后撞上分界堤。 （取自Telegram）
+繁
 
-这起车祸是于星期一（12月14日）清晨6时发生，地点是淡滨尼4道朝往淡滨尼41街。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-事发后，有民众拍下照片并上传到Telegram，巴士相信是新捷运的27号巴士，撞上分界堤后横摆在马路中间。
+订阅
 
-在强大撞击力下，巴士右侧车头下方，还有挡风玻璃都出现大面积损坏。另一张照片则显示，有救护车到场，巴士也被拖到路旁。
+* * *
 
-新加坡警察部队受询时证实，一辆巴士相信是在行驶至这个路段时自行打滑，过程中无人受伤，56岁男巴士司机协助调查，调查工作正在进行中。
+字述一年2026
 
-宏茂桥巴士疑打滑撞毁栏杆 冲草坪半车身陷沟渠
+吕爱丽 台北特派员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88bf18c6e729cc048e011e2806117d5e4e8310510cfcd7c6b9103a6a3e63e3dd&q=65" alt="宏茂桥巴士疑打滑撞毁栏杆 冲草坪半车身陷沟渠"></div>
+发布/2026年12月15日 22:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74ec11a40cff7420074de649f5ff3a270e0d655caa8f620b5dfaaf3b92a58c06&q=75" alt="汽车疑打滑后冲上巴士站 男驾驶人助查"></div><p align="center"><em>汽车疑打滑后冲上巴士站 男驾驶人助查</em></p>
+小 标准 中 大
 
-新捷运发言人吴秀贤回复《新明日报》询问时指出，车祸没有造成任何人受伤，新捷运对所有被影响的乘客和驾驶人士所造成的不便深表歉意。目前公司也正协助警方调查。
-
-陆交局上月查处184违规行为 整治青少年滋扰骑行
-
-標籤：民生民声、新捷运、巴士、车祸、淡滨尼
+设为谷歌新闻首选来源
 
 
 ---
-### 货车与两电单车连环车祸 两骑士送院
+### 中国11月经济放缓 生产消费及投资均不及预期
 
-*2026-12-15 15:47｜王丝绮*
+*2026-12-15 22:01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa51453cd17b9e0da9265243fc706844abf43b90c2eaedc357b01439a8f36b617%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="男骑士和女骑士在清醒状态下送院。 （读者提供）"></div>
+简
 
-男骑士和女骑士在清醒状态下送院。 （读者提供）
+繁
 
-货车与两辆电单车相撞，一名27岁男骑士和一名27岁女骑士清醒送院。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-这起车祸发生于上星期天（12月13日）早上10时40分，地点是泛岛快速公路往樟宜机场方向，在罗尼路出口处前的路段。
+订阅
 
-根据读者所提供的视频，快速公路上第二和第三条车道被封锁，现场停着一辆EMAS拖车。两人倒卧在路上，周围则有数名救护人员施救。一辆蓝色货车则停在前方，地上散落着电单车的碎片残骸。
+* * *
 
-新加坡警察部队证实，车祸涉及一辆货车和两辆电单车。一名27岁男骑士和一名27岁女骑士清醒送院。案件还在调查中。新加坡民防部队则证实，两人被送往陈笃生医院。
+以色列大选
 
-被车撞昏迷 醒来躺车内 妇女报警疑男驾驶“假好心”
+发布/2026年12月15日 22:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ff0dbb4c4ee9732fbfb7487a78f56547f4fbb8dbebc2c98e9448426937f845f06&q=75" alt="被车撞昏迷 醒来躺车内 妇女报警疑男驾驶“假好心”"></div>
+小 标准 中 大
 
-大白天冲路堤撞交通灯 男驾驶涉酒精或药物影响下开车被捕
+设为谷歌新闻首选来源
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4ca5debe19958ed3c566493af4907b552656f84d212dfb2ec2180fe6054d9ee&q=75" alt="大白天冲路堤撞交通灯 男驾驶涉酒精或药物影响下开车被捕"></div>
 
-標籤：民生民声、车祸、电单车、连环车祸
+---
+### 习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动
+
+*2026-12-15 21:45*
+
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
+
+订阅
+
+* * *
+
+以色列大选
+
+发布/2026年12月15日 21:45
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
 
 
 ---
 ### 下午察：“燕子”挂帅2028年挑战赖清德？
 
-*2026-12-15 21:29｜察客*
+*2026-12-15 21:29*
 
-下午察：“燕子”挂帅2028年挑战赖清德？
+简
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/534cdb26d3719e891c61a525abc69ba3d0a4f60a6403a6b0bbcf9fc7d637ed5a?w=800&ssl=1&quality=75" alt="“秃子”立法院长韩国瑜（左四）、“汉子”新北市长侯友宜（左一）、“燕子”台中市长卢秀燕（左三）今年首次同台，10月在台中为国民党籍的台中市长参选人江启臣（左二）站台。 （卢秀燕脸书）"></div>
+繁
 
-“秃子”立法院长韩国瑜（左四）、“汉子”新北市长侯友宜（左一）、“燕子”台中市长卢秀燕（左三）今年首次同台，10月在台中为国民党籍的台中市长参选人江启臣（左二）站台。 （卢秀燕脸书）
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 5: Zaobao"></div><p align="center"><em>Image 5: Zaobao</em></p>
 
-距离2028年台湾总统选举仅剩短短13个月，上月底在“九合一”选举中丢失台中市等六个县市、在野的中国国民党，过去两周士气低迷并持续陷入检讨和“灵魂探寻”。
+订阅
 
-蓝营内部目前弥漫着浓浓的焦虑感，担忧党内大佬不愿第一时间跳出来承担重任，正面挑战现任总统赖清德，阻止他寻求连任。惯性的“你看我我看你”、以拖待变，恐也将贻误选情布局和战机，影响国民党与民众党“蓝百合”的步调节奏。
+* * *
 
-国民党现任台中市第六选举区立委罗廷玮上周末就公开喊话：“任何一个人要表态（代表国民党2028年参选台湾总统），都应该要越快越好，不要再像过往一样要等黄袍加身。”
+以色列大选
 
-標籤：卢秀燕、国民党、台湾总统选举、赖清德、韩国瑜、侯友宜、郑丽文、两岸政策、台独、九二共识
+发布/2026年12月15日 21:29
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
 
 
 ---
 ### 中国今冬全国用电负荷首创冬季新高
 
-*2026-12-15 20:34｜联合早报*
+*2026-12-15 20:34*
 
-中国官方数据显示，受两轮寒潮影响，全国最大电力负荷达到14.53亿千瓦，首次突破历史度冬极值。
+简
 
-据新华社报道，12月以来，中国中东部迎来两轮寒潮，全国电力负荷迅速抬升，相隔一周连续迈过13亿千瓦、14亿千瓦大关。中国国家能源局最新数据显示，星期二（12月15日）全国最大电力负荷达到14.53亿千瓦，今冬首次突破历史度冬极值。
+繁
 
-入冬以来，西藏、甘肃、宁夏、蒙西等11个区域、省级电网负荷累计44次创历史新高。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 4: Zaobao"></div><p align="center"><em>Image 4: Zaobao</em></p>
 
-中国国家能源局称，目前各地电力供应平稳有序，燃料供应充足，电煤库存可用30天。
+订阅
 
-另一方面，据中国中央气象台星期二上午6时发布，预计星期二上午8时至星期三（16日）上午8时，河南东南部、安徽中南部、湖北东部和南部、重庆东部、湖南北部以及西藏东南部等地部分地区有大到暴雪。贵州中北部、湖南西部和北部、湖北南部、江西西北部、安徽南部等地部分地区有冻雨或冰粒。
+* * *
 
-【视频】中国中东部遭遇雨雪冰冻天气 河南湖北出现暴雪
+以色列大选
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f29cfd975673240655e5c42c8c28ca24797f14b85328971b4f5aaca08c5ad87b?w=800&ssl=1&quality=75" alt="【视频】中国中东部遭遇雨雪冰冻天气 河南湖北出现暴雪"></div>
+发布/2026年12月15日 20:34
 
-李家超：驻港公司达1万1810家 连续三年创新高
+小 标准 中 大
 
-下午察：“燕子”挂帅2028年挑战赖清德？
-
-標籤：电力、中国、天气
+设为谷歌新闻首选来源
 
 
 ---
 ### 李家超：驻港公司达1万1810家 连续三年创新高
 
-*2026-12-15 20:14｜联合早报*
+*2026-12-15 20:14*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/167d479f73c07a9e2d326ac6c53e93d634a8afa88f2361f4397c44e264d92c8d?w=800&ssl=1&quality=75" alt="香港行政长官李家超说，母公司在中国大陆及海外的驻港公司数目连续三年创下新高，今年达到1万1810家。 （互联网）"></div><p align="center"><em>香港行政长官李家超说，母公司在中国大陆及海外的驻港公司数目连续三年创下新高，今年达到1万1810家。 （互联网）</em></p>
+简
 
-（香港综合讯）中国大陆及海外企业驻香港公司的数目连续三年创下新高，今年达到1万1810家。
+繁
 
-综合港媒“香港01”与“星岛头条”报道，香港特首李家超星期二（12月15日）在香港工商业奖颁奖典礼上致辞时披露，母公司在中国大陆及海外的驻港公司数目， 今年比去年增加740家 ，年增近7%，也超过香港第一个五年规划中年增4%至5%的指标。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-从地域来看，来自传统经济体和新兴经济体的驻港公司数目均有上升。李家超列举，来自中东的公司增加19%、新加坡公司增逾14%、澳大利亚公司增加近10%、瑞士公司增加9%、美国公司增加6%，中国大陆企业数量也上升14%。
+订阅
 
-若按业务范围划分，资讯科技服务业、金融及银行业的升幅最高，分别上升约23%和13%。李家超说， 这为香港第一个五年规划下 ，巩固提升香港国际金融中心地位和加快建设国际创新科技中心的工作“注入了强大动力”。
+* * *
 
-“这反映环球投资者继续扩大在香港投资，对香港的信心有增无减。”李家超说，香港在“一国两制”下拥有内联外通的优势，是环球资金安全港，既能支持国际投资者把握中国经济快速增长、坚韧安全的发展机遇，又可助力大陆企业开拓全球市场。
+以色列大选
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4eb75a21433c916f995c0fc934d36caf755c430fcaa2cecb389a4bdb92920ad9?w=800&ssl=1&quality=75" alt="李家超：去年驻港企业同比增11%创历史新高"></div><p align="center"><em>李家超：去年驻港企业同比增11%创历史新高</em></p>
+发布/2026年12月15日 20:14
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5244e0bfa3c7c919ca78fbcb39cdc52e72fd654bcf1bc162d4e6fda4836675d2?w=800&ssl=1&quality=75" alt="香港发布首个五年规划 推进“四中心一高地”建设"></div><p align="center"><em>香港发布首个五年规划 推进“四中心一高地”建设</em></p>
+小 标准 中 大
 
-港府星期二公布数据显示，按母公司所在地来看，中国大陆驻港公司数目最多，达3530家，其次是美国1640家、日本1550家、英国780家，以及新加坡680家。
-
-按主要业务范围分析，从事进出口贸易、批发及零售业的驻港公司数目最多，达5310家，其次是金融及银行业2700家，专业、商用及教育服务业1860家。
-
-另一方面，今年香港初创企业数目达到5654家，比去年增加433家，同样创下新高。
-
-標籤：港府、李家超、企业
+设为谷歌新闻首选来源
 
 
 ---
 ### 费胜潮任中国外交部翻译司司长
 
-*2026-12-15 19:45｜联合早报*
+*2026-12-15 19:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 1: Zaobao"></div><p align="center"><em>Image 1: Zaobao</em></p>
+
+订阅
+
+* * *
+
+以色列大选
+
+发布/2026年12月15日 19:45
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
 
 曾任中国驻比利时大使的费胜潮，已出任中国外交部翻译司司长。
 
@@ -484,1332 +344,1018 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 中国外交部官网的信息显示，外交部翻译司的主要职责包括负责国家重要外事活动、外交文件和文书的英、法、西、葡文翻译工作；统筹协调各语种翻译人员的专业培训和业务指导工作。
 
-今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅
+订户登录后，即可阅读全文
 
-李家超：驻港公司达1万1810家 连续三年创新高
+用户最爱
 
-標籤：中国外交部
+*第一年$59.40，第二年起每年$118.80
 
+立即解锁
 
----
-### 今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅
+可随时退订
 
-*2026-12-15 19:28｜联合早报*
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=800&ssl=1&quality=75" alt="Image 11: tag icon"></div><p align="center"><em>Image 11: tag icon</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/335c93839f220e1a8f4c1b97f20861f6e433108502b65fea005dbdd4ca9df653?w=800&ssl=1&quality=75" alt="今年首11个月，中国房地产开发投资金额同比下降22.1%，录得2022年房地产投资增幅由正转负以来的最大降幅。图为北京市一个在建楼盘。 （中新社）"></div><p align="center"><em>今年首11个月，中国房地产开发投资金额同比下降22.1%，录得2022年房地产投资增幅由正转负以来的最大降幅。图为北京市一个在建楼盘。 （中新社）</em></p>
+购买此文章
 
-（北京/杭州综合讯）官方采取多种提振措施之下， 中国房地产市场仍持续萎缩 。今年首11个月，中国房地产开发投资金额同比下降22.1%，录得2022年房地产投资增幅由正转负以来的最大降幅。
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-中国国家统计局星期二（12月15日）公布的数据显示，今年1月至11月，中国全国房地产开发投资额达6.08万亿元（人民币，下同，1.18万亿新元），同比跌22.1%，较前10个月21.6%的降幅进一步扩大。其中，前11个月的住宅投资4.68万亿元，同比下降21.9%。
+热文推荐
 
-此前长期处于高增长状态的中国房地产开发投资额，自2022年开始下滑，当年前11个月同比下降9.8%，去年同期下跌15.9%，今年再次写下新低。
+Undo
 
-房地产开发投资金额反映房企开工、施工和建设的活跃程度。明显收缩的开发建设规模，显示在市场预期走弱的大环境下， 房地产行业仍处于深度调整阶段 ，楼市不振继续拖累中国经济复苏步伐。
+推荐购买
 
-官方数据也显示，今年1至11月，新建商品房销售面积同比下降14.6%，其中住宅销售面积下降15%；新建商品房销售金额下降14.7%，其中住宅销售金额下降14.3%。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/63a86d13e8b89057171562d728300b0d276f49561bcccedba976b4a15eb402bf/96e284a6-99b2-480a-bb1d-e0e703eb4fce.jpg?w=800&ssl=1&quality=75" alt="Image 15: Stainless Steel Frying Pan Set"></div><p align="center"><em>Image 15: Stainless Steel Frying Pan Set</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e4ae026554bab983d6e7fef9a21550f411b8b5e6a8ee4762fd5f3e109a523fc?w=800&ssl=1&quality=75" alt="人民日报：中国主动调控楼市避免重蹈美日经济衰退覆辙"></div><p align="center"><em>人民日报：中国主动调控楼市避免重蹈美日经济衰退覆辙</em></p>
+All-Clad
 
-财闻网引述广东省住房政策研究中心首席研究员李宇嘉称，开发投资和新开工的下滑，既有市场选择的结果，也是政府从更长远的视角出发，主动为之。
+Stainless Steel Frying Pan Set
 
-李宇嘉指出，房地产市场进入存量时代，如果开工和投资还继续上行，导致新房供应增加，“其竞争内卷会转为价格内卷，对整体价格稳定和市场预期好转非常不利”。
+$317.73
 
-上海易居房地产研究院副院长严跃进认为，在中国城市和房地产进入新阶段的过程中，房地产开发投资出现缩量属于正常现象，“但应认识到，促进数据止跌回稳具有紧迫性，尤其考虑到房地产投资对全国固定资产投资影响较大”。
+$519.00 39% off
 
-標籤：房地产投资、房地产、中国楼市、中国经济、财经看点
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f37133e8038f056e81d70d1bc0204fd2003d63ec7f9979ee5ff35feadb816c47/4497d4f8-014b-4f58-ab4c-c5c54760adbc.jpg?w=800&ssl=1&quality=75" alt="Image 16: Hello Kitty Aclium Cordless Cat Water Fountain"></div><p align="center"><em>Image 16: Hello Kitty Aclium Cordless Cat Water Fountain</em></p>
+
+Aclium
+
+Hello Kitty Aclium Cordless Cat Water Fountain
+
+$62.93
+
+$89.90 30% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/a034900dac19bd24096782e285365c7c4b2f3dc04ead2fddb413b80aef5037cb/1da73a04-ae07-4e69-a6d6-746f06412e3d.jpg?w=800&ssl=1&quality=75" alt="Image 17: V12 Absolute Vacuum Cleaner"></div><p align="center"><em>Image 17: V12 Absolute Vacuum Cleaner</em></p>
+
+Dyson
+
+V12 Absolute Vacuum Cleaner
+
+$799.00
+
+$1,099.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/334f006e2ba6827e1a0be6997217697bc86dfa4e8d45a51749545af825b1d521/f010d925-b822-4ea8-a9ae-3e050a797f76.jpg?w=800&ssl=1&quality=75" alt="Image 18: Banana Caramel Log Cake"></div><p align="center"><em>Image 18: Banana Caramel Log Cake</em></p>
+
+Conrad Singapore Orchard
+
+$62.70
+
+$82.00 24% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/928d44d9da9c464ebfa9418dd2f2f71154e03754bb35424c2aa0acf5d3887620/91848665-ba36-481f-ae9c-076d0803475d.jpg?w=800&ssl=1&quality=75" alt="Image 19: Air Purifier With Fan"></div><p align="center"><em>Image 19: Air Purifier With Fan</em></p>
+
+Mistral
+
+$329.00
+
+$499.00 34% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/966f5befc254d971dccb66c8774ce1fb0a23850f19e17815461fdea451fa6aaa/89940e0b-1389-49cd-9802-5082da03c6af.jpg?w=800&ssl=1&quality=75" alt="Image 20: ChillPill 3-in-1 Personal Cooling System"></div><p align="center"><em>Image 20: ChillPill 3-in-1 Personal Cooling System</em></p>
+
+Shark
+
+ChillPill 3-in-1 Personal Cooling System New
+
+$199.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9a7176ae6a4e4d8f6341e289115367daa52bf8ab5a24057a2e0157aa2afd6ded/e42bd978-575b-467d-b2c8-95853889b62a.jpg?w=800&ssl=1&quality=75" alt="Image 21: Bespoke AI Washer Dryer"></div><p align="center"><em>Image 21: Bespoke AI Washer Dryer</em></p>
+
+Samsung
+
+$1,799.00
+
+$2,149.00 16% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/2df9041abfe4116071c2fb0904f6a99e7a27476e9314aa8aef35ecd8d4360acd/37bf34a6-15d3-419d-882e-54059984de5e.jpg?w=800&ssl=1&quality=75" alt="Image 22: CatSnap Chip Clips (Set of 6)"></div><p align="center"><em>Image 22: CatSnap Chip Clips (Set of 6)</em></p>
+
+Ototo
+
+CatSnap Chip Clips (Set of 6)
+
+$25.90
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/b67f4d0980b9d8a2c4457b2dab8e705575ca6e1d6216b2d809a181d2509d4e06/7952f339-6d33-4e73-8983-bb1d56581a9c.jpg?w=800&ssl=1&quality=75" alt="Image 23: Superdynamic Massage Gun"></div><p align="center"><em>Image 23: Superdynamic Massage Gun</em></p>
+
+Philips
+
+$189.00
+
+$459.00 59% off
+
+-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c7e3a22e58463961d06ab589259cd5f328d4f117158c85a919a89d66b0cf459d/5b6f77f1-f6f0-475e-a378-9e109552f4cd.jpg?w=800&ssl=1&quality=75" alt="Image 24: Keys-To-Go 2 Portable Bluetooth Keyboard"></div><p align="center"><em>Image 24: Keys-To-Go 2 Portable Bluetooth Keyboard</em></p>
+
+Logitech
+
+Keys-To-Go 2 Portable Bluetooth Keyboard -Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
+
+$84.00
+
+$139.00 40% off
+
+立即购买 -Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2e97dca880136a9ef8f8462fe483b5f17424a7369be99dc0ba3680082cde47d/350b69a3-ea31-444b-8f17-6f3b87dba154.jpg?w=800&ssl=1&quality=75" alt="Image 25: Flip Instant Camera"></div><p align="center"><em>Image 25: Flip Instant Camera</em></p>
+
+Polaroid
+
+$299.00
+
+$349.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9a0515faf6432be16669eb8536d9755033a5772c95143313dc8612333dfedebb/728e2409-3464-45ef-9577-6a629778296e.jpg?w=800&ssl=1&quality=75" alt="Image 26: Biotin, 5,000 mcg"></div><p align="center"><em>Image 26: Biotin, 5,000 mcg</em></p>
+
+California Gold Nutrition
+
+$4.85
+
+$8.06 40% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/83edd74f98940e0b5eacc761505c91aec36ca5b8b98b0d3eb7102b5dff2f823b/8267ddef-cf39-4a37-81b8-cb81fa41dcd1.jpg?w=800&ssl=1&quality=75" alt="Image 27: uCozy V Neck &amp;amp; Shoulder Massager"></div><p align="center"><em>Image 27: uCozy V Neck &amp;amp; Shoulder Massager</em></p>
+
+Osim
+
+uCozy V Neck & Shoulder Massager
+
+$179.00
+
+$299.00 40% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 4分钟前 ## 黄循财总理会晤荷兰首相 两国深化半导体等合作 * 15分钟前 ## G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能” * 29分钟前 ## 与谷歌扩大内容授权协议 《纽约时报》允AI使用报社内容 * 37分钟前 ## 传KKR拟售马来西亚泰莱学校股权 估值约13亿元 * 39分钟前 ## 贝恩报告：今年全球并购额料达5.6万亿美元 有望创历史新高 * 45分钟前 ## 双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=800&ssl=1&quality=75" alt="Image 29: Subscription Promo"></div><p align="center"><em>Image 29: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=800&ssl=1&quality=75" alt="Image 30: 壮龄go!"></div><p align="center"><em>Image 30: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=800&ssl=1&quality=75" alt="Image 31: Lianhe Zaobao Club"></div><p align="center"><em>Image 31: Lianhe Zaobao Club</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/footer-img-C6PSrYaS.webp?w=800&ssl=1&quality=75" alt="Image 32: footer-subscribe"></div><p align="center"><em>Image 32: footer-subscribe</em></p>
+
+解锁全网内容、 电子报及专享福利
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=800&ssl=1&quality=75" alt="Image 35: footer-logo"></div><p align="center"><em>Image 35: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=800&ssl=1&quality=75" alt="Image 36: Close gift modal"></div><p align="center"><em>Image 36: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=800&ssl=1&quality=75" alt="Image 37: Gift subscribe icon"></div><p align="center"><em>Image 37: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=800&ssl=1&quality=75" alt="Image 39"></div><p align="center"><em>Image 39</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=800&ssl=1&quality=75" alt="Image 40"></div><p align="center"><em>Image 40</em></p>
 
 
 ---
 ### 解码中华：中国国务院副总理的“B角”
 
-*2026-12-15 18:44｜江华*
+*2026-12-15 18:44*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/176a5f41590d7167aeda80dd114d0f169c8bfc0c1d06833a91bdd806e6d49642?w=800&ssl=1&quality=75" alt="中国甘肃会宁星期一（12月14日）发生地震后，中共政治局委员、国务院副总理刘国中率国务院工作组到甘肃、宁夏地震灾区指导抗震救灾工作。图为刘国中（右二）在宁夏西吉县震湖乡了解受灾情况。 （新华社）"></div><p align="center"><em>中国甘肃会宁星期一（12月14日）发生地震后，中共政治局委员、国务院副总理刘国中率国务院工作组到甘肃、宁夏地震灾区指导抗震救灾工作。图为刘国中（右二）在宁夏西吉县震湖乡了解受灾情况。 （新华社）</em></p>
+简
 
-中国甘肃省会宁县星期一（12月14日）发生地震， 中国国务院副总理刘国中率队前往现场 ，指导救援处置。若是在一周之前，出现在这类位置上的本应是另一位副总理张国清。
+繁
 
-不过，张国清在12月7日被任命为中共上海市委书记，接替落马的前任市委书记陈吉宁。他如今手头上的工作，是准备出席将于下周一（21日）举行的 中共上海市委十二届十次全会 。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-这次全会将审议关于“推进全面从严治党”，以及关于召开上海市第十三次党代会的两份重要文件，均事关清除陈吉宁“余毒”影响、整饬官场吏治生态。
+订阅
 
-从2023年3月就任副总理以来，张国清分管工业和信息化、应急管理、市场监管、国有资产监管及中央企业等工作。
+* * *
 
-他同时担任国务院安全生产委员会主任、国家防灾减灾救灾委员会主任、国家防汛抗旱总指挥部总指挥、国务院抗震救灾指挥部总指挥、国家森林草原防灭火指挥部总指挥等职务，是一位不折不扣的“救火队长”。举凡遇到重大矿难、车祸、建筑垮塌、洪灾、地震、泥石流、山体滑坡等突发事件，张国清便驰赴一线，调度指挥。
+以色列大选
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0424b405f040cb30ff667a4f48326c3e238f250d9d0ecd766670c7411a3ea1b9?w=800&ssl=1&quality=75" alt="杨丹旭：张国清空降上海滩的“救火”任务"></div><p align="center"><em>杨丹旭：张国清空降上海滩的“救火”任务</em></p>
+发布/2026年12月15日 18:44
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef3d62b27b5432e6bb78d0a76026ec5061bfb180fd37e9fe84261dc9a19af447?w=800&ssl=1&quality=75" alt="韩咏红：陈吉宁落马的警训"></div><p align="center"><em>韩咏红：陈吉宁落马的警训</em></p>
+小 标准 中 大
 
-不过，这次空降上海后，张国清虽然仍保留国务院副总理职务，但他的 工作重心，已从中南海转到上海滩 。他在国务院主管的工作，预计将分摊给其他同僚承担。刘国中此次赶赴甘肃地震现场，就是第一例印证。
-
-值得注意的是，张国清和刘国中早年的成长背景相似，都是兵工专业科班出身，两人还是南京理工大学（原华东工程学院）的校友。张国清曾任中国兵器工业集团总经理；而刘国中大学毕业后的第一份工作是在哈尔滨建成机械厂，这是中国最大的炮弹生产基地，同属兵器工业系统。
-
-回溯历史，以往中国国务院领导层因病逝、调职或落马等原因出现岗位空缺，安排其他高官补位替班、充当“B角”，也是一种通行做法。非常巧合的是，本世纪以来，中国国务院在届中出现副总理异动的情况，所涉及的三位副总理，均是分管工业，均担任国务院安全生产委员会（安委会）主任。
-
-2003年3月，温家宝内阁组建，中共政治局常委、国务院副总理黄菊的分工是“负责国务院常务工作，协助负责金融方面的工作，负责工业、交通、安全生产和企业改革，及就业和社会保障等方面工作”。
-
-2007年6月，黄菊在任内逝世。实际上，自2006年黄菊就因患癌症入院治疗，无法正常履职。他所分管的工作，陆续拆分到其他副总理、国务委员身上。如2006年1月7日，黄菊还抱病出席了全国铁路工作会议，但同月23日的全国安全生产工作会议，安委会主任黄菊缺席，总理温家宝亲自与会。
-
-2007年1月，铁路工作会议由副总理曾培炎出席，安全生产会议由国务委员兼公安部长周永康出席。两人当时还都是中央政治局委员，分别替班黄菊，负责工业交通和安全生产工作。
-
-2012年3月，中共政治局委员、重庆市委书记薄熙来被停职后，政治局委员、国务院副总理张德江空降雾都重庆。当时，张德江在第二届温家宝内阁里的分工是“分管工业、交通、社保等重要领域，同时任国务院安全生产委员会主任”。
-
-张德江主政重庆后，国务院领导层调整分工，国务委员兼国务院秘书长马凯接管了张德江的职责，出席铁路建设、中小企业、煤矿安全生产、就业创业等相关会议与活动。
-
-2012年11月中共十八大，张德江晋升政治局常委，马凯亦更上层楼，担任政治局委员。隔年3月，张德江出任全国人大常委会委员长，在政治局常委中仅排在习近平、李克强之后。马凯则在李克强内阁担任副总理，正是分管工业、交通、社保以及金融等工作，此前替班张德江的经历，成了一次提前“实习”。
-
-本届李强内阁是数十年来最为精简的一届国务院。2023年，两位国务院领导，即 国务委员兼国防部长李尚福、国务委员兼外交部长秦刚相继落马 。
-
-秦刚被免职后， 中共政治局委员、中央外办主任王毅“回锅” ，重新兼任外长。不过王毅虽担任了国务院的部长，但并不参加国务院全体会议、国务院廉政会议等国务院系统的会议。
-
-国务院的部委首长们，有的是由副总理、国务委员兼任，也有的借助其他头衔提高品级。例如前些年，科技部部长万钢、中国人民银行行长周小川、国家发改委主任何立峰等，都曾同时担任全国政协副主席，提升为副国级，但工作重心仍在国务院，也仍以部委首长身份履行国务院系统的各种角色，而王毅作为政治局委员兼任外长，则开创了新模式。
-
-至于李尚福落马后， 继任的国防部长董军 未再高配副国级的国务委员，而只是普通部长。在一些高层外事场合，由于规格问题，若需副国级领导人出席，往往由中央军委副主席代劳。
-
-张国清此次调掌上海，虽然还兼任副总理，但国务院领导层实际又减少一人。如今，刘国中已替班他在应急管理领域的职责；而在工信、市监、国资央企领域，谁将成为“B角”，相信也将随着后续相关领域的政务活动浮出水面。
-
-標籤：中国政治、中国、国务院、中国政坛人事
+设为谷歌新闻首选来源
 
 
 ---
 ### 王菲时隔23年再发专辑 话题登微博热搜
 
-*2026-12-15 18:36｜联合早报*
+*2026-12-15 18:36*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/164e3b14e261416d91e47f3d453c62e9db844a28a5a5bcd6f6c064d4c322f4e3?w=800&ssl=1&quality=75" alt="中国知名歌手王菲星期二（12月15日）时隔23年推出全新专辑。图为她去年在央视春晚舞台上献唱歌曲《世界赠予我的》。 （互联网）"></div><p align="center"><em>中国知名歌手王菲星期二（12月15日）时隔23年推出全新专辑。图为她去年在央视春晚舞台上献唱歌曲《世界赠予我的》。 （互联网）</em></p>
+简
 
-中国知名歌手王菲时隔23年推出全新专辑，相关话题一度登上微博热搜榜。
+繁
 
-综合澎湃新闻和《新京报》报道，王菲星期二（12月15日）上午10时，在毫无预告的情况下，在各大音乐平台推出全新迷你专辑（EP）《是名王菲》。这张专辑收录六首歌曲，以及两段纯器乐间奏，其中两首歌由王菲亲自作词。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-王菲无预警发布新专辑的消息迅速引爆中国社交媒体。截至星期二下午2时05分，微博话题“王菲发布新专辑”的阅读量已接近4000万次，一度登上微博热搜榜第六位。
+订阅
 
-在微博有超过1400万名粉丝的中国音乐博主“耳帝”也发文表达惊讶，称王菲在没有走漏半点风声的情况下推出新专辑，“OMG（我的天），不是玩笑，不是AI编造的假新闻”。
+* * *
 
-王菲出生于北京，1989年在香港出道，1990年代迅速走红，成为华语乐坛最具代表性的女歌手之一，代表作包括《我愿意》《天空》《红豆》等。
+以色列大选
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/28db4f1cda294ba47527c0d8748e34e2b76573638beed18f33c939ad87ac5b75?w=800&ssl=1&quality=75" alt="王菲睽违23年无预警发新EP 预告元旦北京办光影展"></div><p align="center"><em>王菲睽违23年无预警发新EP 预告元旦北京办光影展</em></p>
+发布/2026年12月15日 18:36
 
-王菲自2003年推出专辑《将爱》后，逐渐淡出歌坛，但仍不时推出单曲及影视主题曲，并多次登上中国央视春节联欢晚会舞台，包括去年和今年分别献唱《世界赠予我的》和《你我经历的一刻》。
+小 标准 中 大
 
-標籤：王菲、微博
-
-
----
-### 王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈
-
-*2026-12-15 18:35｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0209a7afc482ef59ea712bb97eac6b4b6056db5191a7d55521de6922d03435bf?w=800&ssl=1&quality=75" alt="中国外长王毅（中）与美国国务卿鲁比奥（右）当地时间星期一（12月14日）在美国佛罗里达州迈阿密出席二十国集团（G20）领导人峰会首场全体会议。两人在会议开始前疑似零互动，相隔仅数米，却未见交谈。 （法新社）"></div><p align="center"><em>中国外长王毅（中）与美国国务卿鲁比奥（右）当地时间星期一（12月14日）在美国佛罗里达州迈阿密出席二十国集团（G20）领导人峰会首场全体会议。两人在会议开始前疑似零互动，相隔仅数米，却未见交谈。 （法新社）</em></p>
-
-（香港/莫斯科综合讯）中国外长王毅与美国国务卿鲁比奥在二十国集团（G20）领导人峰会入场后疑似零互动，两人相隔仅数米，却未见交谈。
-
-G20领导人峰会 首次全体会议当地时间星期一（12月14日）上午在美国迈阿密举行。一段应该是由美国电视网联合报道组拍摄、在社交平台X上广为流传的26秒视频显示，当各国领导人和部长陆续进入峰会会场时，王毅和鲁比奥站在各自座位后方，据《南华早报》报道，两人均面无表情，双手插在口袋里，目视前方，期间也未见两人交谈。
-
-王毅和鲁比奥之间的“近距离零互动”场面在社媒受到热议。不少视频、图片转发者认为现场气氛显得尴尬。
-
-不过，俄罗斯媒体“今日俄罗斯”在中国社交媒体微博发布的一段现场视频则显示，鲁比奥到场后曾看向王毅，王毅疑似微微点头示意。随后，两人均手扶椅背站立，期间多次出现几乎同步转头和调整站姿的画面。
-
-曾遭中国制裁的鲁比奥今年 5月随美国总统特朗普访华 ，期间出席中方举行的欢迎仪式，并与中国国家主席习近平握手。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75" alt="G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点"></div><p align="center"><em>G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/77facd8c1a75cee7b99b301ddaad8d0642234a90fd4bc1c4b6f41e68dab03c1a?w=800&ssl=1&quality=75" alt="鲁比奥对人民大会堂会议厅天花板产生兴趣"></div><p align="center"><em>鲁比奥对人民大会堂会议厅天花板产生兴趣</em></p>
-
-鲁比奥2025年1月担任美国国务卿之前，在涉华议题上立场强硬。他曾要求以涉嫌强迫新疆维吾尔族劳动为由对华实施制裁，并批评北京处理香港事务的方式，于2020年遭到中国制裁，他当时还是美国联邦参议员。
-
-標籤：王毅、鲁比奥、中美关系、二十国集团（G20）
+设为谷歌新闻首选来源
 
 
 ---
-### 中国证监会：加力发挥“国家队”稳市作用
+### G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”
 
-*2026-12-15 17:50｜联合早报*
+*2026-12-15 23:12*
 
-中国证监会提出，要进一步健全用好稳市机制，加力发挥“国家队”稳市作用，支持新型消费、现代服务业以及传统产业等领域优质企业融资发展。
+简
 
-据中国证监会星期一（12月14日）在官网发布的消息，中国证监会党委书记、主席吴清主持召开党委（扩大）会议，深入学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。
+繁
 
-会议强调，证监会系统要坚持稳中求进工作总基调，坚持逆周期调节和改革攻坚两手抓，扎实推进防风险、强监管、促高质量发展，助力稳就业、稳企业、稳市场、稳预期，更加有力有效服务经济社会发展大局。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 4: Zaobao"></div><p align="center"><em>Image 4: Zaobao</em></p>
 
-会议提出，要强化跨境跨市场跨行业风险防范应对，推动资本市场平稳健康发展；加强IPO、再融资、融资融券等逆周期调节，鼓励引导上市公司加强市值管理、加大分红回购增持力度，强化交易监管。
+订阅
 
-会议提到，要深入推进公募基金改革，支持保险、企业年金、社保基金等各类中长期资金进一步加大入市力度，推动健全长周期考核机制，更好促进“长钱长投”；完善多层次债券市场体系，助力民营企业债券融资，支持构建房地产发展新模式，稳步推进REITs扩围提质。
+* * *
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/951b1336fb82c34062e77e51fb7edc8c315c1f3bd46c2c4fd8335c3232c306fb?w=800&ssl=1&quality=75" alt="官方称“稳股市就是稳预期”释强烈支持信号 A股重回3600点"></div><p align="center"><em>官方称“稳股市就是稳预期”释强烈支持信号 A股重回3600点</em></p>
+字述一年2026
 
-会议强调，要严把融资并购入口关，进一步加强财务造假综合惩防体系建设，依法严惩内幕交易、市场操纵、违规减持等各类违法违规行为；持之以恒推进证监会系统全面从严治党，深刻认识资本市场工作的政治性、人民性，巩固拓展树立和践行正确政绩观学习教育成果。
+发布/2026年12月15日 23:12
 
-標籤：中国证监会
+小 标准 中 大
 
-
----
-### 一对中国母子在韩国旅游时拍摄军机被拘
-
-*2026-12-15 17:29｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
-
-韩国官方透露，一对中国母子到韩国旅游时，因涉嫌拍摄军机被拘。
-
-据韩联社报道，韩国济州警察厅星期天（12月13日）通报，警方日前拘留涉嫌在济州机场擅自拍摄军机的两名中国公民。
-
-据介绍，一名50多岁女子和10多岁的儿子12月6日在济州机场共拍摄100多张军机和客机照片，后被群众举报，警方对两人先行拘留。据悉，两人为中国籍人员，12月5日以游客身份到访济州。
-
-警方对两人采取禁止出境措施，并扣押他们持有的相机和手机，进行相关调查。两人均否认相关指控。
-
-中国驻韩国使领馆今年一再发布公告，提醒到济州的中国公民遵守韩国无人机使用有关规定。
-
-中国驻济州总领事馆6月5日的旅行提醒中明确指出，切勿在敏感地点或对敏感人、物进行拍摄，并强调济州国际机场周边9.3公里范围为飞行管制区，济州市中心、江汀港等区域则因涉军事设施划入禁飞区。
-
-中国驻济州总领事馆9月14日发布安全提醒表示，韩国新修订的《航空安全法》第161条于2026年9月17日起施行，大幅加重对违规放飞无人机的惩处，未经批准在禁飞区放飞可处一年以下有期徒刑或1000万韩元（9701新元）以下罚款。
-
-韩国水原地方法院刑庭今年4月对两名中国籍高中生涉嫌在韩美军事设施及国际机场等多处，擅自拍摄战斗机案件进行结案庭审，检方也提出量刑建议。
-
-检方对其中一人提出长达四年、短则三年有期徒刑的量刑建议，对另一人提出有期徒刑四年的量刑建议，并请求法院没收用于作案的相机等物品。
-
-標籤：中韩关系
+设为谷歌新闻首选来源
 
 
 ---
-### 英国能源领域遇网袭 首相伯纳姆将矛头直指俄罗斯
+### 特朗普直言不尊重部分G20领袖 但未点名
 
-*2026-12-15 21:36｜联合早报*
+*2026-12-15 22:34*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/778a2df6409e1abfc1bc28aa28ea4c5bec2134ed9d7efbdab2d4653f797751fe?w=800&ssl=1&quality=75" alt="英国首相伯纳姆指出，英国能源领域今年6月遭遇网络攻击，他将这次攻击归咎于俄罗斯联邦安全局第16中心。 （路透社档案照片）"></div><p align="center"><em>英国首相伯纳姆指出，英国能源领域今年6月遭遇网络攻击，他将这次攻击归咎于俄罗斯联邦安全局第16中心。 （路透社档案照片）</em></p>
+简
 
-英国 首相伯纳姆说，俄罗斯联邦安全局今年较早时对英国能源领域发动 网络攻击 。这是英国首次将这类攻击归咎于克里姆林宫。
+繁
 
-彭博社报道，伯纳姆在前往迈阿密出席二十国集团（G20）峰会途中告诉记者：“今年6月，英国能源领域遭遇网络攻击，我们几乎可以肯定，这是俄罗斯联邦安全局所为。”
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-伯纳姆将这次攻击归咎于俄罗斯联邦安全局第16中心。英国政府网站指出，这一机构负责网络行动，包括截取、解密和处理电子信息，以及对外国目标进行技术渗透等。
+订阅
 
-伯纳姆说：“这是俄罗斯国家支持的势力首次攻击英国能源基础设施。几个月前，波兰也发生过类似事件。不过，正如我所说，我们几乎可以肯定，这次攻击是俄罗斯联邦安全局所为。”
+* * *
 
-英国政府星期一上午宣布，对俄罗斯联邦安全局第16中心实施制裁，但没有公布具体制裁细节。
+民生民声
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5452ed23a3e58cb010ffc449c1a56bb9c6b0db608971008941d653852d28401a?w=800&ssl=1&quality=75" alt="英国原子能管理局遇网络安全事件 员工多日无法使用微软电邮等服务"></div><p align="center"><em>英国原子能管理局遇网络安全事件 员工多日无法使用微软电邮等服务</em></p>
+发布/2026年12月15日 22:34
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/704d2167962cb5f24ba12ee0e52edc0cfe55372defe40b54a07d7171e2701b96?w=800&ssl=1&quality=75" alt="英国指伊朗或为全球工业设备遭网攻的幕后黑手"></div><p align="center"><em>英国指伊朗或为全球工业设备遭网攻的幕后黑手</em></p>
+小 标准 中 大
 
-唐宁街在声明中说，英国政府的网络制裁机制一般通过旅行禁令、冻结资产等措施施加压力。
+设为谷歌新闻首选来源
 
-英国安全事务部长贾维斯（Dan Jarvis）星期一接受英国广播公司电视采访时说：“这种行为显然完全不可接受。他们企图削弱我们对乌克兰的支持。”
 
-英国情报机构星期一也警告，俄罗斯计划明年加大对欧洲发动混合攻击的力度，但同时指出俄罗斯总统普京并不想与北约开战。
+---
+### 消息：印度和欧盟投资保护协定谈判陷僵局
 
-英国政府罕见地解密联合情报委员会的一项评估报告，公开情报机构对克里姆林宫意图的判断。参与相关评估的机构包括英国军情五处（MI5）、军情六处（MI6）和政府通信总部（GCHQ）在内。
+*2026-12-15 22:13*
 
-英国国防参谋长奈顿（Richard Knighton）公布评估结果时说：“2027年，普京极有可能加大对乌克兰施加的压力，并可能对北约成员国采取愈发强硬的‘门槛以下’行动，试图削弱我们的实力并制造分裂。”
+简
 
-奈顿说：“普京正在升级对乌战争。俄罗斯短程弹道导弹袭击次数比去年增加42%。俄罗斯今年还使用数以千计的攻击型无人机，并发射120枚‘锆石’高超音速导弹；相比之下，去年这类导弹的发射次数还不到两位数。”
+繁
 
-他也说：“尽管局势不断升级，但必须认识到，我们的情报专家仍评估认为，俄罗斯几乎可以肯定不希望与北约开战。”
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-奈顿发出警告的同一天，英国一个跨党派议会小组也警告，英国在未来1000天内仍无法做好战争准备。英国国防部长斯特里廷今年较早时曾呼吁，英国应在这一期限内做好准备。
+订阅
 
-由反对党自由民主党国会议员马丁（Mike Martin）主持的跨党派重新武装议会小组指出，英国“试图以欧洲国家的预算维持全球大国的地位”，并且“依赖美国填补关键能力缺口”。
+* * *
 
-英国正试图在两者之间取得平衡：一方面，公开谴责俄罗斯在乌克兰及欧洲各地日益升级的侵略行动；另一方面，避免夸大俄罗斯的能力，以免正中克里姆林宫下怀。
+民生民声
 
-英国官员认为，俄罗斯军队在乌克兰承受着难以持续的损失。据估计，俄罗斯11月的伤亡人数高达7万人，但战场上的进展有限，俄罗斯经济也面临越来越大的压力。
+发布/2026年12月15日 22:13
 
-英国情报机构认为，这些因素进一步表明，普京极不可能希望与北约开战。
+小 标准 中 大
 
-本月较早时，英国军情六处处长梅特雷韦利（Blaise Metreweli）在卡塔尔发表讲话时说，随着欧洲各国将在明年举行一系列重要选举，俄罗斯正准备扩大在欧洲各地开展的虚假信息宣传活动。
+设为谷歌新闻首选来源
 
-近年来，欧洲国家指责俄罗斯在当地展开所谓的混合战争行动，包括破坏活动、纵火及其他暴力行为等。这些行动旨在避免达到传统战争的程度，从而不触发北约《北大西洋公约》第五条规定的集体防御机制。俄罗斯否认策划这些袭击。
 
-欧洲普遍认为，俄罗斯的混合战争策略往往涉及招募当地罪犯充当代理人执行行动。这被视为俄罗斯自大量情报人员遭欧洲驱逐后，行动能力有所削弱的迹象，但相关威胁仍在不断升级。
+---
+### 知情者：巴西加拿大墨西哥拟成立合作机制 抗衡特朗普
 
-標籤：英国、俄罗斯、袭击、网络攻击
+*2026-12-15 22:03*
+
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
+
+订阅
+
+* * *
+
+G20峰会
+
+发布/2026年12月15日 22:03
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
 
 
 ---
 ### 美国与越南印度签署贸易相关协议 惟最终关税仍不明朗
 
-*2026-12-15 21:13｜廖慧婷*
+*2026-12-15 21:13*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba68208d115521d896f3375fcdbd1659380dc2692a14940a2590cc3b9cec0cb7?w=800&ssl=1&quality=75" alt="美国总统特朗普（右）星期一（12月14日）与越南国家主席苏林（左）在佛罗里达州G20领导人峰会期间，共同签署双边贸易协议联合声明。越南对几乎所有美国进口商品取消关税，承诺192亿美元商业协议与历来最大笔10亿美元军购订单，争取美国将关税上限下调至20%。 （法新社）"></div><p align="center"><em>美国总统特朗普（右）星期一（12月14日）与越南国家主席苏林（左）在佛罗里达州G20领导人峰会期间，共同签署双边贸易协议联合声明。越南对几乎所有美国进口商品取消关税，承诺192亿美元商业协议与历来最大笔10亿美元军购订单，争取美国将关税上限下调至20%。 （法新社）</em></p>
+简
 
-（多拉尔综合电）美国总统 特朗普 宣布与越南和印度签署贸易相关协议，两国同意降低或取消对美国商品的关税，扩大采购美国商品和军备；至于美国对越印征收的最终关税税率，则仍未明朗。
+繁
 
-特朗普星期一（12月14日）在佛罗里达州迈阿密 二十国集团（G20）峰会 期间，与越南国家主席苏林签署联合声明，宣布双边互惠贸易协议谈判已实质完成，只待敲定最终细节。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-特朗普说，越南将对几乎所有美国进口商品取消关税，也将取消汽车、医疗器械、肉类、药品和能源等美国进口产品设置的其他非关税壁垒。
+订阅
 
-白宫发布的资料显示，越南也同意接受根据美国安全和排放标准制造的汽车，并加强知识产权保护。
+* * *
 
-白宫也透露，美越双方达成总值192亿美元（约250亿新元）的商业协议，包括越南太阳富国航空斥资132亿美元购买多达20架波音客机，以及价值26亿美元的美国农产品。
+以色列大选
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f065cad0b60584030a37bfcc9ea14455a38e852b2bd29f0a7f03be7039cf6223?w=800&ssl=1&quality=75" alt="特朗普：美印贸易协议谈判接近达成"></div><p align="center"><em>特朗普：美印贸易协议谈判接近达成</em></p>
+发布/2026年12月15日 21:13
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a33c55dcae063aef272abe3d548286f21d5b1d2ee458b94df79e8fa6665fc5ff?w=800&ssl=1&quality=75" alt="美贸易代表：越南将对美工农产品实行零关税"></div><p align="center"><em>美贸易代表：越南将对美工农产品实行零关税</em></p>
+小 标准 中 大
 
-军购方面，越南同意购入价值约10亿美元的美国国防装备，包括总值6亿5000万美元的三架洛克希德·马丁C-130J“超级大力神”运输机，以及总值逾2亿6000万美元的三架西科斯基 S-92 直升机。这是越南历来最大一笔美国武器系统采购订单。
-
-两国也将在民用核能及人工智能领域加强合作。
-
-美越双方都未提及美国关税安排。华盛顿此前表明，若双方达成贸易协议缓解贸易逆差，美国对越南商品征收的关税税率上限可维持在20%，否则将上调至35%。
-
-苏林说：“贸易逆差将不再是越美双边关系的重大问题，我们预计双边贸易将在不久的未来实现平衡。”
-
-美国去年对越南的商品贸易逆差达1780亿美元，今年首10个月进一步扩大至2250亿美元。
-
-美越推进贸易谈判之际，特朗普家族企业在越南的业务也日益扩大。越南上周批准在首都河内兴建价值约9亿2000万美元、楼高86层的“特朗普大厦”，建成后将是河内最高大楼。特朗普否认存在利益冲突，称自己没参与这个项目。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6401cd6b9688f0351369b60353e6fc17c13a95b0bf91f9ddf4183a2ee7ba98d8?w=800&ssl=1&quality=75" alt="美国总统特朗普（右）星期一（12月14日）与印度总理莫迪（左）也在佛罗里达州G20领导人峰会场边举行双边会谈后签署临时贸易协议，两人共同宣布，这是美印历时近两年的贸易谈判取得的一次重大突破。（法新社）"></div><p align="center"><em>美国总统特朗普（右）星期一（12月14日）与印度总理莫迪（左）也在佛罗里达州G20领导人峰会场边举行双边会谈后签署临时贸易协议，两人共同宣布，这是美印历时近两年的贸易谈判取得的一次重大突破。（法新社）</em></p>
-
-特朗普星期一也与印度总理 莫迪 共同宣布，美印临时贸易协议谈判已实质性完成，历时近两年的谈判已取得重大突破。
-
-根据印度政府发布的协议摘要，双方力争到2030年将年度双边贸易额提高至5000亿美元（约6500亿新元），较目前增长一倍以上。不过，印度商品的最终关税税率等细节同样未有定案。
-
-美国贸易代表格里尔说，印度已承诺，取消或降低所有美国工业品及多种食品和农产品的进口关税，并有意在未来五年采购价值5000亿美元的美国商品，包括能源产品、飞机及零部件，以及图形处理器（GPU）、数据中心设备和焦煤等。
-
-不过，印度商业部长戈亚尔随后向记者澄清，5000亿美元的采购计划仅代表采购意向，并不具法律约束力，实际采购情况将完全取决于商业条款及供应情况。
-
-戈亚尔还说，价值18亿美元的印度农产品出口美国将享有优惠关税，涵盖香料、茶叶、咖啡、部分水果和加工食品。他也强调，转基因食品是谈判中的关键，但已被排除在协议之外。“我们确保所有转基因食品都严拒于印度门外，不会获准进入印度市场。”
-
-根据印度政府发布的协议摘要，乳制品、肉类、家禽、谷物、转基因食品等敏感农产品将继续受到保护。
-
-这项协议也为印度的劳动密集型产业提供了关税优惠，包括纺织、服装、皮革及珠宝等行业。印度仿制药和智能手机出口则将继续享有免税待遇。
-
-华盛顿上月提出，若双方达成协议，美国对印度商品的关税税率上限可从25%下调至17%。
-
-美国对越南和印度工业产能过剩问题展开的贸易调查，也将影响最终关税税率，预计相关税率最早要到明年初才能敲定。
-
-標籤：美国、越南、印度、特朗普、贸易协议
-
-
----
-### 以色列新政府上台 欧盟代表：双方有机会改善关系
-
-*2026-12-15 21:05｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6a679db067a2fda582e44d1867865f2870861054fcbef7c6602edd190f9a955?w=800&ssl=1&quality=75" alt="欧盟外交与安全政策高级代表卡拉斯（左）星期二（12月15日）访问耶路撒冷，获得以色列新外交部长拉皮德（右）的欢迎。 （路透社）"></div><p align="center"><em>欧盟外交与安全政策高级代表卡拉斯（左）星期二（12月15日）访问耶路撒冷，获得以色列新外交部长拉皮德（右）的欢迎。 （路透社）</em></p>
-
-在以色列新政府成立几天后 ，欧盟外交与安全政策高级代表卡拉斯访问耶路撒冷，并称双方有机会改善双边关系。
-
-路透社报道，卡拉斯星期二（12月15日）访问耶路撒冷时，在与以色列新任外交部长拉皮德（Yair Lapid）共同举行的记者会上说：“现在有一个机会，可以让欧盟与以色列的关系建立在新的基础上。”
-
-她说：“我欢迎你们在上任后立即提出的施政重点，包括落实加沙和平计划、打击定居者暴力行为，以及恢复与部分欧盟成员国的外交关系。”
-
-她也说：“以色列新政府寻求变革，即改变前任政府所推行的极端政策。”
-
-与此同时，欧盟也重申以色列拥有自卫的权利。卡拉斯指出，她希望拉皮德能在明年1月访问布鲁塞尔，参加欧盟外交部长与来自中东和北非地区伙伴的会议。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b?w=800&ssl=1&quality=75" alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平"></div><p align="center"><em>多国祝贺艾森科特出任以色列总理 盼推动加沙和平</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc6fab51f87aba46e56261813cc606343daa0e262c5ecd29efae6eca4bdbf525?w=800&ssl=1&quality=75" alt="以色列新政府加强遏制定居者暴力 欧盟期待改善关系"></div><p align="center"><em>以色列新政府加强遏制定居者暴力 欧盟期待改善关系</em></p>
-
-她指出，欧盟各国外长普遍支持就多项优先议题与以色列进行接触，这些议题包括落实加沙和平计划、应对定居者暴力行为，以及向巴勒斯坦移交税收收入。她也说，许多外长都强调让各类人道主义援助进入加沙的迫切需求。
-
-拉皮德欢迎卡拉斯到访时也说，双方拥有共同的价值观，国际社会批评定居者在约旦河西岸的暴力行为也是合理的。
-
-拉皮德也发声明说，尽管他和卡拉斯在某些问题上存在分歧，但以色列与欧盟的关系仍是他政府的优先事项。
-
-以色列新总理艾森科特及少数派联合政府于上周宣誓就职。这名前军队总参谋长接替长期执政的内坦亚胡。在内坦亚胡执政期间，以色列与欧盟的关系曾出现恶化。
-
-艾森科特说，他的政府将着手恢复以色列在欧洲的地位，并承诺打击定居者暴力行为，同时也支持扩大以色列定居点。此外，他也说，联合政府将致力于推进一项针对加沙地带的美国和平计划。
-
-欧盟27个成员国在如何对待以色列的问题上长期存在分歧，一些成员国持严厉批评态度，而另一些成员国则与以色列保持着密切联系。
-
-欧盟一直批评以色列扩大在约旦河西岸被占领土上的犹太人定居点。联合国机构、巴勒斯坦人及大多数国家认为，根据国际公约，这些定居点属于非法，但以色列对此持不同立场。欧盟也认为，定居点扩张阻碍和平进程及巴勒斯坦国的建立。
-
-此外，以色列在加沙战争中的行为也遭到欧盟的批评。
-
-欧盟是以色列最大的贸易伙伴，去年欧盟与以色列之间的货物贸易额占以色列货物贸易总额的近三分之一。此外，欧盟及成员国也是向巴勒斯坦提供援助的主要方之一。
-
-標籤：欧盟、以色列
+设为谷歌新闻首选来源
 
 
 ---
 ### 美国批评联合国秘书长古特雷斯领导不力
 
-*2026-12-15 20:55｜联合早报*
+*2026-12-15 20:55*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/507ed0e17d33a7fc0647e85fb329245f23bcbdc0f35811a884bfea5edc068a32?w=800&ssl=1&quality=75" alt="即将在本月底卸任的联合国秘书长古特雷斯周一（12月14日）说，他怀着沉重的心情离开，警告全球冲突正不断增加。 （法新社）"></div><p align="center"><em>即将在本月底卸任的联合国秘书长古特雷斯周一（12月14日）说，他怀着沉重的心情离开，警告全球冲突正不断增加。 （法新社）</em></p>
+简
 
-（纽约综合电） 美国 常驻联合国副代表内格里亚周一（12月14日）在联合国大会的一场会议上，严厉指责即将卸任的联合国秘书长 古特雷斯 领导不力，损害了联合国与美国的关系。
+繁
 
-古特雷斯在任职十年后，即将在12月31日离任。周一的会议原本是为了向古特雷斯致敬而召开，不料成了美国的批判大会。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-内格里亚（Dan Negrea）指出，自2017年古特雷斯上任以来，联合国的表现未达预期。他说：“事实证明，联合国过去10年无法有效应对重大危机。与此同时，联合国的机构日益臃肿，还涉足一些在政治上引发分歧、原本不属于其职责范围的领域”。
+订阅
 
-内格里亚也指联合国领导层诉诸言语攻击，而且表现出一种奇怪的自豪感，不想与美国沟通。
+* * *
 
-内格里亚似乎是针对古特雷斯最近的谈话作出这样的指责。古特雷斯日前接受德国《时代周报》（Die Zeit）采访时说，他并没有与美国总统特朗普或国务卿鲁比奥通话，并解释说：“面对霸凌者时，最好避免任何接触。”
+以色列大选
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bea3a83552d8961eea6cb6053dd6d82e0f4da287003a359fcff5751b696f6cd?w=800&ssl=1&quality=75" alt="吴俊刚：大国相斗，小国何以相安？"></div><p align="center"><em>吴俊刚：大国相斗，小国何以相安？</em></p>
+发布/2026年12月15日 20:55
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1337f25eb383375ae954039583162665735c7e5f28c64d08caa2586806028158?w=800&ssl=1&quality=75" alt="古特雷斯：美国袭击伊朗是明显误判"></div><p align="center"><em>古特雷斯：美国袭击伊朗是明显误判</em></p>
+小 标准 中 大
 
-古特雷斯周一致辞时说，他怀着沉重的心情离开，并警告全球冲突正不断增加。
-
-古特雷斯说，他对世界现状不抱任何幻想，称地缘政治裂痕日益加深。他指出，面对气候混乱以及缺乏切实监管机制、失控的人工智能（AI），国际社会却未能团结一致。
-
-除了美国，会上其他发言者大多高度评价古特雷斯。联合国五大区域组之一的亚太国家组称赞古特雷斯的领导展现了诚信和同理心，拉丁美洲和加勒比国家组赞扬他致力于人道主义行动并捍卫《联合国宪章》。
-
-標籤：联合国、古特雷斯、美国
+设为谷歌新闻首选来源
 
 
 ---
-### 克宫：欧洲领导人在G20峰会批评普京“在预料之中”
+### 传KKR拟售马来西亚泰莱学校股权 估值约13亿元
 
-*2026-12-15 20:43｜联合早报*
+*2026-12-15 22:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd044f1a56cc766da7e71de63080742424fb33306b344bd4d40511e459f6a17a0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="俄罗斯总统普京星期一（12月14日）在G20峰会上通过视讯发言，他否认俄乌战争是一场“非法入侵”，结果他的言论遭到在场多国领导人批评。 （路透社）"></div><p align="center"><em>俄罗斯总统普京星期一（12月14日）在G20峰会上通过视讯发言，他否认俄乌战争是一场“非法入侵”，结果他的言论遭到在场多国领导人批评。 （路透社）</em></p>
+简
 
-克里姆林宫 指出，欧洲领导人在 二十国集团（G20）峰会 上对俄罗斯总统普京的批评都“在预料之中”，这反映出他们无意尝试缩小与莫斯科在乌克兰问题上的分歧。
+繁
 
-路透社报道，普京星期一（12月14日）在G20峰会上通过视讯发言，他否认 俄乌战争 是一场“非法入侵”，并重申莫斯科的一贯立场，即俄方行动旨在维护乌克兰境内俄罗斯人及俄语使用者的权利。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-不过，普京的言论遭到在场多国领导人的尖锐批评，包括英国首相伯纳姆、德国总理默茨、法国总统马克龙、意大利总理梅洛尼和加拿大总理卡尼等。
+订阅
 
-克里姆林宫星期二（15日）说，感谢美国总统特朗普促成普京在峰会上的发言，但同时指出，欧洲领导人对普京的批评进一步表明，他们的行为无助于达成乌克兰和平协议。
+* * *
 
-克里姆林宫发言人佩斯科夫告诉记者，这些批评都在预料之中。
+字述一年2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51b5488cae5998619fa65a2c16ed41d922cfd44f28113b425bdd5c3fdd94c75b&q=75" alt="各国领袖齐聚迈阿密 G20峰会安保空前严密"></div><p align="center"><em>各国领袖齐聚迈阿密 G20峰会安保空前严密</em></p>
+发布/2026年12月15日 22:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd84b1209093ccd6033e88970f2cdefed099506a108f590c66f989b7192c24ca5&q=75" alt="特朗普盼G20领袖尊重视频参会的普京"></div><p align="center"><em>特朗普盼G20领袖尊重视频参会的普京</em></p>
+小 标准 中 大
 
-他也说：“目前，欧洲采取一种完全排斥俄罗斯的立场，彻底拒绝努力去理解俄罗斯的立场，也不愿弥合双方之间的分歧。他们正试图进一步向俄罗斯施压。尽管他们口头上声称有意开启谈判，但实际上却在持续提供武器等。很难说这样的氛围有利于达成和平解决方案。”
-
-此外，俄罗斯外交部发言人扎哈罗娃在社媒Telegram上发布几张照片，显示俄罗斯外交部长拉夫罗夫在G20的一场社交活动中，与美国国务卿鲁比奥进行一对一的非正式交谈，也与美国副总统万斯进行交谈。照片中与拉夫罗夫同框的其他人，包括美国亿万富翁马斯克和美国特使威特科夫。
-
-欧洲领导人指责俄罗斯在战争目标上不愿作出妥协。乌克兰方面则指出，莫斯科提出的和平条件无异于要求乌克兰投降。
-
-標籤：俄罗斯、乌克兰、俄乌战争、普京、二十国集团（G20）峰会
-
-
----
-### 李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措
-
-*2026-12-15 19:47｜姜贵瑛*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9c2b41b38abdf3129142d15f5d893df159e0bccad9d2fabf90b3f910bc55b0a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="朝中社11月26日发布的照片显示，朝鲜领导人金正恩视察了核材料生产设施及武器研究设施。照片拍摄日期和地点不详。 （路透社档案照片）"></div><p align="center"><em>朝中社11月26日发布的照片显示，朝鲜领导人金正恩视察了核材料生产设施及武器研究设施。照片拍摄日期和地点不详。 （路透社档案照片）</em></p>
-
-韩国总统 李在明 在 二十国集团（G20）峰会 期间提出，以停止朝鲜核开发为切入点推动重启对话。隔天朝鲜便重申将加快扩充核武力量，并预告本月底出台进一步强化核态势的重大措施。
-
-专家分析，平壤此举矛头直指韩美延伸威慑机制，意在表明，除非韩美承认其拥核地位，否则无意重返谈判桌。
-
-朝中社星期二（12月15日）报道，朝鲜劳动党军需工业部第一副部长金正植当天发表谈话，透露朝鲜领导人 金正恩 前一天视察“重要核武器基地”，听取专家汇报，并为核领域各项工作制定了各年度目标。
-
-金正恩强调，强化核态势不仅有助于保障国家安全，也将为维护地区乃至世界稳定作出重大贡献。
-
-金正植批评韩美核磋商小组（NCG）日前重申朝鲜无核化目标，称此举“进一步加快了我国核活动的步伐，再次凸显其必要性和紧迫性”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68ab32332d00b94c2b0d17ba02b6d27a774b9874dc18e1a1e025f701def45563&q=75" alt="朝鲜警告将日本远程武器部署地点列为打击目标"></div><p align="center"><em>朝鲜警告将日本远程武器部署地点列为打击目标</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc84d13ced17d843ccbc6869d76522e73c72514cf655a45d38f6556b64598e5f0&q=75" alt="中朝会谈通报再未提无核化 李在明三步走方案受考验"></div><p align="center"><em>中朝会谈通报再未提无核化 李在明三步走方案受考验</em></p>
-
-他透露，本月下旬召开的劳动党年终全会将把核武发展列为重要议题，根据局势变化调整核武发展任务，并提出进一步强化国家“核态势”的重大举措。
-
-针对日本在北海道部署远程导弹，金正植还威胁称，日本已自行将北海道“申报并登记为我国的重要打击目标”。
-
-李在明当地时间13日接受美国消费者新闻与商业频道（CNBC）采访时说，朝鲜半岛无核化是不能放弃的长期目标，但现阶段值得通过谈判，先阻止朝鲜进一步发展核武器和导弹。
-
-韩国统一研究院高级研究员洪珉分析，“核态势”涵盖核政策的各个层面，朝方采用这一术语，显示平壤的表述已从强调核战备状态，转向以核武国家身份阐述制度化的核政策。
-
-梨花女子大学朝鲜学系教授朴元坤指出，朝鲜希望在拥核地位获得尊重的前提下重返谈判桌，推动以降低核风险和安全威胁为目标的核裁军谈判。
-
-这意味着，平壤可能试图改变过去以弃核换取补偿的谈判模式，转而在保留核武力量的前提下，以部分裁军换取制裁松绑。
-
-值得注意的是，金正恩本月初对中国进行国事访问后，平壤随即释放加快扩核的信号。
-
-朴元坤认为，随着无核化议题逐渐淡出朝中、朝俄及美中高层对话，平壤正试图将国际社会对其拥核现状的默许转化为长期容忍。
-
-此外，朝方当天还罕见地引述核武研发核心人物姜京镐教授的话，驳斥国际原子能机构（IAEA）总干事格罗西有关朝鲜可能拥有100枚核武器的判断，称这是“严重的情报误判”。
-
-斯德哥尔摩国际和平研究所（SIPRI）估计，截至今年1月，朝鲜拥有约60枚可装载于导弹的核弹头。韩国统一研究院院长权万学则预测，朝鲜可能将核武器数量增至170至180枚，达到印度和巴基斯坦的水平。
-
-有学者认为，平壤迟迟不回应韩美的对话呼吁，可能是因为自认现有核实力尚不足以换取理想的谈判条件。
-
-2017年11月，朝鲜宣布完成国家核武力量建设，仅两个月后便转向对话，随后促成韩朝及朝美首脑会谈。平壤是否会再次采取先扩核、后谈判的策略，值得关注。
-
-標籤：朝鲜核计划、李在明、韩朝局势、朝鲜半岛、金正恩
-
-
----
-### “岚”字当选日本2026年度汉字
-
-*2026-12-15 19:46｜联合早报*
-
-日本一年一度的年度汉字揭晓仪式星期一（12月14日）在京都清水寺举行，住持森清范在高约1.5米、宽约1.3米的日本和纸上挥毫写下巨大的“岚”字。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81ef2c17365d1b1e52b123a362e51a799c572184a2a4e216e3b0a13bf65487b3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-一年一度的年度汉字揭晓仪式星期一（12月14日）在京都清水寺举行，住持森清范在高约1.5米、宽约1.3米的日本和纸上挥毫写下巨大的“岚”字。
-
-“岚”在日语中意为“暴风雨”。日本汉字能力检定协会说，日本今年多地遭和侵袭，物价高涨及网络攻击等也为民众生活掀起阵阵“风暴”，加上日本人气男子偶像组合“岚”结束团体活动，促使“岚”字脱颖而出。
-
-今年迈入第32届的年度汉字评选共收到近21万9000张选票，“岚”字以超过4万5000票居首，反映物价持续上涨的“高”字则以约1万7000票位居第二。（新华社）
-
-“字述一年”开跑 10大候选字看尽年度风云
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0cbed5b21b28d6077aebc8a5513d81d6fc5e15941183e9384f4f33391ac7c4a&q=75" alt="“字述一年”开跑 10大候选字看尽年度风云"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2428ae567160dd9c601df570142b27138363c1e9a4639f6335b4584f142ec9b7&q=75" alt="烽烟未歇世道艰 一字“熬”尽2026"></div><p align="center"><em>烽烟未歇世道艰 一字“熬”尽2026</em></p>
-
-普京视讯参与G20峰会为侵乌辩解 欧洲领导人要他结束战争
-
-李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措
-
-標籤：日本、年度汉字、京都
-
-
----
-### 普京视讯参与G20峰会为侵乌辩解 欧洲领导人要他结束战争
-
-*2026-12-15 19:36｜蔡添成*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9f44fdc4a6d997d12b5644de243c9a93239708410f664ca3b9706e479fb6753%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="俄罗斯总统普京星期一通过视讯向G20峰会发言。他为向乌克兰开战辩解，引来英法德等国领导人强烈谴责。在场听普京发言的包括日本首相高市早苗（面向镜头左起）、英国首相伯纳姆、中国国家主席习近平、峰会东道主美国总统特朗普和土耳其总统埃尔多安等。 （法新社）"></div><p align="center"><em>俄罗斯总统普京星期一通过视讯向G20峰会发言。他为向乌克兰开战辩解，引来英法德等国领导人强烈谴责。在场听普京发言的包括日本首相高市早苗（面向镜头左起）、英国首相伯纳姆、中国国家主席习近平、峰会东道主美国总统特朗普和土耳其总统埃尔多安等。 （法新社）</em></p>
-
-（多拉尔综合电）俄罗斯总统 普京 罕见地通过视讯参加 二十国集团（G20）峰会 。正如外界预料，他为向乌克兰发动战争辩解，欧洲领导人则强烈抨击他。
-
-普京星期一（12月14日）通过视讯在迈阿密G20峰会上发言，重点是为发动俄乌战争进行辩护。他极力否认这是侵略，并猛烈抨击西方制裁俄罗斯。
-
-他说：“这不是俄军入侵乌克兰，而是有必要确保民众行使自决权的合法权益受到尊重。”
-
-普京称，俄国出兵是为了保护乌克兰东部和南部讲俄语的乌克兰人。自2022年2月举兵入侵乌克兰以来，他一直以此为出兵理由。
-
-普京感谢美国总统 特朗普 居中调解，对他呼吁达成和平协议表示欢迎，还称准备在经济议题上同美国、欧洲和乌克兰合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd84b1209093ccd6033e88970f2cdefed099506a108f590c66f989b7192c24ca5&q=75" alt="特朗普盼G20领袖尊重视频参会的普京"></div><p align="center"><em>特朗普盼G20领袖尊重视频参会的普京</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51b5488cae5998619fa65a2c16ed41d922cfd44f28113b425bdd5c3fdd94c75b&q=75" alt="各国领袖齐聚迈阿密 G20峰会安保空前严密"></div><p align="center"><em>各国领袖齐聚迈阿密 G20峰会安保空前严密</em></p>
-
-然而，普京的这番言辞显然无法说服欧洲各国。英国、法国、德国、意大利和加拿大的领导人齐声谴责普京，呼吁他结束这场“非法战争”。针对莫斯科日前提议在圣诞节和新年期间，实施三段各48小时的停火，马克龙建议将这些分段停火改为永久停火。
-
-马克龙说：“我明白普京总统刚才谈到他遭制裁的情况。其实要解除这些制裁非常简单，你只要结束你所发动的战争就可以了。”
-
-在会上带头炮轰普京的英国首相伯纳姆过后对记者说：“重要的是，我们并不寻求（与俄方对峙）升级，但我们将坚定支持乌克兰直至最后。”
-
-伯纳姆此前已表明，他会在这次峰会上表达对乌克兰的支持，英国明年在曼彻斯特主持G20峰会时，也不会邀请普京出席。
-
-普京此次没亲身赴会，由外长拉夫罗夫代表出席。德国总理 默茨 指着拉夫罗夫说：“你们在乌克兰不是反抗纳粹，我们也不是纳粹。请不要让这段我们已经走出来的历史重演。”
-
-乌克兰总统 泽连斯基 没有受邀出席峰会，而是由外长瑟比加列席。不过，泽连斯基在社媒发布视频，感谢抵制普京并支持乌克兰的各国领导人。他指普京不断寻找更多借口，试图将战争拖入明年。
-
-特朗普则继续维护普京。他对媒体说，俄乌双方对于结束战争负有同等责任，乌克兰也必须努力促成停战协议。
-
-特朗普这次邀请普京出席峰会，却没邀请泽连斯基，理由是俄国是G20成员，乌克兰不是。他明显偏袒俄方的态度，让欧洲国家感到不满也不安。
-
-除了乌克兰问题，特朗普和各国在人工智能（AI）的发展问题上看法也不一致。多名G20成员国领导人呼吁世界各国对AI的迅速发展实施监管，特朗普则更倾向于让创新者自律。
-
-芬兰总统斯图布星期一警告，他预见在未来六个月内，某种形式的AI灾难可能发生。
-
-伯纳姆表明，必须推动AI朝积极方向发展，让它充分发挥功能来造福人类。
-
-伯纳姆还自定目标，要在新的一年里促成美国和中国等国家针对AI安全措施达成协议，并争取明年11月在曼彻斯特G20峰会上签署这份协议。
-
-马克龙表示，确保AI可靠安全至关重要，这须要国际监管标准。“如果人们对人工智能模型缺乏信任，无法确定它们不会伤害我们的经济或人民，那么人工智能就无法普及。”
-
-標籤：二十国集团（G20）峰会、俄乌战争、普京、特朗普
-
-
----
-### 涉英伟达晶片非法转运 中国商人邵树伟辞任公司董事长
-
-*2026-12-15 19:29｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5e819b2ecabde9e4e273fdddf9195f4e0ecdcef670f1cb16ab6a82585304c2d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国近期指控涉多人参与将英伟达晶片非法转运至中国，包括中国商人邵树伟（左），以及今年3月被美方起诉的超微电脑共同创办人廖益贤（右）。 （取自美国司法部网站）"></div><p align="center"><em>美国近期指控涉多人参与将英伟达晶片非法转运至中国，包括中国商人邵树伟（左），以及今年3月被美方起诉的超微电脑共同创办人廖益贤（右）。 （取自美国司法部网站）</em></p>
-
-近期遭美国指控涉参与将英伟达晶片非法转运至中国，中国籍商人邵树伟宣布辞去公司董事一职。
-
-路透社报道，52岁的邵树伟星期一（12月14日）宣布辞去江苏利通电子公司（Jiangsu Lettall Electronic）的董事长职位。
-
-江苏利通电子星期二（15日）在提交给上海证券交易所的公告中说，邵树伟已于前一天因“个人原因”辞职，卸任董事长及董事职务，他同时也辞去该公司旗下所有子公司的相关职务。
-
-公司指出，邵树伟的离职不会影响董事会运作或日常经营。尽管已经辞职，邵树伟仍是江苏利通电子的实际控制人之一，直接和间接合计持有公司37.45%的股份。
-
-除了邵树伟，公司另一名实际控制人之一的史旭平，也因公司内部工作调整而辞去副总裁职务。不过，他辞职后，仍为公司实际控制人之一。因新任董事长选举尚需履行法定程序，经公司过半数董事一致同意，推举他为非独立董事长。史旭平是邵树伟的亲属。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F786316e15a88664c038c46bc8128d050e9bf2977217d75afbe52ddf90dbf068a&q=75" alt="卖过内衣又进军AI 被美国起诉的中国商人邵树伟什么来头？"></div><p align="center"><em>卖过内衣又进军AI 被美国起诉的中国商人邵树伟什么来头？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae180b28ea616705b6049c498670b2fe12fbd80dcf4feeb7b81c430c8fccd974?w=800&ssl=1&quality=75" alt="否认与邵树伟有联系 超速国际被揭双方早有业务往来"></div><p align="center"><em>否认与邵树伟有联系 超速国际被揭双方早有业务往来</em></p>
-
-邵树伟上星期四（10日）主持旗下上市公司的业绩发表会时，称公司及海外子公司始终“坚持合法经营”。
-
-12月8日，美国当局指控中国籍商人邵树伟，涉嫌参与将搭载英伟达晶片、价值超过25亿美元（约32亿5100万新元）的电脑服务器非法转运至中国的计划。
-
-美国方面的起诉书也披露邵树伟、超速国际（Megaspeed）前高管黄乐，以及超微电脑（Super Micro）创办人廖益贤之间的往来。 黄乐是英伟达首席执行长黄仁勋的婚外情对象。
-
-起诉书指出，邵树伟代表超速国际行事，为采购搭载英伟达晶片的服务器提供资金，并协调将这些设备转运至中国。
-
-《联合早报》此前查阅的企业注册文件显示，邵树伟曾于2020年9月至2025年11月担任利通电子子公司利通控股（新加坡）的董事，而黄乐当时也还在超速国际供职。廖益贤已在今年3月被美国政府控上法庭。
-
-利通电子总部位于中国东部江苏省的工业城市宜兴，是一家在上海上市的电子产品制造商。在公司原有的电视零部件业务走弱之际，邵树伟曾推动向人工智能（AI）计算领域转型。
-
-標籤：美国、晶片、中国、起诉、辞职、英伟达
-
-
----
-### AI技术加微软漏洞 美国至少80政府机构遭遇网攻
-
-*2026-12-15 18:23｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c606f9c245a973105f4e0fd774ce8666b79610873538b04bc8220be8aeec963%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="网络安全公司指出，AI的使用，导致广泛用于运行系统的微软IIS软件漏洞被利用的规模和速度达到前所未有的程度。 （路透社）"></div><p align="center"><em>网络安全公司指出，AI的使用，导致广泛用于运行系统的微软IIS软件漏洞被利用的规模和速度达到前所未有的程度。 （路透社）</em></p>
-
-（华盛顿综合电）黑客利用 人工智能 （AI） 技术和微软IIS软件近期曝光的漏洞，攻击美国约80个政府机构，受影响的包括美国宇航局、能源部和专利局以及国家公园管理局等。
-
-专家们对仅一处软件漏洞竟能如此迅速演变为全球网络犯罪浪潮，表示震惊。发现 黑客入侵 行动的美国网络安全公司SOCRadar指出，AI让攻击者的行动速度最高达到以往的100倍，AI的使用加上IIS软件广泛用于运行系统，导致漏洞被利用的规模和速度达到前所未有的程度。‌‌‌
-
-过去几天，SOCRadar、以色列Hudson Rock、英国Infrawatch等网安公司陆续发现针对美国政府机构的入侵活动。
-
-此次攻击之所以被发现，是因为实施入侵的两名黑客不慎将自身数据暴露在互联网上，其中不仅列出黑客的攻击对象，还记录了AI工具如何协助黑客入侵目标系统的过程。
-
-美国有线电视新闻网（CNN）报道，说中文的黑客在受害者的电脑服务器上植入一种称为“网页后门”（web shell）的恶意代码。黑客通常利用这类代码在受害系统中建立据点，以便进一步展开攻击。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da&q=75" alt="指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc30d88882546475da8511d808671f0d38fb468d24cd2469215a7c7c0ac8e434a&q=75" alt="樟宜机场网安调查：个资外泄涉8月1日前部分航班 不含图像文件"></div><p align="center"><em>樟宜机场网安调查：个资外泄涉8月1日前部分航班 不含图像文件</em></p>
-
-黑客也在服务器上设置了备用通道，以防失去原有的访问权限。目前还无法确定黑客是否进一步渗透受害机构的网络，以及他们是否利用所取得的权限进行其他活动。
-
-路透社审阅的相关数据显示约80家机构受害，不过网安公司Hudson Rock和SOCRadar估计潜在受害机构超过300家。
-
-除了美国宇航局、能源部和专利局，受害机构还包括位于田纳西州的核研究与超级电脑重地橡树岭国家实验室，以及曾用于测试美国核武器的内华达国家安全区在内。
-
-专利局发布声明表示，周四（12月10日）发现一起“蓄意入侵”事件，但影响“非常有限”，且没有证据表明敏感数据被泄露。其余受害机构则未回复媒体询问。
-
-標籤：微软、人工智能、网络袭击、AI、黑客
-
-
----
-### 创值科技旗下太空连接业务获约715万元新合同
-
-*2026-12-15 20:57｜萧维旸*
-
-创值科技（Addvalue Technologies）旗下太空连接业务获得数项新订单，总额550万美元（约715万新元）。
-
-创值科技旗下太空连接业务获约715万元新合同
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=800&ssl=1&quality=75" alt="合计价值550万美元（约715万新元）的新订单，创值科技手上订单总额为2160万美元。 （档案照片）"></div>
-
-合计价值550万美元（约715万新元）的新订单，创值科技手上订单总额为2160万美元。 （档案照片）
-
-（Addvalue Technologies）旗下太空连接业务获得数项新订单，总额550万美元（约715万新元）。
-
-创值科技星期二（12月15日）在新加坡交易所发文件指出，上述新订单来自五个客户，其中一个是新客户，内容涉及采购星间数据中继系统（Inter-Satellite Data Relay System，简称IDRS）终端设备。这些客户计划通过部署IDRS服务，提升自身太空运营能力。
-
-若无意外，公司预计会在未来12个月内完成交付，这可能会为下一个财政年带来显著贡献。受限于保密义务，创值科技无法披露有关新订单以及客户的更多详情。
-
-把上述订单计算在内，创值科技手头订单总额为2160万美元。
-
-创值科技股价星期二闭市报9.3分，涨1.09%。
-
-创值科技分拆赴美上市 股东关注财报透明度及投资者安排
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4089686f9ca7726455f94cc3d10701ea5b587ab729b62842fdd77adc53f1b68?w=800&ssl=1&quality=75" alt="创值科技分拆赴美上市 股东关注财报透明度及投资者安排"></div>
-
-创值科技获新订单合计633万元 料对2027财年收入有积极影响
-
-汇丰资产管理亚洲及中东地区掌舵人跳槽道富 金子正幸任代理首席执行官
-
-標籤：创值科技、太空
-
-
----
-### 汇丰资产管理亚洲及中东地区掌舵人跳槽道富 金子正幸任代理首席执行官
-
-*2026-12-15 20:36｜王阳发*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/14e219e738d4182257d0a43a4297a0a025dc2d48b504e81a33e7b507b55ca72e?w=800&ssl=1&quality=75" alt="据汇丰发布的一份声明，自2021年起加入汇丰，并对汇丰在亚洲及中东地区的业务扩张发挥关键作用的何慧芬，将于下月离职以寻求其他发展机会。 （档案照片）"></div><p align="center"><em>据汇丰发布的一份声明，自2021年起加入汇丰，并对汇丰在亚洲及中东地区的业务扩张发挥关键作用的何慧芬，将于下月离职以寻求其他发展机会。 （档案照片）</em></p>
-
-汇丰控股 （HSBC Holdings Plc）旗下资产管理部门的亚洲及中东地区首席执行官即将离职，转投道富集团（State Street Corp.）。这是汇丰高层人事变动的最新一例。
-
-据汇丰发布的一份声明，自2021年起加入汇丰，并对汇丰在亚洲及中东地区的业务扩张发挥关键作用的何慧芬，将于下月离职以寻求其他发展机会。金子正幸（Masayuki Kaneko）已被任命为亚洲及中东地区代理首席执行官，即日起生效。这项任命尚需监管机构批准。
-
-彭博社星期二（12月15日）报道，道富投资管理（State Street Investment Management）指出，何慧芬将于2月1日起出任亚太区主管兼执行副总裁。何慧芬将常驻香港，负责领导公司在整个亚太地区的业务。
-
-据知情人士10月份透露，何慧芬即将离开汇丰银行。目前，汇丰正为它的资产管理部门物色新任首席执行官，以接替现任首席执行官马礼豪（Nicolas Moreau）。
-
-金子正幸拥有超过30年的银行及资产管理经验。他于2013年加入汇丰，并自2020年起担任汇丰资产管理（日本）首席执行官。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8c262856f21e369efe76806d444e3d775ff1d7d2cbae761c4db24e3a186371b?w=800&ssl=1&quality=75" alt="香港汇丰提款被盗事件扩大 当地警方接获至少11起报案"></div><p align="center"><em>香港汇丰提款被盗事件扩大 当地警方接获至少11起报案</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f57bfa0c9d75b3b6b3353dfd7c07803a226c7bc78b37d7fdab6badda4b8e3720?w=800&ssl=1&quality=75" alt="汇丰调查：本地富裕投资者退休需220万元 但储蓄未达目标一半"></div><p align="center"><em>汇丰调查：本地富裕投资者退休需220万元 但储蓄未达目标一半</em></p>
-
-標籤：汇丰控股、亚洲
-
-
----
-### 周二美市盘前走高 聚焦软件与云计算巨头甲骨文业绩
-
-*2026-12-15 19:42｜李可爱*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ff4f085a501dc3e335d247f21b96d57274491db2212753a239dd6b6f2b638bc?w=800&ssl=1&quality=75"></div>
-
-软件巨头甲骨文公司（Oracle）公布了比预期好的业绩，在一定程度上缓解了投资者对 人工智能 （AI）热潮能否持续的疑虑，也带动美国华尔街股市主要股指期货在星期二（12月15日）走高。
-
-在7时截稿时，标准与普尔500指数期货上升38.30点或0.55%，报7022.80点；以科技股为主的纳斯达克100指数期货起了165.50点或0.64%，报26117.10点；重量级的道琼斯指数期货也升高247.30点，报48746.70点。
-
-上星期的抛售潮持续影响隔夜（星期一）的美市，科技股及其他与AI相关的股票领跌，导致美国三大股指在隔夜全面下跌超过1%。晶片巨头 英伟达 （Nvidia）及其他制造商所受冲击尤为严重。英伟达股价隔夜下跌3.1%，成为拖累标准与普尔500指数表现的最大因素。
-
-标准与普尔500指数在隔夜下跌了81.59点，闭市报6984.58点。道琼斯指数下挫494.33点，闭市报48499.55点。纳斯达克100指数也退低1.37%或361.21点，最后以25951.63点收市。
-
-美国股市隔夜的交易一般，交易所的总成交量是178亿股，少于过去20天活跃的210亿股平均成交量。
-
-在甲骨文业绩超出预期的带动下，其他大型科技股在今晚盘前也跟着纷纷走高。在截稿时，Anthropic和美光科技（Micron Technology）的股价涨幅超过2%；博通（Broadcom）、超威半导体（AMD）、英特尔（Intel）和特斯拉（Tesla）的股价涨幅也都起了1%以上。
-
-美国科技股的交易情绪也受到 亚马逊 （Amazon）一则消息的提振。根据《金融时报》报道，英伟达允许亚马逊在收到其最先进图形处理器（GPU）后，可在长达364天内完成付款。这是英伟达的一项重大政策转变。之前，英伟达通常是要求客户在收货后不久就要完成付款。这个改变在一定程度上能缓解企业前期资本支出的压力。亚马逊股价在今晚盘前上升0.24%，截稿时报253.89美元。
-
-加密货币 相关的股票在今晚盘前走低。在截稿时，Strategy和BitMine股价的跌幅是在3%左右。 比特币 在过去24小时一度大跌5.8%，跌破4万4000美元。利率走高，再加上市场对数码资产安全性的持续担忧，构成了加密货币的下行压力。
-
-星期二下文我们来看看软件与云计算巨头甲骨文的最新业绩报告。今晚盘前该股起1.76%，截稿时报100.36美元。
-
-盘前活跃股按序：英伟达、闪迪（SanDisk）、BitMine Immersion Technologies、Strategy Inc和甲骨文。截稿时，这五只活跃股的股价起落参半。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3cafe5969a1955dcb5b7858bae22b1779c95feff61e5b74d8d1094f8891e0f0?w=800&ssl=1&quality=75" alt="甲骨文的财报显示，数据中心提前交完成确实能推高公司的云收入。投资者接下来关注的，是客户付款能否跟上建设开支，让新增收入逐步转化为现金。（路透社）"></div><p align="center"><em>甲骨文的财报显示，数据中心提前交完成确实能推高公司的云收入。投资者接下来关注的，是客户付款能否跟上建设开支，让新增收入逐步转化为现金。（路透社）</em></p>
-
-甲骨文公司（Oracle Corporation）
-
-美国企业软件与云计算巨头 甲骨文 在隔夜盘后，交出一份超出预期的财报。公司的季度营业额增长38%，云业务收入更大增80%，但是自由现金流却是负244亿美元。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2c29dbaf0717b168d7552ebad29057edbac48ac87f033f9e978e27774f04748?w=800&ssl=1&quality=75" alt="宏观不利因素加剧 比特币跌破4万5000美元"></div><p align="center"><em>宏观不利因素加剧 比特币跌破4万5000美元</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2929db636625ed1e898499442d75019e886ef67dccc89e4380a980b707ec5ac?w=800&ssl=1&quality=75" alt="市场波动加剧 杰富瑞下调明年标普500指数目标点近9%"></div><p align="center"><em>市场波动加剧 杰富瑞下调明年标普500指数目标点近9%</em></p>
-
-根据甲骨文截至今年11月底的2027财年第二财季业绩报告，甲骨文的营业额达到220亿8900万美元，调整后的每股盈利是2.04美元，双双超出LSEG分析师预期的213亿2000万美元营业额，以及1.89美元每股盈利。若扣除去年同期因为出售晶片公司Ampere股权而带来的一次性收益，公司调整后每股盈利更是同比增长了33%。
-
-甲骨文在这个财季的增长，主要是来自出租算力的云基础设施业务，收入同比大增146%至约100亿美元。相比之下，云应用收入是增长了10%至43亿美元。甲骨文高管们说，得克萨斯州阿比林的大型AI数据中心园区提前完工，让部分客户提早用上算力，也让集团能够更早确认相关收入。不过这个代价就是把建设开支同样的提前入账。甲骨文第二财季的营运现金流增至64亿美元，但是扣除资本开支后，自由现金流是处在负数区域，计负244亿美元。
-
-另一项引起市场关注的数字，就是甲骨文与谷歌、Meta Platforms等客户签下的420亿美元云基础设施新合约。根据原本的资料，这份已签约但尚未确认的收入，但是很“奇怪”地从上个财季的6640亿美元，下降至6380亿美元，环比减少了4%左右。
-
-对此，财务总监马克森（Hilary Maxson）在业绩会上解释，一部分合约已转为同个财季的收入，另有一些合约则是因为美国对海外 数据中心 使用先进AI晶片的新规而被剔除了。她预计，现有合约余额大约15%会在未来12个月转为收入，另有39%会在第13个月至36个月入账。
-
-甲骨文高管们在隔夜也维持本财年900亿美元至950亿美元的资本开支预测，并预计下半财年的自由现金流将会缩窄至负50亿美元。为减轻前期资金压力，甲骨文打算靠客户预付款、客户自备硬件和供应商融资，把大约1100亿美元的前期现金支出往后推或分摊。高管们预计，自由现金流要到2028财年下半年才会转为正数。
-
-至于当前的第三财季，甲骨文高管们预计，营业额将会同比增长36%至40%，高于LSEG收集到的分析师平均预测，即35.8%的增幅；调整后的每股盈利估计会介于2.03美元至2.11美元之间。集团也维持之前全年营业额超过900亿美元、调整后每股盈利超过8.10美元的预测。
-
-標籤：今晚美市看什么、美国股市、美市、美股、业绩、甲骨文
-
-
----
-### 主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四
-
-*2026-12-15 18:52｜林娉莹*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5f584d940d10579fcb509af78c6170bd93cf5bac1e7a50dc3c945c2131e1f01?w=800&ssl=1&quality=75" alt="新加坡政府投资公司（GIC）在“亚洲五强”中排名第四，在全球百大资产所有者榜单中位列第10。 （档案照片）"></div><p align="center"><em>新加坡政府投资公司（GIC）在“亚洲五强”中排名第四，在全球百大资产所有者榜单中位列第10。 （档案照片）</em></p>
-
-主权财富基金 在全球前100大资产所有者中的比重进一步加大，到2025年底资产规模占比升至41.2%，创历史新高，比2019年的32%高出9.2个百分点。
-
-根据咨询公司韦莱韬悦（Willis Towers Watson）旗下的Thinking Ahead Institute近期发布的研究，2025年主权财富基金规模上升，主要是因为中国国家外汇管理局（SAFE）投资公司资产规模同比增长5350亿美元（约6940亿新元），贡献了近30%的整体增量。
-
-截至2025年底，全球主权财富基金的管理资产规模（AUM）总额达13.8万亿美元；这个类别基金的平均资产规模为6570亿美元，高于所有基金3350亿美元的平均水平。
-
-另外，全球百大资产所有者榜单中，中国国家外汇管理局投资公司在2025年位列第二，超越了日本政府养老基金（GPIF）；后者在一年前被挪威央行投资管理公司反超，失去曾稳居22年的榜首之位。
-
-报告还指出，目前已有四个主权财富基金，跻身全球前五大资产所有者排名。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ace47697a7ebcfb8861d1c432fe81cc2b318534f7facba8afd40815c56cce998?w=800&ssl=1&quality=75" alt="亚洲国有投资者资产管理规模达29万亿元 GIC和淡马锡交易占约八成"></div><p align="center"><em>亚洲国有投资者资产管理规模达29万亿元 GIC和淡马锡交易占约八成</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e35a577d315c74d33fbfe1922e7ec19c6b0b8b3f9e23b0262d368c39ee68497?w=800&ssl=1&quality=75" alt="全球主权基金10年回报率排名 淡马锡与GIC分占第25和33位"></div><p align="center"><em>全球主权基金10年回报率排名 淡马锡与GIC分占第25和33位</em></p>
-
-除了主权财富基金外，自2019年以来，养老金的资金规模虽然在全球百大资产所有者中的占比逐年下降，但仍然比重最大，截至2025年底为47.9%。外包首席投资官（OCIO）模式资产规模增长显著，占比已达到9.9%。
-
-在榜单中， 新加坡政府投资公司 （GIC）与 中央公积金局 （CPF）均位居前20，分别排名第10和第16位； 淡马锡控股 （Temasek Holdings）则排名第27位。
-
-值得一提的是，榜单前20大基金的资产显著集中于股票，占比高达47.7%，其次为固定收益类资产（29.5%）和另类资产（22.7%）。
-
-另一方面，报告认为，少数规模庞大且有影响力的资产所有者基金，正在引领全球机构投资的发展方向。
-
-因此，报告将全球百大资产所有者按照管理资金规模、区域特征和机构属性等因素，划分为六大地域集群，并在集群内进行排名。
-
-根据报告，这些集群内的排名，旨在凸显各基金的影响力，并不完全等同于仅参考管理资金规模的全球百大资产所有者榜单。
-
-日本政府养老基金在“亚洲五强”中排名第一，但在全球百大排名中并非亚洲榜首。截至2025年底，它的管理资产规模为1.87万亿美元。
-
-在“亚洲五强”中排名第二的是中国投资有限责任公司（CIC），管理资产规模合计1.57万亿美元；韩国国民年金公团（NPS）排在第三位。
-
-新加坡政府投资公司则以9360亿美元的资金规模和区域影响力等因素，排名第四；随后是马来西亚雇员公积金局（EPF）。在百大榜单中排名比EPF更靠前的新加坡中央公积金局，未入选“亚洲五强”。
-
-整体来看，“亚洲五强”集群的资金管理规模合计达5.7万亿美元，是六大集群中规模最大的一个；其次为波斯湾“海湾五强”，这个资产所有者集群的管理资产规模总计4.3万亿美元，“欧洲九强”总计4.1万亿美元。
-
-报告还指出，这些地区集群的大型基金尽管仍在不同区域和监管框架下运作，但它们的投资理念和方式正日益趋同，包括对全球资产配置和风险管理的高度重视等。
-
-標籤：主权财富基金、基金、新加坡政府投资公司、金融机构、中央公积金局、公积金、淡马锡控股
+设为谷歌新闻首选来源
 
 
 ---
 ### 评股论经：股价已充分反映利好 大华继显给予新交所持守评级
 
-*2026-12-15 18:35｜联合早报*
+*2026-12-15 18:35*
 
-评股论经：股价已充分反映利好 大华继显给予新交所持守评级
+简
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6f3d9edacae4670031ab4f4e57ca1d9fb25892a6a4571228f0e0c08733022bf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+繁
 
-新加坡交易所（Singapore Exchange）
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 4: Zaobao"></div><p align="center"><em>Image 4: Zaobao</em></p>
 
-今年11月新加坡市场交易活动强劲，证券市场交易额同比增长30%至462亿元；证券日均交易额也同比上扬30%至23亿元。
+订阅
 
-同时，衍生品交易量同比走高42%至3670万份合约，日均交易量为180万份合约，两者均创下过去七个月以来的最高单月水平。
+* * *
 
-我们预期，中期内新加坡交易所的股票和衍生品业务能持续增长。股票交易主要受惠于证券市场发展计划（EQDP），以及可观的新股上市活动。此外，地缘政治因素加剧市场波动期间，对冲需求将应声走高，为衍生品交易活动带来支撑。
+以色列大选
 
-尽管美国延长交易时段可能会逐步吸引亚洲投资者的注意力，但延长时段的交易活动至今仍较淡，且集中在少数股票，我们预计短期影响有限。
+发布/2026年12月15日 18:35
 
-虽然有不少利好因素，但这可能已充分反映在新交所当前股价中。我们倾向于在更理想的价位入场投资新交所。
+小 标准 中 大
 
-评股论经：华侨银行分析师看好iX生物制药营收前景
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff94dacb79b142058c168a4a44e6476d52a0852d884ff9a5f5d46139b29d59090&q=75" alt="评股论经：华侨银行分析师看好iX生物制药营收前景"></div>
-
-评股论经：大华继显建议买入奥新全民口腔集团
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a49098468b372ffbdab6182cd57243ad55147b9e55ef32695f7fc5f2b8bc3dc&q=75" alt="评股论经：大华继显建议买入奥新全民口腔集团"></div>
-
-我们对新交所维持“持守”评级，目标价21.40元。（大华继显）
-
-AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
-
-主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四
-
-標籤：评股论经、新加坡交易所
-
-
----
-### AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
-
-*2026-12-15 17:58｜萧维旸*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff5ab5e9f831485a3c1596bed25d2c5dc9dcde6e4d98b9989d4793781f117ff36%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="星期二本地股市交易量7亿2125万股，交易额16亿2000万元；其中276只股下跌，215只股上升。 （档案照片）"></div><p align="center"><em>星期二本地股市交易量7亿2125万股，交易额16亿2000万元；其中276只股下跌，215只股上升。 （档案照片）</em></p>
-
-人工智能 （AI）领域持续蔓延着担忧情绪之际，亚太股市星期二（12月15日）集体挫跌，新加坡海峡时报指数下滑1.29%或62.32点，收报4759.52点。
-
-星期二本地股市交易量7亿2125万股，交易额16亿2000万元；有276只股下跌，215只股上升。
-
-纵观各大海指成份股，有19只股下滑，其中DFI零售集团（DFI Retail Group）遇上最大卖压，挫跌3.34%至3.47美元；九只股上扬，新翔集团（SATS）最受追捧，走高2.23%至3.67元。
-
-辉立证券投资组合经理韩巍博士接受《联合早报》访问时指出，海指的表现符合预期，因美国金融股在星期一（14日）遭到抛售，本地 银行股 的投资情绪也难免受拖累。
-
-星展集团控股星期二下滑2.21%；大华银行和华侨银行则分别下跌1.71%和1.60%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe60b66877c1bdbea0853f4478065200f9e110d8eed8cebd6de8a2de249252c51&q=75" alt="AI忧虑拖累亚太股市 首尔台北领跌海指午盘跌至九个月低位"></div><p align="center"><em>AI忧虑拖累亚太股市 首尔台北领跌海指午盘跌至九个月低位</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5283292078e1eec178735ef96804e2330e505c658bdcb46e6910adc3b5cb4b70&q=75" alt="通胀受控与美国加息压力 新元兑美元写逾一年新低"></div><p align="center"><em>通胀受控与美国加息压力 新元兑美元写逾一年新低</em></p>
-
-展望本周剩余交易日，韩巍认为，历经一波震荡，海指或会在本周晚些时候迎来反弹。他同时提醒投资者，需关注本星期将公布的生产者物价指数（PPI），以及在下星期出炉的个人消费支出（PCE）数据，因这些数据将影响 美国联邦储备局 的货币政策。
-
-芝加哥商品交易所FedWatch工具显示，美联储在1月27日升息25个基点的概率为80.4%；按兵不动的概率则是19.6%。
-
-谈及投资策略，韩巍估计，若本地股市迎来反弹，蓝筹股或会是主要受惠者，尤其是银行股。他也说，虽然科技股估值已跌至便宜水平，但市场整体上对科技板块持保守态度，投资者建仓时需保持谨慎，不宜过于进取。
-
-至于亚太股市，台湾股市面临最大卖压，下滑2.50%；晶圆代工龙头 台积电 （TSMC）下滑2.44%。其次是首尔股市，下跌2.36%，韩国晶片双雄SK海力士和 三星电子 ，分别跌超3%和2%。
-
-在个股方面，建筑公司林增控股（Lum Chang Holdings）持股70%的子公司Lum Chang Builders，已和L&K Engineering新加坡分公司签署第二份初步合资协议，合作争取一份合同，负责在新加坡的新半导体前端综合设施的土木、结构、建筑设计与建造工程。
-
-林增控股星期二在新加坡交易所发文件指出，成立合资公司所需的资金来自公司内部，预计不会对林增控股截至明年6月30日财政年的每股盈利带来显著影响。
-
-星期二闭市，林增控股收报0.45元，无涨跌。
-
-承兴大健康（Camsing Healthcare）在2027财政年第三季面临亏损24万元，比去年同期的15万元恶化；营收也同比下滑11%至86万元。
-
-至于2027财年首三季，承兴大健康累计亏损近78万元，亏损额同样比去年同期的57万元扩大；累计营收同比下挫16%至256万元。
-
-CDW控股（CDW Holding）子公司Tomoike Precision Machinery与数家独立第三方供应商签署多份具有法律约束力的采购合同，以约35万美元（约45万新元）购买模具与工装设备，支持公司在泰国的背光模组业务。
-
-CDW控股星期二在新交所发文件指出，上述交易符合公司扩大中国以外地区背光模组制造业务的战略，以缓解中国市场需求下滑的挑战。
-
-公司此前已签订另一份合同，出资约23万美元购买一台自动化车辆信息显示屏组装机器，同样支持泰国背光模组业务。两宗交易涉及的总金额约为58万美元。
-
-CDW控股星期二闭市报2.6分，无涨跌。
-
-標籤：股市、海峡时报指数、亚太股市
-
-
----
-### 新加坡企业明年首季商业信心回升 但招聘与库存预期降温
-
-*2026-12-15 17:08｜甘田*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14707fbe881e336436ee24411a4c62d36d1e809950936b654244a5b3e017da9b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="这项调查每季访问来自八个主要行业的200名企业主和高管，了解他们对下一季销售量、净利、销售价格、新订单、库存及招聘六方面的预期。 （海峡时报）"></div><p align="center"><em>这项调查每季访问来自八个主要行业的200名企业主和高管，了解他们对下一季销售量、净利、销售价格、新订单、库存及招聘六方面的预期。 （海峡时报）</em></p>
-
-新加坡 企业 对2027年第一季的业务前景更有信心，商业乐观指数连续第二季上升，其中批发贸易业和交通业最为乐观。不过，调查也显示，企业在增聘员工和增加库存方面的意愿有所减弱。
-
-新加坡商务信贷资料中心 星期二（12月15日）发布的调查显示，反映企业对2027年第一季业务预期的商业乐观指数（Business Optimism Index）为正4.60个百分点，高于2026年第四季和第一季的正4.30个百分点。
-
-这项调查每季访问来自八个主要行业的200名企业主和高管，了解他们对下一季销售量、净利、销售价格、新订单、库存及招聘六方面的预期。
-
-明年首季六项业务预期指标均为正值，其中四项较2026年第四季改善，但与2026年第一季相比，只有销售量和净利预期更为乐观。
-
-与2026年第四季相比，销售量和净利的乐观指数均从正8.89个百分点升至正9.63个百分点；新订单从正0.74个百分点升至正2.96个百分点，销售价格则从正2.22个百分点升至正2.96个百分点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97cb9d898f56a9da535478256e54bca5f15bb5022c0ed9af3db1cc0e22432b8d&q=75" alt="金管局经济师调查：2027年经济增长预测从3.1%升至3.8%"></div><p align="center"><em>金管局经济师调查：2027年经济增长预测从3.1%升至3.8%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Febb53be0f6be5eb411c5705b17ccec8165ba0ccc91e13512d9b49214398a73cf&q=75" alt="新加坡企业第四季展望谨慎乐观 商业乐观指数连跌三季后略回温"></div><p align="center"><em>新加坡企业第四季展望谨慎乐观 商业乐观指数连跌三季后略回温</em></p>
-
-此外，商务信贷资料中心总裁谢慧卿指出，企业迈入2027年时，在库存和招聘方面采取更谨慎的态度。
-
-库存乐观指数从2026年第四季的正2.22个百分点下降至正0.74个百分点；招聘乐观指数从正2.96个百分点下降至正1.48个百分点。
-
-分行业来看，批发贸易业改善较明显，六项指标中有五项为正值，而2026年第四季仅有两项。销售量和净利指标均从零升至正13.33个百分点，新订单也从正6.67个百分点升至正13.33个百分点。
-
-交通业也有五项指标为正值。新订单和招聘指标均升至正8.33个百分点，但销售量和净利指标均从正33.33个百分点回落至正16.67个百分点。
-
-制造业 的销售量和净利预期也较上一季降温，招聘指标更从正3.70个百分点降至零。 服务业 的新订单指标虽有所改善，但仍处于负值区间。
-
-谢慧卿说，区域贸易需求保持稳定，加上国内经济展现韧性，支撑了企业整体乐观情绪。不过，美国拟议中的 关税 措施，以及电子和 人工智能 硬件供应链面对更严格的出口管制审查，可能打击企业信心，尤其影响科技批发商的短期业务预期。
-
-標籤：企业、调查、服务业、制造业、经济、新加坡商务信贷资料中心
-
-
----
-### 伦敦共居公寓突发驱逐令 近300住户圣诞前恐“无家可归” 牵出远东乌节关联
-
-*2026-12-15 16:42｜周文龙*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7059676a0e4391411a6b628569f364df5e9d9108b76657ce75de6d85eadd42dc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="共享居住公寓“The Collective Old Oak”近300名住户在毫无预警情况下，突然收到仅提前一个月的搬迁通知，被要求在12月9日前搬离。 （取自The Collective网站）"></div><p align="center"><em>共享居住公寓“The Collective Old Oak”近300名住户在毫无预警情况下，突然收到仅提前一个月的搬迁通知，被要求在12月9日前搬离。 （取自The Collective网站）</em></p>
-
-位于英国伦敦西部的大型共享居住（co-living）公寓“The Collective Old Oak”，近日爆发严重住房纠纷。近300名住户在毫无预警情况下，突然收到仅提前一个月的搬迁通知，被要求在12月9日前搬离。
-
-这场发生在圣诞节前夕的突发风波，引发英国政界与监管部门介入调查，更因大楼业主及管理方背后的新加坡企业关联而受关注。
-
-据受影响住户透露，大楼管理方VervLife于11月9日突然发出通知，要求住户在12月9日前腾空住所。这是因为大楼业主“London Properties Leasing Pte”说，由于大楼未能通过英国建筑安全监管机构（BSR）的安全评估，并接获多项合规整改通知，又缺乏完成整修所需的巨额资金，且寻找新买家未果，关闭大楼成了“唯一剩下的选择”。
-
-突如其来的搬迁令让许多住户措手不及。一名已于11月下旬搬离的前住户向《联合早报》透露，他的原定租约于12月31日到期，不料管理方态度骤变，迫使他仓促另觅居所。
-
-他说：“这导致我承担了巨额的意外搬迁费用，住宿成本大幅增加，且我的工作和个人生活也受到了相当大的干扰。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1528327d3c500132f148a77aceeb16c9e8fbf3fed0bb9c68af205f4d60f6f8c&q=75" alt="远东乌节1.02亿元收购伦敦地段 拟发展学生宿舍"></div><p align="center"><em>远东乌节1.02亿元收购伦敦地段 拟发展学生宿舍</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41450d84881d854027ff6a3e57d80ac1c63a3dc1c8e6239588be22881e5f81e5&q=75" alt="本地公司布局学生宿舍 分析：需求旺盛但投资或放缓"></div><p align="center"><em>本地公司布局学生宿舍 分析：需求旺盛但投资或放缓</em></p>
-
-他也说，一些受影响住户正寻求法律咨询，探索可能的法律途径。“但我们面临的最大困难之一，是与该房产相关的极其复杂的公司架构。”
-
-《联合早报》通过会计与企业管制局（ACRA）取得的资料显示，业主London Properties Leasing Pte于2016年注册，地址为桥北路水仙门中心（High Street Centre），主要从事融资租赁业务。公司仅有两人，一为英国籍董事，另一为新加坡籍董事兼秘书。
-
-另一方面，受业主委托负责大楼日常运营与沟通的管理公司为VervLife。公开资料显示，VervLife是英国学生宿舍管理公司Homes for Students旗下的共居业务子公司， 远东乌节（Far East Orchard） 于2025年9月通过全资子公司增持股权至84%。远东乌节是远东机构支持的上市公司。
-
-远东乌节在回应《联合早报》询问时说：“远东乌节已获悉，大楼业主决定自12月9日起关闭大楼。VervLife作为大楼的管理代理机构，一直与受影响住户紧密沟通，并协助他们寻找替代住宿方案。”
-
-这场风波已引起英国政界关注。英国工党议员胡克（Rupa Huq）于11月25日在英国下议院提出质询，质疑这项驱逐令违反了《租客权利法案》（Renters’ Rights Act）。根据法案，房东若因出售房地产需收回租约，必须提前至少四个月通知。
-
-不过，受访住户指出，在这共居合同中，业主将他们归类为“会员”（members）而非“租客”（tenants）。
-
-另外，英国住房、社区和地方政府部（MHCLG）及伊灵区议会（Ealing Council）已介入调查。官方强调，若证实属于非法驱逐，业主最高可面临4万英镑（约6万8000新元）的罚款。
-
-標籤：共享居住、远东机构、纠纷、伦敦
-
-
----
-### 宏观不利因素加剧 比特币跌破4万5000美元
-
-*2026-12-15 16:37｜王阳发*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28103b40b54a19cfa4645c0b3cb3d14a8db4cf4ffe00205667cf86cfb1617151%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="加密货币一度下跌多达3.9%，新加坡时间星期二（12月15日）下午1时左右，交易价在4万4700美元上下。 （档案照片）"></div><p align="center"><em>加密货币一度下跌多达3.9%，新加坡时间星期二（12月15日）下午1时左右，交易价在4万4700美元上下。 （档案照片）</em></p>
-
-星期二（12月15日）亚洲交易时段， 比特币 跌破4万5000美元关口，走势与股市同步走低。 利率 上升和经济增长放缓的预期，加上市场持续担心数码资产的安全性，进一步加大比特币价格下行的压力。
-
-彭博社的报道指出， 加密货币 一度下跌多达3.9%，新加坡时间星期二下午1时左右，交易价在4万4700美元（约5万8100新元）上下。以太币（Ether）跌幅一度达到4%，交易价在1380美元左右；其他规模较小的代币也纷纷走低。
-
-自12月2日以来，比特币已累计下跌超过20%。当时，因为 人工智能 和量子计算技术的进步，市场开始担忧数码资产的加密安全性。此外，借贷成本上升以及经济增长放缓的可能性，也使得加密货币等风险资产的吸引力下降。
-
-受避险情绪升温影响，亚洲股市在星期二也出现下滑，市场对人工智能热潮能否持续仍存疑虑。
-
-做市商AQC Tech衍生品交易员麦克诺提（Sean McNulty）说：“加密货币今天（星期二）跟随其他风险资产走低，这一走势本身并非由加密货币特有的因素所致。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00c2043f25eb84929b5152df3d7c274b6aebf6bf9f44fd9dccb682e02d273fff&q=75" alt="比特币重返5万美元遇阻 美联储释放进一步加息信号"></div><p align="center"><em>比特币重返5万美元遇阻 美联储释放进一步加息信号</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff60c43f2386cdf6b520427cb5071d7e8b12c080e573c2aad89fccb61c0764168&q=75" alt="比特币大跌只是配角 华尔街掀起新一波赌博式投机热潮"></div><p align="center"><em>比特币大跌只是配角 华尔街掀起新一波赌博式投机热潮</em></p>
-
-他指出，随着宏观经济背景恶化，自12月初以来的跌势仍在延续。
-
-FalconX市场业务联席主管林约书亚（译音，Joshua Lim）也认为，宏观经济背景正在“拖累加密货币走低”。
-
-他提到：“在12月初比特币跌至4万1000美元低点时，大量散户杠杆头寸被清算。此后，比特币持有者开始期待在2027年初通过‘软分叉’（soft-fork）部署后量子防御能力。”
-
-他指的是一项代码更新，旨在降低量子计算对区块链安全构成的威胁。
-
-他指出，过去几天市场出现回调，这是因为交易员正在消化美元走强的影响，以及美国联邦储备局在最新会议上宣布加息的消息。
-
-根据CoinGlass汇总的数据，在过去24小时内，加密货币市场有约6亿4900万美元杠杆头寸被清算，其中超过5亿7500万美元属于看涨头寸。
-
-10月29日发生的加密货币交易所 币安（Binance）遭黑客攻击事件 ，涉及金额高达63亿美元，打击市场信心。与此同时，美国现货比特币挂牌基金（ETF）出现 资金净流出 ，也削弱支撑比特币价格的重要力量。
-
-標籤：比特币、价格、利率、加密货币、人工智能
-
-
----
-### 市场波动加剧 杰富瑞下调明年标普500指数目标点近9%
-
-*2026-12-15 16:25｜萧维旸*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9cd97152e73a5aa533ca0da83f3749ff3ad6e7905b27e569102612caba5ecea%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="分析师担忧，挥之不去的通胀风险、地缘政治紧张局势，加上美国联邦储备局货币政策充满不确定性，将导致市场在明年上半年波动剧烈。 （法新社）"></div><p align="center"><em>分析师担忧，挥之不去的通胀风险、地缘政治紧张局势，加上美国联邦储备局货币政策充满不确定性，将导致市场在明年上半年波动剧烈。 （法新社）</em></p>
-
-由于市场波动加剧，加上货币政策与地缘政治局势充满变数，投资银行杰富瑞（Jefferies）将明年标普500指数的目标点位下调接近9%。
-
-杰富瑞股票策略师吉本斯（Jane Gibbons）星期一（12月14日）发布报告，将标普500指数的目标点位，从9000点下调至8200点。尽管如此，基于美国企业基本面仍具有韧性，吉本斯仍对美股维持正面展望。
-
-同时，吉本斯预计，标普500指数成份股明年的平均每股盈利，将增长13%至415美元。
-
-在投资者卖压下，星期一美国三大股指均下滑超过1%；近一个月内则挫跌4%至6%。吉本斯认为，主要的风险在于人工智能（AI）相关投资放缓，近期的融资活动也呈现走缓迹象。
-
-在星期一，大部分美国科技巨头均难逃卖压。晶片制造巨头英特尔（Intel）下滑5.11%；晶片设计公司高通（Qualcomm）跌4.69%；人工智能晶片龙头英伟达（Nvidia）、超微半导体（AMD）也分别下滑超过3%以及2%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59fb14d680c00b5d34bd3d88f20a475ab339d6262fe5e6d95880ed939a213e61&q=75" alt="花旗预测：标普500指数2027年可升至8300点"></div><p align="center"><em>花旗预测：标普500指数2027年可升至8300点</em></p>
-
-此外，吉本斯也担忧，挥之不去的通胀风险、地缘政治紧张局势，加上美国联邦储备局货币政策充满不确定性，将导致市场在明年上半年波动剧烈。
-
-標籤：美股、标普500、地缘政治
-
-
----
-### AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌
-
-*2026-12-15 21:30｜廖慧婷*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b42ac3051cf43a76bdae6d8c840bb8e3ace5d76025af3dd3208fe93f5f9ab322?w=800&ssl=1&quality=75" alt="中美科技竞争过去为东南亚带来投资转移机遇，但美国进一步收紧先进晶片出口限制，也可能削弱区域承接中国科技企业算力需求的优势。 （路透社）"></div><p align="center"><em>中美科技竞争过去为东南亚带来投资转移机遇，但美国进一步收紧先进晶片出口限制，也可能削弱区域承接中国科技企业算力需求的优势。 （路透社）</em></p>
-
-东南亚 近年出现 数据中心 建设热潮，目前已有、在建以及规划中的数据中心逾500座，占亚太在建容量约一半。
-
-然而， 随着美国收紧晶片出口管制 ，叠加水电资源紧张、民意反弹等当地因素的制约，本区域承接中国科企算力需求的空间将收窄，此前乘中企需求“东风”而起的数据中心产业，将面对挑战。
-
-市场研究机构Arizton今年11月公布的数据显示，东南亚九国目前共有314座数据中心，另有约200座在建或规划中。
-
-戴德梁行7月30日发布的《亚太区数据中心2026年上半年最新动态》显示，马来西亚柔佛州已运营容量1110兆瓦（megawatts），在建和已规划容量3088兆瓦，总容量高达4198兆瓦，是亚太地区最大的数据中心市场。
-
-相比之下，新加坡在运营容量1068兆瓦，在建和已规划容量232兆瓦，总容量1300兆瓦。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88?w=800&ssl=1&quality=75" alt="美收紧东南亚晶片管制 马来亚银行正检讨数据中心融资组合"></div><p align="center"><em>美收紧东南亚晶片管制 马来亚银行正检讨数据中心融资组合</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f19a4eb36d8bb9faa56a08f200281717863591b2e1e3599b6c2b9eda0fb76627?w=800&ssl=1&quality=75" alt="联合国：人工智能数据中心加剧全球水资源压力"></div><p align="center"><em>联合国：人工智能数据中心加剧全球水资源压力</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd8af4a714451153897b8c06232e9ed823cb1406d74e801248f0dc4be1452cd8?w=800&ssl=1&quality=75"></div>
-
-受访专家指出， 新加坡数据中心市场趋于饱和 ，马来西亚电力渐紧，泰国正收紧审批，而印尼凭借庞大市场与洁净电力潜力备受看好，越南则是新兴选择。不过，美国11月新规将晶片出口管制延伸至海外算力出租，将冲击泰国、印尼及马国等多项牵涉中资需求的项目。
-
-李光耀公共政策学院环境与可持续发展研究所所长陈捷胜助理教授接受《联合早报》访问时指出，大型科技企业仍在寻找合适地点建设数据中心，目前发生变化的并非需求端，而是供给端。地缘政治风险、民众反弹，以及土地和水电资源限制，都制约东南亚承接新增项目的能力。
-
-“任何资源都有其极限，我认为我们已逐渐接近这个极限，尤其是在电力方面。”他认为，亚细安国家今后必须更有选择性地引进投资。
-
-泰国国际贸易与发展研究所资深研究员巴差则乐观认为，东南亚对不同国家的投资者保持开放，加上区域自身的数码服务需求不断增长，在中美科技竞争加剧之际，“亚细安有望成为数据中心投资的中间地带”。
-
-东南亚各国的数据中心产业处于不同发展阶段，就新加坡的情况而言，巴差指出，本地市场已相当成熟，但土地和水电资源有限，未来更多投资可能流向资源较充裕、成本更具竞争力的马国、泰国、越南及印尼。
-
-泰国近年来积极招揽数据中心投资。戴德梁行的数据显示，今年上半年，曼谷在建及拟建数据中心容量超过2000兆瓦，是现有运营容量的15倍以上。
-
-不过，巴差坦言，泰国早期尚未充分了解数据中心带来的影响就引进外资，如今随着公众对相关问题的认识加深，政府正加紧完善监管框架，推动产业可持续发展，并兼顾地方社区利益。
-
-泰国政府今年9月暂缓49个在建数据中心项目及117个待审批项目，11月进一步批准新的监管框架，加强投资审查。
-
-陈捷胜较看好马国和印尼的发展前景。他认为，马国具备相对完善的发展条件，但电力供应渐趋紧张；印尼拥有庞大的本地市场和丰富的天然资源，但治理能力、基础设施及高技能人才仍有不足，“从洁净电力的角度来看，我认为印尼无疑是本区域最具潜力的国家。”
-
-印尼通信与数码部估计，2026年全国数据中心容量将达到约580兆瓦。政府已记录多达1300兆瓦的额外投资意向，涉及未来数年150亿至200亿美元（约195亿至260亿新元）的潜在投资。
-
-越南也逐渐成为投资者关注的新兴市场。新加坡胜科发展与越南企业合资兴建、首期投资额达4亿8000万美元的 超大规模数据中心 ，11月3日在胡志明市正式动工。不过，电力供应的可靠性仍是越南未来发展数据中心的一大考验。
-
-巴差认为，各国发展条件各异，为投资者提供不同选择，这本身就是区域的一项优势。
-
-东南亚的这股“数据中心热”，得益于人工智能（AI）产业的发展，以及中美科技竞争下，企业对跨境算力服务的旺盛需求，但随着美国明显收紧先进晶片出口管制，本区域承接中国科技企业算力需求的优势将明显削弱。
-
-美国商务部工业与安全局（BIS）发布《 解决先进半导体远程访问问题 》临时最终规则（IFR），寻求全面封堵中国企业通过第三国数据中心，远程使用基于美国技术的先进算力。
-
-新规还把新加坡、马来西亚、印尼、泰国和巴西，列为“高转运风险”目的地，美国企业向这五个国家转运先进晶片、即使最终用户并非中国企业，也需要申请美国出口许可。
-
-法国外贸银行估计，上述东南亚四国约32%的已运营数据中心容量与中国企业有关联，其中马国和泰国的比率均超过45%。泰国发展研究院警告，美国收紧先进AI晶片出口管制，可能影响泰国42个数据中心项目，涉及投资总额达7500亿泰铢（约286亿新元）。
-
-据路透社报道，印尼云计算平台Zankore筹组的31亿美元银团贷款也因美国新规陷入停滞，银行要求企业进一步厘清相关晶片的出口及使用许可问题。
-
-数据中心投资动辄数十亿美元，但能为东南亚经济及地方社区带来多少实际效益，仍值得商榷。
-
-陈捷胜认为，数据中心带来的整体净效益应是正面的，但企业公布的部分经济贡献数字可能被夸大。例如，“支持数万个就业岗位”并不等于直接创造这么多的就业机会。“我喜欢把数据中心比作现代农场。它们消耗大量天然资源，占用大片土地，但实际上无须雇用那么多人。”
-
-此外，巨额投资中有相当一部分用于采购进口设备，政府为吸引外资而提供的税务优惠，也可能限制短期税收收益。
-
-巴差则提醒，各国须警惕所谓的“零元数据中心”，即投资规模庞大，却未能为地方经济带来相应效益的项目。部分投资者甚至从海外引进建筑材料和劳动力，使地方社区难以享受投资红利。
-
-她建议，各国可考虑对本地采购及服务作出一定要求，同时培育相关供应链及数码产业。“你必须拥有能够真正利用数据中心的相关产业，否则就只会沦为一个数据仓库。”
-
-随着数据中心建设热潮推高水电需求，资源分配及民众反弹也成为各国不可忽视的问题。
-
-陈捷胜指出，提高能源及用水效率，并不意味着整体资源消耗量会减少，各国须加快发展可再生能源。“未来谁能提供低廉又洁净的电力，谁就能在竞争中胜出。”
-
-他预计，短期内将有更多项目面对审批放缓，甚至被取消，但长远而言，区域数据中心产业仍会持续增长，速度虽可能不如过去迅猛，投资条件却可能对东南亚更为有利。
-
-巴差也认为，长远而言，亚细安国家将更注重如何有效利用数据中心，而非任由其盲目扩张。各国必须在吸引外资与可持续发展之间取得平衡，否则产业发展将难以为继。
-
-標籤：东南亚、泰国、印尼、数据中心、中美科技战、透视国际
-
-
----
-### 印尼气象局料明年下半年迎“拉尼娜” 吁抓紧修复林火烧毁土地
-
-*2026-12-15 20:38｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff7afe18c0306683ec4bb77a8ffa43c693705607cb248c9d29443e051c6ce8c7?w=800&ssl=1&quality=75" alt="2026年10月7日，印度尼西亚南苏门答腊省班尤阿辛县一个居民区附近发生野火。印尼智库研究指出，强劲厄尔尼诺、极端高温及毁林开垦等活动，共同加剧了今年的林火灾情。 （路透社档案照片）"></div><p align="center"><em>2026年10月7日，印度尼西亚南苏门答腊省班尤阿辛县一个居民区附近发生野火。印尼智库研究指出，强劲厄尔尼诺、极端高温及毁林开垦等活动，共同加剧了今年的林火灾情。 （路透社档案照片）</em></p>
-
-（雅加达综合电） 印度尼西亚 气象、气候和地球物理局（BMKG）预测，印尼可能在明年7月至9月迎来多雨的 拉尼娜现象 ，届时降雨增多可能加剧水文气象灾害的风险。
-
-BMKG局长特乌库星期一（12月14日）在记者会上说，在2026年导致印尼发生多年来最严重林火的厄尔尼诺现象将持续至2027年初，但预计会在2027年5月至6月间逐渐转为“中性状态”，随后在下半年则可能发展为拉尼娜现象，导致降雨增多及水文气象灾害风险上升。
-
-BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年的降雨量将处于正常或高于平均水平。“考虑到预计会出现的雨季，2027年将是恢复2026年遭焚毁的森林和土地的合适时机。”
-
-不过，他也发出预警，提醒各地须高度防范明年可能出现的洪涝与山体滑坡风险。
-
-针对农业生产部署，BMKG呼吁农业领域尤其是稻农，善用拉尼娜现象带来的湿润气候条件延长播种期，油棕种植业也应相应调整收割周期，咖啡和可可种植户则须注意在多雨季节加强防治虫害。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9d85cb1829b8c5d0c30c46b6d743c5951bb5696ec7e9620860f5a7301b43c18?w=800&ssl=1&quality=75" alt="林火碳排放占全球三分一 印尼恐无法实现2030年减排目标"></div><p align="center"><em>林火碳排放占全球三分一 印尼恐无法实现2030年减排目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0678767399bdd3b4b5716c5b0d253fff6a0e89900bde6dc956bedd673a6c83e9?w=800&ssl=1&quality=75" alt="印尼稻米自给自足 叫停毁林造田计划"></div><p align="center"><em>印尼稻米自给自足 叫停毁林造田计划</em></p>
-
-此外，为保障即将到来的年终假期民众出行安全，BMKG已加强天气监测，并为陆路、海运及航空交通部署数码气象服务平台，同时持续监测地震和海啸，全力防范交通中断。
-
-標籤：天气、印尼、拉尼娜现象、印度尼西亚
-
-
----
-### 涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人
-
-*2026-12-15 17:59｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec6385c6535bce0a409695ddd10a6071726165a90fe6ececb66ed2dca5bc1858?w=800&ssl=1&quality=75" alt="马国警方星期二（12月15日）将16名涉及斯里色曼丹黄金投资诈骗案的嫌犯，押送到商业罪案调查部录取口供。 （马新社）"></div><p align="center"><em>马国警方星期二（12月15日）将16名涉及斯里色曼丹黄金投资诈骗案的嫌犯，押送到商业罪案调查部录取口供。 （马新社）</em></p>
-
-（吉隆坡综合讯） 马来西亚 警方侦破一起涉案金额约413万令吉（约129万新元）的黄金投资 诈骗案 ，在连日突击行动中累计逮捕29人，包括一名马来网红。
-
-据《星洲日报》报道，反洗钱及反恐融资罪案调查组主任法兹里山星期二（12月15日）告诉记者，调查组共逮捕27名年龄介于30岁至50岁的男女，另外两名嫌犯则遭商业罪案调查部逮捕。
-
-法兹里山说，警方相信仍有不少民众受骗却尚未报案，部分受害者可能因感到羞耻或尚未察觉受骗而保持沉默，因此实际受骗人数可能远超目前已报案的人数。他呼吁受影响民众尽快向警方报案，协助调查人员全面追查涉案团伙。
-
-初步调查显示，涉案团伙曾聘用数名网红协助宣传，以高回酬为饵吸引公众投资。警方相信这些网红曾收取宣传酬劳，但仍在追查他们实际收取的金额。
-
-在全国拥有29家分店的著名连锁金店斯里色曼丹（Kedai Emas Sri Semantan）涉嫌雇用网红招揽投资，部分投资者未能如期如数获得回酬，而在本月初向警方报案。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f3ffd417718d8f3424275f8d1ee51f64fc86a89cf4925c34ce4a979e8cf373d?w=800&ssl=1&quality=75" alt="马国投资诈骗持续恶化 去年损失近15亿令吉"></div><p align="center"><em>马国投资诈骗持续恶化 去年损失近15亿令吉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/97184f80938cae1faa4c1859bd49fb1efafeab76cf5c36438567f6a85da7a882?w=800&ssl=1&quality=75" alt="拥29间分行马国连锁金店涉非法投资黄金 12人被捕"></div><p align="center"><em>拥29间分行马国连锁金店涉非法投资黄金 12人被捕</em></p>
-
-警方随即展开一系列逮捕行动，12月9日突击全国29个地点逮捕12人，12月13日至14日陆续逮捕另外17人。
-
-警方在连串行动中起获金饰、银饰及约2万8100令吉现金，总值约83万令吉。警方也冻结34个银行户头，涉及金额318万令吉，并扣押两辆总值约12万令吉的汽车。涉案总金额约413万令吉。
-
-標籤：马来西亚警方、诈骗案、黄金、投资、马来西亚
-
-
----
-### 马国东铁通车三天首传故障 车门未开致15乘客错站须折返
-
-*2026-12-15 17:51｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9217961f7826398ce4093ef54384abaec2ed4e59d1e19f9351fceee54f215e05?w=800&ssl=1&quality=75" alt="东铁营运公司星期二（12月15日）说，一班列车星期一抵达瓜拉登嘉楼站时，车门故障没有开启，导致15名乘客无法下车，须在145公里外的终点站哥打峇鲁转乘另一列车折返。 （马新社）"></div><p align="center"><em>东铁营运公司星期二（12月15日）说，一班列车星期一抵达瓜拉登嘉楼站时，车门故障没有开启，导致15名乘客无法下车，须在145公里外的终点站哥打峇鲁转乘另一列车折返。 （马新社）</em></p>
-
-（吉隆坡综合讯） 马来西亚 东海岸铁路 首阶段路线通车 仅三天，便传出首起运营故障。东铁营运公司证实，一班列车星期一抵达瓜拉登嘉楼站时，因个别车门故障未能开启，导致15名乘客无法下车，须随车抵达145公里外的终点站哥打峇鲁后，再转乘另一班列车折返。
-
-马国媒体报道，东铁营运公司星期二（12月15日）发文告说，编号ME32的列车星期一（12月14日）上午9时54分驶抵瓜拉登嘉楼站时，第一节车厢的第二号车门发生故障而未开启，其余车门当时均运作正常。
-
-营运方获悉情况后，随即安排15名受影响乘客在下一站、即终点站哥打峇鲁站下车，并转乘中午12时20分开出的M33号列车返回瓜拉登嘉楼。为减轻乘客的不便，营运方也为他们准备午餐，并开放贵宾候车室供一行人休息及候车。
-
-东铁营运公司说，当局已就此事展开技术调查，以彻查车门失灵的具体原因，并将进一步检查设备及检讨现有操作程序，防止类似事故重演。
-
-东铁全长约665公里，贯穿雪兰莪、彭亨、登嘉楼及吉兰丹四州，沿线共设20座车站。其中，连接雪州鹅唛与丹州哥打峇鲁、全长523公里的首阶段路线，刚在上星期六（12日）正式通车。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a30dbea6aa2271c16188d6645f189b4fabef7724131c7ce4e6f3f02cfbcc968b?w=800&ssl=1&quality=75" alt="马国东铁逐步开通 沿线州属抢搭经济列车求发展"></div><p align="center"><em>马国东铁逐步开通 沿线州属抢搭经济列车求发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e87ab3043e2715d642fa2f94885666e36e79eb4303ba5b8f923ab3d25534a68&q=75" alt="东海岸铁路12月12日通车 马国公民首月乘车折扣30%"></div><p align="center"><em>东海岸铁路12月12日通车 马国公民首月乘车折扣30%</em></p>
-
-標籤：东海岸铁路项目、东铁、马来西亚、铁路、交通
-
-
----
-### 泰国批准向外国游客征约17新元入境费
-
-*2026-12-15 17:13｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6f487eeb5223d9157596e3bf7c860418aa69739cfbde13ad8c8614c6920bc1?w=800&ssl=1&quality=75" alt="截至12月5日，泰国今年的外国游客入境人次同比减少4.3%，原因包括区域竞争加剧和中国游客需求减弱。 （档案照片）"></div><p align="center"><em>截至12月5日，泰国今年的外国游客入境人次同比减少4.3%，原因包括区域竞争加剧和中国游客需求减弱。 （档案照片）</em></p>
-
-尽管外国游客人数下滑，且面临区域旅游目的地日益激烈的竞争， 泰国 仍在推进向外国游客征收入境费的计划。
-
-彭博社报道，泰国政府副发言人拉丽达（Lalida Persvivatana）说，首相阿努廷领导的内阁星期二（12月15日）批准向外国游客征收450泰铢（约17新元）的费用。这项收费措施将在《皇家公报》公布180天后生效。
-
-这项一次性收费适用于停留不超过30天的游客，初期仅针对乘飞机入境的外国游客，一年后再扩大至陆路和海路入境者。持有工作准证的外国人、过境游客，以及两岁及以下儿童可获豁免。
-
-这项收费预计每年可为泰国带来149亿泰铢的收入，用于改善旅游基础设施，以及为外国游客提供保险保障，同时减轻政府的财政负担。
-
-这项决定出台之际，泰国旅游业正面临艰难时期。旅游业约占泰国经济总量的五分之一。外国游客人数预计将出现至少30年来首次连续两年下滑，不包括冠病疫情期间。与此同时，泰国政府的公共开支也面临越来越多限制。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7428c5da2d950446927d51fc238ca20473de7593a00378c05e10deaa8888f8b?w=800&ssl=1&quality=75" alt="泰国推出七项措施 加强外国游客安全保障"></div><p align="center"><em>泰国推出七项措施 加强外国游客安全保障</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3623d4e24c69620afe1c9fc44e0a6fa3fe7a6aff098ce1556b617198b904ba2?w=800&ssl=1&quality=75" alt="中国游客赴泰人数下滑 泰国旅游业复苏恐受阻"></div><p align="center"><em>中国游客赴泰人数下滑 泰国旅游业复苏恐受阻</em></p>
-
-根据政府数据，截至12月5日，今年外国游客入境人次同比减少4.3%，原因包括区域竞争加剧和中国游客需求减弱。外国游客的消费额也同比下降2.7%。
-
-在推行入境收费的同时，泰国也正通过鼓励国内旅游，缓解外国游客需求疲弱带来的影响。泰国旅游局星期二开始发售每张价值100泰铢的优惠券，为本地居民入住酒店、用餐、游览景点及享受水疗服务提供折扣。
-
-標籤：泰国、旅客、游客、旅游业
+设为谷歌新闻首选来源
 
 
 ---
 ### 【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路
 
-*2026-12-15 17:00｜联合早报*
+*2026-12-15 17:00*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/73398bee4f419722a847f0a765c4abb3c6f12e1abae77748785c9ed63c319df4?w=800&ssl=1&quality=75" alt="马来西亚交通部长、民主行动党秘书长陆兆福，遵从国家元首谕令，恢复履行交长职务。 （东方日报）"></div><p align="center"><em>马来西亚交通部长、民主行动党秘书长陆兆福，遵从国家元首谕令，恢复履行交长职务。 （东方日报）</em></p>
+简
 
-马来西亚交通部长、民主行动党秘书长 陆兆福 ， 辞职又复职 ，前后折腾了两个多月。9月底，他因为不满 前首相纳吉获准居家服刑 ，向首相安华 递交辞呈 ；11月10日，纳吉正式回家服刑，陆兆福宣布辞职生效，但安华一直不接受辞呈；12月2日，国家元首召见陆兆福，叫他回去上班；7日，民行党中央开会，议决让陆兆福复职；9日，陆兆福终于回到交通部上班。
+繁
 
-外界的反应很两极：支持派说是尊重王室、顾全大局；批判派说高调辞职、悄悄回锅，辞职就是一场表演。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-陆兆福为什么回来？ 民行党是在坚持原则和面对现实之间找到了平衡，还是向现实低头？民行党上台执政以后，原则有没有改变？接下来的路，又该往哪里走？
+订阅
 
-这期的早报播客《 东谈西论 》，听主持人 吴汉钧 与马来西亚时事评论员与媒体人蓝志锋，为你深度解析。
+* * *
 
-主持人吴汉钧： 你说陆兆福回来......是意料之内的必然，为什么说是必然？
+习特会
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b9a85012349e4c55746bfb597a813420d6fb1495bf6b5bc372384444d7d0820?w=800&ssl=1&quality=75" alt="陆兆福遵从国家元首谕令 恢复履行交长职务"></div><p align="center"><em>陆兆福遵从国家元首谕令 恢复履行交长职务</em></p>
+发布/2026年12月15日 17:00
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9d536ea77077a6b97f50601f32efb5f7c60344e35decb3df766fd20f59389f8?w=800&ssl=1&quality=75" alt="陆兆福辞职事件逆转 马国元首谕令复职"></div><p align="center"><em>陆兆福辞职事件逆转 马国元首谕令复职</em></p>
+小 标准 中 大
 
-马来西亚时事评论员与媒体人蓝志锋： 因为从国家元首行使联邦宪法权力，特赦纳吉，让纳吉居家服刑，再到元首亲自劝谕陆兆福复职那一刻开始，这件事情就已经超越了陆兆福的个人意愿，它变成了一道政治生存题。当初陆兆福辞职是代表整个民主行动党表达该党反贪腐的立场，当时或许还带着某一股的道德理想，但是当陆兆福见了国家元首，国家元首亲自召见以及挽留之后，如果陆兆福再拒绝的话，在马来社会眼中，这就是公然的抗旨，而火箭民主行动党承担不起进一步得罪王室的代价，所以就由中委会来代陆兆福做这个决定，吞下这个苦果，也是一种务实的回头。
-
-纵观天下，监测中国心跳， 国际时事播客《东谈西论》 ，探讨国际热点话题，分析国际时政动态。每周二更新。
-
-標籤：东谈西论、早报播客、Podcast、马来西亚、陆兆福、马来西亚政治
+设为谷歌新闻首选来源
 
 
 ---
 ### 印尼新副总统阿姆兰走访巴布亚 开启首次正式工作访问
 
-*2026-12-14 23:23｜联合早报*
+*2026-12-14 23:23*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f1cc97c828f738ef4604d86dada0b6d1bea89ae4372f20a71605ce365bac9bb2?w=800&ssl=1&quality=75" alt="印度尼西亚农业部长阿姆兰上星期五（12月11日）获议会推举，成为新任副总统。 （路透社）"></div><p align="center"><em>印度尼西亚农业部长阿姆兰上星期五（12月11日）获议会推举，成为新任副总统。 （路透社）</em></p>
+简
 
-（雅加达综合讯）印度尼西亚新任副总统阿姆兰前往本月初发生骚乱的巴布亚视察，开启他上任以来的首次正式工作访问。
+繁
 
-综合安塔拉通讯社和《雅加达环球报》报道，上星期五（12月11日）宣誓上任副总统的阿姆兰，星期一（14日）走访巴布亚省瓦梅纳（Wamena），实地了解当地发生骚乱后的情况。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-阿姆兰指出，政府已拨出3000亿印尼盾（约2110万新元），优先重建约578栋在骚乱中受损或被焚毁的房屋。
+订阅
 
-他也承诺将致力于在三年内改善当地人民的生活。“实现和平后，我们必须关注人民的福祉。”
+* * *
 
-他说，政府将采取全面措施推动巴布亚发展，兼顾安全、和平与民生改善。
+以色列大选
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d13224f063d9eb59f0d96f811649b545b2126fa5640de0e784b3f68697cf95a?w=800&ssl=1&quality=75" alt="蓝云舟：阿姆兰怎么做到的？"></div><p align="center"><em>蓝云舟：阿姆兰怎么做到的？</em></p>
+发布/2026年12月14日 23:23
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/922fcc1f68962391397ba9c920430652fc4ed51fbb2a1320b867df26878945b2?w=800&ssl=1&quality=70" alt="印尼巴布亚民众再上街示威要求撤军及公投"></div><p align="center"><em>印尼巴布亚民众再上街示威要求撤军及公投</em></p>
+小 标准 中 大
 
-其中，政府计划建立工厂和开发咖啡种植园，为居民提供稳定的收入和可持续的生计来源。
-
-阿姆兰在卸下农业部长职务并接过副总统棒子前，已下令拨款5万亿印尼盾（约3亿5100万新元），用于支持巴布亚地区的农业、种植业、园艺业及粮食发展。
-
-在基础设施方面，阿姆兰已要求尽快完成一条从查亚普拉（Jayapura）至瓦梅纳、全长60公里的道路工程。这条道路是当地货物运输及居民出行的重要通道。
-
-阿姆兰还敦促印尼国家警察采取果断措施，打击那些可能加剧紧张局势并破坏当地和平的虚假信息传播行为。他说：“眼下最重要的是让民众恢复平静、让孩子们重返校园、让居民重返工作岗位，所有这些指示都必须立即执行。”
-
-这起骚乱源于12月1日，一批巴布亚大学生在苏拉威西集会纪念巴布亚脱离荷兰殖民统治独立65周年时，与军警发生冲突。社媒随后流传有18名巴布亚学生遇害的假消息，结果引发严重骚乱，造成至少62人死亡，另有69人受伤和1万1111人流离失所。其中，瓦梅纳死亡人数最多，共39人。
-
-標籤：印尼、骚乱
+设为谷歌新闻首选来源
 
 
 ---
-### 美越贸易协定签署前敲定多项交易 包括批准兴建特朗普大厦
+### 与谷歌扩大内容授权协议 《纽约时报》允AI使用报社内容
 
-*2026-12-14 23:20｜联合早报*
+*2026-12-15 22:57*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0f6eb9319d74dab5788f0bb7b919a558905787f433225242672a106d5eafde2?w=800&ssl=1&quality=75" alt="越南国家主席苏林到美国佛罗里达州出席G20峰会之前，于星期天（12月13日）在全球科技峰会上发言。 （路透社）"></div><p align="center"><em>越南国家主席苏林到美国佛罗里达州出席G20峰会之前，于星期天（12月13日）在全球科技峰会上发言。 （路透社）</em></p>
+简
 
-（河内综合讯）在美国与越南预计将正式签署贸易协定之前，双方宣布达成多项涉及数百亿美元的交易，包括越南将订购多架波音客机，以及批准在河内兴建特朗普大厦。
+繁
 
-越共中央总书记、国家主席苏林出席二十国集团（G20）峰会前，在美国展开一系列双边活动。他星期天（12月13日）在佛罗里达州迈阿密市，见证越美双方交换多份双边合作文件。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-这些合作包括越南科技部与社交媒体巨头Meta签署有关人工智能（AI）及数码技术合作的谅解备忘录，以及越南政府批准特朗普大厦投资项目等。
+订阅
 
-河内市政府说，这座耗资9亿美元（约11亿6800万新元）的特朗普大厦将有86层，预计明年开始动工。这是越南目前规划的三个特朗普品牌项目之一。另一个项目是耗资15亿美元在河内开发高尔夫综合设施，胡志明市则计划兴建另一座特朗普大厦。
+* * *
 
-在双方达成的大型贸易合同方面，越南太阳富国航空将订购最多20架波音777-9宽体客机，价值达195亿美元。该公司今年2月已宣布达成另一项协议，订购最多40架波音787梦幻客机。若加上最新的交易，该公司计划采购的宽体客机总数最多将达到60架。
+以色列大选
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93eb9315b2dfbd25ea05d5b2060a7b32800e3258d0dc9d2f320c0adcc86b451d&q=75" alt="越南公布发展特朗普大厦项目次日 越美完成贸易谈判"></div><p align="center"><em>越南公布发展特朗普大厦项目次日 越美完成贸易谈判</em></p>
+发布/2026年12月15日 22:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f89a681239c46f32e62863a2cf9f5a1c765c885c991dbb9affc1353be55e306&q=75" alt="河内最高 越南拟建86层特朗普大厦"></div><p align="center"><em>河内最高 越南拟建86层特朗普大厦</em></p>
+小 标准 中 大
 
-太阳富国航空说，希望将度假胜地富国岛（Phu Quoc）发展成国际航空枢纽，包括开通直飞美国的航线。
-
-此外，越南航空也达成一项价值33亿美元的租赁协议，涉及19架波音737 MAX 8客机。该公司也考虑采购30架波音宽体客机，交易价值超过120亿美元。公司已于2月公布一项价值81亿美元的协议，购买50架波音737 MAX 8客机。
-
-自美国总统特朗普发出关税威胁以来，采购飞机一直是越南缩减对美巨额贸易顺差的重要举措之一。
-
-不过，航空业独立分析师索比说：“越南市场或许有空间容纳一家以富国岛为基地、专攻细分市场的航空公司，但风险在于太阳富国航空可能扩张得太快。”
-
-他说：“在今年早前达成787客机采购协议后，这家公司的订单规模已相当可观。今天公布的交易可能引起外界质疑，因为777-9客机对相关市场而言显得过于庞大。”
-
-除了批准特朗普大厦项目和购买波音客机，越南和美国也签署多份合作文件，涉及航空、能源、工业、高科技、医疗、金融、旅游及创新等领域。
-
-双方达成多项合作之际，正值两国经过一年多的谈判后，即将正式签署贸易协议。
-
-白宫指出，特朗普预计将于星期一（14日）与越南签署贸易协议。美国贸易代表格里尔透露，越南将把所有美国产品的关税降至零，并取消几乎所有美国农产品的关税。
-
-上个月，华盛顿威胁要对越南商品征收最高35%的关税；若双方达成协议，税率将降至20%。
-
-標籤：越南、美国、关税、波音公司
+设为谷歌新闻首选来源
 
 
 ---
-### 泰方称边境发现822枚地雷 15名士兵被炸伤永久伤残
+### 疑打滑撞分界堤 巴士车头损毁
 
-*2026-12-14 22:36｜联合早报*
+*2026-12-15 15:49*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7ba24d346f3322a544154e549053e3850e061efcf4c0ca04b899473dc4ee1ce?w=800&ssl=1&quality=75" alt="11月26日，在泰国边境省份四色菊府（Sisaket）的普马库阿（Phu Makhuea）作战基地，泰国地雷行动中心成员及泰国皇家陆军士兵展示在泰柬边境回收的地雷。 （法新社档案照片）"></div><p align="center"><em>11月26日，在泰国边境省份四色菊府（Sisaket）的普马库阿（Phu Makhuea）作战基地，泰国地雷行动中心成员及泰国皇家陆军士兵展示在泰柬边境回收的地雷。 （法新社档案照片）</em></p>
+简
 
-（曼谷讯）一名泰国高级军方官员指责，柬埔寨在泰柬边境地区埋设更多地雷，泰国过去一年多来已发现822枚地雷，造成共15名泰国士兵被炸伤，导致永久伤残。
+繁
 
-泰国《民族报》报道，泰国皇家武装部队总部国防研究学院顾问万查纳指出，泰国在2025年至2026年间发现并清除了822枚PMN-2型杀伤人员地雷。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 4: Zaobao"></div><p align="center"><em>Image 4: Zaobao</em></p>
 
-泰国外长顾问兼泰国代表团团长阿塔育12月3日也曾说，泰国东部边境发现的PMN-2型地雷数量，从2025年的306枚增至今年9月的822枚。
+订阅
 
-万查纳说，有13名泰国士兵被这类地雷炸伤，另有两人被其他类型的地雷炸伤。
+* * *
 
-他指责，柬埔寨埋设更多地雷，并对柬方在落实边境安全及人道主义扫雷相关协议方面的承诺提出质疑。
+以色列大选
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e33b5ba10482527bddf6416c2e4eee45f3121e60e4dbb8afe0172cdefc48b1f?w=800&ssl=1&quality=75" alt="缅甸地雷伤亡人数连续三年全球最多"></div><p align="center"><em>缅甸地雷伤亡人数连续三年全球最多</em></p>
+发布/2026年12月15日 15:49
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c451c682e479efc28749834f36d43b3a4fdcd36fcace413de81a5c5be0a5878c?w=800&ssl=1&quality=75" alt="泰柬边境排雷发生意外 泰军人被炸断脚踝"></div><p align="center"><em>泰柬边境排雷发生意外 泰军人被炸断脚踝</em></p>
+小 标准 中 大
 
-万查纳称，尽管双方已同意划定联合扫雷区域，但从2023年至今，柬方人员曾超过20次阻止泰方人员进入相关区域作业。
-
-他也说，泰柬此前已确定13个区域，准备展开联合人道主义扫雷行动，但柬方一直未回应泰方启动行动的提议，因此泰方决定在泰国一侧的五个边境区域自行展开扫雷工作。目前，整体扫雷进度已超过95%，其中班赛托10南村指定作业区域的扫雷工作已经完成。
-
-万查纳称，柬方扫雷工作的进展相对缓慢，他呼吁柬方以实际行动展现对人道主义扫雷的承诺。
-
-泰国已请求联合国秘书长提供协助，成立独立调查团，调查并核实相关地雷事件。
-
-泰柬共同边界长约800公里，两国长期存在边界争议。去年更因泰国士兵踩中地雷受伤而加剧紧张关系，并爆发武装冲突。泰方曾指责柬方在边境埋设新地雷，柬方则否认指控，坚称边境地区尚未清除的地雷大多是1970年代和1980年代内战及其他冲突的遗留物，并称地形崎岖及部分边界尚未划定，增加扫雷工作的难度。
-
-標籤：泰国、柬埔寨、地雷、边境冲突、泰柬边境冲突
+设为谷歌新闻首选来源
 
 
 ---
-### 首相也不例外 安华：政府领导人都应申报资产
+### G20峰会场边 黄循财总理与多名外国领导人展开双边会晤
 
-*2026-12-14 21:50｜联合早报*
+*2026-12-15 13:48*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ce796e3a9af63b88168d99aae53cea40e7ed3a549207e4fb58adf54d33f76d1?w=800&ssl=1&quality=75" alt="马国首相安华星期一（12月14日）在“2026年吉隆坡正义与信任峰会”上说，所有政府机构领导人都应申报资产，才能有效杜绝贪腐滥权。 （马新社）"></div><p align="center"><em>马国首相安华星期一（12月14日）在“2026年吉隆坡正义与信任峰会”上说，所有政府机构领导人都应申报资产，才能有效杜绝贪腐滥权。 （马新社）</em></p>
+简
 
-马来西亚首相安华说，一马公司、联邦土地发展局和朝圣基金局等三机构由于管理不善，结果积欠总额约440亿令吉（约137亿新元）债务。因此他主张所有政府机构领导人都应申报资产，才能有效杜绝贪腐滥权。
+繁
 
-安华星期一（12月14日）在“2026年吉隆坡正义与信任峰会”（KL Justice and Trust Summit 2026）致辞时说，马国政府至今仍在偿还约210亿令吉的一个马来西亚发展有限公司（1MDB，一马公司）债务。
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
 
-他说，他出任首相后，又发生联邦土地发展局（FELDA）积欠100亿令吉债务，以及朝圣基金局（Tabung Haji）积欠130亿令吉等事件。“谁来偿还？是人民！如果不偿还这些债务，国家将无法继续生存。”
+订阅
 
-他强调，这只是三起备受瞩目的大案，另外还有成百上千的小案在发生。这些都是人谋不臧和管理不善造成的。
+* * *
 
-安华指出，他不断强调贪污的危害，但这样的理念却未被所有人接受，甚至有人认为贪污只是小事。他说，若社会真的抱有这样的心态，即显示这个社会已经病了。
+民生民声
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/afa488d0c676f590017cbac673f3f19e73357ee3a83d95cc737b5a3b433f42ac?w=800&ssl=1&quality=75" alt="马国前首相依斯迈被控没按规定申报资产 罪成可入狱五年"></div><p align="center"><em>马国前首相依斯迈被控没按规定申报资产 罪成可入狱五年</em></p>
+陈可扬 迈阿密报道
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be5cd566280951a88c1eeff33904a66f58d334024429d4ae3e4bd8d10b2af901?w=800&ssl=1&quality=75" alt="依斯迈沙比里入院动手术 资产申报案延期提控"></div><p align="center"><em>依斯迈沙比里入院动手术 资产申报案延期提控</em></p>
+发布/2026年12月15日 13:48
 
-因此他主张，政府首脑等所有身居高位者，都应强制申报资产。因为资产申报能让民众看见领导人的财富变化，这有助防止有人以权谋私。
+小 标准 中 大
 
-不过，安华强调，虽然他主张严打严办贪污案，但却不曾插手执法机构的调查或监控，也从未与法官进行私下交易。
+设为谷歌新闻首选来源
 
-他说：“司法机构必须绝对独立，由法官依法判决，因为正义原则超越是非，并有着严谨的法律程序。”
 
-他说，必须通过正当的司法渠道采取行动，不能忽视背景差异，尤其是宗教或种族差异。
+---
+### 明年首季公积金利率维持不变 基本保健存款调高至8万3000元
 
-安华也说：“有些人认为某人确实有错，但我不能将其定罪，而必须给执法机构透明调查的空间，并在掌握证据后采取行动。”
+*2026-12-15 11:22*
 
-他说：“检控必须负责任，司法机构必须独立。有时候，等待数年确实令人疲惫，但这就是正义的程序。”
+简
 
-標籤：安华、贪腐
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
+
+订阅
+
+* * *
+
+以色列大选
+
+发布/2026年12月15日 11:22
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+
+---
+### 阿里高管掌控的中企 曾为涉走私英伟达晶片公司客户
+
+*2026-12-15 17:14*
+
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
+
+订阅
+
+* * *
+
+以色列大选
+
+发布/2026年12月15日 17:14
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+
+---
+### 中国国企据报组织电话会议回应涉债务偿还传闻 千名投资者参与
+
+*2026-12-15 16:29*
+
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 1: Zaobao"></div><p align="center"><em>Image 1: Zaobao</em></p>
+
+订阅
+
+* * *
+
+以色列大选
+
+发布/2026年12月15日 16:29
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+
+---
+### 【视频】中国中东部遭遇雨雪冰冻天气 河南湖北出现暴雪
+
+*2026-12-15 15:50*
+
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 1: Zaobao"></div><p align="center"><em>Image 1: Zaobao</em></p>
+
+订阅
+
+* * *
+
+以色列大选
+
+发布/2026年12月15日 15:50
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+正在加载 视频播放器。
+
+播放视频
+
+播放 快退 5 秒 快进 5 秒
+
+静音
+
+当前时间 0:00
+
+/
+
+时长 0:00
+
+加载完成: 0%
+
+媒体流类型 直播
+
+尝试直播，当前为延时播放 直播
+
+剩余时间-0:00
+
+播放速度
+
+* 2x * 1.75x * 1.5x * 1.25x * 1x, 选择 * 0.75x * 0.5x
+
+节目段落
+
+* 节目段落
+
+描述
+
+* 关闭描述, 选择
+
+字幕
+
+* 字幕设定, 开启字幕设置弹窗 * 关闭字幕, 选择
+
+质量等级
+
+分享
+
+音轨
+
+全屏
+
+打开对话窗口。Escape键将取消并关闭对话窗口
+
+文字 颜色 不透明度 文本背景 颜色 不透明度 字幕区域背景 颜色 不透明度
+
+字体尺寸 字体边缘样式 字体库
+
+重置 完成
+
+关闭弹窗 结束对话窗口
+
+关闭弹窗 This is a modal window. 可以按ESC按键或启用关闭按钮来关闭此弹窗。
+
+中国中东部地区遭遇大范围雨雪冰冻天气，河南、山东、安徽、湖北等地出现暴雪或大暴雪。
+
+中国中央气象台在官网公布，自上星期六（12月12日）以来，中东部地区遭遇大范围雨雪冰冻天气，河南、山东、安徽、湖北等地出现暴雪或大暴雪，部分地区新增积雪深度超过15厘米。过去一天（14日），强降雪持续发展，甘肃东部、陕西西部、宁夏、湖北中西部等地部分地区出现大到暴雪，贵州、湖南、湖北等地部分地区出现冻雨。
+
+中央气象台预报显示，本轮雨雪冰冻天气将进入最强时段，暴雪、冰冻、低温预警持续发布。预计星期二和星期三（15日至16日），长江中下游沿江地区以北以降雪或雨夹雪为主，部分地区有大到暴雪，局地大暴雪，主要降雪时段为星期二白天至夜间；江南、华南等地部分地区有中到大雨，局地暴雨。
+
+中央气象台也引述气象专家的提醒称，星期二是本轮雨雪冰冻天气最强时段，湖北、湖南、安徽等地有暴雪，湖南、贵州冻雨范围广，需加强防范对交通出行、城市运行、公众生活等的不利影响；南方大部地区气温持续低迷，公众需做好防寒保暖工作，室内使用取暖设备时注意安全，远离易燃物，做到人走断电。
+
+另据新华社报道，湖北省武汉市低温雨雪冰冻灾害应急指挥部办公室在星期二早上7时将低温雨雪冰冻灾害应急响应级别，由四级提升至三级，全力做好防范应对工作。星期一（14日）晚以来，湖北出现大范围降雪，截至目前已有多地将低温雨雪冰冻灾害应急响应提升至三级。
+
+《长江日报》则报道，武汉江岸区某处的路边花坛，在星期二早上6时许积雪已有半掌深。
+
+报道称，截至星期一晚间，全市各区、市直有关部门及平台公司已累计投入融雪除冰人员2万9680人、车辆3331台、机械设备1384台，储备草垫麻袋16万3503条，对2903处易结冰点位落实巡查值守，全力保障道路通行安全。
+
+武汉市教育局也宣布，因雨雪较大，全市幼儿园、小学、初中在星期二停课一天。（视频来源：路透社）
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=800&ssl=1&quality=75" alt="Image 11: tag icon"></div><p align="center"><em>Image 11: tag icon</em></p>
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+热文推荐
+
+Undo
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/63a86d13e8b89057171562d728300b0d276f49561bcccedba976b4a15eb402bf/96e284a6-99b2-480a-bb1d-e0e703eb4fce.jpg?w=800&ssl=1&quality=75" alt="Image 15: Stainless Steel Frying Pan Set"></div><p align="center"><em>Image 15: Stainless Steel Frying Pan Set</em></p>
+
+All-Clad
+
+Stainless Steel Frying Pan Set
+
+$317.73
+
+$519.00 39% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f37133e8038f056e81d70d1bc0204fd2003d63ec7f9979ee5ff35feadb816c47/4497d4f8-014b-4f58-ab4c-c5c54760adbc.jpg?w=800&ssl=1&quality=75" alt="Image 16: Hello Kitty Aclium Cordless Cat Water Fountain"></div><p align="center"><em>Image 16: Hello Kitty Aclium Cordless Cat Water Fountain</em></p>
+
+Aclium
+
+Hello Kitty Aclium Cordless Cat Water Fountain
+
+$62.93
+
+$89.90 30% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/a034900dac19bd24096782e285365c7c4b2f3dc04ead2fddb413b80aef5037cb/1da73a04-ae07-4e69-a6d6-746f06412e3d.jpg?w=800&ssl=1&quality=75" alt="Image 17: V12 Absolute Vacuum Cleaner"></div><p align="center"><em>Image 17: V12 Absolute Vacuum Cleaner</em></p>
+
+Dyson
+
+V12 Absolute Vacuum Cleaner
+
+$799.00
+
+$1,099.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/334f006e2ba6827e1a0be6997217697bc86dfa4e8d45a51749545af825b1d521/f010d925-b822-4ea8-a9ae-3e050a797f76.jpg?w=800&ssl=1&quality=75" alt="Image 18: Banana Caramel Log Cake"></div><p align="center"><em>Image 18: Banana Caramel Log Cake</em></p>
+
+Conrad Singapore Orchard
+
+$62.70
+
+$82.00 24% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/928d44d9da9c464ebfa9418dd2f2f71154e03754bb35424c2aa0acf5d3887620/91848665-ba36-481f-ae9c-076d0803475d.jpg?w=800&ssl=1&quality=75" alt="Image 19: Air Purifier With Fan"></div><p align="center"><em>Image 19: Air Purifier With Fan</em></p>
+
+Mistral
+
+$329.00
+
+$499.00 34% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/966f5befc254d971dccb66c8774ce1fb0a23850f19e17815461fdea451fa6aaa/89940e0b-1389-49cd-9802-5082da03c6af.jpg?w=800&ssl=1&quality=75" alt="Image 20: ChillPill 3-in-1 Personal Cooling System"></div><p align="center"><em>Image 20: ChillPill 3-in-1 Personal Cooling System</em></p>
+
+Shark
+
+ChillPill 3-in-1 Personal Cooling System New
+
+$199.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9a7176ae6a4e4d8f6341e289115367daa52bf8ab5a24057a2e0157aa2afd6ded/e42bd978-575b-467d-b2c8-95853889b62a.jpg?w=800&ssl=1&quality=75" alt="Image 21: Bespoke AI Washer Dryer"></div><p align="center"><em>Image 21: Bespoke AI Washer Dryer</em></p>
+
+Samsung
+
+$1,799.00
+
+$2,149.00 16% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/2df9041abfe4116071c2fb0904f6a99e7a27476e9314aa8aef35ecd8d4360acd/37bf34a6-15d3-419d-882e-54059984de5e.jpg?w=800&ssl=1&quality=75" alt="Image 22: CatSnap Chip Clips (Set of 6)"></div><p align="center"><em>Image 22: CatSnap Chip Clips (Set of 6)</em></p>
+
+Ototo
+
+CatSnap Chip Clips (Set of 6)
+
+$25.90
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/b67f4d0980b9d8a2c4457b2dab8e705575ca6e1d6216b2d809a181d2509d4e06/7952f339-6d33-4e73-8983-bb1d56581a9c.jpg?w=800&ssl=1&quality=75" alt="Image 23: Superdynamic Massage Gun"></div><p align="center"><em>Image 23: Superdynamic Massage Gun</em></p>
+
+Philips
+
+$189.00
+
+$459.00 59% off
+
+-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c7e3a22e58463961d06ab589259cd5f328d4f117158c85a919a89d66b0cf459d/5b6f77f1-f6f0-475e-a378-9e109552f4cd.jpg?w=800&ssl=1&quality=75" alt="Image 24: Keys-To-Go 2 Portable Bluetooth Keyboard"></div><p align="center"><em>Image 24: Keys-To-Go 2 Portable Bluetooth Keyboard</em></p>
+
+Logitech
+
+Keys-To-Go 2 Portable Bluetooth Keyboard -Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
+
+$84.00
+
+$139.00 40% off
+
+立即购买 -Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2e97dca880136a9ef8f8462fe483b5f17424a7369be99dc0ba3680082cde47d/350b69a3-ea31-444b-8f17-6f3b87dba154.jpg?w=800&ssl=1&quality=75" alt="Image 25: Flip Instant Camera"></div><p align="center"><em>Image 25: Flip Instant Camera</em></p>
+
+Polaroid
+
+$299.00
+
+$349.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9a0515faf6432be16669eb8536d9755033a5772c95143313dc8612333dfedebb/728e2409-3464-45ef-9577-6a629778296e.jpg?w=800&ssl=1&quality=75" alt="Image 26: Biotin, 5,000 mcg"></div><p align="center"><em>Image 26: Biotin, 5,000 mcg</em></p>
+
+California Gold Nutrition
+
+$4.85
+
+$8.06 40% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/83edd74f98940e0b5eacc761505c91aec36ca5b8b98b0d3eb7102b5dff2f823b/8267ddef-cf39-4a37-81b8-cb81fa41dcd1.jpg?w=800&ssl=1&quality=75" alt="Image 27: uCozy V Neck &amp;amp; Shoulder Massager"></div><p align="center"><em>Image 27: uCozy V Neck &amp;amp; Shoulder Massager</em></p>
+
+Osim
+
+uCozy V Neck & Shoulder Massager
+
+$179.00
+
+$299.00 40% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 刚刚 ## 霸王茶姬新加坡前主要特许经营商 陷次级许可协议纠纷 * 5分钟前 ## 黄循财总理会晤荷兰首相 两国深化半导体等合作 * 16分钟前 ## G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能” * 30分钟前 ## 与谷歌扩大内容授权协议 《纽约时报》允AI使用报社内容 * 38分钟前 ## 传KKR拟售马来西亚泰莱学校股权 估值约13亿元 * 40分钟前 ## 贝恩报告：今年全球并购额料达5.6万亿美元 有望创历史新高
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=800&ssl=1&quality=75" alt="Image 29: Subscription Promo"></div><p align="center"><em>Image 29: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=800&ssl=1&quality=75" alt="Image 30: 壮龄go!"></div><p align="center"><em>Image 30: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=800&ssl=1&quality=75" alt="Image 31: Lianhe Zaobao Club"></div><p align="center"><em>Image 31: Lianhe Zaobao Club</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/footer-img-C6PSrYaS.webp?w=800&ssl=1&quality=75" alt="Image 32: footer-subscribe"></div><p align="center"><em>Image 32: footer-subscribe</em></p>
+
+解锁全网内容、 电子报及专享福利
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=800&ssl=1&quality=75" alt="Image 35: footer-logo"></div><p align="center"><em>Image 35: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=800&ssl=1&quality=75" alt="Image 36: Close gift modal"></div><p align="center"><em>Image 36: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=800&ssl=1&quality=75" alt="Image 37: Gift subscribe icon"></div><p align="center"><em>Image 37: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=800&ssl=1&quality=75" alt="Image 39"></div><p align="center"><em>Image 39</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=800&ssl=1&quality=75" alt="Image 40"></div><p align="center"><em>Image 40</em></p>
+
+
+---
+### 中国甘肃地震多人死伤 朝韩领导人表慰问
+
+*2026-12-15 15:04*
+
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
+
+订阅
+
+* * *
+
+以色列大选
+
+发布/2026年12月15日 15:04
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+
+---
+### 李强下月访英 2015年以来访英的中国最高层级官员
+
+*2026-12-15 13:35*
+
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 4: Zaobao"></div><p align="center"><em>Image 4: Zaobao</em></p>
+
+订阅
+
+* * *
+
+以色列大选
+
+更新/2026年12月15日 18:54
+
+发布/2026年12月15日 13:35
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+
+---
+### 高市早苗G20峰会期间主动跟习近平握手
+
+*2026-12-15 11:35*
+
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
+
+订阅
+
+* * *
+
+以色列大选
+
+发布/2026年12月15日 11:35
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+
+---
+### 涉英伟达晶片非法转运 中国商人邵树伟辞任公司董事长
+
+*2026-12-15 19:29*
+
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75" alt="Image 2: Zaobao"></div><p align="center"><em>Image 2: Zaobao</em></p>
+
+订阅
+
+* * *
+
+以色列大选
+
+发布/2026年12月15日 19:29
+
+小 标准 中 大
+
+设为谷歌新闻首选来源

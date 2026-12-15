@@ -1,3 +1,21 @@
+### 'China will ensure safety of panda cubs born in ROK'
+
+*2026-12-15 22:30｜Aaron Tam*
+
+added by RTHK
+
+'China will ensure safety of panda cubs born in ROK'
+
+2026-12-15 HKT 22:30
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881666_1_20261215223018.jpg?w=1200&ssl=1&quality=75" alt="The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua"></div>
+
+The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua
+
+China is ready to receive two giant panda cubs born in the Republic of Korea (ROK) and provide proper care to ensure their safety and health, Foreign Ministry Spokesperson Guo Jiakun told a daily press briefing on Tuesday. The ROK's Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao, who were born there. Many of their fans came to the event and wished the two bears good health. Noting that the giant panda cubs' scheduled return is a standard arrangement between China and the ROK under a cooperation agreement, Guo said preparations have been made for the twins' return. Their parents, Le Bao and Ai Bao, have lived at Everland since 2016, where the twins' younger sibling, born on June 3, will also remain. (Xinhua)
+
+
+---
 ### Evening News on TV32 - Dec 15
 
 *2026-12-15 21:13*
@@ -82,7 +100,7 @@ HK, mainland slip amid soft domestic demand, AI fears
 
 2026-12-15 HKT 17:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881623_1_20261215164944.jpg&q=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881623_1_20261215164944.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
 
 The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK
 
@@ -102,7 +120,7 @@ added by RTHK
 
 2026-12-15 HKT 16:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881618_1_20261215165846.jpg&q=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881618_1_20261215165846.jpg?w=1200&ssl=1&quality=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
 
 Employers have been urged to pay their workers more to match rising costs. Photo: RTHK
 
@@ -122,7 +140,7 @@ Kwong Kau appeals against murder conviction
 
 2026-12-15 HKT 16:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881617_1_20261215162400.jpg&q=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881617_1_20261215162400.jpg?w=1200&ssl=1&quality=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
 
 The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK
 
@@ -144,7 +162,7 @@ International commerce chamber set on HK finance hub
 
 2026-12-15 HKT 16:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881616_1_20261215163338.jpg&q=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881616_1_20261215163338.jpg?w=1200&ssl=1&quality=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
 
 Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK
 
@@ -164,7 +182,7 @@ Warner Cheuk calls for better cybersecurity awareness
 
 2026-12-15 HKT 16:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881615_1_20261215161700.jpg&q=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881615_1_20261215161700.jpg?w=1200&ssl=1&quality=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
 
 Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK
 
@@ -198,7 +216,7 @@ Hundreds of flights axed as winter bites in China
 
 2026-12-15 HKT 15:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881609_1_20261215153935.jpg&q=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881609_1_20261215153935.jpg?w=1200&ssl=1&quality=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
 
 A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters
 
@@ -218,7 +236,7 @@ added by RTHK
 
 2026-12-15 HKT 15:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881599_1_20261215152431.jpg&q=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881599_1_20261215152431.jpg?w=1200&ssl=1&quality=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
 
 John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK
 
@@ -238,7 +256,7 @@ eClass system goes offline after 'malicious attack'
 
 2026-12-15 HKT 13:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881586_1_20261215121544.jpg&q=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881586_1_20261215121544.jpg?w=1200&ssl=1&quality=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
 
 An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
 
@@ -258,7 +276,7 @@ Xi meets leaders of UK, France on G20 sidelines
 
 2026-12-15 HKT 13:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881594_1_20261215132725.jpg&q=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881594_1_20261215132725.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
 
 President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters
 
@@ -278,7 +296,7 @@ Parents urged to set clear screen-time limits for kids
 
 2026-12-15 HKT 13:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881590_1_20261215124708.jpg&q=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881590_1_20261215124708.jpg?w=1200&ssl=1&quality=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
 
 Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK
 
@@ -298,7 +316,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881591_1_20261215124958.jpg&q=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=1200&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -318,7 +336,7 @@ Trump hosts G20, tech leaders at Mar-a-Lago dinner
 
 2026-12-15 HKT 12:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881585_1_20261215121239.jpg&q=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881585_1_20261215121239.jpg?w=1200&ssl=1&quality=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
 
 Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters
 
@@ -354,7 +372,7 @@ Psych help 'key to cutting inmates' reoffending rates'
 
 2026-12-15 HKT 12:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881575_1_20261215114634.jpg&q=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881575_1_20261215114634.jpg?w=1200&ssl=1&quality=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
 
 Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK
 
@@ -410,7 +428,7 @@ HK and regional markets see red in Oracle reading
 
 2026-12-15 HKT 11:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881568_1_20261215104007.jpg&q=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881568_1_20261215104007.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
 
 The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters
 
@@ -430,7 +448,7 @@ Man dies in head-on crash and fire on Tai Po Road
 
 2026-12-15 HKT 09:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881551_2_20261215123418.jpg&q=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881551_2_20261215123418.jpg?w=1200&ssl=1&quality=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
 
 The accident left one person dead, with the driver of the car being investigated for dangerous driving.
 
@@ -450,7 +468,7 @@ Brazil mourns 'giant' Amazon activist Chief Raoni
 
 2026-12-15 HKT 08:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881548_1_20261215081325.jpg&q=75" alt="Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881548_1_20261215081325.jpg?w=1200&ssl=1&quality=75" alt="Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters"></div>
 
 Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters
 
@@ -470,7 +488,7 @@ Belgian police hunt partner of clothes-swap escapee
 
 2026-12-15 HKT 08:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881521_1_20261215011625.jpg&q=75" alt="Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881521_1_20261215011625.jpg?w=1200&ssl=1&quality=75" alt="Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters"></div>
 
 Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters
 
@@ -490,7 +508,7 @@ US judge dismisses case against James Comey
 
 2026-12-15 HKT 08:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881545_1_20261215080332.jpg&q=75" alt="A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881545_1_20261215080332.jpg?w=1200&ssl=1&quality=75" alt="A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters"></div>
 
 A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters
 
@@ -510,7 +528,7 @@ Manchester City lawyer 'confident' in financial appeal
 
 2026-12-15 HKT 07:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881541_1_20261215071118.jpg&q=75" alt="City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881541_1_20261215071118.jpg?w=1200&ssl=1&quality=75" alt="City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters"></div>
 
 City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters
 
@@ -530,7 +548,7 @@ Kinsky howler condemns Spurs to defeat at Hull
 
 2026-12-15 HKT 07:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881537_1_20261215062634.jpg&q=75" alt="An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881537_1_20261215062634.jpg?w=1200&ssl=1&quality=75" alt="An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters"></div>
 
 An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters
 
@@ -552,7 +570,7 @@ French PM survives new no-confidence votes over budget
 
 2026-12-15 HKT 07:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881525_2_20261215074115.jpg&q=75" alt="Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881525_2_20261215074115.jpg?w=1200&ssl=1&quality=75" alt="Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters"></div>
 
 Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters
 
@@ -574,7 +592,7 @@ DPRK to revise nuclear buildup plans amid 'threats'
 
 2026-12-15 HKT 07:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881544_1_20261215073359.jpg&q=75" alt="Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881544_1_20261215073359.jpg?w=1200&ssl=1&quality=75" alt="Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters"></div>
 
 Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters
 
@@ -594,7 +612,7 @@ Teen in Jacky Liang murder to be tried as adult
 
 2026-12-15 HKT 07:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881529_1_20261215051003.jpg&q=75" alt="The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881529_1_20261215051003.jpg?w=1200&ssl=1&quality=75" alt="The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters"></div>
 
 The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters
 
@@ -616,7 +634,7 @@ Western leaders slam Putin over Ukraine at G20
 
 2026-12-15 HKT 07:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881540_1_20261215070910.jpg&q=75" alt="Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881540_1_20261215070910.jpg?w=1200&ssl=1&quality=75" alt="Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP"></div>
 
 Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP
 
@@ -636,7 +654,7 @@ Xi calls for unfettered trade at G20 summit
 
 2026-12-15 HKT 06:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881528_2_20261215064848.jpg&q=75" alt="President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881528_2_20261215064848.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua"></div>
 
 President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua
 
@@ -658,7 +676,7 @@ Wall Street falls as AI worries persist
 
 2026-12-15 HKT 06:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881533_1_20261215055502.jpg&q=75" alt="The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881533_1_20261215055502.jpg?w=1200&ssl=1&quality=75" alt="The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters"></div>
 
 The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters
 
@@ -678,7 +696,7 @@ Rescuers race to reach 57 trapped in India mine
 
 2026-12-14 HKT 22:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881505_1_20261214224235.jpg&q=75" alt="Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881505_1_20261214224235.jpg?w=1200&ssl=1&quality=75" alt="Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div>
 
 Relatives of trapped coal miners react as they wait for updates. Photo: Reuters
 
@@ -696,7 +714,7 @@ LCSD vows accountability after venue death
 
 2026-12-14 HKT 21:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881496_1_20261214204650.jpg&q=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881496_1_20261214204650.jpg?w=1200&ssl=1&quality=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
 
 Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK
 
@@ -714,7 +732,7 @@ EU sanctions Iran Guards over fridge hacks
 
 2026-12-14 HKT 20:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881497_1_20261214205300.jpg&q=75" alt="Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881497_1_20261214205300.jpg?w=1200&ssl=1&quality=75" alt="Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters"></div>
 
 Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters
 
@@ -750,7 +768,7 @@ HK, mainland markets hop up amid wait for summit talks
 
 2026-12-14 HKT 17:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881465_1_20261214162351.jpg&q=75" alt="The Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 in Hong Kong on Monday. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881465_1_20261214162351.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 in Hong Kong on Monday. File photo: Reuters"></div>
 
 The Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 in Hong Kong on Monday. File photo: Reuters
 
@@ -770,7 +788,7 @@ November surge helps visitor numbers surge past 2025
 
 2026-12-14 HKT 17:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881469_1_20261214162334.jpg&q=75" alt="The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881469_1_20261214162334.jpg?w=1200&ssl=1&quality=75" alt="The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK"></div>
 
 The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK
 
@@ -790,7 +808,7 @@ UK accuses Russia of cyberattack on energy sector
 
 2026-12-14 HKT 16:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881472_1_20261214164941.jpg&q=75" alt="British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881472_1_20261214164941.jpg?w=1200&ssl=1&quality=75" alt="British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
 
 British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters
 
@@ -810,7 +828,7 @@ Three injured in Tsuen Wan food facility blast
 
 2026-12-14 HKT 16:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881470_1_20261214163504.jpg&q=75" alt="Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881470_1_20261214163504.jpg?w=1200&ssl=1&quality=75" alt="Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK"></div>
 
 Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK
 
@@ -832,7 +850,7 @@ National academy vows full support for HK's I&T push
 
 2026-12-14 HKT 16:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881449_1_20261214133902.jpg&q=75" alt="Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881449_1_20261214133902.jpg?w=1200&ssl=1&quality=75" alt="Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK"></div>
 
 Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK
 
@@ -852,7 +870,7 @@ Officials urged to think out of box to deliver for HK
 
 2026-12-14 HKT 15:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881451_1_20261214151606.jpg&q=75" alt="John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881451_1_20261214151606.jpg?w=1200&ssl=1&quality=75" alt="John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK"></div>
 
 John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK
 
@@ -888,7 +906,7 @@ Two killed, 48 trapped in Indian coal mine blast
 
 2026-12-14 HKT 13:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881448_1_20261214133005.jpg&q=75" alt="Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881448_1_20261214133005.jpg?w=1200&ssl=1&quality=75" alt="Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters"></div>
 
 Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters
 
@@ -908,7 +926,7 @@ Muslim-majority nations slam latest deadly Gaza strike
 
 2026-12-14 HKT 13:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881446_1_20261214130728.jpg&q=75" alt="A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881446_1_20261214130728.jpg?w=1200&ssl=1&quality=75" alt="A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters"></div>
 
 A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters
 
@@ -928,7 +946,7 @@ Follow party lead on self-improvement, officials urged
 
 2026-12-14 HKT 13:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_2_20261214112336.jpg&q=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881434_2_20261214112336.jpg?w=1200&ssl=1&quality=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK"></div>
 
 Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK
 
@@ -950,26 +968,10 @@ Fifth Plenary Session of great significance: official
 
 2026-12-14 HKT 12:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881438_1_20261214115501.jpg&q=75" alt="Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881438_1_20261214115501.jpg?w=1200&ssl=1&quality=75" alt="Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK"></div>
 
 Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK
 
 A member of the central government’s publicity delegation on Monday said the key to maintaining the long-term prosperity and stability of Hong Kong and Macao lies with the Communist Party of China. Xie Chuntao, the executive vice president of the Party School of the CPC Central Committee (National Academy of Governance), made the remarks at a seminar held by the SAR government on promoting the spirit of the Fifth Plenary Session of 20th CPC Central Committee. “The Communist Party of China is the founder, leader, practitioner and defender of the cause of ‘One Country, Two Systems’,” he said. “The stronger, more progressive and purer the Party becomes, the steadier and further ‘One Country, Two Systems’ will go, and the more secure the prosperity and stability of Hong Kong and Macao will become. “Next year, the Party will convene its 21st National Congress, which is a major event for the Party and the nation. We believe that with the strong backing of the motherland, compatriots in Hong Kong and Macao, through joint efforts with people of the motherland, will create greater success, and the path of developing and prospering with the nation will grow broader.” Xie noted that the Fifth Plenary Session was a highly significant meeting held during a critical period for basically realising socialist modernisation. He said the most significant outcome of the session was the adoption of a resolution on persevering with full and rigorous Party self-governance. The resolution, he said, reviewed the Party’s major achievements since the 18th National Congress in 2012, while analysing the new conditions and tasks of the Party’s self-governance. Xie said the implementation of the resolution would have a long-term positive impact on the Party’s self-building and its mission to lead the great rejuvenation of the Chinese nation. The official went on to say that the Party faced a number of problems in 2012, such as the weakening of its leadership, a political faith crisis among some Party members, and corruption issues, which would damage the Party’s image. He said President Xi Jinping pointed out these problems after he was elected general secretary of the CPC Central Committee and pledged efforts to address these issues. The Party had since adopted effective measures and improved the situation, he said. Xie also highlighted the importance and urgency of full and rigorous Party self-governance. Despite the achievements that had been made, the Party should still enhance its awareness of potential risks, he said. Xie noted that the world was seeing continuous geopolitical conflicts, while the boost of artificial intelligence was reshaping economic and social development, bringing challenges to employment. He said such a situation had placed higher demands on the Party to coordinate development and security, as well as economic development and social governance.
-
-Edited by Tony Sabine
-
-
----
-### Nancy Ip reappointed as HKUST president
-
-*2026-12-14 12:20*
-
-added by RTHK
-
-Nancy Ip reappointed as HKUST president
-
-2026-12-14 HKT 12:20
-
-The Hong Kong University of Science and Technology (HKUST) Council announced on Monday that Nancy Ip has been reappointed to lead the institution for a further five-year term, effective from October 19, 2027, to October 18, 2032. In announcing the decision, council chairman Harry Shum highlighted Ip's exceptional leadership and forward-looking strategic vision, noting the significant progress the university had made during her tenure. "Since becoming HKUST's fifth president in 2022, professor Nancy Ip has led the university through a period of significant strategic growth, reinforcing HKUST's position as a world-leading research university and strengthening its standing across teaching, research, and innovation," Shum said. Under her leadership the university had achieved a major milestone by securing the government's approval to set up a school of medicine, turning an ambitious vision into reality, he said, adding that she had also advanced key priorities, including faculty recruitment, interdisciplinary education and research, campus expansion, global partnerships and philanthropic support. Ip said she was "deeply humbled by the trust and support of the council and the entire university community", as well as honoured to continue serving the institution. "Since joining HKUST in 1993, I have had the privilege of witnessing the university's extraordinary rise from a young institution in its formative years to a globally respected university. "HKUST is not just my academic home, but also the place where I have pursued my lifelong passion for education, research and innovation," she said. The world is entering a period of profound change, opportunity and challenge, Ip said, adding that the Northern Metropolis development, the new medical school and rapid advances in frontier technologies such as artificial intelligence are opening up fresh horizons for the university. The university said Ip's second term will begin at a pivotal moment, when she will not only bring the school of medicine into full operation but also spearhead HKUST's contributions to the Northern Metropolis, helping realise the vision of integrated university towns connecting education, technology and industry.
 
 Edited by Tony Sabine

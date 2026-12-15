@@ -20,7 +20,7 @@
 
 *2026-12-14 02:35｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F0LqwVpl5xhQdOYNuHhpPIUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月14日电， 将于2026年12月14日至12月20日举行的活动目录：
 
@@ -58,7 +58,7 @@
 
 *2026-12-15 03:40｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月15日电， 蒙韩联合考古队日前在蒙古国东北部肯特省的杜尔利格纳尔斯遗址发现了一座距今约2000年的匈奴贵族墓葬，并出土了413件文物。
 
@@ -78,7 +78,7 @@
 
 *2026-12-15 09:45｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月15日电， 国际劳工组织负责蒙古国和中国事务的局长米哈伊尔·普什金于12月15日向蒙古国外长巴·巴特策策格递交国书，并正式履新。
 
@@ -114,7 +114,7 @@
 
 *2026-12-15 08:15｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F0LqwVpl5xhQdOYNuHhpPIUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月15日电，据国家统计总局消息， 根据今年前11个月的初步统计数据，蒙古国工业领域生产总值达到73.5万亿图格里克，同比增加54.9%，增幅26.1万亿图格里克。
 
@@ -138,7 +138,7 @@
 
 *2026-12-15 06:20｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F0LqwVpl5xhQdOYNuHhpPIUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月15日电， 根据今年前11个月的初步执行数据，蒙古国统一预算收入及援助总额达到33.2万亿图格里克，同比增长20.3%，增幅5.6万亿图格里克。其中，平衡预算收入及援助总额达到28.8万亿图格里克，同比增长12.6%，增幅3.2万亿图格里克。
 
@@ -160,7 +160,7 @@
 
 蒙通社乌兰巴托12月15日电，j据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
@@ -214,7 +214,7 @@
 
 蒙通社乌兰巴托12月15日电，蒙古国国家大呼拉尔蒙古人民党党团在本月14日举行的会议上，审议了关于向民众分配蒙古方从奥尤陶勒盖矿床2027年应获得的收益的法律草案，并支持将该法案列为紧急议案提交国家大呼拉尔审议。 与此同时，负责研究国有企业治理、改革及所有权政策相关问题的工作组公布了其研究意见。议员们听取了工作组的报告并发表意见，随后支持对相关法律草案进行审议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwvNUqJZWzo2e6JR5zNflV%E5%A5%A5.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 支持关于向民众分配奥尤陶勒盖矿床2027年收益的法案
 
@@ -232,7 +232,7 @@
 
 *2026-12-14 11:26｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月14日电， 世界记忆力运动理事会于12月11日至13日在越南胡志明市举办了第35届世界锦标赛，蒙古国国家队夺得66枚奖牌和4座奖杯，并以团体总成绩荣获冠军。
 
@@ -248,7 +248,7 @@
 
 *2026-12-14 10:22｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F0LqwVpl5xhQdOYNuHhpPIUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月14日电， 据蒙古国海关总署消息，蒙古国已将公民从自由贸易区免税购买酒精饮料并携带入境的频次，从每月5次调整为每月1次。此举旨在遏制酒精饮料的倒卖行为和非法经营活动。此外，相关部门提议，应在相关法律修正案中明确规定，今后禁止在自由贸易区销售酒精饮料。
 
@@ -266,7 +266,7 @@
 
 *2026-12-14 10:12｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FBDZsKKpo1DCE1DmWIXI49Untitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月14日电， 蒙古国第一条宽轨铁路于1940年在东方省开工建设。在诺门罕战役以及解放战争期间，即1939年至1945年间，这条铁路在保卫蒙古国独立和领土完整方面发挥了重要的战略性作用。
 
@@ -284,7 +284,7 @@
 
 *2026-12-14 10:10｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F0LqwVpl5xhQdOYNuHhpPIUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月14日电， 蒙古国政府正式启动“光明蒙古”全国行动，从边境和海关入手，打击酒精饮料、毒品、麻醉药品、精神类药物、屏幕及网络赌博成瘾等问题。
 
@@ -316,7 +316,7 @@
 
 *2026-12-14 06:51｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙古国代表团出席联合国国际移民组织第117届理事会会议
 
@@ -326,7 +326,7 @@
 
 *2026-12-09 07:20｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
 
@@ -348,7 +348,7 @@
 
 蒙通社乌兰巴托12月11日电，12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
 
@@ -364,7 +364,7 @@
 
 *2026-12-01 12:12｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月1日电， 蒙古国科学院中国研究中心揭牌仪式今日在该科学院所属研究机构新综合大楼举行。
 
@@ -394,7 +394,7 @@
 
 *2026-11-30 03:47｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托11月30日电， 据成吉思汗国家博物馆消息，在“散落世界各地的蒙古文化遗产”项目框架下，蒙方对俄罗斯国立东方艺术博物馆收藏的蒙古艺术品进行了系统研究，并出版了《俄罗斯国立东方艺术博物馆藏蒙古艺术品》一书。
 
@@ -412,7 +412,7 @@
 
 蒙通社乌兰巴托12月7日电，据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
@@ -428,7 +428,7 @@
 
 *2026-12-05 06:21｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 
@@ -444,7 +444,7 @@
 
 *2026-10-06 10:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ac45f9c36428.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ac45f9c36428.jpeg?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托 1 0 月6 日电， 在由蒙古国总统发起的“十亿棵树”全国行动框架下，秋季植树活动正在全国范围内持续开展。
 
@@ -456,9 +456,9 @@
 
 此外，还对松根海尔汗区以及巴彦珠日赫区第 21 、 24 分区境内的察干达瓦垃圾填埋场进行了植树造林。经过这些工作，退化土地得到修复，首都绿化面积进一步增加，土壤和空气污染得到缓解，城市居民的生活环境质量也得到改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F581be27c64b377b6884a4d8d1c738f19.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/581be27c64b377b6884a4d8d1c738f19.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fa33e63d92c3848d4ba1589093bfd1474.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/a33e63d92c3848d4ba1589093bfd1474.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -466,7 +466,7 @@
 
 *2026-08-28 18:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a9167161cc1d.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a9167161cc1d.jpeg?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托 8 月 28 日电， COP17 在乌兰巴托市召开期间中国科学院新疆生态与地理研究所研究员雷加强教授接受了本报记者的采访。
 
@@ -476,7 +476,7 @@
 
 针对蒙古国荒漠化对区域气候和地理环境的影响，特别是对中国的影响，雷加强表示，草地退化是荒漠化的重要表现之一，由此产生的土地退化将对蒙古国自身的社会经济发展带来较大影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F5f595a94b2bedc76453e9a2fb20b6e27.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/5f595a94b2bedc76453e9a2fb20b6e27.png?w=1200&ssl=1&quality=75"></div>
 
 “ 生态环境不断恶化，首先会对蒙古国自身产生很大影响。特别是从未来发展的角度来看，蒙古国要实现可持续发展，维护好产业发展所依赖的生态环境，同时有效防治荒漠化，是至关重要的。 ”
 
@@ -502,7 +502,7 @@
 
 他认为，公众环保意识的提升具有更加长远的意义。 “ 只有让更多人认识到荒漠化防治的重要性，并积极参与其中，才能形成更加持久的生态保护力量。 ”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F5b4f6e4e60b8bbb2d01fe4c4f319260c.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/5b4f6e4e60b8bbb2d01fe4c4f319260c.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -510,7 +510,7 @@
 
 *2026-08-28 14:38*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a912d010051a.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a912d010051a.jpeg?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托 8 月 28 日电， 在联合国防治荒漠化公约第 17 届缔约方大会（ COP17 ）在乌兰巴托举行期间，本报记者在大会中国馆采访了中国科学院新疆生态与地理研究所副所长专家段伟利先生。
 
@@ -530,7 +530,7 @@
 
 “ 这个过程可能需要较长时间，但我认为，在科技支撑和区域合作下，未来二三十年，蒙古国的生态环境有望逐步得到改善。 ”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F9d8f2bafbdd9b1e0e778902a8560216d.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/9d8f2bafbdd9b1e0e778902a8560216d.png?w=1200&ssl=1&quality=75"></div>
 
 谈及中蒙两国如何进一步加强荒漠化治理合作，他表示，中国在全球荒漠化治理领域已经作出了积极贡献，并将新疆、内蒙古、甘肃以及中国西北地区积累的荒漠化治理经验和方案与国际社会分享。
 
@@ -550,7 +550,7 @@
 
 *2026-12-11 09:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 我从事自然保护和旅游业工作已有20多年。在这段时间里，通过自身的工作经历，我深刻认识到自然保护工作的价值，以及将自然资源和生物多样性遗产传承给子孙后代的重要性。我所负责的主要工作是推动乌布苏湖盆地国家特别保护区的旅游业朝着生态友好、负责任的方向发展。为此，我一直致力于规划旅游线路、完善露营点布局、提高周边地区居民参与自然保护工作的积极性，以及通过旅游活动宣传和普及自然保护的重要意义。
 
@@ -570,7 +570,7 @@
 
 *2026-12-03 02:35｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月3日电， 我是一名护士。2019年春天，为了远离城市的空气污染和喧嚣，我们家搬到了布尔干省杭嘎勒县生活。我的丈夫是一名蒙古语言文学教师。我们决定搬到草原生活，最主要的原因是为了孩子们的健康。
 
@@ -642,7 +642,7 @@
 
 *2026-08-28 10:47*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a90f6ac08bff.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a90f6ac08bff.jpeg?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托 8 月 28 日电， 在 COP17 在乌兰巴托市进行期间本社记者在会场设立的中国馆采访了中国科学院 “ 一带一路 ” 国际科学组织联盟秘书长刘卫东先生。
 
@@ -678,7 +678,7 @@
 
 同时， ANSO 也将应对干旱和荒漠化防治作为联盟的一项重要使命。我们希望逐步建立相关合作网络，并倡议各方共同投入资源。即使每个国家、每个机构投入的资金有限，如果大家能够共同汇聚资源，就有可能开展更加系统、更具规模的合作项目。 我认为，这一领域未来具有非常大的合作空间和发展前景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fae03add2aafbbc77dcece0bfd76d92b2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/ae03add2aafbbc77dcece0bfd76d92b2.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -686,33 +686,33 @@
 
 *2026-08-27 16:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a8ff3fc5ab27.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F962a230ea4cf954cccef7c8420486dcb.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/962a230ea4cf954cccef7c8420486dcb.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F5944f780f96268d2531c2243dfced837.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/5944f780f96268d2531c2243dfced837.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F2d914da423a8b866a593c053083490ad.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/2d914da423a8b866a593c053083490ad.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fba76ed16ff56a466207c2ebbd7de3d9f.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/ba76ed16ff56a466207c2ebbd7de3d9f.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F5eec97ce61d698b4d9cfc004356164aa.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/5eec97ce61d698b4d9cfc004356164aa.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F7a13760755e237eea5ed292acba4cf0e.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/7a13760755e237eea5ed292acba4cf0e.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F55112bdc941088c8e610007da6ca1365.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/55112bdc941088c8e610007da6ca1365.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ff5e0d2da00cd06ad7ec812c4098d3e49.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/f5e0d2da00cd06ad7ec812c4098d3e49.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ff622a8817860ed21fce7c4fbe7e201c0.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/f622a8817860ed21fce7c4fbe7e201c0.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fbfd2b6f281666c3ab5a2e9164a4a1c8d.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/bfd2b6f281666c3ab5a2e9164a4a1c8d.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F7b3b638da08ed125574d368edd4409e2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/7b3b638da08ed125574d368edd4409e2.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fe1a499bc3ae7358b11a9a27ef0e9dffd.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/e1a499bc3ae7358b11a9a27ef0e9dffd.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fe3dd38fd8dca2441185b92bd58903433.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/e3dd38fd8dca2441185b92bd58903433.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -724,7 +724,7 @@
 
 “Agro Expo 2025”展展示农业先进技术
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67f39ba82d730.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/67f39ba82d730.jpeg?w=1200&ssl=1&quality=75"></div>
 
 公司主办并得到食品农牧业与轻工业部的支持。期间展示了农牧业的先进技术和设备以及种苗、草、花卉种子等产品和服务。此外，该行业科学家和农牧业专家提供有关行业增速和发展趋势相关信息。
 
@@ -732,7 +732,7 @@
 
 。虽然蒙古国未生产农业设备，是个进口国，但利用现代设备并引进新技术是至关重要。我们决定向经销商公司提供优惠贷款。在此范围下，将进行技术改造。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F7c78cb9b7eae21e08817ebfddcd46e13.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/7c78cb9b7eae21e08817ebfddcd46e13.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -740,33 +740,33 @@
 
 *2025-03-31 14:51*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67ea3b89ddc11.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/67ea3b89ddc11.jpeg?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托 3 月31 日电， 由蒙古国政府发起的“ 第四开垦 行动”全国农业生产者大会于 3 月 28 日在达尔汗乌拉省举行。蒙古国总理鲁·奥云额尔登在达尔汗乌拉省进行视察时，出席全国农业生产者大会并宣布正式启动第四开垦行动。
 
 超过 600 名农民和农业生产者参加了第四开垦行动框架内举行的全国农业生产者大会。预计， “ 第四开垦可持续农业发展运动 ” 在 5 个主要目标和 12 项措施框架内实施 63 项行动。 该行动旨在不仅满足国内食品和饲料需求，还创造出口导向型农业与集约化畜牧业养相结合的模式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fd3a72dd8d400d860746a81f98e8618f0.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/d3a72dd8d400d860746a81f98e8618f0.png?w=1200&ssl=1&quality=75"></div>
 
 总理鲁·奥云额尔登在会议开幕式上强调，在区域发展政策框架内，对青年家庭从城市迁移到地方、从事农业予以支持，并与住房政策结合实施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fe35c4a75e258254943c09e266552cf5f.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/e35c4a75e258254943c09e266552cf5f.png?w=1200&ssl=1&quality=75"></div>
 
 食品农牧业与轻工业部部长扎·恩赫巴雅尔表示，“在“第四开垦行动”框架内增加食品农业与轻工业产量。为了满足日益增长的食品需求，要增加农作物产量。另一方面，我们将把土壤保护政策提升到新的水平，并将与总统发起的“十亿棵树”行动联合保护土壤肥力并建立森林带。将分阶段引进农作物适当轮作和技术并开展全面的植物保护工作。 ”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fff447ef461b1eedf993be7a0b61a7e1e.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/ff447ef461b1eedf993be7a0b61a7e1e.png?w=1200&ssl=1&quality=75"></div>
 
 他 还强调，“通过发展种子育种综合体并实施先进的灌溉技术，将有可能提高农作物产量，并且在国内能够满足 100 ％的谷物、马铃薯和主要蔬菜需求以及 70 ％的作物饲料需求。
 
 在集约化畜牧业领域，我们将打造肉类和奶制品产业集群。此行动的一项主要任务是增加集约化畜牧业基础作物的种植。基本上，将对饲料的种植和生产进行改革。构建牧民和农民与生产者直接联系的统一网络，全面开展食品、农业、轻工业领域各参与者共同发展运动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F470df739ef994d5e04534be4a2a209f2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/470df739ef994d5e04534be4a2a209f2.png?w=1200&ssl=1&quality=75"></div>
 
 蒙古国将实现向公民提供又健康又安全的食品并创建出口导向型 21 世纪农业目标。目前，蒙古国食品农业和轻工业部门出口总额达 10 亿美元，并且经过发起 “ 食品革命 ” 、 “ 白金 ” 、 “ 新合作社 ” 、 “ 第四开垦行动 ” 等相互对接的全国行动，能够实现 20 亿美元的出口。“
 
 蒙古国总理鲁·奥云额尔登、食品农牧业与轻工业部部长扎·恩赫巴雅尔、财政部长巴·扎布呼兰出席了此次会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F7564ae889d00f775ec80cd03fdea671e.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/7564ae889d00f775ec80cd03fdea671e.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -778,7 +778,7 @@
 
 巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67ceac08084bc.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/67ceac08084bc.jpeg?w=1200&ssl=1&quality=75"></div>
 
 截至目前巴嘎诺尔电池储能站向中央系统共供应
 
@@ -788,9 +788,9 @@
 
 月起分别向中央系统补充供应上述需求的短缺
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F92061da87430c43f7f0d973019b78366.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/92061da87430c43f7f0d973019b78366.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F2f8260e39b4455bc4f1edbd1f8a64d0a.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/2f8260e39b4455bc4f1edbd1f8a64d0a.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -798,27 +798,27 @@
 
 *2025-01-17 16:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F678a1b85be84b.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/678a1b85be84b.jpeg?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托 1 月 17 日电， 据政府新闻办消息，蒙古国政府与欧安诺矿业公司今天签署了《铀矿项目合作投资协议》。 在签字仪式上，蒙法双方签字人员包括：蒙古国政府办公厅主任尼·乌其日勒、财政部长巴·扎布赫兰、工业与矿产资源部长查·图旺、“额尔登斯蒙古”公司总经理萨·纳仁朝格图以及法国欧洲和外交部长主管外贸和海外侨民事务的部长级代表洛朗·圣·马丁、欧安诺集团首席执行官尼古拉斯· 梅斯、欧安诺矿业公司首席执行官扎维·圣·马尔唐·提、蒙法合资“ Badrakh Energy ”公司总经理马克·米勒尔德等。
 
 签字仪式后，蒙古国总理鲁·奥云额尔登和 法国欧洲和外交部长下属主管外贸和海外侨民事务的部长级代表洛朗·圣·马丁致辞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F4c1afb7b0de8a8bb018c6181d53e199c.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/4c1afb7b0de8a8bb018c6181d53e199c.png?w=1200&ssl=1&quality=75"></div>
 
 蒙古国总理鲁·奥云额尔登在致辞中说，该协议是蒙古国政府与第三邻国签署的第二份重大投资协议。随着签署协议， 除了增加国外投资、在国家和地方预算吸收资金、创造就业岗位、本土化新技术、促进国际合作等对社会和经济产生直接影响之外，还为今后签署的各矿业协议而树立了一个示范。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F07a01f25fb05ddad4a9b1bd66bf7856c.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/07a01f25fb05ddad4a9b1bd66bf7856c.png?w=1200&ssl=1&quality=75"></div>
 
 法国欧洲和外交部长下属主管外贸和海外侨民事务的部长级代表洛朗·圣·马丁 说，“今天我们签署了一项充满新活力和新内容的历史性协议。” 卓布其敖包铀矿是世界十大矿床之一。无疑是，该矿将使蒙古国成为全球铀市场上的又大又新的玩家。该矿床将对东戈壁省乃至蒙古国经济和社会发展将会发挥巨大的推动作用。
 
 副总理托·道尔吉汗达、副总理萨·阿玛尔赛汗及其他官员在座。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F4022926067d526c2660a56f6627d7660.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/4022926067d526c2660a56f6627d7660.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fbf7778298cffe4976a649fb4ae569b35.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/bf7778298cffe4976a649fb4ae569b35.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffc7d651a744bba20064f8c7c599ba875.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/fc7d651a744bba20064f8c7c599ba875.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -826,7 +826,7 @@
 
 *2024-10-28 13:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F671f1a782efdc.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/671f1a782efdc.png?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托10月28日电， 蒙古国政府宣布 2024 年为 “ 促进 区域发展之年 ” ，并将区域发展政策纳入政府实施的纲领。 10 月 26 日，为确定乌兰巴托、西部、杭盖、北部、中部、戈壁和东部等七个地区的发展政策，组织召开了“全国区域发展大会”。
 
@@ -834,9 +834,9 @@
 
 鲁·奥云额尔登总理致开幕词并就 “ 区域发展改革 ” 发表了演讲。此时，他阐述了实施 “ 新复兴政策 ” 的理由及其成果和今后目标。为强化省份和首都层面的区域发展，扩大经济增幅，并不是由各省单独落实，而是在从当区域被选出的国家大呼拉尔议员和公民共同的参与下，确定符合地区特点的发展政策，政府正制定政策以及要保障私营部门和公民的参与，以便提供便利税收条件。在此范围内，共制定了 14 个重大项目。总理还强调，上述项目将在所有区域将得以实施并推介每个项目的优势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F5741093c8681fcec122d8e2f1c72fbea.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/5741093c8681fcec122d8e2f1c72fbea.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fef1e44f24e36118b2e8e8535525fc5ad.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/ef1e44f24e36118b2e8e8535525fc5ad.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -846,7 +846,7 @@
 
 蒙古国西伯库伦-策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6501438e7affc.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6501438e7affc.jpeg?w=1200&ssl=1&quality=75"></div>
 
 策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
 
@@ -966,7 +966,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌布苏省11月12 日电，近年来，乌布苏省三县境内的狩猎保护区内的盘羊数量持续增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6af53b161face.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6af53b161face.png?w=1200&ssl=1&quality=75"></div>
 
 近年来，乌布苏省三县境内的狩猎保护区内的盘羊数量持续增长。
 
@@ -974,15 +974,15 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 月开展的调查结果，盘羊数量已进一步增加至
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fda8497d2b33e5d6156c1367d3a7b26c9.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/da8497d2b33e5d6156c1367d3a7b26c9.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F677143e423bc84a58180607d467254a6.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/677143e423bc84a58180607d467254a6.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fb863ccdbc34af137950f874bd273881f.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/b863ccdbc34af137950f874bd273881f.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F6fef26fcf055dce1a0532a32e8aeb1da.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/6fef26fcf055dce1a0532a32e8aeb1da.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fcd7f998ef9a4683ffcffcfdf8eb5c913.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/cd7f998ef9a4683ffcffcfdf8eb5c913.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -992,19 +992,19 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ac8ac5212648.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ac8ac5212648.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fb669761d51d8e1ce7420e9555f63dff0.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/b669761d51d8e1ce7420e9555f63dff0.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F7522314d1fbd9b4c3f28922a28258ad0.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/7522314d1fbd9b4c3f28922a28258ad0.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F9a214051afb46dcc9155633af1bb1753.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/9a214051afb46dcc9155633af1bb1753.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F7c453e29c2d4fbf406d3f6f55efd297e.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/7c453e29c2d4fbf406d3f6f55efd297e.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fb3516c6e165900ce2033427325e1621d.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/b3516c6e165900ce2033427325e1621d.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F02dfb187ca338c4f111435841120e5d9.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/02dfb187ca338c4f111435841120e5d9.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1012,35 +1012,35 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-08-27 16:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff27a7c17e.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a8ff27a7c17e.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ff88e0fbf48a663d6db302bcc4fc860d4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/f88e0fbf48a663d6db302bcc4fc860d4.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fb4192fea31b7ea2252937dcf3b6014b0.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/b4192fea31b7ea2252937dcf3b6014b0.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F0a199bfca56041c3b6dd10bc482dcd77.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/0a199bfca56041c3b6dd10bc482dcd77.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F2f3e7c9687ee930a687a9a1b0f7d0407.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/2f3e7c9687ee930a687a9a1b0f7d0407.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F41fa65fb9fd8a1c85cd96aeaf3590f6c.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/41fa65fb9fd8a1c85cd96aeaf3590f6c.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F1de9e701b91fa4f043d592d37f2c9b52.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/1de9e701b91fa4f043d592d37f2c9b52.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F9abae745ce8a76737a7231d89a179d7b.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/9abae745ce8a76737a7231d89a179d7b.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fd7c5e4f239ea3953abdbabe40fc34577.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/d7c5e4f239ea3953abdbabe40fc34577.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F2f871f17953359a369a30b6e0eac94cd.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/2f871f17953359a369a30b6e0eac94cd.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F430e40344879b7ef7bc7de9fb44b7c5c.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/430e40344879b7ef7bc7de9fb44b7c5c.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fee12a00677ad98b9153bc431f4263421.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/ee12a00677ad98b9153bc431f4263421.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F0656cfa9b924c01e70b08209475ae412.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/0656cfa9b924c01e70b08209475ae412.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F2040b8de9862b257176ddd6fee14c96b.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/2040b8de9862b257176ddd6fee14c96b.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F1463b1740d73c200ad004c8c2fdfed50.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/1463b1740d73c200ad004c8c2fdfed50.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1048,57 +1048,57 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-08-17 19:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a82f73a4b239.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a82f73a4b239.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ff8a16d007fdb2e61e9e38347ada226a3.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/f8a16d007fdb2e61e9e38347ada226a3.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F628868aa9dd8a2614f746ae9ce7452d6.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/628868aa9dd8a2614f746ae9ce7452d6.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fc0aa44357f03161adb3bad1d758e8181.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/c0aa44357f03161adb3bad1d758e8181.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F156618a7442a504d9b2e4754e32d849d.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/156618a7442a504d9b2e4754e32d849d.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F39728c273f3d3e4e6c06c068255670ee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/39728c273f3d3e4e6c06c068255670ee.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F5b196aa69460d7e68a5a3247b9ed70ab.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/5b196aa69460d7e68a5a3247b9ed70ab.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fffa9acd36340a24d65cd731c3474e9e4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/ffa9acd36340a24d65cd731c3474e9e4.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F8bf46b8bb21e8326d4ee2a3e7abf04f5.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/8bf46b8bb21e8326d4ee2a3e7abf04f5.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffbf3c377bd815c40e2e28a18d1a16ebb.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/fbf3c377bd815c40e2e28a18d1a16ebb.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F7f879a4b7a033c539229fc45a0cbfcc6.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/7f879a4b7a033c539229fc45a0cbfcc6.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F3ba0908e233753c61d3afa64ad3ff21e.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/3ba0908e233753c61d3afa64ad3ff21e.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F58a201fb39a0f6080e51b80d140fa260.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/58a201fb39a0f6080e51b80d140fa260.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ff01407725187b1bbda7fd082c11eb318.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/f01407725187b1bbda7fd082c11eb318.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F5bd01722313fe496dfdcfc9caba1520a.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/5bd01722313fe496dfdcfc9caba1520a.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F71c1a78ac0414df55e2a06f0f0f2972a.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/71c1a78ac0414df55e2a06f0f0f2972a.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F3dd0db13c151a9a2d0286ada28ed24b3.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/3dd0db13c151a9a2d0286ada28ed24b3.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fdf594ac71927a28def9c2f64a7c5ba7e.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/df594ac71927a28def9c2f64a7c5ba7e.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F2d28218bbd486fd548db1d50ccae6298.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/2d28218bbd486fd548db1d50ccae6298.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F78908aa7491fff5c392e2528802c427d.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/78908aa7491fff5c392e2528802c427d.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fb235a7a66ebeec8e2559f99b8b952d8f.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/b235a7a66ebeec8e2559f99b8b952d8f.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Faaaf085932e413b4867e319873287b50.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/aaaf085932e413b4867e319873287b50.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fd11398aa112303e13396c3a5b69c7e94.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/d11398aa112303e13396c3a5b69c7e94.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fffa85887abf39d6f188caa580920ec1f.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/ffa85887abf39d6f188caa580920ec1f.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fd2c691600bdf28f1d181c72988eadb8f.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/d2c691600bdf28f1d181c72988eadb8f.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F375b48c9240a3b2fce52680b4d768825.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/375b48c9240a3b2fce52680b4d768825.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1106,29 +1106,29 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-08-17 19:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a82efe8bf985.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a82efe8bf985.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffa1baedc4f4a690f75edd108d595b3cc.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/fa1baedc4f4a690f75edd108d595b3cc.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F80fb885019b2d839c09bc4eb3064f982.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/80fb885019b2d839c09bc4eb3064f982.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F1f66ad2cf2b7e720aaba7776137f8c23.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/1f66ad2cf2b7e720aaba7776137f8c23.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F0f2fbc795b070d088805e4291cff603a.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/0f2fbc795b070d088805e4291cff603a.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fcb6a6d1479aa4380227ad4071b89ff1b.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/cb6a6d1479aa4380227ad4071b89ff1b.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F33967a89774aaf4b49a116ab72138b6b.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/33967a89774aaf4b49a116ab72138b6b.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffc4aab6f3c0afa7fbfc1663e748b68a3.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/fc4aab6f3c0afa7fbfc1663e748b68a3.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fe8302f72ca7a666895fd42ab96f1f736.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/e8302f72ca7a666895fd42ab96f1f736.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fcef969e1616e9591ab6dbb26ee807f43.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/cef969e1616e9591ab6dbb26ee807f43.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F3283594701b734dc39e5b99dd1438551.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/3283594701b734dc39e5b99dd1438551.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffd472a3e12b646a158c89e7270ab49a2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/fd472a3e12b646a158c89e7270ab49a2.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1140,7 +1140,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 就“白金-2025”全国运动的实施、目标和解决方案进行讨论
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F69088ceeae69e.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/69088ceeae69e.jpeg?w=1200&ssl=1&quality=75"></div>
 
 在蒙古国总统的赞助下实施的全国运动框架内，举办了以
 
@@ -1158,7 +1158,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托4月14日电，据政府决议，在各区召开区域委员会会议。在此决议框架内，杭盖地区委员会”首次会议于2025 年 4 月 14 日在后杭盖省“Ara Arena”综合体举行。 与会者包括从该地区被选任的国家大呼拉尔议员、政府成员以及国家行政机构、杭盖地区各省、县领导、私营部门、国际组织、专业协会、科学家、研究人员以及公民代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67fc9a2d31aa7.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/67fc9a2d31aa7.png?w=1200&ssl=1&quality=75"></div>
 
 据政府决议，在各区召开区域委员会会议。在此决议框架内，杭盖地区委员会”首次会议于
 
@@ -1222,13 +1222,29 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 
 ---
+### 蒙古国与韩国将建立政府机构间信息共享机制
+
+*2026-12-12 04:37｜lkhavgadulam*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月12日电， 蒙古国社会保险总局局长巴·巴特扎尔嘎勒与韩国国民年金公团理事长金成柱签署了谅解备忘录，旨在建立个人信息核实及政府机构间官方信息交换机制，以简化蒙古国公民从韩国国民年金公团领取养老金的相关手续。
+
+2006年，蒙古国与韩国政府签署了《社会保障协定》，为两国公民改善社会保障待遇建立了法律基础。根据该协定，两国公民可以避免重复缴纳社会保险费，同时参加本国的养老金保险并享受养老金待遇。
+
+根据协定，2007年至2026年期间，蒙古国社会保险基金累计收到409亿图格里克的保险费收入。此外，韩国国民年金公团已向7,234名曾参加韩国养老保险并缴纳保险费的人员退还了共计90亿韩元的保险费。蒙古国社会保险总局表示，在此期间，曾在韩国工作和生活的蒙古国公民中，共有2.39万人参加了养老金保险。
+
+截至2026年6月30日，居住在韩国的70名蒙古国公民中，已有4人领取老年养老金，45人领取遗属养老金。目前，在蒙古国422家企业和机构工作的韩国公民共有864人，并依法缴纳社会保险费。此外，还有13名韩国公民正在领取蒙古国社会保险基金发放的老年养老金。
+
+
+---
 ### 芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
 
 *2026-11-06 17:10*
 
 芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6aed8f6a467f0.jpeg&q=75" alt="6aed8f6a467f0.jpeg"></div><p align="center"><em>6aed8f6a467f0.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6aed8f6a467f0.jpeg?w=1200&ssl=1&quality=75" alt="6aed8f6a467f0.jpeg"></div><p align="center"><em>6aed8f6a467f0.jpeg</em></p>
 
 
 ---
@@ -1236,9 +1252,9 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-10-13 18:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ace08bee0ac3.jpeg&q=75" alt="6ace08bee0ac3.jpeg"></div><p align="center"><em>6ace08bee0ac3.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ace08bee0ac3.jpeg?w=1200&ssl=1&quality=75" alt="6ace08bee0ac3.jpeg"></div><p align="center"><em>6ace08bee0ac3.jpeg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ace096aa031c.jpeg&q=75" alt="6ace096aa031c.jpeg"></div><p align="center"><em>6ace096aa031c.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ace096aa031c.jpeg?w=1200&ssl=1&quality=75" alt="6ace096aa031c.jpeg"></div><p align="center"><em>6ace096aa031c.jpeg</em></p>
 
 
 ---
@@ -1246,7 +1262,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-09-28 09:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ab9bfac9a609.jpeg&q=75" alt="6ab9bfac9a609.jpeg"></div><p align="center"><em>6ab9bfac9a609.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ab9bfac9a609.jpeg?w=1200&ssl=1&quality=75" alt="6ab9bfac9a609.jpeg"></div><p align="center"><em>6ab9bfac9a609.jpeg</em></p>
 
 
 ---
@@ -1566,364 +1582,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 
 ---
-### 第一副总理兼经济与发展部长会见日本驻蒙大使率团
-
-*2026-12-02 02:03｜Myagmardulam S*
-
-蒙通社乌兰巴托12月2日电，蒙古国第一副总理兼经济与发展部长扎·恩赫巴雅尔于12月1日会见了由日本驻蒙古国大使井川原贤率领的代表团。
-
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
-
-第一副总理兼经济与发展部长会见日本驻蒙大使率团
-
-蒙古国第一副总理兼经济与发展部长扎·恩赫巴雅尔于12月1日会见了由日本驻蒙古国大使井川原贤率领的代表团。
-
-负责成吉思汗国际机场运营管理的“新乌兰巴托国际机场”有限责任公司、蒙古国民航公司MIAT及其他航空公司代表参加本次会见，就蒙古国航空运输业的发展现状、未来趋势以及今后的合作问题阐述了各自观点，并交换了意见。
-
-会见中，“新乌兰巴托国际机场”有限责任公司首席执行官柴田宏之强调，成吉思汗国际机场的旅客吞吐量于2024年突破200万人次。自“新乌兰巴托国际机场”公司2020年开始运营以来，已累计向蒙古国政府缴纳2390亿图格里克的收入。
-
-据悉，“新乌兰巴托国际机场”有限责任公司于2019年7月5日与蒙古国政府签署了为期15年的特许经营协议，共同实施“乌兰巴托市新国际机场管理项目”。
-
-
----
-### 投资方案制定培训及投资者座谈会举办
-
-*2025-11-28 19:25*
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6929868b66a70.jpeg?w=1200&ssl=1&quality=75"></div>
-
-投资与贸易局于本月27日举办了投资方案制定培训以及面向投资者的座谈会
-
-在德国国际合作机构（GIZ）支持下举办的“投资方案制定”培训中，向参与者介绍了蒙古国的投资环境、投资方案制定的方法、项目展示技能、投资准备阶段以及其他需要关注的重要事项。该局表示，今后将继续与相关参与方合作，定期举办面向企业家的投资促进活动和培训。
-
-此外，还举办了面向投资者的座谈会，向参与者详细介绍了面向外国投资者的政府服务、外资企业税收政策、海关操作、进口优惠与豁免，以及蒙古国内仲裁服务等信息。
-
-此次座谈会为外国投资者提供了与政府官员及企业代表直接交流、提问的机会，使其能够更深入地了解在蒙古国运营的外资企业可享受的支持与机会，是一次富有成效的活动。
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/f7f944806040e0fa120a04f4af529002.png?w=1200&ssl=1&quality=75"></div>
-
-
----
-### 蒙古国设立宣传与信息委员会
-
-*2023-04-11 09:44*
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6434b052e3681.jpeg?w=1200&ssl=1&quality=75"></div>
-
-据国家大呼拉尔媒体与公共关系司消息，在 4 月 7 日举行的国家大呼拉尔春季例会上，外交部长 巴·巴特策策格 就对外宣传蒙古国的政策、战略和合作措施做了通报。
-
-巴·巴特策策格称，政府 正特别重视保护作为蒙古民族 生存重要免疫力的民族历史、 语言、文化、遗产和传统习 俗、展开与世界各国的文化合 作、对外宣传蒙古国的发展、 成就和提升国家在国际上的声 誉并在五个方向范围内向国家 大呼拉尔全体议员做了通报。
-
-她说，首先，蒙古国政府于 今年3月22日通过了对外宣传蒙古国的战略计划并设立了国家宣传与信息委员会。随着通过统一 战略计划，将宣传蒙古国的内外政策民主化改革进程和政府决策、形成积极正确的认识、加强合作、吸引外资、扩大经济等方面形成优势。
-
-在投资、旅游、人权和民主 - 善政 - 电子发展等四个主要目标范围内制定了促进对外宣传蒙古国的统一战略计划。在落实上述战略计划工作的框架内，通过国际知名媒体，定期发布吸引外国游客和投资者相关信息。如，2023年第一季度，在国际知 名媒体上共刊登了16则对蒙古国总理和政府成员的专访。
-
-其次，确定了蒙古国对外宣传的基本形象和品牌。政府将 2023年至2025年宣布为“做客蒙古国之年”，并向世界公布了 2023年蒙古国准备举办的22项国际赛事日程表。
-
-
----
-### 蒙古国外交部长以视频方式出席中国国际进口博览会开幕式
-
-*2022-11-11 11:20*
-
-据外交部新闻办消息，蒙古国外交部长巴·巴特策策格日前以视频方式出席第五届中国国际进口博览会开幕式。
-
-蒙古国外交部长以视频方式出席中国国际进口博览会开幕式
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/636dbfd437694.jpeg?w=1200&ssl=1&quality=75"></div>
-
-蒙古国外交部长巴·巴特策策格日前以视频方式出席第五届中国国际进口博览会开幕式。本届国际进口博览会以“ 为打开世界共同合作发展机会”为主题举行，并共有145 个国家、地区政府首脑和部长代表以视频方式参加。据了 解，第五届中国国际进口博览会开幕式2022年11月5日至10日在中国上海市举行。
-
--------------------------
-
-
----
-### 向“总统奖学金-2100”计划奖学金获得者授予信件
-
-*2022-05-02 09:28*
-
-向“总统奖学金-2100”计划奖学金获得者授予信件
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/63d396678aaa1.gif?w=1200&ssl=1&quality=75"></div>
-
-
----
-### 拟采取特殊手段保持国家经济平稳运行
-
-*2022-04-05 15:30*
-
-蒙通社讯，4月5日蒙古国总理鲁·奥云额尔登拜会国家大呼拉尔主席贡·赞丹沙塔尔，递交一份《关于解决因国际危机引发的大宗商品供应短缺问题和降低其负面影响的法律草案》，提请国家大呼拉尔讨论通过。
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/624bef7cd80e1.jpeg?w=1200&ssl=1&quality=75"></div>
-
-日蒙古国总理鲁·奥云额尔登拜会国家大呼拉尔主席贡·赞丹沙塔尔，递交一份《关于解决因国际危机引发的大宗商品供应短缺问题和降低其负面影响的法律草案》，提请国家大呼拉尔讨论通过。
-
-鲁·奥云额尔登表示，当前全球面临新冠疫情未来发展趋势不明朗、俄乌冲突持续及其对世界经济影响无法预测的严峻局面，世界局势正在发生急剧变化。在这种形势下，蒙古国政府认为，有必要采取特殊手段以保持国家经济的平稳运行。
-
-蒙古国政府制定的法律草案内容包括拟增加中央银行黄金购买量，禁止出境蒙古国的本国公民、外国公民和无国籍人员携带价值相当于
-
-万图格里克的贵金属或外汇现金等一系列措施。
-
-
----
-### 道•苏米亚巴扎尔: 力图将乌兰巴托市发展成大都市
-
-*2021-11-22 15:03*
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6194e94d41944.jpeg?w=1200&ssl=1&quality=75"></div>
-
-记者日前就 2022 年 1 月 1 日生效的蒙古国《首都法》采访了首都行政长官兼乌兰巴托市长道 • 苏米亚巴扎尔
-
-答:当然。 国家高层领导做着意见统一的决定。这是 一股巨大的力量，不能失去此力量。
-
-问:在建设“卫星城”和 招商方面有哪些政策?
-
-答:蒙古国“2050年远景”政策文件和《首都法》 中均提到了在乌兰巴托发展“卫星城”的政策。乌兰巴托是国家发展和民族的面貌。因此，支持城市政策进行投资的国家大呼拉尔和政府的支持是最好的解决方案。此外，建设“卫星城” 是减少交通拥堵的一种方式。法律规定“卫星城”是 自由经济区，自由经济区有特殊规定。据此，“卫星城”应有一名代理负责人。 在“卫星城”，有很多工作需要去做。当前正在讨论提供哪些优惠、如何处理税收等问题。总的来说，“卫星城”将是乌兰巴托的门面。 仁川就是首尔的“卫星城” 。全世界都知道仁川国际机场。我们的“卫星城”，也 有望同仁川一样发展成大型道路交通物流中心，由此创 造城市规划、贸易、服务以及工作岗位。
-
-问:乌兰巴托市将重组行政结构。那么将如何重组?
-
-答:总理对国家委员会进行了改革，例如增加了加强经济委员会、平衡城乡发展委员会、减少政府官僚主义委员会、支持奥林匹克委员会、支持中产阶级委员会等。城市结构将按照这些委员会的方向发展。这是因为公共政策有连贯性。
-
-问:乌兰巴托市将很快通过其预算。首个瞄准的投资将是什么?
-
-答:首先，在减少交通拥堵框架内投资学区和社会方面。减少交通拥堵的很大 一部分是学区。我举一个例 子。在巴彦珠日赫区的第25和 26分区，人口达25000-31000 人。但是没有任何学校和幼儿园，这真的很遗憾。因此，今后我们将致力于在乌兰巴托市创造有学校和幼儿园、露天和地下停车场以及绿化设施的分区、住宅区。包括我在内的乌兰巴托市民，对城市景观和道路不标准感到不舒心。以后这种情况将会消失，乌兰巴托将成为以市民为中心的城市，而不是车满为患的城市。真诚地希望且致力于我们的城市成为一座更加繁荣美丽的城市。
-
-
----
-### 美国宣布向蒙古国提供105亿图格里克的援助
-
-*2021-11-02 13:10*
-
-据美国驻蒙古国大使馆消息，美国政 府9月13日宣布，将再向蒙古国政府提供 价值370万美元（约合105亿图格里克） 的紧急援助，以帮助抗击新冠疫情。
-
-美国宣布向蒙古国提供105亿图格里克的援助
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/614a8e57af1ad.jpeg?w=1200&ssl=1&quality=75"></div>
-
-，美国政府9月13日宣布，将再向蒙古国政府提供 价值370万美元（约合105亿图格里克） 的紧急援助，以帮助抗击新冠疫情。
-
-据悉，此次将通过美国国际开发署提供援助，有药品、医疗用品、急救医疗设备、测试包、氧疗和个人防护设备 等。此外，美国国际开发署还将帮助改 善事故管理和实验室能力、建设方舱医 院、为儿童和家庭提供健康和心理咨询 服务、为学龄前儿童开发电视内容、宣 传接种新冠疫苗的重要性和如何预防感染。美国驻蒙古国大使馆外交官格雷戈 里•梅说，“世界各国合作应对疫情是 战胜疫情的唯一途径。美国作为蒙古国 的战略伙伴和‘第三邻国’，将尽力帮 助蒙古人民应对疫情。”
-
-此前，美国已向蒙古国提供400万美 元（约合114亿图格里克）的援助。
-
-
----
-### 有意吸引投资的20个项目
-
-*2021-11-02 13:09*
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/617ed294a026a.jpeg?w=1200&ssl=1&quality=75"></div>
-
-在以技术、伙伴关系和投资为号召举办的“2021年额尔登特发展”经济论坛期间，共推出了16个吸引投资的项目 计划和4个社会公益项目计划。下面介绍其中比较有特点的五个项目。
-
-1.在地方建立脑中风和心肌梗塞治疗单位项目：该项目由鄂尔浑省卫生局介绍，旨在为当地建立诊断、治疗、预防脑 中风和心肌梗塞的综合服务中心。实施该项目有望将心血管死亡率降低50%。
-
-2.刀片生产项目：刀片是重、轻工业需求最大的产品之一，但刀片市场上的绝大部分被进口产品所取代。针对此现象，Bidert Mankhan有限责任公司推出了生产刀片的项目。该项目需要6.79亿图格里克的投资，有望在五年内实现净利润9.19亿图格里克。
-
-3.额尔登特纪念品项目：该项目旨在发展蒙古国国内旅游，生产当地特色产品呈现给游客。例如，制作具有额尔登特市特色的冰箱贴、积木、壁画等产品。该项目需要1000万图格里克的投资，预计一年可实现净利润1300万图格里克。
-
-4.用高压釜加工铜精矿生产阴极铜实验厂：该项目将为用高压釜加工“额尔登特工厂”铜精矿生产阴极铜，环保技术本土化，利用浸出技术优势提取贵金属和稀有金属的实验中心奠定基础。
-
-5.废纸回收厂：旨在减少树木砍伐， 保护环境的该项目，需要25亿图格里克的投资，预计一年的销售额可达6.53亿 图格里克，5年内回本。有关上述五个项目和其他15 个项目的详细信息，请访问 www.erdenetforum.mn 或联系项目发起人获取。
-
-
----
-### 蒙古国和澳大利亚工程师联合开发采矿规划软件
-
-*2021-11-01 13:11*
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/617ed3dc2bbb3.jpeg?w=1200&ssl=1&quality=75"></div>
-
-在全球电子化转型之际，采矿和设计公司需要广泛使用普及性广、价格相对实惠的软件。为满足客户需求而开发的VMINE.IO平台，基于了云技术，工程师可以使用任何设备（例如，笔记本电脑或平板电脑）从家、办公室或矿场进行计 算。用户只需要准备好计算所需的信息和数据。
-
-采矿和设计公司对优化规划软件的需求很大，但他们往往无法购买和使用价值数十万美元的官方授权软件。VMINE.IO将以相对较低的成本为用户提供露天矿范围优化、战略规划、掘进煤矸石体积计算、确定矿井壁合规性和岩石破碎测量等服务。
-
-通过露天矿优化和长期规划， 可以将项目效率提高20%-30%。通常获取新软件并在操作中实施，培训工程师和技术人员等需要大量时间，而VMINE.IO的菜单和技术支持部分为蒙古文，因此您可以在较短的时间内掌握使用方法。获得上述服务，所需的只是必要的数据、资料和技术信息。远程使用软件，可向您发送结果，而且可以根据结果修改和更新数据。
-
-在采矿公司有望通过电子化转型简化日常工作，进行远程操作的这一时代，VMINE.IO针对采矿和设计公司为蒙古国矿业带来了革命性变化。 VMINE.IO提供的解决方案：Vmine.io 坑优化器：基于勒奇斯-格罗斯曼算法，根据块模型、 产品销售价格和成本进行优化。 还可以通过选择矿山阶段、投资金额和产能来获得更详细的优化结果。
-
-Vmine.io 战略调度器 ：通过优化矿山阶段、产品销售价格、 成本等来定义长期战略规划，以 提供最有利的矿山开采顺序。 Vmine.io 设计一致性：准备 一份加入日常在矿山作业中使用的无人机测量结果和激光扫描结果，同时比较矿山合规性设计或矿山实际设计的报告。
-
-Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测量结果和激光扫描结果，确定和比较掘进煤矸石体积。Vmine.io 碎片化分析：对确定爆破后粉碎量和土壤、矿石堆中 的岩石破碎程度方面起着重要作 用。
-
-详情可通过以下方式了解。 网站：www.vmine.io 邮箱：support@vmine.io 联系电话：+976-88121503
-
-
----
-### 投标邀请书
-
-*2021-10-21 17:03*
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/61712cce73817.jpeg?w=1200&ssl=1&quality=75"></div>
-
-项目 : 塔旺陶拉盖 450MW 热电厂及 220kv 输电线路的承建和调试。
-
-蒙古国能源部现邀请授权投标人参加按 交钥匙合同实施的 塔旺陶拉盖 450MW 热电厂及 220kv 输电线路的承建和调试工作的招标。
-
-投标人需要将投标申请书以公函形式发送至邮箱 tender@tttpp.mn 。购买招标文件的费用为 9000 美元，不可退还。招标文件应从邀请函中指定的地址获取。
-
-投标人应在公函中明确注明委托人的姓名、联系电话和邮箱（所留邮箱必须能接收从蒙古国电子邮箱发送的内容，并且可发送内容至蒙古国电子邮箱）。
-
-招标文件费用转账至 “ 塔旺陶拉盖热电厂 ” 国营有限责任公司/ “Тавантолгой дулааны цахилгаан станц” ТӨХХК/
-
-账号为 5038 999 444 的瀚 银行/ Хаан банк/ 账户（ SWIFT CODE: AGMOMNUB ）。
-
-投标书必须在 2022 年 1 月 19 日 11:00 时 之前提交至以下地址。 2022 年 1 月 19 日 12:00 时 开标。
-
-地址：蒙古国乌兰巴托市巴彦珠日赫区第 26 分区 “ 大蒙古国 ” 街樱花大厦 902 室
-
-电话：（ +976 ） 78110003
-
-
----
-### 空运货物增加2300吨
-
-*2021-09-07 13:38*
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/613637ed2b209.jpeg?w=1200&ssl=1&quality=75"></div>
-
-据国家统计总局提供的消息 ，今年前7个月，空运货物2300吨，同比增加710.5吨即44.4%。同期，空运货物达 8.8吨即0.4%，同比减少 38.2（81.3%）吨。 而国际空运量2300万吨（99.6%），比上年同期增加748.7（48.2% ）吨。
-
-据国家统计局数据，7月份空运货运量达到370.8吨，环比增长18.7%（5.3%）。 2012年前7个月，航空客运量同比分别减少25.93万人即78.7%至 7.02万人。7月份航空旅客人数达到1.2万人次，比上月减少370人次即23.6%。 2012年前7个月，航 空客运量4.19万人次即 59.7%，同比减少14.55 万人次即77.6%。这是因为直达木伦的乘客减少了97.3%，直达 乌兰固木的乘客减少了90.9%，直达乌里 雅苏台的乘客减少了89%。与上年同期相比，国际航空运输旅客28.3人次即40.3% ，同比减少113.8人次即80.1%。
-
-今年前7个月，全国航空客运收入达到897亿图格里克，同比减少 81亿图格里克即8.3%。2021年7月， 这一收入比上个月减 少了11亿图格里克即5.9%，即达到174 亿图格里克。
-
-
----
-### 蒙央行向金融科技公司发放支付服务许可证
-
-*2021-09-06 10:09*
-
-据蒙央行消息，蒙央行已向符合《国 家支付系统法》要求的金融科技公司颁 发了支付服务许可证。 向“MPSC” 非银行金融机构公司、“ 投资者钱包” 非银行金融机构公司发行 电子货币的许可，向“Ashid Capital” 非银行金融机构公司发行和接收支付 卡的许可，向“ M”公司和“ G e r e g e Systems”公司发行支付卡处理器的许 可。 发放许可证仪式上，蒙央行副行长 格·恩赫泰温强调金融科技公司依法经 营、推出符合消费者利益的支付服务、确 保保密和安全、快速可靠运行的重要性.
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/61357840ebcb0.jpeg?w=1200&ssl=1&quality=75"></div>
-
-，蒙央行已向符合《国 家支付系统法》要求的金融科技公司颁发了支付服务许可证。向“MPSC” 非银行金融机构公司、“ 投资者钱包” 非银行金融机构公司发行电子货币的许可，向“Ashid Capital” 非银行金融机构公司发行和接收支付卡的许可，向“ M”公司和“ G e r e g e Systems”公司发行支付卡处理器的许可。
-
-发放许可证仪式上，蒙央行副行长格·恩赫泰温强调金融科技公司依法经营、推出符合消费者利益的支付服务、确保保密和安全、快速可靠运行的重要性.
-
-
----
-### 塔旺陶拉盖精煤厂将从下个月开始满负荷运转
-
-*2021-08-19 09:09*
-
-塔旺陶拉盖精煤厂将从下个月开始满负荷运转
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/611daf3c6ff75.jpeg?w=1200&ssl=1&quality=75"></div>
-
-蒙古国总理鲁·奥云额尔登8月16日考察了塔旺陶拉盖燃料公司精煤厂运作情况。据估算，2021-2022 年，乌兰巴托全市将有17.1万户家庭和1000多家企业使用60万吨精煤。
-
-该工厂领导说，“公司计划在西部和东部精煤厂共生产60万吨燃料，并在每300户家庭中设置一个精煤销售点。目前精煤厂拥有13000吨燃料储备。工厂完成设备改造和维修工作后，将从下个月开始满负荷运转，每日生产6000吨 精煤并建立储备。”
-
-鲁·奥云额尔登建议说，“在这疫情蔓延的困难时期，每个人都在尽力的开展工作。塔旺陶拉盖燃料公司拥有2000多名员工。若不严格遵守疫情防控规定，很可能会导致工厂无法正常运行。因此，我们都必须严格遵守疫情防控规定。”
-
-鲁·奥云额尔登指出， 精煤价格已优惠50%，因此民众的需求增加了。向地方非法运输燃料的问题层出不穷。警察机关应重视此问题。为帮助民众和企业克服疫情困难，政府将10万图格里克的儿童津贴延续到年底，帮助企业和家庭负担部分开支，并且以半价销售精煤。在这特殊时期，政府和民众的合作最重要。
-
-鲁·奥云额尔登还 说，“政府正在采取一切可能的措施来支持民众生活。但这一切都是有限的，预算上会有负担。目前塔旺陶拉盖公司也在亏损。从长远来看，强制管控商品价格是错误的。能源、汽油和燃料亦是如此。但是根据当前的形势，我们不得不对战略产品和与民众生活直接相关的工作上采取政策性措施。” 据悉，政府的近期会议将讨论与该公司融资以及其工厂正常运行有关的一些问题。
-
-
----
-### 从中国进口的98号和95号汽油已运抵边境口岸
-
-*2021-08-06 12:16*
-
-从中国进口的98号和95号汽油已运抵边境口岸
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/610cb7a9f1824.jpeg?w=1200&ssl=1&quality=75"></div>
-
-矿业与重工业部长格· 云登日前通报说，为了避免国内汽油短缺，蒙古国决定从中国进口汽油。目前，第一批汽油已运抵边境口岸。俄方表示，由于该国燃油价格上涨，将在一段时间内限制向蒙古国出口98 号和95号汽油。
-
-据蒙古国矿产石油局上周通报，为了维持正常的燃油储备，正在同中国进行谈判。 当前，蒙古国同China Oil公司顺利达成协议，并 且已经准备好接收第一批汽油。蒙古国正在建设炼油 厂。该炼油厂投入使用后每年可处理150万吨原油， 并且具备一年生产82.4万吨柴油、33.9万吨汽油、8万吨航油、4.7万吨锅炉燃 料、4.3万吨液化石油气的能力，可满足国内燃油需求的55%。据矿产石油局消息，目前蒙古国有30天的燃油储备。
-
-
----
-### 肉类价格已达到近年来最高水平
-
-*2021-06-08 01:11*
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/60be53569b4df.jpeg?w=1200&ssl=1&quality=75"></div>
-
-商户称，每年春天肉类价格都会上涨。这是因为肉类供应减少。调查发现，一些老年人的养老金不够买一只整羊。
-
-拥有6600万头牲畜的蒙古国，肉类价格原本应该是最便宜的。在Khuchit Shonkhor市场，肉类价格取决于种类在三个月内上涨了 1000-2000图格里克。蒙古国去年有7000万头牲畜。按330万人口划分，人均拥有20头牲畜，是以此数据领先世界的国家之一。
-
-然而，肉 类价格连年上涨，当前已达到价格顶峰。 Khuchit Shonkhor市 场被认为是首都肉类价格最便宜的市场之一。一个月前，羊肉价格为9000- 9500图格里克，而当前价格为9800-13500图格里克。另外，牛肉售价从之前的11000-12000图格里克上涨到13000-14500图格里克，纯肉售价更是达到18000图格里克。民众对肉价的看法：消费者拉·洪格尔珠 拉说：“禁足之前政府为公民提供了现金福利，肉 类价格由此跟着上涨。储备肉也很少。尝试预定肉，但都说已售完，推迟到次日或几天后。
-
-另一方 面，没有可选择的储备肉，只有山羊肉。如果今后再这样下去，我们可能食不果腹。” 消费者萨·青巩扎布说：“新鲜的纯牛肉售价 已达到16000图格里克。
-
-肉类价格上涨的非常离谱。羊肉价格也涨到了12000图格里克。我们可能很快就吃不起肉了。领取30万图格里克养老金的我们老年人，已经买不了一只30公斤的整羊。” 在Khuchit Shonkhor市场，牛、羊肉价格均上涨了1000-1500图格里克。每个肉摊的价格都有所不 同。Khuchit Shonkhor市 场上的肉类销售商无法对提高肉类价格一事给出实际答案。
-
-
----
-### RE/MAX MONGOLIA公司销售额增至740亿图格里克
-
-*2021-04-26 09:51*
-
-RE/MAX MONGOLIA公司销售额增至740亿图格里克
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/60861c9669056.jpeg?w=1200&ssl=1&quality=75"></div>
-
-RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两倍，创近 六年来的最高成绩。总销售额的78%由贸易组成，其余部分则由租赁交易组成。按房地产类型来看，公寓占74%，办公楼占7%，其余的 11%为土地和商业地产。
-
-
----
-### 罗马教皇英诺森四世写给蒙古大汗的信
-
-*2020-12-15 02:19*
-
-蒙通社讯，本期将介绍馆哈 拉和林博物馆馆藏的罗马教皇 英诺森四世写给蒙古大汗的信 和贵由汗写给依诺增爵四世的 回信。 罗马教皇英诺森四世写给蒙 古大汗的信，梵蒂冈，1245年 根据罗马教皇英诺森四世的 命令，方济各会修士普莱诺· 德·卡皮尼于1245年4月16日 为将信转交给蒙古大汗，并为 收集有关蒙古人的信息离开里 昂市。
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/5fd7aca65149c.png?w=1200&ssl=1&quality=75"></div>
-
-，本期将介绍馆哈拉和林博物馆馆藏的罗马教皇英诺森四世写给蒙古大汗的信和贵由汗写给依诺增爵四世的回信。罗马教皇英诺森四世写给蒙古大汗的信，梵蒂冈，1245年根据罗马教皇英诺森四世的命令，方济各会修士普莱诺· 德·卡皮尼于1245年4月16日为将信转交给蒙古大汗，并为 收集有关蒙古人的信息离开里昂市。
-
--------------------------
-
-
----
-### 民众储存美元的意愿下降
-
-*2020-12-01 10:46*
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/5fbe92bceed18.jpeg?w=1200&ssl=1&quality=75"></div>
-
-存款不仅是民众未来的保障，还是能获得高回报的可靠投资。人们存款的目的都不同，有的是存给子女， 有的是用于买房买车。人的物质需求是无限的。您能守护好自己的钱财吗？人们都说花钱容易，挣钱难。但是现如今，存钱更容易。例如，您不必去银行就可以使用互联网和手机在 极短的时间内开设一个帐户。即便是很少的钱，也可以存下来。银行不仅可为您增加资金，而且还能保护您。
-
--------------------------
-
-
----
-### 开发银行将筹集塔旺陶拉盖发电站70%的投资
-
-*2020-11-17 13:07*
-
-开发银行将筹集塔旺陶拉盖发电站70%的投资
-
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/5facb8665e8d9.jpeg?w=1200&ssl=1&quality=75"></div>
-
-蒙古国约20%的能源是进口的。《政府 2020-2024年行动纲领》中提出了实现能源自给自足的目标。为了实现上述目标， 国家需要实施大型项目。其中，塔旺陶拉盖发电站项目对实现为维持国家经济的采矿项目提供能源至关重要。
-
--------------------------
-
-
----
-### 蒙古国与韩国将建立政府机构间信息共享机制
-
-*2026-12-12 04:37｜lkhavgadulam*
-
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
-
-蒙通社乌兰巴托12月12日电， 蒙古国社会保险总局局长巴·巴特扎尔嘎勒与韩国国民年金公团理事长金成柱签署了谅解备忘录，旨在建立个人信息核实及政府机构间官方信息交换机制，以简化蒙古国公民从韩国国民年金公团领取养老金的相关手续。
-
-2006年，蒙古国与韩国政府签署了《社会保障协定》，为两国公民改善社会保障待遇建立了法律基础。根据该协定，两国公民可以避免重复缴纳社会保险费，同时参加本国的养老金保险并享受养老金待遇。
-
-根据协定，2007年至2026年期间，蒙古国社会保险基金累计收到409亿图格里克的保险费收入。此外，韩国国民年金公团已向7,234名曾参加韩国养老保险并缴纳保险费的人员退还了共计90亿韩元的保险费。蒙古国社会保险总局表示，在此期间，曾在韩国工作和生活的蒙古国公民中，共有2.39万人参加了养老金保险。
-
-截至2026年6月30日，居住在韩国的70名蒙古国公民中，已有4人领取老年养老金，45人领取遗属养老金。目前，在蒙古国422家企业和机构工作的韩国公民共有864人，并依法缴纳社会保险费。此外，还有13名韩国公民正在领取蒙古国社会保险基金发放的老年养老金。
-
-
----
 ### 蒙古国信息开放度和可及性排名升至全球第九
 
 *2026-12-11 06:45｜Munkhtuul Banzragch*
@@ -2063,3 +1721,409 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 从居留海外的蒙古国公民人数来看，日本位居韩国、美国之后，排名第三。目前，居留日本的蒙古国公民已超过2万人。双方表示，有必要进一步扩大两国移民领域的合作、开展密切合作，并使保护两国公民合法权益的合作取得实际成效。
 
 会见结尾，双方就签署《合作备忘录》达成一致，旨在为两国相关机构之间的合作建立法律基础。该备忘录的签署将开启蒙古国与日本移民管理机构合作的新篇章，对提高面向两国公民的政务质量和普及性具有重要意义。
+
+
+---
+### 蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
+
+*2026-12-08 08:06｜Munkhtuul Banzragch*
+
+蒙通社乌兰巴托12月8日电，目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
+
+目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
+
+在蒙古国聘用外籍人员，须遵守《劳动力迁移法》《外国公民法律地位法》以及相关法律法规和规章制度。
+
+教育机构聘用外籍人员时，雇主须向有关部门申请并取得以下许可及证明：
+
+向蒙古国教育总局提交申请，以确认拟聘人员是否具备担任教师或在教育培训机构任职的专业资格。对于政府间合作办学的学校，则须向教育部提出申请。
+
+向蒙古国劳动与社会保障服务总局提交申请，办理外国公民就业许可。
+
+向蒙古国移民局提交申请，办理签证许可及居留许可。
+
+有关部门提醒各教育机构，在聘用外籍人员时，应通过可靠渠道核实相关信息，并确保完全符合蒙古国法律法规规定的各项要求。
+
+
+---
+### 国家验收委员会将于本月20日对空中缆车项目进行验收
+
+*2026-12-08 04:15｜Myagmardulam S*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月8日电， 在加快空中缆车项目工程建设进度框架内，12月7日，“综合项目管理局”地方国有企业负责人扎·巴特尔别克、公共交通政策局局长格·比力贡等相关官员赴项目施工现场进行了实地考察。
+
+期间，相关官员指示了项目承建方“POMA集团”和“Monnis Engineering”有限责任公司的工程师及技术人员按照既定计划完成建筑安装、供暖及工程管网等施工任务，并做好移交国家验收委员会的各项筹备工作。
+
+据计划，项目投入运营后，将从共有98个缆车车厢中的88个投入日常运营，其余10个当作备用车厢。同时，空中缆车交通系统将与公共汽车交通网络相对接，未来还计划与自行车道、有轨电车等其他交通方式进行协调。
+
+在确保交通系统正常且安全运行框架内，目前已在运营管理、维护保养及应急救援等领域共培养了10余名专业人员。
+
+据项目组称，未来还计划将追加培训约20名人员，建立人力资源团队。此外，项目组已制定风险管理计划和运营规程，并正与国家紧急情况管理部门合作开展乘客救援实践演练。
+
+目前，空中缆车交通项目建设及安装工程完成率已达95%，国家验收委员会计划将于本月20日对该项目进行验收。
+
+
+---
+### 蒙古教员正在培养海地武装部队人员
+
+*2026-12-08 03:51｜Myagmardulam S*
+
+蒙通社乌兰巴托12月8日电，在蒙古国与海地军事合作框架下，为海地武装部队人员组织了教员培训计划的第一阶段课程。
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+在蒙古国与海地军事合作框架下，为海地武装部队人员组织了教员培训计划的第一阶段课程。
+
+自10月12日起，在海地执行打击武装犯罪团伙相关任务的蒙古国军队教员，为海地武装部队25名官兵开展了理论与实践相结合的培训。培训围绕军事领导力、纪律和专业技能提升等方面为参训人员提供了相关知识与实践经验。
+
+该培训结业仪式于12月4日举行，海地国防部长马里奥·安德烈索尔出席仪式，并向顺利完成第一阶段培训的官兵颁发证书。马里奥·安德烈索尔高度评价，蒙古国军队实施的培训计划对增强海地武装部队能力作出重要贡献，并呼吁参训人员将所学知识和技能传授给其他官兵。
+
+该培训计划分三个阶段实施，旨在增强海地武装部队的行动能力，培养军事教员，并进一步完善军事训练体系。通过此次合作，蒙古国武装部队军官在执行国际任务的同时，积极分享专业知识、技能和实践经验，一直为提升合作国家国防领域的能力建设作出积极贡献。
+
+
+---
+### 公共交通服务覆盖率将提高23%
+
+*2026-12-07 11:44｜lkhavgadulam*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月7日电， 在乌兰巴托市，交通拥堵和空气污染被列为最令市民感到困扰的问题。根据市民意见调查结果，首都市政府制定了2027年度预算。为解决交通拥堵问题，市政府计划进一步提高公共交通的服务覆盖率，并引进新型大容量公共交通工具，相关措施已纳入首都2027年度预算。
+
+为提高公共交通服务覆盖率，政府计划拨款4639亿图格里克，并以此将公共交通服务覆盖率提高23%，同时增加5万名乘客的服务能力。
+
+公共交通系统将进行车辆更新，新增156辆公交车。在15个区域新增公交线路，并提高目前运营的28条公交线路的公交车配置和服务覆盖率。此外，将在首都Janjin Club、巴彦呼舒、7站、第四热电站等五个地点建设公交车终点站及中途停靠站。校车数量将增加75辆。公共交通票价将保持不变，不进行上调。同时，市政府还将对公共交通站点进行改造和完善，以改善乘客出行的舒适度和安全性。
+
+据介绍，通过在明年实施上述项目和措施，预计公共交通服务覆盖率将提高23%。此外，上述措施还将帮助市民节省通勤时间，并为公众创造更加舒适、便利的公共交通出行条件。
+
+
+---
+### 将扩大蒙土医疗卫生领域合作
+
+*2026-12-07 08:53｜Myagmardulam S*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月7日电， 蒙古国卫生部国务秘书纳·额尔登巴亚尔于12月3日至6日在土耳其安塔利亚市出席了“第4届国际传统与补充医学大会”暨“第18届欧洲整合医学大会。
+
+此次活动由土耳其共和国卫生部主办，并在土耳其第一夫人埃米内·埃尔多安女士的支持下举行。来自全球20多个国家的代表出席了 会议，围绕传统医学、补充医学领域的国际经验、科研合作以及创新方法和技术进行了讨论。
+
+蒙古国卫生部国务秘书纳·额尔登巴亚尔出席了大会开幕式并致辞。此外，他还会见土耳其卫生部副部长努鲁拉·奥库穆什，就扩大两国医疗卫生健康领域合作问题交换了意见。蒙古国驻土耳其大使奥·拉瓦格苏荣参加了此次会见。
+
+会见中，双方就两国政府签署的《卫生与医科领域合作协议》的落实情况进行了讨论，并商定，提升医生及医疗专业人员的知识水平和技能，以及近期启动为因特定诊断类疾病而需要赴土耳其接受治疗的蒙古国公民提供优惠待遇等事项。
+
+会见结尾，蒙古国药品和医疗器械监督管理局与土耳其相关机构签署了合作谅解备忘录。双方强调，为了落实该谅解备忘录，有必要围绕各合作领域制定具体行动计划，并建立监督合作执行情况的机制。
+
+
+---
+### 蒙古国功勋运动员额·索德诺木皮勒杰成为两届世界冠军
+
+*2026-12-02 02:57｜Myagmardulam S*
+
+蒙通社乌兰巴托12月2日电，蒙古国功勋运动员额·索德诺木皮勒杰在巴林首都麦纳麦举行的世界残疾人力量举锦标赛中夺得了冠军。
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙古国功勋运动员额·索德诺木皮勒杰成为两届世界冠军
+
+蒙古国功勋运动员额·索德诺木皮勒杰在巴林首都麦纳麦举行的世界残疾人力量举锦标赛中夺得了冠军。
+
+额·索德诺木皮勒杰在男子107公斤级比赛中成功举起237公斤，以优异成绩夺冠，成为两届世界冠军。本届世界残疾人力量举锦标赛共有来自40多个国家的248名运动员参赛，蒙古国仅派出额·索德诺姆皮勒杰一人参赛。
+
+他曾于2019年在哈萨克斯坦首都阿斯塔纳举行的世界力量举锦标赛中首次夺冠。时隔七年，他再次摘得世界锦标赛金牌，并在麦纳麦奏起了蒙古国国歌。这也是他在世界锦标赛中获得的第六枚奖牌。
+
+额·索德诺木皮勒杰在夺得金牌后接受媒体采访时表示，“非常高兴能够来到巴林并成功夺冠。我曾于2019年首次成为世界冠军，此后一直未能再次夺冠。这一次，我终于夺得了期盼已久的金牌。”
+
+
+---
+### 蒙古国将举办亚洲力量举锦标赛
+
+*2026-12-01 02:12｜Myagmardulam S*
+
+蒙通社乌兰巴托12月1日电，亚洲成人组及大师组力量举锦标赛将于12月2日至10日在乌兰巴托市举行。目前，已有来自21个国家的370余名运动员报名参赛。蒙古国将派出约70名运动员参加比赛。
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+亚洲成人组及大师组力量举锦标赛将于12月2日至10日在乌兰巴托市举行。
+
+目前，已有来自21个国家的370余名运动员报名参赛。蒙古国将派出约70名运动员参加比赛。亚洲力量举重联合会主席法尔希德·索丹尼已抵达蒙古国参加此次赛事相关活动。
+
+据悉，此前，蒙古国曾五次举办该项赛事，随着在蒙古国举办国际级力量举重赛事，为蒙古国经济发展带来约4亿至5亿图格里克的经济贡献。
+
+
+---
+### 蒙古国劳动英雄乌·苏仁扎布斩获世锦赛铜牌
+
+*2026-11-24 09:11｜Myagmardulam S*
+
+蒙通社乌兰巴托11月24日电，世界残疾人跆拳道锦标赛于11月20日至22日在韩国茂朱市举行，蒙古国劳动英雄乌·苏仁扎布获得铜牌。
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙古国劳动英雄乌·苏仁扎布斩获世锦赛铜牌
+
+世界残疾人跆拳道锦标赛于11月20日至22日在韩国茂朱市举行，蒙古国劳动英雄乌·苏仁扎布获得铜牌。
+
+在女子K44级52公斤级比赛中，乌·苏仁扎布首轮轮空，随后在四分之一决赛中以2比0战胜俄罗斯选手，成功晋级半决赛。然而，在半决赛中，她以1比2未敌伊朗选手扎赫拉·拉赫米德，就成为铜牌得主。
+
+据了解，两位选手此前曾在2024年巴黎残奥会决赛上交手，当时乌·苏仁扎布战胜对手，夺得冠军。对于乌·苏仁扎布而言，这是她继在2023年世界锦标赛中获得铜牌后，时隔三年再次斩获该项赛事奖牌。
+
+
+---
+### 特·阿润扎娅成为首位夺得世界青年及少年柔道锦标赛冠军的蒙古国柔道运动员
+
+*2026-11-20 04:43｜lkhavgadulam*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托11月20日电， 乌兹别克斯坦首都塔什干开幕的世界青年柔道锦标赛上，蒙古国选手特·阿润扎娅于11月20 日勇夺金牌。
+
+在比赛首日进行的五个级别较量中，蒙古国共有8名选手登场。其中，国际级运动健将特··阿润扎娅在女子57公斤级比赛中摘得金牌，并奏响了蒙古国国歌。比赛中，特·阿润扎娅首轮轮空，随后接连战胜土库曼斯坦、乌兹别克斯坦、委内瑞拉和阿塞拜疆选手，成功晋级决赛。在决赛中，她凭借一记抱腋背负投，以一本击败吉尔吉斯斯坦选手佐尔多舍娃·扎纳尔，夺得冠军。值得一提的是，两人此前共交手五次，均由蒙古国选手特·阿润扎娅获胜。
+
+来自“Guruu Dojo”柔道俱乐部的特·阿润扎娅，曾于2024年夺得世界少年柔道锦标赛冠军，此次又于2026年摘得世界青年柔道锦标赛金牌，成为蒙古国首位在少年组和青年组两个年龄级别的世界锦标赛中均夺得冠军的柔道运动员，创造了新的历史。与此同时，她也成为蒙古国第三位获得世界青年柔道锦标赛冠军的选手。自2019年以来，蒙古国时隔多年再次在世界青年柔道锦标赛上斩获金牌。
+
+此外，率领蒙古国代表队参赛的劳动英雄、功勋运动员哈·查干巴特尔，此次也培养出了第三位世界冠军。此前，2024年，他率领蒙古国少年柔道队参加在秘鲁利马举行的世界少年柔道锦标赛，并培养出蒙古国首位少年组世界冠军——特·阿润扎娅。随后，2025年，他再次率队参加在保加利亚索非亚举行的世界少年柔道锦标赛，带领57公斤级选手玛·曾德巴扎尔夺得冠军。此次，他率领蒙古国青年柔道队征战世界青年柔道锦标赛，再次培养出一位世界冠军，为蒙古国柔道运动再添荣誉。
+
+
+---
+### 蒙古国女子残奥足球队勇夺东亚区比赛冠军
+
+*2026-11-19 02:59｜Munkhtuul Banzragch*
+
+蒙通社乌兰巴托11月19日电，在中国北京市举办的残奥足球东亚区比赛中，蒙古国女子代表队表现出色，荣获金牌并捧得冠军奖杯。
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+在中国北京市举办的残奥足球东亚区比赛中，蒙古国女子代表队表现出色，荣获金牌并捧得冠军奖杯。
+
+本次比赛共有来自东亚地区的蒙古国、中国、港澳台的男子17支、女子16支队伍，300余名运动员参赛。蒙古国女子代表队参加了“融合足球”项目，在七场比赛中取得全胜战绩，成功夺得金牌，赛场上奏响了蒙古国国歌。
+
+残奥足球东亚区比赛是一项具有广泛影响力的体育赛事，旨在扩大智力障碍运动员参与体育运动的机会，发掘和培养他们的运动技能与潜能，同时增进各国和地区之间的友谊与合作。该赛事已形成每年定期举办的传统。
+
+为支持蒙古国残奥女子足球队备战并参加本次比赛，蒙古国足球协会提供了训练场地、运动服装及相关体育装备等方面的支持。
+
+
+---
+### 蒙古国功勋运动员额·策登巴特尔豪取职业拳击16连胜
+
+*2026-11-14 10:18｜Montsame News Agency*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+Montsame News Agency
+
+蒙通社乌兰巴托11月14日电， 蒙古国功勋运动员额·策登巴特尔在其职业拳击生涯第16场比赛中击败塔吉克斯坦拳击手穆罕默德胡贾·雅库博夫，成功夺得世界拳击理事会（WBC）美国超羽量级冠军金腰带。凭借此次胜利，他在职业拳击赛场上保持不败，取得16连胜。
+
+11月13日晚，双方在美国得克萨斯州埃尔帕索市的County Coliseum体育馆展开较量，争夺WBC美国超羽量级冠军头衔。比赛级别为超羽量级，即58.976公斤（130磅）。经过10个回合的激烈角逐，额·策登巴特尔占据明显优势，最终以三名裁判98比91、98比91、99比90的比分一致判定获胜。
+
+据悉，为了备战本场比赛，额·策登巴特尔连续进行了三个月的高强度训练，并成功减重15公斤，达到比赛规定体重。
+
+他的对手、31岁的穆罕默德胡贾·伊斯坎达罗维奇·雅库博夫职业生涯共参加23场比赛，此次是他职业生涯中的第二场失利。他曾有12次通过击倒对手获胜，是一名左势拳击手。
+
+目前，雅库博夫在WBC排名中位列第七。他从小学七年级起便开始接触拳击运动。目前，他在洛杉矶Wild Card Boxing Club拳击俱乐部接受著名教练弗雷迪·罗奇的指导训练。此前，他曾获得WBC国际、WBA洲际、WBO青年等多个赛事冠军头衔及青年拳击冠军金腰带。
+
+
+---
+### 蒙古国消防运动队在世界锦标赛中荣获银牌
+
+*2026-11-09 12:01*
+
+蒙通社乌兰巴托11月8日电，在阿塞拜疆首都巴库举行的第二十一届男子、 第十二届女子世界消防救援运动锦标赛上，蒙古国代表队表现出色，荣获一枚银牌。
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6af1458ea0348.png?w=1200&ssl=1&quality=75"></div>
+
+在阿塞拜疆首都巴库举行的第二十一届男子、
+
+第十二届女子世界消防救援运动锦标赛上，蒙古国代表队表现出色，荣获一枚银牌。
+
+蒙古国派出两支代表队参赛，其中男子运动员
+
+名。在本届世锦赛消防战斗展开项目中，蒙古国国家队以
+
+值得一提的是，蒙古国队此次还打破了该国此前在这一项目中的纪录。原国家纪录是在九年前，即
+
+年于土耳其伊兹密尔举行的世界消防救援运动锦标赛上创造的。此外，蒙古国队时隔九年再次在该项目中获得奖牌，并刷新了奖牌颜色。
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/6be63ccb301d78354f5e0d368a3585da.png?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 蒙古国消防技术运动队在世界锦标赛中斩获银牌
+
+*2026-11-08 15:51*
+
+蒙古国消防技术运动队在世界锦标赛中斩获银牌
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6af029f560655.jpeg?w=1200&ssl=1&quality=75"></div>
+
+日在阿塞拜疆首都巴库举行，蒙古国代表队在比赛中荣获银牌。
+
+名女运动员参赛。蒙古国派出两支代表队参赛，其中男子队由
+
+在世界锦标赛的消防战斗展开项目中，蒙古国国家队以
+
+值得一提的是，蒙古国队此次比赛刷新了该国此前创下的国家纪录。原纪录是在九年前，即
+
+年于土耳其伊兹密尔举行的消防救援世界锦标赛消防战斗展开项目中创造的。
+
+据悉，队时隔九年，蒙古国队再次在该项目中获得奖牌，并将奖牌提升为银牌。
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/df6c2aeb681aa029efa76a813ad30551.png?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 南戈壁省：蒙古女骑手竞技展风采
+
+*2026-11-03 12:12*
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ae95f475d443.jpeg?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托 1 1 月3 日电， 南部地区“蒙古女骑手”区域骑马锦标赛于 10 月 31 日在中戈壁省呼勒德县举行，来自四个省地的 90 余名女性选手参赛，展示了速度、力量、敏捷性和骑马技艺。
+
+本次比赛共有来自中戈壁省、东戈壁省、南戈壁省和中央省的 18 岁至 70 岁女性参赛，并通过五个比赛项目决出了各项目的优胜者。此次比赛中，南戈壁省有 40 余名女性选手参赛，她们在团体和个人项目中表现出色，荣获多项奖项。
+
+比赛期间，参赛者参加了团体接力赛、短距离赛马、捡拾羊踝骨、拾取马鞭以及骑马绕障碍等项目。这些比赛不仅考验参赛者的速度、力量、灵敏度和耐力，也为她们展示艺术才华提供了舞台。其中，短距离赛马和捡拾羊踝骨两个项目的参赛人数最多 。
+
+本届赛事的一大亮点是首次在区域框架内举办，汇集了来自四个省份的女性选手。比赛不仅为参赛者提供了交流经验、考验技艺的机会，还为宣传和推广蒙古民族传统马文化搭建了重要平台，具有重要意义。
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/6ffcb91988b21ad528c76fec57ea4962.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/63d5398947af9eb0f36b18f6461579b8.png?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 蒙古队在亚洲残疾人运动会上斩获10枚奖牌，创下历史新纪录
+
+*2026-10-27 10:13*
+
+蒙通社乌兰巴托10月27日电，10月24日，第五届亚洲残疾人运动会在日本爱知县名古屋市圆满落幕。蒙古国代表队共获得10枚奖牌，创下历史新纪录。
+
+蒙古队在亚洲残疾人运动会上斩获10枚奖牌，创下历史新纪录
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ae008dc7eadc.jpeg?w=1200&ssl=1&quality=75"></div>
+
+亚洲残疾人运动会在日本爱知县名古屋市圆满落幕。蒙古国代表队共获得
+
+名。这是蒙古国此前从未取得过的历史性成绩。在残疾人柔道、跆拳道和力量举重项目中，蒙古运动员勇夺冠军。
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/12e5e196ab79296d9746d6d8a5171c82.png?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 蒙古国残疾人柔道运动员拉·图鲁娜夺得亚洲残疾人运动会金牌
+
+*2026-10-20 17:25*
+
+蒙通社乌兰巴托10月20日电，爱知名古屋亚洲残疾人运动会进入第二个比赛日。蒙古国选手鲁·图鲁娜在女子J1级别-70公斤级柔道比赛中成功夺得了金牌。
+
+蒙古国残疾人柔道运动员拉·图鲁娜夺得亚洲残疾人运动会金牌
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ad73376d46c7.jpeg?w=1200&ssl=1&quality=75"></div>
+
+爱知名古屋亚洲残疾人运动会进入第二个比赛日。蒙古国选手鲁·图鲁娜在女子
+
+半决赛中，她战胜中国选手后，在金牌争夺战中击败了日本柔道选手西村敦美，勇夺冠军。这枚金牌是蒙古代表队在“爱知·名古屋
+
+”亚残运会上获得的第二枚金牌，也是第四枚奖牌。
+
+对于拉·图鲁娜而言，这是她第三次在亚洲残疾人运动会上斩获奖牌。她曾在
+
+年杭州亚洲残疾人运动会上分别获得铜牌。本届赛事中，她成功摘得金牌，成为首位在亚洲残疾人运动会上获得三枚奖牌的蒙古国运动员。
+
+年，她在阿塞拜疆巴库举行的世界残疾人柔道锦标赛中获得银牌；
+
+年，她又在哈萨克斯坦阿斯塔纳举行的世界锦标赛中获得铜牌。凭借这两项成绩，她成为首位在世界残疾人柔道锦标赛中同时获得银铜牌的蒙古国运动员。
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/478dc5fb9c153335dd79868e011567ed.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/0c86348f9ced98e937b2a74bd188d26f.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/dd2777f62c9768b04fe492af1096d90c.png?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 蒙古选手摘得金银铜牌各一枚
+
+*2026-10-19 18:19*
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ad5ee74296ed.jpeg?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托 10 月 19 日电， 第五届亚洲残疾人运动会于 10 月 18 日在日本名古屋开幕。根据 17 日赛事发布会公布的数据，共有来自 45 个国家和地区的近 3000 名运动员参赛。
+
+运动会首日， 2024 年巴黎残奥会冠军、蒙古国劳动英雄乌·苏仁扎布在跆拳道项目中夺得了金牌。这是参加“爱知·名古屋 2026 ”亚洲残疾人运动会的蒙古代表队首枚金牌。
+
+乌·苏仁扎布是在女子 K44 级 52 公斤级比赛四分之一决赛中以 15:0 和 13:1 的比分战胜印度尼西亚选手里娅·尤利安塔；在半决赛中，她以 2:0 和 6:6 的比分战胜中国选手香晓（音译）。随后，她在总决赛中以 10:0 和 2:0 的比分击败乌兹别克斯坦选手乌米达·马马拉贾博娃，成功夺得了金牌。
+
+当日， 女子残疾人柔道 52 公斤级比赛中，蒙古国柔道选手特·苏布德额尔登获得了银牌。她首轮轮空后，在第二轮比赛中战胜了印度尼西亚选手，并在半决赛中击败了 2026 年残疾人柔道世界锦标赛金牌得主、哈萨克斯坦选手特列克卡贝尔·阿尔菲娅。
+
+此前，上述两位选手曾在世界锦标赛上交手，当时蒙古国选手特·苏布德额尔登遗憾落败。而这一次，她在亚洲残疾人运动会上成功战胜对手。 在争夺金牌的决赛中，她输给“巴黎 2024 ”残奥会银牌得主、日本选手静香，最终获得银牌。
+
+与此同时，在男子 K44 级 58 公斤级比赛中，国际大师赫·铁木尔别克获得铜牌。他在四分之一决赛中负于伊朗选手穆罕默德塔哈·哈桑普尔，但随后在复活赛中战胜阿富汗选手哈姆拉兹·阿里·萨贾德，并在铜牌争夺战中击败日本选手，最终登上领奖台。
+
+本届亚洲残疾人运动会首日，蒙古国代表队以一金、一银、一铜的成绩结束了当日比赛。
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/3944c51d59b27d8c98e49ba407d66526.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/3c78f13052a9c672d78e9bcd3ebdd5e1.png?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 蒙古男足将参加U15足球世界杯节
+
+*2026-10-19 18:10*
+
+蒙通社乌兰巴 托10月19日电，国际足联（FIFA）将于10月22日在阿塞拜疆首都巴库首次举办U15世界足球节。
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ad5ec79a8199.jpeg?w=1200&ssl=1&quality=75"></div>
+
+组，同组对手包括白俄罗斯、博茨瓦纳、马里、巴布亚新几内亚和秘鲁队。
+
+
+---
+### 白鹏当选国际相扑联盟及亚洲相扑联盟主席
+
+*2026-10-19 17:38*
+
+蒙通社乌兰巴托10月19日电，在阿塞拜疆首都巴库举行的世界业余相扑锦标赛期间，国际相扑联盟召开例行大会，选举职业相扑第69代横纲、蒙古国相扑名将白鹏（莫·达瓦扎尔嘎勒）担任主席。
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ad5e5096f1f8.jpeg?w=1200&ssl=1&quality=75"></div>
+
+在阿塞拜疆首都巴库举行的世界业余相扑锦标赛期间，国际相扑联盟召开例行大会，选举职业相扑第
+
+代横纲、蒙古国相扑名将白鹏（莫·达瓦扎尔嘎勒）担任主席。
+
+白鹏不仅将担任国际相扑联盟主席，还将兼任亚洲相扑联盟主席。
+
+我将继承前任主席丰田的事业，致力于推动相扑运动在全球范围内的普及与发展。我将全身心投入这项事业。在名古屋举行的亚洲运动会期间，我曾与多个国家的国家奥委会主席会面交流。我们将与塞内加尔国家奥委会合作，推动相扑运动在非洲国家的推广与普及。我们认为，相扑进入
+
+年卡塔尔亚洲运动会比赛项目的目标又向前迈进了一步。
+
+此外，他还表示，希望推动相扑成为奥运会正式比赛项目。
+
+
+---
+### 蒙古飞镖选手再次成为亚太区锦标赛冠军
+
+*2026-10-16 10:25*
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ad18b057873c.png?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托 10 月 14 日电， 首次在蒙古国举办的飞镖亚太区锦标赛日前落下帷幕，蒙古国选手成功卫冕冠军奖杯。
+
+本届赛事为第 21 届亚太区飞镖锦标赛，来自蒙古国、韩国、日本、泰国、新西兰和澳大利亚的 7 个国家和地区的 120 余名选手同场竞技。该项赛事自 2000 年起每两年举办一届。在公开组团体总成绩中，冠军奖杯由各届冠军国家轮流获得。此前，新西兰曾四次夺冠，澳大利亚六次夺冠，蒙古国则两次捧杯。
+
+蒙古国曾在第 20 届赛事中夺得冠军。时隔两年，蒙古国选手再次在本土作战，成功卫冕。本届蒙古国代表队由拉·甘佐里格、嘎·阿勒坦格日勒、班·巴雅尔赛汗和玛·阿勒坦图勒古尔组成，萨·恩赫包勒德担任教练。
+
+蒙古国选手不仅夺得成年男子组冠军，尼·特尔格勒还获得青少年男子单打冠军，并与米·特勒门搭档，夺得男子双人赛金牌。此外，蒙古国青少年男子代表队还获得团体总冠军。在女子组比赛中，蒙古国选手获得单打银牌、铜牌，以及其他项目的金牌和铜牌。
+
+在本届第 21 届亚太区飞镖锦标赛中，蒙古国选手共斩获 8 枚金牌、 4 枚银牌和 5 枚铜牌。日本队以 4 金、 2 银、 6 铜的成绩位居其后；澳大利亚队获得 2 金、 7 银、 3 铜；新西兰队则获得 1 金、 2 银、 9 铜。
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/ea4b7861e9415d8718cd30e9e1a21b3e.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/1c12e8623d743a1e2ca98e13d7787a13.png?w=1200&ssl=1&quality=75"></div>

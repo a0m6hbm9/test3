@@ -2,7 +2,7 @@
 
 *2026-12-15 19:51｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpGWFHg4aQ7N2rtRSVOxTaInJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpGWFHg4aQ7N2rtRSVOxTaInJJN6TZHDGJFtfbzr6bYEA/chung-khoan.png.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 19:51
 
@@ -18,7 +18,7 @@
 
 *2026-12-15 19:51｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jQvQbfRk4-jaQF5oDWp6Sc8XG8fCSmVKghKMP9LMzuzQ%2F1512man1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jQvQbfRk4-jaQF5oDWp6Sc8XG8fCSmVKghKMP9LMzuzQ/1512man1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 19:51
 
@@ -34,7 +34,7 @@
 
 *2026-12-15 19:51｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCx2LNAOpdZ71xj_ixgZz_rw%2F261215a10.png.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCx2LNAOpdZ71xj_ixgZz_rw/261215a10.png.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 19:51
 
@@ -48,7 +48,7 @@
 
 *2026-12-15 19:50｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCgm8KhTnU4Pgwb37GKvE2FA%2F261215a09.png.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCgm8KhTnU4Pgwb37GKvE2FA/261215a09.png.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 19:50
 
@@ -66,7 +66,7 @@
 
 12月15日上午，越南政府总理黎明兴在岘港市出席了半导体集成电路先进封装技术生产实验室项目（VSAP Lab）一期工程竣工剪彩仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hbU_LXjBjqoP8IolsjjBVy8XG8fCSmVKghKMP9LMzuzQ%2F1512hung.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hbU_LXjBjqoP8IolsjjBVy8XG8fCSmVKghKMP9LMzuzQ/1512hung.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月10日星期四 18:58
 
@@ -84,7 +84,7 @@
 
 12月14日上午，越南政府副总理胡国勇在政府总部主持召开关于山区与少数民族地区住房用地、生产用地及生活供水等问题的会议。会上，胡国勇副总理要求，将解决上述问题确定为重点、紧迫和经常性任务，优先安排资源予以落实，力争到2030年基本解决少数民族群众住房用地、生产用地和生活用水短缺等问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gpJ5VgXQUds_4fiQ-qfnOT8XG8fCSmVKghKMP9LMzuzQ%2F1512dung.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gpJ5VgXQUds_4fiQ-qfnOT8XG8fCSmVKghKMP9LMzuzQ/1512dung.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月13日星期日 13:51
 
@@ -102,7 +102,7 @@
 
 越南国会常务委员会第九次会议12月15日下午在国会大厦开幕。这是2026年最后一次例行会议，将审议多项重要议题。国会主席陈青敏主持会议并致开幕辞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCgjHYHa0bC8sj-7C5xFxpVw%2F261215a07.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCgjHYHa0bC8sj-7C5xFxpVw/261215a07.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 18:53
 
@@ -120,7 +120,7 @@
 
 在岘港市开展调研工作期间，12月15日上午，越南政府总理黎明兴实地视察了14B国道与岘港—广义高速公路互通立交项目的施工情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gYC85QcyN_Pkt9N3wbAJgLIrKXBkKwG9juu0iK75bi0A%2F1512hung-9675.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gYC85QcyN_Pkt9N3wbAJgLIrKXBkKwG9juu0iK75bi0A/1512hung-9675.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 18:53
 
@@ -138,7 +138,7 @@
 
 值纪念全国抗战80周年（1946.12.19-2026.12.19）之际，越共中央政治局委员、国会主席陈青敏12月15日上午在河内出席党和国家领导人与革命老干部、有功人员及历史见证人代表座谈会并发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCRL2mOX2rz-F4JM_U8KNEQg%2F261215a05.png.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCRL2mOX2rz-F4JM_U8KNEQg/261215a05.png.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 18:53
 
@@ -156,7 +156,7 @@
 
 12月15日，越南政府总理黎明兴在岘港市行政中心出席《岘港市至2050年总体规划及2075年展望》公布仪式暨2026年投资促进会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i8GOjf8gpsu-UynxZq2PB3sRbd1heoqGanG4u630kB9A%2F1512hung-3116.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i8GOjf8gpsu-UynxZq2PB3sRbd1heoqGanG4u630kB9A/1512hung-3116.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月10日星期四 18:58
 
@@ -174,7 +174,7 @@
 
 出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j0CjBiQycIIO1vfJijTF5V%2F16122.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j0CjBiQycIIO1vfJijTF5V/16122.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月13日星期日 16:24
 
@@ -192,7 +192,7 @@
 
 12月14日晚，越南工贸部在河内举行2026年“越南工业、贸易和服务业奖”表彰暨颁奖典礼，旨在表彰在工业、贸易和服务业三大领域生产经营活动中取得优异成绩的典型企业，同时认可企业界为促进经济增长和提升国家经济竞争力作出的积极贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7grB-7ymmDvwcL1FJiBYKgYbc8FJgvd_IVxFEAVAKAMTw%2F1512giaithuong.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7grB-7ymmDvwcL1FJiBYKgYbc8FJgvd_IVxFEAVAKAMTw/1512giaithuong.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 18:53
 
@@ -208,7 +208,7 @@
 
 全面做好2027年亚太经合组织越南年各项会议和活动的医疗卫生保障工作，是贯穿始终的目标。要坚持预防为主，做到早发现、早处置，及时妥善应对各类突发情况，保障与会代表和服务保障人员的身体健康，确保医务人员安全，同时确保当地日常医疗卫生服务和诊疗工作平稳有序开展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTMSHxaUfjNQ-lVfdZ18nNCXKuj793rGz85MS70_HQVrA%2Fapec1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTMSHxaUfjNQ-lVfdZ18nNCXKuj793rGz85MS70_HQVrA/apec1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月13日星期日 13:51
 
@@ -226,7 +226,7 @@
 
 应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -240,7 +240,7 @@
 
 尽管面临诸多困难和挑战，义安省2026年地区生产总值（GRDP）增长仍取得积极成效，为全国经济增长作出了贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIh1-nOBD9mDLFKHv4-vAgfLHkO3i02eaoDnB-9VyY4dbg%2Fnghe-an.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIh1-nOBD9mDLFKHv4-vAgfLHkO3i02eaoDnB-9VyY4dbg/nghe-an.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 18:53
 
@@ -256,7 +256,7 @@
 
 面向2027年亚太经合组织（APEC）领导人非正式会议，安江省正全力调动各方资源，加快推进战略性基础设施投资建设，切实保障富国特区的物质条件、后勤服务、安全保卫及医疗卫生需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3xfaBbdwrwVT7VL4fkPOly8J-EiPuD2kk4_qeYTS7rkw%2F1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3xfaBbdwrwVT7VL4fkPOly8J-EiPuD2kk4_qeYTS7rkw/1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 18:53
 
@@ -274,7 +274,7 @@
 
 越南驻比利时王国大使阮香茶近日前往位于布鲁塞尔市中心的荷兰语社区公共图书馆和信息中心Muntpunt参观并赠书。Muntpunt总经理罗尔·范登西滕霍斯特及图书馆馆藏和阅读文化发展部门代表接待代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hxXY_pyZ0MA6w0g0_2MaFUpCk1RNfCdzf9gd5gFU7d6Q%2F1512bi.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hxXY_pyZ0MA6w0g0_2MaFUpCk1RNfCdzf9gd5gFU7d6Q/1512bi.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 18:53
 
@@ -292,7 +292,7 @@
 
 经过一年多的紧张施工，安江省富国国际机场T2航站楼四面玻璃幕墙已全部安装完毕，航站楼外围实现整体封闭。数千名工程师和工人正日夜奋战，力争在2027年亚太经合组织（APEC）会议召开前数月完成建设任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j2OgZJ46hUgOKiFYBviEf7%2F10121.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j2OgZJ46hUgOKiFYBviEf7/10121.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月14日星期一 10:02
 
@@ -310,7 +310,7 @@
 
 当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gjSwsOgH3BADrt6y0_G66zqYg5qkzps_kqBeYaZwRJkw%2F1512tuyenbo.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gjSwsOgH3BADrt6y0_G66zqYg5qkzps_kqBeYaZwRJkw/1512tuyenbo.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月14日星期一 00:48
 
@@ -328,7 +328,7 @@
 
 据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3emP6z3TWDAvr0iVX_2YnwHkO3i02eaoDnB-9VyY4dbg%2F01-3737.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3emP6z3TWDAvr0iVX_2YnwHkO3i02eaoDnB-9VyY4dbg/01-3737.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月14日星期一 08:21
 
@@ -346,7 +346,7 @@
 
 当地时间12月12日下午（河内时间12月13日上午），越共中央总书记、国家主席苏林和越南高级代表团抵达美国佛罗里达州迈阿密市，开始应美国总统唐纳德·特朗普的邀请于12月12日至15日出席2026年二十国集团峰会并在美国开展双边活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -358,7 +358,7 @@
 
 *2026-12-15 18:53｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jpZuLBLpFjcLUPXYOP0z398XG8fCSmVKghKMP9LMzuzQ%2F1512hala.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jpZuLBLpFjcLUPXYOP0z398XG8fCSmVKghKMP9LMzuzQ/1512hala.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 18:53
 
@@ -374,13 +374,11 @@
 
 越南担任2027年亚太经合组织（APEC）领导人会议主办方，不仅是对国家发展成就的认可，也为越南展现自身作用及对未来国际合作的贡献提供了契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g3VjrrST0Z3Id8U04CeE8aJiQ9BU27aRDbhQ2wOrR_bw%2F1512phongvanb.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g3VjrrST0Z3Id8U04CeE8aJiQ9BU27aRDbhQ2wOrR_bw/1512phongvanb.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 18:53
+2026年12月11日星期五 16:39
 
-2027年APEC“越南年”：越南具备推动亚太经济合作与区域联动的多重优势
-
-在世界经济和亚太地区经济面临诸多不确定性、全球供应链深度调整重构的背景下，越南于2027年主办亚太经合组织（APEC）会议，具备发挥协调、联通作用，推动区域经济合作的多重优势。这是中国云南农业大学副教授、博士刘莹在接受越通社记者采访时作出的评价。
+韩国国防工业企业正借助2026年越南国际防务展积极拓展越南市场，通过推介产品与技术、物色国防工业领域合作伙伴，在越南推进军队现代化建设并着力提升国内国防生产能力的背景下，为两国进一步拓展合作创造了机遇。
 
 標籤：APEC 2027、越南、国际地位、2027年亚太经合组织、'APEC 2027、2027年亚太经合组织'
 
@@ -392,7 +390,7 @@
 
 越南文化体育与旅游部在2026年文化产业和旅游业发展情况评估暨2027年任务部署会议上发布了四个数字平台和倡议。其中，“游览越南”（Visit Vietnam）尤为引人注目，这是一项由人工智能（AI）驱动的旅游数据平台，帮助游客探索旅游目的地、定制个性化行程，并获取各类丰富的服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTr-Rc3qd_WDWfoQfUiO5Ekngqpmqf7DqOUv3xew2kpEyg%2F1anhhd.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTr-Rc3qd_WDWfoQfUiO5Ekngqpmqf7DqOUv3xew2kpEyg/1anhhd.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 19:51
 
@@ -408,13 +406,13 @@
 
 胡志明市人民委员会14日颁布第8320号决定，将昆岛特区军民医学中心并入胡志明市卫生局下属115人民医院。这是提高昆岛特区诊疗质量、确保民众公平获得医疗服务的一项措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hcNpzI8b3kvJJq8PDAQ2s2qpsiMOpE9IYCwnBiDiLNGKmIOapM6bP5KgXmGmcESZM%2F0407-trung-tam-y-te-con-dao.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hcNpzI8b3kvJJq8PDAQ2s2qpsiMOpE9IYCwnBiDiLNGKmIOapM6bP5KgXmGmcESZM/0407-trung-tam-y-te-con-dao.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月13日星期日 13:51
+2026年12月15日星期二 18:53
 
-越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+力争到2030年基本解决少数民族群众住房用地、生产用地短缺问题
 
-越南民族与宗教部12日晚在河内同越南祖国阵线中央委员会、教育与培训部联合举行2026年少数民族优秀、模范学生、大学生和青年表彰大会。
+12月14日上午，越南政府副总理胡国勇在政府总部主持召开关于山区与少数民族地区住房用地、生产用地及生活供水等问题的会议。会上，胡国勇副总理要求，将解决上述问题确定为重点、紧迫和经常性任务，优先安排资源予以落实，力争到2030年基本解决少数民族群众住房用地、生产用地和生活用水短缺等问题。
 
 標籤：昆岛特区、昆岛军民医学中心、115人民医院、'昆岛特区、'
 
@@ -426,7 +424,7 @@
 
 在嘉莱省举行的2027年越南APEC年优先事项国际会议为当地搭建了与各经济体、国际组织和企业对接的平台。当前面临的问题是，如何将这些机遇转化为具体合作项目，切实服务于该省经济社会发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjK3K26x1Hk289SX1TW3WIFJ_qCQ0WvAxDacU64z4HPug%2F1-6329.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjK3K26x1Hk289SX1TW3WIFJ_qCQ0WvAxDacU64z4HPug/1-6329.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月14日星期一 10:02
 
@@ -444,7 +442,7 @@
 
 2026年，胡志明市信贷增长势头良好，贷款余额逼近6000万亿越盾，资金主要投向生产经营领域。出口贷款大幅增长，既反映出企业融资需求随贸易扩张而持续上升，也体现了银行体系对企业发展和城市经济增长的支撑作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i6aBrn_W0sU0-PCQyz3W-bPy-VScJecYJyt-mjQuD1ZJW4c3yhcNBhej8djyXMNqgsMAOhU_DwCxlpA4YAOzfuL9gjrzB3_YSs2n3ksN8cVi3a9UIw6dvNGVw4fWi1wNm1yh3iHeOcHrNHCaWIytKv%2Fvnanet-potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i6aBrn_W0sU0-PCQyz3W-bPy-VScJecYJyt-mjQuD1ZJW4c3yhcNBhej8djyXMNqgsMAOhU_DwCxlpA4YAOzfuL9gjrzB3_YSs2n3ksN8cVi3a9UIw6dvNGVw4fWi1wNm1yh3iHeOcHrNHCaWIytKv/vnanet-potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 18:53
 
@@ -460,7 +458,7 @@
 
 经过四天的开放展示，2026年越南国际防务展圆满落幕，成果令人瞩目。展会不仅展示了新产品，还展现了越南国防工业从传统生产向自主掌握现代技术转型的进程，展会期间签署了多项交易合同。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j-evn53IttZv9TIICQHlntHkO3i02eaoDnB-9VyY4dbg%2F1512khitai.jpg.webp&q=70"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j-evn53IttZv9TIICQHlntHkO3i02eaoDnB-9VyY4dbg/1512khitai.jpg.webp?w=800&ssl=1&quality=70"></div>
 
 2026年12月15日星期二 18:53
 
@@ -478,7 +476,7 @@
 
 关于建立亚太经合组织（APEC）创新网络的富国倡议预计将在2027年越南创新峰会上发布，助力越南企业、投资基金、科研院所和高校与区域内合作伙伴建立联系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7icJq7MMHLSSjftUCR1pQbcinKnAQZsPWC23ToeN6OAbg%2F1512khoahoccongnghe.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7icJq7MMHLSSjftUCR1pQbcinKnAQZsPWC23ToeN6OAbg/1512khoahoccongnghe.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 18:53
 
@@ -496,7 +494,7 @@
 
 胡志明市承诺继续改善投资环境，为包括达尔文市乃至澳大利亚企业在内的外国企业扩大在胡志明市的长期、有效投资创造最便利条件。胡志明市人民委员会副主席范功荣在澳大利亚驻胡志明市总领事馆与澳大利亚达尔文市政府14日晚在胡志明市举办的企业对接会上作出了上述表述。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2L63bCsDVUxGipNm4hcUmEDOr-JHuVSGMf1l3_8RhwWQ%2F1-6248.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2L63bCsDVUxGipNm4hcUmEDOr-JHuVSGMf1l3_8RhwWQ/1-6248.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 10:52
 
@@ -512,7 +510,7 @@
 
 第35届世界脑力锦标赛于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0vXOlzXHKyj_c-TIWOjnb0fAOYYpdSUE5mIc-s7IppIVyN_WmkbT59DTExq9DD2jn7aKC_eM2JOsBbdQDUbZ4F4JDt5YdUvQyOEW-idjaheK7xQJwBsXBfs42AA-MI-ZiJiaNaCoCgCxUhAOF3O-cv%2F1797174986632649206313922075006864920631392207500686b5c0559f8f153a754ea7174020c0025-online.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0vXOlzXHKyj_c-TIWOjnb0fAOYYpdSUE5mIc-s7IppIVyN_WmkbT59DTExq9DD2jn7aKC_eM2JOsBbdQDUbZ4F4JDt5YdUvQyOEW-idjaheK7xQJwBsXBfs42AA-MI-ZiJiaNaCoCgCxUhAOF3O-cv/1797174986632649206313922075006864920631392207500686b5c0559f8f153a754ea7174020c0025-online.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年11月14日星期六 23:55
 
@@ -528,7 +526,7 @@
 
 12月14日上午，越南政府总理黎明兴在河内出席2027年医疗卫生工作部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -542,7 +540,7 @@
 
 当地时间12月13日下午在佛罗里达州迈阿密，在出席G20峰会并在美国开展系列双边活动期间，越共中央总书记、国家主席苏林在全球技术论坛上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -556,7 +554,7 @@
 
 在出席G20峰会并在美国开展系列双边活动期间，当地时间12月13日中午，越共中央总书记、国家主席苏林在全球技术论坛上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1Ky_Uk6-iU1HZxNpFHU4t4pCk1RNfCdzf9gd5gFU7d6Q%2F1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1Ky_Uk6-iU1HZxNpFHU4t4pCk1RNfCdzf9gd5gFU7d6Q/1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月14日星期一 00:48
 
@@ -574,7 +572,7 @@
 
 目前，海防市已完成VNFishbase和VNeID系统中的全部渔船数据标准化和清理工作，同时确保所有长度15米以上的渔船接入渔船航行监控系统（VMS）。该市继续加强渔船管理和捕捞活动监管，加大宣传力度，提高渔民对防范非法、不报告和不受管制（IUU）捕捞的认识和责任意识。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月13日星期日 13:51
 
@@ -592,7 +590,7 @@
 
 10月27日上午，广义省人民委员会召开会议，听取关于打击非法、不报告和不受管制（IUU）捕捞行动计划实施情况的报告。广义省人民委员会副主席杜心显要求各厅局、部门和地方在11月10日前完成水产品来源追溯软件（eCDT）的安装工作，同时对存在较高违规风险的渔船实施全天候监管。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月13日星期日 13:51
 
@@ -610,7 +608,7 @@
 
 实施一年多来，越共中央政治局关于发展私营经济的第68号决议已在政策以及企业界的认知和行动方面产生了显著变化。在政府推动体制改革、削减行政手续和合规成本的背景下，这些影响正逐步显现，开辟了新的增长空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 10:52
 
@@ -626,13 +624,13 @@
 
 正如多次明确阐述，越南有充分的法律依据和历史证据证明越南对黄沙群岛拥有主权，其符合国际法律，越南建议其他国家尊重这一事实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月03日星期四 14:04
+2026年12月13日星期日 16:02
 
-社论：为推动越新关系全面高效发展注入新动力
+巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
 
-应越南社会主义共和国政府总理黎明兴邀请，新加坡共和国总理黄循财于2026年12月3日对越南进行工作访问。
+2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
@@ -644,13 +642,13 @@
 
 莱州省委日前召开专题会议，就新发展阶段若干重要内容提出意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 15:42
+2026年12月15日星期二 11:17
 
-“V2纯净之美”：传递对自然的热爱，弘扬人文价值
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-画家阮氏金德以自然之美为灵感创作的31幅作品在“V2纯净之美”画展上展出，不仅让观众感受和欣赏艺术之美，也传递积极向善的生活理念，弘扬现代生活中的人文价值。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
 
@@ -662,7 +660,7 @@
 
 越南时间12月15日凌晨（美国当地时间12月14日下午），越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -676,7 +674,7 @@
 
 在美国出席于佛罗里达州迈阿密市举行的2026年二十国集团（G20）领导人峰会并开展双边活动期间，当地时间2026年12月14日下午（河内时间12月15日上午），越共中央总书记、国家主席苏林会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i-kpFEgR7kPV5bFbd5MJ2r%2F15121.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i-kpFEgR7kPV5bFbd5MJ2r/15121.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 19:51
 
@@ -694,7 +692,7 @@
 
 12月14日晚，越南工贸部在河内举行2026年“越南工业、贸易与服务奖”表彰暨颁奖典礼。越共中央政治局委员、政府常务副总理范嘉足，中央各部委、行业领导代表和企业界代表出席活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXmj_pQdWDBi-hQPaTqCzUtPUqLtANf7d6jRwy5VNUYlxGbZQVsYltDcDmeMhxnKlL_wn4SI-4PaSTj-p5hNLuuT%2Fviber-image-2026-04-24-15-05-12-011jpg.jpg.avif&q=75" alt="越南政府总理黎明兴主持会议。"></div><p align="center"><em>越南政府总理黎明兴主持会议。</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXmj_pQdWDBi-hQPaTqCzUtPUqLtANf7d6jRwy5VNUYlxGbZQVsYltDcDmeMhxnKlL_wn4SI-4PaSTj-p5hNLuuT/viber-image-2026-04-24-15-05-12-011jpg.jpg.avif?w=800&ssl=1&quality=75" alt="越南政府总理黎明兴主持会议。"></div><p align="center"><em>越南政府总理黎明兴主持会议。</em></p>
 
 越南政府总理黎明兴主持召开全国促进2026年公共投资资本分配与拨付工作会议【组图】
 
@@ -706,7 +704,7 @@
 
 *2026-12-14 20:04｜更新：2026-12-14 22:23｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2026年12月14日星期一 20:04
 
@@ -724,7 +722,7 @@
 
 越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2026年12月14日星期一 20:04
 
@@ -742,7 +740,7 @@
 
 越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2026年05月14日星期四 18:29
 
@@ -760,13 +758,11 @@
 
 河内市人民委员会主席近日签发行动计划，落实越共河内市委员会第32号决议，力争2026年全年地区生产总值增长11%以上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 20:04
+2026年06月30日星期二 22:53
 
-2026年越南国际防务展接待观众近70万人次【视频】
-
-12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
+越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -778,11 +774,13 @@
 
 胡志明主席陵管理委员会近日发布通知，自2026年11月3日起，重新开放胡志明主席陵，迎接前来瞻仰胡志明主席和参观遗迹区的人民及国际游客。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-2026年06月30日星期二 22:53
+2026年06月01日星期一 22:21
 
-越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 標籤：胡志明主席陵、胡志明主席遗容、游客、'胡志明主席陵、游客'
 
@@ -794,7 +792,7 @@
 
 日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7icUOk_EiuiizkaFnDzcGEm8J-EiPuD2kk4_qeYTS7rkw%2F1512gl1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7icUOk_EiuiizkaFnDzcGEm8J-EiPuD2kk4_qeYTS7rkw/1512gl1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月08日星期二 14:08
 
@@ -812,7 +810,7 @@
 
 越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1Edzr6Der0RgwZfQ7PlxU0SpqY2JKLPX_NCqAl5Vb8ieeqwrWyfmG1c3x6lzHIkNRVTOfpZ898fGZpHanlIqU1Wucik7Tb62Ari93mnJqM_Sf6gkNFrwMQ2nFOuM-Bz7o%2Fvnanet-potal-van-hoa-viet-nam-toa-sang-tai-le-hoi-ngoai-giao-la-haye.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1Edzr6Der0RgwZfQ7PlxU0SpqY2JKLPX_NCqAl5Vb8ieeqwrWyfmG1c3x6lzHIkNRVTOfpZ898fGZpHanlIqU1Wucik7Tb62Ari93mnJqM_Sf6gkNFrwMQ2nFOuM-Bz7o/vnanet-potal-van-hoa-viet-nam-toa-sang-tai-le-hoi-ngoai-giao-la-haye.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 11:17
 
@@ -830,7 +828,7 @@
 
 通过赠送《未来之壳》（Cover of Future））画作印刷版，画家阮氏金德希望进一步传播环保信息，助力世界各地开展植树活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEIRXErE73JS2OgleRz5aDccovp3sF27imNpbl8pag1wOn8FAKJemmlmE25rRH_ht0eQ7eLTZ5qgOcH71XJjh1u%2F2aoborincfyswlz2zcrj0k0liihcq2mfmdmhwyr2.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEIRXErE73JS2OgleRz5aDccovp3sF27imNpbl8pag1wOn8FAKJemmlmE25rRH_ht0eQ7eLTZ5qgOcH71XJjh1u/2aoborincfyswlz2zcrj0k0liihcq2mfmdmhwyr2.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月08日星期二 14:08
 

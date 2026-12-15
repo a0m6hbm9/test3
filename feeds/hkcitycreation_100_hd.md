@@ -122,14 +122,6 @@ Tom引述電影《玩轉極樂園》說：「直至世上無一人記得你，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2F011.jpg&q=75" alt="011"></div><p align="center"><em>011</em></p>
 
-分享到 Facebook(在新視窗中開啟)
-
-分享到 WhatsApp(在新視窗中開啟)
-
-分享到 Telegram(在新視窗中開啟)
-
-以電子郵件將連結傳送給朋友(在新視窗中開啟)
-
 標籤：大埔、宏福苑、悼念
 
 
@@ -2026,14 +2018,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 金像獎投票名單抽走《不赦之罪》等電影 導演譚善揚：好驚訝同難過
 
-分享到 Facebook(在新視窗中開啟)
-
-分享到 WhatsApp(在新視窗中開啟)
-
-分享到 Telegram(在新視窗中開啟)
-
-以電子郵件將連結傳送給朋友(在新視窗中開啟)
-
 標籤：金像獎、藝穗會、不赦之罪
 
 
@@ -2616,14 +2600,6 @@ The Surreal Times／PEN SO ARTLAB
 
 View this post on Instagram
 
-分享到 Facebook(在新視窗中開啟)
-
-分享到 WhatsApp(在新視窗中開啟)
-
-分享到 Telegram(在新視窗中開啟)
-
-以電子郵件將連結傳送給朋友(在新視窗中開啟)
-
 標籤：香港攝影記者協會、浸會大學
 
 
@@ -2905,14 +2881,6 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FDSC0104-2.jpg&q=75" alt="dsc0104 2"></div><p align="center"><em>dsc0104 2</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FDSC0113-1.jpg&q=75" alt="dsc0113 (1)"></div><p align="center"><em>dsc0113 (1)</em></p>
-
-分享到 Facebook(在新視窗中開啟)
-
-分享到 WhatsApp(在新視窗中開啟)
-
-分享到 Telegram(在新視窗中開啟)
-
-以電子郵件將連結傳送給朋友(在新視窗中開啟)
 
 標籤：盂蘭節、大生圍
 
@@ -3676,14 +3644,6 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 移英港人黃雋亮相《全英一叮》 寄語放遠目光：我們有很多可能
 
-分享到 Facebook(在新視窗中開啟)
-
-分享到 WhatsApp(在新視窗中開啟)
-
-分享到 Telegram(在新視窗中開啟)
-
-以電子郵件將連結傳送給朋友(在新視窗中開啟)
-
 標籤：馬戲、大館、幻夜舞會、法國五月
 
 
@@ -3995,14 +3955,6 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082477.jpg&q=75" alt="P1082477"></div><p align="center"><em>P1082477</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082482.jpg&q=75" alt="P1082482"></div><p align="center"><em>P1082482</em></p>
-
-分享到 Facebook(在新視窗中開啟)
-
-分享到 WhatsApp(在新視窗中開啟)
-
-分享到 Telegram(在新視窗中開啟)
-
-以電子郵件將連結傳送給朋友(在新視窗中開啟)
 
 標籤：舞台劇、香港舞台劇獎、香港戲劇協會、馮祿德、戲劇
 

@@ -144,7 +144,7 @@ However, he expressed the intention to appeal, saying that what he considers to 
 
 
 ---
-### One detained in int'l probe into hacker group 'Akira'
+### One detained in intl. probe into hacker group 'Akira'
 
 *2026-12-15 17:46*
 
@@ -152,7 +152,7 @@ Japan's National Police Agency says that a key person in a series of cyberattack
 
 <div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91629_E0000275387_L.jpg?w=800&ssl=1&quality=75"></div>
 
-The agency says the person is suspected of providing servers, among other things, that the ransomware group carried out cyberattacks companies around the world and demand ransom. The suspect's nationality, gender and age have not been disclosed.
+The agency says the person is suspected of providing servers, among other things, that the ransomware group used to carry out cyberattacks on companies around the world and demanded ransoms. The suspect's nationality, gender and age have not been disclosed.
 
 The detention came as part of an internationally coordinated operation against the group. The agency says investigative organizations from 12 countries, including Japan, took part in the joint effort.
 

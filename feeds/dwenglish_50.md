@@ -1,3 +1,23 @@
+### Will tougher EU trade rules change Southeast Asia?
+
+*2026-12-15 14:35*
+
+Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.
+
+標籤：World
+
+
+---
+### Serbia deals with aftermath of Baric disaster in a power vacuum
+
+*2026-12-15 13:59*
+
+Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.
+
+標籤：World
+
+
+---
 ### EU greenlights assisted driving software for Musk's Tesla
 
 *2026-12-15 13:30*
@@ -175,26 +195,6 @@ The Amazonian leader resisted deforestation and encroachment on Indigenous lands
 European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war on Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine.
 
 標籤：News
-
-
----
-### ECB presents new euro banknotes
-
-*2026-12-14 19:24*
-
-The European Central Bank has unveiled the winning design for its future banknotes. The ECB says the new notes will be harder to counterfeit, more environmentally friendly and easier for the seeing impaired to recognize.
-
-標籤：News
-
-
----
-### US midterms in charts: Democrats win, Republicans take last two seats
-
-*2026-12-14 18:40*
-
-Republicans have won the last two midterm races in Louisiana, where votes were still being counted. But Democrats won clear majorities in both the House and Senate. Check out DW's data analysis of the election results.
-
-標籤：TOP STORIES
 
 
 ---

@@ -1,6 +1,14 @@
+### Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row
+
+*2026-12-15 14:50*
+
+Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
+
+
+---
 ### Millions of drivers face possible payment delays after car finance compensation scheme axed
 
-*2026-12-15 13:32*
+*2026-12-15 13:58*
 
 An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 
@@ -11,14 +19,6 @@ An estimated 19 million complaints are affected with the average payout to drive
 *2026-12-15 10:02*
 
 The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
-
-
----
-### UK stance on Ukraine unchanged, Burnham says after Johnson criticism
-
-*2026-12-15 12:17*
-
-Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
 
 
 ---
@@ -54,19 +54,19 @@ A police officer used a stun gun on a 70-year-old woman, causing a fallout that 
 
 
 ---
-### 'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time
-
-*2026-12-14 18:03*
-
-The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
-
-
----
 ### Nurses and midwives warned against snooping on patient records
 
 *2026-12-15 11:00*
 
 Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
+
+
+---
+### Sainsbury's hit by data breach as spate of cyber incidents continues
+
+*2026-12-15 13:07*
+
+Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
 
 
 ---
@@ -96,7 +96,7 @@ Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's als
 ---
 ### Car finance compensation scheme axed - how does it affect you?
 
-*2026-12-15 12:12*
+*2026-12-15 14:30*
 
 Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.
 
@@ -126,9 +126,9 @@ Burnham's first meeting with Xi seemed to signal that Britain is ready for a mor
 
 
 ---
-### I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving
+### Meet the supermarket bargain hunters doing Christmas dinner for under £20
 
-*2026-12-15 00:55*
+*2026-12-15 15:14*
 
 As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
 
@@ -142,7 +142,23 @@ Women recovering from addiction tell the BBC female-only housing and support can
 
 
 ---
-### Watch: Massive search operation for 50 miners after explosion in West Bengal
+### Patient had three brain surgeries after terminal cancer misdiagnosis
+
+*2026-12-15 15:10*
+
+A second consultant later told Sine Stirling she had a benign lump in her head and was not dying.
+
+
+---
+### Israel and EU's top diplomats promise to repair strained relations
+
+*2026-12-15 14:46*
+
+The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.
+
+
+---
+### Watch: Massive search operation for more than 50 miners after explosion in West Bengal
 
 *2026-12-15 11:15*
 
@@ -150,11 +166,11 @@ The workers became trapped after a blast inside a coal mine in India's West Beng
 
 
 ---
-### Sainsbury's hit by data breach as spate of cyber incidents continues
+### Water firms to cut bills by £209m over poor performance, Ofwat says
 
-*2026-12-15 13:07*
+*2026-12-15 13:46*
 
-Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
+Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.
 
 
 ---
@@ -174,27 +190,11 @@ Ben Bray, 21, was shot by an officer on 11 July when he was armed with a crossbo
 
 
 ---
-### First major redesign of euro banknotes revealed
-
-*2026-12-15 02:21*
-
-Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.
-
-
----
 ### Billionaire Warren Buffett leaves millions for longtime employees
 
-*2026-12-15 12:06*
+*2026-12-15 15:06*
 
 The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
-
-
----
-### US star Dionne Warwick, 86, announces retirement from performing
-
-*2026-12-15 11:08*
-
-Warwick wrote on social media that, after an almost 66-year career, her feet were getting "a little tired".
 
 
 ---
@@ -211,6 +211,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-12-05 06:00*
 
 How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
+
+
+---
+### Is Man City appeal the beginning of the end or just the end of the beginning?
+
+*2026-12-15 14:48*
+
+It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?
 
 
 ---
@@ -235,14 +243,6 @@ England Test coach Stephen Fleming says "the foundations have been rocked" by bi
 *2026-12-15 13:19*
 
 Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.
-
-
----
-### Hull's winning streak is longest in Premier League - and sums up its unpredictability
-
-*2026-12-14 23:10*
-
-Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
 
 
 ---

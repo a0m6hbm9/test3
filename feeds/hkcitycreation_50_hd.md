@@ -122,14 +122,6 @@ Tom引述電影《玩轉極樂園》說：「直至世上無一人記得你，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2F011.jpg&q=75" alt="011"></div><p align="center"><em>011</em></p>
 
-分享到 Facebook(在新視窗中開啟)
-
-分享到 WhatsApp(在新視窗中開啟)
-
-分享到 Telegram(在新視窗中開啟)
-
-以電子郵件將連結傳送給朋友(在新視窗中開啟)
-
 標籤：大埔、宏福苑、悼念
 
 
@@ -2025,14 +2017,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fmovie_4.png&q=75" alt="Movie"></div><p align="center"><em>Movie</em></p>
 
 金像獎投票名單抽走《不赦之罪》等電影 導演譚善揚：好驚訝同難過
-
-分享到 Facebook(在新視窗中開啟)
-
-分享到 WhatsApp(在新視窗中開啟)
-
-分享到 Telegram(在新視窗中開啟)
-
-以電子郵件將連結傳送給朋友(在新視窗中開啟)
 
 標籤：金像獎、藝穗會、不赦之罪
 

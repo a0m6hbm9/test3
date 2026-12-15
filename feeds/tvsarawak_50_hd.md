@@ -2,7 +2,7 @@
 
 *2026-12-15 11:12｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）在本届砂选举中以独立候选人身份赢得牛麻议席的安益查纳，日前表达有意与砂盟会面的意愿，砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，他对此持开放态度，也愿意听取对方想法。
 
@@ -22,7 +22,7 @@
 
 *2026-12-15 11:06｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）刚落幕的第13届砂选举，砂盟赢得82个议席中的77席，较上届增加一席，继续以绝对多数掌握砂议会主导权。
 
@@ -44,7 +44,7 @@
 
 *2026-12-15 10:52｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-5.40.35-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-5.40.35-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）明代医药学家李时珍耗时27年编纂的《本草纲目》，不仅是中国传统本草学的重要典籍，也在2011年被列入联合国教科文组织《世界记忆名录》，成为具有国际影响力的医学文献。
 
@@ -72,7 +72,7 @@
 
 *2026-12-15 10:42｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-15T142737.436.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-15T142737.436.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）砂放眼将人口增加至500万人，以充分发挥砂经济增长潜力，同时加强人才培育及提升家庭福祉。
 
@@ -104,7 +104,7 @@
 
 *2026-12-15 10:33｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.47-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.47-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）砂计划在未来五年推动经济发展模式转型，将市场重心进一步拓展至国际市场，减少对国内经济活动的依赖，积极迈向“外向型”经济发展。
 
@@ -123,62 +123,6 @@
 他进一步指出，推动经济转型也包括扩大砂企业在国际市场的业务版图，让更多本地企业走向海外，同时为砂子民创造更多国际就业及发展机会。
 
 他以砂手工艺产业为例，指相关产品已成功打入美国市场，不仅有助于提升本地产品的国际知名度，也为砂子民参与海外产品推广及营销活动创造更多机会。
-
-
----
-### Dua individu ditahan disyaki curi buah sawit
-
-*2026-12-14 14:09｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-30.png&q=75"></div>
-
-SARATOK, 14 Dis: Polis menahan dua individu, masing-masing lelaki dan wanita bagi membantu siasatan kes kecurian buah kelapa sawit di sebuah kebun hari ini.
-
-Kedua-dua suspek tempatan berusia 50 dan 35 tahun itu ditahan sepasukan pegawai dan anggota Bahagian Siasatan Jenayah Daerah (BSJD) Saratok di Kampung Nyabor, Kabong, kira-kira jam 12.30 tengah hari.
-
-Ketua Polis Daerah Saratok, DSP Mathew Manggie berkata, tangkapan dilakukan hasil maklumat dan siasatan berhubung laporan kecurian buah sawit di kebun berkenaan.
-
-Menurutnya, pengadu yang merupakan pesara polis berusia 70 tahun menyedari kira-kira 20 tandan buah sawit di kebunnya dipercayai dicuri oleh individu tidak dikenali pada 12 Disember lalu.
-
-“Pengadu mendapati tandan buah sawit pada kira-kira 40 pokok telah dipotong sebelum mengumpulkan 20 tandan yang masih terdapat di pokok untuk dijual kepada sebuah syarikat pemprosesan buah sawit di Kabong.
-
-“Bagaimanapun, pengadu mengesyaki kira-kira 20 tandan lagi telah diambil selepas dimaklumkan anak saudaranya mengenai sebuah kereta Perodua Viva berwarna hitam yang membawa buah sawit di dalam kenderaan itu pada awal pagi kejadian,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, anak saudara pengadu yang melakukan rondaan turut menyoal pemandu lelaki kenderaan berkenaan sebelum kereta itu memecut meninggalkan lokasi.
-
-“Hasil siasatan mendapati kedua-dua suspek dipercayai mengambil 10 tandan buah sawit yang ditinggalkan seorang lelaki di tepi jalan selepas individu berkenaan melarikan diri menggunakan motosikal.
-
-“Suspek kemudian menyimpan buah sawit itu di dalam bonet kereta sebelum kenderaan mereka ditahan oleh anak saudara pengadu ketika dalam perjalanan keluar dari kawasan kebun,” ujarnya.
-
-Polis turut merampas sebuah kereta Perodua Viva yang dipercayai digunakan dalam kejadian itu.
-
-Mathew berkata, kedua-dua suspek didapati negatif dalam ujian saringan air kencing, manakala suspek lelaki mempunyai dua rekod lampau, masing-masing berkaitan Seksyen 324 Kanun Keseksaan dan Seksyen 15(1)(a) Akta Dadah Berbahaya 1952.
-
-Kes disiasat mengikut Seksyen 379 Kanun Keseksaan kerana mencuri.-TVS
-
-
----
-### Warisan Borneo sumber inspirasi industri seni kreatif
-
-*2026-12-14 13:53｜TVS*
-
-KOTA SAMARAHAN, 14 Dis: Kekayaan seni, budaya dan warisan masyarakat di Borneo berpotensi menjadi sumber inspirasi penting dalam memperkukuh pembangunan industri seni dan kreatif khususnya dalam kalangan generasi muda. Dekan Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), Dr Louis Ringah Kanyan berkata, kepelbagaian ekspresi seni visual serta warisan komuniti di kepulauan Borneo mempunyai nilai tersendiri yang boleh diteroka dan dikembangkan menerusi pendekatan kreatif serta profesional.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261214_202643.jpg.jpeg&q=75"></div>
-
-Dekan Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), Dr Louis Ringah Kanyan berkata, kepelbagaian ekspresi seni visual serta warisan komuniti di kepulauan Borneo mempunyai nilai tersendiri yang boleh diteroka dan dikembangkan menerusi pendekatan kreatif serta profesional.
-
-Menurutnya, penganjuran program Ruai FACA 2026 bukan sahaja memberi peluang kepada pelajar mengenali kepelbagaian seni dan budaya tempatan, malah meningkatkan kesedaran mereka terhadap potensi warisan berkenaan sebagai sumber penghasilan karya kreatif.
-
-“Borneo mempunyai hasil seni budaya, ekspresi visual dan warisan komuniti yang sangat kaya. Ini merupakan sumber inspirasi penting kepada pembangunan kreativiti dan industri seni,” katanya.
-
-Beliau berkata demikian ketika menyampaikan ucapan pada majlis perasmian dan penutupan program berkenaan yang berlangsung di halaman FSGK, malam ini.
-
-Louis menjelaskan, kekayaan budaya di Borneo tidak seharusnya dilihat sekadar sebagai warisan yang perlu dipelihara, sebaliknya perlu diteroka dan dikembangkan bagi membuka lebih banyak peluang dalam industri kreatif.
-
-Dalam pada itu, beliau menyifatkan pemilihan tema Rhythm of Borneo bagi penganjuran acara tahunan program Pengurusan Seni itu sebagai pendekatan tepat untuk mengetengahkan identiti serta kepelbagaian budaya rantau berkenaan, termasuk masyarakat di Sabah, Sarawak dan Kalimantan.
-
-Katanya, pendedahan kepada kepelbagaian budaya serantau mampu membantu pelajar memahami kepentingan warisan komuniti sebagai sumber inspirasi dalam menghasilkan karya seni yang mempunyai nilai serta identiti tersendiri.-TVS
 
 
 ---
@@ -238,7 +182,7 @@ Pada PRU Sarawak ke-13, Rolland berjaya mempertahankan kerusi DUN Meluan dengan 
 
 *2026-12-15 05:17｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-12-4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-12-4.png?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 15 Dis: Penyanyi popular Indonesia, Andmesh Kamaleng bakal menjadi antara tarikan utama Sarawak Countdown 2027 apabila tampil menghiburkan orang ramai secara percuma di Tebingan Kuching pada 31 Disember ini.
 
@@ -270,11 +214,75 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 
 ---
+### Zetty mahu nama baik dipulihkan, bukan pampasan
+
+*2026-12-15 07:57｜Farah Elisabeth*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/MahTinggi-Sarawak.png?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 15 Dis: Usahawan, Zetty Fazila Mohamad Zailani menegaskan tindakan undang-undang yang diambil terhadap Noor Faziana Junaidi bertujuan memulihkan maruah dan nama baiknya, bukan untuk mendapatkan pampasan kewangan.
+
+Zetty berkata, tuduhan yang disebarkan terhadapnya di Facebook memberi kesan kepada emosi dan kehidupan peribadinya, selain menjejaskan keuntungan perniagaan.
+
+“Saya tidak mahukan wang. Walaupun saya telah melalui pelbagai kesukaran sehingga menjejaskan kesihatan dan perniagaan saya, saya hanya mahukan permohonan maaf dan nama baik saya dikembalikan,” katanya ketika mengulas penyelesaian kes sivil berkenaan.
+
+Pada 11 Disember lalu, Noor Faziana menarik balik tuduhan terhadap Zetty dan membacakan permohonan maaf secara terbuka di Mahkamah Tinggi Kuching di hadapan Hakim Amelati anak Parnell.
+
+Menerusi kenyataan permohonan maaf itu, Noor Faziana mengakui tuduhan yang dibuatnya terhadap Zetty adalah palsu dan berunsur fitnah.
+
+Beliau turut menjelaskan Zetty tidak pernah menipu sesiapa menggunakan wang ‘scam’, manakala dua perniagaan berkenaan, ZZ Bakery dan ZZ Cleaning, tidak terbabit dalam sebarang salah laku.
+
+Noor Faziana juga mengakui sudah menarik balik laporan polis yang dibuatnya pada 16 September 2025 kerana laporan itu palsu dan tidak berasas.
+
+“Zetty, saya tarik balik tuduhan terhadap Zetty yang saya siarkan atau kongsikan di Facebook dan yang menjadi perkara dalam kes ini.
+
+“Saya minta maaf kepada Zetty atas kesan kenyataan saya terhadap nama baik Zetty dan atas kesusahan yang saya sebabkan,” katanya dalam kenyataan itu.
+
+Permohonan maaf berkenaan direkodkan menerusi penghakiman persetujuan yang turut mewajibkan Noor Faziana memadamkan semua penerbitan berkaitan yang masih berada di bawah kawalannya dalam tempoh tiga hari, selain tidak menerbitkan semula kenyataan berkenaan.
+
+Kes sivil itu diselesaikan atas persetujuan kedua-dua pihak tanpa sebarang perintah pembayaran ganti rugi.
+
+Sementara itu, Zetty berharap permohonan maaf berkenaan disiarkan menerusi media massa dan media sosial bagi memulihkan reputasi serta mengembalikan keyakinan masyarakat terhadapnya.
+
+“Wang boleh dicari, tetapi maruah, harga diri dan nama baik tidak ternilai dengan wang ringgit. Saya tidak mengejar kekayaan melalui tindakan undang-undang ini. Saya hanya mahukan keadilan,” katanya.
+
+
+---
+### 俄乌达阶段性停火 圣诞新年暂息战火
+
+*2026-12-15 04:11｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莫斯科15日讯）俄罗斯国防部周一宣布，俄军将在圣诞节、新年及东正教圣诞节期间，分三个阶段实施停火，每阶段为期48小时。
+
+乌克兰总统泽连斯基也证实，俄乌双方已就三阶段停火安排达成协议，并希望借此为推动和平谈判创造契机。
+
+根据俄罗斯国防部公布的安排，首轮停火将于莫斯科时间12月24日凌晨零时零一分开始，至12月26日凌晨零时零一分结束。
+
+第二轮停火则定于12月31日凌晨零时零一分生效，持续至明年1月2日凌晨零时零一分。第三轮停火安排在明年1月6日至8日。三轮停火各为期48小时。
+
+俄罗斯国防部发表声明指出，停火期间，俄军将全面停止在乌克兰全境展开炮击、导弹袭击及空袭行动，同时暂停使用各类远程精确制导武器和无人机发动军事攻击。
+
+美国总统特朗普上周五与俄罗斯总统普京通电话后表示，普京已同意在新年及东正教圣诞节期间实施停火。俄罗斯随后证实，停火安排也将涵盖12月下旬圣诞节假期。
+
+部分东正教信徒按照旧历，每年1月7日庆祝圣诞节，而大多数其他基督教教派则在12月25日庆祝。
+
+自俄罗斯于2022年对乌克兰发动全面军事行动以来，乌克兰政府已通过立法，将官方圣诞节日期从原本1月7日调整至12月25日。
+
+泽连斯基周一表示，乌克兰已做好落实全面停火准备，双方预计将在未来数天内敲定具体军事执行细节。
+
+他希望，这次停火能成为推动和平谈判的重要契机，而不是在短暂休战后，再度陷入战火。
+
+俄乌冲突至今已持续近五年。期间，双方曾多次实施临时停火，但相关安排往往伴随着双方互相指责对方违反协议情况，停火成效也因此受到质疑。
+
+
+---
 ### 基层医疗诊所迈数码化 卫部力争2028前达标
 
 *2026-12-15 09:15｜Dawson*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDSC_1752-scaled-e1797321284588.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/DSC_1752-scaled-e1797321284588.jpg?w=1200&ssl=1&quality=75"></div>
 
 （布城15日讯）卫生部放眼在2028年之前，全面落实在基层医疗诊所及牙科诊所的数码化，而医院则定于2030年全面数码化。
 
@@ -298,7 +306,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 09:12｜Dawson*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPUDIN.UDIN_.JPG-e1797317023450.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PUDIN.UDIN_.JPG-e1797317023450.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡15日讯）武吉阿曼毒品罪案调查组团队，目前已抵达印尼，以敲定将涉嫌利用军事资产走私毒品集团主谋德维乌丁带回国程序。
 
@@ -326,7 +334,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 （古晋15日讯）砂拉越在2025年马来西亚家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-16-3.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-16-3.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）砂拉越在2025年全马家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
 
@@ -352,7 +360,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 09:07｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-12-4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-12-4.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）2027年砂跨年庆典将于本月31日在古晋河滨公园盛大举行，届时将在午夜12时呈献长达10分钟的烟花秀及无人机表演，陪伴民众迎接新年的到来。
 
@@ -386,7 +394,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 08:28｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-11-4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-11-4.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）随着砂总理目前正着手遴选新内阁成员，砂新内阁阵容预计将在本月31日前揭晓。
 
@@ -461,36 +469,6 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 “那么，我们为何要向那些愚弄我们的少数群体低头？这是一个值得深思的问题。”
 
 为此，安华强调，年轻一代应积极发挥自身作用，推动社会变革，并确保团结始终是国家发展的力量之源。
-
-
----
-### 俄乌达阶段性停火 圣诞新年暂息战火
-
-*2026-12-15 04:11｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg?w=1200&ssl=1&quality=75"></div>
-
-（莫斯科15日讯）俄罗斯国防部周一宣布，俄军将在圣诞节、新年及东正教圣诞节期间，分三个阶段实施停火，每阶段为期48小时。
-
-乌克兰总统泽连斯基也证实，俄乌双方已就三阶段停火安排达成协议，并希望借此为推动和平谈判创造契机。
-
-根据俄罗斯国防部公布的安排，首轮停火将于莫斯科时间12月24日凌晨零时零一分开始，至12月26日凌晨零时零一分结束。
-
-第二轮停火则定于12月31日凌晨零时零一分生效，持续至明年1月2日凌晨零时零一分。第三轮停火安排在明年1月6日至8日。三轮停火各为期48小时。
-
-俄罗斯国防部发表声明指出，停火期间，俄军将全面停止在乌克兰全境展开炮击、导弹袭击及空袭行动，同时暂停使用各类远程精确制导武器和无人机发动军事攻击。
-
-美国总统特朗普上周五与俄罗斯总统普京通电话后表示，普京已同意在新年及东正教圣诞节期间实施停火。俄罗斯随后证实，停火安排也将涵盖12月下旬圣诞节假期。
-
-部分东正教信徒按照旧历，每年1月7日庆祝圣诞节，而大多数其他基督教教派则在12月25日庆祝。
-
-自俄罗斯于2022年对乌克兰发动全面军事行动以来，乌克兰政府已通过立法，将官方圣诞节日期从原本1月7日调整至12月25日。
-
-泽连斯基周一表示，乌克兰已做好落实全面停火准备，双方预计将在未来数天内敲定具体军事执行细节。
-
-他希望，这次停火能成为推动和平谈判的重要契机，而不是在短暂休战后，再度陷入战火。
-
-俄乌冲突至今已持续近五年。期间，双方曾多次实施临时停火，但相关安排往往伴随着双方互相指责对方违反协议情况，停火成效也因此受到质疑。
 
 
 ---
