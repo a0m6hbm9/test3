@@ -1,3 +1,115 @@
+### 基层医疗诊所迈数码化 卫部力争2028前达标
+
+*2026-12-15 09:15｜Dawson*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/DSC_1752-scaled-e1797321284588.jpg?w=1200&ssl=1&quality=75"></div>
+
+（布城15日讯）卫生部放眼在2028年之前，全面落实在基层医疗诊所及牙科诊所的数码化，而医院则定于2030年全面数码化。
+
+卫生部长拿督斯里祖基菲里表示，该项目标是国家医疗数码转型议程一部分，比《国家卫生白皮书》所设定承诺提前五年实现。
+
+“我们的目标大胆而具有历史意义，比《国家卫生白皮书》的承诺提前整整五年实现。”
+
+他是在布城主持“推进一人一份医疗记录愿景”（Advancing the 1 Person, 1 Record Vision）推介仪式时，发表上述谈话。
+
+他说，为了实现这项愿景，卫生部目前正通过三项举措加强相关工作，包括开发马来西亚电子病历系统（MyEHR），以及建立马来西亚数码健康认证网络（MDHCN），以连接政府医疗设施，并促进公共与私人医疗领域之间医疗资讯共享。
+
+他称，这些举措将通过“一人一份记录”的概念，建立一个整合式医疗保健系统，同时解决过去病患医疗记录无法在不同医疗设施之间互通问题。
+
+“这套系统成效也在2025年朝圣季期间获得体现，当时有超过3万4千名马来西亚朝圣者健康记录，成功让沙特阿拉伯医院安全查阅。”
+
+祖基菲里表示，这项成果也为未来更有效率及整合跨境医疗服务创造了空间。
+
+
+---
+### 毒品走私主谋印尼落网 马警方安排押返受审
+
+*2026-12-15 09:12｜Dawson*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PUDIN.UDIN_.JPG-e1797317023450.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡15日讯）武吉阿曼毒品罪案调查组团队，目前已抵达印尼，以敲定将涉嫌利用军事资产走私毒品集团主谋德维乌丁带回国程序。
+
+内政部长拿督斯里赛夫丁指出，这名47岁嫌犯一旦抵达我国，将立即被带上法庭，以申请延长扣留令。他说，相关程序将严格按照现有法律进行，包括确定后续安排及进一步调查的方向。
+
+他在吉隆坡皇家警察学院，为2026年儿童保护研讨会主持开幕后，在记者会上发表以上谈话。
+
+“毒品罪案调查组总监及其团队已抵达当地，我们希望他们能顺利完成将德维乌丁带回国任务，包括遵循印尼政策、办理相关文件及其他必要手续。”
+
+针对嫌犯此前潜逃后，遭警方通缉，赛夫丁指出，成功逮捕嫌犯是一项重要进展，因为有关人士背景及活动早已进入警方情报单位监控范围。
+
+较早前，德维乌丁在马来西亚与印尼之间情报交流合作下，遭印尼警方逮捕。有关情报涉及一个毒品走私集团，而该集团也被指与大马皇家空军（TUDM）军事设施有关联。
+
+科技发展日新月异 儿童恐沦网络犯罪受害者
+
+另外，谈及儿童面对网络性犯罪威胁时，他透露，随着社交媒体、网络游戏及人工智能迅速发展，儿童不仅有可能成为受害者，甚至也可能被卷入数码犯罪活动。
+
+他说，犯罪分子如今采用更加复杂且跨越国界犯罪手法，包括在网络上诱骗儿童、性勒索、将儿童性虐待材料商业化，以及利用科技进行操纵等。
+
+
+---
+### 家庭幸福指数全国居首 砂2025年获9.57高分
+
+*2026-12-15 09:10｜Dawson*
+
+（古晋15日讯）砂拉越在2025年马来西亚家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-16-3.png?w=1200&ssl=1&quality=75"></div>
+
+（古晋15日讯）砂拉越在2025年全马家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
+
+妇女、家庭及社会发展部长拿督斯里南茜苏克利周二为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后指出，这项成绩反映政府通过各项政策及干预措施，有效强化家庭制度。
+
+她指出，砂在所评估八大领域中，均取得高分，涵盖家庭关系、宗教与精神生活、通讯科技，以及家庭健康等方面。
+
+“在全国，砂取得最高家庭幸福指数，达9.57分（满分10分），砂在这项研究所评估的八大领域中，全部取得高分。”
+
+她说，自2016年展开该项研究以来，砂家庭幸福指数继续提升，从2016年的7.09分，上升到2019年的7.79分，以及2022年的7.82分，并最终在2025年大幅攀升至9.57分。
+
+不过，她表示，政府依然需通过更具针对性干预措施，来维持这项成绩，尤其是加强青少年对生殖健康认识。
+
+这是因为第六次马来西亚人口与家庭调查发现，砂超过70%青少年，对生殖健康认知水平仍然偏低。
+
+有鉴于此，砂国家人口及家庭发展局家庭中心将进一步强化，成为一站式服务中心，提供多元化家庭发展及生殖健康服务。
+
+这所耗资1千870万令吉提升设施中心，也设有次生育专科诊所及诊断实验室，协助面对生育问题夫妇，同时提供辅导服务及家庭冲突干预措施。
+
+
+---
+### 砂跨年庆典10分钟烟花耀夜空
+
+*2026-12-15 09:07｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-12-4.png?w=1200&ssl=1&quality=75"></div>
+
+（古晋15日讯）2027年砂跨年庆典将于本月31日在古晋河滨公园盛大举行，届时将在午夜12时呈献长达10分钟的烟花秀及无人机表演，陪伴民众迎接新年的到来。
+
+印尼人气歌手Andmesh Kamaleng也将登台献唱，成为今年跨年庆典的亮点之一，民众可免费观赏演出。
+
+砂旅游、创意产业及表演艺术部长拿督斯里阿都卡林表示，再度邀请Andmesh到砂演出，主要是考虑到他在本地拥有极高人气，以及早前举办的演唱会反应热烈。
+
+阿都卡林今日主持2027年砂跨年庆典记者会时，如是表示。
+
+除了Andmesh，本次以“Let’s Celebrate”（一起欢庆）为主题的跨年庆典，也将邀请国内知名歌手Hael Husaini、Adira及Noh Salleh登台演出。
+
+砂本地艺人也将有机会同台献艺，并由砂交响乐团（SONS）旗下Big Band伴奏。
+
+庆典也将安排砂艺术理事会艺术指导班及Junior SONS的年轻学员参与演出，作为培育砂创意产业新生代人才的一环。
+
+阿都卡林透露，活动将从当天下午3时持续至翌日凌晨1时30分，分为暖场表演、正式庆典及午夜后演出三个环节。
+
+正式庆典将于晚上10时拉开序幕，除了特别开幕表演，也将播放由砂公关单位（UKAS）制作的影片，并于午夜12时以烟花秀及无人机表演将庆典推向高潮。
+
+砂元首敦旺朱乃迪及砂总理拿督巴丁宜丹斯里阿邦佐哈里也预计出席庆典。
+
+阿都卡林指出，希望这项年度盛事能够吸引更多邻国游客，尤其是印尼游客到访砂，进一步带动本地旅游业发展。
+
+“我仍记得去年12月29日、30日及31日，西连打必禄及伦乐的边境关卡连续三天出现拥堵情况，因为大批印尼游客准备入境砂。”
+
+“我们希望通过这项活动，吸引更多游客，尤其是邻国游客到访古晋，探索砂的旅游景点，同时感受我们丰富的文化、热情好客的民风及多元创意。”
+
+
+---
 ### 砂新内阁料跨年前宣誓就职
 
 *2026-12-15 08:28｜Siaw Yan*
@@ -19,6 +131,144 @@
 “这确实是双喜临门。我们满怀新的希望、乐观与憧憬迎接2027年的到来，同时庆祝人民对砂盟领导层所给予的信心与信任，让砂盟继续引领砂迈向更大的进步与繁荣。”
 
 阿都卡林补充，来临12月31日举行的跨年庆典，也为砂人民提供机会，共同庆祝砂盟获得人民强大委托后，砂行政迈入新篇章。
+
+
+---
+### 砂元首主持圣诞茶会 各宗教领袖共叙和谐
+
+*2026-12-14 10:37｜Dawson*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%25A3%25E8%25AF%259E%25E8%2581%259A%25E9%25A4%2590.jpg&q=75"></div>
+
+（古晋14日讯）配合圣诞佳节，砂其他宗教事务单位与砂联合教会昨日联办2026年圣诞节下午茶会，由砂元首敦旺朱乃迪主持，两位砂副总理拿督阿玛道格拉斯及拿督阿玛沈桂贤也出席活动。
+
+沈桂贤在脸书发文，感谢砂元首伉俪与本地基督教社群及各宗教领袖欢聚一堂，共同参与这场别具意义的茶会。活动期间，众人也一同欢庆砂元首伉俪结婚周年纪念日。
+
+沈桂贤指出，这不仅是一场圣诞节前夕的下午茶会，更是对基督教社群多年来为砂发展与进步所作出重要贡献的肯定。
+
+他说，根据砂其他宗教事务单位记录及2020年人口普查数据，砂基督徒人数达122万9000人，占砂总人口50.1%。
+
+“砂基督教社群由不同教派组成，在全砂各地拥有逾2000所宗教场所，充分展现砂丰富多元宗教文化。”
+
+沈桂贤也在帖文中预祝大家圣诞节快乐，并迎来美好的2027年。
+
+另一方面，道格拉斯在活动上致词时指出，砂如今所享有的宗教和谐，是前人历经努力所缔造的珍贵遗产，值得各界共同珍惜与维护。
+
+他强调，民众不应将宗教和谐视为理所当然，而应肩负起维护及传承这份珍贵遗产的共同责任，让宗教和谐精神得以延续，惠及下一代。
+
+
+---
+### 济兴善社施医赠药 弘扬药圣济世精神
+
+*2026-12-14 10:51｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-4.18.35-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（古晋14日讯）古晋德教会济兴善社配合药圣李时珍仙师神诞，举办中医义诊及施医赠药活动，秉持济世为怀的精神，不分种族为有需要民众提供医疗服务，将关爱传递至社区。
+
+济兴善社社长陈瑞兴昨日在活动推介仪式上致词时指出，药圣李时珍毕生钻研医术，亲尝百草，著成传世医学巨著《本草纲目》，为中医学发展作出卓越贡献，其济世救人精神更值得后人传承与弘扬。
+
+他表示，该社将于本周日（20日）上午9时至中午12时，在社址再度举办中医义诊及施医赠药活动，让更多有需要民众受惠。
+
+他也感谢本地中医师陈中兴及陈铭志提供针灸服务，以及中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，免费派发予有需要民众。
+
+陈瑞兴指出，济兴善社自成立以来，积极弘扬德教精神，将施医赠药及赈灾济困融入慈善公益事业。创社近两年来，该社已举办多场义诊活动，并深入古晋周边甘榜，为当地居民提供医疗服务。
+
+他表示，该社始终以实际行动践行济世为怀的创社初心，并将于明年初迎来创社两周年庆典。届时，该社将举办大型中医义诊及施医赠药活动，作为系列庆典活动之一，继续守护社区民众健康。
+
+有意参与义诊或欲了解详情的民众，可致电019-8173106或011-36964389询问。
+
+
+---
+### Dua individu ditahan disyaki curi buah sawit
+
+*2026-12-14 14:09｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-30.png?w=1200&ssl=1&quality=75"></div>
+
+SARATOK, 14 Dis: Polis menahan dua individu, masing-masing lelaki dan wanita bagi membantu siasatan kes kecurian buah kelapa sawit di sebuah kebun hari ini.
+
+Kedua-dua suspek tempatan berusia 50 dan 35 tahun itu ditahan sepasukan pegawai dan anggota Bahagian Siasatan Jenayah Daerah (BSJD) Saratok di Kampung Nyabor, Kabong, kira-kira jam 12.30 tengah hari.
+
+Ketua Polis Daerah Saratok, DSP Mathew Manggie berkata, tangkapan dilakukan hasil maklumat dan siasatan berhubung laporan kecurian buah sawit di kebun berkenaan.
+
+Menurutnya, pengadu yang merupakan pesara polis berusia 70 tahun menyedari kira-kira 20 tandan buah sawit di kebunnya dipercayai dicuri oleh individu tidak dikenali pada 12 Disember lalu.
+
+“Pengadu mendapati tandan buah sawit pada kira-kira 40 pokok telah dipotong sebelum mengumpulkan 20 tandan yang masih terdapat di pokok untuk dijual kepada sebuah syarikat pemprosesan buah sawit di Kabong.
+
+“Bagaimanapun, pengadu mengesyaki kira-kira 20 tandan lagi telah diambil selepas dimaklumkan anak saudaranya mengenai sebuah kereta Perodua Viva berwarna hitam yang membawa buah sawit di dalam kenderaan itu pada awal pagi kejadian,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, anak saudara pengadu yang melakukan rondaan turut menyoal pemandu lelaki kenderaan berkenaan sebelum kereta itu memecut meninggalkan lokasi.
+
+“Hasil siasatan mendapati kedua-dua suspek dipercayai mengambil 10 tandan buah sawit yang ditinggalkan seorang lelaki di tepi jalan selepas individu berkenaan melarikan diri menggunakan motosikal.
+
+“Suspek kemudian menyimpan buah sawit itu di dalam bonet kereta sebelum kenderaan mereka ditahan oleh anak saudara pengadu ketika dalam perjalanan keluar dari kawasan kebun,” ujarnya.
+
+Polis turut merampas sebuah kereta Perodua Viva yang dipercayai digunakan dalam kejadian itu.
+
+Mathew berkata, kedua-dua suspek didapati negatif dalam ujian saringan air kencing, manakala suspek lelaki mempunyai dua rekod lampau, masing-masing berkaitan Seksyen 324 Kanun Keseksaan dan Seksyen 15(1)(a) Akta Dadah Berbahaya 1952.
+
+Kes disiasat mengikut Seksyen 379 Kanun Keseksaan kerana mencuri.-TVS
+
+
+---
+### 砂新内阁有望换血 青年女性领袖受关注
+
+*2026-12-14 10:28｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-14-182547.png?w=1200&ssl=1&quality=75"></div>
+
+（古晋14日讯）砂新一届内阁有望迎来领导层更新，吸纳更多年轻及女性领袖，以应对未来5年发展挑战。
+
+政治分析员哈菲占博士认为，筹组新一届内阁不仅是进一步强化砂领导阵容的契机，也有助于回应选民结构变化，尤其是年轻选民比例不断增加所带来的新需求。
+
+她指出，随着年轻选民所占比例日益增加，新一届内阁有望更贴近年轻一代需求与期盼。
+
+“新一届砂内阁预计将迎来领导层更新，让更多年轻领袖加入砂领导阵容。”
+
+她说，年轻领袖更能理解同辈需求与期盼，以及他们在生活和发展中所面对的挑战。
+
+不过，她强调，内阁成员的委任仍须以个人能力、经验及与相关部门职务的契合度为主要考量。
+
+同时，哈菲占也期望新一届内阁能有更多女性领袖参与，并相信砂总理拿督巴丁宜丹斯里阿邦佐哈里在筹组内阁时，将充分考虑上述因素。
+
+较早前，阿邦佐哈里透露，砂新一届内阁阵容尚未敲定，预计将在近期公布。
+
+另一方面，哈菲占指出，砂盟在此次选举中取得亮眼成绩，反映该盟在砂政坛地位进一步巩固。
+
+“除了在29个选区不战而胜，砂盟也在多个选区扩大多数票优势，尤其是在城市及半城市选区。”
+
+她认为，第13届砂选举结果反映出，选民更加重视政治稳定、领导层延续，以及砂持续发展。
+
+她也指出，相较于挑衅性的政治言论，选民更关注政府的实际施政表现及所取得的发展成果。
+
+
+---
+### MENDUA, filem sulung taruhan Janna Nick sebagai pengarah, penerbit
+
+*2026-12-14 09:49｜更新：2026-12-14 09:50｜Ali Toupan Rajalee*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/janna.jpg-e1797240295537.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 14 Dis: Pelakon Janna Nick mengorak langkah baharu dalam industri perfileman tempatan apabila tampil sebagai pengarah dan penerbit menerusi filem sulungnya, Mendua.
+
+Menurut Janna, filem berkenaan menggabungkan elemen thriller psikologi, percintaan, misteri serta konflik emosi manusia.
+
+Filem terbitan JN Studio & Entertainment itu menyaksikan anak seni kelahiran Kedah itu turut menulis skrip naskhah berkenaan.
+
+“Saya tampilkan perspektif berbeza mengenai kecurangan apabila meletakkan seorang wanita sebagai individu yang menduakan suaminya.
+
+“Menerusi Mendua, saya mahu menguji sejauh mana persepsi dan perasaan benci seseorang terhadap individu lain boleh berubah apabila mereka mula memahami latar belakang serta pengalaman hidup individu terbabit.
+
+“Sebagai manusia, kita terbiasa membenci seseorang apabila perilakunya tidak selari dengan nilai dan prinsip yang kita pegang tetapi apabila kita mula mendalami sejarah hidupnya, menyelami masa lalunya dan memahami apa yang pernah dilaluinya, adakah kebencian itu akan kekal atau bertukar menjadi simpati.
+
+“Itulah antara konflik emosi yang ingin saya cetuskan dalam diri penonton menerusi Mendua,” katanya pada sidang media pelancaran filem berkenaan baru – baru ini.
+
+Selain konflik kecurangan, filem itu turut mengangkat isu trauma antara generasi serta kesan pengalaman zaman kanak-kanak terhadap perkembangan emosi dan tingkah laku seseorang apabila dewasa.
+
+Janna berkata, beliau mahu mengetengahkan kepentingan tanggungjawab ibu bapa dalam membentuk kehidupan anak-anak, termasuk kesan buruk yang mungkin timbul akibat perbuatan dan layanan yang mereka saksikan sejak kecil.
+
+Mendua turut menampilkan Emma Maembong, Nazim Othman, Dini Schatzmann, Michael Ang, Syed Mirfan, Zain Hamid, Syuhaida Abraz atau Dottie, Marc Syahmie dan Annie Mosha, dengan keindahan landskap Cameron Highlands menjadi antara latar utama filem berkenaan yang bakal menemui penonton di pawagam seluruh negara mulai 14 Januari tahun depan.-TVS
 
 
 ---
@@ -136,142 +386,6 @@
 
 
 ---
-### 砂元首主持圣诞茶会 各宗教领袖共叙和谐
-
-*2026-12-14 10:37｜Dawson*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%25A3%25E8%25AF%259E%25E8%2581%259A%25E9%25A4%2590.jpg&q=75"></div>
-
-（古晋14日讯）配合圣诞佳节，砂其他宗教事务单位与砂联合教会昨日联办2026年圣诞节下午茶会，由砂元首敦旺朱乃迪主持，两位砂副总理拿督阿玛道格拉斯及拿督阿玛沈桂贤也出席活动。
-
-沈桂贤在脸书发文，感谢砂元首伉俪与本地基督教社群及各宗教领袖欢聚一堂，共同参与这场别具意义的茶会。活动期间，众人也一同欢庆砂元首伉俪结婚周年纪念日。
-
-沈桂贤指出，这不仅是一场圣诞节前夕的下午茶会，更是对基督教社群多年来为砂发展与进步所作出重要贡献的肯定。
-
-他说，根据砂其他宗教事务单位记录及2020年人口普查数据，砂基督徒人数达122万9000人，占砂总人口50.1%。
-
-“砂基督教社群由不同教派组成，在全砂各地拥有逾2000所宗教场所，充分展现砂丰富多元宗教文化。”
-
-沈桂贤也在帖文中预祝大家圣诞节快乐，并迎来美好的2027年。
-
-另一方面，道格拉斯在活动上致词时指出，砂如今所享有的宗教和谐，是前人历经努力所缔造的珍贵遗产，值得各界共同珍惜与维护。
-
-他强调，民众不应将宗教和谐视为理所当然，而应肩负起维护及传承这份珍贵遗产的共同责任，让宗教和谐精神得以延续，惠及下一代。
-
-
----
-### 济兴善社施医赠药 弘扬药圣济世精神
-
-*2026-12-14 10:51｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-4.18.35-PM.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（古晋14日讯）古晋德教会济兴善社配合药圣李时珍仙师神诞，举办中医义诊及施医赠药活动，秉持济世为怀的精神，不分种族为有需要民众提供医疗服务，将关爱传递至社区。
-
-济兴善社社长陈瑞兴昨日在活动推介仪式上致词时指出，药圣李时珍毕生钻研医术，亲尝百草，著成传世医学巨著《本草纲目》，为中医学发展作出卓越贡献，其济世救人精神更值得后人传承与弘扬。
-
-他表示，该社将于本周日（20日）上午9时至中午12时，在社址再度举办中医义诊及施医赠药活动，让更多有需要民众受惠。
-
-他也感谢本地中医师陈中兴及陈铭志提供针灸服务，以及中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，免费派发予有需要民众。
-
-陈瑞兴指出，济兴善社自成立以来，积极弘扬德教精神，将施医赠药及赈灾济困融入慈善公益事业。创社近两年来，该社已举办多场义诊活动，并深入古晋周边甘榜，为当地居民提供医疗服务。
-
-他表示，该社始终以实际行动践行济世为怀的创社初心，并将于明年初迎来创社两周年庆典。届时，该社将举办大型中医义诊及施医赠药活动，作为系列庆典活动之一，继续守护社区民众健康。
-
-有意参与义诊或欲了解详情的民众，可致电019-8173106或011-36964389询问。
-
-
----
-### Dua individu ditahan disyaki curi buah sawit
-
-*2026-12-14 14:09｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-30.png?w=1200&ssl=1&quality=75"></div>
-
-SARATOK, 14 Dis: Polis menahan dua individu, masing-masing lelaki dan wanita bagi membantu siasatan kes kecurian buah kelapa sawit di sebuah kebun hari ini.
-
-Kedua-dua suspek tempatan berusia 50 dan 35 tahun itu ditahan sepasukan pegawai dan anggota Bahagian Siasatan Jenayah Daerah (BSJD) Saratok di Kampung Nyabor, Kabong, kira-kira jam 12.30 tengah hari.
-
-Ketua Polis Daerah Saratok, DSP Mathew Manggie berkata, tangkapan dilakukan hasil maklumat dan siasatan berhubung laporan kecurian buah sawit di kebun berkenaan.
-
-Menurutnya, pengadu yang merupakan pesara polis berusia 70 tahun menyedari kira-kira 20 tandan buah sawit di kebunnya dipercayai dicuri oleh individu tidak dikenali pada 12 Disember lalu.
-
-“Pengadu mendapati tandan buah sawit pada kira-kira 40 pokok telah dipotong sebelum mengumpulkan 20 tandan yang masih terdapat di pokok untuk dijual kepada sebuah syarikat pemprosesan buah sawit di Kabong.
-
-“Bagaimanapun, pengadu mengesyaki kira-kira 20 tandan lagi telah diambil selepas dimaklumkan anak saudaranya mengenai sebuah kereta Perodua Viva berwarna hitam yang membawa buah sawit di dalam kenderaan itu pada awal pagi kejadian,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, anak saudara pengadu yang melakukan rondaan turut menyoal pemandu lelaki kenderaan berkenaan sebelum kereta itu memecut meninggalkan lokasi.
-
-“Hasil siasatan mendapati kedua-dua suspek dipercayai mengambil 10 tandan buah sawit yang ditinggalkan seorang lelaki di tepi jalan selepas individu berkenaan melarikan diri menggunakan motosikal.
-
-“Suspek kemudian menyimpan buah sawit itu di dalam bonet kereta sebelum kenderaan mereka ditahan oleh anak saudara pengadu ketika dalam perjalanan keluar dari kawasan kebun,” ujarnya.
-
-Polis turut merampas sebuah kereta Perodua Viva yang dipercayai digunakan dalam kejadian itu.
-
-Mathew berkata, kedua-dua suspek didapati negatif dalam ujian saringan air kencing, manakala suspek lelaki mempunyai dua rekod lampau, masing-masing berkaitan Seksyen 324 Kanun Keseksaan dan Seksyen 15(1)(a) Akta Dadah Berbahaya 1952.
-
-Kes disiasat mengikut Seksyen 379 Kanun Keseksaan kerana mencuri.-TVS
-
-
----
-### 砂新内阁有望换血 青年女性领袖受关注
-
-*2026-12-14 10:28｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-14-182547.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋14日讯）砂新一届内阁有望迎来领导层更新，吸纳更多年轻及女性领袖，以应对未来5年发展挑战。
-
-政治分析员哈菲占博士认为，筹组新一届内阁不仅是进一步强化砂领导阵容的契机，也有助于回应选民结构变化，尤其是年轻选民比例不断增加所带来的新需求。
-
-她指出，随着年轻选民所占比例日益增加，新一届内阁有望更贴近年轻一代需求与期盼。
-
-“新一届砂内阁预计将迎来领导层更新，让更多年轻领袖加入砂领导阵容。”
-
-她说，年轻领袖更能理解同辈需求与期盼，以及他们在生活和发展中所面对的挑战。
-
-不过，她强调，内阁成员的委任仍须以个人能力、经验及与相关部门职务的契合度为主要考量。
-
-同时，哈菲占也期望新一届内阁能有更多女性领袖参与，并相信砂总理拿督巴丁宜丹斯里阿邦佐哈里在筹组内阁时，将充分考虑上述因素。
-
-较早前，阿邦佐哈里透露，砂新一届内阁阵容尚未敲定，预计将在近期公布。
-
-另一方面，哈菲占指出，砂盟在此次选举中取得亮眼成绩，反映该盟在砂政坛地位进一步巩固。
-
-“除了在29个选区不战而胜，砂盟也在多个选区扩大多数票优势，尤其是在城市及半城市选区。”
-
-她认为，第13届砂选举结果反映出，选民更加重视政治稳定、领导层延续，以及砂持续发展。
-
-她也指出，相较于挑衅性的政治言论，选民更关注政府的实际施政表现及所取得的发展成果。
-
-
----
-### Dua termasuk pegawai AKPS didakwa seludup migran di KLIA
-
-*2026-12-14 09:05｜Bernama*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1572510_SG05_14122026_AKPS-ppr-e1797239100548.jpg?w=1200&ssl=1&quality=75"></div>
-
-KLANG, 14 Dis: Dua lelaki termasuk pegawai Agensi Kawalan dan Perlindungan Sempadan Malaysia (AKPS) dihadapkan ke Mahkamah Sesyen di sini hari ini atas pertuduhan menyeludup masuk migran di Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA) pada November lepas.
-
-Penolong Penguasa Sempadan Arriffuddin Bahanudin, 40, mengangguk faham selepas pertuduhan dibacakan di hadapan Hakim Yasmin Abdul Razak namun tiada pengakuan direkodkan kerana kes itu di bawah bidang kuasa Mahkamah Tinggi.
-
-Arriffuddin sebagai penjawat awam didakwa menyeludup masuk seorang wanita Vietnam berusia 38 tahun di Kaunter Imigresen A2 (Apec/Diplomatik), Balai Ketibaan Antarabangsa, Terminal 2 KLIA pada 11.30 malam 16 Nov.
-
-Pertuduhan dibuat mengikut Seksyen 26(B) (d) Akta Anti Pemerdagangan Orang dan Anti Penyeludupan Migran (ATIPSOM) 2007 yang memperuntukkan hukuman penjara seumur hidup atau tidak kurang lima tahun dan sebatan jika sabit kesalahan.
-
-Sementara itu, petugas syarikat penerbangan Muhammad Ammar Mohamed Mokhtar, 36, didakwa atas pertuduhan dengan niat bersama dengan seorang individu yang masih bebas menyeludup seorang lelaki Bangladesh berusia 31 tahun di Pos Kawalan 1, Terminal 1 KLIA pada 10.10 malam 18 November.
-
-Pertuduhan dikemukakan mengikut Seksyen 26A ATIPSOM 2007 dibaca bersama dengan Seksyen 34 Kanun Keseksaan dan jika disabitkan kesalahan boleh dipenjara tidak lebih 20 tahun dan denda atau kedua-duanya.
-
-Timbalan Pendakwa Raya Nurilya Ellyna Nor Azmal dan Norhidayah Abdullah Sani mencadangkan tiada jaminan diberikan berikutan pertuduhan tersebut termasuk dalam kesalahan tidak boleh diikat jamin.
-
-Arriffuddin dan Muhammad Ammar tidak diwakili peguam.
-
-Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semula kes.-TVS.
-
-
----
 ### 审视零工福利诉求 明年4月前提方案
 
 *2026-12-15 03:55｜Siaw Yan*
@@ -293,6 +407,30 @@ Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semu
 他说，这项津贴旨在保障零工经济从业者在参与培训或技能提升课程期间的日常收入，减轻他们的经济负担。
 
 阿末扎希强调，提升技能不仅有助于零工经济从业者掌握技术技能，也能为他们拓展更多职业发展机会，让未来的就业更有保障。
+
+
+---
+### Warisan Borneo sumber inspirasi industri seni kreatif
+
+*2026-12-14 13:53｜TVS*
+
+KOTA SAMARAHAN, 14 Dis: Kekayaan seni, budaya dan warisan masyarakat di Borneo berpotensi menjadi sumber inspirasi penting dalam memperkukuh pembangunan industri seni dan kreatif khususnya dalam kalangan generasi muda. Dekan Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), Dr Louis Ringah Kanyan berkata, kepelbagaian ekspresi seni visual serta warisan komuniti di kepulauan Borneo mempunyai nilai tersendiri yang boleh diteroka dan dikembangkan menerusi pendekatan kreatif serta profesional.
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261214_202643.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+
+Dekan Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), Dr Louis Ringah Kanyan berkata, kepelbagaian ekspresi seni visual serta warisan komuniti di kepulauan Borneo mempunyai nilai tersendiri yang boleh diteroka dan dikembangkan menerusi pendekatan kreatif serta profesional.
+
+Menurutnya, penganjuran program Ruai FACA 2026 bukan sahaja memberi peluang kepada pelajar mengenali kepelbagaian seni dan budaya tempatan, malah meningkatkan kesedaran mereka terhadap potensi warisan berkenaan sebagai sumber penghasilan karya kreatif.
+
+“Borneo mempunyai hasil seni budaya, ekspresi visual dan warisan komuniti yang sangat kaya. Ini merupakan sumber inspirasi penting kepada pembangunan kreativiti dan industri seni,” katanya.
+
+Beliau berkata demikian ketika menyampaikan ucapan pada majlis perasmian dan penutupan program berkenaan yang berlangsung di halaman FSGK, malam ini.
+
+Louis menjelaskan, kekayaan budaya di Borneo tidak seharusnya dilihat sekadar sebagai warisan yang perlu dipelihara, sebaliknya perlu diteroka dan dikembangkan bagi membuka lebih banyak peluang dalam industri kreatif.
+
+Dalam pada itu, beliau menyifatkan pemilihan tema Rhythm of Borneo bagi penganjuran acara tahunan program Pengurusan Seni itu sebagai pendekatan tepat untuk mengetengahkan identiti serta kepelbagaian budaya rantau berkenaan, termasuk masyarakat di Sabah, Sarawak dan Kalimantan.
+
+Katanya, pendedahan kepada kepelbagaian budaya serantau mampu membantu pelajar memahami kepentingan warisan komuniti sebagai sumber inspirasi dalam menghasilkan karya seni yang mempunyai nilai serta identiti tersendiri.-TVS
 
 
 ---
@@ -341,103 +479,3 @@ Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semu
 麦哥穆查首届上议员任期为2023年12月11日至2026年12月10日。他随后在上议院主席拿督斯里阿旺比米面前宣誓就职，正式开启第二届任期。
 
 麦哥穆查毕业于沙巴亚庇玛拉工艺大学（UiTM），持有公共行政文凭，并自2016年起担任砂总理拿督巴丁宜丹斯里阿邦佐哈里的政治秘书。
-
-
----
-### 关税局侦破6505宗案件 首11个月涉案值27.3亿
-
-*2026-12-14 09:45｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2025/01/Web-thumbnail-800-x-450-2025-01-17T170658.801.jpg?w=1200&ssl=1&quality=75"></div>
-
-（布城14日讯）大马皇家关税局今年1月至11月共侦破6505宗走私及关税与税务违规案件，充公物品连同涉及的关税及税款，总值达27亿3000万令吉。
-
-关税局总监拿督斯里安兰安末今日发文告指出，该局截至上个月共展开112项执法行动，以加强法律遵从及打击走私活动。
-
-其中，香烟的充公价值最高，达6亿5923万令吉，涉及2952宗案件；其次是毒品，价值5亿7006万令吉，涉及336宗案件。
-
-电器及电子产品的充公价值则达4亿5030万令吉，涉及83宗案件；车辆充公价值达2亿6790万令吉，涉及740宗案件。
-
-其他被充公的物品包括冷冻食品、电子废料、白米、烟草及电子烟。
-
-安兰指出，自我国今年4月1日全面禁止进口电子废料以来，关税局持续加强监管，截至11月共扣押7429吨电子废料，总值6128万令吉。
-
-他表示，关税局将继续针对重大走私案件采取执法行动，尤其是售卖违禁品及未缴税商品的商业场所，以切断非法商品的供应及零售网络。
-
-此外，为加强毒品走私侦测及防范能力，关税局也于上个月增配3台移动式背散射X光检测设备。
-
-他呼吁民众积极提供走私活动的情报，可拨打关税局免费热线1-800-88-8855，或前往邻近的关税局办事处举报。
-
-
----
-### 砂新内阁备受关注 阿邦佐吁耐心等候
-
-*2026-12-14 09:27｜Dawson*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T074739.479.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋14日讯）随着砂盟在刚落幕的第13届砂选举中取得压倒性胜利，新一届砂内阁阵容成为各界关注焦点。对此，砂总理拿督巴丁宜丹斯里阿邦佐哈里呼吁各界耐心等候，并透露新内阁阵容尚未敲定。
-
-阿邦佐哈里昨日在砂元首府宣誓就任砂总理后，离开砂元首府前接受媒体简短询问时，如是表示。
-
-“再等等，阵容尚未敲定，我会联络你们。”
-
-阿邦佐哈里简短回应后，微笑着向在场媒体挥手示意。当记者纷纷祝贺他再次出任砂总理时，他也满脸笑容地回应：“同喜！”
-
-现年76岁的阿邦佐哈里，此次是第三度宣誓就任砂总理。
-
-在上一届砂内阁中，共设有3名副总理，分别为拿督阿玛道格拉斯、拿督阿玛沈桂贤及拿督阿玛阿旺登雅，其他内阁成员则来自砂盟旗下成员党。
-
-砂盟由四大成员党组成，分别是砂土保党、砂人联党、砂人民党及民进党。
-
-随着阿邦佐哈里正式开启新一届执政任期，新内阁人事布局及部长职务分配，也成为各界关注焦点。
-
-
----
-### 关税局反贪会联手执法 截获近400万令吉烟酒
-
-*2026-12-14 09:20｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-14T133650.694.png?w=1200&ssl=1&quality=75"></div>
-
-（民都鲁14日讯）大马皇家关税局民都鲁执法组联合反贪污委员会展开两项突击行动，成功查获逾316万支香烟及逾2万8000公升疑似未缴税酒类，并扣留两名男子协助调查。
-
-砂关税局局长拿督诺里占指出，两项行动所查获的物品，连同涉及关税及税款，总值约387万令吉，为砂今年第二大宗查缉行动。
-
-诺里占今日在民都鲁召开记者会时表示，民都鲁关税局执法组于11月18日下午3时左右，根据反贪会提供的情报，突击检查当地一座商业中心内的单位。
-
-“执法人员在行动中查获70万7392支普通香烟、41万1400支丁香烟，以及269.28公升酒类，同时扣留一名男子协助调查。”
-
-他说，所有涉案物品均已被扣押，物品估计价值约25万2000令吉，涉及关税及税款约79万2000令吉，整起案件查获总值达104万5117令吉。
-
-诺里占指出，同一天下午5时30分左右，民都鲁关税局执法组再度展开突击行动，检查当地工业区内一座仓库。
-
-执法人员在仓库内查获80万4024支普通香烟、124万2840支丁香烟，以及2万7788.88公升酒类，并扣留另一名男子协助调查。
-
-有关物品估计价值为89万7420令吉，涉及关税及税款高达192万5734令吉75仙，整起案件查获总值达282万3154令吉75仙。
-
-诺里占透露，涉案人士涉嫌利用商业单位及仓库作为储存未缴税商品的据点，再将有关商品流入本地市场。
-
-目前，两起案件均援引《1967年关税法令》展开进一步调查。
-
-他也呼吁民众积极配合关税局提供情报，共同打击香烟、酒类、爆竹、毒品及车辆等走私活动，同时提醒民众切勿参与任何形式的走私活动。
-
-
----
-### 甘肃会宁5.8级地震酿61死 习近平指示全力搜救
-
-*2026-12-14 08:57｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-18-3.png?w=1200&ssl=1&quality=75"></div>
-
-（甘肃14日讯）中国甘肃省会宁县今日凌晨5时13分发生5.8级地震，截至目前已造成61人遇难。
-
-据新华社报道，正在美国出席二十国集团（G20）峰会的中国国家主席习近平，在地震发生后立即作出指示，要求全力开展人员搜救及伤员救治工作，最大限度减少人员伤亡。
-
-习近平也要求有关部门密切监测震情及天气变化，严防次生灾害，并尽快调拨救援物资，妥善安置受灾群众，确保灾民温暖过冬。
-
-中国国务院总理李强也作出批示，要求全面排查灾情，加强监测预警及科学施救，同时保障灾区民众的基本生活需求。
-
-目前，中国国务院副总理刘国中已率领有关部门负责人赶赴灾区指导救援工作，甘肃及宁夏也已组织力量展开抢险救灾。
-
-另据央视新闻报道，中国财政部及应急管理部已紧急拨付1亿4000万元人民币救灾资金，用于人员搜救、灾民转移安置、排除安全隐患及受损民房修复等工作。

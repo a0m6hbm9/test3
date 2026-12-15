@@ -2876,7 +2876,7 @@ Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個
 
 另外，把網傳影片截圖上傳至OpenAI的驗證工具，結果顯示有關影像使用OpenAI的工具生成，並含有源自OpenAI的SynthID水印。 [12] SynthID為Google Deepmind開發的技術，在AI生成的影像中加入肉眼無法察覺的數碼水印，以協助判斷影像是否由AI生成。 [13,14]
 
-<div align="center"><img src="https://i3.wp.com/www-cdn.factchecklab.org/2026/07/OpenAI-verify-1.png?w=800&ssl=1&quality=75" alt="圖7-8：OpenAI驗證工具網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-1.png&q=75" alt="圖7-8：OpenAI驗證工具網頁截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-2.png&q=75" alt="圖7-8：OpenAI驗證工具網頁截圖。"></div>
 
@@ -3402,7 +3402,7 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65" alt="圖6-7：TikTok用戶「EchoLens」主頁及2026年2月22日影片截圖。"></div>
 
-<div align="center"><img src="https://i3.wp.com/www-cdn.factchecklab.org/2026/05/TikTok-echolens11-20260222.png?w=800&ssl=1&quality=75" alt="圖6-7：TikTok用戶「EchoLens」主頁及2026年2月22日影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20260222.png&q=75" alt="圖6-7：TikTok用戶「EchoLens」主頁及2026年2月22日影片截圖。"></div>
 
 圖6-7：TikTok用戶「EchoLens」主頁及2026年2月22日影片截圖。
 
@@ -3802,7 +3802,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 相同片段亦於X（前稱Twitter）傳播。X用戶「歪。講堂 Y.Talkroom」發佈於5月12日的帖文獲得獲得52個表情反應、30個留言、4次轉發分享以及2,635萬次查看。 [5]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F1-1.png&q=1" alt="圖1-3：Facebook群組「中國傻事」匿名參與者、Threads用戶「朦朦」和X用戶「歪。講堂 Y.Talkroom」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F1-1.png&q=75" alt="圖1-3：Facebook群組「中國傻事」匿名參與者、Threads用戶「朦朦」和X用戶「歪。講堂 Y.Talkroom」帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F2-1.png&q=75" alt="圖1-3：Facebook群組「中國傻事」匿名參與者、Threads用戶「朦朦」和X用戶「歪。講堂 Y.Talkroom」帖文截圖。"></div>
 
@@ -3826,7 +3826,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 報導附有「Dnipro OSINT」於即時通訊程式Telegram開設的頻道連結，瀏覽過往內容可發現發佈於3月27日的相同圖像，使用Google翻譯理解文字內容同樣顯示烏斯季盧加港遭襲擊。 [11] 在Google地圖搜尋烏斯季盧加港的衛星圖像，可見相似的港口環境和油罐佈局。 [12]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F6.jpeg&q=1" alt="圖6-7：開源情報組織「Dnipro OSINT」發佈圖像，烏斯季盧加港的Google地圖衛星圖像。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F6.jpeg&q=75" alt="圖6-7：開源情報組織「Dnipro OSINT」發佈圖像，烏斯季盧加港的Google地圖衛星圖像。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F7-1.png&q=75" alt="圖6-7：開源情報組織「Dnipro OSINT」發佈圖像，烏斯季盧加港的Google地圖衛星圖像。"></div>
 
@@ -4544,7 +4544,7 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FX-Visegr-d-24.png&q=75" alt="圖4-6：X用戶「Yael _Formosa 鹿島之風🧋⛩️」、「Visegrád 24」及Threads用戶「dailyexpress」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FThreads-dailyexpress.png&q=1" alt="圖4-6：X用戶「Yael _Formosa 鹿島之風🧋⛩️」、「Visegrád 24」及Threads用戶「dailyexpress」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FThreads-dailyexpress.png&q=75" alt="圖4-6：X用戶「Yael _Formosa 鹿島之風🧋⛩️」、「Visegrád 24」及Threads用戶「dailyexpress」帖文截圖。"></div>
 
 圖4-6：X用戶「Yael _Formosa 鹿島之風🧋⛩️」、「Visegrád 24」及Threads用戶「dailyexpress」帖文截圖。
 
@@ -4612,7 +4612,7 @@ a. Factcheck Lab使用MediaVault備份部分平台上的資訊，惟MediaVault�
 
 該帖文並未宣稱通貝里會參與前往古巴的援助船隊。
 
-<div align="center"><img src="https://i3.wp.com/www-cdn.factchecklab.org/2026/03/Instagram-takilatam.png?w=800&ssl=1&quality=75" alt="圖5：Instagram帳戶「Taki Latam」帖文截圖。"></div><p align="center"><em>圖5：Instagram帳戶「Taki Latam」帖文截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FInstagram-takilatam.png&q=75" alt="圖5：Instagram帳戶「Taki Latam」帖文截圖。"></div><p align="center"><em>圖5：Instagram帳戶「Taki Latam」帖文截圖。</em></p>
 
 翻查通貝利的Instagram帳戶，她於2026年3月12日發佈影片，批評特朗普政府的封鎖導致古巴停電，影響當地醫療系統，引發人道災難。她以古巴派出醫護人員前往西非對抗伊波拉病毒（Ebola），以及派員前往海地救災為例，指古巴一直向世界各地派出醫生，表示「古巴為世界挺身而出，現在是全世界支持古巴的時候」（Cuba stood up for the world. And now it is time for the world to stand up for Cuba.）。 [14-16] 此句與「Taki Latam」帖文內容相似。
 

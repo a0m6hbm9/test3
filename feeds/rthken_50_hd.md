@@ -1,3 +1,103 @@
+### HK, mainland slip amid soft domestic demand, AI fears
+
+*2026-12-15 17:07*
+
+added by RTHK
+
+HK, mainland slip amid soft domestic demand, AI fears
+
+2026-12-15 HKT 17:07
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881623_1_20261215164944.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
+
+The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK
+
+Hong Kong and mainland stocks ended lower on Tuesday after economic data highlighted persistent softness in domestic demand, while losses in overseas markets over concerns about the AI trade further weighed on sentiment. The benchmark Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 on turnover of HK$165.79 billion. The tech index fell 36 points, or one percent, to 3,596 while the China enterprises index was 52 points, or 0.7 percent, lower at 7,535. On the mainland, the Shanghai Composite Index fell five points, or 0.14 percent, to end at 3,627 on turnover of 649.5 billion yuan. The Shenzhen Component Index rose 22 points, or 0.21 percent, to 10,771 on turnover of 702 billion yuan while the ChiNext Index edged up six points, or 0.28 percent, to 2,329 on turnover of 310.1 billion yuan. The losses came with China's economy closing out the year increasingly reliant on exports as faltering domestic demand and investment expose vulnerabilities that could worsen if rising trade tensions hit growth next year. "China's domestic data came in weaker than expected, with retail sales recovering less robustly and industrial production and fixed asset investment slowing," said Lynn Song, chief economist for Greater China at ING. "The auto sector weighed on activity across the board. Momentum looks sluggish in the fourth quarter, upping the odds of stronger policy support to bolster growth next year." Meanwhile, trade relations between the world's largest economies remained in focus, with a China-US trade truce set to expire on January 10, though US President Donald Trump last week said Washington would extend it. President Xi Jinping said on Monday trade imbalances should be addressed through cooperation rather than restrictions, in contrast to Trump's defence of tariffs as a driver of investment and growth at the G20 summit. "A significant deterioration in external demand remains the most likely trigger for a stronger policy response," ANZ said in a note. "Without such a shock, we expect policymakers to maintain a measured approach, prioritising structural adjustments over broad-based stimulus." In Tokyo, the Nikkei ended 485 points, or 0.8 percent, down for the day at 58,198.21, with losses for chip-equipment makers Advantest and Lasertec. The broader Topix slipped 29 points, or 0.8 percent, to 3,785.84. In Seoul, the Kospi closed down 121 points, or 2.36 percent, at 5,010 on losses of 2.17 and 3.02 percent, respectively, for heavyweights Samsung Electronics and SK Hynix. (Agencies)
+
+Edited by Tony Sabine
+
+
+---
+### 'Employees should receive a four-percent raise'
+
+*2026-12-15 16:58*
+
+added by RTHK
+
+'Employees should receive a four-percent raise'
+
+2026-12-15 HKT 16:58
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881618_1_20261215165846.jpg?w=1200&ssl=1&quality=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
+
+Employers have been urged to pay their workers more to match rising costs. Photo: RTHK
+
+A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of at least four percent for workers, slightly higher than 3.5 percent a year earlier. The survey, conducted by the Federation of Hong Kong & Kowloon Labour Unions between June and September this year, collected data from 1,080 workers. The federation’s chairman Lam Chun-sing said the recommendation was made in view of a rising consumer price index and economic growth after weighing a basket of factors. He said that the consumer price index has continued to rise steadily, with electricity, gas and water up by 12.7 percent year on year, miscellaneous services up by five percent, and transport increasing by 4.5 percent in October. "As you can see in the price index, some of the items, for example, the transportation costs is much higher than four percent or five percent," Lam said. "We hope that a salary increase by four percent that not only to catch up the inflation rate, but can improve the living standards of the employees." He also noted wide variations across sectors, with transport recording the strongest average pay rise of 3.05 percent for 2025-26, while services saw an increase of 1.28 percent and catering was up only 0.43 percent. With Hong Kong's economy growing by 5.1 percent in the first three quarters of this year and full-year growth forecast at 4.8 percent, Lam said he expects pay conditions in the private sector to improve further so workers can share the “fruits of economic success”. The union also urged the government and business sector to step up targeted AI training and productivity support to foster a virtuous cycle of economic transformation and better pay.
+
+
+---
+### Kwong Kau appeals against murder conviction
+
+*2026-12-15 16:45*
+
+Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex...
+
+added by RTHK
+
+Kwong Kau appeals against murder conviction
+
+2026-12-15 HKT 16:45
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881617_1_20261215162400.jpg?w=1200&ssl=1&quality=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
+
+The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK
+
+Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex-husband Alex and former brother-in-law Anthony, were sentenced to life imprisonment after they were found guilty of murdering the social influencer in 2023 by an eight-member jury at the High Court earlier this month. His two sons have not filed an appeal. The trio were also jailed for preventing the lawful burial of Choi's body, served concurrently with the life sentences. Meanwhile, in handing down the reasons for granting legal aid for the three defendants ahead of the trial, judge Judianna Barnes noted the proceedings – which were scheduled to last 45 days – would have taken much longer if they were unrepresented. “The three defendants are clearly laymen who can hardly be expected to embark on their defence properly,” the judge wrote. “There are procedural matters which are complicated and beyond the grasp of these defendants.”
+
+Edited by Edmond Fong
+
+
+---
+### International commerce chamber set on HK finance hub
+
+*2026-12-15 16:33*
+
+The world's largest business organisation, representing more than 45 million companies across over 170 countries, i...
+
+added by RTHK
+
+International commerce chamber set on HK finance hub
+
+2026-12-15 HKT 16:33
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881616_1_20261215163338.jpg?w=1200&ssl=1&quality=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
+
+Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK
+
+The world's largest business organisation, representing more than 45 million companies across over 170 countries, is set to establish a dedicated global trade and finance hub in Hong Kong. The initiative is part of a bilateral agreement signed between the International Chamber of Commerce (ICC) and the Hong Kong Monetary Authority (HKMA) to deepen collaboration on trade finance. HKMA chief executive Eddie Yue said the new hub offers significant benefits both internationally and locally. "From a global perspective, the hub will strengthen the ICC's capacity to develop and maintain international trade finance rules and standards," he said. "With Asia playing an increasingly important role in global trade, bringing more regional perspective and practical market experience into this process will help ensure that these standards remain relevant. "For Hong Kong, having the hub here will bring our financial community closer to the ICC's global network and expertise as well. "This will help our industry keep pace with international developments, facilitate the adoption of global standards, and also support the further modernisation of trade finance in Hong Kong." ICC secretary-general, John Denton, said the establishment of the hub could help narrow a US$2.7 trillion global trade finance gap, referring to the shortfall between what businesses may seek in funding and what lenders approve. "Our aim is to bridge that gap to ensure that US$2.7 trillion gap, which actually is making it impossible for so many good businesses to prosper, to get finance, to drive trade, to actually enable their families and their communities to be as prosperous as they can, is actually met," he said. "We have to build the rules, we have to lower the cost, we actually have to make it available to all those businesses, and that's what we want to do so we can bridge that gap, and that'll be a key part, I think, underlying why we're pulling this whole hub together and placing it in Hong Kong." Under the agreement, the HKMA will work with the ICC and industry associations to help local firms adopt ICC trade finance rules and standards, while supporting the ICC Global Banking Commission in developing practical global rules. Hong Kong will also host the ICC's flagship summit on global digital trade and finance next year, alongside the annual meeting of the ICC Global Banking Commission. In addition, the HKMA, the ICC and the Asia Global Institute of the University of Hong Kong will launch a multi-year research programme on global trade developments. The HKMA and ICC also agreed to boost capacity building through fellowship programmes and pursue closer cooperation in sustainable trade finance, market intelligence, and emerging technologies such as tokenisation and digital money.
+
+Edited by Tony Sabine
+
+
+---
+### Warner Cheuk calls for better cybersecurity awareness
+
+*2026-12-15 16:32*
+
+added by RTHK
+
+Warner Cheuk calls for better cybersecurity awareness
+
+2026-12-15 HKT 16:32
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881615_1_20261215161700.jpg?w=1200&ssl=1&quality=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
+
+Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK
+
+Deputy Chief Secretary Warner Cheuk on Tuesday urged data users to raise awareness on safeguarding cybersecurity and enhance their systems to prevent attacks. Cheuk made the call at a joint meeting of the Legislative Council's Panel on Information Technology and Broadcasting and Panel on Security. Cheuk said over the past two months, hackers had been using agentic AI technologies to conduct round-the-clock scanning to look for system vulnerabilities of enterprises and organisations, and steal their customers' data. The city's privacy watchdog received 345 data breach notifications in the first 11 months of this year – a 53 percent increase compared with the same period in 2025, he said. Cheuk said not enough is being done to protect people's personal data. "In recent months, police found that some incidents happened because data users – which are enterprises and organisations – were not doing enough in terms of how they store personal data," he said. "What we are saying is that these were not some high-tech, cutting-edge attacks. Data users basically failed to carry out some basic maintenance." He also called on data users to review whether the data they collect was necessary, and how they could better protect it. Cheuk said the government had rolled out 18 measures to enhance cybersecurity, including offering free one-off AI-powered scans for small and medium enterprises as well as non-governmental organisations. As of Monday, the Hong Kong Computer Emergency Response Team Coordination Centre had received more than 650 applications for such scans, he said. Cheuk added that the centre is expected to offer the AI scans for some 3,000 institutions within three months.
+
+
+---
 ### HK to welcome 2027 with largest-ever fireworks display
 
 *2026-12-15 16:11*
@@ -209,10 +309,6 @@ added by RTHK
 China's industrial output maintains growth for 2026
 
 2026-12-15 HKT 12:21
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881583_1_20261215115317.jpg?w=1200&ssl=1&quality=75" alt="Industrial output increased by more than five percent in the first 11 months of 2026, showcasing the nation's manufacturing capacity in value added goods such as solar panels. File photo: Reuters"></div>
-
-Industrial output increased by more than five percent in the first 11 months of 2026, showcasing the nation's manufacturing capacity in value added goods such as solar panels. File photo: Reuters
 
 China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showed on Tuesday. Industrial output expanded 4.6 percent in November year on year, or 0.31 percent month on month, National Bureau of Statistics (NBS) data showed. The NBS also said the country's total retail sales of goods and services increased by 2.5 percent year-on-year in the first 11 months of 2026. On a monthly basis, retail sales grew 0.5 percent year-on-year in November, missing analysts' forecasts of 0.8 percent. Declines in fixed-asset investments – a key gauge of capital spending on projects including property development, factory construction and state-funded infrastructure – deepened. The NBS report showed an 8.9 percent year-on-year drop in the January-November period, following an 8.1 percent fall in the year to October. Still, the NBS said the economy "remained stable" in November. "However, it should be noted that the international environment remains complex and severe, and the country's economic transformation and development still face significant challenges," it added. The bureau said "it is essential to prioritise the strategy of expanding domestic demand" and called for "proactive and effective macroeconomic policies". Despite headwinds from geopolitical complexities and trade tensions, the country's economy is expected to grow "around 4.6 percent" this year, according to officials, meeting Beijing's target of a range between 4.5 and five percent growth for the whole of 2026. (Xinhua/AFP)
 
@@ -897,109 +993,3 @@ The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753
 Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent cycle of AI-driven selling, while a fistful of central banks meet this week with at least three expected to raise borrowing costs. In Hong Kong, the benchmark Hang Seng Index started trading for the day higher by 160 points, or 0.72 percent, at 22,388. The China enterprises index rose 60 points, or 0.79 percent, to 7,593 while the tech index was up 49 points, 1.37 percent, at 3,609. Up north, the Shanghai Composite Index inched less than one point higher to 3,630. The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 while the ChiNext Index opened 16 points, or 0.7 percent, higher at 2,333. The gains came as tech sentiment faces yet more tests in upcoming earnings from Oracle and Micron Technology while the Nvidia imbroglio gets another chapter as US Commerce Secretary Howard Lutnick testifies in Congress on Thursday. The chip giant has almost halved in value since its October peak, shedding US$2.8 trillion in market capitalisation or roughly the annual gross domestic product of Italy. "Worries grow that the AI metropolis only gets half built as the circular financing strictness and scrutiny makes for a much tougher road especially on the neoclouds," said Dan Ives, a senior managing director at Yorkville Ives. "The Lutnick hearing will either help or hurt Jensen Huang and Nvidia and likely determine the path forward for Jensen staying on as CEO or departing in early 2027." There are also likely to be plenty of headlines generated by leaders of the G20 who meet in Miami this week, with President Xi Jinping set to be feted by his US counterpart, Donald Trump, at dinner on Tuesday. Early on Monday, investors seemed to be hoping for the best as the Nikkei rose 554 points, or 0.96 percent, higher at 58,118 in Tokyo after losing almost four percent last week. It sat 1,061 points higher at one stage before noon. A closely watched survey of business by the Bank of Japan showed sentiment at major manufacturers hit its highest since 1991, despite all the angst over AI investment. In Seoul, the Kospi opened 98 points, or 1.95 percent, higher at 5,163 and was 68 points up at one stage before lunch. The European Central Bank, Bank of Japan and Bank of England are expected to raise rates by 25 basis points, though the latter is seen as a closer call than the first two. Central banks in Sweden and Norway are seen on hold. "After six years of well-above-target inflation, there is a growing urgency to finish the job, lest credibility be lost and expectations de-anchor," said Bruce Kasman, chief economist at JPMorgan. "Absent further material market disruptions, central banks look committed to higher rates in the coming months." "Our forecast sees [developed market] policy rates tightening 60 basis points by the end of the first quarter. If our growth and inflation outlook is right, we would see the risks to this as skewed towards even more hikes." (Agencies)
 
 Edited by Tony Sabine
-
-
----
-### 49ers clinch NFL playoff spot as Bengals dump Chiefs
-
-*2026-12-14 10:19*
-
-added by RTHK
-
-49ers clinch NFL playoff spot as Bengals dump Chiefs
-
-2026-12-14 HKT 10:19
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881423_1_20261214100023.jpg?w=1200&ssl=1&quality=75" alt="The Niners defeated rivals the Los Angeles Rams at home to wrap up the NFC West title, improving to a league-best record of 12-1. Photo: Reuters"></div>
-
-The Niners defeated rivals the Los Angeles Rams at home to wrap up the NFC West title, improving to a league-best record of 12-1. Photo: Reuters
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881423_2_20261214100023.jpg?w=1200&ssl=1&quality=75" alt="The Cincinnati Bengals defeated the Kansas City Chiefs 30-20 in a pivotal week 14 showdown. Photo: Reuters"></div>
-
-The Cincinnati Bengals defeated the Kansas City Chiefs 30-20 in a pivotal week 14 showdown. Photo: Reuters
-
-Brock Purdy threw for 217 yards and two touchdowns on Sunday as the San Francisco 49ers became the first team to clinch an NFL playoff berth by beating the Los Angeles Rams 27-12. The host Niners stretched their win streak to six games, improving to an NFL-best 12-1 to claim the NFC West division title. "We still have a lot of games to go out and play at the standard we want," playoff-bound Purdy said. "We just can't have our heads get too big." The Niners, who beat the Rams 27-7 in Australia in September, dominated in California as they did in Melbourne. Purdy threw touchdown passes of 13 yards to George Kittle and five yards to Kyle Juszczyk for a 17-6 Niners half-time lead and they cruised from there. Cincinnati defenders frustrated Kansas City's Patrick Mahomes as the Bengals beat the Chiefs 30-20 in a duel of division co-leaders. Joe Burrow threw for 217 yards to direct Cincinnati scoring drives while Mahomes threw for 243 yards and two touchdowns but was intercepted twice and lost a fumble in the end zone. "We were able to respond in big spots," Burrow said. "Our defence and special teams really stepped up." The host Bengals improved to 9-4, pulling ahead of Pittsburgh atop the AFC North division, while the Chiefs fell to 9-4, slipping behind Denver in the AFC West. "It's a big win," Burrow said. "Want to get some more momentum heading down the stretch into the playoffs and finish strong." Mahomes hit Travis Kelce with a 21-yard touchdown pass, Cincinnati responded with a 75-yard march that ended with Chase Brown's one-yard touchdown run and Mahomes threw a 38-yard touchdown pass to Cyrus Allen to equalise at 20-20. A 48-yard Evan McPherson field goal put Cincinnati ahead before Bryan Cook intercepted a Mahomes pass in the end zone to kill a late Chiefs drive. "You can't make that throw in that situation," Mahomes said. "We've been in those situations a couple of times this year and I haven't been able to come through. You get down there, you have to win the football game." Cincinnati punted with 11 seconds remaining and on the next play Dexter Lawrence sacked Mahomes, forcing a fumble he recovered in the end zone for a clinching touchdown. Denver's Wil Lutz kicked a 39-yard field goal as time expired to give Denver a 24-22 road victory over the New York Jets. Bo Nix threw for 314 yards and a touchdown for the Broncos (10-3). Chicago's Caleb Williams threw for 222 yards and two touchdowns as the Bears held off Miami 29-23, improving to 11-2 with their eighth consecutive victory as the Dolphins fell to 1-12. Defending champions Seattle, ignited by five touchdown passes from Sam Darnold, defeated the visiting New York Giants 38-10 and improved to 8-5, jumping into an NFC playoff position. NFL reception yardage leader Jaxon Smith-Njigba caught seven passes for 171 yards and three touchdowns for the Seahawks. Tampa Bay's Cade Otton made a diving touchdown catch as time expired to give the Buccaneers a 33-32 victory at Baltimore, where the Ravens' losing streak hit eight games. Baker Mayfield threw for 306 yards and four touchdowns for the Bucs. Jared Goff threw for two touchdowns and ran for another as Detroit (10-3) held off visiting Tennessee 31-24. Bryce Young completed 23-of-30 passes for 312 yards and four touchdowns and Chuba Hubbard ran for 174 yards and three touchdowns for Carolina in a 52-35 victory over visiting New Orleans. Raheim Sanders ran for 107 yards and two touchdowns and Shedeur Sanders completed 30-of-33 passes for 235 yards and a touchdown in Cleveland's 27-13 home victory over Atlanta. Drew Stevens kicked a 35-yard field goal with 2:32 remaining in overtime to lift host Washington over Houston 22-19. Justin Herbert threw for three touchdowns and ran for another to spark the Los Angeles Chargers over host Las Vegas 41-18. Anthony Richardson threw three touchdown passes to lead Indianapolis in a 27-0 victory at Philadelphia. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### At least 14 dead in Gansu quake
-
-*2026-12-14 09:18｜Tony Sabine*
-
-added by RTHK
-
-At least 14 dead in Gansu quake
-
-2026-12-14 HKT 09:18
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881409_2_20261214095240.jpg?w=1200&ssl=1&quality=75" alt="Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua"></div>
-
-Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua
-
-At least 14 people were killed and 66 others injured after a magnitude 5.8 earthquake struck the northwestern province of Gansu, leaving some residents trapped in collapsed buildings. President Xi Jinping, who's in Miami to attend the G20 summit, ordered "all-out rescue efforts" to minimise casualties. He also said rescue supplies should be urgently allocated, and that affected residents should be properly resettled to ensure they're protected from the cold winter weather. A Level III national emergency response has been activated, and more than 920 personnel, 200 vehicles, and 26 rescue dogs have been dispatched to the area to assist in rescue operations. According to the China Earthquake Networks Centre (CENC), the quake jolted Huining County in Baiyin City at 5.13am at a depth of 10 kilometres. Multiple witnesses said the quake had caused houses to collapse or sustain damage, leaving some people trapped. A Xinhua News Agency report said two people were killed and another injured in Xiji County in the neighbouring Ningxia Hui Autonomous Region, some 37 kilometres away from the quake's epicentre. Premier Li Qiang has ordered a comprehensive and rapid assessment of the situation. He stressed the need to stay on guard against possible aftershocks. (Reporting by Xinhua) _____________________________
-
-Last updated: 2026-12-14 HKT 10:21
-
-Edited by Cecil Wong
-
-
----
-### Real Madrid rout Osasuna to stay in title fight
-
-*2026-12-14 07:41*
-
-added by RTHK
-
-Real Madrid rout Osasuna to stay in title fight
-
-2026-12-14 HKT 07:41
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881400_1_20261214073744.jpg?w=1200&ssl=1&quality=75" alt="Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona. Photo: Reuters"></div>
-
-Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona. Photo: Reuters
-
-Real Madrid demolished Osasuna 5-0 on Sunday to avoid losing ground on La Liga leaders Barcelona, who are eight points clear at the top. The champions had stretched that lead to 11 points on Saturday by crushing Malaga 6-0 but Jose Mourinho's side eased to a similar landslide victory with goals from Kylian Mbappé, Bernardo Silva, Arda Guler, Vinicius Junior and Carlos Espi. Los Blancos hit four in a win at Arsenal in the Champions League on Wednesday and followed that up with another high-scoring outing back in the Spanish capital. Winger Vinicius, who has struggled to find his best form this season, started on the left for Real Madrid with record signing Yan Diomandé rested, and scored the goal of the night with a long-range blast. "It was spectacular, the truth is Vini had a great game, I'm really happy for him... and it was an amazing goal," Espi told Real Madrid TV. Madrid came out of the blocks quickly and Osasuna goalkeeper Sergio Herrera made a good save to deny Silva. Mourinho's team played at a fast pace and won a penalty when Mbappé hit the deck in the box after being pushed by Jorge Herrando. The French superstar drove it beyond Herrera's dive to put Madrid ahead. "We know where we are and the penalties they whistle for Madrid, and we can't do anything... if the referee blows for it and VAR doesn't say anything," Osasuna midfielder Jon Moncayola told DAZN. The hosts continued to apply heavy pressure as Osasuna, 12th, battled to stay afloat at the Santiago Bernabeu. Jude Bellingham appealed for another penalty after he was shoved in the area by Diego Rico, but it was not given. Valentin Rosier lashed narrowly wide of the top corner on a rare Osasuna foray forward before the interval. Madrid extended their lead in the 51st minute through Silva from close range after a good move involving Vinicius, Bellingham and Mbappé. The latter pulled the ball back for Guler, who diverted it into Silva's path to finish. Eduardo Camavinga curled a shot inches wide of Herrera's post with the goalkeeper at full stretch as Madrid tried to kill off the match. At the other end Aimar Oroz's low effort beat Thibaut Courtois and the upright, and Madrid fans applauded Vinicius for tracking back to defend, something he has not always done. Guler rattled home Madrid's third goal from the edge of the box in the 69th minute after Bellingham fed him. Vinicius should have extended the lead but kicked air instead of ball after Guler's cross found him well placed to score. The Brazilian winger did not have to wait long to make amends in spectacular fashion, rifling into the top corner from outside the area for Madrid's fourth. Substitute Espi capped the victory by adding the fifth late on, initially flagged offside but corrected after a VAR review. Ferland Mendy made a return from a long-term thigh injury as a late substitute, making his first appearance since May. "Everyone in this squad has to chip in, I'm very happy for him (that he is back)," added Espi. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### 'Six Million Dollar Man' star Lee Majors dies
-
-*2026-12-14 07:39*
-
-added by RTHK
-
-'Six Million Dollar Man' star Lee Majors dies
-
-2026-12-14 HKT 07:39
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881402_1_20261214073938.jpg?w=1200&ssl=1&quality=75" alt="Lee Majors was one of the biggest stars in 1970s US television with the action series &quot;The Six Million Dollar Man&quot;. File photo: Reuters"></div>
-
-Lee Majors was one of the biggest stars in 1970s US television with the action series "The Six Million Dollar Man". File photo: Reuters
-
-US actor Lee Majors, who starred in the 1970s cult television series "The Six Million Dollar Man," has died. He was 87. Majors, who also played the title character in the action series "The Fall Guy," died "peacefully" on Saturday, his wife Faith Majors told People magazine. The actor began his Hollywood career in the 1960s and appeared in several television shows before starring in three "The Six Million Dollar Man" TV movies in 1973. The films paved the way for a series that ran for five seasons, earning Majors a Golden Globe nomination for his portrayal of test pilot Steve Austin, who nearly lost his life in a crash. The crash cost the character an arm and an eye, and crushed both his legs, but as the famous voice-over at the start of each episode insisted: "Gentlemen, we can rebuild him. We have the technology." His bionic replacements provided superhuman strength, speed and vision that he deployed in his new role as an American secret agent. Majors estimated he did about 85 percent of his own stunt work. "Sometimes I think fondly of it, then a lot of times I think, 'Boy, that was a lot of hard work. They ran my butt off!'" he said in a 2015 interview. Majors continued to play the superhuman hero in the spinoff "The Bionic Woman," alongside Lindsay Wagner, and TV mashups of the two shows. Wagner on Sunday paid tribute to her former co-star, writing that they grew especially close as they travelled and appeared together at fan conventions. "I'd look over and see Lee smiling, chatting and enjoying his time with fans. Then he'd turn to me and ask, 'When's lunch?'" Wagner wrote in a post on Facebook. "That's the Lee I'll remember." Other tributes kept pouring in. Actor William Shatner, who guest-starred in an episode of "The Six Million Dollar Man," said he mourned Majors's death. "He was a good man and a true professional; someone who carried himself with quiet strength and never needed the spotlight to prove it," Shatner wrote in a post on X. Between 1981 and 1986, Majors starred as stuntman and bounty hunter Colt Seavers in the TV series "The Fall Guy." The show was rebooted as a movie in 2024 with Ryan Gosling in the role – Majors made a cameo as a police officer. He also acted in dozens of films across many genres, including the 1967 western "Will Penny" with Charlton Heston. Majors largely retreated from public life after "The Fall Guy" and later made appearances on TV shows such as "Weeds" and "Community." He starred in the British crime action movie "Renegades" in 2022, playing a retired Green beret soldier avenging a murder. Majors was born Harvey Lee Yeary on April 23, 1939, in Michigan and was orphaned before he was two years old. He was raised by his aunt and uncle in Kentucky and dreamed of becoming a professional football player before a back injury ended his college career. When he turned to acting, he adopted the stage surname Majors to honour one of his childhood heroes, Tennessee football star Johnny Majors. He made his screen debut as Joan Crawford's cheating and quickly murdered husband in the 1964 horror movie "Strait-Jacket." Majors was married four times, including to "Charlie's Angels" star Farrah Fawcett from 1973 to 1982. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Australians mark one year since Bondi Beach shooting
-
-*2026-12-14 07:32*
-
-added by RTHK
-
-Australians mark one year since Bondi Beach shooting
-
-2026-12-14 HKT 07:32
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881399_1_20261214073204.jpg?w=1200&ssl=1&quality=75" alt="Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters"></div>
-
-Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters
-
-Flags flew at half-mast as rescuers gathered to pay tribute at the world-famous Bondi Beach on Monday, one year since gunmen opened fire at a Hanukkah festival in Australia's worst mass shooting in decades. Last year's attack, allegedly by a father and son, was one of the worst on Jews worldwide since the October 7, 2023, killings by Hamas in Israel. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens were wounded. An elderly woman became the 16th victim last month, dying from complications linked to her wounds. One year on and the shooting still stirs widespread anger over the failure to shield Jewish Australians from harm. "There's still an element of disbelief," Alex Ryvchin of the Executive Council of Australian Jewry said. "In our hearts you still can't quite believe it happened." On Friday, a high-powered royal commission tasked with investigating the shooting will lay down its final report – likely reigniting debate over antisemitism, tolerance and what the security services could have done to prevent the attack. Flags flew at half-mast at dawn Monday on Bondi Beach, where hundreds of surf lifesavers – whose members are credited with rescuing dozens of people in the immediate aftermath of the shooting – gathered in a moment of unity. Lifesavers embraced and stood arm in arm before taking to the sea, oars raised in tribute to those who lost their lives a year ago. Later in the day, "A Moment for Bondi" will see communities hold a minute of silence at 6.42 pm local time – the moment the first shots rang out. The minute of silence is expected to be observed nationally. One year since the shootings, the country's spy agency warned there is a persistent threat to Jewish people in Australia and a risk of "copycat" attacks. One of the alleged gunmen, Sajid Akram, was shot and killed by police during the assault. His son Naveed, an Australian-born citizen who remains in prison, has been charged with terrorism and multiple counts of murder and attempted murder. (AFP)
-
-Edited by Cecil Wong

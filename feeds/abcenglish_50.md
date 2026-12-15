@@ -1,3 +1,33 @@
+### Gisèle Pelicot 'counting on' Joanne Young to continue fight for justice
+
+*2026-12-15 09:52*
+
+Brought together by trauma and betrayal, Gisèle Pelicot and Joanne Young discuss their hopes for the future.
+
+標籤：Sexual Offences、Human Interest
+
+
+---
+### Woman gets intensive corrections order over Nazi imagery on boat
+
+*2026-12-15 09:06｜Bridget Murphy*
+
+A NSW woman was sentenced after a boat with an image of Hitler painted on it was spotted outside a home in the Newcastle suburb of Swansea.
+
+標籤：Courts、Racism
+
+
+---
+### Coroner finds SES failed to manage risks of flood evacuation that killed woman
+
+*2026-12-15 08:42｜Christopher Testa*
+
+A coroner finds Jessie Billy's death may not have occurred if the Queensland SES had appropriately managed operational risks during a flood evacuation in Ingham last year.
+
+標籤：Disaster and Emergency Response、Floods、Courts
+
+
+---
 ### Funeral service for 'one in a million' teenager killed in Lockyer Valley crash
 
 *2026-12-15 08:41｜Cindy Wockner and Elly Bradfield*
@@ -215,33 +245,3 @@ The South Australian transport minister has slammed unsafe behaviour around rail
 A Coroners Court hearing has heard about the night when Donny Govan, 16, ran into bushland near Echuca, in Victoria's north, and was never seen again.
 
 標籤：Missing Person、Courts
-
-
----
-### Teenager charged with kidnapping 82yo in carjacking faces court
-
-*2026-12-15 04:21｜Rosie Barnett*
-
-A rising teenage basketball star charged with kidnapping over an alleged carjacking gone wrong will remain behind bars.
-
-標籤：Crime、Police
-
-
----
-### Woman had no intention of helping man found dead in Bali pool, inquest told
-
-*2026-12-15 04:00｜Jordan Bissell*
-
-Byron Haddow, 23, was found dead at a villa in Canggu following a night of drug-fuelled partying with friend Bailey Peter Woods and two women they had just met.
-
-標籤：Courts
-
-
----
-### Mangoes 'having a year off' as growers have no fruit to send to market
-
-*2026-12-15 03:49｜Rachel Hagan, Nikki Bailey, and Olivia Thorn*
-
-Carnarvon mango growers are expecting severe income losses this season, with mango numbers too low to send to market after severe heatwaves and cyclones.
-
-標籤：Fruit Growing、Fruit Crops

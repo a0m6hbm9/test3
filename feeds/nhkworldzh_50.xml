@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www3.nhk.or.jp/nhkworld/zh/</id>
   <title><![CDATA[NHK WORLD-JAPAN 中文新聞]]></title>
-  <updated>2026-12-15T15:34:37+09:00</updated>
+  <updated>2026-12-15T17:23:42+09:00</updated>
   <author>
     <name>NHK WORLD-JAPAN 中文新聞</name>
   </author>
@@ -61,6 +61,62 @@
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
     <published>2026-12-15T15:34:37+09:00</published>
+  </entry>
+  <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261215_ML01/</id>
+    <title><![CDATA[「秋田犬之里」4月至11月入館遊客 台灣人最多]]></title>
+    <updated>2026-12-15T17:23:42+09:00</updated>
+    <content type="html"><![CDATA[<html><body>
+<p>「秋田犬之里」4月至11月入館遊客 台灣人最多
+</p>
+<p>秋田縣大館市的觀光設施「秋田犬之里」，截至11月底為止，2026年度的入館人次約達17萬7000人次，較去年同期增加了1萬3000多人次。
+</p>
+<p>秋田犬在日本國內外越來越受歡迎，大館市為了傳達秋田犬的魅力，在JR大館站前興建觀光設施「秋田犬之里」。
+</p>
+<p>該設施表示，2026年4月至11月底的入館遊客為17萬7393人次，較去年同期增加了1萬3277人次。
+</p>
+<p>其中，已確認的外國遊客共3439人次。從細項來看，以台灣人數為最多，共1846人；其次為香港492人次，及泰國158人次等。
+</p></body></html>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261215_ML01/"/>
+    <summary><![CDATA[秋田縣大館市的觀光設施「秋田犬之里」，截至11月底為止，2026年度的入館人次約達17萬7000人次，較去年同期增加了1萬3000多人次。]]></summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-15T17:23:42+09:00</published>
+  </entry>
+  <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261215de91567/</id>
+    <title><![CDATA[「嵐」當選日本2026年「年度漢字」]]></title>
+    <updated>2026-12-15T17:23:42+09:00</updated>
+    <content type="html"><![CDATA[<html><body>
+<p>反映日本今年一年世態民情的「年度漢字」於京都清水寺揭曉，「嵐」字當選。
+</p>
+<p>總部位於京都市的「日本漢字能力檢定協會」每年都會公開募集反映當年世態民情的漢字，得票最多的漢字為當年的「年度漢字」。
+</p>
+<p>今年，該協會在10月15日至12月9日期間共收到21萬8570份推薦。其中，「嵐」字得票最多，獲得4萬5473票，當選為今年的年度漢字。
+</p>
+<p>「日本漢字能力檢定協會」表示，「嵐」字當選的理由包括，深受各年齡層喜愛的偶像團體「嵐」結束了演藝活動；颱風等災害在日本各地肆虐；此外，食品價格上漲、伺服器攻擊等各種威脅民眾生活和社會安全的「風暴」也接連出現。
+</p></body></html>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261215de91567/"/>
+    <summary><![CDATA[反映日本今年一年世態民情的「年度漢字」於京都清水寺揭曉，「嵐」字當選。]]></summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-15T17:23:42+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261214_ML02/</id>
@@ -317,7 +373,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261214_RS17/</id>
     <title><![CDATA[中國甘肅省發生規模5.8地震 已有61人罹難]]></title>
-    <updated>2026-12-15T03:16:55+00:00</updated>
+    <updated>2026-12-15T17:23:42+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>中國甘肅省發生規模5.8地震 已有61人罹難
 </p>
@@ -343,12 +399,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-15T12:16:55+09:00</published>
+    <published>2026-12-15T17:23:42+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261214_ML02/</id>
     <title><![CDATA[小猴子「Punch」驟逝 多家海外媒體報導]]></title>
-    <updated>2026-12-15T03:16:55+00:00</updated>
+    <updated>2026-12-15T17:23:42+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>因將絨毛玩具當作母親而受到矚目的日本獼猴Punch，在12月11日過世。千葉縣市川市動植物園於12日上午設立獻花台，許多人對牠突然離世表示哀悼。
 </p>
@@ -376,12 +432,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-15T12:16:55+09:00</published>
+    <published>2026-12-15T17:23:42+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261214_ML03/</id>
     <title><![CDATA[鳥取米子往返台灣航線2027年春季起增為每週3班]]></title>
-    <updated>2026-12-15T03:16:55+00:00</updated>
+    <updated>2026-12-15T17:23:42+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>鳥取米子往返台灣航線2027年春季起增為每週3班
 </p>
@@ -409,7 +465,7 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-15T12:16:55+09:00</published>
+    <published>2026-12-15T17:23:42+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90960/</id>
@@ -717,7 +773,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261212_ML01/</id>
     <title><![CDATA[日本隊總教練井口資仁展望2027年3月對台灣交流賽]]></title>
-    <updated>2026-12-15T03:16:55+00:00</updated>
+    <updated>2026-12-15T17:23:42+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>日本隊總教練井口資仁展望2027年3月對台灣交流賽
 </p>
@@ -741,7 +797,7 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-15T12:16:55+09:00</published>
+    <published>2026-12-15T17:23:42+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211de90478/</id>
@@ -1030,7 +1086,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261211_ML01/</id>
     <title><![CDATA[熊本縣苓北町 色彩鮮豔的「高貴海扇蛤」出貨旺季]]></title>
-    <updated>2026-12-15T03:16:55+00:00</updated>
+    <updated>2026-12-15T17:23:42+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>熊本縣苓北町 色彩鮮豔的「高貴海扇蛤」出貨旺季
 </p>
@@ -1056,7 +1112,7 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-15T12:16:55+09:00</published>
+    <published>2026-12-15T17:23:42+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261210de89357/</id>
@@ -1293,7 +1349,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML01/</id>
     <title><![CDATA[台灣高鐵將追加採購相當於1240億日圓的日系新幹線新型列車]]></title>
-    <updated>2026-12-15T03:16:55+00:00</updated>
+    <updated>2026-12-15T17:23:42+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>台灣高鐵將追加採購相當於1240億日圓的日系新幹線新型列車
 </p>
@@ -1321,12 +1377,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-15T12:16:55+09:00</published>
+    <published>2026-12-15T17:23:42+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML04/</id>
     <title><![CDATA[京都市計劃於2027年度內啟動公車票價「雙重價格」制度]]></title>
-    <updated>2026-12-15T03:16:55+00:00</updated>
+    <updated>2026-12-15T17:23:42+09:00</updated>
     <content type="html"><![CDATA[<html><body>
 <p>京都市計劃於2027年度內啟動公車票價「雙重價格」制度
 </p>
@@ -1350,70 +1406,6 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-15T12:16:55+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210de89352/</id>
-    <title><![CDATA[俄法院決定將被拘日本記者的拘留期限延長至明年3月]]></title>
-    <updated>2026-12-15T03:16:55+00:00</updated>
-    <content type="html"><![CDATA[<html><body>
-<p>俄法院決定將被拘日本記者的拘留期限延長至明年3月
-</p>
-<p>俄羅斯首都莫斯科的法院決定，將被俄羅斯聯邦安全局拘押的日本《北海道新聞》記者的拘留期限延長至明年3月13日。
-</p>
-<p>今年10月，俄羅斯聯邦安全局以涉嫌從事間諜活動為由，在俄羅斯遠東薩哈林州拘押了《北海道新聞》記者今井裕紀，今井的拘留期限原本將於12月12日到期。
-</p>
-<p>聯邦安全局要求延長今井的拘留期限，首都莫斯科的列福爾托沃（Lefortovo）地區的法院9日對此做出裁定，將其拘留期限延長約三個月，至明年3月13日。
-</p>
-<p>本次審理採不公開方式舉行，庭審結束後，媒體記者等獲准在裁決結果宣布之前進入了法庭。
-</p>
-<p>在法庭上，今井用日語和俄語對媒體表示：「請告訴我的妻子和女兒，爸爸很好。」
-</p>
-<p>隨後，他對相關人士的支持表達了感謝，並表示，「我是《北海道新聞》的一名記者，僅此而已」，否認了間諜指控。
-</p></body></html>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261210de89352/"/>
-    <summary><![CDATA[俄羅斯首都莫斯科的法院決定，將被俄羅斯聯邦安全局拘押的日本《北海道新聞》記者的拘留期限延長至明年3月13日。]]></summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-15T12:16:55+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML05/</id>
-    <title><![CDATA[自民黨舉行幹部會議討論是否應擁有核動力潛艦]]></title>
-    <updated>2026-12-15T03:16:55+00:00</updated>
-    <content type="html"><![CDATA[<html><body>
-<p>自民黨舉行幹部會議討論是否應擁有核動力潛艦
-</p>
-<p>為修訂安全保障相關3文件，日本執政黨自民黨的安全保障調查會於12月9日在黨總部舉行幹部會議，針對是否應擁有核動力潛艦等議題進行了討論。
-</p>
-<p>日本政府於會上說明稱，為了能夠開始建造出搭載可發射長程飛彈的「艦載垂直發射系統（VLS）」的潛艦，正在進行相關研發工作。
-</p>
-<p>另外，政府還指出，為了充分發揮潛艦的嚇阻力，必須使其具備長時間續航和高速機動的能力；為了實現隨時有一艘潛艦可以使用的目標，需要準備好三艘潛艦。
-</p>
-<p>會議就是否應擁有使用核能的潛艦交換了意見。有意見指出，為了盡快判斷是否引進核動力潛艦，應啟動相關研究和調查；還有意見指出，如果引進核動力潛艦，則需要確保充足的資金。另外，考慮到成本問題，部分人反對引進核動力潛艦。
-</p>
-<p>自民黨表示，將在黨內進一步展開討論，並與日本維新會進行協商，以推進修訂安全保障相關3文件的相關討論。
-</p></body></html>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML05/"/>
-    <summary><![CDATA[為修訂安全保障相關3文件，日本執政黨自民黨的安全保障調查會於12月9日在黨總部舉行幹部會議，針對是否應擁有核動力潛艦等議題進行了討論。]]></summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-15T12:16:55+09:00</published>
+    <published>2026-12-15T17:23:42+09:00</published>
   </entry>
 </feed>

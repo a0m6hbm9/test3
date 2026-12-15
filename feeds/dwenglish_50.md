@@ -1,8 +1,38 @@
-### Germany news: Far-right state premier to set out agenda
+### Saxony-Anhalt's AfD government moves to defund public broadcaster
 
-*2026-12-15 08:32*
+*2026-12-15 09:34*
 
-Ulrich Siegmund, the first state premier from the far-right AfD, is to present his government's agenda in Saxony-Anhalt. Most people in Germany predict a bad year to come for the country. DW has more.
+Germany's far-right Alternative for Germany (AfD) in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster, just days after taking the state premiership.
+
+標籤：Germany
+
+
+---
+### Russia and Ukraine set for largest prisoner exchange
+
+*2026-12-15 09:32*
+
+Russia and Ukraine are preparing for their biggest prisoner swap since Moscow's full-scale invasion. Meanwhile, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
+
+標籤：News
+
+
+---
+### Frozen dreams: Walt Disney myths and the science of cryonics
+
+*2026-12-15 09:27*
+
+Walt Disney died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.
+
+標籤：Culture
+
+
+---
+### Saxony-Anhalt: AfD government to set out governing agenda
+
+*2026-12-15 09:11*
+
+Ulrich Siegmund, the first state premier from the far-right AfD, will present his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.
 
 標籤：News
 
@@ -163,36 +193,6 @@ From Islamist insurgencies to mass kidnappings, Nigeria faces several security c
 *2026-12-14 10:06*
 
 A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed.
-
-標籤：News
-
-
----
-### UK blames Russia for energy sector cyberattack, sanctions spy unit
-
-*2026-12-14 08:50*
-
-A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.
-
-標籤：News
-
-
----
-### Germany news: Merz calls on Xi to help end Ukraine conflict
-
-*2026-12-14 07:32*
-
-Ahead of the G20 summit, the chancellor has urged the Chinese president to use his influence on Moscow over its invasion of Ukraine. A commission on the rental situation is due to present its findings. DW has more
-
-標籤：News
-
-
----
-### India news: Modi arrives in Miami for G20
-
-*2026-12-14 06:27*
-
-Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering.
 
 標籤：News
 

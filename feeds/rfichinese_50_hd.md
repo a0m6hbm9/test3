@@ -270,7 +270,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 *2026-12-15 07:01｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社佛州多罗14日电） 英国首相柏南今天表示，英国将把制定全球人工智慧（AI）规范列为「当务之急」；他并警告，世界「可能再过几周」就会发生AI引发的危险事故。
 
@@ -300,7 +300,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 *2026-12-15 06:31｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 毕生捍卫亚马逊雨林 巴西原民领袖拉欧尼辞世享寿94岁
 
@@ -328,7 +328,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 *2026-12-15 06:31｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社佛州多罗14日电） 从闪闪发亮的金色雕像到印有川普品牌的瓶装水，美国总统川普今天在自家高尔夫度假村举办20国集团（G20）峰会，让各国领袖清楚知道该感谢谁的盛情款待。
 

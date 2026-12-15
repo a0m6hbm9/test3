@@ -1,3 +1,103 @@
+### HK, mainland slip amid soft domestic demand, AI fears
+
+*2026-12-15 17:07*
+
+added by RTHK
+
+HK, mainland slip amid soft domestic demand, AI fears
+
+2026-12-15 HKT 17:07
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881623_1_20261215164944.jpg?w=800&ssl=1&quality=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
+
+The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK
+
+Hong Kong and mainland stocks ended lower on Tuesday after economic data highlighted persistent softness in domestic demand, while losses in overseas markets over concerns about the AI trade further weighed on sentiment. The benchmark Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 on turnover of HK$165.79 billion. The tech index fell 36 points, or one percent, to 3,596 while the China enterprises index was 52 points, or 0.7 percent, lower at 7,535. On the mainland, the Shanghai Composite Index fell five points, or 0.14 percent, to end at 3,627 on turnover of 649.5 billion yuan. The Shenzhen Component Index rose 22 points, or 0.21 percent, to 10,771 on turnover of 702 billion yuan while the ChiNext Index edged up six points, or 0.28 percent, to 2,329 on turnover of 310.1 billion yuan. The losses came with China's economy closing out the year increasingly reliant on exports as faltering domestic demand and investment expose vulnerabilities that could worsen if rising trade tensions hit growth next year. "China's domestic data came in weaker than expected, with retail sales recovering less robustly and industrial production and fixed asset investment slowing," said Lynn Song, chief economist for Greater China at ING. "The auto sector weighed on activity across the board. Momentum looks sluggish in the fourth quarter, upping the odds of stronger policy support to bolster growth next year." Meanwhile, trade relations between the world's largest economies remained in focus, with a China-US trade truce set to expire on January 10, though US President Donald Trump last week said Washington would extend it. President Xi Jinping said on Monday trade imbalances should be addressed through cooperation rather than restrictions, in contrast to Trump's defence of tariffs as a driver of investment and growth at the G20 summit. "A significant deterioration in external demand remains the most likely trigger for a stronger policy response," ANZ said in a note. "Without such a shock, we expect policymakers to maintain a measured approach, prioritising structural adjustments over broad-based stimulus." In Tokyo, the Nikkei ended 485 points, or 0.8 percent, down for the day at 58,198.21, with losses for chip-equipment makers Advantest and Lasertec. The broader Topix slipped 29 points, or 0.8 percent, to 3,785.84. In Seoul, the Kospi closed down 121 points, or 2.36 percent, at 5,010 on losses of 2.17 and 3.02 percent, respectively, for heavyweights Samsung Electronics and SK Hynix. (Agencies)
+
+Edited by Tony Sabine
+
+
+---
+### 'Employees should receive a four-percent raise'
+
+*2026-12-15 16:58*
+
+added by RTHK
+
+'Employees should receive a four-percent raise'
+
+2026-12-15 HKT 16:58
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881618_1_20261215165846.jpg?w=800&ssl=1&quality=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
+
+Employers have been urged to pay their workers more to match rising costs. Photo: RTHK
+
+A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of at least four percent for workers, slightly higher than 3.5 percent a year earlier. The survey, conducted by the Federation of Hong Kong & Kowloon Labour Unions between June and September this year, collected data from 1,080 workers. The federation’s chairman Lam Chun-sing said the recommendation was made in view of a rising consumer price index and economic growth after weighing a basket of factors. He said that the consumer price index has continued to rise steadily, with electricity, gas and water up by 12.7 percent year on year, miscellaneous services up by five percent, and transport increasing by 4.5 percent in October. "As you can see in the price index, some of the items, for example, the transportation costs is much higher than four percent or five percent," Lam said. "We hope that a salary increase by four percent that not only to catch up the inflation rate, but can improve the living standards of the employees." He also noted wide variations across sectors, with transport recording the strongest average pay rise of 3.05 percent for 2025-26, while services saw an increase of 1.28 percent and catering was up only 0.43 percent. With Hong Kong's economy growing by 5.1 percent in the first three quarters of this year and full-year growth forecast at 4.8 percent, Lam said he expects pay conditions in the private sector to improve further so workers can share the “fruits of economic success”. The union also urged the government and business sector to step up targeted AI training and productivity support to foster a virtuous cycle of economic transformation and better pay.
+
+
+---
+### Kwong Kau appeals against murder conviction
+
+*2026-12-15 16:45*
+
+Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex...
+
+added by RTHK
+
+Kwong Kau appeals against murder conviction
+
+2026-12-15 HKT 16:45
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881617_1_20261215162400.jpg?w=800&ssl=1&quality=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
+
+The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK
+
+Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex-husband Alex and former brother-in-law Anthony, were sentenced to life imprisonment after they were found guilty of murdering the social influencer in 2023 by an eight-member jury at the High Court earlier this month. His two sons have not filed an appeal. The trio were also jailed for preventing the lawful burial of Choi's body, served concurrently with the life sentences. Meanwhile, in handing down the reasons for granting legal aid for the three defendants ahead of the trial, judge Judianna Barnes noted the proceedings – which were scheduled to last 45 days – would have taken much longer if they were unrepresented. “The three defendants are clearly laymen who can hardly be expected to embark on their defence properly,” the judge wrote. “There are procedural matters which are complicated and beyond the grasp of these defendants.”
+
+Edited by Edmond Fong
+
+
+---
+### International commerce chamber set on HK finance hub
+
+*2026-12-15 16:33*
+
+The world's largest business organisation, representing more than 45 million companies across over 170 countries, i...
+
+added by RTHK
+
+International commerce chamber set on HK finance hub
+
+2026-12-15 HKT 16:33
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881616_1_20261215163338.jpg?w=800&ssl=1&quality=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
+
+Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK
+
+The world's largest business organisation, representing more than 45 million companies across over 170 countries, is set to establish a dedicated global trade and finance hub in Hong Kong. The initiative is part of a bilateral agreement signed between the International Chamber of Commerce (ICC) and the Hong Kong Monetary Authority (HKMA) to deepen collaboration on trade finance. HKMA chief executive Eddie Yue said the new hub offers significant benefits both internationally and locally. "From a global perspective, the hub will strengthen the ICC's capacity to develop and maintain international trade finance rules and standards," he said. "With Asia playing an increasingly important role in global trade, bringing more regional perspective and practical market experience into this process will help ensure that these standards remain relevant. "For Hong Kong, having the hub here will bring our financial community closer to the ICC's global network and expertise as well. "This will help our industry keep pace with international developments, facilitate the adoption of global standards, and also support the further modernisation of trade finance in Hong Kong." ICC secretary-general, John Denton, said the establishment of the hub could help narrow a US$2.7 trillion global trade finance gap, referring to the shortfall between what businesses may seek in funding and what lenders approve. "Our aim is to bridge that gap to ensure that US$2.7 trillion gap, which actually is making it impossible for so many good businesses to prosper, to get finance, to drive trade, to actually enable their families and their communities to be as prosperous as they can, is actually met," he said. "We have to build the rules, we have to lower the cost, we actually have to make it available to all those businesses, and that's what we want to do so we can bridge that gap, and that'll be a key part, I think, underlying why we're pulling this whole hub together and placing it in Hong Kong." Under the agreement, the HKMA will work with the ICC and industry associations to help local firms adopt ICC trade finance rules and standards, while supporting the ICC Global Banking Commission in developing practical global rules. Hong Kong will also host the ICC's flagship summit on global digital trade and finance next year, alongside the annual meeting of the ICC Global Banking Commission. In addition, the HKMA, the ICC and the Asia Global Institute of the University of Hong Kong will launch a multi-year research programme on global trade developments. The HKMA and ICC also agreed to boost capacity building through fellowship programmes and pursue closer cooperation in sustainable trade finance, market intelligence, and emerging technologies such as tokenisation and digital money.
+
+Edited by Tony Sabine
+
+
+---
+### Warner Cheuk calls for better cybersecurity awareness
+
+*2026-12-15 16:32*
+
+added by RTHK
+
+Warner Cheuk calls for better cybersecurity awareness
+
+2026-12-15 HKT 16:32
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881615_1_20261215161700.jpg?w=800&ssl=1&quality=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
+
+Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK
+
+Deputy Chief Secretary Warner Cheuk on Tuesday urged data users to raise awareness on safeguarding cybersecurity and enhance their systems to prevent attacks. Cheuk made the call at a joint meeting of the Legislative Council's Panel on Information Technology and Broadcasting and Panel on Security. Cheuk said over the past two months, hackers had been using agentic AI technologies to conduct round-the-clock scanning to look for system vulnerabilities of enterprises and organisations, and steal their customers' data. The city's privacy watchdog received 345 data breach notifications in the first 11 months of this year – a 53 percent increase compared with the same period in 2025, he said. Cheuk said not enough is being done to protect people's personal data. "In recent months, police found that some incidents happened because data users – which are enterprises and organisations – were not doing enough in terms of how they store personal data," he said. "What we are saying is that these were not some high-tech, cutting-edge attacks. Data users basically failed to carry out some basic maintenance." He also called on data users to review whether the data they collect was necessary, and how they could better protect it. Cheuk said the government had rolled out 18 measures to enhance cybersecurity, including offering free one-off AI-powered scans for small and medium enterprises as well as non-governmental organisations. As of Monday, the Hong Kong Computer Emergency Response Team Coordination Centre had received more than 650 applications for such scans, he said. Cheuk added that the centre is expected to offer the AI scans for some 3,000 institutions within three months.
+
+
+---
 ### HK to welcome 2027 with largest-ever fireworks display
 
 *2026-12-15 16:11*
@@ -209,10 +309,6 @@ added by RTHK
 China's industrial output maintains growth for 2026
 
 2026-12-15 HKT 12:21
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881583_1_20261215115317.jpg?w=800&ssl=1&quality=75" alt="Industrial output increased by more than five percent in the first 11 months of 2026, showcasing the nation's manufacturing capacity in value added goods such as solar panels. File photo: Reuters"></div>
-
-Industrial output increased by more than five percent in the first 11 months of 2026, showcasing the nation's manufacturing capacity in value added goods such as solar panels. File photo: Reuters
 
 China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showed on Tuesday. Industrial output expanded 4.6 percent in November year on year, or 0.31 percent month on month, National Bureau of Statistics (NBS) data showed. The NBS also said the country's total retail sales of goods and services increased by 2.5 percent year-on-year in the first 11 months of 2026. On a monthly basis, retail sales grew 0.5 percent year-on-year in November, missing analysts' forecasts of 0.8 percent. Declines in fixed-asset investments – a key gauge of capital spending on projects including property development, factory construction and state-funded infrastructure – deepened. The NBS report showed an 8.9 percent year-on-year drop in the January-November period, following an 8.1 percent fall in the year to October. Still, the NBS said the economy "remained stable" in November. "However, it should be noted that the international environment remains complex and severe, and the country's economic transformation and development still face significant challenges," it added. The bureau said "it is essential to prioritise the strategy of expanding domestic demand" and called for "proactive and effective macroeconomic policies". Despite headwinds from geopolitical complexities and trade tensions, the country's economy is expected to grow "around 4.6 percent" this year, according to officials, meeting Beijing's target of a range between 4.5 and five percent growth for the whole of 2026. (Xinhua/AFP)
 
@@ -1084,7 +1180,7 @@ Serbia tightens security as blast toll rises to 14
 
 2026-12-14 HKT 06:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=70" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=65" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
 
 A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP
 
@@ -1855,89 +1951,3 @@ QMH to move clinical service to new block starting Jan
 Rectification works, a pilot run and simulation tests for all 28 lifts at Queen Mary Hospital's new 34-storey block were completed earlier this month. File photo: RTHK
 
 The Health Bureau announced that the Architectural Services Department plans to hand over Queen Mary Hospital's new clinical block by the end of this month following the completion of all remedial works and joint inspections. The bureau expects clinical services at the hospital's main block and some facilities at other blocks to be relocated to the new facility in phases starting next month. The entire relocation is expected to be completed after the Lunar New Year. During a steering committee meeting on Friday, the department said that rectification works, a pilot run and simulation tests for all 28 lifts at the 34-storey tower were completed earlier this month. The lifts – that were found to have defects – have been handed over to the Hospital Authority after an acceptance inspection. In a bid to step up oversight, the Electrical and Mechanical Services Department (EMSD) carried out 15 on-site safety re-inspections that covered critical elements, including safety devices and emergency braking functions, as well as spot checks to see if the bolts securing the lift's guide rails were tightened accordingly. It issued resumption permits after on-site re-inspection following an independent third-party check by the Guangdong Institute of Special Equipment Inspection and Research. The authority, for its part, also carried out two additional rounds of simulation tests to ensure the lifts have no operational issues. The lifts will gradually open for staff and public use, and its subcontractor will provide a round-the-clock, dedicated on-site maintenance team when clinical services begin. It will also be assigning personnel to operate the lifts, to ensure that technicians can promptly get to the site to provide support, checks and repair. The hospital, together with a team from EMSD stationed there, will monitor the maintenance team’s performance, and closely track the operations of the lifts via a centralised control and management system.
-
-
----
-### HSI slips as US AI concerns fuel Asia selloff
-
-*2026-12-11 17:02*
-
-added by RTHK
-
-HSI slips as US AI concerns fuel Asia selloff
-
-2026-12-11 HKT 17:02
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881179_1_20261211164037.jpg?w=800&ssl=1&quality=75" alt="The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters"></div>
-
-The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters
-
-Mainland stocks fell on Friday as renewed financing concerns over the US AI sector fuelled a fresh selloff in Asia. In Hong Kong, the benchmark Hang Seng Index ended trading for the day down 197 points, or 0.9 percent, to 22,227 on turnover of HK$214.3 billion. The tech index rose 11 points, or 0.3 percent, to 3,560 while the China Enterprises Index inched seven points, or 0.1 percent, down to 7,533. On the mainland, the Shanghai Composite Index fell 37 points, or 1.02 percent, to 3,615 on turnover of 464.94 billion yuan. The Shenzhen Component Index fell 205 points, or 1.91 percent, to 10,589 on turnover of 510.27 billion yuan while the ChiNext Index fell 50 points, or 2.14 percent, to 2,289 on turnover of 223.14 billion yuan. The CSI AI Index slid 2.4 percent while the semiconductor industry index declined four percent. Shanghai's tech-focused Star50 index dropped 2.8 percent. "Markets are looking for signs that the fundamentals behind the AI trade remain intact," analysts at Founders Securities said in a note to clients. "Indicators to watch include cloud providers' capex guidance and whether their free cash flow is improving." Before that happens, the market will lack clear directions to trade on and investors will shift to companies with stronger cash flow, attractive valuations, and less crowded trades, they added. Meanwhile, mainland AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering, lending some support to sentiment. The startup aims to file documents for the planned Shanghai listing by early February, Reuters reported on Thursday. In Tokyo, the Nikkei share average finished just below its low for the day to be 2,249 points, or 3.8 percent, down at 57,564, with 207 of its 225 component shares declining and losses of 9.9 percent for semiconductor materials maker Resonac, 8.2 percent for chipmaker Kioxia and 4.1 percent for AI-focused startup investor SoftBank Group. The 225 benchmark ended the week down four percent. The broader Topix shed 115 points, or 2.96 percent, at 3,779. In Seoul, the Kospi plunged 286 points, or 5.36 percent, to end the day at 5,064 and the week down 3.8 percent, with falls of 5.89 percent for Samsung Electronics and 8.12 percent for SK hynix. (Agencies)
-
-
----
-### US Senate in race to avoid government shutdown
-
-*2026-12-11 15:55*
-
-added by RTHK
-
-US Senate in race to avoid government shutdown
-
-2026-12-11 HKT 15:55
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881176_1_20261211154750.jpg?w=800&ssl=1&quality=75" alt="US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters"></div>
-
-US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters
-
-US senators scrambled on Friday to avert a holiday-season government shutdown, with a funding deal within reach but procedural hurdles threatening to push final approval past a midnight deadline. The Senate was preparing to vote on a House-passed bill to keep most federal agencies funded until March 19, after Republican leaders abandoned efforts to assemble a sweeping year-end spending package. But the first vote is only a procedural step, requiring 60 votes to advance the legislation. Even if successful, Senate rules allow up to 30 hours of further debate, potentially pushing final passage into the weekend unless lawmakers reach a unanimous agreement to speed up proceedings. The legislation must also receive President Donald Trump's signature before funding expires at midnight Friday to prevent a government shutdown beginning Saturday. Without a deal, hundreds of thousands of federal workers could be put on unpaid leave or required to work without pay, with airport security and other essential personnel particularly exposed during the busy holiday travel period. Public services could also be disrupted, although a brief funding lapse over the weekend would not necessarily trigger widespread closures. The White House budget office can delay ordering agencies to begin shutdown procedures if a funding agreement appears imminent. Senate Majority Leader John Thune turned on Thursday to the narrower House legislation after his own ambitions for a much larger package – which he said was backed by the White House – collapsed against a backdrop of Republican divisions and disagreements with Democrats. The House approved the bill on Wednesday by an overwhelming 344 votes to 74, with support from both parties. It includes full-year funding for veterans' programs, military construction and congressional operations, while extending most other government funding at existing levels through March 19. Democratic Senate leader Chuck Schumer urged colleagues to support the measure. "While far from perfect," he said, the House bill "is a viable solution to avert a shutdown." Trump also signaled his willingness to accept the legislation. "The House version is very simple," he said on Thursday. "It's an extension, and maybe that will have to be used." "I think we'll avert it," he added. (AFP)
-
-
----
-### Xi to attend G20 summit and give important speech
-
-*2026-12-11 15:50｜Robert Yeap*
-
-added by RTHK
-
-Xi to attend G20 summit and give important speech
-
-2026-12-11 HKT 15:50
-
-President Xi Jinping will travel to Miami from December 13 to 16 to attend the G20 summit at the invitation of his US counterpart, Donald Trump, the Ministry of Foreign Affairs said on Friday. Xi will give an important speech in Miami, it said. "President Xi Jinping will attend the summit and deliver an important speech, in which he will articulate China's positions and proposals on promoting economic growth and prosperity," spokeswoman Mao Ning said. "China stands ready to work with all parties to jointly address challenges, shape global governance, deliberate on global development," she said. Mao added that the international community expects the G20 to fulfil its role as the primary forum for international economic cooperation. Miami will see the two leaders meet for a fourth time this year, during which they are expected to discuss extending their trade truce, which expires on January 10. (Agencies)
-
-
----
-### 'Legco has strengthened HK's development momentum'
-
-*2026-12-11 14:47*
-
-added by RTHK
-
-'Legco has strengthened HK's development momentum'
-
-2026-12-11 HKT 14:47
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881152_1_20261211125436.jpg?w=800&ssl=1&quality=75" alt="Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK"></div>
-
-Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK
-
-Starry Lee said the biggest challenge in her first year as Legislative Council president was making a "united and action-oriented" legislature deliver tangible results for Hong Kong. At a press conference on Friday to mark the end of the Legco session, Lee said she had deliberately limited media interviews to mid-year and year-end so she could concentrate on her duties, prioritising communication with lawmakers and the secretariat. She said the council has added value by strengthening Hong Kong’s development momentum and tackling urgent issues that residents are anxious about. Pointing to her response to this week's burst main in To Kwa Wan that saw her visit the district and convene a Water Supplies Department meeting, Lee said much of that work goes unseen in the chamber but is carried out by many members through background work and networks. Over the session, she said Legco held 33 meetings that spanned almost 324 hours and resulted in the passage of 18 government bills. These included legislation reforming the Medical Council’s composition and complaints-handling mechanisms, as well as preferential tax regime legislation aimed at attracting funds and family offices to establish a presence in Hong Kong. Lawmakers also held an additional meeting to scrutinise and pass the Huanggang Port Hong Kong Port Area Bill, while the Northern Metropolis Development Bill cleared its third reading last month, creating a statutory framework that removes restrictions and improves efficiency for the project. Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. "Once the government submits bills to the Legislative Council, we will start as quickly as possible. Efficiency is only one thing. Quality is more important," she said. She noted that the government had introduced 35 bills this year, with 18 passed and others still under scrutiny. "I think we manage to have a very good balance in this regard because it is the government who decides the timing to present to the council and we, as far as we can, will cooperate and work on all these bills," Lee said. A positive relationship with the government that is built on strong communication is, she stressed, essential. "Apart from formal meetings, we do have informal meetings, and this explains why most of the bills presented to the council will get passed," Lee said. "Because the government will usually at the appropriate time seek views from members and the public on the potential bills proposed by them, they will get views from members at an early stage." On procedural reform, Lee said Legco must move with the times, but the key is adapting to Hong Kong’s needs under the executive-led system. About 40 percent of the government's amendments to bills originated from members' suggestions, she said, adding that her references included the National People’s Congress (NPC) and other legislatures such as Singapore’s – not any single model. Addressing her dual role as Hong Kong’s sole delegate to the NPC Standing Committee and as Legco president, Lee said the two are complementary, especially as Hong Kong integrates into and serves national development. The NPC platform also allows her to reflect public views directly, she said, while her participation record shows Legco work comes first.
-
-
----
-### Wuxia game Phantom Blade Zero wins best action title
-
-*2026-12-11 14:22｜Robert Yeap*
-
-added by RTHK
-
-Wuxia game Phantom Blade Zero wins best action title
-
-2026-12-11 HKT 14:22
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881154_1_20261211125810.jpg?w=800&ssl=1&quality=75" alt="The creators of &quot;Phantom Blade Zero&quot; gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters"></div>
-
-The creators of "Phantom Blade Zero" gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters
-
-A Chinese mainland action role-playing game, rooted in wuxia worldbuilding and authentic martial-arts gameplay, landed a huge win on one of the industry's biggest stages. "Phantom Blade Zero", developed by Beijing-based S-Game, took home the best action game at The Game Awards 2026 in Los Angeles, becoming the nation's second AAA high production values title after "Black Myth: Wukong" to win the award. Beating a field of global contenders like Ace Combat 8, it ends the debate over whether Wukong's success was only a flash in the pan for the global push of China's AAA titles. Developed for over four years on a reported budget of 300 million to 400 million yuan, the game presents an original "kungfupunk" world where traditional Chinese kung fu meets a dark steampunk fantasy. Players control martial arts master "Soul" as he crosses blades with sorcery-altered swordsmen and monsters, wielding more than 30 weapons in action sequences co-developed with global martial arts icon Donnie Yen. The game sold over four million copies across all platforms within its first three days of release. It has also received a score of 88 from 60 global media outlets on the game review website Metacritic, the highest for a Chinese video game, and amassed over 250,000 reviews with 95 percent positive across all languages on Steam. Following "Black Myth: Wukong", "Phantom Blade Zero" also earned a TGA Game of the Year nomination, but ultimately lost to the industrial juggernaut "GTA VI". Still, a nomination in this highly-contested year placed it among the top releases in the global industry. In the first half of 2026, overseas revenue from Chinese homegrown video games stood at US$12.37 billion, up 30.22 percent year on year, according to a report released by Gamma Data, a Chinese research institute specialising in the gaming industry. Observers believe the latest achievement of S-Game marks another milestone for China's rapidly growing video game industry, highlighting the growing global reach of homegrown titles and the industry's ambitions to move up the value chain in game development. (Xinhua)

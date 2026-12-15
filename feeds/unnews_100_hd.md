@@ -722,6 +722,8 @@ Unsplash/Nikola Aleksic 塞尔维亚首都贝尔格莱德。
 
 Video 3
 
+Loading
+
 Play
 
 00:00
@@ -730,7 +732,7 @@ Seek 10 seconds backwards
 
 Seek 10 seconds forward
 
-00:00 / 39:08
+00:00 / 00:00
 
 Mute
 
@@ -812,8 +814,6 @@ Copy debug info
 
 搜索
 
-Video 3
-
 Play
 
 00:00
@@ -822,15 +822,13 @@ Seek 10 seconds backwards
 
 Seek 10 seconds forward
 
-00:00 / 56:00
+00:00 / 00:00
 
 Mute
 
 Volume control
 
 Press TAB to open volume control Use the arrows to control the volume
-
-Settings
 
 Turn on Picture in picture
 
@@ -849,10 +847,6 @@ Play video
 由联合国全球传播部与上海文广国际传播中心联合制作的纪录片《联合国80后》，跨越四大洲历时一年拍摄和制作，将镜头对准年轻一代联合国工作人员。他们或许只是庞大机构中的普通一员，却以专业、勇气与坚持，守护着联合国的初心与理想。
 
 影片通过五位典型人物的故事，串联起难民救助、人道主义救援、气候变化、跨国犯罪打击和维和行动等多个领域。他们的面孔，成为今日联合国最鲜活的注脚。
-
-Video 4
-
-Share
 
 联合国新闻 联合国难民署的高级采购官罗比娜·科洛克。
 
@@ -1148,8 +1142,6 @@ Back to top
 
 搜索
 
-Video 3
-
 Play
 
 00:00
@@ -1158,15 +1150,13 @@ Seek 10 seconds backwards
 
 Seek 10 seconds forward
 
-00:00 / 19:24
+00:00 / 00:00
 
 Mute
 
 Volume control
 
 Press TAB to open volume control Use the arrows to control the volume
-
-Settings
 
 Turn on Picture in picture
 
@@ -1179,10 +1169,6 @@ Play video
 2026年12月11日 联合国事务
 
 纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，古特雷斯表示，安理会“瘫痪”导致下一任秘书长人选久拖未决；八十年前的今天，联合国儿童基金会成立；二十美元，在联合国市集能淘到什么礼物？挑战开始！
-
-Video 4
-
-Share
 
 直接通过您的邮箱接收每日更新 点击此处订阅相关主题
 
@@ -4873,6 +4859,8 @@ Back to top
 * * * *
 
 * 捐款
+
+Back to top
 
 
 ---

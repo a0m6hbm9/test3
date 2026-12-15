@@ -20,62 +20,6 @@
 
 
 ---
-### 創科及北都大洗？財會主席吳永嘉：唔存在較寬鬆
-
-*2026-12-14 11:53｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/2_62.png"></div>
-
-【獨媒報導】立法會財委會今年共批出51個項目，涉及1,688億元。財委會及其轄下小組委員會舉行年結記者會，有記者問到涉及創科及北都建議時，「政府攤大手板攞錢」，財委會主席吳永嘉表示不同意，指財委會對政府所有財務建議均一視同仁，當局亦會先向議員「摸底」，每一項財務建議亦會先經過事務委員會討論：「唔存在某一方面嘅撥款，比較容易會比較寬鬆，呢個我不同意。」
-
-吳永嘉在開場發言稱，今年財委會運作暢順，委員嚴謹認真、理性務實審批政府撥款建議，做好把關確保公帑用得其所。
-
-吳永嘉
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707731939_64ca6291f2_c.jpg?w=800&ssl=1&quality=75"></div>
-
-財委會今年批出51個項目 涉1,688億
-
-今年財委會共批准51個項目，涉及1,688億元，政府提交的所有項目都已完成審議，包括12項人事編制及22項公務工程撥款建議，及17項非公務工程撥款建議，涉及392億元，包括向洪水橋產業園公司及新田科技城有限公司分別注資100億元，及推展警務處「銳眼計劃」40.7億元。
-
-另外，今年財委會舉行了32次會議，總時數60小時，每項須討論項目平均審議1小時18分鐘。吳永嘉特別提到，國家十五五規劃綱要及香港第一個五年規劃均明確提到，加快建設北部都會區。
-
-稱立法會全力支持政府全力推動北都建設
-
-吳永嘉認為，北都發展已進入實質建設及企業導入的關鍵階段，立法會上周亦批准新田科技城相關工程，連同其他項目包括古洞新發展區聯用綜合及辦公大樓，及成立北都城鄉共融基金等，加上推展北都相關人事編制建議，今年與北都相關撥款已超過600億元，反映在行政主導下，立法會全力支持及協助政府推動北都建設，實現「南金融，北創科」的布局。
-
-此外，吳永嘉稱行政、立法共同推動宏福苑災後支援重建工作，當局在《財政預算案》中開立40億元承擔額的宏福苑長遠居住安排方案，並獲立法會批准，其後財委會亦批准將長遠居住安排方案承擔額增加到50億元，涵蓋8座樓宇收購業權方案。
-
-開設首長級職位要「過三關」 周浩鼎稱機制嚴謹有效
-
-人事編制小組委員會主席周浩鼎則表示，委員會今年共舉行8次會議，總時數逾13小時，及通過12項人事編制建議，涉及17個首長級職位，平均每個項目審議時數約1小時7分鐘，全部獲財委會批准。
-
-周浩鼎強調，每項人事編制建議均先由政府向相關事務委員會交代政策理據，再提交人事編制小組委員會審議，通過後再交由財委會作最後決定，換言之開設任何一個首長級職位都要「過三關」，形容機制嚴謹有效，確保每一個職位都有其實際需要，公帑亦用得其所。他稱小組往後不會為了「快」而放鬆審核，亦不會為了「嚴」，而拖延有需要的政策落實。
-
-周浩鼎
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707952395_1e89371a17_c.jpg?w=800&ssl=1&quality=75"></div>
-
-陳紹雄：工務小組展現高效務實作風
-
-工務小組委員會全年共舉行13次會議，總時數超過29小時，包括應政府要求加開4次共11小時會議，共審議22項工務工程撥款建議，涉及26個工程項目，總撥款額接近1,297億元，全部建議均獲財委會批准，平均每個項目審議時數約1小時19分鐘。
-
-陳紹雄同表示，工務工程惠及市民日常生活及香港長遠發展，當中三成約380億元撥款用於北部都會區基礎設施及發展工程。他又提到，工務小組的委員展現高效務實的作風，審議每項工程撥款時，始終堅守提速提效及嚴謹把關的原則。
-
-吳永嘉在總結時表示，政府與立法會同為「香港隊」，財委會與兩個小組作為公帑的守門員：「要確保公帑用得其所，亦都係政策落實嘅助攻手，配合政府落實各項政策嘅措施，適時批准所需撥款，致力做到支持政府不缺位，監督政府不越位。」
-
-陳紹雄
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706551777_0c3c732360_c.jpg?w=800&ssl=1&quality=75"></div>
-
-宏福苑撥款增至50億用作收購業權 吳永嘉：不方便評論
-
-在提問環節，有記者問到涉及創科及北都建議時，「政府攤大手板攞錢」，在未來審核相關開支是否需要更謹慎。吳永嘉稱，財委會對政府所有財務建議均一視同仁，當局會先與議員傾偈「摸底」，每一個財務建議亦會先經過事務委員會討論，如果有需要調整，會在工務或人事編制小組委員會作進一步討論，並在財委會前與不同板塊討論：「唔存在某一方面嘅撥款，比較容易會比較寬鬆，呢個我不同意。」
-
-記者指外界關注，宏福苑長遠居住安排方案撥款由40億增至50億，「市民捐款用咗嚟收購業權」。吳永嘉表示不方便評論：「不過呢啲都係公帑嚟，只要政府或者議員覺得公帑適當地運用而進行審批，我相信會得到市民大眾支持。」
-
-
----
 ### 青年「捱夜」為Me Time 機構望大眾諒解
 
 *2026-12-14 07:36｜獨媒報導*
@@ -102,7 +46,7 @@
 
 Skye
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707408318_6d10bf859a_b.jpg?w=800&ssl=1&quality=75" alt="2"></div><p align="center"><em>2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707408318_6d10bf859a_b.jpg&q=75" alt="2"></div><p align="center"><em>2</em></p>
 
 出席記者會的青年 Skye 指，家人看到自己「捱夜」，第一句便是問「做咩咁夜都唔瞓」、「你已經係大人黎」。她坦言自己還有其他事情處理，對被家人責罵亦感到不開心，認為在家中得不到理解，故漸漸減少跟家人談心事。
 
@@ -120,7 +64,7 @@ Skye
 
 駐校社工嚴家詠
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706294937_828cc21a77_b.jpg?w=800&ssl=1&quality=75" alt="3"></div><p align="center"><em>3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706294937_828cc21a77_b.jpg&q=75" alt="3"></div><p align="center"><em>3</em></p>
 
 資深駐校社工嚴家詠指，青年捱夜並非欠缺時間管理，亦非紀律不足，更多是情緒問題的結果。她指現今學生課業壓力嚴重，部分學生下課後亦需「兼職」補習，面對時間被切碎的處境。嚴家詠強調，青年渴望有自己的 Me Time，家長過多的說教往往令對話無法開始。
 
@@ -132,11 +76,11 @@ Skye
 
 香港浸會大學中醫藥學院助理教授陳錦華
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707290321_14fd0176a4_b.jpg?w=800&ssl=1&quality=75" alt="4"></div><p align="center"><em>4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707290321_14fd0176a4_b.jpg&q=75" alt="4"></div><p align="center"><em>4</em></p>
 
 香港浸會大學中醫藥學院助理教授陳錦華指，抑鬱、煩躁會令肝氣不舒、鬱而化火，肝火擾動心神，而飲食不節則「胃不和則臥不安」。此外，思慮勞倦過度或長期睡眠不足，會耗傷心脾陰血，導致心神不安。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707408303_9e423fed4c_b.jpg?w=800&ssl=1&quality=75" alt="IMG_3215"></div><p align="center"><em>IMG_3215</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707408303_9e423fed4c_b.jpg&q=75" alt="IMG_3215"></div><p align="center"><em>IMG_3215</em></p>
 
 
 ---
@@ -160,7 +104,7 @@ Skye
 
 徐女士和患嚴重關節炎的兒子，租住200多呎僭建天台屋。今年12月4日，她發現家門貼上政府告示，要求她在12月18日前遷出，她主動聯絡有關部門後方獲安排社工跟進。徐女士任職地盤散工，收入不穩，擔憂無法負擔日後的租金，亦憂慮搬遷帶來的額外開支，例如搬屋費用、需重新購買傢具等。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707273301_2f41617328_b.jpg?w=800&ssl=1&quality=75" alt="IMG_3139"></div><p align="center"><em>IMG_3139</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273301_2f41617328_b.jpg&q=75" alt="IMG_3139"></div><p align="center"><em>IMG_3139</em></p>
 
 跨區搬遷代價沉重
 
@@ -170,7 +114,7 @@ Skye
 
 街坊阿禮（大會圖片）
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707391443_f599f42dfd_b.jpg?w=800&ssl=1&quality=75" alt="３"></div><p align="center"><em>３</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707391443_f599f42dfd_b.jpg&q=75" alt="３"></div><p align="center"><em>３</em></p>
 
 街坊阿禮批評「依家成日兩日後搬，叫人點算？」他指如果公屋政策完善，便不會出現劏房，促請政府「唔好淨係執法，要有跟進。」
 
@@ -180,7 +124,7 @@ Skye
 
 執法流程方面，團體望「先安置、後清拆」，包括在行動前廣泛發放資訊，執法時設立即時轉介機制及居民熱線。此外設立專責社工隊，或將現時「分間單位區域服務隊」擴展至涵蓋天台屋、工廈、寮屋及無家者範圍，協助他們獲得適切安置。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707273371_7ae1e5be0b_b.jpg?w=800&ssl=1&quality=75" alt="４"></div><p align="center"><em>４</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273371_7ae1e5be0b_b.jpg&q=75" alt="４"></div><p align="center"><em>４</em></p>
 
 
 ---
@@ -196,11 +140,11 @@ Skye
 
 另外，莫文韜希望，會所未來加入更多復康設施，及從飲品入手，讓球員恢復得更快及改善身體質素。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706018695_35a071a3ac_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706018695_35a071a3ac_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705795684_d671a7d113_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705795684_d671a7d113_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704615877_3849aa6082_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704615877_3849aa6082_b.jpg&q=75"></div>
 
 預告將增兵 嘆欠運要搵風水師
 
@@ -208,9 +152,9 @@ Skye
 
 莫文韜認為球隊今季有進步空間，亦出現欠運的情況：「一開始賽程，都唔知點解賽程排成咁，全部對晒頭嗰啲，好易被佢打到無信心。」他續提到在之後的四場比賽與同級的球隊交手，卻被對手在補時扳平：「真係唔係好得，除咗搵外援之外，我哋會拜神，同埋搵風水師睇一睇。」
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706021035_8419734121_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706021035_8419734121_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704618062_a06a35a37c_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704618062_a06a35a37c_b.jpg&q=75"></div>
 
 伍樂城：女團做音樂與踢波均需台下十年功
 
@@ -218,7 +162,7 @@ Skye
 
 伍樂城又期望透過今次合作，Honey Punch 能夠成為橋樑，將充滿動感的流行音樂元素，帶入球場，令球場更熱血沸騰。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704619062_b4f59aaf34_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704619062_b4f59aaf34_b.jpg&q=75"></div>
 
 獲委任為青苗發展專員 李輝立：原本是出任賽事監督
 
@@ -226,7 +170,7 @@ Skye
 
 李輝立稱原本是出任賽事監督一職，惟姚基斯認為其出任流浪總監數十年，在退休後卻改任賽事監督是十分低微：「佢突然間整個『專員』俾我，我被人笑我級數好高，內部可能有啲人覺得唔係咁好。」
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705801569_2c8745b1b8_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705801569_2c8745b1b8_b.jpg&q=75"></div>
 
 足總董事局未通過該委任 冀一併協助三梯隊
 
@@ -244,43 +188,43 @@ Skye
 
 （獨媒報導）至尊沙田周日在主場斧山道運動場出戰港超聯，以2：0擊敗冠忠南區，取得今季第二場聯賽勝仗，並且為各項共13場賽事以來，第一次保持清白之身。今場焦點之一落在來自韓國的女藝人，現為台灣味全龍 Dragon Beauties 啦啦隊成員李多慧，她在半場表演，並先以流利普通話發言多謝球迷，並熱舞打氣助慶。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705620176_aea72cfe58_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705620176_aea72cfe58_b.jpg&q=75"></div>
 
 至尊沙田今場由黃梓謙把關，並盡用6名外援，包括馬斯奧、鄧達思、安沙、鷹取聖、艾托爾及占士史葛。南區則續有隊長佐佐木周任正選，配合黃皓雋、井上龍也及卡朗攻堅。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706030160_36cd107758_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706030160_36cd107758_b.jpg&q=75"></div>
 
 上半場南區先開波，至尊沙田欲採取主動，18分鐘，占士史葛右路盤球推進，此子勉強起腳，皮球落入林學曦腳下，後者禁區外起腳得手，收死伍瑋謙，主隊先拔頭籌領先1：0。鄧達思及後在禁區內疑犯手球，惟球證黃寶陞未有表示，引起南區球員不滿，至尊沙田半場領先一球。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706031120_d8f44dc8f2_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706031120_d8f44dc8f2_b.jpg&q=75"></div>
 
 李多慧半場表演助慶 安沙下半場入波
 
 今場焦點之一落在來自韓國的女藝人，現為台灣味全龍Dragon Beauties 啦啦隊成員李多慧，至尊沙田邀請其在半場表演，她先以流利普通話發言多謝球迷，並熱舞打氣助慶。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705625641_16356be45b_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705625641_16356be45b_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704633937_bf1bf996a2_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704633937_bf1bf996a2_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704635267_6d1807256d_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704635267_6d1807256d_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705817229_7dbdc3b478_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705817229_7dbdc3b478_b.jpg&q=75"></div>
 
 下半場換邊，南區換入史提芬彭利拿，收起卡朗，惟仍未能取回主導權，只能透過兩翼高空攻勢。56分鐘，至尊沙田一次角球攻勢，安沙接應頂入，主隊贏到2：0。58分鐘，南區眼見勢色不對，派出潘沛軒、川瀨浩太，收起佐佐木周及李嘉耀。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705816469_3a3eb2e15b_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705816469_3a3eb2e15b_b.jpg&q=75"></div>
 
 逾千人入場 王至尊對贏波感非常開心
 
 南區及後繼續加強攻勢，透過高空轟炸。67分鐘，史提芬彭利拿禁區內竟用「上帝之手」拍打皮球，被罰黃牌。兩隊及後互有攻勢，均未能轉化成入球。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705631306_7714227ee2_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705631306_7714227ee2_b.jpg&q=75"></div>
 
 戰至補時階段，潘沛軒左路單刀竟射中柱，未能為南區破蛋，至尊沙田最後2：0贏波，取得今季第二場聯賽勝仗，兼為各項共13場賽事以來，首次保持清白之身，安沙在賽後獲選為今場最佳球員。
 
 今場入場人數為1,033人，至尊沙田班主兼球員王至尊在賽後表示，對贏波感到非常開心，因為球隊今季成為網絡熱話，「流量大咗，成隊波都一齊承受」：「我哋作為升班馬，每一場都進步緊。」
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705818064_fd01d09155_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705818064_fd01d09155_b.jpg&q=75"></div>
 
 下月簽兩名新外援 指本地球員欠選擇
 
@@ -294,7 +238,7 @@ Skye
 
 記者追問王至尊，該名「一場限定」的世界級球員「有無提示」，他表示「國籍一講就知」、「好大提示㗎啦已經」。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705631436_2ba3fed0dc_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705631436_2ba3fed0dc_b.jpg&q=75"></div>
 
 港超聯或改期遷就省港盃 王至尊：希望就唔好改啦
 
@@ -302,15 +246,95 @@ Skye
 
 至尊沙田原定在1月10日重返「真主場」，在沙田運動場出戰大埔，被問到改期會否打亂部署，王至尊表明至尊沙田完全配合港隊，但球隊現正護級，已沒有失分空間：「希望就唔好改啦，因為後面嗰四場主場嘉賓我都請晒。如果佢一改，我又要再改啲嘉賓，就有啲溝通成本。你話如果配合返港隊，我都願意。」
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705819129_2ff6261b72_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705819129_2ff6261b72_b.jpg&q=75"></div>
 
 力保主場入場人數1,000人 王灝兒落淚
 
 王至尊提到，今季KPI是力保球隊主場平均入場人數為1,000人，即使轉往沙田運動場作賽，亦有信心做到。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706041305_04d60190e5_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706041305_04d60190e5_b.jpg&q=75"></div>
 
 在接受記者訪問後，王至尊向看台嗌咪，感謝一眾球迷尤其創始會員的支持，表示再次贏波並不容易，並揚言在下月對大埔的賽事贏波，其妻子兼歌手王灝兒聞言後落淚，王至尊立刻擁抱安慰。
+
+
+---
+### 政府立法會沙田運動場舉行足球友賽 李慧琼任龍門失守
+
+*2026-12-12 06:12｜獨媒報導*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261212mklnbhjgvhjvjv.png"></div>
+
+【獨媒報導】立法會足球隊與政府足球隊今早進行足球友誼賽，比賽選址剛完成翻新的沙田運動場。行政長官李家超、立法會主席李慧琼主持開球禮。在比賽開始前，立法會足球隊宣布立法會主席李慧琼擔任10分鐘守門員，現場隨即起哄。何俊賢更與卓永興負責講波，李家超更大讚何俊賢：「好嘢，你好專業！」不過，李慧琼出任龍門不足5分鐘便告失守，被法援署署長陳澤銘射破十指關。
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703882893_403be60cb2_b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703957264_d10e30e8f8_b.jpg?w=800&ssl=1&quality=75"></div>
+
+行政長官李家超、政務司司長陳國基及副司長卓永興到場，立法會主席李慧琼、內會主席陳振英及秘書長衛碧瑤親自迎接，一眾官員及議員在場拍掌歡呼。
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702777297_1966fe50b9_b.jpg?w=800&ssl=1&quality=75"></div>
+
+李慧琼：最重要係香港隊一條心
+
+李慧琼致詞時稱，感謝李家超主持開球禮及一眾官員出席。她指今屆立法會是做事團結合作的行動型議會，在行政主導下一直履職盡責，支持、監督、促進及配合政府施政，務求做到支持政府不缺位，監督政府不越位。
+
+此外，李慧琼續稱，在推動香港發展的大賽場上，政府與立法會同屬香港隊，行政、立法各司其職，良性互動及攜手合作，一定有助推動香港落實好首個五年規劃，更有效對接國家「十五五」規劃。她最後表示，今日比賽勝負不重要，最重要是友誼，「最重要係香港隊一條心，喺特首帶領下，讓香港盡展所長，一齊打出隊形，為香港為國家踢更多好波」。
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704169950_c5cc4e25e3_b.jpg?w=800&ssl=1&quality=75"></div>
+
+李家超笑言政府足球隊身經百戰
+
+李家超則表示自疫情後，今次是第四次政府隊和立法會隊踢友誼賽，稱雖然是友誼賽，但政府同以結果為目標，政府足球隊過去三次都贏波。
+
+他大讚立法會議員平日很投入認真，平常用手查閱文件等，今次則是講腳法，用腳將波踢入龍門及走位，踢出配合團體的比賽。他笑言知道立法會的備戰很認真，有秘密練兵、戰術及教練現場督導：「但我哋身經百戰啦政府，只需要將我哋日常所做嘅嘢擺返呢度，四連勝嘅結果都好容易出現。」
+
+立法會足球隊由邱達根擔任召集人，何俊賢、卜國明、林振昇、鄭泳舜、方國珊、姚銘、梁文廣、陳凱欣，及梁進都有上場，另有前議員陸頌雄、姚柏良兒子、秘書處及議員助理參與。
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704170350_b6af93998b_b.jpg?w=800&ssl=1&quality=75"></div>
+
+前議員陸頌雄客串 何君堯大叫Brother
+
+其他議員包括何君堯、陳家珮、李浩然、郭芙蓉、陳宗彝、黃永威、葉傲冬、吳錦華、樓家強、吳錦鵬及莊豪鋒等則到場打氣。陸頌雄在到場時，何君堯大叫：「喂，Brother！」
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703771576_a003cb21c4_b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703882408_df883ba3e8_b.jpg?w=800&ssl=1&quality=75"></div>
+
+在政府足球隊方面，律政司副司長張國鈞任隊長，陣容包括財經事務及庫務局副局長陳浩濂、運輸及物流局常任秘書長丘卓恒、新聞處處長謝振中、知識產權署署長黃福來、法援署署長陳澤銘、規劃署署長葉子季、創新科技署署長李國彬，及土木工程處處長陳炳華等。
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704169745_aa3025c80d_b.jpg?w=800&ssl=1&quality=75"></div>
+
+在比賽開始前，立法會足球隊宣布立法會主席李慧琼擔任10分鐘守門員，現場隨即起哄。何俊賢更與卓永興負責講波，卓永興呼籲政府足球隊把握黃金10分鐘，射破李慧琼的把關。李家超更大讚何俊賢：「好嘢，你好專業！」
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703957079_4169b74222_b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703882293_ce7e34976b_b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703770451_e131f9e3e8_b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703882258_bcb6b05cf6_b.jpg?w=800&ssl=1&quality=75"></div>
+
+羅淑珮講波提曼聯感傷心 姚柏良父子兵齊建功
+
+在上半場，李慧琼出任龍門不足5分鐘便告失守，被法援署署長陳澤銘射破十指關。鄭泳舜及後在禁區內犯手球，陳浩濂操刀十二碼射入，政府足球隊領先2：0，立法會足球隊在完半場前追和2：2，姚柏良更射入世界波，姚柏良兒子在下半場入波，最終反先3：2 。這亦是立法會過去四年來首次對政府足球隊贏波，張國鈞、姚柏良分別成為政府及立法會足球隊最佳球員。
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703771026_889cc6290e_b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703771001_3b02f83f9e_b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703882068_e466446ca6_b.jpg?w=800&ssl=1&quality=75"></div>
+
+在下半場的時候，文體旅局長羅淑珮緊接卓永興講波，何俊賢問羅淑珮最近有無睇波，她就稱：「近期比較傷心一啲，大家都知道我係曼聯球迷，曼聯處於降班區。」
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704169900_4c82c79558_b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55703882923_f935dd9612_b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702776512_8d139e3c00_b.jpg?w=800&ssl=1&quality=75"></div>
+
+多名局長、副局長出席 包括甯漢豪、蔡若蓮
+
+此外，發展局局長甯漢豪、教育局局長蔡若蓮、政治助理蕭家怡、文體旅局副局長劉震、政治助理招文亮、醫衞局副局長范婉雯、政治助理祁志鴻、保安局副局長卓孝業、常任秘書長廖李可期、政制及內地事務局副局長胡健民、房屋局副局長戴尚誠、政治助理歐陽文倩、入境處處長郭俊峯、駐京辦主任姚繼卓、駐武漢辦主任蔡敏君、政務司司長政治助理李惠、律政司副司長政治助理陳倩雯、勞福局政治助理傅曉琳等都有出席。
 
 
 ---

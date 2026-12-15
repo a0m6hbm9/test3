@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T08:32:00+00:00</updated>
+  <updated>2026-12-15T09:34:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,15 +11,48 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
-    <id>https://www.dw.com/en/germany-news-far-right-state-premier-to-set-out-agenda/live-80226710?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Germany news: Far-right state premier to set out agenda]]></title>
-    <updated>2026-12-15T08:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ulrich Siegmund, the first state premier from the far-right AfD, is to present his government's agenda in Saxony-Anhalt. Most people in Germany predict a bad year to come for the country. DW has more.
+    <id>https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Saxony-Anhalt's AfD government moves to defund public broadcaster]]></title>
+    <updated>2026-12-15T09:34:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Germany's far-right Alternative for Germany (AfD) in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster, just days after taking the state premiership.
 </p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-far-right-state-premier-to-set-out-agenda/live-80226710?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Ulrich Siegmund, the first state premier from the far-right AfD, is to present his government's agenda in Saxony-Anhalt. Most people in Germany predict a bad year to come for the country. DW has more.]]></summary>
+    <link href="https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Germany's far-right Alternative for Germany (AfD) in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster, just days after taking the state premiership.]]></summary>
+    <category term="Germany"/>
+    <published>2026-12-15T09:34:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Russia and Ukraine set for largest prisoner exchange]]></title>
+    <updated>2026-12-15T09:32:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Russia and Ukraine are preparing for their biggest prisoner swap since Moscow's full-scale invasion. Meanwhile, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
+</p>]]></content>
+    <link href="https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Russia and Ukraine are preparing for their biggest prisoner swap since Moscow's full-scale invasion. Meanwhile, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.]]></summary>
     <category term="News"/>
-    <published>2026-12-15T08:32:00+00:00</published>
+    <published>2026-12-15T09:32:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Frozen dreams: Walt Disney myths and the science of cryonics]]></title>
+    <updated>2026-12-15T09:27:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Walt Disney died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.
+</p>]]></content>
+    <link href="https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Walt Disney died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.]]></summary>
+    <category term="Culture"/>
+    <published>2026-12-15T09:27:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/saxony-anhalt-afd-government-to-set-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Saxony-Anhalt: AfD government to set out governing agenda]]></title>
+    <updated>2026-12-15T09:11:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Ulrich Siegmund, the first state premier from the far-right AfD, will present his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.
+</p>]]></content>
+    <link href="https://www.dw.com/en/saxony-anhalt-afd-government-to-set-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Ulrich Siegmund, the first state premier from the far-right AfD, will present his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T09:11:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf</id>
@@ -196,39 +229,6 @@
     <summary><![CDATA[A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed.]]></summary>
     <category term="News"/>
     <published>2026-12-14T10:06:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[UK blames Russia for energy sector cyberattack, sanctions spy unit]]></title>
-    <updated>2026-12-14T08:50:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.
-</p>]]></content>
-    <link href="https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T08:50:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Germany news: Merz calls on Xi to help end Ukraine conflict]]></title>
-    <updated>2026-12-14T07:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ahead of the G20 summit, the chancellor has urged the Chinese president to use his influence on Moscow over its invasion of Ukraine. A commission on the rental situation is due to present its findings. DW has more
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Ahead of the G20 summit, the chancellor has urged the Chinese president to use his influence on Moscow over its invasion of Ukraine. A commission on the rental situation is due to present its findings. DW has more]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T07:32:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[India news: Modi arrives in Miami for G20]]></title>
-    <updated>2026-12-14T06:27:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T06:27:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf</id>
@@ -902,17 +902,6 @@
     <published>2026-12-04T13:10:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Frozen dreams: Walt Disney myths and the science of cryonics]]></title>
-    <updated>2026-12-04T13:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Walt Disney was born 125 years ago and died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.
-</p>]]></content>
-    <link href="https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Walt Disney was born 125 years ago and died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.]]></summary>
-    <category term="Culture"/>
-    <published>2026-12-04T13:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Germany's energy transition boosted by first electricity highway]]></title>
     <updated>2026-12-04T12:43:00+00:00</updated>
@@ -1109,5 +1098,16 @@
     <summary><![CDATA["Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda. Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.]]></summary>
     <category term="News"/>
     <published>2026-12-01T17:04:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[US green energy booms, defying Trump rollbacks]]></title>
+    <updated>2026-12-01T10:41:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.]]></summary>
+    <category term="Environment"/>
+    <published>2026-12-01T10:41:00+00:00</published>
   </entry>
 </feed>

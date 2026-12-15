@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T08:44:20+00:00</updated>
+  <updated>2026-12-15T10:02:26+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,24 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Car finance compensation delay fears after key scheme is abandoned]]></title>
+    <updated>2026-12-15T09:37:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Drivers will now have to go to individual lenders to get compensation instead of a central scheme.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Drivers will now have to go to individual lenders to get compensation instead of a central scheme.]]></summary>
+    <published>2026-12-15T09:37:23+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Stories of social care failings enough to make blood boil, says government review]]></title>
-    <updated>2026-12-15T07:03:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
+    <title><![CDATA['Pretty brutal' social care system needs radical reform, says Baroness Casey]]></title>
+    <updated>2026-12-15T10:02:22+00:00</updated>
+    <content type="html"><![CDATA[<p>The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical overhaul.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.]]></summary>
-    <published>2026-12-15T07:03:36+00:00</published>
+    <summary><![CDATA[The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical overhaul.]]></summary>
+    <published>2026-12-15T10:02:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -31,6 +41,16 @@
     <published>2026-12-15T05:50:23+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20]]></title>
+    <updated>2026-12-15T08:08:27+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.]]></summary>
+    <published>2026-12-15T08:08:27+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA['Some of them I do not like', Trump on G20 leaders]]></title>
     <updated>2026-12-15T07:42:28+00:00</updated>
@@ -39,16 +59,6 @@
     <link href="https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.]]></summary>
     <published>2026-12-15T07:42:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[UK electric vehicle sales target to be cut by government]]></title>
-    <updated>2026-12-14T22:02:39+00:00</updated>
-    <content type="html"><![CDATA[<p>New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
-    <published>2026-12-14T22:02:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -61,44 +71,34 @@
     <published>2026-12-14T18:03:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter]]></title>
-    <updated>2026-12-14T18:00:56+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
+    <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Town's police force resigns after 70-year-old woman tasered in traffic stop]]></title>
+    <updated>2026-12-15T00:25:06+00:00</updated>
+    <content type="html"><![CDATA[<p>A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.]]></summary>
-    <published>2026-12-14T18:00:56+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.]]></summary>
+    <published>2026-12-15T00:25:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[UK 2030 electric vehicle sales target to be cut by government]]></title>
+    <updated>2026-12-15T09:31:02+00:00</updated>
+    <content type="html"><![CDATA[<p>New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
+    <published>2026-12-15T09:31:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Dangerous AI incident could be weeks away, warns PM]]></title>
-    <updated>2026-12-15T08:33:30+00:00</updated>
+    <updated>2026-12-15T10:02:26+00:00</updated>
     <content type="html"><![CDATA[<p>Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.]]></summary>
-    <published>2026-12-15T08:33:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Car finance compensation scheme abandoned after watchdog errors]]></title>
-    <updated>2026-12-15T08:29:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Drivers will now have to go to individual lenders to get compensation instead of a central scheme.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Drivers will now have to go to individual lenders to get compensation instead of a central scheme.]]></summary>
-    <published>2026-12-15T08:29:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
-    <updated>2026-12-14T23:27:58+00:00</updated>
-    <content type="html"><![CDATA[<p>The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></summary>
-    <published>2026-12-14T23:27:58+00:00</published>
+    <published>2026-12-15T10:02:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss</id>
@@ -121,14 +121,34 @@
     <published>2026-12-14T19:37:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Town's entire police force resigns after 70-year-old woman tasered in traffic stop]]></title>
-    <updated>2026-12-15T00:25:06+00:00</updated>
-    <content type="html"><![CDATA[<p>A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.
+    <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
+    <updated>2026-12-14T23:27:58+00:00</updated>
+    <content type="html"><![CDATA[<p>The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.]]></summary>
-    <published>2026-12-15T00:25:06+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></summary>
+    <published>2026-12-14T23:27:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter]]></title>
+    <updated>2026-12-14T18:00:56+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Newsnight organised for the two survivors of abuse to meet and talk in Paris.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[BBC Newsnight organised for the two survivors of abuse to meet and talk in Paris.]]></summary>
+    <published>2026-12-14T18:00:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[The teen sprinter whose unusual form went viral]]></title>
+    <updated>2026-12-15T06:32:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.]]></summary>
+    <published>2026-12-15T06:32:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -179,26 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.]]></summary>
     <published>2026-12-15T05:40:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The teen sprinter whose unusual style went viral]]></title>
-    <updated>2026-12-15T06:32:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.]]></summary>
-    <published>2026-12-15T06:32:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing]]></title>
-    <updated>2026-12-14T23:08:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.]]></summary>
-    <published>2026-12-14T23:08:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -253,12 +253,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Equality body says it will not take action against Greens over 'Zionism is racism' motion]]></title>
-    <updated>2026-12-15T00:47:19+00:00</updated>
+    <updated>2026-12-15T09:32:19+00:00</updated>
     <content type="html"><![CDATA[<p>The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.]]></summary>
-    <published>2026-12-15T00:47:19+00:00</published>
+    <published>2026-12-15T09:32:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -311,6 +311,36 @@
     <published>2026-12-14T23:10:23+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[The weird and wonderful phenomenon of 'positionless' players]]></title>
+    <updated>2026-12-15T07:03:21+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.]]></summary>
+    <published>2026-12-15T07:03:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Players claim £182m in lost earnings from LIV Golf]]></title>
+    <updated>2026-12-15T09:35:31+00:00</updated>
+    <content type="html"><![CDATA[<p>A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a number of companies, are claiming lost earnings of about $345m (£269m) as part of LIV Golf's bankruptcy proceedings.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a number of companies, are claiming lost earnings of about $345m (£269m) as part of LIV Golf's bankruptcy proceedings.]]></summary>
+    <published>2026-12-15T09:35:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['A lot of confusion' - why isn't Earps starting for London City?]]></title>
+    <updated>2026-12-15T07:16:16+00:00</updated>
+    <content type="html"><![CDATA[<p>Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?]]></summary>
+    <published>2026-12-15T07:16:16+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[De Zerbi's January dilemma as Tottenham striker problems laid bare]]></title>
     <updated>2026-12-14T23:43:46+00:00</updated>
@@ -329,35 +359,5 @@
     <link href="https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.]]></summary>
     <published>2026-12-14T22:32:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The weird and wonderful phenomenon of 'positionless' players]]></title>
-    <updated>2026-12-15T07:03:21+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.]]></summary>
-    <published>2026-12-15T07:03:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['A lot of confusion' - why isn't Earps starting for London City?]]></title>
-    <updated>2026-12-15T07:16:16+00:00</updated>
-    <content type="html"><![CDATA[<p>Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?]]></summary>
-    <published>2026-12-15T07:16:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Ex-England batter Trott appointed Bangladesh coach]]></title>
-    <updated>2026-12-15T08:15:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Bangladesh name former England batter Jonathan Trott, who left his role with England Lions after three months, as their head coach.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Bangladesh name former England batter Jonathan Trott, who left his role with England Lions after three months, as their head coach.]]></summary>
-    <published>2026-12-15T08:15:45+00:00</published>
   </entry>
 </feed>

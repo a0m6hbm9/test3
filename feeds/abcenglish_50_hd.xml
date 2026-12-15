@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T08:41:56+00:00</updated>
+  <updated>2026-12-15T09:52:34+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,49 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/gis%C3%A8le-pelicot-joanne-young-meet-bbc-interview/107503876</id>
+    <title><![CDATA[Gisèle Pelicot 'counting on' Joanne Young to continue fight for justice]]></title>
+    <updated>2026-12-15T09:52:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Brought together by trauma and betrayal, Gisèle Pelicot and Joanne Young discuss their hopes for the future.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/gis%C3%A8le-pelicot-joanne-young-meet-bbc-interview/107503876"/>
+    <summary><![CDATA[Brought together by trauma and betrayal, Gisèle Pelicot and Joanne Young discuss their hopes for the future.]]></summary>
+    <category term="Sexual Offences"/>
+    <category term="Human Interest"/>
+    <published>2026-12-15T09:52:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/offensive-nazi-boat-imagery-sentence-swansea/107502174</id>
+    <title><![CDATA[Woman gets intensive corrections order over Nazi imagery on boat]]></title>
+    <updated>2026-12-15T09:06:37+00:00</updated>
+    <author>
+      <name>Bridget Murphy</name>
+    </author>
+    <content type="html"><![CDATA[<p>A NSW woman was sentenced after a boat with an image of Hitler painted on it was spotted outside a home in the Newcastle suburb of Swansea.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/offensive-nazi-boat-imagery-sentence-swansea/107502174"/>
+    <summary><![CDATA[A NSW woman was sentenced after a boat with an image of Hitler painted on it was spotted outside a home in the Newcastle suburb of Swansea.]]></summary>
+    <category term="Courts"/>
+    <category term="Racism"/>
+    <published>2026-12-15T09:06:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834</id>
+    <title><![CDATA[Coroner finds SES failed to manage risks of flood evacuation that killed woman]]></title>
+    <updated>2026-12-15T08:42:47+00:00</updated>
+    <author>
+      <name>Christopher Testa</name>
+    </author>
+    <content type="html"><![CDATA[<p>A coroner finds Jessie Billy's death may not have occurred if the Queensland SES had appropriately managed operational risks during a flood evacuation in Ingham last year.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834"/>
+    <summary><![CDATA[A coroner finds Jessie Billy's death may not have occurred if the Queensland SES had appropriately managed operational risks during a flood evacuation in Ingham last year.]]></summary>
+    <category term="Disaster and Emergency Response"/>
+    <category term="Floods"/>
+    <category term="Courts"/>
+    <published>2026-12-15T08:42:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/funeral-for-zac-gibson-killed-in-lockyer-valley-car-crash/107498150</id>
     <title><![CDATA[Funeral service for 'one in a million' teenager killed in Lockyer Valley crash]]></title>
@@ -338,49 +381,5 @@
     <category term="Missing Person"/>
     <category term="Courts"/>
     <published>2026-12-15T04:40:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/teenage-basketball-prodigy-charged-with-kidnapping-82-year-old/107500390</id>
-    <title><![CDATA[Teenager charged with kidnapping 82yo in carjacking faces court]]></title>
-    <updated>2026-12-15T04:21:31+00:00</updated>
-    <author>
-      <name>Rosie Barnett</name>
-    </author>
-    <content type="html"><![CDATA[<p>A rising teenage basketball star charged with kidnapping over an alleged carjacking gone wrong will remain behind bars.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/teenage-basketball-prodigy-charged-with-kidnapping-82-year-old/107500390"/>
-    <summary><![CDATA[A rising teenage basketball star charged with kidnapping over an alleged carjacking gone wrong will remain behind bars.]]></summary>
-    <category term="Crime"/>
-    <category term="Police"/>
-    <published>2026-12-15T04:21:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/byron-haddow-inquest-bali-villa-death/107502040</id>
-    <title><![CDATA[Woman had no intention of helping man found dead in Bali pool, inquest told]]></title>
-    <updated>2026-12-15T04:00:09+00:00</updated>
-    <author>
-      <name>Jordan Bissell</name>
-    </author>
-    <content type="html"><![CDATA[<p>Byron Haddow, 23, was found dead at a villa in Canggu following a night of drug-fuelled partying with friend Bailey Peter Woods and two women they had just met.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/byron-haddow-inquest-bali-villa-death/107502040"/>
-    <summary><![CDATA[Byron Haddow, 23, was found dead at a villa in Canggu following a night of drug-fuelled partying with friend Bailey Peter Woods and two women they had just met.]]></summary>
-    <category term="Courts"/>
-    <published>2026-12-15T04:00:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544</id>
-    <title><![CDATA[Mangoes 'having a year off' as growers have no fruit to send to market]]></title>
-    <updated>2026-12-15T03:49:40+00:00</updated>
-    <author>
-      <name>Rachel Hagan, Nikki Bailey, and Olivia Thorn</name>
-    </author>
-    <content type="html"><![CDATA[<p>Carnarvon mango growers are expecting severe income losses this season, with mango numbers too low to send to market after severe heatwaves and cyclones.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544"/>
-    <summary><![CDATA[Carnarvon mango growers are expecting severe income losses this season, with mango numbers too low to send to market after severe heatwaves and cyclones.]]></summary>
-    <category term="Fruit Growing"/>
-    <category term="Fruit Crops"/>
-    <published>2026-12-15T03:49:40+00:00</published>
   </entry>
 </feed>

@@ -1,8 +1,16 @@
-### Stories of social care failings enough to make blood boil, says government review
+### Car finance compensation delay fears after key scheme is abandoned
 
-*2026-12-15 07:03*
+*2026-12-15 09:37*
 
-Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
+Drivers will now have to go to individual lenders to get compensation instead of a central scheme.
+
+
+---
+### 'Pretty brutal' social care system needs radical reform, says Baroness Casey
+
+*2026-12-15 10:02*
+
+The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical overhaul.
 
 
 ---
@@ -14,19 +22,19 @@ A two-word phrase is at the heart of the back and forth between the UK's current
 
 
 ---
+### Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20
+
+*2026-12-15 08:08*
+
+The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.
+
+
+---
 ### 'Some of them I do not like', Trump on G20 leaders
 
 *2026-12-15 07:42*
 
 Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.
-
-
----
-### UK electric vehicle sales target to be cut by government
-
-*2026-12-14 22:02*
-
-New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
 
 
 ---
@@ -38,35 +46,27 @@ The two women, brought together in Paris by BBC Newsnight, discuss why they spok
 
 
 ---
-### A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter
+### Town's police force resigns after 70-year-old woman tasered in traffic stop
 
-*2026-12-14 18:00*
+*2026-12-15 00:25*
 
-BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
+A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.
+
+
+---
+### UK 2030 electric vehicle sales target to be cut by government
+
+*2026-12-15 09:31*
+
+New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
 
 
 ---
 ### Dangerous AI incident could be weeks away, warns PM
 
-*2026-12-15 08:33*
+*2026-12-15 10:02*
 
 Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.
-
-
----
-### Car finance compensation scheme abandoned after watchdog errors
-
-*2026-12-15 08:29*
-
-Drivers will now have to go to individual lenders to get compensation instead of a central scheme.
-
-
----
-### Billionaire Warren Buffett leaves millions for longtime employees
-
-*2026-12-14 23:27*
-
-The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
 
 
 ---
@@ -86,11 +86,27 @@ Air Chief Marshall Sir Richard Knighton said there would be "gaps" as old equipm
 
 
 ---
-### Town's entire police force resigns after 70-year-old woman tasered in traffic stop
+### Billionaire Warren Buffett leaves millions for longtime employees
 
-*2026-12-15 00:25*
+*2026-12-14 23:27*
 
-A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.
+The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
+
+
+---
+### A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter
+
+*2026-12-14 18:00*
+
+BBC Newsnight organised for the two survivors of abuse to meet and talk in Paris.
+
+
+---
+### The teen sprinter whose unusual form went viral
+
+*2026-12-15 06:32*
+
+Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
 
 
 ---
@@ -131,22 +147,6 @@ With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from it
 *2026-12-15 05:40*
 
 Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.
-
-
----
-### The teen sprinter whose unusual style went viral
-
-*2026-12-15 06:32*
-
-Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
-
-
----
-### A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing
-
-*2026-12-14 23:08*
-
-Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.
 
 
 ---
@@ -192,7 +192,7 @@ Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chl
 ---
 ### Equality body says it will not take action against Greens over 'Zionism is racism' motion
 
-*2026-12-15 00:47*
+*2026-12-15 09:32*
 
 The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
 
@@ -238,6 +238,30 @@ Taking away Premier League leaders Arsenal, England's top flight has rarely been
 
 
 ---
+### The weird and wonderful phenomenon of 'positionless' players
+
+*2026-12-15 07:03*
+
+BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.
+
+
+---
+### Players claim £182m in lost earnings from LIV Golf
+
+*2026-12-15 09:35*
+
+A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a number of companies, are claiming lost earnings of about $345m (£269m) as part of LIV Golf's bankruptcy proceedings.
+
+
+---
+### 'A lot of confusion' - why isn't Earps starting for London City?
+
+*2026-12-15 07:16*
+
+Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?
+
+
+---
 ### De Zerbi's January dilemma as Tottenham striker problems laid bare
 
 *2026-12-14 23:43*
@@ -251,27 +275,3 @@ Tottenham have been linked with signing a striker and calls from fans to bolster
 *2026-12-14 22:32*
 
 Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.
-
-
----
-### The weird and wonderful phenomenon of 'positionless' players
-
-*2026-12-15 07:03*
-
-BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.
-
-
----
-### 'A lot of confusion' - why isn't Earps starting for London City?
-
-*2026-12-15 07:16*
-
-Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?
-
-
----
-### Ex-England batter Trott appointed Bangladesh coach
-
-*2026-12-15 08:15*
-
-Bangladesh name former England batter Jonathan Trott, who left his role with England Lions after three months, as their head coach.

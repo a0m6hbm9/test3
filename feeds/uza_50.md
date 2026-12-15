@@ -1,10 +1,44 @@
+### 我国领导人强调，进一步扩大与越南的多层面合作十分重要
+
+*2026-12-15 08:57｜Sherzod Isayev*
+
+在迈阿密举行的“二十国集团”峰会期间，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与越南共产党中央委员会总书记、越南社会主义共和国主席苏林举行了会晤。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/08/04/20/26/VBZ66mDHsOEEz7pFlDKniiu62ZOXLMsv_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦和土库曼斯坦领导人讨论双边关系紧迫问题"></div>
+
+乌兹别克斯坦和土库曼斯坦领导人讨论双边关系紧迫问题
+
+
+---
+### 乌兹别克斯坦总统在二十国集团峰会上提出一系列倡议
+
+*2026-12-15 02:44｜Sherzod Isayev*
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫正在迈阿密市出席由美国总统唐纳德·特朗普主持的二十国集团峰会。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/14/cd9b73ac49d4ba00bd762a1f1cf0b96e_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统出席了G20峰会开幕式"></div><p align="center"><em>乌兹别克斯坦总统出席了G20峰会开幕式</em></p>
+
+
+---
+### 乌兹别克斯坦总统出席了G20峰会开幕式
+
+*2026-12-14 23:30｜Sherzod Isayev*
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月14日出席了在佛罗里达州多拉尔市特朗普国家多拉尔迈阿密综合体举行的二十国集团（G20）峰会开幕式。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/14/0086afc56f35b6f1c5f8420c221a896d_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统在二十国集团峰会上提出一系列倡议"></div>
+
+乌兹别克斯坦总统在二十国集团峰会上提出一系列倡议
+
+
+---
 ### 乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
 
 *2026-12-14 06:13｜Sherzod Isayev*
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在迈阿密市与美国商务部长霍华德·卢特尼克举行了会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F03%2F19%2F30%2Fco58LEnIfhARbhlR5y9hn9DQOZbKGS1H_low.jpg&q=75" alt="乌兹别克斯坦总统与美国参议员讨论进一步加强战略伙伴关系的问题"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/03/19/30/co58LEnIfhARbhlR5y9hn9DQOZbKGS1H_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统与美国参议员讨论进一步加强战略伙伴关系的问题"></div>
 
 乌兹别克斯坦总统与美国参议员讨论进一步加强战略伙伴关系的问题
 
@@ -16,7 +50,7 @@
 
 在对美国进行工作访问的商业日程框架内，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫接见了“Aspect Holdings”公司创始人兼董事长亚历克斯·克兰伯格。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F20346279fd5499da90afafdde567d6eb_low.jpg&q=75" alt="乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/14/20346279fd5499da90afafdde567d6eb_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题"></div>
 
 乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
 
@@ -28,45 +62,21 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月13日在访问迈阿密市期间，接见了“Honeywell”公司董事会主席兼首席执行官维马尔·卡普尔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F30%2F01%2F51%2FZqrGTjTDX4ifQ17WlJWEdISaGi8zw1gT_low.jpg&q=75" alt="乌兹别克斯坦总统会见了阿纳多卢集团控股公司负责人"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/10/30/01/51/ZqrGTjTDX4ifQ17WlJWEdISaGi8zw1gT_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统会见了阿纳多卢集团控股公司负责人"></div>
 
 乌兹别克斯坦总统会见了阿纳多卢集团控股公司负责人
 
 
 ---
-### 乌兹别克斯坦和阿塞拜疆领导人讨论了双边议程问题
+### 季莫费耶娃在法国晋级1/8决赛
 
-*2026-12-14 02:55｜Sherzod Isayev*
+*2026-12-15 13:40｜Sherzod Isayev*
 
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月13日在迈阿密进行工作访问期间，与阿塞拜疆共和国总统伊利哈姆·阿利耶夫举行了会晤。
+在法国利摩日市，属于WTA 125级别的国际网球赛事“Open BLS de Limoges”拉开帷幕。该项赛事将持续至12月20日，总奖金为11.5万美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F14%2F21%2F18%2FzmjVMqZb5h1YacNScrIzDDJw9jK6Tbbw_low.jpg&q=75" alt="乌兹别克斯坦和阿塞拜疆领导人讨论了高级别协议的执行情况"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/07/10/24/jJGef2Ur2OGEYVHxx7J4pGx0Wf2gZzHI_low.png?w=800&ssl=1&quality=75" alt="莱玛·弗拉德森晋级四分之一决赛，卡米拉·拉希莫娃……"></div>
 
-乌兹别克斯坦和阿塞拜疆领导人讨论了高级别协议的执行情况
-
-
----
-### 土库曼人民民族领袖祝贺乌兹别克斯坦总统
-
-*2026-12-13 20:20｜Sherzod Isayev*
-
-值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F29%2F17%2F16%2FZwmlhARWkH3vMSsQFyhFBBBzEG33Q3yi_low.jpg&q=75" alt="乌兹别克斯坦总统和土库曼斯坦民族领袖强调了双边伙伴关系的强劲势头"></div>
-
-乌兹别克斯坦总统和土库曼斯坦民族领袖强调了双边伙伴关系的强劲势头
-
-
----
-### 阿塞拜疆总统祝贺我国领导人
-
-*2026-12-12 02:30｜Sherzod Isayev*
-
-值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，阿塞拜疆共和国总统伊利哈姆·阿利耶夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F11%2F5762e87009e1be167a440e168a017d02_low.jpg&q=75" alt="我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利"></div>
-
-我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
+莱玛·弗拉德森晋级四分之一决赛，卡米拉·拉希莫娃……
 
 
 ---
@@ -76,7 +86,7 @@
 
 今天，在农业中合理利用水和自然资源、提高产量和生产效率、广泛引入现代技术已成为优先任务之一。特别是能够在受控人工环境中种植作物的创新解决方案，为农业发展开辟了新机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F13%2F10%2F00%2F9PBtaJuGJfdLJEkUZokGCjPssxlw9iRl_low.jpg&q=75" alt="乌兹别克斯坦和马来西亚将在农业领域开展合作"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/06/13/10/00/9PBtaJuGJfdLJEkUZokGCjPssxlw9iRl_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦和马来西亚将在农业领域开展合作"></div>
 
 乌兹别克斯坦和马来西亚将在农业领域开展合作
 
@@ -88,7 +98,7 @@
 
 中国西北部发生5.8级地震，造成至少61人死亡。这场自然灾害对甘肃省居民点造成了严重破坏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2020%2F10%2F05%2F07%2F29%2Fka3556cKr7SzGTjeBGx3tTykoOQuojZM_low.jpg&q=75" alt="在中国地震造成63人受伤"></div><p align="center"><em>在中国地震造成63人受伤</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2020/10/05/07/29/ka3556cKr7SzGTjeBGx3tTykoOQuojZM_low.jpg?w=800&ssl=1&quality=75" alt="在中国地震造成63人受伤"></div><p align="center"><em>在中国地震造成63人受伤</em></p>
 
 
 ---
@@ -98,7 +108,7 @@
 
 在布哈拉区，青年柔道乌兹别克斯坦锦标赛落下帷幕。在为期两天的比赛中，来自我国所有地区的525名年轻柔道选手在14个重量级别中争夺冠军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F22%2F13%2F52%2FpzJqHAdEvXVrf2d31cz0noAM4T8KyjAQ_low.jpg&q=75" alt="我国青年柔道运动员正在参加混合团体赛"></div><p align="center"><em>我国青年柔道运动员正在参加混合团体赛</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/22/13/52/pzJqHAdEvXVrf2d31cz0noAM4T8KyjAQ_low.jpg?w=800&ssl=1&quality=75" alt="我国青年柔道运动员正在参加混合团体赛"></div><p align="center"><em>我国青年柔道运动员正在参加混合团体赛</em></p>
 
 
 ---
@@ -108,7 +118,7 @@
 
 美国有意扩大与乌兹别克斯坦的经济合作并将其推向新阶段。投资、现代技术、农业、能源和战略矿产是这方面的优先方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F07%2F14%2F00%2F18%2FN3V1X4xfJOqLHikkKc6OUYsIi4lD60ab_low.jpg&q=75" alt="华盛顿讨论“乌兹别克斯坦商业领袖”计划前景"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/07/14/00/18/N3V1X4xfJOqLHikkKc6OUYsIi4lD60ab_low.jpg?w=800&ssl=1&quality=75" alt="华盛顿讨论“乌兹别克斯坦商业领袖”计划前景"></div>
 
 华盛顿讨论“乌兹别克斯坦商业领袖”计划前景
 
@@ -120,9 +130,21 @@
 
 在塔什干州举行了全国学生锦标赛决赛阶段比赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F18%2F10%2F05%2FZPKBIXQxDbZJTXHPKS6DigC4MoXEO8v9_low.jpg&q=75" alt="乒乓球：乌兹别克斯坦将成为国际大型赛事举办中心"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/05/18/10/05/ZPKBIXQxDbZJTXHPKS6DigC4MoXEO8v9_low.jpg?w=800&ssl=1&quality=75" alt="乒乓球：乌兹别克斯坦将成为国际大型赛事举办中心"></div>
 
 乒乓球：乌兹别克斯坦将成为国际大型赛事举办中心
+
+
+---
+### 乌兹别克斯坦和阿塞拜疆领导人讨论了双边议程问题
+
+*2026-12-14 02:55｜Sherzod Isayev*
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月13日在迈阿密进行工作访问期间，与阿塞拜疆共和国总统伊利哈姆·阿利耶夫举行了会晤。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/10/14/21/18/zmjVMqZb5h1YacNScrIzDDJw9jK6Tbbw_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦和阿塞拜疆领导人讨论了高级别协议的执行情况"></div>
+
+乌兹别克斯坦和阿塞拜疆领导人讨论了高级别协议的执行情况
 
 
 ---
@@ -132,9 +154,21 @@
 
 据朝鲜中央通讯社报道，朝鲜外务省宣布将美国和韩国列为其核力量的目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F08%2F24%2F04%2F57%2FkoFLSwptEMv4XZA8LX5kJ5Oq8K1AjNfN_low.jpeg&q=75" alt="日本、韩国和美国外长将讨论朝鲜发射导弹问题"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2023/08/24/04/57/koFLSwptEMv4XZA8LX5kJ5Oq8K1AjNfN_low.jpeg?w=800&ssl=1&quality=75" alt="日本、韩国和美国外长将讨论朝鲜发射导弹问题"></div>
 
 日本、韩国和美国外长将讨论朝鲜发射导弹问题
+
+
+---
+### 土库曼人民民族领袖祝贺乌兹别克斯坦总统
+
+*2026-12-13 20:20｜Sherzod Isayev*
+
+值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/12/29/17/16/ZwmlhARWkH3vMSsQFyhFBBBzEG33Q3yi_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统和土库曼斯坦民族领袖强调了双边伙伴关系的强劲势头"></div>
+
+乌兹别克斯坦总统和土库曼斯坦民族领袖强调了双边伙伴关系的强劲势头
 
 
 ---
@@ -144,7 +178,7 @@
 
 今天，12月12日，在我国首都“奥林匹克城”球类运动场馆举行了职业排球联赛2026—2027赛季的隆重开幕仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F13%2F09%2F46%2FV2fZdns3QF20ScGuHLhpUFHOMBhTMmBP_low.jpg&q=75" alt="排球：乌兹别克斯坦杯比赛在U18年龄组开始"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/13/09/46/V2fZdns3QF20ScGuHLhpUFHOMBhTMmBP_low.jpg?w=800&ssl=1&quality=75" alt="排球：乌兹别克斯坦杯比赛在U18年龄组开始"></div>
 
 排球：乌兹别克斯坦杯比赛在U18年龄组开始
 
@@ -156,43 +190,9 @@
 
 当今全球经济在相互紧密关联的进程、相互依存的市场和共同问题的影响下发展。在一个国家的经济变化也会影响其他地区的情况下，对国际合作、互利对话和协商一致方法的需求日益增长。汇聚世界主要经济体的G20峰会正是服务于这些目标的重要国际对话平台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F02%2F17%2F36%2F0A9LUSXFbWX12YVlePJbdOFnY9KilBov_low.jpg&q=75" alt="安卡拉峰会：突厥国家合作的新方向与乌兹别克斯坦的倡议"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/14/0086afc56f35b6f1c5f8420c221a896d_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统在二十国集团峰会上提出一系列倡议"></div>
 
-安卡拉峰会：突厥国家合作的新方向与乌兹别克斯坦的倡议
-
-
----
-### 艾特詹和阿里舍尔·波尔万在UWW排名中位居前列
-
-*2026-12-12 12:16｜Sherzod Isayev*
-
-世界摔跤联合会（UWW）更新了12月的世界排名。根据该排名，古典式摔跤项目乌兹别克斯坦国家队成员阿利舍尔·加尼耶夫和艾特詹·哈尔马哈诺夫在各自重量级别中位居世界第一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F30%2F10%2F55%2F4ZWMeAT85bFrQMGfruMtJPlexbtdKQ1P_low.jpg&q=75" alt="国际摔跤协会何时公布年度最佳摔跤运动员名单？"></div>
-
-国际摔跤协会何时公布年度最佳摔跤运动员名单？
-
-
----
-### 手球：纳曼干和费尔干纳球队登上领奖台
-
-*2026-12-12 11:26｜Sherzod Isayev*
-
-在我国首都共和国奥林匹克和残奥会项目训练中心举行的20岁以下男子和女子手球乌兹别克斯坦锦标赛第四轮比赛中，冠军和获奖者已经产生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F26%2F10%2F16%2Fin2eW0Lzj2cjobOuGz44OwWDHvGYoMjI_low.jpg&q=75" alt="手球：乌兹别克斯坦锦标赛中，哪些球队处于领先地位？"></div>
-
-手球：乌兹别克斯坦锦标赛中，哪些球队处于领先地位？
-
-
----
-### 乌兹别克斯坦与土耳其正在加强体育摔跤领域的合作
-
-*2026-12-12 11:05｜Sherzod Isayev*
-
-在铁尔梅兹市，乌兹别克斯坦共和国总检察长、乌兹别克斯坦体育摔跤协会主席尼格马蒂洛·尤尔多舍夫与土耳其摔跤联合会主席塔哈·阿克古尔签署了一份备忘录，旨在进一步发展两国在体育摔跤领域的合作，并巩固相互友好关系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F02%2F09%2F41%2FMImgSgdcbAytFEuAoew9M4ZLIw5LEtq7_low.jpg&q=75" alt="乌兹别克斯坦摔跤队在埃里温赢得4枚奖牌"></div><p align="center"><em>乌兹别克斯坦摔跤队在埃里温赢得4枚奖牌</em></p>
+乌兹别克斯坦总统在二十国集团峰会上提出一系列倡议
 
 
 ---
@@ -420,13 +420,25 @@
 
 
 ---
+### 阿塞拜疆总统祝贺我国领导人
+
+*2026-12-12 02:30｜Sherzod Isayev*
+
+值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，阿塞拜疆共和国总统伊利哈姆·阿利耶夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F11%2F5762e87009e1be167a440e168a017d02_low.jpg&q=75" alt="我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利"></div>
+
+我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
+
+
+---
 ### 吉尔吉斯斯坦总统祝贺乌兹别克斯坦领导人
 
 *2026-12-11 13:50｜Sherzod Isayev*
 
 吉尔吉斯共和国总统萨德尔·扎帕罗夫就我国同胞贾沃希尔·辛达罗夫在国际象棋世界冠军争夺战中的历史性胜利向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F06%2F10%2F19%2F26%2FI2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg&q=75" alt="乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/06/10/19/26/I2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性"></div>
 
 乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性
 
@@ -438,7 +450,7 @@
 
 12月11日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与哈萨克斯坦共和国总统卡西姆-若马尔特·托卡耶夫进行了电话交谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F24%2F17%2F18%2F78zNS8orZQhWvoRPcuCf1Vk1ee2vuoRd_low.jpg&q=75" alt="哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/07/24/17/18/78zNS8orZQhWvoRPcuCf1Vk1ee2vuoRd_low.jpg?w=800&ssl=1&quality=75" alt="哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐"></div>
 
 哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐
 
@@ -450,7 +462,7 @@
 
 沙夫卡特·米尔济约耶夫总统于12月11日会见了经济可持续发展、有效治理和国际合作问题顾问苏曼特拉·查克拉巴蒂，就其任期结束表示会见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F11%2Feb960ee3205e48e78ab9578d30fec050_normal.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/11/eb960ee3205e48e78ab9578d30fec050_normal.jpg?w=800&ssl=1&quality=75"></div>
 
 总统授予Suma Chakrabarti勋章
 
@@ -474,7 +486,7 @@
 
 总统沙夫卡特·米尔济约耶夫在农业工作者日之际，与农业和水利部门代表举行了会晤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F25%2F20%2F04%2FZ4vxY30ceICbHv4o0XWPVruKJrBMtofg_low.jpg&q=75" alt="审议了提高畜牧业生产率和改善饲料保障的措施"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/25/20/04/Z4vxY30ceICbHv4o0XWPVruKJrBMtofg_low.jpg?w=800&ssl=1&quality=75" alt="审议了提高畜牧业生产率和改善饲料保障的措施"></div>
 
 审议了提高畜牧业生产率和改善饲料保障的措施
 
@@ -486,7 +498,7 @@
 
 总统沙夫卡特·米尔济约耶夫正在与乌兹别克斯坦知识分子理事会举行会晤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F15%2F19%2F40%2Flb3m7MXCBuTOPvNjRHHKJILjUzEs1v3d_low.jpg&q=75" alt="现在是时候选拔真正爱国的外交官，他们将在国际上坚定捍卫乌兹别克斯坦的利益——总统"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/01/15/19/40/lb3m7MXCBuTOPvNjRHHKJILjUzEs1v3d_low.jpg?w=800&ssl=1&quality=75" alt="现在是时候选拔真正爱国的外交官，他们将在国际上坚定捍卫乌兹别克斯坦的利益——总统"></div>
 
 现在是时候选拔真正爱国的外交官，他们将在国际上坚定捍卫乌兹别克斯坦的利益——总统
 
@@ -498,41 +510,9 @@
 
 11月27日，总统沙夫卡特·米尔济约耶夫视察了公路委员会科研实践中心，了解了该机构的活动及这里创造的条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F30%2F15%2F22%2F0Nf8Qn71zTDV3fBlZej7VTWrlTfzGB50_low.jpg&q=75" alt="我们的总统参观了建设、住房和公共服务部的新大楼"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/12/30/15/22/0Nf8Qn71zTDV3fBlZej7VTWrlTfzGB50_low.jpg?w=800&ssl=1&quality=75" alt="我们的总统参观了建设、住房和公共服务部的新大楼"></div>
 
 我们的总统参观了建设、住房和公共服务部的新大楼
-
-
----
-### 审议了“乌兹国家银行”支持经济行业和创业的融资计划
-
-*2026-11-26 23:55｜Sherzod Isayev*
-
-向总统沙夫卡特·米尔济约耶夫通报了“乌兹国家银行”股份公司正在开展的工作及今后的优先任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F25%2F18%2F57%2F14RFujBu3UdpI52gFEJ7O4WesaCcI3tT_low.jpg&q=75" alt="确定了发展创业和提高居民收入的优先任务"></div><p align="center"><em>确定了发展创业和提高居民收入的优先任务</em></p>
-
-
----
-### 讨论了充分释放旅游潜力和保护文化遗产对象的优先任务
-
-*2026-11-26 20:15｜Sherzod Isayev*
-
-总统沙夫卡特·米尔济约耶夫听取了旅游业正在开展的工作、今后优先任务以及布哈拉州大型项目的情况介绍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F15%2F16%2F48%2FnHB2Xoo6w5TiMc0dFh2LRc650fjFjRxC_low.jpg&q=75" alt="会议讨论了旅游和文化领域的相关问题"></div><p align="center"><em>会议讨论了旅游和文化领域的相关问题</em></p>
-
-
----
-### 审议了落实与阿曼、约旦和土耳其达成的协议的措施
-
-*2026-11-25 22:00｜Sherzod Isayev*
-
-总统沙夫卡特·米尔济约耶夫就落实外访成果中达成的协议以及筹备2027年在国内举办大型国际活动的问题召开了会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F18%2F11%2F11%2FxvaT6VzvbJSq4XjS9ojhIKrH4k8lSC34_low.jpg&q=75" alt="乌兹别克斯坦—阿曼战略伙伴关系：迈向新的经济机遇与可持续发展的重要一步"></div>
-
-乌兹别克斯坦—阿曼战略伙伴关系：迈向新的经济机遇与可持续发展的重要一步
 
 
 ---
@@ -542,7 +522,7 @@
 
 参议院与联合国妇女署合作，在联合国妇女地位委员会第71届会议筹备框架内举行了一场在线次区域活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F25%2F09%2F11%2FKSkCGJ7WFgIGlZxCpijC6typbwAwyIky_low.jpg&q=75" alt="联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/25/09/11/KSkCGJ7WFgIGlZxCpijC6typbwAwyIky_low.jpg?w=800&ssl=1&quality=75" alt="联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平"></div>
 
 联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平
 
@@ -554,7 +534,7 @@
 
 在瑞士日内瓦举行的世界棋王争霸赛第6轮中，贾沃希尔·辛多罗夫执黑对阵现任世界冠军古克什·多马拉朱，展现了稳健的棋局。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F23%2F10%2F02%2FcrAqUTu6LM9X8x5Mdlh4nvpMoNvlxmUd_low.jpg&q=75" alt="贾沃希尔·辛多罗夫：我渴望从争夺世界棋王的较量中享受乐趣"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/23/10/02/crAqUTu6LM9X8x5Mdlh4nvpMoNvlxmUd_low.jpg?w=800&ssl=1&quality=75" alt="贾沃希尔·辛多罗夫：我渴望从争夺世界棋王的较量中享受乐趣"></div>
 
 贾沃希尔·辛多罗夫：我渴望从争夺世界棋王的较量中享受乐趣
 
@@ -566,4 +546,28 @@
 
 在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75" alt="宪法加强了对保护家庭、儿童权利的保障"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2023/03/30/16/18/jdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg?w=800&ssl=1&quality=75" alt="宪法加强了对保护家庭、儿童权利的保障"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
+
+
+---
+### 在塔什干举行了约旦国王著作的推介会
+
+*2026-11-17 15:12｜Sherzod Isayev*
+
+在塔什干中亚国际研究所举行了约旦国王阿卜杜拉二世著作《我们最后的最佳机会：危险时期对和平的追求》的推介会。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/24/17/23/8SxFIngLChZEk4OlqHm0V7qq7HxWgg35_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章"></div>
+
+乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章
+
+
+---
+### 乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间
+
+*2026-11-09 13:25｜Sherzod Isayev*
+
+第三届乌兹别克斯坦—俄罗斯媒体论坛正在塔什干举行。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/09/11/24/074jQmX1DmDGlhmOExtM977OAc3eTowJ_low.jpg?w=800&ssl=1&quality=75" alt="安德烈·孔德拉绍夫：可信信息和共同历史是媒体合作的基础"></div>
+
+安德烈·孔德拉绍夫：可信信息和共同历史是媒体合作的基础
