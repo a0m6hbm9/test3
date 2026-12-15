@@ -258,3 +258,12 @@
 - 內容 sanity 掃描揪到 thecollectivehk 4 篇標題「Just a moment...」、正文一句「Enable JavaScript and cookies to continue」——文章頁回 Cloudflare 挑戰頁，舊邏輯照收貨出假文章。
 - 修復：新增 `_engine._looks_like_block_page`，直連／Wayback 解析（`_parse_article_soup`）同 Jina 後備兩條路都偵測挑戰頁／403 頁（Just a moment、Attention Required、Enable JavaScript and cookies to continue、cf-challenge、Request blocked、短 403 ERROR），一律當抓取失敗，等後備鏈或保留列表內容，唔會出假文章。
 - 161 測試 OK（新增封鎖頁偵測＋ `_parse_article_soup` 拒收挑戰頁 2 個測試）。
+
+### 第七輪追加三（2026-12-15）：正文 markdown／IE 殘留／相對連結
+
+- 全樹內容 sanity 掃描揪到四類殘留，逐個修：
+  - hakkatv 經 Jina 抓文帶「分享／收藏／相關新聞」heading 群同相關新聞連結（2 篇）：`_jina_md_to_html` 遇到相關新聞／相關報導／延伸閱讀／相關文章 heading 即截斷，分享／收藏 label 跳過；另加「連結包圖片」`[![alt](img)](link)` 轉換，唔會留 raw markdown。
+  - rtchina 正文殘留 IE 條件註解＋`<video>` 孤兒標籤（13 篇）：`_sanitize_body` 清 `<!--[if...]>...<![endif]-->`、`[if IE]&gt;`、`<!--[endif]`、video/source 標籤同 `</p-->` 破損空段。
+  - montsame 來源標題／正文將 markdown 粗體 `**…**` 當文字出（1 篇）：make_item 標題同 `_sanitize_body` 正文都剝 `**` 保留文字。
+  - inmediahk feed 模式 `content:encoded` 帶 Drupal 相對連結（`/taxonomy/term/...`、`/lifestyle`，15 篇）：`_sanitize_body` 移除相對 `href`（保留 anchor 文字），絕對連結保留。
+- 167 測試 OK（新增 MarkdownArtifactTests 3 個、IeConditionalTests 1 個、RelativeHrefTests 2 個）。

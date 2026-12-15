@@ -502,8 +502,19 @@ _SANITIZE_EVENT_ATTR_RE = re.compile(r"""\s+on\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+
 _SANITIZE_STYLE_ATTR_RE = re.compile(r"""\s+style\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)""", re.I)
 _SANITIZE_JS_URL_RE = re.compile(r"\b(href|src)\s*=\s*([\"'])\s*(?:javascript|vbscript|data\s*:\s*text/html)[^\"']*\2", re.I)
 _SANITIZE_STRAY_RE = re.compile(r"</?(script|iframe|object|form|style|noscript|template|svg|math|ins)\b[^>]*>", re.I)
+# IE 條件註解殘留（來源舊模板）：rtchina 正文出現「[if IE 9]&gt;<video ...><!--[endif]」
+# 同埋 <video> 孤兒標籤；feed 內容只用 <img>，影片由縮圖機制處理，全部清走
+_SANITIZE_IE_COND_RE = re.compile(r"<!--\[if[^\]]*\]>.*?<!\[endif\]-->", re.I | re.S)
+_SANITIZE_IE_LEFTOVER_RE = re.compile(r"\[if [^\]]*\]\s*&gt;|<!--\[endif\]|<!\[endif\]|\[endif\]", re.I)
+_SANITIZE_VIDEO_RE = re.compile(r"<video\b[^>]*>.*?</video\s*>|<video\b[^>]*/?>|</video\s*>|<source\b[^>]*/?>", re.I | re.S)
+_SANITIZE_EMPTY_P_RE = re.compile(r"<p\b[^>]*>\s*</p\s*>|<p\b[^>]*>\s*</p-->|</p-->", re.I)
+# 來源 CMS 有時將 markdown 粗體標記當文字出（montsame 標題／正文「**…**」，2026-12-15 實證）
+_MD_BOLD_RE = re.compile(r"\*\*([^*<>\n]{1,200})\*\*")
 _SANITIZE_UNCLOSED_RE = re.compile(r"<(script|style)\b[^>]*>.*$", re.I | re.S)
 _SANITIZE_ATTR_URL_RE = re.compile(r"\b(href|src|xlink:href)\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", re.I)
+# 相對連結喺 feed 入面解析唔到（會對住 feed 檔自身解析）：保留連結文字、移除 href。
+# inmediahk feed 模式 content:encoded 帶 Drupal 分類連結 /taxonomy/term/...（2026-12-15 實證）
+_REL_HREF_RE = re.compile(r"\s+href\s*=\s*(\"(?!(?:https?://|mailto:|//|#))[^\"]*\"|'(?!(?:https?://|mailto:|//|#))[^']*')", re.I)
 
 
 def _neutralise_dangerous_url(m):
@@ -562,6 +573,12 @@ def _sanitize_body(body):
     body = _SANITIZE_EVENT_ATTR_RE.sub("", body)
     body = _SANITIZE_STYLE_ATTR_RE.sub("", body)
     body = _SANITIZE_ATTR_URL_RE.sub(_neutralise_dangerous_url, body)
+    body = _REL_HREF_RE.sub("", body)
+    body = _SANITIZE_IE_COND_RE.sub("", body)
+    body = _SANITIZE_IE_LEFTOVER_RE.sub("", body)
+    body = _SANITIZE_VIDEO_RE.sub("", body)
+    body = _SANITIZE_EMPTY_P_RE.sub("", body)
+    body = _MD_BOLD_RE.sub(r"\1", body)
     return body
 
 

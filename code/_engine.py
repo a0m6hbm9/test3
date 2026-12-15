@@ -119,7 +119,7 @@ def make_item(ctx, title, link, published=None, author="", content_html="", summ
         author = ""
     content_html = clean_article_html(ctx.slug, _CTRL_CHARS_RE.sub("", content_html or ""))
     return {
-        "title": strip_title_suffix(ctx, unescape_text_deep(_CTRL_CHARS_RE.sub("", title.strip()))) or link,
+        "title": re.sub(r"\*\*([^*]+)\*\*", r"\1", strip_title_suffix(ctx, unescape_text_deep(_CTRL_CHARS_RE.sub("", title.strip())))) or link,
         "link": link,
         "published": published,
         "author": author,
@@ -752,6 +752,12 @@ def _jina_md_to_html(md_text):
         esc = html_mod.escape(" ".join(para.splitlines()), quote=False)
         m_head = re.match(r"^(#{1,6})\s+(.*)$", esc)
         if m_head:
+            _h = m_head.group(2).strip()
+            if _h in ("相關新聞", "相關報導", "延伸閱讀", "相關文章"):
+                # 站尾相關新聞列表係頁面 chrome，連同後面嘅連結一齊截走（hakkatv 實證）
+                break
+            if _h in ("分享", "收藏"):
+                continue  # UI 標籤，跳過但唔截斷
             level = min(len(m_head.group(1)) + 1, 4)
             block = "<h%d>%s</h%d>" % (level, m_head.group(2), level)
             if block not in seen_blocks:
@@ -777,6 +783,20 @@ def _jina_md_to_html(md_text):
                 return '<a href="' + url + '">' + text + "</a>" if text else ""
             return text
 
+        # 先處理「連結包圖片」[![alt](img)](link)：唔先拆就會留低 raw markdown
+        #（hakkatv 相關新聞列表實證，2026-12-15）
+        def _linked_img_repl(mm):
+            alt, img, link = mm.group(1), mm.group(2), mm.group(3)
+            if not img.startswith(("http://", "https://")):
+                return ""
+            if not link.startswith(("http://", "https://")):
+                return '<img src="' + img + '">'
+            alt_attr = (' alt="' + _escape_alt_attr(alt.strip()) + '"') if alt.strip() else ""
+            return '<a href="' + link + '"><img src="' + img + '"' + alt_attr + "></a>"
+
+        esc = re.sub(
+            r'\[!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)\]\(([^)\s]+)(?:\s+"[^"]*")?\)',
+            _linked_img_repl, esc)
         esc = re.sub(r'!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)', _img_repl, esc)
         esc = re.sub(r'\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)', _link_repl, esc)
         esc = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", esc)

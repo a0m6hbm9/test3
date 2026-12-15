@@ -3073,3 +3073,77 @@ class BlockPageTests(unittest.TestCase):
                           license="x", log_fn=lambda i, m: None)
         item = _engine._parse_article_soup(ctx, BeautifulSoup(html, "lxml"), "https://e.com/a")
         self.assertEqual(item["content_html"], "")
+
+
+class RelativeHrefTests(unittest.TestCase):
+    def test_relative_href_dropped_text_kept(self):
+        # inmediahk feed content:encoded 帶 Drupal 相對分類連結（2026-12-15 實證）；
+        # feed 入面解析唔到，保留文字但移除 href
+        from feed_clean import clean_article_html
+        out = clean_article_html(
+            "inmediahk",
+            '<p><a href="/taxonomy/term/5030">政經</a> 呢篇係文章正文內容，長度足夠二十個字。</p>',
+        )
+        self.assertNotIn('href="/taxonomy', out)
+        self.assertIn("政經", out)
+
+    def test_absolute_href_kept(self):
+        from feed_clean import clean_article_html
+        out = clean_article_html(
+            "demo",
+            '<p><a href="https://example.com/a">連結</a> 呢篇係文章正文內容，長度足夠二十個字。</p>',
+        )
+        self.assertIn('href="https://example.com/a"', out)
+
+
+class MarkdownArtifactTests(unittest.TestCase):
+    def test_jina_stops_at_related_news_and_skips_ui_labels(self):
+        # hakkatv 經 Jina 抓文會帶「分享／收藏／相關新聞」heading 群（2026-12-15 實證）
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        md = ("正文第一段。\n\n#### 分享\n\n#### 收藏\n\n#### 相關新聞\n\n"
+              "#### [相關標題](https://example.com/news/1)\n\n"
+              "![Image 2](https://example.com/x.png)\n")
+        out = _engine._jina_md_to_html(md)
+        self.assertIn("正文第一段", out)
+        self.assertNotIn("相關新聞", out)
+        self.assertNotIn("相關標題", out)
+        self.assertNotIn("分享", out)
+
+    def test_jina_linked_image_converted(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        out = _engine._jina_md_to_html(
+            "[![Image 2](https://a.com/i.png)](https://a.com/news/1)")
+        self.assertIn('href="https://a.com/news/1"', out)
+        self.assertIn('src="https://a.com/i.png"', out)
+        self.assertNotIn("![", out)
+
+    def test_bold_markers_stripped_from_body(self):
+        # montsame 來源標題同正文有字面 **…** markdown 殘留（2026-12-15 實證）
+        from feed_clean import clean_article_html
+        out = clean_article_html(
+            "montsame",
+            "<p>**“草原之少女”舞蹈团第三次夺得世界冠军**</p>"
+            "<p>呢段係正常文章內容，長度足夠二十個字。</p>",
+        )
+        self.assertNotIn("**", out)
+        self.assertIn("草原之少女", out)
+
+
+class IeConditionalTests(unittest.TestCase):
+    def test_ie_conditional_and_video_leftovers_dropped(self):
+        # rtchina 正文殘留 IE 條件註解＋video 孤兒標籤（2026-12-15 實證）
+        from feed_clean import clean_article_html
+        html = ('<p>[if IE 9]&gt;<video none;"=""><!--[endif]\n</p-->\n'
+                '<p>[if IE 9]&gt;\n</p></video><!--[endif]\n</p-->\n'
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字。</p>")
+        out = clean_article_html("rtchina", html)
+        self.assertNotIn("[if IE", out)
+        self.assertNotIn("<video", out)
+        self.assertNotIn("</video>", out)
+        self.assertIn("正文內容", out)
