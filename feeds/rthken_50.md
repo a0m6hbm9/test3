@@ -316,7 +316,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=70" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 

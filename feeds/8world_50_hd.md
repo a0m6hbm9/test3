@@ -58,9 +58,9 @@
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -122,9 +122,9 @@
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -206,9 +206,9 @@
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -302,9 +302,9 @@
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -392,9 +392,9 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -464,9 +464,9 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -546,9 +546,9 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -618,9 +618,9 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -752,9 +752,9 @@ Mei表示，直到晚上8、9点后，才有相关人员前来记录事件经过
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -826,9 +826,9 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -896,9 +896,9 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -980,9 +980,9 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1060,9 +1060,9 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1174,9 +1174,9 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1250,9 +1250,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1346,9 +1346,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1424,9 +1424,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1502,9 +1502,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1576,9 +1576,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1648,9 +1648,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1722,9 +1722,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1798,9 +1798,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1876,9 +1876,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -1958,9 +1958,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2046,9 +2046,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2118,9 +2118,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2184,9 +2184,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2252,9 +2252,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2328,9 +2328,9 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2402,9 +2402,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2484,9 +2484,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2566,9 +2566,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2644,9 +2644,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2722,9 +2722,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2802,9 +2802,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2892,9 +2892,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -2964,9 +2964,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3054,9 +3054,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3130,9 +3130,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3204,9 +3204,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3288,9 +3288,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3368,9 +3368,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3434,9 +3434,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3508,9 +3508,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3594,9 +3594,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3668,9 +3668,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3758,9 +3758,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3820,9 +3820,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3888,9 +3888,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
@@ -3978,9 +3978,9 @@ interceptor missiles
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 

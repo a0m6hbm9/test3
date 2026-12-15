@@ -22,7 +22,7 @@
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=800&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
@@ -452,7 +452,7 @@
 
 據稱，兩名男孩其後追趕梁傑財至地鐵月台，控方指他們在月台上毆打梁傑財。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=800&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 控方表示，17歲少年將梁傑財擊倒在地，並拳打其頭部；較年幼的男孩則涉嫌「用全身的力量」跳到他的頸部。
 
@@ -1151,8 +1151,6 @@
 貝安德從未與普京交談過——無論是在他擔任首相期間，還是在他早年擔任內閣部長期間。
 
 當被問及如果有機會與普京對話他會說甚麼時，貝安德表示，他會要求烏克蘭立即停火，並明確提及在衝突中喪生的俄羅斯人數。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 他補充道：「我想指出，俄羅斯傷亡人數高達數十萬，這或許是讓世界和俄羅斯民眾了解這一事實的機會。」
 
@@ -3164,7 +3162,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=800&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 

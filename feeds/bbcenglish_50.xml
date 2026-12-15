@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T15:47:07+00:00</updated>
+  <updated>2026-12-15T17:38:11+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,44 +11,44 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row]]></title>
-    <updated>2026-12-15T15:29:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
+    <id>https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[No 10 launches inquiry after leak of UK ambassador's Trump memo]]></title>
+    <updated>2026-12-15T17:11:29+00:00</updated>
+    <content type="html"><![CDATA[<p>The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
-    <published>2026-12-15T15:29:40+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.]]></summary>
+    <published>2026-12-15T17:11:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
-    <updated>2026-12-15T13:58:14+00:00</updated>
+    <updated>2026-12-15T16:46:39+00:00</updated>
     <content type="html"><![CDATA[<p>An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
-    <published>2026-12-15T13:58:14+00:00</published>
+    <published>2026-12-15T16:46:39+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Pretty brutal' social care system needs radical reform, says Baroness Casey]]></title>
-    <updated>2026-12-15T10:02:22+00:00</updated>
-    <content type="html"><![CDATA[<p>The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
+    <id>https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Trump agrees to answer questions under oath in BBC defamation lawsuit]]></title>
+    <updated>2026-12-15T17:31:51+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.]]></summary>
-    <published>2026-12-15T10:02:22+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.]]></summary>
+    <published>2026-12-15T17:31:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Russia and Ukraine begin largest prisoner exchange of the war]]></title>
-    <updated>2026-12-15T15:28:02+00:00</updated>
+    <updated>2026-12-15T17:38:11+00:00</updated>
     <content type="html"><![CDATA[<p>The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.]]></summary>
-    <published>2026-12-15T15:28:02+00:00</published>
+    <published>2026-12-15T17:38:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -61,36 +61,6 @@
     <published>2026-12-15T12:51:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Clare Balding named as new Desert Island Discs presenter]]></title>
-    <updated>2026-12-15T13:04:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.]]></summary>
-    <published>2026-12-15T13:04:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Oklahoma town reels after police force quits following violent traffic stop]]></title>
-    <updated>2026-12-15T11:00:17+00:00</updated>
-    <content type="html"><![CDATA[<p>A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.]]></summary>
-    <published>2026-12-15T11:00:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Nurses and midwives warned against snooping on patient records]]></title>
-    <updated>2026-12-15T11:00:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.]]></summary>
-    <published>2026-12-15T11:00:43+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Sainsbury's hit by data breach as spate of cyber incidents continues]]></title>
     <updated>2026-12-15T13:07:23+00:00</updated>
@@ -101,24 +71,54 @@
     <published>2026-12-15T13:07:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Dangerous AI incident could be weeks away, warns PM]]></title>
-    <updated>2026-12-15T13:21:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.
+    <id>https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Clare Balding named as new Desert Island Discs presenter]]></title>
+    <updated>2026-12-15T13:04:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.]]></summary>
-    <published>2026-12-15T13:21:46+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.]]></summary>
+    <published>2026-12-15T13:04:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Man found guilty of murdering friend whose body was found in freezer]]></title>
-    <updated>2026-12-15T13:13:52+00:00</updated>
-    <content type="html"><![CDATA[<p>George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.
+    <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['Pretty brutal' social care system needs radical reform, says Baroness Casey]]></title>
+    <updated>2026-12-15T10:02:22+00:00</updated>
+    <content type="html"><![CDATA[<p>The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.]]></summary>
-    <published>2026-12-15T13:13:52+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.]]></summary>
+    <published>2026-12-15T10:02:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row]]></title>
+    <updated>2026-12-15T17:00:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
+    <published>2026-12-15T17:00:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Grooming gang victim 'prosecuted rather than protected', inquiry hears]]></title>
+    <updated>2026-12-15T17:24:07+00:00</updated>
+    <content type="html"><![CDATA[<p>A grooming gang victim says she was "raped more times than she can count"
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A grooming gang victim says she was "raped more times than she can count"]]></summary>
+    <published>2026-12-15T17:24:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[AfD premier plans office to organise 'remigration' from eastern German state]]></title>
+    <updated>2026-12-15T17:02:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.]]></summary>
+    <published>2026-12-15T17:02:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -191,6 +191,26 @@
     <published>2026-12-15T06:04:33+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Europe votes to develop independent astronaut programme]]></title>
+    <updated>2026-12-15T16:49:01+00:00</updated>
+    <content type="html"><![CDATA[<p>European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.]]></summary>
+    <published>2026-12-15T16:49:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Mother and children's arson deaths probably preventable, says coroner]]></title>
+    <updated>2026-12-15T17:27:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.]]></summary>
+    <published>2026-12-15T17:27:34+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm792p1x25qdo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Patient had three brain surgeries after terminal cancer misdiagnosis]]></title>
     <updated>2026-12-15T15:10:15+00:00</updated>
@@ -201,14 +221,34 @@
     <published>2026-12-15T15:10:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Israel and EU's top diplomats promise to repair strained relations]]></title>
-    <updated>2026-12-15T14:46:47+00:00</updated>
-    <content type="html"><![CDATA[<p>The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.
+    <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Oklahoma town reels after police force quits following violent traffic stop]]></title>
+    <updated>2026-12-15T11:00:17+00:00</updated>
+    <content type="html"><![CDATA[<p>A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.]]></summary>
-    <published>2026-12-15T14:46:47+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.]]></summary>
+    <published>2026-12-15T11:00:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Nurses and midwives warned against snooping on patient records]]></title>
+    <updated>2026-12-15T11:00:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.]]></summary>
+    <published>2026-12-15T11:00:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Man found guilty of murdering friend whose body was found in freezer]]></title>
+    <updated>2026-12-15T13:13:52+00:00</updated>
+    <content type="html"><![CDATA[<p>George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.]]></summary>
+    <published>2026-12-15T13:13:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -219,46 +259,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The final series will see the squad assigned to their most sensitive case so far, the BBC says.]]></summary>
     <published>2026-12-15T15:47:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Water firms to cut bills by £209m over poor performance, Ofwat says]]></title>
-    <updated>2026-12-15T13:46:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.]]></summary>
-    <published>2026-12-15T13:46:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[UK 2030 electric vehicle sales target to be cut by government]]></title>
-    <updated>2026-12-15T13:31:51+00:00</updated>
-    <content type="html"><![CDATA[<p>New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
-    <published>2026-12-15T13:31:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c67920y7vx10o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Man shot by police after he aimed a crossbow at officers is jailed]]></title>
-    <updated>2026-12-15T12:31:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Ben Bray, 21, was shot by an officer on 11 July when he was armed with a crossbow in Newport.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c67920y7vx10o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Ben Bray, 21, was shot by an officer on 11 July when he was armed with a crossbow in Newport.]]></summary>
-    <published>2026-12-15T12:31:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
-    <updated>2026-12-15T15:06:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></summary>
-    <published>2026-12-15T15:06:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -311,6 +311,16 @@
     <published>2026-12-15T12:06:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Fan favourite Hood books place in second round]]></title>
+    <updated>2026-12-15T17:14:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Justin Hood starts his second PDC World Championship campaign with a comfortable 3-1 win over Sweden's Daniel Larsson.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Justin Hood starts his second PDC World Championship campaign with a comfortable 3-1 win over Sweden's Daniel Larsson.]]></summary>
+    <published>2026-12-15T17:14:45+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Fury-Joshua watched by 21m - fewer than Paul-Joshua fight]]></title>
     <updated>2026-12-15T13:19:41+00:00</updated>
@@ -321,23 +331,13 @@
     <published>2026-12-15T13:19:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The weird and wonderful phenomenon of 'positionless' players]]></title>
-    <updated>2026-12-15T07:03:21+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.
+    <id>https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Why Liverpool and Iraola must restore Anfield fear factor]]></title>
+    <updated>2026-12-15T16:58:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.]]></summary>
-    <published>2026-12-15T07:03:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['A lot of confusion' - why isn't Earps starting for London City?]]></title>
-    <updated>2026-12-15T07:16:16+00:00</updated>
-    <content type="html"><![CDATA[<p>Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?]]></summary>
-    <published>2026-12-15T07:16:16+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.]]></summary>
+    <published>2026-12-15T16:58:53+00:00</published>
   </entry>
 </feed>

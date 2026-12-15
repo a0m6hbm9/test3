@@ -2,7 +2,7 @@
 
 *2026-12-16*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261215234832_24.jpg?w=800&ssl=1&quality=1" alt="立委陳雪生15日立院施政總質詢，針對北竿機場邊建邊飛、馬祖大橋加速核定及離島財劃向行政院長卓榮泰質詢。（圖：立委陳雪生辦公室）"></div>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261215234832_24.jpg?w=1200&ssl=1&quality=75" alt="立委陳雪生15日立院施政總質詢，針對北竿機場邊建邊飛、馬祖大橋加速核定及離島財劃向行政院長卓榮泰質詢。（圖：立委陳雪生辦公室）"></div>
 
 立委陳雪生15日立院施政總質詢，針對北竿機場邊建邊飛、馬祖大橋加速核定及離島財劃向行政院長卓榮泰質詢。（圖：立委陳雪生辦公室）
 

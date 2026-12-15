@@ -1,30 +1,30 @@
-### Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row
+### No 10 launches inquiry after leak of UK ambassador's Trump memo
 
-*2026-12-15 15:29*
+*2026-12-15 17:11*
 
-Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
+The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
 
 
 ---
 ### Millions of drivers face possible payment delays after car finance compensation scheme axed
 
-*2026-12-15 13:58*
+*2026-12-15 16:46*
 
 An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 
 
 ---
-### 'Pretty brutal' social care system needs radical reform, says Baroness Casey
+### Trump agrees to answer questions under oath in BBC defamation lawsuit
 
-*2026-12-15 10:02*
+*2026-12-15 17:31*
 
-The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
+The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
 
 
 ---
 ### Russia and Ukraine begin largest prisoner exchange of the war
 
-*2026-12-15 15:28*
+*2026-12-15 17:38*
 
 The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.
 
@@ -38,30 +38,6 @@ Authorities say three people received minor injuries and that the airport is run
 
 
 ---
-### Clare Balding named as new Desert Island Discs presenter
-
-*2026-12-15 13:04*
-
-The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
-
-
----
-### Oklahoma town reels after police force quits following violent traffic stop
-
-*2026-12-15 11:00*
-
-A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
-
-
----
-### Nurses and midwives warned against snooping on patient records
-
-*2026-12-15 11:00*
-
-Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
-
-
----
 ### Sainsbury's hit by data breach as spate of cyber incidents continues
 
 *2026-12-15 13:07*
@@ -70,19 +46,43 @@ Names, phone numbers, email and home addresses are thought to have been infiltra
 
 
 ---
-### Dangerous AI incident could be weeks away, warns PM
+### Clare Balding named as new Desert Island Discs presenter
 
-*2026-12-15 13:21*
+*2026-12-15 13:04*
 
-Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.
+The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
 
 
 ---
-### Man found guilty of murdering friend whose body was found in freezer
+### 'Pretty brutal' social care system needs radical reform, says Baroness Casey
 
-*2026-12-15 13:13*
+*2026-12-15 10:02*
 
-George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.
+The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
+
+
+---
+### Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row
+
+*2026-12-15 17:00*
+
+Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
+
+
+---
+### Grooming gang victim 'prosecuted rather than protected', inquiry hears
+
+*2026-12-15 17:24*
+
+A grooming gang victim says she was "raped more times than she can count"
+
+
+---
+### AfD premier plans office to organise 'remigration' from eastern German state
+
+*2026-12-15 17:02*
+
+Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.
 
 
 ---
@@ -142,6 +142,22 @@ Women recovering from addiction tell the BBC female-only housing and support can
 
 
 ---
+### Europe votes to develop independent astronaut programme
+
+*2026-12-15 16:49*
+
+European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.
+
+
+---
+### Mother and children's arson deaths probably preventable, says coroner
+
+*2026-12-15 17:27*
+
+Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.
+
+
+---
 ### Patient had three brain surgeries after terminal cancer misdiagnosis
 
 *2026-12-15 15:10*
@@ -150,11 +166,27 @@ A second consultant later told Sine Stirling she had a benign lump in her head a
 
 
 ---
-### Israel and EU's top diplomats promise to repair strained relations
+### Oklahoma town reels after police force quits following violent traffic stop
 
-*2026-12-15 14:46*
+*2026-12-15 11:00*
 
-The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.
+A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
+
+
+---
+### Nurses and midwives warned against snooping on patient records
+
+*2026-12-15 11:00*
+
+Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
+
+
+---
+### Man found guilty of murdering friend whose body was found in freezer
+
+*2026-12-15 13:13*
+
+George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.
 
 
 ---
@@ -163,38 +195,6 @@ The mood was positive as the EU foreign policy chief and Israeli foreign ministe
 *2026-12-15 15:47*
 
 The final series will see the squad assigned to their most sensitive case so far, the BBC says.
-
-
----
-### Water firms to cut bills by £209m over poor performance, Ofwat says
-
-*2026-12-15 13:46*
-
-Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.
-
-
----
-### UK 2030 electric vehicle sales target to be cut by government
-
-*2026-12-15 13:31*
-
-New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
-
-
----
-### Man shot by police after he aimed a crossbow at officers is jailed
-
-*2026-12-15 12:31*
-
-Ben Bray, 21, was shot by an officer on 11 July when he was armed with a crossbow in Newport.
-
-
----
-### Billionaire Warren Buffett leaves millions for longtime employees
-
-*2026-12-15 15:06*
-
-The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
 
 
 ---
@@ -238,6 +238,14 @@ England Test coach Stephen Fleming says "the foundations have been rocked" by bi
 
 
 ---
+### Fan favourite Hood books place in second round
+
+*2026-12-15 17:14*
+
+Justin Hood starts his second PDC World Championship campaign with a comfortable 3-1 win over Sweden's Daniel Larsson.
+
+
+---
 ### Fury-Joshua watched by 21m - fewer than Paul-Joshua fight
 
 *2026-12-15 13:19*
@@ -246,16 +254,8 @@ Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21
 
 
 ---
-### The weird and wonderful phenomenon of 'positionless' players
+### Why Liverpool and Iraola must restore Anfield fear factor
 
-*2026-12-15 07:03*
+*2026-12-15 16:58*
 
-BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.
-
-
----
-### 'A lot of confusion' - why isn't Earps starting for London City?
-
-*2026-12-15 07:16*
-
-Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?
+Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.

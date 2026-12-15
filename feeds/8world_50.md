@@ -806,7 +806,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=800&ssl=1&quality=70" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=800&ssl=1&quality=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -1026,7 +1026,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_124434.png?w=800&ssl=1&quality=75" alt="印尼国家研究与创新局局长阿里夫。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_124434.png?w=800&ssl=1&quality=70" alt="印尼国家研究与创新局局长阿里夫。（图：安塔拉通讯社）"></div>
 
 印尼国家研究与创新局局长阿里夫。（图：安塔拉通讯社）
 

@@ -1042,7 +1042,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 抽到的排队号码是否靠前，全凭运气，所有人的起跑点皆一致。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/bcd5e33b5cd120ca6115b6e1b324916d343a782519e17662214250e968e5967e?w=800&ssl=1&quality=60" alt="一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。"></div><p align="center"><em>一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/bcd5e33b5cd120ca6115b6e1b324916d343a782519e17662214250e968e5967e?w=800&ssl=1&quality=65" alt="一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。"></div><p align="center"><em>一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。</em></p>
 
 一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。（海峡时报）
 
@@ -2926,7 +2926,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 这组照片中最吸引眼球的，是尚穆根在“杨家岭毛泽东旧居”前的个人照。他身上的外套款式与颜色有没有让你联想到什么？
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/f7e026d47c8b7e8103628243b288613be9b32236387970d0045784548b09d58d?w=800&ssl=1&quality=75" alt="尚穆根的这件外套很“吸睛”。"></div><p align="center"><em>尚穆根的这件外套很“吸睛”。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/f7e026d47c8b7e8103628243b288613be9b32236387970d0045784548b09d58d?w=800&ssl=1&quality=70" alt="尚穆根的这件外套很“吸睛”。"></div><p align="center"><em>尚穆根的这件外套很“吸睛”。</em></p>
 
 尚穆根的这件外套很“吸睛”。（尚穆根脸书）
 

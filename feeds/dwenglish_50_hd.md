@@ -1,3 +1,13 @@
+### G20: Germany's Merz says EU is raising pressure on Moscow
+
+*2026-12-15 17:16*
+
+Ukraine, Europe and the US are available to send their delegates to the UAE or Switzerland for peace talks with Russia "at any time," said German Chancellor Friedrich Merz from the G20 summit in Miami. DW has more.
+
+標籤：News
+
+
+---
 ### Will tougher EU trade rules change Southeast Asia?
 
 *2026-12-15 14:35*
@@ -183,16 +193,6 @@ Venezuela's interim president, Delcy Rodriguez, pardoned more than 1,000 people 
 *2026-12-14 21:34*
 
 The Amazonian leader resisted deforestation and encroachment on Indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.
-
-標籤：News
-
-
----
-### G20: Germany's Merz says EU is raising pressure on Moscow
-
-*2026-12-14 20:58*
-
-Ukraine, Europe and the US are available to send their delegates to the UAE or Switzerland for peace talks with Russia "at any time," said German Chancellor Friedrich Merz from the G20 summit in Miami. DW has more.
 
 標籤：News
 

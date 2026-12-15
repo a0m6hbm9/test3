@@ -1,3 +1,65 @@
+### 以色列寻求与欧盟重启关系　承诺遏止屯垦者暴力
+
+*2026-12-15 14:35｜更新：2026-12-15 15:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546993.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社耶路撒冷15日电） 以色列新政府今天欢迎欧盟外交政策最高代表来访，表示希望改善与欧盟恶化的关系，并对国际社会批评以色列屯垦者侵害巴勒斯坦人表达理解，并矢言采取行动遏止暴力。
+
+欧盟外交与安全政策高级代表卡拉斯（Kaja Kallas）是以色列总理艾森科特（Gadi Eisenkot）上周接替右翼前总理尼坦雅胡（Benjamin Netanyahu）后，首位访问以色列的外国政要。
+
+卡拉斯再次提起，以色列极端屯垦者在约旦河西岸（West Bank）频繁对巴勒斯坦人施暴的问题。以色列外交部长拉皮德（Yair Lapid）也承认，国际社会的相关批评具正当性。
+
+拉皮德在卡拉斯抵达时拥抱她，并指出以色列与欧盟「共享核心价值」。欧盟是以色列最大贸易伙伴，且双方拥有广泛合作协议作为合作基础。
+
+由于约旦河西岸的以色列屯垦者暴力猖獗，以及以色列在当地兴建屯垦区，一些西方国家对以色列实施特定制裁措施。这些屯垦区在国际法上为非法。
+
+卡拉斯对以色列立场出现转变表示欢迎，包括矢言遏止屯垦者暴力，以及与西班牙和爱尔兰恢复全面关系；这两个国家一直是欧盟内部向以色列施压的主要国家。
+
+卡拉斯稍晚将在约旦河西岸会见巴勒斯坦自治政府（Palestinian Authority）人士。她也说，欧盟希望与以色列合作，让更多援助物资进入加萨走廊（Gaza Strip）。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 纽约甘乃迪机场两架飞机停机坪碰撞　3名乘客轻伤
+
+*2026-12-15 13:20｜更新：2026-12-15 13:45｜SWI swissinfo.ch*
+
+纽约甘乃迪机场两架飞机停机坪碰撞 3名乘客轻伤
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546156.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+(法新社纽约15日电) 纽约甘乃迪国际机场今天凌晨发生两架飞机在停机坪碰撞的事故，导致3名乘客受到轻伤。 纽约与纽泽西港口事务管理局（Port Authority of New York and New Jersey）发布简短声明指出，今天凌晨零时11分许，两架飞机的机尾在甘乃迪国际机场（John F. Kennedy International Airport）航厦停机坪发生碰撞。
+
+纽约与纽泽西港口事务管理局表示，这起事故据通报有3人受伤，但均无生命危险。两架飞机上的乘客都已下机，并搭乘接驳巴士返回航厦。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 北约国家采购近27亿美元爱国者飞弹
+
+*2026-12-15 13:05｜更新：2026-12-15 13:46｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546170.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社布鲁塞尔15日电） 北大西洋公约组织（NATO）采购机构今天宣布，北约成员国德国、荷兰、西班牙及瑞典已向德国一家工厂下了新订单，采购价值26.7亿美元（约新台币884亿元）的爱国者（Patriot）防空拦截飞弹。
+
+北约支援采购署（NATO Support and Procurement Agency, NSPA）总经理佛克斯（Paula Folkes）表示：「这项最新采购案不仅代表北约防空与飞弹防御能力获得强化，也展现我们致力提升欧洲盟国工业产能的共同决心。」
+
+北约支援采购署并未说明这批有助击落弹道飞弹的GEM-T型拦截飞弹何时交货，但这些订单可能需要数年才能全数交付。
+
+这项消息发布之际，乌克兰正竭力抵御俄罗斯猛烈空袭，北约盟国则设法在短期内协助乌克兰补充日益短缺的美制防空武器。
+
+此外，由于美国表示将逐步卸下在欧洲传统防务上的主导角色，北约欧洲成员国也正寻求长期强化自身防空能力。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 俄乌将大规模换俘　预计周二与周三进行
 
 *2026-12-15 11:20｜更新：2026-12-15 11:36｜SWI swissinfo.ch*

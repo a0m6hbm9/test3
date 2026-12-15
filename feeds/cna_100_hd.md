@@ -340,6 +340,48 @@
 
 
 ---
+### 土耳其移除俄防空系統　川普：很快將獲得F-35戰機
+
+*2026-12-16 00:54｜張曉雯*
+
+（中央社美國多羅15日綜合外電報導）美國總統川普今天表示，土耳其已移除一套俄羅斯防空系統，很快將能取得長期以來爭取購買的F-35戰機。華府先前因為安卡拉擁有這套系統，而阻止出售這款美製戰機。
+
+不過，法新社報導，儘管川普做出保證，這筆軍售案仍須美國國會採取行動，才能排除障礙。
+
+川普在佛羅里達州舉行的20國集團（G20）峰會期間，與土耳其總統艾爾段（Recep Tayyip Erdogan）會面時表示：「大家都喜歡F-35。你們完全符合資格。這些戰機很快就會抵達、完成交付。」
+
+2019年，美國因安卡拉當局兩年前決定採購俄製S-400防空系統，而將土耳其踢出F-35計畫。華府擔憂，如果土耳其將S-400整合進其防空系統，F-35的敏感資料可能有外洩到俄羅斯的風險。
+
+川普昨天表示，土耳其「必須移除S-400系統」才能獲得F-35戰機，而安卡拉當局已經這麼做了，但他並未具體說明是哪個國家買下這套系統。
+
+不過，美國也曾因土耳其採購S-400，根據「以制裁反擊美國敵人法案」（Countering America's Adversaries Through Sanctions Act）對土耳其實施制裁，而這些制裁須由國會採取行動才能解除。
+
+美國國會將於明年1月3日重新開議，屆時民主黨將掌控聯邦眾議院與參議院，無法保證他們會批准這筆F-35軍售案。
+
+美國親密盟友以色列強烈反對向土耳其出售F-35戰機。時任以色列總理尼坦雅胡（Benjamin Netanyahu）7月告訴美國有線電視新聞網（CNN），安卡拉當局若取得F-35戰機，將「破壞中東的權力平衡，因為我覺得土耳其懷有侵略野心」。
+
+以色列目前是中東地區唯一操作F-35戰機的國家，但華府今年稍早已批准以243億美元對沙烏地阿拉伯出售48架F-35戰機，這個局面將隨之改變。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國會、以色列、美國有線電視新聞網、艾爾段、尼坦雅胡、川普、土耳其、F-35戰機、20國集團
+
+
+---
 ### 談直播抖內　沈伯洋：對齊政治獻金法揭露用途
 
 *2026-12-15 23:38｜許維庭*
@@ -569,42 +611,6 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：德國
-
-
----
-### 美官員：美中貿易休戰期有望延長
-
-*2026-12-15 22:25*
-
-（中央社邁阿密15日綜合外電報導）美國貿易代表葛里爾今天表示，他有信心美中兩國於明年1月10日貿易休戰期限屆滿前將其延長；他傾向採取較短期的展延方式，以確保北京持續遵守協議條款。
-
-在美國總統川普於邁阿密接待20國集團（G20）領袖之際，葛里爾（Jamieson Greer）在當地接受彭博電視（Bloomberg Television）訪問時指出，中國持續採購美國農產品，「我們也成功促使中方釋出更多稀土」。
-
-葛里爾表示：「因此若情況持續按照目前的方向發展，我們沒有理由不能延長協議。」
-
-當彭博電視問及美中貿易休戰將延長多久，葛里爾指出，他「偏好較短的期限」。
-
-葛里爾說，中國「正履行其在貿易協議中應盡的責任」，在採購黃豆的承諾方面也「正處於應有的進度」。
-
-但他也表示，若北京針對美國的出口管制措施採取報復行動，將構成「局勢升級」。（編譯：陳正健）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：葛里爾、美國、中國、20國集團
 
 
 ---
@@ -918,6 +924,42 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 
 ---
+### 美官員：美中貿易休戰期有望延長
+
+*2026-12-15 22:25*
+
+（中央社邁阿密15日綜合外電報導）美國貿易代表葛里爾今天表示，他有信心美中兩國於明年1月10日貿易休戰期限屆滿前將其延長；他傾向採取較短期的展延方式，以確保北京持續遵守協議條款。
+
+在美國總統川普於邁阿密接待20國集團（G20）領袖之際，葛里爾（Jamieson Greer）在當地接受彭博電視（Bloomberg Television）訪問時指出，中國持續採購美國農產品，「我們也成功促使中方釋出更多稀土」。
+
+葛里爾表示：「因此若情況持續按照目前的方向發展，我們沒有理由不能延長協議。」
+
+當彭博電視問及美中貿易休戰將延長多久，葛里爾指出，他「偏好較短的期限」。
+
+葛里爾說，中國「正履行其在貿易協議中應盡的責任」，在採購黃豆的承諾方面也「正處於應有的進度」。
+
+但他也表示，若北京針對美國的出口管制措施採取報復行動，將構成「局勢升級」。（編譯：陳正健）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：葛里爾、美國、中國、20國集團
+
+
+---
 ### 歐盟外交首長訪以色列　以方矢言遏止屯墾者暴力
 
 *2026-12-15 22:24｜洪培英*
@@ -1059,44 +1101,6 @@ OpenAI告訴Axios，這兩個機構的共同使命是確保「全球民眾都能
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：AI資料中心、人工智慧、記憶體、三星、Omdia、DRAM
-
-
----
-### 西班牙支付平台Redsys遭網攻　50萬張銀行卡受影響
-
-*2026-12-15 20:58｜更新：2026-12-15 21:22｜劉淑琴*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1333_wmkn_54765425751715_0.jpg?w=1200&ssl=1&quality=75" alt="西班牙電子支付平台Redsys 11月30日遭到網路攻擊，約50萬張銀行卡受影響。（示意圖／圖取自Unsplash圖庫）"></div><p align="center"><em>西班牙電子支付平台Redsys 11月30日遭到網路攻擊，約50萬張銀行卡受影響。（示意圖／圖取自Unsplash圖庫）</em></p>
-
-（中央社馬德里15日綜合外電報導）西班牙主要電子支付平台Redsys昨天深夜表示，平台於11月30日遭到網路攻擊，約50萬張銀行卡受影響。
-
-路透社報導，由於駭客日益鎖定敏感客戶資料，加上人工智慧（AI）助長全球企業與銀行面臨的網路攻擊，引發外界對詐欺、營運中斷，以及企業強化資安防禦所需成本的憂慮。
-
-Redsys表示，這起網攻影響39.7萬張西班牙國內銀行卡及10.3萬張國際銀行卡。
-
-Redsys強調，網攻當天即已遭到遏止，截至目前尚未發現與這起事件相關的詐欺行為。
-
-這起事件未影響實體店面付款交易，以及透過西班牙即時支付系統Bizum進行的交易，或使用先前已儲存為付款方式的卡片進行的線上消費。
-
-Redsys表示，先前未公開揭露這起事件，是為了保護用戶，並防止網路犯罪分子利用事件發動進一步攻擊。（編譯： 劉淑琴 ）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、網路攻擊、西班牙
 
 
 ---

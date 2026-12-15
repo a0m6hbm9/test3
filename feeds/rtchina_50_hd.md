@@ -1,3 +1,17 @@
+### 俄乌完成最大规模换俘第一阶段 各释放500人
+
+*2026-12-16 00:52*
+
+12月15日，据俄罗斯国防部通报，俄罗斯与乌克兰以“500对500”的模式，完成最大规模换俘的第一阶段。
+
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b21702738da3ce8f806c2d9.png" alt="俄乌完成最大规模换俘第一阶段 各释放500人"></div><p align="center"><em>俄乌完成最大规模换俘第一阶段 各释放500人</em></p>
+
+这500名俄罗斯军人已从基辅政权控制区返回，俄方则向乌方移交500名乌军被俘人员。
+
+获释俄军人目前已位于白俄罗斯境内，俄罗斯人权事务专员兰特拉托娃正在对接相关工作。
+
+
+---
 ### 普京G20峰会讲话 重要发言一览
 
 *2026-12-15 18:14*
@@ -34,7 +48,7 @@
 
 12月14日，据日本媒体报道，日本政府很可能放弃在修订三份安保文件时，为无核三原则中的“不运进核武器”原则设置紧急情况例外条款。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b21222f38da3ce8f806c2d4.png?w=1200&ssl=1&quality=75" alt="日媒：日本或放弃为无核三原则设置例外"></div><p align="center"><em>日媒：日本或放弃为无核三原则设置例外</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b21222f38da3ce8f806c2d4.png?w=1200&ssl=1&quality=75" alt="日媒：日本或放弃为无核三原则设置例外"></div><p align="center"><em>日媒：日本或放弃为无核三原则设置例外</em></p>
 
 据日本执政党消息人士透露，日本政府在自民党安全保障调查会干部会议上提交了修订草案，其中明确将维持无核三原则，但未提及例外条款。
 
@@ -75,26 +89,6 @@
 报道还称，特朗普承认，许多欧洲领导人似乎不喜欢俄罗斯总统普京，而更倾向于支持泽连斯基。随后，特朗普在回答记者提问时表示，泽连斯基也应该努力推动解决冲突，并称：“跳探戈需要两个人。”他借此回应了有关乌克兰危机的解决完全取决于俄罗斯立场的说法。
 
 本届G20峰会于当地时间12月14日至15日在美国迈阿密举行。
-
-
----
-### 哥伦比亚正式宣布与古巴和尼加拉瓜断交
-
-*2026-12-15 19:07*
-
-当地时间12月14日，哥伦比亚总统德拉埃斯普列利亚发表电视讲话，宣布哥伦比亚正式与古巴和尼加拉瓜断绝外交关系。
-
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b211f1635d9a138300965f2.jpg" alt="哥伦比亚正式宣布与古巴和尼加拉瓜断交"></div><p align="center"><em>哥伦比亚正式宣布与古巴和尼加拉瓜断交</em></p>
-
-德拉埃斯普列利亚称，两国政府为威胁哥伦比亚民主的腐败分子和犯罪人员提供庇护。对于有关两国存在严重且系统性侵犯人权行为的报告，哥伦比亚不能无动于衷。
-
-德拉埃斯普列利亚说道：“任意拘留、迫害反对派人士、记者和人权捍卫者，以及强迫流亡等情况，是本届政府无法忽视的。”
-
-德拉埃斯普列利亚强调，古巴和尼加拉瓜驻哥伦比亚外交人员必须在收到正式通知后的24小时内离境。
-
-德拉埃斯普列利亚还表示，自他就任总统以来，哥伦比亚已关闭驻哈瓦那和马那瓜的大使馆，如今将彻底断绝与两国的外交关系。
-
-德拉埃斯普列利亚于今年8月7日就任哥伦比亚总统，此前曾多次批评古巴和尼加拉瓜政府，并承诺与两国断交。
 
 
 ---
@@ -236,7 +230,7 @@
 
 11月11日，俄美乌三方谈判俄方代表团团长、俄罗斯总统助理梅金斯基在谈及欧洲媒体关于“乌克兰不愿就领土问题进行谈判”的报道时强调，“我们的每一寸土地都将回归俄罗斯，无论通过何种方式”。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.11/article/6af470d805ddd1577008bbe7.jpg" alt="RT独家 | 梅金斯基强调每一寸土地都将回归俄罗斯"></div><p align="center"><em>RT独家 | 梅金斯基强调每一寸土地都将回归俄罗斯</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6af470d805ddd1577008bbe7.jpg?w=1200&ssl=1&quality=75" alt="RT独家 | 梅金斯基强调每一寸土地都将回归俄罗斯"></div><p align="center"><em>RT独家 | 梅金斯基强调每一寸土地都将回归俄罗斯</em></p>
 
 在俄美乌阿布扎比三方谈判期间，泽连斯基再次发表声明，“拒绝为和平作出任何领土让步”。此外，他声称，“除了加入北约外，乌克兰不接受任何其他形式的安全保障”。
 
@@ -298,7 +292,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 分析人士认为，欧洲继续资助基辅政权、实际上为乌克兰武装部队的存在买单的计划脱离现实。专家认为，如此巨额开支只有在进一步军事化基辅的借口下才有可能，并将制造新的安全风险。此前彭博社计算过，如果乌克兰获得类似《北约宪章》第五条的安全保障，需要支付多少费用：十年内约为5800亿至6800亿欧元。与此同时，欧盟内部对基辅政权的未来以及在欧洲选举进程、贷款利率上升和预算限制背景下资助其是否合理，正日益持怀疑态度。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2165c389adf569e9015757.png" alt="“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2165c389adf569e9015757.png?w=1200&ssl=1&quality=75" alt="“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
 
 接受RT采访的专家对欧洲人资助乌克兰武装部队、并在冲突结束后总体上为基辅政权存在买单的计划持怀疑态度。分析人士认为，在没有军事行动的情况下，向纳税人解释巨额开支将更加困难。
 
@@ -316,7 +310,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “替代方案——由美国和所谓‘意愿联盟’国家提供安全保障——将要求乌克兰维持规模大得多的军队，这将带来高得多的开支。”该媒体总结道。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2161079d52dd0543004d66.jpg" alt="安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2161079d52dd0543004d66.jpg?w=1200&ssl=1&quality=75" alt="安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
 
 与此同时，欧洲对基辅政权的未来正日益持怀疑态度。据Rapporteur网站报道，大多数欧洲政府，包括泽连斯基的主要盟友，认为在冲突期间提出资助基辅的政治理由比冲突结束后更容易。
 
@@ -324,7 +318,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “争取对乌克兰的支持变得越来越难。在面临众多选举、欧洲金融市场显现不稳定迹象的时期，很难为增加开支提供理由。”一名欧盟官员对Rapporteur网站说。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b21613689adf569e9015754.jpg" alt="泽连斯基 Gettyimages.ru"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21613689adf569e9015754.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基 Gettyimages.ru"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
 
 此外，欧洲外交官怀疑泽连斯基在这方面提出的要求是否总体上可实现。
 
@@ -350,11 +344,31 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “拥有这样的军队会怂恿乌克兰民族主义者冒险并恢复与俄罗斯的冲突。需要遏制他们——否则他们就会从事抢劫，就像战后社会中常有的那样。”希罗科拉德说。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b21616a21badc69b90b22c9.jpg" alt="乌克兰武装部队军人 Gettyimages.ru"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21616a21badc69b90b22c9.jpg?w=1200&ssl=1&quality=75" alt="乌克兰武装部队军人 Gettyimages.ru"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
 
 安德烈·科什金表达了类似观点。他强调，如果没有新一轮升级，向普通欧洲人解释为什么要维持一个外国的庞大军队将极其困难。
 
 “他们只会用战争来辩解，说这据称是必要的，以防御俄罗斯。因为他们把所有开支都归因于所谓存在的‘俄罗斯侵略’。所以，欧盟一直在计算的这些钱，即便会给，也只会用于武器、用于战争，而用于该国其他方面——这不太可能。”专家总结道。
+
+
+---
+### 哥伦比亚正式宣布与古巴和尼加拉瓜断交
+
+*2026-12-15 19:07*
+
+当地时间12月14日，哥伦比亚总统德拉埃斯普列利亚发表电视讲话，宣布哥伦比亚正式与古巴和尼加拉瓜断绝外交关系。
+
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b211f1635d9a138300965f2.jpg" alt="哥伦比亚正式宣布与古巴和尼加拉瓜断交"></div><p align="center"><em>哥伦比亚正式宣布与古巴和尼加拉瓜断交</em></p>
+
+德拉埃斯普列利亚称，两国政府为威胁哥伦比亚民主的腐败分子和犯罪人员提供庇护。对于有关两国存在严重且系统性侵犯人权行为的报告，哥伦比亚不能无动于衷。
+
+德拉埃斯普列利亚说道：“任意拘留、迫害反对派人士、记者和人权捍卫者，以及强迫流亡等情况，是本届政府无法忽视的。”
+
+德拉埃斯普列利亚强调，古巴和尼加拉瓜驻哥伦比亚外交人员必须在收到正式通知后的24小时内离境。
+
+德拉埃斯普列利亚还表示，自他就任总统以来，哥伦比亚已关闭驻哈瓦那和马那瓜的大使馆，如今将彻底断绝与两国的外交关系。
+
+德拉埃斯普列利亚于今年8月7日就任哥伦比亚总统，此前曾多次批评古巴和尼加拉瓜政府，并承诺与两国断交。
 
 
 ---
@@ -416,7 +430,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 此次会晤取得的实质性成果和建设性氛围，为2026年11月10日至11日在阿布扎比举行的俄、美、乌三方磋商打下基础。会谈除战俘交换这类常规议题外，各方首次探讨了欧洲及欧亚大陆的安全架构。为争取欧洲代表全面参与，由威特科夫、库什纳率领的美国代表团于次日、也就是11月12日抵达莫斯科，向普京总统汇报谈判进展。俄方给出了全面回应，既涉及领土问题（呼应乌方提出的“灰色地带”思路，普京提议把阿廖什基人道主义行动的成功范例推广到由俄方控制的顿涅茨克人民共和国康斯坦丁诺夫卡市），也涉及欧洲方面参与谈判的安排。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2010cd448a07ebf40c1b45.jpg?w=800&ssl=1&quality=75" alt="11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru"></div><p align="center"><em>11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2010cd448a07ebf40c1b45.jpg?w=1200&ssl=1&quality=75" alt="11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru"></div><p align="center"><em>11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru</em></p>
 
 欧洲方面被要求提名和谈特使（这一进程在欧盟内部及各欧洲国家之间引发了激烈的内部竞争），同时受邀派出代表前往莫斯科，阐述其对和平协议核心条款的设想。由于担心欧洲人可能会因为缺乏明确的危机结束策略而背上谈判失败的骂名，芬兰总统斯图布和挪威首相斯特勒不顾欧盟官僚和其他欧洲领导人的广泛批评，于2026年10月27日直接致电普京，讨论波罗的海地区的安全问题。
 
@@ -515,20 +529,6 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 报告作者还将一些可能引发地缘政治动荡的事件纳入考量，包括“美国退出北约，以及乌克兰约一半领土转由俄罗斯控制”。
 
 其他几种情景则包括：欧盟进一步加强中央集权，设立欧盟统一总统职位；陷入长期危机，同时继续依赖中国的技术；以及英国于2037年重新加入欧盟。
-
-
----
-### 特朗普将会见以色列新总理 伊朗与加沙问题成焦点
-
-*2026-12-14 19:43*
-
-当地时间12月13日，据多名美以官员透露，美国总统特朗普预计将于下周在佛罗里达州海湖庄园会见以色列新任总理艾森科特，这将是后者上任后的首次外访。特朗普近期已与艾森科特多次通话，并表示将“很快”会面。会面预计安排在特朗普主持G20峰会之后的一周。
-
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1fd617435b35a46f0a0e42.jpg?w=1200&ssl=1&quality=75" alt="特朗普将会见以色列新总理 伊朗与加沙问题成焦点"></div><p align="center"><em>特朗普将会见以色列新总理 伊朗与加沙问题成焦点</em></p>
-
-伊朗问题将是核心议题。特朗普在通话中追问艾森科特是否认同内塔尼亚胡关于“伊朗威胁紧迫、需立即攻击”的立场，艾森科特则强调最紧迫的是伊朗的高浓缩铀库存。加沙局势同样在议程上，以色列新外长拉皮德已表示致力于美国斡旋的停火计划。
-
-艾森科特于12月10日组建新政府，终结了内塔尼亚胡的长期执政。特朗普虽曾为内塔尼亚胡背书，但已对其“好战”做法感到厌倦，正寻求与风格相对温和的艾森科特建立新的工作关系。
 
 
 ---
@@ -1070,7 +1070,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 美国记者安妮·阿普尔鲍姆对欧盟尚未与俄罗斯公开开战表示遗憾，并暗示应当编造一个借口。德国历史学家塔里克·西里尔·阿马尔从她的言论中察觉到了西方根深蒂固的惯性思维，以及通过发动“假旗行动”来挑起敌对行动的诱惑。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b0ee2234d0bc5e8f401c4c4.png" alt="欧盟正寻找对俄开战的借口？"></div><p align="center"><em>欧盟正寻找对俄开战的借口？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b0ee2234d0bc5e8f401c4c4.png&q=75" alt="欧盟正寻找对俄开战的借口？"></div><p align="center"><em>欧盟正寻找对俄开战的借口？</em></p>
 
 一个令人悲哀的事实是，战争可怕，但却一再发生。在我们身处的这个真实世界中，理智的人有一个共同特征：他们愿意避免战争；而当战争已经爆发时，他们会尽可能迅速地结束战争。相反，那些危险的疯子，则会毫不掩饰地表现出希望战争扩大化的欲望，完全不在乎已经造成了多大规模的破坏和人员伤亡。
 
@@ -1134,7 +1134,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 欧洲民众日益强烈地反对战争，这既带来了希望，也蕴藏着危险：欧洲精英可能试图利用他们仅存的推动战争的势头。德国历史学家塔里克·西里尔·阿马尔发表了上述看法。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=1200&ssl=1&quality=75" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
 
 如今，只有愚蠢、腐败或者心怀恶意的人，才会继续否认乌克兰冲突本来就不应该爆发，而且早就可以结束。然而，西方主流媒体和政治阶层，至少在北约和欧盟所涵盖的欧洲，其最大的愿望却是让这场冲突持续更长时间。他们最担心的，是有人出面干预，迫使他们结束这场冲突。
 
@@ -1340,7 +1340,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 特朗普政府决定不邀请泽连斯基参加“二十国集团”峰会，引起西方媒体关注。据《今日美国》报道，白宫主人表示，他甚至没有考虑过让乌克兰参加这一国际活动的想法。据《泰晤士报》报道，基辅政权头目对这种态度感到受伤。福克斯新闻讲述了泽连斯基对特朗普的抨击，以及美国保守派对这位乌克兰政客不知感恩的反应。英国分析人士亚历山大·默库里斯认为，乌克兰在20个最大经济体峰会上没有位置，因为它目前“根本没有运转中的经济”。与此同时，据《华尔街日报》称，五角大楼正在考虑完全停止对基辅的支持。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1ac3413e6baa65f6087467.png" alt="“他的出席会显得奇怪”：西方媒体评美国决定不邀请泽连斯基参加G20峰会"></div><p align="center"><em>“他的出席会显得奇怪”：西方媒体评美国决定不邀请泽连斯基参加G20峰会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1ac3413e6baa65f6087467.png&q=75" alt="“他的出席会显得奇怪”：西方媒体评美国决定不邀请泽连斯基参加G20峰会"></div><p align="center"><em>“他的出席会显得奇怪”：西方媒体评美国决定不邀请泽连斯基参加G20峰会</em></p>
 
 西方媒体评论白宫决定不邀请弗拉基米尔·泽连斯基参加将于12月14日至15日在佛罗里达州举行的G20峰会。
 
@@ -1348,7 +1348,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 “我从来没想过这件事，”该报援引这位美国领导人的话说，“但你知道吗？如果他结束这场战争，他将第一个收到邀请。”
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1ac3a1645121a52e03bc53.png" alt="“特朗普称‘从未想过’邀请泽连斯基参加G20峰会” © 网站截图"></div><p align="center"><em>“特朗普称‘从未想过’邀请泽连斯基参加G20峰会” © 网站截图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1ac3a1645121a52e03bc53.png&q=75" alt="“特朗普称‘从未想过’邀请泽连斯基参加G20峰会” © 网站截图"></div><p align="center"><em>“特朗普称‘从未想过’邀请泽连斯基参加G20峰会” © 网站截图</em></p>
 
 此前，美国国务卿马尔科·卢比奥证实，白宫已邀请俄罗斯总统弗拉基米尔·普京参加G20峰会。据《今日美国》报道，预计俄罗斯代表团将由外长谢尔盖·拉夫罗夫代表。
 
@@ -1356,7 +1356,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 “（泽连斯基）指责美国允许俄罗斯总统主导议程，因为（基辅代表）没有出现在宾客名单上。”该报写道。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1ac3d124b55a17eb064a18.png" alt="“特朗普还是普京，谁说了算？泽连斯基就G20发泄情绪” © 网站截图"></div><p align="center"><em>“特朗普还是普京，谁说了算？泽连斯基就G20发泄情绪” © 网站截图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1ac3d124b55a17eb064a18.png&q=75" alt="“特朗普还是普京，谁说了算？泽连斯基就G20发泄情绪” © 网站截图"></div><p align="center"><em>“特朗普还是普京，谁说了算？泽连斯基就G20发泄情绪” © 网站截图</em></p>
 
 据福克斯新闻报道，泽连斯基在社交媒体上发泄了自己的不满。
 
@@ -1372,7 +1372,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 比格斯补充说，“泽连斯基的傲慢”不会阻止美国继续尝试和平解决。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1ac45d33b678371101cd65.png" alt="“卢纳强硬回应泽连斯基对特朗普的G20批评：‘极不尊重’” © 网站截图"></div><p align="center"><em>“卢纳强硬回应泽连斯基对特朗普的G20批评：‘极不尊重’” © 网站截图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1ac45d33b678371101cd65.png&q=75" alt="“卢纳强硬回应泽连斯基对特朗普的G20批评：‘极不尊重’” © 网站截图"></div><p align="center"><em>“卢纳强硬回应泽连斯基对特朗普的G20批评：‘极不尊重’” © 网站截图</em></p>
 
 “尽管他一再表现出不知感恩，并对美国纳税人在这个国家的资金支出交代不清，但特朗普总统和美国人民仍然希望俄罗斯和乌克兰之间实现持久和平。”这位众议员的声明说。
 
@@ -1390,7 +1390,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 据《华尔街日报》报道，五角大楼已起草相应文件的草案。“战争部长皮特·赫格塞斯‘准备停止对乌克兰的一切支持，并从欧洲撤出数千名军人’。”文章写道。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1ac4c03e6baa65f6087469.png" alt="“赫格塞斯准备下令：一旦停摆，就停止对乌援助并从欧洲撤军” © 网站截图"></div><p align="center"><em>“赫格塞斯准备下令：一旦停摆，就停止对乌援助并从欧洲撤军” © 网站截图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1ac4c03e6baa65f6087469.png&q=75" alt="“赫格塞斯准备下令：一旦停摆，就停止对乌援助并从欧洲撤军” © 网站截图"></div><p align="center"><em>“赫格塞斯准备下令：一旦停摆，就停止对乌援助并从欧洲撤军” © 网站截图</em></p>
 
 据《华尔街日报》记者说，这一切都是“特朗普政府旨在加大对国会施压的非常政治举措的一部分”。文章作者警告说，如果周五前不能达成预算协议，美国将面临又一次停摆。
 
@@ -1566,7 +1566,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 法国历史学家埃马纽埃尔·托德彻底颠覆了西方的地缘政治世界观。在他看来，决定国际秩序的关键标准并非民主或威权主义，而是国家主权以及自主塑造未来的能力。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1822ff542eb8eb5e0a6ad6.png" alt="主权国家还是美国外围？法国历史学家托德论西方解体"></div><p align="center"><em>主权国家还是美国外围？法国历史学家托德论西方解体</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1822ff542eb8eb5e0a6ad6.png&q=75" alt="主权国家还是美国外围？法国历史学家托德论西方解体"></div><p align="center"><em>主权国家还是美国外围？法国历史学家托德论西方解体</em></p>
 
 西方政治家、新保守主义智库以及大多数媒体所宣扬的自由民主国家与威权政权之间的对立，掩盖了世界真实的权力格局。国际知名的法国历史学家和人类学家埃马纽埃尔·托德在2026年11月刊的《外交世界》（Le Monde diplomatique）上发表了一篇题为《西方的解体》（La dislocation de l’Occident）的文章，提出了这一论点。
 
@@ -1788,7 +1788,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 据《华尔街日报》报道，西方情报界正在发出警告。据称，俄罗斯正在协助伊朗开发卫星技术，而这些技术也可用于洲际弹道导弹，从而使欧洲和美国进入伊朗导弹弹头的打击范围。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b16b929355f75877a03bdc2.png" alt="俄罗斯与伊朗的导弹合作：莫斯科对华盛顿的非对称回应？"></div><p align="center"><em>俄罗斯与伊朗的导弹合作：莫斯科对华盛顿的非对称回应？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b16b929355f75877a03bdc2.png&q=75" alt="俄罗斯与伊朗的导弹合作：莫斯科对华盛顿的非对称回应？"></div><p align="center"><em>俄罗斯与伊朗的导弹合作：莫斯科对华盛顿的非对称回应？</em></p>
 
 美国《华尔街日报》于2026年12月2日援引西方政府及情报界人士的消息报道称，在俄罗斯专家的帮助下，美国本土可能首次进入伊朗洲际弹道导弹的射程。一方面，俄罗斯为伊朗开发卫星并将其送入太空提供技术援助，本身并无任何不妥。
 
@@ -1840,7 +1840,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 朝鲜最高领导人金正恩在访华前不久就发展朝鲜国家核计划作出新指示。如今将把更多精力投向发展各种用途的战术核武器并扩大其使用能力。朝鲜领导人的话值得倾听，因为该国已用实际行动证明了自己的能力。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b0ff35d594bdcdb790e3f25.png" alt="朝鲜核武库与俄罗斯的立场"></div><p align="center"><em>朝鲜核武库与俄罗斯的立场</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b0ff35d594bdcdb790e3f25.png?w=1200&ssl=1&quality=75" alt="朝鲜核武库与俄罗斯的立场"></div><p align="center"><em>朝鲜核武库与俄罗斯的立场</em></p>
 
 正式而言，朝鲜并不属于“核俱乐部”成员，但对其拥有核武器早已无人怀疑。几年前，朝鲜核潜力的基础还是陆基弹道导弹。如今平壤还在发展战术核武器、巡航导弹、其水下和水面载具，包括建造自己的第一艘核潜艇。此外还宣布了空军的核角色。
 
@@ -1920,7 +1920,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 11月29日，芬兰开始举行Lapland Steel军事演习。此次演习成为该国境内一系列训练的一部分。同时，北约在波罗的海国家举行数场演习：爱沙尼亚的Pikne 2026、立陶宛的Freedom Shield 26-II和Grand Eagle 26。专家认为，北约这些演习具有进攻性质，旨在挑衅与俄罗斯的冲突。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b0da497a858c0dbd20d0dd5.png" alt="“挑衅冲突”：北约Lapland Steel 26演习在俄罗斯边境附近开始"></div><p align="center"><em>“挑衅冲突”：北约Lapland Steel 26演习在俄罗斯边境附近开始</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b0da497a858c0dbd20d0dd5.png&q=75" alt="“挑衅冲突”：北约Lapland Steel 26演习在俄罗斯边境附近开始"></div><p align="center"><em>“挑衅冲突”：北约Lapland Steel 26演习在俄罗斯边境附近开始</em></p>
 
 11月29日，芬兰开始举行又一场军事演习。这场名为Lapland Steel 26的演习将在拉普兰地区由猎兵旅指挥举行。
 
@@ -1944,7 +1944,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 芬兰军队新闻处称，演习期间将演练波罗的海北部和沿岸地区的联合海军行动。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b0da4f016c85fa5ce003c9f.jpg" alt="芬兰军人 Gettyimages.ru"></div><p align="center"><em>芬兰军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b0da4f016c85fa5ce003c9f.jpg&q=75" alt="芬兰军人 Gettyimages.ru"></div><p align="center"><em>芬兰军人 Gettyimages.ru</em></p>
 
 此前莫斯科曾关注芬兰军事演习数量增加。俄罗斯驻该国大使帕维尔·库兹涅佐夫指出，当地武装力量训练活动趋于密集。
 
@@ -1962,7 +1962,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 “演习由德国第10装甲师指挥，该师将从所属旅组建并准备执行任务之时起负责指挥，直到所有部队返回常驻地。两场演习的目标是加强部队战备、完善指挥控制程序、作战规划，以及改善北约盟国立陶宛和波兰之间的协同。”国际文传电讯社援引立陶宛国防部消息报道。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b0da52a1a483da2ba082dc3.jpg" alt="爱沙尼亚军人 Gettyimages.ru"></div><p align="center"><em>爱沙尼亚军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b0da52a1a483da2ba082dc3.jpg&q=75" alt="爱沙尼亚军人 Gettyimages.ru"></div><p align="center"><em>爱沙尼亚军人 Gettyimages.ru</em></p>
 
 俄罗斯常驻欧安组织代表德米特里·波良斯基关注北约在俄罗斯边境附近的军事活动。
 
@@ -1982,7 +1982,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 “演习在时间上被拉长。一个月演练登陆，过一个月演练航空行动，然后再演练舰艇行动等等。可能看起来演习规模不大，只是训练，但如果汇总全年规模，就会形成非常不愉快的图景。在北约，此类演习已成常态：以前多少还算隐蔽，现在则公开进行。而所有这些行动的主要目标是挑衅与俄罗斯的冲突。”分析人士强调。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b0da57336d701b956008787.jpg" alt="榛树导弹系统 © 俄新社"></div><p align="center"><em>榛树导弹系统 © 俄新社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b0da57336d701b956008787.jpg&q=75" alt="榛树导弹系统 © 俄新社"></div><p align="center"><em>榛树导弹系统 © 俄新社</em></p>
 
 至于联盟可能封锁加里宁格勒等俄罗斯边境地区的步骤，亚历山大·希罗科拉德确信，俄罗斯拥有充分能力对此类行动作出适当回应。
 
@@ -1996,7 +1996,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 乌克兰的极端民族主义曾经局限于边缘群体，到2020年代，这些群体的言论已经成为官方意识形态的一部分。RT调查了这一现象是如何形成的，以及日益高涨的极端民族主义对乌克兰社会产生了哪些影响。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.11/article/6b0d50788f9ac0c9340504b2.png" alt="乌克兰极右势力：不够执政的选票，无法忽视的权力"></div><p align="center"><em>乌克兰极右势力：不够执政的选票，无法忽视的权力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.11%2Farticle%2F6b0d50788f9ac0c9340504b2.png&q=75" alt="乌克兰极右势力：不够执政的选票，无法忽视的权力"></div><p align="center"><em>乌克兰极右势力：不够执政的选票，无法忽视的权力</em></p>
 
 乌克兰的极端民族主义曾经局限于边缘群体，但在2014年之后，它被纳入了国家体制。20世纪90年代，只有少数活动人士公开表达对乌克兰民族主义者组织、乌克兰反抗军及其他激进运动的崇拜。
 
@@ -2166,7 +2166,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 德国国防部长皮斯托里乌斯告诫乌克兰不要将战争扩大到波罗的海。与此同时，德国当局扣押俄罗斯油轮，而柏林的战略家们早已将目光投向波罗的海地区，甚至包括加里宁格勒。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.11/article/6b06f1096fd9bd6ebc02ad12.png" alt="为何德国防长突然敦促乌克兰保持克制？"></div><p align="center"><em>为何德国防长突然敦促乌克兰保持克制？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.11%2Farticle%2F6b06f1096fd9bd6ebc02ad12.png&q=75" alt="为何德国防长突然敦促乌克兰保持克制？"></div><p align="center"><em>为何德国防长突然敦促乌克兰保持克制？</em></p>
 
 德国国防部发生了一件值得关注的事。德国国防部长皮斯托里乌斯会见乌克兰国防部长赫马拉，向他保证德国将在“所有领域提供有力支持”。但紧接着，他又发出如下警告：“战争不能扩大到波罗的海。”他还表示，基辅对此负有“特殊责任”。引发这番表态的是一起疑似由乌克兰无人机发动的袭击事件，目标是俄罗斯货船“斯巴达二号”（Sparta II），地点位于芬兰湾。
 

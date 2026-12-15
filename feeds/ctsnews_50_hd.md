@@ -834,88 +834,6 @@ G20峰會焦點之一，包括歐洲各國圍剿俄羅斯總統普丁。普丁�
 
 
 ---
-### 台中12/15起「停水46小時」！　停水時間、影響範圍一次看 - 生活
-
-*2026-12-02 10:40｜華視新聞網*
-
-台中12/15起「停水46小時」！ 停水時間、影響範圍一次看
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp" alt="(圖/台中市政府)"></div><p align="center"><em>(圖/台中市政府)</em></p>
-
-台灣自來水公司辦理「115年台中市第三供水區備援管線改接五合一工程」聯合停水工程，預計自12月15日（週二）0時至16日（週三） 22時停水，共計46小時。停水區域包含台中市北屯區、北區、東區、中區、南區、大里區、太平區、烏日區以及大肚區等9區，停水戶數29萬8,771戶，呼籲市民儘早儲水備用。
-
-台灣自來水公司第四區管理處為強化大台中地區供水備援能力，提升供水系統調度彈性、供水韌性及穩定性，辦理備援管線建置及相關閥類更新工程，為避免重複停水，辦理「115年台中市第三供水區備援管線改接五合一工程」聯合停水工程。
-
-停水時間自12月15日0時至16日22時，共計46小時，自來水公司建議民眾，預先於停水前12小時完成儲水，避免於開始停水前大量儲水，導致管線末端用戶無水可用。
-
-因應此次停水，自來水公司將派遣14台水車巡迴補水，並設置140處臨時取水站，民眾可於停水期間洽詢1910免付費服務專線，查詢停、復水狀況，另歡迎市民加入自來水公司LINE官方帳號，即時接收停水通知。
-
-台中市政府經發局提醒，停水期間市民應關閉抽水機電源，避免馬達空轉而損壞或導致火災，復水後請將抽水機「排氣閥打開排氣｣，避免空氣阻塞無法進水。此外，水量運送過程及復水調配水量須分段排氣，於恢復供水時，大樓或用戶配水池及水塔須補滿水量，故管線末端或巷弄區域，將延後恢復供水，呼籲市民儘早儲水備用。
-
-(一)北屯區： 軍功里、水景里、三和里、廍子里、民政里、東山里、和平里、民德里、大坑里、北興里、北京里、北屯里、三光里、平昌里、平安里、平德里、舊社里(部分)、東光里(部分)、松勇里(部分)、松茂里(部分)。
-
-(二)北區： 建成里、錦洲里、建德里、錦村里(部分)、金華里(部分)。
-
-(五)南區： 新榮里、長榮里、工學里、永和里、長春里、和平里、福順里、南和里、國光里、城隍里、福興里、永興里、平和里、樹義里、江川里、南門里、積善里、德義里、崇倫里(部分)、樹德里(部分)、福平里(部分)。
-
-(八)大肚區： 中和里、王田里、福山里、社腳里、營埔里。
-
-(九)烏日區： 榮泉里、湖日里、九德里、五光里、前竹里、仁德里、光明里、烏日里(部分)、三和里(部分)、東園里(部分)。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112299.jpg"></div>
-
-標籤：自來水、台中、停水、儲水
-
-
----
-### 桃園惡火3死！「疑鐵門電線短路」　29歲母2幼子亡 - 社會
-
-*2026-12-15 12:00｜華視新聞網*
-
-桃園惡火3死！「疑鐵門電線短路」 29歲母2幼子亡
-
-一場火警奪走三條人命，一家四口天人永隔！昨(14)日晚上8點多，桃園新屋一棟透天厝，發生火警，鄰居沒聽到呼救聲，但濃煙竄出來，嚇得趕緊報案！警消在現場，先在樓梯間發現7歲的男童，全身燒傷相當嚴重，上二樓又發現29歲的媽媽和3歲的小兒子，被濃煙嗆暈！雖然三人都緊急送醫，還是回天乏術，目前初步研判，疑似是一樓鐵門電線短路起火。
-
-警消接獲報案趕往火警現場，濃煙不斷從透天厝往外竄，鄰居全都站在路邊急著指引，因為屋子裡面還有母子三人，怎麼叫都沒回應也沒看到他們逃出來，鄰居VS.記者說：「就是沒有聲音，(只聞到味道沒有人叫救命)，對，她有可能她人在二樓，她一下來被那個煙就嗆到了啦。」
-
-現場民眾拍下火警當時的狀況，門口角落的雜物堆火勢相當猛烈，14日晚上8點多接近9點，鄰居一聞到燒焦味馬上出外查看，一發現濃煙就立刻報案，鄰居說：「我裡面也是濃煙密布啊，老人家睡在裡面，蓋著棉被不敢出來，一直喊我啊，聽他丈母娘講，(他們)冰箱故障，我在後面以為是割草機咧，最近這兩三天，是也有可能啦。」
-
-這起住宅火警發生在桃園新屋埔頂路，疑似是鐵門電線短路起火，客廳外的鐵皮加蓋車庫燒起來，警消邊滅火邊搜救先在一二樓樓梯間，發現7歲的古姓男童但他全身受到，超過百分之五十的燒燙傷傷勢嚴重，再往二樓走後方的房間又找到，29歲的媽媽和3歲的小兒子。
-
-他們被濃煙嗆暈已經沒了呼吸心跳，三人送醫急救還是沒能救回來，桃園市消防局新屋分隊小隊長李汯桀說：「抵達現場時，建築物一樓已全面燃燒，關係人表示，屋內有三名民眾待救，立即布線搶救。」
-
-案發當時從事物流業的爸爸，才剛下班回家就看到消防車，停在家門口救火沒想到，一場火警一次奪走太太，跟兩個兒子的寶貴生命，警消初步研判是電線走火，但詳細的起火原因，還要等火調科進一步確認。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112114.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610043086106.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/da/63/49/31/da634931c20a88ba1b1ba8a5cc5a366c.webp"></div>
-
-標籤：火警、鐵門、電線、惡火
-
-
----
 ### 未來一週天氣變化大！週末「強冷空氣」報到　氣象署曝最冷時段 - 氣象
 
 *2026-12-15 11:25｜華視新聞網*
@@ -959,6 +877,44 @@ G20峰會焦點之一，包括歐洲各國圍剿俄羅斯總統普丁。普丁�
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112075.jpg"></div>
 
 標籤：天氣、冷氣團、降雨、降溫、氣象
+
+
+---
+### 綠營轟盧將10名首長轉任「卡位」　人事處：均依法辦理 - 政治
+
+*2026-12-14 19:50｜華視新聞網*
+
+綠營轟盧將10名首長轉任「卡位」 人事處：均依法辦理
+
+台中市政府即將要進行政權交接，不過民進黨市議員抨擊，現任市長盧秀燕卸任前，將10位一級主管轉任參事和參議等職務，再代理局處首長，質疑是提前替卸任首長卡位，對此台中市人事處強調，首長職務調整與人事任用都依相關法規辦理，而市長當選人何欣純則說，會來和10位一級主管詳談，了解他們能為市政提供的專長，希望適材適用。
+
+穿著白上衣黑色裙子，走在台中市長盧秀燕後面的，是現在擔任參議的前秘書處長顏迺倫，綠營抨擊盧秀燕卸任前，將10位市府一級主管轉任參事及參議再代理局處首長，除了跟著盧秀燕入府顏迺倫現在擔任參議，因為非洲豬瘟下台的前環保局長陳宏益擔任技監，經發局長張峯源出任顧問。
+
+另外還有，運動局長游志祥，都發局長李正偉，農業局長李逸安，文化局長陳佳君，和原民會主委楊馨怡都出任參事，水利局長范世億出任顧問，還有建設局長陳大田出任技監。
+
+綠營抨擊，這10位一級主管，轉任參事或參議還是以代理的方式，卡首長職務，卸任首長後他們在市府裡還是有幕僚職位，台中市議員(民)周永鴻說：「(這些局處首長)要知所進退，卡了人家的位子，領了那樣的薪水，用了那樣的特支費，然後還要繼續卡在那樣的位置。」
+
+綠營批盧秀燕把市府人事，卡好卡滿，對此人事處說，人事任用和職務調整都依相關法令辦理，台中市長當選人(民)何欣純說：「會一一的跟他們詳談，可以提供他們過去的專長也好，或者是他們未來的展望。」
+
+何欣純即將上任，強調適才適用，首波小內閣名單也出爐，兩位副市長分別由，教育部政務次長張廖萬堅，以及前行政院國土安全辦公室主任林傑出任，中華職棒副秘書長蔡克斯接掌運動局，曾擔任何欣純競總發言人的林俊裕出任新聞局長，年僅28歲是這波名單中最年輕首長，另外現任地方稅務局沈政安則是獲得留任。
+
+台中市長當選人(民)何欣純說：「我說我要組成最強的台中隊，延攬的還有不分黨派的人才。」何欣純首波小內閣，跨縣市攬才也啟用年輕世代，她也預告第二波局處名單，將在下週陸續公布。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611283106363.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112326.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112324.jpg"></div>
+
+標籤：台中、民進黨、盧秀燕、卸任
 
 
 ---
@@ -1364,9 +1320,9 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111988.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112326.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111980.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112325.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

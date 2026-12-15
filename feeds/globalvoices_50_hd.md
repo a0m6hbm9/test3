@@ -718,7 +718,7 @@ ANC總部。影像來源： Babak Fakhamzadeh. 授權條款：需標示原作者
 
 港警考慮使用無人機執行例行勤務，並利用AI分析無人機捕捉的影像。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/12/pexels-peepsbeirne-20339626.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/12/pexels-peepsbeirne-20339626-1200x683.jpg?w=1200&ssl=1&quality=75"></div>
 
 飛行中的無人機。由Ryan Beirne上傳至 Pexels ，可免費使用。
 

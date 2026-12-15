@@ -1,3 +1,71 @@
+### 以色列寻求与欧盟重启关系　承诺遏止屯垦者暴力
+
+*2026-12-15 14:35｜更新：2026-12-15 15:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546993.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社耶路撒冷15日电） 以色列新政府今天欢迎欧盟外交政策最高代表来访，表示希望改善与欧盟恶化的关系，并对国际社会批评以色列屯垦者侵害巴勒斯坦人表达理解，并矢言采取行动遏止暴力。
+
+欧盟外交与安全政策高级代表卡拉斯（Kaja Kallas）是以色列总理艾森科特（Gadi Eisenkot）上周接替右翼前总理尼坦雅胡（Benjamin Netanyahu）后，首位访问以色列的外国政要。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+卡拉斯再次提起，以色列极端屯垦者在约旦河西岸（West Bank）频繁对巴勒斯坦人施暴的问题。以色列外交部长拉皮德（Yair Lapid）也承认，国际社会的相关批评具正当性。
+
+拉皮德在卡拉斯抵达时拥抱她，并指出以色列与欧盟「共享核心价值」。欧盟是以色列最大贸易伙伴，且双方拥有广泛合作协议作为合作基础。
+
+由于约旦河西岸的以色列屯垦者暴力猖獗，以及以色列在当地兴建屯垦区，一些西方国家对以色列实施特定制裁措施。这些屯垦区在国际法上为非法。
+
+卡拉斯对以色列立场出现转变表示欢迎，包括矢言遏止屯垦者暴力，以及与西班牙和爱尔兰恢复全面关系；这两个国家一直是欧盟内部向以色列施压的主要国家。
+
+卡拉斯稍晚将在约旦河西岸会见巴勒斯坦自治政府（Palestinian Authority）人士。她也说，欧盟希望与以色列合作，让更多援助物资进入加萨走廊（Gaza Strip）。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 纽约甘乃迪机场两架飞机停机坪碰撞　3名乘客轻伤
+
+*2026-12-15 13:20｜更新：2026-12-15 13:45｜SWI swissinfo.ch*
+
+纽约甘乃迪机场两架飞机停机坪碰撞 3名乘客轻伤
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546156.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+(法新社纽约15日电) 纽约甘乃迪国际机场今天凌晨发生两架飞机在停机坪碰撞的事故，导致3名乘客受到轻伤。 纽约与纽泽西港口事务管理局（Port Authority of New York and New Jersey）发布简短声明指出，今天凌晨零时11分许，两架飞机的机尾在甘乃迪国际机场（John F. Kennedy International Airport）航厦停机坪发生碰撞。
+
+纽约与纽泽西港口事务管理局表示，这起事故据通报有3人受伤，但均无生命危险。两架飞机上的乘客都已下机，并搭乘接驳巴士返回航厦。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 北约国家采购近27亿美元爱国者飞弹
+
+*2026-12-15 13:05｜更新：2026-12-15 13:46｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546170.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社布鲁塞尔15日电） 北大西洋公约组织（NATO）采购机构今天宣布，北约成员国德国、荷兰、西班牙及瑞典已向德国一家工厂下了新订单，采购价值26.7亿美元（约新台币884亿元）的爱国者（Patriot）防空拦截飞弹。
+
+北约支援采购署（NATO Support and Procurement Agency, NSPA）总经理佛克斯（Paula Folkes）表示：「这项最新采购案不仅代表北约防空与飞弹防御能力获得强化，也展现我们致力提升欧洲盟国工业产能的共同决心。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+北约支援采购署并未说明这批有助击落弹道飞弹的GEM-T型拦截飞弹何时交货，但这些订单可能需要数年才能全数交付。
+
+这项消息发布之际，乌克兰正竭力抵御俄罗斯猛烈空袭，北约盟国则设法在短期内协助乌克兰补充日益短缺的美制防空武器。
+
+此外，由于美国表示将逐步卸下在欧洲传统防务上的主导角色，北约欧洲成员国也正寻求长期强化自身防空能力。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 俄乌将大规模换俘　预计周二与周三进行
 
 *2026-12-15 11:20｜更新：2026-12-15 11:36｜SWI swissinfo.ch*
@@ -32,6 +100,8 @@
 
 艾思普雷雅（Abelardo de la Espriella）今年8月接替左翼前总统裴卓（Gustavo Petro）上任，并在美国总统川普（Donald Trump）的大力支持下，重新调整哥伦比亚的外交盟友关系。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 艾思普雷雅在当地媒体播出的演说中，谴责古巴及尼加拉瓜这两个左派国家涉嫌侵犯人权。
 
 他要求两国外交人员于24小时内离开哥伦比亚。
@@ -55,6 +125,8 @@
 （法新社东京15日电） 日本法院本月命令兵库县尼崎市受理一名日本人与其同性伴侣在法国的结婚证书。不过尼崎市不服，今天表示已向高等法院提出即时抗告。
 
 这对佳偶为日本人与法国人。她们2018年在法国结婚，目前住在法国。法国承认同性婚姻。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 她们根据日本的户籍法，使用在法国的结婚证书副本等文件，于2023年向礼在日本的户籍地尼崎市办理结婚。
 
@@ -129,6 +201,8 @@
 2026年1月1日起，该系统由TARDOC及门诊定额制度全面取代。TARDOC是新的逐项计费制度，对医疗服务项目及其计价进行了更新，是旧计费系统的升级版。与之结合的门诊定额制度，则针对符合规定的特定门诊治疗项目采用综合计费方式，而不是按单项分别收费，特别适用于部分门诊手术等情况。
 
 这一改革的主要变化体现在医疗服务的计费方式，而不是患者获得的治疗内容。医疗保险的保障范围、免赔额及自付比例等基本规定不因改革而改变。不过，部分医疗服务的收费可能发生变化，从而影响患者的实际自付金额。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
@@ -1345,76 +1419,6 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 （法新社雪梨14日电） 澳洲零售业龙头伍尔沃斯（Woolworths）今天表示，自从遭遇一场备受瞩目的网路攻击以来，公司销售额受到重创。这起网攻波及数百万名顾客，并迫使公司关闭网站与应用程式。
 
 伍尔沃斯向澳洲证券交易所提交的文件指出，自12月8日发生第2起事件以来，销售额已损失约1.8亿澳元（约新台币40亿元），其中超市部门损失1.4亿澳元。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 否认退出OPEC传言　伊拉克称正协商增产以抵销中东战争冲击
-
-*2026-12-14 00:05｜更新：2026-12-14 00:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535737.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴格达13日电） 伊拉克石油部长今天表示，巴格达当局无意退出石油输出国组织（OPEC），并指出，伊拉克正持续协商提高石油产量，以因应中东战争对该国造成的重大冲击。
-
-2月底战争爆发前，伊拉克每天产油量约400万桶，每月出口约1亿500万桶，其中大部分经由荷莫兹海峡（Strait of Hormuz）附近的巴斯拉港（Basra）出口。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-然而，伊朗封锁这条重要航道，导致伊拉克在战争爆发后最初几周的石油出口大幅下滑，重创伊拉克经济。伊拉克原油出口占国家总收入逾9成。
-
-伊拉克是OPEC创始成员国，近日要求提高石油生产配额，以抵销战争带来的冲击。
-
-伊拉克石油部长库代尔（Bassem Mohammed Khudair）今天向官方媒体伊拉克通讯社（Iraq News Agency）表示：「有关退出OPEC的传言毫无根据，这个组织符合我国利益，我们将继续留在这个组织的架构下。」
-
-经过上个月密集协商后，OPEC以中东与乌克兰战争引发市场不确定性为由，决定暂缓敲定产量基准。
-
-库代尔还说：「我们目前正与OPEC官员持续协商，以提高伊拉克的产油量与出口率。」
-
-伊拉克总理柴迪（Ali al-Zaidi）多次表示，政府正努力在2030年前将石油日产量提高至1000万桶。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 欧盟执委会主席：准备好与以色列重启双边关系
-
-*2026-12-13 22:20｜更新：2026-12-13 23:05｜SWI swissinfo.ch*
-
-欧盟执委会主席：准备好与以色列重启双边关系
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535668.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社布鲁塞尔13日电） 欧盟执行委员会主席范德赖恩今天向以色列新任总理艾森科特（Gadi Eisenkot）表示，欧洲已准备好「重启」双边关系，并赞扬以色列新政府正着手采取的措施。
-
-范德赖恩（Ursula von der Leyen）说：「欧洲也已准备好开启新篇章，重启欧盟与以色列的关系，目标是将双边关系提升至新高度。」
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-此外，约旦外交部指出，约旦外长沙法迪（Ayman Safadi）今天与拉皮德通话，这是2023年以哈战争爆发以来两国外长首次通话。
-
-根据约旦外交部的声明，沙法迪在通话中说，约旦将积极回应任何旨在消除紧张关系与局势升级根源、结束巴勒斯坦人民苦难的务实计画。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 中国官媒：习近平为G20峰会抵达迈阿密
-
-*2026-12-13 22:05｜更新：2026-12-13 22:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92535636.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社迈阿密13日电） 中国中央电视台报导，中国国家主席习近平今天已抵达美国佛罗里达州，准备出席明后天将在迈阿密举行的20国集团（G20）领袖峰会，并与美国总统川普（Donald Trump）会晤。
-
-全球两大经济体的领袖预计在G20峰会场边举行会谈。中国官方媒体稍早报导，习近平本次出访美国，是由外交部长王毅与国务院副总理何立峰等高层官员陪同。
 
 <div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 

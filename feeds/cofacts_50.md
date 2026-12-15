@@ -1,3 +1,13 @@
+### 年轻人不买车不买房却走进了四大坑1⃣️#shorts #wealth #youtubeshorts #熱門 #财经
+
+*2026-12-15 16:27｜Cofacts 真的假的（社群查核資料）*
+
+年轻人不买车不买房却走进了四大坑1⃣️#shorts #wealth #youtubeshorts #熱門 #财经
+
+https://youtube.com/shorts/ghOG6jsRfUs
+
+
+---
 ### 為確保您的個資安全，並避免因個人延誤導致帳戶遭到凍結，還請您盡快聯繫專員完成相關手續。
 
 *2026-12-15 15:43｜Cofacts 真的假的（社群查核資料）*
@@ -1053,11 +1063,3 @@ Apple 支援官方客服 LINE
 ID:@879opjiz
 
 + 訊息。SMS
-
-
----
-### 中美論壇社》針對利劍27威脅 中國海上雄師終結第一島鏈（盛嘉麟） - 海納百川 - 言論 https://share.google/VCJjlX0x4iYz2m…
-
-*2026-12-15 05:23｜Cofacts 真的假的（社群查核資料）*
-
-中美論壇社》針對利劍27威脅 中國海上雄師終結第一島鏈（盛嘉麟） - 海納百川 - 言論 https://share.google/VCJjlX0x4iYz2mALw

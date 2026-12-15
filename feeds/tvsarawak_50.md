@@ -222,32 +222,6 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 
 ---
-### Rolland berikrar tunaikan amanah rakyat Meluan
-
-*2026-12-15 01:28｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-5-2.jpg?w=800&ssl=1&quality=75"></div>
-
-JULAU, 15 Dis: Mandat baharu yang diberikan rakyat menjadi pemangkin kepada Dato Rolland Duat Jubin untuk terus mempergiat usaha pembangunan dan meningkatkan kesejahteraan penduduk di DUN Meluan.
-
-Ahli Dewan Undangan Negeri (ADUN) Meluan itu berkata, kepercayaan yang diberikan itu menjadi dorongan untuk beliau terus memperkukuh agenda pembangunan serta meningkatkan kesejahteraan rakyat.
-
-Beliau turut merakamkan penghargaan kepada pengundi N.48 Meluan yang sekali lagi memberikan sokongan kepada beliau dan Gabungan Parti Sarawak (GPS).
-
-“Saya mewakili GPS dan seluruh keluarga mengucapkan ribuan terima kasih kepada rakyat Meluan kerana sekali lagi memberi kepercayaan dan mandat kepada saya untuk terus menerajui pembangunan kawasan ini.
-
-“Keputusan rakyat memberikan kemenangan kepada GPS membuktikan pilihan dan penilaian mereka terhadap kepimpinan yang dipilih,” katanya ketika dihubungi hari ini.
-
-Menurutnya, usaha membangunkan Meluan memerlukan komitmen berterusan dan kerjasama semua pihak bagi memastikan manfaat pembangunan dapat dinikmati seluruh penduduk.
-
-Katanya, pelbagai pendekatan dan inisiatif akan terus diperkasakan bagi memastikan perancangan pembangunan kawasan itu dapat dilaksanakan dengan lancar.
-
-“Saya juga amat menghargai kerjasama semua pihak yang selama ini membantu menjayakan pelbagai agenda pembangunan dan berjanji akan melaksanakan amanah diberikan dengan penuh tanggungjawab,” katanya.
-
-Pada PRU Sarawak ke-13, Rolland berjaya mempertahankan kerusi DUN Meluan dengan majoriti 1,628 undi. -TVS
-
-
----
 ### 俄乌达阶段性停火 圣诞新年暂息战火
 
 *2026-12-15 04:11｜Jeeridyne*
@@ -275,6 +249,32 @@ Pada PRU Sarawak ke-13, Rolland berjaya mempertahankan kerusi DUN Meluan dengan 
 他希望，这次停火能成为推动和平谈判的重要契机，而不是在短暂休战后，再度陷入战火。
 
 俄乌冲突至今已持续近五年。期间，双方曾多次实施临时停火，但相关安排往往伴随着双方互相指责对方违反协议情况，停火成效也因此受到质疑。
+
+
+---
+### Rolland berikrar tunaikan amanah rakyat Meluan
+
+*2026-12-15 01:28｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-5-2.jpg?w=800&ssl=1&quality=75"></div>
+
+JULAU, 15 Dis: Mandat baharu yang diberikan rakyat menjadi pemangkin kepada Dato Rolland Duat Jubin untuk terus mempergiat usaha pembangunan dan meningkatkan kesejahteraan penduduk di DUN Meluan.
+
+Ahli Dewan Undangan Negeri (ADUN) Meluan itu berkata, kepercayaan yang diberikan itu menjadi dorongan untuk beliau terus memperkukuh agenda pembangunan serta meningkatkan kesejahteraan rakyat.
+
+Beliau turut merakamkan penghargaan kepada pengundi N.48 Meluan yang sekali lagi memberikan sokongan kepada beliau dan Gabungan Parti Sarawak (GPS).
+
+“Saya mewakili GPS dan seluruh keluarga mengucapkan ribuan terima kasih kepada rakyat Meluan kerana sekali lagi memberi kepercayaan dan mandat kepada saya untuk terus menerajui pembangunan kawasan ini.
+
+“Keputusan rakyat memberikan kemenangan kepada GPS membuktikan pilihan dan penilaian mereka terhadap kepimpinan yang dipilih,” katanya ketika dihubungi hari ini.
+
+Menurutnya, usaha membangunkan Meluan memerlukan komitmen berterusan dan kerjasama semua pihak bagi memastikan manfaat pembangunan dapat dinikmati seluruh penduduk.
+
+Katanya, pelbagai pendekatan dan inisiatif akan terus diperkasakan bagi memastikan perancangan pembangunan kawasan itu dapat dilaksanakan dengan lancar.
+
+“Saya juga amat menghargai kerjasama semua pihak yang selama ini membantu menjayakan pelbagai agenda pembangunan dan berjanji akan melaksanakan amanah diberikan dengan penuh tanggungjawab,” katanya.
+
+Pada PRU Sarawak ke-13, Rolland berjaya mempertahankan kerusi DUN Meluan dengan majoriti 1,628 undi. -TVS
 
 
 ---
