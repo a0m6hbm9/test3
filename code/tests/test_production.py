@@ -3147,3 +3147,35 @@ class IeConditionalTests(unittest.TestCase):
         self.assertNotIn("<video", out)
         self.assertNotIn("</video>", out)
         self.assertIn("正文內容", out)
+
+
+class HtmlWrapperTests(unittest.TestCase):
+    def test_html_body_wrapper_removed(self):
+        # 來源 feed 常帶完整 <html><body> 文件，Atom content 應出 fragment
+        from feed_clean import clean_article_html
+        out = clean_article_html(
+            "demo",
+            "<html><body><p>呢篇係文章正文內容，長度足夠二十個字。</p></body></html>",
+        )
+        self.assertNotIn("<html", out)
+        self.assertNotIn("<body", out)
+        self.assertIn("呢篇係文章正文內容", out)
+
+
+class TitleOnlyStubTests(unittest.TestCase):
+    def test_title_only_body_without_image_dropped(self):
+        # montsame legacy mpost 頁正文只有標題、冇圖（2026-12-15 實證 6 篇）
+        from feed_clean import has_substance
+        it = {"title": "蒙古国代表团出席联合国国际移民组织第117届理事会会议",
+              "content_html": "<p>蒙古国代表团出席联合国国际移民组织第117届理事会会议</p>",
+              "summary": ""}
+        self.assertFalse(has_substance(it, "montsame"))
+        self.assertTrue(has_substance(it, "cofacts"))
+
+    def test_title_with_image_kept(self):
+        # 純相片文（標題＋圖）要保留，唔可以當空殼
+        from feed_clean import has_substance
+        it = {"title": "蒙古国代表团出席会议",
+              "content_html": '<p><img src="https://e.com/a.jpg" /></p>',
+              "summary": ""}
+        self.assertTrue(has_substance(it, "montsame"))

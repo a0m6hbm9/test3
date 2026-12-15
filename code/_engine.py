@@ -1587,7 +1587,7 @@ def run(ctx, fetch_items_fn):
     else:
         ctx.log("🧵", "單一 event loop 模式（GIL build 或文章量少）")
     _spawn_and_join(ctx, [items[i::workers] for i in range(workers)])
-    kept = filter_substance(items)
+    kept = filter_substance(items, ctx.slug)
     if len(kept) != len(items):
         ctx.log("🧹", f"剔除 {len(items) - len(kept)} 篇冇實質內容嘅空殼文章（抓取失敗／提取唔到內文）")
     items = kept
@@ -1600,7 +1600,7 @@ def run(ctx, fetch_items_fn):
     items = dedup_items(ctx.slug, items)
     # 清洗後二次 substance 檢查：dedup_items 再行 clean_article_html 可能將正文清到得返
     # 短句（Cofacts 多行原文清走後淨第一行實證，2026-12-14），嗰啲空殼要喺出 feed 前剔走
-    _kept2 = filter_substance(items)
+    _kept2 = filter_substance(items, ctx.slug)
     if len(_kept2) != len(items):
         ctx.log("🧹", f"清洗後再剔除 {len(items) - len(_kept2)} 篇變空殼嘅文章")
         items = _kept2

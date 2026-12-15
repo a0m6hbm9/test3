@@ -267,3 +267,9 @@
   - montsame 來源標題／正文將 markdown 粗體 `**…**` 當文字出（1 篇）：make_item 標題同 `_sanitize_body` 正文都剝 `**` 保留文字。
   - inmediahk feed 模式 `content:encoded` 帶 Drupal 相對連結（`/taxonomy/term/...`、`/lifestyle`，15 篇）：`_sanitize_body` 移除相對 `href`（保留 anchor 文字），絕對連結保留。
 - 167 測試 OK（新增 MarkdownArtifactTests 3 個、IeConditionalTests 1 個、RelativeHrefTests 2 個）。
+
+### 第七輪追加四（2026-12-15）：`<html><body>` wrapper 同純標題空殼
+
+- 全樹審計：4591 篇文章 content 保留來源 `<html><body>…</body></html>` 全文件 wrapper（Atom content 應為 fragment）；`clean_article_html` 唔再重新接返 prefix/suffix，只出正文 fragment。
+- 揪到 montsame legacy `mpost-*` 頁 6 篇正文只有標題本身（「COP 17 时装秀」「游牧大节举办」等）、冇圖冇摘要：`has_substance(it, slug)` 加規則——冇圖而內文正規化後等於標題即當空殼剔走（cofacts 短查核句屬正常內容豁免）；有圖嘅純相片文保留。
+- 170 測試 OK（新增 HtmlWrapperTests 1 個、TitleOnlyStubTests 2 個）。

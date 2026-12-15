@@ -745,7 +745,9 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     if ads:
         divider = "" if AD_DIVIDER in body else AD_DIVIDER + "\n"
         body = body.rstrip() + "\n" + divider + "\n".join(ads) + "\n"
-    return prefix + body + suffix + footer
+    # 唔好把 <html><body> wrapper 帶入 feed：Atom content 應該係 HTML fragment，
+    # 全文件 wrapper 有啲閱讀器會渲染怪（2026-12-15 全樹審計 4591 篇受影響）
+    return body + footer
 
 
 def _iter_item_srcs(items):
@@ -833,18 +835,27 @@ def dedup_items(slug, items):
     return items
 
 
-def has_substance(it):
+def _norm_text(s):
+    return re.sub(r"\s+", "", html_mod.unescape(s or ""))
+
+
+def has_substance(it, slug=None):
     """空殼判斷：內文冇文字、冇圖、連摘要都冇（通常係抓取失敗／提取唔到內文）。"""
     body = it.get("content_html") or ""
     text = re.sub(r"<[^>]+>", " ", body).strip()
+    # 內文只係標題本身、又冇圖（montsame legacy mpost 頁實證，2026-12-15）＝空殼；
+    # cofacts 文章本身就係短事實查核句、標題等於全文，屬正常內容唔剔
+    if slug != "cofacts" and "<img" not in body and _norm_text(text) and \
+            _norm_text(text) == _norm_text(it.get("title") or ""):
+        return False
     if len(text) >= 20 or "<img" in body:
         return True
     return len((it.get("summary") or "").strip()) >= 20
 
 
-def filter_substance(items):
+def filter_substance(items, slug=None):
     """剔走空殼文章，只留有實質內容嘅。"""
-    return [it for it in items if has_substance(it)]
+    return [it for it in items if has_substance(it, slug)]
 
 
 def dedupe_by_link(items):
