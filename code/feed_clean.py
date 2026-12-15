@@ -457,6 +457,7 @@ JUNK_IMG = {
         r"vovworld\.vn/themes/custom/[^\"']*\.svg",
         r"vovworld\.vn/sites/default/files/2026-04/logovov5\.png",
         r"vovworld\.vn/themes/custom/vov_5/images/bg-audio\.png",
+        r"vovworld\.vn/sites/default/files/2026-03/Frame[^\"']*\.png",
     ),
     "kinmennews": (
         r"kmdn\.gov\.tw/media/\d+/fblogo-ss\.jpg",
@@ -535,6 +536,9 @@ CROSSDUP_SLUGS = frozenset({
     # rcichinese 嘅 w_160 縮圖已入 JUNK_IMG 精準剔（保留 w_635/w_740 文章圖），唔使 crossdup
     "ptstaigi",
     "unescozh",
+    # rcichinese 相關文章 rail 喺 w_635 尺吋都重複同一批縮圖（putin 圖 49/50 篇實證）；
+    # crossdup 只剔跨篇重複，文章獨有圖保留（2026-12-15 模擬 480->431，零空殼）
+    "rcichinese",
 })
 CROSSDUP_MIN_COUNT = 5
 CROSSDUP_MIN_RATIO = 0.3

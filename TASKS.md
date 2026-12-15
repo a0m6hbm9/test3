@@ -310,3 +310,10 @@
 - 同一篇入面標題文字出現第二次（段落或 heading）即剔，只留第一次（VOA preamble 標題＋正文前標題雙重複）。
 - 全樹 5438 篇模擬：marker 清零；會變空殼只有真空頁（vovworld 音頻頁 3 篇、VOA 節目表頁 1 篇）。
 - 188 測試 OK（新增 GlobalPlayerJunkTests、WrapperCommentTests、HeadingDuplicateTests、VoaChromeTests）。
+
+### 第八輪追加二（2026-12-15）：重複圖片掃描（新樹）
+
+- 新樹「同源 ≥50% 文章重複圖」掃描：cna 4 張、twreporter membership、matsunews uploads/ad、rtinews bannersmallimg、kbschinese tmusic 全部已係 AD 分類（文末廣告，保留正確）；VOA logo／adsct 已入 JUNK（下輪生效）。
+- rcichinese w_635 相關文章縮圖同一張喺 49/50 篇重複：加入 `CROSSDUP_SLUGS`（模擬 480→431 張，零空殼，文章獨有圖保留）。
+- vovworld `Frame 499 (2).png` 站頭橫額（17/17 篇）：JUNK_IMG 剔除（pattern 容許 %20 編碼）。
+- 190 測試 OK。

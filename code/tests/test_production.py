@@ -3431,3 +3431,14 @@ class VoaChromeTests(unittest.TestCase):
                     "没有媒体可用资源", "中國時間", "網上服務"):
             self.assertNotIn(bad, out)
         self.assertIn("恢复正常文章內容", out)
+
+
+class RciCrossdupTests(unittest.TestCase):
+    def test_rcichinese_in_crossdup_slugs(self):
+        from feed_clean import CROSSDUP_SLUGS
+        self.assertIn("rcichinese", CROSSDUP_SLUGS)
+
+    def test_vovworld_frame499_junk(self):
+        from feed_clean import classify
+        u = "https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png"
+        self.assertEqual(classify("vovworld", "img", u), "junk")
