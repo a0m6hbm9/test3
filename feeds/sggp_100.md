@@ -4,7 +4,7 @@
 
 越南时间12月15日凌晨（美国当地时间12月14日下午），越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fvn-g20-ynghia-h84-248-428.jpg&q=60" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/vn-g20-ynghia-h84-248-428.jpg?w=800&ssl=1&quality=40" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
 
 苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
 
@@ -18,7 +18,7 @@
 
 12月14日上午，党中央政治局委员、胡志明市市委书记陈留光会见老挝驻胡志明市总领事丰西·本米赛（Phonesy Bounmixay），欢送其任满归国。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/vn-g20-ynghia-h84-248-428.jpg?w=800&ssl=1&quality=45" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/vn-g20-ynghia-h84-248-428.jpg?w=800&ssl=1&quality=40" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
 
 苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
 
@@ -74,7 +74,7 @@
 
 据越通社报道，12月15日上午，政府总理黎明兴在岘港市出席了半导体集成电路先进封装技术生产实验室项目（VSAP Lab）一期工程竣工剪彩仪式。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/vn-g20-ynghia-h84-248-428.jpg?w=800&ssl=1&quality=45" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/vn-g20-ynghia-h84-248-428.jpg?w=800&ssl=1&quality=40" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
 
 苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
 
@@ -116,7 +116,7 @@
 
 值传统农历新年即将来临，胡志明市黄馆联勇堂国术龙狮团第五十届理事会，于公历十二月十二日晚假莲潭水榭酒楼举行新届理事会就职暨点睛开光礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -182,7 +182,7 @@
 ---
 ### 胡志明市公安厅启动春节打击镇压罪犯高峰行动
 
-*2026-12-15 11:12｜阮新*
+*2026-12-15 11:12｜更新：2026-12-15 14:23｜阮新*
 
 12月15日上午，胡志明市公安厅举行治安复杂区域整治暨2027丁未年春节严厉打击、镇压各类罪犯高峰行动出征仪式。
 
@@ -320,20 +320,6 @@
 
 
 ---
-### 2026年越南国际防务展吸引约70万人次观展
-
-*2026-12-14 08:40｜更新：2026-12-14 09:54｜陈平、嘉庆*
-
-在为期4天的展期内，展会累计接待观展人数约70万人次。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fvn-g20-ynghia-h84-248-428.jpg&q=60" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
-
-苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
-
-標籤：黎光道上将、2026年越南国际防务展、越南人民军副总参谋长、各国际合作伙伴、越南
-
-
----
 ### 126家模范工业、贸易与服务业企业获表彰
 
 *2026-12-15 09:31｜福文*
@@ -354,7 +340,7 @@
 
 直至12月14日深夜，西盛坊公安与胡志明市公安厅各业务单位配合封锁现场，对发生在黎仲晋街巷内住宅的命案现场进行勘查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_01/aic-5651-9410.jpg?w=800&ssl=1&quality=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
 
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
@@ -438,7 +424,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 河内市人民检察院近日发布起诉书，以《刑法》第189条第3款规定的“非法运输货物、货币跨境罪”，起诉被告人阮文恋（1978年出生，居住于河靖省奇春乡）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_01/aic-5651-9410.jpg?w=800&ssl=1&quality=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
 
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
@@ -494,7 +480,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 对于喜爱越南传统滴漏咖啡的人而言，浓郁醇厚的咖啡香始终令人回味。TWOSIX COFFEE 推出纸袋滤泡咖啡，以轻巧便捷的设计，让传统咖啡融入现代生活，满足办公室、居家及旅行等不同场景的饮用需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=800&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
@@ -508,7 +494,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 值越南人民军建军日（12月22日）到来之际，12月11日至13日，胡志明市左关坊领导率领代表团，与各华人会馆代表及退伍军人前往第四海军区司令部开展探访慰问活动，与海军亲切交流，致以节日问候和诚挚祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -522,7 +508,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月11日至13日，民族与宗教部联合教育与培训部、越南祖国阵线中央委员会举办2026年优秀少数民族学生、青年聚会及表扬活动。来自全国各地的100多名学生、青年获表扬，其中胡志明市共有8名优秀少数民族学生、青年获此殊荣，肯定他们在学习、竞赛及工作等领域取得的优异成绩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -578,7 +564,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=800&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
 
 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
 
@@ -592,7 +578,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据來自越南足球联合会（VFF）消息，在国际足联（FIFA）近日公布的2026年12月五人制足球世界排名中，越南女子五人制足球队继续稳居世界第11位，而越南男子五人制足球队则位列第24位（较2026年9月最近一次更新下降4位）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=800&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
 
 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
 
@@ -690,7 +676,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=800&ssl=1&quality=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
 越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
@@ -704,7 +690,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 在整个治疗过程中，婴儿无需插管，不需要接受有创机械通气，也未患极早产儿常见的支气管肺发育不良。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=800&ssl=1&quality=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
 越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
@@ -732,7 +718,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div><p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_26/potal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg?w=800&ssl=1&quality=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div><p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
 
 贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
 
@@ -772,7 +758,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 *2026-12-10 10:44｜更新：2026-12-10 15:03｜海岩*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -786,7 +772,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 丁晋发（证件姓名：Đinh Tấn Phát），42岁，从事机器操作工作，月收入约1200万元。妻子范氏黄莺，38岁，原是一名幼儿园教师，夫妻育有一名12岁的儿子丁晋富康，目前就读六年级。一家居住在胡志明市安富东坊18街区第19组。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_11_10%2Fimg-2288-2149-3478.jpeg&q=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div><p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zdjwptrnw/2026_11_10/img-2288-2149-3478.jpeg?w=800&ssl=1&quality=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div><p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
 
 罹患恶瘤两度手术后瘫痪 男童盼社会善心人士伸援手
 
@@ -800,7 +786,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，老街省边境旅游不仅有助于增进民间友好交流、巩固对外关系，还能有效挖掘边境地区旅游潜力，推动当地经济社会高质量发展。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_06/potal-quy-nhon-mo-khong-gian-phat-trien-moi-8843645-29-9656.jpg?w=800&ssl=1&quality=75" alt="2026年国家旅游年: 嘉莱省接待游客同比增长近30%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-quy-nhon-mo-khong-gian-phat-trien-moi-8843645-29-9656.jpg&q=75" alt="2026年国家旅游年: 嘉莱省接待游客同比增长近30%"></div>
 
 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
 
@@ -814,7 +800,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 贯彻落实越南共产党第十四次全国代表大会《文件》精神以及党中央政治局2026年1月7日颁布的关于发展越南文化的第8号《决议》，广宁将文化产业确定为重要增长动力，着力从单纯开发资源转向建设创意生态体系。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_06/potal-quy-nhon-mo-khong-gian-phat-trien-moi-8843645-29-9656.jpg?w=800&ssl=1&quality=75" alt="2026年国家旅游年: 嘉莱省接待游客同比增长近30%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-quy-nhon-mo-khong-gian-phat-trien-moi-8843645-29-9656.jpg&q=75" alt="2026年国家旅游年: 嘉莱省接待游客同比增长近30%"></div>
 
 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
 
@@ -858,17 +844,17 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 潘文江大将会见出席2026年越南国际国防展的各国国防部长
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75" alt="SGGP Đầu tư Tài chính"></div>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75" alt="SGGP Đầu tư Tài chính"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
 
 由越南新闻与传播部所属报刊局于2023年09月06日 签发第26/GP-CBC号许可证
 
@@ -920,7 +906,7 @@ SGGP Đầu tư Tài chính
 
 <div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
 
 由越南新闻与传播部所属报刊局于2023年09月06日 签发第26/GP-CBC号许可证
 
@@ -972,7 +958,7 @@ SGGP Đầu tư Tài chính
 
 <div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
 
 由越南新闻与传播部所属报刊局于2023年09月06日 签发第26/GP-CBC号许可证
 
@@ -1362,7 +1348,7 @@ quangcaohoavan09@gmail.com;
 
 美国白宫刚公布中国国家主席习近平访美日程，包括在军事基地举行迎接仪式、峰会会谈、国宴以及茶叙等一系列外交活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=800&ssl=1&quality=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 標籤：特朗普、习近平、美国、中国、白宫、峰会会谈、双边会谈、正式迎接仪式、国宴、茶叙
 
@@ -1374,7 +1360,7 @@ quangcaohoavan09@gmail.com;
 
 当地时间9月8日晚上，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，商讨解决乌克兰冲突的措施和恢复双边关系的前景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=800&ssl=1&quality=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 標籤：弗拉基米尔·普京、唐纳德·特朗普、俄美总统、乌克兰冲突、双边关系、外交接触渠道、史蒂夫·维特科夫、贾里德·库什纳、斡旋努力、人道问题
 
@@ -1503,3 +1489,17 @@ quangcaohoavan09@gmail.com;
 北部迎来本轮寒潮最冷时段，南部持续晴热，气温达35摄氏度
 
 標籤：清洁海岸、福海乡、越南祖国阵线委员会、越南CJ食品股份公司、CJ Foods、头顿蓝海俱乐部、大团结住房、光武、西贡解放日报
+
+
+---
+### 胡志明市及南部东区多地出现高温天气，气温达36摄氏度
+
+*2026-12-12 17:58｜福厚*
+
+据南部气象水文台消息，12月12日，南部东区大范围出现高温天气。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/thoi-tiet-bb-5337-7786.jpeg?w=800&ssl=1&quality=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
+
+北部迎来本轮寒潮最冷时段，南部持续晴热，气温达35摄氏度
+
+標籤：胡志明市、高温天气、东南部、南部气象水文台、新山一机场、同奈市、METAR航空气象数据、体感温度、西贡解放日报

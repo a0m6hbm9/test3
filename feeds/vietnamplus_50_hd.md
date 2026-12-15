@@ -1,3 +1,19 @@
+### 外资涌入制造业 工业地产进入竞争新赛道
+
+*2026-12-15 09:48｜更新：2026-12-15 10:21｜Vietnam+ (VietnamPlus)*
+
+涌入制造业的外商直接投资资金持续增长，不仅重塑了工业地产市场需求，也对基础设施、物流及配套服务生态系统升级提出了更高要求，以满足投资者标准。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXijHtzsM0D4Bkd-U0rzfs3qszcB65zW_MJEa45GZ8ckxyMT2GGBrqWNOOi9Ni-EjwpfIWIEWEnKUbni26NLmkt0JScIs2opIJCySKJO-_SFYFQ4R8z7b_SOx40r81bdpQ1A/vnanet_potal-le-kich-hoat-ngay-thuong-mai-dien-tu-quoc-gia-1212-9214297.jpg.avif?w=1200&ssl=1&quality=75" alt="“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社"></div><p align="center"><em>“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社</em></p>
+
+越南启动“国家电子商务日”暨越南电子商务周活动
+
+12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
+
+標籤：外资、制造业、工业地产、FDI、民营、融入国际、Kinh tế tư nhân、NQ 68
+
+
+---
 ### 越共中央总书记、国家主席苏林会见乌兹别克斯坦总统米尔济约耶夫
 
 *2026-12-15 09:48｜更新：2026-12-15 09:52｜Vietnam+ (VietnamPlus)*
@@ -14,19 +30,51 @@
 
 
 ---
-### 越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
+### 线上购物：助力越南商品跨越地理空间阻隔
 
-*2026-12-15 08:11｜更新：2026-12-15 08:16｜Vietnam+ (VietnamPlus)*
+*2026-12-15 10:50｜更新：2026-12-15 10:54｜Vietnam+ (VietnamPlus)*
 
-据越通社特派记者报道，当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
+电子商务正不断拓展消费空间，为越南商品突破地理限制、触达国内外广大消费者创造新机遇。同时也成为推动企业数字化转型、提升市场竞争力以及打响越南品牌的重要动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kXxg3NkhI7-iLh4dF-P8Apv0oLPg2SxUDGnKMbxX-jUL6Mo7K3TwyHEMNo11_f3YQnaehN9CZr5BgkPTyGZZwQ/thuong-mai-dien-tu.jpg.avif?w=1200&ssl=1&quality=75" alt="附图。图自Vietnam+"></div><p align="center"><em>附图。图自Vietnam+</em></p>
 
-越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
+2026年越南电商市场：“双雄争霸”与可持续增长试金石
 
-获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
+根据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026年东南亚电子经济报告》（e-Conomy SEA 2026），今年越南电子商务市场商品交易总额（GMV）预计将达320亿美元，同比增长22%。电商继续成为贡献最大的领域，约占越南数字经济总规模（预计达490亿美元，同比增长20%）的三分之二。
 
-標籤：苏林、马克龙、越法关系、二十国集团峰会、科技合作、经贸合作、投资保护协定、自由贸易协定、EVIPA、EVFTA
+標籤：国家电子商务日、线上星期五、越南网络零售规模、跨境电子商务出口、电子商务法生效、地方特产直播带货、零距离电商、Nghị quyết 57、NQ 57
+
+
+---
+### 跨境电商为越南商品拓展北美市场带来新机遇
+
+*2026-12-04 01:34｜Vietnam+ (VietnamPlus)*
+
+ITPC副主任黎英黄认为，包括美国、加拿大和墨西哥在内的北美地区依然是越南重点出口市场。其中，纺织服装、鞋类、木制品及家具、家居用品、手工艺品、加工食品和消费品等多个品类已在该市场上站稳脚跟。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kXxg3NkhI7-iLh4dF-P8Apv0oLPg2SxUDGnKMbxX-jUL6Mo7K3TwyHEMNo11_f3YQnaehN9CZr5BgkPTyGZZwQ/thuong-mai-dien-tu.jpg.avif?w=1200&ssl=1&quality=75" alt="附图。图自Vietnam+"></div><p align="center"><em>附图。图自Vietnam+</em></p>
+
+2026年越南电商市场：“双雄争霸”与可持续增长试金石
+
+根据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026年东南亚电子经济报告》（e-Conomy SEA 2026），今年越南电子商务市场商品交易总额（GMV）预计将达320亿美元，同比增长22%。电商继续成为贡献最大的领域，约占越南数字经济总规模（预计达490亿美元，同比增长20%）的三分之二。
+
+標籤：跨境电商、越南商品、北美市场、Kinh tế tư nhân、NQ 68
+
+
+---
+### 2026年越南电商市场：“双雄争霸”与可持续增长试金石
+
+*2026-11-20 10:24｜更新：2026-11-20 11:16｜Vietnam+ (VietnamPlus)*
+
+根据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026年东南亚电子经济报告》（e-Conomy SEA 2026），今年越南电子商务市场商品交易总额（GMV）预计将达320亿美元，同比增长22%。电商继续成为贡献最大的领域，约占越南数字经济总规模（预计达490亿美元，同比增长20%）的三分之二。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbH5Zdomt7d_CPm2JPi0-QJealBs6SZA44cYGBnvgAAxj-8EIPYjqU7BM4XEluEiBhTa4QccHQe3brN0EPDPUZowZpr8rLDan4zFfggLgSo1u-LDR_Z9CrAOevK6n0oNmzfhgWDtUDlkyMsdBJYLGRg3puZopud-o_mQVrKAmTZFA/vnanet_potal-thanh-pho-ho-chi-minh-va-thanh-pho-darwin-australia-thuc-day-ket-noi-doanh-nghiep-9220084.jpg.avif?w=1200&ssl=1&quality=75" alt="胡志明市人民委员会副主席范功荣在对接会上发言。图自越通社"></div><p align="center"><em>胡志明市人民委员会副主席范功荣在对接会上发言。图自越通社</em></p>
+
+胡志明市与澳大利亚达尔文市企业加强合作对接
+
+胡志明市承诺继续改善投资环境，为包括达尔文市乃至澳大利亚企业在内的外国企业扩大在胡志明市的长期、有效投资创造最便利条件。胡志明市人民委员会副主席范功荣在澳大利亚驻胡志明市总领事馆与澳大利亚达尔文市政府14日晚在胡志明市举办的企业对接会上作出了上述表述。
+
+標籤：2026年越南电商市场、双雄争霸、可持续增长、电商、Nghị quyết 57、NQ 57
 
 
 ---
@@ -59,22 +107,6 @@
 获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
 
 標籤：越南政府总理黎明兴、VSAP Lab项目、一期工程、竣工仪式、先进封装技术、芯片、Nghị quyết 57、NQ 57
-
-
----
-### 外资涌入制造业 工业地产进入竞争新赛道
-
-*2026-12-15 09:48｜更新：2026-12-15 10:21｜Vietnam+ (VietnamPlus)*
-
-涌入制造业的外商直接投资资金持续增长，不仅重塑了工业地产市场需求，也对基础设施、物流及配套服务生态系统升级提出了更高要求，以满足投资者标准。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXijHtzsM0D4Bkd-U0rzfs3qszcB65zW_MJEa45GZ8ckxyMT2GGBrqWNOOi9Ni-EjwpfIWIEWEnKUbni26NLmkt0JScIs2opIJCySKJO-_SFYFQ4R8z7b_SOx40r81bdpQ1A/vnanet_potal-le-kich-hoat-ngay-thuong-mai-dien-tu-quoc-gia-1212-9214297.jpg.avif?w=1200&ssl=1&quality=75" alt="“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社"></div><p align="center"><em>“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社</em></p>
-
-越南启动“国家电子商务日”暨越南电子商务周活动
-
-12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
-
-標籤：外资、制造业、工业地产、FDI、民营、融入国际、Kinh tế tư nhân、NQ 68
 
 
 ---
@@ -124,22 +156,6 @@
 
 
 ---
-### 线上购物：助力越南商品跨越地理空间阻隔
-
-*2026-12-15 10:50｜更新：2026-12-15 10:54｜Vietnam+ (VietnamPlus)*
-
-电子商务正不断拓展消费空间，为越南商品突破地理限制、触达国内外广大消费者创造新机遇。同时也成为推动企业数字化转型、提升市场竞争力以及打响越南品牌的重要动力。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kXxg3NkhI7-iLh4dF-P8Apv0oLPg2SxUDGnKMbxX-jUL6Mo7K3TwyHEMNo11_f3YQnaehN9CZr5BgkPTyGZZwQ/thuong-mai-dien-tu.jpg.avif?w=1200&ssl=1&quality=75" alt="附图。图自Vietnam+"></div><p align="center"><em>附图。图自Vietnam+</em></p>
-
-2026年越南电商市场：“双雄争霸”与可持续增长试金石
-
-根据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026年东南亚电子经济报告》（e-Conomy SEA 2026），今年越南电子商务市场商品交易总额（GMV）预计将达320亿美元，同比增长22%。电商继续成为贡献最大的领域，约占越南数字经济总规模（预计达490亿美元，同比增长20%）的三分之二。
-
-標籤：国家电子商务日、线上星期五、越南网络零售规模、跨境电子商务出口、电子商务法生效、地方特产直播带货、零距离电商、Nghị quyết 57、NQ 57
-
-
----
 ### 拓展越南商品对马来西亚出口空间
 
 *2026-12-15 10:30｜更新：2026-12-15 10:40｜Vietnam+ (VietnamPlus)*
@@ -153,6 +169,22 @@
 12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
 
 標籤：马来西亚、越南、农产品、清真市场、民营、融入国际、出口、CPTPP、NQ 59、HNNG 33_2
+
+
+---
+### APEC 2027：越南提升国际地位的重要契机
+
+*2026-12-15 10:25｜更新：2026-12-15 10:39｜Vietnam+ (VietnamPlus)*
+
+越南担任2027年亚太经合组织（APEC）领导人会议主办国，不仅是对国家发展成就的认可，也为越南展现自身作用及对未来国际合作的贡献提供了契机。这是以色列-越南友好协会主席埃亚勒·布维尔斯基（Eyal Buvilski）在接受越通社驻以色列记者采访时作出的评价。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+
+越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
+
+获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
+
+標籤：APEC 2027、越南、国际地位、2027年亚太经合组织、DLVN
 
 
 ---
@@ -194,7 +226,7 @@
 
 当地时间12月14日下午，值此二十国集团峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg/170042-gear00000000.jpg.avif?w=1200&ssl=1&quality=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
 
 从最细微之处实现自主：越南自研护具产品亮相防务展
 
@@ -210,7 +242,7 @@
 
 第33届APEC领导人会议周落下帷幕，亚太经合组织的协调火炬正式移交给越南。这不仅是越南第三次承担这一重大使命，更标志着经过近三十年融入国际社会后，越南对外地位实现强劲转变。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis%2Fapec-ava.jpg.avif&q=75" alt="一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis/apec-ava.jpg.avif?w=1200&ssl=1&quality=75" alt="一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议"></div>
 
 一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议
 
@@ -226,27 +258,11 @@
 
 本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FhsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy%2Fimages.jpg.avif&q=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/hsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy/images.jpg.avif?w=1200&ssl=1&quality=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
 
 在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
 
 標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
-
-
----
-### APEC 2027：越南提升国际地位的重要契机
-
-*2026-12-15 10:25｜更新：2026-12-15 10:39｜Vietnam+ (VietnamPlus)*
-
-越南担任2027年亚太经合组织（APEC）领导人会议主办国，不仅是对国家发展成就的认可，也为越南展现自身作用及对未来国际合作的贡献提供了契机。这是以色列-越南友好协会主席埃亚勒·布维尔斯基（Eyal Buvilski）在接受越通社驻以色列记者采访时作出的评价。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
-
-越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
-
-获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
-
-標籤：APEC 2027、越南、国际地位、2027年亚太经合组织、DLVN
 
 
 ---
@@ -320,7 +336,7 @@
 
 应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团领导人峰会首日活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg/170042-gear00000000.jpg.avif?w=1200&ssl=1&quality=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
 
 从最细微之处实现自主：越南自研护具产品亮相防务展
 
@@ -343,6 +359,22 @@
 获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
 
 標籤：下午茶
+
+
+---
+### 越美签署关于完成互惠、公平和平衡贸易协定谈判的联合声明
+
+*2026-12-15 05:55｜更新：2026-12-15 08:50｜Vietnam+ (VietnamPlus)*
+
+越南时间12月15日凌晨（美国当地时间12月14日下午），越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+
+越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
+
+获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
+
+標籤：越南、美国、越美关系、ART协定、互惠贸易协定、双边贸易、经贸合作、投资合作、全面战略伙伴关系、CPTPP
 
 
 ---
@@ -696,7 +728,7 @@
 
 12月1日上午，2026年越南文化、体育与旅游十大新闻评选新闻发布会在河内举行。本次评选活动由越南文化体育与旅游部指导，越南《文化报》牵头并与相关机关单位共同举办。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=1200&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -712,7 +744,7 @@
 
 越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=1200&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -728,42 +760,10 @@
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=1200&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 標籤：越南河粉、2026年越南河粉日、胡志明市、越南美食、河粉文化、全球河粉地图、数字化转型、美食旅游、百万碗河粉、越南文化
-
-
----
-### 岘港市借鉴国际经验推进遗产保护工作
-
-*2026-12-12 09:47｜更新：2026-12-12 12:33｜Vietnam+ (VietnamPlus)*
-
-从协调遗产保护与城市发展、旅游开发之间的关系，到发挥社区的主体作用，在岘港分享的国际经验为保护和弘扬遗产价值提供了多种有益借鉴，启发了新的思路。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=1200&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-標籤：岘港市、国际经验、遗产保护、旅游、文化遗产、第80号决议、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
-
-
----
-### 新马戏成为全球新趋势
-
-*2026-12-12 12:00｜Vietnam+ (VietnamPlus)*
-
-当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=1200&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-標籤：新马戏、全球新趋势、演艺市场、传统民族乐器演奏

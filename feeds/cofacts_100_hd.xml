@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-15T06:35:06.584000+00:00</updated>
+  <updated>2026-12-15T06:53:46.180000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,43 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3tbqjb8998muj</id>
+    <title><![CDATA[😊 麻煩您協助填寫以下資料，方便我們安排活動場次及後續聯絡，也方便活動當天核對資料，謝謝您！]]></title>
+    <updated>2026-12-15T06:53:46.180000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>😊 麻煩您協助填寫以下資料，方便我們安排活動場次及後續聯絡，也方便活動當天核對資料，謝謝您！
+</p>
+<p>📋 基本資料
+</p>
+<p>姓名：
+</p>
+<p>年齡：
+</p>
+<p>目前職業：
+</p>
+<p>居住地區：
+</p>
+<p>聯絡電話：
+</p>
+<p>LINE ID：
+</p>
+<p>📍 活動安排
+</p>
+<p>應徵職缺：活動助理
+</p>
+<p>配合場次：01/18，01/29【下午場】
+</p>
+<p>活動地點：新北市板橋區民生路2段臨56之4號
+</p>
+<p>資料填寫完成後，再麻煩您回覆給我們喔！感謝您的配合❤️
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3tbqjb8998muj"/>
+    <summary><![CDATA[😊 麻煩您協助填寫以下資料，方便我們安排活動場次及後續聯絡，也方便活動當天核對資料，謝謝您！]]></summary>
+    <published>2026-12-15T06:53:46.180000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1s1vcg2xpg7of</id>
     <title><![CDATA[https://www.facebook.com/share/r/1EGQHFbTkJ/]]></title>
@@ -2171,18 +2208,5 @@
     <link href="https://cofacts.tw/article/qkaz09d32aqz"/>
     <summary><![CDATA[https://punch-kun.netlify.app/]]></summary>
     <published>2026-12-14T02:26:07.740000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1sgnaoyl2bc59</id>
-    <title><![CDATA[https://share.gemini.google/8mQLiB8HjyDG]]></title>
-    <updated>2026-12-14T02:12:03.184000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://share.gemini.google/8mQLiB8HjyDG
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1sgnaoyl2bc59"/>
-    <summary><![CDATA[https://share.gemini.google/8mQLiB8HjyDG]]></summary>
-    <published>2026-12-14T02:12:03.184000+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,101 @@
+### 印尼警方瓦解两个贩毒集团 疑与马国毒品供应商有关
+
+*2026-12-15 14:50｜8world*
+
+印度尼西亚警方瓦解两个涉嫌同马来西亚毒品供应商有联系的贩毒集团。《亚洲新闻台CNA》报道，印尼全国警察总长苏尤迪表示，这两个贩毒集团分别在东爪哇省和东加里曼丹省活动，涉及总额高达4万5200亿印尼盾，约相等于2亿4540万美元的交易。印尼警方指出，一名代号为G的马国公民，涉嫌向东爪哇贩毒集团供应甲基苯丙胺，也就是冰毒。调查也发现，有印尼警员涉嫌泄露警方的行动计划、协助运送毒品，以及协助在监狱内分销毒品。苏尤迪表示，涉案警员已被拘留，等待纪律处分程序。苏尤迪也说，马来西亚皇家警察即将到访印尼，到时印尼警方将同马国警方讨论这两个贩毒集团的案件，以及另一起涉及毒品的案件。
+
+摘要：印尼警方瓦解两个涉嫌同马来西亚毒品供应商有关的贩毒集团，活动范围在东爪哇和东加里曼丹。
+
+警方指案件涉及约4万5200亿印尼盾交易；一名代号G的马国公民涉嫌向东爪哇集团供应冰毒。
+
+调查发现有印尼警员涉嫌泄露行动、运毒并协助监狱内分销毒品，涉案警员已被拘留。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144958.png?w=1200&ssl=1&quality=75" alt="印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）"></div>
+
+印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）
+
+印度尼西亚警方瓦解两个涉嫌同马来西亚毒品供应商有联系的贩毒集团。
+
+《亚洲新闻台CNA》报道，印尼全国警察总长苏尤迪表示，这两个贩毒集团分别在东爪哇省和东加里曼丹省活动，涉及总额高达4万5200亿印尼盾，约相等于2亿4540万美元的交易。
+
+印尼警方指出，一名代号为G的马国公民，涉嫌向东爪哇贩毒集团供应甲基苯丙胺，也就是冰毒。
+
+调查也发现，有印尼警员涉嫌泄露警方的行动计划、协助运送毒品，以及协助在监狱内分销毒品。
+
+苏尤迪表示，涉案警员已被拘留，等待纪律处分程序。
+
+苏尤迪也说，马来西亚皇家警察即将到访印尼，到时印尼警方将同马国警方讨论这两个贩毒集团的案件，以及另一起涉及毒品的案件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=1200&ssl=1&quality=75" alt="涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_plenery_g20"></div><p align="center"><em>20261215_pm_plenery_g20</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/2783BA83-6EB9-4F4D-9392-A1DB12369EE4.jpeg?w=1200&ssl=1&quality=75" alt="先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试"></div><p align="center"><em>先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试</em></p>
+
+標籤：drug trafficking、走私毒品、瓦解、印尼
+
+
+---
+### 11月新私宅销量同比增近20% 但环比大跌约77%
+
+*2026-12-15 14:40｜8world*
+
+摘要：尽管11月没有新私宅项目推出，本地仍售出388个新私宅单位，不包括执行共管公寓，同比增加近20%，但环比减少约77%。
+
+中档私宅销量最多，共售出223个单位；10月推出的Thomson Reserve和琉森嘉园销量最好，占11月新私宅总销量的四成以上。
+
+分析师预计，受年底淡季影响，12月新私宅销量将进一步减少，但全年销量仍有望超越新推出的单位数量，为2022年以来首次。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/17/istock-1300086277.jpg?w=1200&ssl=1&quality=75" alt="本地上个月销售的新私宅项目和去年同期相比增加近20%（图：iStock）"></div>
+
+本地上个月销售的新私宅项目和去年同期相比增加近20%（图：iStock）
+
+尽管本地上个月没有推出新私宅项目，但上个月的新私宅销量和去年同期相比增加近20%，但比前个月减少约77%。 市区重建局的数据显示，不包括执行共管公寓在内，11月份共售出388个新私宅单位。 代表中档私宅的其他中央区销量最多，共售出了223个单位。 其次是代表大众私宅的中央区以外，11月售出135个单位。代表高档住宅的核心中央区则售出了30个单位。 位于光明山通道的新私宅项目Thomson Reserve销量最好，共有126个单位售出，其次是在湖畔（Lakeside）地铁站旁的项目琉森嘉园（Lucerne Grand），售出了36个单位。这两个项目都是在10月份推出市场，占11月份私宅总销量的四成以上。 分析师预计，受年底淡季影响，12月的新私宅销量将进一步减少。不过，今年售出的新私宅单位数量仍有望超越新推出的单位数量，是2022年以来首次出现的情况。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=1200&ssl=1&quality=75" alt="涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_plenery_g20"></div><p align="center"><em>20261215_pm_plenery_g20</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+標籤：新私宅单位、市区重建局
+
+
+---
 ### 捐器官遗爱人间咖啡师出殡 母亲瞻仰遗容失声痛哭
 
 *2026-12-15 14:36｜8world*
@@ -34,6 +132,8 @@
 
 孙国竣于本月9日清晨约6点，在关打贺一带与另一辆轿车发生碰撞，身受重伤。尽管送院抢救，最终仍回天乏术。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
@@ -46,7 +146,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：槟城、barista、咖啡师、出殡、母亲、痛哭
 
@@ -80,11 +182,7 @@
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -98,11 +196,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -136,11 +230,17 @@
 
 作为联合行动的一部分，我国警方的网络指挥处人员迅速扣押设在本地、相信被用于支持Akira勒索软件犯罪活动的基础设施。这不仅防止有关设施继续被用于犯罪活动，同时也为调查保留潜在证据。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/europol_akira_ransomware_group.jpg?w=1200&ssl=1&quality=75" alt="多国执法单位展开联合执法行动。（图：欧洲刑警组织）"></div>
+
+多国执法单位展开联合执法行动。（图：欧洲刑警组织）
+
 这项联合行动由欧洲刑警组织（Europol）和欧洲司法合作组织（Eurojust）协调。参与行动的包括芬兰、法国、德国、意大利、日本、荷兰、波兰、罗马尼亚、瑞典、瑞士、英国和美国的有关当局。
 
 跨国网络犯罪集团Akira被指涉及数百起勒索软件攻击事件，目标包括欧洲、北美洲和亚洲的大型企业、中小企业、教育机构、医疗机构和政府机构。
 
 警方表示，将继续同国际执法伙伴紧密合作，打击以我国为目标的网络犯罪分子，无论他们身处何地，都将追究他们的法律责任。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -154,7 +254,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：执法行动、勒索软件、跨国犯罪、新加坡警察部队
 
@@ -178,11 +280,7 @@
 
 本地企业对明年第一季的商业前景更为乐观，商业乐观指数连续两个季度上升。其中，批发和交通运输业最为乐观。 不过，面对全球贸易局势的不确定性，企业在招聘和库存管理方面仍保持谨慎态度。 新加坡商务信贷资料中心（Singapore Commercial Credit Bureau）今天（15日）公布的报告显示，明年第一季的商业乐观指数从今年第四季的4.3个百分点微升到4.6个百分点。 调查涵盖的六项商业指标中，四个有所改善。反映销售量和净盈利的指标从8.89个百分点，上升到9.63个百分点。新订单指标则从0.74个百分点上升到2.96个百分点。 不过，库存和就业指标有所放缓。其中，就业指标从2.96个百分点降到1.48个百分点，库存指标则从2.22个百分点滑落到0.74个百分点。 从各行业来看，批发和交通运输业对明年第一季的商业前景最为乐观，六项指标中有五项处于正值区间。 其中，批发业的商业乐观度明显改善，销售量、净盈利和新订单的指标都达到13.33个百分点。 交通运输业虽然对销售量的乐观程度有所下降，但对售价、新订单和就业前景的乐观程度有所提高。 金融业和制造业的表现也相对乐观，建筑业的商业信心适度改善，服务业的展望则相对平淡，新订单指标仍处于萎缩区间。 商务信贷资料中心总裁谢慧卿说，在批发和运输业者的乐观情绪带动下，本地商业信心连续两个季度上扬。 她说：“尽管区域贸易需求和国内经济展现韧性，提振了整体商业信心，但美国拟议中的关税措施，以及电子产品和人工智能硬件供应链面临更严格的出口管制审查，预计将抑制业者的乐观情绪，尤其是科技产品批发商的短期展望。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -196,7 +294,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：企业乐观指数、新加坡商务信贷资料中心、经济前景
 
@@ -244,6 +344,8 @@
 
 他痛斥两人的行为如同禽兽，感叹弟弟的善意竟换来杀身之祸。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
@@ -256,7 +358,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：genting highland、马来西亚、华裔男子、谋杀案、外籍
 
@@ -298,6 +402,8 @@
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/screenshot_2026-12-07_170302.png?w=1200&ssl=1&quality=75" alt="【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
@@ -313,10 +419,6 @@
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -361,6 +463,8 @@
 中国留学生涉推女子落轨致死 日本民众到中国使馆抗议
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_132140.png?w=1200&ssl=1&quality=75" alt="中国留学生涉推女子落轨致死 日本民众到中国使馆抗议"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -412,6 +516,8 @@
 
 foreign diplomatic ties
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
@@ -424,7 +530,9 @@ foreign diplomatic ties
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -452,7 +560,9 @@ foreign diplomatic ties
 
 新柔地铁将开跑，陆交局邀民众1月参与测试。（图：陆路交通管理局）
 
-配合明年即将开跑的新柔地铁，陆路交通管理局邀请公众参与兀兰北站的乘客体验活动，以收集他们对出行体验的反馈。智慧国宣导大使（）星期一（14日）在社交网站Facebook发文说，活动将在明年1月9日上午9点到中午12点举行，为期三个小时。“获选参与者将体验部分乘客出行流程，包括安全检查、出入境和海关检查等，也可能受邀完成指定任务。”当局说，参与者提供的反馈将严格保密，并仅供研究用途，以协助当局在新柔地铁正式通车前优化乘客出行体验。有兴趣的公众可在这个月20日之前，通过指定网站（https://go.gov.sg/sna-engagement-068）报名。
+配合明年即将开跑的新柔地铁，陆路交通管理局邀请公众参与兀兰北站的乘客体验活动，以收集他们对出行体验的反馈。智慧国宣导大使（）星期一（14日）在社交网站Facebook发文说，活动将在明年1月9日上午9点到中午12点举行，为期三个小时。“获选参与者将体验部分乘客出行流程，包括安全检查、出入境和海关检查等，也可能受邀完成指定任务。”当局说，参与者提供的反馈将严格保密，并仅供研究用途，以协助当局在新柔地铁正式通车前优化乘客出行体验。有兴趣的公众可在这个月20日之前，通过指定报名。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -466,7 +576,9 @@ foreign diplomatic ties
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -500,6 +612,8 @@ foreign diplomatic ties
 
 除了加强预测技术，当局也开始研究人为纵火的社会因素，包括个人和企业焚烧土地的行为，以减少人为因素引发的火灾。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
@@ -515,10 +629,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -564,6 +674,8 @@ foreign diplomatic ties
 
 货币政策方面，10.5%的受访者预计，金融管理局可能在明年1月份收紧货币政策，高于上一轮调查的5.3%。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
@@ -576,7 +688,9 @@ foreign diplomatic ties
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：金融管理局、经济、经济增长、通胀率、劳动力、货币政策、经济师调查报告
 
@@ -602,6 +716,8 @@ foreign diplomatic ties
 
 有青少年在榜鹅和盛港一带成群骑脚踏车，对公众造成滋扰，遭执法人员取缔。 陆交局今天（15日）在Facebook发文说，当局上个月在全岛展开一系列执法行动，取缔违规行为。 陆交局说，这些行动包括在西海岸弯和西海岸公路一带取缔违规骑行的脚踏车骑士。 “执法人员也在盛港和榜鹅多个热点地区，针对成群骑行、滋扰公众的青少年脚踏车骑士采取行动。” 根据陆交局发布的照片，部分受查的脚踏车骑士坐在地上，执法人员则在一旁展开检查。 地上倒放着多辆相信是固定齿轮脚踏车（fixed-gear bicycles）的脚踏车，部分车把似乎没有安装手刹。 陆交局说，在这一系列执法行动中，共查获184起违规行为，并扣押84辆代步工具。 当局提醒公众，维护公共通道的安全是大家共同的责任，骑士应负责任地骑行，顾及其他通道使用者的安全。 公众如果发现活跃通勤工具使用者违规，可通过政府网站向当局举报。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
@@ -614,47 +730,11 @@ foreign diplomatic ties
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：陆交局、活跃通勤工具、个人代步工具、改装脚踏车
-
-
----
-### 11月新私宅销量同比增近20% 但环比大跌约77%
-
-*2026-12-15 14:40｜8world*
-
-摘要：尽管11月没有新私宅项目推出，本地仍售出388个新私宅单位，不包括执行共管公寓，同比增加近20%，但环比减少约77%。
-
-中档私宅销量最多，共售出223个单位；10月推出的Thomson Reserve和琉森嘉园销量最好，占11月新私宅总销量的四成以上。
-
-分析师预计，受年底淡季影响，12月新私宅销量将进一步减少，但全年销量仍有望超越新推出的单位数量，为2022年以来首次。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/17/istock-1300086277.jpg?w=1200&ssl=1&quality=75" alt="本地上个月销售的新私宅项目和去年同期相比增加近20%（图：iStock）"></div>
-
-本地上个月销售的新私宅项目和去年同期相比增加近20%（图：iStock）
-
-尽管本地上个月没有推出新私宅项目，但上个月的新私宅销量和去年同期相比增加近20%，但比前个月减少约77%。 市区重建局的数据显示，不包括执行共管公寓在内，11月份共售出388个新私宅单位。 代表中档私宅的其他中央区销量最多，共售出了223个单位。 其次是代表大众私宅的中央区以外，11月售出135个单位。代表高档住宅的核心中央区则售出了30个单位。 位于光明山通道的新私宅项目Thomson Reserve销量最好，共有126个单位售出，其次是在湖畔（Lakeside）地铁站旁的项目琉森嘉园（Lucerne Grand），售出了36个单位。这两个项目都是在10月份推出市场，占11月份私宅总销量的四成以上。 分析师预计，受年底淡季影响，12月的新私宅销量将进一步减少。不过，今年售出的新私宅单位数量仍有望超越新推出的单位数量，是2022年以来首次出现的情况。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=1200&ssl=1&quality=75" alt="涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_plenery_g20"></div><p align="center"><em>20261215_pm_plenery_g20</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：新私宅单位、市区重建局
 
 
 ---
@@ -680,6 +760,8 @@ foreign diplomatic ties
 
 明年1月1日至3月31日，公积金普通户头的年利率将维持在2.5%，特别、保健储蓄和退休户头的年利率则维持在4%。 建屋局优惠房屋贷款年利率也维持在2.6%。 为了协助会员增加退休储蓄，政府将继续提供额外利息。 55岁以下会员的公积金综合存款，首6万元可享有额外1%的利息。 55岁及以上会员的综合存款，首3万元可享有额外2%的利息，接下来的3万元则再享有额外1%利息。会员所享有的额外利息的存款中，普通户头存款的顶限为2万元。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
@@ -695,10 +777,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：中央公积金局、基本保健存款
 
@@ -726,6 +804,8 @@ foreign diplomatic ties
 
 本地骨痛热症病例连续两个星期上升。 国家环境局的最新数据显示，上个星期（12月6日到12日），共通报113起骨痛热症病例，比前一个星期的90起多了23起。 截至目前，本地今年已累计通报3338起骨痛热症病例。 全岛共有16个骨痛热症活跃区，当中包括三个累计出现至少十起病例的黑区。 最大黑区为宏茂桥4道和5道一带，累计病例达22起。 其次是宏茂桥2道和西利那德径（Serenade Walk）一带和哈廷敦道（Huddington Avenue）、京士卫道（Kingswear Avenue）和高德礼道（ Cowdray Avenue）一带，分别累计19起和13起病例。 我国目前没有出现兹卡病毒和基孔肯雅病毒感染群。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
@@ -738,7 +818,9 @@ foreign diplomatic ties
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：骨痛热症、国家环境局
 
@@ -784,6 +866,8 @@ foreign diplomatic ties
 
 一旦罪成，被告可被判坐牢最长十年，也可被判罚款。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
@@ -796,7 +880,9 @@ foreign diplomatic ties
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：偷窃、housebreaking、中国男子、Bukit Timah
 
@@ -866,11 +952,7 @@ foreign diplomatic ties
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/08/17/000_GN7M2.jpg?w=1200&ssl=1&quality=75" alt="年长员工公积金缴交率明年再调高 政府与雇主分担一半增幅"></div><p align="center"><em>年长员工公积金缴交率明年再调高 政府与雇主分担一半增幅</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -887,10 +969,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：中央公积金局、Central Provident Fund Board、公积金、CPF、一文看懂
 
@@ -922,13 +1000,9 @@ foreign diplomatic ties
 
 樟宜机场发生网安事故 约170万乘客护照资料外泄
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F03%2Fistock-2275428989.jpg%3Fitok%3DXroNhRnz&q=75" alt="樟宜机场发生网安事故 约170万乘客护照资料外泄"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75" alt="樟宜机场发生网安事故 约170万乘客护照资料外泄"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -945,10 +1019,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -972,7 +1042,7 @@ foreign diplomatic ties
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20260917_bk_bcrs_3.jpg?w=1200&ssl=1&quality=75" alt="饮料瓶罐退费回收机。(Photo: CNA/Ooi Boon Keong)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20260917_bk_bcrs_3.jpg%3Fitok%3DTnZoqS--&q=75" alt="饮料瓶罐退费回收机。(Photo: CNA/Ooi Boon Keong)"></div>
 
 饮料瓶罐退费回收机。(Photo: CNA/Ooi Boon Keong)
 
@@ -982,11 +1052,7 @@ foreign diplomatic ties
 
 新加坡科技设计大学研究助理教授Samuel Chng指出，公众初期使用回收机的体验十分重要。如果公众特地收集瓶罐，到了回收地点却发现机器无法使用，日后可能就不愿意花费精力回收。 他建议有关机构追踪回收机爆满的频率、无法使用的时长，以及问题反复出现的地点，并设置预警通知，让商家提前安排清理工作。 詹姆斯库克大学新加坡校区专攻企业战略与永续发展的教授Adrian Kuah则认为，尽管日常运营工作可以交由其他机构负责，但这项计划的整体营运责任仍应由非营利机构Beverage Container Return Scheme（BCRS）承担。 他指出，如果只是增加回收机器的数量，却没有加强营运问责制度、服务标准和维护能力，可能反而使现有问题加剧。 负责运营饮料容器退费计划的BCRS机构表示，他们正同合作伙伴调整使用率较高地点的维护安排，并将在必要时加强监督。 BCRS也鼓励公众尽量避开高峰时段，并在出门前通过Return Right网站查询回收机的实时运作状态，以免白跑一趟。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1003,10 +1069,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：饮料瓶罐退费制、BCRS
 
@@ -1032,11 +1094,7 @@ foreign diplomatic ties
 
 印度尼西亚中爪哇省一家商场发生惊险意外，疑因驾驶者操作失误，一辆货车失控撞穿停车场围墙，车头一度悬挂在建筑物外，令人捏一把冷汗。 综合印尼TribunnewsBogor及《罗盘报》报道，事故于上周三（9日）下午约2点43分，发生在三宝垄市（Semarang）中部区皇城购物中心（Queen City Mall）二楼停车场。 涉事的黑色货车将停车场围墙撞破一个大洞，约三分之一的车身悬挂在建筑物外，惊险画面在网上疯传。 三宝垄市消防局负责人坦特里·普拉多诺（Tantri Pradono）透露，事发时驾驶货车的是商场一家店铺的仓库员工，并非原本负责驾驶货车的司机。 普拉多诺说，事发时货车引擎仍未熄火，该名员工原本想将车倒退，不料车辆反而向前冲，最终撞穿围墙。 警方调查发现，货车司机当时已离开用餐，并将车钥匙留在车内，肇祸员工随后尝试移动车辆，以方便卸货，疑因操作失误，导致货车失控撞墙。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1053,10 +1111,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：失控、撞穿围墙、悬空、车头、印度尼西亚
 
@@ -1084,11 +1138,7 @@ foreign diplomatic ties
 
 据报道，军政府已恢复同十多个少数民族武装组织的接触，希望通过推动区域经济发展建立互信。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1105,10 +1155,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -1140,11 +1186,7 @@ foreign diplomatic ties
 
 当地警方初步调查显示，直升机当时载有包括机师等五人，飞至约6米高时疑因强风吹袭，旋翼撞上一株相思树的树枝，导致机身坠落。 机上五人包括四名菲律宾籍人士及一名外籍人士，全部受伤送院，送院时均意识清醒。警方证实，直升机机师也是机主。 据报道，菲律宾国家首都区警察办公室（NCRPO）已封锁事故现场，并协调相关单位展开调查，也安排调查及法证人员检查现场和处理证据。 当局表示，将严肃看待这起事故，展开彻底调查，并确保伤者获得妥当医疗照顾。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1161,10 +1203,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：直升机、坠毁、受伤、圣诞老人、菲律宾
 
@@ -1198,11 +1236,7 @@ foreign diplomatic ties
 
 他希望新柔地铁系统能成为推动柔佛州公共交通系统全面发展的催化剂，进一步带动地方经济、创造更多就业及经商机会，提升柔佛人民的生活素质。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1219,10 +1253,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：新柔地铁
 
@@ -1250,11 +1280,7 @@ foreign diplomatic ties
 
 网上对事件的起因有不同说法，有指涉事罗厘疑遭警车追逐，导致车上的香米沿途掉落；另有说法指，罗厘车门可能没有拴紧，才造成货物散落。 事件引起网民热议，有网民质疑民众未经允许便拿走香米是否涉及违法行为，并认为货物所属公司有权追究责任。 也有网民认为，捡走散落路面的白米是否构成偷窃，仍有争议。 当地媒体已向新山南区警区查询事件详情。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1271,10 +1297,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：白米、散落、新山、捡拾、罗厘
 
@@ -1314,11 +1336,7 @@ foreign diplomatic ties
 
 环境与自然资源部表示，将继续与科研机构、海龟专家、相关政府机构和地方政府部门合作，展开全面的科学调查，并确定适当的应对措施。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1335,10 +1353,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：海龟、死亡、菲律宾、sea turtle
 
@@ -1368,11 +1382,7 @@ foreign diplomatic ties
 
 他也指出，必须维护司法独立，避免行政机关干预，让法官能够根据事实和法律作出裁决。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1389,10 +1399,6 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -1434,11 +1440,7 @@ foreign diplomatic ties
 
 海事局也须持续汇报事故调查、码头维修及伤者援助工作的进展，以保障水上交通安全，维持公众对水上交通的信心，并维护泰国的国家形象。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1455,124 +1457,8 @@ foreign diplomatic ties
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：泰国、渡轮、Thailand、ferry、ICONSIAM、码头
-
-
----
-### 安华：三家机构管理不善 导致马国背负440亿令吉债务
-
-*2026-12-14 15:59｜8world*
-
-摘要：马国首相安华称，一马发展公司等3家机构管理不善，使国家背负440亿令吉债务。
-
-他说，当局仍在偿还一马发展公司210亿令吉债务；联邦土地发展局债务达100亿令吉。
-
-安华正式向贪腐宣战，呼吁全民尤其年轻人共同打击贪腐，称这是“救国”选择。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/download.jpg?w=1200&ssl=1&quality=75" alt="马来西亚首相安华。（图：Facebook/Anwar Ibrahim）"></div>
-
-马来西亚首相安华。（图：Facebook/Anwar Ibrahim）
-
-马来西亚首相安华表示，包括一马发展公司在内的三家机构因管理不善，促使国家背负着440亿令吉的巨额债务。
-
-安华出席“吉隆坡正义与信任峰会”时说，从一马发展公司到联邦土地发展局，再到朝圣基金局，这三家机构导致国家背负了数百亿令吉的债务。
-
-安华说，当局仍再偿还一马发展公司的210亿令吉债务。他出任首相后，也背负起了联邦土地发展局的100亿令吉债务，如果不偿还这些债务，国家将无法生存。
-
-安华因此正式向贪腐宣战，并呼吁所有国民，尤其是年轻人，和政府共同打击这些破坏国家的问题。
-
-他说，这只是受人瞩目的三大案件，还有成百上千的小型贪腐案正在发生。年轻人必须明白这无关政治，这是关于救国理念的政治选择。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=1200&ssl=1&quality=75" alt="涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_plenery_g20"></div><p align="center"><em>20261215_pm_plenery_g20</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/2783BA83-6EB9-4F4D-9392-A1DB12369EE4.jpeg?w=1200&ssl=1&quality=75" alt="先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试"></div><p align="center"><em>先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试</em></p>
-
-標籤：安华、一马公司、1MDB、债务
-
-
----
-### 泰国：在泰柬边境清除822枚地雷 15士兵炸伤致残
-
-*2026-12-14 14:17｜8world*
-
-摘要：泰国称去年至今在柬埔寨边境发现并清除822枚PMN-2型杀伤人员地雷。
-
-泰方称15名士兵被地雷炸至永久伤残，并指柬埔寨阻挠扫雷、埋设更多地雷。
-
-泰国请求联合国协助独立调查；柬埔寨否认指控，并呼吁双方透明联合调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_141721.png?w=1200&ssl=1&quality=75" alt="泰国表示，从去年到今年以来，在同柬埔寨接壤的边境地区发现并清除822枚PMN-2型杀伤人员地雷。（图：民族报）"></div>
-
-泰国表示，从去年到今年以来，在同柬埔寨接壤的边境地区发现并清除822枚PMN-2型杀伤人员地雷。（图：民族报）
-
-泰国表示，从去年到今年以来，在同柬埔寨接壤的边境地区发现并清除822枚PMN-2型杀伤人员地雷。有15名泰国士兵被地雷炸伤，导致永久性伤残。 《民族报》报道，泰国皇家武装部队总部属下的国防学院顾问万差那中将指出，其中13人是被PMN-2型地雷炸伤，另外两人则被其他类型的地雷炸伤。 他也指责柬埔寨多次阻挠泰方人员展开人道主义扫雷行动，并在两国边境埋设更多杀伤人员地雷。 泰国外交部坚称，泰国并没有这种型号的杀伤人员地雷。泰国也已请求联合国秘书长协助成立独立调查团，对地雷事件展开调查及核实。 根据万差那，泰国和柬埔寨此前已确定13个地区，作为双方开展联合人道主义扫雷行动的地点。 不过，柬埔寨至今未回应泰国提出的扫雷行动建议，因此泰国当局自行在边境泰国一侧的五个地区展开扫雷工作，整体扫雷进度已超过95%。 万差那声称，以柬埔寨需要清理的地区面积来看，柬方扫雷工作的进展相对缓慢。他呼吁柬埔寨当局以实际行动，展现对人道主义扫雷的承诺。 柬埔寨此前已否认泰国有关埋设新杀伤人员地雷，以及阻挠人道主义扫雷行动的指控。 柬埔寨也呼吁双方展开透明的联合调查，以取得能够核实的证据，厘清存在争议的地雷事件。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=1200&ssl=1&quality=75" alt="涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_plenery_g20"></div><p align="center"><em>20261215_pm_plenery_g20</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-標籤：泰国、柬埔寨、Thailand、Cambodia、泰柬边境、地雷、mines
 
 
 ---
@@ -1608,11 +1494,7 @@ foreign diplomatic ties
 
 artificial intelligence
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1629,10 +1511,6 @@ artificial intelligence
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -1656,7 +1534,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fjacky.jpg%3Fitok%3DY3T2cbvc&q=75" alt="华裔厨师梁杰财在地铁站遇袭身亡，事发前的完整监控画面首次曝光。（图：布鲁克林区检察官办公室）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/jacky.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师梁杰财在地铁站遇袭身亡，事发前的完整监控画面首次曝光。（图：布鲁克林区检察官办公室）"></div>
 
 华裔厨师梁杰财在地铁站遇袭身亡，事发前的完整监控画面首次曝光。（图：布鲁克林区检察官办公室）
 
@@ -1700,17 +1578,13 @@ artificial intelligence
 
 加迪斯面对谋杀及误杀等罪名，已表示不认罪，目前还押候审，预计明年2月8日再次出庭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DoVpO2UO_&q=75" alt="涉打死华裔厨师 纽约两青少年改控谋杀"></div><p align="center"><em>涉打死华裔厨师 纽约两青少年改控谋杀</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="涉打死华裔厨师 纽约两青少年改控谋杀"></div><p align="center"><em>涉打死华裔厨师 纽约两青少年改控谋杀</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fd9ea9d95-a8bc-4d73-8f89-16fa1f1b8f15.png%3Fitok%3DNn6N4mHq&q=75" alt="纽约华裔厨师遇袭身亡 市长称暂无证据显示涉仇恨犯罪"></div><p align="center"><em>纽约华裔厨师遇袭身亡 市长称暂无证据显示涉仇恨犯罪</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/d9ea9d95-a8bc-4d73-8f89-16fa1f1b8f15.png?w=1200&ssl=1&quality=75" alt="纽约华裔厨师遇袭身亡 市长称暂无证据显示涉仇恨犯罪"></div><p align="center"><em>纽约华裔厨师遇袭身亡 市长称暂无证据显示涉仇恨犯罪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DdeidMdPS&q=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1727,10 +1601,6 @@ artificial intelligence
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：华裔厨师遇袭、嫌犯、梁杰财、Jacky Liang Jie Cai、监控视频、曝光
 
@@ -1750,7 +1620,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/buffet.jpg?w=1200&ssl=1&quality=75" alt="巴菲特遗嘱曝光。(图：美联社）"></div><p align="center"><em>巴菲特遗嘱曝光。(图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fbuffet.jpg%3Fitok%3DBZIQEfjQ&q=75" alt="巴菲特遗嘱曝光。(图：美联社）"></div><p align="center"><em>巴菲特遗嘱曝光。(图：美联社）</em></p>
 
 美国“股神”巴菲特（Warren Buffett）的遗嘱曝光，伯克希尔哈撒韦（Berkshire Hathaway）总部的员工，只要任职满六个月，每人至少可获得10万美元（约13万新元）遗产。
 
@@ -1774,17 +1644,13 @@ artificial intelligence
 
 值得注意的是，今年1月接任伯克希尔首席执行官的阿贝尔（Greg Abel），并未获得巴菲特的个人遗产。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/screenshot_2026-12-05_073011.png?w=1200&ssl=1&quality=75" alt="巴菲特已低调安葬 仅三名子女及妹妹出席"></div><p align="center"><em>巴菲特已低调安葬 仅三名子女及妹妹出席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_073011.png%3Fitok%3DAn7i2DFE&q=75" alt="巴菲特已低调安葬 仅三名子女及妹妹出席"></div><p align="center"><em>巴菲特已低调安葬 仅三名子女及妹妹出席</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/05/05/screenshot_2024-05-05_at_7.33.13_pm.png?w=1200&ssl=1&quality=75" alt="本地投资专家追忆巴菲特 长期投资理念历久弥新"></div><p align="center"><em>本地投资专家追忆巴菲特 长期投资理念历久弥新</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F05%2F05%2Fscreenshot_2024-05-05_at_7.33.13_pm.png%3Fitok%3DjWIJCmiZ&q=75" alt="本地投资专家追忆巴菲特 长期投资理念历久弥新"></div><p align="center"><em>本地投资专家追忆巴菲特 长期投资理念历久弥新</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/02/buffet_eat.jpg?w=1200&ssl=1&quality=75" alt="巴菲特爱吃汉堡喝可乐 专家分析为何仍能活到96岁"></div><p align="center"><em>巴菲特爱吃汉堡喝可乐 专家分析为何仍能活到96岁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2Fbuffet_eat.jpg%3Fitok%3Dryf_r-5Z&q=75" alt="巴菲特爱吃汉堡喝可乐 专家分析为何仍能活到96岁"></div><p align="center"><em>巴菲特爱吃汉堡喝可乐 专家分析为何仍能活到96岁</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1801,10 +1667,6 @@ artificial intelligence
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：巴菲特逝世、Warren Buffett、遗嘱、曝光、员工
 
@@ -1836,11 +1698,7 @@ artificial intelligence
 
 伊朗战争爆发前，中国是伊朗原油的最大买家，但随着战事扩大，加上美国的制裁，中国不得不大幅削减从伊朗进口的原油。不过，随着中东原油供应回升，中国上个月的原油日均进口量创下今年2月以来的新高。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1857,10 +1715,6 @@ artificial intelligence
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -1898,11 +1752,7 @@ artificial intelligence
 
 此外，应营造开放包容的全球增长环境。本着构建开放型世界经济的政策导向，支持多边贸易体制，加强互联互通，促进贸易和投资自由化、便利化。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1919,10 +1769,6 @@ artificial intelligence
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：中国国家主席习近平、Chinese President Xi Jinping、G20 summit、二十国集团峰会
 
@@ -1952,11 +1798,7 @@ artificial intelligence
 
 另外，朝鲜核科学家也驳斥了国际原子能机构总干事格罗西的评估。格罗西上星期表示，朝鲜拥有的核武器已接近100枚，并可能随时进行第七次核试炸。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -1973,10 +1815,6 @@ artificial intelligence
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2012,11 +1850,7 @@ artificial intelligence
 
 特朗普随后回应说，结束战争需要双方配合，乌克兰总统泽连斯基也必须同意达成协议。泽连斯基并没有受邀出席峰会。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2033,10 +1867,6 @@ artificial intelligence
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2062,7 +1892,7 @@ OPEC+上月日均产量仍微增约11万桶至4145万桶；OPEC下调今年全�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_072346.png%3Fitok%3D8LAe7NcP&q=75" alt="沙特阿拉伯上个月的产油量减少超过一成。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_072346.png?w=1200&ssl=1&quality=75" alt="沙特阿拉伯上个月的产油量减少超过一成。（图：路透社）"></div>
 
 沙特阿拉伯上个月的产油量减少超过一成。（图：路透社）
 
@@ -2076,11 +1906,7 @@ OPEC+上月日均产量仍微增约11万桶至4145万桶；OPEC下调今年全�
 
 另外，油盟也下调今年的全球石油需求增长预测，预计每日需求量将增加12万桶。明年的增长预测则维持在每日255万桶。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2097,10 +1923,6 @@ OPEC+上月日均产量仍微增约11万桶至4145万桶；OPEC下调今年全�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2126,7 +1948,7 @@ OPEC+上月日均产量仍微增约11万桶至4145万桶；OPEC下调今年全�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F2026-12-14t215259z_838176580_rc2w7pasdw6k_rtrmadp_3_g20-summit.jpg%3Fitok%3DsnFn6ZEr&q=75" alt="特朗普和苏林签署联合声明，宣布达成实质性对等贸易协定，最终细节仍有待敲定。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/2026-12-14t215259z_838176580_rc2w7pasdw6k_rtrmadp_3_g20-summit.jpg?w=1200&ssl=1&quality=75" alt="特朗普和苏林签署联合声明，宣布达成实质性对等贸易协定，最终细节仍有待敲定。（图：路透社）"></div>
 
 特朗普和苏林签署联合声明，宣布达成实质性对等贸易协定，最终细节仍有待敲定。（图：路透社）
 
@@ -2146,11 +1968,7 @@ OPEC+上月日均产量仍微增约11万桶至4145万桶；OPEC下调今年全�
 
 free trade agreement
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2167,10 +1985,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2218,11 +2032,7 @@ free trade agreement
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2239,10 +2049,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：中国、china、女子、减肥、注射、中毒
 
@@ -2274,19 +2080,15 @@ free trade agreement
 
 正在美国出席二十集团峰会的中国国家主席习近平发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/936173074_3502660273240081_1973695950093093616_n.jpeg?w=1200&ssl=1&quality=75" alt="中国甘肃5.8级地震死亡人数增至61人"></div><p align="center"><em>中国甘肃5.8级地震死亡人数增至61人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F936173074_3502660273240081_1973695950093093616_n.jpeg%3Fitok%3DCmgSd7Ph&q=75" alt="中国甘肃5.8级地震死亡人数增至61人"></div><p align="center"><em>中国甘肃5.8级地震死亡人数增至61人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_103341.png?w=1200&ssl=1&quality=75" alt="中国甘肃5.8级地震死亡人数增至39人"></div><p align="center"><em>中国甘肃5.8级地震死亡人数增至39人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_103341.png%3Fitok%3Dp6D5gLAd&q=75" alt="中国甘肃5.8级地震死亡人数增至39人"></div><p align="center"><em>中国甘肃5.8级地震死亡人数增至39人</em></p>
 
 中国甘肃发生5.8级地震 习近平指示全力搜救伤员
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_105158.png?w=1200&ssl=1&quality=75" alt="中国甘肃发生5.8级地震 习近平指示全力搜救伤员"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_105158.png%3Fitok%3DeaginJLP&q=75" alt="中国甘肃发生5.8级地震 习近平指示全力搜救伤员"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2303,10 +2105,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2330,17 +2128,13 @@ free trade agreement
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=1200&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
 香港葵涌一座工业大厦内的食品工场疑发生炉具爆炸，造成三名女子受伤，其中两人严重烧伤，昏迷送院抢救。 爆炸威力强大，导致大厦多扇玻璃窗爆裂，有冷气机因爆炸而松脱，悬挂在大厦外墙。 《香港01》报道，事故于今天（14日）下午约3点14分，发生在葵涌国瑞路新丰中心一家食品工场。 两名昏迷女伤者分别有88%及14%的皮肤烧伤，面部及四肢多处受伤，伤口以敷料覆盖后送往玛嘉烈医院抢救；另一名女子则脚部受伤，意识清醒，被送往仁济医院治理。 事发时，一辆行驶中的汽车行车记录仪拍下爆炸一刻。画面显示，大厦中层单位突然喷出巨大火球，大量白烟涌出，玻璃碎片及水花随即从高处洒落。 现场照片也显示，事发单位外墙的冷气机疑受爆炸冲击后松脱，悬挂半空；大厦部分玻璃窗、假天花及电梯门也受损。 初步调查怀疑，事发时工场正在煮食，期间电磁炉发生爆炸。煤气公司随后派员到场检测，证实事故不涉及气体泄漏。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2357,10 +2151,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：爆炸、严重烧伤、送院抢救、昏迷、香港葵涌
 
@@ -2380,7 +2170,7 @@ free trade agreement
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=1200&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -2394,11 +2184,7 @@ free trade agreement
 
 法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2415,10 +2201,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2442,7 +2224,7 @@ free trade agreement
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image_20261214171315_306_2.jpg?w=1200&ssl=1&quality=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214171315_306_2.jpg%3Fitok%3DJMrrzWDc&q=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
 
 中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）
 
@@ -2468,11 +2250,7 @@ free trade agreement
 
 报道指出，中国奢侈品市场第三季整体销售额估计下跌约一成。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2489,10 +2267,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：欧洲奢侈品牌、Gucci、路易威登、迪奥、财富管理、销售下跌
 
@@ -2514,7 +2288,7 @@ free trade agreement
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image-c2a760df.jpg?w=1200&ssl=1&quality=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage-c2a760df.jpg%3Fitok%3D6Po8x74c&q=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
 
 中国释放一名被指在当地从事间谍活动的日本公民。
 
@@ -2526,11 +2300,7 @@ free trade agreement
 
 《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2547,10 +2317,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2574,7 +2340,7 @@ free trade agreement
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/china.jpg?w=1200&ssl=1&quality=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fchina.jpg%3Fitok%3Dfod2Ja8E&q=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
 
 东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）
 
@@ -2604,11 +2370,7 @@ free trade agreement
 
 张女士则称，由于无力支付剩余住院费用，截至今天（14日）仍未出院。她希望店家结清医疗费，并赔偿误工费，但双方尚未达成共识。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2625,10 +2387,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：中国、Guangdong、女子、野菌菇、幻觉
 
@@ -2650,11 +2408,7 @@ free trade agreement
 
 中国甘肃省发生5.8级地震，死亡人数增加到61人。其中59人来自甘肃；两人来自宁夏。此外，甘肃有116人在地震中受伤。搜救工作仍在持续。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为10公里，属于浅层地震。正在美国出席二十集团领导人峰会的国家主席习近平在地震发生后立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2671,10 +2425,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2698,17 +2448,13 @@ free trade agreement
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_105158.png?w=1200&ssl=1&quality=75" alt="消防救援人员在甘肃省白银市会宁县老君坡镇疏散群众。（图：新华社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_105158.png%3Fitok%3DhmDPhWr-&q=75" alt="消防救援人员在甘肃省白银市会宁县老君坡镇疏散群众。（图：新华社）"></div>
 
 消防救援人员在甘肃省白银市会宁县老君坡镇疏散群众。（图：新华社）
 
 中国甘肃发生5.8级地震、造成死伤，正在美国出席二十集团领导人峰会的国家主席习近平立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。《新华社》报道，习近平也要求各方密切检测震情和天气变化，防范发生次生灾害，同时尽快调拨救灾物资，安置灾民，确保群众温暖过冬。与此同时，国务院总理李强也作出类似批示。报道说，国务院副总理刘国中已率领有关部门负责人赶赴地震灾区，指导救援工作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2725,10 +2471,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2754,11 +2496,7 @@ free trade agreement
 
 中国甘肃省发生5.8级地震，造成37人死亡，88人受伤，41人被困。搜救工作正在持续展开。地震也导致宁夏两人遇难。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为十公里，属于浅层地震。报道说，地震导致几所房屋倒塌，有人受困瓦砾下。地震也引发土崩，导致一些通往乡镇的道路受阻。甘肃省抗震救灾指挥部立即启动三级应急响应。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2775,10 +2513,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2802,17 +2536,13 @@ free trade agreement
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_102813.png?w=1200&ssl=1&quality=75" alt="中国国家主席习近平（中）在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩（右）。（图：新华社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_102813.png%3Fitok%3Dp9s5OhZX&q=75" alt="中国国家主席习近平（中）在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩（右）。（图：新华社）"></div>
 
 中国国家主席习近平（中）在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩（右）。（图：新华社）
 
 中国国家主席习近平表示，中国不是欧洲所面临问题的制造者，而是协助欧洲解决问题、应对挑战的伙伴。 习近平在美国迈阿密出席二十国集团峰会期间，分别同欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩，以及德国总理默茨会晤。 习近平同科斯塔和冯德莱恩会晤时强调，欧洲联盟不应以降低风险为由减少同中国的合作，推动多元化也不应意味着“去中国化”。 目前，欧盟对中国的贸易逆差平均每天约达10亿欧元。习近平认为，中欧经贸关系的本质是优势互补、互利共赢，贸易失衡是发展过程中出现的问题，双方应通过对话和协商，在更高水平上实现贸易平衡。 习近平在同默茨会晤时也指出，中国和德国都是制造业大国，合作潜力巨大，双方应加强互利合作，取得更多实际成果。 他也希望德国推动欧盟同中国解决经贸分歧，深化中欧战略伙伴关系。 默茨则表示，当前世界冲突频发，德国及欧盟都应该加强同中国的合作，维护多边主义和自由贸易，共同应对全球性挑战。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2829,66 +2559,8 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：中国、习近平、Xi Jinping、China、二十国集团峰会、欧洲
-
-
----
-### 中国甘肃省发生5.8级地震 10多人死亡
-
-*2026-12-14 07:40｜8world*
-
-摘要：中国甘肃白银市会宁县14日清晨发生5.8级浅层地震，造成10多人死亡。
-
-县政府称，截至早上8点半，已有14人遇难。
-
-甘肃省抗震救灾指挥部已启动三级应急响应。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_074009.png?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震。（图：中国地震台网中心）"></div>
-
-中国甘肃省发生5.8级地震。（图：中国地震台网中心）
-
-中国甘肃省发生5.8级地震，造成10多人死亡。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为十公里，属于浅层地震。根据县政府，截至早上8点半，已有14人遇难。地震发生后，甘肃省抗震救灾指挥部立即启动三级应急响应。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=1200&ssl=1&quality=75" alt="20261215 harbin snowman"></div><p align="center"><em>20261215 harbin snowman</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=1200&ssl=1&quality=75" alt="涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_plenery_g20"></div><p align="center"><em>20261215_pm_plenery_g20</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/2783BA83-6EB9-4F4D-9392-A1DB12369EE4.jpeg?w=1200&ssl=1&quality=75" alt="先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试"></div><p align="center"><em>先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试</em></p>
-
-標籤：中国、甘肃、地震、China、earthquake
 
 
 ---
@@ -2914,11 +2586,7 @@ free trade agreement
 
 交易员说，晶片和人工智能相关类股上星期遭遇抛售后，仍面临下行压力；市场对人工智能投资热潮的担忧，以及联邦储备局加息的预期，也使市场处于守势，影响了股市的表现。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -2935,10 +2603,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -2964,7 +2628,7 @@ free trade agreement
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fistock-517749746.jpg%3Fitok%3D-i81nLWg&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/istock-517749746.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 新元兑澳元汇率走强，创下一年来的新高，1新元一度可兑换近1.19澳元。
 
@@ -2992,11 +2656,7 @@ free trade agreement
 
 他预计，澳洲央行将在较长一段时间内维持利率不变，直到明年第四季才会启动降息。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3013,10 +2673,6 @@ free trade agreement
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：新元、澳元、澳大利亚、SGD、AUD、Australia
 
@@ -3038,7 +2694,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F063_1076544194.jpg%3Fitok%3DliIH4HCz&q=75" alt="纽约证券交易所。（图：法新社）"></div><p align="center"><em>纽约证券交易所。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/063_1076544194.jpg?w=1200&ssl=1&quality=75" alt="纽约证券交易所。（图：法新社）"></div><p align="center"><em>纽约证券交易所。（图：法新社）</em></p>
 
 道琼斯工商指数跌155点，报4万8993点；标准与普尔500指数上涨20点，报7066点；反映科技股走势的纳斯达克指数起254点，报2万3588点。
 
@@ -3046,11 +2702,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 另外，获得英伟达支持的人工智能云端服务公司Nscale较早前宣布，暂停在美国西弗吉尼亚州兴建数据中心的计划，引发市场对人工智能项目债务融资的进一步担忧。美国国会议员也正在调查英伟达是否遵守出口管制规定，加剧了市场的不安情绪。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3067,10 +2719,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3086,7 +2734,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 美国华尔街股市猛跌3%，拖累多个亚洲股市纷纷下挫。日本东京日经指数下挫2249点，或3.7%，闭市报5万7565点。韩国综合指数也重挫287点，或5.36%，报5064点。其中，三星电子、SK海力士等科技类股猛跌5%到7%之间。台湾加权指数也猛跌超过2000点，或5.3%，闭市报3万6814点。香港恒生指数也一度下跌530点，跌幅过后收窄。我国海峡时报指数下滑2.57%，闭市报4783点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F20%2F2026-01-20_17h48_03.png%3Fitok%3D2N_flkZy&q=75" alt="股市。（图：路透社）"></div><p align="center"><em>股市。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/20/2026-01-20_17h48_03.png?w=1200&ssl=1&quality=75" alt="股市。（图：路透社）"></div><p align="center"><em>股市。（图：路透社）</em></p>
 
 美国华尔街股市猛跌3%，拖累多个亚洲股市纷纷下挫。
 
@@ -3100,11 +2748,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 我国海峡时报指数下滑2.57%，闭市报4783点。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3121,10 +2765,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3148,17 +2788,13 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--qvfHHzQP--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F15%2Fw_1.jpg%3Fitok%3DbjjmGEcp&q=75" alt="W 1"></div><p align="center"><em>W 1</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--qvfHHzQP--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/15/w_1.jpg?w=1200&ssl=1&quality=75" alt="W 1"></div><p align="center"><em>W 1</em></p>
 
 国际货币基金组织在泰国曼谷举行年会。（图：路透社/Patipat Janthong）
 
 国际货币基金组织认为，美国联邦储备局正“恰当地”处于紧缩周期，并支持作为全球中央银行龙头的联储局，把焦点放在稳定价格上。组织表示，这将对全球经济有利。针对联储局早前宣布加息25个基点，并预料明年将再加息至少50个基点，组织发言人科扎克（Julie Kozack）答复媒体询问时说，组织完全支持联储局关注价格稳定和按需要采取行动降低通胀。她说，组织认为，联储局实现最大就业和稳定物价的双重使命，除了对美国经济有利，也惠及全球。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3175,10 +2811,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3194,11 +2826,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 美国华尔街股市全面下滑，三大股指跌幅约3%。道琼斯工商指数狂跌1587点，跌破五万点关口，报4万9149点，创下一个多月来的最大单日跌幅；标准与普尔500指数下滑212点，报7047点，是近三个星期来的最大单日跌幅；反映科技股走势的纳斯达克指数也下挫729点，报2万3334点。交易员说，美国联邦储备局早前暗示，可能进一步加息，以及最新公布的通货膨胀数据加剧了市场的担忧，导致投资人士纷纷抛售人工智能相关科技类股，拖累美股走低。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3215,10 +2843,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3232,15 +2856,11 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 *2026-12-11 06:49｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_070829.png%3Fitok%3DZdwQanEo&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/screenshot_2026-11-11_070829.png?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 虽然汽油价格下跌，略微缓解了通货膨胀压力，但美国的通胀率持续偏高，劳动市场则保持稳定。美国劳工部公布，上个月的消费物价指数按月微跌0.1%、年比升高3.7%，符合市场预期。不包括食品和能源在内的核心指数则按月上升0.2%、年比升高2.9%。与此同时，劳工部公布，上星期有19万3000人首次领取失业救济金，比前个星期多1万2000人。持续申领人数则减少5万1000个，到166万1000人，处于与低失业率相符的水平。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3257,10 +2877,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3284,17 +2900,13 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F03%2Fistock-2190015733.jpg%3Fitok%3DnpbrGCks&q=75" alt="新加坡交易所。（图：iStock）"></div><p align="center"><em>新加坡交易所。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/03/istock-2190015733.jpg?w=1200&ssl=1&quality=75" alt="新加坡交易所。（图：iStock）"></div><p align="center"><em>新加坡交易所。（图：iStock）</em></p>
 
 美国联邦储备局加息25个基点，亚洲股市普遍走高，海峡时报指数微升0.06%。三大银行股也一度走高，不过闭市前稍微回落，股价全天变化不大。 理论上，加息有利于银行提高贷款利率，因此银行应该能从中受益。不过本地银行股对于美联储加息的反应相对温和。 三大银行今天（10日）开市不久后普遍走高，不过在闭市时，三大银行股两跌一升。星展集团和华侨银行两只银行股最终小幅收低。 星展集团闭市报64.84元，下跌0.05%，华侨银行闭市报26.05元，下跌0.01元。大华银行最终报35.20元，上涨0.06%。 在外汇市场方面，美联储宣布加息后，美元兑新元小幅走强，截至傍晚6点，美元兑新元上涨0.09%，报1.2926，盘中一度升至1.2934。
 
 有鉴于美国通货膨胀压力持续，加上经济活动保持韧性，华侨银行预计，美联储将在2027年再加息两次。 华侨银行经济师Chester Liaw指出，美联储最新公布的经济预测数据显示，要将通胀率降至2%的目标水平，所需要的时间可能比原本预期的更长。 华侨银行预计，美联储将在明年1月和4月分别加息25个基点，将基准利率上调至4.5%至4.75%的区间。美联储预计将在3月按兵不动，以评估最新经济数据，以及1月加息对经济带来的影响。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3311,10 +2923,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：美联储加息、三大银行股、外汇、星展银行、华侨银行、大华银行
 
@@ -3336,9 +2944,9 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F02%2Fscreenshot_2026-04-11_131535_1.png%3Fitok%3Dmc5xiz4s&q=75" alt="美国联邦储备局。（图：路透社）"></div><p align="center"><em>美国联邦储备局。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/02/screenshot_2026-04-11_131535_1.png?w=1200&ssl=1&quality=75" alt="美国联邦储备局。（图：路透社）"></div><p align="center"><em>美国联邦储备局。（图：路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F2657b5a4-2285-40b3-a641-b51c008c15f5%2Fimage.jpg%3Ft%3D1796891482%26size%3DMedium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/2657b5a4-2285-40b3-a641-b51c008c15f5/image.jpg?w=1200&ssl=1&quality=75"></div>
 
 美国联邦储备局宣布加息25个基点，将联邦基金利率目标区间上调至4%到4.25%。受访经济师预计，本地短期利率将继续面对上行压力，房贷及银行存款利率或随之调整。美联储加息会不会导致我国房贷利率上涨？银行存款利息会增加吗？美元及新加坡房地产投资信托（S-REITs）又会受到什么影响？
 
@@ -3364,11 +2972,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 全德健认为，民众须适应相对较高的利率环境，在借贷及投资方面保持谨慎，因为“低利率的环境应该是不会再回来了”。 他建议，民众应做好借贷规划，并注重多元化及分散投资，根据自身年龄及财务需求合理配置资产。 “如果我们是超支，或者超过我们的承受能力去借贷，当然压力就很大了。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3385,10 +2989,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：美国联邦储备局、Federal Reserve System、美国、United States、加息、一文看懂
 
@@ -3410,11 +3010,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 晶片巨头英伟达赶在昨天（9日）的最后期限前，向美国证券交易委员会提交季度财务报告。《彭博社》报道，英伟达上星期五（4日）通知证交会，由于财务报告的内部监控机制存在重大缺陷，公司无法如期提交报告，但会在获准的五天宽限期内提交。英伟达在提交的报告中披露，美国证交会、司法部、商务部和多个州政府部门，正在针对多项事宜展开调查。调查范围包括英伟达同超速国际（Megaspeed）以及其他现有和过去客户的业务往来、公司是否遵守出口管制规定，以及首席执行官黄仁勋的人际关系、决定、行为等。调查也涉及公司的内部监控机制、董事会针对黄仁勋作出的决定、董事会对公司的监督工作，以及公司对外披露的信息。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3431,10 +3027,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3458,15 +3050,11 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-11-25t143943z_836128870_rc2g8oasa02b_rtrmadp_3_usa-ai-stocks.jpg%3Fitok%3D9jhvpaL8&q=75" alt="美国华尔街。（图：路透社）"></div><p align="center"><em>美国华尔街。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/2026-11-25t143943z_836128870_rc2g8oasa02b_rtrmadp_3_usa-ai-stocks.jpg?w=1200&ssl=1&quality=75" alt="美国华尔街。（图：路透社）"></div><p align="center"><em>美国华尔街。（图：路透社）</em></p>
 
 美国总统特朗普批评联邦储备局企图搞垮经济。联储局在宣布加息25个基点后，特朗普在自家社交平台发文，指联储局正尽一切所能，搞垮美国历来可能最强大的经济。不过，联储局主席沃什（Kevin Warsh）在议息会议结束后的记者会上表示，同特朗普维持良好关系，会定期同他交流，对他的看法很感兴趣。沃什也说，在议息会议召开前，没有收到特朗普要求减息的讯息。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3483,10 +3071,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3512,11 +3096,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 美国华尔街股市变动不大。道琼斯工商指数微跌4点，报5万零735点；标准与普尔500指数微起1点，报7258点；反映科技股走势的纳斯达克指数起37点，报2万4063点。交易员说，联邦储备局宣布加息25个基点，并预料明年将加息两次，一度导致三大股指下滑，但沃什的言论缓解了市场对通货膨胀的忧虑，促使股市在收盘前，收复大部分失地。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3533,10 +3113,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3550,17 +3126,13 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 *2026-12-15 09:57｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/unname_2.png?w=1200&ssl=1&quality=75" alt="西班牙人和塞尔塔以1比1，打成平手。（图：rcdespanyol）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funname_2.png%3Fitok%3D-5_RKSOE&q=75" alt="西班牙人和塞尔塔以1比1，打成平手。（图：rcdespanyol）"></div>
 
 西班牙人和塞尔塔以1比1，打成平手。（图：rcdespanyol）
 
 西班牙甲组足球联赛消息：西班牙人和塞尔塔以1比1，打成平手。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3577,10 +3149,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3596,15 +3164,11 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 意大利甲组足球联赛消息：亚特兰大以3比0，轻取热那亚。尤文图斯以1比2，败给蒙扎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_085229.png%3Fitok%3DhaaNCdnX&q=75" alt="亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_085229.png?w=1200&ssl=1&quality=75" alt="亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）"></div>
 
 亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3621,10 +3185,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3638,7 +3198,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 *2026-12-15 08:42｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/2026-12-14t222333z_1627877139_up1emce1q7853_rtrmadp_3_soccer-england-hul-tot.jpg?w=1200&ssl=1&quality=75" alt="赫尔市以2比0，击败托特纳姆。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F2026-12-14t222333z_1627877139_up1emce1q7853_rtrmadp_3_soccer-england-hul-tot.jpg%3Fitok%3DvkxTDoD8&q=75" alt="赫尔市以2比0，击败托特纳姆。（图：路透社）"></div>
 
 赫尔市以2比0，击败托特纳姆。（图：路透社）
 
@@ -3646,11 +3206,7 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 English Premier League
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3667,10 +3223,6 @@ English Premier League
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3684,17 +3236,13 @@ English Premier League
 
 *2026-12-14 07:19｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t135310z_1306915706_up1emcd12kka6_rtrmadp_3_soccer-spain-atm-val.jpg?w=1200&ssl=1&quality=75" alt="马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-13t135310z_1306915706_up1emcd12kka6_rtrmadp_3_soccer-spain-atm-val.jpg%3Fitok%3D4mYT_7ri&q=75" alt="马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）"></div>
 
 马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）
 
 西班牙甲组足球联赛消息：马德里竞技队遭巴伦西亚以2比2逼和。拉科鲁尼亚以1比1，踢和毕尔巴鄂。皇家社会以2比0，击败赫塔费。皇家马德里队以5比0，轻取奥萨苏纳。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3711,10 +3259,6 @@ English Premier League
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3728,17 +3272,13 @@ English Premier League
 
 *2026-12-14 07:12｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t131032z_2014203384_up1emcd10lj7g_rtrmadp_3_soccer-italy-laz-rom.jpg?w=1200&ssl=1&quality=75" alt="拉齐奥以2比1，击败罗马。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-13t131032z_2014203384_up1emcd10lj7g_rtrmadp_3_soccer-italy-laz-rom.jpg%3Fitok%3DXDhouRgH&q=75" alt="拉齐奥以2比1，击败罗马。（图：路透社）"></div>
 
 拉齐奥以2比1，击败罗马。（图：路透社）
 
 意大利甲组足球联赛消息：拉齐奥以2比1，击败罗马。国际米兰遭都灵以3比3逼和。帕尔马以1比0，击退菲奥伦蒂那。那波利和体育米兰以1比1，打成平手。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3755,10 +3295,6 @@ English Premier League
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3772,17 +3308,13 @@ English Premier League
 
 *2026-12-14 07:09｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t175154z_1608416804_up1emcd1dmhrk_rtrmadp_3_soccer-germany-tsg-fcb_1.jpg?w=1200&ssl=1&quality=75" alt="拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-13t175154z_1608416804_up1emcd1dmhrk_rtrmadp_3_soccer-germany-tsg-fcb_1.jpg%3Fitok%3Donku0KmY&q=75" alt="拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）"></div>
 
 拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）
 
 德国甲组足球联赛消息：拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。美因茨以1比4，惨败给弗赖堡。不来梅以0比3，输给莱沃库森。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3799,10 +3331,6 @@ English Premier League
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3816,7 +3344,7 @@ English Premier League
 
 *2026-12-14 07:04｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t144149z_712135135_up1emcd13crbe_rtrmadp_3_soccer-england-ars-bou.jpg?w=1200&ssl=1&quality=75" alt="阿申纳以4比1，轻取伯恩茅斯。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-13t144149z_712135135_up1emcd13crbe_rtrmadp_3_soccer-england-ars-bou.jpg%3Fitok%3DKuvHYp-P&q=75" alt="阿申纳以4比1，轻取伯恩茅斯。（图：路透社）"></div>
 
 阿申纳以4比1，轻取伯恩茅斯。（图：路透社）
 
@@ -3824,11 +3352,7 @@ English Premier League
 
 English Premier League
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3845,10 +3369,6 @@ English Premier League
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3864,17 +3384,13 @@ English Premier League
 
 英格兰超级足球联赛消息：曼彻斯特市队以3比3，踢和切尔西。利物浦和利兹联队互交白卷。富勒姆以0比2，不敌布伦特福德。伊普斯维奇以0比3，败给纽卡斯尔。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg?w=1200&ssl=1&quality=75" alt="曼彻斯特市队以3比3，踢和切尔西。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg%3Fitok%3DLl5GZ-mb&q=75" alt="曼彻斯特市队以3比3，踢和切尔西。（图：路透社）"></div>
 
 曼彻斯特市队以3比3，踢和切尔西。（图：路透社）
 
 English Premier League
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3891,10 +3407,6 @@ English Premier League
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -3918,7 +3430,7 @@ English Premier League
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/soh_wooi_yik_xingzhouribao.png?w=1200&ssl=1&quality=75" alt="苏伟译在今天（12日）的新闻发布会上宣布退役。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fsoh_wooi_yik_xingzhouribao.png%3Fitok%3DvVF4qqFK&q=75" alt="苏伟译在今天（12日）的新闻发布会上宣布退役。（图：星洲日报）"></div>
 
 苏伟译在今天（12日）的新闻发布会上宣布退役。（图：星洲日报）
 
@@ -3940,11 +3452,7 @@ English Premier League
 
 另外，马来西亚羽毛球总会长扎富睿也呼吁外界尊重苏伟译的隐私，避免过多追问细节。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -3961,10 +3469,6 @@ English Premier League
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：Soh Wooi Yik、苏伟译、退役、羽球、马来西亚、Malaysia
 
@@ -3984,17 +3488,13 @@ English Premier League
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg?w=1200&ssl=1&quality=75" alt="英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg%3Fitok%3DKaBQESjG&q=75" alt="英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）"></div>
 
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -4011,10 +3511,6 @@ English Premier League
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -4040,7 +3536,7 @@ English Premier League
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_232022.png?w=1200&ssl=1&quality=75" alt="叻斯亚·森。（图：BWF）"></div><p align="center"><em>叻斯亚·森。（图：BWF）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_232022.png%3Fitok%3D7qR8AYOB&q=75" alt="叻斯亚·森。（图：BWF）"></div><p align="center"><em>叻斯亚·森。（图：BWF）</em></p>
 
 男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。
 
@@ -4048,11 +3544,7 @@ English Premier League
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -4069,10 +3561,6 @@ English Premier League
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -4098,7 +3586,7 @@ A组陈雨菲同样二连胜；王祉怡10日击败拉查诺，保住出线希�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_173431.png?w=1200&ssl=1&quality=75" alt="韩国好手安洗莹。（图：BWF）"></div><p align="center"><em>韩国好手安洗莹。（图：BWF）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_173431.png%3Fitok%3DPsUsZTNQ&q=75" alt="韩国好手安洗莹。（图：BWF）"></div><p align="center"><em>韩国好手安洗莹。（图：BWF）</em></p>
 
 女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。
 
@@ -4110,11 +3598,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
 
@@ -4131,10 +3615,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
 
@@ -4158,29 +3638,35 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ent_yoo-jae-suk_01.jpg?w=1200&ssl=1&quality=75"></div>
-
 （综合讯）韩国“国民MC”刘在石向来以好人品著称，他近日在网路综艺《乡村度假2》结束拍摄离开前，被拍到私下对着墙上的照片90度鞠躬道别，零伪装的礼貌举动，引发网友盛赞。
 
 在YouTube频道“DdeunDdeun”12日公开的《乡村度假2》第4集中，班底们在忠清南道保宁市迎来最后一个早晨。正当刘在石结束拍摄、准备离开住宿处时，在没有人注视的情况下，他竟对着客厅墙上的李相二祖父母的照片郑重90度鞠躬，并轻声道别说：“我玩得很开心，先告辞了。”画面曝光后，引大批网友感动留言“不愧是国民MC的人品水准”、“本集最棒的名场面”，大赞他的体贴早已融入骨子里。
 
 除了私下暖举掀起热议，刘在石也在同集节目中，罕见吐露童年回忆。当时，众人在凉亭躲雨聊天，他回想起全家人一起睡在月租套房里的过去，“到了小学高年级开始，我自己一个人睡，但每天晚上都害怕得难以忍受”。为了度过漫漫长夜，他总是偷偷把睡着的妹妹抱过来一起睡，等到早上父母醒来前，再把妹妹放回原本的位置。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_ji-ye-eun-vata-3.jpg?w=1200&ssl=1&quality=75" alt="“Running Man”池睿恩、舞者VATA婚礼泪点满满 刘在石一句话全场笑翻，边佑锡手拿红包“钞票透出来了”意外成焦点"></div><p align="center"><em>“Running Man”池睿恩、舞者VATA婚礼泪点满满 刘在石一句话全场笑翻，边佑锡手拿红包“钞票透出来了”意外成焦点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_ji-ye-eun-vata-3.jpg%3Fitok%3DxkqeNee6&q=75" alt="“Running Man”池睿恩、舞者VATA婚礼泪点满满 刘在石一句话全场笑翻，边佑锡手拿红包“钞票透出来了”意外成焦点"></div><p align="center"><em>“Running Man”池睿恩、舞者VATA婚礼泪点满满 刘在石一句话全场笑翻，边佑锡手拿红包“钞票透出来了”意外成焦点</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/21/20261021_ent_lee-kwang-soo-yoo-jae-suk_01.jpg?w=1200&ssl=1&quality=75" alt="李光洙频繁更新付费粉丝平台被吐槽！刘在石“嫌太贵”"></div><p align="center"><em>李光洙频繁更新付费粉丝平台被吐槽！刘在石“嫌太贵”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F21%2F20261021_ent_lee-kwang-soo-yoo-jae-suk_01.jpg%3Fitok%3DQQOimwXN&q=75" alt="李光洙频繁更新付费粉丝平台被吐槽！刘在石“嫌太贵”"></div><p align="center"><em>李光洙频繁更新付费粉丝平台被吐槽！刘在石“嫌太贵”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/27/20260927_ent_yoo-jae-suk-go-young-wook_01.jpg?w=1200&ssl=1&quality=75" alt="刘在石罕见病倒取消录影，男星竟开炮“趁机好好休息”挨轰！"></div><p align="center"><em>刘在石罕见病倒取消录影，男星竟开炮“趁机好好休息”挨轰！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F27%2F20260927_ent_yoo-jae-suk-go-young-wook_01.jpg%3Fitok%3DNIqvF-eF&q=75" alt="刘在石罕见病倒取消录影，男星竟开炮“趁机好好休息”挨轰！"></div><p align="center"><em>刘在石罕见病倒取消录影，男星竟开炮“趁机好好休息”挨轰！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021-08/20210825_ent_yoojaesuk.jpg?w=1200&ssl=1&quality=75" alt="刘在石入行35年来首次临时请假，公司曝露其健康状况"></div><p align="center"><em>刘在石入行35年来首次临时请假，公司曝露其健康状况</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2021-08%2F20210825_ent_yoojaesuk.jpg%3Fitok%3DcAPcASI6&q=75" alt="刘在石入行35年来首次临时请假，公司曝露其健康状况"></div><p align="center"><em>刘在石入行35年来首次临时请假，公司曝露其健康状况</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -4212,8 +3698,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ent_wu-tong_01.jpg?w=1200&ssl=1&quality=75"></div>
-
 （综合讯）中国知名综艺导演吴彤自曝曾在鬼门关前走一遭，今年初在成都机场候机时突然感到头晕，血压一度飙至200，被紧急送往医院，后续更被诊断为第3级高血压，收到病危通知单。面对接踵而来的工作邀约，他索性将病危通知单拍照传给各个节目组，借此暂停工作，然而出院后仅休息了2、3天，他便再度回到录影现场。
 
 吴彤透露，今年初在成都机场准备搭机时，身体突然出现不适，前往机场医务室测量血压，第一次测量结果已高达180/130，没想到第2次测量时，数值更飙升至200。医师当场判断情况危急，警告他若继续搭机，恐怕会有生命危险，随后救护人员直接从登机口将他送往医院。
@@ -4228,11 +3712,19 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -4266,8 +3758,6 @@ TAAF执行长陈诺曼感谢Yoshiki对亚裔社群和纽约社会的支持，并
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ent_yoshiki-jacky-liang_01.jpg?w=1200&ssl=1&quality=75" alt="（图：Yoshiki IG、互联网）"></div><p align="center"><em>（图：Yoshiki IG、互联网）</em></p>
-
 （综合讯）日本摇滚天团X JAPAN的团长Yoshiki，日前获颁人道主义奖时，宣布捐出10万美元（约12.9万新元）援助纽约遇害华裔厨师梁杰财遗属，却意外引来部分争议。对此，他发文反问：“想要帮助别人的时候，国籍有关系吗？”强调关怀与体贴没有国界，暖心举动感动大批网友。
 
 Yoshiki于12日在社媒回应外界议论，坦言理解大家对他的捐款举动有不同的意见，但他解释说：“一想到在纽约被夺去性命的梁杰财先生的儿子，我就禁不住将他与过去的自己重叠在一起。”Yoshiki表示，自己年幼时，父亲就因轻生离世，他深知在没有父亲环境下成长的煎熬，因此身为一个人，“哪怕只能帮上一丁点忙，我也想向正在受苦的人伸出援手”。更相信关怀与体贴是没有国界的，未来也会持续投身慈善。
@@ -4276,21 +3766,29 @@ Yoshiki于12日在社媒回应外界议论，坦言理解大家对他的捐款�
 
 在得奖感言中，Yoshiki呼吁：“任何人都不应该因为种族、国籍、宗教或出身背景，而被迫活在恐惧之中。” 他强调所有生命平等且尊贵，“爱与肤色无关；音乐没有国界；关怀与体贴，同样没有国界”，盼众人携手建立和平世界。对此，TAAF执行长陈诺曼也发声致谢，感谢Yoshiki在艰难时刻，对亚裔社群及纽约社会的支持，承诺会将急需的援助送到受害家属手中，并持续推动公共场所安全措施。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_edison-chen_01.jpg?w=1200&ssl=1&quality=75" alt="陈冠希“没声援华裔厨师”挨轰冷血！斥酸民：做慈善不是为了发文"></div><p align="center"><em>陈冠希“没声援华裔厨师”挨轰冷血！斥酸民：做慈善不是为了发文</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_edison-chen_01.jpg%3Fitok%3DGgX_KHBG&q=75" alt="陈冠希“没声援华裔厨师”挨轰冷血！斥酸民：做慈善不是为了发文"></div><p align="center"><em>陈冠希“没声援华裔厨师”挨轰冷血！斥酸民：做慈善不是为了发文</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_by2-jacky-liang_01.jpg?w=1200&ssl=1&quality=75" alt="BY2发文悼念纽约遇袭身亡华裔厨师，忆15岁丧父之痛"></div><p align="center"><em>BY2发文悼念纽约遇袭身亡华裔厨师，忆15岁丧父之痛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_by2-jacky-liang_01.jpg%3Fitok%3D3P2r5ac6&q=75" alt="BY2发文悼念纽约遇袭身亡华裔厨师，忆15岁丧父之痛"></div><p align="center"><em>BY2发文悼念纽约遇袭身亡华裔厨师，忆15岁丧父之痛</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益"></div><p align="center"><em>华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg%3Fitok%3De3_9owQi&q=75" alt="华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益"></div><p align="center"><em>华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_newyork_chef_jacky_michelleyeoh.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属"></div><p align="center"><em>华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_newyork_chef_jacky_michelleyeoh.jpg%3Fitok%3Dzw4O1WuA&q=75" alt="华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属"></div><p align="center"><em>华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -4322,7 +3820,9 @@ Yoshiki于12日在社媒回应外界议论，坦言理解大家对他的捐款�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="（图：Pan Pacific Singapore）"></div>
 
 （图：Pan Pacific Singapore）
 
@@ -4330,25 +3830,25 @@ Yoshiki于12日在社媒回应外界议论，坦言理解大家对他的捐款�
 
 酒店今年以“The Gift of Time”（时间的礼物）为佳节主题，除了推出一系列应节美食。外带佳肴的新面孔之一，是咖啡牛小排（Coffee-infused Beef Short Rib, $290），以咖啡香衬托牛肉的浓郁风味，搭配咖啡牛肉汁、芥末酱及蔬菜，重约2.5至3kg，可供4至6人享用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-takeaways.jpg%3Fitok%3DcBpCcYPr&q=75" alt="咖啡牛小排、亚洲香料炖羊腿（图：Pan Pacific Singapore）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_pan-pacific-singapore-takeaways.jpg?w=1200&ssl=1&quality=75" alt="咖啡牛小排、亚洲香料炖羊腿（图：Pan Pacific Singapore）"></div>
 
 咖啡牛小排、亚洲香料炖羊腿（图：Pan Pacific Singapore）
 
 另一道颇具南洋风情的新菜，是亚洲香料炖羊腿（Asian-spiced Braised Lamb Shank, $205），搭配蝶豆花南瓜饭，为西式圣诞餐桌增添一抹亚洲色彩，可供4人享用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-takeaways2.jpg%3Fitok%3D9g02K7Lr&q=75" alt="山核桃木烟熏猪肋排、酥皮三文鱼（图：Pan Pacific Singapore）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_pan-pacific-singapore-takeaways2.jpg?w=1200&ssl=1&quality=75" alt="山核桃木烟熏猪肋排、酥皮三文鱼（图：Pan Pacific Singapore）"></div>
 
 山核桃木烟熏猪肋排、酥皮三文鱼（图：Pan Pacific Singapore）
 
 其他新菜包括搭配烧烤酱的山核桃木烟熏猪肋排（Hickory-smoked Barbecued Pork Rib, $170），以及佐以罗勒青酱奶油及柠檬的酥皮三文鱼（Salmon en Croûte, $180），两者皆可供4至6人分享。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-festive-takeaways.jpg%3Fitok%3DgozpsYX7&q=75" alt="（图：Pan Pacific Singapore）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_pan-pacific-festive-takeaways.jpg?w=1200&ssl=1&quality=75" alt="（图：Pan Pacific Singapore）"></div>
 
 （图：Pan Pacific Singapore）
 
 新推出的抹茶草莓树桐蛋糕（$88, 1kg）以抹茶海绵蛋糕为基底，结合抹茶香缇奶油、熬煮草莓果酱及打发抹茶甘纳许，搭配草莓巧克力杏仁脆衣。微苦茶韵与酸甜果香相互衬托，红绿配色也呼应圣诞节的经典色彩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-logcakes.jpg%3Fitok%3DdcbNUUOa&q=75" alt="（图：Pan Pacific Singapore）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_pan-pacific-singapore-logcakes.jpg?w=1200&ssl=1&quality=75" alt="（图：Pan Pacific Singapore）"></div>
 
 （图：Pan Pacific Singapore）
 
@@ -4358,7 +3858,7 @@ Yoshiki于12日在社媒回应外界议论，坦言理解大家对他的捐款�
 
 酒店也推出套餐，让大家在家开派对省备餐功夫。传统佳节套餐（$358）包括烤火鸡、酥皮三文鱼及朗姆酒水果蛋糕；豪华佳节套餐（$576）则集合烤火鸡、芝士焗龙虾、咖啡牛小排及纯巧克力树桐蛋糕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-premium-festive-bundle.jpg%3Fitok%3DUpQ0XJWb&q=75" alt="豪华佳节套餐（图：Pan Pacific Singapore）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_pan-pacific-singapore-premium-festive-bundle.jpg?w=1200&ssl=1&quality=75" alt="豪华佳节套餐（图：Pan Pacific Singapore）"></div>
 
 豪华佳节套餐（图：Pan Pacific Singapore）
 
@@ -4366,7 +3866,7 @@ Yoshiki于12日在社媒回应外界议论，坦言理解大家对他的捐款�
 
 可上网 panpacificsingapore.oddle.me 了解详情，并致电6826 8240、电邮specialevents.ppsin@pphg.com以及在官网预定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-edge-buffet.jpg%3Fitok%3DXtzzXvwk&q=75" alt="Edge佳节自助餐（图：Pan Pacific SIngapore）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_pan-pacific-singapore-edge-buffet.jpg?w=1200&ssl=1&quality=75" alt="Edge佳节自助餐（图：Pan Pacific SIngapore）"></div>
 
 Edge佳节自助餐（图：Pan Pacific SIngapore）
 
@@ -4374,7 +3874,7 @@ Edge佳节自助餐（图：Pan Pacific SIngapore）
 
 佳节自助餐推出至2027年1月1日，成人午餐$88++起，晚餐$118++起，星期日早午餐$138++起。平安夜晚餐、圣诞节早午餐及晚餐均为$198++起，除夕晚餐$208++起。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-pacific-emporium-festive-afternoon-tea.jpg%3Fitok%3DLu0Zlrsi&q=75" alt="Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_pan-pacific-singapore-pacific-emporium-festive-afternoon-tea.jpg?w=1200&ssl=1&quality=75" alt="Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）"></div>
 
 Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
@@ -4390,11 +3890,17 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -4428,9 +3934,9 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-singapore-year-end-countdown.jpg?w=1200&ssl=1&quality=75" alt="（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-singapore-year-end-countdown.jpg%3Fitok%3DJjbVw-mP&q=75" alt="（图：Shangri-la Singapore）"></div>
 
 （图：Shangri-la Singapore）
 
@@ -4438,7 +3944,7 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
 今年圣诞，新加坡香格里拉酒店（Shangri-La Singapore）在节庆美食中注入童趣，让小朋友有得吃也有得玩。大人们也有新口味可尝鲜，酒店首次推出泰式烤火鸡，粤菜餐厅香宫也首度推出圣诞套餐。想在家开派对，或相约亲友外出聚餐，都能从中找到选择。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-singapore-pinata-cakes.jpg?w=1200&ssl=1&quality=75" alt="（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-singapore-pinata-cakes.jpg%3Fitok%3D8aBvYTNm&q=75" alt="（图：Shangri-la Singapore）"></div>
 
 （图：Shangri-la Singapore）
 
@@ -4446,7 +3952,7 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
 喜欢动手做的小朋友，除了能送上DIY姜饼屋装饰套组（$82）和饼干装饰套组（$65）发挥创意，今年还有新推出的DIY姜饼圣诞树装饰套组（$82），为家庭聚会增添亲子乐趣。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-singapore-merry-go-magic-3d-cake.jpg?w=1200&ssl=1&quality=75" alt="（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-singapore-merry-go-magic-3d-cake.jpg%3Fitok%3DK3DxCbdC&q=75" alt="（图：Shangri-la Singapore）"></div>
 
 （图：Shangri-la Singapore）
 
@@ -4454,7 +3960,7 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
 酒店也举办圣诞烘焙工作坊，让5岁及以上的小朋友亲手制作和装饰节庆糕点。活动持续至2027年1月1日，每名孩童收费$78。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-thai-gai-yang-turkey-takeaway.jpg?w=1200&ssl=1&quality=75" alt="（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-thai-gai-yang-turkey-takeaway.jpg%3Fitok%3DMB1WvW4e&q=75" alt="（图：Shangri-la Singapore）"></div>
 
 （图：Shangri-la Singapore）
 
@@ -4462,7 +3968,7 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
 酒店首次推出Thai Gai Yang Turkey泰式烤火鸡（4.5kg, $268），将泰式烤鸡风味融入圣诞经典美食，连配菜也走东南亚路线，包括Tom Yum风味烤小马铃薯、辣椒炒抱子甘蓝、阿杂腌菜，搭配黄梨酸甜酱及泰式香料酱汁。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-singapore-gourmet-takeaways.jpg?w=1200&ssl=1&quality=75" alt="（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-singapore-gourmet-takeaways.jpg%3Fitok%3Dt6YuamgR&q=75" alt="（图：Shangri-la Singapore）"></div>
 
 （图：Shangri-la Singapore）
 
@@ -4472,7 +3978,7 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
 除了经典巧克力树桐蛋糕All-Time Favourite Grandma's Chocolate Log Cake（1kg, $87），酒店今年新增两款带有清新果香的树桐蛋糕。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-singapore-logcakes.jpg?w=1200&ssl=1&quality=75" alt="（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-singapore-logcakes.jpg%3Fitok%3D5orH3WBs&q=75" alt="（图：Shangri-la Singapore）"></div>
 
 （图：Shangri-la Singapore）
 
@@ -4482,7 +3988,7 @@ Vanilla Tangerine Yuzu Log Cake（1kg, $92）则以香草慕斯搭配蜜橘柚�
 
 传统节庆糕点也能带回家，包括英式水果蛋糕、圣诞布丁、德式圣诞面包，以及今年新增的开心果和榛果口味意大利圣诞面包。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_origin-bar-limited-edition-gin-negroni.jpg?w=1200&ssl=1&quality=75" alt="（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_origin-bar-limited-edition-gin-negroni.jpg%3Fitok%3DpVzuNmCa&q=75" alt="（图：Shangri-la Singapore）"></div>
 
 （图：Shangri-la Singapore）
 
@@ -4492,7 +3998,7 @@ Vanilla Tangerine Yuzu Log Cake（1kg, $92）则以香草慕斯搭配蜜橘柚�
 
 圣诞火鸡摇身一变成为鲍鱼火鸡烧卖，其他特色佳肴还有白汁焗龙虾伴意大利天使面、黑鱼子酱脆皮乳猪件、古越龙山花雕蛋白蒸龙虾等，呈现中西交融的节庆风味。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-singapore-shang-palace.jpg?w=1200&ssl=1&quality=75" alt="（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-singapore-shang-palace.jpg%3Fitok%3DrA3Ohs9j&q=75" alt="（图：Shangri-la Singapore）"></div>
 
 （图：Shangri-la Singapore）
 
@@ -4500,13 +4006,13 @@ Vanilla Tangerine Yuzu Log Cake（1kg, $92）则以香草慕斯搭配蜜橘柚�
 
 12月25日收费为成人$118++、孩童$59++；12月26日及27日则为成人$88++、孩童$44++。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-singapore-the-lobby-lounge.jpg?w=1200&ssl=1&quality=75" alt="（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-singapore-the-lobby-lounge.jpg%3Fitok%3DavvZ9mq8&q=75" alt="（图：Shangri-la Singapore）"></div>
 
 （图：Shangri-la Singapore）
 
 想体验意大利人的圣诞餐桌，Waterfall Ristorante Italiano的节庆菜单有牛肝菌意式馄饨（Tortellini）、意大利烩饭及传统圣诞面包Panettone等。12月24日推出4道式晚餐（每人$148++），圣诞节当天则供应半自助午餐（成人$168++、孩童$84++）。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-singapore-waterfall-ristorante-italiano.jpg?w=1200&ssl=1&quality=75" alt="Waterfall Ristorante Italiano节庆菜单（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-singapore-waterfall-ristorante-italiano.jpg%3Fitok%3D9IDt9DMu&q=75" alt="Waterfall Ristorante Italiano节庆菜单（图：Shangri-la Singapore）"></div>
 
 Waterfall Ristorante Italiano节庆菜单（图：Shangri-la Singapore）
 
@@ -4516,13 +4022,13 @@ Origin Grill由主厨Simon Bell设计节庆菜单，亮点包括牛柳及鲈鱼�
 
 即日起至12月23日，自助午餐收费为成人$78++、孩童$39++；晚餐为成人$108++、孩童$54++。圣诞节当天的午餐及晚餐均为成人$198++、孩童$99++。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-singapore-the-line_0.jpg?w=1200&ssl=1&quality=75" alt="The Line佳节自助餐（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-singapore-the-line_0.jpg%3Fitok%3DHKDQcPPj&q=75" alt="The Line佳节自助餐（图：Shangri-la Singapore）"></div>
 
 The Line佳节自助餐（图：Shangri-la Singapore）
 
 不想吃得太撑，也可以约上闺密或亲友，到The Rose Veranda享用节庆下午茶迷你自助餐，品尝冷切肉、烟熏鱼、乳酪、烤火鸡卷、树桐蛋糕及枫糖山核桃挞等。即日起至12月24日，收费为成人$58++、孩童$29++；圣诞节当天则为成人$78++、孩童$39++。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_shangri-la-singapore-rose-veranda.jpg?w=1200&ssl=1&quality=75" alt="The Rose Veranda节庆下午茶迷你自助餐（图：Shangri-la Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_shangri-la-singapore-rose-veranda.jpg%3Fitok%3Db1AM2gNs&q=75" alt="The Rose Veranda节庆下午茶迷你自助餐（图：Shangri-la Singapore）"></div>
 
 The Rose Veranda节庆下午茶迷你自助餐（图：Shangri-la Singapore）
 
@@ -4530,25 +4036,33 @@ The Rose Veranda节庆下午茶迷你自助餐（图：Shangri-la Singapore）
 
 12月20日或之前订购节庆商品，可享高达15%的早鸟优惠。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_world-christmas-market-6.png?w=1200&ssl=1&quality=75" alt="福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡"></div><p align="center"><em>福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75" alt="福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡"></div><p align="center"><em>福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market2.jpg?w=1200&ssl=1&quality=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DEQ3vrBmI&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ls_christmas-paris-baguette-cakes.jpg?w=1200&ssl=1&quality=75" alt="Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择"></div><p align="center"><em>Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75" alt="Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择"></div><p align="center"><em>Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ls_fullerton-kam-heong-turkey.jpg?w=1200&ssl=1&quality=75" alt="最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜"></div><p align="center"><em>最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_cedric-grolet-5.jpg?w=1200&ssl=1&quality=75" alt="谁舍得吃下去？Cedric Grolet圣诞限定甜点美得像艺术品！"></div><p align="center"><em>谁舍得吃下去？Cedric Grolet圣诞限定甜点美得像艺术品！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_cedric-grolet-5.jpg%3Fitok%3DCjmjdp43&q=75" alt="谁舍得吃下去？Cedric Grolet圣诞限定甜点美得像艺术品！"></div><p align="center"><em>谁舍得吃下去？Cedric Grolet圣诞限定甜点美得像艺术品！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/27/20261127_ls_tablescape-festive-celebration-set.jpg?w=1200&ssl=1&quality=75" alt="圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友"></div><p align="center"><em>圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75" alt="圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友"></div><p align="center"><em>圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -4582,7 +4096,7 @@ Astons Group主攻“value for money”和团体订单，不盲目打火鸡战�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg?w=1200&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 年底节庆一向是餐饮业冲刺业绩的关键档期，但在成本走高、消费更趋务实的大环境下，2026年的新加坡餐饮市场普遍感受到一股“寒意”。食材价格波动、人手长期吃紧，加上消费者荷包捂得更紧，节日氛围不再自动转化为满座与爆单。
 
@@ -4590,7 +4104,7 @@ Astons Group主攻“value for money”和团体订单，不盲目打火鸡战�
 
 vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒店、餐饮集团与传统中餐的视角，剖析他们如何在逆风中调整策略，为年底佳节注入热力。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_01.png?w=1200&ssl=1&quality=75" alt="面对激烈的竞争，梁国伦（Chef Alvin Leong ）主张采取更贴近消费者的弹性行销策略。（梁国伦提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_01.png%3Fitok%3DmvxQL3Lv&q=75" alt="面对激烈的竞争，梁国伦（Chef Alvin Leong ）主张采取更贴近消费者的弹性行销策略。（梁国伦提供）"></div>
 
 面对激烈的竞争，梁国伦（Chef Alvin Leong ）主张采取更贴近消费者的弹性行销策略。（梁国伦提供）
 
@@ -4600,13 +4114,13 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 另外，酒店也打破惯例，面对同行激烈的价格战，以及2027年柔新捷运（RTS）通车后可能带来的跨境消费分流，酒店今年采取更贴近消费者的弹性行销策略——一改过去早鸟优惠在12月中旬便截止的做法，直接将15%的折扣延长至12月23日，让习惯临时做决定的食客也能轻松下单。同时，酒店借助客房翻新升级与高挑宽敞的落地窗用餐环境，将圣诞聚餐打造成结合住宿、氛围与服务的完整体验，与一般外卖或超市冷冻熟食拉开差距。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_02.png?w=1200&ssl=1&quality=75" alt="（图：PARKROYAL COLLECTION Pickering, Singapore提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_02.png%3Fitok%3DaxAQbZNe&q=75" alt="（图：PARKROYAL COLLECTION Pickering, Singapore提供）"></div>
 
 （图：PARKROYAL COLLECTION Pickering, Singapore提供）
 
 拥有粤菜、西餐与欧陆精致料理深厚功底的梁国伦，今年不走寻常路线。考量到火鸡成本高昂且部分食客嫌火鸡肉质偏柴，他在酒店属下的 Lime Restauran 的自助餐台上，改以精挑细选的2kg肉鸡为主角，并采用“直火炭烤”（Direct Fire）带出焦香，并刷上自制的参巴、四川麻辣与娘惹酱料；外卖菜单则保留以卤水腌制后慢烤、肉汁饱满的火鸡，推出极具新加坡娘惹特色的黑果（Buah Keluak）烤火鸡。就连甜点也打破传统长条造型，推出吸睛的圆形巴西莓（Açaí Berry）树桐蛋糕，以及结合泰式奶茶风味的创意款，为食客带来新鲜感。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_03.jpeg?w=1200&ssl=1&quality=75" alt="曾任酒店行政总厨的洪金荣认为，餐饮集团最忌讳在旺季盲目跟风推出不熟悉的菜式。（图：洪金荣提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_03.jpeg%3Fitok%3DJkbmE0jX&q=75" alt="曾任酒店行政总厨的洪金荣认为，餐饮集团最忌讳在旺季盲目跟风推出不熟悉的菜式。（图：洪金荣提供）"></div>
 
 曾任酒店行政总厨的洪金荣认为，餐饮集团最忌讳在旺季盲目跟风推出不熟悉的菜式。（图：洪金荣提供）
 
@@ -4616,11 +4130,11 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 曾任酒店行政总厨的洪金荣认为，餐饮集团最忌讳在旺季盲目跟风推出不熟悉的菜式。与其硬碰硬去抢传统酒店的火鸡市场，不如用自身最擅长的西餐功底来应对节庆；同时通过团队反复研发独门酱料来提升风味层次，在不大幅推高食材成本的前提下，让顾客吃出高价值感。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_04.jpeg?w=1200&ssl=1&quality=75" alt="（图：Astons Group提供）"></div><p align="center"><em>（图：Astons Group提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_04.jpeg%3Fitok%3DCtLySSgz&q=75" alt="（图：Astons Group提供）"></div><p align="center"><em>（图：Astons Group提供）</em></p>
 
 今年的圣诞外送与推广，集团紧扣招牌强项，主打适合多人聚会分享的香草烤西冷牛排、炭烤圣路易斯猪肋排、黑椒慢烤全鸡等硬菜组合；旗下不同品牌门店也在节庆期间推出限定菜色，例如在主打海鲜或西餐的餐厅端出阿拉斯加螃蟹、油封鸭腿等应景选项，既契合圣诞聚餐的丰盛氛围，也守住了厨房出餐的稳定性。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_05.jpeg?w=1200&ssl=1&quality=75" alt="何敦仟认为餐饮市场没有绝对的界线，中餐馆售卖西方烤火鸡不足为奇。（摄影：高明）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_05.jpeg%3Fitok%3DMl7amr0L&q=75" alt="何敦仟认为餐饮市场没有绝对的界线，中餐馆售卖西方烤火鸡不足为奇。（摄影：高明）"></div>
 
 何敦仟认为餐饮市场没有绝对的界线，中餐馆售卖西方烤火鸡不足为奇。（摄影：高明）
 
@@ -4630,29 +4144,37 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 相比大酒店固定的自助餐或制式套餐，中餐馆最大的优势在于人情味与灵活度。嘉和没有硬性捆绑圣诞套餐，无论是公司聚餐还是家庭晚宴，只要提前一天预订，厨房团队都能根据客人需求灵活搭配；甚至有熟客怀念往年推出过的口味，餐馆也照单全收、客制化烹制。何敦仟笑言，如果连日本餐厅都能推出新春盆菜，中餐馆跨界做圣诞大餐同样是各出奇招；他也透露，一旦海南禽肉进入新加坡，团队就会引进文昌鸡与优质鹅肉，为来年的节庆菜单注入新血。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_06.jpeg?w=1200&ssl=1&quality=75" alt="（图：嘉和提供）"></div><p align="center"><em>（图：嘉和提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_06.jpeg%3Fitok%3DDhocZWuK&q=75" alt="（图：嘉和提供）"></div><p align="center"><em>（图：嘉和提供）</em></p>
 
 虽然主攻传统圣诞大菜，但嘉和的呈现方式依然透着浓浓的“中餐底蕴”。厨房团队利用万能蒸烤箱（Combi Oven）精准锁住火鸡肉汁，在火鸡肚内塞入今年新研发的黄姜饭，同时保留去年大受欢迎的腊味糯米馅，出炉后搭配中式特调酱汁，连外带包装也讲究中式体面；另一主角圣诞火腿则贴心备有“有骨”（至少5kg，油脂丰腴）与“无骨”（1kg至2kg，切片方便）两种选择，迎合不同家庭人数。此外，餐馆还有烤羊肩、干煎野生老虎虾与客制化烤牛肉，并巧妙用自家拿手的燕窝蛋挞替代西式圣诞树桐蛋糕，精准切中家庭聚餐老少咸宜的口味。
 
 走过充满变量的一年，新加坡餐饮业的这个冬天或许仍带着几分“凉”意，但业者们都在用各自的方式回应同一个市场信号：当消费回归理性，唯有提前布局、守住品质并贴近食客真实需求，才能在淡静的市场中暖住食客的胃，也暖热自家的生意。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_christmas_2026_buffet_listicle.gif%3Fitok%3D3cH1fcaw&q=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ls_fullerton-kam-heong-turkey.jpg?w=1200&ssl=1&quality=75" alt="最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜"></div><p align="center"><em>最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ls_food_the-peranakan-turkey.jpeg?w=1200&ssl=1&quality=75" alt="The Peranakan限量推出正宗娘惹风味烤火鸡"></div><p align="center"><em>The Peranakan限量推出正宗娘惹风味烤火鸡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_the-peranakan-turkey.jpeg%3Fitok%3DpAHzV2J8&q=75" alt="The Peranakan限量推出正宗娘惹风味烤火鸡"></div><p align="center"><em>The Peranakan限量推出正宗娘惹风味烤火鸡</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/27/20261127_ls_tablescape-festive-celebration-set.jpg?w=1200&ssl=1&quality=75" alt="圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友"></div><p align="center"><em>圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75" alt="圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友"></div><p align="center"><em>圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/20261111_ls_paul_xmas2026_01.jpg?w=1200&ssl=1&quality=75" alt="芝麻酱香烤火鸡配糯米饭、茶熏火腿……让PAUL圣诞新品抢占你家餐桌C位！"></div><p align="center"><em>芝麻酱香烤火鸡配糯米饭、茶熏火腿……让PAUL圣诞新品抢占你家餐桌C位！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F20261111_ls_paul_xmas2026_01.jpg%3Fitok%3DOUf6IDyX&q=75" alt="芝麻酱香烤火鸡配糯米饭、茶熏火腿……让PAUL圣诞新品抢占你家餐桌C位！"></div><p align="center"><em>芝麻酱香烤火鸡配糯米饭、茶熏火腿……让PAUL圣诞新品抢占你家餐桌C位！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -4667,6 +4189,536 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：圣诞2026、圣诞节、圣诞大餐、火鸡、火腿、节庆、饮食趋势、中餐、西餐
+
+
+---
+### 金宇彬爆李光洙粉丝通讯App太活跃！遭讯息狂轰炸，工作人员都求饶
+
+*2026-12-15 14:56｜vibes by 8world*
+
+摘要：金宇彬与徐恩秀宣传新作“Gift”时透露，自己平时有烦恼常找好友李光洙倾诉，并称赞对方私下十分细腻。
+
+李光洙这次还客串“Gift”医生一角；虽是金宇彬首次与他在戏剧中对戏，但两人拍摄时默契自然，金宇彬也当场邀约再合作。
+
+金宇彬爆料，李光洙在粉丝通讯App“Bubble”发讯过于频密，连“Gift”剧组工作人员都受影响，他只好借账号留言请对方先别再发。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ent_kim-woo-bin-lee-kwang-soo_01.jpg?w=1200&ssl=1&quality=75" alt="（图：金宇彬 IG）"></div><p align="center"><em>（图：金宇彬 IG）</em></p>
+
+（综合讯）韩国男星金宇彬与女星徐恩秀近日为宣传新作“Gift”，一同登上惠利的YouTube节目畅聊拍摄趣事。金宇彬在节目中不仅大赞挚友李光洙心思细腻，更透露平时有烦恼都会找对方倾诉；没想到话锋一转，金宇彬忍不住爆料李光洙在粉丝通讯App“Bubble”上实在太吵，讯息狂轰猛炸到连剧组工作人员都受不了，逼得他只好亲自留言求饶！
+
+节目中，当惠利问及“前辈有烦恼的话都找谁倾诉”时，金宇彬毫不犹豫地回答：“我应该会找光洙哥吧！”他表示两人私下联络非常频繁，并称赞李光洙其实是个心思相当细腻的人。金宇彬也提到，李光洙这次特别在他们的新剧中客串演出医生一角。
+
+被一旁的徐恩秀问到“这是你们第一次演戏对吧”时，金宇彬坦言确实是两人首度在戏剧中同台对戏。虽然外界听起来可能会觉得有些怪异，他自己原本也以为现场会很好笑，但金宇彬笑说实际拍摄时“完全不会，就像我们已经合作过很多次那样，非常入戏”。因为两人都非常喜欢一起演戏的感觉，金宇彬更当场向李光洙喊话邀约：“哥，我们快点合作下一部戏吧！”
+
+接着惠利好奇询问金宇彬是否也有订阅李光洙的“Bubble”，金宇彬露出相当矛盾的表情坦言：“我心里既想订阅，又有点不想订阅，所以到现在都还没决定好。”虽然本人还在犹豫，但他透露“Gift”剧组的许多工作人员早就已经订阅了。
+
+由于李光洙发送讯息的频率实在太高、通知跳个不停，甚至影响到拍戏现场，金宇彬只好亲自用工作人员的账号在上面留言给李光洙：“哥，我是宇彬，我们还在拍戏，拜托你别再发了！”
+
+没想到事后金宇彬向李光洙提起这件事时，对方竟给出一个令人哭笑不得的理由。李光洙表示：“在上面装作是我（金宇彬）的人太多了！”原来是有大批粉丝常在“Bubble”上假冒金宇彬跟李光洙开玩笑，导致李光洙根本分不清楚哪一个才是“真正的宇彬”，这段荒谬又爆笑的幕后插曲也让现场的惠利和徐恩秀忍不住笑翻。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/24/20261024_ent_leekwangsoo_kimwoobin.jpg?w=1200&ssl=1&quality=75" alt="好兄弟幸福人生：李先彬是李光洙“私人订阅者”，申敏儿曝金宇彬宠妻金句"></div><p align="center"><em>好兄弟幸福人生：李先彬是李光洙“私人订阅者”，申敏儿曝金宇彬宠妻金句</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F21%2F20261021_ent_lee-kwang-soo-yoo-jae-suk_01.jpg%3Fitok%3DQQOimwXN&q=75" alt="李光洙频繁更新付费粉丝平台被吐槽！刘在石“嫌太贵”"></div><p align="center"><em>李光洙频繁更新付费粉丝平台被吐槽！刘在石“嫌太贵”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/04/20261004_ent_lee-kwang-soo-d-o-kim-woo-bin_01.jpg?w=1200&ssl=1&quality=75" alt="李光洙私下“话最少”，上线却变话痨？好友都敬秀傻眼吐槽"></div><p align="center"><em>李光洙私下“话最少”，上线却变话痨？好友都敬秀傻眼吐槽</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/09/20260609_ent_jae-seoks-bb-rules-1.jpg?w=1200&ssl=1&quality=75" alt="李孝利一问恋爱全场失控！边佑锡慌张澄清单身、李光洙放闪没人理"></div><p align="center"><em>李孝利一问恋爱全场失控！边佑锡慌张澄清单身、李光洙放闪没人理</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：李光洙、金宇彬、Lee Kwang Soo、Kim Woo Bin
+
+
+---
+### 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
+
+*2026-12-15 13:09｜吴淑慧*
+
+摘要：新加坡圣诞活动遍布全岛，涵盖福康宁公园、滨海湾花园、乌节路等地，结合市集、灯饰、飘雪、嘉年华与拍照装置。
+
+代表活动包括“A Christmas Story by World Christmas Market”、Christmas Wonderland，以及乌节路两大圣诞村，适合购物、亲子同游和夜间打卡。
+
+圣淘沙名胜世界、VivoCity、Marina Square等商场景点也推出巨型圣诞树、Super Mario、Monopoly等主题布置，部分免费开放，部分须购票入场。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
+
+圣诞节即将来临，新加坡各大商场和热门景点纷纷换上节日新装！无论你喜欢逛圣诞市集、寻找独特礼物，还是想和家人朋友欣赏璀璨灯饰、拍下美美的圣诞照片，今年都有不少精彩活动值得探索。
+
+从滨海湾花园的梦幻圣诞仙境、乌节路的圣诞嘉年华，到圣淘沙名胜世界的巨型圣诞树，以及VivoCity的超级玛利欧（Super Mario）主题装置，这份圣诞游玩指南带你一次掌握新加坡的节庆好去处！
+
+想体验充满节庆气氛的圣诞市集？不妨到福康宁公园走一趟！
+
+今年的 “A Christmas Story by World Christmas Market” 将METT Singapore酒店周边及福康宁公园打造成圣诞乐园，集合购物、美食、音乐和娱乐活动，让你在绿意环绕的环境中感受圣诞魅力。
+
+最棒的是，入场免费，非常适合情侣约会、朋友聚会或一家大小出游。
+
+地点：福康宁公园（Fort Canning Park）及METT Hotel Singapore周边，入口设在Canning Walk的Carpark C，可从福康宁地铁站（Fort Canning MRT）或多美歌地铁站（Dhoby Ghaut MRT）前往。 日期：2026年12月10日至2027年1月3日 时间：5pm – 11pm（星期一至星期四）、4pm – 11pm（星期五至星期天） 官网： https://worldchristmasmarket.org 活动免费入场，也欢迎携带宠物同行，但须遵守酒店及活动场地的相关规定。
+
+每年圣诞节最令人期待的活动之一，滨海湾花园圣诞仙境（Christmas Wonderland）今年迎来第13届！
+
+今年的圣诞仙境设有超过40项节庆体验，让你沉浸在璀璨灯海、浪漫飘雪和欢乐嘉年华之中。其中最吸睛的亮点，包括高达20m的精灵树屋（Elf Treehouse），以及充满梦幻气息的意大利哥特式灯饰装置Spalliera。
+
+喜欢拍照的话，还可以在灯饰装置前欣赏“Blizzard Time”人工飘雪，感受仿佛置身欧洲冬季圣诞市集的浪漫氛围。
+
+活动也结合滨海湾花园著名的擎天树灯光音乐秀（Garden Rhapsody），让你度过难忘的圣诞夜晚。
+
+地点：Gardens by the Bay，Supertree Grove及The Meadow 日期：即日至2027年1月3日 时间：6.30pm至11pm 成人预购门票：$9、$11或$13，视日期而定 成人当天购票：$12、$14或$16，视日期而定 儿童门票（3至12岁）：$7 3岁以下儿童：免费
+
+作为“乌节圣诞大街欢”（Christmas on A Great Street）的一部分，由Kiztopia打造的The Great Christmas Village今年分别在义安城户外广场（Ngee Ann City Civic Plaza）及邵氏大厦城市广场（Shaw House Urban Plaza）登场。
+
+两个圣诞村均设有缤纷的节庆装置、嘉年华游戏和趣味体验，让大人小孩都能尽情玩乐。
+
+义安城圣诞村的最大亮点，是以Marvel “Avengers: Doomsday” 为主题的圣诞树！
+
+到了晚上，你还可以到Hitachi Santa House欣赏飘雪，在热带新加坡感受浪漫的白色圣诞节。周末也安排现场音乐表演，为圣诞村增添热闹气氛。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_christmas-orchard-1.jpg?w=1200&ssl=1&quality=75" alt="（图：活动官网）"></div><p align="center"><em>（图：活动官网）</em></p>
+
+这里同样由Kiztopia打造，以色彩缤纷的圣诞装饰、趣味游戏摊位及亲子游乐体验为主。
+
+你可以挑战各种嘉年华游戏，也可以在节庆装置前拍照打卡，感受欢乐的圣诞气氛。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lau-pa-sat-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lau-pa-sat-_2.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lau-pa-sat-_4.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lau-pa-sat-_3.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lau-pa-sat-_5.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+谁说圣诞市集只能在购物商场举办？新加坡著名地标老巴刹（Lau Pa Sat）今年也加入圣诞庆祝行列！
+
+即日至12月27日，老巴刹将举办圣诞市集，汇集本地独立品牌和手作商家，让你选购独特的圣诞礼物。市集摊商每周轮换，因此即使重复到访，也可能发现不同的惊喜。
+
+除了购物，老巴刹还设有大型圣诞树、灯饰和节庆布置。
+
+想亲手制作圣诞装饰的家庭，也可以参加12月19日及20日举行的圣诞黏土饰品工作坊。
+
+地点： Lau Pa Sat，Raffles Quay 日期：即日至12月27日 时间： 11am至8pm 圣诞工作坊： $50（1名成人及1名儿童）
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_1_0.png?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_2_0.png?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_1.jpeg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_1_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_2.jpeg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_2_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_3.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_4.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_5.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_6.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+位于丹那美拉的Sceneca Square，今年首次举办圣诞庆祝活动。
+
+其中一大亮点就是“Festive Maker's Market”，汇集本地手作品牌，售卖钩织饰品、手工首饰、天然护肤品及各种生活小物。
+
+除了逛市集，你还可以参与圣诞小游戏、欣赏魔术及杂耍表演，或与圣诞老人、姜饼人和雪人等节庆角色合照。
+
+现场也设有创意手作活动，让你制作专属圣诞纪念品。
+
+地点： Sceneca Square，Tanah Merah 日期： 2026年12月19日至20日 时间： 11am至8pm 手作活动： 须在餐饮商家消费至少$20，或零售及服务商家消费至少$40
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_1_0.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_5.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_17.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_1.png?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_2.png?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_2_0.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_3.png?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_3_0.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_4.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_7.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_6.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_8.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_10.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_11.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_9.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_14.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_15.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_13.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_16.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+Capitol Singapore与CHIJMES今年推出以欧洲圣诞为灵感的节庆活动，结合圣诞市集、现场音乐表演和飘雪体验，让你沉浸在浪漫的节日气氛中。
+
+两个地点都位于政府大厦一带，很适合安排成一趟圣诞散步之旅。
+
+地点： Capitol Singapore及CHIJMES 整体节庆活动：即日至12月31日
+
+还没买齐圣诞礼物？不妨到Public Garden Christmas逛逛，寻找与众不同的节庆好物！
+
+深受文创爱好者欢迎的Public Garden圣诞市集，将于12月19日及20日在新达城会议展览中心举行。这场为期2天的市集汇集来自新加坡及亚洲各地的独立设计品牌，让你一次探索不同城市的创意作品。
+
+从手工首饰、陶瓷制品、插画文具，到服饰配件及生活杂货，市集提供各式各样的特色商品。不少参展品牌也会趁着市集推出全新设计，让喜欢发掘小众品牌的你，有机会认识来自海外的独立设计师。
+
+无论是为朋友挑选圣诞礼物，还是想奖励自己一份特别的小礼物，都可以来这里寻宝！
+
+地点：Suntec Singapore Convention & Exhibition Centre, 4楼，Hall 405及406 排队地点：3楼 日期：12月19日及20日（星期六、星期天） 时间：1pm至7pm
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_2.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_3.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_4.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_6.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_5.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_7.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_9.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_8.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_10.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_11.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_12.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_13.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_14.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_rws-weave-_15.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+今年圣诞节，圣淘沙名胜世界（Resorts World Sentosa）推出 “Season of Joy”圣诞庆典 ，将整个度假胜地打造成充满韩流气息的节庆乐园！
+
+来到圣淘沙名胜世界，当然少不了与巨型圣诞树拍照打卡！
+
+今年园区竖起一棵高达8m的圣诞树，搭配缤纷灯饰及巨型礼物盒装置，让你感受浓浓的节庆气氛。
+
+现场还有“Colours of our Wishes”互动装置，你可以从7种不同颜色的丝带中挑选一条，写下自己的圣诞心愿，再将丝带系在装置上。
+
+WEAVE商场也安排了现场音乐表演、圣诞颂歌、亲子娱乐活动，以及圣诞老人见面会。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_oceanarium-1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+想体验更多圣诞惊喜，还可以走进新加坡海洋生态馆（Singapore Oceanarium）的“Glowcean Wonderland”，探索充满梦幻色彩的海底圣诞世界。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_2.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_3.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_4.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_5.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_6.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_7.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_10.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_9.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_11.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_12.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_13.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_14.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_15.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+新加坡环球影城（Universal Studios Singapore）则带来高达10m的糖果圣诞树，以及Hello Kitty、Kuromi等角色见面会。
+
+喜欢韩流文化的话，也可以留意海洋生态馆指定夜晚举行的K-pop无声迪斯科派对。
+
+地点： Resorts World Sentosa 日期：即日至2027年1月3日 费用： 公共区域及WEAVE无需主题乐园门票；环球影城、海洋生态馆及水上探险乐园须购票，部分特别体验另收费
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_2.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_3.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_4.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_5.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_6.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_7.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_8.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_9.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_11.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_10.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_12.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_13.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_14.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_15.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_16.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_17.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_18.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_19.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_20.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_21.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_22.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_31.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_30.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_32.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_33.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_34.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_35.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_36.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_37.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_38.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_39.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_41.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_40.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_42.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_43.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_24.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_23.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_25.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_26.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_27.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_28.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_29.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+可爱的Butterbear今年首次在新加坡庆祝圣诞节！
+
+乌节路商场orchardgateway化身甜蜜的圣诞村，最吸睛的装置是一座高达6.5m的粉红与红色糖果屋。糖果屋以姜饼屋和糖果店为设计灵感，周围还有10只穿上不同圣诞服装的Butterbear公仔，等着大家寻找和拍照。
+
+商场其他角落也有不同主题的圣诞布置，包括：
+
+喜欢Butterbear的粉丝，千万别错过这个充满甜蜜气息的打卡地点！
+
+地点： orchardgateway 日期： 即日至12月30日 消费奖励： 消费满$120起可兑换指定Butterbear周边礼品，数量有限
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_1_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_2.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_3.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_2_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_4.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_5.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_6.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界带到现实生活中。
+
+活动最大亮点是一座高达10m的Mario充气装置，还有6个不同主题的探索区域。
+
+你不仅能与大型角色装置合照，还可以体验Nintendo Switch 2游戏、挑战Mario Kart World，以及选购任天堂官方周边商品。
+
+现场也安排了Mario与Luigi见面会，并带来VivoCity每年备受期待的圣诞飘雪体验。
+
+无论大人还是小孩，都能在这里找回满满的童年回忆！
+
+地点： VivoCity，HarbourFront 日期： 即日至12月27日
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_2.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_4.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_3.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_5.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_6.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_7.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_8.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_10.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_9.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_12.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_11.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_14.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_13.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_16.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_15.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_17.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_18.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+你玩过大富翁游戏，但有试过走进真实版的大富翁棋盘吗？
+
+为庆祝开业40周年，Marina Square推出巨型Monopoly主题圣诞装置。
+
+现场设有一个11m x 11m的巨型大富翁棋盘，将商场过去和现在的标志性商店融入游戏设计。
+
+现场还有梦幻泡泡秀，为节日增添更多欢乐气氛。
+
+地点： Marina Square，2楼Central Atrium 日期： 即日至2027年1月3日 时间： 11am至9.30pm 泡泡秀： 每晚7pm、7.30pm及8pm，至12月27日
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sentosa-sensoryscape-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sentosa-sensoryscape-_3.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sentosa-sensoryscape-_2.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sentosa-sensoryscape-_5.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sentosa-sensoryscape-_6.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sentosa-sensoryscape-_4.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+
+想远离市区的拥挤人潮，不妨到圣淘沙感受不一样的圣诞节。
+
+今年，圣淘沙心之音（Sentosa Sensoryscape）的Tactile Trellis区域设有一座9.5m高的圣诞树，为岛上的节庆活动增添亮点。
+
+你还可以在这里寄出限量版圣淘沙节庆明信片，把圣诞祝福送给亲友。
+
+很适合安排在圣淘沙一日游中，顺道拍摄圣诞照片。
+
+地点： Tactile Trellis，Sentosa Sensoryscape 日期：即日至12月31日
+
+无论是热闹的圣诞市集、可爱的卡通人物装置，还是闪闪发亮的圣诞树，新加坡今年的圣诞活动都有不少值得探索的惊喜。趁着圣诞节到来之前，约上家人朋友，一起出门感受浓浓的节日气氛吧！
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：圣诞2026、Sentosa Sensoryscape、Marina Square、monopoly、VivoCity、Super Mario、Orchardgateway、Butterbear、Resorts World Sentosa、Universal Studios Singapore
 
 
 ---
@@ -4728,11 +4780,19 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -4806,11 +4866,19 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -4862,11 +4930,19 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -4928,11 +5004,19 @@ WeTV今年累计上线超过400部华语内容，涵盖剧集、综艺、纪录�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -4980,17 +5064,25 @@ Lee Majors有过4段婚姻，包括第2任妻子、女星Farrah Fawcett，两人
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div>
+
 圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div>
+
 良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div>
 
 ---
 
@@ -5044,11 +5136,19 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -5102,11 +5202,19 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -5121,118 +5229,6 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：萧亚轩、Elva Hsiao
-
-
----
-### 食谱：酿鱼鳔蒸肉丸
-
-*2026-12-15 10:50｜vibes by 8world*
-
-材料：方形鱼鳔/1大块鸡上汤A/1杯盐A（煨鱼鳔用）/少许盐B（备用调味）/半茶匙粟粉A（上浆用）/1汤匙粟粉B（拌汁用）/2汤匙清水/2汤匙鱼胶/250g肉碎/250g马蹄（去皮剁碎）/5个鱼露/2汤匙胡椒粉/半茶匙麻油A/半茶匙西兰花/150g食油/半汤匙鸡上汤B/¾杯粟粉C（加水调成粟粉水，用于勾芡）/2茶匙麻油B/半茶匙做法：1. 将方形鱼鳔放入平底锅，加入鸡上汤A及盐A，以中火慢煮至鱼鳔变柔软，汤汁逐渐收干。关火后取出放凉，切成12块大小均匀的小方块备用。2. 准备一个大碗，加入鱼胶、肉碎、马蹄碎、鱼露、胡椒粉及麻油A。用筷子朝同一个方向持续搅拌，直到所有材料充分混合，肉馅出现黏性。将肉馅拿起，反复摔打数次，让鱼胶与肉碎充分融合，增加肉馅的黏性与弹性。最后将肉馅平均分成12份备用。3. 将切好的鱼鳔块平放在工作台上，表面轻轻抹上一层薄薄的粟粉。取一份肉馅放在鱼鳔上，用手轻轻压实，让肉馅与鱼鳔紧密贴合。再用少许粟粉水轻轻刷在肉馅表面，使表面更加平滑。依次完成12件，整齐排列在蒸盘中。4. 蒸锅预先烧滚水，将酿好的鱼鳔放入蒸锅。盖上锅盖，以大火蒸约15分钟，确保肉馅中心完全熟透后，取出备用。5. 西兰花切成小朵，放入滚水中焯烫至熟。捞起后沥干水分，整齐摆放在盘子四周，作为配菜及装饰。6. 锅中加入食油，倒入鸡上汤B。加入预先调匀的粟粉水及麻油B，以中小火不断搅拌，煮至芡汁滚起，呈现透明、滑顺且略带浓稠的状态即可。7. 将蒸好的酿鱼鳔整齐排入盘中，周围摆上烫熟的西兰花。最后把刚煮好的鸡汤芡汁均匀淋在酿鱼鳔上，即成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ls_food_fish-maw-with-meatballs-recipe.jpeg%3Fitok%3DQfVcLa1h&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
-
-（食谱、图：Mr. Peter Cooking Show FB）
-
-方形鱼鳔/1大块 鸡上汤A/1杯 盐A（煨鱼鳔用）/少许 盐B（备用调味）/半茶匙 粟粉A（上浆用）/1汤匙 粟粉B（拌汁用）/2汤匙 清水/2汤匙 鱼胶/250g 肉碎/250g 马蹄（去皮剁碎）/5个 鱼露/2汤匙 胡椒粉/半茶匙 麻油A/半茶匙 西兰花/150g 食油/半汤匙 鸡上汤B/¾杯 粟粉C（加水调成粟粉水，用于勾芡）/2茶匙 麻油B/半茶匙
-
-1. 将方形鱼鳔放入平底锅，加入鸡上汤A及盐A，以中火慢煮至鱼鳔变柔软，汤汁逐渐收干。关火后取出放凉，切成12块大小均匀的小方块备用。 2. 准备一个大碗，加入鱼胶、肉碎、马蹄碎、鱼露、胡椒粉及麻油A。用筷子朝同一个方向持续搅拌，直到所有材料充分混合，肉馅出现黏性。将肉馅拿起，反复摔打数次，让鱼胶与肉碎充分融合，增加肉馅的黏性与弹性。最后将肉馅平均分成12份备用。 3. 将切好的鱼鳔块平放在工作台上，表面轻轻抹上一层薄薄的粟粉。取一份肉馅放在鱼鳔上，用手轻轻压实，让肉馅与鱼鳔紧密贴合。再用少许粟粉水轻轻刷在肉馅表面，使表面更加平滑。依次完成12件，整齐排列在蒸盘中。 4. 蒸锅预先烧滚水，将酿好的鱼鳔放入蒸锅。盖上锅盖，以大火蒸约15分钟，确保肉馅中心完全熟透后，取出备用。 5. 西兰花切成小朵，放入滚水中焯烫至熟。捞起后沥干水分，整齐摆放在盘子四周，作为配菜及装饰。 6. 锅中加入食油，倒入鸡上汤B。加入预先调匀的粟粉水及麻油B，以中小火不断搅拌，煮至芡汁滚起，呈现透明、滑顺且略带浓稠的状态即可。 7. 将蒸好的酿鱼鳔整齐排入盘中，周围摆上烫熟的西兰花。最后把刚煮好的鸡汤芡汁均匀淋在酿鱼鳔上，即成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ls_food_sweet-and-sour_pork-meatballs-recipe.jpeg%3Fitok%3D_O7gUP-0&q=75" alt="食谱：咕咾肉丸子"></div><p align="center"><em>食谱：咕咾肉丸子</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F07%2F20260907_ls_food_braised-meatballs-with-winter-melon.jpeg%3Fitok%3D-FQtV0hz&q=75" alt="食谱：冬瓜炖肉丸"></div><p align="center"><em>食谱：冬瓜炖肉丸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F10%2F20260710_ls_food_crispy-curry-meatball-recipe.jpeg%3Fitok%3DpVy3fNsK&q=75" alt="食谱：咖喱肉丸"></div><p align="center"><em>食谱：咖喱肉丸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F30%2F20260630_ls_food_mangho-meat-ball-recipe.jpeg%3Fitok%3D1ZmEZS47&q=75" alt="食谱：芒果肉丸"></div><p align="center"><em>食谱：芒果肉丸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F31%2F20260331_ls_food_braised-pork-meatball-recipe.jpeg%3Fitok%3DQGwCpkvM&q=75" alt="食谱：红烧肉丸"></div><p align="center"><em>食谱：红烧肉丸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F15%2F20251015_ls_food_fried-meat-ball-recipe.jpg%3Fitok%3D4rwMi6Qg&q=75" alt="食谱：炸猪肉丸"></div><p align="center"><em>食谱：炸猪肉丸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F07%2F20250707-_ls_food_meat-ball-recipe.jpg%3Fitok%3DhHb1E4sn&q=75" alt="食谱：苏打饼炸肉丸"></div><p align="center"><em>食谱：苏打饼炸肉丸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：食谱大全、食谱、猪肉、鱼鳔、肉丸
-
-
----
-### “The Odyssey”惊爆虐狗！男星爆真狗上阵丢出悬崖 吐真心话：我怕死了
-
-*2026-12-15 10:04｜vibes by 8world*
-
-摘要：John Leguizamo受访谈及“The Odyssey”拍摄内幕，指Christopher Nolan曾要求他用真狗拍摄“丢下悬崖”戏份，现场虽设安全网，未传出狗受伤。
-
-John Leguizamo坦言当下十分犹豫和紧张，完成一次后还被要求重拍；片中相关角色其实由多只狗分担演出。
-
-消息曝光后引发网友反弹，不少人质疑在特效成熟的情况下，剧组仍让真狗参与高风险镜头，认为缺乏必要性。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_john-leguizamo_01.jpg%3Fitok%3DIVindXyW&q=75"></div>
-
-（综合讯）电影“The Odyssey”才刚在金球奖入围名单中交出亮眼成绩，没想到宣传期间却爆出拍摄争议。演员John Leguizamo近日受访透露，片中一场将狗丢下悬崖的戏，导演Christopher Nolan竟要求他使用真狗拍摄，虽然剧组安排安全网接住狗狗，并未造成动物受伤，但消息曝光后仍引发网友强烈反弹。
-
-CNN与“Variety”近年合作举办“Actors on Actors”，邀请不同作品的演员面对面交流拍摄经验。这次入围金球奖最佳男配角的John Leguizamo，与电影“Michael”男主角Jaafar Jackson对谈，分享各自参与年度电影的幕后故事。
-
-John Leguizamo在“The Odyssey”中饰仆人“ Eumaeus” ，他透露，拍摄一场必须将狗丢出悬崖的戏时，导演要求他真的把狗丢出去。面对这项要求，他一度相当犹豫，担心若真的照做，自己会成为观众眼中最令人讨厌的角色。
-
-最后剧组采取折衷方式，由特技人员在镜头外架设安全网接住狗狗。他回忆，拍摄当下自己相当紧张，完成后忍不住说“我真的怕死了”。没想到导演随即要求“再来一次”。
-
-据John Leguizamo透露，电影中这只狗其实由多只狗轮流演出，依照不同场景需求安排拍摄。片中“Odysseus”历经多年漂泊终于返家，爱犬认出主人后才离世的桥段，更是让不少观众感动落泪。如今得知片中狗狗曾参与这类高风险拍摄，让部分观众难以接受。
-
-消息传开后，网友质疑电影拍摄早已有大量特效与替代道具，为何还需要让真狗参与这样的动作场面，纷纷表达不满，有人直呼“把我的眼泪还给我”，也有人批评这种拍摄方式缺乏必要性。虽然目前并无狗狗受伤的消息，但争议已从拍摄安全延伸到剧组是否有必要让动物承受风险。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_elon-musk-the-odyssey-1.jpg%3Fitok%3Drb9keflu&q=75" alt="Elon Musk AI版“The Odyssey”首集来了，7分钟视频曝光！导演痛批荒谬：对艺术见解一文不值"></div><p align="center"><em>Elon Musk AI版“The Odyssey”首集来了，7分钟视频曝光！导演痛批荒谬：对艺术见解一文不值</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2F20260908_ent_elliot-page_01.png%3Fitok%3DOvhft52A&q=75" alt="拍完“The Odyssey”无戏可接？ Elliot Page 告别性别焦虑，却面临好莱坞选角难题"></div><p align="center"><em>拍完“The Odyssey”无戏可接？ Elliot Page 告别性别焦虑，却面临好莱坞选角难题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F20260828_ls_dinosaur-odyssey-_1.jpeg%3Fitok%3DCIU0WG1E&q=75" alt="日本超真实恐龙秀“Dinosaur Odyssey”12月登陆圣淘沙！15只等比例巨兽近距离出没"></div><p align="center"><em>日本超真实恐龙秀“Dinosaur Odyssey”12月登陆圣淘沙！15只等比例巨兽近距离出没</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2F20260723_ent_elon-musk-the-odyssey_01.jpg%3Fitok%3DUr-Ru8J4&q=75" alt="Elon Musk杠上导演Nolan，宣布将推出AI版“The Odyssey”！"></div><p align="center"><em>Elon Musk杠上导演Nolan，宣布将推出AI版“The Odyssey”！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：The Odyssey、John Leguizamo
 
 
 ---
@@ -5274,19 +5270,27 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?w=1200&ssl=1&quality=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=1200&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -5320,7 +5324,7 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
 
@@ -5366,17 +5370,25 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -5408,7 +5420,7 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=1200&ssl=1&quality=75" alt="（摄影：林家豪）"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
@@ -5432,9 +5444,9 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02.jpeg?w=1200&ssl=1&quality=75" alt="（摄影：林家豪）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=1200&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?w=1200&ssl=1&quality=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
@@ -5444,11 +5456,19 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -5502,11 +5522,19 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -5540,7 +5568,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_vincentzhou_01.jpg?w=1200&ssl=1&quality=75" alt="（图：武贝提供 &amp; 檀健次IG）"></div><p align="center"><em>（图：武贝提供 &amp; 檀健次IG）</em></p>
 
@@ -5586,11 +5614,19 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -5626,13 +5662,13 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_02.jpg%3Fitok%3D85S9tSXL&q=75" alt="（图：Gateway Theatre提供）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_micappella_02.jpg?w=1200&ssl=1&quality=75" alt="（图：Gateway Theatre提供）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_03.jpg%3Fitok%3DMGxSIRHH&q=75" alt="（图：Gateway Theatre提供）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_micappella_03.jpg?w=1200&ssl=1&quality=75" alt="（图：Gateway Theatre提供）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_05.jpg%3Fitok%3DkFsD5vKa&q=75" alt="（图：Gateway Theatre提供）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_micappella_05.jpg?w=1200&ssl=1&quality=75" alt="（图：Gateway Theatre提供）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_04.jpg%3Fitok%3DlGiG96UN&q=75" alt="（图：Gateway Theatre提供）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_micappella_04.jpg?w=1200&ssl=1&quality=75" alt="（图：Gateway Theatre提供）"></div>
 
 本地人声乐团麦克疯（MICappella）昨晚（11日）在Gateway Theatre的空中花园（Sky Garden）举行《唱在一起2026》年终压轴场，天台变成大型KTV，与歌迷一起用音乐为2026年收尾。
 
@@ -5652,7 +5688,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 除了华语流行歌曲，麦克疯还带来串联20多首歌曲的迪士尼组曲，从《狮子王》、《白雪公主》到《冰雪奇缘》等动画电影的经典旋律，带大家重温童年回忆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_01.jpg%3Fitok%3DQIBGdVS_&q=75" alt="（图：Gateway Theatre提供）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_micappella_01.jpg?w=1200&ssl=1&quality=75" alt="（图：Gateway Theatre提供）"></div>
 
 （图：Gateway Theatre提供）
 
@@ -5666,21 +5702,29 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 《唱在一起2026》年终压轴场今天（12日）5pm还有一场演出，票价$32（未含订票手续费）， 上SISTIC购票（可使用SG Culture Pass） 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F08%2F20241108_ent_micappella_01.jpg%3Fitok%3DH7UAME7O&q=75" alt="成团15周年演唱会 听麦克疯唱歌，还能看老友互嘲和老式舞步？"></div><p align="center"><em>成团15周年演唱会 听麦克疯唱歌，还能看老友互嘲和老式舞步？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/08/20241108_ent_micappella_01.jpg?w=1200&ssl=1&quality=75" alt="成团15周年演唱会 听麦克疯唱歌，还能看老友互嘲和老式舞步？"></div><p align="center"><em>成团15周年演唱会 听麦克疯唱歌，还能看老友互嘲和老式舞步？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F29%2F20251029_ent_micapella-the-island-voices_01.jpg%3Fitok%3D5L5AN0vv&q=75" alt="MICappella x The Island Voices携手登场，12月5日人声唱响滨海艺术中心！"></div><p align="center"><em>MICappella x The Island Voices携手登场，12月5日人声唱响滨海艺术中心！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/29/20251029_ent_micapella-the-island-voices_01.jpg?w=1200&ssl=1&quality=75" alt="MICappella x The Island Voices携手登场，12月5日人声唱响滨海艺术中心！"></div><p align="center"><em>MICappella x The Island Voices携手登场，12月5日人声唱响滨海艺术中心！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F16%2F20241116_ent_micappella-justin-ow_01.jpg%3Fitok%3DFUm8z0r9&q=75" alt="15年这一刻，MICappella合作无间，台上发光！"></div><p align="center"><em>15年这一刻，MICappella合作无间，台上发光！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/16/20241116_ent_micappella-justin-ow_01.jpg?w=1200&ssl=1&quality=75" alt="15年这一刻，MICappella合作无间，台上发光！"></div><p align="center"><em>15年这一刻，MICappella合作无间，台上发光！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F12%2F20240912_ent_micappella.jpg%3Fitok%3DR2C2nasU&q=75" alt="庆祝成军15周年 MICappella办特别演唱会"></div><p align="center"><em>庆祝成军15周年 MICappella办特别演唱会</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/12/20240912_ent_micappella.jpg?w=1200&ssl=1&quality=75" alt="庆祝成军15周年 MICappella办特别演唱会"></div><p align="center"><em>庆祝成军15周年 MICappella办特别演唱会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -5712,7 +5756,7 @@ A-Lin拍摄时与罗晨恩对戏深受触动，一度落泪；她也说这次演
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-ending2.png%3Fitok%3DOCqUWpSM&q=75" alt="（图：相信音乐）"></div><p align="center"><em>（图：相信音乐）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_sunshine-womens-choir-new-ending2.png?w=1200&ssl=1&quality=75" alt="（图：相信音乐）"></div><p align="center"><em>（图：相信音乐）</em></p>
 
 （综合讯）金曲歌后 A-Lin 受邀参与 五月天 《女也 Herstory 2 with Mayday》专辑，重新诠释点阅破亿金曲《后来的我们》，更携手创下台湾影史纪录的电影 《阳光女子合唱团》 导演林孝谦及原班人马陈意涵、孙淑媚、安心亚、何曼希等人拍摄MV，为电影打造全新结局，A-Lin更一度泪洒片场。
 
@@ -5722,27 +5766,35 @@ A-Lin笑说，林孝谦导演非常擅长“弄哭”她，从《有一种悲伤
 
 拍摄其中一幕时，A-Lin与电影中饰演陈意涵女儿的罗晨恩深情对望，原本还担心自己会笑场，没想到对方真挚的眼神，让她仿佛穿越时空，看见刚出道时青涩的自己，内心瞬间涌上感动与心疼，“你接下来会很辛苦喔，但你会越来越好的”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-alin.png%3Fitok%3DVtB2nC6O&q=75" alt="（图：相信音乐）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_sunshine-womens-choir-new-alin.png?w=1200&ssl=1&quality=75" alt="（图：相信音乐）"></div>
 
 A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句歌词“然后呢”开始，便让人思考在活在当下的同时，也对未来充满期许。相较于过往众多版本，她认为自己这次唱出了“更成熟的感觉”，仿佛看着年少追梦的自己一路走到现在，充满强烈的电影画面感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-ending.png%3Fitok%3DzS2h4IhI&q=75" alt="（图：相信音乐）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_sunshine-womens-choir-new-ending.png?w=1200&ssl=1&quality=75" alt="（图：相信音乐）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2F20261122_ent_weng-qian-yu_01.jpg%3Fitok%3DtzWVu6oy&q=75" alt="【金马63】54年后的第2座金马，翁倩玉凭《阳光女子合唱团》夺下“最佳女配角”"></div><p align="center"><em>【金马63】54年后的第2座金马，翁倩玉凭《阳光女子合唱团》夺下“最佳女配角”</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/22/20261122_ent_weng-qian-yu_01.jpg?w=1200&ssl=1&quality=75" alt="【金马63】54年后的第2座金马，翁倩玉凭《阳光女子合唱团》夺下“最佳女配角”"></div><p align="center"><em>【金马63】54年后的第2座金马，翁倩玉凭《阳光女子合唱团》夺下“最佳女配角”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F01%2F2026-04-01_18h37_15.png%3Fitok%3DV07399ox&q=75" alt="台湾电影《阳光女子合唱团》将在中国大陆上映 微博标注引发争议"></div><p align="center"><em>台湾电影《阳光女子合唱团》将在中国大陆上映 微博标注引发争议</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/01/2026-04-01_18h37_15.png?w=1200&ssl=1&quality=75" alt="台湾电影《阳光女子合唱团》将在中国大陆上映 微博标注引发争议"></div><p align="center"><em>台湾电影《阳光女子合唱团》将在中国大陆上映 微博标注引发争议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F0260224_ent_movie_sunshine-womens-choir.png%3Fitok%3DwMcR6yWc&q=75" alt="《阳光女子合唱团》逆袭飙破2700万新元票房！"></div><p align="center"><em>《阳光女子合唱团》逆袭飙破2700万新元票房！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/24/0260224_ent_movie_sunshine-womens-choir.png?w=1200&ssl=1&quality=75" alt="《阳光女子合唱团》逆袭飙破2700万新元票房！"></div><p align="center"><em>《阳光女子合唱团》逆袭飙破2700万新元票房！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2F20260114_ent_sunshinewomenschoir_01.jpg%3Fitok%3DYlAD9MsD&q=75" alt="20260114 ent sunshinewomenschoir 01"></div><p align="center"><em>20260114 ent sunshinewomenschoir 01</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/20260114_ent_sunshinewomenschoir_01.jpg?w=1200&ssl=1&quality=75" alt="20260114 ent sunshinewomenschoir 01"></div><p align="center"><em>20260114 ent sunshinewomenschoir 01</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -5757,6 +5809,66 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：后来的我们、A-Lin、阳光女子合唱团、五月天、女也 Herstory 2 with Mayday
+
+
+---
+### 食谱：酿鱼鳔蒸肉丸
+
+*2026-12-15 10:50｜vibes by 8world*
+
+材料：方形鱼鳔/1大块鸡上汤A/1杯盐A（煨鱼鳔用）/少许盐B（备用调味）/半茶匙粟粉A（上浆用）/1汤匙粟粉B（拌汁用）/2汤匙清水/2汤匙鱼胶/250g肉碎/250g马蹄（去皮剁碎）/5个鱼露/2汤匙胡椒粉/半茶匙麻油A/半茶匙西兰花/150g食油/半汤匙鸡上汤B/¾杯粟粉C（加水调成粟粉水，用于勾芡）/2茶匙麻油B/半茶匙做法：1. 将方形鱼鳔放入平底锅，加入鸡上汤A及盐A，以中火慢煮至鱼鳔变柔软，汤汁逐渐收干。关火后取出放凉，切成12块大小均匀的小方块备用。2. 准备一个大碗，加入鱼胶、肉碎、马蹄碎、鱼露、胡椒粉及麻油A。用筷子朝同一个方向持续搅拌，直到所有材料充分混合，肉馅出现黏性。将肉馅拿起，反复摔打数次，让鱼胶与肉碎充分融合，增加肉馅的黏性与弹性。最后将肉馅平均分成12份备用。3. 将切好的鱼鳔块平放在工作台上，表面轻轻抹上一层薄薄的粟粉。取一份肉馅放在鱼鳔上，用手轻轻压实，让肉馅与鱼鳔紧密贴合。再用少许粟粉水轻轻刷在肉馅表面，使表面更加平滑。依次完成12件，整齐排列在蒸盘中。4. 蒸锅预先烧滚水，将酿好的鱼鳔放入蒸锅。盖上锅盖，以大火蒸约15分钟，确保肉馅中心完全熟透后，取出备用。5. 西兰花切成小朵，放入滚水中焯烫至熟。捞起后沥干水分，整齐摆放在盘子四周，作为配菜及装饰。6. 锅中加入食油，倒入鸡上汤B。加入预先调匀的粟粉水及麻油B，以中小火不断搅拌，煮至芡汁滚起，呈现透明、滑顺且略带浓稠的状态即可。7. 将蒸好的酿鱼鳔整齐排入盘中，周围摆上烫熟的西兰花。最后把刚煮好的鸡汤芡汁均匀淋在酿鱼鳔上，即成。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261216_ls_food_fish-maw-with-meatballs-recipe.jpeg?w=1200&ssl=1&quality=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
+
+（食谱、图：Mr. Peter Cooking Show FB）
+
+方形鱼鳔/1大块 鸡上汤A/1杯 盐A（煨鱼鳔用）/少许 盐B（备用调味）/半茶匙 粟粉A（上浆用）/1汤匙 粟粉B（拌汁用）/2汤匙 清水/2汤匙 鱼胶/250g 肉碎/250g 马蹄（去皮剁碎）/5个 鱼露/2汤匙 胡椒粉/半茶匙 麻油A/半茶匙 西兰花/150g 食油/半汤匙 鸡上汤B/¾杯 粟粉C（加水调成粟粉水，用于勾芡）/2茶匙 麻油B/半茶匙
+
+1. 将方形鱼鳔放入平底锅，加入鸡上汤A及盐A，以中火慢煮至鱼鳔变柔软，汤汁逐渐收干。关火后取出放凉，切成12块大小均匀的小方块备用。 2. 准备一个大碗，加入鱼胶、肉碎、马蹄碎、鱼露、胡椒粉及麻油A。用筷子朝同一个方向持续搅拌，直到所有材料充分混合，肉馅出现黏性。将肉馅拿起，反复摔打数次，让鱼胶与肉碎充分融合，增加肉馅的黏性与弹性。最后将肉馅平均分成12份备用。 3. 将切好的鱼鳔块平放在工作台上，表面轻轻抹上一层薄薄的粟粉。取一份肉馅放在鱼鳔上，用手轻轻压实，让肉馅与鱼鳔紧密贴合。再用少许粟粉水轻轻刷在肉馅表面，使表面更加平滑。依次完成12件，整齐排列在蒸盘中。 4. 蒸锅预先烧滚水，将酿好的鱼鳔放入蒸锅。盖上锅盖，以大火蒸约15分钟，确保肉馅中心完全熟透后，取出备用。 5. 西兰花切成小朵，放入滚水中焯烫至熟。捞起后沥干水分，整齐摆放在盘子四周，作为配菜及装饰。 6. 锅中加入食油，倒入鸡上汤B。加入预先调匀的粟粉水及麻油B，以中小火不断搅拌，煮至芡汁滚起，呈现透明、滑顺且略带浓稠的状态即可。 7. 将蒸好的酿鱼鳔整齐排入盘中，周围摆上烫熟的西兰花。最后把刚煮好的鸡汤芡汁均匀淋在酿鱼鳔上，即成。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/05/20261005_ls_food_sweet-and-sour_pork-meatballs-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：咕咾肉丸子"></div><p align="center"><em>食谱：咕咾肉丸子</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/07/20260907_ls_food_braised-meatballs-with-winter-melon.jpeg?w=1200&ssl=1&quality=75" alt="食谱：冬瓜炖肉丸"></div><p align="center"><em>食谱：冬瓜炖肉丸</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/10/20260710_ls_food_crispy-curry-meatball-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：咖喱肉丸"></div><p align="center"><em>食谱：咖喱肉丸</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/30/20260630_ls_food_mangho-meat-ball-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：芒果肉丸"></div><p align="center"><em>食谱：芒果肉丸</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/31/20260331_ls_food_braised-pork-meatball-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：红烧肉丸"></div><p align="center"><em>食谱：红烧肉丸</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/15/20251015_ls_food_fried-meat-ball-recipe.jpg?w=1200&ssl=1&quality=75" alt="食谱：炸猪肉丸"></div><p align="center"><em>食谱：炸猪肉丸</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/07/20250707-_ls_food_meat-ball-recipe.jpg?w=1200&ssl=1&quality=75" alt="食谱：苏打饼炸肉丸"></div><p align="center"><em>食谱：苏打饼炸肉丸</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：食谱大全、食谱、猪肉、鱼鳔、肉丸
 
 
 ---
@@ -5778,11 +5890,13 @@ Tenderfresh也提供居家圣诞大餐预订，备有5款烤肉与分享配菜�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="（图：Tenderfresh提供）"></div><p align="center"><em>（图：Tenderfresh提供）</em></p>
+
 圣诞钟声渐近，与其在厨房里忙碌满头大汗，不如把节庆仪式感交给Tenderfresh！
 
 Tenderfresh今年倾情呈献圣诞限定系列，无论你想与挚爱到餐厅共享精致大餐，还是在家举办热闹的年末派对，都能一站式轻松搞定。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261215_ls_food_tenderfresh-christmas-treats_02.jpeg?w=1200&ssl=1&quality=75" alt="（图：Tenderfresh提供）"></div><p align="center"><em>（图：Tenderfresh提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261215_ls_food_tenderfresh-christmas-treats_02.jpeg?w=1200&ssl=1&quality=75" alt="（图：Tenderfresh提供）"></div>
 
 即日起至12月31日，Tenderfresh属下餐厅Tenderbest Makcik Tuckshop及Tenderfresh Classic同步推出“Merry & Bright”节庆菜单，所有价格均为净价，诚意满满：
 
@@ -5808,21 +5922,27 @@ Tenderfresh所有餐点均获halal认证。以上所列价格全为净价。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg?w=1200&ssl=1&quality=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_christmas_2026_buffet_listicle.gif%3Fitok%3D3cH1fcaw&q=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261203_ls_swissbake-12.jpg?w=1200&ssl=1&quality=75" alt="Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起"></div><p align="center"><em>Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/27/20261127_ls_swensens_christmas_grp_01.jpg?w=1200&ssl=1&quality=75" alt="主餐、甜点、自助餐、节庆外带大餐……Swensen’s圣诞美味总动员！"></div><p align="center"><em>主餐、甜点、自助餐、节庆外带大餐……Swensen’s圣诞美味总动员！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/27/20261127_ls_tablescape-festive-celebration-set.jpg?w=1200&ssl=1&quality=75" alt="圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友"></div><p align="center"><em>圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75" alt="圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友"></div><p align="center"><em>圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -5856,7 +5976,9 @@ Tenderfresh所有餐点均获halal认证。以上所列价格全为净价。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="（图：良木园酒店）"></div><p align="center"><em>（图：良木园酒店）</em></p>
 
 圣诞大餐也能吃出亚洲风味！良木园酒店（Goodwood Park Hotel）今年推出一系列创意节庆美食，从以传统中式荷包鸡为灵感的乌冬面酿烤火鸡、樟茶烟熏火鸡，到开心果圣诞树及招牌猫山王榴梿树桐蛋糕，为年终聚餐增添新意。
 
@@ -5870,7 +5992,7 @@ Tenderfresh所有餐点均获halal认证。以上所列价格全为净价。
 
 其他创意新品还包括节庆 火鸡芝士焗烤（$60，供4人享用） ，以及以火鸡肉碎、红洋葱、冬瓜糖等制成内馅的 圣诞彩球火鸡芋角（$48，10个） 。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_goodwoodchristmas_02.jpg?w=1200&ssl=1&quality=75" alt="（图：良木园酒店）"></div><p align="center"><em>（图：良木园酒店）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_goodwoodchristmas_02.jpg?w=1200&ssl=1&quality=75" alt="（图：良木园酒店）"></div>
 
 甜点方面， 开心果库纳法圣诞树（$98，800g） 以香脆巧克力挞皮为底，堆叠18个泡芙，内馅为开心果库纳法及奶油芝士巧克力馅，再以开心果鲜奶油点缀。
 
@@ -5906,11 +6028,17 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -5932,13 +6060,13 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 *2026-12-13 11:55｜吴淑慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_singapore-chinese-music-competition-2.jpg%3Fitok%3DZNxV-Bko&q=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_singapore-chinese-music-competition-2.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
 
 从7岁孩童到38岁成人，386名华乐好手同台较劲，谁能脱颖而出？第4届新加坡华乐比赛（Singapore Chinese Music Competition，简称SCMC）圆满落幕，19岁二胡演奏者焦惠凭一曲《第二二胡狂想曲》摘下卓越组大奖，赢走1万元奖金；板胡演奏者林祐辰则拿下“观众投选奖”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_singapore-chinese-music-competition-1.jpg%3Fitok%3Dti0rA2OG&q=75" alt="（图：主办方提供）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_singapore-chinese-music-competition-1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
 
 由新加坡华乐团主办的2年一度新加坡华乐比赛，从11月24日至12月12日举行。经过近3周的激烈角逐，共有67名独奏参赛者及6个组合夺得各组别奖项。文化、社区及青年部长兼教育部第二部长梁振伟担任昨晚（12日）卓越组决赛暨颁奖典礼的主宾。
 
@@ -5950,7 +6078,7 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 焦惠在国际赛场上也有亮眼表现，曾于2017年获得柏林夏季国际音乐比赛二胡一等奖，今年更在第3届敦煌杯南洋艺术学院二胡国际比赛及第7届南洋国际音乐大赛中摘银。她近期也考入新加坡国家青年华乐团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_singapore-chinese-music-competition-3.jpg%3Fitok%3DozDd3gN_&q=75" alt="（图：主办方提供）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_singapore-chinese-music-competition-3.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div>
 
 除了专业评委选出的大奖得主，现场观众也有机会为自己心仪的演奏者投票。林祐辰以富有感染力的板胡演奏赢得观众青睐，获颁“观众投选奖”，奖金为1000元。
 
@@ -5972,11 +6100,19 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -6010,7 +6146,7 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg%3Fitok%3D17JtKFQN&q=75" alt="（示意图：Pexels）"></div><p align="center"><em>（示意图：Pexels）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg?w=1200&ssl=1&quality=75" alt="（示意图：Pexels）"></div><p align="center"><em>（示意图：Pexels）</em></p>
 
 街头爆发冲突，往往就是几秒钟的事。很多时候，决定一个人能不能平安回家的，不是谁的拳头更硬、体格更壮，而是人在那一瞬间大脑的反应。
 
@@ -6046,17 +6182,25 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 更可怕的是，当受害者已经倒地不动时，施暴的少年往往还没有意识到“再踢一脚就会死人”。这在心理学上叫正常化偏差（Normalcy Bias），即对危险信号麻木了。加上几个人互相推卸责任，心里那点负罪感被彻底麻痹，最终酿成了无法挽回的惨剧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75" alt="街头突遇恶意袭击，该如何防身与脱险？"></div><p align="center"><em>街头突遇恶意袭击，该如何防身与脱险？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg?w=1200&ssl=1&quality=75" alt="街头突遇恶意袭击，该如何防身与脱险？"></div><p align="center"><em>街头突遇恶意袭击，该如何防身与脱险？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3DgTIDcYyo&q=75" alt="公共场合避免招惹是非，3道防线助你躲过无妄之灾"></div><p align="center"><em>公共场合避免招惹是非，3道防线助你躲过无妄之灾</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg?w=1200&ssl=1&quality=75" alt="公共场合避免招惹是非，3道防线助你躲过无妄之灾"></div><p align="center"><em>公共场合避免招惹是非，3道防线助你躲过无妄之灾</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797302149-image.jpg?w=1200&ssl=1&quality=75" alt="202612115_LS_pan-pacific-hotels-xmas"></div><p align="center"><em>202612115_LS_pan-pacific-hotels-xmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
 
 ---
 
@@ -6071,3 +6215,91 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：心理、心理学、犯罪心理、社会安全、人身安全、防身意识、街头冲突、危机意识、自我保护、自卫
+
+
+---
+### 日本旅游别再花冤枉钱！9个省钱神招，药妆还能折上折
+
+*2026-12-13 17:14｜陈宝珠*
+
+摘要：文章整理9个日本旅游省钱技巧，涵盖交通、购物、住宿和乐园玩法，提醒旅客别因买错Pass、忽略折扣或盲目跟风消费而超支。
+
+交通方面，JR Pass、地铁Pass和Green Car未必最划算，应先按行程比价；大阪、京都及东京近郊的一日优惠套票，适合跑多个景点时使用。
+
+购物时别只看爆款，药妆和电器可先比价，再查松本清、Bic Camera等游客优惠券；日本11月退税新制实施后，部分优惠仍可配合退税。
+
+住宿与玩乐方面，可考虑上野、人形町、滨松町等交通方便但房价较友善的地区；主题乐园则可先确认Single Rider，未必需要加买Fast Pass。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_01.jpg?w=1200&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+
+日本好买好逛好玩，但钱包也特别容易失守。从买错交通Pass，到药妆店漏领优惠券，有些钱花得冤自己还蒙在鼓里。这9招帮你守住荷包，把旅费花在真正值得的地方！
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_jr.jpg?w=1200&ssl=1&quality=75" alt="（图：Japan Rail Pass官网）"></div>
+
+（图：Japan Rail Pass官网）
+
+全国版JR Pass的7日普通车厢票价，官网购买¥50,000（约S$405），海外代理则要¥53,000（约S$430）。光在东京、大阪市区玩，通常很难回本。先用Google Maps估算车费，再比较单买车票或地区Pass，别为了回本硬把假期玩成铁路马拉松。
+
+想体验新干线，不必一上车就升级Green Car。普通车厢已有舒适座椅，省下的钱够多吃几顿好料。订票前还可上smartEX查询EX Hayatoku早鸟优惠，部分路线提前1至21天预订有折扣。
+
+东京Tokyo Subway Ticket有24、48及72小时版本，票价分别为¥1,000（约S$8）、¥1,500（约S$12）及¥2,000（约S$16）。以24小时券为例，搭6趟地铁肯定划算，但如果只搭两三趟，刷Suica或PASMO可能更省。注意，这款通票仅适用于东京Metro地铁及都营地铁，不包括JR线路，买之前先看行程。
+
+日本各地都有观光套票，买对了能省不少。例如大阪周游卡1日券¥3,500（约S$28），包含地铁及约40个景点入场；京都地铁巴士1日券¥1,100（约S$9），适合一天跑多个景点。东京近郊也有镰仓、箱根等优惠套票。不过先算好路线和搭乘次数，别为了省钱买Pass，结果反而亏了。
+
+看到小红书推荐就整篮扫货？先冷静！松本清、Sundrug、Welcia等连锁店，即使同款商品也可能有价差。热门药妆不一定比新加坡便宜，先比价再下手，免得囤了一堆还得扛回国，行李超重又多花一笔。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_coupon.jpg?w=1200&ssl=1&quality=75" alt="（图：松本清官网）"></div><p align="center"><em>（图：松本清官网）</em></p>
+
+这招超容易被忽略。松本清官方游客优惠券，消费满¥10,000（约S$81）享3%折扣、满¥30,000（约S$243）享5%、满¥50,000（约S$405）享7%，还能配合退税。Bic Camera也有最高7%额外折扣，部分百货公司如高岛屋、伊势丹也提供外国游客专属优惠。结账前搜店名加上游客优惠券，几秒钟可能就省下一笔！
+
+日本11月实施退税新制后，这些优惠券仍可配合退税使用，但须留意适用商品及使用条件。
+
+松本清优惠券： https://matsumotokiyoshi.net/coupon
+
+Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/en.html
+
+以东京住宿为例，别只盯着新宿、涩谷这些热门地带，不仅房价贵，房间还可能小得怀疑人生。上野可搭Skyliner直达成田机场，而近来人气渐涨的人形町、滨松町也值得挖宝，邻近车站可搭直通列车往返羽田及成田机场。交通方便，房价也有机会更亲民，省钱不必牺牲便利。
+
+订日本酒店别只看Agoda、Booking.com，官网可能藏着更好的优惠！例如东横INN（Toyoko Inn）部分酒店推出连住优惠，第2、3晚各省¥1,000（约S$8）；连住7至29晚，最高还能享10%折扣。订房前搜搜“連泊プラン”（连住优惠），留意各项优惠的附带条件，再比较官网和订房平台价格，可能省下一笔。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_mariokart.jpg?w=1200&ssl=1&quality=75" alt="（图：Universal Studios Japan）"></div>
+
+（图：Universal Studios Japan）
+
+主题乐园的快速通关票动辄加价，难道不买就得排到天荒地老？其实有窍门！大阪环球影城的Mario Kart、Harry Potter等热门设施设有Single Rider单人通道。
+
+今年1月起，东京迪士尼也将这项服务扩大至“Beauty and the Beast”、“Frozen”、“Peter Pan”等3大热门设施。只要愿意跟同伴分开坐，就有机会免费缩短排队时间。不过单人通道不一定全天开放，建议先向现场工作人员查询，再决定要不要买快速通关票，把钱花在刀口上。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309019-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_ent_PeterHo_vod"></div><p align="center"><em>20261215_ent_PeterHo_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797302152-image.jpg%3Fitok%3DkbIw_e_A&q=75" alt="20261214_ent_Atime-director_vod"></div><p align="center"><em>20261214_ent_Atime-director_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261215_ls_food_tenderfresh-christmas-treats_01.jpeg%3Fitok%3Deyy5-JaE&q=75" alt="Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！"></div><p align="center"><em>Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_goodwoodchristmas_01.jpg%3Fitok%3D8ujjrrDH&q=75" alt="良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！"></div><p align="center"><em>良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：日本、旅游攻略

@@ -68,7 +68,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=70" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -1024,7 +1024,7 @@ Serbia tightens security as blast toll rises to 14
 
 2026-12-14 HKT 06:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=70" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=65" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
 
 A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP
 

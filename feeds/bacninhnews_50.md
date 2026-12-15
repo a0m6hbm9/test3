@@ -98,7 +98,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 (北宁报网）截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/sk.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
 
 在越南卫生部12月14日上午召开的2027年卫生工作部署会议上，医疗就诊管理局局长何英德博士表示，截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
 
@@ -1562,7 +1562,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct1.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=800&ssl=1&quality=75"></div>
 

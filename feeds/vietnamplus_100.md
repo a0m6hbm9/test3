@@ -1,10 +1,26 @@
+### 外资涌入制造业 工业地产进入竞争新赛道
+
+*2026-12-15 09:48｜更新：2026-12-15 10:21｜Vietnam+ (VietnamPlus)*
+
+涌入制造业的外商直接投资资金持续增长，不仅重塑了工业地产市场需求，也对基础设施、物流及配套服务生态系统升级提出了更高要求，以满足投资者标准。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXijHtzsM0D4Bkd-U0rzfs3qszcB65zW_MJEa45GZ8ckxyMT2GGBrqWNOOi9Ni-EjwpfIWIEWEnKUbni26NLmkt0JScIs2opIJCySKJO-_SFYFQ4R8z7b_SOx40r81bdpQ1A/vnanet_potal-le-kich-hoat-ngay-thuong-mai-dien-tu-quoc-gia-1212-9214297.jpg.avif?w=800&ssl=1&quality=75" alt="“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社"></div><p align="center"><em>“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社</em></p>
+
+越南启动“国家电子商务日”暨越南电子商务周活动
+
+12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
+
+標籤：外资、制造业、工业地产、FDI、民营、融入国际、Kinh tế tư nhân、NQ 68
+
+
+---
 ### 越共中央总书记、国家主席苏林会见乌兹别克斯坦总统米尔济约耶夫
 
 *2026-12-15 09:48｜更新：2026-12-15 09:52｜Vietnam+ (VietnamPlus)*
 
 据越通社特派记者报道，当地时间12月14日下午，在赴美国出席二十国集团（G20）峰会并开展双边活动期间，越共中央总书记、国家主席苏林会见了乌兹别克斯坦总统沙夫卡特·米尔济约耶夫（Shavkat Mirziyoyev）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=800&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
 
 越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
 
@@ -14,19 +30,51 @@
 
 
 ---
-### 越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
+### 线上购物：助力越南商品跨越地理空间阻隔
 
-*2026-12-15 08:11｜更新：2026-12-15 08:16｜Vietnam+ (VietnamPlus)*
+*2026-12-15 10:50｜更新：2026-12-15 10:54｜Vietnam+ (VietnamPlus)*
 
-据越通社特派记者报道，当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
+电子商务正不断拓展消费空间，为越南商品突破地理限制、触达国内外广大消费者创造新机遇。同时也成为推动企业数字化转型、提升市场竞争力以及打响越南品牌的重要动力。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=800&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kXxg3NkhI7-iLh4dF-P8Apv0oLPg2SxUDGnKMbxX-jUL6Mo7K3TwyHEMNo11_f3YQnaehN9CZr5BgkPTyGZZwQ/thuong-mai-dien-tu.jpg.avif?w=800&ssl=1&quality=75" alt="附图。图自Vietnam+"></div><p align="center"><em>附图。图自Vietnam+</em></p>
 
-越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
+2026年越南电商市场：“双雄争霸”与可持续增长试金石
 
-获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
+根据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026年东南亚电子经济报告》（e-Conomy SEA 2026），今年越南电子商务市场商品交易总额（GMV）预计将达320亿美元，同比增长22%。电商继续成为贡献最大的领域，约占越南数字经济总规模（预计达490亿美元，同比增长20%）的三分之二。
 
-標籤：苏林、马克龙、越法关系、二十国集团峰会、科技合作、经贸合作、投资保护协定、自由贸易协定、EVIPA、EVFTA
+標籤：国家电子商务日、线上星期五、越南网络零售规模、跨境电子商务出口、电子商务法生效、地方特产直播带货、零距离电商、Nghị quyết 57、NQ 57
+
+
+---
+### 跨境电商为越南商品拓展北美市场带来新机遇
+
+*2026-12-04 01:34｜Vietnam+ (VietnamPlus)*
+
+ITPC副主任黎英黄认为，包括美国、加拿大和墨西哥在内的北美地区依然是越南重点出口市场。其中，纺织服装、鞋类、木制品及家具、家居用品、手工艺品、加工食品和消费品等多个品类已在该市场上站稳脚跟。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kXxg3NkhI7-iLh4dF-P8Apv0oLPg2SxUDGnKMbxX-jUL6Mo7K3TwyHEMNo11_f3YQnaehN9CZr5BgkPTyGZZwQ/thuong-mai-dien-tu.jpg.avif?w=800&ssl=1&quality=75" alt="附图。图自Vietnam+"></div><p align="center"><em>附图。图自Vietnam+</em></p>
+
+2026年越南电商市场：“双雄争霸”与可持续增长试金石
+
+根据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026年东南亚电子经济报告》（e-Conomy SEA 2026），今年越南电子商务市场商品交易总额（GMV）预计将达320亿美元，同比增长22%。电商继续成为贡献最大的领域，约占越南数字经济总规模（预计达490亿美元，同比增长20%）的三分之二。
+
+標籤：跨境电商、越南商品、北美市场、Kinh tế tư nhân、NQ 68
+
+
+---
+### 2026年越南电商市场：“双雄争霸”与可持续增长试金石
+
+*2026-11-20 10:24｜更新：2026-11-20 11:16｜Vietnam+ (VietnamPlus)*
+
+根据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026年东南亚电子经济报告》（e-Conomy SEA 2026），今年越南电子商务市场商品交易总额（GMV）预计将达320亿美元，同比增长22%。电商继续成为贡献最大的领域，约占越南数字经济总规模（预计达490亿美元，同比增长20%）的三分之二。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbH5Zdomt7d_CPm2JPi0-QJealBs6SZA44cYGBnvgAAxj-8EIPYjqU7BM4XEluEiBhTa4QccHQe3brN0EPDPUZowZpr8rLDan4zFfggLgSo1u-LDR_Z9CrAOevK6n0oNmzfhgWDtUDlkyMsdBJYLGRg3puZopud-o_mQVrKAmTZFA/vnanet_potal-thanh-pho-ho-chi-minh-va-thanh-pho-darwin-australia-thuc-day-ket-noi-doanh-nghiep-9220084.jpg.avif?w=800&ssl=1&quality=75" alt="胡志明市人民委员会副主席范功荣在对接会上发言。图自越通社"></div><p align="center"><em>胡志明市人民委员会副主席范功荣在对接会上发言。图自越通社</em></p>
+
+胡志明市与澳大利亚达尔文市企业加强合作对接
+
+胡志明市承诺继续改善投资环境，为包括达尔文市乃至澳大利亚企业在内的外国企业扩大在胡志明市的长期、有效投资创造最便利条件。胡志明市人民委员会副主席范功荣在澳大利亚驻胡志明市总领事馆与澳大利亚达尔文市政府14日晚在胡志明市举办的企业对接会上作出了上述表述。
+
+標籤：2026年越南电商市场、双雄争霸、可持续增长、电商、Nghị quyết 57、NQ 57
 
 
 ---
@@ -36,7 +84,7 @@
 
 越通社特派记者报道，出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=800&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
 
 越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
 
@@ -62,29 +110,13 @@
 
 
 ---
-### 外资涌入制造业 工业地产进入竞争新赛道
-
-*2026-12-15 09:48｜更新：2026-12-15 10:21｜Vietnam+ (VietnamPlus)*
-
-涌入制造业的外商直接投资资金持续增长，不仅重塑了工业地产市场需求，也对基础设施、物流及配套服务生态系统升级提出了更高要求，以满足投资者标准。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXijHtzsM0D4Bkd-U0rzfs3qszcB65zW_MJEa45GZ8ckxyMT2GGBrqWNOOi9Ni-EjwpfIWIEWEnKUbni26NLmkt0JScIs2opIJCySKJO-_SFYFQ4R8z7b_SOx40r81bdpQ1A/vnanet_potal-le-kich-hoat-ngay-thuong-mai-dien-tu-quoc-gia-1212-9214297.jpg.avif?w=800&ssl=1&quality=75" alt="“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社"></div><p align="center"><em>“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社</em></p>
-
-越南启动“国家电子商务日”暨越南电子商务周活动
-
-12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
-
-標籤：外资、制造业、工业地产、FDI、民营、融入国际、Kinh tế tư nhân、NQ 68
-
-
----
 ### 2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
 
 *2026-12-15 11:07｜更新：2026-12-15 11:16｜Vietnam+ (VietnamPlus)*
 
 在世界经济和亚太地区经济面临诸多不确定性、全球供应链深度调整重构的背景下，越南于2027年主办亚太经合组织（APEC）会议，具备发挥协调、联通作用，推动区域经济合作的多重优势。这是中国云南农业大学副教授、博士刘莹在接受越通社记者采访时作出的评价。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=800&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
 
 越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
 
@@ -124,22 +156,6 @@
 
 
 ---
-### 线上购物：助力越南商品跨越地理空间阻隔
-
-*2026-12-15 10:50｜更新：2026-12-15 10:54｜Vietnam+ (VietnamPlus)*
-
-电子商务正不断拓展消费空间，为越南商品突破地理限制、触达国内外广大消费者创造新机遇。同时也成为推动企业数字化转型、提升市场竞争力以及打响越南品牌的重要动力。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kXxg3NkhI7-iLh4dF-P8Apv0oLPg2SxUDGnKMbxX-jUL6Mo7K3TwyHEMNo11_f3YQnaehN9CZr5BgkPTyGZZwQ/thuong-mai-dien-tu.jpg.avif?w=800&ssl=1&quality=75" alt="附图。图自Vietnam+"></div><p align="center"><em>附图。图自Vietnam+</em></p>
-
-2026年越南电商市场：“双雄争霸”与可持续增长试金石
-
-根据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026年东南亚电子经济报告》（e-Conomy SEA 2026），今年越南电子商务市场商品交易总额（GMV）预计将达320亿美元，同比增长22%。电商继续成为贡献最大的领域，约占越南数字经济总规模（预计达490亿美元，同比增长20%）的三分之二。
-
-標籤：国家电子商务日、线上星期五、越南网络零售规模、跨境电子商务出口、电子商务法生效、地方特产直播带货、零距离电商、Nghị quyết 57、NQ 57
-
-
----
 ### 拓展越南商品对马来西亚出口空间
 
 *2026-12-15 10:30｜更新：2026-12-15 10:40｜Vietnam+ (VietnamPlus)*
@@ -153,6 +169,22 @@
 12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
 
 標籤：马来西亚、越南、农产品、清真市场、民营、融入国际、出口、CPTPP、NQ 59、HNNG 33_2
+
+
+---
+### APEC 2027：越南提升国际地位的重要契机
+
+*2026-12-15 10:25｜更新：2026-12-15 10:39｜Vietnam+ (VietnamPlus)*
+
+越南担任2027年亚太经合组织（APEC）领导人会议主办国，不仅是对国家发展成就的认可，也为越南展现自身作用及对未来国际合作的贡献提供了契机。这是以色列-越南友好协会主席埃亚勒·布维尔斯基（Eyal Buvilski）在接受越通社驻以色列记者采访时作出的评价。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=800&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+
+越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
+
+获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
+
+標籤：APEC 2027、越南、国际地位、2027年亚太经合组织、DLVN
 
 
 ---
@@ -194,7 +226,7 @@
 
 当地时间12月14日下午，值此二十国集团峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg/170042-gear00000000.jpg.avif?w=800&ssl=1&quality=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
 
 从最细微之处实现自主：越南自研护具产品亮相防务展
 
@@ -210,7 +242,7 @@
 
 第33届APEC领导人会议周落下帷幕，亚太经合组织的协调火炬正式移交给越南。这不仅是越南第三次承担这一重大使命，更标志着经过近三十年融入国际社会后，越南对外地位实现强劲转变。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis%2Fapec-ava.jpg.avif&q=75" alt="一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis/apec-ava.jpg.avif?w=800&ssl=1&quality=75" alt="一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议"></div>
 
 一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议
 
@@ -226,27 +258,11 @@
 
 本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FhsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy%2Fimages.jpg.avif&q=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/hsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy/images.jpg.avif?w=800&ssl=1&quality=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
 
 在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
 
 標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
-
-
----
-### APEC 2027：越南提升国际地位的重要契机
-
-*2026-12-15 10:25｜更新：2026-12-15 10:39｜Vietnam+ (VietnamPlus)*
-
-越南担任2027年亚太经合组织（APEC）领导人会议主办国，不仅是对国家发展成就的认可，也为越南展现自身作用及对未来国际合作的贡献提供了契机。这是以色列-越南友好协会主席埃亚勒·布维尔斯基（Eyal Buvilski）在接受越通社驻以色列记者采访时作出的评价。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=800&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
-
-越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
-
-获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
-
-標籤：APEC 2027、越南、国际地位、2027年亚太经合组织、DLVN
 
 
 ---
@@ -320,7 +336,7 @@
 
 应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团领导人峰会首日活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg/170042-gear00000000.jpg.avif?w=800&ssl=1&quality=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
 
 从最细微之处实现自主：越南自研护具产品亮相防务展
 
@@ -346,13 +362,29 @@
 
 
 ---
+### 越美签署关于完成互惠、公平和平衡贸易协定谈判的联合声明
+
+*2026-12-15 05:55｜更新：2026-12-15 08:50｜Vietnam+ (VietnamPlus)*
+
+越南时间12月15日凌晨（美国当地时间12月14日下午），越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=800&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+
+越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
+
+获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
+
+標籤：越南、美国、越美关系、ART协定、互惠贸易协定、双边贸易、经贸合作、投资合作、全面战略伙伴关系、CPTPP
+
+
+---
 ### 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21 15:39｜更新：2026-11-21 15:55｜Vietnam+ (VietnamPlus)*
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=800&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
 
 越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
 
@@ -412,7 +444,7 @@
 
 应中国共产党中央委员会总书记、中华人民共和国主席习近平及夫人邀请，11月17日，越共中央总书记、国家主席苏林及夫人吴芳璃和越南高级代表团离开河内，启程出席从11月17日至20日在中国深圳举行的2026年亚太经合组织（APEC）领导人会议周并开展双边活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=800&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
 
 越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
 
@@ -696,7 +728,7 @@
 
 12月1日上午，2026年越南文化、体育与旅游十大新闻评选新闻发布会在河内举行。本次评选活动由越南文化体育与旅游部指导，越南《文化报》牵头并与相关机关单位共同举办。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -712,7 +744,7 @@
 
 越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -728,7 +760,7 @@
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -744,7 +776,7 @@
 
 从协调遗产保护与城市发展、旅游开发之间的关系，到发挥社区的主体作用，在岘港分享的国际经验为保护和弘扬遗产价值提供了多种有益借鉴，启发了新的思路。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -760,7 +792,7 @@
 
 当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -776,7 +808,7 @@
 
 俄方愿向东南亚地区合作伙伴提出基于俄罗斯国防工业综合体特殊能力的无人机（UAV）授权生产形式。越通社驻莫斯科记者报道，隶属俄罗斯技术国家集团（Rostec）的俄罗斯国有武器出口公司Rosoboronexport代表向塔斯社透露了上述消息。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A/vnanet-ha-noi2.jpg.avif?w=800&ssl=1&quality=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-ha-noi2.jpg.avif&q=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
 
 河内市启动科学技术与创新发展基金 推出两个新数字平台
 
@@ -808,7 +840,7 @@
 
 2026年越南国家创新创业节（TECHFEST Vietnam 2026）框架内，越南科技部创业与科技企业局与国家创新研究院于12月13日联合举行《2026年越南创新创业生态系统报告》发布会。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/HpbxXqWuXMGD-E8rPsYvkKEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A/vnanet-ha-noi2.jpg.avif?w=800&ssl=1&quality=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkKEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-ha-noi2.jpg.avif&q=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
 
 河内市启动科学技术与创新发展基金 推出两个新数字平台
 
@@ -840,7 +872,7 @@
 
 越南建设部副部长黎鸿荣12月9日表示，目前全国已有910栋建筑获得绿色建筑认证，电动公交车占公交车总量的23%。下一步，越南将把能源消耗和排放标准纳入规划、投资及运营全过程，推动绿色建筑和低排放交通规模化发展。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif?w=800&ssl=1&quality=75" alt="广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社"></div><p align="center"><em>广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif&q=75" alt="广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社"></div><p align="center"><em>广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社</em></p>
 
 中部地区多省市遭遇强降雨 多方面不同程度受损
 
@@ -856,7 +888,7 @@
 
 12月8日，全球塑料污染公约谈判工作组、越南国家塑料行动伙伴关系计划（NPAP）和国家蓝碳行动伙伴关系计划（NBCAP）工作进展评估会议在河内举行。此次会议旨在明确今后一段时期落实上述计划的任务、路线图和资源保障。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif?w=800&ssl=1&quality=75" alt="广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社"></div><p align="center"><em>广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif&q=75" alt="广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社"></div><p align="center"><em>广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社</em></p>
 
 中部地区多省市遭遇强降雨 多方面不同程度受损
 
@@ -872,7 +904,7 @@
 
 摩洛哥与东盟近日一致同意制定合作路线图，推动在多个领域上开展合作，其中优先聚焦贸易、投资、互联互通、能源及粮食安全。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBuw_ruem7HsljuygQuWCGqfutoX9QLsQFWuRYosCJKXLU/logo.jpg.avif?w=800&ssl=1&quality=75" alt="越南领导人致电祝贺北马其顿国庆35周年"></div><p align="center"><em>越南领导人致电祝贺北马其顿国庆35周年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBuw_ruem7HsljuygQuWCGqfutoX9QLsQFWuRYosCJKXLU%2Flogo.jpg.avif&q=75" alt="越南领导人致电祝贺北马其顿国庆35周年"></div><p align="center"><em>越南领导人致电祝贺北马其顿国庆35周年</em></p>
 
 印度尼西亚力争于2027年1月前完成与美国的关税协定
 
@@ -888,7 +920,7 @@
 
 据越通社驻金边记者报道，柬埔寨政府、联合国及合作伙伴呼吁加强协调行动，以制止针对妇女和女童的网络暴力，保护女性并追究肇事者责任。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1dQYL3afweLbeCGchxFZ_4pv_81OxRF2X5Su2AHJMWcKaQsZfzpYMQNIndpf269sj5A1UWIYue21hj2O_d-Oy3LU5BSy6n-NFY2H5Hl8li5hQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9134318.jpg.avif?w=800&ssl=1&quality=75" alt="外交部发言人范秋姮回答新闻媒体代表提问。图：越通社"></div><p align="center"><em>外交部发言人范秋姮回答新闻媒体代表提问。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1dQYL3afweLbeCGchxFZ_4pv_81OxRF2X5Su2AHJMWcKaQsZfzpYMQNIndpf269sj5A1UWIYue21hj2O_d-Oy3LU5BSy6n-NFY2H5Hl8li5hQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9134318.jpg.avif&q=75" alt="外交部发言人范秋姮回答新闻媒体代表提问。图：越通社"></div><p align="center"><em>外交部发言人范秋姮回答新闻媒体代表提问。图：越通社</em></p>
 
 越南外交部例行记者会：越南强烈谴责各类网络攻击行为
 
@@ -918,7 +950,7 @@
 
 12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -934,7 +966,7 @@
 
 为让越南文化更加贴近年轻一代，兴安省各幼儿园积极将嘲剧、民歌等传统艺术形式融入教育活动。这一做法不仅为孩子们创造了有益的活动空间，而且从幼儿时期开启了文化教育的新途径，为保护和弘扬地方文化特色作出贡献。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -950,7 +982,7 @@
 
 越通社驻巴黎记者报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -966,7 +998,7 @@
 
 对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏和夫人阮氏清娥以及越南高级代表团参观了俄罗斯联邦最重要的文化艺术机构之一——俄罗斯国立特列季亚科夫画廊。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -982,7 +1014,7 @@
 
 12月10日晚，2026年国际艺术展——ART HANOI（越韩艺术交流展）在河内大广场酒店（Grand Plaza）开幕，汇聚了来自越南、韩国及其他一些国家的画廊、艺术家和艺术作品。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -998,7 +1030,7 @@
 
 12月10日，越南常驻东盟代表团在东盟秘书处总部举办“越南风味”活动，旨在向东盟各国朋友及合作伙伴介绍越南饮食文化的独特魅力。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1014,7 +1046,7 @@
 
 在河内嘉林机场举行的2026年越南国际防务展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1030,7 +1062,7 @@
 
 在海外传承弘扬民族文化过程中，越南语不仅是交流工具，更是连接海外越南人与祖国、维系世代情感的纽带。在中国台湾彰化师范大学语言中心任教的越南语讲师范氏玲正努力创新教学方法，使越南语成为在多元文化背景下成长的年轻一代的一种骄傲。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1062,7 +1094,7 @@
 
 越南12岁杂技新秀阮裴嘉欣在俄罗斯联邦图拉市举行的第五届“世界的语言”（By the Language of the World）国际儿童和青少年杂技艺术节上表现出色，荣获金奖。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1078,7 +1110,7 @@
 
 由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1094,7 +1126,7 @@
 
 在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏及夫人与越南高级代表团于当地时间9日上午参观了哈萨克斯坦国家博物馆。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1110,7 +1142,7 @@
 
 继2026年河粉节成功举办后，2027年3月底，该活动将继续在兴安省举行，并推出多项创新举措，既保留民族美食的独特风貌、核心风味和传统特色，又融入现代元素，旨在彰显河粉作为国家文化象征和当代“活态遗产”的价值。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1126,7 +1158,7 @@
 
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1142,7 +1174,7 @@
 
 12月6日晚，越南电视台（VTV）与岘港市在奠海城国家级特别遗迹联合举办题为“广岘——不屈的精神源流”的政论性特别艺术晚会，弘扬广南—岘港军民历代爱国传统和不屈不挠的斗争精神。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1158,7 +1190,7 @@
 
 在加拿大多伦多，越南面包走上了当地食客的午餐餐桌，也摆上了国际学生的交流餐桌。从一位曾赴加留学的越南人开设的越南面包店，到维加学院（Vega Academy）的体验活动，这道对越南人而言再熟悉不过的朴实美食，正帮助国际友人进一步了解越南文化。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1190,7 +1222,7 @@
 
 越南山雪茶清雅的莲香、醇和的乌龙茶味及甘甜的回韵，在首尔举行的2026茗园世界茶博览会上吸引了韩国民众的关注。越南驻韩国大使馆、商务处与越南茶叶生产企业通过向来宾奉茶，展示越南人的品茶文化之美，并拓展与当地合作伙伴的联系。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1206,7 +1238,7 @@
 
 2026年第三届越南国际防务展的一大亮点是开幕式上的欢迎文艺演出，整场演出被编排成一曲歌颂民族历史、力量与渴望的交响乐章。节目以荣圣形象为核心，激发出建国卫国的豪迈气概，同时生动刻画了当今国家与越南人民军在建设和保卫祖国征程中的崭新面貌。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1222,7 +1254,7 @@
 
 12月3日晚，岘港市人民委员会在会安古镇淮河广场举行2026年会安国际灯笼节——遗产色彩活动开幕式。活动有驻岘港市外国外交机构领导代表出席，来自8个国家的12个代表团近100名代表、工艺师、艺术家和创意人士，以及5000多名当地居民和游客参加。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1238,7 +1270,7 @@
 
 12月2日下午，岘港市文化体育与旅游局公布了“岘港2027迎新年庆典”及2026年底至2027年初旅游吸引活动计划。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1270,7 +1302,7 @@
 
 11月16日，越南文化体育与旅游部文化艺术展览中心透露，2026年首届越南文化日将于11月23日至27日在安江省举行。这是响应11月24日越南文化日的活动，弘扬民族文化价值，激发民族自豪感和对越南文化的热爱，并传播新时代国家发展的渴望。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1286,7 +1318,7 @@
 
 越南外交部11月22日上午在河内万福外交使团区举行了主题为“超越风味（Beyond Flavors）”的第十四届国际美食文化节开幕式。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1302,7 +1334,7 @@
 
 随着53位国际佳丽自11月13日起陆续抵达越南，2026年第四届魅力小姐（Miss Charm 2026）大赛气氛日渐升温。在持续至12月6日的赛程中，各国佳丽将在胡志明市和大叻参加一系列文化体验、交流、培训及竞赛活动，最终角逐新一届桂冠。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1318,7 +1350,7 @@
 
 据河内市文化体育与旅游局消息，11月21日至24日，河内市将在还剑湖周边区域及市内部分地区举行庆祝2026年越南文化日（11月24日）的多项活动，包括文艺演出、文化遗产巡游、展览以及传统文化体验等活动，旨在弘扬民族文化，发挥社区在文化遗产保护和传承中的作用。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1334,29 +1366,13 @@
 
 本周，在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过决定，将越南芒族“芒巫仪式”列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ/vnanet-nang-nong-3.jpg.avif?w=800&ssl=1&quality=75" alt="一周要闻：极端高温来袭 全国用电量连续刷新纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-nang-nong-3.jpg.avif&q=75" alt="一周要闻：极端高温来袭 全国用电量连续刷新纪录"></div>
 
 一周要闻：极端高温来袭 全国用电量连续刷新纪录
 
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 標籤：一周要闻
-
-
----
-### 越美签署关于完成互惠、公平和平衡贸易协定谈判的联合声明
-
-*2026-12-15 05:55｜更新：2026-12-15 08:50｜Vietnam+ (VietnamPlus)*
-
-越南时间12月15日凌晨（美国当地时间12月14日下午），越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=800&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
-
-越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
-
-获悉2026年12月14日中国甘肃省积石山县发生严重地震，造成重大人员伤亡和财产损失，当天，越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，中央书记处常务书记陈锦绣分别致电中共中央总书记、国家主席习近平，国务院总理李强，全国人大常委会委员长赵乐际，中共中央政治局常委、中央书记处书记、中央办公厅主任蔡奇表示慰问。
-
-標籤：越南、美国、越美关系、ART协定、互惠贸易协定、双边贸易、经贸合作、投资合作、全面战略伙伴关系、CPTPP
 
 
 ---
@@ -1382,7 +1398,7 @@
 
 胡志明市承诺继续改善投资环境，为包括达尔文市乃至澳大利亚企业在内的外国企业扩大在胡志明市的长期、有效投资创造最便利条件。胡志明市人民委员会副主席范功荣在澳大利亚驻胡志明市总领事馆与澳大利亚达尔文市政府14日晚在胡志明市举办的企业对接会上作出了上述表述。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FJ_FJdDPifpXC36gPHbIMC3dgNEbRRC15cHdR_Ks8uLf5xHPLqe66WcDq-UQYtoBxa0ojQ8gs0kqUvdmv544nbJMG0ug7WCti50p2U7Kq_Elly8KWvONz2BadAFRriGIK-AzugMh0UyM7IVN30OjzbQ%2Fhinh-anh-thanh-pho-ho-chi-minh-tai-australia-anh-ban-to-chuc-cung-cap.jpg.avif&q=75" alt="胡志明市形象亮相澳大利亚户外LED屏幕。组委会供图"></div><p align="center"><em>胡志明市形象亮相澳大利亚户外LED屏幕。组委会供图</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/J_FJdDPifpXC36gPHbIMC3dgNEbRRC15cHdR_Ks8uLf5xHPLqe66WcDq-UQYtoBxa0ojQ8gs0kqUvdmv544nbJMG0ug7WCti50p2U7Kq_Elly8KWvONz2BadAFRriGIK-AzugMh0UyM7IVN30OjzbQ/hinh-anh-thanh-pho-ho-chi-minh-tai-australia-anh-ban-to-chuc-cung-cap.jpg.avif?w=800&ssl=1&quality=75" alt="胡志明市形象亮相澳大利亚户外LED屏幕。组委会供图"></div><p align="center"><em>胡志明市形象亮相澳大利亚户外LED屏幕。组委会供图</em></p>
 
 向世界各大城市推广充满活力的胡志明市形象
 
@@ -1547,19 +1563,3 @@
 12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
 
 標籤：越南文化旅游目标、关键年、国际游客、文化产业增加值、范氏青茶副总理、2027年APEC契机、夜间经济与会奖旅游、CPTPP、NQ 59、HNNG 33_2
-
-
----
-### 2026年度欧莱雅-联合国教科文组织国家杰出女科学家奖评选结果揭晓
-
-*2026-12-09 15:41｜更新：2026-12-09 15:49｜Vietnam+ (VietnamPlus)*
-
-越南三位女性科学家荣获欧莱雅-联合国教科文组织“为投身于科学的女性”计划2026年度国家杰出女科学家奖。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A/vnanet-ha-noi2.jpg.avif?w=800&ssl=1&quality=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
-
-河内市启动科学技术与创新发展基金 推出两个新数字平台
-
-12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。
-
-標籤：2026年、欧莱雅、联合国教科文组织、国家杰出女科学家奖、性别平等、Nghị quyết 57、NQ 57

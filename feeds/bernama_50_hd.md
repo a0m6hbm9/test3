@@ -246,7 +246,7 @@ RelatedNews Recommended
 
 *2026-12-15 14:46｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d?w=800&ssl=1&quality=1"></div>
 
 （吉隆坡15日马新社讯）16人包括6名女子今天在位于敦拉萨路的反洗黑钱办公室录供，以协助调查斯里士曼丹（Sri Semantan）黄金投资案。
 
@@ -434,7 +434,7 @@ RelatedNews Recommended
 
 *2026-12-14 17:22｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/10aa7c4e7f68bf777d09e2e9dbaad78f6b1fb5055048f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/10aa7c4e7f68bf777d09e2e9dbaad78f6b1fb5055048f?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）马新社监管理事会新任主席拿督拉惹阿末莫扎努丁，今天访问马新社总社，这是他自11月16日受委以来首次到访。
 
@@ -702,78 +702,6 @@ RelatedNews Recommended
 
 
 ---
-### 所有领袖须申报财产确保廉正·安华：政治地位不能谋取私利【视频】
-
-*2026-12-15 09:12｜BERNAMA*
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f2852179392cd2874d0747f7e2f5ab346b1f913fb9712?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡14日马新社讯）首相兼财长拿督斯里安华指出，所有领袖包括政府首脑，都必须申报各自的财产及财富状况，以确保国家行政管理的廉正与问责。
-
-他说，身为国家最高领导人，不应成为免受审查的理由，并驳斥政治地位可被视为谋取私利的印象。
-
-“如果我们的文化是‘哦，这很正常的……当了首相，难道不会拿钱吗？’，那这国家怎能进步？因此，领袖也必须申报自身的财务状况，以及财富的增减。这是一种监督方式。”
-
-他今日在2026年吉隆坡公正与诚信峰会发表主题演讲时，这么说。
-
-针对昌明政府执政下的公正原则，安华说，执法工作不分种族、地位或阶级，同时驳斥有关当局的行动专门针对由马来人领导的机构的指控。
-
-他也强调，必须持续维护司法机构的独立性，不受行政机构干预，以确保每项裁决皆依据事实与法律作出。
-
-“在昌明国家理念下，司法机构必须保持独立，仅此而已。刑罚由他们裁定，因为公平原则不仅涉及对错，也涉及程序，而这些程序必须得到遵守。”
-
-此外，安华提到，若社会将贪污视为常态，就是一种“病态”，因为这种文化会侵蚀廉正与道德价值，进而威胁国家的未来。
-
-他说，打击贪污不能单靠政府采取行动或执法，还需要全民转变思维方式及提高醒觉意识。
-
-有鉴于此，他向大型贪污宣战，并呼吁年轻人共同打击可能破坏制度及摧毁民族文明的贪腐行为。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：所有领袖须申报财产确保廉正·安华：政治地位不能谋取私利【视频】、news malaysia
-
-
----
-### 安华冀提高公正廉正醒觉意识·建议研讨会推广至城市和大学
-
-*2026-12-14 14:26｜BERNAMA*
-
-安华冀提高公正廉正醒觉意识·建议研讨会推广至城市和大学
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7eb861274a6bfc9c8af17ad052140d166b1f8c0b3dd02&q=75"></div>
-
-（吉隆坡14日马新社讯）首相拿督斯里安华建议，将有关公正、信托责任和廉正的研讨活动拓展至全国各城市和大学，以提高民众尤其是年轻一代的醒觉意识。
-
-他说，应继续举办类似2026年吉隆坡公正与信任峰会的小型研讨会，作为深入探讨相关课题的平台，并避免社会陷入种族或特定利益的狭隘争论。
-
-安华指出，年轻一代参与这类论坛至关重要，因为他们拥有开明思想和崇高理想。
-
-“因此，我希望这类交流活动能继续在各城市和大学举行……我更倾向于邀请并确保思想开明和怀抱理想的年轻人参与其中。”
-
-他今天在2026年吉隆坡公正与信任峰会上发表主题演讲时，这么说。
-
-有鉴于此，安华说，公共信托有限公司（Amanah Raya Bhd）举办上述论坛的努力值得全力支持，以确保有关廉正的辩论得以进一步推广，并让民众尤其是国家未来的接班人，领悟廉正价值观的真谛。
-
-RelatedNews Recommended
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec-medium?w=1200&ssl=1&quality=75"></div>
-
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
-
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：安华冀提高公正廉正醒觉意识·建议研讨会推广至城市和大学、news malaysia
-
-
----
 ### 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
 
 *2026-12-11 12:54｜BERNAMA*
@@ -850,7 +778,7 @@ RelatedNews Recommended
 
 *2026-12-10 15:50｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85?w=800&ssl=1&quality=75"></div>
 
 （亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
 
@@ -1058,7 +986,7 @@ RelatedNews Recommended
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -1094,7 +1022,7 @@ RelatedNews Recommended
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1140,7 +1068,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1172,7 +1100,7 @@ RelatedNews Recommended
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1214,7 +1142,7 @@ RelatedNews Recommended
 
 *2026-12-10 15:20｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2578b962d7b36fad8538a85ad6adda415e896ac15b01e?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75"></div>
 
 （峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
 
@@ -1248,7 +1176,7 @@ RelatedNews Recommended
 
 *2026-12-08 13:20｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/56751c987394c553f3933a313daa55d06b1793aa2b415?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415&q=75"></div>
 
 （曼谷8日马新社讯）首相拿督斯里安华与泰国首相阿努廷今日重申，双方致力于加强双边合作，重点是将现有关系转化为惠及两国人民的切实利益。
 

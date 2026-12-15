@@ -1,6 +1,6 @@
 ### 移工政策傳言動態
 
-*2026-12-15 06:38｜更新：2026-12-15 06:38｜spring*
+*2026-12-15 06:38｜更新：2026-12-15 07:00｜spring*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
 
@@ -30,6 +30,26 @@
 
 有 2 年門檻。 合法移工必須先自費或靠民間捐助服藥滿 2 年後，才適用健保給付。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4114-5.jpg&q=75"></div>
+
+賴清德選前否認開放印度移工、選後政策轉彎？ 還原政見會談話脈絡
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4115-0.jpg&q=75"></div>
+
+誰開放印度移工? 政府簽訂MOU且經立院跨黨派審查通過
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F06%2F4199-0.jpg&q=75"></div>
+
+勞動部說引進印度移工沒有時間表，並非網傳「最快今年引進」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4420-1.jpg&q=75"></div>
+
+印度移工尚未開放來台，社群討論挪用舊新聞容易引發誤解
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4446-7-1.jpg&q=75"></div>
+
+「台印直航」重啟是業者開發轉乘航線商機，目前乘客有半數轉機，無法推論「直航是為了引進印度移工」
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4142-0.jpg&q=75"></div>
 
 網傳「移工只要工作1年能領老人年金」是過度簡化的誤導訊息
@@ -41,8 +61,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F4297-1.jpg&q=75"></div>
 
 網傳「移工起薪3.9萬」是錯誤訊息，這是需要學歷、語言與技術門檻的「外籍碼頭技術工」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4420-1.jpg&q=75"></div>
 
 網路流傳「移工工作10年領百萬退休金」是錯誤計算的誤導訊息
 
@@ -109,6 +127,10 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4450-7.jpg&q=75"></div>
 
 網傳「500位逃難伊朗女性入境台灣」是AI生成的虛構敘事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4452-7.jpg&q=75"></div>
+
+檢舉逃逸移工須附上具體違法事項，網傳檢舉一人可賺最高7萬，是錯誤訊息
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4272-1.jpg&q=75"></div>
 

@@ -1,3 +1,35 @@
+### 12月15日主要外汇牌价和韩国综合股价指数
+
+*2026-12-15 15:58*
+
+韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1364.26, 1元人民币兑韩币的汇率是1比209.93；顾客现钞卖出价，1美元兑韩币的汇率是1比1317.34，1元人民币兑韩币的汇率是1比189.95。12月15日韩国综合股价指数（KOSPI）5010.04点收 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+
+---
+### 李在明就中国甘肃地震致以深切哀悼和慰问
+
+*2026-12-15 15:53*
+
+韩国国际广播电台报道：韩国总统李在明15日就中国西北部甘肃省14日发生5.8级地震造成重大人员伤亡表示哀悼。李在明当天在社交媒体上表示，获悉中国甘肃省近日发生地震，造成大量人员伤亡，深感悲痛。他接着表示，谨向地震遇难者表示哀悼，并代表韩国政府和国民，向遇难者家属和受灾民众 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+
+---
 ### 大法院院长曹喜大遭弹劾引发高校时局宣言扩散 街头游行出现阵营对立
 
 *2026-12-15 15:27*
@@ -58,7 +90,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -122,39 +154,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-
----
-### 韩国法务部集中查处济州非法滞留 两个月查获850人
-
-*2026-12-15 11:24*
-
-韩国国际广播电台报道：韩国法务部15日表示，针对滥用济州免签入境政策的非法滞留和非法就业行为开展集中查处，两个月内共查获850人。法务部表示，自10月7日起的两个月间，法务部在济州地区开展集中查处，共查获非法滞留、非法就业外国人708名，非法雇主142名。此次查获的708 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-
----
-### 北韩称韩美核咨商小组（NCG）促使其加快核活动 金正恩提出核领域年度目标
-
-*2026-12-15 10:49*
-
-韩国国际广播电台报道：北韩近日提及韩美核咨商小组（NCG）会议，声称这加快了其核活动进程，并促使其重新设定核盾牌目标，同时表示，国务委员长金正恩提出了核领域的年度目标。据北韩官媒朝中社报道，北韩15日以劳动党中央委员会第一副部长金正植的名义发表谈话称，国家首脑（金正恩）14日视察 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -206,6 +206,38 @@
 
 
 ---
+### 韩国法务部集中查处济州非法滞留 两个月查获850人
+
+*2026-12-15 11:24*
+
+韩国国际广播电台报道：韩国法务部15日表示，针对滥用济州免签入境政策的非法滞留和非法就业行为开展集中查处，两个月内共查获850人。法务部表示，自10月7日起的两个月间，法务部在济州地区开展集中查处，共查获非法滞留、非法就业外国人708名，非法雇主142名。此次查获的708 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+
+---
+### 北韩称韩美核咨商小组（NCG）促使其加快核活动 金正恩提出核领域年度目标
+
+*2026-12-15 10:49*
+
+韩国国际广播电台报道：北韩近日提及韩美核咨商小组（NCG）会议，声称这加快了其核活动进程，并促使其重新设定核盾牌目标，同时表示，国务委员长金正恩提出了核领域的年度目标。据北韩官媒朝中社报道，北韩15日以劳动党中央委员会第一副部长金正植的名义发表谈话称，国家首脑（金正恩）14日视察 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+
+---
 ### 韩国行政安全部长官：将守护国民生命与安全 以更加谦逊的态度竭尽全力
 
 *2026-12-15 10:11*
@@ -234,7 +266,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -250,4 +282,4 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>

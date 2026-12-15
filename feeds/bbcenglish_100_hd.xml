@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T06:32:28+00:00</updated>
+  <updated>2026-12-15T07:03:36+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Social care failings in England enough to make blood boil, says government review]]></title>
+    <updated>2026-12-15T07:03:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.]]></summary>
+    <published>2026-12-15T07:03:36+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20]]></title>
@@ -29,16 +39,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.]]></summary>
     <published>2026-12-15T05:50:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Social care failings in England enough to make blood boil, says government review]]></title>
-    <updated>2026-12-15T00:41:44+00:00</updated>
-    <content type="html"><![CDATA[<p>Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.]]></summary>
-    <published>2026-12-15T00:41:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -341,14 +341,14 @@
     <published>2026-12-14T22:32:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Fury does not need to fight any more - Warren]]></title>
-    <updated>2026-12-14T19:03:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.
+    <id>https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[How positions are losing meaning in modern football]]></title>
+    <updated>2026-12-15T07:03:21+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.]]></summary>
-    <published>2026-12-14T19:03:29+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.]]></summary>
+    <published>2026-12-15T07:03:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&amp;at_campaign=rss</id>

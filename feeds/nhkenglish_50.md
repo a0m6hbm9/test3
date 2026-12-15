@@ -246,28 +246,6 @@ Experts also have differing views on whether the tax cut will help bring down pr
 
 
 ---
-### Japan's Diet passes bill to cut consumption tax on food
-
-*2026-12-14 14:23*
-
-Japan's Diet has passed legislation to cut the consumption tax on food to 1 percent for two years starting from April.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91250_E0000272208_L.jpg?w=800&ssl=1&quality=75"></div>
-
-The bill was initially rejected by a majority of opposition lawmakers at an Upper House committee on Friday.
-
-But on Monday, the Upper House approved the legislation at a plenary session with support from the main governing Liberal Democratic Party, coalition partner the Japan Innovation Party, and other lawmakers.
-
-The bill passed by a vote of 126 to 117.
-
-It's the first time in 47 years that government-sponsored legislation rejected by an Upper House committee has passed at a plenary session and become law.
-
-And it will be the first cut to the consumption tax since Japan introduced the levy in 1989.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Man jailed in China for 3 1/2 years returns to Japan
 
 *2026-12-14 17:39*
@@ -291,6 +269,28 @@ The ambassador also said he had spoken with the man online just after he arrived
 China has been stepping up monitoring of foreign nationals since it introduced an anti-espionage law in 2014.
 
 Seventeen Japanese nationals have been detained since then. Four of them are still in prison in China.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan's Diet passes bill to cut consumption tax on food
+
+*2026-12-14 14:23*
+
+Japan's Diet has passed legislation to cut the consumption tax on food to 1 percent for two years starting from April.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91250_E0000272208_L.jpg?w=800&ssl=1&quality=75"></div>
+
+The bill was initially rejected by a majority of opposition lawmakers at an Upper House committee on Friday.
+
+But on Monday, the Upper House approved the legislation at a plenary session with support from the main governing Liberal Democratic Party, coalition partner the Japan Innovation Party, and other lawmakers.
+
+The bill passed by a vote of 126 to 117.
+
+It's the first time in 47 years that government-sponsored legislation rejected by an Upper House committee has passed at a plenary session and become law.
+
+And it will be the first cut to the consumption tax since Japan introduced the levy in 1989.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 

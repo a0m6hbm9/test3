@@ -18,7 +18,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -96,7 +96,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -144,7 +144,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -194,7 +194,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -240,7 +240,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -318,7 +318,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -332,21 +332,27 @@
 
 
 ---
-### 鰲鼓濕地「繽紛綠聖誕」　體驗植物手作卡片、欣賞冬候鳥
+### 刑事局與統一證券協力防詐　簽署反詐合作意向書
 
-*2026-12-15 14:34｜蔡智明*
+*2026-12-15 15:04｜更新：2026-12-15 15:16｜黃麗芸*
 
-（中央社記者 蔡智明 嘉義縣15日電）林保署嘉義分署於耶誕節及元旦連續假期邀民眾走進鰲鼓濕地生態展示館參加「2026繽紛綠聖誕－森林祝福卡」活動，運用植物、種子等自然素材親手製作獨具特色的森林祝福卡。
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmkn_0_C20261215000091.jpg?w=800&ssl=1&quality=70" alt="刑事局15日和統一綜合證券股份有限公司共同簽署「反詐騙合作意向書」，未來將結合警政犯罪防制實務經驗與證券金融服務資源，透過資訊交流、防詐宣導及資源共享等方式深化合作，共同提升民眾識詐、防詐能力。（刑事局提供）中央社記者黃麗芸傳真 115年12月15日"></div><p align="center"><em>刑事局15日和統一綜合證券股份有限公司共同簽署「反詐騙合作意向書」，未來將結合警政犯罪防制實務經驗與證券金融服務資源，透過資訊交流、防詐宣導及資源共享等方式深化合作，共同提升民眾識詐、防詐能力。（刑事局提供）中央社記者黃麗芸傳真 115年12月15日</em></p>
 
-農業部林業及自然保育署嘉義分署今天發布新聞稿表示，手作卡片活動分為兩梯次，分別是12月25日至27日及明年1月1日至3日，每日活動時段為上午10時至12時、下午2時至4時，免費參加，無須事先報名，每日每時段提供5份材料，共計60份，額滿為止。
+（中央社記者 黃麗芸 台北15日電）為持續強化公私協力防詐量能，刑事局今天攜手統一綜合證券股份有限公司簽署「反詐騙合作意向書」，未來將結合警政犯罪防制實務經驗與證券金融服務資源，提升民眾識詐、防詐。
 
-嘉義分署指出，植物枝條有各自形態與特色，經過簡單組合與裝飾，就能成為充滿巧思的耶誕創作。活動將運用植物枝條的外型，搭配紙材與種子進行設計，邀請大小朋友發揮創意，發現身邊植物的不同樣貌，體驗運用自然素材手作的樂趣。
+警政署刑事局發布新聞稿表示，為展現警政機關與證券業共同防制金融詐騙的決心，今天與統一證券正式簽署「反詐騙合作意向書」，由刑事局長邱紹洲、統一證券董事長林寬成代表雙方簽署。
 
-此外，完成的森林祝福卡除了可以帶回家，現場也提供包裝及郵寄服務，讓民眾將親手製作的賀卡寄給親朋好友，傳遞節慶祝福。
+刑事局指出，統一證券長期重視投資人權益及交易安全，在防制金融詐騙上採取多元措施。在宣導與教育方面，115年度第1季至第3季共辦理113場含防詐宣導內容的客戶說明會，結合實務案例與Q&A協助投資人辨識風險，並融入捐血公益活動及台灣證券交易所「反詐洋芋片」活動。
 
-嘉義分署表示，冬季也是走訪鰲鼓濕地、觀察候鳥的好時節，包括嘴喙寬大、覓食時常在水面上轉圈的琵嘴鴨，尾羽尖長、覓食時常將身體前傾的尖尾鴨，以及體態圓潤、步態討喜的赤頸鴨。還有機會遇見明星冬候鳥黑面琵鷺，欣賞牠們在濕地覓食、休息的身影。
+同時於官網設置「反詐騙宣導專區」及營業據點設置防詐立牌，提醒民眾留意假投資、假冒營業員及網路投資群組等常見手法；另跨界合作開發熟齡族群防詐劇本殺「小心有詐」，去年12月底也正式成立「打詐專責單位」統籌推動防詐與跨部門應變。
 
-活動資訊可至Facebook「鰲鼓濕地粉絲團」查詢，或電洽鰲鼓濕地生態展示館（05-3601801）。若有戶外賞鳥或生態導覽需求，可洽鰲鼓濕地解說服務團隊（0975-922678，蔡小姐）預約相關服務。（編輯：張雅淨）1151215
+在科技防詐與內部治理方面，統一證券建置「68585」金融簡碼認證機制，並攜手Gogolook旗下Whoscall導入「認證商家號碼服務」，協助客戶辨識官方訊息與來電，降低偽冒風險。
+
+刑事局指出，統一證券還建立內部獎勵與表揚機制，肯定第一線人員主動關懷、成功阻詐的表現，115年度更完成全公司1590人防詐教育訓練，完成率及測驗通過率均達100%，並於台灣證券交易所「114年度證券商反詐騙評鑑」中榮獲卓越獎。
+
+藉由雙方合作，刑事局表示，未來將結合警政犯罪防制實務經驗與證券金融服務資源，透過資訊交流、防詐宣導及資源共享等方式深化合作，共同提升民眾識詐、防詐能力，守護投資人財產安全。
+
+邱紹洲提醒，隨著12月時序進入歲末年初，年節將近、資金往來與投資理財需求增加，詐騙集團往往趁機變換手法行騙，防詐工作不能鬆懈；期盼藉由此次簽署合作，進一步擴大公私協力防詐量能，協助推廣165打詐儀錶板最新數據與防詐提醒，深化員工與投資人防詐意識，並透過資源與情資交流強化高風險態樣辨識與即時攔阻，也期待更多企業加入反詐行列。（編輯：張雅淨）1151215
 
 ---
 
@@ -364,37 +370,23 @@
 
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：林業及自然保育署嘉義分署、黑面琵鷺、耶誕節、鰲鼓濕地
+標籤：刑事局、統一證券
 
 
 ---
-### 傳輝達對中銷售策略急轉彎　多款合規AI晶片出貨喊卡
+### 三大法人賣超台股298.42億元
 
-*2026-12-15 14:33｜李佩珊*
+*2026-12-15 15:05*
 
-（中央社倫敦14日綜合外電報導）兩名知情人士表示，晶片大廠輝達（Nvidia）已通知中國客戶，將暫停出貨多款符合美國出口管制規定的AI晶片，這代表這家美國晶片製造商長期力拚對中銷售最大化的策略出現重大轉折。
+（中央社台北15日電）台股今天跌926.11點，收在36102.06點，成交值新台幣6019.83億元。三大法人外資及陸資賣超、投信賣超、自營商買超，合計賣超298.42億元。
 
-路透社報導，此舉正值輝達與執行長黃仁勳因商業做法，以及據傳有高階AI晶片流入中國等問題，面臨美國跨黨派審查之際。
-
-兩名要求匿名的知情人士指出，這波暫停出貨涵蓋4款產品，包括L20、RTX Pro 5000與RTX Pro 6000D。
-
-這些晶片主要用於執行AI模型，但受美國出口管制導致高階AI硬體嚴重短缺影響，部分中國企業也用它們來訓練規模較小的模型。
-
-知情人士補充表示，輝達也通知客戶，已取消原定12月針對最新研發的RTX Pro 5500晶片進行的小規模出貨。
-
-路透社10月曾報導，輝達原預期RTX Pro 5500將於2027年第1季開始商業交貨，中國科技巨擘字節跳動、阿里巴巴與騰訊已訂購超過300萬張RTX Pro 5500顯卡，標價總計超過350億美元。
-
-這項暫停對中出貨的消息先前未曾曝光。知情人士並未說明輝達為何暫停出貨，也未透露暫停將持續多久。輝達未立即回應置評要求。
-
-華府自2022年開始限制輝達最先進晶片對中銷售後，輝達便仰賴銷售符合美國規定的低階AI產品，這次喊卡標誌著輝達中國策略的重大轉變。（編譯： 李佩珊 ）1151215
+自營商買超5.34億元，投信賣超213.99億元，外資及陸資賣超89.77億元。1151215
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -404,45 +396,61 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：輝達、黃仁勳、中國
+標籤：外資及陸資、投信、台股、自營商
 
 
 ---
-### 微軟IIS漏洞遭利用　NASA等近80美國政府機關遭入侵
+### 台股量縮退守36000點　台積電撐住2000元大關
 
-*2026-12-15 14:33｜蔡佳敏*
+*2026-12-15 14:59｜更新：2026-12-15 15:07｜潘智義*
 
-（中央社華盛頓14日綜合外電報導）路透社檢視的資料顯示，微軟（Microsoft）軟體一項弱點曝光後，美國國家航空暨太空總署（NASA）、能源部、專利局及近80個其他聯邦、州和地方政府機關，遭到新一波人工智慧（AI）輔助的駭客攻擊。
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1631_wmky_96814922501726_202612140006000000.jpg?w=800&ssl=1&quality=75" alt="圖為台北市中正區，行人經過一處證券營業所即時行情電子螢幕。（中央社檔案照片）"></div><p align="center"><em>圖為台北市中正區，行人經過一處證券營業所即時行情電子螢幕。（中央社檔案照片）</em></p>
 
-路透社無法立即確認這些入侵事件的嚴重程度，受害機關名單則是首度曝光。駭客利用的是微軟網際網路資訊服務（Internet Information Services, IIS）軟體近期揭露的漏洞。這套軟體廣泛用於架設網站及提供其他線上服務。
+（中央社記者 潘智義 台北15日電）AI產業疑慮未除，費城半導體指數下挫3.07%，市場觀望美國商務部長盧特尼克17日出席國會聽證會，台股今天持續量縮，盤中跌逾千點，在台積電力守2000元整數關卡下，台股終場下跌926.11點，收在36102.06點，跌幅2.5%，成交金額新台幣6019.83億元。
 
-廣泛使用的軟體漏洞曝光後，竟如此迅速演變成全球網路犯罪行動，讓專家憂心忡忡。
+大型權值股台積電盤中一度跌破2000元關卡，終場力守在2000元，下跌50元，跌幅2.44%；聯發科收在3355元，下跌95元，跌幅2.75%；台達電收919元，下挫21元，跌幅2.23%；鴻海下跌3元收206元，跌幅1.44%。
 
-總部位於德拉瓦州的資安公司SocRadar執行長歐納爾（Huzeyfe Onal）表示：「AI讓攻擊者的行動速度最高可達以往的100倍。」SocRadar是追蹤這波攻擊的數個組織之一。
+AI相關科技權值股下跌，資安股持續強勢，資通、宏碁資訊分別收在91.9元及276元漲停價，奧義賽博-KY創、安碁資訊、驊宏資分別漲6.31%、5.34%及5.3%；近月漲幅逾1倍的中華資安早盤上漲逾8%，終場收464元，漲1.42%。
 
-他指出，由於採用IIS的系統數量龐大，一旦結合AI運用，「漏洞遭利用的規模與速度便前所未見」。
+國防部無人機標案預計明年1月開標，將釋出約321億9381萬元採購5型共2299套無人機系統，激勵無人機概念股今天逆勢上揚，雷虎、中光電投控、世紀、亞航、邑錡均收在漲停板，分別為127.5元、45.9元、21.75元、32.2元及72元。
 
-這波政府機關入侵事件，是歐納爾的公司及其他資安業者，包括以色列的Hudson Rock與英國的Infrawatch，過去幾天發現的。這些公司表示，兩名駭客因不慎將資料暴露在網路上，才讓相關攻擊行動露餡。
+有意爭取標案的漢翔收52.3元，上揚0.58%；和大預計12月18日成立「無人載具小聯盟」，瞄準年產20萬架產能，股價收在32.95元，下跌0.45%；高鋒收33.2元，漲2%。
 
-除了NASA、能源部和專利局，受害者還包括國家公園管理局，以及橡樹嶺國家實驗室（Oak Ridge National Laboratory）、內華達國家安全區（Nevada National Security Site）等政府機構。橡樹嶺國家實驗室位在田納西州，是核能研究與超級電腦設施；內華達國家安全區則曾是美國核武試驗地點。
+康和投顧資深經理呂晉維接受電訪表示，12月耶誕及新年假期外資放長假，但不確定利空因素仍多，台股觀望氣氛濃厚，本土法人是否有年底作帳行情仍待觀望。短線美國AI產業的融資卡關、庫存問題都須進一步釐清，台股陸續反映AI利空，籌碼仍嫌不夠穩定，待明年1月後或許會比較明朗。（編輯：張良知）1151215
 
-專利局表示，10日偵測到一起「蓄意入侵」，但影響「非常有限」，且沒有證據顯示敏感資料外洩。能源部並未直接回應駭客入侵相關提問，但表示已知悉微軟近期揭露的漏洞，部內資安團隊「正積極評估通報的活動，並已採取適當措施，包括確保能源部系統安全」。
+---
 
-NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭客資料顯示，他們從NASA竊取了登入憑證與電子郵件信箱檔案。
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-橡樹嶺國家實驗室、內華達國家安全區及國家公園管理局，週末均未回覆置評訊息。科技媒體Nextgov上週報導，國家公園管理局員工的電子郵件帳號在一起「仍在進行中的資安事件」後已被重設。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-路透社曾試圖聯繫約80個受害單位，絕大多數未回應，部分則無法取得聯繫。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
-● 全球逾300潛在目標 資安業不堪負荷
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
-路透社檢視的資料列出約80個受害單位，但Hudson Rock與SocRadar的部落格文章指出，光是這兩名駭客可能鎖定的目標，就超過300個。
+下載中央社「一手新聞」APP，即時掌握最新消息
 
-路透社先前報導，微軟揭露IIS漏洞之前，資安業界已因駭客入侵及資料外洩事件而不堪負荷，數家業者因AI輔助的入侵事件太多、無力承接更多業務，不得不婉拒潛在客戶。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-然而，Hudson Rock共同創辦人暨技術長加爾（Alon Gal）表示，IIS漏洞太容易利用，影響範圍又太廣，似乎「幾乎是為大規模攻擊量身打造」。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-他說：「還有多少攻擊者也在做完全相同的事，只是沒有讓自己的基礎設施暴露在外？」（編譯： 蔡佳敏 ）1151215
+標籤：AI產業、費城半導體指數、國防部、台積電、台股
+
+
+---
+### DeepSeek稱透過輝達晶片更新最先進模型
+
+*2026-12-15 14:57｜朱建陵*
+
+（中央社台北15日電）中國人工智慧（AI）公司深度求索（DeepSeek）14日透過官網宣布，該公司透過輝達（Nvidia）和華為晶片聯合訓練，為深度求索的最先進模型進行進階更新。不過，深度求索並沒有披露公司使用了哪些輝達晶片，也未說明其獲取這些晶片的方式。
+
+新加坡聯合早報報導，深度求索指出，DeepSeek V4.1 Flash透過輝達GPU和華為旗下的昇騰950DT聯合訓練，現已反覆運算至最新版本V4.1-Flash-1214，官網端、APP與應用程式介面（API）模型已同步變更為新模型，API調用方式保持不變。
+
+深度求索稱，新版本針對前代模型遺留的若干痛點問題進行了系統性優化。基準測試資料顯示，V4.1-Flash-1214的整體性能已媲美參數規模為其數倍的其他開源模型，但仍與海外頂尖模型存在差距。
+
+輝達在直接向中國銷售產品方面受到限制，美國檢察官也正追查涉嫌走私的團夥。美國川普政府也推出限制美國境外資料中心企業向中國AI客戶提供輝達晶片的措施，但能夠獲得相應許可的企業除外。
+
+深度求索表示，V4.1-Flash-1214透過一定的Agent架構，用戶只需提供對應許可權和明確指令，模型即可通過後台使用電腦、讀取螢幕資訊並完成一系列操作行為，替使用者達成實際任務目標、節省大量時間精力。（編輯： 朱建陵 /邱國強）1151215
 
 ---
 
@@ -460,39 +468,27 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：人工智慧、微軟、美國國家航空暨太空總署、能源部
+標籤：深度求索、人工智慧、華為、輝達
 
 
 ---
-### 昔核試基地成無人機實驗室　衛星照揭中國空戰布局
+### 衛福部檢討長照評鑑　合格機構效期展延2年
 
-*2026-12-15 14:31｜張茗喧*
+*2026-12-15 14:54｜沈佩瑤*
 
-（中央社台北15日綜合外電報導）中國65年多前為發展核武而建的新疆馬蘭空軍基地，如今成了繁忙的無人機實驗室。衛星影像顯示，中國軍方不只投資廉價無人機，也押注可望徹底改變戰爭型態的新一代先進無人機。
+（中央社記者 沈佩瑤 台北15日電）長照團體疾呼改革評鑑制度，衛福部長石崇良今天表示，116年全面檢討修正現行長照機構評鑑制度，品質穩定的合格機構效期，由現行4年延為6年，曾不合格、須複評者仍照常辦理。
 
-「華爾街日報」（The Wall Street Journal）報導，記者分析美國衛星影像業者BlackSky提供、橫跨18個月的馬蘭空軍基地衛星影像，畫面中可見跑道和停機坪上停滿大大小小的無人機。
+全台5大長照團體日前召開記者會指出，現行長照評鑑制度流於形式，且委員評鑑標準不一，造成機構行政負擔加重；另調查顯示，高達95%各類長照服務單位不認同現行評鑑制度。
 
-這些影像顯示，中國大量打造噴射戰鬥機、飛彈和航空母艦的同時，也正準備建立全方位的無人機機隊，為共軍取得作戰優勢。
+衛生福利部部長石崇良今天下午出席「次世代數位醫療創新合作」簽署儀式暨記者會，會前接受媒體聯訪時表示，近期確實收到許多長照團體及機構反映意見，從評鑑委員制度、評鑑基準、指標到評鑑程序等，都有進一步精簡、簡化的空間，相關標準也應更加務實，以減輕第一線人員負擔。
 
-今年9月中旬，4架頂尖無人機宛如走伸展台般在馬蘭基地一字排開，相當罕見。
+石崇良說，經與長期照顧司討論後，決定在116年全面檢討及修正長照機構評鑑制度，並讓品質穩定、仍在評鑑效期內的機構，比照醫院評鑑延長效期。
 
-美中正相互較勁，雙方都致力於研發無需讓飛行員置身險境，即可執行精準打擊、攻擊遠距目標並且在大氣層邊緣執行偵察任務的無人機。兩大強權一旦爆發重大衝突，幾乎所有大氣層高度都可能成為無人機激烈交戰的戰場。
+石崇良解釋，原本在明年評鑑效期屆滿、須接受評鑑的機構，效期將由現行4年延長至6年，明年就不用接受評鑑。
 
-位於乾旱新疆地區的馬蘭基地，距離蒙古與哈薩克比距離北京還近，基地附近有座名為羅布泊的乾涸湖床，中國1960年代至1990年代曾在那一帶進行核試爆，中國軍方在當地還有另一座偏遠機場。這些基地常被拿來和美國內華達州（Nevada）沙漠中的秘密試驗機基地「51區」（Area 51）相比，冷戰時期的U-2偵察機便是在51區研發。
+「但這並不代表明年全面暫停長照機構評鑑。」石崇良強調，過去評鑑曾出現問題或評鑑不合格、明年須接受複評或再次評鑑的機構，仍將照常辦理。
 
-馬蘭基地西側一處機庫群外，經常停著各式各樣的無人機；東側則有一片龐大的新擴建區，面積超過49公頃，集中設置多座寬度遠大於深度的機庫。情報實驗室（The Intel Lab）研究員席孟（Damien Symon）表示，這種配置可能是專為「馬蘭怪獸」（Monster of Malan）這類翼展較大的無人機打造。
-
-衛星也經常拍到外型流線、充滿未來感的無人機停在馬蘭基地各處，分析人員研判這正是攻擊-11（GJ-11）無人機。根據中國官媒報導，攻擊-11翼展達13.7公尺，可攜帶重達2公噸的炸彈。
-
-攻擊-11無人機專為規避敵方雷達、摧毀高價值目標而打造。中國官媒指出，它也被設計成能與真人駕駛戰鬥機並肩作戰的「忠誠僚機」，這類無人機又稱「協同作戰航空器」（Collaborative Combat Aircraft，CCA）。
-
-在拜登政府時期曾任負責新興作戰能力的美國國防部副助理部長霍洛維茲（Michael Horowitz）表示，假設馬蘭並非只是為了擺拍壯聲勢的樣板基地，這些衛星影像顯示中國正全力推動讓這項技術落地運作。
-
-霍洛維茲指出，中國戰鬥機長期落後西方戰機，因此北京如今大舉投入多種無人作戰平台的設計與測試，並不令人意外。
-
-11月下旬的衛星影像拍到，基地以南數英里處的一處停機坪上，有50多架無人機排排停放；美國地理空間情報公司AllSource Analysis指出，附近的混凝土平台、小型跑道等設施顯示，這一帶曾用於飛行測試、感測器校準與目標鎖定。
-
-席孟談到馬蘭時表示：「在我看來，這只是中國無人航空野心龐大規模與多樣性的冰山一角。」（編譯： 張茗喧 ）1151215
+石崇良重申，衛福部將全盤檢討長照機構評鑑制度，朝簡化評鑑、數位化及評鑑指標更務實等方向改革，在減少評鑑頻率及繁瑣行政作業的同時，對於仍須輔導改善的機構，也要持續精進，以保障住民權益及照護品質。（編輯：吳素柔）1151215
 
 ---
 
@@ -500,7 +496,47 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：衛生福利部、衛福部、石崇良
+
+
+---
+### 中國內需疲軟　11月社會消費品零售總額年增0.5%
+
+*2026-12-15 14:53｜李雅雯*
+
+（中央社記者 李雅雯 上海15日電）中國國家統計局最新統計資料顯示，今年11月社會消費品零售總額年增0.5%。官方解讀，商品零售額成長速度放緩主要受到汽車等商品拉動效應減弱，耐久財有一定的消費週期。
+
+中國國家統計局今天發布社會消費品零售總額最新統計資料，社會消費品零售總額反映中國零售市場變化與消費需求強弱。
+
+最新統計資料顯示，今年1至11月，社會消費品零售總額年增1.0%，除汽車以外消費品零售額年增2.8%。11月社會消費品零售總額年增0.5%，除汽車以外消費品零售額年增2.8%。
+
+按消費類型來看，今年1至11月商品零售額年增0.8%、餐飲服務收入年增2.0%。11月商品零售額年增0.4%、餐飲服務收入年增0.8%。
+
+中國國家統計局新聞發言人王冠華表示，今年1至11月商品零售額年增0.8%，在去年同期基數較高情況下保持一定成長。
+
+王冠華坦承，今年商品零售額成長速度放緩，主要原因在於汽車等商品帶動效應減弱，耐久財有一定的消費週期。改善性消費需求仍在繼續釋放，特別是在「以舊換新」政策帶動下，民眾願意消費更高效能、更加智慧、更有品質的產品。
+
+中國汽車目前呈現「出口熱、內銷冷」反差格局。
+
+中國汽車行業市場研究機構中國汽車流通協會乘用車市場信息聯席分會（乘聯分會）最新統計資料顯示，今年11月全國乘用車國內零售量年減22.9%、出口年增46.8%，呈現內需疲弱、出口強勁態勢。（編輯：邱國強）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -510,13 +546,131 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：冷戰、無人機、美國、中國
+標籤：社會消費品零售總額、中國汽車、中國國家統計局
+
+
+---
+### 掌摑中律公會前理事長　女子二審遭駁回部分定讞
+
+*2026-12-15 14:52｜蘇木春*
+
+（中央社記者 蘇木春 台中15日電）林姓女子今年3月到台中地院開庭，台中律師公會前理事長吳中和到場旁聽遭她掌摑。法院一審依傷害等罪，判她1年1月至1年6月不等徒刑，經上訴二審今天宣判駁回，部分判刑已確定。
+
+全案源於林姓女子與親屬間有民事糾紛，對弟弟於訴訟程序中的委任律師心生不滿，台中地院一審審理時，林女對弟弟委任的女律師當庭辱罵，甚至作勢要掌摑，對方閃躲才沒受害。
+
+一審再開庭時，林女弟弟又委託另名女律師開庭後，林女追打女律師、拉扯頭髮，甚至潑灑不明液體。全案上訴二審後，台灣高等法院台中分院審理時，林女弟弟委託的第3名女律師，又遭林女當庭辱罵恐嚇。
+
+經其中2名被害律師提起告訴，台中地檢署偵辦後，依刑法傷害、恐嚇、公然侮辱等罪將林女起訴。今年2月案件於台中地院開庭時，吳中和等人到庭旁聽關心案件，林女當庭拿出手機對吳中和等人拍照，並恐嚇要殺害。
+
+台中地院今年3月17日案件開庭前，吳中和與多名律師到場準備旁聽，林女竟在法庭外掌摑吳中和致受傷並出言辱罵，隔日又於社群平台臉書（Facebook）揚言殺害吳中和等人。林女對吳中和等人施暴等5案，被中檢依法起訴。
+
+針對林女對吳中和施暴等案，台中地院今年7月間，依恐嚇危安罪共3罪，分別判處林女有期徒刑1年6月、1年2月、1年1月；違反個資法處有期徒刑1年6月；傷害罪處有期徒刑1年6月。
+
+案經林女上訴台灣高等法院台中分院審理後，今天二審宣判，全案上訴駁回，除個資法部分得上訴三審，其餘部分不得上訴。（編輯：張雅淨）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：吳中和、臉書、台中律師公會、台中地檢署、台中地院、台灣高等法院台中分院
+
+
+---
+### 檢調偵辦詐領助理費案　約談國民黨台北市議員汪志冰
+
+*2026-12-15 14:45｜更新：2026-12-15 14:56｜林長順*
+
+檢調偵辦詐領助理費案 約談國民黨台北市議員汪志冰
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1631_wmky_9920209310555_202612150058000000.jpg?w=800&ssl=1&quality=75" alt="國民黨台北市議員汪志冰15日遭檢調搜索、約談，檢調人員上午前往汪志冰位於台北市議會的辦公室搜索，並以推車將多箱證物運出辦公室。中央社記者王飛華台北攝 115年12月15日"></div><p align="center"><em>國民黨台北市議員汪志冰15日遭檢調搜索、約談，檢調人員上午前往汪志冰位於台北市議會的辦公室搜索，並以推車將多箱證物運出辦公室。中央社記者王飛華台北攝 115年12月15日</em></p>
+
+（中央社記者台北15日電）檢調獲報，中國國民黨台北市議員汪志冰涉嫌詐領助理費。士林地檢署今天指揮調查局北機站搜索汪志冰服務處、議會辦公室、住家等10處，並約談汪志冰等9名被告及3名證人到案。
+
+士檢接獲檢舉，指汪志冰疑涉有詐領助理費情事，承辦檢察官指揮法務部調查局北部地區機動工作站偵辦。
+
+檢察官上午指揮北機站搜索汪志冰議員服務處、議會辦公室及住家共10處，並陸續帶回包含汪志冰在內的9名被告及3名證人說明，目前仍在釐清案情當中。（編輯：蕭博文）1151215
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1334_wmky_517442438583_202612150044000000.jpg?w=800&ssl=1&quality=75" alt="國民黨台北市議員汪志冰15日遭檢調約談，檢調人員上午前往汪志冰在議會的辦公室展開搜索。中央社記者王飛華台北攝 115年12月15日"></div><p align="center"><em>國民黨台北市議員汪志冰15日遭檢調約談，檢調人員上午前往汪志冰在議會的辦公室展開搜索。中央社記者王飛華台北攝 115年12月15日</em></p>
+
+台北市議員汪志冰遭調查 檢調搜索議會辦公室
+
+台北市議員汪志冰議會辦公室遭搜索 2助理隨檢調離去
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：詐領助理費、汪志冰、中國國民黨、士林地檢署
+
+
+---
+### Meta停權災情　民眾黨提專法納管、數發部指審慎研究
+
+*2026-12-15 14:44｜更新：2026-12-15 14:56｜曾以寧*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1599x900_wmky_0_C20261215000081.jpg?w=800&ssl=1&quality=75" alt="民眾黨立法院黨團15日與Meta停權自救會共同召開記者會，要求數發部積極處理Meta停權災情，自救會並現場向數發部數位產業署副署長黃雅萍（左1）遞交陳情書。中央社記者曾以寧攝 115年12月15日"></div><p align="center"><em>民眾黨立法院黨團15日與Meta停權自救會共同召開記者會，要求數發部積極處理Meta停權災情，自救會並現場向數發部數位產業署副署長黃雅萍（左1）遞交陳情書。中央社記者曾以寧攝 115年12月15日</em></p>
+
+（中央社記者 曾以寧 台北15日電）民眾黨立法院黨團今天與Meta停權自救會共同召開記者會，要求數發部積極處理Meta停權災情，並表示將推動「數位通訊傳播法」立法納管。數發部表示，持續與Meta積極溝通，法案將帶回去審慎研究。
+
+台灣民眾黨立院黨團總召陳清龍、幹事長洪毓祥今天陪同「Meta停權自救會」成員召開記者會。自救會成員表示，調查發現遭停權個案9成以上停權原因不明、難獲解決，且被誤判詐欺，有機會從數發部窗口取回帳號者僅占約5%到10%；根據自救會經驗，能經由Meta官方AI服務窗口拿回帳號的不到2%。
+
+洪毓祥表示，Meta旗下社群平台屢傳當機、大規模停權等事件，歐盟今年已宣布依其「數位服務法」要求Meta落實改善旗下平台申訴制度，若因平台違反法定義務而受損的使用者，即使沒有付費也能請求賠償。反觀數發部卻遲遲提不出國內受影響民眾人數，及商家、廣告主受影響相關數據。
+
+陳清龍指出，許多民眾仰賴社群平台賺錢、養家餬口，卻無緣無故遭到停權，只能自己花錢跨海打官司。如今連印度都已成立申訴上訴委員會（GAC），民眾黨團也已提出「數位通訊傳播法」草案，敦促政府盡速提出部版草案。
+
+陳清龍說明，民眾黨所提草案有5大重點，包含納管在台有效使用者達一定規模的大型數位通訊傳播服務提供者，如Google、Meta；明定非經人工審核，不得暫停或終止使用者帳戶；要求訂定自律行為準則、發布透明度報告；成立第三方申訴爭議處理機制；違反規定最高可罰新台幣5000萬元，且未改善可按次處罰等。
+
+數發部數位產業署副署長黃雅萍回應，已要求Meta建立名人資料庫，以白名單方式加速名人帳號審查；客服部分，建立AI聊天機器人做初步處理，成功率不高的部分會再跟Meta了解原因，並督促Meta推動雙重認證機制，並要求定期測驗、培訓人工審查員。
+
+法律工具部分，黃雅萍說明，目前會先以打詐專法處理網路廣告業者，並已針對被盜後用於詐騙的帳號，成立申訴機制。立法不是一蹴可幾，過去也曾提過「數位中介服務法」，但已暫緩討論與推動，因此面對新法案會再帶回去審慎研究。（編輯：林克倫、林興盟）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：數發部、立法院、民眾黨立院黨團、Meta
 
 
 ---
 ### 綠：總預算三讀期限倒數21天　籲藍白民生優先別再拖
 
-*2026-12-15 14:27｜陳俊華*
+*2026-12-15 14:27｜更新：2026-12-15 14:54｜陳俊華*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_666946053138_202509080040000000.jpg?w=800&ssl=1&quality=75" alt="圖為民進黨黨徽。（中央社檔案照片）"></div><p align="center"><em>圖為民進黨黨徽。（中央社檔案照片）</em></p>
 
 （中央社記者 陳俊華 台北15日電）民進黨今天說，希望農曆年前讓民眾領到政府普發新台幣1萬元、明年0到18歲「成長津貼」能如期發放，減輕育兒家庭負擔，只要立法院在明年1月5日前通過總預算案，就能讓每個人在過年前領紅包，總預算三讀期限倒數21天，藍白不要再拖。
 
@@ -542,7 +696,7 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：成長津貼、中央政府總預算案、李慧芝、人工智慧、普發現金、國民黨、立法院、民進黨、民眾黨、賴清德
 
@@ -570,7 +724,7 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -584,55 +738,11 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 
 ---
-### 喬科維奇2027重返阿得雷德　備戰澳網力拚第25座大滿貫
-
-*2026-12-15 14:17｜屈享平*
-
-（中央社雪梨15日綜合外電報導）塞爾維亞網球名將喬科維奇今天表示，他已決定在阿得雷德國際網賽展開2027年賽季，並以此為接下來的澳網熱身。喬科維奇在新的一年將持續挑戰創紀錄的第25座大滿貫金盃。
-
-綜合路透社與法新社報導，今年飽受健康問題困擾的喬科維奇（Novak Djokovic），將以阿得雷德國際網賽（Adelaide International）為澳洲網球公開賽（Australian Open）熱身，他過去曾10度在澳網封王。
-
-阿得雷德網賽將於明年1月11日至16日舉行，澳網會內賽隔天即在墨爾本公園（Melbourne Park）登場。
-
-喬科維奇今天表示，他「迫不及待想重返球場」。
-
-這位39歲好手2023年曾在阿得雷德奪冠，隨後更抱回澳網金盃；他先前也曾在2007年於阿得雷德封王。
-
-喬科維奇說：「我對在阿得雷德出賽有著美好回憶，這項賽事球迷的支持向來十分特別。」
-
-喬科維奇2023年拿下3座大滿貫冠軍，但此後便沒有進帳。他目前仍與澳洲傳奇名將寇特（Margaret Court）以24冠並列大滿貫單打紀錄。
-
-世界排名第12的喬科維奇將是阿得雷德賽事中排名最高的男單選手；女單方面，世界排名第2的安德瑞娃（Mirra Andreeva）剛奪下國際女子網球協會（WTA）年終總冠軍，她將在此尋求衛冕，不過共有10名世界排名前20的好手參戰。
-
-除安德瑞娃外，阿得雷德賽事還將包括世界第8的捷克選手穆霍娃（Karolina Muchova），世界第10的烏克蘭好手柯斯尤克（Marta Kostyuk）。
-
-安德瑞娃表示，「這裡感覺是個能讓你發揮出最佳網球水準的地方，我會竭盡所能爭取衛冕。」
-
-世界球王與球后：德國的茲韋列夫（Alexander Zverev）與哈薩克的芮芭奇娜（Elena Rybakina），均選擇提前一週，自布里斯本國際網賽（Brisbane International）展開新賽季。（編譯： 屈享平 ）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國際女子網球協會、安德瑞娃、喬科維奇、寇特、茲韋列夫
-
-
----
 ### 直播街景引發討論　沈伯洋：有疑慮先存證後檢舉
 
-*2026-12-15 13:47｜林敬殷*
+*2026-12-15 13:47｜更新：2026-12-15 15:06｜林敬殷*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1333x900_wmky_0_C20261215000089.jpg?w=800&ssl=1&quality=75" alt="一名女性實況主日前在台北松菸文創園區周邊開直播，遭路人以「台灣有國安危機」為由上前質疑拍街景動機，引發討論。民進黨立委沈伯洋（圖）15日出席立法院程序委員會後受訪表示，台灣現在面臨中國的威脅，大家有警覺心絕對不是壞事，但是警覺心要用對地方。中央社記者趙世勳攝 115年12月15日"></div><p align="center"><em>一名女性實況主日前在台北松菸文創園區周邊開直播，遭路人以「台灣有國安危機」為由上前質疑拍街景動機，引發討論。民進黨立委沈伯洋（圖）15日出席立法院程序委員會後受訪表示，台灣現在面臨中國的威脅，大家有警覺心絕對不是壞事，但是警覺心要用對地方。中央社記者趙世勳攝 115年12月15日</em></p>
 
 （中央社記者 林敬殷 台北15日電）一名女性實況主日前在台北松菸文創園區周邊開直播，遭路人以「台灣有國安危機」為由上前質疑拍街景動機，引發討論。民進黨立委沈伯洋今天表示，大家有警覺心絕對不是壞事，但要用對地方，發現後不用趨前，先存證，然後向調查局檢舉，調查局會做專業判斷。
 
@@ -660,7 +770,7 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -776,7 +886,7 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -874,35 +984,47 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國防部、孫立方、行政院、立法院、顧立雄、國防部全民防衛動員署
 
 
 ---
-### 教召116年起改為1年1次　選員方式、交通補助一次看
+### 微軟IIS漏洞遭利用　NASA等近80美國政府機關遭入侵
 
-*2026-12-15 12:23｜更新：2026-12-15 14:43｜游凱翔*
+*2026-12-15 14:33｜更新：2026-12-15 15:13｜蔡佳敏*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1333_wmky_5992541772663_202507090063000000.jpg?w=800&ssl=1&quality=75" alt="圖為召員在教官引導下熟悉各項武器性能及操作要領。（中央社檔案照片）"></div><p align="center"><em>圖為召員在教官引導下熟悉各項武器性能及操作要領。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1280x853_wmkn_589611061452_0.jpg?w=800&ssl=1&quality=75" alt="路透社檢視的資料顯示，微軟軟體一項弱點曝光後，美國NASA、能源部、專利局及近80個其他聯邦、州和地方政府機關，遭到新一波AI輔助的駭客攻擊。圖為微軟標誌。（路透社）"></div><p align="center"><em>路透社檢視的資料顯示，微軟軟體一項弱點曝光後，美國NASA、能源部、專利局及近80個其他聯邦、州和地方政府機關，遭到新一波AI輔助的駭客攻擊。圖為微軟標誌。（路透社）</em></p>
 
-（中央社記者 游凱翔 台北15日電）國軍教召明年起調整為「1年1次、每次14天」，國防部全民防衛動員署今天針對6大常見疑義進行說明，包括選員為電腦媒合、跨縣市召集將提供交通費用、每年12月公布隔年教召期程、4次召滿不會再被徵集第5次等。
+（中央社華盛頓14日綜合外電報導）路透社檢視的資料顯示，微軟（Microsoft）軟體一項弱點曝光後，美國國家航空暨太空總署（NASA）、能源部、專利局及近80個其他聯邦、州和地方政府機關，遭到新一波人工智慧（AI）輔助的駭客攻擊。
 
-國防部全民防衛動員署副署長吳來益少將今天在記者會說明，為延續及累積訓練成果，將部隊召訓頻率調整為年年施訓，也就是若被教召則連續4年被徵集，但會維持「三不變」，分別是維持現行天數、次數及年限不變。
+路透社無法立即確認這些入侵事件的嚴重程度，受害機關名單則是首度曝光。駭客利用的是微軟網際網路資訊服務（Internet Information Services, IIS）軟體近期揭露的漏洞。這套軟體廣泛用於架設網站及提供其他線上服務。
 
-國防部為此整理6大常見疑義，進一步說明。
+廣泛使用的軟體漏洞曝光後，竟如此迅速演變成全球網路犯罪行動，讓專家憂心忡忡。
 
-吳來益表示，教育召集是依各部隊任務需求辦理選充，並非所有後備軍人均於退伍後的第1年即接受召訓；召訓次數累計達4次後，電腦系統即解除教育召集選充編管，不會再被召訓第5次。
+總部位於德拉瓦州的資安公司SocRadar執行長歐納爾（Huzeyfe Onal）表示：「AI讓攻擊者的行動速度最高可達以往的100倍。」SocRadar是追蹤這波攻擊的數個組織之一。
 
-吳來益表示，選員是依各部隊的需求實施選充，並依後備軍人階級、軍職專長、退伍年限及召訓紀錄等條件，由電腦媒合適合人員，並非隨機抽籤選定。
+他指出，由於採用IIS的系統數量龐大，一旦結合AI運用，「漏洞遭利用的規模與速度便前所未見」。
 
-吳來益指出，因應固定編組及原兵歸原位選充方式，部分召員會有跨縣市召集情形，因此發放召集令時會一併提供乘車票證，供召員報到運用，但目前並無規劃發給高鐵票證；另外，若受召人員平時在台灣本島上班，但召集地點位於外離島，可提供上班等證明，並實報實銷機票等交通費用。
+這波政府機關入侵事件，是歐納爾的公司及其他資安業者，包括以色列的Hudson Rock與英國的Infrawatch，過去幾天發現的。這些公司表示，兩名駭客因不慎將資料暴露在網路上，才讓相關攻擊行動露餡。
 
-吳來益說，接訓單位教育召集訓練流路是依單位年度各項演訓及任務排訂，每年排訂期程未盡相同，因此國防部規劃每年12月上網公告「次年度教育召集訓練流路」提供民眾查詢；另於每年12月下旬寄發「動員召集預告書」先行通知受召人員，以利及早準備，妥善規劃召訓前後的工作與生活。
+除了NASA、能源部和專利局，受害者還包括國家公園管理局，以及橡樹嶺國家實驗室（Oak Ridge National Laboratory）、內華達國家安全區（Nevada National Security Site）等政府機構。橡樹嶺國家實驗室位在田納西州，是核能研究與超級電腦設施；內華達國家安全區則曾是美國核武試驗地點。
 
-吳來益指出，後備軍人對個人召訓次數有疑義，可向各縣市後備指揮部查詢，經核實確認如有資料錯誤，依規定更正處理。
+專利局表示，10日偵測到一起「蓄意入侵」，但影響「非常有限」，且沒有證據顯示敏感資料外洩。能源部並未直接回應駭客入侵相關提問，但表示已知悉微軟近期揭露的漏洞，部內資安團隊「正積極評估通報的活動，並已採取適當措施，包括確保能源部系統安全」。
 
-吳來益表示，短期事故核免教召人員，於事故原因消滅後，自選年度內同類型、同專長的其他召訓梯次實施再召集並完成訓練；核免當次不列計召訓次數。（編輯：謝佳珍）1151215
+NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭客資料顯示，他們從NASA竊取了登入憑證與電子郵件信箱檔案。
+
+橡樹嶺國家實驗室、內華達國家安全區及國家公園管理局，週末均未回覆置評訊息。科技媒體Nextgov上週報導，國家公園管理局員工的電子郵件帳號在一起「仍在進行中的資安事件」後已被重設。
+
+路透社曾試圖聯繫約80個受害單位，絕大多數未回應，部分則無法取得聯繫。
+
+路透社檢視的資料列出約80個受害單位，但Hudson Rock與SocRadar的部落格文章指出，光是這兩名駭客可能鎖定的目標，就超過300個。
+
+路透社先前報導，微軟揭露IIS漏洞之前，資安業界已因駭客入侵及資料外洩事件而不堪負荷，數家業者因AI輔助的入侵事件太多、無力承接更多業務，不得不婉拒潛在客戶。
+
+然而，Hudson Rock共同創辦人暨技術長加爾（Alon Gal）表示，IIS漏洞太容易利用，影響範圍又太廣，似乎「幾乎是為大規模攻擊量身打造」。
+
+他說：「還有多少攻擊者也在做完全相同的事，只是沒有讓自己的基礎設施暴露在外？」（編譯： 蔡佳敏 ）1151215
 
 ---
 
@@ -920,7 +1042,47 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：教育召集、教召、國防部全民防衛動員署、後備軍人
+標籤：人工智慧、微軟、美國國家航空暨太空總署、能源部
+
+
+---
+### 傳輝達對中銷售策略急轉彎　多款合規AI晶片出貨喊卡
+
+*2026-12-15 14:33｜李佩珊*
+
+（中央社倫敦14日綜合外電報導）兩名知情人士表示，晶片大廠輝達（Nvidia）已通知中國客戶，將暫停出貨多款符合美國出口管制規定的AI晶片，這代表這家美國晶片製造商長期力拚對中銷售最大化的策略出現重大轉折。
+
+路透社報導，此舉正值輝達與執行長黃仁勳因商業做法，以及據傳有高階AI晶片流入中國等問題，面臨美國跨黨派審查之際。
+
+兩名要求匿名的知情人士指出，這波暫停出貨涵蓋4款產品，包括L20、RTX Pro 5000與RTX Pro 6000D。
+
+這些晶片主要用於執行AI模型，但受美國出口管制導致高階AI硬體嚴重短缺影響，部分中國企業也用它們來訓練規模較小的模型。
+
+知情人士補充表示，輝達也通知客戶，已取消原定12月針對最新研發的RTX Pro 5500晶片進行的小規模出貨。
+
+路透社10月曾報導，輝達原預期RTX Pro 5500將於2027年第1季開始商業交貨，中國科技巨擘字節跳動、阿里巴巴與騰訊已訂購超過300萬張RTX Pro 5500顯卡，標價總計超過350億美元。
+
+這項暫停對中出貨的消息先前未曾曝光。知情人士並未說明輝達為何暫停出貨，也未透露暫停將持續多久。輝達未立即回應置評要求。
+
+華府自2022年開始限制輝達最先進晶片對中銷售後，輝達便仰賴銷售符合美國規定的低階AI產品，這次喊卡標誌著輝達中國策略的重大轉變。（編譯： 李佩珊 ）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：輝達、黃仁勳、中國
 
 
 ---
@@ -978,7 +1140,7 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1028,7 +1190,7 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1036,7 +1198,7 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國、北韓、南韓
 
@@ -1074,7 +1236,7 @@ NASA表示，通常不會針對潛在漏洞的個別報導發表評論；但駭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 
 ---
@@ -1112,7 +1274,7 @@ Asia OneHealthcare告訴路透社，已向馬來西亞證券監督委員會啟�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1284,7 +1446,7 @@ Axios報導指出，盧特尼克曾收到一份有關黃仁勳與中國籍女商
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1292,7 +1454,7 @@ Axios報導指出，盧特尼克曾收到一份有關黃仁勳與中國籍女商
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：黃樂、Megaspeed、盧特尼克、人工智慧、輝達、黃仁勳、中國
 
@@ -1328,7 +1490,7 @@ Axios報導指出，盧特尼克曾收到一份有關黃仁勳與中國籍女商
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：盧山、台北上海雙城論壇、台灣國、陸委會、陳宥丞、台灣基進、上海市台辦
 
@@ -1396,7 +1558,7 @@ Axios報導指出，盧特尼克曾收到一份有關黃仁勳與中國籍女商
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1448,7 +1610,7 @@ Axios報導指出，盧特尼克曾收到一份有關黃仁勳與中國籍女商
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：房地產市場、上海易居房地產研究院、北京、嚴躍進、中國國家統計局、中央經濟工作會議
 
@@ -1548,7 +1710,7 @@ Axios報導指出，盧特尼克曾收到一份有關黃仁勳與中國籍女商
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1559,78 +1721,6 @@ Axios報導指出，盧特尼克曾收到一份有關黃仁勳與中國籍女商
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：香港、李家超
-
-
----
-### 中國科學院再有院士被除名　疑涉學術腐敗
-
-*2026-12-15 10:03｜張謙*
-
-（中央社記者 張謙 香港15日電）據報導，中國科學院再有兩名院士被除名，事件可能涉及學術腐敗。
-
-明報今天引述大陸媒體報導，中科院官網最新「全體院士名單」已查詢不到徐紅星與陳學思兩位院士，他們的個人訊息疑似被撤下。
-
-據介紹，57歲的徐紅星長期從事光學研究，2017年當選中科院數學物理學部院士，曾任河南省科學院院長、武漢大學教授及墨子實驗室主任；67歲的陳學思專注高分子化學與物理，2019年當選院士，任職中科院長春應用化學研究所。
-
-報導表示，徐紅星與陳學思相信是捲入學術腐敗，其中陳學思的研究領域，與近日被查的國家自然科學基金委員會處長馬勁的工作領域較為重合，二人多次共同出席公開活動。
-
-據報導，連同徐紅星與陳學思，今年以來遭「除名」的中國兩院（中國科學院、中國工程院）院士有14人，他們多數具有軍工背景，包括殲-20總師楊偉、中央軍委科技委前主任劉國治、雷達專家吳曼青、核武器專家趙憲庚等。
-
-報導指出，兩院院士是中國設立的終身最高學術榮譽稱號，與外國院士不同的是，兩院院士享有多種特權和光環，實際上享受副部級待遇，還可以作為學術帶頭人申請巨額經費的重大課題，一般都可以獲批。（編輯：朱建陵）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：中國科學院、中國工程院
-
-
----
-### 甘肅地震局：會寧地震規模5.8　破壞力大有3原因
-
-*2026-12-14 22:42｜更新：2026-12-14 22:44｜馮昭*
-
-（中央社台北14日電）中國甘肅會寧今天清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力如此大，甘肅地震局分析，與地震淺層、震源機制為逆衝型、發生時民眾多在熟睡共3個特徵有關。
-
-綜合央視新聞報導，中國地震台網測定，甘肅省白銀市會寧縣（北緯35.79度，東經105.38度）於清晨5時13分發生規模5.8地震，震源深度10公里。
-
-甘肅省新聞發布會上表示，經甘肅省地震局初步分析認為，會寧地震有3個特點：
-
-一是屬淺層地震，同等地震規模（Magnitude，中國稱震級）下，破壞更明顯。二是震源機制（Focal Mechanism）為逆衝型，地殼縮短釋放能量，破壞力更大。三是地震發生時間在清晨5時餘，多數居民處熟睡中，難以及時避險，加重人員傷亡。
-
-中國地震台網中心召集專家分析，此次地震位於青藏高原東北緣，距離最近的斷層是「會寧－義崗斷裂」，距離約28公里。震源機制解結果顯示，此次地震為一次逆衝型破裂，與區域構造特徵基本一致。
-
-中國地震台網中心表示，會寧地震震央附近100公里內，1900年以來共發生規模5以上地震11次，多為孤立型或主震－餘震型地震。（編輯： 馮昭 /陳慧萍）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：中國地震台網中心、甘肅地震
 
 
 ---
@@ -1666,7 +1756,7 @@ Axios報導指出，盧特尼克曾收到一份有關黃仁勳與中國籍女商
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1822,7 +1912,7 @@ Axios報導指出，盧特尼克曾收到一份有關黃仁勳與中國籍女商
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1840,7 +1930,7 @@ Axios報導指出，盧特尼克曾收到一份有關黃仁勳與中國籍女商
 
 *2026-12-15 09:51｜更新：2026-12-15 10:36｜張建中*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1599x900_wmkn_0_C20261215000008.jpg&q=75" alt="光電子晶片檢測設備商光焱科技15日發表Insertion 3雷射測試光源系列產品，擴大在矽光子檢測領域布局。（光焱科技提供）中央社記者張建中傳真 115年12月15日"></div><p align="center"><em>光電子晶片檢測設備商光焱科技15日發表Insertion 3雷射測試光源系列產品，擴大在矽光子檢測領域布局。（光焱科技提供）中央社記者張建中傳真 115年12月15日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1599x900_wmkn_0_C20261215000008.jpg?w=800&ssl=1&quality=75" alt="光電子晶片檢測設備商光焱科技15日發表Insertion 3雷射測試光源系列產品，擴大在矽光子檢測領域布局。（光焱科技提供）中央社記者張建中傳真 115年12月15日"></div><p align="center"><em>光電子晶片檢測設備商光焱科技15日發表Insertion 3雷射測試光源系列產品，擴大在矽光子檢測領域布局。（光焱科技提供）中央社記者張建中傳真 115年12月15日</em></p>
 
 （中央社記者 張建中 新竹15日電）光電子晶片檢測設備商光焱科技今天發表Insertion 3雷射測試光源系列，包括高功率雷射光源FireFox、FireWolf，及可調波長雷射光源Nova，在矽光子檢測布局從晶圓製造延伸至晶粒切割後的光學性能測試與可靠度驗證，擴大可服務市場。
 
@@ -1944,7 +2034,7 @@ Google新的代理工具可在Gemini應用程式新增的「代理」（Agent）
 
 *2026-12-15 08:24｜更新：2026-12-15 09:50｜屈享平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F720x480_wmkn_519440944864_0.jpg&q=75" alt="記憶體製造商SK海力士計畫赴日本興建首座晶圓廠。（路透社）"></div><p align="center"><em>記憶體製造商SK海力士計畫赴日本興建首座晶圓廠。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/720x480_wmkn_519440944864_0.jpg?w=800&ssl=1&quality=75" alt="記憶體製造商SK海力士計畫赴日本興建首座晶圓廠。（路透社）"></div><p align="center"><em>記憶體製造商SK海力士計畫赴日本興建首座晶圓廠。（路透社）</em></p>
 
 （中央社東京15日綜合外電報導）日本媒體今天報導，全球第2大記憶體製造商SK海力士（SK Hynix），計畫興建集團在日本的首座晶圓廠。它將投入數千億日圓並在東京附近設立研發中心，以因應人工智慧需求成長。
 
@@ -1968,7 +2058,7 @@ SK海力士並未立即回應置評請求。（編譯： 屈享平 ）1151215
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2009,115 +2099,3 @@ SK海力士並未立即回應置評請求。（編譯： 屈享平 ）1151215
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：倫敦北海布倫特原油、荷莫茲海峽、西德州中級原油、國際油價、紐約商品交易所
-
-
----
-### 台積電下跌50元　台股收跌926點力守36000點
-
-*2026-12-15 13:56｜更新：2026-12-15 14:10｜潘智義*
-
-台積電下跌50元 台股收跌926點力守36000點
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1333_wmky_14685095581148_202611170016000000.jpg?w=800&ssl=1&quality=75" alt="台股15日開低走低，盤中大跌逾千點，一度失守36000點大關，終場下挫926.11點，守住36000點之上。（中央社檔案照片）"></div><p align="center"><em>台股15日開低走低，盤中大跌逾千點，一度失守36000點大關，終場下挫926.11點，守住36000點之上。（中央社檔案照片）</em></p>
-
-（中央社記者台北15日電）AI融資卡關，產業疑慮未除，費半指數重挫3.07%，拖累台股今天開低走低，盤中大跌逾千點，一度失守36000點大關，終場下挫926.11點，守住36000點之上。
-
-加權指數終場收在36102.06點，跌926.11點，跌幅2.50%，成交金額新台幣6019.83億元。
-
-大型權值股台積電盤中一度跌55元至1995元，終場收2000元，跌50元；聯發科收在3355元，下跌95元；台達電收在919元，下挫21元；鴻海下挫3元至206元。（編輯：潘羿菁）1151215
-
-00981A第4季確定配息0.16元 較預估值縮水66%
-
-新台幣午盤重貶1.24角 暫收33.164元
-
-搶攻AI商機 SK海力士擬赴日設首座晶圓廠
-
-川普主場迎各方交鋒 G20峰會首日5大重點整理
-
-美科技股重挫拖累 台積電一度破2000元台股跌逾千點
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：費半指數、加權指數、聯發科、台積電、台達電、台股、鴻海
-
-
----
-### 12月台股期指跌1137點
-
-*2026-12-15 14:02*
-
-（中央社台北15日電）台北股市今天終場跌926.11點，收36102.06點。12月台指期以35967點作收，下跌1137點，與現貨相較，逆價差135.06點。
-
-台灣期貨交易所為近2個月指數期貨契約訂定開盤參考價為，12月期貨37104點、明年1月期貨37266點。
-
-台股今天終場跌926.11點，收36102.06點，成交金額新台幣6019.83億元。
-
-12月台指期貨以35967點作收，跌1137點，成交6萬2442口；明年1月期貨以36112點作收，跌1154點，成交2萬6042口。實際收盤價格以期交所公告為準。1151215
-
-台積電下跌50元 台股收跌926點力守36000點
-
-美科技股重挫拖累 台積電一度破2000元台股跌逾千點
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台指期貨、台北股市、台灣期貨交易所
-
-
----
-### 12月電子期金融期齊跌
-
-*2026-12-15 14:01*
-
-（中央社台北15日電）台北股市今天下跌926.11點，收36102.06點。12月電子期收2230.55點，下跌56.4點，逆價差2.98點；12月金融期收2884.2點，下跌94點，逆價差19.1點。
-
-12月電子期以2230.55點作收，下跌56.4點，成交76口。明年1月電子期以2251.35點作收，下跌58.65點，成交25口。
-
-電子現貨以2233.53點作收，下跌57.31點；12月電子期貨與現貨相較，逆價差2.98點。
-
-12月金融期以2884.2點作收，下跌94點，成交106口。明年1月金融期以2906.6點作收，下跌93.4點，成交19口。
-
-金融現貨以2903.3點作收，下跌83.66點；12月金融期貨與現貨相較，逆價差19.1點。實際收盤價以期交所公告為準。1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：電子現貨、金融期、台北股市、電子期

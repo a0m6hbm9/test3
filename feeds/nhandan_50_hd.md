@@ -1,16 +1,130 @@
-### 庆和省积极筹备2027年APEC系列活动
+### G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
-*2026-12-15 11:37｜Nhan Dan Online*
+*2026-12-15 14:21｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCKSC3-l7xr-FrgldrwdsLBw/261215a01.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j0CjBiQycIIO1vfJijTF5V/16122.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:37
+2026年12月15日星期二 14:21
 
-庆和省积极筹备2027年APEC系列活动
+G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
-12月14日，庆和省人民委员会在芽庄与2027年亚太经合组织（APEC）国家秘书处工作组举行工作会议，就筹备举办APEC第一次高官会（SOM 1）及2027年APEC系列活动进行讨论。
+出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
-標籤：APEC第一次高官会、2027年APEC系列活动、2027年亚太经合组织（APEC）国家秘书处、APEC 2027国家委员会、'APEC第一次高官会、APEC 2027国家委员会'
+標籤：G20峰会、越共中央总书记、国家主席苏林、各国领导人、'G20峰会、'
+
+
+---
+### 2026年越南工业、贸易和服务业奖：126家典型企业获表彰
+
+*2026-12-15 14:21｜Nhan Dan Online*
+
+12月14日晚，越南工贸部在河内举行2026年“越南工业、贸易和服务业奖”表彰暨颁奖典礼，旨在表彰在工业、贸易和服务业三大领域生产经营活动中取得优异成绩的典型企业，同时认可企业界为促进经济增长和提升国家经济竞争力作出的积极贡献。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7grB-7ymmDvwcL1FJiBYKgYbc8FJgvd_IVxFEAVAKAMTw/1512giaithuong.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月13日星期日 15:19
+
+构建现代化、具备区域和国际贸易互联互通能力的口岸经济区
+
+位于越中边境线上的谅山省芝麻口岸多年来已成为重要的贸易枢纽之一，为促进进出口活动，边境贸易发展，为当地居民创造生计作出了积极贡献。随着发展需求不断提高，口岸地区的基础设施和功能空间仍存在一定局限，尚未充分发挥其潜力和优势。
+
+標籤：2026年越南工业、贸易和服务业奖、典型企业、表彰、企业界、'2026年越南工业、企业界'
+
+
+---
+### 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
+
+*2026-12-15 14:08｜Nhan Dan Online*
+
+2026年，胡志明市信贷增长势头良好，贷款余额逼近6000万亿越盾，资金主要投向生产经营领域。出口贷款大幅增长，既反映出企业融资需求随贸易扩张而持续上升，也体现了银行体系对企业发展和城市经济增长的支撑作用。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i6aBrn_W0sU0-PCQyz3W-bPy-VScJecYJyt-mjQuD1ZJW4c3yhcNBhej8djyXMNqgsMAOhU_DwCxlpA4YAOzfuL9gjrzB3_YSs2n3ksN8cVi3a9UIw6dvNGVw4fWi1wNm1yh3iHeOcHrNHCaWIytKv/vnanet-potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月15日星期二 14:21
+
+2026年越南工业、贸易和服务业奖：126家典型企业获表彰
+
+12月14日晚，越南工贸部在河内举行2026年“越南工业、贸易和服务业奖”表彰暨颁奖典礼，旨在表彰在工业、贸易和服务业三大领域生产经营活动中取得优异成绩的典型企业，同时认可企业界为促进经济增长和提升国家经济竞争力作出的积极贡献。
+
+標籤：胡志明市、信贷增长、信贷余额、出口贷款、银行信贷、企业融资、外币贷款、出口增长、经济发展、'胡志明市
+
+
+---
+### 线上购物：助力越南商品跨越地理空间阻隔
+
+*2026-12-15 14:08｜Nhan Dan Online*
+
+电子商务正不断拓展消费空间，为越南商品突破地理限制、触达国内外广大消费者创造新机遇。同时也成为推动企业数字化转型、提升市场竞争力以及打响越南品牌的重要动力。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hieyk4eKnRFjCBdkvQzK5v7ndhYZ_mxzVIFxaceNddxw/1512tructuyen.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月15日星期二 14:21
+
+2026年越南工业、贸易和服务业奖：126家典型企业获表彰
+
+12月14日晚，越南工贸部在河内举行2026年“越南工业、贸易和服务业奖”表彰暨颁奖典礼，旨在表彰在工业、贸易和服务业三大领域生产经营活动中取得优异成绩的典型企业，同时认可企业界为促进经济增长和提升国家经济竞争力作出的积极贡献。
+
+標籤：国家电子商务日、线上星期五、越南网络零售规模、跨境电子商务出口、电子商务法生效、地方特产直播带货、零距离电商、'国家电子商务日、零距离电商'
+
+
+---
+### 2026年越南国际防务展签约金额超10亿美元
+
+*2026-12-15 14:08｜Nhan Dan Online*
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j-evn53IttZv9TIICQHlntHkO3i02eaoDnB-9VyY4dbg/1512khitai.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月15日星期二 14:08
+
+2026年越南国际防务展签约金额超10亿美元
+
+经过四天的开放展示，2026年越南国际防务展圆满落幕，成果令人瞩目。展会不仅展示了新产品，还展现了越南国防工业从传统生产向自主掌握现代技术转型的进程，展会期间签署了多项交易合同。
+
+標籤：2026年越南国际防务展、现代技术转型、商业合同、'2026年越南国际防务展、商业合同'
+
+
+---
+### 2027年亚太经合组织越南年：全面做好各项会议和活动的医疗卫生保障工作
+
+*2026-12-15 14:07｜Nhan Dan Online*
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTMSHxaUfjNQ-lVfdZ18nNCXKuj793rGz85MS70_HQVrA/apec1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月15日星期二 14:07
+
+2027年亚太经合组织越南年：全面做好各项会议和活动的医疗卫生保障工作
+
+全面做好2027年亚太经合组织越南年各项会议和活动的医疗卫生保障工作，是贯穿始终的目标。要坚持预防为主，做到早发现、早处置，及时妥善应对各类突发情况，保障与会代表和服务保障人员的身体健康，确保医务人员安全，同时确保当地日常医疗卫生服务和诊疗工作平稳有序开展。
+
+標籤：''
+
+
+---
+### 越共中央总书记、国家主席苏林出席二十国集团领导人峰会【组图】
+
+*2026-12-15 14:06｜Nhan Dan Online*
+
+应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+
+越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
+
+標籤：越共中央总书记、国家主席苏林、G20、美国总统、'越共中央总书记、美国总统'
+
+
+---
+### 越美签署关于完成互惠、公平和平衡贸易协定谈判的联合声明【组图】
+
+*2026-12-15 10:12｜更新：2026-12-15 11:36｜Nhan Dan Online*
+
+越南时间12月15日凌晨（美国当地时间12月14日下午），越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+
+越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
+
+標籤：越南、美国、越美关系、贸易协定、联合声明、苏林、特朗普、'越南、特朗普'
 
 
 ---
@@ -32,69 +146,21 @@
 
 
 ---
-### 越南国防工业自主发展迈出新步伐
-
-*2026-12-15 11:36｜Nhan Dan Online*
-
-为期四天的2026年越南国际防务展精彩落幕。此次展会不仅展示了新产品，还展现了越南国防工业从传统生产向自主掌握现代技术转变的历程。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hxoCBB-VNOMn8upP43JbzmcDPS2cDDAf39gXDnzBHa5Q/1512trienlam.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-2026年12月08日星期二 20:57
-
-全球海外越南人大会：发挥越南智慧，传播民族文化特色
-
-12月8日下午，题为“海外越南人社群为增强国家综合实力作出贡献”的第五届全球海外越南人大会在河内开幕。
-
-標籤：越南国防工业、2026年越南国际防务展、国防领域外、'越南国防工业、国防领域外'
-
-
----
-### 嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
-
-*2026-12-15 11:17｜更新：2026-12-15 11:26｜Nhan Dan Online*
-
-日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7icUOk_EiuiizkaFnDzcGEm8J-EiPuD2kk4_qeYTS7rkw/1512gl1.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-2026年12月08日星期二 14:17
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-標籤：嘉莱省、APEC、历史文化价值、'嘉莱省、历史文化价值'
-
-
----
 ### 越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
 *2026-12-15 11:01｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gMv6UDqJ-wPOaHdkFBUjq5hINO_nHFRakrwcfZ9Xz5GQ/1512lamphap.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-2026年12月15日星期二 11:01
-
-越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
-
 当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gMv6UDqJ-wPOaHdkFBUjq5hINO_nHFRakrwcfZ9Xz5GQ/1512lamphap.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月15日星期二 14:21
+
+G20峰会：越共中央总书记、国家主席苏林会见各国领导人
+
+出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
+
 標籤：苏林、马克龙、越法关系、二十国集团峰会、科技合作、经贸合作、投资保护协定、自由贸易协定、EVIPA、EVFTA
-
-
----
-### 越美签署关于完成互惠、公平和平衡贸易协定谈判的联合声明【组图】
-
-*2026-12-15 10:12｜更新：2026-12-15 11:36｜Nhan Dan Online*
-
-越南时间12月15日凌晨（美国当地时间12月14日下午），越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
-
-越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
-
-標籤：越南、美国、越美关系、贸易协定、联合声明、苏林、特朗普、'越南、特朗普'
 
 
 ---
@@ -106,9 +172,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gjSwsOgH3BADrt6y0_G66zqYg5qkzps_kqBeYaZwRJkw/1512tuyenbo.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月13日星期日 12:06
+2026年12月15日星期二 14:21
 
-12月11日，越共中央委员、国会副主席阮尹英上将同俄罗斯联邦会议国家杜马国防委员会主席弗拉基米尔·卡萨托诺夫（Vladimir Kasatonov）举行工作会谈。
+G20峰会：越共中央总书记、国家主席苏林会见各国领导人
+
+出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
 標籤：越南、美国、越美关系、对等贸易协定、ART协定、苏林、唐纳德·特朗普、G20峰会、经贸合作、'越南
 
@@ -122,9 +190,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hy7bPhnrnAHdDdi7oxbVN-F6zbJdvfphiptDl_4Ww2VQ/1512laamtrump.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月13日星期日 12:06
+2026年12月15日星期二 14:21
 
-12月11日，越共中央委员、国会副主席阮尹英上将同俄罗斯联邦会议国家杜马国防委员会主席弗拉基米尔·卡萨托诺夫（Vladimir Kasatonov）举行工作会谈。
+G20峰会：越共中央总书记、国家主席苏林会见各国领导人
+
+出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
 標籤：越南、美国、越美关系、ART协定、互惠贸易协定、双边贸易、经贸合作、投资合作、全面战略伙伴关系、'越南
 
@@ -138,11 +208,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ijOQl4ZN8rnqinWBgXNJqbWNyYlFQ74-beAk0E2WOxyw/1512trump-du.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:01
+2026年12月15日星期二 14:21
 
-越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
+G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
-当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
+出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
 標籤：G20、全球经济增长、创新发展、数字经济、银发经济、太空经济、低空经济、国际合作、科技创新、供应链韧性
 
@@ -156,9 +226,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jLm-amaH6ip1yiNIeSukqL/15122.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月13日星期日 12:06
+2026年12月14日星期一 00:48
 
-12月11日，越共中央委员、国会副主席阮尹英上将同俄罗斯联邦会议国家杜马国防委员会主席弗拉基米尔·卡萨托诺夫（Vladimir Kasatonov）举行工作会谈。
+越共中央总书记、国家主席苏林会见美国企业及跨国集团代表
+
+当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
 
 標籤：苏林、米尔济约耶夫、越南、乌兹别克斯坦、越乌关系、G20峰会、双边合作、建交35周年、经贸合作、'苏林
 
@@ -172,93 +244,81 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0DbG2TdvuCenvT3lVLiQsBYubiYVeAeH-roP8geSoVtQ/1-9431.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:01
+2026年12月15日星期二 14:21
 
-越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
+G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
-当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
+出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
 標籤：越南最高人民法院、访老、法院合作、越老、司法、立法、第66号决议、老挝、老挝最高人民法院、'越南最高人民法院
 
 
 ---
-### 表彰126家工业、贸易与服务典型企业【组图】
+### 越南科技部将在2027年APEC框架下牵头举办人工智能与创新领域的两场重点活动
 
-*2026-12-15 06:52｜Nhan Dan Online*
+*2026-12-15 14:08｜Nhan Dan Online*
 
-12月14日晚，越南工贸部在河内举行2026年“越南工业、贸易与服务奖”表彰暨颁奖典礼。越共中央政治局委员、政府常务副总理范嘉足，中央各部委、行业领导代表和企业界代表出席活动。
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7icJq7MMHLSSjftUCR1pQbcinKnAQZsPWC23ToeN6OAbg/1512khoahoccongnghe.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXmj_pQdWDBi-hQPaTqCzUtPUqLtANf7d6jRwy5VNUYlxGbZQVsYltDcDmeMhxnKlL_wn4SI-4PaSTj-p5hNLuuT/viber-image-2026-04-24-15-05-12-011jpg.jpg.avif?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴主持会议。"></div><p align="center"><em>越南政府总理黎明兴主持会议。</em></p>
+2026年12月15日星期二 14:08
 
-越南政府总理黎明兴主持召开全国促进2026年公共投资资本分配与拨付工作会议【组图】
+越南科技部将在2027年APEC框架下牵头举办人工智能与创新领域的两场重点活动
 
-標籤：工业、贸易、服务、表彰典礼、典型企业、'工业、典型企业'
+关于建立亚太经合组织（APEC）创新网络的富国倡议预计将在2027年越南创新峰会上发布，助力越南企业、投资基金、科研院所和高校与区域内合作伙伴建立联系。
 
-
----
-### 拓展越南与哈萨克斯坦和俄罗斯之间的合作空间
-
-*2026-12-14 22:06｜更新：2026-12-15 06:51｜Nhan Dan Online*
-
-越南国会主席陈青敏偕夫人率领越南高级代表团日前圆满结束了对哈萨克斯坦共和国和俄罗斯联邦的正式访问，并共同主持越南国会与俄罗斯联邦国家杜马议会合作委员会第五次会议。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyxzUZqehXkOxjBH6g-07JlKHFPHJ75XzSmeXLFuuuRNzO2vXqGGNA4VP7ewF1BcHn58juVDw2wo9t2Bam_a3kqsw-lnsmpd1fK-HLqheFVusd/cach-gioi-han-thoi-gian-cuoc-goi-tren-iphone-1819.jpg.avif?w=1200&ssl=1&quality=75" alt="2024年10月5日，在法国巴黎出席第19届法语国家组织峰会之际，苏林总书记、国家主席会见了法语国家及地区国际组织秘书长路易丝·穆希基瓦博。 （图片来源：越通社）"></div><p align="center"><em>2024年10月5日，在法国巴黎出席第19届法语国家组织峰会之际，苏林总书记、国家主席会见了法语国家及地区国际组织秘书长路易丝·穆希基瓦博。 （图片来源：越通社）</em></p>
-
-越南积极作出务实有效贡献 携手建设团结、可持续发展的法语国家共同体
-
-標籤：''
+標籤：越南科技部、人工智能、APEC、'越南科技部、APEC'
 
 
 ---
-### 《人民报》社总编辑黎国明会见古巴《格拉玛报》代表团【组图】
+### 胡志明市吸引外资实现突破
 
-*2026-12-14 23:11｜更新：2026-12-14 23:15｜Nhan Dan Online*
+*2026-12-15 10:52｜更新：2026-12-15 14:06｜Nhan Dan Online*
 
-12月14日下午，在河内市鼓街71号《人民报》社总部，越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明会见了前来访问并举行工作会谈的古巴《格拉玛报》代表团。
+预计2026年全年，胡志明市吸引外商直接投资（FDI）注册资本总额将达220亿美元，是年初制定目标的两倍，继续保持全国FDI吸引规模领先地位。外资主要流向港口基础设施、半导体、数据中心和国际金融等领域。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3xCRFE8IudQq6N-RVkp3kE069B3eEliPewqtXJe7-GFw/1-6196.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiIdTvEWpdCiVhxlZI7K13kbrDF928BF77wYgdz2usrSw/1312dnb4.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:36
+2026年11月30日星期一 16:09
 
-越共中央总书记、国家主席苏林会见乌兹别克斯坦总统【组图】
+工厂扩大生产规模，生产线不断升级，数千个就业岗位随之增加，这些变化正为宁平省经济社会发展注入新的动力。在保持工业增长的同时，如何提高就业质量、增加产品附加值，确保工业发展与基础设施建设和生态环境保护相协调，正成为当地面临的挑战。
 
-在美国出席于佛罗里达州迈阿密市举行的2026年二十国集团（G20）领导人峰会并开展双边活动期间，当地时间2026年12月14日下午（河内时间12月15日上午），越共中央总书记、国家主席苏林会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫。
-
-標籤：《人民报》社总编辑黎国明、古巴、格拉玛报、'《人民报》社总编辑黎国明、格拉玛报'
+標籤：胡志明市、吸引外资、外资、基础设施、高科技、'胡志明市、高科技'
 
 
 ---
-### 充分利用自贸协定，拓展出口市场
+### 庆和省积极筹备2027年APEC系列活动
 
-*2026-12-14 19:17｜更新：2026-12-14 22:22｜Nhan Dan Online*
-
-在国际贸易持续波动的背景下，实现出口市场多样化、有效利用自由贸易协定（FTA）并拓展合作伙伴网络正成为胡志明市乃至全国企业面临的迫切要求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgY7xs5QZczUZam7xL4agyVsdhUCvw7WftUTj2eutdY1Q%2F1312dnb5.jpg.webp&q=75"></div>
-
-2026年12月14日星期一 19:47
-
-越南驻印度商务处援引越南海关局的数据显示，越南与印度双边贸易持续呈现强劲增长态势。2026年前10个月，两国进出口总额达到171亿美元，同比增长27.4%，超过2025年全年水平，创下两国贸易关系史上的最高纪录。
-
-標籤：胡志明市、自贸协定、出口市场、'胡志明市、出口市场'
-
-
----
-### 凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想
-
-*2026-12-14 22:00｜更新：2026-12-14 22:34｜Nhan Dan Online*
-
-12月11日，以“2045年的越南：通往未来之门”为主题的2026年越南全球影响力人士论坛（VGL Forum 2026）在巴黎举行，旨在发挥全球越南人的智力资源、实践经验、先进技术与人脉网络优势，为建设发展、富强和繁荣的越南作出贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3iZWAZWM43gZkSxxBXxQx2YXdSytlDejmpT9FnXyl3tw%2F1-1276.jpg.webp&q=75"></div>
-
-2026年12月15日星期二 11:37
-
-庆和省积极筹备2027年APEC系列活动
+*2026-12-15 11:37｜Nhan Dan Online*
 
 12月14日，庆和省人民委员会在芽庄与2027年亚太经合组织（APEC）国家秘书处工作组举行工作会议，就筹备举办APEC第一次高官会（SOM 1）及2027年APEC系列活动进行讨论。
 
-標籤：凝聚全球越南智慧、融入国际、越南全球影响力人士论坛、全球越南科学家和专家协会、海外越南人、'凝聚全球越南智慧、海外越南人'
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCKSC3-l7xr-FrgldrwdsLBw/261215a01.png.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月15日星期二 14:07
+
+2027年亚太经合组织越南年：全面做好各项会议和活动的医疗卫生保障工作
+
+全面做好2027年亚太经合组织越南年各项会议和活动的医疗卫生保障工作，是贯穿始终的目标。要坚持预防为主，做到早发现、早处置，及时妥善应对各类突发情况，保障与会代表和服务保障人员的身体健康，确保医务人员安全，同时确保当地日常医疗卫生服务和诊疗工作平稳有序开展。
+
+標籤：APEC第一次高官会、2027年APEC系列活动、2027年亚太经合组织（APEC）国家秘书处、APEC 2027国家委员会、'APEC第一次高官会、APEC 2027国家委员会'
+
+
+---
+### 越南国防工业自主发展迈出新步伐
+
+*2026-12-15 11:36｜Nhan Dan Online*
+
+为期四天的2026年越南国际防务展精彩落幕。此次展会不仅展示了新产品，还展现了越南国防工业从传统生产向自主掌握现代技术转变的历程。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hxoCBB-VNOMn8upP43JbzmcDPS2cDDAf39gXDnzBHa5Q/1512trienlam.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月07日星期一 16:21
+
+越共中央总书记、国家主席苏林：推动'三最'竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+越共中央公安党委、越南公安部12月7日在河内隆重召开第82次全国公安会议，总结评估2026年各项公安工作情况与成效，讨论并部署2027年的重点方向、任务、目标及解决方案。越共中央总书记、国家主席苏林出席会议并发表指导性讲话。
+
+標籤：越南国防工业、2026年越南国际防务展、国防领域外、'越南国防工业、国防领域外'
 
 
 ---
@@ -268,13 +328,11 @@
 
 经过一年多的紧张施工，安江省富国国际机场T2航站楼四面玻璃幕墙已全部安装完毕，航站楼外围实现整体封闭。数千名工程师和工人正日夜奋战，力争在2027年亚太经合组织（APEC）会议召开前数月完成建设任务。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j2OgZJ46hUgOKiFYBviEf7/10121.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j2OgZJ46hUgOKiFYBviEf7%2F10121.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 23:15
+2026年12月13日星期日 10:19
 
-推动胡志明市与澳大利亚达尔文市企业加强合作对接
-
-胡志明市承诺继续改善投资环境，为包括达尔文市乃至澳大利亚企业在内的外国企业扩大在胡志明市的长期、有效投资创造最便利条件。胡志明市人民委员会副主席范功荣在澳大利亚驻胡志明市总领事馆与澳大利亚达尔文市政府14日晚在胡志明市举办的企业对接会上作出了上述表述。
+落实同塔省委2026年9月23日颁布关于2026—2030年同塔省海洋经济发展及至2045年的愿景的第23-NQ/TU号决议，当地提出充分发挥海洋潜力和优势，打造快速、可持续发展的动力，并将海洋经济发展与环境保护、国防安全保障相结合的目标。
 
 標籤：富国机场、安江省、2027年亚太经合组织、'富国机场、2027年亚太经合组织'
 
@@ -286,7 +344,7 @@
 
 据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3emP6z3TWDAvr0iVX_2YnwHkO3i02eaoDnB-9VyY4dbg/01-3737.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3emP6z3TWDAvr0iVX_2YnwHkO3i02eaoDnB-9VyY4dbg%2F01-3737.jpg.webp&q=75"></div>
 
 2026年12月14日星期一 00:48
 
@@ -302,13 +360,15 @@
 
 *2026-12-12 21:25｜更新：2026-12-14 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEGDYiV2Of-LZbtnyd7iNCnsle3dHiRJ5wD6dqAdtiu9g/1000030190.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-2026年12月12日星期六 21:25
-
-广治省推广旅游目的地形象 与2027APEC越南年若干活动衔接
-
 对作为2027年越南国家旅游年的承办地——广治省而言，该活动不仅是一项大型文化旅游活动，更是提升其在越南旅游版图中地位、促进招商引资、拓展市场和推动经济社会发展的重要机遇。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEGDYiV2Of-LZbtnyd7iNCnsle3dHiRJ5wD6dqAdtiu9g%2F1000030190.jpg.webp&q=75"></div>
+
+2026年11月12日星期四 09:43
+
+全新旅游产品“飞越遗产之地”将在2026年广治文化旅游周期间迎接游客
+
+从11月24日起，前往广治省的游客将有机会在风芽-盖板地区体验滑翔伞项目。这是遗产地区首次推出的空中体验旅游产品，有望让游客从全新视角俯瞰风芽的山林、乡村以及风光旖旎的山河。
 
 標籤：广治省、国家旅游年、重点市场、2027年APEC、'广治省、2027年APEC'
 
@@ -320,7 +380,7 @@
 
 当地时间12月12日下午（河内时间12月13日上午），越共中央总书记、国家主席苏林和越南高级代表团抵达美国佛罗里达州迈阿密市，开始应美国总统唐纳德·特朗普的邀请于12月12日至15日出席2026年二十国集团峰会并在美国开展双边活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -334,7 +394,7 @@
 
 应美国总统唐纳德·特朗普的邀请，2026年12月12日，越共中央总书记、国家主席苏林率领越南高级代表团离开首都河内，启程于12月12日至15日赴美国出席二十国集团（G20）峰会，并在美国开展双边活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhvWmPoNYtrELr0-u7Ucc_rQF5R2dpNEbBtiOt6FL7bg3tLs5mkj25zuRa2Zxohi7l6tYRCc2_th7idTHOy-QARJdhqCibafpnABnQa05MBSyjLyAmLVvj34ETyO0-dRkEn-oJDRa8DENpxTrjPgc-6/tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-thuong-dinh-g20-tai-hoa-ky.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhvWmPoNYtrELr0-u7Ucc_rQF5R2dpNEbBtiOt6FL7bg3tLs5mkj25zuRa2Zxohi7l6tYRCc2_th7idTHOy-QARJdhqCibafpnABnQa05MBSyjLyAmLVvj34ETyO0-dRkEn-oJDRa8DENpxTrjPgc-6%2Ftong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-thuong-dinh-g20-tai-hoa-ky.jpg.webp&q=75"></div>
 
 2026年12月14日星期一 00:48
 
@@ -346,17 +406,35 @@
 
 
 ---
+### 国际对接为嘉莱经济发展开辟新空间
+
+*2026-12-15 13:01｜更新：2026-12-15 14:20｜Nhan Dan Online*
+
+在嘉莱省举行的2027年越南APEC年优先事项国际会议为当地搭建了与各经济体、国际组织和企业对接的平台。当前面临的问题是，如何将这些机遇转化为具体合作项目，切实服务于该省经济社会发展。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjK3K26x1Hk289SX1TW3WIFJ_qCQ0WvAxDacU64z4HPug/1-6329.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月15日星期二 14:21
+
+2026年越南工业、贸易和服务业奖：126家典型企业获表彰
+
+12月14日晚，越南工贸部在河内举行2026年“越南工业、贸易和服务业奖”表彰暨颁奖典礼，旨在表彰在工业、贸易和服务业三大领域生产经营活动中取得优异成绩的典型企业，同时认可企业界为促进经济增长和提升国家经济竞争力作出的积极贡献。
+
+標籤：越南、嘉莱省、APEC、经济发展、'越南、经济发展'
+
+
+---
 ### 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
 *2026-12-14 23:15｜更新：2026-12-14 23:15｜Nhan Dan Online*
 
+胡志明市承诺继续改善投资环境，为包括达尔文市乃至澳大利亚企业在内的外国企业扩大在胡志明市的长期、有效投资创造最便利条件。胡志明市人民委员会副主席范功荣在澳大利亚驻胡志明市总领事馆与澳大利亚达尔文市政府14日晚在胡志明市举办的企业对接会上作出了上述表述。
+
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2L63bCsDVUxGipNm4hcUmEDOr-JHuVSGMf1l3_8RhwWQ/1-6248.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 23:15
+2026年11月30日星期一 16:09
 
-推动胡志明市与澳大利亚达尔文市企业加强合作对接
-
-胡志明市承诺继续改善投资环境，为包括达尔文市乃至澳大利亚企业在内的外国企业扩大在胡志明市的长期、有效投资创造最便利条件。胡志明市人民委员会副主席范功荣在澳大利亚驻胡志明市总领事馆与澳大利亚达尔文市政府14日晚在胡志明市举办的企业对接会上作出了上述表述。
+工厂扩大生产规模，生产线不断升级，数千个就业岗位随之增加，这些变化正为宁平省经济社会发展注入新的动力。在保持工业增长的同时，如何提高就业质量、增加产品附加值，确保工业发展与基础设施建设和生态环境保护相协调，正成为当地面临的挑战。
 
 標籤：胡志明市与达尔文市、越南与澳大利亚、澳大利亚企业、'胡志明市与达尔文市、澳大利亚企业'
 
@@ -366,13 +444,13 @@
 
 *2026-12-14 22:23｜更新：2026-12-14 22:33｜Nhan Dan Online*
 
+第35届世界脑力锦标赛于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
+
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0vXOlzXHKyj_c-TIWOjnb0fAOYYpdSUE5mIc-s7IppIVyN_WmkbT59DTExq9DD2jn7aKC_eM2JOsBbdQDUbZ4F4JDt5YdUvQyOEW-idjaheK7xQJwBsXBfs42AA-MI-ZiJiaNaCoCgCxUhAOF3O-cv/1797174986632649206313922075006864920631392207500686b5c0559f8f153a754ea7174020c0025-online.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 22:23
+2026年11月14日星期六 23:55
 
-越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三
-
-第35届世界脑力锦标赛于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
+11月12日，河内师范大学在校举行座谈会，就有关《到2030年师范教育提质计划提案和2035年方向以及2045年远景》征求意见。
 
 標籤：纪录、世界脑力锦标赛、越南队、教育、'纪录、教育'
 
@@ -386,9 +464,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAECRD6rejEK5d7KprgTFgLyGMqJzQ_rajcUYpKyetzdO9bmE7ph218nmOeLfcdx-eiZzC-m6VzBZw0obp6iNTa--QlxCHVxaaZeBwvKEYzbO9XyhCtV64PGvUwRSqlq2zJaJogNU6k3MLGwKmnGfrDu/1796214470673-5984567875322786375-5984567875322786375-1c5d0244a6391810e0bd2a48ed957dd4-5267.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年11月14日星期六 23:55
+2026年12月11日星期五 22:54
 
-11月12日，河内师范大学在校举行座谈会，就有关《到2030年师范教育提质计划提案和2035年方向以及2045年远景》征求意见。
+越南学生获得第23届国际青少年科学奥林匹克竞赛的奖牌
+
+12月10日下午，河内市教育与培训局在内排国际机场迎接并祝贺代表越南参加第23届国际青少年科学奥林匹克竞赛（IJSO）并取得优异成绩的河内学生代表队。参加此次竞赛的6名河内学生全部获得奖牌，其中包括5枚银牌和1枚铜牌。
 
 標籤：UNDP、2026年人类发展报告、生活水平、性别平等、'UNDP、性别平等'
 
@@ -402,11 +482,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1Lzvg8gSV4gt3FMqd33_oJV1xaGMdvQNAI8q_f3qe6Pw/1-1769.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 20:57
+2026年12月08日星期二 21:27
 
-全球海外越南人大会：发挥越南智慧，传播民族文化特色
+苏林总书记、国家主席：为海外越南人参与国家发展创造更多机会
 
-12月8日下午，题为“海外越南人社群为增强国家综合实力作出贡献”的第五届全球海外越南人大会在河内开幕。
+12月8日下午，越南外交部与有关部门和地方在河内联合举行第五届全球海外越南人大会开幕式。越共中央总书记、国家主席苏林出席并发表讲话，强调要为海外越南人参与国家建设发展创造更多机会，充分发挥侨胞的智慧、人才和资源优势。
 
 標籤：元旦、丁未年、春节、安全保障工作、'元旦、'
 
@@ -420,11 +500,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3cWhpSqLq5nfYfv7N5dM6ILzKZA0RjssigM58qK6uVdw%2F1-8270.jpg.webp&q=75"></div>
 
-2026年11月10日星期二 21:49
+2026年12月14日星期一 19:50
 
-顺应增长势头，越航河内至大阪航线增至每日两班
+富国太阳航空成为越南首家订购波音777X客机的航空公司
 
-为顺应日本赴越旅客增长势头并满足双向出行需求，自11月30日起，越南国家航空公司（Vietnam Airlines，简称“越航”）将河内至日本大阪航线的航班频次增至每日两班。
+富国太阳航空正式成为越南首家、东南亚第二家将运营波音777X系列客机的航空公司。
 
 標籤：林海特色、罗布斯塔咖啡、邦美蜀、'林海特色、邦美蜀'
 
@@ -436,81 +516,11 @@
 
 安江省严格执行“三不”原则，加强施工进度管控，提高公共投资资金拨付效率，全力推进服务于在富国特区举行的2027年APEC领导人会议的重点工程项目建设。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0DbG2TdvuCenvT3lVLiQsBXKuj793rGz85MS70_HQVrA%2F1-941.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/OgLxTpbmDf3udri1H4m_KpKH-4bxslgS70B-pJY4_NIGdrdWOtLIxw3xAXFMuQNUr95CCVQleZYOscpOKmZbttve4bNp4z0bs8yZVu977erM16ZqyeoKMrHEeNJA3tvx/trung-tam-hoi-nghi-apec-va-nha-bieu-dien-da-nang.jpg.avif?w=1200&ssl=1&quality=75" alt="APEC会议展览中心和多功能演艺中心等项目建成后，将为2027年APEC会议后发展MICE旅游创造新机遇。（图片来源：太阳集团）"></div><p align="center"><em>APEC会议展览中心和多功能演艺中心等项目建成后，将为2027年APEC会议后发展MICE旅游创造新机遇。（图片来源：太阳集团）</em></p>
 
-2026年12月15日星期二 11:17
-
-嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
-
-日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
+从2017年APEC后的岘港发展看富国岛机遇：逾186万亿越盾投资助力跨越式发展
 
 標籤：2027年APEC、富国重点工程、安江省、公共投资资金拨付、行政审批、绿色通道、一把手责任制、基础设施建设、'2027年APEC、基础设施建设'
-
-
----
-### 数字化转型使13个部委及机关每年减少130万个劳动工时
-
-*2026-12-14 19:33｜更新：2026-12-14 20:55｜Nhan Dan Online*
-
-预计应用数字化转型每年可减少约130万个劳动工时，相当于按照标准工作时间定额计算的683.4名工作人员。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3kE4N-Hu8r10arof37VIyel0YBRh2Qd0PsJhl2OdLmSQM0AgpCeKOEEL84v_aO5mTUnNhZ3sdyiINPlRL1HUNcMusQEgjrisPgCIzktSgBmPCfhIj7g9pJOP6nmE0u65M%2Fvnanet-potal-phu-tho-hoan-thanh-100-co-so-du-lieu-vi-tri-viec-lam.jpg.webp&q=75"></div>
-
-2026年12月08日星期二 13:45
-
-APEC 2027：越南提出科技合作倡议的契机
-
-越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
-
-標籤：数字化转型、劳动工时、行政审批事项、阮成永、编制削减、'数字化转型、编制削减'
-
-
----
-### 越印双边贸易创下历史新高
-
-*2026-12-14 19:47｜更新：2026-12-14 20:55｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3kE4N-Hu8r10arof37VIyeVHyAeUgO6AD2u1Xdwp7scdlEHVd6FTc2tBO4CEmVjP69N9V3O-HgOQP6SV-EdSlQLeiVH2sMKialESmiDIoz_GQOUgHXvcuVt4jV5e37oLMwj3tHPzn5oVtYct6xLD_GFqKIDDDdRvkWGsz_htkSQA%2Fvnanet-potal-xay-dung-thanh-pho-bac-ninh-tro-thanh-trung-tam-phat-trien-cong-nghiep-cua-khu-vuc-va-ca-nuoc.jpg.webp&q=75"></div>
-
-2026年12月14日星期一 19:47
-
-越南驻印度商务处援引越南海关局的数据显示，越南与印度双边贸易持续呈现强劲增长态势。2026年前10个月，两国进出口总额达到171亿美元，同比增长27.4%，超过2025年全年水平，创下两国贸易关系史上的最高纪录。
-
-標籤：越印双边贸易、进出口创历史新高、越南贸易顺差、手机与电子产品出口、咖啡出口、'越印双边贸易、咖啡出口'
-
-
----
-### 彰显越南榴莲的强劲吸引力【图表新闻】
-
-*2026-12-14 16:35｜更新：2026-12-14 17:09｜Nhan Dan Online*
-
-榴莲目前是越南最具高附加值的农产品之一。越南农业与环境部提出，2026年榴莲出口额力争至少持平2025年38.5亿美元的水平，并有望达到约40亿美元；同时着力推进市场多元化、品质标准化及原产地追溯，全面提升加工与物流能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3d6GvleJpLCraskBrEJuaBJ_qCQ0WvAxDacU64z4HPug%2Fsau.jpg.webp&q=75"></div>
-
-2026年12月15日星期二 10:22
-
-越南外汇和黄金市场的相关信息【图表新闻】
-
-2026年12月15日上午，越南国家银行所公布的越盾对美元的中心汇率为25701。
-
-標籤：越南榴莲、出口额、品质标转化、原产地追溯、'越南榴莲、原产地追溯'
-
-
----
-### 2027年APEC'越南年'：彰显越南在多边机制中的引领能力
-
-*2026-12-14 16:24｜更新：2026-12-14 22:02｜Nhan Dan Online*
-
-老挝媒体发表文章称，越南在中国举行的2026年亚太经合组织（APEC）领导人会议期间正式从中国接过2027年APEC东道主职责。这是越南在参与亚太经合组织合作近30年历程中第三次肩负这一重要职责。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1eEpyrTQa-Ad9ju0dSCZF81xBbxtNaxwtmv6BfI4oyRA%2F1-1376.jpg.webp&q=75"></div>
-
-2026年12月15日星期二 11:36
-
-为期四天的2026年越南国际防务展精彩落幕。此次展会不仅展示了新产品，还展现了越南国防工业从传统生产向自主掌握现代技术转变的历程。
-
-標籤：APEC“越南年”、多边机制、引领能力、'APEC“越南年”、引领能力'
 
 
 ---
@@ -520,7 +530,7 @@ APEC 2027：越南提出科技合作倡议的契机
 
 12月14日上午，越南政府总理黎明兴在河内出席2027年医疗卫生工作部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -534,7 +544,7 @@ APEC 2027：越南提出科技合作倡议的契机
 
 当地时间12月13日下午在佛罗里达州迈阿密，在出席G20峰会并在美国开展系列双边活动期间，越共中央总书记、国家主席苏林在全球技术论坛上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -550,9 +560,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1Ky_Uk6-iU1HZxNpFHU4t4pCk1RNfCdzf9gd5gFU7d6Q/1.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月13日星期日 12:06
+2026年12月14日星期一 00:48
 
-12月11日，越共中央委员、国会副主席阮尹英上将同俄罗斯联邦会议国家杜马国防委员会主席弗拉基米尔·卡萨托诺夫（Vladimir Kasatonov）举行工作会谈。
+越共中央总书记、国家主席苏林会见美国企业及跨国集团代表
+
+当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
 
 標籤：苏林总书记、国家主席、G20峰会、全球技术论坛、'苏林总书记、全球技术论坛'
 
@@ -566,11 +578,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:37
+2026年12月11日星期五 22:54
 
-庆和省积极筹备2027年APEC系列活动
+越南学生获得第23届国际青少年科学奥林匹克竞赛的奖牌
 
-12月14日，庆和省人民委员会在芽庄与2027年亚太经合组织（APEC）国家秘书处工作组举行工作会议，就筹备举办APEC第一次高官会（SOM 1）及2027年APEC系列活动进行讨论。
+12月10日下午，河内市教育与培训局在内排国际机场迎接并祝贺代表越南参加第23届国际青少年科学奥林匹克竞赛（IJSO）并取得优异成绩的河内学生代表队。参加此次竞赛的6名河内学生全部获得奖牌，其中包括5枚银牌和1枚铜牌。
 
 標籤：解除IUU“黄牌”警告、IUU、海防市渔业、渔船数据标准化、渔船、'解除IUU“黄牌”警告、'
 
@@ -584,9 +596,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月11日星期五 22:53
+2026年12月11日星期五 22:54
 
-日前，越南驻哈萨克斯坦大使馆在阿斯塔纳同纳扎尔巴耶夫大学、阿斯塔纳信息技术大学、阿斯塔纳国际金融中心（AIFC）、阿斯塔纳国际科技园（Astana Hub）、河内理工大学、VinUniversity和邮政电信技术学院等合作伙伴以线上线下相结合的方式联合举行越哈创新对接论坛。
+越南学生获得第23届国际青少年科学奥林匹克竞赛的奖牌
+
+12月10日下午，河内市教育与培训局在内排国际机场迎接并祝贺代表越南参加第23届国际青少年科学奥林匹克竞赛（IJSO）并取得优异成绩的河内学生代表队。参加此次竞赛的6名河内学生全部获得奖牌，其中包括5枚银牌和1枚铜牌。
 
 標籤：广义省、IUU、黄牌、eCDT应用程序、'广义省、eCDT应用程序'
 
@@ -600,9 +614,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年11月30日星期一 16:09
+2026年12月01日星期二 10:39
 
-工厂扩大生产规模，生产线不断升级，数千个就业岗位随之增加，这些变化正为宁平省经济社会发展注入新的动力。在保持工业增长的同时，如何提高就业质量、增加产品附加值，确保工业发展与基础设施建设和生态环境保护相协调，正成为当地面临的挑战。
+越南评估报告股份公司（Vietnam Report）11月30日正式公布了2026年物流企业十强和五强榜单。排名结果显示，随着国际贸易不断扩大，物流行业领先企业的营业收入规模保持良好增长势头，同时也反映出燃料成本波动带来的压力，以及多式联运基础设施互联互通亟待重构的要求。
 
 標籤：第68号决议、经济增长、空间、私营经济、'第68号决议、私营经济'
 
@@ -641,6 +655,38 @@ APEC 2027：越南提出科技合作倡议的契机
 日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
+
+
+---
+### 表彰126家工业、贸易与服务典型企业【组图】
+
+*2026-12-15 06:52｜Nhan Dan Online*
+
+12月14日晚，越南工贸部在河内举行2026年“越南工业、贸易与服务奖”表彰暨颁奖典礼。越共中央政治局委员、政府常务副总理范嘉足，中央各部委、行业领导代表和企业界代表出席活动。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXmj_pQdWDBi-hQPaTqCzUtPUqLtANf7d6jRwy5VNUYlxGbZQVsYltDcDmeMhxnKlL_wn4SI-4PaSTj-p5hNLuuT/viber-image-2026-04-24-15-05-12-011jpg.jpg.avif?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴主持会议。"></div><p align="center"><em>越南政府总理黎明兴主持会议。</em></p>
+
+越南政府总理黎明兴主持召开全国促进2026年公共投资资本分配与拨付工作会议【组图】
+
+標籤：工业、贸易、服务、表彰典礼、典型企业、'工业、典型企业'
+
+
+---
+### 《人民报》社总编辑黎国明会见古巴《格拉玛报》代表团【组图】
+
+*2026-12-14 23:11｜更新：2026-12-14 23:15｜Nhan Dan Online*
+
+12月14日下午，在河内市鼓街71号《人民报》社总部，越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明会见了前来访问并举行工作会谈的古巴《格拉玛报》代表团。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3xCRFE8IudQq6N-RVkp3kE069B3eEliPewqtXJe7-GFw/1-6196.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月12日星期六 21:12
+
+越南国会主席陈青敏会见俄越友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫【组图】
+
+当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了由俄罗斯越南友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫（Vladimir Petrovich Buyanov）率领的俄罗斯越南友好协会和俄罗斯退伍军人协会代表团。
+
+標籤：《人民报》社总编辑黎国明、古巴、格拉玛报、'《人民报》社总编辑黎国明、格拉玛报'
 
 
 ---
@@ -684,9 +730,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-2026年06月30日星期二 22:53
+2026年12月14日星期一 20:04
 
-越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
+2026年越南国际防务展接待观众近70万人次【视频】
+
+12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -700,9 +748,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-2026年06月30日星期二 22:53
+2026年12月14日星期一 20:04
 
-越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
+2026年越南国际防务展接待观众近70万人次【视频】
+
+12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -726,37 +776,37 @@ APEC 2027：越南提出科技合作倡议的契机
 
 
 ---
-### 越南外汇和黄金市场的相关信息【图表新闻】
+### 凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想
 
-*2026-12-15 10:22｜更新：2026-12-15 11:35｜Nhan Dan Online*
+*2026-12-14 22:00｜更新：2026-12-14 22:34｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgrhEWWHiP8_CPXKFVWYZ-HSL1K5qLvQUuHjkf2kVuO8w/ty-gia-110.png.webp?w=1200&ssl=1&quality=75"></div>
+12月11日，以“2045年的越南：通往未来之门”为主题的2026年越南全球影响力人士论坛（VGL Forum 2026）在巴黎举行，旨在发挥全球越南人的智力资源、实践经验、先进技术与人脉网络优势，为建设发展、富强和繁荣的越南作出贡献。
 
-2026年12月15日星期二 10:22
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3iZWAZWM43gZkSxxBXxQx2YXdSytlDejmpT9FnXyl3tw/1-1276.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-越南外汇和黄金市场的相关信息【图表新闻】
+2026年12月15日星期二 14:07
 
-2026年12月15日上午，越南国家银行所公布的越盾对美元的中心汇率为25701。
+2027年亚太经合组织越南年：全面做好各项会议和活动的医疗卫生保障工作
 
-標籤：汇率中心、美元、人民币、越南盾、黄金价格、'汇率中心、黄金价格'
+全面做好2027年亚太经合组织越南年各项会议和活动的医疗卫生保障工作，是贯穿始终的目标。要坚持预防为主，做到早发现、早处置，及时妥善应对各类突发情况，保障与会代表和服务保障人员的身体健康，确保医务人员安全，同时确保当地日常医疗卫生服务和诊疗工作平稳有序开展。
+
+標籤：凝聚全球越南智慧、融入国际、越南全球影响力人士论坛、全球越南科学家和专家协会、海外越南人、'凝聚全球越南智慧、海外越南人'
 
 
 ---
-### 义安省：成为国家增长极的渴望
+### 嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-*2026-12-14 19:08｜更新：2026-12-14 22:22｜Nhan Dan Online*
+*2026-12-15 11:17｜更新：2026-12-15 11:26｜Nhan Dan Online*
 
-胡志明主席第二次回乡探访（1961年12月8日至10日）距今已有65年，但他老人家当年语重心长的嘱托至今依然历久弥新，成为激励和指引义安省党委、政府和人民克服重重困难与战胜所有挑战，建设更加文明而美丽家乡的行动指南和动力源泉。
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7icUOk_EiuiizkaFnDzcGEm8J-EiPuD2kk4_qeYTS7rkw/1512gl1.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgNE-88ehlDVUatV10u_EcAHkO3i02eaoDnB-9VyY4dbg%2Fbo-xung.jpg.webp&q=75"></div>
+2026年12月15日星期二 11:17
 
-2026年12月11日星期五 18:26
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-将越南三地美食与OCOP产品推向国际友人
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
-在河内嘉林机场举行的2026年越南国际防务展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
-
-標籤：义安省、国家级增长极、增长极、胡伯伯、胡志明主席、'义安省、胡志明主席'
+標籤：嘉莱省、APEC、历史文化价值、'嘉莱省、历史文化价值'
 
 
 ---
@@ -766,7 +816,7 @@ APEC 2027：越南提出科技合作倡议的契机
 
 越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1Edzr6Der0RgwZfQ7PlxU0SpqY2JKLPX_NCqAl5Vb8ieeqwrWyfmG1c3x6lzHIkNRVTOfpZ898fGZpHanlIqU1Wucik7Tb62Ari93mnJqM_Sf6gkNFrwMQ2nFOuM-Bz7o/vnanet-potal-van-hoa-viet-nam-toa-sang-tai-le-hoi-ngoai-giao-la-haye.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1Edzr6Der0RgwZfQ7PlxU0SpqY2JKLPX_NCqAl5Vb8ieeqwrWyfmG1c3x6lzHIkNRVTOfpZ898fGZpHanlIqU1Wucik7Tb62Ari93mnJqM_Sf6gkNFrwMQ2nFOuM-Bz7o%2Fvnanet-potal-van-hoa-viet-nam-toa-sang-tai-le-hoi-ngoai-giao-la-haye.jpg.webp&q=75"></div>
 
 2026年12月15日星期二 11:17
 
@@ -784,7 +834,7 @@ APEC 2027：越南提出科技合作倡议的契机
 
 通过赠送《未来之壳》（Cover of Future））画作印刷版，画家阮氏金德希望进一步传播环保信息，助力世界各地开展植树活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEIRXErE73JS2OgleRz5aDccovp3sF27imNpbl8pag1wOn8FAKJemmlmE25rRH_ht0eQ7eLTZ5qgOcH71XJjh1u/2aoborincfyswlz2zcrj0k0liihcq2mfmdmhwyr2.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEIRXErE73JS2OgleRz5aDccovp3sF27imNpbl8pag1wOn8FAKJemmlmE25rRH_ht0eQ7eLTZ5qgOcH71XJjh1u%2F2aoborincfyswlz2zcrj0k0liihcq2mfmdmhwyr2.jpg.webp&q=75"></div>
 
 2026年12月15日星期二 11:17
 
@@ -793,33 +843,3 @@ APEC 2027：越南提出科技合作倡议的契机
 日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：阮氏金德、画家、《未来之壳》、韩国圆佛教、'阮氏金德、韩国圆佛教'
-
-
----
-### 宁平迎来数千名体育舞蹈选手参赛
-
-*2026-12-14 19:39｜更新：2026-12-14 20:55｜Nhan Dan Online*
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD02Y2Guy-uDE2r_v77gzksZzxb7yGh1L9XUVwQ9hIyEmg/1-1572.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-2026年12月14日星期一 19:39
-
-12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
-
-標籤：宁平省、体育舞蹈、亚洲世界级赛事、'宁平省、亚洲世界级赛事'
-
-
----
-### 2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
-
-*2026-12-13 23:45｜Nhan Dan Online*
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Fk96FC9hbIa_59YT-Fc9XELMnZKKP4CYsGpDhhp9isw/2026-12.png.webp?w=1200&ssl=1&quality=75"></div>
-
-2026年12月13日星期日 23:45
-
-2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
-
-2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
-
-標籤：午夜马拉松赛、庆和省、芽庄、'午夜马拉松赛、芽庄'

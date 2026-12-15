@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T06:45:19+00:00</updated>
+  <updated>2026-12-15T07:05:03+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,38 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/indonesian-worker-killed-in-serbia-explosion/107498132</id>
+    <title><![CDATA[How an explosion in Serbia highlights dangers for migrant labour]]></title>
+    <updated>2026-12-15T07:05:03+00:00</updated>
+    <author>
+      <name>Natasya Salim</name>
+    </author>
+    <content type="html"><![CDATA[<p>Economic pressure in Indonesia has forced many to look for work abroad. That has led some to Serbia, where they were caught up in a devastating explosion.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/indonesian-worker-killed-in-serbia-explosion/107498132"/>
+    <summary><![CDATA[Economic pressure in Indonesia has forced many to look for work abroad. That has led some to Serbia, where they were caught up in a devastating explosion.]]></summary>
+    <category term="Industrial Accidents and Incidents"/>
+    <published>2026-12-15T07:05:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/petition-calls-for-tougher-penalties-for-youth-mob-violence/107501542</id>
+    <title><![CDATA[Teen's brutal machete attack sparks push for tougher youth violence laws]]></title>
+    <updated>2026-12-15T07:00:00+00:00</updated>
+    <author>
+      <name>Lucy Murray</name>
+    </author>
+    <content type="html"><![CDATA[<p>A Perth mother launches a petition calling for tougher laws to address youth mob violence after her son was brutally assaulted by a group of teenagers at an out-of-control party.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/petition-calls-for-tougher-penalties-for-youth-mob-violence/107501542"/>
+    <summary><![CDATA[A Perth mother launches a petition calling for tougher laws to address youth mob violence after her son was brutally assaulted by a group of teenagers at an out-of-control party.]]></summary>
+    <category term="Youth Crime"/>
+    <category term="Crime"/>
+    <category term="Police"/>
+    <category term="Young People"/>
+    <category term="Assault"/>
+    <published>2026-12-15T07:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/scone-football-players-jailed-for-rape/107416076</id>
     <title><![CDATA[Rugby league players jailed for at least four years over rape of woman]]></title>
@@ -131,7 +163,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698</id>
-    <title><![CDATA[Stock, shifts and systems still disrupted a week on from Woolworths hack]]></title>
+    <title><![CDATA[Woolworths struggles to track stock and roster staff a week into cyber attack]]></title>
     <updated>2026-12-15T05:21:54+00:00</updated>
     <author>
       <name>Bronwyn Herbert and Cam Wilson</name>
@@ -159,15 +191,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112</id>
-    <title><![CDATA[TAFE NSW latest cyber security victim with information accessed]]></title>
+    <title><![CDATA[Legal Aid NSW, NSW Police website latest victims of cyber attacks]]></title>
     <updated>2026-12-15T05:01:35+00:00</updated>
     <author>
-      <name>Nick Dole</name>
+      <name>Nick Dole and Ethan Rix</name>
     </author>
-    <content type="html"><![CDATA[<p>TAFE NSW has become the latest victim of a cyber security incident, after someone gained unauthorised information about staff and students.
+    <content type="html"><![CDATA[<p>Legal Aid NSW, TAFE and a NSW Police website have become the latest victims of cyber security incidents.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"/>
-    <summary><![CDATA[TAFE NSW has become the latest victim of a cyber security incident, after someone gained unauthorised information about staff and students.]]></summary>
+    <summary><![CDATA[Legal Aid NSW, TAFE and a NSW Police website have become the latest victims of cyber security incidents.]]></summary>
     <category term="Cyber Security"/>
     <category term="Cyber Crime"/>
     <published>2026-12-15T05:01:35+00:00</published>
@@ -345,34 +377,5 @@
     <category term="Weather"/>
     <category term="Farmers"/>
     <published>2026-12-15T02:32:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/howe-oklahoma-police-force-resigns/107501076</id>
-    <title><![CDATA[Entire police force in rural US town resigns after 70yo tasered three times]]></title>
-    <updated>2026-12-15T02:15:08+00:00</updated>
-    <author>
-      <name>Elissa Fitzgerald</name>
-    </author>
-    <content type="html"><![CDATA[<p>A town in rural Oklahoma is without local law enforcement after a controversial traffic stop led to the resignation of all its officers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/howe-oklahoma-police-force-resigns/107501076"/>
-    <summary><![CDATA[A town in rural Oklahoma is without local law enforcement after a controversial traffic stop led to the resignation of all its officers.]]></summary>
-    <category term="Law, Crime and Justice"/>
-    <category term="Police"/>
-    <published>2026-12-15T02:15:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/victoria-election-final-results-analysis-casey-briggs/107500520</id>
-    <title><![CDATA[Victorian election results show Labor perilously close to winning no seats]]></title>
-    <updated>2026-12-15T02:13:23+00:00</updated>
-    <author>
-      <name>Casey Briggs</name>
-    </author>
-    <content type="html"><![CDATA[<p>Final figures in Victoria's 88 electorates confirm the size of the Wilson government's victory and the scale of Labor's humiliation.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/victoria-election-final-results-analysis-casey-briggs/107500520"/>
-    <summary><![CDATA[Final figures in Victoria's 88 electorates confirm the size of the Wilson government's victory and the scale of Labor's humiliation.]]></summary>
-    <category term="Elections"/>
-    <published>2026-12-15T02:13:23+00:00</published>
   </entry>
 </feed>

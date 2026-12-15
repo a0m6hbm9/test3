@@ -1,3 +1,71 @@
+### 违保护令偷拍邻居 六旬妇抢证物挑衅警
+
+*2026-12-15 15:22｜管雅凡*
+
+违保护令偷拍邻居 六旬妇抢证物挑衅警 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/12ed7865dcb6843529de31466cfa1452465a689a320f0807ae623953b21fc9a0?w=1200&ssl=1&quality=75" alt="被告到邻居单位外。 （受访者提供）"></div><p align="center"><em>被告到邻居单位外。 （受访者提供）</em></p>
+
+68岁妇女与邻居发生纠纷，法庭发出保护令，禁止她拍摄邻居一家人的照片或视频。妇女不仅违反保护令偷拍邻居母女，还在警方上门调查时抢走警员手中的记忆卡、朝警员踢腿，甚至出言威胁，昨判监9周。
+
+被告是68岁的本地妇女冯益婉（译音）。她面对妨碍司法公正、威胁公务员、对警员动粗、以及抵触防止骚扰法令等的9项控状。控方以其中4项提控，余项由法官下判时纳入考量。被告认罪后被判坐牢9周。
+
+根据案情，被告住在中部的一座组屋，与同层一户邻居有纠纷。该户住着一对夫妻与7岁的女儿。根据儿童与青少年法令，媒体不得报道任何可能泄露未成年人身份的信息。
+
+由于被告涉及多起需要警方介入的邻里纠纷，男邻居因此向法庭申请保护令。
+
+法庭于今年1月20日发出加速保护令，禁止被告拍摄邻居一家三口的照片或视频。保护令有效至今年12月31日。
+
+今年3月13日下午，被告拨打999报警，称邻居安装摄像头偷拍她，还骂她“变态”，令她感到压力。警员到场后，被告透露自己当天曾拍下邻居妻子和女儿离开住家的画面。警员因此通知她，将取走她的手机及里面的记忆卡。
+
+被告知道自己违反保护令，突然捉住警员的手，抢走记忆卡后走进屋内，并将记忆卡朝屋内丢去。
+
+警员尝试进入单位时，被告扬言：“你进来，我就跳下去。”
+
+警员捉住她的右前臂时，她向后退，并朝警员踢腿，警员及时避开。被告随后被捕，隔日获保释。
+
+完整报道，请翻阅2026年12月15日的《新明日报》。
+
+標籤：偷拍、邻居纠纷
+
+
+---
+### 新科大征集10公吨贝壳 拟建50米活礁保卫海岸
+
+*2026-12-15 15:21｜李嘉敏*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b7aa98d9761b8abf02da03c20db534529eae1b4eec42530b76063aed68a733c5?w=1200&ssl=1&quality=75" alt="新加坡科技设计大学气候适应研究中心希望收集到10公吨的贝壳，在海岸建造50米的活礁，以减弱海浪拍岸的冲击力，也为海洋生物提供栖息地。图为研究员将收到的贝壳洗净后放在阳光下曝晒。 （新加坡科技设计大学气候适应研究中心提供）"></div><p align="center"><em>新加坡科技设计大学气候适应研究中心希望收集到10公吨的贝壳，在海岸建造50米的活礁，以减弱海浪拍岸的冲击力，也为海洋生物提供栖息地。图为研究员将收到的贝壳洗净后放在阳光下曝晒。 （新加坡科技设计大学气候适应研究中心提供）</em></p>
+
+贝类海鲜是本地人常吃的美食，餐后留下的贝壳如今有大用，可以成为保护我国海岸线的好东西。
+
+新加坡科技设计大学 推出计划，呼吁餐饮业者协助收集客人餐后留下的海鲜贝壳，目标是10公吨。这些贝壳将用来建造长达50米的海岸活礁，以减弱海浪拍岸的冲击力，也为海洋生物提供栖息地。
+
+新科大气候适应研究中心（Centre for Climate Adaptation，简称CCA）星期二（12月15日）发文告说，中心推出名为Shellforce的计划，向餐饮业者征集牡蛎、贻贝、蚌、蛤蜊等海鲜的废弃贝壳。目前已有五家业者响应，收到1公吨的贝壳。
+
+研究团队会把收集到的贝壳清洗、晒干，再装入特制钢笼，沿着海岸部署，形成活体防波堤，以减弱海浪冲击力。由于贝壳富含碳酸钙，还可供牡蛎幼体和其他海洋生物附着，促进海洋生物繁衍生长。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef3a4ccf06f1888a8eb2aa9776d811b7d829101cc19cf4bc86467a6c6b2d012b?w=1200&ssl=1&quality=75" alt="气候适应研究中心将收集到的贻贝壳洗净后铺开晒干。除了餐饮业者，公众、学校及社区团体都可报名成为志愿者，协助收集和处理贝壳。（新加坡科技设计大学气候适应研究中心提供）"></div><p align="center"><em>气候适应研究中心将收集到的贻贝壳洗净后铺开晒干。除了餐饮业者，公众、学校及社区团体都可报名成为志愿者，协助收集和处理贝壳。（新加坡科技设计大学气候适应研究中心提供）</em></p>
+
+文告指出，气候变化使海平面上升和海岸侵蚀加剧，新加坡等岛国首当其冲。目前，我国约70%的海岸线已有海堤和防波堤等设施保护，但仍须探索更多可兼顾海岸防护与海洋生态保育的方案，辅助现有设施。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e81d46458fc99e5bb628550dd2205a30763f38c0b6280f07e1b6c93a958dba21?w=1200&ssl=1&quality=75" alt="海洋环境变化难料 黄丹威：科研和人才培养不能停"></div><p align="center"><em>海洋环境变化难料 黄丹威：科研和人才培养不能停</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd8b51ec98f27b06f173356cf4410292e1909523f9ef792a2b25c3b8e5662899?w=1200&ssl=1&quality=75" alt="“西部岛屿”计划引环保忧虑 本地六成珊瑚礁或永久消失"></div><p align="center"><em>“西部岛屿”计划引环保忧虑 本地六成珊瑚礁或永久消失</em></p>
+
+气候适应研究中心主任卡斯特罗（Eva Castro）教授指出，活礁与传统的海岸防护设施不同，它可随着海洋生物的附着和生长不断发展，有利于海岸防护与生态修复。
+
+她说：“我们希望通过这项计划，鼓励人们重新审视废弃物，意识到日常资源可以得到更充分的利用。”
+
+至今已参与计划的五家业者是Avant Fine Foods、Culina at COMO Dempsey、Greenwood Fish Market、新加坡W酒店，以及新加坡圣淘沙索菲特度假酒店。
+
+Avant Fine Foods大约一个半月前参与，每周捐赠30公斤至50公斤的贝壳。经理王立蕊说：“这些贝类海鲜从大海捞起后运抵新加坡，端上餐桌，最终让它们回归大海，再合适不过。”
+
+除了餐饮业者，公众、学校和社区团体也可报名成为志愿者，协助收集和处理贝壳。有意捐赠贝壳或加入志愿工作者，可通过Shellforce网站（ https://cca-sg.com/shellforce ）了解详情。
+
+標籤：新加坡科技设计大学、环保、海洋、海岸防护
+
+
+---
 ### 中国游客减少印度上升 11月访新旅客同比减少7%
 
 *2026-12-15 14:27｜苏秉苓*
@@ -96,7 +164,7 @@
 
 黄总理和欧盟委员会主席 冯德莱恩 已是旧识。黄总理在脸书发文说，他很高兴同对方叙旧交流，并讨论如何从双边层面和通过亚细安的渠道，进一步加强新加坡与欧盟的关系。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ac889cfd59806af6465727ca4787d73b2ba3ed97e6fba93bd8b51a76c2376e7?w=1200&ssl=1&quality=75" alt="黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题"></div><p align="center"><em>黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ac889cfd59806af6465727ca4787d73b2ba3ed97e6fba93bd8b51a76c2376e7&q=75" alt="黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题"></div><p align="center"><em>黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/84fd285f3a5e2f953061747e097880b48c7c13c977ab5e431361ae69c59854ed?w=1200&ssl=1&quality=75" alt="黄循财总理：各国须除障碍勿筑新墙 精简程序降低不必要成本"></div><p align="center"><em>黄循财总理：各国须除障碍勿筑新墙 精简程序降低不必要成本</em></p>
 
@@ -318,29 +386,25 @@ https://go.gov.sg/sna-engagement-068
 
 
 ---
-### 樟宜机场网安调查：个资外泄涉8月1日前部分航班 不含图像文件
+### 中国甘肃地震多人死伤 朝韩领导人表慰问
 
-*2026-12-15 10:02｜周岳翔*
+*2026-12-15 15:04｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0132c0b394a19738cebf7c7ede2b4af291b2c8eeb4934df5f346dd0469392109?w=1200&ssl=1&quality=75" alt="樟宜机场集团已向警方报案，并正与新加坡网络安全局、个人资料保护委员会，以及新加坡民航局等相关机构密切合作，共同展开调查。 （档案照片）"></div><p align="center"><em>樟宜机场集团已向警方报案，并正与新加坡网络安全局、个人资料保护委员会，以及新加坡民航局等相关机构密切合作，共同展开调查。 （档案照片）</em></p>
+中国甘肃星期一（12月14日）发生5.8级地震，造成多人死伤，朝韩两国领导人向受害者家属表示慰问。
 
-针对近期发生的网络安全事件， 樟宜机场集团 的最新调查结果显示，此次被窃取的个人资料涉及在今年8月1日之前完成的部分航班。8月1日及之后完成的航班信息均未受到影响。此外，被盗数据中不包含任何图像文件。
+据朝中社报道，朝鲜领导人金正恩星期二（15日）向中国国家主席习近平致慰问电。金正恩在电文中说，惊悉中国甘肃和宁夏“发生地震造成人员伤亡和财产损失的不幸消息，向总书记同志、中国党和政府、人民以及受害者及其家属表示最诚挚的慰问”。
 
-樟宜机场集团星期二（12月15日）发声明通报，调查正持续进行中。目前正与各航空公司合作，陆续通知受影响的乘客。
+金正恩也说：“我们把兄弟的中国人民所遭受的不幸和悲伤当作自己的痛苦。衷心希望灾害后果早日消除，灾区人民恢复平安和安定生活。”
 
-集团已向警方报案，并正与新加坡网络安全局、个人资料保护委员会，以及新加坡民航局等相关机构密切合作，共同展开调查。
+韩国总统李在明也在星期二于社交平台X（原称推特）发文称，惊悉中国甘肃省发生地震，造成重大人员伤亡，他对此深感痛惜。他谨代表韩国政府和国民，向地震遇难者表示深切哀悼，向遇难者家属和受灾居民致以诚挚的慰问。
 
-集团也提醒广大乘客，应继续对潜在的身份欺诈和网络钓鱼行为保持高度警惕，尤其是针对声称来自航空公司、机场运营商或政府机构的不明电子邮件、电话或短信。
+李在明也说，希望在中国政府和有关部门迅速开展救援工作和恢复重建工作的努力下，受灾群众能够早日恢复平静安宁的正常生活。
 
-对于此次事件引发的担忧，樟宜机场集团表示理解，并向所有受影响的人致以歉意。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e5af7ed556646e618d293081c45ee1834894674b81c27052aaf51a28b95c1dd&q=75" alt="甘肃地震致62人死亡 习近平要求最大限度减少人员伤亡"></div><p align="center"><em>甘肃地震致62人死亡 习近平要求最大限度减少人员伤亡</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b048a9044c4cf68b0a9dfeb674ef423b5ccd0e7ed56a7c059031fbe96140f876?w=1200&ssl=1&quality=75" alt="樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护"></div><p align="center"><em>樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护</em></p>
+这场地震发生在星期一凌晨5时13分，震源深度10公里，震中位于甘肃省会宁县老君坡镇老君村，已造成至少62人死亡，129人受伤。习近平已要求全力做好人员搜救与伤者救治工作，最大限度减少人员伤亡。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e54195b56a9dcfb58a865197de3bc672252638b06949436c34dd88b654ad492?w=1200&ssl=1&quality=75" alt="樟宜机场乘客资料外泄 民航局指示航空业加强网安防护"></div><p align="center"><em>樟宜机场乘客资料外泄 民航局指示航空业加强网安防护</em></p>
-
-樟宜机场集团12月6日发现这起网络安全事件，并在上星期四（10日）向外界通报，云端计算环境遭未经授权访问， 约170万名乘客的护照资料被窃取 ，但信用卡或银行账户资料并未外泄。
-
-標籤：樟宜机场集团、樟宜机场、网络攻击、网络袭击、资料外泄、网络安全、云端服务
+標籤：地震、习近平、韩国、朝鲜、甘肃、金正恩、李在明
 
 
 ---
@@ -360,7 +424,7 @@ https://go.gov.sg/sna-engagement-068
 
 自2018年起，国民党停发现金年终奖金，时任党主席朱立伦以礼券慰劳党工，金额逐年调整，去年达1万元。郑丽文去年11月上任后，国民党秘书长李乾龙今年1月宣布发放相当于三分之一至半个月薪资的现金慰问金。
 
-除维持党务正常运作，郑丽文接任后还须筹措去年3月大罢免期间，时任国民党主席朱立伦因应罢免相关法律攻防衍生出的费用。国民党青年部主任李昶志日前曾披露，郑丽文接任主席后，筹措并结清了上述2700多万元的律师费，还不包括近百名志工的缓起诉金。
+除维持党务正常运作，郑丽文接任后还须筹措去年3月大罢免期间，时任国民党主席朱立伦因应罢免相关法律攻防衍生出的费用。国民党青年部主任李昶志曾披露，郑丽文接任主席后，筹措并结清了上述2700多万元的律师费，还不包括近百名志工的缓起诉金。
 
 九合一选举结束后，郑丽文陆续下乡召开检讨会及感恩茶会，星期一（12月14日）再南下高雄听取地方意见。国民党高雄市党部主委柯志恩证实，待郑丽文走访各县市后，党中央将提出选后总检讨，立委补选人选也已展开征询。
 
@@ -524,7 +588,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 *2026-12-15 10:47｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/66794f2d942e518f02fa661c9b8ff21df7459019d84cb430ee1054ca52ffaaa8?w=1200&ssl=1&quality=75" alt="中国国家主席习近平（右三）在美国迈阿密当地时间星期一（12月14日）下午出席二十国集团（G20）峰会期间，会见法国总统马克龙（左四）。 （新华社）"></div><p align="center"><em>中国国家主席习近平（右三）在美国迈阿密当地时间星期一（12月14日）下午出席二十国集团（G20）峰会期间，会见法国总统马克龙（左四）。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66794f2d942e518f02fa661c9b8ff21df7459019d84cb430ee1054ca52ffaaa8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（右三）在美国迈阿密当地时间星期一（12月14日）下午出席二十国集团（G20）峰会期间，会见法国总统马克龙（左四）。 （新华社）"></div><p align="center"><em>中国国家主席习近平（右三）在美国迈阿密当地时间星期一（12月14日）下午出席二十国集团（G20）峰会期间，会见法国总统马克龙（左四）。 （新华社）</em></p>
 
 中国国家主席习近平在二十国集团（G20）峰会与法国总统马克龙进行场边会晤时说，中欧关系处在关键节点。能否作出顺应时代潮流、符合中欧双方人民利益的正确选择，考验双方的战略眼光。
 
@@ -536,7 +600,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 习近平续称，双方要共同维护以联合国为核心的国际体系，加强在G20等多边机制内的沟通和协调，相互支持对方提出的重大倡议，共同应对人工智能治理、能源安全、气候变化等全球性挑战。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303?w=1200&ssl=1&quality=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303&q=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
 
 至于中欧关系，习近平强调，发展好中欧关系不仅有利于双方，也对构建平等有序的世界多极化、维护世界和平稳定意义重大。双方要锚定伙伴定位，坚持坦诚对话、平等协商，在新的产业分工格局中开辟新的合作空间，做大合作蛋糕，推动中欧经贸关系不断向前发展。
 
@@ -554,7 +618,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 *2026-12-15 10:26｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/736be6800a858bb76e976af782e1900325ce9c327ae166f4107d27862f76a038?w=1200&ssl=1&quality=75" alt="中国新建住宅价格在11月再度下滑。图为广东惠州在建住宅楼，摄于2024年10月10日。 （路透社档案照片）"></div><p align="center"><em>中国新建住宅价格在11月再度下滑。图为广东惠州在建住宅楼，摄于2024年10月10日。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F736be6800a858bb76e976af782e1900325ce9c327ae166f4107d27862f76a038%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国新建住宅价格在11月再度下滑。图为广东惠州在建住宅楼，摄于2024年10月10日。 （路透社档案照片）"></div><p align="center"><em>中国新建住宅价格在11月再度下滑。图为广东惠州在建住宅楼，摄于2024年10月10日。 （路透社档案照片）</em></p>
 
 星期二（12月15日）发布的官方数据显示，中国新建住宅价格在11月再度下滑。
 
@@ -584,9 +648,9 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 据中国央视新闻报道，习近平美国当地时间星期一（12月14日）晚出席美国总统特朗普夫妇在海湖庄园为G20峰会各代表团团长举行的欢迎晚宴。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfcf3c3561f58411138530e35cdf72ae1bcfaa860b9eda4cefe7826d4b5f3996?w=1200&ssl=1&quality=75" alt="美国总统特朗普（中）和夫人梅拉尼娅（右）当地时间星期一（12月14日）欢迎中国国家主席习近平到海湖山庄出席G20峰会欢迎晚宴。（路透社）"></div><p align="center"><em>美国总统特朗普（中）和夫人梅拉尼娅（右）当地时间星期一（12月14日）欢迎中国国家主席习近平到海湖山庄出席G20峰会欢迎晚宴。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a79180fa2a38598165f384760559321a87bcce57d92a5d2d70e226abd25e2d5b?w=1200&ssl=1&quality=75" alt="中国国家主席习近平当地时间星期一（12月14日）乘车抵达海湖山庄，出席美国总统特朗普夫妇为G20峰会各代表团团长举行的欢迎晚宴。（法新社）"></div><p align="center"><em>中国国家主席习近平当地时间星期一（12月14日）乘车抵达海湖山庄，出席美国总统特朗普夫妇为G20峰会各代表团团长举行的欢迎晚宴。（法新社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/76bf06649172d57727338159f4e45b1eb45d4d547283bbc53dab76569f94be7c?w=1200&ssl=1&quality=75" alt="美国总统特朗普夫妇当地时间星期一（12月14日）在海湖山庄迎接中国国家主席习近平出席G20峰会欢迎晚宴后合影。（法新社）"></div><p align="center"><em>美国总统特朗普夫妇当地时间星期一（12月14日）在海湖山庄迎接中国国家主席习近平出席G20峰会欢迎晚宴后合影。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbfcf3c3561f58411138530e35cdf72ae1bcfaa860b9eda4cefe7826d4b5f3996&q=75" alt="美国总统特朗普（中）和夫人梅拉尼娅（右）当地时间星期一（12月14日）欢迎中国国家主席习近平到海湖山庄出席G20峰会欢迎晚宴。（路透社）"></div><p align="center"><em>美国总统特朗普（中）和夫人梅拉尼娅（右）当地时间星期一（12月14日）欢迎中国国家主席习近平到海湖山庄出席G20峰会欢迎晚宴。（路透社）</em></p>
 
 综合路透社和法新社报道，身穿深色中山装的习近平抵步时，获特朗普与第一夫人梅拉尼娅亲自迎接，三人亲切握手合照。习近平还在晚宴表演结束后，通过翻译员与梅拉尼娅交谈。
 
@@ -618,37 +682,35 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 
 ---
-### 习近平：中英可在维护多边主义和自由贸易发挥引领作用
+### 押注房市拖累银行失利 澳洲卖空者再受挫
 
-*2026-12-15 10:09｜联合早报*
+*2026-12-15 15:20｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/062d24db5c728d9ef74be4b36441860933a0fbe78267569171f2b8b0b3bd9a4a?w=1200&ssl=1&quality=75" alt="中国国家主席习近平（右三）在美国迈阿密当地时间星期一（12月14日）于二十国集团（G20）峰会期间，与英国首相伯纳姆（左二）举行场边会晤。 （法新社）"></div><p align="center"><em>中国国家主席习近平（右三）在美国迈阿密当地时间星期一（12月14日）于二十国集团（G20）峰会期间，与英国首相伯纳姆（左二）举行场边会晤。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ec67291434c4268056a6e5b2e46996e76104548e69be784752ce9bdc3c67261?w=1200&ssl=1&quality=75" alt="据报，联邦银行截至9月底的季度企业贷款增长14%，部分弥补了房贷业务下滑。 （路透社）"></div><p align="center"><em>据报，联邦银行截至9月底的季度企业贷款增长14%，部分弥补了房贷业务下滑。 （路透社）</em></p>
 
-中国国家主席习近平在二十国集团（G20）峰会与英国首相伯纳姆进行场边会晤时说，双方要深化贸易和投资合作，双方可以在维护多边主义和自由贸易方面发挥引领作用。
+押注澳大利亚房地产市场下滑将拖累银行股的卖空者，今年再度踢到铁板。尽管澳洲房市陷入低迷，当地银行股指数今年来仍逆势上涨近3%，令这场过去屡次导致对冲基金亏损的“寡妇交易”（widow-maker），再次让空头铩羽而归。
 
-据新华社报道，习近平当地时间星期一（12月14日）下午在迈阿密出席G20峰会期间会见伯纳姆。
+彭博社报道，澳洲四大银行的空头仓位在年底前持续攀升，其中联邦银行、西太平洋银行和国民银行的卖空比例，近几周更升至纪录高位。以联邦银行为例，卖空股份占其总股本的比例，已从年初的0.9%跃升至12月初的2.9%。
 
-习近平指出，明年是中英建立大使级外交关系55周年，双方要以此为契机，乘势而上，加强战略互信，深化互利合作，密切人文交流，推动中英长期稳定的全面战略伙伴关系不断迈上新台阶。
+这类卖空交易的逻辑在于，房价下跌、房贷需求放缓及坏账增加，终将重创高度依赖房贷业务的澳洲银行业。然而，当地银行的实际表现比部分投资者预期的更具韧性。
 
-谈到中英关系发展，习近平说，两国各领域合作深度互嵌，双方要进一步释放金融、生物医药、新能源、人工智能等合作潜力，创造更多增长红利。双方还要加强教育、文化、体育、艺术等合作，鼓励青年交流，激活地方交往，形成更多接地气、惠民生的成果。
+悉尼Atlas基金管理公司首席投资官戴夫（Hugh Dive）指出，今年不少坏账其实出现在私人信贷基金，而非传统银行。监管要求限制银行承接高风险贷款，在一定程度上为银行隔离信贷风险。
 
-此外，习近平也强调，中英作为联合国安理会常任理事国，需要担起大国责任，就事关世界和平稳定的重大问题加强战略沟通。明年中英将分别担任金砖合作机制和G20主席国，双方可以共同推动平等有序的世界多极化、普惠包容的经济全球化。
+同时，大型银行正积极扩大企业贷款，以抵消房贷业务疲弱的冲击。澳洲最大银行联邦银行截至9月底的季度现金利润增长8%，企业贷款增长14%，部分弥补了房贷业务的下滑。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303?w=1200&ssl=1&quality=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc3fea2789b0ac9ce4594249712e0a505d2a8a242ef374d5629c1fb8e88e5dde5&q=75" alt="澳洲工党民调跌至40年来最低 反对党联盟强势回升"></div><p align="center"><em>澳洲工党民调跌至40年来最低 反对党联盟强势回升</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf98df41bef914fb19f72e7130fb212fb3e9141a14b4ccc58f0327eb3de669f?w=1200&ssl=1&quality=75" alt="习近平：处理贸易不平衡办法是扩大互利合作"></div><p align="center"><em>习近平：处理贸易不平衡办法是扩大互利合作</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1c394924e1a79676577f6d2f1706befd7331a37da74efdf520d195c8e79e2d7?w=1200&ssl=1&quality=75" alt="澳洲接连遭遇网络攻击 阿尔巴尼斯将与AI巨头商讨对策"></div><p align="center"><em>澳洲接连遭遇网络攻击 阿尔巴尼斯将与AI巨头商讨对策</em></p>
 
-据路透社报道，在与习近平的首次面对面会晤中，伯纳姆在开场时说，他将对华采取与他在英格兰西北部担任大曼彻斯特市长时相同的“一贯”态度。
+不过，看淡前景的投资者认为，负面冲击只是尚未全面显现。新加坡Vantage Point资产管理公司首席投资长费雷斯（Nick Ferres）指出，5月公布的房地产税调整，以及今年五次加息的影响，仍会逐步传导至银行业；房市降温带来的信贷增长放缓，最终也将拖累盈利。
 
-谈到中国总理李强明年1月访问英国，伯纳姆说，这将是“今天会晤后，推进双方关系的下一步”。
+估值偏高则是另一项隐忧。L1基金经理兰道（Mark Landau）指出，联邦银行目前的股价相当于2027财年预期盈利的25倍，但在经济疲弱及坏账上升的背景下，银行未来三年的盈利预计每年仅增长约2%。
 
-他并称，“我们今天要让你知道，英国国王将邀请李总理到位于苏格兰的（英国王室夏季私人避暑行宫）巴尔莫勒尔堡（Balmoral Castle）”。
+尽管如此，卖空澳洲银行股仍面临强劲的资金阻力。由于银行股在澳洲主要股指中占据较大权重，加上股息可观、流动性高且盈利相对稳定，持续吸引本地投资者买入。近期人工智能（AI）相关股票遭抛售时，银行股更受惠于避险资金流入。
 
-根据英国首相府发布的文告，伯纳姆在会谈中提出“英国关切的事项”，但两人同意“两国可本着互信与尊重在共同领域开展合作，同时在存在分歧领域保持开放对话”。
+悉尼Ten Cap投资管理公司基金经理刘君蓓（Jun Bei Liu）认为，做空澳洲银行的难处在于本地投资者的持续需求。她说：“做空时，过早看对，可能与看错一样代价高昂。”
 
-伯纳姆也提到，将在明年英国主办的G20峰会上聚焦人工智能（AI）议题，并就更好管理这项日新月异科技寻求国际社会的共识。
-
-標籤：二十国集团（G20）峰会、习近平、中英关系
+標籤：澳大利亚、房地产、银行股、投资、经济萎缩
 
 
 ---
@@ -698,7 +760,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 美国自2022年起限制对华出售最先进晶片后，英伟达一直通过销售符合规定、性能较低的产品维持中国业务。如今连这些合规产品也暂停交付，对华销售策略明显转向。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/78634a0918a8b232f88d88952a7afa9ddd6b9c9d8b95d964568e5845743a89d9?w=1200&ssl=1&quality=75" alt="习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步"></div><p align="center"><em>习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F78634a0918a8b232f88d88952a7afa9ddd6b9c9d8b95d964568e5845743a89d9&q=75" alt="习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步"></div><p align="center"><em>习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/aeead3b8d932eda319415efc5fbcde139e6dc719b28d75bfa17c73ca0a3a9e31?w=1200&ssl=1&quality=75" alt="美参院下周质询对华晶片出口漏洞 商务部长卢特尼克卸责财长贝森特"></div><p align="center"><em>美参院下周质询对华晶片出口漏洞 商务部长卢特尼克卸责财长贝森特</em></p>
 
@@ -724,7 +786,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 限制也延伸至政府以外，特朗普11月签署行政令，要求联邦承包商接获国会查询后通知白宫，并遵从扣留资料的指示，否则可能失去政府合约。白宫正考虑把限制扩大至其他企业、政治捐款人及个人，甚至起诉企业以阻止它们向国会提供资料。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44&q=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44?w=1200&ssl=1&quality=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/959617b3a7ed1a4a8dca065fabf6d2f9e1a61a51af8be19250bff64b057e1d95?w=1200&ssl=1&quality=75" alt="特朗普私产承办G20峰会 白宫称特朗普不会从中获利"></div><p align="center"><em>特朗普私产承办G20峰会 白宫称特朗普不会从中获利</em></p>
 
@@ -754,7 +816,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/592a029b8a32c69501e0426d4917adc2a17679501c5cfe618a009e30b00f1e0b?w=1200&ssl=1&quality=75" alt="Anthropic首席执行官坦言：难预测AI模型内部运作"></div><p align="center"><em>Anthropic首席执行官坦言：难预测AI模型内部运作</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/78634a0918a8b232f88d88952a7afa9ddd6b9c9d8b95d964568e5845743a89d9?w=1200&ssl=1&quality=75" alt="习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步"></div><p align="center"><em>习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F78634a0918a8b232f88d88952a7afa9ddd6b9c9d8b95d964568e5845743a89d9&q=75" alt="习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步"></div><p align="center"><em>习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步</em></p>
 
 巴西总统卢拉则指出，G20领导人峰会诞生于2008年金融危机，而监管不足正是危机滋生的背景。若AI发展再次以放松监管为前提，将是“酿成灾难的配方”。他也批评支撑AI投资热潮的融资安排不透明。
 
@@ -766,7 +828,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 *2026-12-15 10:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9c2b41b38abdf3129142d15f5d893df159e0bccad9d2fabf90b3f910bc55b0a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="朝中社11月26日发布的照片显示，朝鲜领导人金正恩视察核材料生产及武器研究设施，并呼吁扩大部署战术核武器。 （路透社）"></div><p align="center"><em>朝中社11月26日发布的照片显示，朝鲜领导人金正恩视察核材料生产及武器研究设施，并呼吁扩大部署战术核武器。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9c2b41b38abdf3129142d15f5d893df159e0bccad9d2fabf90b3f910bc55b0a?w=1200&ssl=1&quality=75" alt="朝中社11月26日发布的照片显示，朝鲜领导人金正恩视察核材料生产及武器研究设施，并呼吁扩大部署战术核武器。 （路透社）"></div><p align="center"><em>朝中社11月26日发布的照片显示，朝鲜领导人金正恩视察核材料生产及武器研究设施，并呼吁扩大部署战术核武器。 （路透社）</em></p>
 
 朝鲜领导人金正恩视察核武器基地，为核计划设定发展目标。朝方官员称，美国、韩国和日本的军事威胁正促使平壤调整核防御态势，并进一步加快核活动。
 
@@ -778,9 +840,9 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 朝鲜近期连续两天发射弹道导弹后，美韩分别发表声明，重申推动朝鲜无核化的承诺。平壤则持续反对外界要求放弃核武器的呼声。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68ab32332d00b94c2b0d17ba02b6d27a774b9874dc18e1a1e025f701def45563&q=75" alt="朝鲜警告将日本远程武器部署地点列为打击目标"></div><p align="center"><em>朝鲜警告将日本远程武器部署地点列为打击目标</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/68ab32332d00b94c2b0d17ba02b6d27a774b9874dc18e1a1e025f701def45563?w=1200&ssl=1&quality=75" alt="朝鲜警告将日本远程武器部署地点列为打击目标"></div><p align="center"><em>朝鲜警告将日本远程武器部署地点列为打击目标</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0721ec22fce7d1b2ceec2aeeb52c08ed7e9087b50fc89b989e74096b79be458d&q=75" alt="朝鲜再向东部海域发射不明飞行器 疑连续两天试射弹道导弹"></div><p align="center"><em>朝鲜再向东部海域发射不明飞行器 疑连续两天试射弹道导弹</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0721ec22fce7d1b2ceec2aeeb52c08ed7e9087b50fc89b989e74096b79be458d?w=1200&ssl=1&quality=75" alt="朝鲜再向东部海域发射不明飞行器 疑连续两天试射弹道导弹"></div><p align="center"><em>朝鲜再向东部海域发射不明飞行器 疑连续两天试射弹道导弹</em></p>
 
 朝鲜外交部上周宣称，国家核计划“不可逆转”，并警告美国和韩国若试图破坏这一计划，将“付出沉重代价”。尽管长期受到联合国制裁，朝鲜仍持续发展核武器。
 
@@ -792,7 +854,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 *2026-12-15 10:16｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32e8f6d7b88c6ac2bd04c95d5e7c27a606854af0dae112388b3484b42e0f8b20%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="巴菲特12月1日逝世，享年96岁。他生前爱喝可口可乐，掌舵的伯克希尔哈撒韦也是这家饮料巨头的长期股东。 （路透社）"></div><p align="center"><em>巴菲特12月1日逝世，享年96岁。他生前爱喝可口可乐，掌舵的伯克希尔哈撒韦也是这家饮料巨头的长期股东。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/32e8f6d7b88c6ac2bd04c95d5e7c27a606854af0dae112388b3484b42e0f8b20?w=1200&ssl=1&quality=75" alt="巴菲特12月1日逝世，享年96岁。他生前爱喝可口可乐，掌舵的伯克希尔哈撒韦也是这家饮料巨头的长期股东。 （路透社）"></div><p align="center"><em>巴菲特12月1日逝世，享年96岁。他生前爱喝可口可乐，掌舵的伯克希尔哈撒韦也是这家饮料巨头的长期股东。 （路透社）</em></p>
 
 “股神”巴菲特的遗嘱除了为妻儿分配财产，也为伯克希尔哈撒韦总部约20多名员工留下每人至少10万美元（近13万新元）。其中，长期助手将获300万美元，财务总监则获200万美元。
 
@@ -804,9 +866,9 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 长期掌管伯克希尔保险业务的副董事长贾殷设立的基金会，将获2500万美元。遗嘱没有为今年初接任首席执行长的阿贝尔作出馈赠安排。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70b4cebf148e7818bc9a5fc025faa1dab8296703014f07dc30585129b1ee2c0c&q=75" alt="美媒：巴菲特已下葬 地点未知"></div><p align="center"><em>美媒：巴菲特已下葬 地点未知</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/70b4cebf148e7818bc9a5fc025faa1dab8296703014f07dc30585129b1ee2c0c?w=1200&ssl=1&quality=75" alt="美媒：巴菲特已下葬 地点未知"></div><p align="center"><em>美媒：巴菲特已下葬 地点未知</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc42000a78d1ae5afd9c5fcfff7cca31d2a7650eaa1e4dc9eedb88aaa0d1b1d66&q=75" alt="传奇股神巴菲特去世 享年96岁"></div><p align="center"><em>传奇股神巴菲特去世 享年96岁</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c42000a78d1ae5afd9c5fcfff7cca31d2a7650eaa1e4dc9eedb88aaa0d1b1d66?w=1200&ssl=1&quality=75" alt="传奇股神巴菲特去世 享年96岁"></div><p align="center"><em>传奇股神巴菲特去世 享年96岁</em></p>
 
 巴菲特妻子还将继承两人居住多年的住宅，长子霍华德获赠内布拉斯加州农场，女儿苏茜则获一艘船。在完成遗赠并缴付遗产税和法律费用后，剩余财产将捐给以首任妻子命名的苏珊·汤普森·巴菲特基金会。
 
@@ -820,7 +882,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 *2026-12-15 10:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc31de290f57d634cf658bf6f28675066f3d2e2989e9a061d1f74ee2c1322d310%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="哥伦比亚总统德拉埃斯普列亚12月在首都波哥大一军事学院出席军衔晋升仪式。 （路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c31de290f57d634cf658bf6f28675066f3d2e2989e9a061d1f74ee2c1322d310?w=1200&ssl=1&quality=75" alt="哥伦比亚总统德拉埃斯普列亚12月在首都波哥大一军事学院出席军衔晋升仪式。 （路透社）"></div>
 
 哥伦比亚总统德拉埃斯普列亚12月在首都波哥大一军事学院出席军衔晋升仪式。 （路透社）
 
@@ -834,11 +896,11 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 古巴和哥伦比亚1902年建交，此后分别于1961年、1981年两度断交。1993年11月，两国恢复全面外交关系。哥伦比亚和尼加拉瓜长期存在海洋划界及岛屿主权争端。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea4d0e4e4224a2bdcf3edc7b7fe37ab63986d81965a8649b730dfea681e843a4&q=75" alt="哥伦比亚总统称遭无人机袭击致两死"></div><p align="center"><em>哥伦比亚总统称遭无人机袭击致两死</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea4d0e4e4224a2bdcf3edc7b7fe37ab63986d81965a8649b730dfea681e843a4?w=1200&ssl=1&quality=75" alt="哥伦比亚总统称遭无人机袭击致两死"></div><p align="center"><em>哥伦比亚总统称遭无人机袭击致两死</em></p>
 
 在联大会议激烈交锋 古巴驻联官员遭美驱逐
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8251b9fe5cac229e915e96d0f8b4f78e61939b9f7b9127ad63cef0883eb78b3&q=75" alt="在联大会议激烈交锋 古巴驻联官员遭美驱逐"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8251b9fe5cac229e915e96d0f8b4f78e61939b9f7b9127ad63cef0883eb78b3?w=1200&ssl=1&quality=75" alt="在联大会议激烈交锋 古巴驻联官员遭美驱逐"></div>
 
 美国分别与印度越南签贸易协议 整体关税安排仍未明朗
 
@@ -852,7 +914,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 *2026-12-15 09:35｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5599235f27fb299f2977138730364a929c15147e84b3e66a140da2ff54585c2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普（右）与印度总理莫迪星期一（12月14日）在迈阿密西郊多拉尔举行的G20峰会期间，出席双边贸易协议签署仪式并回答记者提问。 （法新社）"></div><p align="center"><em>美国总统特朗普（右）与印度总理莫迪星期一（12月14日）在迈阿密西郊多拉尔举行的G20峰会期间，出席双边贸易协议签署仪式并回答记者提问。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5599235f27fb299f2977138730364a929c15147e84b3e66a140da2ff54585c2?w=1200&ssl=1&quality=75" alt="美国总统特朗普（右）与印度总理莫迪星期一（12月14日）在迈阿密西郊多拉尔举行的G20峰会期间，出席双边贸易协议签署仪式并回答记者提问。 （法新社）"></div><p align="center"><em>美国总统特朗普（右）与印度总理莫迪星期一（12月14日）在迈阿密西郊多拉尔举行的G20峰会期间，出席双边贸易协议签署仪式并回答记者提问。 （法新社）</em></p>
 
 美国分别与印度和越南签署贸易协议，争取两国扩大采购美国商品、降低贸易壁垒。印度承诺五年内采购5000亿美元（约6500亿新元）美国产品，越南则将取消几乎所有美国商品的关税，但两项协议的整体关税安排仍未明朗。
 
@@ -864,11 +926,11 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 双方联合声明将协议定位为更广泛双边贸易协定的“首个组成部分”，仍须启动国内程序使协议生效，并继续敲定和落实细节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc8e28c78915c535d802def1145c5b485cb227e9702cfda6be015a9c3f4cf084&q=75" alt="G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力"></div><p align="center"><em>G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc8e28c78915c535d802def1145c5b485cb227e9702cfda6be015a9c3f4cf084?w=1200&ssl=1&quality=75" alt="G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力"></div><p align="center"><em>G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6e0e8489dbc35e9a64db61f423f418aee2eb44fa805b958383685453ddac581&q=75" alt="中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制"></div><p align="center"><em>中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4eedc664a8471365efd3d9dfdcffdacf747dd37594ab91bcaaae527c1578ea7&q=75" alt="越南国家主席苏林（左）与美国总统特朗普星期一（12月14日）在迈阿密西郊多拉尔举行的G20峰会期间，出席双边贸易协议签署仪式。（法新社）"></div><p align="center"><em>越南国家主席苏林（左）与美国总统特朗普星期一（12月14日）在迈阿密西郊多拉尔举行的G20峰会期间，出席双边贸易协议签署仪式。（法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4eedc664a8471365efd3d9dfdcffdacf747dd37594ab91bcaaae527c1578ea7?w=1200&ssl=1&quality=75" alt="越南国家主席苏林（左）与美国总统特朗普星期一（12月14日）在迈阿密西郊多拉尔举行的G20峰会期间，出席双边贸易协议签署仪式。（法新社）"></div><p align="center"><em>越南国家主席苏林（左）与美国总统特朗普星期一（12月14日）在迈阿密西郊多拉尔举行的G20峰会期间，出席双边贸易协议签署仪式。（法新社）</em></p>
 
 美越协议除了取消几乎所有美国商品的关税，也要求越南消除汽车、医疗器材、肉类、药品和能源的非关税壁垒，加强知识产权保护。特朗普未说明美国对越南商品的关税税率；华盛顿此前曾提出，达成协议税率为20%，否则最高可达35%。
 
@@ -882,7 +944,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 *2026-12-15 08:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F435a1f2e416948768a8d2124b94b1186116cab18471cb72ba4debef5c02652a4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="G20峰会举办地、美国佛罗里达州特朗普多拉尔高尔夫俱乐部内，矗立着一座高4.6米的金色特朗普雕像，重现他2024年遇刺生还后举拳的姿态。 （路透社）"></div><p align="center"><em>G20峰会举办地、美国佛罗里达州特朗普多拉尔高尔夫俱乐部内，矗立着一座高4.6米的金色特朗普雕像，重现他2024年遇刺生还后举拳的姿态。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/435a1f2e416948768a8d2124b94b1186116cab18471cb72ba4debef5c02652a4?w=1200&ssl=1&quality=75" alt="G20峰会举办地、美国佛罗里达州特朗普多拉尔高尔夫俱乐部内，矗立着一座高4.6米的金色特朗普雕像，重现他2024年遇刺生还后举拳的姿态。 （路透社）"></div><p align="center"><em>G20峰会举办地、美国佛罗里达州特朗普多拉尔高尔夫俱乐部内，矗立着一座高4.6米的金色特朗普雕像，重现他2024年遇刺生还后举拳的姿态。 （路透社）</em></p>
 
 美国总统特朗普在自家高尔夫度假村主持二十国集团（G20）峰会，从金色雕像到瓶装水，会场处处可见其个人品牌印记，再度引发外界对总统职务与家族商业利益界线模糊的质疑。
 
@@ -892,15 +954,15 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 特朗普在开幕致辞中不忘推介度假村，称这里是他倾注心血打造、极为珍视的地方，并特别强调度假村邻近机场、交通便利。在共和党中期选举失利后，这场峰会也成为他展示国际影响力的舞台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbddc675e34137c345565e5e2cbc8a6cec97bb226323dcbb7111268aedc95774a&q=75" alt="多拉尔高尔夫俱乐部大厅门外铺设红毯，迎宾人员在场等候各国领导人抵达。（路透社）"></div><p align="center"><em>多拉尔高尔夫俱乐部大厅门外铺设红毯，迎宾人员在场等候各国领导人抵达。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bddc675e34137c345565e5e2cbc8a6cec97bb226323dcbb7111268aedc95774a?w=1200&ssl=1&quality=75" alt="多拉尔高尔夫俱乐部大厅门外铺设红毯，迎宾人员在场等候各国领导人抵达。（路透社）"></div><p align="center"><em>多拉尔高尔夫俱乐部大厅门外铺设红毯，迎宾人员在场等候各国领导人抵达。（路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F216825985ef2a43156b0736f24e7590084fedc74375ad5cf113842f14d23520c&q=75" alt="多拉尔度假村内，设有仿照白宫椭圆形办公室布置的会谈空间。（法新社）"></div><p align="center"><em>多拉尔度假村内，设有仿照白宫椭圆形办公室布置的会谈空间。（法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/216825985ef2a43156b0736f24e7590084fedc74375ad5cf113842f14d23520c?w=1200&ssl=1&quality=75" alt="多拉尔度假村内，设有仿照白宫椭圆形办公室布置的会谈空间。（法新社）"></div><p align="center"><em>多拉尔度假村内，设有仿照白宫椭圆形办公室布置的会谈空间。（法新社）</em></p>
 
 面对利益冲突的质疑，白宫坚称特朗普按成本价提供场地，不会从峰会中获利。特朗普则透露，多个代表团也下榻在这家度假村。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6e0e8489dbc35e9a64db61f423f418aee2eb44fa805b958383685453ddac581&q=75" alt="中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制"></div><p align="center"><em>中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc8e28c78915c535d802def1145c5b485cb227e9702cfda6be015a9c3f4cf084&q=75" alt="G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力"></div><p align="center"><em>G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc8e28c78915c535d802def1145c5b485cb227e9702cfda6be015a9c3f4cf084?w=1200&ssl=1&quality=75" alt="G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力"></div><p align="center"><em>G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力</em></p>
 
 峰会晚宴同样安排在特朗普名下物业，他计划当晚安排各国领导人前往海湖庄园，当地为此须暂时封闭一条繁忙公路，预计影响数千名驾车人士。
 
@@ -909,36 +971,6 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 初步宾客名单包括特斯拉首席执行长马斯克、OpenAI首席执行长奥尔特曼及苹果前首席执行长库克。白宫尚未对此置评，三人是否出席仍有待确认。
 
 標籤：二十国集团（G20）、二十国集团（G20）峰会、特朗普、美国、特朗普集团
-
-
----
-### G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力
-
-*2026-12-15 07:28｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2c051b6c2214a92e772b02a41cc93e430e1ed44a4b49bfc25e3c4c9b3f04374%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="俄罗斯总统普京星期一（12月14日）通过视频在美国迈阿密举行的G20峰会上说，俄乌战争关乎尊重民众行使自决权的合法权利，并非俄军入侵乌克兰。 （档案照片）"></div><p align="center"><em>俄罗斯总统普京星期一（12月14日）通过视频在美国迈阿密举行的G20峰会上说，俄乌战争关乎尊重民众行使自决权的合法权利，并非俄军入侵乌克兰。 （档案照片）</em></p>
-
-二十国集团（G20）峰会开幕首日，多名西方领导人在会上集中向俄罗斯总统普京施压，强调他才是结束战争的关键，美国总统特朗普则坚持乌方同样有责任促成和平。
-
-据路透社和法新社报道，为期两天的峰会星期一（12月14日）在特朗普旗下的多拉尔高尔夫度假村举行。特朗普邀请普京出席， 却未邀请乌克兰总统泽连斯基， 引发欧洲领导人不满。普京最终以视讯方式发表讲话，由外长拉夫罗夫到场代表俄罗斯。
-
-英国首相伯纳姆说：“只有一个人能立即结束杀戮、促成永久停火，那就是普京总统。”英方立场与特朗普多次要求泽连斯基为和平作出更多努力的态度，形成鲜明对比。
-
-法国、德国、意大利和加拿大领导人也纷纷呼吁普京停战。德国总理默茨更当场质问拉夫罗夫：“你们还打算让多少俄罗斯士兵为这场毫无意义的战争牺牲？”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23b256381867a411ffb39f5662d8f6b9fae660d05870d18baf5b202f205c3421&q=75" alt="普京还在发言中警告，核战争不会有赢家。（路透社）"></div><p align="center"><em>普京还在发言中警告，核战争不会有赢家。（路透社）</em></p>
-
-普京则辩称，这场战争关乎尊重民众行使自决权的合法权利，并非俄军入侵乌克兰。他称，俄罗斯愿同乌克兰、美国及欧洲共同推动和平解决方案，同时批评欧洲不断对俄实施制裁，尤其是针对能源领域。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6e0e8489dbc35e9a64db61f423f418aee2eb44fa805b958383685453ddac581&q=75" alt="中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制"></div><p align="center"><em>中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44&q=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
-
-普京也警告，核战争绝不会有赢家。他上周在莫斯科曾宣称，俄罗斯的核武库规模远超所有北约国家的总和。
-
-特朗普当天告诉记者，希望圣诞节休战能促成永久停火，但强调泽连斯基也必须付出努力。他解释，乌克兰并非G20成员，因此未获邀请；不过，美方此次仍邀请了十多个非成员国领导人出席。
-
-標籤：二十国集团（G20）、二十国集团（G20）峰会、俄乌战争、俄罗斯、乌克兰
 
 
 ---
@@ -1010,7 +1042,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 *2026-12-15 12:00｜黄丽芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b0578149a126ec080aced009a345743cd5b57ef8bfdbf0e4e61146888f4de0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="经济师预计，新加坡经济2026年全年将增长6.0%，高于此前调查预期的5.0%。 （档案照片）"></div><p align="center"><em>经济师预计，新加坡经济2026年全年将增长6.0%，高于此前调查预期的5.0%。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b0578149a126ec080aced009a345743cd5b57ef8bfdbf0e4e61146888f4de0?w=1200&ssl=1&quality=75" alt="经济师预计，新加坡经济2026年全年将增长6.0%，高于此前调查预期的5.0%。 （档案照片）"></div><p align="center"><em>经济师预计，新加坡经济2026年全年将增长6.0%，高于此前调查预期的5.0%。 （档案照片）</em></p>
 
 经济师预计，新加坡经济2026年全年增长6.0%，高于 此前调查预期的5.0% ，同时预计2027年增长为3.8%，也高于此前调查预期的3.1%。
 
@@ -1042,7 +1074,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 *2026-12-15 11:09｜甘田*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f933bf3b3a7edac6dc6dcb32fdef54c4eb343e87d2227d77eb6956db4f3e2cd7?w=1200&ssl=1&quality=75" alt="海事局指出，此次发布的11月份数据均为初步估算，日后可能进一步修订。 （海峡时报）"></div><p align="center"><em>海事局指出，此次发布的11月份数据均为初步估算，日后可能进一步修订。 （海峡时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff933bf3b3a7edac6dc6dcb32fdef54c4eb343e87d2227d77eb6956db4f3e2cd7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="海事局指出，此次发布的11月份数据均为初步估算，日后可能进一步修订。 （海峡时报）"></div><p align="center"><em>海事局指出，此次发布的11月份数据均为初步估算，日后可能进一步修订。 （海峡时报）</em></p>
 
 新加坡11月份船用燃料销量从10月份的高位回落，环比减少6.5%至约497万公吨，仍接近500万公吨。
 
@@ -1054,7 +1086,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 海事局数据显示，传统船用燃料方面，11月份低硫燃料油（LSFO）销量环比下跌7.1%，至约240万公吨；高硫船用燃料（HSFO）销量减少8%，至约202万公吨。船用柴油总销量则与10月份大致持平，约42万1800公吨。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/46765c23f196caed44874a4aa4bd06ebf2bf4d4a6c4fe4f6f4f1cd4c71205cab?w=1200&ssl=1&quality=75" alt="我国海事燃料多元化初显成效 替代燃料加注销量与占比逐年上升"></div><p align="center"><em>我国海事燃料多元化初显成效 替代燃料加注销量与占比逐年上升</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46765c23f196caed44874a4aa4bd06ebf2bf4d4a6c4fe4f6f4f1cd4c71205cab&q=75" alt="我国海事燃料多元化初显成效 替代燃料加注销量与占比逐年上升"></div><p align="center"><em>我国海事燃料多元化初显成效 替代燃料加注销量与占比逐年上升</em></p>
 
 替代船用燃料方面，这类燃料占总销量的比率则从10月份的约2%增至11月份的约2.4%。
 
@@ -1076,7 +1108,7 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 大华银行委任卢光伟为法律、合规及公司秘书主管
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a6f698e557130b692b146acb8086b2274377990c210c3f88aa1b1d7a5adb964?w=1200&ssl=1&quality=75" alt="卢光伟将掌管大华银行的法律、合规及公司秘书事务，协助银行拓展区域业务，并应对日益复杂的经营环境。 （大华银行提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a6f698e557130b692b146acb8086b2274377990c210c3f88aa1b1d7a5adb964%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="卢光伟将掌管大华银行的法律、合规及公司秘书事务，协助银行拓展区域业务，并应对日益复杂的经营环境。 （大华银行提供）"></div>
 
 卢光伟将掌管大华银行的法律、合规及公司秘书事务，协助银行拓展区域业务，并应对日益复杂的经营环境。 （大华银行提供）
 
@@ -1090,11 +1122,11 @@ V4.1-Flash-1214也对算子编写、框架设计等模型自我训练所需的�
 
 华侨银行12月起调高360户头利率 最高年利率升至5.25%
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e47c0ea21309838a6cb74f366ca11e505b812cd3966cf1c84671f2c5cc094bec?w=1200&ssl=1&quality=75" alt="华侨银行12月起调高360户头利率 最高年利率升至5.25%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe47c0ea21309838a6cb74f366ca11e505b812cd3966cf1c84671f2c5cc094bec&q=75" alt="华侨银行12月起调高360户头利率 最高年利率升至5.25%"></div>
 
 黄一宗增持大华银行20万股 总值723万元
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a318e12fd0ef20e3211e1fdc6c414bb583d850a64faf97762c414843d0eb843?w=1200&ssl=1&quality=75" alt="黄一宗增持大华银行20万股 总值723万元"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a318e12fd0ef20e3211e1fdc6c414bb583d850a64faf97762c414843d0eb843&q=75" alt="黄一宗增持大华银行20万股 总值723万元"></div>
 
 ABIEL推1亿元基金布局商业房地产 视保留店屋为“可产生收入的黄金”
 
@@ -1128,7 +1160,7 @@ ABIEL公司创始人兼总裁李玉玲说，基金精心挑选的创收型永久
 
 *2026-12-15 10:14｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e1d76b7f830d4a8ab65845f016ce6dec8cb724581d5370a2f9d0b105ab8ec85?w=1200&ssl=1&quality=75" alt="美元兑日元上涨0.1%至161.84日元，逐渐逼近市场人士怀疑日本当局今年7月出手干预汇市以支撑日元的水平。 （路透社）"></div><p align="center"><em>美元兑日元上涨0.1%至161.84日元，逐渐逼近市场人士怀疑日本当局今年7月出手干预汇市以支撑日元的水平。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e1d76b7f830d4a8ab65845f016ce6dec8cb724581d5370a2f9d0b105ab8ec85%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美元兑日元上涨0.1%至161.84日元，逐渐逼近市场人士怀疑日本当局今年7月出手干预汇市以支撑日元的水平。 （路透社）"></div><p align="center"><em>美元兑日元上涨0.1%至161.84日元，逐渐逼近市场人士怀疑日本当局今年7月出手干预汇市以支撑日元的水平。 （路透社）</em></p>
 
 美元指数维持在21个月高位，投资者密切关注本周多个主要央行的利率决策。市场普遍预期，欧洲、英国和日本央行将在本周加息，有望为 美元 以外的主要货币提供支撑。
 
@@ -1140,9 +1172,9 @@ ABIEL公司创始人兼总裁李玉玲说，基金精心挑选的创收型永久
 
 欧元兑美元汇率持平于1.0740美元，英镑兑美元下跌0.1%至1.28405美元。澳元和新西兰元兑美元均下跌0.1%，分别报0.6449美元和0.5342美元，前者创一年来新低，后者则跌至全球金融危机以来的最低水平。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e8b0f057350deb1088df8109ab72004fa83bb1e3ac593c99bb3e4c3ca9a2e07?w=1200&ssl=1&quality=75" alt="美元小幅走高 交易员静待多家央行决策"></div><p align="center"><em>美元小幅走高 交易员静待多家央行决策</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e8b0f057350deb1088df8109ab72004fa83bb1e3ac593c99bb3e4c3ca9a2e07&q=75" alt="美元小幅走高 交易员静待多家央行决策"></div><p align="center"><em>美元小幅走高 交易员静待多家央行决策</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/20c81e5acfc395a0d79f29db928739649216a94932d0221ab990c1477369abb6?w=1200&ssl=1&quality=75" alt="美联储加息挤压新元升值 明年美元兑新元或升至1.31"></div><p align="center"><em>美联储加息挤压新元升值 明年美元兑新元或升至1.31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20c81e5acfc395a0d79f29db928739649216a94932d0221ab990c1477369abb6&q=75" alt="美联储加息挤压新元升值 明年美元兑新元或升至1.31"></div><p align="center"><em>美联储加息挤压新元升值 明年美元兑新元或升至1.31</em></p>
 
 美元兑日元上涨0.1%至161.84日元，逐渐逼近市场人士怀疑日本当局今年7月出手干预汇市以支撑日元的水平。
 
@@ -1164,7 +1196,7 @@ ABIEL公司创始人兼总裁李玉玲说，基金精心挑选的创收型永久
 
 *2026-12-15 09:18｜李涛*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/52f01fce275d13c80b11525ac6ef2380198239d08b7fd376f8085a7cc6388bcc?w=1200&ssl=1&quality=75" alt="30只海指成份股中，仅五只上升，七只持平，共18只下跌。 （档案照片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52f01fce275d13c80b11525ac6ef2380198239d08b7fd376f8085a7cc6388bcc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="30只海指成份股中，仅五只上升，七只持平，共18只下跌。 （档案照片）"></div>
 
 30只海指成份股中，仅五只上升，七只持平，共18只下跌。 （档案照片）
 
@@ -1178,9 +1210,9 @@ ABIEL公司创始人兼总裁李玉玲说，基金精心挑选的创收型永久
 
 受美国科技股反弹提振 亚洲股市与海指走高
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374?w=1200&ssl=1&quality=75" alt="受美国科技股反弹提振 亚洲股市与海指走高"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374&q=75" alt="受美国科技股反弹提振 亚洲股市与海指走高"></div>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/043947f1000cc235469fe789277ec1ffe63c23b5e949e1d673eeca446f4d93ff?w=1200&ssl=1&quality=75" alt="星期二可关注股票"></div><p align="center"><em>星期二可关注股票</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F043947f1000cc235469fe789277ec1ffe63c23b5e949e1d673eeca446f4d93ff&q=75" alt="星期二可关注股票"></div><p align="center"><em>星期二可关注股票</em></p>
 
 ABIEL推1亿元基金布局商业房地产 视保留店屋为“可产生收入的黄金”
 
@@ -1192,7 +1224,7 @@ ABIEL推1亿元基金布局商业房地产 视保留店屋为“可产生收入�
 
 *2026-12-15 08:36｜李涛*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e8e10a4ab0a9fb6e9e758f2de3a38c7c75e3cc7804bfb6284fb8cef26ccf793?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8e10a4ab0a9fb6e9e758f2de3a38c7c75e3cc7804bfb6284fb8cef26ccf793%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 市场对 人工智能 （AI）领域的担忧持续发酵， 科技股 和其他人工智能相关股票延续上周跌势，美国股市三大指数星期一（12月14日）均下跌超过1%。
 
@@ -1204,9 +1236,9 @@ ABIEL推1亿元基金布局商业房地产 视保留店屋为“可产生收入�
 
 以下是星期二（15日）开市可关注的股票：
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374?w=1200&ssl=1&quality=75" alt="受美国科技股反弹提振 亚洲股市与海指走高"></div><p align="center"><em>受美国科技股反弹提振 亚洲股市与海指走高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374&q=75" alt="受美国科技股反弹提振 亚洲股市与海指走高"></div><p align="center"><em>受美国科技股反弹提振 亚洲股市与海指走高</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa3de5c0d31330d1a3a15be890394d80f4fee340a6e27f9a312d951d6eb12e43?w=1200&ssl=1&quality=75" alt="金融市场波动 公积金投资计划基金第三季回报率转为负1.12%"></div><p align="center"><em>金融市场波动 公积金投资计划基金第三季回报率转为负1.12%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa3de5c0d31330d1a3a15be890394d80f4fee340a6e27f9a312d951d6eb12e43&q=75" alt="金融市场波动 公积金投资计划基金第三季回报率转为负1.12%"></div><p align="center"><em>金融市场波动 公积金投资计划基金第三季回报率转为负1.12%</em></p>
 
 1） 宏利美国房地产投资信托 （Manulife US REIT）开市前宣布暂停交易。信托将于稍后召开特别股东大会，寻求单位持有人批准三项议案，以进一步降低负债率，并为恢复派息铺路。
 
@@ -1236,7 +1268,7 @@ CSE环球 星期一闭市上涨4.55%至0.805元，优创康智下跌2.99%至0.32
 
 GIC参与英国数码银行Monzo近5亿美元融资 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5f584d940d10579fcb509af78c6170bd93cf5bac1e7a50dc3c945c2131e1f01?w=1200&ssl=1&quality=75" alt="这轮融资由D.E. Shaw Ventures领投，参与投资者包括美国运通（American Express）旗下企业风险投资部门Amex Ventures，以及Monzo现有投资者ICONIQ和新加坡政府投资公司（GIC）。 （档案照片）"></div><p align="center"><em>这轮融资由D.E. Shaw Ventures领投，参与投资者包括美国运通（American Express）旗下企业风险投资部门Amex Ventures，以及Monzo现有投资者ICONIQ和新加坡政府投资公司（GIC）。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5f584d940d10579fcb509af78c6170bd93cf5bac1e7a50dc3c945c2131e1f01%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="这轮融资由D.E. Shaw Ventures领投，参与投资者包括美国运通（American Express）旗下企业风险投资部门Amex Ventures，以及Monzo现有投资者ICONIQ和新加坡政府投资公司（GIC）。 （档案照片）"></div><p align="center"><em>这轮融资由D.E. Shaw Ventures领投，参与投资者包括美国运通（American Express）旗下企业风险投资部门Amex Ventures，以及Monzo现有投资者ICONIQ和新加坡政府投资公司（GIC）。 （档案照片）</em></p>
 
 英国数码银行Monzo星期一（12月14日）宣布，已筹集近5亿美元新资金，公司估值因此升至94亿美元，较2024年10月上一次估值高出逾60%。
 
@@ -1248,9 +1280,9 @@ GIC参与英国数码银行Monzo近5亿美元融资 - 《联合早报》是全�
 
 Monzo说，新资金将帮助公司延续增长势头，进一步拓展欧洲市场，让更多欧洲消费者使用其服务，同时加大对本土市场的投入。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/962530baaeb3bc1d947f16745fb15347d63546435de69b92ba7570e21d01cd93?w=1200&ssl=1&quality=75" alt="GIC与印度人寿保险据报领投Oyo母公司IPO基石投资"></div><p align="center"><em>GIC与印度人寿保险据报领投Oyo母公司IPO基石投资</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F962530baaeb3bc1d947f16745fb15347d63546435de69b92ba7570e21d01cd93&q=75" alt="GIC与印度人寿保险据报领投Oyo母公司IPO基石投资"></div><p align="center"><em>GIC与印度人寿保险据报领投Oyo母公司IPO基石投资</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/de8a8592620d031cbe4f91b07c63c01cf994e8d11cce9f4d741f9955a9fa7d38?w=1200&ssl=1&quality=75" alt="GIC拟斥资3亿元投资日本零售商TRIAL"></div><p align="center"><em>GIC拟斥资3亿元投资日本零售商TRIAL</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde8a8592620d031cbe4f91b07c63c01cf994e8d11cce9f4d741f9955a9fa7d38&q=75" alt="GIC拟斥资3亿元投资日本零售商TRIAL"></div><p align="center"><em>GIC拟斥资3亿元投资日本零售商TRIAL</em></p>
 
 Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和投资工具等产品，目前拥有1700万名客户。
 
@@ -1264,7 +1296,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 23:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1cc97c828f738ef4604d86dada0b6d1bea89ae4372f20a71605ce365bac9bb2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印度尼西亚农业部长阿姆兰上星期五（12月11日）获议会推举，成为新任副总统。 （路透社）"></div><p align="center"><em>印度尼西亚农业部长阿姆兰上星期五（12月11日）获议会推举，成为新任副总统。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f1cc97c828f738ef4604d86dada0b6d1bea89ae4372f20a71605ce365bac9bb2?w=1200&ssl=1&quality=75" alt="印度尼西亚农业部长阿姆兰上星期五（12月11日）获议会推举，成为新任副总统。 （路透社）"></div><p align="center"><em>印度尼西亚农业部长阿姆兰上星期五（12月11日）获议会推举，成为新任副总统。 （路透社）</em></p>
 
 （雅加达综合讯）印度尼西亚新任副总统阿姆兰前往本月初发生骚乱的巴布亚视察，开启他上任以来的首次正式工作访问。
 
@@ -1276,9 +1308,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 他说，政府将采取全面措施推动巴布亚发展，兼顾安全、和平与民生改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d13224f063d9eb59f0d96f811649b545b2126fa5640de0e784b3f68697cf95a&q=75" alt="蓝云舟：阿姆兰怎么做到的？"></div><p align="center"><em>蓝云舟：阿姆兰怎么做到的？</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d13224f063d9eb59f0d96f811649b545b2126fa5640de0e784b3f68697cf95a?w=1200&ssl=1&quality=75" alt="蓝云舟：阿姆兰怎么做到的？"></div><p align="center"><em>蓝云舟：阿姆兰怎么做到的？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F922fcc1f68962391397ba9c920430652fc4ed51fbb2a1320b867df26878945b2&q=75" alt="印尼巴布亚民众再上街示威要求撤军及公投"></div><p align="center"><em>印尼巴布亚民众再上街示威要求撤军及公投</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/922fcc1f68962391397ba9c920430652fc4ed51fbb2a1320b867df26878945b2?w=1200&ssl=1&quality=75" alt="印尼巴布亚民众再上街示威要求撤军及公投"></div><p align="center"><em>印尼巴布亚民众再上街示威要求撤军及公投</em></p>
 
 其中，政府计划建立工厂和开发咖啡种植园，为居民提供稳定的收入和可持续的生计来源。
 
@@ -1298,7 +1330,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 23:20｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0f6eb9319d74dab5788f0bb7b919a558905787f433225242672a106d5eafde2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="越南国家主席苏林到美国佛罗里达州出席G20峰会之前，于星期天（12月13日）在全球科技峰会上发言。 （路透社）"></div><p align="center"><em>越南国家主席苏林到美国佛罗里达州出席G20峰会之前，于星期天（12月13日）在全球科技峰会上发言。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0f6eb9319d74dab5788f0bb7b919a558905787f433225242672a106d5eafde2?w=1200&ssl=1&quality=75" alt="越南国家主席苏林到美国佛罗里达州出席G20峰会之前，于星期天（12月13日）在全球科技峰会上发言。 （路透社）"></div><p align="center"><em>越南国家主席苏林到美国佛罗里达州出席G20峰会之前，于星期天（12月13日）在全球科技峰会上发言。 （路透社）</em></p>
 
 （河内综合讯）在美国与越南预计将正式签署贸易协定之前，双方宣布达成多项涉及数百亿美元的交易，包括越南将订购多架波音客机，以及批准在河内兴建特朗普大厦。
 
@@ -1310,9 +1342,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 在双方达成的大型贸易合同方面，越南太阳富国航空将订购最多20架波音777-9宽体客机，价值达195亿美元。该公司今年2月已宣布达成另一项协议，订购最多40架波音787梦幻客机。若加上最新的交易，该公司计划采购的宽体客机总数最多将达到60架。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93eb9315b2dfbd25ea05d5b2060a7b32800e3258d0dc9d2f320c0adcc86b451d&q=75" alt="越南公布发展特朗普大厦项目次日 越美完成贸易谈判"></div><p align="center"><em>越南公布发展特朗普大厦项目次日 越美完成贸易谈判</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93eb9315b2dfbd25ea05d5b2060a7b32800e3258d0dc9d2f320c0adcc86b451d?w=1200&ssl=1&quality=75" alt="越南公布发展特朗普大厦项目次日 越美完成贸易谈判"></div><p align="center"><em>越南公布发展特朗普大厦项目次日 越美完成贸易谈判</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f89a681239c46f32e62863a2cf9f5a1c765c885c991dbb9affc1353be55e306&q=75" alt="河内最高 越南拟建86层特朗普大厦"></div><p align="center"><em>河内最高 越南拟建86层特朗普大厦</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f89a681239c46f32e62863a2cf9f5a1c765c885c991dbb9affc1353be55e306?w=1200&ssl=1&quality=75" alt="河内最高 越南拟建86层特朗普大厦"></div><p align="center"><em>河内最高 越南拟建86层特朗普大厦</em></p>
 
 太阳富国航空说，希望将度假胜地富国岛（Phu Quoc）发展成国际航空枢纽，包括开通直飞美国的航线。
 
@@ -1340,7 +1372,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 22:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7ba24d346f3322a544154e549053e3850e061efcf4c0ca04b899473dc4ee1ce%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="11月26日，在泰国边境省份四色菊府（Sisaket）的普马库阿（Phu Makhuea）作战基地，泰国地雷行动中心成员及泰国皇家陆军士兵展示在泰柬边境回收的地雷。 （法新社档案照片）"></div><p align="center"><em>11月26日，在泰国边境省份四色菊府（Sisaket）的普马库阿（Phu Makhuea）作战基地，泰国地雷行动中心成员及泰国皇家陆军士兵展示在泰柬边境回收的地雷。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7ba24d346f3322a544154e549053e3850e061efcf4c0ca04b899473dc4ee1ce?w=1200&ssl=1&quality=75" alt="11月26日，在泰国边境省份四色菊府（Sisaket）的普马库阿（Phu Makhuea）作战基地，泰国地雷行动中心成员及泰国皇家陆军士兵展示在泰柬边境回收的地雷。 （法新社档案照片）"></div><p align="center"><em>11月26日，在泰国边境省份四色菊府（Sisaket）的普马库阿（Phu Makhuea）作战基地，泰国地雷行动中心成员及泰国皇家陆军士兵展示在泰柬边境回收的地雷。 （法新社档案照片）</em></p>
 
 （曼谷讯）一名泰国高级军方官员指责，柬埔寨在泰柬边境地区埋设更多地雷，泰国过去一年多来已发现822枚地雷，造成共15名泰国士兵被炸伤，导致永久伤残。
 
@@ -1352,9 +1384,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 他指责，柬埔寨埋设更多地雷，并对柬方在落实边境安全及人道主义扫雷相关协议方面的承诺提出质疑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e33b5ba10482527bddf6416c2e4eee45f3121e60e4dbb8afe0172cdefc48b1f&q=75" alt="缅甸地雷伤亡人数连续三年全球最多"></div><p align="center"><em>缅甸地雷伤亡人数连续三年全球最多</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e33b5ba10482527bddf6416c2e4eee45f3121e60e4dbb8afe0172cdefc48b1f?w=1200&ssl=1&quality=75" alt="缅甸地雷伤亡人数连续三年全球最多"></div><p align="center"><em>缅甸地雷伤亡人数连续三年全球最多</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc451c682e479efc28749834f36d43b3a4fdcd36fcace413de81a5c5be0a5878c&q=75" alt="泰柬边境排雷发生意外 泰军人被炸断脚踝"></div><p align="center"><em>泰柬边境排雷发生意外 泰军人被炸断脚踝</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c451c682e479efc28749834f36d43b3a4fdcd36fcace413de81a5c5be0a5878c?w=1200&ssl=1&quality=75" alt="泰柬边境排雷发生意外 泰军人被炸断脚踝"></div><p align="center"><em>泰柬边境排雷发生意外 泰军人被炸断脚踝</em></p>
 
 万查纳称，尽管双方已同意划定联合扫雷区域，但从2023年至今，柬方人员曾超过20次阻止泰方人员进入相关区域作业。
 
@@ -1374,7 +1406,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 21:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ce796e3a9af63b88168d99aae53cea40e7ed3a549207e4fb58adf54d33f76d1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马国首相安华星期一（12月14日）在“2026年吉隆坡正义与信任峰会”上说，所有政府机构领导人都应申报资产，才能有效杜绝贪腐滥权。 （马新社）"></div><p align="center"><em>马国首相安华星期一（12月14日）在“2026年吉隆坡正义与信任峰会”上说，所有政府机构领导人都应申报资产，才能有效杜绝贪腐滥权。 （马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ce796e3a9af63b88168d99aae53cea40e7ed3a549207e4fb58adf54d33f76d1?w=1200&ssl=1&quality=75" alt="马国首相安华星期一（12月14日）在“2026年吉隆坡正义与信任峰会”上说，所有政府机构领导人都应申报资产，才能有效杜绝贪腐滥权。 （马新社）"></div><p align="center"><em>马国首相安华星期一（12月14日）在“2026年吉隆坡正义与信任峰会”上说，所有政府机构领导人都应申报资产，才能有效杜绝贪腐滥权。 （马新社）</em></p>
 
 马来西亚首相安华说，一马公司、联邦土地发展局和朝圣基金局等三机构由于管理不善，结果积欠总额约440亿令吉（约137亿新元）债务。因此他主张所有政府机构领导人都应申报资产，才能有效杜绝贪腐滥权。
 
@@ -1386,9 +1418,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 安华指出，他不断强调贪污的危害，但这样的理念却未被所有人接受，甚至有人认为贪污只是小事。他说，若社会真的抱有这样的心态，即显示这个社会已经病了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fafa488d0c676f590017cbac673f3f19e73357ee3a83d95cc737b5a3b433f42ac&q=75" alt="马国前首相依斯迈被控没按规定申报资产 罪成可入狱五年"></div><p align="center"><em>马国前首相依斯迈被控没按规定申报资产 罪成可入狱五年</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/afa488d0c676f590017cbac673f3f19e73357ee3a83d95cc737b5a3b433f42ac?w=1200&ssl=1&quality=75" alt="马国前首相依斯迈被控没按规定申报资产 罪成可入狱五年"></div><p align="center"><em>马国前首相依斯迈被控没按规定申报资产 罪成可入狱五年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe5cd566280951a88c1eeff33904a66f58d334024429d4ae3e4bd8d10b2af901&q=75" alt="依斯迈沙比里入院动手术 资产申报案延期提控"></div><p align="center"><em>依斯迈沙比里入院动手术 资产申报案延期提控</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be5cd566280951a88c1eeff33904a66f58d334024429d4ae3e4bd8d10b2af901?w=1200&ssl=1&quality=75" alt="依斯迈沙比里入院动手术 资产申报案延期提控"></div><p align="center"><em>依斯迈沙比里入院动手术 资产申报案延期提控</em></p>
 
 因此他主张，政府首脑等所有身居高位者，都应强制申报资产。因为资产申报能让民众看见领导人的财富变化，这有助防止有人以权谋私。
 
@@ -1410,7 +1442,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 21:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe28d65ce970bcb39e5e87614539614a9d102a8b394597a9f46b49c17f4c977e6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马来西亚登嘉楼州甘马挽县甘马仕地区民众星期一（12月14日）向路过的东铁列车挥手。东铁沿线州政府都希望这条崭新的铁路能带动沿线城镇经济发展。 （马新社）"></div><p align="center"><em>马来西亚登嘉楼州甘马挽县甘马仕地区民众星期一（12月14日）向路过的东铁列车挥手。东铁沿线州政府都希望这条崭新的铁路能带动沿线城镇经济发展。 （马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e28d65ce970bcb39e5e87614539614a9d102a8b394597a9f46b49c17f4c977e6?w=1200&ssl=1&quality=75" alt="马来西亚登嘉楼州甘马挽县甘马仕地区民众星期一（12月14日）向路过的东铁列车挥手。东铁沿线州政府都希望这条崭新的铁路能带动沿线城镇经济发展。 （马新社）"></div><p align="center"><em>马来西亚登嘉楼州甘马挽县甘马仕地区民众星期一（12月14日）向路过的东铁列车挥手。东铁沿线州政府都希望这条崭新的铁路能带动沿线城镇经济发展。 （马新社）</em></p>
 
 （哥打峇鲁综合讯）马来西亚东海岸铁路首阶段路线开通后，经济发展相对滞后的沿线各州都采取积极措施，希望借助新铁路拉抬发展势头。
 
@@ -1422,9 +1454,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 他透露，州政府已指示登嘉楼经济发展机构旗下的企业，提供连接瓜拉登嘉楼市中心与约27公里外东铁站点的接驳巴士服务，并计划在数个东铁站点附近规划新工业区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56a36281e62fc3452643c275540200ac536646fa9464e5321011566fafd2cb66&q=75" alt="马国东铁首阶段正式通车 鹅唛至哥打峇鲁车程缩至约四小时"></div><p align="center"><em>马国东铁首阶段正式通车 鹅唛至哥打峇鲁车程缩至约四小时</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/56a36281e62fc3452643c275540200ac536646fa9464e5321011566fafd2cb66?w=1200&ssl=1&quality=75" alt="马国东铁首阶段正式通车 鹅唛至哥打峇鲁车程缩至约四小时"></div><p align="center"><em>马国东铁首阶段正式通车 鹅唛至哥打峇鲁车程缩至约四小时</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e87ab3043e2715d642fa2f94885666e36e79eb4303ba5b8f923ab3d25534a68&q=75" alt="东海岸铁路12月12日通车 马国公民首月乘车折扣30%"></div><p align="center"><em>东海岸铁路12月12日通车 马国公民首月乘车折扣30%</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e87ab3043e2715d642fa2f94885666e36e79eb4303ba5b8f923ab3d25534a68?w=1200&ssl=1&quality=75" alt="东海岸铁路12月12日通车 马国公民首月乘车折扣30%"></div><p align="center"><em>东海岸铁路12月12日通车 马国公民首月乘车折扣30%</em></p>
 
 在吉兰丹方面，当地旅游局长莫哈末阿兹万星期天在哥打峇鲁的东铁车站告诉记者，当局为配合东铁通车，已经规划四大优先发展领域，包括美食、艺术与文化、自然生态旅游及医疗旅游。
 
@@ -1444,7 +1476,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 20:35｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe327f5f30ddfb25c4bd7fab430b59ed8d4ceba227128928c6943f27407532ad6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马来西亚通讯部长法米（左）星期一（12月14日）访问新加坡，与新加坡数码发展及新闻部长杨莉明（右）会谈，双方同意加强在网络安全方面的合作。 （马新社）"></div><p align="center"><em>马来西亚通讯部长法米（左）星期一（12月14日）访问新加坡，与新加坡数码发展及新闻部长杨莉明（右）会谈，双方同意加强在网络安全方面的合作。 （马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e327f5f30ddfb25c4bd7fab430b59ed8d4ceba227128928c6943f27407532ad6?w=1200&ssl=1&quality=75" alt="马来西亚通讯部长法米（左）星期一（12月14日）访问新加坡，与新加坡数码发展及新闻部长杨莉明（右）会谈，双方同意加强在网络安全方面的合作。 （马新社）"></div><p align="center"><em>马来西亚通讯部长法米（左）星期一（12月14日）访问新加坡，与新加坡数码发展及新闻部长杨莉明（右）会谈，双方同意加强在网络安全方面的合作。 （马新社）</em></p>
 
 马来西亚和新加坡同意加强在网络安全领域的合作，包括保护儿童和青少年免受网络威胁和诈骗罪案的侵害。
 
@@ -1456,9 +1488,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 据《马新社》报道，法米在双方会谈后告诉记者：“有些（新加坡政府的）观点，与我们计划在马国实施的方案相符，一些则更适合新加坡的实际情况。不过，在许多议题上，我们的立场是一致的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb18ddfecfcf339e96bda3818feafdf87a17cb99fa1257b353f5ced72b55a165&q=75" alt="马通讯部长将访新商网安"></div><p align="center"><em>马通讯部长将访新商网安</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb18ddfecfcf339e96bda3818feafdf87a17cb99fa1257b353f5ced72b55a165?w=1200&ssl=1&quality=75" alt="马通讯部长将访新商网安"></div><p align="center"><em>马通讯部长将访新商网安</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a89c35005bffb91c3a2b2e8ce9f2d74b4a0b8d3bcd3e4c1efdbffaad5719726&q=75" alt="网安局和新工大加强协作 助新加坡提升网安能力与培养专才"></div><p align="center"><em>网安局和新工大加强协作 助新加坡提升网安能力与培养专才</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a89c35005bffb91c3a2b2e8ce9f2d74b4a0b8d3bcd3e4c1efdbffaad5719726?w=1200&ssl=1&quality=75" alt="网安局和新工大加强协作 助新加坡提升网安能力与培养专才"></div><p align="center"><em>网安局和新工大加强协作 助新加坡提升网安能力与培养专才</em></p>
 
 法米称，双方也探讨限制社媒平台自动播放功能，以防儿童沉迷社媒。新加坡拟将自动播放时间限制在一小时，马国则正研究是否采取类似措施。
 
@@ -1476,7 +1508,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 20:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b859d4c5495bd2ca9053adcbb5add07e01aed5eb2b5b0daf43e05d96243a3fa%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="泰国一艘渡轮疑因变速系统出现故障撞上码头，导致24人受伤，包括五名新加坡人。 （取自泰国交通部脸书）"></div><p align="center"><em>泰国一艘渡轮疑因变速系统出现故障撞上码头，导致24人受伤，包括五名新加坡人。 （取自泰国交通部脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b859d4c5495bd2ca9053adcbb5add07e01aed5eb2b5b0daf43e05d96243a3fa?w=1200&ssl=1&quality=75" alt="泰国一艘渡轮疑因变速系统出现故障撞上码头，导致24人受伤，包括五名新加坡人。 （取自泰国交通部脸书）"></div><p align="center"><em>泰国一艘渡轮疑因变速系统出现故障撞上码头，导致24人受伤，包括五名新加坡人。 （取自泰国交通部脸书）</em></p>
 
 （曼谷讯）泰国曼谷暹罗天地购物中心码头发生渡轮碰撞码头事件，造成24人受伤，包括五名新加坡人。
 
@@ -1486,13 +1518,13 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 24名伤者中，19人是外国人，包括五名新加坡人、五名日本人、四名韩国人、两名马来西亚人，以及法国、缅甸和中国公民各一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5afe640e93178bef3847f755792b26cc9490a8445757fe0736943c25752cda9&q=75" alt="“Riva 1”号渡轮的船长西里蓬告诉警方，渡轮驶近码头时，变速系统无法正常挂挡，导致船只失控，撞上4号码头。（取自泰国交通部脸书）"></div><p align="center"><em>“Riva 1”号渡轮的船长西里蓬告诉警方，渡轮驶近码头时，变速系统无法正常挂挡，导致船只失控，撞上4号码头。（取自泰国交通部脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5afe640e93178bef3847f755792b26cc9490a8445757fe0736943c25752cda9?w=1200&ssl=1&quality=75" alt="“Riva 1”号渡轮的船长西里蓬告诉警方，渡轮驶近码头时，变速系统无法正常挂挡，导致船只失控，撞上4号码头。（取自泰国交通部脸书）"></div><p align="center"><em>“Riva 1”号渡轮的船长西里蓬告诉警方，渡轮驶近码头时，变速系统无法正常挂挡，导致船只失控，撞上4号码头。（取自泰国交通部脸书）</em></p>
 
 泰国交通部副部长桑佩告诉泰国公共电视台（Thai PBS），当局将调查西里蓬的说法是否属实。他已指示海事局彻查事件起因，重点检查船只的引擎、转向及操控系统是否正常，还有维修保养记录是否完整，以及船长的操作是否得当。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b9d8406bb2d59c9c12d71d1fe3db74921158bb3eaa95786d09deb234ab74576&q=75" alt="三新加坡人游台遇车祸 德士遭休旅车迎面对撞"></div><p align="center"><em>三新加坡人游台遇车祸 德士遭休旅车迎面对撞</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b9d8406bb2d59c9c12d71d1fe3db74921158bb3eaa95786d09deb234ab74576?w=1200&ssl=1&quality=75" alt="三新加坡人游台遇车祸 德士遭休旅车迎面对撞"></div><p align="center"><em>三新加坡人游台遇车祸 德士遭休旅车迎面对撞</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34a8d666175d43639dda7965953937428ba897e70eff194b7db555259d9925ce&q=75" alt="每年承担上亿泰铢医疗呆账 泰国拟强制国际游客购意外险"></div><p align="center"><em>每年承担上亿泰铢医疗呆账 泰国拟强制国际游客购意外险</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/34a8d666175d43639dda7965953937428ba897e70eff194b7db555259d9925ce?w=1200&ssl=1&quality=75" alt="每年承担上亿泰铢医疗呆账 泰国拟强制国际游客购意外险"></div><p align="center"><em>每年承担上亿泰铢医疗呆账 泰国拟强制国际游客购意外险</em></p>
 
 随着新年出行高峰临近，桑佩也下令海事局扩大对湄南河沿岸客船、船长及码头的安全检查范围，尤其是通勤乘客和游客频繁使用的码头。
 
@@ -1508,7 +1540,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 19:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3e832094893727bbf7a825c085b0d30c4cdedb4ec2ceab88639389292fd4f24%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印度尼西亚总统普拉博沃（中）星期天（12月13日）在美国佛罗里达州举行的印尼－美国首席执行官论坛上，见证这七份合作谅解备忘录的签署。 （取自印尼总统秘书处脸书）"></div><p align="center"><em>印度尼西亚总统普拉博沃（中）星期天（12月13日）在美国佛罗里达州举行的印尼－美国首席执行官论坛上，见证这七份合作谅解备忘录的签署。 （取自印尼总统秘书处脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3e832094893727bbf7a825c085b0d30c4cdedb4ec2ceab88639389292fd4f24?w=1200&ssl=1&quality=75" alt="印度尼西亚总统普拉博沃（中）星期天（12月13日）在美国佛罗里达州举行的印尼－美国首席执行官论坛上，见证这七份合作谅解备忘录的签署。 （取自印尼总统秘书处脸书）"></div><p align="center"><em>印度尼西亚总统普拉博沃（中）星期天（12月13日）在美国佛罗里达州举行的印尼－美国首席执行官论坛上，见证这七份合作谅解备忘录的签署。 （取自印尼总统秘书处脸书）</em></p>
 
 （雅加达综合讯）印度尼西亚与美国在二十国集团（G20）峰会前，宣布达成七项总额高达34亿美元（约44亿新元）的战略合作协议，涵盖能源、国防、网络安全和人力资源开发等多个领域。
 
@@ -1520,9 +1552,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 他为此对印尼经济前景感到乐观。“我们的经济增长率应该达到8%至10%。我有信心实现这个目标。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44&q=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44?w=1200&ssl=1&quality=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfdfeb6b1b337ebea80b9fa1520734dd6f286c234809cf48371ab2bab71238bc?w=1200&ssl=1&quality=75" alt="G20峰会前夕 迈阿密现两万泰迪熊抗议俄方掳走乌儿童"></div><p align="center"><em>G20峰会前夕 迈阿密现两万泰迪熊抗议俄方掳走乌儿童</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbfdfeb6b1b337ebea80b9fa1520734dd6f286c234809cf48371ab2bab71238bc&q=75" alt="G20峰会前夕 迈阿密现两万泰迪熊抗议俄方掳走乌儿童"></div><p align="center"><em>G20峰会前夕 迈阿密现两万泰迪熊抗议俄方掳走乌儿童</em></p>
 
 另据印尼《罗盘报》报道，出席论坛的美国商务部副次长盖德拉（Bill Guidera）也说，印尼是美国在东南亚地区的重要伙伴，在加强两国经济合作方面发挥战略作用。
 
@@ -1544,7 +1576,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 17:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5268bbce5dbd63e28bef5cc3c4a518b10c2e0b99a75a83cc733737a47459f53b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="越南首都河内的特朗普大厦预计造价9亿美元，将于2027年动工。图为用于建造这座大厦的地皮。 （法新社）"></div><p align="center"><em>越南首都河内的特朗普大厦预计造价9亿美元，将于2027年动工。图为用于建造这座大厦的地皮。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5268bbce5dbd63e28bef5cc3c4a518b10c2e0b99a75a83cc733737a47459f53b?w=1200&ssl=1&quality=75" alt="越南首都河内的特朗普大厦预计造价9亿美元，将于2027年动工。图为用于建造这座大厦的地皮。 （法新社）"></div><p align="center"><em>越南首都河内的特朗普大厦预计造价9亿美元，将于2027年动工。图为用于建造这座大厦的地皮。 （法新社）</em></p>
 
 越南政府宣布价值数十亿美元的贸易协议，包括采购波音飞机和批准在河内建设“特朗普大厦”。
 
@@ -1556,9 +1588,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 越南国家航空公司则达成一项价值33亿美元的租赁协议，涉及19架波音737 MAX 8客机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93eb9315b2dfbd25ea05d5b2060a7b32800e3258d0dc9d2f320c0adcc86b451d&q=75" alt="越南公布发展特朗普大厦项目次日 越美完成贸易谈判"></div><p align="center"><em>越南公布发展特朗普大厦项目次日 越美完成贸易谈判</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93eb9315b2dfbd25ea05d5b2060a7b32800e3258d0dc9d2f320c0adcc86b451d?w=1200&ssl=1&quality=75" alt="越南公布发展特朗普大厦项目次日 越美完成贸易谈判"></div><p align="center"><em>越南公布发展特朗普大厦项目次日 越美完成贸易谈判</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f89a681239c46f32e62863a2cf9f5a1c765c885c991dbb9affc1353be55e306&q=75" alt="河内最高 越南拟建86层特朗普大厦"></div><p align="center"><em>河内最高 越南拟建86层特朗普大厦</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f89a681239c46f32e62863a2cf9f5a1c765c885c991dbb9affc1353be55e306?w=1200&ssl=1&quality=75" alt="河内最高 越南拟建86层特朗普大厦"></div><p align="center"><em>河内最高 越南拟建86层特朗普大厦</em></p>
 
 越南领导人苏林与美国总统特朗普的儿子埃里克（Eric Trump）上周六（12日）在美国佛罗里达州会晤后，河内的特朗普大厦项目获批。
 
@@ -1574,7 +1606,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 05:01｜蓝云舟*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1cc97c828f738ef4604d86dada0b6d1bea89ae4372f20a71605ce365bac9bb2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印度尼西亚原农业部长阿姆兰星期五在人民协商会议的全体大会上，获各党派一致推选为印尼新任副总统。 （路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f1cc97c828f738ef4604d86dada0b6d1bea89ae4372f20a71605ce365bac9bb2?w=1200&ssl=1&quality=75" alt="印度尼西亚原农业部长阿姆兰星期五在人民协商会议的全体大会上，获各党派一致推选为印尼新任副总统。 （路透社）"></div>
 
 印度尼西亚原农业部长阿姆兰星期五在人民协商会议的全体大会上，获各党派一致推选为印尼新任副总统。 （路透社）
 
@@ -1956,6 +1988,32 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 
 ---
+### 樟宜机场网安调查：个资外泄涉8月1日前部分航班 不含图像文件
+
+*2026-12-15 10:02｜周岳翔*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0132c0b394a19738cebf7c7ede2b4af291b2c8eeb4934df5f346dd0469392109?w=1200&ssl=1&quality=75" alt="樟宜机场集团已向警方报案，并正与新加坡网络安全局、个人资料保护委员会，以及新加坡民航局等相关机构密切合作，共同展开调查。 （档案照片）"></div><p align="center"><em>樟宜机场集团已向警方报案，并正与新加坡网络安全局、个人资料保护委员会，以及新加坡民航局等相关机构密切合作，共同展开调查。 （档案照片）</em></p>
+
+针对近期发生的网络安全事件， 樟宜机场集团 的最新调查结果显示，此次被窃取的个人资料涉及在今年8月1日之前完成的部分航班。8月1日及之后完成的航班信息均未受到影响。此外，被盗数据中不包含任何图像文件。
+
+樟宜机场集团星期二（12月15日）发声明通报，调查正持续进行中。目前正与各航空公司合作，陆续通知受影响的乘客。
+
+集团已向警方报案，并正与新加坡网络安全局、个人资料保护委员会，以及新加坡民航局等相关机构密切合作，共同展开调查。
+
+集团也提醒广大乘客，应继续对潜在的身份欺诈和网络钓鱼行为保持高度警惕，尤其是针对声称来自航空公司、机场运营商或政府机构的不明电子邮件、电话或短信。
+
+对于此次事件引发的担忧，樟宜机场集团表示理解，并向所有受影响的人致以歉意。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b048a9044c4cf68b0a9dfeb674ef423b5ccd0e7ed56a7c059031fbe96140f876?w=1200&ssl=1&quality=75" alt="樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护"></div><p align="center"><em>樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e54195b56a9dcfb58a865197de3bc672252638b06949436c34dd88b654ad492?w=1200&ssl=1&quality=75" alt="樟宜机场乘客资料外泄 民航局指示航空业加强网安防护"></div><p align="center"><em>樟宜机场乘客资料外泄 民航局指示航空业加强网安防护</em></p>
+
+樟宜机场集团12月6日发现这起网络安全事件，并在上星期四（10日）向外界通报，云端计算环境遭未经授权访问， 约170万名乘客的护照资料被窃取 ，但信用卡或银行账户资料并未外泄。
+
+標籤：樟宜机场集团、樟宜机场、网络攻击、网络袭击、资料外泄、网络安全、云端服务
+
+
+---
 ### 当记忆褪色 她用“红登记”助失智长者回溯旧时光
 
 *2026-12-15 09:29｜邝瑜慧*
@@ -2050,7 +2108,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ace9119a5b272af0e6490a2949a02195607b80b90339d9f4aa9093765ed2965?w=1200&ssl=1&quality=75" alt="G20峰会场边 黄循财总理与多名外国领导人展开双边会晤"></div><p align="center"><em>G20峰会场边 黄循财总理与多名外国领导人展开双边会晤</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ac889cfd59806af6465727ca4787d73b2ba3ed97e6fba93bd8b51a76c2376e7?w=1200&ssl=1&quality=75" alt="黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题"></div><p align="center"><em>黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ac889cfd59806af6465727ca4787d73b2ba3ed97e6fba93bd8b51a76c2376e7&q=75" alt="黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题"></div><p align="center"><em>黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题</em></p>
 
 他说：“它们也反映了各国在经济结构、人口结构与发展阶段上的差异。与此同时，我们还应当清楚区分，哪些政策旨在提高生产力和建立新的能力，哪些扭曲了竞争和市场信号。”
 
@@ -2426,103 +2484,37 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 
 ---
-### 因差评和退款起纠纷 摊主恶意公开少年资料判监10天
+### 习近平：中英可在维护多边主义和自由贸易发挥引领作用
 
-*2026-12-14 20:39｜姚可嘉*
+*2026-12-15 10:09｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/054b50cc70febf0e81c4947662c3499fb06c97b862ad27742da6fbf254601c59?w=1200&ssl=1&quality=75" alt="被告阿都卡里尔（Abdul Khalil bin Abdul Mohsen）在社媒上恶意公开受害人资料，还悬赏500元至1000元征集受害人住址等。 （取自法庭文件）"></div><p align="center"><em>被告阿都卡里尔（Abdul Khalil bin Abdul Mohsen）在社媒上恶意公开受害人资料，还悬赏500元至1000元征集受害人住址等。 （取自法庭文件）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/062d24db5c728d9ef74be4b36441860933a0fbe78267569171f2b8b0b3bd9a4a?w=1200&ssl=1&quality=75" alt="中国国家主席习近平（右三）在美国迈阿密当地时间星期一（12月14日）于二十国集团（G20）峰会期间，与英国首相伯纳姆（左二）举行场边会晤。 （法新社）"></div><p align="center"><em>中国国家主席习近平（右三）在美国迈阿密当地时间星期一（12月14日）于二十国集团（G20）峰会期间，与英国首相伯纳姆（左二）举行场边会晤。 （法新社）</em></p>
 
-不满中学生在直播中批评食物不好吃，又误以为是对方在网上发差评，烤马铃薯摊主竟在社媒“人肉搜索”少年，甚至悬赏500元至1000元征集资料，恐吓要上门找他。
+中国国家主席习近平在二十国集团（G20）峰会与英国首相伯纳姆进行场边会晤时说，双方要深化贸易和投资合作，双方可以在维护多边主义和自由贸易方面发挥引领作用。
 
-被告阿都卡里尔（39岁）共面对七项包括抵触 《防止骚扰法令》 和刑事恐吓的控状，他星期一（12月14日）承认其中两项，法官把余项纳入考量后，判他坐牢10天，以及赔偿受害人1000元。
+据新华社报道，习近平当地时间星期一（12月14日）下午在迈阿密出席G20峰会期间会见伯纳姆。
 
-为了保护未成年人，法庭谕令媒体不得报道任何可能泄露他们身份的信息。
+习近平指出，明年是中英建立大使级外交关系55周年，双方要以此为契机，乘势而上，加强战略互信，深化互利合作，密切人文交流，推动中英长期稳定的全面战略伙伴关系不断迈上新台阶。
 
-根据案情，被告是烤马铃薯摊Ministry of Spud联合业者，常在市集摆摊。
+谈到中英关系发展，习近平说，两国各领域合作深度互嵌，双方要进一步释放金融、生物医药、新能源、人工智能等合作潜力，创造更多增长红利。双方还要加强教育、文化、体育、艺术等合作，鼓励青年交流，激活地方交往，形成更多接地气、惠民生的成果。
 
-2025年11月17日，16岁受害人与两名朋友在义安城高岛屋光顾被告的摊位后，在被告的TikTok直播留言指食物不好吃。被告见到留言后在直播间表示可退款，但双方后来因没有收据无法退款而起争执。
+此外，习近平也强调，中英作为联合国安理会常任理事国，需要担起大国责任，就事关世界和平稳定的重大问题加强战略沟通。明年中英将分别担任金砖合作机制和G20主席国，双方可以共同推动平等有序的世界多极化、普惠包容的经济全球化。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/98823f79edde10d1755de332598da50c02a30318e1b634be7e4f1a0c1157ff31?w=1200&ssl=1&quality=75" alt="指熟食有虫卵 骗子索赔被卤鸭摊主识破"></div><p align="center"><em>指熟食有虫卵 骗子索赔被卤鸭摊主识破</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303&q=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/f00d0b140a92eaca39d7d7ef1436eacbed3b121e287e2465aeaf53740a8dce88?w=1200&ssl=1&quality=75" alt="知名餐馆遭栽“蟑” 老板识破四疑点报警"></div><p align="center"><em>知名餐馆遭栽“蟑” 老板识破四疑点报警</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf98df41bef914fb19f72e7130fb212fb3e9141a14b4ccc58f0327eb3de669f?w=1200&ssl=1&quality=75" alt="习近平：处理贸易不平衡办法是扩大互利合作"></div><p align="center"><em>习近平：处理贸易不平衡办法是扩大互利合作</em></p>
 
-几天后，受害人的朋友在TikTok发文批评食物和被告的态度，被告却误以为发差评的是受害人，在直播中威胁受害人删差评和拍视频道歉，否则就公开对方照片。
+据路透社报道，在与习近平的首次面对面会晤中，伯纳姆在开场时说，他将对华采取与他在英格兰西北部担任大曼彻斯特市长时相同的“一贯”态度。
 
-尽管受害人的朋友事后删帖和发布道歉文，但被告不满受害人未露脸，竟开直播公开受害人和朋友的照片，直到被观众举报才结束，当时该直播间有约337名观众。
+谈到中国总理李强明年1月访问英国，伯纳姆说，这将是“今天会晤后，推进双方关系的下一步”。
 
-被告过后仍不罢休，在TikTok和Instagram发视频表示悬赏500元至1000元，征集受害人的住址、学校及父母电话，甚至要人把受害人带到他面前。虽然该TikTok视频约15分钟后因违规被移除，被告却继续开直播，更称曾任公职15年，不会面对后果。
+他并称，“我们今天要让你知道，英国国王将邀请李总理到位于苏格兰的（英国王室夏季私人避暑行宫）巴尔莫勒尔堡（Balmoral Castle）”。
 
-11月23日，被告再发语音和短信给受害人的朋友，称已掌握受害人的学校、住址和母亲电话，威胁要上门等。直到妻子极力劝阻，被告才删帖。
+根据英国首相府发布的文告，伯纳姆在会谈中提出“英国关切的事项”，但两人同意“两国可本着互信与尊重在共同领域开展合作，同时在存在分歧领域保持开放对话”。
 
-受害人为此饱受惊吓，不敢出门且频繁做噩梦，还在学校遭同学嘲弄。
+伯纳姆也提到，将在明年英国主办的G20峰会上聚焦人工智能（AI）议题，并就更好管理这项日新月异科技寻求国际社会的共识。
 
-控方指出，被告滥用社交媒体恶意公开未成年人的资料，在对方多次道歉和平台屡次删帖后仍变本加厉，促请法官判他坐牢一至三周，并赔偿受害人1000元。
-
-被告律师求情时说，被告曾是名军人，退伍后从住家生意起步，靠经营社媒和直播在竞争激烈的饮食业立足，差评对他影响很大，加上受害人无法出示收据、差评照片是他人所拍摄且提到的价格也不符，他当时以为对方未消费却恶意留差评，才会过度反应，因此恳请法官轻判。
-
-標籤：法庭新闻、个人资料、防止骚扰法令、刑事恐吓
-
-
----
-### 【红蚂蚁】晚婚不婚者渐多 单身者购BTO年龄门槛下调有望？
-
-*2026-12-14 19:54｜李国豪*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/49e9f91b5d357c256e1b410c8114226e77b7140b21af2e9f8cbebddb420f08e7?w=1200&ssl=1&quality=75" alt="单身者购买组屋的年龄门槛是否下调，持续成为社会上关注的议题。 （档案照片）"></div><p align="center"><em>单身者购买组屋的年龄门槛是否下调，持续成为社会上关注的议题。 （档案照片）</em></p>
-
-国家发展部长 徐芳达 近日接受《联合早报》等本地媒体访问。单身者购买 组屋 的年龄门槛这一烫手山芋，免不了成为他必须对外“交代”的课题之一。
-
-徐芳达说，政府只能待二房式灵活单位供应增加，才能调低年龄门槛，以免加剧35岁以上单身者面对的购屋竞争。
-
-黄循财 总理在今年的 国庆群众大会 上曾说，政府“没有忘记单身者”，并了解单身者非常关切住屋问题，因此除了关注有小孩的家庭，政府也有意在本届政府任期内采取更多措施，给予单身者更好的支持。
-
-黄循财没有具体说明是哪些措施。不过，外界讨论最多的，始终是单身者购买组屋的年龄门槛，是否有可能调低。
-
-新加坡于1991年首度允许35岁以上单身者购买特定地点的三房式或更小房型的转售组屋。2013年起，年满35岁的单身国人可购买二房式预购组屋。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/edadf4d294dfb84410dd72bbd36cb46966bb62f1e00f21ed573ec1be2ee0e8da?w=1200&ssl=1&quality=75" alt="政府探讨更好满足单身者住房需求 包括与家人合购较大组屋"></div><p align="center"><em>政府探讨更好满足单身者住房需求 包括与家人合购较大组屋</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/935fdb090511fbc80f43b8452333dadbe6d5ad9661f40ec60d862160f270d858?w=1200&ssl=1&quality=75" alt="建屋局明年推出约2万个预购组屋单位 单身购屋条件有望放宽"></div><p align="center"><em>建屋局明年推出约2万个预购组屋单位 单身购屋条件有望放宽</em></p>
-
-这期间，尽管单身者购买的组屋类型限制有所放宽，但35岁这一门槛，却始终没有变化。
-
-时过境迁，如今新加坡的单身男女比例持续攀高，35岁门槛是否还合时宜，持续引发讨论。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a158fd07e398f53740a3927c9bc6a93a4127010c7b45b55d22d865e5d058faa6?w=1200&ssl=1&quality=75" alt="徐芳达日前接受媒体联访时，回顾国家发展部过去一年来的工作，并阐述接下来一年的工作重点。（唐家鸿摄）"></div><p align="center"><em>徐芳达日前接受媒体联访时，回顾国家发展部过去一年来的工作，并阐述接下来一年的工作重点。（唐家鸿摄）</em></p>
-
-根据 新加坡统计局 数据，2005年，25岁至29岁国人的未婚比例为63.6%，到了2025年，这一比例大增至80.2%。30岁至34岁的单身比例，也从2005年的31.8%，增至42.5%。
-
-与此同时，35岁以下的独居者，也从2005年的1万5700人，增至2025年的2万2600人。
-
-这显示，单身、有单独居住需求的35岁以下国人呈现上升趋势。
-
-此外，根据 建屋发展局 去年11月公布的组屋住户抽样调查，仍与父母或直系亲属同住在组屋的单身者中， 有多达80.3%未来没有明确的结婚计划 。这些人当中，有66.2%希望搬离原生家庭，有意迁出者中，又有72.3%打算自己买房。
-
-其他调查也指出，基于对空间与隐私的渴望，本地有越来越多单身人士希望拥有完全属于自己的安乐窝。
-
-新加坡的“居者有其屋”计划，是不少其他国家人民所称羡的住房政策。但对本地单身者而言，买房这件事，挑战却比已组织家庭者艰辛许多。
-
-生育率 创新低的同时，反对松绑单身者购屋限制的观点认为，调降单身者购买组屋的年龄门槛等措施，可能进一步削弱年轻人结婚的动力。
-
-但与此同时，也有人质疑，个人生活选择是否应该被“变相惩罚”。
-
-在新加坡社会晚婚，乃至不婚日趋普遍的背景下，住房政策是否应对单身与已婚群体一视同仁，进而真正实现居住平权，成了当前舆论的核心争议。
-
-如何在鼓励生育而采取家庭优先做法，以及赋予单身群体更合理的居住权益之间，做出取舍和平衡，是当局越来越艰巨的任务。
-
-徐芳达此次接受媒体访问的说法，或许能让单身群体看到更多曙光。
-
-他从供需面出发，指政府今年没调低申购年龄门槛，主要是考虑到二房式灵活单位的供应仍有待增加。过早放宽申购资格不仅会进一步推高需求，也会加剧35岁以上单身者面对的购屋竞争。
-
-换句话说，如今当局考量的症结点，或许在于组屋供应是否充足。至于放宽单身购屋限制会否削弱年轻人的结婚动力，反倒是其次。
-
-支持育儿家庭与保障单身者权益，并非彼此的对立面，更不该是零和博弈。
-
-诚然，生育率持续探底是重大的国家危机，但政府已在许多方面下猛药，包括让育有子女的首次购屋家庭自明年2月起有额外抽签机会，以及从2028年起，将在职父母的育儿假增至每年8天至12天；政府也将在法定上限内，承担有薪育儿相关假期的费用。
-
-与此同时，单身者的居住权益，也该获得重视。毕竟，让每个国人不因婚育选择，都能在不同人生阶段得以安身立命，才是一个包容社会应有的温度。
-
-標籤：民生民声、红蚂蚁、组屋、家庭、徐芳达、建屋发展局、年龄限制
+標籤：二十国集团（G20）峰会、习近平、中英关系
 
 
 ---
@@ -2540,7 +2532,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 浙江广播电视集团旗下的钱江视频上星期五（12月11日）查询发现，中国羽绒服品牌波司登的天猫及抖音旗舰店已找不到谷爱凌的宣传内容，搜索“谷爱凌同款”等关键词也未显示商品链接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e6e3cab93ca3f1971e45c8eac99aeda5af7687d661da3f4d19f9b4bf93dbe7b&q=75" alt="梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容"></div><p align="center"><em>梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e6e3cab93ca3f1971e45c8eac99aeda5af7687d661da3f4d19f9b4bf93dbe7b?w=1200&ssl=1&quality=75" alt="梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容"></div><p align="center"><em>梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容</em></p>
 
 波司登客服称已向有关部门反馈，但未说明撤下谷爱凌宣传物料的原因，也未透露双方代言合作关系是否有变。
 
@@ -2552,7 +2544,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-15 09:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66d82e787db01fca0261689dcb7889283abf04188884c23d7f75e6f4a78cd782%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中共四川省委副书记于立军已出任中央统战部副部长。 （互联网）"></div><p align="center"><em>中共四川省委副书记于立军已出任中央统战部副部长。 （互联网）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/66d82e787db01fca0261689dcb7889283abf04188884c23d7f75e6f4a78cd782?w=1200&ssl=1&quality=75" alt="中共四川省委副书记于立军已出任中央统战部副部长。 （互联网）"></div><p align="center"><em>中共四川省委副书记于立军已出任中央统战部副部长。 （互联网）</em></p>
 
 中共四川省委副书记于立军已出任中央统战部副部长，黑龙江省长梁惠玲则转任全国妇联党组书记。
 
@@ -2566,7 +2558,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 另据澎湃新闻报道，中华全国妇女联合会官网“妇联领导”栏目更新显示，梁惠玲已任全国妇联党组书记。中华全国妇女联合会成立于1949年4月3日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6d6fe84bd14ef43effc5d4a3e06ba370bddb2d92389c633950531fc9757623f&q=75" alt="中国黑龙江省长梁惠玲出任全国妇联中共党组书记。（互联网）"></div><p align="center"><em>中国黑龙江省长梁惠玲出任全国妇联中共党组书记。（互联网）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6d6fe84bd14ef43effc5d4a3e06ba370bddb2d92389c633950531fc9757623f?w=1200&ssl=1&quality=75" alt="中国黑龙江省长梁惠玲出任全国妇联中共党组书记。（互联网）"></div><p align="center"><em>中国黑龙江省长梁惠玲出任全国妇联中共党组书记。（互联网）</em></p>
 
 公开资料显示，梁惠玲今年64岁，曾任湖北省副省长，湖北省委常委、统战部部长、省总工会主席，河北省委常委、省纪委书记、省监委主任，中国红十字会党组书记、常务副会长，中华全国供销合作总社理事会主任、党组副书记等职。
 
@@ -2580,7 +2572,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-15 08:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F446d1b7be5f34acb54e486ce6d43b70a6abfa9be56ed9de446bce7c7998ac7e1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中共中央财办强调，中国经济一年来稳健前行，并说综合现有数据和机构观点，预计今年经济增长4.6%左右。图为深圳市景。 （路透社）"></div><p align="center"><em>中共中央财办强调，中国经济一年来稳健前行，并说综合现有数据和机构观点，预计今年经济增长4.6%左右。图为深圳市景。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/446d1b7be5f34acb54e486ce6d43b70a6abfa9be56ed9de446bce7c7998ac7e1?w=1200&ssl=1&quality=75" alt="中共中央财办强调，中国经济一年来稳健前行，并说综合现有数据和机构观点，预计今年经济增长4.6%左右。图为深圳市景。 （路透社）"></div><p align="center"><em>中共中央财办强调，中国经济一年来稳健前行，并说综合现有数据和机构观点，预计今年经济增长4.6%左右。图为深圳市景。 （路透社）</em></p>
 
 中共中央财办强调，中国经济一年来稳健前行，并说综合现有数据和机构观点，预计今年经济增长4.6%左右，达到官方早前设下的目标，即4.5%至5%。
 
@@ -2604,7 +2596,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-15 07:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ab00090edfd4eacb8c56ada16a7983f48445d58ff2b575c80f471e85a66ce1f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平星期一（12月14日）在美国迈阿密二十国集团（G20）领导人峰会上强调，处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作。 （法新社）"></div><p align="center"><em>中国国家主席习近平星期一（12月14日）在美国迈阿密二十国集团（G20）领导人峰会上强调，处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ab00090edfd4eacb8c56ada16a7983f48445d58ff2b575c80f471e85a66ce1f?w=1200&ssl=1&quality=75" alt="中国国家主席习近平星期一（12月14日）在美国迈阿密二十国集团（G20）领导人峰会上强调，处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作。 （法新社）"></div><p align="center"><em>中国国家主席习近平星期一（12月14日）在美国迈阿密二十国集团（G20）领导人峰会上强调，处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作。 （法新社）</em></p>
 
 中国国家主席习近平在美国迈阿密二十国集团（G20）领导人峰会上强调，保护主义保护不出新产业、新就业，也保护不出竞争力。处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作。
 
@@ -2618,13 +2610,13 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6e0e8489dbc35e9a64db61f423f418aee2eb44fa805b958383685453ddac581&q=75" alt="中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制"></div><p align="center"><em>中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303?w=1200&ssl=1&quality=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303&q=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
 
 他说：“保护主义保护不出新产业、新就业，也保护不出竞争力。贸易畅通对全球经济‘肌体’健康至关重要。处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作，推动贸易向上平衡、向优发展。”
 
 习近平强调，中国致力于实现中华民族伟大复兴，特朗普致力于“让美国再次伟大”，二十国集团其他成员也有各自的发展蓝图，这些都可以相互对接、并行不悖，在互利共赢中共同成就。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe59c6f432e5a92a216a7f66b66438a44ac5b4eff708339cf5a16c2e1987a7ece&q=75" alt="中国国家主席习近平与美国总统特朗普星期一（12月14日）出席在特朗普国家多拉尔迈阿密高尔夫俱乐部举行二十国集团领导人峰会全体会议。习近平被安排坐在特朗普旁边，两人在会议期间查看皮质文件夹。（法新社）"></div><p align="center"><em>中国国家主席习近平与美国总统特朗普星期一（12月14日）出席在特朗普国家多拉尔迈阿密高尔夫俱乐部举行二十国集团领导人峰会全体会议。习近平被安排坐在特朗普旁边，两人在会议期间查看皮质文件夹。（法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e59c6f432e5a92a216a7f66b66438a44ac5b4eff708339cf5a16c2e1987a7ece?w=1200&ssl=1&quality=75" alt="中国国家主席习近平与美国总统特朗普星期一（12月14日）出席在特朗普国家多拉尔迈阿密高尔夫俱乐部举行二十国集团领导人峰会全体会议。习近平被安排坐在特朗普旁边，两人在会议期间查看皮质文件夹。（法新社）"></div><p align="center"><em>中国国家主席习近平与美国总统特朗普星期一（12月14日）出席在特朗普国家多拉尔迈阿密高尔夫俱乐部举行二十国集团领导人峰会全体会议。习近平被安排坐在特朗普旁边，两人在会议期间查看皮质文件夹。（法新社）</em></p>
 
 习近平也说，中国经济向新向优向好发展，“十五五”（2026年至2030年）实现良好开局，为世界提供越来越多投资机遇、市场机遇、合作机遇。
 
@@ -2638,7 +2630,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 缪宗翰：谁在动员谁？民进党与洋流的双向考验
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f9538c0b6c4daa170577c733d491629bff9efa521e2d924267258b087b629e8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台湾民进党选后迎来入党潮，自发汇聚成“洋流”的支持者“小水滴”，能否在进入政党组织后保有自主性，并进一步影响党内决策，值得关注。图为11月28日台湾九合一地方选举当天，民进党台北市长候选人沈伯洋的支持者在台北挥舞旗帜和飘带，高喊口号。 （路透社档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f9538c0b6c4daa170577c733d491629bff9efa521e2d924267258b087b629e8?w=1200&ssl=1&quality=75" alt="台湾民进党选后迎来入党潮，自发汇聚成“洋流”的支持者“小水滴”，能否在进入政党组织后保有自主性，并进一步影响党内决策，值得关注。图为11月28日台湾九合一地方选举当天，民进党台北市长候选人沈伯洋的支持者在台北挥舞旗帜和飘带，高喊口号。 （路透社档案照片）"></div>
 
 台湾民进党选后迎来入党潮，自发汇聚成“洋流”的支持者“小水滴”，能否在进入政党组织后保有自主性，并进一步影响党内决策，值得关注。图为11月28日台湾九合一地方选举当天，民进党台北市长候选人沈伯洋的支持者在台北挥舞旗帜和飘带，高喊口号。 （路透社档案照片）
 
@@ -2660,7 +2652,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 23:18｜沈泽玮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd97aa88b57dde7b1e9db7914b4bd162069b8b747e628bf6c74c0b80eb0b84dcf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（右排右三）在美国迈阿密出席二十国集团峰会期间，于当地时间12月13日晚，与欧洲理事会主席科斯塔（左排打紫色领带者）和欧盟委员会主席冯德莱恩（左排穿蓝色套装者）会面。 （新华社）"></div><p align="center"><em>中国国家主席习近平（右排右三）在美国迈阿密出席二十国集团峰会期间，于当地时间12月13日晚，与欧洲理事会主席科斯塔（左排打紫色领带者）和欧盟委员会主席冯德莱恩（左排穿蓝色套装者）会面。 （新华社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d97aa88b57dde7b1e9db7914b4bd162069b8b747e628bf6c74c0b80eb0b84dcf?w=1200&ssl=1&quality=75" alt="中国国家主席习近平（右排右三）在美国迈阿密出席二十国集团峰会期间，于当地时间12月13日晚，与欧洲理事会主席科斯塔（左排打紫色领带者）和欧盟委员会主席冯德莱恩（左排穿蓝色套装者）会面。 （新华社）"></div><p align="center"><em>中国国家主席习近平（右排右三）在美国迈阿密出席二十国集团峰会期间，于当地时间12月13日晚，与欧洲理事会主席科斯塔（左排打紫色领带者）和欧盟委员会主席冯德莱恩（左排穿蓝色套装者）会面。 （新华社）</em></p>
 
 中欧贸易摩擦持续背景下， 中国国家主席习近平在美国迈阿密出席二十国集团（G20）峰会期间，与欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩会面 。习近平说，中国不是欧洲问题的制造者，欧盟“去风险”不应减少合作，多元化不应演变为“去中国化”；科斯塔与冯德莱恩则呼吁将经贸磋商进展转化为实际成果。
 
@@ -2712,7 +2704,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 他说，中共是“一国两制”的创立者、领导者、践行者和维护者，中共越是坚强有力、先进纯洁，“一国两制”就越能行稳致远，港澳的繁荣稳定就越有保障。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ec8d184e2ba0d541fb2418c98d89120e82f6898496057c5113c87355db276ad?w=1200&ssl=1&quality=75" alt="李家超：必须将从严要求贯穿香港治理过程"></div><p align="center"><em>李家超：必须将从严要求贯穿香港治理过程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ec8d184e2ba0d541fb2418c98d89120e82f6898496057c5113c87355db276ad&q=75" alt="李家超：必须将从严要求贯穿香港治理过程"></div><p align="center"><em>李家超：必须将从严要求贯穿香港治理过程</em></p>
 
 香港特首李家超在宣讲会后指出，港府会将全会精神转化为特区管治团队持续自我完善、识变应变求变的执行力 ，破解经济及社会深层次矛盾及问题，打破固有思维框架，以更进取担当，在各个领域拿出实际成果。
 
@@ -2850,9 +2842,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 据悉，在强烈地壳形变作用下，青藏高原东北缘及邻区构造活动强烈。会宁5.8级地震震中附近100公里范围内，1900年以来共发生5级以上地震11次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8d846bfed1f303d50a690426f52838086307de417eb3cf9aece5883bc5a34139&q=75" alt="甘肃会宁地震死者人数升至62人 刘国中赴灾区指导救灾"></div><p align="center"><em>甘肃会宁地震死者人数升至62人 刘国中赴灾区指导救灾</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d846bfed1f303d50a690426f52838086307de417eb3cf9aece5883bc5a34139?w=1200&ssl=1&quality=75" alt="甘肃会宁地震死者人数升至62人 刘国中赴灾区指导救灾"></div><p align="center"><em>甘肃会宁地震死者人数升至62人 刘国中赴灾区指导救灾</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/002d5655173fd4d75bbab61f4a6284934c8a204c3c6a2193431481291698a6a8?w=1200&ssl=1&quality=75" alt="甘肃会宁地震应急响应升至二级 中国官方拨1亿人民币灾后重建"></div><p align="center"><em>甘肃会宁地震应急响应升至二级 中国官方拨1亿人民币灾后重建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F002d5655173fd4d75bbab61f4a6284934c8a204c3c6a2193431481291698a6a8&q=75" alt="甘肃会宁地震应急响应升至二级 中国官方拨1亿人民币灾后重建"></div><p align="center"><em>甘肃会宁地震应急响应升至二级 中国官方拨1亿人民币灾后重建</em></p>
 
 甘肃临夏州积石山县2023年12月18日深夜发生6.2级地震，造成百余人丧命，当时的地震也是逆冲型破裂。
 
@@ -2884,9 +2876,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 刘国中星期一上午率国务院工作组赶赴甘肃、宁夏地震灾区指导抗震救灾工作。他抵达当地后赴受灾最重的甘肃会宁县老君坡镇、宁夏西吉县震湖乡，前往抢险处置现场、转移群众临时安置点和医院，代表中共中央、国务院慰问受灾群众、看望受伤人员，指导医疗救治、生活安置、损毁设施抢修等工作。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/002d5655173fd4d75bbab61f4a6284934c8a204c3c6a2193431481291698a6a8?w=1200&ssl=1&quality=75" alt="甘肃会宁地震应急响应升至二级 中国官方拨1亿人民币灾后重建"></div><p align="center"><em>甘肃会宁地震应急响应升至二级 中国官方拨1亿人民币灾后重建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F002d5655173fd4d75bbab61f4a6284934c8a204c3c6a2193431481291698a6a8&q=75" alt="甘肃会宁地震应急响应升至二级 中国官方拨1亿人民币灾后重建"></div><p align="center"><em>甘肃会宁地震应急响应升至二级 中国官方拨1亿人民币灾后重建</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e5af7ed556646e618d293081c45ee1834894674b81c27052aaf51a28b95c1dd?w=1200&ssl=1&quality=75" alt="甘肃地震致62人死亡 习近平要求最大限度减少人员伤亡"></div><p align="center"><em>甘肃地震致62人死亡 习近平要求最大限度减少人员伤亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e5af7ed556646e618d293081c45ee1834894674b81c27052aaf51a28b95c1dd&q=75" alt="甘肃地震致62人死亡 习近平要求最大限度减少人员伤亡"></div><p align="center"><em>甘肃地震致62人死亡 习近平要求最大限度减少人员伤亡</em></p>
 
 刘国中星期一晚主持召开会议，研究部署下一步抗震救灾工作。他强调，要进一步调集优质医疗资源，全力做好伤员救治，尽最大限度减少人员伤亡、避免因伤致残。要做好遇难人员家属安抚，深入细致做好善后工作。
 
@@ -2932,27 +2924,33 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 
 ---
-### 中央党校副校长：港澳长期繁荣稳定关键在中国共产党
+### G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力
 
-*2026-12-14 17:55｜联合早报*
+*2026-12-15 07:28｜联合早报*
 
-港府举行中共二十届五中全会精神宣讲会。中共中央党校分管日常工作的副校长谢春涛说，保持港澳长期繁荣稳定，关键在于中国共产党，并称中共是“一国两制”事业的创立者、领导者、践行者和维护者。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2c051b6c2214a92e772b02a41cc93e430e1ed44a4b49bfc25e3c4c9b3f04374?w=1200&ssl=1&quality=75" alt="俄罗斯总统普京星期一（12月14日）通过视频在美国迈阿密举行的G20峰会上说，俄乌战争关乎尊重民众行使自决权的合法权利，并非俄军入侵乌克兰。 （档案照片）"></div><p align="center"><em>俄罗斯总统普京星期一（12月14日）通过视频在美国迈阿密举行的G20峰会上说，俄乌战争关乎尊重民众行使自决权的合法权利，并非俄军入侵乌克兰。 （档案照片）</em></p>
 
-综合香港中通社、《明报》等媒体报道，香港特区政府星期一（12月14日）举办中共二十届五中全会精神宣讲会。中央党校副校长谢春涛、中国工程院院长张玉卓等宣讲团成员赴港宣讲中共五中全会精神。
+二十国集团（G20）峰会开幕首日，多名西方领导人在会上集中向俄罗斯总统普京施压，强调他才是结束战争的关键，美国总统特朗普则坚持乌方同样有责任促成和平。
 
-谢春涛说，办好中国的事情及保持港澳长期繁荣稳定，关键在中国共产党。他也提到，五中全会最重要内容是审议通过《关于持之以恒推进全面从严治党若干重大问题的决定》，相信文件的贯彻落实会对中共进一步加强自身建设等起重要长远积极作用。
+据路透社和法新社报道，为期两天的峰会星期一（12月14日）在特朗普旗下的多拉尔高尔夫度假村举行。特朗普邀请普京出席， 却未邀请乌克兰总统泽连斯基， 引发欧洲领导人不满。普京最终以视讯方式发表讲话，由外长拉夫罗夫到场代表俄罗斯。
 
-谢春涛形容，党越是坚强有力、先进纯洁，一国两制就越能行稳致远，港澳的繁荣稳定就越有保障。
+英国首相伯纳姆说：“只有一个人能立即结束杀戮、促成永久停火，那就是普京总统。”英方立场与特朗普多次要求泽连斯基为和平作出更多努力的态度，形成鲜明对比。
 
-中共明年将召开二十一大，谢春涛说，这是党和国家政治生活中的一件大事。相信只要有祖国的坚强后盾，港澳同胞与祖国人民同心协力，就一定能够创造更大辉煌，与国家同发展共繁荣的道路就一定能够越走越宽。
+法国、德国、意大利和加拿大领导人也纷纷呼吁普京停战。德国总理默茨更当场质问拉夫罗夫：“你们还打算让多少俄罗斯士兵为这场毫无意义的战争牺牲？”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ec8d184e2ba0d541fb2418c98d89120e82f6898496057c5113c87355db276ad?w=1200&ssl=1&quality=75" alt="李家超：必须将从严要求贯穿香港治理过程"></div><p align="center"><em>李家超：必须将从严要求贯穿香港治理过程</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/23b256381867a411ffb39f5662d8f6b9fae660d05870d18baf5b202f205c3421?w=1200&ssl=1&quality=75" alt="普京还在发言中警告，核战争不会有赢家。（路透社）"></div><p align="center"><em>普京还在发言中警告，核战争不会有赢家。（路透社）</em></p>
 
-张玉卓在宣讲中提到，国家明确提出支持港澳打造国际高端人才集聚高地，全力推进香港“四中心、一高地”（国际金融、航运、贸易、创新科技中心以及国际高端人才集聚高地）建设。
+普京则辩称，这场战争关乎尊重民众行使自决权的合法权利，并非俄军入侵乌克兰。他称，俄罗斯愿同乌克兰、美国及欧洲共同推动和平解决方案，同时批评欧洲不断对俄实施制裁，尤其是针对能源领域。
 
-张玉卓指出，目前香港有七位中国工程院院士，中国工程院和香港交流合作密切，中国工程院将全力支持香港建设。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6e0e8489dbc35e9a64db61f423f418aee2eb44fa805b958383685453ddac581&q=75" alt="中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制"></div><p align="center"><em>中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制</em></p>
 
-標籤：香港特区政府、中共
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44?w=1200&ssl=1&quality=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
+
+普京也警告，核战争绝不会有赢家。他上周在莫斯科曾宣称，俄罗斯的核武库规模远超所有北约国家的总和。
+
+特朗普当天告诉记者，希望圣诞节休战能促成永久停火，但强调泽连斯基也必须付出努力。他解释，乌克兰并非G20成员，因此未获邀请；不过，美方此次仍邀请了十多个非成员国领导人出席。
+
+標籤：二十国集团（G20）、二十国集团（G20）峰会、俄乌战争、俄罗斯、乌克兰
 
 
 ---
@@ -3004,7 +3002,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 两人定于星期二（15日）峰会闭幕前举行双边会谈，讨论是否延长已实施约一年的中美贸易休战安排。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44&q=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44?w=1200&ssl=1&quality=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d84b1209093ccd6033e88970f2cdefed099506a108f590c66f989b7192c24ca5?w=1200&ssl=1&quality=75" alt="特朗普盼G20领袖尊重视频参会的普京"></div><p align="center"><em>特朗普盼G20领袖尊重视频参会的普京</em></p>
 
@@ -3036,7 +3034,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 图尔克指出，俄罗斯曾在科米舒瓦哈（Komyshuvakha）的一所地下学校发动袭击，当时学校正在分发食物，袭击造成至少67名平民死亡。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfdfeb6b1b337ebea80b9fa1520734dd6f286c234809cf48371ab2bab71238bc?w=1200&ssl=1&quality=75" alt="G20峰会前夕 迈阿密现两万泰迪熊抗议俄方掳走乌儿童"></div><p align="center"><em>G20峰会前夕 迈阿密现两万泰迪熊抗议俄方掳走乌儿童</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbfdfeb6b1b337ebea80b9fa1520734dd6f286c234809cf48371ab2bab71238bc&q=75" alt="G20峰会前夕 迈阿密现两万泰迪熊抗议俄方掳走乌儿童"></div><p align="center"><em>G20峰会前夕 迈阿密现两万泰迪熊抗议俄方掳走乌儿童</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/501737d6342cedbe883cd5406b2a72692af977f79f59e359716308a132162f5e?w=1200&ssl=1&quality=75" alt="俄乌领导人均未到场 G20峰会推动和谈难有突破"></div><p align="center"><em>俄乌领导人均未到场 G20峰会推动和谈难有突破</em></p>
 
@@ -3096,7 +3094,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 *2026-12-14 21:54｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2f99a5188a47d0a122ac9f61e62414b3045695254c7d1f15f011668000e5ac8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月14日，日本参议院全体会议以126票对117票，通过消费税减税法案，饮食类商品的消费税率将从现行的8%下调至1%。 （法新社）"></div><p align="center"><em>12月14日，日本参议院全体会议以126票对117票，通过消费税减税法案，饮食类商品的消费税率将从现行的8%下调至1%。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2f99a5188a47d0a122ac9f61e62414b3045695254c7d1f15f011668000e5ac8?w=1200&ssl=1&quality=75" alt="12月14日，日本参议院全体会议以126票对117票，通过消费税减税法案，饮食类商品的消费税率将从现行的8%下调至1%。 （法新社）"></div><p align="center"><em>12月14日，日本参议院全体会议以126票对117票，通过消费税减税法案，饮食类商品的消费税率将从现行的8%下调至1%。 （法新社）</em></p>
 
 日本参议院星期一（12月14日）通过消费税减税相关法案，这是日本自1989年引入消费税制度以来首次实施减税。正在美国出席二十国集团（G20）峰会的日本首相高市早苗对此表示欣慰，认为法案有助于缓和通货膨胀。她在社媒平台X发文称：“将加快筹备工作，确保明年4月顺利实施。”
 
@@ -3108,9 +3106,9 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 对此，高市在社媒回应说：“未来两年内，我们将切实维持所需的社保预算。社保财源并非全依赖消费税，税收减少不意味着养老金、医疗、护理及少子化对策等领域会受到影响。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21035b8b7a09e3097da116a7bc746c35efd6fd0ef85b450238eaf98f66521a2b&q=75" alt="参院委员会否决高市减税法案 执政党延长国会会期图挽局"></div><p align="center"><em>参院委员会否决高市减税法案 执政党延长国会会期图挽局</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/21035b8b7a09e3097da116a7bc746c35efd6fd0ef85b450238eaf98f66521a2b?w=1200&ssl=1&quality=75" alt="参院委员会否决高市减税法案 执政党延长国会会期图挽局"></div><p align="center"><em>参院委员会否决高市减税法案 执政党延长国会会期图挽局</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9b3ef2c1f21714a260448f59212db465b63419488edccd9af9b7bb22d656725&q=75" alt="高市赴美前夕军费增至66万亿日元 为访美送大礼"></div><p align="center"><em>高市赴美前夕军费增至66万亿日元 为访美送大礼</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9b3ef2c1f21714a260448f59212db465b63419488edccd9af9b7bb22d656725?w=1200&ssl=1&quality=75" alt="高市赴美前夕军费增至66万亿日元 为访美送大礼"></div><p align="center"><em>高市赴美前夕军费增至66万亿日元 为访美送大礼</em></p>
 
 访美前夕，高市还敲定了未来五年总额66.3万亿日元的国防预算。有匿名官员透露，“此举的目的是将信息带到G20，确保日美同盟关系稳固，并可向特朗普政府展示日本政府为加强安保所做的努力。”
 
@@ -3132,7 +3130,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 泽连斯基促G20盟友施压美国 盼加快对乌交付拦截导弹
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd0be2b893d70bc778e7f395248dced314e86d29bf5844f49a5e3069c1471457%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="虽然一些欧洲国家曾要求美国邀请乌克兰总统泽连斯基也出席本周的G20峰会，但他最终并未获邀。 （美联社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd0be2b893d70bc778e7f395248dced314e86d29bf5844f49a5e3069c1471457?w=1200&ssl=1&quality=75" alt="虽然一些欧洲国家曾要求美国邀请乌克兰总统泽连斯基也出席本周的G20峰会，但他最终并未获邀。 （美联社）"></div>
 
 虽然一些欧洲国家曾要求美国邀请乌克兰总统泽连斯基也出席本周的G20峰会，但他最终并未获邀。 （美联社）
 
@@ -3146,7 +3144,7 @@ G20峰会本周在美国迈阿密举行。泽连斯基星期一（12月14日）�
 
 美国方面邀请了俄罗斯总统普京，但他选择不亲自出席，而是通过线上连线参与。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe14138a6ccd753d5257886c6f95ef5d64ca170e3e055da121101d614ba54799c&q=75" alt="俄罗斯提议与美国共设乌克兰重建基金"></div><p align="center"><em>俄罗斯提议与美国共设乌克兰重建基金</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e14138a6ccd753d5257886c6f95ef5d64ca170e3e055da121101d614ba54799c?w=1200&ssl=1&quality=75" alt="俄罗斯提议与美国共设乌克兰重建基金"></div><p align="center"><em>俄罗斯提议与美国共设乌克兰重建基金</em></p>
 
 俄乌领导人均未到场 G20峰会推动和谈难有突破
 
@@ -3168,7 +3166,7 @@ G20峰会本周在美国迈阿密举行。泽连斯基星期一（12月14日）�
 
 *2026-12-14 21:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="10月13日，法国连锁超市的制冷系统遭到网络攻击，导致食品损失和多家商店起火。第二天，巴黎Intermarche超市外堆满了腐烂的货物。 （路透社）"></div><p align="center"><em>10月13日，法国连锁超市的制冷系统遭到网络攻击，导致食品损失和多家商店起火。第二天，巴黎Intermarche超市外堆满了腐烂的货物。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e?w=1200&ssl=1&quality=75" alt="10月13日，法国连锁超市的制冷系统遭到网络攻击，导致食品损失和多家商店起火。第二天，巴黎Intermarche超市外堆满了腐烂的货物。 （路透社）"></div><p align="center"><em>10月13日，法国连锁超市的制冷系统遭到网络攻击，导致食品损失和多家商店起火。第二天，巴黎Intermarche超市外堆满了腐烂的货物。 （路透社）</em></p>
 
 欧盟宣布，就欧洲超市冷藏设备遭遇黑客攻击事件，对隶属于伊朗伊斯兰革命卫队的一个网络部队及其三名指挥官实施制裁。
 
@@ -3180,9 +3178,9 @@ G20峰会本周在美国迈阿密举行。泽连斯基星期一（12月14日）�
 
 发生于10月11日至12日期间的网络攻击影响法国数百家超市，导致冷藏和冷冻设备温度升高，许多超市不得不丢弃全部易腐食品库存。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc866de7a34f4c8f572674474f029ccb7b559b83f163a93a7b31c09331b4e4c6&q=75" alt="从银行到油轮 AI时代网络安全风险全面升温"></div><p align="center"><em>从银行到油轮 AI时代网络安全风险全面升温</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc866de7a34f4c8f572674474f029ccb7b559b83f163a93a7b31c09331b4e4c6?w=1200&ssl=1&quality=75" alt="从银行到油轮 AI时代网络安全风险全面升温"></div><p align="center"><em>从银行到油轮 AI时代网络安全风险全面升温</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F668554dc3d2e035ec4b7d0f71d8bde0a7361f3933cf1587ab339880cac813abf&q=75" alt="欧洲超市疑再遭网攻 冷藏温度升至50度"></div><p align="center"><em>欧洲超市疑再遭网攻 冷藏温度升至50度</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/668554dc3d2e035ec4b7d0f71d8bde0a7361f3933cf1587ab339880cac813abf?w=1200&ssl=1&quality=75" alt="欧洲超市疑再遭网攻 冷藏温度升至50度"></div><p align="center"><em>欧洲超市疑再遭网攻 冷藏温度升至50度</em></p>
 
 这是法国境内首次发生这类大规模网络破坏活动，巴黎将矛头指向伊朗伊斯兰革命卫队。德黑兰方面则反驳指控，称这种说法毫无根据。
 
@@ -3196,7 +3194,7 @@ G20峰会本周在美国迈阿密举行。泽连斯基星期一（12月14日）�
 
 *2026-12-14 20:58｜蔡添成*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb60aad9a5b3ed79af805c2195d7dd8feba014c851bf9e214cea87f3aa69efb5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="二十国集团（G20）首脑峰会召开前夕，一名工作人员星期天（12月13日）在美国佛罗里达州多拉尔引导车辆通行。为确保峰会顺利举行，当局已在会场及周边地区加强安保措施。 （路透社）"></div><p align="center"><em>二十国集团（G20）首脑峰会召开前夕，一名工作人员星期天（12月13日）在美国佛罗里达州多拉尔引导车辆通行。为确保峰会顺利举行，当局已在会场及周边地区加强安保措施。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb60aad9a5b3ed79af805c2195d7dd8feba014c851bf9e214cea87f3aa69efb5?w=1200&ssl=1&quality=75" alt="二十国集团（G20）首脑峰会召开前夕，一名工作人员星期天（12月13日）在美国佛罗里达州多拉尔引导车辆通行。为确保峰会顺利举行，当局已在会场及周边地区加强安保措施。 （路透社）"></div><p align="center"><em>二十国集团（G20）首脑峰会召开前夕，一名工作人员星期天（12月13日）在美国佛罗里达州多拉尔引导车辆通行。为确保峰会顺利举行，当局已在会场及周边地区加强安保措施。 （路透社）</em></p>
 
 （多拉尔综合电）在美国迈阿密举行的二十国集团首脑峰会，能否推动俄乌和平进程备受关注。然而，俄罗斯总统普京仅以视讯方式参与，乌克兰总统泽连斯基则未获邀，令峰会在俄乌问题上取得突破的希望进一步降低。
 
@@ -3208,9 +3206,9 @@ G20峰会本周在美国迈阿密举行。泽连斯基星期一（12月14日）�
 
 被问及如果普京连线参与峰会，他是否会离场抗议，伯纳姆回应说：“我仔细考虑过这个问题。正确的做法是留在会场，明确谴责俄罗斯非法入侵乌克兰，并呼吁立即停火。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44&q=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44?w=1200&ssl=1&quality=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/78634a0918a8b232f88d88952a7afa9ddd6b9c9d8b95d964568e5845743a89d9?w=1200&ssl=1&quality=75" alt="习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步"></div><p align="center"><em>习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F78634a0918a8b232f88d88952a7afa9ddd6b9c9d8b95d964568e5845743a89d9&q=75" alt="习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步"></div><p align="center"><em>习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步</em></p>
 
 他也表明，英国明年在曼彻斯特主办G20峰会时，不会邀请普京出席。
 
@@ -3232,7 +3230,7 @@ G20峰会于12月14日和15日在迈阿密西郊的特朗普国家多拉尔高�
 
 *2026-12-14 20:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64041ba1d1814a11a61e4db8f49e9a0bbbf8d4d99f5fd2ee2bfa5379b00385d6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="俄罗斯总统特使德米特里耶夫说，拟议中的美俄联合基金只有在俄乌冲突结束后才会设立。图为德米特里耶夫（右一）11月12日在莫斯科会见到访的美国总统特使威特科夫（左一）和库什纳（左二）。 （法新社）"></div><p align="center"><em>俄罗斯总统特使德米特里耶夫说，拟议中的美俄联合基金只有在俄乌冲突结束后才会设立。图为德米特里耶夫（右一）11月12日在莫斯科会见到访的美国总统特使威特科夫（左一）和库什纳（左二）。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/64041ba1d1814a11a61e4db8f49e9a0bbbf8d4d99f5fd2ee2bfa5379b00385d6?w=1200&ssl=1&quality=75" alt="俄罗斯总统特使德米特里耶夫说，拟议中的美俄联合基金只有在俄乌冲突结束后才会设立。图为德米特里耶夫（右一）11月12日在莫斯科会见到访的美国总统特使威特科夫（左一）和库什纳（左二）。 （法新社）"></div><p align="center"><em>俄罗斯总统特使德米特里耶夫说，拟议中的美俄联合基金只有在俄乌冲突结束后才会设立。图为德米特里耶夫（右一）11月12日在莫斯科会见到访的美国总统特使威特科夫（左一）和库什纳（左二）。 （法新社）</em></p>
 
 俄罗斯声称已向美方提议设立一个联合基金，用于重建乌克兰境内受战争影响的地区，但目前尚未收到美方回应。
 
@@ -3246,7 +3244,7 @@ G20峰会于12月14日和15日在迈阿密西郊的特朗普国家多拉尔高�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87fc522d51a2194442450e5cbe6b0d8b9341242bdaa053cdaafad335e859f247&q=75" alt="分析：欧洲已到战争边缘 却无人愿意承认"></div><p align="center"><em>分析：欧洲已到战争边缘 却无人愿意承认</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22e5a50a4b0fdd28e24ec1f3edace1e00629d82d6d8a7fce1e1a93eca1187f2a&q=75" alt="柬埔寨近20公民被骗上俄乌战争前线"></div><p align="center"><em>柬埔寨近20公民被骗上俄乌战争前线</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/22e5a50a4b0fdd28e24ec1f3edace1e00629d82d6d8a7fce1e1a93eca1187f2a?w=1200&ssl=1&quality=75" alt="柬埔寨近20公民被骗上俄乌战争前线"></div><p align="center"><em>柬埔寨近20公民被骗上俄乌战争前线</em></p>
 
 佩斯科夫补充称，提出这一建议，必然是俄总统普京知晓的。
 
@@ -3262,7 +3260,7 @@ G20峰会于12月14日和15日在迈阿密西郊的特朗普国家多拉尔高�
 
 *2026-12-14 20:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e83f26c02df26a9c59893e8d44a47dc6969c2ced1c946fe3c21fef34201987e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="在澳洲邦迪海滩枪击案一周年纪念活动上，数百名冲浪救生员星期一（12月14日）黎明时分聚集在海滩，相互拥抱并下海高举船桨，向遇难者致敬。 （路透社）"></div><p align="center"><em>在澳洲邦迪海滩枪击案一周年纪念活动上，数百名冲浪救生员星期一（12月14日）黎明时分聚集在海滩，相互拥抱并下海高举船桨，向遇难者致敬。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e83f26c02df26a9c59893e8d44a47dc6969c2ced1c946fe3c21fef34201987e?w=1200&ssl=1&quality=75" alt="在澳洲邦迪海滩枪击案一周年纪念活动上，数百名冲浪救生员星期一（12月14日）黎明时分聚集在海滩，相互拥抱并下海高举船桨，向遇难者致敬。 （路透社）"></div><p align="center"><em>在澳洲邦迪海滩枪击案一周年纪念活动上，数百名冲浪救生员星期一（12月14日）黎明时分聚集在海滩，相互拥抱并下海高举船桨，向遇难者致敬。 （路透社）</em></p>
 
 （悉尼综合电）澳大利亚悉尼邦迪海滩光明节枪击案事发一周年之际，澳洲全国降半旗致哀，政府也誓言根除反犹太主义，并呼吁各族裔团结。
 
@@ -3276,7 +3274,7 @@ G20峰会于12月14日和15日在迈阿密西郊的特朗普国家多拉尔高�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc3fea2789b0ac9ce4594249712e0a505d2a8a242ef374d5629c1fb8e88e5dde5&q=75" alt="澳洲工党民调跌至40年来最低 反对党联盟强势回升"></div><p align="center"><em>澳洲工党民调跌至40年来最低 反对党联盟强势回升</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8983504d6a9dd8c1520c15977adaea048cdef2e9b261af9e300ee28a5eefca2&q=75" alt="悉尼邦迪海滩枪击案夺枪英雄 获澳洲最高平民英勇勋章"></div><p align="center"><em>悉尼邦迪海滩枪击案夺枪英雄 获澳洲最高平民英勇勋章</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8983504d6a9dd8c1520c15977adaea048cdef2e9b261af9e300ee28a5eefca2?w=1200&ssl=1&quality=75" alt="悉尼邦迪海滩枪击案夺枪英雄 获澳洲最高平民英勇勋章"></div><p align="center"><em>悉尼邦迪海滩枪击案夺枪英雄 获澳洲最高平民英勇勋章</em></p>
 
 担任代总理的国防部长马尔斯告诉澳洲广播公司（ABC），负责调查枪击案的皇家委员会将于星期五（18日）提交最终报告，而政府也将做出强有力回应，必须采取一切措施，根除绝不能被容忍的反犹太主义。
 
@@ -3298,7 +3296,7 @@ G20峰会于12月14日和15日在迈阿密西郊的特朗普国家多拉尔高�
 
 *2026-12-14 20:23｜姜贵瑛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0960e8e25ebc33d334e7ad5c226133b033d22db7e2147cc9433487293c239fb3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="韩国总统李在明星期天（12月13日）抵达首尔空军基地，准备启程前往美国参加二十国集团（G20）峰会。 （美联社）"></div><p align="center"><em>韩国总统李在明星期天（12月13日）抵达首尔空军基地，准备启程前往美国参加二十国集团（G20）峰会。 （美联社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0960e8e25ebc33d334e7ad5c226133b033d22db7e2147cc9433487293c239fb3?w=1200&ssl=1&quality=75" alt="韩国总统李在明星期天（12月13日）抵达首尔空军基地，准备启程前往美国参加二十国集团（G20）峰会。 （美联社）"></div><p align="center"><em>韩国总统李在明星期天（12月13日）抵达首尔空军基地，准备启程前往美国参加二十国集团（G20）峰会。 （美联社）</em></p>
 
 韩国总统李在明的施政支持率连续三周下滑，降至33.2%，创就任以来新低。继执政党共同民主党主导国会通过大法院（最高法院）院长曹喜大弹劾案，引发司法独立争议后，李在明又在出访美国期间，顶着在野党的反对声浪，批准深陷履历及诚信争议的韩俊镐出任行政安全部长。最大在野党国民力量党随即宣布全面抵制后续国会议程，朝野对立进一步升级。
 
@@ -3308,11 +3306,11 @@ Realmeter分析，曹喜大弹劾案引发的司法冲突及朝野对立、韩�
 
 曾因发表贬低新加坡族群及国民的言论而道歉的韩俊镐，在人事听证会上又受到虚报履历、不实陈述及专业能力不足等质疑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc996b0ff6d8fc63c3ec30989b3971bbba25049082ecac1727c0e84016317644c&q=75" alt="曾因发表贬低新加坡族群及国民的言论而道歉的韩俊镐，在12月10日的人事听证会上又受到虚报履历、不实陈述及专业能力不足等质疑。（法新社）"></div><p align="center"><em>曾因发表贬低新加坡族群及国民的言论而道歉的韩俊镐，在12月10日的人事听证会上又受到虚报履历、不实陈述及专业能力不足等质疑。（法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c996b0ff6d8fc63c3ec30989b3971bbba25049082ecac1727c0e84016317644c?w=1200&ssl=1&quality=75" alt="曾因发表贬低新加坡族群及国民的言论而道歉的韩俊镐，在12月10日的人事听证会上又受到虚报履历、不实陈述及专业能力不足等质疑。（法新社）"></div><p align="center"><em>曾因发表贬低新加坡族群及国民的言论而道歉的韩俊镐，在12月10日的人事听证会上又受到虚报履历、不实陈述及专业能力不足等质疑。（法新社）</em></p>
 
 但共同民主党辩称，韩俊镐未被发现存在重大贪腐行为，也已就过往错误道歉。国民力量党则坚持认定韩俊镐不具备任职资格，并在表决前集体退席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77ea5e992483d67ebb8a2f8310bd54f1e5ada41da431d58f118ee5d488668670&q=75" alt="韩行政安全部长候选人致函为中伤新加坡言论道歉 新加坡驻韩大使接受"></div><p align="center"><em>韩行政安全部长候选人致函为中伤新加坡言论道歉 新加坡驻韩大使接受</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/77ea5e992483d67ebb8a2f8310bd54f1e5ada41da431d58f118ee5d488668670?w=1200&ssl=1&quality=75" alt="韩行政安全部长候选人致函为中伤新加坡言论道歉 新加坡驻韩大使接受"></div><p align="center"><em>韩行政安全部长候选人致函为中伤新加坡言论道歉 新加坡驻韩大使接受</em></p>
 
 国会行政安全委员会最终在共同民主党主导下通过人事听证报告。仅四小时后，正在美国访问的李在明便批准任命案。
 
@@ -3334,7 +3332,7 @@ Realmeter分析，曹喜大弹劾案引发的司法冲突及朝野对立、韩�
 
 *2026-12-14 19:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F738d990008644bc113b10c5bc36dded4f54b10b188250a6396bee9d65bf0a6ca%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国国防部长斯特里廷今年秋天表明，俄罗斯可能在2030年前具备攻击北约的能力，因此英国必须在那之前做好战争准备。图为英国首相伯纳姆（右）9月16日与北约秘书长吕特在牛津郡的国家空间实验室会晤。 （路透社）"></div><p align="center"><em>英国国防部长斯特里廷今年秋天表明，俄罗斯可能在2030年前具备攻击北约的能力，因此英国必须在那之前做好战争准备。图为英国首相伯纳姆（右）9月16日与北约秘书长吕特在牛津郡的国家空间实验室会晤。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/738d990008644bc113b10c5bc36dded4f54b10b188250a6396bee9d65bf0a6ca?w=1200&ssl=1&quality=75" alt="英国国防部长斯特里廷今年秋天表明，俄罗斯可能在2030年前具备攻击北约的能力，因此英国必须在那之前做好战争准备。图为英国首相伯纳姆（右）9月16日与北约秘书长吕特在牛津郡的国家空间实验室会晤。 （路透社）"></div><p align="center"><em>英国国防部长斯特里廷今年秋天表明，俄罗斯可能在2030年前具备攻击北约的能力，因此英国必须在那之前做好战争准备。图为英国首相伯纳姆（右）9月16日与北约秘书长吕特在牛津郡的国家空间实验室会晤。 （路透社）</em></p>
 
 英国国会议员警告，政府未能实现让国家在2030年前做好战争准备的目标。
 
@@ -3348,7 +3346,7 @@ Realmeter分析，曹喜大弹劾案引发的司法冲突及朝野对立、韩�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87fc522d51a2194442450e5cbe6b0d8b9341242bdaa053cdaafad335e859f247&q=75" alt="分析：欧洲已到战争边缘 却无人愿意承认"></div><p align="center"><em>分析：欧洲已到战争边缘 却无人愿意承认</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F654c399d4227276b6a8233e62d323b1c6548a2e38d1b58e361dbc151d8e37a39&q=75" alt="英防参谋长：俄明年或加大对北约混合攻击"></div><p align="center"><em>英防参谋长：俄明年或加大对北约混合攻击</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/654c399d4227276b6a8233e62d323b1c6548a2e38d1b58e361dbc151d8e37a39?w=1200&ssl=1&quality=75" alt="英防参谋长：俄明年或加大对北约混合攻击"></div><p align="center"><em>英防参谋长：俄明年或加大对北约混合攻击</em></p>
 
 报告称：“英国预算水平仅相当于欧洲国家水平，却要以此支撑‘全球大国’的地位，导致自己在填补关键能力缺口时不得不依赖美国；一旦美国援助延迟或中断，这些缺口就会立刻暴露无遗。”
 
@@ -3357,43 +3355,3 @@ Realmeter分析，曹喜大弹劾案引发的司法冲突及朝野对立、韩�
 与此同时，由于缺乏相应的工厂和人力来补充战损、资金不到位、武器库存也告急，英国现有武装力量无法支撑持久作战。
 
 標籤：英国、北约、俄乌战争、战争、国防
-
-
----
-### 习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步
-
-*2026-12-14 19:34｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e8a0c1fac267077eaadf7cbf4970973143453fc2a6af82a8244b3e7bf404c8a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="二十国集团（G20）领导人峰会在美国佛罗里达州多拉尔举行前夕，中国国家主席习近平的支持者星期天（12月13日）在特朗普国家多拉尔迈阿密高尔夫俱乐部附近等候他抵达。 （路透社）"></div><p align="center"><em>二十国集团（G20）领导人峰会在美国佛罗里达州多拉尔举行前夕，中国国家主席习近平的支持者星期天（12月13日）在特朗普国家多拉尔迈阿密高尔夫俱乐部附近等候他抵达。 （路透社）</em></p>
-
-（华盛顿综合电）美国总统特朗普和中国国家主席习近平即将在本周的二十国集团（G20）领导人峰会上再次会面，然而美国收紧先进晶片出口和远程访问限制、中国计划实施的更广泛稀土出口限制，以及是否会释放被拘留在华的美国公民等议题上的摩擦，让两个大国领导人的会晤成果充满不确定性。
-
-特朗普与习近平定于星期二（12月15日）晚上共进晚餐。外界对两人这一年内的第四次会面的期待，包括是否会延长将在明年1月10日到期的中美贸易休战协议。目前，特朗普已释放信号表示将会延长，但北京方面尚未表态。
-
-英国《金融时报》引述知情人士称，英伟达前首席执行官黄仁勋因婚外情卷入间谍疑云后，美国会加紧推动收紧对华先进晶片出口管制，包括堵住中国企业通过海外数据中心远程使用受管制晶片的漏洞，导致原定在G20峰会期间举行的美中官方AI对话已陷入停滞。
-
-双方此前也未能在上个月的深圳亚太经合组织（APEC）会议前如期举行相关对话，令外界对两国实质性沟通产生担忧。
-
-与此同时，美国贸易代表格里尔则淡化了北京可能因华盛顿收紧晶片出口管制而采取报复的威胁，并强调美国不会牺牲国家安全以换取与中国的稳定关系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed24a8cb918a8652eda18fe7f7d7483d447637825dc60ce0919240a2d1f0eee5&q=75" alt="【视频】习近平抵达美国迈阿密 特朗普发文：深感荣幸"></div><p align="center"><em>【视频】习近平抵达美国迈阿密 特朗普发文：深感荣幸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44&q=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
-
-格里尔星期天（13日）接受美国广播公司（ABC）节目访问时说，当任何国家做了中国不喜欢的事情，中国总是喜欢采取报复措施。他坦言，中国是个重要的国家，因此美国希望与中国打交道并尽量减少报复的情况，但美国也必须保护国家安全。
-
-“因此，我们针对AI技术核心领域的走私和远程访问问题推进了这些规定。这样做非常重要。”
-
-格里尔也说，美中合作的理想领域是农产品等非敏感商品贸易，对于AI技术核心等敏感领域“就是会加以管制”。
-
-而北京在谈判桌上的重要筹码，则是计划对稀土出口实施的更广泛的严格限制。中国计划从明年1月10日起，对包括用于连接AI数据中心光纤的“铒”（erbium）在内的另外五种稀土实施管制，美国官员则在试图说服中方推迟这一期限。
-
-目前，用于半导体设备和导弹的关键稀土“钇”（yttrium）在中国境外的价格已飙升至境内的100多倍，用于晶片和汽车的“镝”（dysprosium）和“铽”（terbium）的差价也高达10至20倍。这不仅扰乱了美国汽车生产，也威胁到英伟达等先进AI晶片生产商的供应链。
-
-除了经贸与科技博弈，人权与公民安全问题也是这次习特会的焦点之一。《华尔街日报》引述知情人士报道，特朗普政府以提高美国国务院针对在华旅行安全的官方风险警示级别为威胁，已经向北京施压，要求释放被“错误拘留”的美国人，包括美籍华裔地震学家陈有林和研究中缅关系的专家敏津等。
-
-美国国务卿鲁比奥上星期警告，中国今年的一系列政策变化，令美企和个人面临在美中法律间二选一的困境。对此，中国驻华盛顿大使馆回应称，中国继续欢迎外国公民来华旅游和经商，反对制造毫无根据的“寒蝉效应”。
-
-北京当局也一贯驳斥美方干涉内政，强调相关案件均依法处理。
-
-標籤：美国、中国、中美科技战、中美元首峰会、中美贸易战、二十国集团（G20）

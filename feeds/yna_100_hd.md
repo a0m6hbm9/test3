@@ -1,3 +1,25 @@
+### 韩国全民AI服务启用 平台故障频出
+
+*2026-12-15 16:01｜全寅庆*
+
+韩联社首尔12月15日电 韩国政府携手民企推出的全民人工智能（AI）服务“大家的AI”启用首日便出现故障。
+
+“大家的AI”由政府携手电信运营商SK电讯、韩国电信（KT）以及IT巨头Kakao联合推出，15日上午10时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。
+
+当天，社交平台上出现多条反映使用不便、性能欠佳的帖文。有网友还指出，与现有海外AI服务相比，该服务的搜索功能并不具备竞争优势，与其他服务的兼容性也不足。但也有用户给出积极反馈，称不需另行安装专门程序，通过现有平台即可使用。
+
+“大家的AI” 是依托本土AI技术力量，由民企主导研发、政府提供支持的AI服务项目，旨在让AI更便捷地融入全民日常生活。用户可通过手机应用程序、电话、短信、电视等多种方式使用该服务，无论是搜索信息，还是预约、申办公共服务等，都可得到AI的帮助。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215002100881_04_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：12月14日，韩国政企携手推出的全民人工智能（AI）服务平台——“大家的AI”上线庆祝活动在首尔广津区举行。 韩联社/联合采访团"></div>
+
+资料图片：12月14日，韩国政企携手推出的全民人工智能（AI）服务平台——“大家的AI”上线庆祝活动在首尔广津区举行。 韩联社/联合采访团
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+
+
+---
 ### 统计：韩国去年一人户家庭占比近四成创新高
 
 *2026-12-15 15:33｜朴慧润*
@@ -146,7 +168,7 @@ NewJeans《Ditto》Spotify播放量破10亿
 
 新专发行后，IU将于明年在亚洲、澳大利亚等10个地区举行新一轮世界巡演“A Known Person”，首场演出将于明年1月16日至17日在泰国曼谷举行。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215000800881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215000800881_01_i_P4.jpg&q=75" alt="IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载复制）"></div>
 
 IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载复制）
 
@@ -166,7 +188,7 @@ IU发行新单曲辑《Unknown Planet》
 
 两只大熊猫当天并未露面，而是乘坐专用车辆缓缓绕行活动区域约20分钟。到场粉丝纷纷向它们道别，并送上美好祝福。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/19/PYH2026101903000088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：三星物产度假村部门、主题游乐园“爱宝乐园”10月19日表示，双胞胎大熊猫“睿宝”和“辉宝”将从11月13日起进入检疫阶段。不久前，双胞胎熊猫返回中国的日程敲定，它们将于12月第三周被送往中国。图为“睿宝”（右）和“辉宝”。 韩联社/爱宝乐园供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F19%2FPYH2026101903000088100_P4.jpg&q=75" alt="资料图片：三星物产度假村部门、主题游乐园“爱宝乐园”10月19日表示，双胞胎大熊猫“睿宝”和“辉宝”将从11月13日起进入检疫阶段。不久前，双胞胎熊猫返回中国的日程敲定，它们将于12月第三周被送往中国。图为“睿宝”（右）和“辉宝”。 韩联社/爱宝乐园供图（图片严禁转载复制）"></div>
 
 资料图片：三星物产度假村部门、主题游乐园“爱宝乐园”10月19日表示，双胞胎大熊猫“睿宝”和“辉宝”将从11月13日起进入检疫阶段。不久前，双胞胎熊猫返回中国的日程敲定，它们将于12月第三周被送往中国。图为“睿宝”（右）和“辉宝”。 韩联社/爱宝乐园供图（图片严禁转载复制）
 
@@ -174,7 +196,7 @@ IU发行新单曲辑《Unknown Planet》
 
 “睿宝”和“辉宝”于2023年7月7日在韩国出生。根据韩中签署的相关协议，在韩出生的大熊猫须在年满4岁、进入繁殖期前返回中国。两只熊猫回国相关日程安排将保密，以确保转移工作顺利完成。爱宝乐园饲养员和中国大熊猫保护研究中心相关负责人将全程陪同并照顾两只熊猫。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/01/15/PYH2026011511270088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F15%2FPYH2026011511270088100_P4.jpg&q=75" alt="资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社"></div>
 
 资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社
 
@@ -196,7 +218,7 @@ IU发行新单曲辑《Unknown Planet》
 
 至于“机会”，李在明表示，共享发展机会能为取得更大发展提供动力，这乃是韩国“全民发展”愿景的关键所在，并介绍了与此相关的韩国创业、AI政策。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121502190088100_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -216,7 +238,7 @@ IU发行新单曲辑《Unknown Planet》
 
 当地时间14日凌晨，中国甘肃省白银市会宁县发生5.8级地震，已至少造成62人遇难。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215000500881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：金正恩 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215000500881_02_i_P4.jpg&q=75" alt="资料图片：金正恩 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 资料图片：金正恩 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -238,7 +260,7 @@ IU发行新单曲辑《Unknown Planet》
 
 金正植介绍称，朝鲜国务委员会委员长金正恩前一天访问重要核武器基地并会见专家，听取工作报告并与他们进行讨论。这意味着，该领域的工作将被列入年底劳动党中央委全会的重要议题。全会小组会议将提出国家在核武建设方面需要采取的关键措施。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113005560004200_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月29日，金正恩访问导弹总局旗下武器系统学院进行指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113005560004200_P4.jpg&q=75" alt="资料图片：11月29日，金正恩访问导弹总局旗下武器系统学院进行指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 资料图片：11月29日，金正恩访问导弹总局旗下武器系统学院进行指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -370,7 +392,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 据悉，郑桂先还担任此次弹劾案的主审。主审由电子系统随机指定，按原则不对外公开。郑亨植和郑桂先曾参加前总统尹锡悦弹劾案的审理。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/14/32/PCM20261214000032990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：郑亨植（左）和郑桂先 韩联社"></div><p align="center"><em>资料图片：郑亨植（左）和郑桂先 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F14%2F32%2FPCM20261214000032990_P4.jpg&q=75" alt="资料图片：郑亨植（左）和郑桂先 韩联社"></div><p align="center"><em>资料图片：郑亨植（左）和郑桂先 韩联社</em></p>
 
 zhanglili456@yna.co.kr
 
@@ -390,7 +412,7 @@ zhanglili456@yna.co.kr
 
 央行表示，除通过既有国际黄金市场收购黄金之外，此次措施有效实现了黄金收购渠道多元化，持续购入国产黄金是央行的基本方针。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2021/12/24/17/PCM20211224000017990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：韩国银行办公楼 韩联社"></div><p align="center"><em>资料图片：韩国银行办公楼 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F12%2F24%2F17%2FPCM20211224000017990_P4.jpg&q=75" alt="资料图片：韩国银行办公楼 韩联社"></div><p align="center"><em>资料图片：韩国银行办公楼 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -418,7 +440,7 @@ zhanglili456@yna.co.kr
 
 《可能的爱》是李沧东时隔8年推出的新片，由全度妍、薛景求、曹汝贞、赵寅成主演，讲述被解雇工人夫妇和用镜头记录他们生活的纪录片导演夫妇之间的故事。该影片此前在第83届威尼斯国际电影节上荣获评审团大奖（银狮奖）。之后接连斩获美国哥谭奖、纽约影评人协会奖及洛杉矶影评人协会奖，在国际影坛备受关注。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214003300881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="《可能的爱》海报 奈飞供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214003300881_01_i_P4.jpg&q=75" alt="《可能的爱》海报 奈飞供图（图片严禁转载复制）"></div>
 
 《可能的爱》海报 奈飞供图（图片严禁转载复制）
 
@@ -427,30 +449,6 @@ zhanglili456@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
-
-
----
-### BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
-
-*2026-12-14 18:59｜朴慧润*
-
-韩联社首尔12月14日电 经纪公司BIGHIT MUSIC于14日表示，旗下男团防弹少年团（BTS）成员智旻的个人曲《Set Me Free Pt.2》在全球最大音乐流媒体平台Spotify上的累计播放量破5亿次大关。
-
-这是继《Who》《Like Crazy》后，智旻第三首在Spotify上累计播放量破5亿次的个人曲。《Set Me Free Pt.2》是智旻首张个人专辑《FACE》的先行曲，传递将自己从痛苦、悲哀和空虚等内心中的种种情绪中摆脱出来，并自由前行的信息。该歌曲曾分别在美国公告牌百强单曲榜和英国官方排行榜百强单曲榜上排名第30位。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214003200881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：智旻 BIGHIT MUSIC供图（图片严禁转载复制）"></div>
-
-资料图片：智旻 BIGHIT MUSIC供图（图片严禁转载复制）
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-防弹智旻《Who》Spotify播放量破25亿
-
-防弹少年团成为2026年Melon音乐奖六冠王
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
-
-BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 
 ---
@@ -480,7 +478,7 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515440088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩意领导人简短会谈"></div><p align="center"><em>韩意领导人简短会谈</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
 
 
 ---
@@ -936,7 +934,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月11日电 据朝中社11日报道，朝鲜外务省当天发表声明，抗议韩美核咨商小组（NCG）第七次会议重申“以朝鲜无核化为共同目标”，并谴责称谋求朝鲜无核化属于违宪之举，朝鲜将坚决应对敌国的违宪行为。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113005560004200_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113005560004200_P4.jpg&q=75" alt="资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -951,32 +949,6 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/05/27/PYH2026052701740088100_P4.jpg?w=1200&ssl=1&quality=75" alt="据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515740088100_P2.jpg?w=1200&ssl=1&quality=75" alt="NMIXX试穿易斯达航空新制服"></div><p align="center"><em>NMIXX试穿易斯达航空新制服</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515440088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩意领导人简短会谈"></div><p align="center"><em>韩意领导人简短会谈</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
-
-
----
-### 朝媒尚未报道朝军连日射弹消息引关注
-
-*2026-12-11 09:41｜全寅庆*
-
-韩联社首尔12月11日电 朝军9日和10日连续两天向东部海域发射多枚短程弹道导弹，但截至发稿，朝媒均未报道相关消息，引发关注。
-
-朝鲜通常在发射弹道导弹次日通过官媒报道相关消息，大力宣传发射目的和成果。若朝鲜国务委员会委员长金正恩到现场参观指导，朝媒更加积极报道。但与往常不同，近来时而出现朝媒不及时报道射弹消息，或不予报道的情况。
-
-朝方不公开射弹情况的原因有宣传效果不大，或是训练、检验技术与性能的一环，再或是射弹以失败告终。分析认为，朝方此次发射弹道导弹是一种武力示威，针对韩美日前举行的核咨商小组（NCG）会议表示抗议。韩美7日至8日在五角大楼举行核咨商小组第七次会议，并发表联合新闻公报，重申朝鲜无核化目标。
-
-据韩国联合参谋本部（联参）消息，朝鲜9日和10日从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离分别超过800公里和900公里。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113006060004201_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月29日，朝鲜国务委员会委员长金正恩前往导弹总局旗下武器系统学院进行指导。 韩联社/朝鲜央视画面（图片仅限韩国国内使用，严禁转载复制）"></div>
-
-资料图片：11月29日，朝鲜国务委员会委员长金正恩前往导弹总局旗下武器系统学院进行指导。 韩联社/朝鲜央视画面（图片仅限韩国国内使用，严禁转载复制）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -1306,7 +1278,7 @@ KOSPI收盘报5064.32点，较前一交易日下跌286.77点。
 
 韩国政府和民企携手推出的全民人工智能（AI）服务“大家的AI”正式上线。从15日起，用户可通过手机应用程序、电话、短信、电视等多种方式使用AI服务，无论是搜索信息，还是预约、申办公共服务等，都可得到AI的帮助。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214002500881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002500881_01_i_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -1360,7 +1332,7 @@ zhanglili456@yna.co.kr
 
 以此次AI服务上线为契机，科技信息通信部还将与有关部门合作，开设“AI国民教室”，帮助老年人和残障人士体验和使用AI服务。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090407160001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F04%2FPYH2026090407160001300_P4.jpg&q=75" alt="资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社"></div>
 
 资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社
 
@@ -1779,31 +1751,3 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515440088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩意领导人简短会谈"></div><p align="center"><em>韩意领导人简短会谈</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
-
-
----
-### 韩法官代表21日开会就最高院院长弹劾案表态
-
-*2026-12-11 19:54｜刘羽安*
-
-韩联社首尔12月11日电 韩国各级法院法官代表决定召开临时会议，就宪政史上国会首次通过大法院（最高法院）院长弹劾案一事发表意见。
-
-全国法官代表会议方面11日发布公告称，会议定于21日上午10时召开。会议召集申请中列明的会议目的和理由是“对弹劾案表示遗憾”，议题为“就国会通过大法院院长弹劾案发表意见”等。
-
-此前，法官代表们曾在上月30日举行的例会上发表联合声明，强烈谴责执政阵营推动弹劾大法院院长。声明指出，法官代表反对借不当弹劾等政治手段动摇审判独立，并对弹劾制度恐沦为威胁法治与三权分立的工具深表忧虑。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113008480001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团"></div>
-
-资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-韩国法官代表发表联合声明反对弹劾最高法院院长
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515740088100_P2.jpg?w=1200&ssl=1&quality=75" alt="NMIXX试穿易斯达航空新制服"></div><p align="center"><em>NMIXX试穿易斯达航空新制服</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515440088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩意领导人简短会谈"></div><p align="center"><em>韩意领导人简短会谈</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
-
-韩法官代表21日开会就最高院院长弹劾案表态

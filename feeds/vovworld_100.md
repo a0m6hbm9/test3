@@ -1,161 +1,3 @@
-### 甘肃地震：搜救行动结束
-
-*2026-12-14*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
-
-Chinese Chinese)
-
-1. 新闻
-
-Facebook
-
-[VOVWORLD] - 中国已结束甘肃省5.8级地震后的搜救行动，目前正集中精力在恶劣天气条件下保障受灾居民的安全和保暖。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/15.12_fms_11.jpg" alt="Image 71: 2026年12月14日，中国西北部甘肃省会宁县发生地震后，医务人员检查村庄居民的状况"></div><p align="center"><em>Image 71: 2026年12月14日，中国西北部甘肃省会宁县发生地震后，医务人员检查村庄居民的状况</em></p>
-
-2026年12月14日，中国西北部甘肃省会宁县发生地震后，医务人员检查村庄居民的状况
-
-截至12月14日下午，地震造成的死亡人数已上升至62人。当天早些时候，中国国务院副总理刘国中率领国务院代表团前往甘肃省和宁夏回族自治区地震灾区，视察救灾和重建工作。
-
-12月14日凌晨5点13分（越南时间凌晨4点13分），甘肃省白银市会宁县发生地震，震源深度10公里。据甘肃省应急管理厅初步统计，地震造成全省6380栋房屋倒塌或受损。大雪、气温骤降至零下3摄氏度，以及山体滑坡和道路损毁等情况，都给救援和救灾工作带来了困难。
-
-Tag:VOV /VOVWORLD /甘肃 /地震 /搜救 /行动 /结束
-
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
-
-Video Player is loading.
-
-Play Video
-
-Play Skip Backward Skip Forward
-
-Mute
-
-Current Time 0:00
-
-/
-
-Duration 0:00
-
-Loaded: 0%
-
-0:00
-
-Stream Type LIVE
-
-Seek to live, currently behind live LIVE
-
-Remaining Time-0:00
-
-1x
-
-Playback Rate
-
-Chapters
-
-* Chapters
-
-Descriptions
-
-* descriptions off, selected
-
-Subtitles
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-Audio Track
-
-Picture-in-Picture Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset restore all settings to the default values Done
-
-Close Modal Dialog End of dialog window.
-
-最新推荐
-
-● 永旺集团计划在越南追加20亿美元投资
-
-● 甘肃地震：搜救行动结束
-
-● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
-
-● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
-
-● 2026年越南工贸部门126家卓越和模范企业获表彰
-
-● 越美结束ART协定谈判
-
-● 越南西宁省第11区人民法院通知书
-
-● 2026/12/14
-
-● 越方领导人就甘肃地震灾害向中方致慰问电
-
-● 将越南美术中的胡志明主席形象介绍给国际友人
-
-热点新闻
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
 ### 2026/12/14
 
 *2026-12-14*
@@ -604,253 +446,7 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
-### 2026/12/08
-
-*2026-12-15 06:14*
-
-English
-
-<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=800&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
-
-English English)
-
-1. 一周音频
-
-[VOVWORLD] -
-
-Facebook
-
-Tag:VOV VOVWORLD
-
-●
-
-苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
-
-2026年越南工贸部门126家卓越和模范企业获表彰
-
-查看全部
-
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-价值300万美元的2026年全球科技奖授予6位海洋研究科学家
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 2026/12/05
-
-*2026-12-05*
-
-English
-
-<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=800&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
-
-English English)
-
-1. 一周音频
-
-Facebook
-
-Tag:VOV VOVWORLD
-
-●
-
-苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
-
-2026年越南工贸部门126家卓越和模范企业获表彰
-
-查看全部
-
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-价值300万美元的2026年全球科技奖授予6位海洋研究科学家
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 2026/12/11
-
-*2026-12-15 06:56*
-
-English
-
-<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=800&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
-
-English English)
-
-1. 一周音频
-
-Facebook
-
-Tag:VOV VOVWORLD
-
-●
-
-苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
-
-2026年越南工贸部门126家卓越和模范企业获表彰
-
-查看全部
-
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 越南国际防务展：夯实地位，促进和平
+### 2026年越南国际防务展揭幕
 
 *2026-12-10*
 
@@ -892,75 +488,29 @@ Thai
 
 * * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 56"></div><p align="center"><em>Image 56</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
 
 Chinese Chinese)
 
-1. 时事评论
+1. 新闻
 
 Facebook
 
-2026/12/10, Thứ năm, 14:38
+2026/12/10, Thứ năm, 10:43
 
-[VOVWORLD] - 12月10日至13日在首都河内嘉林机场举行的第三届越南国际防务展吸引数百家国防工业企业和国际代表团参加。展会不仅介绍越南国防工业成就，还为越南扩大合作关系，推介国内研发生产能力，重申对地区和世界和平、稳定的责任创造机会。
+[VOVWORLD] - 2026年越南国际防务展揭幕
 
-以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_10.12_fms_2.jpg" alt="Image 71"></div><p align="center"><em>Image 71</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 72: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 72: 2026年越南国际防务展开幕式。</em></p>
+12月10日上午，2026年越南国际防务展在河内嘉林机场开幕。以“和平、友谊、合作促发展”为主题的本届展会是重要的防务外交活动，旨在彰显越南和平、以自卫为导向的国防政策，同时增进与国际伙伴之间的相互了解和信任。 2026年越南国际防务展总占地面积近12.4万平方米，较2024年增加约2.4万平方米。来自44个国家的80个国际代表团报名参会，其中包括9个由部长级官员率领的代表团。这是越南第三次举办国际防务展。越南人民军总政治局宣训局副局长阮春水少将表示：“本届展会在规模、内容及组织形式上均有诸多创新。除了展示越南及其他国家先进的国防技术与装备外，展会还将举办丰富多彩的活动，包括研讨会、专题讨论、实地演练、现场演示以及企业商务交流对接会。从而促进专业经验交流、深化合作、推动技术交流，并为国内外国防机构、相关单位及企业拓展合作伙伴关系创造机遇”。 2026年越南国际防务展于12月10日至13日在河内嘉林机场举行。其中，12月12日和13日将向公众开放。
 
-2026年越南国际防务展开幕式。
-
-和平、合作与构建信任的论坛
-
-第四次工业革命、人工智能和新技术发展等因素正在深刻改变国防安全领域。与此同时，大国战略竞争以及传统和非传统安全挑战继续复杂变化，要求各国加强对话与合作。
-
-在12月10日上午举行的防务展开幕式上，越共中央总书记、国家主席、中央军委书记苏林强调，越南坚持独立、自主、和平、友好、合作与发展的对外路线。“关于国防，越南一贯奉行具有和平、自卫性质的‘四不’政策；坚持在国际法基础上以和平方式解决一切争端和分歧。我们集中建设革命、正规、精锐、现代化的越南人民军；坚决捍卫独立、主权、国家统一和领土完整，保卫人民和革命成果。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_tsct_am_anh_2.jpg" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-越共中央总书记、国家主席、中央军委书记苏林在开幕式上发表讲话。
-
-这一方向也是越南举办防务展的理念：不炫耀军事力量，而是着眼于加强国家间的透明、对话和理解。
-
-今年防务展有约370家企业报名参加，设707个标准展位，吸引44个国家的约80个国际代表团前来参观。展览规模比2024年有所扩大。这些数字凸显了越南国际防务展日益增强的吸引力和国际威望。这首先源于越南日益提高的国际地位、威望，越南对外路线、国防政策的一贯性，以及越南对各伙伴的战略信任程度。
-
-越南人民军副总参谋长、2026年越南国际防务展指导委员会副主任兼组织委员会主任黎光道上将强调：“展览会最大的价值不在于规模、参加企业数量和展示的现代化武器、装备，而是越南希望向世界朋友传递的和平、合作、信任和国际责任信息。”
-
-经过三届举办，越南国际防务展逐步成为富有意义的国防对外活动，为越南在平等、互相尊重独立、主权和正当利益基础上扩大与各伙伴的关系并推动合作作出贡献。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_tsct_am_anh_3.jpg" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
-2026年越南国际防务展以“和平·友好·合作共促发展”为主题。
-
-从技术合作到国家潜力展示
-
-今年防务展的一大亮点是由越南自主研发、设计、制造的产品种类日益丰富。在室外展区，越南展示约80种123件武器、技术装备，其中48种是新产品。越南国防工业总局和越南军队电信工业集团（Viettel）展示579件越南研发、制造、生产的产品，其中263件为新产品。展会不仅是介绍产品，也是展示越南科技水平和自主掌控国防工业领域能力的契机。
-
-与此同时，约280家外国企业带来许多先进国防技术和装备参展，有助于越南企业接触新技术，交流经验，寻找研究、技术转让和生产合作伙伴。黎光道上将表示：“展览旨在通过接触和了解世界先进军事科技成就，推动越南国防工业朝着自立自强、两用和现代化方向发展；扩大合作，推动研究、转让技术、联合经营、联合生产。我们有更多条件提高研究、设计、制造、修理、技术保障能力，逐步掌握基础技术、核心技术，提高武器技术装备自主能力。”
-
-从介绍产品到对接、合作，防务展为越南国防工业提高能力，接触新知识和新技术增添机会。由此，展会不仅有助于推广国家形象，还能扩大国际合作空间，为实现建设自主、现代化国防工业的目标，也为保卫祖国和维护和平、稳定环境作出切实贡献。
-
-Tag:VOV /VOVWORLD /越南 /国际 /防务 /夯实 /地位 /促进 /和平 /防务展
+Tag:VOV /VOVWORLD /2026年 /越南 /国际 /防务展 /揭幕
 
 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
 您的评论将在发布前经过审核 提交评论
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-11/30.11-6.12-gcg-anh_3.jpg" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
-
-[VOVWORLD] - 2026年，越南在国防外交领域开展诸多卓有成效的活动，包括加强与邻国的关系、扩大与战略伙伴的合作、积极参与多边机制和联合国维和行动。专家认为，这些活动不仅有助于增强互信、提升国家地位，也体现了越南国防外交理念和做法的进步。
-
-<div align="center"><img src="https://vovworld.vn/zh-CN/shishipinglun/yuenanguojifangwuzhanhangshideweicujinheping-2486812.vov5" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-11/25-11-am-24.jpg" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
-
-[VOVWORLD] - 11月25日，越共中央总书记、中央军委书记、国家主席苏林在河内与国防部和中央机构召开工作会议，讨论发展越南国防方针理论和越南军事艺术的政策。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_fms_1_anh_2.jpg?w=800&ssl=1&quality=75" alt="Image 80"></div><p align="center"><em>Image 80</em></p>
-
-[VOVWORLD] - 2026年越南国际防务展揭幕
-
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 82"></div><p align="center"><em>Image 82</em></p>
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
 
 Video Player is loading.
 
@@ -1043,6 +593,88 @@ Close Modal Dialog End of dialog window.
 ● 将越南美术中的胡志明主席形象介绍给国际友人
 
 热点新闻
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
+### 2026/12/08
+
+*2026-12-08*
+
+English
+
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=800&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+English English)
+
+1. 一周音频
+
+[VOVWORLD] -
+
+Facebook
+
+Tag:VOV VOVWORLD
+
+●
+
+苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+2026年越南工贸部门126家卓越和模范企业获表彰
+
+查看全部
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 越南之声对外部
 
@@ -1683,6 +1315,210 @@ This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of S
 [VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
 <div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 84"></div><p align="center"><em>Image 84</em></p>
+
+Video Player is loading.
+
+Play Video
+
+Play Skip Backward Skip Forward
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration-:-:-
+
+Loaded: 0%
+
+0:00:00
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time--:-:-
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* default, selected
+
+Picture-in-Picture Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+最新推荐
+
+● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
+● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
+
+● 2026年越南工贸部门126家卓越和模范企业获表彰
+
+● 越美结束ART协定谈判
+
+● 越南西宁省第11区人民法院通知书
+
+● 2026/12/14
+
+● 越方领导人就甘肃地震灾害向中方致慰问电
+
+● 将越南美术中的胡志明主席形象介绍给国际友人
+
+热点新闻
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
+### 百年领导与引领未来的胆略
+
+*2026-09-17*
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
+
+Chinese Chinese)
+
+1. 越南新纪元
+
+Facebook
+
+2026/09/17, Thứ năm, 19:15
+
+[VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/17.9-tsct%20am-anh%201.jpg?w=800&ssl=1&quality=75" alt="Image 71: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。"></div><p align="center"><em>Image 71: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
+
+越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。
+
+回顾20世纪初的越南历史，可以看到争取独立的渴望始终强烈存在，然而救国路线的危机仍未得到解决。在此背景下，1930年2月3日越南共产党的诞生成为一个重要转折点。
+
+核心价值
+
+从一个刚刚诞生、在严酷镇压条件下活动的组织，党逐步建设组织、发展力量。这一历程与阮爱国—胡志明的名字紧密相连，他为越南一个革命政党的诞生进行了长期的政治、思想和组织准备。
+
+胡志明国家政治学院的阮文当博士认为："总结党领导越南革命运动以及革新时期国家发展的100年历程，胡志明主席以及党的作用是不可替代的。党对维护国家、民族利益的作用，就是实现民族独立、国家统一，以及作为一个拥有主权、在世界上有话语权的国家进行革新。这些是越南共产党在近一个世纪领导革命斗争、实现国家统一和国家发展进程中贯穿始终的问题。"
+
+纵观这一进程，可以看到突出的特点之一是民族独立目标与社会主义定向相结合，革命路线与集合人民群众力量相结合。
+
+中央理论委员会副秘书长裴文石评价说："党在领导革命100年中取得的成就是具有历史意义的奇迹。党领导一个半封建半殖民地国家成长为今天这样的现代化、富强、收入水平达到中等偏上的国家，可以说是一个奇迹，使越南人民从奴隶、被殖民者的身份成为发展中国家的公民，享有日益温饱、幸福的生活。"
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/17.9-tsct_am-anh_2_0.jpg" alt="Image 72: 中央理论委员会副秘书长裴文石"></div><p align="center"><em>Image 72: 中央理论委员会副秘书长裴文石</em></p>
+
+中央理论委员会副秘书长裴文石
+
+美国共产党员阿米亚德·霍罗威茨认为："经济增长有助于创造政治稳定，从而为国际融入开辟机会。这三个因素始终相伴而行，越南共产党作为领导国家的力量，引领确保满足这三个方面，使三者共同发展、相互支持，共同为国家发展作出贡献。"
+
+识别新问题，推动国家发展
+
+在党领导、掌舵革命航船近100年的历程中，许多规律性经验得到总结，成为新革命阶段的宝贵财富，其中之一就是坚定民族独立与社会主义相结合目标的经验。这是贯穿始终的红线，是确保发展的指南针。党的一切方针政策都旨在保障人民的合法、正当权益，发挥人民在发展进程和一切决策中的主体作用。
+
+进入新的发展阶段，100年发展愿景要求越南集中同步实施核心战略支柱：建设来自人民、属于人民和为了人民的现代、精简、有效运行的社会主义法治国家；继续破除障碍，疏通并最大限度发挥发展资源作用；大力推进数字化转型、绿色转型，应用人工智能和基础技术，同时最大限度地发挥人的因素的作用。这些支柱需要同步推进、紧密衔接。
+
+河内国家大学原副校长武明江教授期望："为实现如此高远的目标，必须巩固党的组织领导的一切方面。首先必须创造性地坚定政治路线，革新事业必须更加强劲。党组织的所有成员都必须深刻领会，将建设强大国家、带领民族走向繁荣的渴望作为实现人生价值的最大动力。"
+
+越南共产党领导国家的近一个世纪，是一段足够漫长的历程，可以看到转折、成就、挑战以及在实践中积累的经验教训。对这一历程的总结，将成为继续识别新问题、寻找适应国家新阶段发展动力的基础。
+
+Tag:VOV /VOVWORLD /百年 /领导 /引领 /未来 /胆略
+
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=800&ssl=1&quality=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+
+[VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
+
+<div align="center"><img src="https://vovworld.vn/zh-CN/yuenan-tengfeixinjiyuan/bainianlingdaoyuyinlingweilaidedane-2466268.vov5" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-09/3.9-tsct_am-anh_1_0.jpg" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+
+[VOVWORLD] - 由越共中央政治局、书记处于2026年9月3日上午组织的政治局若干决议、指示全国贯彻落实会议，不仅是一次广泛深入的政治活动，更传递了具有分量的信息，体现了越南国家治理思维中的战略眼光，也将提升党在新纪元的领导能力。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/bq-20.8-tsct%20am-anh%201.jpg" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
+
+[VOVWORLD] - 越南人民正沉浸在纪念八月革命胜利81周年的热烈气氛中。八月革命不仅结束了殖民封建统治，更是一场为了人民的革命——为了人民的生存权、自由权和追求幸福权利的革命。自这场伟大胜利以来，人民的幸福已成为国家各个发展阶段的最优先目标。
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 80"></div><p align="center"><em>Image 80</em></p>
 
 Video Player is loading.
 

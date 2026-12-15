@@ -54,19 +54,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 突發新聞
 
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -282,15 +282,11 @@ This item is part of
 
 
 ---
-### ???????? ????????????
+### 眾院共和黨人提案 推動禁中國公民獲學生簽證
 
-*2025-03-15 12:04｜美國之音*
+*2025-03-15 12:04*
 
-????????????????????????????????????????????????????????????????????????????????
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261009045456im_/https:/gdb.voanews.com/6a9eade6-d3fc-460a-a8c6-4afc162e6cb0_cx0_cy10_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="??????????????·?????????????????????????????????(????2025?2?18?)"></div><p align="center"><em>??????????????·?????????????????????????????????(????2025?2?18?)</em></p>
-
-資料照：共和黨聯邦眾議員萊利·摩爾在環保署總部與西弗吉尼亞州國會代表團成員共同出席活動發表講話。(路透社，2025年2月18日)
+華盛頓 —
 
 多位美國國會眾議院共和黨人聯合提出立法，目的在於全面停止向中國公民簽發赴美學生簽證。提案議員稱，他們擔憂中國政府可能利用留學生竊取美國的知識產權並威脅國家安全。
 
@@ -326,7 +322,7 @@ This item is part of
 
 這項由共和黨眾議員推動的法案在推出後前景不明。任何法案都必須由參眾兩院通過文字一致的版本，才能送交總統簽署成法。
 
-標籤：中國、美國、美中關係、編輯推薦、美國學生簽證、中國公民獲學生簽證、禁中國公民獲學生簽證
+This item is part of
 
 
 ---
@@ -738,11 +734,109 @@ This item is part of
 ---
 ### 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
 
-*2021-12-29 18:55｜美國之音*
+*2021-12-29 18:55*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261109225543im_/https:/gdb.voanews.com/4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1_s.jpg?w=1200&quality=75" alt="資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）"></div><p align="center"><em>資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）</em></p>
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/suspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry/6374474.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音 * 松仁
+
+2021年12月30日
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4ebb69ad-de60-4fe1-900d-b0e594546053_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）"></div><p align="center"><em>Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）</em></p>
+
+資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）
+
+華盛頓 —
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者"></div><p align="center"><em>Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+* 64 kbps, selected * 128 kbps
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入 分享
+
+by 美國之音
+
+代碼已複製到剪貼板。
+
+The URL has been copied to your clipboard
+
+* * *
+
+* * *
 
 No media source currently available
+
+彈出播放器
 
 中國政府由於不計代價實施對新冠病毒和疫情零容忍的政策，常常出台令人咂舌的嚴苛管控措施早已讓人見怪不怪。但是最近在廣西街頭出現的防疫違規者被押解遊街示眾的視頻曝光，卻讓人不僅驚嘆“羞辱人格”無底線，而且痛感“文革”陰魂不散。
 
@@ -770,13 +864,49 @@ No media source currently available
 
 針對遊街示眾觸犯的眾怒，廣西靖西市公安局曾辯解稱，這屬於“現場懲戒警示活動，是按要求處罰，沒有不合適”，而且這麼做也可以“嚇阻邊境犯罪行為”。
 
+不過中國網民對此並不買賬。
+
 有人在社媒上質問，“建議刑罰裡有沒有油階（遊街）這一條？”
 
 “遊街？這是在清朝嗎？” 另一位網友問。
 
 “按照法律來行不？法律裡有哪一條是遊街示眾的？”還有人指出。
 
-標籤：中國、遊街示眾
+Follow us
+
+打印
+
+* #### 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者 * #### 宋永毅文革新著- 毛澤東的非理性思維加劇文革災難 * #### 半個世紀後，他寫下自己逃港奔自由的故事 * #### 中共淨化意識形態建立新時代的“學習班” * #### 文革檄文驚天下 誰讓這份“大字報”出籠？
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 
 ---
@@ -794,11 +924,107 @@ No media source currently available
 ---
 ### 塔利班發佈旅行新法規進一步限制阿富汗婦女
 
-*2021-12-27 10:35｜古爾*
+*2021-12-27 10:35*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261205232727im_/https:/gdb.voanews.com/d603e923-431c-402a-9fbd-1e6e3521c997_w250_r1_s.jpg?w=1200&quality=75" alt="2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。"></div><p align="center"><em>2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。</em></p>
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/Taliban-further-restrict-afghan-women-with-new-travel-rules-20211226/6371081.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+塔利班發佈旅行新法規進一步限制阿富汗婦女
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 古爾
+
+最後更新 {0} 2021年12月27日
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d603e923-431c-402a-9fbd-1e6e3521c997_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。"></div><p align="center"><em>Image 8: 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。</em></p>
+
+2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。
+
+伊斯蘭堡 —
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d603e923-431c-402a-9fbd-1e6e3521c997_w250_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 塔利班發佈旅行新法規進一步限制阿富汗婦女"></div><p align="center"><em>Image 9: 塔利班發佈旅行新法規進一步限制阿富汗婦女</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+* 64 kbps, selected * 128 kbps
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入 分享
+
+by 美國之音
+
+代碼已複製到剪貼板。
+
+The URL has been copied to your clipboard
+
+* * *
+
+* * *
 
 No media source currently available
+
+彈出播放器
 
 統治阿富汗的塔利班當局星期天發佈​針對阿富汗婦女的新的旅行限制。美國批評說，這是在這個恐怖組織進一步不當對待阿富汗婦女。
 
@@ -824,7 +1050,41 @@ No media source currently available
 
 塔利班一直敦促華盛頓解凍阿富汗中央銀行大約94億美元的資金，解除相關的金融限制，聲言塔利班新政府代表全體阿富汗人，而且也根據伊斯蘭法尊重所有公民的人權。
 
-標籤：國際、阿富汗、塔利班、伊斯蘭、婦女、女子、當局、統治、符合、教規
+Follow us
+
+打印
+
+* #### 塔利班發佈旅行新法規進一步限制阿富汗婦女 * #### 年終報導：風雨飄搖的阿富汗 * #### 穆斯林世界設立基金幫助阿富汗避免人道主義災難 * #### 帕米爾高原民怨鼎沸 中國在當地活動也日益活躍 * #### 中國恢復從阿富汗進口松子
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 
 ---
@@ -1450,17 +1710,65 @@ LG
 ---
 ### 沃爾瑪壓價中國供應商被中國商務部約談 分析：中企恐難敵美方的買家優勢
 
-*2025-03-12 17:12｜黃麗玲*
+*2025-03-12 17:12*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260513224819im_/https:/gdb.voanews.com/227A2232-8316-46CD-9B03-150BDF7387D5_w250_r1_s.jpg?w=1200&quality=75" alt="全球零售公司沃爾瑪(Walmart, Inc.)在中國廣東省深圳市開設的首家店。 (2018年4月4日)"></div><p align="center"><em>全球零售公司沃爾瑪(Walmart, Inc.)在中國廣東省深圳市開設的首家店。 (2018年4月4日)</em></p>
+全球零售公司沃爾瑪（Walmart）因應美國對華加徵的關稅，已要求中國供應商全面降價10%。此舉讓不少中國企業供應商大喊吃不消，但為保訂單，恐仍被迫忍痛降價。然而，中國商務部3月11日傳出已約談沃爾瑪，並對其壓價行為表示關注，引發市場對沃爾瑪可能遭到中國報復的擔憂。市場觀察家指出，沃爾瑪憑藉買家優勢，中企供應商恐難抗拒殺價壓力，但中國政府出面乾預，或將對沃爾瑪在華業務前景帶來不確定性。
 
-No media source currently available
+沃爾瑪壓價，中國政府壓力？
 
-全球零售公司沃爾瑪（Walmart）因應美國對華加徵的關稅，已要求中國供應商全面降價10%。此舉讓不少中國企業供應商大喊吃不消，但為保訂單，恐仍被迫忍痛降價。然而，中國商務部3月11日傳出已約談沃爾瑪，並對其壓價行為表示關注，引發市場對沃爾瑪可能遭到中國報復的擔憂。市場觀察家指出，沃爾瑪憑藉買家優勢，中企供應商恐難抗拒殺價壓力，但中國政府出面乾預，或將對沃爾瑪在華業務前景帶來不確定性。 沃爾瑪壓價，中國政府壓力？ 中國官媒央視旗下的微博帳號“玉淵譚天”星期三(3月12日)引述不具名知情人士報道稱，中國商務部等相關部門已於3月11日約談沃爾瑪，原因是沃爾瑪“要求部份中國供應商大幅降價，企圖將美對華加徵關稅的負擔轉嫁給中國供應商和中國消費者。” 該報道稱，此次約談傳聞有四大訊息點：一、沃爾瑪片面要求中企降價，可能引發供應鏈斷裂的風險，也損及中美企業和美國消費者的利益。二、沃爾瑪壓價可能“違反商業合約”並“擾亂正常的市場交易秩序”。三、美國單邊加徵關稅傷害中美企業，兩國企業應共同因應。四、若沃爾瑪執意壓價，“那等待沃爾瑪的就不只是約談了”。 報告最後一條訊息意味深長，暗示中國政府可能對沃爾瑪採取更進一步的反制措施，加劇市場對其遭遇政治報復的疑慮。 對此約談傳聞，中國商務部星期三未做出任何正式回應，而中國外交部發言人毛寧於星期三的例行記者會上也未予證實。 毛寧僅對中美經貿協商的提問強硬表態稱：“如果(美國)一味對中國施壓，中方必將堅決反制。” 美國之音亦分別向沃爾瑪中國公司及美國總部發去採訪要求，但截至發稿前，尚未收到任何回應。 保訂單還是斷供？中企供應商兩難抉擇 沃爾瑪全球營收逾6,400億美元，其中約60%的商品仍由中國供應商提供。根據路透社2023年底引用數據公司Import Yeti的統計，該比例在2018年曾高達80%，但過去五年間，印度供應商已逐漸取代部分中國供應商，目前佔比約20%。 彭博社先前引述不具名消息人士報導稱，沃爾瑪因應美國對華加徵的兩輪各10%關稅，要求中國供應商吸收相關成本，包括廚具、服裝等類目供應商均被要求，每輪關稅降價10%，此舉在中國輿論場引發熱議。 一位因議題敏感、不願具名中企供應商的員工透過抖音私訊向美國之音證實：這一波“是美國沃爾瑪通城外貿公司要求我們降價，我們公司降三個(百分)點，其他外貿公司承擔(7%)。” 這位員工不願再透露更多細節，但他曾於抖音平台公開留言感嘆，他的公司早前已經降價6%，現工廠年營收約1億人民幣(約1378萬美元)，利潤只剩5%，約500萬人民幣，而且退靠中國政府提供的出口稅在苦撐。 他還說，公司這波若不接受殺價、失去訂單，就會倒閉，因為“我們不做還有比我們單價低10%的小公司做。” 中國網民力挺中企斷供抵抗 對於沃爾瑪的壓價，多數中國網民都力挺中企，呼籲他們不惜斷供、也要抵抗。例如，遼寧微博用戶留言稱：“國內企業必須嚴守底線。行業協會要加大溝通，絕對不能讓我們自己的企業付關稅！” 廣東微博用戶也留言稱：“中國供應商一定要拿到定價權，不能老被剝削。” 不過，也有少數網友對沃爾瑪的壓價行為表諒解。 例如，江西教育部落客“大奇聞”就留言批評：中國電動車大廠“比亞迪要求供應商降價10%，你怎麼不管，雙標。” 中國官媒《環球時報》前總編胡錫進也加入論戰，他在抖音發布短影音呼籲“中國生產商奮起抵抗”，因為他認為，中國產品性價比高，無可取代，也是美國消費者的剛性需求，相比之下，沃爾瑪才是沒有議價權的那一方。 市場分析：買家優勢仍在，中企恐被迫讓步 不過，海內外的市場觀察家普遍認為，沃爾瑪壓價的成功率很高，因為中企供應商必須力保訂單，否則恐將出現轉單效應。 一位位於北京、因議題敏感不願具名的消費產業分析師在接受美國之音採訪時表示，沃爾瑪及其所屬的山姆超市(Sam’s Club)一向是對中國供應商是比較友好的零售商，但這次為了應對關稅或競價，仿效比亞迪等中企，對供應商壓價的作法確實“可以理解”。 他說，這雖非市場良性發展，但以比亞迪成功壓價的前例來看，最後，中企供應商恐還是要對沃爾瑪讓步。 這位分析師說：“中企供應商的利潤空間“這些年都是在持續承壓的狀態，但這也沒有辦法，因為確實是供過於求的市場環境，(他們)也只能先忍著……因為最終肯定是還要做生意，他(們)不可能丟了(沃爾瑪)這麼大一個客戶。” 在台北的亞太商工總會執行長邱達生也說，中企供應商的貨品若替代性高且不具定價權，就恐被迫降價，否則沃爾瑪將轉單給其他更價優的中企，或甚至從其他東南亞國家和墨西哥進貨，因為沃爾瑪不太可能將關稅負擔咬牙架上嫁給美國消費者，讓貨物上競爭的產品進一步失去價格。 不過，他說，中國官方現在傳出出面為中企撐腰，未來沃爾瑪在華營運恐遭“報復”，至於中國如何反制，有待後續觀察，但整體而言，相較於中國對美出口量偏高，美方應有買家優勢。 邱達生告訴美國之音：”美國是站在需求端(買家)，中國是供給端(賣家)，美國的產品有沒有賣到中國，對美國的影響不大…但是中國現在經濟下行，必須要想辦法讓中國供給(的貨)繼續在供應美國市場。所以，這兩個立場是不同的，當然(美國)買方比較大。​“
+中國官媒央視旗下的微博帳號“玉淵譚天”星期三(3月12日)引述不具名知情人士報道稱，中國商務部等相關部門已於3月11日約談沃爾瑪，原因是沃爾瑪“要求部份中國供應商大幅降價，企圖將美對華加徵關稅的負擔轉嫁給中國供應商和中國消費者。”
+
+該報道稱，此次約談傳聞有四大訊息點：一、沃爾瑪片面要求中企降價，可能引發供應鏈斷裂的風險，也損及中美企業和美國消費者的利益。二、沃爾瑪壓價可能“違反商業合約”並“擾亂正常的市場交易秩序”。三、美國單邊加徵關稅傷害中美企業，兩國企業應共同因應。四、若沃爾瑪執意壓價，“那等待沃爾瑪的就不只是約談了”。
+
+報告最後一條訊息意味深長，暗示中國政府可能對沃爾瑪採取更進一步的反制措施，加劇市場對其遭遇政治報復的疑慮。
+
+對此約談傳聞，中國商務部星期三未做出任何正式回應，而中國外交部發言人毛寧於星期三的例行記者會上也未予證實。
+
+毛寧僅對中美經貿協商的提問強硬表態稱：“如果(美國)一味對中國施壓，中方必將堅決反制。”
+
+美國之音亦分別向沃爾瑪中國公司及美國總部發去採訪要求，但截至發稿前，尚未收到任何回應。
+
+保訂單還是斷供？中企供應商兩難抉擇
+
+沃爾瑪全球營收逾6,400億美元，其中約60%的商品仍由中國供應商提供。根據路透社2023年底引用數據公司Import Yeti的統計，該比例在2018年曾高達80%，但過去五年間，印度供應商已逐漸取代部分中國供應商，目前佔比約20%。
+
+彭博社先前引述不具名消息人士報導稱，沃爾瑪因應美國對華加徵的兩輪各10%關稅，要求中國供應商吸收相關成本，包括廚具、服裝等類目供應商均被要求，每輪關稅降價10%，此舉在中國輿論場引發熱議。
+
+一位因議題敏感、不願具名中企供應商的員工透過抖音私訊向美國之音證實：這一波“是美國沃爾瑪通城外貿公司要求我們降價，我們公司降三個(百分)點，其他外貿公司承擔(7%)。”
+
+這位員工不願再透露更多細節，但他曾於抖音平台公開留言感嘆，他的公司早前已經降價6%，現工廠年營收約1億人民幣(約1378萬美元)，利潤只剩5%，約500萬人民幣，而且退靠中國政府提供的出口稅在苦撐。
+
+他還說，公司這波若不接受殺價、失去訂單，就會倒閉，因為“我們不做還有比我們單價低10%的小公司做。”
+
+中國網民力挺中企斷供抵抗
+
+對於沃爾瑪的壓價，多數中國網民都力挺中企，呼籲他們不惜斷供、也要抵抗。例如，遼寧微博用戶留言稱：“國內企業必須嚴守底線。行業協會要加大溝通，絕對不能讓我們自己的企業付關稅！”
+
+廣東微博用戶也留言稱：“中國供應商一定要拿到定價權，不能老被剝削。”
+
+不過，也有少數網友對沃爾瑪的壓價行為表諒解。
+
+例如，江西教育部落客“大奇聞”就留言批評：中國電動車大廠“比亞迪要求供應商降價10%，你怎麼不管，雙標。”
+
+中國官媒《環球時報》前總編胡錫進也加入論戰，他在抖音發布短影音呼籲“中國生產商奮起抵抗”，因為他認為，中國產品性價比高，無可取代，也是美國消費者的剛性需求，相比之下，沃爾瑪才是沒有議價權的那一方。
+
+市場分析：買家優勢仍在，中企恐被迫讓步
+
+不過，海內外的市場觀察家普遍認為，沃爾瑪壓價的成功率很高，因為中企供應商必須力保訂單，否則恐將出現轉單效應。
+
+一位位於北京、因議題敏感不願具名的消費產業分析師在接受美國之音採訪時表示，沃爾瑪及其所屬的山姆超市(Sam’s Club)一向是對中國供應商是比較友好的零售商，但這次為了應對關稅或競價，仿效比亞迪等中企，對供應商壓價的作法確實“可以理解”。
+
+他說，這雖非市場良性發展，但以比亞迪成功壓價的前例來看，最後，中企供應商恐還是要對沃爾瑪讓步。
+
+這位分析師說：“中企供應商的利潤空間“這些年都是在持續承壓的狀態，但這也沒有辦法，因為確實是供過於求的市場環境，(他們)也只能先忍著……因為最終肯定是還要做生意，他(們)不可能丟了(沃爾瑪)這麼大一個客戶。”
+
+在台北的亞太商工總會執行長邱達生也說，中企供應商的貨品若替代性高且不具定價權，就恐被迫降價，否則沃爾瑪將轉單給其他更價優的中企，或甚至從其他東南亞國家和墨西哥進貨，因為沃爾瑪不太可能將關稅負擔咬牙架上嫁給美國消費者，讓貨物上競爭的產品進一步失去價格。
+
+不過，他說，中國官方現在傳出出面為中企撐腰，未來沃爾瑪在華營運恐遭“報復”，至於中國如何反制，有待後續觀察，但整體而言，相較於中國對美出口量偏高，美方應有買家優勢。
+
+邱達生告訴美國之音：”美國是站在需求端(買家)，中國是供給端(賣家)，美國的產品有沒有賣到中國，對美國的影響不大…但是中國現在經濟下行，必須要想辦法讓中國供給(的貨)繼續在供應美國市場。所以，這兩個立場是不同的，當然(美國)買方比較大。​“
 
 邱達生說，美國總統特朗普(Donald Trump)發動關稅戰，最終是為了重振美國的製造業，“讓美國人買美國貨”，雖然具一定難度，但若策略奏效，部份美國產業就有機會受惠，也有望刺激美國長期的經濟增長率。
-
-標籤：中國、國際、經貿、美國、中國經濟、編輯推薦
 
 
 ---
@@ -2238,19 +2546,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-突發新聞
-
-* 美國之音
-
-2025年3月12日
-
 美國股市暴跌之後持續波動 不確定性持續將是重大威脅
 
 分享
 
 * Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/965ad2e9-8ea4-4ea2-b257-88cf7aac45d0_cx0_cy10_cw0_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 2025年3月7日紐約市開市時交易員在證券交易所(NYSE) 大廳工作。"></div><p align="center"><em>Image 8: 2025年3月7日紐約市開市時交易員在證券交易所(NYSE) 大廳工作。</em></p>
+突發新聞
+
+* 美國之音
+
+2025年3月12日
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/965ad2e9-8ea4-4ea2-b257-88cf7aac45d0_cx0_cy10_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 2025年3月7日紐約市開市時交易員在證券交易所(NYSE) 大廳工作。"></div><p align="center"><em>Image 8: 2025年3月7日紐約市開市時交易員在證券交易所(NYSE) 大廳工作。</em></p>
 
 2025年3月7日紐約市開市時交易員在證券交易所(NYSE) 大廳工作。
 
@@ -3052,7 +3360,7 @@ No media source currently available
 
 *2025-03-13 14:54｜美國之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260411015351im_/https:/gdb.voanews.com/01000000-0aff-0242-ae50-08dc4a724df9_cx0_cy10_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="台灣士兵在陸軍台東地區指揮部基地參加軍事訓練。 （2024年1月31日）"></div><p align="center"><em>台灣士兵在陸軍台東地區指揮部基地參加軍事訓練。 （2024年1月31日）</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260411015351im_/https://gdb.voanews.com/01000000-0aff-0242-ae50-08dc4a724df9_cx0_cy10_cw0_w250_r1_s.jpg" alt="台灣士兵在陸軍台東地區指揮部基地參加軍事訓練。 （2024年1月31日）"></div><p align="center"><em>台灣士兵在陸軍台東地區指揮部基地參加軍事訓練。 （2024年1月31日）</em></p>
 
 台灣總統賴清德週四（3月13日）表示，中國一直在深化對民主的台灣的影響力和滲透。他表示一定要採取更強硬措施來應對北京併吞、滲透、間諜及其他削弱台灣國防的努力。這是賴清德自去年5月就任總統以來第一次全面闡述應對來自中共當局的危害。 賴清德週四召開國安高層會議，討論“凝聚反併吞共識，因應中國統戰滲透”，並在會議結束後發表公開講話。 賴清德發表此公開演說正值3月14日中國通過所謂的《反分裂國家法》20週年的前一天。賴清德表示，這次國安高層會議是為了應對來自中國以併吞台灣為目標的滲透統戰，針對各類型威脅，確保台灣人的民主生活不受危害。
 
@@ -3216,7 +3524,7 @@ No media source currently available
 
 *2025-03-13 10:17｜楊安*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260209083139im_/https:/gdb.voanews.com/8b67dffe-5e4a-4cfd-07a9-08dd5c8d307c_cx0_cy10_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="台積電董事長魏哲家在台灣總統賴清德陪同下說明加碼投資美國的緣由，並稱不會影響到台灣拓展產線的計畫。 (美國之音特約記者/李昕儒)"></div><p align="center"><em>台積電董事長魏哲家在台灣總統賴清德陪同下說明加碼投資美國的緣由，並稱不會影響到台灣拓展產線的計畫。 (美國之音特約記者/李昕儒)</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260209083139im_/https:/gdb.voanews.com/8b67dffe-5e4a-4cfd-07a9-08dd5c8d307c_cx0_cy10_cw0_w250_r1_s.jpg?w=800&quality=75" alt="台積電董事長魏哲家在台灣總統賴清德陪同下說明加碼投資美國的緣由，並稱不會影響到台灣拓展產線的計畫。 (美國之音特約記者/李昕儒)"></div><p align="center"><em>台積電董事長魏哲家在台灣總統賴清德陪同下說明加碼投資美國的緣由，並稱不會影響到台灣拓展產線的計畫。 (美國之音特約記者/李昕儒)</em></p>
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260209083139im_/https:/gdb.voanews.com/8b67dffe-5e4a-4cfd-07a9-08dd5c8d307c_w250_r1.jpg?w=1200&quality=75" alt="台積電千億美元赴美投資 魏哲家澄清應對美國客戶需求“不會掏空台灣”"></div><p align="center"><em>台積電千億美元赴美投資 魏哲家澄清應對美國客戶需求“不會掏空台灣”</em></p>
 

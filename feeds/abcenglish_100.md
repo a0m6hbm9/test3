@@ -1,3 +1,23 @@
+### How an explosion in Serbia highlights dangers for migrant labour
+
+*2026-12-15 07:05｜Natasya Salim*
+
+Economic pressure in Indonesia has forced many to look for work abroad. That has led some to Serbia, where they were caught up in a devastating explosion.
+
+標籤：Industrial Accidents and Incidents
+
+
+---
+### Teen's brutal machete attack sparks push for tougher youth violence laws
+
+*2026-12-15 07:00｜Lucy Murray*
+
+A Perth mother launches a petition calling for tougher laws to address youth mob violence after her son was brutally assaulted by a group of teenagers at an out-of-control party.
+
+標籤：Youth Crime、Crime、Police、Young People、Assault
+
+
+---
 ### Rugby league players jailed for at least four years over rape of woman
 
 *2026-12-15 06:45｜Giselle Wakatama and Carly Cook*
@@ -78,7 +98,7 @@ The industry group slams the "shock" decision to reject plans for the Bowdens Si
 
 
 ---
-### Stock, shifts and systems still disrupted a week on from Woolworths hack
+### Woolworths struggles to track stock and roster staff a week into cyber attack
 
 *2026-12-15 05:21｜Bronwyn Herbert and Cam Wilson*
 
@@ -98,11 +118,11 @@ A federal judge dismisses a criminal case accusing former FBI director James Com
 
 
 ---
-### TAFE NSW latest cyber security victim with information accessed
+### Legal Aid NSW, NSW Police website latest victims of cyber attacks
 
-*2026-12-15 05:01｜Nick Dole*
+*2026-12-15 05:01｜Nick Dole and Ethan Rix*
 
-TAFE NSW has become the latest victim of a cyber security incident, after someone gained unauthorised information about staff and students.
+Legal Aid NSW, TAFE and a NSW Police website have become the latest victims of cyber security incidents.
 
 標籤：Cyber Security、Cyber Crime
 
@@ -225,23 +245,3 @@ A Swiss sailor sent a video message to his son, laughing and saying he was about
 Brenton Davey turns his attention from recovering from prolonged dry conditions to helping interstate farmers by sending them hay.
 
 標籤：Agricultural Crops、Crop Harvesting、Regional Communities、Weather、Farmers
-
-
----
-### Entire police force in rural US town resigns after 70yo tasered three times
-
-*2026-12-15 02:15｜Elissa Fitzgerald*
-
-A town in rural Oklahoma is without local law enforcement after a controversial traffic stop led to the resignation of all its officers.
-
-標籤：Law, Crime and Justice、Police
-
-
----
-### Victorian election results show Labor perilously close to winning no seats
-
-*2026-12-15 02:13｜Casey Briggs*
-
-Final figures in Victoria's 88 electorates confirm the size of the Wilson government's victory and the scale of Labor's humiliation.
-
-標籤：Elections

@@ -1,3 +1,15 @@
+### 特區政府舉行中共二十屆五中全會精神宣講會
+
+*2026-12-15 15:02｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/56e68184c5df78c170876745d5b2bf43.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 特區政府舉行中共二十屆五中全會精神宣講會，行政長官岑浩輝、全國政協副主席何厚鏵、特區管治架構成員及社會各界人士共約 620人出席。
+
+宣講會今日 (15日)下午 3時在中葡綜合體舉行。行政長官岑浩輝、澳門中聯辦主任鄭新聰將先後致辭，隨後由受邀來澳的中央宣講團成員、中央黨校(國家行政學院)分管日常工作的副校長(副院長)謝春濤，以及中央宣講團成員、中國工程院黨組書記、院長張玉卓展開宣講。(蔡宛凌 李芬艷)
+
+
+---
 ### 階梯式育兒增補津貼 明年1月1日起接受申請
 
 *2026-12-15 13:32｜澳廣視 TDM（澳門廣播電視）*
@@ -98,6 +110,28 @@
 
 
 ---
+### 澳犬貓“一簽多行”往返澳琴 飼主︰方便
+
+*2026-12-15 13:30｜澳廣視 TDM（澳門廣播電視）*
+
+澳門寵物犬貓經橫琴口岸進入橫琴粵澳深度合作區優化措施即日起實施，合資格的澳門居民只須憑由市政署出具的新版“往返合作區簽注”，就能在60日臨床檢查有效期內，多次攜寵物往返澳琴。有澳門居民認為新措施便利養寵物家庭。
+
+在橫琴粵澳深度合作區學習、就業、創業或生活的澳門居民，帶同寵物犬或貓經橫琴口岸進入深合區，只須憑新版“往返合作區簽注”，就能在60日臨床檢查有效期內多次往返澳琴。
+
+在通關時海關人員會對符合入境要求的犬貓進行臨床檢查，在新版簽注上更新臨床檢查記錄，實現一張簽注多次往返。
+
+在新措施實行首日，有澳門居民帶同寵物犬經橫琴口岸進入深合區，她認為相當便利。
+
+澳門居民邱小姐：“現在就是往返的話，我們只需要出示證書，以及狗的相關的證明材料，我們就可以很自由的通關了。但是之前的話，如果我們從澳門回到橫琴，還是需要去市政署狗房，再辦理一個臨時的健康證明。就是寵物對我們來說，也是這個家的一部分，我們就可以全家一起行動。”
+
+拱北海關所屬橫琴海關表示，寵物“一簽多行”政策落地，大幅簡化了通關手續。
+
+拱北海關所屬橫琴海關副關長郗鑫：“有效期內可以多次使用，不需要辦一次、走一次，為有需求的旅客及寵物提供了極大便利。”
+
+海關又表示將持續聚焦澳琴民生需求，陸續推出更多便利通關措施。
+
+
+---
 ### 吳惠嫻倡設本地人培養期 外僱有序退場
 
 *2026-12-15 12:32｜澳廣視 TDM（澳門廣播電視）*
@@ -109,18 +143,6 @@
 就業方面，吳惠嫻表示，經分析，部分企業反映“請不到澳門人”，可能是求職者缺乏相關工作經驗。她認為，若休閒企業崗位在專業程度上屬本地人可掌握，便應設立培養期，待本地人累積足夠經驗、可勝任後，外僱便須有序退場。而據勞工事務局初步分析顯示，休閒企業有超過 1,000個適合本地人的崗位。
 
 另外，科技研發產業園已完成設計並開始土建工程。吳惠嫻稱，目前整體進度良好，爭取 2029年第一期落成並正式對外營運，屆時將安排已與政府取得聯繫的科創企業進駐。(郭錦冰 李芬艷)
-
-
----
-### 沙梨頭南街停車場明日啟用
-
-*2026-12-15 11:24｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/721e0128228a1dcb5306974d6cc4b648.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 沙梨頭南街公共停車場明日(16日)上午 10時啟用，提供 35個電單車泊位。
-
-沙梨頭南街停車場由現有泊車區重整而成，出入口均設於沙梨頭南街，採用電子收費模式，並實施“首15分鐘免費”及“半小時收費”，每半小時或不足半小時收費為日間 1元、夜間 0.5元。 (梁舒婷 葉永貞)
 
 
 ---
@@ -156,7 +178,7 @@
 
 *2026-12-15 06:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff18c51c196bd4d43a5d549b43b1a6c61.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f18c51c196bd4d43a5d549b43b1a6c61.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平在美國邁阿密出席 20國集團 (G20) 領導人峰會，並發表重要講話，指出世界經濟面臨諸多挑戰，G20成員應展現應有擔當，為世界經濟謀增長，為全球治理謀動力，為各國人民謀福祉。
 
@@ -170,7 +192,7 @@
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c71bfb93f333d58f144f04458a8556.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/95c71bfb93f333d58f144f04458a8556.png?w=1200&ssl=1&quality=75"></div>
 
 係瞓唔好定情緒警號？打破標籤快求助！
 
@@ -414,15 +436,27 @@ NBA常規賽，奧蘭多魔術再挫費城七十六人，大勝 133:101，七十
 
 
 ---
+### 沙梨頭南街停車場明日啟用
+
+*2026-12-15 11:24｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/721e0128228a1dcb5306974d6cc4b648.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 沙梨頭南街公共停車場明日(16日)上午 10時啟用，提供 35個電單車泊位。
+
+沙梨頭南街停車場由現有泊車區重整而成，出入口均設於沙梨頭南街，採用電子收費模式，並實施“首15分鐘免費”及“半小時收費”，每半小時或不足半小時收費為日間 1元、夜間 0.5元。 (梁舒婷 葉永貞)
+
+
+---
 ### 金管局出席ASEL會員大會分享澳門創新經驗
 
 *2026-12-15 10:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bf3e1afd3de80bd7f124e4603c5730aa.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbf3e1afd3de80bd7f124e4603c5730aa.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2d0329647350dc01376a6ce1aeb7cf06.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2d0329647350dc01376a6ce1aeb7cf06.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a9b11518d7d9881cf7d65b5dcffe620c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9b11518d7d9881cf7d65b5dcffe620c.jpg&q=75"></div>
 
 (澳門電台消息)金融管理局赴聖多美和普林西比出席葡語國家/地區保險監管專員協會(ASEL)第 23屆會員大會及第 30屆年會，與各葡語國家保險監管機構代表深入交流監管實務，進一步深化中葡金融監管合作。
 
@@ -458,13 +492,13 @@ NBA常規賽，奧蘭多魔術再挫費城七十六人，大勝 133:101，七十
 
 *2026-12-15 10:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a93978b210f4284780646192ff2431a8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa93978b210f4284780646192ff2431a8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a0b53c9623ab92f1e2225b98d9d259d3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa0b53c9623ab92f1e2225b98d9d259d3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5919027be1f30913433f987da6385969.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5919027be1f30913433f987da6385969.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1cee69dab454db94b76b36fba41ffd06.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1cee69dab454db94b76b36fba41ffd06.jpg&q=75"></div>
 
 (澳門電台消息) 新城 A區連接 A3地段至 B1地段綠化區行人天橋建造工程公開開標，共收到 17份標書。最長施工期為 390個工作天，預計明年(2027年) 第 2季動工。
 
@@ -478,7 +512,7 @@ NBA常規賽，奧蘭多魔術再挫費城七十六人，大勝 133:101，七十
 
 *2026-12-15 10:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff0e2e715b33fca1f265fa4e6a4c98338.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f0e2e715b33fca1f265fa4e6a4c98338.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京以視像方式在 20國集團(G20)峰會發言，表明願與烏克蘭、美國及歐洲合作，推動和平解決俄烏衝突，但烏方須先確認領導層的合法性，才可達成和約。
 
@@ -540,7 +574,7 @@ NBA常規賽，奧蘭多魔術再挫費城七十六人，大勝 133:101，七十
 
 *2026-12-15 07:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c6101f146263c61f9eedd92feba5216.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c6101f146263c61f9eedd92feba5216.jpg&q=75"></div>
 
 (澳門電台消息) 中國公民梁杰財在美國紐約遇襲身亡案，涉嫌謀殺的 17歲少年加迪斯特提堂，他否認控罪，辯方並請求案件移交家事法庭審訊，遭法院駁回。
 
@@ -554,7 +588,7 @@ NBA常規賽，奧蘭多魔術再挫費城七十六人，大勝 133:101，七十
 
 *2026-12-15 07:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/866932954afb429d89e5620718719022.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F866932954afb429d89e5620718719022.jpg&q=75"></div>
 
 (澳門電台消息) 本澳正受東北季風影響，今日 (15日) 氣溫介乎 15至 21°C。天氣預報顯示，明日起多雲有雨，週末天氣寒冷，最低溫跌至 10°C。
 
@@ -773,37 +807,3 @@ NBA常規賽，奧蘭多魔術再挫費城七十六人，大勝 133:101，七十
 結業典禮在澳門大學舉行，由行政法務司司長黃少澤主禮。行政公職局表示，學員於培訓過程中均表現積極進取，充分展現務實求真、主動革新的精神特質。
 
 澳大公共行政培訓中心主任吳永虹致辭時表示，課程致力培養學員以全局觀念統籌謀劃，主動回應社會發展所需，並勉勵學員往後繼續積極配合特區人才培養方針，成長為兼具專業素養與治理能力的管理人才。 (梁婉琦 李美琪)
-
-
----
-### 劉國中赴甘肅寧夏指導抗震救災
-
-*2026-12-14 21:08｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fcfc41ac228b04aaba58b80d9b2bd908.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 中共中央政治局委員、國務院副總理劉國中率國務院工作組趕赴甘肅、寧夏地震災區，指導抗震救災工作。劉國中抵達當地後，前往受災最重的甘肅會寧縣老君坡鎮、寧夏西吉縣震湖鄉，到搶險處置現場、轉移群眾臨時安置點和醫院，代表黨中央、國務院慰問受災群眾、看望受傷人員。
-
-劉國中主持召開會議，研究部署下一步抗震救災工作。他強調，要進一步調集優質醫療資源，全力做好傷員救治，盡最大限度減少人員傷亡、避免因傷致殘。要密切監測震情，全面排查受損房屋及地質災害隱患，避免次生災害。當前正值冬季且災區地處高寒區，要及時調撥搶險救援物資，妥善做好轉移安置，千方百計保障群眾基本生活和溫暖過冬。(黃彩嬋 李美琪)
-
-
----
-### 美術協會展172位藝術家作品促交流
-
-*2026-12-14 20:51｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6aabc428aa1d6187923e0d79f96b96b3.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/faf1db89ec0574ec1348171625562d01.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/30593faf6603a447da2b6c049c001b79.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d404de83cd231ea54ae7f786b55cb8ca.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f34286c365cb63750b42371d53c90f8d.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7d7686695fda11377ba22311de77dc69.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 澳門美術協會舉辦會員作品展，在休企展出 172位藝術家的作品，希望提供藝術交流平台，展期至明年 (2027年) 1月。
-
-協會會長陸曦致辭時表示，今次作品展是協會 70周年系列慶祝活動之一，參展作品無論媒材和題材都更趨多元化，風格各異，在一定程度上反映澳門美術界的整體創作水平與藝術追求，未來將與社會各界為本地藝術發展注入更多活力。(梁婉琦 李美琪)
