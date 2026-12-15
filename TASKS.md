@@ -299,3 +299,14 @@
   - 5 篇音頻節目頁本身冇 mp3 連結入 feed（舊轉換丟失），清完係空殼，會俾 substance 規則剔走，屬正確行為。
 - 全樹模擬：5321 篇入面只有已知空殼會被剔（montsame 6、vovworld 音頻 5、uza 2），冇誤傷。
 - 183 測試 OK（新增 HeadingBlockTests、RelatedTailTests、VovworldOldFormatTests、JinaInlineMarkerTests 等）。
+
+### 第八輪追加（2026-12-15）：VOA 全頁播放器垃圾／wrapper 註解／標題重複
+
+- 最新樹審計揪到：voacantonese／voachinese 經 Jina 拎到成頁（播放器控制字、站徽、節目表、分享列、突發新聞、相關內容推薦區、頁尾導航），28 篇帶 JW Player dialog 字串。
+  - 全域 `_GLOBAL_JUNK_TEXT_RE`：JW Player 英文控制字（modal window／Stream Type／Loaded:／Duration／Close Modal Dialog 等）＋時間碼行＋Google Translate widget 字，所有源通用。
+  - VOA 逐源 JUNK_TEXT／JUNK_IMG：播放／暫停／音量／嵌入／下載、站徽路徑、Google Translate 徽標、Twitter adsct 追蹤像素、節目表大段、導航尾（* 網上服務 等）、「相關內容」入 `_RELATED_TAIL_MARKERS`。
+  - `.html` 結尾嘅假圖片源（VOA 敏感圖 interstitial）全域判 junk。
+- thewitness：HTML 註解喺 `<html>` 之前令 wrapper regex 失效，4 篇保留成個文件。wrapper regex 改容許前置註解／doctype 同標籤屬性；`_sanitize_body` 剝走全部 HTML 註解。
+- 同一篇入面標題文字出現第二次（段落或 heading）即剔，只留第一次（VOA preamble 標題＋正文前標題雙重複）。
+- 全樹 5438 篇模擬：marker 清零；會變空殼只有真空頁（vovworld 音頻頁 3 篇、VOA 節目表頁 1 篇）。
+- 188 測試 OK（新增 GlobalPlayerJunkTests、WrapperCommentTests、HeadingDuplicateTests、VoaChromeTests）。

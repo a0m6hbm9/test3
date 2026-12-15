@@ -193,7 +193,7 @@ JUNK_TEXT = {
         r"^Mute$",
         r"^Current Time",
         r"^Duration-:-:-",
-        r"^Loaded: \d+%$",
+        r"^Loaded: \d+(?:\.\d+)?%$",
         r"^0:00:00$",
         r"^Stream Type LIVE",
         r"^Seek to live",
@@ -260,6 +260,104 @@ JUNK_TEXT = {
         r"^本站採用 reCAPTCHA",
         r"^本網站使用 Cookies",
         r"^© \d{4} Hakka TV",
+    ),
+    "voacantonese": (
+        r"^前進$",
+        r"^關閉 後退 前進$",
+        r"^Print Options:",
+        r"^\* - \[x\]",
+        r"^取消 打印$",
+        r"^關注我們$",
+        r"^檢索$",
+        r"^直播$",
+        r"^分享$",
+        r"^突發新聞$",
+        r"^代碼已複製到剪貼板。$",
+        r"^彈出播放器$",
+        r"^嵌入 分享$",
+        r"^source switch$",
+        r"^\* \d+ kbps\b",
+        r"^\*(?: \*)+$",
+        r"^Follow us$",
+        r"^打印$",
+        r"^\* 關注我們$",
+        r"^\* 視頻$",
+        r"^\* 音頻$",
+        r"^\* 聯絡我們$",
+        r"^\* 新聞報導$",
+        r"^\* 聚合新聞$",
+        r"^\* 關於我們$",
+        r"^\* 其他信息$",
+        r"^(?:XS|SM|MD|LG)$",
+        r"^Image \d+: site logo$",
+        r"^\* Copy link\b",
+        r"^\[.{1,120}\]\(https://www\.voacantonese\.com/",
+        r"^Image \d+: Google Translate$",
+        r"^Powered by Translate$",
+        r"^Video \d+$",
+        r"^VOA快訊$",
+        r"^(?:中國時間|中国时间) \d{1,2}:\d{2}\b",
+        r"^播放$", r"^暫停$", r"^暂停$", r"^音量$", r"^嵌入$",
+        r"^下載$", r"^下载$",
+        r"^沒有媒體可用資源$", r"^没有媒体可用资源$",
+        r"^代碼已複製到剪貼板。$", r"^代码已经复制到剪贴板。$",
+        r"^(?:更換播放源|更换播放源)",
+        r"^\* \d+p\b",
+        r"^(?:寬度 px 高度 px|宽度 px 高度 px)$",
+        r"^(?:北京時間|北京时间) 星期日\b",
+        r"^\* (?:更換播放源|更换播放源)",
+        r"^\* (?:網上服務|网上服务|衛星資訊|衛星信息|卫星信息)$",
+        r"^(?:中國時間|中国时间)$",
+        r"^This item is part of$",
+    ),
+    "voachinese": (
+        r"^前进$",
+        r"^关闭 后退 前进$",
+        r"^Print Options:",
+        r"^\* - \[x\]",
+        r"^取消 打印$",
+        r"^关注我们$",
+        r"^检索$",
+        r"^直播$",
+        r"^分享$",
+        r"^突出新闻$",
+        r"^代码已复制到剪贴板。$",
+        r"^弹出播放器$",
+        r"^嵌入 分享$",
+        r"^source switch$",
+        r"^\* \d+ kbps\b",
+        r"^\*(?: \*)+$",
+        r"^Follow us$",
+        r"^打印$",
+        r"^\* 关注我们$",
+        r"^\* 视频$",
+        r"^\* 音频$",
+        r"^\* 联系我们$",
+        r"^\* 新闻报道$",
+        r"^\* 聚合新闻$",
+        r"^\* 关于我们$",
+        r"^\* 其他信息$",
+        r"^(?:XS|SM|MD|LG)$",
+        r"^Image \d+: site logo$",
+        r"^\* Copy link\b",
+        r"^\[.{1,120}\]\(https://www\.voachinese\.com/",
+        r"^Image \d+: Google Translate$",
+        r"^Powered by Translate$",
+        r"^Video \d+$",
+        r"^VOA快讯$",
+        r"^(?:中國時間|中国时间) \d{1,2}:\d{2}\b",
+        r"^播放$", r"^暫停$", r"^暂停$", r"^音量$", r"^嵌入$",
+        r"^下載$", r"^下载$",
+        r"^沒有媒體可用資源$", r"^没有媒体可用资源$",
+        r"^代碼已複製到剪貼板。$", r"^代码已经复制到剪贴板。$",
+        r"^(?:更換播放源|更换播放源)",
+        r"^\* \d+p\b",
+        r"^(?:寬度 px 高度 px|宽度 px 高度 px)$",
+        r"^(?:北京時間|北京时间) 星期日\b",
+        r"^\* (?:更換播放源|更换播放源)",
+        r"^\* (?:網上服務|网上服务|衛星資訊|衛星信息|卫星信息)$",
+        r"^(?:中國時間|中国时间)$",
+        r"^This item is part of$",
     ),
 }
 
@@ -365,6 +463,16 @@ JUNK_IMG = {
     ),
     "rcichinese": (
         r"images\.radio-canada\.ca/q_auto,w_160/",
+    ),
+    "voacantonese": (
+        r"voacantonese\.com/Content/responsive/",
+        r"gstatic\.com/images/branding/(?:googlelogo|productlogos/translate)",
+        r"(?:t\.co|analytics\.twitter\.com)/i/adsct",
+    ),
+    "voachinese": (
+        r"voachinese\.com/Content/responsive/",
+        r"gstatic\.com/images/branding/(?:googlelogo|productlogos/translate)",
+        r"(?:t\.co|analytics\.twitter\.com)/i/adsct",
     ),
 }
 
@@ -572,6 +680,7 @@ _RELATED_TAIL_MARKERS = frozenset((
     "延伸閱讀", "延伸阅读", "延伸阅读", "推薦閱讀", "推荐阅读",
     "往日新闻", "往日新聞", "最新推荐", "最新推薦", "热点新闻", "熱點新聞",
     "熱門推薦", "热门推荐", "猜你喜歡", "猜你喜欢", "更多新聞", "更多新闻",
+    "相關內容", "相关内容",
 ))
 
 
@@ -602,14 +711,65 @@ def _trim_related_tail(body, slug=""):
     return body[:cut] if cut is not None else body
 
 
+# JW Player 等播放器控制字（vovworld／VOA 經 Jina 全頁實證）：全部源通用，精準行匹配
+_GLOBAL_JUNK_TEXT_RE = tuple(re.compile(pat, re.I) for pat in (
+    r"^This is a modal window\.",
+    r"^Beginning of dialog window\.",
+    r"^Text Color Opacity\b",
+    r"^Font Size Text Edge Style\b",
+    r"^Close Modal Dialog End of dialog window\.",
+    r"^Video Player is loading\.",
+    r"^Link has been copied to clipboard$",
+    r"^The URL has been copied to your clipboard$",
+    r"^The media could not be loaded\b",
+    r"^No media source currently available$",
+    r"^Stream Type\s?(?:Live|LIVE|直播)",
+    r"^Remaining Time",
+    r"^Playback Rate$",
+    r"^Picture-in-Picture Fullscreen$",
+    r"^Reset restore all settings to the default values",
+    r"^Reset Done$",
+    r"^Seek to live\b",
+    r"^Current Time \d+:\d+$",
+    r"^Duration-",
+    r"^Loaded: \d+(?:\.\d+)?%$",
+    r"^\d{1,2}:\d{2}:\d{2}$",
+    r"^1x$",
+    r"^Chapters$",
+    r"^\* Chapters",
+    r"^Descriptions$",
+    r"^\* descriptions off\b",
+    r"^\* subtitles settings\b",
+    r"^\* subtitles off\b",
+    r"^Audio Track$",
+    r"^\* default, selected",
+    r"^Fullscreen$",
+    r"^Subtitles$",
+    r"^volume$",
+    r"^play$",
+    r"^Image \d+$",
+    r"^Image \d+: please wait$",
+    r"^\d{1,2}:\d{2}$",
+    r"^Duration \d+:\d{2}(?::\d{2})?$",
+    r"^Original text$",
+    r"^Rate this translation$",
+    r"^Your feedback will be used to help improve Google Translate$",
+))
+
+
 def classify(slug, kind, value):
     """回傳 'junk'（剔除）／'ad'（搬到文末）／'keep'。kind: 'text' 或 'img'。"""
     if _match_any(_JUNK_TEXT.get(slug, ()), value):
+        return "junk"
+    if kind == "text" and _match_any(_GLOBAL_JUNK_TEXT_RE, value):
         return "junk"
     if _match_any(_AD_TEXT.get(slug, ()), value):
         return "ad"
     if kind == "img":
         real = real_src(value)
+        _path = real.split("?")[0].lower()
+        if _path.endswith((".html", ".htm")):
+            return "junk"
         if _match_any(_JUNK_IMG.get(slug, ()), real):
             return "junk"
         if _match_any(_AD_IMG.get(slug, ()), real):
@@ -636,6 +796,7 @@ _SANITIZE_VIDEO_RE = re.compile(r"<video\b[^>]*>.*?</video\s*>|<video\b[^>]*/?>|
 _SANITIZE_EMPTY_P_RE = re.compile(r"<p\b[^>]*>\s*</p\s*>|<p\b[^>]*>\s*</p-->|</p-->", re.I)
 # 來源 CMS 有時將 markdown 粗體標記當文字出（montsame 標題／正文「**…**」，2026-12-15 實證）
 _MD_BOLD_RE = re.compile(r"\*\*([^*<>\n]{1,200})\*\*")
+_SANITIZE_COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
 # 來源模板屬性（class/id/data-*/uk-*/loading/尺寸等）對 feed 冇用，仲會帶住站方樣式名
 _SANITIZE_JUNK_ATTR_RE = re.compile(
     r"\s+(?:class|id|data-[\w:-]+|uk-[\w-]+|loading|srcset|sizes|target|rel|"
@@ -720,6 +881,7 @@ def _sanitize_body(body, slug=""):
     body = _SANITIZE_VIDEO_RE.sub("", body)
     body = _SANITIZE_EMPTY_P_RE.sub("", body)
     body = _MD_BOLD_RE.sub(r"\1", body)
+    body = _SANITIZE_COMMENT_RE.sub("", body)
     return body
 
 
@@ -769,10 +931,11 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         body = html_text[:idx]
     else:
         body = html_text
-    wrapper = re.match(r"\s*(<html><body>)(.*)(</body></html>)\s*$", body, re.S)
-    prefix = suffix = ""
+    wrapper = re.match(
+        r"\s*(?:<!--.*?-->|<!DOCTYPE[^>]*>)?\s*<html\b[^>]*>\s*<body\b[^>]*>(.*)</body\s*>\s*</html>\s*$",
+        body, re.S)
     if wrapper:
-        prefix, body, suffix = wrapper.group(1), wrapper.group(2), wrapper.group(3)
+        body = wrapper.group(1)
     body = _sanitize_body(body, slug)
     if slug == "vovworld":
         # 舊格式 Jina 全頁：H2 文章標題之前成段導航（語言列／選單／聯絡方式）切走，
@@ -789,6 +952,8 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     pos = 0
     seen_img_ids = set()
     seen_texts = set()
+    seen_headings = set()
+    seen_short_texts = set()
     for m in _BLOCK_RE.finditer(body):
         out.append(body[pos:m.start()])
         block = m.group(0)
@@ -845,6 +1010,17 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                 continue  # 程式化原生廣告 widget（Taboola 等）唔入 feed，唔使搬文末
             # 同一篇文章入面逐字重複嘅段落只留第一次（頁眉頁腳導航／重複抽取實例，全量審計揪出）
             _tkey = re.sub(r"\s+", " ", text).strip()
+            if block.startswith("<h"):
+                if len(_tkey) >= 8 and (_tkey in seen_headings or _tkey in seen_short_texts):
+                    pos = m.end()
+                    continue  # 同一標題喺後文再出現（VOA 全頁 preamble＋正文前標題）
+                if _tkey:
+                    seen_headings.add(_tkey)
+            elif len(_tkey) >= 8 and _tkey in seen_headings:
+                pos = m.end()
+                continue  # 段落文字同前面 heading 一字不差＝標題重複行，剔走
+            if 8 <= len(_tkey) <= 80:
+                seen_short_texts.add(_tkey)
             if len(_tkey) >= 30:
                 if _tkey in seen_texts:
                     pos = m.end()

@@ -3373,3 +3373,61 @@ class JinaInlineMarkerTests(unittest.TestCase):
         self.assertIn("相關新聞稿", out)
         self.assertIn("後文仲有正文內容", out)
         self.assertIn("<p>", out)
+
+
+class GlobalPlayerJunkTests(unittest.TestCase):
+    def test_jw_player_lines_junk_for_any_slug(self):
+        from feed_clean import classify, clean_article_html
+        for line in ("This is a modal window.", "Beginning of dialog window. Escape will cancel",
+                     "Stream Type直播", "Loaded: 0.00%", "Duration 1:15", "0:00",
+                     "The media could not be loaded, either because the server failed"):
+            self.assertEqual(classify("demo", "text", line), "junk", line)
+        out = clean_article_html(
+            "demo",
+            "<p>Video Player is loading.</p><p>Close Modal Dialog End of dialog window.</p>"
+            "<p>呢段係正常文章內容，講述今日發生嘅新聞事件，長度足夠二十個字。</p>")
+        self.assertNotIn("Video Player", out)
+        self.assertIn("正常文章內容", out)
+
+    def test_html_image_src_is_junk(self):
+        from feed_clean import classify
+        self.assertEqual(classify("demo", "img", "https://e.com/article/123.html"), "junk")
+        self.assertEqual(classify("demo", "img", "https://e.com/photo.jpg"), "keep")
+
+
+class WrapperCommentTests(unittest.TestCase):
+    def test_leading_comment_and_attrs_wrapper_removed(self):
+        # thewitness 實證：插件註解喺 <html> 之前 + html/body 帶屬性，舊 regex 捉唔到
+        from feed_clean import clean_article_html
+        html = ('<!-- VideographyWP Plugin Message: prevented --><html lang="zh"><body class="x">'
+                "<p>呢篇係文章正文內容，長度足夠二十個字以上。</p></body></html>")
+        out = clean_article_html("thewitness", html)
+        self.assertNotIn("<html", out)
+        self.assertNotIn("VideographyWP", out)
+        self.assertIn("呢篇係文章正文內容", out)
+
+
+class HeadingDuplicateTests(unittest.TestCase):
+    def test_title_paragraph_then_heading_kept_once(self):
+        # VOA 全頁：標題先以 <p> 出現、再以 <h2> 出現，只留第一次
+        from feed_clean import clean_article_html
+        html = ("<p>文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者</p> "
+                "<h2>文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者</h2> "
+                "<p>呢段係真正嘅文章正文內容，講述今日發生嘅新聞事件，長度足夠二十個字。</p>")
+        out = clean_article_html("voacantonese", html)
+        self.assertEqual(out.count("文革陰魂不散"), 1)
+        self.assertIn("真正嘅文章正文內容", out)
+
+
+class VoaChromeTests(unittest.TestCase):
+    def test_voa_player_and_nav_chrome_dropped(self):
+        from feed_clean import clean_article_html
+        html = ("<p>播放 </p> <p>暂停 </p> <p>Loaded: 0.00% </p> <p>Duration 1:15 </p> "
+                "<p>Stream Type直播 </p> <p>音量 </p> <p>嵌入 </p> <p>没有媒体可用资源 </p> "
+                "<p>恢复正常文章內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。 </p> "
+                "<p>中國時間 </p> <p>* 網上服務 </p> ")
+        out = clean_article_html("voachinese", html)
+        for bad in ("播放", "暂停", "Loaded:", "Stream Type", "音量", "嵌入",
+                    "没有媒体可用资源", "中國時間", "網上服務"):
+            self.assertNotIn(bad, out)
+        self.assertIn("恢复正常文章內容", out)
