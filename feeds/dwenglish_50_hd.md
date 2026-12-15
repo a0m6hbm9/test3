@@ -188,11 +188,11 @@ The Amazonian leader resisted deforestation and encroachment on Indigenous lands
 
 
 ---
-### G20 Summit: Germany's Merz calls out Russia over Ukraine war
+### G20: Germany's Merz says EU is raising pressure on Moscow
 
 *2026-12-14 20:58*
 
-European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war on Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine.
+Ukraine, Europe and the US are available to send their delegates to the UAE or Switzerland for peace talks with Russia "at any time," said German Chancellor Friedrich Merz from the G20 summit in Miami. DW has more.
 
 標籤：News
 

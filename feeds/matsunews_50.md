@@ -1,3 +1,223 @@
+### 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制
+
+*2026-12-16*
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261215234832_24.jpg?w=800&ssl=1&quality=1" alt="立委陳雪生15日立院施政總質詢，針對北竿機場邊建邊飛、馬祖大橋加速核定及離島財劃向行政院長卓榮泰質詢。（圖：立委陳雪生辦公室）"></div>
+
+立委陳雪生15日立院施政總質詢，針對北竿機場邊建邊飛、馬祖大橋加速核定及離島財劃向行政院長卓榮泰質詢。（圖：立委陳雪生辦公室）
+
+【本報訊】立法委員陳雪生15日於立法院交通組施政總質詢，針對北竿機場擴建、馬祖大橋興建及《財政收支劃分法》等三項攸關馬祖長遠發展的重要議題，向行政院長卓榮泰及交通部長陳世凱提出質詢，要求中央加速推動重大交通建設，兼顧工程施作與鄉親交通權益，並正視離島財政困境，挹注合理財源。 北竿機場擴建計畫分兩期推動，經費由民航作業基金支應。第一期核定經費220.3億元，計畫期程自114年至125年，約12年；第二期規劃經費123.4億元，預定期程自121年至131年，約11年，屆時馬祖大橋預計進入建設計畫暨細部設計。 第一期工程主要包括圍堤、開挖造地及跑道整建等工項，將現有跑道由1,150公尺延長至1,500公尺，寬度由30公尺拓增至45公尺，以強化飛航安全、提升航班穩定度及旅運量能，並提供夜航服務。第二期則規劃新建塔臺、停機坪、候機室、聯外道路及相關公共設施。 陳雪生指出，依現行工程規劃，北竿機場自118年7月至125年9月，須關場長達7年3個月，倘若施工期間全面停飛，北竿恐面臨台馬航空交通「黑暗期」，對鄉親返鄉、就醫、日常交通及地方觀光經濟造成重大衝擊，實為地方民眾所難以接受。 陳雪生強調，北竿機場擴建政策既已核定，基於飛航安全、夜航需求及子孫福祉考量，並為未來朝4C機場發展預留空間，本案勢在必行。惟工程推動應兼顧地方民生需求，建請民航局會同工程配合單位臺灣港務公司及設計承包單位台灣世曦工程顧問公司，朝「邊建邊飛」方向進行設計及施工規劃，僅於必要施工階段採取短期停飛措施，將對地方民生及經濟發展的影響降至最低。 行政院長卓榮泰答詢，「邊建邊飛」方案應以飛航安全及地勤作業量能為首要考量，並就可能增加的工程經費及延長的施工期程重新評估，倘若方案可行，亦應向馬祖鄉親充分說明。交通部長陳世凱則表示，將依院長指示，積極研議縮短關場時間的可行方案。 依民航局最新辦理進度，目前已完成陸域、水域測量及相關地質鑽探作業，明（116）年將辦理基本設計，同步研析風山開挖對機場周邊風場及航機起降作業的影響，並就飛航安全、機場營運、關場期程及工程經費等進行綜合評估，預計明年4月提出初步評估結果。 談及馬祖大橋興建案，陳雪生表示自106年1月26日研議至今已近10年，工程總經費約390億元，綜合規劃經費已投入1億5,000萬元，歷經連江縣政府、交通部及國家發展委員會多次研商與檢討，相關施工技術難題已獲克服，期盼行政院儘速核定，納入建設計畫。 陳雪生以淡江大橋落成為例，感性地說馬祖大橋不僅是串聯南、北竿生活圈、完善島際交通路網的重要百年建設，更承載著馬祖鄉親多年的期盼，自己最大的心願，就是能在有生之年見證馬祖大橋實現。 卓院長回應，每當看到淡江大橋的建設進展，便會想起陳委員多年來對馬祖大橋的堅持與努力。目前相關綜合規劃報告已提報行政院，後續將持續推動審查作業，並與委員保持良好溝通，共同為地方建設努力。 此外，陳雪生也反映連江縣政府面臨的財政困境。依現行統籌分配稅款分配情形，金門縣獲配101億元、澎湖縣88億元，連江縣卻僅23億元，三個離島縣獲配金額差距甚大；連江縣政府歲出總預算55億元、歲入總預算53億元，尚有2億元財政缺口，地方財政負擔沉重。 陳雪生請行政院正視離島地理環境、交通條件及公共建設成本等特殊性，檢討《財政收支劃分法》相關分配機制，訂定合理的離島財政補助基數，充裕地方財源，以利縣政推展及地方建設。 卓榮泰院長答詢時指出，行政院相當重視離島財政及發展需求，行政院版《財政收支劃分法》修正草案已將離島特殊性納入考量，並設計相應的分配基數，期盼未來透過朝野協商，建立更公平、合理且具可執行性的財政分配制度。 陳雪生最後強調，完善交通建設與健全地方財政，是馬祖永續發展的重要基石，未來將持續督促中央落實各項政策，推動北竿機場擴建兼顧飛安與民生、促成馬祖大橋早日興建，並為離島爭取合理財源，讓馬祖鄉親享有更便捷的交通及更優質的生活環境。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261204182514_65.jpeg?w=800&ssl=1&quality=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 福澳港啟動整體發展規劃　朝「北貨南客」推進
+
+*2026-12-16｜馮紹夫*
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261215235011_28.jpg?w=800&ssl=1&quality=75" alt="福澳港啟動整體發展規劃，持續朝「北貨南客」目標推進。（圖／文：馮紹夫）"></div>
+
+福澳港啟動整體發展規劃，持續朝「北貨南客」目標推進。（圖／文：馮紹夫）
+
+【記者馮紹夫報導】福澳港是馬祖最重要的海上交通樞紐，縣府工務處啟動福澳港多功能發展規劃暨整體性評估，提出近、中、遠程發展計畫，將強化北側S3、S4貨運碼頭功能，並改善既有客運碼頭及周邊設施，逐步落實「北貨南客」發展目標，提升港區整體運作效能。 縣府委託台灣世曦工程顧問公司辦理福澳港未來開發規劃，日前召開整體評估報告會議，由工務處長劉尚儒主持，邀集港務處、和忠海快公司等相關單位與會，針對港區空間配置及未來發展方向進行討論。 報告指出，目前福澳港客貨運作業集中於S1碼頭，客貨分離尚未落實，影響港區整體運作，因此規劃在現有S3碼頭後方延伸興建S4碼頭，未來S3、S4將專供貨運使用，將貨運作業集中至北側碼頭區；S1、S2碼頭則進行大規模淨空及整修，未來以客輪、郵輪靠泊為主，逐步形成北側貨運、南側客運的港區配置。 在港區設施改善方面，福澳港升降棧橋自民國88年啟用至今，設備逐漸老化，耐久性降低，為配合新製備援船舶及新臺馬輪使用需求，未來新建棧橋將參考相關船型及靠泊需求進行設計，提升船舶靠泊及旅客上下船的便利性。 此外，港運營預計於民國120年至122年間遷出，屆時營區土地釋出後，可依都市計畫港埠用地規定進行後續開發評估，包括立體多目標使用，以及加油（氣）站等設施規劃，活化港區土地利用。 至於地方長期關注的船舶維修上架場，考量南竿目前缺乏船舶上岸維護及修繕空間，世曦團隊也納入整體規劃評估。由於福澳港區腹地有限，團隊綜合考量水域靜穩度、可用腹地及周邊土地條件，初步認為介壽澳口岸巡隊前方彎道處較具設置條件，但相關規劃尚未定案，後續仍須進一步評估適合的設置地點。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261204182514_65.jpeg?w=800&ssl=1&quality=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 縣長：從鄉親需求出發　施政不能「有做就好」
+
+*2026-12-16｜鄭綿綿*
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261215235208_75.jpg?w=800&ssl=1&quality=75" alt="連江縣政府昨日召開第264次縣務會議暨115年第7次主管月報。（圖／文：鄭綿綿）"></div>
+
+連江縣政府昨日召開第264次縣務會議暨115年第7次主管月報。（圖／文：鄭綿綿）
+
+【記者鄭綿綿報導】連江縣政府昨（15）日召開第264次縣務會議暨115年第7次主管月報，縣長王忠銘要求各局處從鄉親需求出發，強化北竿兒科服務、爭取高馬航線穩定營運，並推動據點活化。他強調，施政不能停留在「有做就好」，各單位主管應以細膩思考與主動作為，把事情做好，持續提升公共服務品質。 會議昨日上午於縣府舉行，由縣長王忠銘主持，副縣長陳冠人、代理秘書長陳明傑及各局處主管與會。縣務會議通過體育績優獎勵辦法修正草案，全運會第一名獎勵金提高至30萬元，參考其他離島金門、澎湖，與花蓮、台東、雲林縣等縣市獎勵金，並調整相關賽事獎勵及設籍條件，鼓勵選手持續訓練、留在馬祖爭取佳績。 醫療部分，針對北竿小兒科量能，衛生局指出，目前由雙和醫院的小兒科在進行支援，小兒科公費醫師部分，由於有緩衝期，期間若明年1月份沒有報到的話，3月份會請衛福部進行「逕為分發」回馬祖。王忠銘指示衛生局研議公費小兒科醫師返鄉後的服務安排，他並要求彙整地方需求，利用明年1月與臺北醫學大學、新光醫院及臺北市立聯合醫院代表會面機會，依各院專長建立合作管道，爭取離島轉診優先協助的「綠色通道」，並研議單一窗口，協助鄉親銜接適合的醫院與專科資源。 高馬航線方面，王忠銘說明，明年4至9月增班安排涉及航空公司運能及民航局航線配置，後續10月份以後安排，將視營運情形持續爭取。他亦要求交旅局另與華信討論其他航線調整後，可否挹注馬祖運能，朝全年穩定服務努力。此外，芹壁停車場則應加速推動，將公車停靠需求納入，並重視公廁設施。 地方建設方面，王忠銘要求工務處彙整都市計畫變更在審查、時效及個案推動上的需求，向中央爭取協助；對漁船上架場中央補助比例由50％提高至90％，肯定積極協調成果，期勉各單位持續爭取資源。縣長另指示文化處，文化據點應以活化使用為目標，77據點等場域須思考多元運用方式，重點是讓空間有人使用、發揮功能，而非以政府獲利作為前提。 副縣長陳冠人針對近期輿情改善進度進行追蹤，要求加強道路與景區巡檢，尤其強風、大雨後應主動檢視警示及導引設施，並主動巡查、修剪遮蔽標誌的枝葉；並持續落實環境衛生分工，維持公廁清潔品質。他也提醒，智慧化服務應兼顧方便、實用及簡化作業，讓科技真正改善服務。 縣長王忠銘會中總結，回應民意應掌握民眾真正關切的問題，完整說明措施與權責。他期勉主管逐層把關、補足細節，秉持廉與能「做對的事情、把事情做對」的態度，將責任心落實於鄉親有感的施政成果。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261204182514_65.jpeg?w=800&ssl=1&quality=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 高馬航線每週3班　縣府：朝全年固定航班努力
+
+*2026-12-16*
+
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 高馬航線每週3班 縣府：朝全年固定航班努力 ShareThis BEGIN ShareThis END 【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+南竿雲高: 能見度: 北竿雲高: 能見度:
+
+中華民國 115 年 12 月 16 日 農曆冬月初八
+
+li> 高馬航線每週3班 縣府：朝全年固定航班努力 ShareThis BEGIN ShareThis END 【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+高馬航線每週3班 縣府：朝全年固定航班努力
+
+ShareThis BEGIN ShareThis END
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261216000317_50.jpg?w=800&ssl=1&quality=75"></div>
+
+【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。
+
+地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261204182514_65.jpeg?w=800&ssl=1&quality=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
 ### 高馬航線明年4至9月每週增至3班
 
 *2026-12-15｜馮紹夫*
@@ -26,7 +246,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -54,19 +274,19 @@
 
 *2026-12-15｜馮紹夫*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 15 日 農曆冬月初七 li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN ShareThis END 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 介壽村林木花歡慶90歲生日 縣長獻祝福 詐騙手法不斷翻新 警政署防詐微電影上架 冷空氣接力報到 20日低溫下探12度 首次閩東語認證考試 馬祖、桃園同步登場 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 老屋保存與地方創生 社區規劃師19日開辦線上課程 「我們這個島，超有事！」 社區營造分享會展現多元能量 莒光消費券東莒全數發完 西莒尚餘325份 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN ShareThis END 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 15 日 農曆冬月初七
+中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN ShareThis END 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 介壽村林木花歡慶90歲生日 縣長獻祝福 詐騙手法不斷翻新 警政署防詐微電影上架 冷空氣接力報到 20日低溫下探12度 首次閩東語認證考試 馬祖、桃園同步登場 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 老屋保存與地方創生 社區規劃師19日開辦線上課程 「我們這個島，超有事！」 社區營造分享會展現多元能量 莒光消費券東莒全數發完 西莒尚餘325份 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN ShareThis END 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 縣選委會頒發南竿、北竿、莒光鄉長當選證書
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/news/thumb/20261214232305_99.jpg" alt="南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214232305_99.jpg?w=800&ssl=1&quality=75" alt="南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫）"></div>
 
 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫）
 
@@ -92,7 +312,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -144,7 +364,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -192,7 +412,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -242,7 +462,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -296,7 +516,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -324,13 +544,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-14｜蔡夢玲*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 15 日 農曆冬月初七 li> ShareThis BEGIN ShareThis END 縣長王忠銘走訪東、西莒，頒發當選證書，向各當選人表達祝賀。（圖／文：蔡夢玲） 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘昨（13）日分別前往東、西莒，親自頒發當選證書，並向各當選人表達祝賀。 東莒領取當選證書的有鄉民代表林宏豫、林冰芳，大坪村長鄭智新、福正村長鄭光武；西莒則有縣議員陳貽斌，鄉民代表陳彥岑、劉玉應，青帆村長陳秉傑、田澳村長陳道勳、西坵村長陳家信。鄉民代表陳飛汎的當選證書則由鄉公所代為轉交。 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 介壽村林木花歡慶90歲生日 縣長獻祝福 詐騙手法不斷翻新 警政署防詐微電影上架 冷空氣接力報到 20日低溫下探12度 首次閩東語認證考試 馬祖、桃園同步登場 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 老屋保存與地方創生 社區規劃師19日開辦線上課程 「我們這個島，超有事！」 社區營造分享會展現多元能量 莒光消費券東莒全數發完 西莒尚餘325份 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 縣長王忠銘走訪東、西莒，頒發當選證書，向各當選人表達祝賀。（圖／文：蔡夢玲） 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘昨（13）日分別前往東、西莒，親自頒發當選證書，並向各當選人表達祝賀。 東莒領取當選證書的有鄉民代表林宏豫、林冰芳，大坪村長鄭智新、福正村長鄭光武；西莒則有縣議員陳貽斌，鄉民代表陳彥岑、劉玉應，青帆村長陳秉傑、田澳村長陳道勳、西坵村長陳家信。鄉民代表陳飛汎的當選證書則由鄉公所代為轉交。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 15 日 農曆冬月初七
+中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> ShareThis BEGIN ShareThis END 縣長王忠銘走訪東、西莒，頒發當選證書，向各當選人表達祝賀。（圖／文：蔡夢玲） 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘昨（13）日分別前往東、西莒，親自頒發當選證書，並向各當選人表達祝賀。 東莒領取當選證書的有鄉民代表林宏豫、林冰芳，大坪村長鄭智新、福正村長鄭光武；西莒則有縣議員陳貽斌，鄉民代表陳彥岑、劉玉應，青帆村長陳秉傑、田澳村長陳道勳、西坵村長陳家信。鄉民代表陳飛汎的當選證書則由鄉公所代為轉交。 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 介壽村林木花歡慶90歲生日 縣長獻祝福 詐騙手法不斷翻新 警政署防詐微電影上架 冷空氣接力報到 20日低溫下探12度 首次閩東語認證考試 馬祖、桃園同步登場 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 老屋保存與地方創生 社區規劃師19日開辦線上課程 「我們這個島，超有事！」 社區營造分享會展現多元能量 莒光消費券東莒全數發完 西莒尚餘325份 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 縣長王忠銘走訪東、西莒，頒發當選證書，向各當選人表達祝賀。（圖／文：蔡夢玲） 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘昨（13）日分別前往東、西莒，親自頒發當選證書，並向各當選人表達祝賀。 東莒領取當選證書的有鄉民代表林宏豫、林冰芳，大坪村長鄭智新、福正村長鄭光武；西莒則有縣議員陳貽斌，鄉民代表陳彥岑、劉玉應，青帆村長陳秉傑、田澳村長陳道勳、西坵村長陳家信。鄉民代表陳飛汎的當選證書則由鄉公所代為轉交。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -360,7 +580,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -414,7 +634,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -466,7 +686,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -516,7 +736,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -568,7 +788,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -596,7 +816,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-13*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261212231852_20.png?w=800&ssl=1&quality=75" alt="兩位曾任職莫斯科芭蕾舞團的俄羅斯當代舞者亞歷山德拉．提烏諾娃與魯斯蘭．特魯什金，入選「梅石譯境」國際藝術駐村計畫。（圖：梅石譯境）"></div>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261212231852_20.png?w=800&ssl=1&quality=70" alt="兩位曾任職莫斯科芭蕾舞團的俄羅斯當代舞者亞歷山德拉．提烏諾娃與魯斯蘭．特魯什金，入選「梅石譯境」國際藝術駐村計畫。（圖：梅石譯境）"></div>
 
 兩位曾任職莫斯科芭蕾舞團的俄羅斯當代舞者亞歷山德拉．提烏諾娃與魯斯蘭．特魯什金，入選「梅石譯境」國際藝術駐村計畫。（圖：梅石譯境）
 
@@ -620,7 +840,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -648,13 +868,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-13*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 15 日 農曆冬月初七 li> ShareThis BEGIN ShareThis END 【本報訊】今（13）日鋒面接近，馬祖有局部短暫陣雨或雷雨，白天氣溫約16至21度。明（14）日鋒面通過，東北季風增強，氣溫逐漸下降，天氣轉為多雲；15日起持續受到東北季風影響，氣溫偏低，早晚寒意明顯，提醒民眾留意天氣變化，適時增添衣物。 根據氣象預報，13日馬祖白天氣溫約16至21度，晚間18至19度，有局部短暫陣雨或雷雨。14日鋒面通過及東北季風增強，白天氣溫約15至19度，晚間降至13至15度，天氣轉為多雲，氣溫明顯下滑。 15日起東北季風持續影響，馬祖白天氣溫約13至16度，晚間約13至14度，天氣以多雲為主；16、17日有局部降雨機會，白天及晚間氣溫大致維持在13至16度及13至14度。18日白天仍約13至16度，晚間14至15度。 未來一週馬祖氣溫明顯下降，體感溫度更低，尤其14日起體感溫度約7至15度，早晚偏冷。提醒民眾外出做好保暖措施，並留意局部降雨及天氣變化。 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 介壽村林木花歡慶90歲生日 縣長獻祝福 詐騙手法不斷翻新 警政署防詐微電影上架 冷空氣接力報到 20日低溫下探12度 首次閩東語認證考試 馬祖、桃園同步登場 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 老屋保存與地方創生 社區規劃師19日開辦線上課程 「我們這個島，超有事！」 社區營造分享會展現多元能量 莒光消費券東莒全數發完 西莒尚餘325份 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【本報訊】今（13）日鋒面接近，馬祖有局部短暫陣雨或雷雨，白天氣溫約16至21度。明（14）日鋒面通過，東北季風增強，氣溫逐漸下降，天氣轉為多雲；15日起持續受到東北季風影響，氣溫偏低，早晚寒意明顯，提醒民眾留意天氣變化，適時增添衣物。 根據氣象預報，13日馬祖白天氣溫約16至21度，晚間18至19度，有局部短暫陣雨或雷雨。14日鋒面通過及東北季風增強，白天氣溫約15至19度，晚間降至13至15度，天氣轉為多雲，氣溫明顯下滑。 15日起東北季風持續影響，馬祖白天氣溫約13至16度，晚間約13至14度，天氣以多雲為主；16、17日有局部降雨機會，白天及晚間氣溫大致維持在13至16度及13至14度。18日白天仍約13至16度，晚間14至15度。 未來一週馬祖氣溫明顯下降，體感溫度更低，尤其14日起體感溫度約7至15度，早晚偏冷。提醒民眾外出做好保暖措施，並留意局部降雨及天氣變化。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 15 日 農曆冬月初七
+中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> ShareThis BEGIN ShareThis END 【本報訊】今（13）日鋒面接近，馬祖有局部短暫陣雨或雷雨，白天氣溫約16至21度。明（14）日鋒面通過，東北季風增強，氣溫逐漸下降，天氣轉為多雲；15日起持續受到東北季風影響，氣溫偏低，早晚寒意明顯，提醒民眾留意天氣變化，適時增添衣物。 根據氣象預報，13日馬祖白天氣溫約16至21度，晚間18至19度，有局部短暫陣雨或雷雨。14日鋒面通過及東北季風增強，白天氣溫約15至19度，晚間降至13至15度，天氣轉為多雲，氣溫明顯下滑。 15日起東北季風持續影響，馬祖白天氣溫約13至16度，晚間約13至14度，天氣以多雲為主；16、17日有局部降雨機會，白天及晚間氣溫大致維持在13至16度及13至14度。18日白天仍約13至16度，晚間14至15度。 未來一週馬祖氣溫明顯下降，體感溫度更低，尤其14日起體感溫度約7至15度，早晚偏冷。提醒民眾外出做好保暖措施，並留意局部降雨及天氣變化。 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 介壽村林木花歡慶90歲生日 縣長獻祝福 詐騙手法不斷翻新 警政署防詐微電影上架 冷空氣接力報到 20日低溫下探12度 首次閩東語認證考試 馬祖、桃園同步登場 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 老屋保存與地方創生 社區規劃師19日開辦線上課程 「我們這個島，超有事！」 社區營造分享會展現多元能量 莒光消費券東莒全數發完 西莒尚餘325份 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【本報訊】今（13）日鋒面接近，馬祖有局部短暫陣雨或雷雨，白天氣溫約16至21度。明（14）日鋒面通過，東北季風增強，氣溫逐漸下降，天氣轉為多雲；15日起持續受到東北季風影響，氣溫偏低，早晚寒意明顯，提醒民眾留意天氣變化，適時增添衣物。 根據氣象預報，13日馬祖白天氣溫約16至21度，晚間18至19度，有局部短暫陣雨或雷雨。14日鋒面通過及東北季風增強，白天氣溫約15至19度，晚間降至13至15度，天氣轉為多雲，氣溫明顯下滑。 15日起東北季風持續影響，馬祖白天氣溫約13至16度，晚間約13至14度，天氣以多雲為主；16、17日有局部降雨機會，白天及晚間氣溫大致維持在13至16度及13至14度。18日白天仍約13至16度，晚間14至15度。 未來一週馬祖氣溫明顯下降，體感溫度更低，尤其14日起體感溫度約7至15度，早晚偏冷。提醒民眾外出做好保暖措施，並留意局部降雨及天氣變化。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -680,7 +900,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -708,13 +928,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-13｜鄭綿綿*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 15 日 農曆冬月初七 li> ShareThis BEGIN ShareThis END 【記者鄭綿綿報導】天氣轉冷，民眾吃火鍋、熱湯的需求增加，應注意防範一氧化碳中毒。連江縣衛生局提醒餐飲業者，使用炭火或瓦斯器具煮食時，應保持營業場所通風及排氣順暢，避免因防寒而緊閉門窗，造成一氧化碳累積。 連江縣衛生局表示，業者應定期檢查及維護爐具、通風與排氣設備，確認運作正常，並避免雜物阻塞通風口。營業期間也應留意用餐區及廚房的空氣流通情形，尤其同時使用多具燃燒器具時，更須注意換氣，維護消費者及工作人員安全。 一氧化碳無色無味，中毒後可能出現頭痛、頭暈、噁心及全身無力等症狀，嚴重時可能危及生命。如有疑似中毒情形，應立即移至戶外通風處，並撥打119求助。 為防範一氧化碳中毒，內政部已訂有「加強防範一氧化碳中毒宣導計畫」，相關宣導影片、海報等資料，可至內政部消防署網站（）查詢，供業者及民眾參考運用。 https://www.nfa.gov.tw/ 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 介壽村林木花歡慶90歲生日 縣長獻祝福 詐騙手法不斷翻新 警政署防詐微電影上架 冷空氣接力報到 20日低溫下探12度 首次閩東語認證考試 馬祖、桃園同步登場 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 老屋保存與地方創生 社區規劃師19日開辦線上課程 「我們這個島，超有事！」 社區營造分享會展現多元能量 莒光消費券東莒全數發完 西莒尚餘325份 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【記者鄭綿綿報導】天氣轉冷，民眾吃火鍋、熱湯的需求增加，應注意防範一氧化碳中毒。連江縣衛生局提醒餐飲業者，使用炭火或瓦斯器具煮食時，應保持營業場所通風及排氣順暢，避免因防寒而緊閉門窗，造成一氧化碳累積。 連江縣衛生局表示，業者應定期檢查及維護爐具、通風與排氣設備，確認運作正常，並避免雜物阻塞通風口。營業期間也應留意用餐區及廚房的空氣流通情形，尤其同時使用多具燃燒器具時，更須注意換氣，維護消費者及工作人員安全。 一氧化碳無色無味，中毒後可能出現頭痛、頭暈、噁心及全身無力等症狀，嚴重時可能危及生命。如有疑似中毒情形，應立即移至戶外通風處，並撥打119求助。 為防範一氧化碳中毒，內政部已訂有「加強防範一氧化碳中毒宣導計畫」，相關宣導影片、海報等資料，可至內政部消防署網站（）查詢，供業者及民眾參考運用。 https://www.nfa.gov.tw/ 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 15 日 農曆冬月初七
+中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> ShareThis BEGIN ShareThis END 【記者鄭綿綿報導】天氣轉冷，民眾吃火鍋、熱湯的需求增加，應注意防範一氧化碳中毒。連江縣衛生局提醒餐飲業者，使用炭火或瓦斯器具煮食時，應保持營業場所通風及排氣順暢，避免因防寒而緊閉門窗，造成一氧化碳累積。 連江縣衛生局表示，業者應定期檢查及維護爐具、通風與排氣設備，確認運作正常，並避免雜物阻塞通風口。營業期間也應留意用餐區及廚房的空氣流通情形，尤其同時使用多具燃燒器具時，更須注意換氣，維護消費者及工作人員安全。 一氧化碳無色無味，中毒後可能出現頭痛、頭暈、噁心及全身無力等症狀，嚴重時可能危及生命。如有疑似中毒情形，應立即移至戶外通風處，並撥打119求助。 為防範一氧化碳中毒，內政部已訂有「加強防範一氧化碳中毒宣導計畫」，相關宣導影片、海報等資料，可至內政部消防署網站（）查詢，供業者及民眾參考運用。 https://www.nfa.gov.tw/ 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 介壽村林木花歡慶90歲生日 縣長獻祝福 詐騙手法不斷翻新 警政署防詐微電影上架 冷空氣接力報到 20日低溫下探12度 首次閩東語認證考試 馬祖、桃園同步登場 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 老屋保存與地方創生 社區規劃師19日開辦線上課程 「我們這個島，超有事！」 社區營造分享會展現多元能量 莒光消費券東莒全數發完 西莒尚餘325份 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【記者鄭綿綿報導】天氣轉冷，民眾吃火鍋、熱湯的需求增加，應注意防範一氧化碳中毒。連江縣衛生局提醒餐飲業者，使用炭火或瓦斯器具煮食時，應保持營業場所通風及排氣順暢，避免因防寒而緊閉門窗，造成一氧化碳累積。 連江縣衛生局表示，業者應定期檢查及維護爐具、通風與排氣設備，確認運作正常，並避免雜物阻塞通風口。營業期間也應留意用餐區及廚房的空氣流通情形，尤其同時使用多具燃燒器具時，更須注意換氣，維護消費者及工作人員安全。 一氧化碳無色無味，中毒後可能出現頭痛、頭暈、噁心及全身無力等症狀，嚴重時可能危及生命。如有疑似中毒情形，應立即移至戶外通風處，並撥打119求助。 為防範一氧化碳中毒，內政部已訂有「加強防範一氧化碳中毒宣導計畫」，相關宣導影片、海報等資料，可至內政部消防署網站（）查詢，供業者及民眾參考運用。 https://www.nfa.gov.tw/ 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -742,7 +962,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -794,7 +1014,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -846,7 +1066,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -898,7 +1118,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -950,7 +1170,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1002,7 +1222,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1054,7 +1274,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1106,7 +1326,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1130,15 +1350,11 @@ https://www.nfa.gov.tw/
 
 
 ---
-### 南北之星兩客船持續委託船仲出售　韓、菲及希臘業者洽詢
+### 社論／落實日常巡檢　維護公廁品質不能懈怠
 
-*2026-12-11*
+*2026-12-16*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261210234438_43.jpg?w=800&ssl=1&quality=75" alt="南北海運南北之星及南北之星2號持續委託船仲販售，目前有多國業者前來詢問。（圖：本報資料室）"></div>
-
-南北海運南北之星及南北之星2號持續委託船仲販售，目前有多國業者前來詢問。（圖：本報資料室）
-
-【本報訊】為減輕營運負擔，南北海運旗下「南北之星」及「南北之星2號」兩艘客船持續委託船舶仲介公開出售，目前已有韓國、菲律賓及希臘等國船運業者洽詢。南北海運表示，股東會已作出售船決議，若買方出價符合預期，雖然不捨，仍將考慮出售，至於出售一艘或兩艘，將視實際報價決定。 南北海運指出，船舶營運成本高昂，南北之星及南北之星2號單船造價約新臺幣2.5億元，每年人事、折舊、保險及維修等基本營運支出約3500萬元，還不包括油料費用，長期下來對公司財務形成不小壓力。經股東會討論後，決定公開標售兩艘船舶，縮小營運規模以減輕經營負擔。 此外，兩艘船舶投入營運至今已約5年，後續須進行船舶特別檢查，相關費用動輒上千萬元，在營收難以支應營運成本的情況下，公司因此持續透過仲介尋找買家。目前已有韓國、菲律賓以及希臘業者前來了解船況，後續將依買方出價及交易條件，評估出售方案。 南北之星及南北之星2號是馬祖地區目前規模最大的民營客船，平時負責南竿、東引及莒光間海上交通運輸，必要時也能支援臺馬航線疏運，對離島交通具有一定重要性。地方人士憂心，若兩艘船陸續售出，馬祖海上運輸量能恐將受到影響，甚至可能使地方交通運輸倒退多年；未來若缺乏穩定營運環境，也可能降低民間業者投入大型船舶建置的意願。
+公廁雖是公共設施中看似平凡的一環，卻是最貼近民眾生活，也最能直接反映地方公共服務品質與遊客感受的重要指標。隨著地區觀光產業蓬勃發展，每年迎接來自各地的遊客，公廁環境是否乾淨整潔、設備是否完善、衛生用品是否充足，不僅關係民眾日常使用的便利與舒適，更直接影響遊客對馬祖的第一印象。 近年來，政府重視公共廁所環境改善，投入相當經費進行設施整修、設備更新及空間優化，讓公廁硬體品質逐步提升。近期中央及其他縣市來訪人員，對於馬祖多數公廁環境乾淨整潔，且能提供衛生紙等基本用品，留下良好印象，這份肯定值得所有參與公廁管理及維護的單位與工作人員共同珍惜。這也證明，只要管理到位、清潔確實，公廁就能成為展現地方服務品質的加分項目。 然而，硬體建設完成只是起點，真正考驗管理能力的，是如何讓良好環境持續維持。公廁並非整修完成、驗收合格，就能一勞永逸；每日都有民眾及遊客使用，設備會耗損，環境會髒污，衛生紙、洗手乳等用品也需要隨時補充。如果缺乏持續性的清潔維護與管理督導，再完善的設施也可能因疏於照顧而逐漸失去原有功能。昨天乾淨、今天整潔，不代表明天仍然如此；一時的良好表現，更不能取代日復一日的管理責任。 尤其公廁委外經營或清潔維護之後，主管機關不能因此降低管理標準，認為只要將工作交由廠商承攬，就能完全卸下責任。委外的目的在於引進專業人力與管理效率，而不是將公共服務責任一併外包。各主管單位應建立明確履約管理及督導機制，定期派員實地巡檢，針對清潔品質、設備功能、衛生用品補充及環境安全等逐一檢視，並將巡檢結果列入考核，確保承攬廠商確實履行契約要求。 此外，完善的通報機制同樣不可或缺，公廁使用頻率高，突發性的設備故障、管線堵塞、照明損壞或清潔不周等問題，往往無法單靠定期清掃完全避免。主管機關應建立簡便、即時且有效的通報管道，讓民眾、遊客及第一線管理人員都能迅速反映問題；接獲通報後，應明確訂定處理時限，並追蹤改善情形，做到發現缺失立即處理、完成改善確實查核，而非僅止於接獲陳情或登錄案件。 公廁是城市文明的縮影，也是觀光服務品質的細節展現，馬祖近年積極改善公共設施，既然已經投入經費提升硬體，就更應在日常管理上持續用心，讓每一分建設投資都能發揮長久效益。對於各主管機關而言，公廁管理不能只在評鑑、訪視或外賓到訪前才加強，更不能因為一時獲得肯定就有所鬆懈。維護公廁品質，沒有假期，也沒有終點，唯有把日常巡檢當成例行工作，把缺失改善視為管理責任，把民眾使用感受當作檢驗標準，才能讓乾淨整潔不只是短暫的成果，而是公共服務的日常風景。
 
 ---
 
@@ -1158,173 +1374,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261204182514_65.jpeg?w=800&ssl=1&quality=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 軍公教加給調漲　年底前完成補發
-
-*2026-12-10*
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261209231547_40.jpg?w=800&ssl=1&quality=75"></div>
-
-【本報訊】立法院日前三讀通過115年度中央政府總預算追加預算案，軍公教人員專業加給及主管職務加給各定額調增每月新臺幣2000元，並追溯自115年7月1日起生效。連江縣政府人事處表示，目前縣府及所屬機關學校已陸續辦理補發作業，預計於今年底前完成。 人事處說明，本次調增包含專業加給及主管職務加給兩項，每項每月增加2000元，按7月至12月共6個月計算。一般非主管人員每月增加2,000元，合計補發12000元；主管人員兩項加給均調增，每月合計增加4000元，可補發24000元，實際補發金額仍依個人職務及適用支給規定核算。 至於約聘僱及約用人員，依規定自115年7月1日起於原月支報酬外定額調增2000元，按7月至12月共6個月計算，合計補發12000元，實際補發金額仍依個人職務適用計畫及經費來源核算。 人事處表示，本次加給調增主要是為提升基層人員待遇、鼓勵同仁擔任主管職務，並強化公部門人才延攬及留任。各機關正依相關規定辦理核發事宜，將持續督促作業進度，預計於今年底前完成補發，讓同仁安心領取應有待遇。另116年1月1日起軍公教待遇通案調增4%部分，已納入116年度中央政府總預算編列，仍待立法院審議通過後辦理。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261204182514_65.jpeg?w=800&ssl=1&quality=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 北竿選舉爆現金賄選案　連江地檢署約談9人、2人交保
-
-*2026-12-10*
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261209231714_74.jpg?w=800&ssl=1&quality=75"></div>
-
-【本報訊】北竿鄉議員及鄉民代表選舉爆出現金賄選案，分別涉嫌以每票新台幣5000元及2000元向選民買票。連江地檢署近日指揮調查及警方單位展開搜索，約談候選人家屬及設籍北竿鄉選民等9人到案說明，其中2名犯嫌分別以15萬元及10萬元交保，其餘人員則分別限制住居或請回。 連江地檢署檢察長劉俊杰、主任檢察官賴穎穎於12月8日、9日指揮法務部調查局桃園市調查處、馬祖調查站及桃園市政府警察局桃園分局，分別前往北竿鄉及台灣地區展開搜索行動，偵辦北竿鄉議員及鄉民代表選舉疑涉現金賄選案件，並約談9名相關人員到案說明。 經主任檢察官賴穎穎複訊後，查悉有選民涉嫌於北竿鄉議員選舉及鄉民代表選舉期間，分別收受每票5000元及2000元賄款。檢方認為，相關行賄及收賄犯嫌分別涉嫌違反《公職人員選舉罷免法》第99條第1項投票行賄罪及《刑法》第143條投票受賄罪。 其中2名犯嫌分別諭知以15萬元及10萬元交保，其餘犯嫌則分別限制住居或請回。連江地檢署表示，將持續追查選舉不法情事，依法究辦，維護選舉公平及民主政治秩序。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261204182514_65.jpeg?w=800&ssl=1&quality=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 臺馬之星展開年度歲修　東引航線南北之星2號代航
-
-*2026-12-10｜馮紹夫*
-
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 15 日 農曆冬月初七 li> 臺馬之星展開年度歲修 東引航線南北之星2號代航 ShareThis BEGIN ShareThis END 臺馬之星展開歲修工程，預計明年1月16日完工，期間南竿-東引航線由南北之星2號替代開航。（圖：黃祺瑋提供） 【記者馮紹夫報導】臺馬之星完成12月6日夜航疏運任務後，因受東北季風影響，海象不佳無法開航，後續將進行年度歲修工程，預計116年1月16日完工。歲修期間，往返東引、南竿航班將由南北之星2號替代執行，以維持東引海上交通服務。 本次歲修重點包括艏門整修、船體整新、第2台發電機大修及其他例行維修項目，藉由定期檢修提升船舶設備妥善率與航行安全，並預計於歲修完成後，投入春節連假疏運任務。 連江縣交通旅遊局表示，歲修期間東引航線由南北之星2號接替營運，但考量歲修工程進度可能受施工狀況及海象天候等因素影響，實際完工及航班安排仍可能有所調整，將視工程進度適時發布最新資訊，提醒往返東引的鄉親及旅客留意航班公告，提前掌握交通資訊。 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 介壽村林木花歡慶90歲生日 縣長獻祝福 詐騙手法不斷翻新 警政署防詐微電影上架 冷空氣接力報到 20日低溫下探12度 首次閩東語認證考試 馬祖、桃園同步登場 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 老屋保存與地方創生 社區規劃師19日開辦線上課程 「我們這個島，超有事！」 社區營造分享會展現多元能量 莒光消費券東莒全數發完 西莒尚餘325份 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-南竿雲高: 能見度: 北竿雲高: 能見度:
-
-中華民國 115 年 12 月 15 日 農曆冬月初七
-
-li> 臺馬之星展開年度歲修 東引航線南北之星2號代航 ShareThis BEGIN ShareThis END 臺馬之星展開歲修工程，預計明年1月16日完工，期間南竿-東引航線由南北之星2號替代開航。（圖：黃祺瑋提供） 【記者馮紹夫報導】臺馬之星完成12月6日夜航疏運任務後，因受東北季風影響，海象不佳無法開航，後續將進行年度歲修工程，預計116年1月16日完工。歲修期間，往返東引、南竿航班將由南北之星2號替代執行，以維持東引海上交通服務。 本次歲修重點包括艏門整修、船體整新、第2台發電機大修及其他例行維修項目，藉由定期檢修提升船舶設備妥善率與航行安全，並預計於歲修完成後，投入春節連假疏運任務。 連江縣交通旅遊局表示，歲修期間東引航線由南北之星2號接替營運，但考量歲修工程進度可能受施工狀況及海象天候等因素影響，實際完工及航班安排仍可能有所調整，將視工程進度適時發布最新資訊，提醒往返東引的鄉親及旅客留意航班公告，提前掌握交通資訊。 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 介壽村林木花歡慶90歲生日 縣長獻祝福 詐騙手法不斷翻新 警政署防詐微電影上架 冷空氣接力報到 20日低溫下探12度 首次閩東語認證考試 馬祖、桃園同步登場 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 老屋保存與地方創生 社區規劃師19日開辦線上課程 「我們這個島，超有事！」 社區營造分享會展現多元能量 莒光消費券東莒全數發完 西莒尚餘325份 Re: 梅石特約茶室 Re: 對港務處回覆西莒候船室看法 對公廁乾淨有不同意見的居民 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 島嶼上的劇場集章兌換禮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-臺馬之星展開年度歲修 東引航線南北之星2號代航
-
-ShareThis BEGIN ShareThis END
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261209231850_72.jpg?w=800&ssl=1&quality=75" alt="臺馬之星展開歲修工程，預計明年1月16日完工，期間南竿-東引航線由南北之星2號替代開航。（圖：黃祺瑋提供）"></div>
-
-臺馬之星展開歲修工程，預計明年1月16日完工，期間南竿-東引航線由南北之星2號替代開航。（圖：黃祺瑋提供）
-
-【記者馮紹夫報導】臺馬之星完成12月6日夜航疏運任務後，因受東北季風影響，海象不佳無法開航，後續將進行年度歲修工程，預計116年1月16日完工。歲修期間，往返東引、南竿航班將由南北之星2號替代執行，以維持東引海上交通服務。 本次歲修重點包括艏門整修、船體整新、第2台發電機大修及其他例行維修項目，藉由定期檢修提升船舶設備妥善率與航行安全，並預計於歲修完成後，投入春節連假疏運任務。 連江縣交通旅遊局表示，歲修期間東引航線由南北之星2號接替營運，但考量歲修工程進度可能受施工狀況及海象天候等因素影響，實際完工及航班安排仍可能有所調整，將視工程進度適時發布最新資訊，提醒往返東引的鄉親及旅客留意航班公告，提前掌握交通資訊。
-
-地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1372,7 +1422,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1420,7 +1470,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1468,7 +1518,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1516,7 +1566,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1564,7 +1614,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1612,7 +1662,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1660,7 +1710,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1708,7 +1758,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1756,7 +1806,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1804,7 +1854,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1852,7 +1902,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1900,7 +1950,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1948,7 +1998,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -1996,7 +2046,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -2044,7 +2094,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -2092,7 +2142,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -2140,7 +2190,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -2188,7 +2238,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -2236,7 +2286,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -2284,7 +2334,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -2332,7 +2382,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -2380,7 +2430,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -2428,7 +2478,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
@@ -2476,55 +2526,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261204182514_65.jpeg?w=800&ssl=1&quality=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 社論／讓特色賽道成為北硬超馬的亮點
-
-*2026-11-21*
-
-馬拉松賽事遍地開花，如何在眾多競賽活動中脫穎而出，考驗的不只是主辦單位的規劃能力，更在於能否充分展現地方獨有的文化與風土特色。第11屆北竿硬地超級馬拉松展開籌備，連江縣交通旅遊局召開第2次籌備工作會議，針對賽道沿線布置及活動內容進行討論，其中提出結合地方宮廟特色，讓跑友在競賽過程中感受北竿傳統文化，這是一項值得肯定，也應該積極深化的方向。 馬祖各鄉島近年積極發展運動觀光，從馬拉松到軍事越野賽，透過不同地形、自然景觀與人文元素，打造各具特色的競賽活動。馬祖之所以能以「地表最硬、最美」的賽道形象吸引全國跑者，除了島嶼地形帶來的挑戰，更重要的是沿途山海景觀、戰地風貌及聚落文化所形成的獨特體驗。換言之，馬祖賽事的競爭力，不應僅建立在距離、難度與競速成績上，更應將地方文化轉化為無可取代的品牌價值。 北竿硬地超級馬拉松既然以北竿為名，就應該讓跑友從起跑到終點，都能感受到北竿的特色。北竿擁有豐富的閩東聚落文化，傳統石屋、蜿蜒巷弄、海岸地景，以及歷史悠久的宮廟信仰，都是島嶼生活的重要組成。尤其廟宇不只是宗教信仰中心，更是地方居民凝聚情感、傳承文化與維繫社區的重要場域。若能將宮廟文化適度融入賽道規劃，便能讓一場體能挑戰，同時成為認識北竿歷史與文化的深度旅程。 此外，特色不應只停留在賽道沿線，也可延伸至選手之夜及賽事周邊活動。選手之夜可以結合北竿在地美食、閩東文化展演、傳統工藝與地方故事，邀請社區共同參與，讓跑者及陪同親友在比賽之外，也能深入認識北竿。甚至可以規劃宮廟文化導覽、聚落走讀及特色美食體驗，將原本短暫的參賽行程延伸為兩天一夜甚至更長的深度旅遊。如此不僅增加選手參與的豐富度，也能讓觀光效益實際回饋地方商家與社區。 全國每年舉辦的馬拉松賽事數以百計，跑者選擇參賽的理由，早已不只是追求個人最佳成績，美麗的風景、熱情的居民、獨特的地方文化，以及賽事帶來的難忘回憶，都可能成為再次造訪的動力。北竿硬地超級馬拉松若只強調路線艱難與風景優美，容易與其他賽事形成同質化競爭；但若能再將北竿宮廟信仰、聚落文化與島嶼生活融入整體賽事設計，就能建立真正屬於北竿、難以複製的品牌識別。 北硬超馬規劃在熱鬧的元宵節後舉辦，因此很多擺暝文化祭的資源可以延用，此時跨局處及各界資源更要設法充份整合。北竿擁有豐厚的廟宇文化底蘊，也有足以令人驚豔的山海景觀，應善用這些得天獨厚的條件，讓傳統文化不只是居民生活中的日常，也成為對外展示地方魅力的重要窗口。期待第11屆北硬超馬能多一點宮廟文化的創意，深化賽道特色與活動內涵，讓跑友在汗水與腳步之間，看見北竿的歷史、感受北竿的人情，更記住北竿的獨特。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=65" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 

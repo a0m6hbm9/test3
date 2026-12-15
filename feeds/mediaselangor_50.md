@@ -270,7 +270,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/7fdf900bd069dd8bbd883bc33690cf45.jpg?w=800&ssl=1&quality=75" alt="疑动物触电扯断电缆 ETS与KTM服务受阻"></div><p align="center"><em>疑动物触电扯断电缆 ETS与KTM服务受阻</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/68c3a3a835f7e99369fb57951c6b57c0.jpg?w=800&ssl=1&quality=65" alt="明年预计120万人次 乘搭往返柔佛双轨电动火车"></div><p align="center"><em>明年预计120万人次 乘搭往返柔佛双轨电动火车</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/68c3a3a835f7e99369fb57951c6b57c0.jpg?w=800&ssl=1&quality=60" alt="明年预计120万人次 乘搭往返柔佛双轨电动火车"></div><p align="center"><em>明年预计120万人次 乘搭往返柔佛双轨电动火车</em></p>
 
 標籤：KTM、泰国、包车
 
@@ -1068,7 +1068,7 @@ ECRL车票开卖掀抢购潮 官网拥堵用户排4小时等买票
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3c5252fa7a847be220167d22c5032c72.webp?w=800&ssl=1&quality=75" alt="防治校园霸凌须多管齐下 骆展丰：政府家长教师缺一不可"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6f050f772f1ebb339e0f614a3bc99e27.png?w=800&ssl=1&quality=70" alt="防治校园霸凌须多管齐下 骆展丰：政府家长教师缺一不可"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6f050f772f1ebb339e0f614a3bc99e27.png?w=800&ssl=1&quality=75" alt="防治校园霸凌须多管齐下 骆展丰：政府家长教师缺一不可"></div>
 
 （莎阿南15日讯）马来西亚华教家长协会总会长骆展丰指出，校园霸凌问题不能单靠校方解决，政府、家长及教师必须加强配合与沟通，从政策落实、家庭教育及校园监管三方面着手，才能有效防范霸凌事件发生。
 
@@ -1358,7 +1358,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 活动由雪邦市议会景观发展规划与城市树艺组主任鲁海拉阿都拉曼主持开幕。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/0af2ffa6b775b3402f959aaff3157d84.jpg?w=800&ssl=1&quality=70" alt="赛城工地食堂无牌营业 雪邦市议会开5张罚单"></div><p align="center"><em>赛城工地食堂无牌营业 雪邦市议会开5张罚单</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/0af2ffa6b775b3402f959aaff3157d84.jpg?w=800&ssl=1&quality=75" alt="赛城工地食堂无牌营业 雪邦市议会开5张罚单"></div><p align="center"><em>赛城工地食堂无牌营业 雪邦市议会开5张罚单</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/d58f8ab90a814280cba0f91038b0c89e.jpg?w=800&ssl=1&quality=65" alt="雪邦市会取缔赛城非法小贩 开5罚单充公22物"></div><p align="center"><em>雪邦市会取缔赛城非法小贩 开5罚单充公22物</em></p>
 
@@ -1394,7 +1394,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/a468c49c148d1f74aa720a73da6db976.png?w=800&ssl=1&quality=75" alt="雪州放眼今年达成连续两年 零污染水供中断事件发生"></div><p align="center"><em>雪州放眼今年达成连续两年 零污染水供中断事件发生</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/40cde3edbc07413c97481df69b0a255d.jpg?w=800&ssl=1&quality=35" alt="疑不当处理染料卡布变蓝色 雪环境局促业主立即清理"></div><p align="center"><em>疑不当处理染料卡布变蓝色 雪环境局促业主立即清理</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/40cde3edbc07413c97481df69b0a255d.jpg?w=800&ssl=1&quality=30" alt="疑不当处理染料卡布变蓝色 雪环境局促业主立即清理"></div><p align="center"><em>疑不当处理染料卡布变蓝色 雪环境局促业主立即清理</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/c19877af0ceccbeecac2159fc21aba3a.jpg?w=800&ssl=1&quality=75" alt="RON95疑污染车主获善意赔偿 阿米占：初步调查未发现水分"></div><p align="center"><em>RON95疑污染车主获善意赔偿 阿米占：初步调查未发现水分</em></p>
 
@@ -1574,7 +1574,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3cca6245210a80f38e4fb8e1af6b58e1.png?w=800&ssl=1&quality=75" alt="我们的雪州救护车 为B40群开出的生命之车"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/30fe1c8a740d57ff60bb87df8cb1a6ea.png?w=800&ssl=1&quality=75" alt="我们的雪州救护车 为B40群开出的生命之车"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/30fe1c8a740d57ff60bb87df8cb1a6ea.png?w=800&ssl=1&quality=70" alt="我们的雪州救护车 为B40群开出的生命之车"></div>
 
 当病痛来袭，能否及时送医，往往决定了生与死的距离。对低收入群体（B40）而言，这段距离，过去有时太昂贵、太遥远。如今，一项称为 “我们的雪兰莪救护车”（Ambulans Kita Selangor） 的计划，正为他们拉近这段生与死之间的距离。
 
@@ -1610,7 +1610,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 提交支持文件给服务中心，包括申请者身份证副本、医院预约信/出院信、收入表/收入证明信
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/f80003dd9b42907d060d469cba4a8953.png?w=800&ssl=1&quality=75" alt="雪州免费救护车服务扩至全州"></div><p align="center"><em>雪州免费救护车服务扩至全州</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/f80003dd9b42907d060d469cba4a8953.png?w=800&ssl=1&quality=70" alt="雪州免费救护车服务扩至全州"></div><p align="center"><em>雪州免费救护车服务扩至全州</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/338dc58c8bc9dc245d0ffaae384970b0.jpg?w=800&ssl=1&quality=75" alt="雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗"></div><p align="center"><em>雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗</em></p>
 
@@ -1898,7 +1898,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/5e11c6a016504abbbedd087320d7b0dd.png?w=800&ssl=1&quality=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div><p align="center"><em>在医院走廊守护尊严：带你认识陪诊员</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/effe3555638384bfcf8376b3449a0f79.png?w=800&ssl=1&quality=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/effe3555638384bfcf8376b3449a0f79.png?w=800&ssl=1&quality=70" alt="在医院走廊守护尊严：带你认识陪诊员"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9a382160cf62cbf11f2309e8902b88d0.png?w=800&ssl=1&quality=65" alt="在医院走廊守护尊严：带你认识陪诊员"></div>
 
@@ -2098,7 +2098,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/37269773b09ee50e83fd654c75eb885d.png?w=800&ssl=1&quality=75" alt="🚢 雪州推动第三港口计划 预计2028年动工"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/7a92c656cbb6092d73b84c003da2387d.png?w=800&ssl=1&quality=75" alt="巴生港口全球十大 真正的考验，才刚开始！"></div><p align="center"><em>巴生港口全球十大 真正的考验，才刚开始！</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/7a92c656cbb6092d73b84c003da2387d.png?w=800&ssl=1&quality=70" alt="巴生港口全球十大 真正的考验，才刚开始！"></div><p align="center"><em>巴生港口全球十大 真正的考验，才刚开始！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/fc62501b40817cd577e1e493c8c50917.png?w=800&ssl=1&quality=75" alt="🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 

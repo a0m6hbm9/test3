@@ -188,6 +188,28 @@ This is the first time a robbery resulting in a single death has led to a capita
 
 
 ---
+### 'Storm' chosen as Japan's kanji of the year
+
+*2026-12-15 07:53*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91567_E0000275005_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+People in Japan have chosen the Chinese character for "storm" as the kanji that best represents 2026.
+
+An association promoting the use of kanji announced the results of its annual poll on Monday with a calligraphy event at Kiyomizu-dera Temple in the city of Kyoto.
+
+The temple's chief priest, Mori Seihan, used a large brush and sheet of paper to write the character, pronounced "arashi."
+
+The poll received 218,570 votes between October 15 and December 9. "Arashi" garnered 45,473 votes, marking the first time the character has been chosen to represent the year.
+
+The association cited both literal and figurative storms as reasons for the selection. It pointed to typhoons and other natural disasters, as well as social challenges such as rising food prices and cyberattacks.
+
+It also referenced the pop group Arashi, which brought its activities to a close this year.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Consumption tax cut on food: Funding challenges
 
 *2026-12-14 18:01*
@@ -211,28 +233,6 @@ The government also says it will discuss funding options during budget talks thr
 Opposition parties have argued that too many details of the plan remain unclear. They question how the government will make up for the loss of consumption tax revenue and fund the support payments.
 
 Experts also have differing views on whether the tax cut will help bring down prices.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### 'Storm' chosen as Japan's kanji of the year
-
-*2026-12-15 07:53*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91567_E0000275005_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-People in Japan have chosen the Chinese character for "storm" as the kanji that best represents 2026.
-
-An association promoting the use of kanji announced the results of its annual poll on Monday with a calligraphy event at Kiyomizu-dera Temple in the city of Kyoto.
-
-The temple's chief priest, Mori Seihan, used a large brush and sheet of paper to write the character, pronounced "arashi."
-
-The poll received 218,570 votes between October 15 and December 9. "Arashi" garnered 45,473 votes, marking the first time the character has been chosen to represent the year.
-
-The association cited both literal and figurative storms as reasons for the selection. It pointed to typhoons and other natural disasters, as well as social challenges such as rising food prices and cyberattacks.
-
-It also referenced the pop group Arashi, which brought its activities to a close this year.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -262,6 +262,30 @@ The agency says it will look into the ruling closely and respond appropriately. 
 
 
 ---
+### Israel approves October 2023 attack inquiry
+
+*2026-12-15 06:08*
+
+Israel's government on Monday approved the establishment of a state commission of inquiry to examine why the Hamas attack of October 2023 was not prevented.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91559_E0000274932_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The attack by the Islamic group killed about 1,200 people in Israel and prompted the government of then-Prime Minister Benjamin Netanyahu to launch military operations in the Gaza Strip and elsewhere in the Middle East.
+
+The latest move fulfills one of Prime Minister Gadi Eisenkot's campaign promises. He took office earlier this month. Eisenkot has described an independent and professional state commission as the "best way to begin providing answers."
+
+According to Israeli media reports, the commission will examine Israel's policy toward Hamas since 2014, as well as the Israeli military's intelligence-gathering activities.
+
+The reports say the commission will have the authority to subpoena witnesses and compel the production of documents. The president of the Supreme Court will appoint the panel's chair and members.
+
+The commission is expected to issue preliminary findings within one year and a final report within two years.
+
+Media outlets have also reported that Netanyahu received advance warnings from neighboring countries about a possible Hamas attack.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Man jailed in China for 3 1/2 years returns to Japan
 
 *2026-12-14 17:39*
@@ -285,30 +309,6 @@ The ambassador also said he had spoken with the man online just after he arrived
 China has been stepping up monitoring of foreign nationals since it introduced an anti-espionage law in 2014.
 
 Seventeen Japanese nationals have been detained since then. Four of them are still in prison in China.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Israel approves October 2023 attack inquiry
-
-*2026-12-15 06:08*
-
-Israel's government on Monday approved the establishment of a state commission of inquiry to examine why the Hamas attack of October 2023 was not prevented.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91559_E0000274932_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-The attack by the Islamic group killed about 1,200 people in Israel and prompted the government of then-Prime Minister Benjamin Netanyahu to launch military operations in the Gaza Strip and elsewhere in the Middle East.
-
-The latest move fulfills one of Prime Minister Gadi Eisenkot's campaign promises. He took office earlier this month. Eisenkot has described an independent and professional state commission as the "best way to begin providing answers."
-
-According to Israeli media reports, the commission will examine Israel's policy toward Hamas since 2014, as well as the Israeli military's intelligence-gathering activities.
-
-The reports say the commission will have the authority to subpoena witnesses and compel the production of documents. The president of the Supreme Court will appoint the panel's chair and members.
-
-The commission is expected to issue preliminary findings within one year and a final report within two years.
-
-Media outlets have also reported that Netanyahu received advance warnings from neighboring countries about a possible Hamas attack.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 

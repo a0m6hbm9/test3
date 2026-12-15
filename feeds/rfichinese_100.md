@@ -1164,7 +1164,7 @@ Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=70" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=1" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
@@ -2298,7 +2298,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 影片中有一插曲：一男一女两个小偷，武汉封城后东躲西藏像幽灵一般在城中游荡，潜入一座高楼，推开房门，映入眼帘的是封城隔离中染疫而亡死去多日的爷爷奶奶和孙子……
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b5abc872-f42b-11f1-bb17-f11af202405b/w:1024/f6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg?w=800&ssl=1&quality=75" alt="『武汉2020——天边』剧照。"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b5abc872-f42b-11f1-bb17-f11af202405b/w:1024/f6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg?w=800&ssl=1&quality=1" alt="『武汉2020——天边』剧照。"></div>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -2937,32 +2937,6 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 法国政府强调，针对法属安的列斯群岛和法属圭亚那的禁毒计划已增拨1400万欧元、增派74名人员。当地民选官员则要求投入更多资源，打击同时助长枪支大量流通的毒品贩运活动。
 
 標籤：马克龙、法国、毒品
-
-
----
-### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月14日第二次播音 北京时间19至20点
-
-*2026-12-14 12:28｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-第二次播音 19:00 - 20:00（北京时间）
-
-法广2026年12月14日第二次播音 北京时间19至20点
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bd5893f2-ee4a-11f1-9d1c-f9cf020caef6/w:1024/p:16x9/Micro-Screenshot-2026-12-02-131918.jpg?w=800&ssl=1&quality=75" alt="法广"></div><p align="center"><em>法广</em></p>
-
-第二次播音 2026年12月12日 北京时间19点-20点
-
-第二次播音 2026年12月11日 北京时间19点-20点
-
-第二次播音 2026年12月10日 北京时间19点-20点
-
-第二次播音 2026年12月8日 北京时间19点-20点
-
-第二次播音 2026年12月6日 北京时间19点-20点
-
-標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
 
 
 ---
@@ -3791,3 +3765,31 @@ Protest against high cost of living, in Paris REUTERS - Abdul Saboor
 黄之锋、周庭和林朗彦遭控涉嫌于去年6月21日「反送中」运动期间鼓动支持者包围香港警察总部，分别被控煽惑他人明知而参与未经批准的集结、组织未经批准的集结及明知而参与未经批准的集结罪。案件今早在西九龙裁判法院再度审讯。
 
 综合法庭的消息，黄之锋在庭上承认前两项罪名，否认明知而参与未经批准集结罪，结果获控方撤诉；林朗彦和周庭承认所有控罪。
+
+
+---
+### 磋商期限逼近 WTO努力催生渔业补贴禁令 – 法国国际广播电台 - RFI
+
+*2020-11-23 06:35｜RFI - 法国国际广播电台*
+
+磋商期限逼近 WTO努力催生渔业补贴禁令
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+
+发表时间： 23/11/2020 - 07:35
+
+（法新社日内瓦22日电） 随着敲定协议的期限日渐接近，本身已问题丛生的世界贸易组织（WTO），现又得面临能否完成数十亿美元渔业补贴禁令的关键时刻。
+
+各方歧见仍在，特别是禁止渔业补贴会对开发中国家带来何种影响，成员国间仍意见不一；与此同时，过度捕捞仍继续危害着数以百万计人们赖以为生的海洋资源。
+
+相关协商2001年在杜哈（Doha）展开，联合国2015 提出永续发展目标（UN Sustainable Development Goals）后，增添协商须加紧脚步完成的必要。
+
+当时订出2020年底做为一个不具约束力的期限，要求根除渔业补贴以免助长非法、未报准和不受监督的捕捞，也盼能禁止恐助长滥捕量与能力的特定形式补贴，但允诺会对开发中和低开发国家提供特殊待遇。
+
+WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月时已开始着手一份保密性的工作文件，但据知悉协商的消息人士透露，相关工作仍受新型冠状病毒疫情与部分国家所累而延宕，包括印度、斯里兰卡、印尼和纳米比亚等，使得禁止渔业补贴协议能否赶在期限前敲定，仍在未定之天。
+
+加拿大英属哥伦比亚大学（University of British Columbia）学者苏迈拉（Ussif Rashid Sumaila）在一份外交圈时常引用的研究中指出，2018年全球渔业补贴达到354亿美元，其中220亿用于扩充渔船船队规模。
+
+联合国农粮组织（FAO）表示，2017年有1/3的商业渔获量是透过竭泽而渔的等级取得。
+
+2018年的全球渔获量则来史上新高的9640万吨，较过去3年的平均增加5.4%，增加主要在渔获量最高7国的海洋渔获。中国、印尼，秘鲁、印度、俄罗斯、美国、越南这7国的海洋渔获已占将近全球渔获的一半。

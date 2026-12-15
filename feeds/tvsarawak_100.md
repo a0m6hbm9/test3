@@ -152,29 +152,37 @@ Dalam aspek penguatkuasaan, beliau berkata Jabatan Tenaga Kerja (JTK) akan mener
 
 
 ---
-### Rolland berikrar tunaikan amanah rakyat Meluan
+### Zetty mahu nama baik dipulihkan, bukan pampasan
 
-*2026-12-15 01:28｜TVS*
+*2026-12-15 07:57｜Farah Elisabeth*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-5-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/MahTinggi-Sarawak.png?w=800&ssl=1&quality=75"></div>
 
-JULAU, 15 Dis: Mandat baharu yang diberikan rakyat menjadi pemangkin kepada Dato Rolland Duat Jubin untuk terus mempergiat usaha pembangunan dan meningkatkan kesejahteraan penduduk di DUN Meluan.
+KUCHING, 15 Dis: Usahawan, Zetty Fazila Mohamad Zailani menegaskan tindakan undang-undang yang diambil terhadap Noor Faziana Junaidi bertujuan memulihkan maruah dan nama baiknya, bukan untuk mendapatkan pampasan kewangan.
 
-Ahli Dewan Undangan Negeri (ADUN) Meluan itu berkata, kepercayaan yang diberikan itu menjadi dorongan untuk beliau terus memperkukuh agenda pembangunan serta meningkatkan kesejahteraan rakyat.
+Zetty berkata, tuduhan yang disebarkan terhadapnya di Facebook memberi kesan kepada emosi dan kehidupan peribadinya, selain menjejaskan keuntungan perniagaan.
 
-Beliau turut merakamkan penghargaan kepada pengundi N.48 Meluan yang sekali lagi memberikan sokongan kepada beliau dan Gabungan Parti Sarawak (GPS).
+“Saya tidak mahukan wang. Walaupun saya telah melalui pelbagai kesukaran sehingga menjejaskan kesihatan dan perniagaan saya, saya hanya mahukan permohonan maaf dan nama baik saya dikembalikan,” katanya ketika mengulas penyelesaian kes sivil berkenaan.
 
-“Saya mewakili GPS dan seluruh keluarga mengucapkan ribuan terima kasih kepada rakyat Meluan kerana sekali lagi memberi kepercayaan dan mandat kepada saya untuk terus menerajui pembangunan kawasan ini.
+Pada 11 Disember lalu, Noor Faziana menarik balik tuduhan terhadap Zetty dan membacakan permohonan maaf secara terbuka di Mahkamah Tinggi Kuching di hadapan Hakim Amelati anak Parnell.
 
-“Keputusan rakyat memberikan kemenangan kepada GPS membuktikan pilihan dan penilaian mereka terhadap kepimpinan yang dipilih,” katanya ketika dihubungi hari ini.
+Menerusi kenyataan permohonan maaf itu, Noor Faziana mengakui tuduhan yang dibuatnya terhadap Zetty adalah palsu dan berunsur fitnah.
 
-Menurutnya, usaha membangunkan Meluan memerlukan komitmen berterusan dan kerjasama semua pihak bagi memastikan manfaat pembangunan dapat dinikmati seluruh penduduk.
+Beliau turut menjelaskan Zetty tidak pernah menipu sesiapa menggunakan wang ‘scam’, manakala dua perniagaan berkenaan, ZZ Bakery dan ZZ Cleaning, tidak terbabit dalam sebarang salah laku.
 
-Katanya, pelbagai pendekatan dan inisiatif akan terus diperkasakan bagi memastikan perancangan pembangunan kawasan itu dapat dilaksanakan dengan lancar.
+Noor Faziana juga mengakui sudah menarik balik laporan polis yang dibuatnya pada 16 September 2025 kerana laporan itu palsu dan tidak berasas.
 
-“Saya juga amat menghargai kerjasama semua pihak yang selama ini membantu menjayakan pelbagai agenda pembangunan dan berjanji akan melaksanakan amanah diberikan dengan penuh tanggungjawab,” katanya.
+“Zetty, saya tarik balik tuduhan terhadap Zetty yang saya siarkan atau kongsikan di Facebook dan yang menjadi perkara dalam kes ini.
 
-Pada PRU Sarawak ke-13, Rolland berjaya mempertahankan kerusi DUN Meluan dengan majoriti 1,628 undi. -TVS
+“Saya minta maaf kepada Zetty atas kesan kenyataan saya terhadap nama baik Zetty dan atas kesusahan yang saya sebabkan,” katanya dalam kenyataan itu.
+
+Permohonan maaf berkenaan direkodkan menerusi penghakiman persetujuan yang turut mewajibkan Noor Faziana memadamkan semua penerbitan berkaitan yang masih berada di bawah kawalannya dalam tempoh tiga hari, selain tidak menerbitkan semula kenyataan berkenaan.
+
+Kes sivil itu diselesaikan atas persetujuan kedua-dua pihak tanpa sebarang perintah pembayaran ganti rugi.
+
+Sementara itu, Zetty berharap permohonan maaf berkenaan disiarkan menerusi media massa dan media sosial bagi memulihkan reputasi serta mengembalikan keyakinan masyarakat terhadapnya.
+
+“Wang boleh dicari, tetapi maruah, harga diri dan nama baik tidak ternilai dengan wang ringgit. Saya tidak mengejar kekayaan melalui tindakan undang-undang ini. Saya hanya mahukan keadilan,” katanya.
 
 
 ---
@@ -214,37 +222,29 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 
 ---
-### Zetty mahu nama baik dipulihkan, bukan pampasan
+### Rolland berikrar tunaikan amanah rakyat Meluan
 
-*2026-12-15 07:57｜Farah Elisabeth*
+*2026-12-15 01:28｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/MahTinggi-Sarawak.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-5-2.jpg?w=800&ssl=1&quality=75"></div>
 
-KUCHING, 15 Dis: Usahawan, Zetty Fazila Mohamad Zailani menegaskan tindakan undang-undang yang diambil terhadap Noor Faziana Junaidi bertujuan memulihkan maruah dan nama baiknya, bukan untuk mendapatkan pampasan kewangan.
+JULAU, 15 Dis: Mandat baharu yang diberikan rakyat menjadi pemangkin kepada Dato Rolland Duat Jubin untuk terus mempergiat usaha pembangunan dan meningkatkan kesejahteraan penduduk di DUN Meluan.
 
-Zetty berkata, tuduhan yang disebarkan terhadapnya di Facebook memberi kesan kepada emosi dan kehidupan peribadinya, selain menjejaskan keuntungan perniagaan.
+Ahli Dewan Undangan Negeri (ADUN) Meluan itu berkata, kepercayaan yang diberikan itu menjadi dorongan untuk beliau terus memperkukuh agenda pembangunan serta meningkatkan kesejahteraan rakyat.
 
-“Saya tidak mahukan wang. Walaupun saya telah melalui pelbagai kesukaran sehingga menjejaskan kesihatan dan perniagaan saya, saya hanya mahukan permohonan maaf dan nama baik saya dikembalikan,” katanya ketika mengulas penyelesaian kes sivil berkenaan.
+Beliau turut merakamkan penghargaan kepada pengundi N.48 Meluan yang sekali lagi memberikan sokongan kepada beliau dan Gabungan Parti Sarawak (GPS).
 
-Pada 11 Disember lalu, Noor Faziana menarik balik tuduhan terhadap Zetty dan membacakan permohonan maaf secara terbuka di Mahkamah Tinggi Kuching di hadapan Hakim Amelati anak Parnell.
+“Saya mewakili GPS dan seluruh keluarga mengucapkan ribuan terima kasih kepada rakyat Meluan kerana sekali lagi memberi kepercayaan dan mandat kepada saya untuk terus menerajui pembangunan kawasan ini.
 
-Menerusi kenyataan permohonan maaf itu, Noor Faziana mengakui tuduhan yang dibuatnya terhadap Zetty adalah palsu dan berunsur fitnah.
+“Keputusan rakyat memberikan kemenangan kepada GPS membuktikan pilihan dan penilaian mereka terhadap kepimpinan yang dipilih,” katanya ketika dihubungi hari ini.
 
-Beliau turut menjelaskan Zetty tidak pernah menipu sesiapa menggunakan wang ‘scam’, manakala dua perniagaan berkenaan, ZZ Bakery dan ZZ Cleaning, tidak terbabit dalam sebarang salah laku.
+Menurutnya, usaha membangunkan Meluan memerlukan komitmen berterusan dan kerjasama semua pihak bagi memastikan manfaat pembangunan dapat dinikmati seluruh penduduk.
 
-Noor Faziana juga mengakui sudah menarik balik laporan polis yang dibuatnya pada 16 September 2025 kerana laporan itu palsu dan tidak berasas.
+Katanya, pelbagai pendekatan dan inisiatif akan terus diperkasakan bagi memastikan perancangan pembangunan kawasan itu dapat dilaksanakan dengan lancar.
 
-“Zetty, saya tarik balik tuduhan terhadap Zetty yang saya siarkan atau kongsikan di Facebook dan yang menjadi perkara dalam kes ini.
+“Saya juga amat menghargai kerjasama semua pihak yang selama ini membantu menjayakan pelbagai agenda pembangunan dan berjanji akan melaksanakan amanah diberikan dengan penuh tanggungjawab,” katanya.
 
-“Saya minta maaf kepada Zetty atas kesan kenyataan saya terhadap nama baik Zetty dan atas kesusahan yang saya sebabkan,” katanya dalam kenyataan itu.
-
-Permohonan maaf berkenaan direkodkan menerusi penghakiman persetujuan yang turut mewajibkan Noor Faziana memadamkan semua penerbitan berkaitan yang masih berada di bawah kawalannya dalam tempoh tiga hari, selain tidak menerbitkan semula kenyataan berkenaan.
-
-Kes sivil itu diselesaikan atas persetujuan kedua-dua pihak tanpa sebarang perintah pembayaran ganti rugi.
-
-Sementara itu, Zetty berharap permohonan maaf berkenaan disiarkan menerusi media massa dan media sosial bagi memulihkan reputasi serta mengembalikan keyakinan masyarakat terhadapnya.
-
-“Wang boleh dicari, tetapi maruah, harga diri dan nama baik tidak ternilai dengan wang ringgit. Saya tidak mengejar kekayaan melalui tindakan undang-undang ini. Saya hanya mahukan keadilan,” katanya.
+Pada PRU Sarawak ke-13, Rolland berjaya mempertahankan kerusi DUN Meluan dengan majoriti 1,628 undi. -TVS
 
 
 ---

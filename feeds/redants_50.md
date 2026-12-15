@@ -1,8 +1,12 @@
 ### 洗发店秒变产房　特殊地点出生的宝宝会不会更有“福”？
 
-*2026-03-27 12:07*
+*2026-03-27 12:07｜陈慧婷*
 
-进店时还是一个人，离开时却成了两个人！
+“护理+生产”一条龙服务 点击阅读全文。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/3f762c10570989a6c7b88e852416dd10d292e7be260b23447ec320768de70b73?w=800&ssl=1&quality=75" alt="画面中，刚生产后的女子躺在担架上被抬出店，准备送往医院；一位身穿黑衣的男士则抱着裹得严严实实的宝宝紧随其后，脸上尽是笑意。"></div>
+
+画面中，刚生产后的女子躺在担架上被抬出店，准备送往医院；一位身穿黑衣的男士则抱着裹得严严实实的宝宝紧随其后，脸上尽是笑意。（视频截图）
 
 一位即将临盆的准妈妈在洗发店进行护理时，顺利产下宝宝。
 
@@ -17,16 +21,6 @@
 画面中，刚生产后的女子躺在担架上被抬出店，准备送往医院；一位身穿黑衣的男士则抱着裹得严严实实的宝宝紧随其后，脸上尽是笑意。
 
 视频下的评论也是一片喜气洋洋，网友纷纷送上祝福：
-
-“哇，生产过程好顺利，恭喜这对父母！”
-
-“真高兴看到这样的好消息！”
-
-“店主买彩票一定会中！”
-
-“这家店的生意想必会越来越红火。”
-
-还有不少网友打趣问道：
 
 “宝宝在你的店没有终身免费剪头发？😂😂😂”
 
@@ -44,21 +38,23 @@
 
 这对夫妇事后对司机杨先生表达谢意。Grab也为宝宝安排了满月庆祝会，送上8000新元Grab礼券以及一件连身衣。那名司机也获得800新元的添油礼券。
 
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/1665b90b174e4fed1a852f2b74f46a5dbd599bc460cb0bf4aebf7755ff2eefff?w=800&ssl=1&quality=75" alt="杨时兴（右一）一家昨天在Grab的安排下，与杨姓私召车司机（左一）见面，一同庆祝宝宝满月。"></div><p align="center"><em>杨时兴（右一）一家昨天在Grab的安排下，与杨姓私召车司机（左一）见面，一同庆祝宝宝满月。</em></p>
+
 杨时兴（右一）一家昨天在Grab的安排下，与杨姓私召车司机（左一）见面，一同庆祝宝宝满月。（Grab提供）
 
 相比之下，这次在洗发店“报到”的小宝宝，感觉应该不会享有类似大手笔的“福利”。但店主已经放话，过后会为母子准备一份特别的小礼物，目前先让母子安心休息。
 
 至于网友打趣的“终身免费剪发”会否落实还未可知，不过这名宝宝的“诞生地”的招牌显示，它不仅仅是理发店也是洗发店，给宝宝和妈妈颁个“终身VIP会员”应该不过分吧？毕竟这些“福宝宝”，不仅特别有福气，还将福气分给了“诞生地”，带旺对方的生意。
 
-宝宝 孕妇 新生儿
+標籤：宝宝、孕妇、新生儿
 
 
 ---
 ### AI冲击下越来越多新加坡人产生焦虑　该如何找回快乐？
 
-*2026-03-26 11:42*
+*2026-03-26 11:42｜陈慧婷*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260810113052im_/https:/cassette.sphdigital.com.sg/image/redants/7cb9b46843244739b419609636a1ea1eb1d604021dcd549881dead44010ce724?w=800&quality=75" alt="2026年的《全球幸福报告》中，新加坡排在第36位。"></div><p align="center"><em>2026年的《全球幸福报告》中，新加坡排在第36位。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/7cb9b46843244739b419609636a1ea1eb1d604021dcd549881dead44010ce724?w=800&ssl=1&quality=75" alt="2026年的《全球幸福报告》中，新加坡排在第36位。"></div><p align="center"><em>2026年的《全球幸福报告》中，新加坡排在第36位。</em></p>
 
 2026年的《全球幸福报告》中，新加坡排在第36位。（联合早报）
 
@@ -82,7 +78,7 @@
 
 “如果缺乏这些情感能力，再先进的科技也无法让人感到幸福。孩子若连真诚打招呼、道歉的能力都没有，AI带来的再多便利，也无法填补内心的孤单。”
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260810113052im_/https:/cassette.sphdigital.com.sg/image/redants/4559a1ac5756acbb6b2e2aa8398dda2018ca5d27023e6cce9d2ad2cc8c879087?w=800&quality=75" alt="芬兰学校注重教导孩子如何通过眼神和语言建立真实的联系。"></div><p align="center"><em>芬兰学校注重教导孩子如何通过眼神和语言建立真实的联系。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/4559a1ac5756acbb6b2e2aa8398dda2018ca5d27023e6cce9d2ad2cc8c879087?w=800&ssl=1&quality=75" alt="芬兰学校注重教导孩子如何通过眼神和语言建立真实的联系。"></div><p align="center"><em>芬兰学校注重教导孩子如何通过眼神和语言建立真实的联系。</em></p>
 
 芬兰学校注重教导孩子如何通过眼神和语言建立真实的联系。（Freepik）
 
@@ -104,7 +100,7 @@
 
 新加坡的AI焦虑不仅仅是担心失业而已，更多反映在全民缺乏同步应对科技变革的“万众一心”。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260810113052im_/https:/cassette.sphdigital.com.sg/image/redants/fdb038855beee3d11059b517666b4fce6b86663fb382923fd029de295497b74a?w=800&quality=75" alt="在AI冲击下，新加坡员工担心会被取代。"></div><p align="center"><em>在AI冲击下，新加坡员工担心会被取代。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/fdb038855beee3d11059b517666b4fce6b86663fb382923fd029de295497b74a?w=800&ssl=1&quality=75" alt="在AI冲击下，新加坡员工担心会被取代。"></div><p align="center"><em>在AI冲击下，新加坡员工担心会被取代。</em></p>
 
 在AI冲击下，新加坡员工担心会被取代。（联合早报）
 
@@ -122,9 +118,9 @@
 ---
 ### 法医赵自成教授“正义之刃”系列（十二）：秉烛杀人夜
 
-*2026-03-26 11:32*
+*2026-03-26 11:32｜何盈*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261030155812im_/https:/cassette.sphdigital.com.sg/image/redants/cac49a4f51bb8f08dc2fafde2cd277d8164dbc36023ce1ef58aa2857abea68d8?w=800&quality=75" alt="（林慧彦制图）"></div><p align="center"><em>（林慧彦制图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/cac49a4f51bb8f08dc2fafde2cd277d8164dbc36023ce1ef58aa2857abea68d8?w=800&ssl=1&quality=75" alt="（林慧彦制图）"></div><p align="center"><em>（林慧彦制图）</em></p>
 
 1998年1月13日下午4时20分，丹娜美拉河退潮。
 
@@ -140,7 +136,7 @@
 
 “绳结打得很熟练，不是渔民常用的滑结，是军队或登山常用的固定结。”
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261030155812im_/https:/cassette.sphdigital.com.sg/image/redants/0d155bf4b70679c26a2a9d65bedc004a9a832d48689dd5804990e4d759b504b6?w=800&quality=75" alt="绑在死者右脚踝的布袋。"></div><p align="center"><em>绑在死者右脚踝的布袋。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/0d155bf4b70679c26a2a9d65bedc004a9a832d48689dd5804990e4d759b504b6?w=800&ssl=1&quality=75" alt="绑在死者右脚踝的布袋。"></div><p align="center"><em>绑在死者右脚踝的布袋。</em></p>
 
 绑在死者右脚踝的布袋。（新加坡警察部队提供）
 
@@ -166,7 +162,7 @@
 
 死亡时间、地点、物证——拼图开始出现第一块边角。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261030155812im_/https:/cassette.sphdigital.com.sg/image/redants/74d2d584c36291597b22de9ea922eab39e1ce9f4763d320cbe0b05038b39ef05?w=800&quality=75" alt="两名查案人员所站的位置，下面就是发现女尸的地点。"></div><p align="center"><em>两名查案人员所站的位置，下面就是发现女尸的地点。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/74d2d584c36291597b22de9ea922eab39e1ce9f4763d320cbe0b05038b39ef05?w=800&ssl=1&quality=75" alt="两名查案人员所站的位置，下面就是发现女尸的地点。"></div><p align="center"><em>两名查案人员所站的位置，下面就是发现女尸的地点。</em></p>
 
 两名查案人员所站的位置，下面就是发现女尸的地点。（联合早报档案照）
 
@@ -176,7 +172,7 @@
 
 她在人前戴着不同的面具，却始终站在光里。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261030155812im_/https:/cassette.sphdigital.com.sg/image/redants/e4f7d6106b87c7ad30353f2f8097f4c7d167bf4cf842a614ad4a8f11438d5008?w=800&quality=75" alt="艾波丝托洛娃遇害时，年仅26岁。"></div><p align="center"><em>艾波丝托洛娃遇害时，年仅26岁。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/e4f7d6106b87c7ad30353f2f8097f4c7d167bf4cf842a614ad4a8f11438d5008?w=800&ssl=1&quality=75" alt="艾波丝托洛娃遇害时，年仅26岁。"></div><p align="center"><em>艾波丝托洛娃遇害时，年仅26岁。</em></p>
 
 艾波丝托洛娃遇害时，年仅26岁。（互联网）
 
@@ -194,7 +190,7 @@
 
 赵自成站在厨房中央，灯光亮起的一瞬间，他几乎能“看到”曾经存在过的血迹。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261030155812im_/https:/cassette.sphdigital.com.sg/image/redants/87ede7dab3e223ff2d5bca6836428606d2cff96a971ae50ab2ccb170c256b108?w=800&quality=50" alt="案发现场：德普路组屋单位的厨房。"></div><p align="center"><em>案发现场：德普路组屋单位的厨房。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/87ede7dab3e223ff2d5bca6836428606d2cff96a971ae50ab2ccb170c256b108?w=800&ssl=1&quality=50" alt="案发现场：德普路组屋单位的厨房。"></div><p align="center"><em>案发现场：德普路组屋单位的厨房。</em></p>
 
 案发现场：德普路组屋单位的厨房。（档案照）
 
@@ -218,7 +214,7 @@
 
 “从法医学角度，这两者不是并列，而是连续。 换句话说： 凶手在明知她可能会死的情况下，仍然选择了第二种方式，来‘确保’死亡。”
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261030155812im_/https:/cassette.sphdigital.com.sg/image/redants/8b02579a0969d040df19469b215776c197dc938dfa0fb8dde9b09bf376c7bcc7?w=800&quality=75" alt="民防部队与警察部队人员利用担架，移走死者遗体。"></div><p align="center"><em>民防部队与警察部队人员利用担架，移走死者遗体。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/8b02579a0969d040df19469b215776c197dc938dfa0fb8dde9b09bf376c7bcc7?w=800&ssl=1&quality=75" alt="民防部队与警察部队人员利用担架，移走死者遗体。"></div><p align="center"><em>民防部队与警察部队人员利用担架，移走死者遗体。</em></p>
 
 民防部队与警察部队人员利用担架，移走死者遗体。（新加坡警察部队提供）
 
@@ -238,7 +234,7 @@
 
 没想到，拥车证大跌，新元兑换美元汇率也下滑，车子卖不了好价钱，两人为此经常吵架。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261030155812im_/https:/cassette.sphdigital.com.sg/image/redants/57cdbf4e283c4b8fccaabddc68704c3e20c430c44e334e4bad7661e37803bab3?w=800&quality=75" alt="导致死者和沙夫不和的跑车。"></div><p align="center"><em>导致死者和沙夫不和的跑车。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/57cdbf4e283c4b8fccaabddc68704c3e20c430c44e334e4bad7661e37803bab3?w=800&ssl=1&quality=75" alt="导致死者和沙夫不和的跑车。"></div><p align="center"><em>导致死者和沙夫不和的跑车。</em></p>
 
 导致死者和沙夫不和的跑车。（档案照）
 
@@ -250,7 +246,7 @@
 
 “案发后，我无法安眠，夜夜噩梦，决定自首。”
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261030155812im_/https:/cassette.sphdigital.com.sg/image/redants/e59b95215a47bf93c558a9f9e1a4214d686b1d6a170223cdc46b016652545db4?w=800&quality=75" alt="沙夫亚当（左）与诺里斯（右）。"></div><p align="center"><em>沙夫亚当（左）与诺里斯（右）。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/e59b95215a47bf93c558a9f9e1a4214d686b1d6a170223cdc46b016652545db4?w=800&ssl=1&quality=75" alt="沙夫亚当（左）与诺里斯（右）。"></div><p align="center"><em>沙夫亚当（左）与诺里斯（右）。</em></p>
 
 沙夫亚当（左）与诺里斯（右）。（NewspaperSG截图）
 
@@ -272,7 +268,7 @@
 
 主控官形容，此案是精心策划、手法残酷的。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261030155812im_/https:/cassette.sphdigital.com.sg/image/redants/34a3762099f966cff5b604d92507e6d357ead97350ab0b894c4e59f54b78e884?w=800&quality=75" alt="《新明日报》1998年8月8日报道，被告声称，干案时担心被组屋对面多层停车场的人看到，因此关掉厨房的电灯，点燃蜡烛。"></div><p align="center"><em>《新明日报》1998年8月8日报道，被告声称，干案时担心被组屋对面多层停车场的人看到，因此关掉厨房的电灯，点燃蜡烛。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/34a3762099f966cff5b604d92507e6d357ead97350ab0b894c4e59f54b78e884?w=800&ssl=1&quality=75" alt="《新明日报》1998年8月8日报道，被告声称，干案时担心被组屋对面多层停车场的人看到，因此关掉厨房的电灯，点燃蜡烛。"></div><p align="center"><em>《新明日报》1998年8月8日报道，被告声称，干案时担心被组屋对面多层停车场的人看到，因此关掉厨房的电灯，点燃蜡烛。</em></p>
 
 《新明日报》1998年8月8日报道，被告声称，干案时担心被组屋对面多层停车场的人看到，因此关掉厨房的电灯，点燃蜡烛。（NewspaperSG截图）
 
@@ -310,7 +306,7 @@
 
 沙夫亚当临终时，申请跟还在狱中服刑的琳达办理离婚手续，琳达拒绝，他最终的愿望落空。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261030155812im_/https:/cassette.sphdigital.com.sg/image/redants/d8004cc104e6ffdb98830f7c745b574cc82687cd2feeaec9235d7ac0d264b977?w=800&quality=75" alt="《联合晚报》1999年7月2日报道，沙夫亚当之所以要和妻子离婚，是因为不想将遗产留给她。"></div><p align="center"><em>《联合晚报》1999年7月2日报道，沙夫亚当之所以要和妻子离婚，是因为不想将遗产留给她。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/d8004cc104e6ffdb98830f7c745b574cc82687cd2feeaec9235d7ac0d264b977?w=800&ssl=1&quality=75" alt="《联合晚报》1999年7月2日报道，沙夫亚当之所以要和妻子离婚，是因为不想将遗产留给她。"></div><p align="center"><em>《联合晚报》1999年7月2日报道，沙夫亚当之所以要和妻子离婚，是因为不想将遗产留给她。</em></p>
 
 《联合晚报》1999年7月2日报道，沙夫亚当之所以要和妻子离婚，是因为不想将遗产留给她。（NewspaperSG截图）
 
@@ -328,327 +324,13 @@
 
 
 ---
-### 果真“富到流油”！　从原油提炼出的原料在现代工业渗透率令人咋舌
-
-*2026-03-21 03:31*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260810075310im_/https:/cassette.sphdigital.com.sg/image/redants/cbf92d0dfb2e675ad690014b2e4854f39057553989d958fc9e99ccc47d03bd69?w=800&quality=70" alt="大家猜猜，这张照片里面，有哪些东西是原油提炼后的下游产品？"></div><p align="center"><em>大家猜猜，这张照片里面，有哪些东西是原油提炼后的下游产品？</em></p>
-
-大家猜猜，这张照片里面，有哪些东西是原油提炼后的下游产品？（海峡时报）
-
-自伊朗这个月初封锁霍尔木兹海峡（Straits of Hormuz）以来，石油连日来备受新闻媒体关注：
-
-据报道，特朗普政府正在考虑占领或封锁伊朗哈尔克岛（Kharg Island），迫使伊朗重新开放霍尔木兹海峡
-
-美国财政部长贝森特3月19日说，美国可能很快会取消对滞留在海上油轮上的伊朗石油的制裁，能源部长赖特因此认为亚洲将在三四天内获得石油供应
-
-国际能源署（IEA）在同一天发布新闻公报说，已经开始向市场投放以原油为主的4亿桶战略石油储备
-
-众所周知，原油可以提炼成汽油，为汽车和飞机提供动力。
-
-但我们可以毫不夸张地说，大家之所以为从霍尔木兹海峡紧张，其实是因为少了原油这种粘稠不起眼的物质， 全球工业都可能停摆 。
-
-这话怎讲？看看原油可以提炼出来的几种主要产品就知道了：
-
-液化石油气指的是石油加工过程中所产生的气体，通过加压处理液化后灌入钢瓶，就成了我们熟悉的煤气罐，许多家庭烹煮三餐都得用它。
-
-但有一点必须为液化石油气平反，那就是它其实无色无味，我们之所以会在它泄漏时闻到类似臭鸡蛋的味道，是因为其中添加了四氢噻吩（Tetrahydrothiophene），以确保人们会迅速察觉泄漏。
-
-至于为什么使用臭味剂，是因为人闻到臭味时，会本能地认为有危险，从而提高警惕，可不是厂家在恶作剧噢。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260810075310im_/https:/cassette.sphdigital.com.sg/image/redants/668ce0fbb8f6c6acbd94741b4561d2dea1ee3212cd35aa5583b0656ef9eecbb6?w=800&quality=75" alt="设计对白：“特此声明，我们其实是无色无味的！”"></div><p align="center"><em>设计对白：“特此声明，我们其实是无色无味的！”</em></p>
-
-设计对白：“特此声明，我们其实是无色无味的！”（优联提供）
-
-汽油应该是大家最熟悉的原油衍生品，它为全球上亿辆汽车和摩托车提供动力，大家对它的价格波动也最敏感。
-
-石脑油这个名字虽然相对陌生，但它的下游产品却在你我身边找得到。
-
-例如，石脑油提炼出来的乙烯，便可以用来制作我们穿在身上的衣物；乙烯加工成聚乙烯后，则制作成超市里一个五分钱的塑料袋；由合成橡胶制作而成的鞋底、我们天天触碰的手机壳和其他塑料产品，都是石脑油加工后的产品所制造。
-
-煤油还有个蚁粉可能更熟悉的粤语名字：“火水”。
-
-它也可以用在便携式炉灶和打火机中，产量比汽油少很多，但较汽油稳定，加工后在万米高空仍可稳定燃烧，因而成为飞机发动机的专属燃料。
-
-动力强劲、耐烧、相对便宜这些优点，让柴油成为重工业命脉：拖拉机、挖掘机、重型卡车、海上航行的货轮，几乎所有大型交通工具都靠它驱动。
-
-柴油供应如果中断，对整个工业链和物流体系的影响可想而知。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260810075310im_/https:/cassette.sphdigital.com.sg/image/redants/652e338c4e1063b15ffcbe8fe67dd62503339b4cc91e387d22b03f5654c6091d?w=800&quality=75" alt="柴油驱动的大型卡车。"></div><p align="center"><em>柴油驱动的大型卡车。</em></p>
-
-柴油驱动的大型卡车。（海峡时报）
-
-重油又称燃料油，虽然其粘度有如麦芽糖浆，又不易点燃，需经过处理才能使用，但能量密度高，价格低廉，对大型设备来说却是“价廉物美”的选择，尤其是大型发电厂和在海洋上航行的大型船舶，包括货船。
-
-彭博社3月16日的一篇评论便指出，霍尔木兹海峡每封锁一天，重油供应中断、货船因缺乏燃料而停摆的风险便增加一分。
-
-润滑油相信不必多做介绍，它是机器运转时不可或缺的材料，能形成薄薄的油膜，减少金属部件的磨损。此外，润滑油还可作冷却、密封、防腐、绝缘用。
-
-沥青是沉在蒸馏塔底部，黑色不起眼的部分，但少了它，要修建马路和桥梁都会成问题。
-
-总的来说，原油更像现代生活的血液，支撑着服装、农业、建筑、电子等无数行业运转。
-
-即使我们抱着最乐观的态度，认为人们总能找到某种替代品，石油供应中断的短期后果仍十分严重，这也就是世界各国如此关注中东局势的主要原因之一。
-
-標籤：石油、汽油、原油、伊朗
-
-
----
-### 一声“欢迎回家”　是一种安抚焦虑的神奇力量
-
-*2026-03-18 08:00*
-
-中东撤侨行动说明了什么？ 点击阅读全文。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045545im_/https:/cassette.sphdigital.com.sg/image/redants/a6df9bc4a65a3849b9d0559d30f28cef3282fdb6814b7417de95dbbed748cd94?w=800&quality=75" alt="从中东地区乘坐军机安全撤离返回新加坡的一名小朋友，手中拿着一串气球。红色星星的气球上写着：谢谢新加坡外交部，这里才是我们真正的家。"></div><p align="center"><em>从中东地区乘坐军机安全撤离返回新加坡的一名小朋友，手中拿着一串气球。红色星星的气球上写着：谢谢新加坡外交部，这里才是我们真正的家。</em></p>
-
-从中东地区乘坐军机安全撤离返回新加坡的一名小朋友，手中拿着一串气球。红色星星的气球上写着：谢谢新加坡外交部，这里才是我们真正的家。（新加坡外交部脸书）
-
-新加坡外交部属下有个“外交部领事应对小组”（Consular Response Team，简称CRT），随时奉命深入险境，向受困的新加坡人伸出援手。
-
-他们的一声“欢迎回家”，像是一种安抚焦虑的神奇力量，使救援工作进行得更加顺利。
-
-这个救人于险境的小组最近在媒体上爆红，他们成了许多人心目中的英雄。
-
-伊朗战争爆发，伊朗为了报复美国而把美国在中东的几个军事基地当作轰炸目标。
-
-在中东几个国家有不少新加坡侨民，多数是工作，也有一些是读书。他们从来没有经历过炮火的洗礼，在毫无防备的情况下，突然置身于炮火中，心情之慌乱不安可想而知。
-
-幸好他们并非孤立无援，新加坡这里为他们的安危担忧，即时反应，国防部与外交部迅速部署撤侨计划。
-
-当人人都想逃离炮弹满天飞的中东，CRT成员响应召唤，向中东进发，在一个星期内协助618名公民及家属，分乘四趟航班安全返新。
-
-几个CRT成员的回顾叙述反映出，每一个人都经历了不同的挑战，遭遇不同程度的危险，但他们都有很强的使命感。
-
-如其中一名CRT成员林佩仪受访时说，协助受困同胞找到回家的路，正是身为外交部官员的意义所在。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045545im_/https:/cassette.sphdigital.com.sg/image/redants/ab4aa1832a98aedc9cba204d91c2e90e38592fbb02440a8a3184c9b6012b7617?w=800&quality=75" alt="外交部领事应对小组（CRT）成员林佩仪参与了马斯喀特和吉达的撤桥行动。"></div><p align="center"><em>外交部领事应对小组（CRT）成员林佩仪参与了马斯喀特和吉达的撤桥行动。</em></p>
-
-外交部领事应对小组（CRT）成员林佩仪参与了马斯喀特和吉达的撤桥行动。（外交部提供）
-
-如过去两年在卡塔尔多哈工作的凯瓦尼（Nisar Keshvani，50岁）和家人在3月11日乘上由新加坡空军部队执飞、从沙特阿拉伯首都利雅得起飞的首趟撤离航班。机上共有218名新加坡人。
-
-凯瓦尼回来后立即动笔记下这个让他内心激动的撤离过程。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045545im_/https:/cassette.sphdigital.com.sg/image/redants/98014f78c58f1cde9eef0beb6b38737e80f852d6bc3de163af1fb3a838120721?w=800&quality=75" alt="3月12日刊登在《海峡时报》的凯瓦尼感谢信。"></div><p align="center"><em>3月12日刊登在《海峡时报》的凯瓦尼感谢信。</em></p>
-
-3月12日刊登在《海峡时报》的凯瓦尼感谢信。（海峡时报截图）
-
-他写道，他们一家人（夫妻和两个孩子）在利雅得登上军机时，空军人员对他们说： “欢迎回家！（welcome home!）”
-
-凯瓦尼的肺腑之言没有煽情，只是平白的直述，感恩之情则溢于言表。他的贴文在网络上广泛流传，不少政务官和部长也纷纷转发。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045545im_/https:/cassette.sphdigital.com.sg/image/redants/f2e13fcc308a850af3d8da85085a02d16081d03451b29c467939cdfcc959bcf2?w=800&quality=75" alt="在沙特阿拉伯首都利雅得机场等待上机时，凯瓦尼（左二）和妻子儿女合影，他们过后搭乘新加坡空军派出的撤离航班，平安回家。"></div><p align="center"><em>在沙特阿拉伯首都利雅得机场等待上机时，凯瓦尼（左二）和妻子儿女合影，他们过后搭乘新加坡空军派出的撤离航班，平安回家。</em></p>
-
-在沙特阿拉伯首都利雅得机场等待上机时，凯瓦尼（左二）和妻子儿女合影，他们过后搭乘新加坡空军派出的撤离航班，平安回家。（受访者提供）
-
-凯瓦尼过后接受《联合早报》的访问说，从登记确定撤离意愿到出发离开，整个过程不到48小时，我国当局的安排清晰、有序。
-
-“在这种时候，你最需要的是冷静、秩序和方向。大使馆提供了这些，整个过程非常高效，这就是我们熟悉的新加坡效率。”
-
-“新加坡人在稳定环境中成长，很容易以为和平是永恒的，但是在冲突区内的短暂经历却提醒我们，和平是脆弱的。和平的存在是由于前代人建立起坚强的体制、谨慎的外交，以及负责任的国民性格……”
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045545im_/https:/cassette.sphdigital.com.sg/image/redants/2ac58f5219881fe8e3f63646735bc7cbbcdf316065dd14d2f4fd9bfb4d019f46?w=800&quality=75" alt="新加坡在中东用于撤侨的旅游大巴。"></div><p align="center"><em>新加坡在中东用于撤侨的旅游大巴。</em></p>
-
-新加坡在中东用于撤侨的旅游大巴。（新加坡空军部队脸书）
-
-新加坡人在外有难，不管是天灾、人祸，或是一场车祸，驻外的外交人员竭尽所能给予协助是理所当然。
-
-尤其大规模的灾难，如战乱，政府必须站在最前线，让受困者或是受害者家属能够迅速与当地的使馆或是领事馆取得联络。
-
-在战乱中，撤侨行动难度大，危险性高，政府能不能最快反应，制定援助方案和实际行动的效率皆关乎平日的训练。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045545im_/https:/cassette.sphdigital.com.sg/image/redants/0ccc9b5d11a51bfe640a61b1dd5e6aebc014544a995c75fad711372b5609d804?w=800&quality=75" alt="国防部兼永续发展与环境部高级政务部长扎吉哈（右二）3月11日到樟宜机场迎接搭乘A330多用途添油运输机从沙特阿拉伯利雅得起飞，在6时02分降落在新加坡的218名新加坡人。扎吉哈过后也慰问了参与撤侨行动的空军部队人员。"></div><p align="center"><em>国防部兼永续发展与环境部高级政务部长扎吉哈（右二）3月11日到樟宜机场迎接搭乘A330多用途添油运输机从沙特阿拉伯利雅得起飞，在6时02分降落在新加坡的218名新加坡人。扎吉哈过后也慰问了参与撤侨行动的空军部队人员。</em></p>
-
-国防部兼永续发展与环境部高级政务部长扎吉哈（右二）3月11日到樟宜机场迎接搭乘A330多用途添油运输机从沙特阿拉伯利雅得起飞，在6时02分降落在新加坡的218名新加坡人。扎吉哈过后也慰问了参与撤侨行动的空军部队人员。（新加坡空军部队脸书）
-
-撤侨、救人不是国际竞赛，因为每个国家的国情和国力都不一样，没有必要比较，没有必要贬低别人以突出自己，更不应该幸灾乐祸。
-
-这次新加坡的撤侨效率国际上有目共睹，国人也心里有数。
-
-我们感到骄傲，不是由于我们做得比别人好，而是，我们即时把国人从危险边缘救回来，还顺便拉别人一把，让一些马来西亚人和韩国人搭顺风车，安全脱困。
-
-我们感到骄傲，不是由于我们做得比别人快，而是，我们可以看得出参与拯救行动的外交人员和国防部人员训练有素，遇事不慌，沉着冷静，才能顺利完成任务，给新加坡人增光。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045545im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419045545im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419045545im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419045545im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
-標籤：中东、撤侨、新加坡、空军部队、外交部
-
-
----
-### 新加坡中东撤侨——不简单的任务
-
-*2026-03-16 08:00*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045235im_/https:/cassette.sphdigital.com.sg/image/redants/429871455ab8c4b8aee0acb6fe0f16fd98c9676fb3105e24d12b30809aff650e?w=800&quality=75" alt="伊朗战争自2月28日爆发后，新加坡政府已在3月7日和8日，安排两趟商业专机，以一人600元的低价，从阿曼首都马斯喀特分别接载152名和167名新加坡人回国。接着又在3月10日和12日，各安排一趟军用专机接载散居于巴林、约旦、科威特、卡塔尔和沙特阿拉伯的国人回家。"></div><p align="center"><em>伊朗战争自2月28日爆发后，新加坡政府已在3月7日和8日，安排两趟商业专机，以一人600元的低价，从阿曼首都马斯喀特分别接载152名和167名新加坡人回国。接着又在3月10日和12日，各安排一趟军用专机接载散居于巴林、约旦、科威特、卡塔尔和沙特阿拉伯的国人回家。</em></p>
-
-伊朗战争自2月28日爆发后，新加坡政府已在3月7日和8日，安排两趟商业专机，以一人600元的低价，从阿曼首都马斯喀特分别接载152名和167名新加坡人回国。接着又在3月10日和12日，各安排一趟军用专机接载散居于巴林、约旦、科威特、卡塔尔和沙特阿拉伯的国人回家。（新加坡国防部脸书）
-
-公共服务统筹部长兼国防部长陈振声3月14日在广东会馆新董事会就职礼上说，美国和以色列对伊朗开战、俄乌战火未停，国际局势多变，油价攀升，供应链也被打断，短期内投资信心低迷将冲击中长期的就业市场。
-
-此时此刻，真乃多事之秋，新加坡人还能平安庆祝节日，民间活动照常，是一种难得的幸福。
-
-现代大规模战争动不动引发许多外溢效应，没有人可以抱着吃瓜的心理看热闹。
-
-美国联手以色列发动伊朗战争，人们关注的焦点是战争对我们日常生活的影响。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045235im_/https:/cassette.sphdigital.com.sg/image/redants/12d5477dffb5169aa32f14c526b05e36f77b71dbe9e6b3d5a955a303afa140dc?w=800&quality=75" alt="公共服务统筹部长兼国防部长陈振声3月14日在广东会馆新董事会就职礼上演讲。"></div><p align="center"><em>公共服务统筹部长兼国防部长陈振声3月14日在广东会馆新董事会就职礼上演讲。</em></p>
-
-公共服务统筹部长兼国防部长陈振声3月14日在广东会馆新董事会就职礼上演讲。（联合早报）
-
-陈振声一语带过的另一件事同样值得我们深思。
-
-我国近日派出两架飞机到中东接回滞留那里的国人，他用了一句“台上一分钟，台下十年功”形容此次的撤侨行动，说得太好了。
-
-他说：新加坡武装部队能做到这一点不是一朝一夕，而是过去几十年累积的经验和做好的准备。
-
-所谓“养兵千日，用在一时”，陈部长没有详细谈到这“十年功”，修的是什么功。但从外交部最近的文告，已可知一二。
-
-韩国总统李在明3月9日分别致函土库曼斯坦总统和我国总理，感谢两国在中东局势升温时，协助撤退滞留中东的韩国公民，四位韩国人在我国的援手下安全离开阿曼。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045235im_/https:/cassette.sphdigital.com.sg/image/redants/dbf80a9999f1bfae2572a509a1f2f4ecf4167a8c2740b7994a7a41566bcf7ca4?w=800&quality=75" alt="韩国总统李在明（左）3月2日访问新加坡时与总理兼财政部长黄循财会面。"></div><p align="center"><em>韩国总统李在明（左）3月2日访问新加坡时与总理兼财政部长黄循财会面。</em></p>
-
-韩国总统李在明（左）3月2日访问新加坡时与总理兼财政部长黄循财会面。（联合早报）
-
-新加坡于3月7日和3月8日，安排了两趟商用航班，从阿曼首都马斯喀特（Muscat）接回滞留中东的新加坡人。
-
-李在明对于新加坡在困难时期给予韩国人民的关怀表示感谢，并指这充分彰显了新韩两国基于互信的战略伙伴关系。
-
-李在明刚于3月1日到我国进行三天国事访问，两国宣布加强多个领域的合作，并启动自贸协定升级谈判。
-
-新加坡韩国人协会也发声明，对新加坡政府迅速为韩国公民提供的支援表示衷心感谢。
-
-新加坡外交部在社交媒体的贴文指出，航班剩余座位顺带接载了马来西亚和韩国公民，体现危机时刻的团结精神。
-
-“正如其他国家也曾协助新加坡人回国一样，这种互助精神至关重要。”
-
-最有意思的是，新加坡并没有忘记其他国家曾经在困难时刻向新加坡人伸出的援手。
-
-战乱时刻，向滞留战地的国人进行紧急救人行动刻不容缓。
-
-有鉴于巴林、约旦、科威特、卡塔尔和沙特阿拉伯还有新加坡人急需协助返新，我国分别在10日和12日，各安排一趟专机接载他们回国。
-
-由于当地缺乏可行的商业交通选择，我国政府决定出动一架新加坡空军A330多用途添油运输机（Multi-Role Tanker Transport，简称MRTT），执行专机任务。
-
-国防部说，沙特阿拉伯领空在这段期间保持开放，当局也已为执行离境航班取得必要的外交许可。运输机采用民航客机使用的飞行路线，以确保飞行安全。
-
-航班直飞新加坡，并提供基本服务和一份餐食，乘客不必付费。军机的载客量约200人。
-
-在战火中出动民用机或是军用机撤退平民，存在很高的危险性。新加坡得到中东国家的协助，就因为新加坡一向在这个区域广结善缘，与每个国家都有交情。
-
-自以色列与哈马斯发生严重的武力冲突以来，加沙一带的巴勒斯坦人即陷入水深火热，大人小孩生活在饥饿、疾病与恐惧中。
-
-新加坡对巴勒斯坦人持续展开人道主义的救援工作，并得到中东友好国家的支持，新加坡因此才能顺利到加沙投送人道物资，包括粮食、生活必须品和医药品。新加坡至今已为加沙提供11轮的物资援助和捐款，总值2500万元。
-
-新加坡与以色列保持关系，并不妨碍新加坡与阿拉伯国家以及巴勒斯坦人建立友谊。新加坡能够顺利从中东接回战乱中受困的国民，就是善因结下的善果。
-
-所以，所谓的“十年功”是不只十年的功德，国家之间善意与互信是通过长期的悉心培养，新加坡也有需要别人帮助的时候。
-
-像新加坡这样时刻与人为善的国家，在网上也遭人恶意抹黑，造谣生事，说新加坡没有对受困中东的国民伸出援手。相比之下，中国发动救援行动把国人安全撤退，表现出泱泱大国风范。
-
-幸好网上也有明白人出来说公道话，如一位“陈姐”在《陈姐观察》的视频中，暴露攻击新加坡的段子如何造假，把中国以前的救援撤退镜头编辑成这一轮的撤退行动。
-
-事实上，伊朗战争爆发后，中国仅是提醒中国公民寻找其他商业安排，自行撤退。
-
-另一方面，黑段子又造谣新加坡没有协助受困的国民，说一些原是中国公民后入籍新加坡的新移民临危时后悔了，“全球最强护照”成了一张废纸。
-
-看来，新加坡人手中的“世界最强护照”招人妒忌很久，非要找机会黑我们一下不可。中国网上的这些黑手，不管是“红粉”，还是纯粹博流量的“假爱国博客”，血口喷人，面不改色，令人叹为观止。
-
-在战乱或是灾难时到异地撤侨本就是严肃、危险的行动，参与工作的人不顾自身安危，是一种高度敬业乐业精神，不容任何人恶意诋毁。我们向这一轮伊朗战争中参与救人的军人和非军方人员致敬！
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419045235im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419045235im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419045235im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419045235im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
-標籤：伊朗、战争、中东、陈振声、撤侨、武装部队
-
-
----
-### 当今世局动荡　更让人想起李光耀
-
-*2026-03-25 11:00*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171330im_/https:/cassette.sphdigital.com.sg/image/redants/49033fd78d2f31200d2543b303c9a9af309be12355eabae2f45e4187580cb340?w=800&quality=75" alt="已故建国总理李光耀先生。"></div><p align="center"><em>已故建国总理李光耀先生。</em></p>
-
-已故建国总理李光耀先生。（海峡时报）
-
-要不是国务资政李显龙于3月23日在社交媒体平台脸书发文怀念父亲，恐怕没有多少人记起这是什么日子。
-
-2015年3月23日，建国总理李光耀在与严重肺炎搏斗一个多月后，于新加坡中央医院病逝。
-
-11年后的今天，新加坡政府和社会上没有人在这一天刻意提起李光耀的忌日。比起去年的10周年，今年显然低调得多，但对李光耀家族的后人来说，每年的这一天都是他们特别怀念的日子。
-
-李资政在23日发布的贴文中说，前一天（22日）在植物园内的国家胡姬园看见盛开的“李光耀蜻蜓万代兰”（Aranda Lee Kuan Yew）。李光耀逝世后，国家公园局以他的名字为新培育的一种金黄色胡姬命名。
-
-当今国际局势变化多端，世界和平不是理所当然。
-
-正是因为有了“前人种树”，新加坡今天还能够“后人乘凉”，享受和平稳定的日子。
-
-人们除了更加感激第一代建国领袖给新加坡打下的稳固基础之外，也许不少人会发出这样的疑问：
-
-如果李光耀今天还在，他会对今天的世界局势作出怎样的评估，他会给年轻领导人提出怎样的忠告？
-
-李光耀如果还在，他应该不会给领导人提供意见。因为他知道，功成身退，是对接班人的信任，也就是对他自己的信任。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171330im_/https:/cassette.sphdigital.com.sg/image/redants/0b3b5ca2a2594e18a781450dca772d539333d5135b806e63fe862563469bb5e7?w=800&quality=75" alt="2016年3月23日是建国总理李光耀逝世一周年，现任和退休国会议员齐聚旧国会大厦，一起悼念建国总理李光耀，并观赏了他不同时期在国会的演讲。李显龙总理和副总理张志贤的座位之间空出一个位子，摆放一束“李光耀蜻蜓万代兰”，象征已故建国总理李光耀的精神永在。"></div><p align="center"><em>2016年3月23日是建国总理李光耀逝世一周年，现任和退休国会议员齐聚旧国会大厦，一起悼念建国总理李光耀，并观赏了他不同时期在国会的演讲。李显龙总理和副总理张志贤的座位之间空出一个位子，摆放一束“李光耀蜻蜓万代兰”，象征已故建国总理李光耀的精神永在。</em></p>
-
-2016年3月23日是建国总理李光耀逝世一周年，现任和退休国会议员齐聚旧国会大厦，一起悼念建国总理李光耀，并观赏了他不同时期在国会的演讲。李显龙总理和副总理张志贤的座位之间空出一个位子，摆放一束“李光耀蜻蜓万代兰”，象征已故建国总理李光耀的精神永在。 （联合早报）
-
-李显龙资政上个月在选区的新春晚宴上说，伊朗战争将冲击能源价格，远离中东的国家包括新加坡都将受波及。这些局势变化不是我们所能左右的，但只要人民、企业与政府紧密合作，就能把握机遇克服挑战。
-
-同样在上个月，黄循财总理则在一个回教徒的开斋集会上说，在不利的外在环境下，我国的种族、宗教和谐更显珍贵，我们必须加以守护，并加强。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171330im_/https:/cassette.sphdigital.com.sg/image/redants/6e06c04a90ce0fffc5e128ed79c111d42eadc342e0361b312318b66abb329812?w=800&quality=75" alt="黄循财总理2026年2月24日到访碧山的安纳达回教堂（An-Nahdhah Mosque），出席开斋饭会，与众人一起合影。陪同他出席的包括主管回教事务代部长兼内政部高级政务部长费绍尔副教授（右二）、碧山—大巴窑集选区议员安迪（左一）、安纳达回教堂主席回教宗教师穆罕默德·费鲁兹（Ustaz Muhd Fairuz Shah，左四），以及回理会成员回教宗教师法图拉曼（Ustaz Fathurrahman Dawoed，左二）。"></div><p align="center"><em>黄循财总理2026年2月24日到访碧山的安纳达回教堂（An-Nahdhah Mosque），出席开斋饭会，与众人一起合影。陪同他出席的包括主管回教事务代部长兼内政部高级政务部长费绍尔副教授（右二）、碧山—大巴窑集选区议员安迪（左一）、安纳达回教堂主席回教宗教师穆罕默德·费鲁兹（Ustaz Muhd Fairuz Shah，左四），以及回理会成员回教宗教师法图拉曼（Ustaz Fathurrahman Dawoed，左二）。</em></p>
-
-黄循财总理2026年2月24日到访碧山的安纳达回教堂（An-Nahdhah Mosque），出席开斋饭会，与众人一起合影。陪同他出席的包括主管回教事务代部长兼内政部高级政务部长费绍尔副教授（右二）、碧山—大巴窑集选区议员安迪（左一）、安纳达回教堂主席回教宗教师穆罕默德·费鲁兹（Ustaz Muhd Fairuz Shah，左四），以及回理会成员回教宗教师法图拉曼（Ustaz Fathurrahman Dawoed，左二）。（联合早报）
-
-这些逆境中自强不息的话，“非常新加坡”。
-
-所以，我们现在不需要一个李光耀，因为李光耀的治国理念和精神已在新一代领导人身上内化成一种新加坡力量。
-
-新加坡人对前途仍充满信心，新加坡政治领导人在国际上仍享有崇高信用度，新加坡仍在不同领域的评比中收获一项又一项的国际殊荣。
-
-一旦新加坡在国际上的光芒减弱，我们的成就一日不如一日，我们再来缅怀李光耀也没有用。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171330im_/https:/cassette.sphdigital.com.sg/image/redants/e2b618e6308c9afb2664ab5f126de55af9c271b9bcd6b0aafe2b9e3521d6832e?w=800&quality=75" alt="2023年8月，在新加坡儿童博物馆举办的特展《成为总理的男孩》（LKY100–The Boy Who Became Prime Minister）上，小朋友们通过游戏的方式认识这位老一辈新加坡人都认识的李爷爷。"></div><p align="center"><em>2023年8月，在新加坡儿童博物馆举办的特展《成为总理的男孩》（LKY100–The Boy Who Became Prime Minister）上，小朋友们通过游戏的方式认识这位老一辈新加坡人都认识的李爷爷。</em></p>
-
-2023年8月，在新加坡儿童博物馆举办的特展《成为总理的男孩》（LKY100–The Boy Who Became Prime Minister）上，小朋友们通过游戏的方式认识这位老一辈新加坡人都认识的李爷爷。（海峡时报）
-
-李光耀的形象已渐行渐远，10岁以下的孩子，“李光耀”三个字，对他们是陌生的。
-
-他们在美好的环境中成长，四通八达的地铁、青翠的树木园林，是他们习以为常的事物。他们没有新与旧的比较，没有李光耀时代和后李光耀时代的感觉。
-
-李光耀生前最忌个人崇拜，今天的爷爷跟孙儿讲李光耀的伟大故事，孩子们也许会奇怪为何现实中，却看不到李光耀形象的存在。
-
-公共场所没有他的画像，没有他的雕塑。新一代的父母和老师，要跟孩子们讲好李光耀的故事并不容易。
-
-李光耀的精神若不幸在未来领导人的身上消失，李光耀将只是宇宙一颗遥远的星星，后人甚至可能不知道他的名字。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171330im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171330im_/https:/cassette.sphdigital.com.sg/image/redants/7b35313050763f6642847c6fcecffc2322cdcc5f02acc70b776dc34155477309?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171330im_/https:/cassette.sphdigital.com.sg/image/redants/9880a402f715526be566b480efeb32d9dc1db39fc95b00de88bef65ffd4faf0f?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171330im_/https:/cassette.sphdigital.com.sg/image/redants/77edfeab835e0e656a5d55e04be9dc2b08d87af32d6c4c0f501a86952fd57712?w=800&quality=75"></div>
-
-標籤：中东、新加坡、李光耀、国务资政、李显龙
-
-
----
 ### 粥多僧少？　新加坡数码与科技人才紧缺却频频招不到人
 
-*2026-03-25 11:55*
+*2026-03-25 11:55｜陈慧婷*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/805501dd96a352296403c4acf9b811c8f89aea794696db420ba1f69b76c0908b?w=800&ssl=1&quality=75" alt="我国劳动市场急缺大量数码和科技人才。"></div><p align="center"><em>我国劳动市场急缺大量数码和科技人才。</em></p>
+
+我国劳动市场急缺大量数码和科技人才。（联合早报）
 
 无论是职场新手，还是深耕多年的从业者，大家或多或少都曾感叹过“经济不景气，找不到工作做”，尤其是像目前这样的外部局势。
 
@@ -666,6 +348,8 @@
 
 不过，实际数据显示，仍有31.5%的职位面向应届毕业生，无需经验；另有20.2%的职位要求一年工作经验，其余岗位则需两年以上相关经验。
 
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/550337349303db1b71e74d1a0a0627281236470242695a6822b9b324339d5bc0?w=800&ssl=1&quality=75" alt="在2025年职缺要求工作经验中，31.5%的职位无需经验；另有20.2%的职位要求一年工作经验，其余岗位则需两年以上相关经验。"></div><p align="center"><em>在2025年职缺要求工作经验中，31.5%的职位无需经验；另有20.2%的职位要求一年工作经验，其余岗位则需两年以上相关经验。</em></p>
+
 在2025年职缺要求工作经验中，31.5%的职位无需经验；另有20.2%的职位要求一年工作经验，其余岗位则需两年以上相关经验。（联合早报）
 
 过去两年，月薪2300新元至5000新元的入门级PMET职位保持在3万个以上，同时护理、社工、审计等岗位也在积极招聘新人。
@@ -676,7 +360,7 @@
 
 许多职位长期空缺， 原因在于求职者技能与雇主要求不匹配，而且评估求职者能力也需要时间。
 
-仁立国际执行董事梁昌国博士说：
+“技术变革速度已经超过传统培训路径，而求职者安于现状，雇主要求过高，造成僵局。”
 
 近年来，企业越来越看重技能而非学历。去年，本地79.6%的职位空缺并不把学历作为首要条件，而更关注求职者是否具备相关技能。
 
@@ -688,13 +372,17 @@
 
 而雇主则更偏向通过正式指导和督导来支持员工发展软技能，培训课程不在首选范围。
 
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/ae27bef1a7ce2c163e305b47cee5bde43c09fdd4e6982d50df22920271d31cb3?w=800&ssl=1&quality=75" alt="人工智能时代，雇主最看重员工解决问题的能力。图为内政团队人形机器人中心。"></div><p align="center"><em>人工智能时代，雇主最看重员工解决问题的能力。图为内政团队人形机器人中心。</em></p>
+
 人工智能时代，雇主最看重员工解决问题的能力。图为内政团队人形机器人中心。（联合早报）
 
 除了雇佣双方的期望不匹配，企业在招聘时也采取“宁缺毋滥”的态度。
 
 人力部去年12月的调查显示，有意招聘的企业比例降到近两年新低，仅为43.3%；计划加薪的企业只有26.4%，仍低于过去两年的水平。
 
-星展银行高级经济师蔡汉廷分析：
+中东冲突升级和美国贸易政策不确定等地缘政治因素，可能让企业信心受影响，从而减少招聘和加薪。同时，全球能源价格上涨也增加了企业成本，如果冲突持续，利润空间将进一步压缩，企业在用人和薪酬上会更加谨慎。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/a9cb02f29e67d639d1356365da79334557b90c2fe682fba4b5d31d8fa62c23c6?w=800&ssl=1&quality=75" alt="全球能源因霍尔木兹海峡的局势而价格上涨，增加了企业成本。"></div><p align="center"><em>全球能源因霍尔木兹海峡的局势而价格上涨，增加了企业成本。</em></p>
 
 全球能源因霍尔木兹海峡的局势而价格上涨，增加了企业成本。（路透社）
 
@@ -708,15 +396,15 @@
 
 对于求职者而言，学历已不再是唯一筹码，技术能力与解决问题的能力才是职场核心能力。因此，持续学习、积累实战经验并展示不可替代的能力，才是适应未来职场的有效策略。
 
-职业 数码
+標籤：职业、数码
 
 
 ---
 ### 区域领袖忙煲电话粥？　谁叫中东局势让大家开火煮饭都可能成问题
 
-*2026-03-24 14:24*
+*2026-03-24 14:24｜许耀泉*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171105im_/https:/cassette.sphdigital.com.sg/image/redants/b84ff47371ce2234a97c8fb7fc593c06c67f6484b8a6dc9e967adde2e7bec653?w=800&quality=75" alt="（左起）新加坡总理黄循财、澳大利亚总理阿尔巴尼斯和新西兰总理拉克森近几天都忙着打电话。"></div><p align="center"><em>（左起）新加坡总理黄循财、澳大利亚总理阿尔巴尼斯和新西兰总理拉克森近几天都忙着打电话。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/b84ff47371ce2234a97c8fb7fc593c06c67f6484b8a6dc9e967adde2e7bec653?w=800&ssl=1&quality=75" alt="（左起）新加坡总理黄循财、澳大利亚总理阿尔巴尼斯和新西兰总理拉克森近几天都忙着打电话。"></div><p align="center"><em>（左起）新加坡总理黄循财、澳大利亚总理阿尔巴尼斯和新西兰总理拉克森近几天都忙着打电话。</em></p>
 
 （左起）新加坡总理黄循财、澳大利亚总理阿尔巴尼斯和新西兰总理拉克森近几天都忙着打电话。（取自黄循财脸书、阿尔巴尼斯X、拉克森脸书）
 
@@ -732,7 +420,7 @@
 
 黄循财和阿尔巴尼斯也在同一天发表联合声明指出，双方将携手提升能源供应韧性，包括深化区域合作、加速向可再生能源转型、解决不合理的进出口限制，并且保持贸易开放流通。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171105im_/https:/cassette.sphdigital.com.sg/image/redants/8b9c5f5697861e4e2a8e14057e9ceac67eb9f2f71c4319e71d13857ebaa34c3a?w=800&quality=75" alt="黄循财和阿尔巴尼斯在联合声明中指出，新澳两国密切关注中东局势，以及对本区域能源供应链和价格的影响。"></div><p align="center"><em>黄循财和阿尔巴尼斯在联合声明中指出，新澳两国密切关注中东局势，以及对本区域能源供应链和价格的影响。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/8b9c5f5697861e4e2a8e14057e9ceac67eb9f2f71c4319e71d13857ebaa34c3a?w=800&ssl=1&quality=75" alt="黄循财和阿尔巴尼斯在联合声明中指出，新澳两国密切关注中东局势，以及对本区域能源供应链和价格的影响。"></div><p align="center"><em>黄循财和阿尔巴尼斯在联合声明中指出，新澳两国密切关注中东局势，以及对本区域能源供应链和价格的影响。</em></p>
 
 黄循财和阿尔巴尼斯在联合声明中指出，新澳两国密切关注中东局势，以及对本区域能源供应链和价格的影响。（截图）
 
@@ -752,23 +440,15 @@
 
 都说无事不登三宝殿，平时已经忙得不可开交的各国领袖不约而同跟彼此煲起电话粥，自然不是为了“倾计”，更可能是整体局势显得不太乐观，你我大概也只得希望各国携手合作，让每家每户都能顺利开火煮饭吧。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171105im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171105im_/https:/cassette.sphdigital.com.sg/image/redants/7b35313050763f6642847c6fcecffc2322cdcc5f02acc70b776dc34155477309?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171105im_/https:/cassette.sphdigital.com.sg/image/redants/9880a402f715526be566b480efeb32d9dc1db39fc95b00de88bef65ffd4faf0f?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171105im_/https:/cassette.sphdigital.com.sg/image/redants/77edfeab835e0e656a5d55e04be9dc2b08d87af32d6c4c0f501a86952fd57712?w=800&quality=75"></div>
-
 標籤：能源危机、石油、伊朗、新加坡、黄循财、澳大利亚、新西兰、电话
 
 
 ---
 ### 这场仗打下来　亚洲各国的环保减碳又要走回头路了？
 
-*2026-03-24 14:14*
+*2026-03-24 14:14｜李国豪*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171451im_/https:/cassette.sphdigital.com.sg/image/redants/6d209bf90a4810140731224a899510589077704b9e3b0354fafba90e6679fa60?w=800&quality=75" alt="面对天然气供应短缺与价格飙升的双重压力，不少亚洲国家不得不大幅增加高污染燃煤发电的比例。"></div><p align="center"><em>面对天然气供应短缺与价格飙升的双重压力，不少亚洲国家不得不大幅增加高污染燃煤发电的比例。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/6d209bf90a4810140731224a899510589077704b9e3b0354fafba90e6679fa60?w=800&ssl=1&quality=75" alt="面对天然气供应短缺与价格飙升的双重压力，不少亚洲国家不得不大幅增加高污染燃煤发电的比例。"></div><p align="center"><em>面对天然气供应短缺与价格飙升的双重压力，不少亚洲国家不得不大幅增加高污染燃煤发电的比例。</em></p>
 
 面对天然气供应短缺与价格飙升的双重压力，不少亚洲国家不得不大幅增加高污染燃煤发电的比例。（法新社）
 
@@ -790,7 +470,7 @@
 
 不出意外的话，本地家庭和商家接下来恐怕逃不过 电费上涨 的命运。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171451im_/https:/cassette.sphdigital.com.sg/image/redants/dd26c18802cff1e415c54a9b4c8d9f7cbb82431be7a773649042ca75c83901a0?w=800&quality=75" alt="政府强调，新加坡目前仍无需动用天然气储备。"></div><p align="center"><em>政府强调，新加坡目前仍无需动用天然气储备。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/dd26c18802cff1e415c54a9b4c8d9f7cbb82431be7a773649042ca75c83901a0?w=800&ssl=1&quality=75" alt="政府强调，新加坡目前仍无需动用天然气储备。"></div><p align="center"><em>政府强调，新加坡目前仍无需动用天然气储备。</em></p>
 
 政府强调，新加坡目前仍无需动用天然气储备。（陈诗龙脸书）
 
@@ -802,7 +482,7 @@
 
 韩国正计划取消燃料发电量的上限，日本把燃煤发电持续维持在高度运转程度。 台湾当局则表明，若美伊冲突持续威胁台湾的能源供给，全面开启燃煤发电会是最后手段。 过往持反核立场的民进党政府，近日更提出重启核能发电，以确保能源供应。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171451im_/https:/cassette.sphdigital.com.sg/image/redants/80d5df01bfcdaf0ea4d6945faa93990cbd9eaad4097fe515d5de4fffd9c4df5e?w=800&quality=75" alt="近年来，太阳能等可再生能源在亚洲国家的发电占比中虽有所提升，但仍不足以“独挑大梁”。"></div><p align="center"><em>近年来，太阳能等可再生能源在亚洲国家的发电占比中虽有所提升，但仍不足以“独挑大梁”。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/80d5df01bfcdaf0ea4d6945faa93990cbd9eaad4097fe515d5de4fffd9c4df5e?w=800&ssl=1&quality=75" alt="近年来，太阳能等可再生能源在亚洲国家的发电占比中虽有所提升，但仍不足以“独挑大梁”。"></div><p align="center"><em>近年来，太阳能等可再生能源在亚洲国家的发电占比中虽有所提升，但仍不足以“独挑大梁”。</em></p>
 
 近年来，太阳能等可再生能源在亚洲国家的发电占比中虽有所提升，但仍不足以“独挑大梁”。（路透社）
 
@@ -812,7 +492,7 @@
 
 由于欧洲各国争相进入市场，与原本就已高度仰赖液化天然气发电的亚洲国家竞购相关商品，天然气价格一度飙高，部分亚洲国家也曾被迫重返燃煤发电的老路。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171451im_/https:/cassette.sphdigital.com.sg/image/redants/59b0a18826b8813aa35e9ad3f02acfe16aaffc7b9d3873c33c51dbab9d648c61?w=800&quality=75" alt="不少亚洲国家以液化天然气作为主要发电燃料。"></div><p align="center"><em>不少亚洲国家以液化天然气作为主要发电燃料。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/59b0a18826b8813aa35e9ad3f02acfe16aaffc7b9d3873c33c51dbab9d648c61?w=800&ssl=1&quality=75" alt="不少亚洲国家以液化天然气作为主要发电燃料。"></div><p align="center"><em>不少亚洲国家以液化天然气作为主要发电燃料。</em></p>
 
 不少亚洲国家以液化天然气作为主要发电燃料。（路透社）
 
@@ -826,23 +506,165 @@
 
 从另一个角度来看，2022年俄乌战事及2026年中东战争的“断气”风暴，或许是亚洲各国加强可再生能源，摆脱对天然气这一化石燃料高度依赖的契机，避免在未来地缘政治紧张局势中，再次陷入“无气可用”的窘境。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171451im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171451im_/https:/cassette.sphdigital.com.sg/image/redants/7b35313050763f6642847c6fcecffc2322cdcc5f02acc70b776dc34155477309?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171451im_/https:/cassette.sphdigital.com.sg/image/redants/9880a402f715526be566b480efeb32d9dc1db39fc95b00de88bef65ffd4faf0f?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260427171451im_/https:/cassette.sphdigital.com.sg/image/redants/77edfeab835e0e656a5d55e04be9dc2b08d87af32d6c4c0f501a86952fd57712?w=800&quality=75"></div>
-
 標籤：中东、战争、伊朗、天然气、发电、煤炭、环保、净零碳排放
+
+
+---
+### 更多男性为照顾年长者离职　尽孝与“尽职”能否不必二选一？
+
+*2026-03-20 11:34｜陈慧婷*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/3c9dceb00154eec4147b62c996177eee5d1f32a9bb26d8d7ee4d16e5688ed10f?w=800&ssl=1&quality=75" alt="少子化让家庭中可分担照护责任的人越来越少。"></div><p align="center"><em>少子化让家庭中可分担照护责任的人越来越少。</em></p>
+
+少子化让家庭中可分担照护责任的人越来越少。（联合早报）
+
+传统上，男性被视为家庭的“顶梁柱”，照顾年迈父母往往被认为是女性的责任。然而，近年来，这一观念正在转变：越来越多男性担任起照护父母的角色。
+
+过去五年，新加坡每年约有1500人因照顾年迈父母而退出职场，占总离职人数的约11.9%。
+
+更值得关注的是，男性看护者的比例从2021年的27.8%上升至2025年的40.1%，与女性比例越来越接近。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/e89361e9e43166e3fdf488e1eaecf31dd746c01ad6d078b5282cdf329ae6eeed?w=800&ssl=1&quality=75" alt="越来越多男性为照护父母而放弃工作。"></div><p align="center"><em>越来越多男性为照护父母而放弃工作。</em></p>
+
+越来越多男性为照护父母而放弃工作。（联合早报）
+
+随着65岁以上人口比例持续上升，新加坡预计今年步入”超老龄化”社会。
+
+长寿固然可喜，但同时意味着照护需求增加，时间也更长。
+
+与此同时，少子化让家庭中可分担照护责任的人越来越少。过去，一个家庭可能有三四个孩子，如今不少家庭只生一两名孩子，甚至只有独生子女。
+
+当年迈的父母身体状况下降，需要长期照护时，责任往往集中在一名孩子身上，无论是儿子还是女儿，都难以回避。在这样的背景下，身为独生子的男性自然也成为主要看护者。
+
+此外，社会观念也在逐渐改变。照顾父母不再只是女性的“本分”，越来越多男性愿意亲自承担，把照护视为己任，甚至是一种理所当然的孝道。
+
+根据人力部的数据，50岁至59岁的中年看护者连续四年占比最大，且增幅最为显著——从2021年的33.7%，攀升至去年的40.2%。
+
+紧随其后的是已踏入中老年的满60岁看护者，过去五年的平均占比超过三分之一，去年在所有看护者中占34.5%。
+
+相比之下，50岁以下的青中年群体看护者比例较低，也许因为他们的父母尚未达到需要密集照护的阶段。
+
+其中，40至49岁的看护者去年占16.1%，近五年的占比介于12.4%至17.3%；40岁以下的年轻看护者则不足一成，去年仅占9.2%。
+
+不少四五十岁的男性职场员工正处于事业高峰期，却也同时面临父母健康急速下滑的现实。
+
+目前许多男性看护者是单身，或是唯一与父母同住的孩子；还有一些要照顾患有失智症或其他复杂疾病的配偶或家人。
+
+这类照护不仅消耗时间，也极大地消耗精神力量。长期、密集、全天候的照护几乎等同于另一份全职工作。
+
+当医院复诊、日常照料与突发状况接踵而来，维持原有全职工作的节奏变得愈发困难。频繁请假、专注力下降，工作表现自然受影响。
+
+更为棘手的是，许多看护者并未向公司透露自己的处境：有人担心被贴上“不够投入”的标签和被边缘化。于是，他们一边工作，一边默默承担照护责任。
+
+长期下来，不仅身体疲惫，心理压力也不断累积。到了某个临界点，离开职场往往成为唯一选择。
+
+更令人担忧的是，看护者本身也在逐渐老去。
+
+2025年的调查显示，本地看护者中近57％已年满60岁，约34％同时患有至少两种慢性病，如高血压、糖尿病、癌症、心脏病、关节炎等。
+
+为了优先照顾他人，看护者往往忽略自身健康，健康状况逐渐恶化，导致照护能力受限，形成恶性循环。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/d4c61b9c61f87579726ad8208aa515df8f9390a51b02a203aefd239b6c472548?w=800&ssl=1&quality=75" alt="本地看护者中近57％已年满60岁，正处于“老人照顾老人”的状态。"></div><p align="center"><em>本地看护者中近57％已年满60岁，正处于“老人照顾老人”的状态。</em></p>
+
+本地看护者中近57％已年满60岁，正处于“老人照顾老人”的状态。（联合早报）
+
+一方面，新加坡正面临劳动力短缺，政府鼓励延迟退休、继续就业；另一方面，越来越多经验丰富的中坚力量（尤其是50至59岁的群体），却因为照护家人而被迫退出职场。
+
+近年来，政府已推动一些改革，例如鼓励企业提供弹性工作安排，包括弹性上班时间和居家办公。
+
+2024年的调查数据显示，超过七成员工可享有错峰上班，以及远程办公等灵活安排。但想转为兼职或减少工作量的人中，不到一半能够如愿。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/207baffd7b23bc94851a95b700c952aae76474ee789c4d27723fe924f8f25401?w=800&ssl=1&quality=75" alt="新加坡将在2026年7月1日将法定退休年龄从63岁提高至64岁，重新雇佣年龄上限从68岁提高至69岁。"></div><p align="center"><em>新加坡将在2026年7月1日将法定退休年龄从63岁提高至64岁，重新雇佣年龄上限从68岁提高至69岁。</em></p>
+
+新加坡将在2026年7月1日将法定退休年龄从63岁提高至64岁，重新雇佣年龄上限从68岁提高至69岁。（联合早报）
+
+从看护者的角度来看，真正的关键在于“是否能减轻工作负担”。照护假（Eldercare Leave）在私人企业尚未普及，不同公司之间的差异明显，使许多员工在关键时刻缺乏制度性支持。
+
+未来的新加坡，不仅是更长寿的社会，更将是一个更需要“照顾”的社会。归根结底，照护不应只是“家里的事”，而是整个社会必须面对的共同挑战。
+
+有没有可能让尽孝与职业发展不会互相冲突？这是接下来新加坡社会必须认真思考的一个问题。
+
+標籤：看护、男性、职场、老人
+
+
+---
+### 新电信、星展相继“沦陷”　是否该有个“没科技日子照过”的备案？
+
+*2026-03-19 13:57｜李国豪*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/253b1d1d5ca85780d023a17a994cdca72eb4ecf5657bddfc79252f2f6c641391?w=800&ssl=1&quality=75" alt="本地电信及金融两大业者相继发生服务中断事故。"></div><p align="center"><em>本地电信及金融两大业者相继发生服务中断事故。</em></p>
+
+本地电信及金融两大业者相继发生服务中断事故。（红蚂蚁制图）
+
+过去三天，新电信用户可谓吃尽苦头，服务中断的折磨一波接一波。
+
+3月16日上午，新电信先是发生广泛服务中断事故，该公司事后声称，问题已经得到解决。
+
+然而，直到昨日（18日），仍有部分新电信客户面临服务中断问题。
+
+套句网民的玩笑话，或许不忍心“兄弟企业”独自承担炮火 （星展银行和新电信的大股东皆为淡马锡控股） ，星展银行决定“出面”，帮忙转移了部分焦点。
+
+今天（19日）中午，星展银行和储蓄银行的数码服务一度出现异常，部分用户反映手机应用和网上银行无法登录，也有人申诉电子支付应用PayLah!没法使用。
+
+2023年，星展银行和花旗银行一次发生在周末的线上线下中断事故，使本地不少民众既无法刷卡，又不能电子支付，甚至无法提款，变相过上了 身无分文 的一天。
+
+2024年和2025年，星展银行也分别发生了程度不一的服务中断事故。
+
+去年11月，新电信的通话服务也曾发生故障，导致客户手机出现间歇性连接问题。
+
+2024年，新电信的固线电话服务故障，造成求救999、995紧急热线难以拨通。
+
+新电信的澳洲子公司澳都斯去年亦因服务中断，导致澳洲部分地区用户无法拨通紧急电话。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/deceb9c1248011586912daad29e4b5db42244243162c2d01beb4142a50f25c6f?w=800&ssl=1&quality=75" alt="新电信近年来中断事故频传。"></div><p align="center"><em>新电信近年来中断事故频传。</em></p>
+
+新电信近年来中断事故频传。（海峡时报）
+
+雪上加霜的是，新电信的公关团队在应对中断事故时，敏感程度仍有改善的空间。
+
+周一传出“灾情”后，尽管新电信用户群情汹涌，争相在其社媒账号底下留言投诉，但新电信竟非常不合时宜地在脸书贴出一则宣传广告，事后相信受到舆论压力，该宣传广告已经移除。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/8174b8b2b367fec9a36c1236da0eb8bbb84e22edd788f7dafacad4d17d168d19?w=800&ssl=1&quality=75" alt="新电信在服务中断之际，却仍在脸书刊登宣传广告。"></div><p align="center"><em>新电信在服务中断之际，却仍在脸书刊登宣传广告。</em></p>
+
+新电信在服务中断之际，却仍在脸书刊登宣传广告。（脸书截图）
+
+星展集团总裁陈淑珊在2025财年领取高达964万3944新元薪酬的消息，刚在上周一（9日）见报，自然也逃不过被网民拿来冷嘲热讽一番。毕竟，其前任高博德过去就曾因大规模服务中断事故而遭“减薪”。
+
+持平而论，这些提供关键基础服务的业者时不时出包掉链子，被外界放大检视和口诛笔伐，在情理之中。
+
+但在社会追求数码化的过程中，人们或许也是时候反思，每当这类故障一发生便手足无措的我们，是否过于依赖科技，而忽略了让自己保有服务“断线”时，仍尽可能正常过生活的转圜余地。
+
+在这里，红蚂蚁必须自首，自己平日也是科技重度依赖者。
+
+出门往往只是一机在手，了不起再多带几张拿来赚取现金回扣的信用卡，至于现金，当然是越少越好。
+
+有的时候，一时兴起想喝只能付现的饮料，就连几块钱，也还得硬着头皮请小伙伴江湖救急。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/67a607a91935a94cf684cc226f8959c212935c111063f9cce553cce6794fbbf3?w=800&ssl=1&quality=75" alt="无现金重度爱好者最怕的便是电子支付系统故障，“钱到用时方恨少”。"></div><p align="center"><em>无现金重度爱好者最怕的便是电子支付系统故障，“钱到用时方恨少”。</em></p>
+
+无现金重度爱好者最怕的便是电子支付系统故障，“钱到用时方恨少”。（联合早报）
+
+当然，像新电信服务中断这种等级的“断线”，能采取的备案并不多，每个月多花一点钱，购买另一家电信公司的配套是其中一个办法，现在新加坡最便宜的电信配套，只需每月10新元就能搞定。
+
+至于银行捅出的篓子，倒还比较好解决，平日不妨留个几张现钞傍身，至少也不必担心排队结账扫码没反应时，被他人投以“关爱”眼神的尴尬。
+
+保留一些看起来经不起时代考验的老做法，并非跟不上时代。
+
+科技带来的便利，我们还是要善加利用，只不过与科技之间，仍该保留一点“没有它们，日子照样过”的余地，频繁的故障事件已经告诉了我们，科技再厉害，也有失常到很厉害的时候。
+
+除了线上交流，不妨继续维持与人面对面交流的习惯，使用电子支付之余，口袋钱包最好还是塞点钞票硬币，这都是帮助自己在科技发达的时代，找回一些主动权。
+
+纵使哪天科技辜负了我们，我们也不必过于焦虑，至少，我们还有备案，还能如常生活。
+
+標籤：新电信、星展银行、服务中断、科技、电子支付
 
 
 ---
 ### 买不停手　中国和印度大妈撑起全球黄金市场半边天？
 
-*2026-03-18 12:47*
+*2026-03-18 12:47｜李国豪*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260428143349im_/https:/cassette.sphdigital.com.sg/image/redants/8dbfd34115f14a80e8dc40c644a136b14eafc03b12cfda02776332690ffc6624?w=800&quality=75" alt="中国及印度的中年妇女被视为全球黄金市场的重要散户。"></div><p align="center"><em>中国及印度的中年妇女被视为全球黄金市场的重要散户。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/8dbfd34115f14a80e8dc40c644a136b14eafc03b12cfda02776332690ffc6624?w=800&ssl=1&quality=75" alt="中国及印度的中年妇女被视为全球黄金市场的重要散户。"></div><p align="center"><em>中国及印度的中年妇女被视为全球黄金市场的重要散户。</em></p>
 
 中国及印度的中年妇女被视为全球黄金市场的重要散户。（路透社）
 
@@ -860,7 +682,7 @@
 
 近年来，中国房市不景气、股票市场大起大落，银行存款利率偏低，为让财产保值，许多人因此转而购买黄金。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260428143349im_/https:/cassette.sphdigital.com.sg/image/redants/ed1cc07a2131c2c44988689e471179c2db98383f34f1232870a719562c96372d?w=800&quality=75" alt="黄金价格近年来持续攀升。"></div><p align="center"><em>黄金价格近年来持续攀升。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/ed1cc07a2131c2c44988689e471179c2db98383f34f1232870a719562c96372d?w=800&ssl=1&quality=75" alt="黄金价格近年来持续攀升。"></div><p align="center"><em>黄金价格近年来持续攀升。</em></p>
 
 黄金价格近年来持续攀升。（路透社）
 
@@ -878,7 +700,7 @@
 
 其中， 光是中国和印度就合计占了这类需求的一半以上， 两国买气之强劲，可见一斑。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260428143349im_/https:/cassette.sphdigital.com.sg/image/redants/539823870cd547426f0bb6292779b9615300a3684b88c16160e755c3eae933b9?w=800&quality=75" alt="黄金在印度文化中具有非常崇高的地位。"></div><p align="center"><em>黄金在印度文化中具有非常崇高的地位。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/539823870cd547426f0bb6292779b9615300a3684b88c16160e755c3eae933b9?w=800&ssl=1&quality=75" alt="黄金在印度文化中具有非常崇高的地位。"></div><p align="center"><em>黄金在印度文化中具有非常崇高的地位。</em></p>
 
 黄金在印度文化中具有非常崇高的地位。（路透社）
 
@@ -898,7 +720,7 @@
 
 无论如何，这并不意味着黄金在年轻群体不再显得“俗气”，他们之所以热烈拥抱黄金，更像是把黄金视为生财工具。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260428143349im_/https:/cassette.sphdigital.com.sg/image/redants/c5336bc1cd93110305eaf891fe0cdbe8aa120374b0155977e28a94c3520b9fcc?w=800&quality=75" alt="伊朗和美国及以色列的冲突目前仍无降温迹象。"></div><p align="center"><em>伊朗和美国及以色列的冲突目前仍无降温迹象。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/c5336bc1cd93110305eaf891fe0cdbe8aa120374b0155977e28a94c3520b9fcc?w=800&ssl=1&quality=75" alt="伊朗和美国及以色列的冲突目前仍无降温迹象。"></div><p align="center"><em>伊朗和美国及以色列的冲突目前仍无降温迹象。</em></p>
 
 伊朗和美国及以色列的冲突目前仍无降温迹象。（路透社）
 
@@ -906,25 +728,17 @@
 
 不论是中国大妈还是印度大妈，虽然从外界眼光来看，从来不是什么投资高手，但无心插柳柳成荫，作为全球黄金大主顾的她们，倒是在投资回报率这一块，意外吊打众多专业投资人，成为名副其实的“千金”买家。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260428143349im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260428143349im_/https:/cassette.sphdigital.com.sg/image/redants/7b35313050763f6642847c6fcecffc2322cdcc5f02acc70b776dc34155477309?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260428143349im_/https:/cassette.sphdigital.com.sg/image/redants/9880a402f715526be566b480efeb32d9dc1db39fc95b00de88bef65ffd4faf0f?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260428143349im_/https:/cassette.sphdigital.com.sg/image/redants/0bd729385ad3dd1e74068d3db8148588f57248cb45b9accf2838562397f1974e?w=800&quality=75"></div>
-
 標籤：黄金、中国、印度、妇女、投资
 
 
 ---
 ### 人形机器人开始失控不听指令　未来出现人机纠纷该由谁负责？
 
-*2026-03-18 10:31*
+*2026-03-18 10:31｜陈慧婷*
 
 你准备好与机器人共处了吗？ 点击阅读全文。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419060257im_/https:/cassette.sphdigital.com.sg/image/redants/3375b9b853ac66c80352b03dde8b74c516f400a1aa82524ed801e02e5307467f?w=800&quality=75" alt="内政科技局目前已接收四台人形机器人，并已展开测试和研究，开发符合本地环境的软件和程序，从而辅助内政团队工作。图为其中一台人形机器人。"></div><p align="center"><em>内政科技局目前已接收四台人形机器人，并已展开测试和研究，开发符合本地环境的软件和程序，从而辅助内政团队工作。图为其中一台人形机器人。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/3375b9b853ac66c80352b03dde8b74c516f400a1aa82524ed801e02e5307467f?w=800&ssl=1&quality=75" alt="内政科技局目前已接收四台人形机器人，并已展开测试和研究，开发符合本地环境的软件和程序，从而辅助内政团队工作。图为其中一台人形机器人。"></div><p align="center"><em>内政科技局目前已接收四台人形机器人，并已展开测试和研究，开发符合本地环境的软件和程序，从而辅助内政团队工作。图为其中一台人形机器人。</em></p>
 
 内政科技局目前已接收四台人形机器人，并已展开测试和研究，开发符合本地环境的软件和程序，从而辅助内政团队工作。图为其中一台人形机器人。（联合早报）
 
@@ -990,13 +804,13 @@
 
 该中心预计在2026年中旬完成建设。人形机器人将于2027年中旬被调派到火患、危险物质泄漏或搜救行动现场。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419060257im_/https:/cassette.sphdigital.com.sg/image/redants/0f736ef95262399793c474fe36ba898f8290e5bcd655d5eaae7ad4468e086f40?w=800&quality=75" alt="内政团队人形机器人中心是全球首个专注公共安全的人形机器人发展中心。"></div><p align="center"><em>内政团队人形机器人中心是全球首个专注公共安全的人形机器人发展中心。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/0f736ef95262399793c474fe36ba898f8290e5bcd655d5eaae7ad4468e086f40?w=800&ssl=1&quality=75" alt="内政团队人形机器人中心是全球首个专注公共安全的人形机器人发展中心。"></div><p align="center"><em>内政团队人形机器人中心是全球首个专注公共安全的人形机器人发展中心。</em></p>
 
 内政团队人形机器人中心是全球首个专注公共安全的人形机器人发展中心。（联合早报）
 
 此外，南洋理工大学也与德国企业舍弗勒合作成立联合实验室，致力于优化人形机器人的关键部件，使其更轻量、更节能、成本更低，并具备更接近人类的动作能力。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419060257im_/https:/cassette.sphdigital.com.sg/image/redants/800ba0aec41099dd9f521a100c5d94bce657f9479d60496f03497bf52d5fb681?w=800&quality=75" alt="主管能源与科技事务的人力部长陈诗龙医生（右二）于2025年11月27日为实验室主持开幕仪式，并了解南大与舍弗勒过去八年的部分研发成果。"></div><p align="center"><em>主管能源与科技事务的人力部长陈诗龙医生（右二）于2025年11月27日为实验室主持开幕仪式，并了解南大与舍弗勒过去八年的部分研发成果。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/800ba0aec41099dd9f521a100c5d94bce657f9479d60496f03497bf52d5fb681?w=800&ssl=1&quality=75" alt="主管能源与科技事务的人力部长陈诗龙医生（右二）于2025年11月27日为实验室主持开幕仪式，并了解南大与舍弗勒过去八年的部分研发成果。"></div><p align="center"><em>主管能源与科技事务的人力部长陈诗龙医生（右二）于2025年11月27日为实验室主持开幕仪式，并了解南大与舍弗勒过去八年的部分研发成果。</em></p>
 
 主管能源与科技事务的人力部长陈诗龙医生（右二）于2025年11月27日为实验室主持开幕仪式，并了解南大与舍弗勒过去八年的部分研发成果。（联合早报）
 
@@ -1006,23 +820,15 @@
 
 如果说人类已经学会了与病毒共存，那么接下来的功课，肯定就是学习“如何与机器人和平共处”。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419060257im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419060257im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419060257im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419060257im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
 標籤：机器人、AI
 
 
 ---
 ### AI搞到大家杯弓蛇影　以色列总理每天都得证明“我还没死”
 
-*2026-03-17 14:30*
+*2026-03-17 14:30｜李国豪*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419053357im_/https:/cassette.sphdigital.com.sg/image/redants/2774bd3db6d7f50da5c2e23864ae30007da36a2a2132dd38fb4c927acdfef229?w=800&quality=75" alt="疑似视觉落差的视频截图（左）一度让内坦亚胡“已不在人世”的传言甚嚣尘上，迫使他出面拍片自证还活着。"></div><p align="center"><em>疑似视觉落差的视频截图（左）一度让内坦亚胡“已不在人世”的传言甚嚣尘上，迫使他出面拍片自证还活着。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/2774bd3db6d7f50da5c2e23864ae30007da36a2a2132dd38fb4c927acdfef229?w=800&ssl=1&quality=75" alt="疑似视觉落差的视频截图（左）一度让内坦亚胡“已不在人世”的传言甚嚣尘上，迫使他出面拍片自证还活着。"></div><p align="center"><em>疑似视觉落差的视频截图（左）一度让内坦亚胡“已不在人世”的传言甚嚣尘上，迫使他出面拍片自证还活着。</em></p>
 
 疑似视觉落差的视频截图（左）一度让内坦亚胡“已不在人世”的传言甚嚣尘上，迫使他出面拍片自证还活着。（红蚂蚁制图）
 
@@ -1092,23 +898,15 @@ Photo: Prime Minister Benjamin Netanyahu ordering the elimination of senior Iran
 
 内坦亚胡的“生死课题”，凸显了在AI深伪视频泛滥的时代，人们难免杯弓蛇影，既要忙着“打假”，又要努力“保真”，真的不再假不了，假的也有可能真得了。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419053357im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419053357im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419053357im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419053357im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
 標籤：以色列、总理、内坦亚胡、AI、人工智能、深伪、伊朗
 
 
 ---
 ### 离乡求生却步步惊心　某些缅甸客工被骗来新加坡从事灰色行业
 
-*2026-03-17 11:18*
+*2026-03-17 11:18｜陈慧婷*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419053657im_/https:/cassette.sphdigital.com.sg/image/redants/f92488f97d5598a7dffa7cbcb6c38abb0412b1d84846b5878a602319dd094107?w=800&quality=75" alt="每逢星期天，海滨公园一路往东，总能看见来自缅甸的帮佣和客工聚会联络感情，或在草地聚餐畅谈，或摆造型拍照留念。"></div><p align="center"><em>每逢星期天，海滨公园一路往东，总能看见来自缅甸的帮佣和客工聚会联络感情，或在草地聚餐畅谈，或摆造型拍照留念。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/f92488f97d5598a7dffa7cbcb6c38abb0412b1d84846b5878a602319dd094107?w=800&ssl=1&quality=75" alt="每逢星期天，海滨公园一路往东，总能看见来自缅甸的帮佣和客工聚会联络感情，或在草地聚餐畅谈，或摆造型拍照留念。"></div><p align="center"><em>每逢星期天，海滨公园一路往东，总能看见来自缅甸的帮佣和客工聚会联络感情，或在草地聚餐畅谈，或摆造型拍照留念。</em></p>
 
 每逢星期天，海滨公园一路往东，总能看见来自缅甸的帮佣和客工聚会联络感情，或在草地聚餐畅谈，或摆造型拍照留念。（ 联合早报）
 
@@ -1124,7 +922,7 @@ Photo: Prime Minister Benjamin Netanyahu ordering the elimination of senior Iran
 
 她支付了5800新元中介费来新加坡的美容院工作，实际上却被送入阴暗的按摩院。雇主强迫她提供非法性服务，并在她拒绝后克扣60%的薪水。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419053657im_/https:/cassette.sphdigital.com.sg/image/redants/3f05b258a424a0ca115c5a913705fcd533b8890b28312f31e55c562e8c320ec7?w=800&quality=75" alt="Mary在拒绝提供非法性服务后，被雇主克扣60%的薪水。"></div><p align="center"><em>Mary在拒绝提供非法性服务后，被雇主克扣60%的薪水。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/3f05b258a424a0ca115c5a913705fcd533b8890b28312f31e55c562e8c320ec7?w=800&ssl=1&quality=75" alt="Mary在拒绝提供非法性服务后，被雇主克扣60%的薪水。"></div><p align="center"><em>Mary在拒绝提供非法性服务后，被雇主克扣60%的薪水。</em></p>
 
 Mary在拒绝提供非法性服务后，被雇主克扣60%的薪水。（亚洲新闻台视频截图）
 
@@ -1132,13 +930,13 @@ Mary在拒绝提供非法性服务后，被雇主克扣60%的薪水。（亚洲�
 
 他们原本以为会来新加坡当厨房助理，但上岗后才发现，原本承诺的两年工作合约是假的，工作准证上注明的职位为“表演艺人”，有效期仅六个月。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419053657im_/https:/cassette.sphdigital.com.sg/image/redants/40d26a08f1a8fd38f0a81f98fe15291ac4ec199c12254d4c9520fdf136d01cfd?w=800&quality=75" alt="Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000新元的费用。后来发现，原本承诺的两年厨房助理合同竟然是假的。"></div><p align="center"><em>Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000新元的费用。后来发现，原本承诺的两年厨房助理合同竟然是假的。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/40d26a08f1a8fd38f0a81f98fe15291ac4ec199c12254d4c9520fdf136d01cfd?w=800&ssl=1&quality=75" alt="Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000新元的费用。后来发现，原本承诺的两年厨房助理合同竟然是假的。"></div><p align="center"><em>Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000新元的费用。后来发现，原本承诺的两年厨房助理合同竟然是假的。</em></p>
 
 Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000新元的费用。后来发现，原本承诺的两年厨房助理合同竟然是假的。（亚洲新闻台）
 
 自2021年缅甸政变以来，内战、经济崩溃和强制服兵役迫使大量缅甸人离开家园赴海外谋生。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419053657im_/https:/cassette.sphdigital.com.sg/image/redants/3a2e3208c41ed11b4f33bf995d7e2290cd20a297af2bd752637a89bfc1172b6c?w=800&quality=75" alt="2022年1月底，在缅甸2021年发生政变并爆发内战一周年纪念期间，当地民众上街示威游行。"></div><p align="center"><em>2022年1月底，在缅甸2021年发生政变并爆发内战一周年纪念期间，当地民众上街示威游行。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/3a2e3208c41ed11b4f33bf995d7e2290cd20a297af2bd752637a89bfc1172b6c?w=800&ssl=1&quality=75" alt="2022年1月底，在缅甸2021年发生政变并爆发内战一周年纪念期间，当地民众上街示威游行。"></div><p align="center"><em>2022年1月底，在缅甸2021年发生政变并爆发内战一周年纪念期间，当地民众上街示威游行。</em></p>
 
 2022年1月底，在缅甸2021年发生政变并爆发内战一周年纪念期间，当地民众上街示威游行。（欧新社）
 
@@ -1172,25 +970,17 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 这对雇主和客工而言固然是喜讯，但要如何保障这些外籍员工的权益，防止他们一再跌入陷阱卷入上述“死循环”，仍是一道迫在眉睫的考题。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419053657im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419053657im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419053657im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419053657im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
 標籤：客工、缅甸
 
 
 ---
 ### 女子抱怨多次申购BTO组屋不果　现有制度非完美但已是最合理？
 
-*2026-03-16 13:11*
+*2026-03-16 13:11｜李国豪*
 
 马票没中怎能怪博彩公司？ 点击阅读全文。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052508im_/https:/cassette.sphdigital.com.sg/image/redants/be985486921815ffadbdbfa13aa93c35dbda6729e00af26295242b82ff47154a?w=800&quality=75" alt="热门地段预购组屋的申购率通常比非热门地段踊跃。"></div><p align="center"><em>热门地段预购组屋的申购率通常比非热门地段踊跃。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/be985486921815ffadbdbfa13aa93c35dbda6729e00af26295242b82ff47154a?w=800&ssl=1&quality=75" alt="热门地段预购组屋的申购率通常比非热门地段踊跃。"></div><p align="center"><em>热门地段预购组屋的申购率通常比非热门地段踊跃。</em></p>
 
 热门地段预购组屋的申购率通常比非热门地段踊跃。（联合早报）
 
@@ -1200,7 +990,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 建屋局先是澄清，该名TikTok账号“xinandxuan”的蔡女士实际上共通过预购组屋和剩余组屋销售活动， 申请了11次四房式单位，而非她在视频中所称的13次， 蔡女士后来在TikTok承认自己算错次数。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052508im_/https:/cassette.sphdigital.com.sg/image/redants/6a189f2ff8d6bb1958ac89706c0b0ae1d177d0d44d5817e080a57771a32e8dfc?w=800&quality=75" alt="位于红山的Bukit Merah Ridge是其中一个蔡女士申购未果的预购组屋项目。"></div><p align="center"><em>位于红山的Bukit Merah Ridge是其中一个蔡女士申购未果的预购组屋项目。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/6a189f2ff8d6bb1958ac89706c0b0ae1d177d0d44d5817e080a57771a32e8dfc?w=800&ssl=1&quality=75" alt="位于红山的Bukit Merah Ridge是其中一个蔡女士申购未果的预购组屋项目。"></div><p align="center"><em>位于红山的Bukit Merah Ridge是其中一个蔡女士申购未果的预购组屋项目。</em></p>
 
 位于红山的Bukit Merah Ridge是其中一个蔡女士申购未果的预购组屋项目。（建屋局）
 
@@ -1252,7 +1042,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 抽到的排队号码是否靠前，全凭运气，所有人的起跑点皆一致。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052508im_/https:/cassette.sphdigital.com.sg/image/redants/bcd5e33b5cd120ca6115b6e1b324916d343a782519e17662214250e968e5967e?w=800&quality=65" alt="一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。"></div><p align="center"><em>一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/bcd5e33b5cd120ca6115b6e1b324916d343a782519e17662214250e968e5967e?w=800&ssl=1&quality=60" alt="一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。"></div><p align="center"><em>一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。</em></p>
 
 一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。（海峡时报）
 
@@ -1289,14 +1079,6 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 运气好抽到黄金地段单位，那就谢天谢地，恭喜恭喜。
 
 运气太背，屡次尝试屡次碰壁，也不好责怪制度，否则，这跟买了多多没中奖，还跑去跟博彩公司投诉有何不同？
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052508im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419052508im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419052508im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419052508im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
 
 標籤：新加坡、组屋、预购组屋、黄金地段、运气
 
@@ -1386,11 +1168,11 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 ---
 ### 13次申请BTO组屋次次落空　是运气太背还是眼光过高？
 
-*2026-03-11 14:33*
+*2026-03-11 14:33｜李国豪*
 
 剩余组屋不等于一开始没人选购 点击阅读全文。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419044532im_/https:/cassette.sphdigital.com.sg/image/redants/ccfc4ea765e1dc5707926725925cc3ed972fadd84910112b93befc1ad4680d18?w=800&quality=75" alt="一名女子声称，自己在3年里连续申请13次预购组屋，但都失败告终。"></div><p align="center"><em>一名女子声称，自己在3年里连续申请13次预购组屋，但都失败告终。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/ccfc4ea765e1dc5707926725925cc3ed972fadd84910112b93befc1ad4680d18?w=800&ssl=1&quality=75" alt="一名女子声称，自己在3年里连续申请13次预购组屋，但都失败告终。"></div><p align="center"><em>一名女子声称，自己在3年里连续申请13次预购组屋，但都失败告终。</em></p>
 
 一名女子声称，自己在3年里连续申请13次预购组屋，但都失败告终。（红蚂蚁制图）
 
@@ -1428,7 +1210,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 不过，该名女子随后也在另一部视频中强调，她质疑的是，为何她持续扑空的同时，相关组屋项目，却总会余下数量不小的剩余单位。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419044532im_/https:/cassette.sphdigital.com.sg/image/redants/733bb6d7c176e133759eb4b2267f747cc0745d6c05a24b0f38c0c68f70f68b1d?w=800&quality=75" alt="申购组屋是许多新加坡人的人生大事。"></div><p align="center"><em>申购组屋是许多新加坡人的人生大事。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/733bb6d7c176e133759eb4b2267f747cc0745d6c05a24b0f38c0c68f70f68b1d?w=800&ssl=1&quality=75" alt="申购组屋是许多新加坡人的人生大事。"></div><p align="center"><em>申购组屋是许多新加坡人的人生大事。</em></p>
 
 申购组屋是许多新加坡人的人生大事。（联合早报）
 
@@ -1458,23 +1240,15 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 毕竟，面向全新加坡八成人口的组屋政策，要做到面面俱到，永远尽如人意，也是有点强人所难。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419044532im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419044532im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419044532im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419044532im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
 標籤：新加坡、组屋、预购组屋、建屋局、剩余组屋、黄金地段组屋
 
 
 ---
 ### 伊朗战事推高全球油价　新加坡人已经开始感到切肤之痛
 
-*2026-03-11 12:30*
+*2026-03-11 12:30｜张丽苹*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052726im_/https:/cassette.sphdigital.com.sg/image/redants/69feaf3132a767aaf45679f270bfa03fac0715aab8605a1f7baeeb340e938b3d?w=800&quality=75" alt="受中东局势影响，新加坡汽油零售价连续上涨，其中四家业者把车主常用的95辛烷值（Octane 95）汽油售价，上调至每公升3元以上。图为2026年3月10日早上，在蚬壳（Shell）加油站的95辛烷值汽油售价，已上调至每公升3.31元。"></div><p align="center"><em>受中东局势影响，新加坡汽油零售价连续上涨，其中四家业者把车主常用的95辛烷值（Octane 95）汽油售价，上调至每公升3元以上。图为2026年3月10日早上，在蚬壳（Shell）加油站的95辛烷值汽油售价，已上调至每公升3.31元。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/69feaf3132a767aaf45679f270bfa03fac0715aab8605a1f7baeeb340e938b3d?w=800&ssl=1&quality=75" alt="受中东局势影响，新加坡汽油零售价连续上涨，其中四家业者把车主常用的95辛烷值（Octane 95）汽油售价，上调至每公升3元以上。图为2026年3月10日早上，在蚬壳（Shell）加油站的95辛烷值汽油售价，已上调至每公升3.31元。"></div><p align="center"><em>受中东局势影响，新加坡汽油零售价连续上涨，其中四家业者把车主常用的95辛烷值（Octane 95）汽油售价，上调至每公升3元以上。图为2026年3月10日早上，在蚬壳（Shell）加油站的95辛烷值汽油售价，已上调至每公升3.31元。</em></p>
 
 受中东局势影响，新加坡汽油零售价连续上涨，其中四家业者把车主常用的95辛烷值（Octane 95）汽油售价，上调至每公升3元以上。图为2026年3月10日早上，在蚬壳（Shell）加油站的95辛烷值汽油售价，已上调至每公升3.31元。（联合早报）
 
@@ -1488,7 +1262,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 美国和以色列2月28日开始攻打伊朗后，布伦特原油价格在3月9日飙升至每桶119美元，创四年来新高。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052726im_/https:/cassette.sphdigital.com.sg/image/redants/492523965bed8cdc6e5eb0697bf920c820d96383f47f35a6063cfc78a28381f2?w=800&quality=75" alt="伊朗首都德黑兰的一些建筑物在战争中遭袭击。"></div><p align="center"><em>伊朗首都德黑兰的一些建筑物在战争中遭袭击。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/492523965bed8cdc6e5eb0697bf920c820d96383f47f35a6063cfc78a28381f2?w=800&ssl=1&quality=75" alt="伊朗首都德黑兰的一些建筑物在战争中遭袭击。"></div><p align="center"><em>伊朗首都德黑兰的一些建筑物在战争中遭袭击。</em></p>
 
 伊朗首都德黑兰的一些建筑物在战争中遭袭击。（路透社）
 
@@ -1504,7 +1278,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 一名康福德高的年长司机私下告诉红蚂蚁，现在津贴油的价格约为2新元，如果价格持续飙升至每公升超过3.5新元，他就要考虑退还执照暂时不开德士了，因为实在吃不消。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052726im_/https:/cassette.sphdigital.com.sg/image/redants/d9445aede6c870316d21e1bb1c27632544479063ef8f4e262ff09aeebaeee987?w=800&quality=75" alt="康福德高德士。"></div><p align="center"><em>康福德高德士。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/d9445aede6c870316d21e1bb1c27632544479063ef8f4e262ff09aeebaeee987?w=800&ssl=1&quality=75" alt="康福德高德士。"></div><p align="center"><em>康福德高德士。</em></p>
 
 康福德高德士。（联合早报）
 
@@ -1512,7 +1286,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 国际油价飙升，首当其冲的另一群新加坡人，就是那些想来一个“说走就走”旅行的人，以及那些还未在来临6月学校假期购买机票出国旅行的人。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052726im_/https:/cassette.sphdigital.com.sg/image/redants/c0bca73635117df6c8961d7474ee24bcff3108429227d9fd250b4487c23ec3f2?w=800&quality=75" alt="樟宜机场第一搭客大厦的离境大厅。"></div><p align="center"><em>樟宜机场第一搭客大厦的离境大厅。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/c0bca73635117df6c8961d7474ee24bcff3108429227d9fd250b4487c23ec3f2?w=800&ssl=1&quality=75" alt="樟宜机场第一搭客大厦的离境大厅。"></div><p align="center"><em>樟宜机场第一搭客大厦的离境大厅。</em></p>
 
 樟宜机场第一搭客大厦的离境大厅。（海峡时报）
 
@@ -1524,13 +1298,13 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 新航手机应用的实时价格显示，往返新加坡和韩国首尔的最便宜经济舱机票需要1652新元。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052726im_/https:/cassette.sphdigital.com.sg/image/redants/14618a59863f7cb2de81f23228530146aa10b94bb66e2090b941227159577079?w=800&quality=75" alt="近期搭乘新航从新加坡飞韩国首尔的机票价格。"></div><p align="center"><em>近期搭乘新航从新加坡飞韩国首尔的机票价格。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/14618a59863f7cb2de81f23228530146aa10b94bb66e2090b941227159577079?w=800&ssl=1&quality=75" alt="近期搭乘新航从新加坡飞韩国首尔的机票价格。"></div><p align="center"><em>近期搭乘新航从新加坡飞韩国首尔的机票价格。</em></p>
 
 近期搭乘新航从新加坡飞韩国首尔的机票价格。（新航应用价格查询截图）
 
 而往返新加坡和日本东京的最便宜经济舱机票，也要1834新元。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052726im_/https:/cassette.sphdigital.com.sg/image/redants/a841cece80130a648f2d4eac208792b1c501c6bc05f4739984ad132082dcf561?w=800&quality=75" alt="近期搭乘新航从新加坡飞日本东京的机票价格。"></div><p align="center"><em>近期搭乘新航从新加坡飞日本东京的机票价格。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/a841cece80130a648f2d4eac208792b1c501c6bc05f4739984ad132082dcf561?w=800&ssl=1&quality=75" alt="近期搭乘新航从新加坡飞日本东京的机票价格。"></div><p align="center"><em>近期搭乘新航从新加坡飞日本东京的机票价格。</em></p>
 
 近期搭乘新航从新加坡飞日本东京的机票价格。（新航应用价格查询截图）
 
@@ -1546,7 +1320,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 越南航空的机票价格有可能上涨高达70%。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052726im_/https:/cassette.sphdigital.com.sg/image/redants/da495a5397a4f205987baecf74e8ac3b75b4f32bb6647588a5ad1dfa6b4190ec?w=800&quality=75" alt="开战后，霍尔木兹海峡被伊朗革命卫队控制，目前所有船只皆无法通行。"></div><p align="center"><em>开战后，霍尔木兹海峡被伊朗革命卫队控制，目前所有船只皆无法通行。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/da495a5397a4f205987baecf74e8ac3b75b4f32bb6647588a5ad1dfa6b4190ec?w=800&ssl=1&quality=75" alt="开战后，霍尔木兹海峡被伊朗革命卫队控制，目前所有船只皆无法通行。"></div><p align="center"><em>开战后，霍尔木兹海峡被伊朗革命卫队控制，目前所有船只皆无法通行。</em></p>
 
 开战后，霍尔木兹海峡被伊朗革命卫队控制，目前所有船只皆无法通行。（法新社）
 
@@ -1554,7 +1328,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 自战事开打后，伊朗革命卫队就第一时间控制住霍尔木兹海峡的通行，阻碍全球能源的航运，导致每天2000万桶石油运不出去。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052726im_/https:/cassette.sphdigital.com.sg/image/redants/90147555bcf550c7f0a58a2699645926dd63863126d73411f81315fa0bea67e4?w=800&quality=75" alt="鸟瞰霍尔木兹海峡。"></div><p align="center"><em>鸟瞰霍尔木兹海峡。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/90147555bcf550c7f0a58a2699645926dd63863126d73411f81315fa0bea67e4?w=800&ssl=1&quality=75" alt="鸟瞰霍尔木兹海峡。"></div><p align="center"><em>鸟瞰霍尔木兹海峡。</em></p>
 
 鸟瞰霍尔木兹海峡。（路透社）
 
@@ -1570,21 +1344,17 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 今年初好不容易才从物价上涨的压力稍微缓过来的新加坡民众，看来又得开始勒紧裤腰带过日子了。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419052726im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419052726im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419052726im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419052726im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
 標籤：中东、伊朗、原油价格、原油、机票价格、油价
 
 
 ---
 ### 健身房多几间，肚腩就少几寸？　马国健身房执照费骤减80%对抗肥胖
 
-*2026-03-10 10:23*
+*2026-03-10 10:23｜陈慧婷*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/28bd721a99941dedda71297c452ed2135bedf1eeb911873d1de9ff8ccb8fda3e?w=800&ssl=1&quality=75" alt="不上健身房的理由千百种：生活忙碌、下班太累、会员费昂贵等。"></div><p align="center"><em>不上健身房的理由千百种：生活忙碌、下班太累、会员费昂贵等。</em></p>
+
+不上健身房的理由千百种：生活忙碌、下班太累、会员费昂贵等。（网络截图）
 
 如果有一天医生告诉你：体重超标，需要减肥，你大概会听到这条最经典的建议——管住嘴，迈开腿。
 
@@ -1606,6 +1376,8 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 马来西亚健身房企业家协会主席K. Krishnakumar表示，执照费通常只占总运营成本的10%至20%，而最大的支出仍然是：租金、电费和水费、员工工资和器材维护等。
 
+“这次减费确实能带来一些‘喘息空间’，但不会导致健身房数量突然激增。”
+
 毕竟，人们不去健身房，理由千百种，未必只是因为健身房不够多。
 
 有些人是因为下班太累，有些人是因为懒，还有些人则担心自己办了会员却只去三次。最常见的情况是： 办卡时雄心壮志，三个月后卡片却依然安静地躺在钱包里。
@@ -1622,15 +1394,21 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 不少使用者的食量明显变小，一些餐厅甚至开始推出“迷你餐”。
 
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/5895f2d48d584c07321e48627f93fc5b5add2a60a99563635cef3b74c3d15dfd?w=800&ssl=1&quality=75" alt="美国餐饮业者纷纷为因使用减肥药而食欲大减的顾客推出小份餐点，图为纽约餐馆Clinton Hall售卖的正常版与迷你版汉堡套餐。"></div><p align="center"><em>美国餐饮业者纷纷为因使用减肥药而食欲大减的顾客推出小份餐点，图为纽约餐馆Clinton Hall售卖的正常版与迷你版汉堡套餐。</em></p>
+
 美国餐饮业者纷纷为因使用减肥药而食欲大减的顾客推出小份餐点，图为纽约餐馆Clinton Hall售卖的正常版与迷你版汉堡套餐。（clintonhallny IG）
 
 在东南亚，马国的肥胖问题排名第二，新加坡在这个排行榜上也仍然紧邻马国，排在第三。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/1a9a3e140224b2cf8f0bedfdf14928a6ce0f05f0b3d5ed79a860a5a5ab522dca?w=800&ssl=1&quality=75" alt="Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡是东南亚人口超重第三多的国家。"></div><p align="center"><em>Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡是东南亚人口超重第三多的国家。</em></p>
 
 Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡是东南亚人口超重第三多的国家。（seasia.news IG）
 
 根据2024年全国人口健康调查，新加坡成年人的肥胖率约为12.7%，超重比例达到27.4%。如果把两者加起来，超过四成的人体重已经高于理想水平。
 
 更值得注意的是，大约43.6%的成年人存在腹部肥胖，也就是俗称的“大肚腩”。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/26fcf3bbef6f511cccaa27cdb208e735193eb8356c8e4db6b7ad34b26ddf7b27?w=800&ssl=1&quality=75" alt="本地男性的肥胖率13.1%，略高于女性的12.3%；30岁至39岁人口的肥胖率最高，达14.9%。"></div><p align="center"><em>本地男性的肥胖率13.1%，略高于女性的12.3%；30岁至39岁人口的肥胖率最高，达14.9%。</em></p>
 
 本地男性的肥胖率13.1%，略高于女性的12.3%；30岁至39岁人口的肥胖率最高，达14.9%。（联合早报）
 
@@ -1640,7 +1418,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 不过，即使政策再多，变瘦与否最终还是取决于自己的意志力——看你是否愿意放下手中的炸鸡和奶茶，去跑步、举铁，或者骑上单车。
 
-肥胖 肥胖率 运动 健身房
+標籤：肥胖、肥胖率、运动、健身房
 
 
 ---
@@ -1706,9 +1484,9 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 ---
 ### 大学毕业生全职就业率持续滑落　是他们太挑还是生不逢时？
 
-*2026-03-06 15:11*
+*2026-03-06 15:11｜李国豪*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260815155600im_/https:/cassette.sphdigital.com.sg/image/redants/21f8f1ac9862d520c2d34685676150394e62cffdba60a397d3be09190a373573?w=800&quality=75" alt="数据显示，有更高比例的应届大学毕业生陷入毕业即失业的困境。"></div><p align="center"><em>数据显示，有更高比例的应届大学毕业生陷入毕业即失业的困境。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/21f8f1ac9862d520c2d34685676150394e62cffdba60a397d3be09190a373573?w=800&ssl=1&quality=75" alt="数据显示，有更高比例的应届大学毕业生陷入毕业即失业的困境。"></div><p align="center"><em>数据显示，有更高比例的应届大学毕业生陷入毕业即失业的困境。</em></p>
 
 数据显示，有更高比例的应届大学毕业生陷入毕业即失业的困境。（联合早报）
 
@@ -1750,7 +1528,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 应届大学毕业生就业率降低，更有可能是“心有余而‘班’不足”。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260815155600im_/https:/cassette.sphdigital.com.sg/image/redants/fa807f7a265dc886733b0788479c52230e7342e6acfedbc895732fb9ca2f5cf5?w=800&quality=75" alt="（资料来源：大学毕业生就业调查报告 制图：李国豪）"></div><p align="center"><em>（资料来源：大学毕业生就业调查报告 制图：李国豪）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/fa807f7a265dc886733b0788479c52230e7342e6acfedbc895732fb9ca2f5cf5?w=800&ssl=1&quality=75" alt="（资料来源：大学毕业生就业调查报告 制图：李国豪）"></div><p align="center"><em>（资料来源：大学毕业生就业调查报告 制图：李国豪）</em></p>
 
 其中，与科技业、金融业及出口导向型产业相关的领域，由于经济的不确定性而采取较保守的招聘策略。
 
@@ -1764,7 +1542,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 每月1800新元至2400新元培训津贴过低，以及见习生无法保障能在同一公司转正等因素，都可能导致应届毕业生不愿在此计划下“浪费时间”。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260815155600im_/https:/cassette.sphdigital.com.sg/image/redants/7ee071ad66f5794ec2c7a79ef853fd94fca57a3085671a3fcc8fbcb37450762e?w=800&quality=75" alt="本地应届大学毕业生就业率持续下滑。"></div><p align="center"><em>本地应届大学毕业生就业率持续下滑。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/7ee071ad66f5794ec2c7a79ef853fd94fca57a3085671a3fcc8fbcb37450762e?w=800&ssl=1&quality=75" alt="本地应届大学毕业生就业率持续下滑。"></div><p align="center"><em>本地应届大学毕业生就业率持续下滑。</em></p>
 
 本地应届大学毕业生就业率持续下滑。（联合早报）
 
@@ -1782,7 +1560,11 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 ---
 ### 美以空袭伊朗既快且狠　“东升西降”论调有破功之虞？
 
-*2026-03-05 15:18*
+*2026-03-05 15:18｜李国豪*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/2a75cdd94118dce13e045a087d69e6cb0cc3c052130c167509b300644c5faef0?w=800&ssl=1&quality=75" alt="美以联军持续对伊朗境内的军事目标展开打击。"></div><p align="center"><em>美以联军持续对伊朗境内的军事目标展开打击。</em></p>
+
+美以联军持续对伊朗境内的军事目标展开打击。（法新社）
 
 距离委内瑞拉前总统马杜罗遭美军活捉刚过两个月，美国总统特朗普再度下令美军出动，和以色列联合袭击伊朗。
 
@@ -1800,6 +1582,8 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 香港中文大学（深圳）公共政策学院院长郑永年则称，尽管中国国内有声音指美国正在衰退，但美军一系列军事行动显示， 美国仍保持强大的经济能力，并在全球拥有无可匹敌的军事力量。
 
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/4314b1711d8da5a57a061048b562a430ce2d9757f85a4df2829451f14e5f654d?w=800&ssl=1&quality=75" alt="美以联军持续对伊朗境内军事目标进行打击。"></div><p align="center"><em>美以联军持续对伊朗境内军事目标进行打击。</em></p>
+
 美以联军持续对伊朗境内军事目标进行打击。（路透社）
 
 此外，华盛顿近几个月虽然分别在拉丁美洲及中东展开雷厉风行的军事行动，但意在沛公的企图明显。
@@ -1813,6 +1597,8 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 大宗商品分析机构Kpler的数据显示， 中国去年有17%的进口原油来自伊朗及委内瑞拉。
 
 伊朗及委内瑞拉长期遭国际制裁，中国往往能以折扣价从这两个国家购买原油。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/1559f96aedf933203ed8a11ea702b6b882ea44e9a25698d9323072c7018e28a5?w=800&ssl=1&quality=75" alt="霍尔木兹海峡遭封锁，将对中国的能源供应造成冲击。"></div><p align="center"><em>霍尔木兹海峡遭封锁，将对中国的能源供应造成冲击。</em></p>
 
 霍尔木兹海峡遭封锁，将对中国的能源供应造成冲击。（路透社）
 
@@ -1830,9 +1616,9 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 特朗普及中国国家主席习近平将于本月底会晤，有分析指出，针对伊朗及委内瑞拉的军事行动取得成功，将增加美国的谈判筹码。
 
-习特会预计将于本月底登场。（路透社）
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/8e7549e9fe70805f476e67f04c4cae14d7980035900a83144e22671ba0be1a16?w=800&ssl=1&quality=75" alt="习特会预计将于本月底登场。"></div><p align="center"><em>习特会预计将于本月底登场。</em></p>
 
-但中美竞争的天平不尽然会向美国倾斜。
+习特会预计将于本月底登场。（路透社）
 
 美国对伊朗展开袭击的合法性持续遭受质疑，亦加深了部分欧洲国家对美国作为盟友可靠性的担忧， 这或有助于北京推进其战略目标，即把自身定位为在全球抗衡美国的稳定力量。
 
@@ -1842,15 +1628,15 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 过去美国曾深陷伊拉克及阿富汗战争泥淖，两场中东战役的旷日持久，就显著拖慢了美国当时“重返亚太”的进度，一些分析指出，中国正是在这段空窗期，大幅扩张了在本区域的势力及影响力。
 
-伊朗 美国 以色列 中国 冲突 东升西降
+標籤：伊朗、美国、以色列、中国、冲突、东升西降
 
 
 ---
 ### 做到老OK？　新加坡退休年龄再上调，年长者多选择重新雇佣
 
-*2026-03-04 10:36*
+*2026-03-04 10:36｜陈慧婷*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/3186a9aaa2661da212d968e41de9335d72954a8958807c5eb59ca80c7f833962?w=800&quality=75" alt="从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁。"></div><p align="center"><em>从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/3186a9aaa2661da212d968e41de9335d72954a8958807c5eb59ca80c7f833962?w=800&ssl=1&quality=75" alt="从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁。"></div><p align="center"><em>从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁。</em></p>
 
 从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁。（联合早报）
 
@@ -1858,11 +1644,11 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 虽然这项政策修改几年前已宣布，算不上“新”闻，但如今距离实施只剩几个月，难免又掀起一波舆论：“政府是不是要人民做到老、做到死、做到最后一口气？”
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/a5bc92101e592f8c368266ea6dea4e60cad9e62ca784589efcfa9de290820318?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/a5bc92101e592f8c368266ea6dea4e60cad9e62ca784589efcfa9de290820318?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/4174cc397eb64516e9bc7ef62cdb4b0540192a70afb087631423291e12995267?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/4174cc397eb64516e9bc7ef62cdb4b0540192a70afb087631423291e12995267?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/c663c441beda9138475eba412e08cf22363176c1b01315b26a9bd61b8b965f28?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/c663c441beda9138475eba412e08cf22363176c1b01315b26a9bd61b8b965f28?w=800&ssl=1&quality=75"></div>
 
 其实，这项政策并不是要强迫年长员工继续工作，而是为他们提供更多选择。到达退休年龄时，雇主不能仅以“年龄大”为由要求员工离职，是否继续工作完全取决于个人意愿。
 
@@ -1880,7 +1666,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 55岁以上到65岁的员工，他们的雇主必须多支付0.5个百分点的公积金缴交率，帮助年长员工积累退休储蓄。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/d6626ccaf39761de941ccd67d3d229dc77bb8f2a52411533f2575995fc9302c5?w=800&quality=75" alt="为减轻雇主负担，在过渡性公积金抵消计划（CPF Transition Offset）下，政府承担一半的费用后，雇主只须多支付0.25个百分点的缴交率，为期一年。"></div><p align="center"><em>为减轻雇主负担，在过渡性公积金抵消计划（CPF Transition Offset）下，政府承担一半的费用后，雇主只须多支付0.25个百分点的缴交率，为期一年。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/d6626ccaf39761de941ccd67d3d229dc77bb8f2a52411533f2575995fc9302c5?w=800&ssl=1&quality=75" alt="为减轻雇主负担，在过渡性公积金抵消计划（CPF Transition Offset）下，政府承担一半的费用后，雇主只须多支付0.25个百分点的缴交率，为期一年。"></div><p align="center"><em>为减轻雇主负担，在过渡性公积金抵消计划（CPF Transition Offset）下，政府承担一半的费用后，雇主只须多支付0.25个百分点的缴交率，为期一年。</em></p>
 
 为减轻雇主负担，在过渡性公积金抵消计划（CPF Transition Offset）下，政府承担一半的费用后，雇主只须多支付0.25个百分点的缴交率，为期一年。（海峡时报）
 
@@ -1888,15 +1674,15 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 “提高退休年龄并非坏事，关键在于你如何看待它。如今许多年长者更健康，而且确实希望继续工作，因为这能让他们保持活跃并维持社交联系。退休年龄并不意味着强迫人们工作，它只是为那些有能力、也愿意继续工作的人提供一个选择。”
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/d67b2b7f977532d8bb9c525515705151364963a483aecd29af04ecd38ef94556?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/d67b2b7f977532d8bb9c525515705151364963a483aecd29af04ecd38ef94556?w=800&ssl=1&quality=75"></div>
 
 “我欢迎提高退休年龄的想法，并希望有关部门能够为65岁以上、愿意继续工作的年长者创造更多灵活的就业机会。”
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/a955bb5a9948c3088404d330e669db07012ead5ed8d6ff6ab57eee733feececf?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/a955bb5a9948c3088404d330e669db07012ead5ed8d6ff6ab57eee733feececf?w=800&ssl=1&quality=75"></div>
 
 “这是一个非常有远见、深思熟虑的举措。提高退休年龄，让希望继续贡献的年长者有机会这样做，同时也增强了退休保障。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/c390f15bab43730a4575a95b48fc35b671febb652a1201f482d41df0e88f1fee?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/c390f15bab43730a4575a95b48fc35b671febb652a1201f482d41df0e88f1fee?w=800&ssl=1&quality=75"></div>
 
 综合多项调查的结果，年长者确实有意愿继续工作。
 
@@ -1912,7 +1698,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 这不仅反映了年长员工保持经济活跃的强烈意愿，也显示市场上支持年长者就业的机会正在增加。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/a4e7a2458f7cc106f252658b0db1d36c3a36a5c8b1db650ad2d8c96c03ad64ee?w=800&quality=75" alt="随着年龄增长，年长员工更想延迟退休。"></div><p align="center"><em>随着年龄增长，年长员工更想延迟退休。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/a4e7a2458f7cc106f252658b0db1d36c3a36a5c8b1db650ad2d8c96c03ad64ee?w=800&ssl=1&quality=75" alt="随着年龄增长，年长员工更想延迟退休。"></div><p align="center"><em>随着年龄增长，年长员工更想延迟退休。</em></p>
 
 随着年龄增长，年长员工更想延迟退休。（海峡时报）
 
@@ -1928,7 +1714,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 受访者延迟退休的三大原因依次为：工作能让人保持活跃、让生活更有意义，以及维持活跃的社交圈。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/1264b9d5cbcf75618009186fe50ee2e7128be4a91b19c45321b93e5b396dc664?w=800&quality=75" alt="相比之下，与金钱相关的因素，如为偿还房贷、车贷及其他生活开支等，反而不是年长者持续工作的主要动力。"></div><p align="center"><em>相比之下，与金钱相关的因素，如为偿还房贷、车贷及其他生活开支等，反而不是年长者持续工作的主要动力。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/1264b9d5cbcf75618009186fe50ee2e7128be4a91b19c45321b93e5b396dc664?w=800&ssl=1&quality=75" alt="相比之下，与金钱相关的因素，如为偿还房贷、车贷及其他生活开支等，反而不是年长者持续工作的主要动力。"></div><p align="center"><em>相比之下，与金钱相关的因素，如为偿还房贷、车贷及其他生活开支等，反而不是年长者持续工作的主要动力。</em></p>
 
 相比之下，与金钱相关的因素，如为偿还房贷、车贷及其他生活开支等，反而不是年长者持续工作的主要动力。（海峡时报）
 
@@ -1941,14 +1727,6 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 当然，工作并非退休后保持活跃的唯一方式。但退休生活的质量，往往取决于三大关键因素： 健康 、 社交 与 财务 。
 
 若能提前规划，年老时便能拥有更多选择权，决定何时退休、如何退休，以及退休后想过什么样的生活。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260419042729im_/https:/cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
 
 標籤：退休、年长者
 
@@ -2038,15 +1816,17 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 ---
 ### 151亿的盈余怎么解释，可否让大家先爽一下？　财爷这样说
 
-*2026-02-27 03:06*
+*2026-02-27 03:06｜许耀泉*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/e05bb6d7841854ee4c9f8075753e192f8606a4e38752f03b6c2871c8c9f96a7c?w=800&ssl=1&quality=75" alt="新加坡2025财年的盈余达到151亿新元，比最初预估的68.1亿新元高出许多。"></div><p align="center"><em>新加坡2025财年的盈余达到151亿新元，比最初预估的68.1亿新元高出许多。</em></p>
+
+新加坡2025财年的盈余达到151亿新元，比最初预估的68.1亿新元高出许多。（海峡时报）
 
 如果现在有人答应总理兼财政部长黄循财，能为他实现任何愿望，红蚂蚁猜，他会希望“钱财不可露眼”这句话，也适用于财政预算案。
 
 因为本届财政预算案一披露政府在2025财政年度的盈余达到151亿新元，这个数字就成了许多人关注的焦点，相关问题纷至沓来，但主要围绕着两个主题：
 
-* 政府是不是征税太多？
-
-* 哇，原来政府手头这么宽裕，分一点给大家解解燃眉之急/慰劳一下大家/表示一点心意如何？
+哇，原来政府手头这么宽裕，分一点给大家解解燃眉之急/慰劳一下大家/表示一点心意如何？
 
 因此，黄循财2月26日在国会上总结财政预算案辩论时，花了不少时间回答以上问题，并将其中内容归纳为： 新加坡的财政策略是否足以应付眼前的挑战，并且为未来打下良好基础？
 
@@ -2058,17 +1838,21 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 答： 政府在2020年代初便预计，医疗支出会随着我国人口老化大幅增加，这个增幅不只显著，还是永久的。为了应付这方面的支出，政府尝试了不同对策，但发现消费税还是唯一一个覆盖面广泛，且可持续的选择。即便如此，政府还是尽量减轻消费税上调对国人的影响。
 
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/2f0e763544cbb194d8d8bcfd8f216307f4b5304e03f9407cb9bb2ce4c035d10c?w=800&ssl=1&quality=75" alt="消费税补助券是政府为人们减轻消费税负担的其中一个方式。"></div><p align="center"><em>消费税补助券是政府为人们减轻消费税负担的其中一个方式。</em></p>
+
 消费税补助券是政府为人们减轻消费税负担的其中一个方式。（截图）
 
 另外，企业所得税虽然增加了，但这也是2023财年即将结束时才开始的事，原因是我们在2024年和2025年的经济增长高于预期，以及来自几个主要经济领域的跨国企业收入增加。
 
-_然而，这笔收入不是“包吃”，以这种不确定的收入来源应付长久的医疗开支，是不负责任的做法。_
+然而，这笔收入不是“包吃”，以这种不确定的收入来源应付长久的医疗开支，是不负责任的做法。
 
 况且，政府在其他方面的开支还在增加。以国防开支为例，国防部的预算目前是国内生产总值（GDP）的3%，这个数字包括国防部和新加坡武装部队在网络安全方面的开销，却不包括国防部以外的网络安全开销，例如数码发展及新闻部和网络安全局。
 
 答： 简单地说，财政盈余的意思就是政府 在某一个年份里，收入比开支还多 。就新加坡而言，收入不只是从家庭和企业征收的税金而已，还包括相当可观的净投资回报（NIRC）。
 
-_如果不算这笔投资回报，政府的开支其实比收入还多。_
+如果不算这笔投资回报，政府的开支其实比收入还多。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/57dea84f15705b26e6a7fc4ec843fff9759df0fa3754329b89fc618fef80e507?w=800&ssl=1&quality=75" alt="新加坡政府的投资，由政府投资公司（GIC）和淡马锡控股等机构负责。"></div><p align="center"><em>新加坡政府的投资，由政府投资公司（GIC）和淡马锡控股等机构负责。</em></p>
 
 新加坡政府的投资，由政府投资公司（GIC）和淡马锡控股等机构负责。（联合早报）
 
@@ -2084,17 +1868,19 @@ _如果不算这笔投资回报，政府的开支其实比收入还多。_
 
 李显龙资政夫人何晶2月25日在脸书发文提醒，新加坡政府应该遵守财政纪律，归还为了应对冠病疫情所提取的储备金。
 
+“别像‘阿舍仔（闽南语，指纨绔子弟）’一样，只想着如何花钱，毫不考虑我们对先辈的责任，他们努力为后代（包括我们这一代）累积储备金。” “我们在淡马锡控股、政府投资公司以及（在较小程度上）金融管理局的资产越多，能获得投资回报的基础就更大，以支持我们的各项开支，尤其是社会开支。”
+
 财政盈余毕竟不是一个人私房钱，该怎么用，大家都有看法，不知蚁粉怎么看？
 
-财政预测精准度 财政预算案 消费税 消费税补助券 黄循财
+標籤：财政预测精准度、财政预算案、消费税、消费税补助券、黄循财
 
 
 ---
 ### Deliveroo退出新加坡市场　网民掀起“可惜不是你”的哀悼？
 
-*2026-02-26 14:36*
+*2026-02-26 14:36｜李国豪*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260712001530im_/https:/cassette.sphdigital.com.sg/image/redants/1fc3aaded0d10dacd46628919ddbcf94d7a37a00e0dd96da54bacdc8ab901706?w=800&quality=75" alt="送餐平台Deliveroo将在3月初退出本地市场。"></div><p align="center"><em>送餐平台Deliveroo将在3月初退出本地市场。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/1fc3aaded0d10dacd46628919ddbcf94d7a37a00e0dd96da54bacdc8ab901706?w=800&ssl=1&quality=75" alt="送餐平台Deliveroo将在3月初退出本地市场。"></div><p align="center"><em>送餐平台Deliveroo将在3月初退出本地市场。</em></p>
 
 送餐平台Deliveroo将在3月初退出本地市场。（联合早报）
 
@@ -2108,7 +1894,7 @@ _如果不算这笔投资回报，政府的开支其实比收入还多。_
 
 消费者支付的送餐费，以及餐厅付给平台的佣金会不会攀高？送餐员的收入会不会遭进一步压缩？
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260712001530im_/https:/cassette.sphdigital.com.sg/image/redants/836117487612575f4ff219a4123a2c7ef9c589d8b31279b5dd0652b645f793dc?w=800&quality=75" alt="随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。"></div><p align="center"><em>随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/836117487612575f4ff219a4123a2c7ef9c589d8b31279b5dd0652b645f793dc?w=800&ssl=1&quality=75" alt="随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。"></div><p align="center"><em>随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。</em></p>
 
 随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。（联合早报）
 
@@ -2128,7 +1914,7 @@ Deliveroo叫好不叫座，凸显了一个不中听的现实： 做生意不是�
 
 但转亏为盈的过程，势必少不了商业模式的合理化，用白话文来说，便是降低成本，提高售价，对公司旗下员工及顾客而言，自然并非好消息。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260712001530im_/https:/cassette.sphdigital.com.sg/image/redants/1a2e11e345e6cf94b9b10c7c27f541b1712596867415467a30a86423ead67490?w=800&quality=75" alt="Grab去年首度转亏为盈。"></div><p align="center"><em>Grab去年首度转亏为盈。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/1a2e11e345e6cf94b9b10c7c27f541b1712596867415467a30a86423ead67490?w=800&ssl=1&quality=75" alt="Grab去年首度转亏为盈。"></div><p align="center"><em>Grab去年首度转亏为盈。</em></p>
 
 Grab去年首度转亏为盈。（联合早报）
 
@@ -2142,7 +1928,7 @@ Grab去年首度转亏为盈。（联合早报）
 
 竞争对手逐一被挤出市场，也导致餐饮业者和送餐员逐渐丧失面对送餐平台业者的议价能力。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260712001530im_/https:/cassette.sphdigital.com.sg/image/redants/aa39c944a9628611d346fbd760d60005f9324175159b61624fc74a02ecc3839b?w=800&quality=75" alt="本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。"></div><p align="center"><em>本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/aa39c944a9628611d346fbd760d60005f9324175159b61624fc74a02ecc3839b?w=800&ssl=1&quality=75" alt="本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。"></div><p align="center"><em>本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。</em></p>
 
 本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。（联合早报）
 
@@ -2162,11 +1948,11 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 ---
 ### 冬奥场上的时间管理大师　同时教导13国选手的他有何过人之处？
 
-*2026-02-26 12:35*
+*2026-02-26 12:35｜陈慧婷*
 
 能在15分钟内“切换身份” 点击阅读全文。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260818055533im_/https:/cassette.sphdigital.com.sg/image/redants/0ca270f3dca2fac531388e71c83357c49701eb6a239a62776ea52f9fa32e691c?w=800&quality=75" alt="里肖身穿法国（左起）、加拿大和美国队的外套，指导选手比赛。"></div><p align="center"><em>里肖身穿法国（左起）、加拿大和美国队的外套，指导选手比赛。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/0ca270f3dca2fac531388e71c83357c49701eb6a239a62776ea52f9fa32e691c?w=800&ssl=1&quality=75" alt="里肖身穿法国（左起）、加拿大和美国队的外套，指导选手比赛。"></div><p align="center"><em>里肖身穿法国（左起）、加拿大和美国队的外套，指导选手比赛。</em></p>
 
 里肖身穿法国（左起）、加拿大和美国队的外套，指导选手比赛。 （电视截图/里肖Instagram）
 
@@ -2204,7 +1990,7 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 “当我换上那件外套，就像变身成正在与我并肩作战的滑冰运动员。我会根据选手的国籍、性格，以及他们希望或需要我扮演的角色，呈现出不同的自己。有时是温柔的安慰，有时则是更直接的提醒。”
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260818055533im_/https:/cassette.sphdigital.com.sg/image/redants/cc63922ca9d207bd21e279203b7c11b0504db0b83a58c4198caac6fb4297633f?w=800&quality=65" alt="里肖针对不同文化背景、技术特点和心理状态，与每一位弟子都有不同的沟通方式。"></div><p align="center"><em>里肖针对不同文化背景、技术特点和心理状态，与每一位弟子都有不同的沟通方式。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/cc63922ca9d207bd21e279203b7c11b0504db0b83a58c4198caac6fb4297633f?w=800&ssl=1&quality=70" alt="里肖针对不同文化背景、技术特点和心理状态，与每一位弟子都有不同的沟通方式。"></div><p align="center"><em>里肖针对不同文化背景、技术特点和心理状态，与每一位弟子都有不同的沟通方式。</em></p>
 
 里肖针对不同文化背景、技术特点和心理状态，与每一位弟子都有不同的沟通方式。（网络截图）
 
@@ -2408,9 +2194,9 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 ---
 ### 若RTS单程票价介于5至7新元　日后会成为越堤族的首选吗？
 
-*2026-02-24 10:06*
+*2026-02-24 10:06｜陈慧婷*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/f4ff0775cb200c7483cd5cffb527c901dee258a1c4b72432713fc7dff4e9fa6d?w=800&quality=75" alt="新柔捷运系统（RTS）预计今年底竣工，并计划明年1月1日正式通车。"></div><p align="center"><em>新柔捷运系统（RTS）预计今年底竣工，并计划明年1月1日正式通车。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/f4ff0775cb200c7483cd5cffb527c901dee258a1c4b72432713fc7dff4e9fa6d?w=800&ssl=1&quality=75" alt="新柔捷运系统（RTS）预计今年底竣工，并计划明年1月1日正式通车。"></div><p align="center"><em>新柔捷运系统（RTS）预计今年底竣工，并计划明年1月1日正式通车。</em></p>
 
 新柔捷运系统（RTS）预计今年底竣工，并计划明年1月1日正式通车。（新马联营公司脸书）
 
@@ -2426,17 +2212,17 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 一派认为，跨海高架工程成本高，加上长期运作、电费、维修与人力成本，票价合理；“时间就是金钱”，与其天天在长堤车龙里耗时间，不如多付一点换效率。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/ad2a15e20b58ad1a6dd5822b391ce7f826c2871de01103b9afe607d2c490ad07?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/ad2a15e20b58ad1a6dd5822b391ce7f826c2871de01103b9afe607d2c490ad07?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/11f43076217a463bc970be7fcf17523c565995138a5a2fb28229b15a95c2ac2c?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/11f43076217a463bc970be7fcf17523c565995138a5a2fb28229b15a95c2ac2c?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/2809f859716ea90d6a928670ea96e89275455c7dc122284f9e89fa12b260db8d?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/2809f859716ea90d6a928670ea96e89275455c7dc122284f9e89fa12b260db8d?w=800&ssl=1&quality=75"></div>
 
 另一派则觉得“太贵了”，或“只在假期或高峰时段才会考虑搭RTS，平时还是以巴士为主。”
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/c7b4345e61ce1918edfec0eba208f5f7930df70c1055b223bbaf50bfd0dc7eb1?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/c7b4345e61ce1918edfec0eba208f5f7930df70c1055b223bbaf50bfd0dc7eb1?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/e735429958196926bb40880ac89564f26f88bbdc3ad1f59ae8f7173b0ab1d865?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/e735429958196926bb40880ac89564f26f88bbdc3ad1f59ae8f7173b0ab1d865?w=800&ssl=1&quality=75"></div>
 
 对偶尔越堤消费或探亲的人来说，RTS或许只是多一个交通选项，但对 每天往返新柔上班的越堤族而言，这是一笔每月都要面对的固定开销。
 
@@ -2444,7 +2230,7 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 对比现有交通方式，尤其是相对廉价的巴士和火车，差距就更明显：
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/5b46e4ff7c38e785f65f836f5ee64c5e3851ef21e18988bac1a8199eb9c56c94?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/5b46e4ff7c38e785f65f836f5ee64c5e3851ef21e18988bac1a8199eb9c56c94?w=800&ssl=1&quality=75"></div>
 
 有网友纳闷车资太贵，到最后会不会没有人要搭RTS？
 
@@ -2452,7 +2238,7 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 首先， 新加坡宣布2027年1月1日起，调高外国车辆入境准证（VEP）费用。汽车每日从35调到50新元，电单车从4新元调到7新元，而且取消原本每年10天免费入境和部分免收费时段。这意味着，以后骑摩托车或开车跨境成本将显著上升。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/486154d17bacb77976d5613e0baaac4af09a36d4b939f091eee5a72dcf433f08?w=800&quality=75" alt="明年1月1日起，外国注册车辆入境准证每日费用将调高，汽车从35元增至50元，电单车从4元增至7元。"></div><p align="center"><em>明年1月1日起，外国注册车辆入境准证每日费用将调高，汽车从35元增至50元，电单车从4元增至7元。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/486154d17bacb77976d5613e0baaac4af09a36d4b939f091eee5a72dcf433f08?w=800&ssl=1&quality=75" alt="明年1月1日起，外国注册车辆入境准证每日费用将调高，汽车从35元增至50元，电单车从4元增至7元。"></div><p align="center"><em>明年1月1日起，外国注册车辆入境准证每日费用将调高，汽车从35元增至50元，电单车从4元增至7元。</em></p>
 
 明年1月1日起，外国注册车辆入境准证每日费用将调高，汽车从35元增至50元，电单车从4元增至7元。（联合早报）
 
@@ -2462,7 +2248,7 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 红蚂蚁本身也是每月抢票的火车族，说真的火车带来的舒适和便利，可能让很多火车族很难再回到排队搭巴士或步行通关的日子，因此转向RTS的可能性也会提高。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/63886cb2c06c963d0366b23a3261a79396283540b449cf04dc96e92eba7e3bf6?w=800&quality=75" alt="随着RTS明年投入服务，柔佛州政府正研究把新柔火车轨道，改造成更安全的人行道或摩托车专用道。"></div><p align="center"><em>随着RTS明年投入服务，柔佛州政府正研究把新柔火车轨道，改造成更安全的人行道或摩托车专用道。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/63886cb2c06c963d0366b23a3261a79396283540b449cf04dc96e92eba7e3bf6?w=800&ssl=1&quality=75" alt="随着RTS明年投入服务，柔佛州政府正研究把新柔火车轨道，改造成更安全的人行道或摩托车专用道。"></div><p align="center"><em>随着RTS明年投入服务，柔佛州政府正研究把新柔火车轨道，改造成更安全的人行道或摩托车专用道。</em></p>
 
 随着RTS明年投入服务，柔佛州政府正研究把新柔火车轨道，改造成更安全的人行道或摩托车专用道。（海峡时报）
 
@@ -2473,14 +2259,6 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 对高收入、讲求效率的上班族来说，每月多付交通费，换来更稳定的时间与体力成本，或许划算；对收入有限者而言，则必须精打细算。
 
 究竟它今后只是“多一个出行选项”，还是会成为未来越堤族的主流通勤模式，得先看RTS会否赶在原定日期通车，答案到时或许就会呼之欲出。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/cd3d289a3d9aeee34a3c5e0e2100164c3cbe9e77ccff75a69680c95d78e14d51?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/de85611a39d93acf866f97772e8fcef2965b274a6e9e57e4e69e6c24bfea2a44?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/0931d001cb64e8854e3918b9b9fcdd969df8e44918a167347d20eb926e337bb9?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/6323d50a2f07074cbf679a39ecf5c9db16502442c146c7a23ca1c61e423426ca?w=800&quality=75"></div>
 
 標籤：新柔地铁、越堤族、车票、通勤、跨境
 
@@ -3148,7 +2926,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 这组照片中最吸引眼球的，是尚穆根在“杨家岭毛泽东旧居”前的个人照。他身上的外套款式与颜色有没有让你联想到什么？
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/f7e026d47c8b7e8103628243b288613be9b32236387970d0045784548b09d58d?w=800&ssl=1&quality=70" alt="尚穆根的这件外套很“吸睛”。"></div><p align="center"><em>尚穆根的这件外套很“吸睛”。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/f7e026d47c8b7e8103628243b288613be9b32236387970d0045784548b09d58d?w=800&ssl=1&quality=75" alt="尚穆根的这件外套很“吸睛”。"></div><p align="center"><em>尚穆根的这件外套很“吸睛”。</em></p>
 
 尚穆根的这件外套很“吸睛”。（尚穆根脸书）
 
@@ -4017,3 +3795,153 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 理工学院也因此不再是“退求其次”的选择，而是一条被更认真考虑、也愈发被看好的发展道路。
 
 標籤：理工学院、毕业、就业率、升学
+
+
+---
+### 新加坡扩大承认海外医学院　本地医生究竟有多缺？
+
+*2026-01-27 15:09｜李国豪*
+
+必须为人口老龄化未雨绸缪 点击阅读全文。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/d5ccf6fd391141b21cc707f11f3ba346d2edabd67205e470d555873b24b8f934?w=800&ssl=1&quality=75" alt="随着我国人口持续老龄化，医疗需求预计将不断提高。"></div><p align="center"><em>随着我国人口持续老龄化，医疗需求预计将不断提高。</em></p>
+
+随着我国人口持续老龄化，医疗需求预计将不断提高。（联合早报）
+
+新加坡卫生部及医药理事会今天（27日）宣布，我国将从2月起，扩大承认位于澳大利亚、印度及马来西亚等地的8所海外医学院。
+
+届时，受承认的海外医学院将增至120所，毕业自相关医学院的学生获准在本地行医。
+
+澳大利亚阿德莱德卫生学院（Adelaide University, College of Health）
+
+印度马尼帕尔高等教育学院附属卡斯图巴医学院（Manipal Academy of Higher Education, Kasturba Medical College）
+
+爱尔兰戈尔韦大学医学院（ University of Galway, School of Medicine）
+
+马来西亚理科大学医药科学学院（Universiti Sains Malaysia, School of Medical Sciences）
+
+巴基斯坦阿迦汗大学医学院（The Aga Khan University Medical College）
+
+英国伦敦大学城市圣乔治健康与医药科学学院（City St George’s, University of London, School of Health & Medical Sciences）
+
+英国埃克塞特大学健康与生命科学学院（University of Exeter, Faculty of Health and Life Science）
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/7affa6edd9aef072b0752a1ffaecec73142fdd7b7994e5be5ca8df8be96aba6f?w=800&ssl=1&quality=75" alt="马国理科大学是当地第三所受新加坡医理会承认的海外医学院。"></div><p align="center"><em>马国理科大学是当地第三所受新加坡医理会承认的海外医学院。</em></p>
+
+马国理科大学是当地第三所受新加坡医理会承认的海外医学院。（互联网）
+
+随着新加坡社会迈向老龄化，年长者使用医疗服务的需求提高，本地医生数量是否仍足以应付老龄化社会带来的考验，一直是舆论关注焦点。
+
+根据卫生部数据，2024年新加坡共有1万7582名注册医生，换算成医生人口比例，是每1000人有2.9名医生。
+
+这一医生人口比例在亚洲位于前列，与同样面临老龄化情况的日本、韩国、台湾不相上下。 但和经济合作与发展组织（OECD）平均每1000人中有3.9名医生（2023年数据）相比，则相差一截，尤其显著低于德国（4.7）、澳洲（4.0）等西方发达经济体。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/865396fd3d459ef7841740183b6a21a51cb05886528d9a149f3da3a1db01fcde?w=800&ssl=1&quality=75" alt="人口老龄化势必推高本地的医疗需求。"></div><p align="center"><em>人口老龄化势必推高本地的医疗需求。</em></p>
+
+人口老龄化势必推高本地的医疗需求。（联合早报）
+
+无论如何，政府过去曾强调， 新加坡的医疗体系是“花更少的钱，达到更好的效果”。
+
+社会政策统筹部长兼卫生部长王乙康在2024年国会拨款委员会辩论卫生部开支预算时曾指出，本地医生与人口比例低于其他发达国家， 并不意味着本地医疗成果较差、可及性和可负担水平较低。
+
+相反的，新加坡人健康寿命预计可达74岁，为全球最高之一，与之相比，美国为66岁，英国为70岁等。
+
+在达到上述成就的过程中，新加坡在医疗方面的支出约占国内生产总值的5%，较大多数发达国家动辄10%以上的比例要来得少。
+
+不过， 这并不意味着新加坡不需要增加包括医生在内的医疗人手，以应付即将到来的“银发海啸”。
+
+王乙康在去年发布的施政方针附录提到，当局将增加急症和社区医院床位，并开设新的综合诊疗所和疗养院，这也意味着，新加坡医疗人力必须在2030年之前增加20%，以应对需求。
+
+本地在全科医疗、内科、老年医学、康复医学等领域尤其面临医生短缺。
+
+因此，新加坡医疗机构向外招人的努力几乎不曾停歇。
+
+去年，一则面向马来西亚医生及医学院毕业生的招聘广告，就因提供相对于马国医院优渥许多的待遇， 引起热议 ，也在马国引发医疗人才外流的讨论。
+
+王乙康当时接受马国媒体专访时，还特别澄清指该起争议应是某家人力中介表现得过于积极所致。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/3b8ffb4734532f1a691cfc51fa06a538713c5d9758a83dcfdedf4b3abadc3db0?w=800&ssl=1&quality=75" alt="更多和老龄化趋势相关的医疗领域如老年医学、康复医学等尤其缺人。"></div><p align="center"><em>更多和老龄化趋势相关的医疗领域如老年医学、康复医学等尤其缺人。</em></p>
+
+更多和老龄化趋势相关的医疗领域如老年医学、康复医学等尤其缺人。（联合早报）
+
+实际上，这并非新加坡首次更新受承认海外医学院名单。
+
+由于医生人手不断从公共医疗机构流失到私人医院，新加坡从2003年起开始检讨受承认的海外医学院，受承认的海外医学院经多轮检讨后显著增加，从2002年的24所，一度剧增至2019年的160所。
+
+然而到了2020年，卫生部大幅缩减受承认的海外医学文凭，从160所锐减至103所。
+
+当时，卫生部解释，大幅缩减受承认的海外医学院，是为了确保通过海外培训的医生素质能够达到所需水平， 加上本地培训的医生人数也有所增加，因此无须引进过多外来医生。
+
+目前，新加坡共有三所医学院——国大杨潞龄医学院、杜克－国大医学院及南大李光前医学院。
+
+政府再度扩大受承认的海外医学院名单，或许从侧面显示出医疗需求的增加，可能已不足以仅仅依靠本土培养的医生支撑。
+
+不难想象，部分国人会担忧毕业自海外医学院的医生，是否能无缝接轨，融入本地的医疗体系。
+
+对此，医理会的“品质把关”，包括考量学校在国际上的排名、授课语言是否与本地医疗体系接轨（即以英语授课），以及这些医学院毕业生的实际行医表现就显得至关重要。
+
+同时，质疑者也不该忘记，海外医学生毕业的医生，不尽然是外国人，受承认的海外医学院数量增加，也能确保本地有志从医的年轻人能有更多深造的选择，毕业后返乡为本地医疗体系尽一份力。
+
+標籤：新加坡、医疗体系、医生、海外、医学院、老龄化
+
+
+---
+### 比亚迪蝉联新加坡畅销车榜首　但一马当先的势头能持续多久？
+
+*2026-01-27 13:30｜陈慧婷*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/6da1800f4f0b8ea52c4e8cb47b85ada610cbee8066fb804d003055547800ad5e?w=800&ssl=1&quality=75" alt="在最畅销榜上的三甲汽车品牌和2024年相比没有变化，蝉联榜首的比亚迪共注册1万1184辆新车，占约21.2%。"></div><p align="center"><em>在最畅销榜上的三甲汽车品牌和2024年相比没有变化，蝉联榜首的比亚迪共注册1万1184辆新车，占约21.2%。</em></p>
+
+在最畅销榜上的三甲汽车品牌和2024年相比没有变化，蝉联榜首的比亚迪共注册1万1184辆新车，占约21.2%。（联合早报）
+
+对汽车品牌略有研究的蚁粉，相信这一两年在路上或停车场里，都已经发现比亚迪（BYD）的车越来越常见。因此，前几天新闻公布比亚迪蝉联去年新加坡汽车销量冠军，坦白说并不令人意外。
+
+回溯比亚迪在新加坡市场的崛起，不难发现占据天时是其中一个因素。
+
+政府早在2021年3月宣布，将在2040年全面淘汰传统的汽油与柴油车，让电动车逐渐成为未来的主流选择。
+
+在这一时机之下，比亚迪在2022年7月正式进入新加坡市场，凭借明确的电动车定位和相对亲民的价格，很快就站稳了脚步。
+
+2025年，比亚迪注册的新车达到1万1184辆，占约21.2%，连续第二年成为最畅销汽车品牌，同时也是唯一注册量超过一万辆的品牌。
+
+根据业内车评分析，比亚迪的成绩，并不只是因为价格，而是在续航、配置和售价之间取得平衡，符合不少家庭对“实用又划算”的用车需求。
+
+同时，比亚迪拥有自家电池技术，经销网络成熟，展厅设在人流密集的商场，相比一些仍在建立信任度的中国新品牌，更容易让消费者安心。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/9967ec5335706837cff0819f2ec95a203e2447f6c934bc9214bcc488d801e4b9?w=800&ssl=1&quality=75" alt="在新加坡市场，比亚迪销量最高的车款是 BYD ATTO 3。这款尺寸适中、价格与配置兼具优势的电动 SUV是很多消费者的首选。"></div><p align="center"><em>在新加坡市场，比亚迪销量最高的车款是 BYD ATTO 3。这款尺寸适中、价格与配置兼具优势的电动 SUV是很多消费者的首选。</em></p>
+
+在新加坡市场，比亚迪销量最高的车款是 BYD ATTO 3。这款尺寸适中、价格与配置兼具优势的电动 SUV是很多消费者的首选。（比亚迪新加坡官网）
+
+2025年，新加坡新车注册总量达到5万2678辆，比前一年增加超过22%。其中，电动车注册量为2万3684辆，占新车总量约45%，首次成为最受欢迎的新车类型。
+
+相比仍以燃油车为主的传统品牌，比亚迪作为主打电动车的品牌，自然占了优势，更符合政策和市场的需求。
+
+虽然比亚迪目前领先，但其他品牌也不容忽视。2025年，最畅销汽车品牌第二到第五名分别是丰田、宝马、马赛地和特斯拉。
+
+如果算上平行进口车，丰田共注册7466辆新车，继续排名第二，注册量更接近比亚迪；本田则注册4845辆新车，超越特斯拉排在第五位。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/50040035d2467cf02ec3c60a5230a7789e9af937c7340de022b5394bede36471?w=800&ssl=1&quality=75" alt="2025年，最畅销汽车品牌前五分别是比亚迪、丰田、宝马、马赛地和特斯拉。"></div><p align="center"><em>2025年，最畅销汽车品牌前五分别是比亚迪、丰田、宝马、马赛地和特斯拉。</em></p>
+
+2025年，最畅销汽车品牌前五分别是比亚迪、丰田、宝马、马赛地和特斯拉。（联合早报）
+
+同时，传统车企也正推出新的混合动力汽车和电动车，市场选择将更加多样化。
+
+调查显示，新加坡消费者对电动车似乎开始有些意兴阑珊，购买意愿从2024年的73%下降至58%，而重新考虑传统燃油车（ICE）的比率则从26%跃升至32%。消费者主要担忧的是：充电桩质量和兼容性、电池更换成本以及充电是否方便。
+
+陆路交通管理局和国家环境局去年9月8日宣布，电动车附加注册费优惠计划延长至今年底，但回扣上限减半至7500元。车辆减排税务计划也有所减缩，购买纯电动车的税务回扣将减少，混合动力车则不再有回扣。
+
+未来几年，买车时更需要考虑长期使用成本，而不仅仅依赖短期补贴。
+
+比亚迪在2025年卖出225.6万辆纯电动汽车，而特斯拉的交付量约为164万辆，因此比亚迪首度超越特斯拉，登上全球电动车龙头。
+
+尽管如此，比亚迪在中国市场却遇到挑战，销量增长仅7.3%，创5年来新低，已连续4个月下滑。
+
+比亚迪董事长王传福在去年12月5日的临时股东大会表示：
+
+比亚迪的技术领先优势不如以前明显，产品开始跟其他品牌有些相似。
+
+可以肯定的是，电动车仍是新加坡的主要趋势。但在补贴减少、竞争加剧的环境下，品牌持续适应市场变化，才能长期胜出。
+
+面对这些不确定因素，比亚迪未来几年能否在新加坡继续荣登冠军宝座，值得观察。
+
+標籤：电动车

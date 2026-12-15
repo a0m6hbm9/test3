@@ -332,6 +332,18 @@
 
 
 ---
+### 我们的残疾人柔道运动员在圣保罗赢得了奖项
+
+*2026-07-13 15:20｜Sherzod Isayev*
+
+乌兹别克斯坦国家队队员在巴西圣保罗举行的 IBSA 国际残疾人柔道大奖赛上获得了 8 枚奖牌。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/27/10/44/mYij6UQz1qvpvdAmIRrQzwX5cChAQ0TL_low.jpg?w=1200&ssl=1&quality=75" alt="残疾人柔道：我们在世界锦标赛上获得的奖牌数已达到4枚"></div>
+
+残疾人柔道：我们在世界锦标赛上获得的奖牌数已达到4枚
+
+
+---
 ### 在布哈拉地区，与会者讨论了改革的成效和未来的优先事项
 
 *2026-04-02 16:36｜Sherzod Isayev*
@@ -341,16 +353,6 @@
 <div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/24/15/43/eiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg?w=1200&ssl=1&quality=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
 
 在安集延，确保经济增长和人民福祉的优先任务已经确定
-
-
----
-### 马尔代夫148年来首次遭遇热带气旋
-
-*2026-12-11 11:20｜Sherzod Isayev*
-
-马尔代夫群岛预计将出现强烈热带风暴。这可能是自1878年以来袭击该群岛的最强气旋。气象学家预计最糟糕的情况将出现在12月11日。
-
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2021/05/07/06/06/eGVxZ6UMkByrjHGs6bPoXAwvaqF3zhJu_low.jpg?w=1200&ssl=1&quality=75" alt="马尔代夫前总统在该国首都爆炸中受伤"></div><p align="center"><em>马尔代夫前总统在该国首都爆炸中受伤</em></p>
 
 
 ---

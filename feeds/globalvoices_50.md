@@ -466,7 +466,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 要讓年輕人覺得：使用族語不只是學習義務，而是一件「酷的事」；只有讓語言成為生活的一部分，才能把它真正地延續下去
 
-<div align="center"><img src="https://i3.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986-1200x800.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986.jpeg?w=800&ssl=1&quality=75"></div>
 
 泰雅 族語工作者 Pasang Teru（照片提供：Pasang Teru；經同意使用）
 
@@ -1038,7 +1038,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 米翁波林地 涵蓋了剛果盆地和南部非洲的好幾個國家。 這些林地由熱帶和亞熱帶草原組成，每公頃每年可吸收 0.5 噸至 0.9 噸的碳 ，使它們成為抵消人類碳排放的重要組成部分。 布隆迪、坦尚尼亞、馬拉威、剛果民主共和國、安哥拉、莫三比克、南非、納米比亞、尚比亞和辛巴威等擁有米翁波林地的國家從森林中受益匪淺，因為這些森林能有效對抗全球暖化和侵蝕現象，並有助於 限制該地區的氣候災害 。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Nyika_miombo.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Nyika_miombo.jpg?w=800&ssl=1&quality=70"></div>
 
 馬拉維的米翁波森林。圖片許可： Wikicommons license CC BY-SA 3.0
 
@@ -1232,7 +1232,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 多年來，巴西一直依賴中國的太陽能電池板助力其綠色能源轉型。但隨著巴西對進口太陽能設備徵收新稅，該行業格局面臨衝擊。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/signal-2024-06-03-154109_002-800x450.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/signal-2024-06-03-154109_002.jpeg?w=800&ssl=1&quality=75"></div>
 
 圖片由 Laís Martins 提供。
 
@@ -1274,7 +1274,7 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 亞塞拜然針對女性的仇恨謀殺犯罪尚待被重視
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/02/Screen-Shot-2021-02-13-at-16.34.17.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/02/Screen-Shot-2021-02-13-at-16.34.17.png?w=800&ssl=1&quality=75"></div>
 
 一群婦女拿著「殺謬女性是具政治性的手段」的標語。照片取自古爾娜拉·邁赫迪耶娃（Gulnara Mehdiyeva）的臉書專頁，通過OC Media的使用許可。
 
@@ -1870,7 +1870,7 @@ The location and nature of the response cannot be determined because it is linke
 
 緬懷 Ignacio Tomichá Chuvé ── 一位利用數位工具推動 Bésiro 復振的玻利維亞語言工作者。他所留下的影音內容，將會透過數位的方式被永久地保留下來，成為後人據以推廣 Bésiro 語及其文化的重要資產。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/09/ignaciotomicha.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/09/ignaciotomicha.png?w=800&ssl=1&quality=75"></div>
 
 Ignacio Tomichá Chuvé（照片提供：Anna Luisa Daigneault／瀕危語言振興協會／經授權使用）
 
@@ -1948,7 +1948,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28 06:00｜更新：2024-01-29 14:28｜Nurbek Bekmurzaev*
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180324-scaled.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180324.jpg?w=800&ssl=1&quality=75"></div>
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 

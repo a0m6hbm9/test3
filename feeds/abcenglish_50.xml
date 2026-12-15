@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T13:00:41+00:00</updated>
+  <updated>2026-12-15T15:40:31+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,31 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314</id>
+    <title><![CDATA[Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's invasion]]></title>
+    <updated>2026-12-15T15:40:31+00:00</updated>
+    <content type="html"><![CDATA[<p>Both sides begin an annual exchange that could free up to 1,700 prisoners of war, the largest since the Ukraine war began.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"/>
+    <summary><![CDATA[Both sides begin an annual exchange that could free up to 1,700 prisoners of war, the largest since the Ukraine war began.]]></summary>
+    <category term="World Politics"/>
+    <category term="Prisons"/>
+    <category term="Foreign Affairs"/>
+    <category term="Defence and National Security"/>
+    <published>2026-12-15T15:40:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/gas-and-heat-hamper-search-for-trapped-indian-mine-workers/107504440</id>
+    <title><![CDATA[Toxic gases and 'unbearable' temperatures hamper search for Indian miners]]></title>
+    <updated>2026-12-15T15:22:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Rescuers say they are struggling with "unbearable" temperatures in the mine and "high concentrations of methane and inflammable gases" to reach more than 50 trapped workers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/gas-and-heat-hamper-search-for-trapped-indian-mine-workers/107504440"/>
+    <summary><![CDATA[Rescuers say they are struggling with "unbearable" temperatures in the mine and "high concentrations of methane and inflammable gases" to reach more than 50 trapped workers.]]></summary>
+    <category term="Mining Accidents and Incidents"/>
+    <published>2026-12-15T15:22:25+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826</id>
     <title><![CDATA[Australia's housing market takes $500 billion hit as prices tumble]]></title>
@@ -365,31 +390,5 @@
     <category term="Mining Environmental Issues"/>
     <category term="Public Health"/>
     <published>2026-12-15T05:34:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698</id>
-    <title><![CDATA[Stock chaos and shift cuts at Woolworths one week on from hack]]></title>
-    <updated>2026-12-15T05:21:54+00:00</updated>
-    <author>
-      <name>Bronwyn Herbert and Cam Wilson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Internal messages seen by the ABC show Woolworths staff are tracking stock by hand and losing shifts days before Christmas, while the company says supply is plentiful.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698"/>
-    <summary><![CDATA[Internal messages seen by the ABC show Woolworths staff are tracking stock by hand and losing shifts days before Christmas, while the company says supply is plentiful.]]></summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-15T05:21:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/judge-dismisses-charges-against-former-fbi-director-james-comey/107502546</id>
-    <title><![CDATA[Judge dismisses classified leak case against ex-FBI director James Comey]]></title>
-    <updated>2026-12-15T05:21:39+00:00</updated>
-    <content type="html"><![CDATA[<p>A federal judge dismisses a criminal case accusing former FBI director James Comey of authorising a leak of classified information to a journalist.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/judge-dismisses-charges-against-former-fbi-director-james-comey/107502546"/>
-    <summary><![CDATA[A federal judge dismisses a criminal case accusing former FBI director James Comey of authorising a leak of classified information to a journalist.]]></summary>
-    <category term="World Politics"/>
-    <published>2026-12-15T05:21:39+00:00</published>
   </entry>
 </feed>

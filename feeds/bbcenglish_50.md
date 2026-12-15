@@ -1,6 +1,6 @@
 ### Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row
 
-*2026-12-15 14:50*
+*2026-12-15 15:29*
 
 Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
 
@@ -22,11 +22,11 @@ The government has been urged to implement 'radical reform' within England's soc
 
 
 ---
-### Russia and Ukraine to swap 3,000 prisoners in largest exchange of war
+### Russia and Ukraine begin largest prisoner exchange of the war
 
-*2026-12-15 13:18*
+*2026-12-15 15:28*
 
-The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.
+The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.
 
 
 ---
@@ -158,11 +158,11 @@ The mood was positive as the EU foreign policy chief and Israeli foreign ministe
 
 
 ---
-### Watch: Massive search operation for more than 50 miners after explosion in West Bengal
+### Line of Duty's upcoming seventh series will be its last
 
-*2026-12-15 11:15*
+*2026-12-15 15:47*
 
-The workers became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.
+The final series will see the squad assigned to their most sensitive case so far, the BBC says.
 
 
 ---

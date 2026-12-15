@@ -1152,6 +1152,8 @@
 
 當被問及如果有機會與普京對話他會說甚麼時，貝安德表示，他會要求烏克蘭立即停火，並明確提及在衝突中喪生的俄羅斯人數。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 他補充道：「我想指出，俄羅斯傷亡人數高達數十萬，這或許是讓世界和俄羅斯民眾了解這一事實的機會。」
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a08/live/20717c10-f73d-11f1-8851-fd9b8f0869f1.jpg.webp?w=800&ssl=1&quality=75" alt="貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。"></div><p align="center"><em>貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。</em></p>

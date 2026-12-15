@@ -1,3 +1,217 @@
+### 俄乌将大规模换俘　预计周二与周三进行
+
+*2026-12-15 11:20｜更新：2026-12-15 11:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92544971.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社莫斯科15日电） 白俄罗斯国营通讯社报导，俄罗斯与乌克兰根据11月最新一轮直接谈判所达成协议，预计今明两天在白俄罗斯进行大规模换俘。
+
+白俄罗斯通讯社（Belta）今天在通讯软体Telegram表示：「俄罗斯与乌克兰之间最大规模换俘行动，将于12月15日及16日在白俄罗斯进行。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+该通讯社发布的影片显示，俄罗斯人权专员兰特拉托娃（Yana Lantratova）搭机抵达白俄东南部戈麦（Gomel）机场，准备执行换俘。
+
+克里姆林宫（Kremlin）11日指出，俄罗斯总统普丁（Vladimir Putin）与美国总统川普（Donald Trump）通话时，提议于圣诞节前换俘。
+
+川普则在自家社群平台「真实社群」（Truth Social）宣布，俄乌双方将各自释放1702名战俘。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 哥伦比亚与古巴尼加拉瓜断交
+
+*2026-12-15 10:20｜更新：2026-12-15 10:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92544401.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社波哥大15日电） 哥伦比亚右翼总统艾思普雷雅宣布，哥伦比亚已与古巴及尼加拉瓜断交，并形容两国为「专制政权」。
+
+艾思普雷雅（Abelardo de la Espriella）今年8月接替左翼前总统裴卓（Gustavo Petro）上任，并在美国总统川普（Donald Trump）的大力支持下，重新调整哥伦比亚的外交盟友关系。
+
+艾思普雷雅在当地媒体播出的演说中，谴责古巴及尼加拉瓜这两个左派国家涉嫌侵犯人权。
+
+他要求两国外交人员于24小时内离开哥伦比亚。
+
+艾思普雷雅就职总统前，曾于7月承诺上任后将与古巴和尼加拉瓜断交。
+
+哥伦比亚政府9月时也宣布与伊朗断交，成为拉丁美洲国家中，最新一个与美国宿敌伊朗切断关系的华府盟友。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 日本尼崎市抗告 盼法院推翻受理海外同婚命令
+
+*2026-12-15 09:20｜更新：2026-12-15 09:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543830.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社东京15日电） 日本法院本月命令兵库县尼崎市受理一名日本人与其同性伴侣在法国的结婚证书。不过尼崎市不服，今天表示已向高等法院提出即时抗告。
+
+这对佳偶为日本人与法国人。她们2018年在法国结婚，目前住在法国。法国承认同性婚姻。
+
+她们根据日本的户籍法，使用在法国的结婚证书副本等文件，于2023年向礼在日本的户籍地尼崎市办理结婚。
+
+不过，尼崎市以「宪法、民法是以男女之间的婚姻为前提，并未规定同性之间的婚姻」为由拒绝受理。这对伴侣因此不服，向家事法院提出异议。
+
+神户家事法院尼崎分部本月1日指出，国民接受同性婚姻的意识正在逐渐普及，并认定规定婚姻制度的日本宪法第24条「容许同性婚姻」。
+
+神户家事法院最后认定，「只要『民法』与『户籍法』尚未将同性婚姻纳入制度，在日本国内便无法透过申办使同性婚姻成立；但对于日本人在外国成立的同性婚姻，则可以判断其法律效力。」
+
+两人的律师团表示，这似乎是日本司法首度认定，在海外成立的同性婚姻依日本法律也具有法律效力。
+
+尼崎市长松本真今天说明，「包含申办结婚在内的户籍事务，被定位为法定受托事务（国家委托地方办理的事务），而处理户籍事务本来是中央的责任，必须确保能适当地处理。」
+
+松本真接着表示，「这次的判决结果会对全国统一执行的户籍事务产生很大的影响，因此与国家协议后，已提出即时抗告」。
+
+由于尼崎市提出即时抗告，这项司法判断尚未定谳，案件将移交大阪高等法院审理。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 英相柏南：中国总理访英期间　将获英王邀请访行宫
+
+*2026-12-15 08:50｜更新：2026-12-15 09:05｜SWI swissinfo.ch*
+
+英相柏南：中国总理访英期间 将获英王邀请访行宫
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543554.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦14日电） 英国首相柏南今天宣布，英王查尔斯三世（King Charles III）将于中国国务院总理李强下个月访问英国期间，邀请他前往位于苏格兰的王室行宫巴尔莫勒尔堡。
+
+李强将成为2015年中国国家主席习近平访英以来，访问英国的最高层级中国官员，此举显示双方均有意修复两国关系。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+柏南（Andy Burnham）在美国佛罗里达州举行的20国集团（G20）领袖峰会场边向习近平表示：「今天这场会晤之后，双方发展关系的下一步，将是明年1月中国国务院总理李强访问英国。我非常高兴今天能亲自与您会面。」
+
+柏纳姆还告诉习近平，英王将邀请李强总理前往苏格兰的巴尔莫勒尔堡（Balmoral Castle）。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 瑞士2026年医疗成本上涨逾8%
+
+*2026-12-15 08:39｜更新：2026-12-15 08:39｜SWI swissinfo.ch*
+
+今年年初，Tarmed医疗计费费率体系被Tardoc医生门诊医疗服务及门诊定额计费系统取代。时近年底，据Helsana统计，截至目前，医生门诊 医疗服务成本 出现上涨，不过新收费系统的积极作用仍有体现。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/57ba281c65492bf227221b5658937b30fe10f50c-92535980.jpg?w=1200&ssl=1&quality=75" alt="瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。"></div><p align="center"><em>瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。</em></p>
+
+瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。 Keystone-SDA
+
+松德雷格在12月14日刊登的采访中表示：“我们目前仍有约40万份理赔申请尚未处理。”据悉，瑞士法语区医院在账单开具和提交方面遇到的问题，似乎多于瑞士德语区医院。
+
+松德雷格指出，年初实施的TARDOC医生门诊医疗服务收费体系(Tardoc doctors’ tariff)原本应当实现成本中性，即新收费标准的实施，不应导致整个医疗系统的总支出出现额外增加。然而，“成本中性”’要求允许的成本增幅最高为4%。他表示，“即便如此，这一上限仍然未能覆盖此次成本上涨。”
+
+据松德雷格介绍，根据新的收费体系，全科医生和儿科医生的报酬应当提高，而专科医生的报酬则将相应减少。他表示，这一调整在前两类医生报酬方面取得了明显成效。根据Helsana的数据，儿科和青少年医学领域的医疗服务费用上涨了约16%，精神科上涨了9%，全科医生的诊疗费则上涨略低于5%。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/09/7936aa664ca6a8deef157a8d6547978e42a304b6-92137842.jpg?w=1200&ssl=1&quality=75" alt="2027年，健康保险费预计将平均上涨5%"></div><p align="center"><em>2027年，健康保险费预计将平均上涨5%</em></p>
+
+此内容发布于 2026年09月30日 医疗保险保费预计将在2027年平均上涨5%。瑞士联邦公共卫生局9月底表示，平均每月保费将达到412瑞郎(约3300元人民币)，较上一年每月增加19.70瑞郎。
+
+另一方面，专科医生费用降低的目标则未达成预期效果。以放射科为例，相关费用原本计划降低20%，实际降幅仅为6%。松德雷格表示，“主要原因是医疗服务量增加”。
+
+不过，松德雷格并不认为新收费体系的引入是个错误。与其前身逐项计费费率制度TARMED相比，TARDOC能够根据医疗领域的新情况进行调整。他进一步解释说，由于新体系具有动态调整机制，因此每年都可以进行必要的修正。
+
+这是瑞士医疗体系中门诊服务计费规则的一项重大改革。TARMED是瑞士从2004年起用于门诊医疗服务的逐项计费制度。每项医疗服务都有对应的编号和分值，再根据相应的点值计算收费。由于该系统长期没有全面更新，已难以充分反映现代医疗实践。
+
+2026年1月1日起，该系统由TARDOC及门诊定额制度全面取代。TARDOC是新的逐项计费制度，对医疗服务项目及其计价进行了更新，是旧计费系统的升级版。与之结合的门诊定额制度，则针对符合规定的特定门诊治疗项目采用综合计费方式，而不是按单项分别收费，特别适用于部分门诊手术等情况。
+
+这一改革的主要变化体现在医疗服务的计费方式，而不是患者获得的治疗内容。医疗保险的保障范围、免赔额及自付比例等基本规定不因改革而改变。不过，部分医疗服务的收费可能发生变化，从而影响患者的实际自付金额。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+
+相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
+
+您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
+
+请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
+
+
+---
+### 自动驾驶汽车保险理赔数量减少逾九成
+
+*2026-12-15 08:30｜SWI swissinfo.ch*
+
+随着全球逐步迈入智能交通时代，自动驾驶已进入商业化加速落地的关键阶段。 瑞士 市场体量虽小，但在法规推进及公共交通落地上进展很快。瑞士再保险的研究发现，自动驾驶汽车保险理赔数量减少逾九成。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/8d57c78d6be9ec42ba22146435abbe6bafe59e70-92523803.jpg?w=1200&ssl=1&quality=75" alt="瑞士再保险公司：“自动驾驶汽车造成的事故减少了90%”"></div><p align="center"><em>瑞士再保险公司：“自动驾驶汽车造成的事故减少了90%”</em></p>
+
+瑞士再保险：“与人类驾驶相比，自动驾驶汽车造成的交通事故减少了90%。” Keystone-SDA
+
+2015年以来，瑞士的公共交通运营商与私营公司已在全国范围内启动数个自动驾驶汽车的受控测试项目。2024年，联邦法律更新，允许在公开道路上开展自动驾驶汽车测试，且无需配备车载安全员。新法规还将许可发放与安全监管的职责，从联邦政府下放至各州政府。测试自此进入快车道。最新研究报告或预示瑞士离自动驾驶车辆时代更近了。
+
+报告发现，与人类驾驶的汽车相比，自动驾驶汽车因道路交通事故产生的保险索赔数量减少了90%以上。
+
+分析结果显示，与普通驾驶员驾驶的汽车相比，自动驾驶汽车涉及承保财产损失的保险索赔数量减少了93.7%，人身伤害索赔数量则减少了95.2%。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/05/loxo.jpg?w=1200&ssl=1&quality=75" alt="瑞士已经在实际道路环境中测试了大约30个自动驾驶项目。"></div><p align="center"><em>瑞士已经在实际道路环境中测试了大约30个自动驾驶项目。</em></p>
+
+此内容发布于 2025年06月07日 瑞士则从十年前就开始进行无人驾驶车辆的受控测试。近期法律的变更使测试进入快车道，自动驾驶汽车和巴士在现实环境中投入运行的可能性正不断提升，预计大约三年内有望实现。
+
+该研究基于Waymo自动驾驶汽车近年来在美国五个大都市区行驶超过3.54亿公里所收集的数据。这五个城市分别是亚特兰大、奥斯汀、洛杉矶、菲尼克斯和旧金山。
+
+研究人员将上述结果与同一地区人类驾驶汽车的保险索赔数据进行了比较。作为对照，人类驾驶汽车在这些地区的累计行驶里程接近4830亿公里。
+
+即使与配备了自动紧急制动、盲点监测和碰撞预警等先进驾驶辅助系统的现代汽车相比，自动驾驶汽车在保险理赔方面的优势仍保持在90%以上。
+
+瑞士再保险表示，与此前的研究相比，这项研究所依据的车辆行驶里程大幅增加，因此其统计结果也更具统计学意义。
+
+随着自动驾驶汽车逐步投入使用，汽车保险行业也可能迎来深刻变革。迄今为止，驾驶员的行为一直是主要的风险因素。但随着自动驾驶汽车的日益普及，技术开发商和汽车制造商也可能承担起越来越多的责任。
+
+瑞士再保险指出，保险公司需要加深了解这些新技术及相关风险，并据此调整风险评估模型和承保政策。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/01/postauto.jpg?w=1200&ssl=1&quality=75" alt="邮政巴士公司于2016年在瑞士锡永测试了首辆自动驾驶巴士。"></div><p align="center"><em>邮政巴士公司于2016年在瑞士锡永测试了首辆自动驾驶巴士。</em></p>
+
+此内容发布于 2025年01月17日 自动驾驶车辆由软件而非人类司机控制。2024年，由百度运营的500辆自动驾驶出租车穿行在武汉街头。从2025年3月起，瑞士也正式批准此类车辆在公路上行驶。此项新策将给瑞士带来怎样的影响呢？
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+
+相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
+
+您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
+
+请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
+
+
+---
+### 双城论坛明天登场　上海副市长卢山率团抵台
+
+*2026-12-15 08:05｜更新：2026-12-15 08:35｜SWI swissinfo.ch*
+
+双城论坛明天登场 上海副市长卢山率团抵台
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543196.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社台北15日电） 台北市政府主办的「双城论坛」明天登场，上海市副市长卢山今天率团抵达松山机场，面对媒体询问均未回应，仅微笑挥手；而机场外有民众抗议。
+
+法新社报导，「双城论坛」由上海市与台北市轮流主办，台湾禁止上海市台办正副主任入境，引发争议。这是论坛自2010年创办以来首见的情形。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+中国国务院台湾事务办公室发言人朱凤莲指控台北「蓄意设置重重障碍」，阻挠论坛举行。
+
+不过，台湾主管中国事务政策的大陆委员会驳斥这项指控，表示已核准约100名代表团成员来台。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 英相柏南：AI恐数周内酿重大事故
 
 *2026-12-15 06:35｜更新：2026-12-15 07:05｜SWI swissinfo.ch*
@@ -1251,153 +1465,3 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 以色列新政府将成立调查委员会　追究3年前哈玛斯恐攻维安疏失
-
-*2026-12-13 12:05｜更新：2026-12-13 12:40｜SWI swissinfo.ch*
-
-以色列新政府将成立调查委员会 追究3年前哈玛斯恐攻维安疏失
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534537.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷13日电） 以色列总理艾森科特（Gadi Eisenkot）表示，新政府将于明天启动调查，查明2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）对以色列发动攻击事件背后的维安疏失。
-
-法新社报导，以色列总理办公室今天发布声明指出，艾森科特与最高法院院长艾米特（Isaac Amit）通电话时，告知对方「他有意在明天的内阁会议上，依法批准成立一个国家调查委员会，调查10月7日发生的大屠杀」。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-以色列前总理尼坦雅胡（Benjamin Netanyahu）之前长期反对调查此事。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 印度杀人公老虎逃脱数日　挨了镇静剂后最终被捕获
-
-*2026-12-13 11:05｜更新：2026-12-13 11:35｜SWI swissinfo.ch*
-
-印度杀人公老虎逃脱数日 挨了镇静剂后最终被捕获
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534400.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社清奈13日电） 印度官员表示，一只从动物园脱逃的老虎，今天凌晨已被捕获。这只老虎脱逃后，当局出动突击队、无人机及大象，展开大规模搜索。
-
-法新社报导，编号T37的12岁公虎，12月5日从坦米尔那都邦（Tamil Nadu）万达鲁尔动物园（Vandalur Zoo，又称Arignar Anna Zoological Park）围栏内脱逃，引发当地民众恐慌。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-当局随即封闭当地道路、关闭学校，并展开大规模追捕行动。
-
-印度坦米尔那都邦森林部长今天在社群平台X发布声明说：「脱逃的老虎……已被安全捕获，仍然存活。」
-
-这只老虎被认为与2起各造成1人死亡的事件有关。
-
-为了捕捉这只行踪难以掌握的老虎，当局动用麻醉枪、无人机及监视摄影机等。最终老虎挨了镇静剂后，被捕获。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 联合国赞成成立新工作小组 查核禁止生物武器公约实行
-
-*2026-12-13 10:20｜更新：2026-12-13 10:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534162.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社日内瓦12日电） 联合国（UN）所有成员国今天开会通过赞成成立1个新的工作小组，来查核1975年生效的「禁止生物武器公约」各缔约国遵守情况，为加强把关生物武器开启大门。
-
-「禁止生物武器公约」（Biological Weapons Convention，BWC）是首个针对某类别大规模毁灭性武器要求全面禁止的多边裁军条约，目前有189个缔约国，但始终缺乏查核机制。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-1个工作小组过去4年来持续讨论强化这份公约的方法，并于7日起在瑞士日内瓦召开最后1次会议，为工作画下句点。
-
-小组提出的最终报告今天在联合国获得共识通过，当中赞成成立1个不限名额工作小组（OEWG）来强化遵约与查核。
-
-根据通过的报告内容，为了「建立对遵约情形的信心，以及侦测和吓阻违约行为」，这个新工作小组将负责提出具体建议，「包括可能具有法律约束力的措施」。
-
-报告指出，新工作小组在过程中应考量「与生物武器的制剂、毒素、制造设备及投放工具有关的研发、生产、储存、取得及持有」等活动；此外从2028到2031年，各缔约国每年应安排20天与小组开会。
-
-联合国秘书长古特瑞斯（Antonio Guterres）在今天会议开幕致词时警告，生物武器可能引发「让世界永远无法复原的浩劫」，尤其是生物科技的发展正受惠于人工智慧（AI）而加速前进。目前运用AI强化的生物武器仍在公约禁止之列。
-
-接下来「禁止生物武器公约」缔约国将在14至16日于联合国日内瓦办事处开会，最新提案则预定在明年举行的下届公约检讨会议通过。这项会议通常每5年举行一次，是公约的重要会议。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 共和党赢得最终补选　美国期中选举结果底定
-
-*2026-12-13 08:35｜更新：2026-12-13 09:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533784.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿13日综合外电报导）美国11月期中选举最后两场决选均由共和党籍候选人胜出，仍难以扭转美国总统川普所属的共和党遭遇的败局。
-
-民主党在这次期中选举赢得胜利后一阵子，路易斯安那州第5选区与第6选区的决选结果稍早才出炉。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-由于路易斯安那州第5选区与第6选区，没有候选人在首轮取得过半票数，因此在今天举办第二轮决选投票。
-
-共和党籍的州参议员米格斯（Blake Miguez）赢得路易斯安那州第6选区，取代非裔民主党人费尔兹（Cleo Fields）。由于共和党在备受争议的国会选区重划中，重划该州一个以黑人为多数人口的选区，费尔兹决定退休，放弃连任。
-
-另外，路易斯安那州第5选区则由共和党籍候选人菲尔蒙（Gabe Firment）击败民主党候选人摩尔（Pat Moore）。
-
-川普（Trump）曾表态支持米格斯与菲尔蒙。他在决选结果揭晓后，今天于自家社群媒体「真实社群」（Truth Social）发文恭喜他们，「替他们感到骄傲。他们将会是很棒的新任众议员」。
-
-民主党在11月的选举胜利被称为掀起「蓝色浪潮」（blue wave），并且夺回联邦参议院与众议院两院的控制权。选民透过这次选举，表达对生活成本高涨及对伊朗战争的不满。
-
-共和党在这次选战中拿下175席众议员；民主党则是自1993年以来，首度在众议院取得至少260席。众议院总共有435席。
-
-关于参议院的改选结果，民主党与共和党分别掌握56席与44席。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 世界经济论坛预测：2032年前全世界将新增8900万个工作岗位
-
-*2026-12-13 08:00｜SWI swissinfo.ch*
-
-世界经济论坛 预测，到2032年全球就业岗位将净增8900万个。人工智能将成为创造和淘汰岗位最重要的驱动力，科技、能源转型等领域增长最快，而收银员、行政助理等职业则面临萎缩。机遇与挑战并存，技能升级已刻不容缓。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/478bd59bcb3f143c00fceef46cfcb95ce3cc8fa6-92479649.jpg?w=1200&ssl=1&quality=75" alt="到2032年，64%的劳动者将需要接受再培训或提升技能。"></div><p align="center"><em>到2032年，64%的劳动者将需要接受再培训或提升技能。</em></p>
-
-到2032年，64%的劳动者将需要接受再培训或提升技能。 Keystone-SDA
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2024/11/newsletter_teaser_press_review_p.jpg?w=1200&ssl=1&quality=75" alt="電子報：瑞士媒體裡的中國"></div><p align="center"><em>電子報：瑞士媒體裡的中國</em></p>
-
-如果你订阅了我们的《瑞士媒体里的中国》时事通讯，每周四你会在你注册的信箱中收到一封免费电子邮件，内容是过去一周瑞士主要媒体关于中国报道的摘要。如果你想了解瑞士媒体对中国大事件的解读，现在就点击订阅。
-
-世界经济论坛(WEF)发布的《未来就业报告》(Future of Jobs Report)指出，人工智能正在深刻重塑就业市场。到2032年，无论是创造新岗位还是取代现有岗位，人工智能带来的影响都将超过其他任何因素。与此同时，劳动者被就业市场边缘化的风险也在不断上升。
-
-根据报告预测，到2032年，全球就业市场将新增2.17亿个岗位，同时有1.28亿个岗位被淘汰，净增约8900万个岗位。面对这一转型，约64%的劳动者需要通过继续教育或职业培训更新技能，以满足新的市场需求。
-
-然而，仍将有约14%的劳动者难以跟上变化的步伐。与上一年度报告相比，这一比例上升了5个百分点，而需要接受培训的人群比例则增加了3个百分点。
-
-世界经济论坛专家斯里拉姆·古塔(Sriram Gutta)指出，受影响最大的往往是在需求下降行业工作的劳动者，他们获得转型机会的空间有限，“技能鸿沟正在不断扩大”，他强调：“雇主和政府必须立即扩大职业培训和继续教育的机会，因为技术正以前所未有的速度改变劳动力市场。”
-
-世界经济论坛预计，科技和能源转型相关行业将成为未来增长最快的领域。对劳动者而言，人工智能应用、自动化以及数据分析与利用，将成为最重要的技能。在这一趋势下，人工智能和机器学习专家，以及太阳能和环保领域的工程师有望成为最大的受益者。
-
-按绝对数量计算，新增岗位最多的却并非人工智能行业。世界经济论坛预计，农业领域将新增1200万个岗位，建筑业新增1000万个岗位，护理行业新增800万个岗位。与此同时，收银员岗位预计将减少1100万个，仓储管理人员和行政助理岗位则分别减少500万个。
-
-不过，一些数字化职业同样面临明显萎缩。世界经济论坛预测，直至2032年，网页开发人员数量将减少22%，软件测试人员数量将减少16%。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。

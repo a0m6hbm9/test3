@@ -1,3 +1,23 @@
+### Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's invasion
+
+*2026-12-15 15:40*
+
+Both sides begin an annual exchange that could free up to 1,700 prisoners of war, the largest since the Ukraine war began.
+
+標籤：World Politics、Prisons、Foreign Affairs、Defence and National Security
+
+
+---
+### Toxic gases and 'unbearable' temperatures hamper search for Indian miners
+
+*2026-12-15 15:22*
+
+Rescuers say they are struggling with "unbearable" temperatures in the mine and "high concentrations of methane and inflammable gases" to reach more than 50 trapped workers.
+
+標籤：Mining Accidents and Incidents
+
+
+---
 ### Australia's housing market takes $500 billion hit as prices tumble
 
 *2026-12-15 13:00｜Hanan Dervisevic*
@@ -225,23 +245,3 @@ Cricket Australia is hailing Saturday's Big Bash League match between the Melbou
 The industry group slams the "shock" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.
 
 標籤：Silver、Mining Environmental Issues、Public Health
-
-
----
-### Stock chaos and shift cuts at Woolworths one week on from hack
-
-*2026-12-15 05:21｜Bronwyn Herbert and Cam Wilson*
-
-Internal messages seen by the ABC show Woolworths staff are tracking stock by hand and losing shifts days before Christmas, while the company says supply is plentiful.
-
-標籤：Cyber Security、Cyber Crime
-
-
----
-### Judge dismisses classified leak case against ex-FBI director James Comey
-
-*2026-12-15 05:21*
-
-A federal judge dismisses a criminal case accusing former FBI director James Comey of authorising a leak of classified information to a journalist.
-
-標籤：World Politics

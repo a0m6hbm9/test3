@@ -466,7 +466,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 要讓年輕人覺得：使用族語不只是學習義務，而是一件「酷的事」；只有讓語言成為生活的一部分，才能把它真正地延續下去
 
-<div align="center"><img src="https://i3.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986-1200x800.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986.jpeg?w=1200&ssl=1&quality=75"></div>
 
 泰雅 族語工作者 Pasang Teru（照片提供：Pasang Teru；經同意使用）
 
@@ -718,7 +718,7 @@ ANC總部。影像來源： Babak Fakhamzadeh. 授權條款：需標示原作者
 
 港警考慮使用無人機執行例行勤務，並利用AI分析無人機捕捉的影像。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/12/pexels-peepsbeirne-20339626-1200x683.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/12/pexels-peepsbeirne-20339626.jpg?w=1200&ssl=1&quality=75"></div>
 
 飛行中的無人機。由Ryan Beirne上傳至 Pexels ，可免費使用。
 
@@ -6024,7 +6024,7 @@ https://www.instagram.com/p/B-X1vSQAD8f/
 
 https://twitter.com/ArganarazNoel/status/1244745395105927174
 
-暫時關閉且空無一人的飯店應該變成女性的避難所, 孩童和非二元性別群體【2】正被強迫與施暴者一起隔離。 #左派呼求( # LaIzquierdaReclama) 、 #一個都不能少(#NiUnaMenos) 、 #Ruidazo
+暫時關閉且空無一人的飯店應該變成女性的避難所, 孩童和非二元性別群體【2】正被強迫與施暴者一起隔離。 #左派呼求( LaIzquierdaReclama) 、 #一個都不能少(#NiUnaMenos) 、 #Ruidazo
 
 社群媒體上充滿了支持的訊息，直稱厭惡女性所引發的暴行和謀殺是一種流行病。
 

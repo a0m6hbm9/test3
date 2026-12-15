@@ -1,3 +1,433 @@
+### 误认15岁少年发布差评 摊贩悬赏起底判监十天赔偿千元
+
+*2026-12-15 23:09｜8world*
+
+摘要：一名熟食摊贩误认15岁少年在网上发布差评，多次直播羞辱并起底少年，被判监十天及赔偿1000元。
+
+被告是40岁的Abdul Khalil Abdul Mohsen。他悬赏1000元要人把少年带到他面前，并悬赏500元索取其父母的联络号码，还声称自己曾任公务员15年，知道如何钻漏洞。
+
+少年吓得不敢出门，还做噩梦。检方指出，被告毫无悔意，其悬赏行为可能助长网络私刑。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/design_untitled_27.png?w=1200&ssl=1&quality=75" alt="售卖熟食的被告Abdul Khalil Abdul Mohsen去年11月因为一个负面评价在网上骚扰和起底一名中学生。当中，他也曾发布片段悬赏共1500元要求见到受害者、或是获得受害者家长的电话号码。（图：法庭文件）"></div>
+
+售卖熟食的被告Abdul Khalil Abdul Mohsen去年11月因为一个负面评价在网上骚扰和起底一名中学生。当中，他也曾发布片段悬赏共1500元要求见到受害者、或是获得受害者家长的电话号码。（图：法庭文件）
+
+误以为15岁少年在网上发布食物差评，一名熟食摊贩多次在社交媒体直播中羞辱少年，还悬赏1000元要人把少年带到他面前，甚至悬赏500元索取少年父母的联络号码。摊贩被判坐牢十天，并须赔偿少年1000元。
+
+据亚洲新闻台CNA报道，40岁的被告Abdul Khalil Abdul Mohsen和妻子一起经营熟食Ministry of Spud。他昨天（14日）承认两项抵触《防止骚扰法令》的控状，另有五项控状纳入量刑考量，包括一项刑事恐吓控状。
+
+被告须在本月18日前支付赔偿金，否则须额外坐牢四天。受害少年现年16岁，身份受法庭保护。
+
+案情显示，去年11月17日，少年和两名朋友到被告设在乌节路购物中心的快闪摊位购买食物。
+
+少年用餐后在被告的TikTok直播中留言，指食物不好吃，被告让他到摊位退款。
+
+三人到场后，表示购买时没有收到收据。被告拒绝退款，双方发生争执，过程也被直播。
+
+四天后，少年的一名朋友在TikTok发布差评，批评食物和服务态度。被告隔天看到后，误以为是少年所为，要求他删除差评并露脸拍视频道歉，承认父母没有管教好他。
+
+少年害怕之下要求朋友删除差评并道歉，但被告仍不罢休。
+
+尽管少年和朋友一再解释差评并非少年所写，被告仍多次开直播公开少年的样貌，悬赏征求他的姓名、学校和住址，还悬赏1000元要人把少年带到他面前，扬言要给他一个教训。
+
+被告也声称自己曾任公务员15年，知道如何钻漏洞，无须承担后果。直播观看人数一度达到700人。
+
+被告隔天凌晨在Instagram公开少年的个人资料，除了再次悬赏1000元，还悬赏500元索取其父母的联络号码。
+
+被告随后收到据信是少年住址和母亲资料的信息，并通过少年的朋友传送信息，暗示可以登门找他。被告当天在妻子劝阻下才删除帖文。
+
+少年吓得不敢出门，还做噩梦，母亲也感到不安。同学甚至嘲弄少年，扬言为赏金泄露他的行踪。
+
+检控官指出，受害者是未成年人，也并非差评的发布者。被告悬赏的行为可能助长网络私刑，而且屡遭举报仍不收敛，毫无悔意。
+
+蓄意通过起底使他人害怕遭受非法暴力，罪成可被判监最长一年、罚款5000元，或两者兼施。
+
+蓄意造成骚扰、惊恐或困扰，罪成则可被判监最长六个月、罚款最多5000元，或两者兼施。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
+
+標籤：网络霸凌、起底、人肉搜索、doxxing、harassment、防止骚扰法令
+
+
+---
+### 酒店发现可疑住客报警 男子涉代收诈骗所得金条被捕
+
+*2026-12-15 23:28｜8world*
+
+摘要：如切路一家酒店发现可疑住客后报警，警方逮捕一名涉嫌洗钱及诈骗相关罪行的37岁男子。
+
+男子涉嫌向投资骗局受害者收取两根总值约3万1640元的金条，再转交给诈骗团伙的身份不明人士。
+
+男子将在明天（16日）被控协助他人保留犯罪所得。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/3844202-20171003-sg-handcuffs-stock4.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图: istock）"></div><p align="center"><em>示意图。（图: istock）</em></p>
+
+酒店发现可疑住客后报警，揭发一起涉及金条的诈骗相关案件。一名37岁男子涉嫌协助诈骗团伙收取和转交价值超过3万1000元的金条而被捕，他将在明天（16日）被控上法庭。 警方今天（15日）发文告说，当局昨天（14日）接获求助电话，指如切路一家酒店有一名可疑住客。 警员到场后检查男子的手机，发现他涉嫌代他人收取和转交涉及投资骗局的物品。 初步调查显示，男子曾向一名投资骗局的受害者收取两根总值约3万1640元的金条，再将金条转交给诈骗团伙中身份不明的成员。 男子将在明天被控协助他人保留犯罪所得。一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 警方强调，当局严肃看待任何涉及诈骗的行为，并将依法处置违法者。 诈骗分子、诈骗团伙成员或为团伙招募成员的人士将面对至少六下、最多24下的强制鞭刑。协助诈骗分子清洗诈骗所得的钱骡，则可能被判最多12下鞭刑。 任何被发现与这类罪案有关的人士都将被追究责任。 在设施限制框架（Facility Restriction Framework）下，所有涉及钱骡罪行的人士都可能面临银行服务及手机线路使用的限制，以防止他们继续协助诈骗活动。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
+
+標籤：诈骗、钱骡、money laundering、police、新加坡警察部队、scam
+
+
+---
+### 墨西哥总统赴迈阿密参加G20峰会 乘经济舱住三星酒店
+
+*2026-12-15 23:18｜8world*
+
+摘要：墨西哥总统辛鲍姆13日乘民航经济舱赴迈阿密出席G20峰会，并入住会场附近三星级酒店，引发关注。
+
+墨西哥官员称，她避开特朗普持有的峰会度假村，是为区分外交关系与美国总统私人财产。
+
+辛鲍姆上月赴深圳出席APEC也搭经济舱；彭博社称节俭出访是她受欢迎的核心因素。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_6.png?w=1200&ssl=1&quality=75" alt="墨西哥总统辛鲍姆。（图：路透社）"></div><p align="center"><em>墨西哥总统辛鲍姆。（图：路透社）</em></p>
+
+墨西哥总统辛鲍姆乘坐民航客机经济舱，前往美国佛罗里达州迈阿密参加二十国集团（ G20 ）领导人峰会，并选择入住峰会举办地附近的一家三星级酒店，而非美国总统特朗普的豪华度假村，引发关注。
+
+韩国媒体《每日经济》引述墨西哥当地日报《拉霍尔纳达》报道，辛鲍姆星期天（ 13 日）乘坐民航客机从墨西哥城抵达迈阿密国际机场时，受到当地侨民欢迎。
+
+随行人员包括墨西哥经济部长马塞洛 · 埃布拉德（ Marcelo Ebrard ）、外交部长罗伯托 · 贝拉斯科（ Roberto Velasco ）、工作人员和几名顾问。
+
+据报道，美国特勤局人员曾试图阻止民众与媒体接近辛鲍姆，但未成功。她甚至与民众拥抱、合影并签名。
+
+她称赞身在美国的墨西哥移民，说： “ 我们称他们为国家英雄。 “ 她也表示，为了让家人过上更好的生活而离开墨西哥绝非易事，墨西哥政府始终心系移民。
+
+彭博社指出，辛鲍姆一行人入住峰会举办地附近的一家三星级酒店。
+
+一名墨西哥政府官员解释，由于峰会举办地是美国总统特朗普持有的特朗普多拉国家酒店（ Trump National Doral ）度假村，辛鲍姆此举旨在将国家间的外交关系与美国总统的私人财产区分开来。
+
+报道还指出，法国总统马克龙、英国首相伯纳姆等人也选择入住外部酒店。
+
+辛鲍姆上月因乘坐民航经济舱前往中国深圳参加亚太经济合作组织（ APEC ）领导人会议，也引发关注。
+
+据报道，她乘坐中国南方航空的经济舱，从墨西哥城经蒂华纳（ Tijuana ）飞往深圳，飞行时间约 20 小时。
+
+彭博社指出，辛鲍姆的前任出售了总统专机，而节俭出访是她广受欢迎的核心因素。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
+
+標籤：墨西哥、Mexico、辛鲍姆、Claudia Sheinbaum、经济舱乘、economy class、G20 Summit、二十国集团领导人峰会
+
+
+---
+### 丹那美拉海岸路或增设隔栏 骑士吁当局同步拓宽脚踏车道
+
+*2026-12-15 23:22｜8world*
+
+摘要：针对在丹那美拉海岸路增设隔栏以加强骑行安全的建议，有骑士认为，隔栏虽能防止重型车辆侵入脚踏车道，保障脚踏车骑士的安全，但当局也应考虑拓宽车道，让骑士有足够空间骑行。
+
+亚洲新闻台CNA报道，有受访脚踏车骑士表示，隔栏虽然能起到作用，但如果脚踏车道过于狭窄，骑士可能面对其他安全隐患。这是因为骑士需要足够的空间超车、进出脚踏车道，以及闪避路面上的石块、树枝等障碍物，否则在某些情况下可能被迫驶入机动车道。
+
+也有骑士呼吁当局通过闭路电视监控等方式持续加强执法，加重对违规者的处罚，并定期检查和清理脚踏车道，尤其是建筑工地附近的路段，清除车辆留下的杂物。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_232232.png?w=1200&ssl=1&quality=75" alt="（图：Google Maps）"></div><p align="center"><em>（图：Google Maps）</em></p>
+
+针对在丹那美拉海岸路增设隔栏以加强骑行安全的建议，有脚踏车骑士认为，隔栏虽能防止重型车辆侵入脚踏车道，保障骑士的安全，但当局也应考虑拓宽车道，让骑士有足够空间骑行。
+
+近期发生好几起涉及脚踏车骑士的致命车祸，《8视界新闻网》早前报道，交通部政务部长马炎庆表示，活跃通勤咨询小组已经召开会议，探讨多项加强骑行安全的措施，其中就包括在脚踏车道设置实体隔栏，以及在热门骑行路线划设双黄锯齿线。
+
+亚洲新闻台CNA报道，有受访脚踏车骑士表示，隔栏虽然能起到作用，但如果脚踏车道过于狭窄，骑士可能面对其他安全隐患。
+
+这是因为骑士需要足够的空间超车、进出脚踏车道，以及闪避路面上的石块、树枝等障碍物，否则在某些情况下可能被迫驶入机动车道。
+
+活跃通勤用户安全组织（SAMU）主席Francis Chu认为，在中央商业区等市区道路，脚踏车骑士的骑行速度较为适中，设置隔栏有助于保障骑士的安全。
+
+不过，在丹那美拉海岸路这类骑士经常进行高速骑行训练、有时还会结伴骑行的路段，设置隔栏反而可能适得其反。
+
+一些骑士也担心，杂物可能沿着隔栏堆积，进一步缩小骑行空间。
+
+也是骑行社群LoveCyclingSG创始成员的Francis Chu建议，当局不妨考虑将现有的脚踏车道与最左侧的机动车道合并，形成一条更宽阔的共用车道，让脚踏车骑士和机动车辆共同使用。
+
+受访骑士也关注重型车辆超越骑士时没有保持足够距离、罗厘违规停在脚踏车道，以及司机未留意后方骑士就打开车门等安全隐患。
+
+2020年至2025年间，丹那美拉海岸路每年平均发生约九起涉及脚踏车骑士伤亡的交通事故。
+
+我国铁人三项国家运动员李康正（Russell Lee）上个月在丹那美拉海岸路与一辆自卸罗厘相撞后，不幸身亡。
+
+随着樟宜机场第五搭客大厦的建筑工程逐步展开，越来越多重型车辆驶入丹那美拉海岸路，而车辆违规停在脚踏车道的问题也引起关注。
+
+受访骑士认为，双黄锯齿线虽然能更明确地提醒驾驶人士不得停靠或停车，但路面标线在雨天可能变得湿滑，增加骑士摔倒的风险。
+
+其他建议包括调低道路车速上限，以及规定重型车辆司机必须接受驾驶盲区安全培训。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/12/903361051_2416843985814257_7538464394330399590_n.jpeg?w=1200&ssl=1&quality=75" alt="本地接连发生多起致命脚踏车车祸 两组织吁公路使用者提高警惕"></div><p align="center"><em>本地接连发生多起致命脚踏车车祸 两组织吁公路使用者提高警惕</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/28/20210916_road_cyclist_cna_gaya_chandramohan.png?w=1200&ssl=1&quality=75" alt="脚踏车骑士和驾车人士 为何越来越“势不两立”？"></div><p align="center"><em>脚踏车骑士和驾车人士 为何越来越“势不两立”？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/img_8330.png?w=1200&ssl=1&quality=75" alt="陆路交通管理局将加大执法力度 取缔重型车辆超载"></div><p align="center"><em>陆路交通管理局将加大执法力度 取缔重型车辆超载</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
+
+標籤：丹那美拉海岸路、脚踏车
+
+
+---
+### 关爱动物研究协会今年救援近4000只动物 创历来新高
+
+*2026-12-15 23:08｜8world*
+
+摘要：关爱动物研究协会（ACRES）今年已展开近4000次动物救援行动，超过去年的3800多次，创下历来最高纪录。
+
+协会今年也将首只人工养育的白腹海雕放归大自然，为动物救援工作树立新的里程碑。
+
+协会指出，越来越多野生动物因习惯与人类接触，需要更长的康复时间才能重新适应野外生活。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/gfx_acres_bird.jpeg?w=1200&ssl=1&quality=75" alt="关爱动物研究协会今年已展开近4000次动物救援行动，超过去年的3800多次，创下历来最高纪录。"></div>
+
+关爱动物研究协会今年已展开近4000次动物救援行动，超过去年的3800多次，创下历来最高纪录。
+
+关爱动物研究协会（ACRES）今年已展开近4000次动物救援行动，超过去年的3800多次，创下历来最高纪录。
+
+关爱动物研究协会主席卡莱瓦南（Kalaivanan Balakrishnan）表示，虽然救援数量创新高并不是一件值得骄傲的事，但这反映了协会存在的必要性。
+
+“越来越多动物需要帮助，也有越来越多人知道该向谁求助，这让我们感到欣慰。”
+
+一些动物的救援和康复工作尤其棘手，特别是那些长期脱离自然环境、习惯与人类接触的野生动物。
+
+目前生活在协会动物庇护所内的一只名为“海岸”（Bayshore）的白腹海雕，就是其中一个例子。
+
+ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只白腹海雕疑似在雏鸟时期遭人非法捕捉，企图将它当作宠物出售。
+
+协会后来多次接获公众通报，指这只海雕行为异常，包括啄弄居民阳台上的衣物，甚至仰躺在居民的桌子上。协会随后将它救起。
+
+这些异常行为让工作人员判断，它可能已经过于习惯与人类接触，因此无法再被放归野外。
+
+与“海岸”不同，协会首只人工养育、名为“少年”（Junior）的白腹海雕，如今终于能够重返大自然。
+
+为了避免它过于亲近人类，工作人员在饲养过程中尽可能减少与它接触，甚至在喂食或在围栏内进行维修工作时，也避免让它看见工作人员的脸。
+
+经过数月的照料，团队认为它已做好重返野外生活的准备，并采取“渐进式野放”（soft release）的方式，将它放归大自然。
+
+工作人员会继续在庇护所内放置食物，让它在逐步适应野外生活期间，仍有食物可吃。
+
+协会指出，接获的救援个案中，越来越多野生动物已经习惯与人类接触。这些动物往往需要更长的康复时间，重新学习如何独立生存，才能重返大自然。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
+
+標籤：关爱动物研究协会、ACRES
+
+
+---
 ### 时隔40年再联手！梁文福许南盛打造《星期二特写：海岛岁月》主题曲
 
 *2026-12-15 23:13｜8world*
@@ -226,7 +656,7 @@
 ---
 ### 一天内两度大骂女生穿着不当“引人强奸” 妇女地铁上情绪激动按紧急按钮
 
-*2026-12-15 22:08｜8world*
+*2026-12-15 22:08｜郑诗璂*
 
 摘要：一名妇女一天内两度在地铁上责骂素不相识的年轻女生，指责她们穿着不当，甚至声称她们的不当衣着会助长强奸罪案。
 
@@ -581,234 +1011,6 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
 
 標籤：美国、United States、黑人男子、骚扰、亚裔
-
-
----
-### 伊朗下令攻击靠近的美国军舰 以打破美方海上封锁
-
-*2026-12-15 22:39｜8world*
-
-摘要：伊朗警告，若美国和以色列再次发动袭击，伊朗的反击将使美国和欧洲陷入严重经济危机。伊朗也已下令武装部队攻击靠近的美国军舰，以打破海上封锁。
-
-一艘悬挂阿联酋国旗的船只在阿曼外海冒出浓烟，船上六人安全获救、三人受伤、两人失踪。
-
-欧盟也对涉嫌向欧洲超市发动网络攻击的伊朗军方网络部队及多名官员实施新一轮制裁。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-伊朗警告，如果美国再次发动战争，德黑兰的反击将导致美国和欧洲，陷入严重的经济危机。伊朗也已向武装部队下达命令，对靠近的美国军舰发动攻击，以打破美方的海上封锁。
-
-伊朗高级安全官员雷扎伊，接受国家电视台访问时透露，伊朗已下令武装部队，一旦美国军舰靠近一定的距离，就发动攻击，以打破美方的海上封锁。
-
-雷扎伊也警告，如果美国和以色列再次发动袭击，伊朗的反击行动将超越地理疆界，到时美国和欧洲都将陷入严重的经济危机。
-
-社交媒体流传的视频显示，一艘悬挂阿联酋国旗的船只在阿曼外海冒出浓烟。印度政府表示，事发时船上载有11名船员。六名印度籍船员安全获救，另有三人受伤，两人下落不明。
-
-在这同时，欧盟也对涉嫌向欧洲超市发动网络攻击的伊朗军方网络部队及领导人，实施新一轮制裁。
-
-欧盟外交与安全政策高级代表卡拉斯说：“各国部长今天对伊朗革命卫队的网络作战单位和多名伊朗官员实施制裁，因为他们涉及针对法国和欧洲其他地区冷冻设备的网络攻击。”
-
-另一边，梵蒂冈表示，一名高官昨天同伊朗总统佩泽希齐扬通电话，转达教宗良十四世对中东局势的担忧，重申只有通过对话才能为区域带来永久的和平。
-
-更多相关报道，请浏览 《美以空袭伊朗》专页 。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
-標籤：伊朗遇袭、Attack on Iran、美国、海上封锁
-
-
----
-### TNG明年起征收手续费 马国有茶餐室改为只收现金
-
-*2026-12-15 22:07｜8world*
-
-摘要：马国部分茶餐室宣布明年元旦起只收现金，引发网民热议。
-
-新措施适逢一触即通电子钱包明年1月1日起向部分商家收取0.5%交易手续费，网民猜测商家为避成本。
-
-月收款额超过约1244新元的商家须缴手续费；不超过者可获全额回扣，手续费不得转嫁消费者。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=1200&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
-
-马国茶餐室选择恢复现金交易。（图：星洲日报）
-
-马国一触即通（ Touch ’n Go ，简称 TNG ）电子钱包明年起将调整商家交易手续费，有茶餐室选择恢复现金交易，并贴出告示，表明从明年元旦起只接受现金付款。有民众拍下告示并上传至社交媒体，引发网民热议。
-
-马国《星洲日报》报道，由于茶餐室的新措施恰逢一触即通电子钱包调整商家交易手续费，部分网民猜测，茶餐室此举可能是为了避免承担额外的交易成本。
-
-也有网民表示，电子支付早已成为日常习惯，突然改回现金付款难免需要时间适应。另有网民指出，商家有自己的经营考量，消费者只能配合不同店家的付款方式。
-
-一触即通数字私人有限公司较早前宣布，从明年 1 月 1 日起，商家通过 DuitNow 二维码及一触即通电子钱包付款链接收取的款项，将被收取 0.5% 的手续费。
-
-该公司明确规定，商家不得将手续费转嫁给消费者，否则商家账户可能被暂停或终止。
-
-根据新收费机制，每月累计收款额超过 4000 令吉（约 1244 新元）的商家，须为当月所有符合资格的交易缴付 0.5% 的手续费。
-
-据报道，每月累计收款额不超过 4000 令吉的商家则可获得全额手续费回扣。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
-標籤：马来西亚、Malaysia、一触即通、TNG、电子钱包、e-wallet、手续费、茶餐室、现金付款、cash payment
-
-
----
-### 欧洲四国将斥资逾33亿新元 采购爱国者拦截导弹
-
-*2026-12-15 22:02｜8world*
-
-摘要：德国、荷兰、西班牙和瑞典将斥资24.2亿欧元（约33.8亿新元），联合采购爱国者拦截导弹，以加强防空能力。
-
-四国将向一家设在德国的合资企业采购导弹，但当局未透露采购数量及交付时间表。
-
-自俄乌战争爆发以来，欧洲多国纷纷增加国防开支，以应对俄罗斯威胁，带动爱国者导弹及其他防空系统的需求大幅增长。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/4vvdsr73w5l5dhgs4df2ogpana.jpg?w=1200&ssl=1&quality=75" alt="爱国者拦截导弹。（图：路透社）"></div><p align="center"><em>爱国者拦截导弹。（图：路透社）</em></p>
-
-德国、荷兰、西班牙和瑞典将斥资24亿2000万欧元（约33亿8000万新元），采购爱国者拦截导弹，以加强防空能力。
-
-《路透社》报道，总部设在卢森堡的北大西洋公约组织支援与采购局发表文告说，四国将向一家设在德国的合资企业采购导弹。这家企业由美国雷神公司和欧洲导弹制造商MBDA的德国分公司共同成立。
-
-当局没有透露采购的导弹数量和交付时间表。
-
-北约支援与采购局总经理福尔克斯（Paula Folkes）表示，这份合同不仅能加强北约的防空和导弹防御能力，也体现各方提升欧洲盟国国防工业产能的共同决心。
-
-自俄罗斯2022年入侵乌克兰以来，欧洲多国为加强防御能力、应对俄罗斯威胁，纷纷增加国防开支，带动爱国者导弹和其他防空系统的需求大幅增长。
-
-interceptor missiles
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
-標籤：拦截导弹、防空、interceptor missiles
 
 
 ---
@@ -1180,123 +1382,37 @@ thailand royal family
 
 
 ---
-### 有记录以来同期最热！ 12月上半月平均气温29.1摄氏度
+### TNG明年起征收手续费 马国有茶餐室改为只收现金
 
-*2026-12-15 18:39｜8world*
+*2026-12-15 22:07｜8world*
 
-摘要：我国迎来有记录以来最热的12月上半月，平均气温达29.1摄氏度，比前年创下的纪录高出整整一摄氏度。
+摘要：马国部分茶餐室宣布明年元旦起只收现金，引发网民热议。
 
-气象署提供的数据显示，本月首14天，有十天的全岛最高气温达到35摄氏度或以上，其中以11日的35.8摄氏度最高。
+新措施适逢一触即通电子钱包明年1月1日起向部分商家收取0.5%交易手续费，网民猜测商家为避成本。
 
-气象署指出，近几个星期季候风风势有时较弱，加上一些日子只有局部地区出现阵雨，可能是我国近期天气较热的原因。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-我国迎来有记录以来最热的12月上半月，平均气温达29.1摄氏度，比2024年创下的纪录还要高出1摄氏度。 新加坡气象署今天（15日）回复《8视界新闻网》询问时表示，根据气象观测站的数据，12月1日到14日的平均气温为29.1摄氏度，创下历来12月同期最高纪录。 此前的纪录是在2024年创下的，当时的平均气温为28.1摄氏度。 根据气象署数据，12月的长期平均气温为26.8摄氏度，不过上半个月的天气一般比下半月炎热。 今年12月首14天，有十天的全岛最高气温达到35摄氏度或以上，其中以11日的35.8摄氏度最高。 此外，今年11月也是我国有记录以来第二炎热的11月，平均气温达28.1摄氏度，比长期平均气温高出0.9摄氏度。 气象署表示，虽然目前正出现厄尔尼诺现象，但这一现象在12月份对我国气温的影响较小。 近几个星期季候风风势有时较弱，加上一些日子只有局部地区出现阵雨，可能是我国近期天气较热的原因。 自11月底盛行东北季候风以来，我国大部分日子的午后都出现雷阵雨。今年11月的全岛平均降雨量为280.5毫米，略低于284.3毫米的长期平均水平。 这个月首14天的全岛平均降雨量则为110.7毫米，相当于12月份长期平均降雨量的约35%。 气象署预计，这周接下来几天的每日最高气温介于32到34摄氏度。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
-標籤：国家环境局、新加坡气象署
-
-
----
-### 头晕视力模糊入院 男子检查时伸咸猪手判监六个月
-
-*2026-12-15 17:53｜8world*
-
-摘要：一名54岁男子因头晕和视力模糊入院，却在接受超声心动图检查时非礼女医院职员。
-
-受害者两度挪开身体，并要求被告不要乱动，但被告随后抓住她的手腕，非礼她的胸部。
-
-被告承认一项非礼罪，被判坐牢六个月，并须赔偿受害者1500元。他请求以罚款代替监禁，但不获法官批准。
+月收款额超过约1244新元的商家须缴手续费；不超过者可获全额回扣，手续费不得转嫁消费者。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/koh_yeok_hwee.jpg?w=1200&ssl=1&quality=75" alt="54岁的新加坡籍男子Koh Yeok Hwee承认一项非礼罪名，被判监六个月，及赔偿受害者1500元。（图：CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=1200&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
-54岁的新加坡籍男子Koh Yeok Hwee承认一项非礼罪名，被判监六个月，及赔偿受害者1500元。（图：CNA/Syamil Sapari）
+马国茶餐室选择恢复现金交易。（图：星洲日报）
 
-一名男子因头晕和视力模糊入院，却在进行超声心动图检查时，对负责为他检查的女职员伸出咸猪手。男子被判坐牢六个月，并须赔偿受害者1500元。
+马国一触即通（ Touch ’n Go ，简称 TNG ）电子钱包明年起将调整商家交易手续费，有茶餐室选择恢复现金交易，并贴出告示，表明从明年元旦起只接受现金付款。有民众拍下告示并上传至社交媒体，引发网民热议。
 
-根据亚洲新闻台CNA报道，54岁的新加坡籍男子Koh Yeok Hwee承认一项非礼罪名，今天（15日）被判刑。
+马国《星洲日报》报道，由于茶餐室的新措施恰逢一触即通电子钱包调整商家交易手续费，部分网民猜测，茶餐室此举可能是为了避免承担额外的交易成本。
 
-被告案发时是一名私召车司机。为保护受害者的身份，法庭文件并未公开涉事医院的名称。
+也有网民表示，电子支付早已成为日常习惯，突然改回现金付款难免需要时间适应。另有网民指出，商家有自己的经营考量，消费者只能配合不同店家的付款方式。
 
-案情显示，今年6月16日早上8点左右，受害者带被告到一间独立的检查室，准备为他进行超声心动图（echocardiogram）检查。
+一触即通数字私人有限公司较早前宣布，从明年 1 月 1 日起，商家通过 DuitNow 二维码及一触即通电子钱包付款链接收取的款项，将被收取 0.5% 的手续费。
 
-超声心动图是利用超声波检查心脏，可用于查明胸痛等症状的原因，或监测心脏状况。
+该公司明确规定，商家不得将手续费转嫁给消费者，否则商家账户可能被暂停或终止。
 
-为了保护被告的隐私，受害者拉上帘子，随后解开被告的衬衫纽扣，指示他以特定姿势躺下，再为他盖上蓝色遮盖单。
+根据新收费机制，每月累计收款额超过 4000 令吉（约 1244 新元）的商家，须为当月所有符合资格的交易缴付 0.5% 的手续费。
 
-检查进行约五分钟后，被告就用手肘碰触受害者胸部侧边。受害者挪开身体，被告却再次碰触她。
-
-受害者怀疑被告是故意的，于是再次挪开身体，并要求他不要乱动。
-
-约十分钟后，被告突然抓住受害者的手腕，随后非礼她的胸部。
-
-受害者立即放下检查仪器，离开房间，之后向主管反映情况。医院随后安排一名男职员接手检查。
-
-主控官指出，被告是在医院内对一名公共服务人员犯案，要求法官判他坐牢六到九个月，并赔偿受害者1500元。
-
-没有代表律师的被告询问法官，能否可以罚款代替监禁，并恳求法官不要判他鞭刑。
-
-法官指出，这是一起严重的罪行，不能只判罚款，并告诉被告，控方并未要求判处鞭刑。
-
-被告最终被判坐牢六个月，并须赔偿受害者1500元。
-
-非礼罪一旦罪成，可被判监禁最长三年、罚款、鞭刑，或任何多项刑法兼施。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/11/crime.jpg?w=1200&ssl=1&quality=75" alt="涉坎贝拉通道非礼女子 37岁男子当天被捕明天面控"></div><p align="center"><em>涉坎贝拉通道非礼女子 37岁男子当天被捕明天面控</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/15/singapore-police-arresting-handcuffs-2_0.png?w=1200&ssl=1&quality=75" alt="组屋楼下非礼女子 21岁男同天被捕明面控"></div><p align="center"><em>组屋楼下非礼女子 21岁男同天被捕明面控</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/141843.jpg?w=1200&ssl=1&quality=75" alt="F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元"></div><p align="center"><em>F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/09/27/molest.jpg?w=1200&ssl=1&quality=75" alt="迷恋女性腰部频偷拍和非礼 自闭少年被令入住少年之家"></div><p align="center"><em>迷恋女性腰部频偷拍和非礼 自闭少年被令入住少年之家</em></p>
+据报道，每月累计收款额不超过 4000 令吉的商家则可获得全额手续费回扣。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
@@ -1340,169 +1456,7 @@ thailand royal family
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
 
-標籤：非礼、坐牢、赔偿、molest、outrage of modesty、jail、compensation
-
-
----
-### 新加坡人道援助行动展开首个救援项目 投入逾20万元援助卡萨居民
-
-*2026-12-15 16:07｜许凯菱*
-
-<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/83c0ee60-fbf1-4d94-a443-b52100b5b361/image.jpg?w=1200&ssl=1&quality=75"></div>
-
-新加坡人道援助行动展开首个联合救援项目，投入超过20万元，为卡萨居民提供冬季救援物资。
-
-新加坡人道援助行动（SG for Humanity）展开首个联合救援行动，投入超过20万元，为卡萨居民提供冬季救援物资。首批在本地打包的物资预计将惠及卡萨4000名居民及其家人。
-
-100多名来自不同种族、宗教和背景的义工今天（15日）下午齐聚新加坡太平船务（Pacific International Lines）的物流仓库，携手打包总重达2.5公吨的救援物资，包括2000条毛毯和2000个可折叠储水罐。
-
-主管回教事务代部长兼国防部高级政务部长扎吉哈、内政部兼外交部政务部长周凯年，以及文化、社区及青年部兼交通部政务部长马炎庆也出席了活动
-
-“尽管新加坡远在千里之外，我们仍将发出一道光芒，让人们看到，距离绝不应成为我们关怀他人的界限。”
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/img_1674.jpg?w=1200&ssl=1&quality=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div><p align="center"><em>新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/img_1667.jpg?w=1200&ssl=1&quality=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/img_1677.jpg?w=1200&ssl=1&quality=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/img_1666.jpg?w=1200&ssl=1&quality=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
-
-在新加坡太平船务的协助下，这批物资将运往埃及，与新加坡人道援助行动在当地采购的其他冬季救援物资汇合，再由埃及红新月会负责完成最后一程的运送，把物资送到卡萨有需要的居民手中。
-
-新加坡人道援助行动早前公开招募义工，至今已有超过3300名公众表示有意参与援助工作。
-
-参与打包物资的，也包括新加坡道教协会会长李至旺道长。看到不同背景的人不分彼此，为共同的目标努力，他深感欣慰。
-
-他说：“虽然我们新加坡是很安全、平安的地方，但是远在别地的人民正在受苦、受难，我们新加坡人有能力做得到的，我们应该献出爱心来帮忙他们。”
-
-50岁的教育工作者欧国良则特别挂念卡萨的孩子，希望能通过实际行动，为他们带来一丝希望。
-
-“我们的孩子们可以在这里安心上学、安心长大，但是那里的孩子却基本的条件、基本的安全都没有。我们觉得既然我们有能力，就应该做一点事。哪怕只是打包一箱物资，也可能是孩子们的一份希望。”
-
-马炎庆接受媒体访问时指出，这充分体现了新加坡精神。
-
-“我觉得这也代表说，其实我们新加坡社会各阶层各领域都有在关注在世界另一端一个人道危机的一个情况，那么他们都希望能够出一份力。”
-
-接下来几个月，新加坡人道援助行动将继续与旗下人道救援组织合作，为国人提供更多参与人道援助工作的机会。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
-標籤：新加坡人道援助行动、SG for Humanity、救援物资、以巴冲突、以色列、巴勒斯坦、哈马斯、Israel、Palestinian、Hamas
-
-
----
-### 汽车藏逾800个电子烟和漏税香烟 马国司机兀兰关卡被捕
-
-*2026-12-15 17:14｜8world*
-
-摘要：移民与关卡局上月27日在兀兰关卡破获走私案，起获150条漏税香烟、800多个电子烟和600个相关零件。
-
-违禁品藏在一辆马来西亚注册租赁汽车的后车厢和后备轮胎储物格。
-
-21岁马来西亚籍男司机被捕，案件交由新加坡关税局和卫生科学局调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/WhatsApp%20Image%202026-12-15%20at%205.37.53%20PM.jpeg?w=1200&ssl=1&quality=75" alt="移民与关卡局人员在兀兰关卡破获一起走私案，从一辆马来西亚注册的租赁汽车内起获漏税香烟、电子烟和相关零件。（图：Facebook/移民关卡局）"></div>
-
-移民与关卡局人员在兀兰关卡破获一起走私案，从一辆马来西亚注册的租赁汽车内起获漏税香烟、电子烟和相关零件。（图：Facebook/移民关卡局）
-
-移民与关卡局人员在兀兰关卡破获一起走私案，从一辆马来西亚注册的租赁汽车内起获150条漏税香烟、800多个电子烟和600个相关零件。
-
-移民与关卡局今天（15日）在Facebook发文透露，案件发生在上个月27日。
-
-当时，移民与关卡局的搜查与检查人员指示这辆马国注册的租赁汽车接受进一步检查，随后在后车厢发现150条漏税香烟，并在后备轮胎储物格内发现藏匿的800多个电子烟和600个相关零件。
-
-涉案的21岁马国司机被捕，并连同起获的物品交由新加坡关税局和卫生科学局进一步调查。
-
-Immigration & Checkpoints Authority
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
-標籤：兀兰关卡、电子烟、漏税香烟、移民关卡局、Immigration & Checkpoints Authority
+標籤：马来西亚、Malaysia、一触即通、TNG、电子钱包、e-wallet、手续费、茶餐室、现金付款、cash payment
 
 
 ---
@@ -2334,6 +2288,156 @@ Immigration & Checkpoints Authority
 
 
 ---
+### 伊朗下令攻击靠近的美国军舰 以打破美方海上封锁
+
+*2026-12-15 22:39｜8world*
+
+摘要：伊朗警告，若美国和以色列再次发动袭击，伊朗的反击将使美国和欧洲陷入严重经济危机。伊朗也已下令武装部队攻击靠近的美国军舰，以打破海上封锁。
+
+一艘悬挂阿联酋国旗的船只在阿曼外海冒出浓烟，船上六人安全获救、三人受伤、两人失踪。
+
+欧盟也对涉嫌向欧洲超市发动网络攻击的伊朗军方网络部队及多名官员实施新一轮制裁。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+伊朗警告，如果美国再次发动战争，德黑兰的反击将导致美国和欧洲，陷入严重的经济危机。伊朗也已向武装部队下达命令，对靠近的美国军舰发动攻击，以打破美方的海上封锁。
+
+伊朗高级安全官员雷扎伊，接受国家电视台访问时透露，伊朗已下令武装部队，一旦美国军舰靠近一定的距离，就发动攻击，以打破美方的海上封锁。
+
+雷扎伊也警告，如果美国和以色列再次发动袭击，伊朗的反击行动将超越地理疆界，到时美国和欧洲都将陷入严重的经济危机。
+
+社交媒体流传的视频显示，一艘悬挂阿联酋国旗的船只在阿曼外海冒出浓烟。印度政府表示，事发时船上载有11名船员。六名印度籍船员安全获救，另有三人受伤，两人下落不明。
+
+在这同时，欧盟也对涉嫌向欧洲超市发动网络攻击的伊朗军方网络部队及领导人，实施新一轮制裁。
+
+欧盟外交与安全政策高级代表卡拉斯说：“各国部长今天对伊朗革命卫队的网络作战单位和多名伊朗官员实施制裁，因为他们涉及针对法国和欧洲其他地区冷冻设备的网络攻击。”
+
+另一边，梵蒂冈表示，一名高官昨天同伊朗总统佩泽希齐扬通电话，转达教宗良十四世对中东局势的担忧，重申只有通过对话才能为区域带来永久的和平。
+
+更多相关报道，请浏览 《美以空袭伊朗》专页 。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
+
+標籤：伊朗遇袭、Attack on Iran、美国、海上封锁
+
+
+---
+### 欧洲四国将斥资逾33亿新元 采购爱国者拦截导弹
+
+*2026-12-15 22:02｜8world*
+
+摘要：德国、荷兰、西班牙和瑞典将斥资24.2亿欧元（约33.8亿新元），联合采购爱国者拦截导弹，以加强防空能力。
+
+四国将向一家设在德国的合资企业采购导弹，但当局未透露采购数量及交付时间表。
+
+自俄乌战争爆发以来，欧洲多国纷纷增加国防开支，以应对俄罗斯威胁，带动爱国者导弹及其他防空系统的需求大幅增长。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/4vvdsr73w5l5dhgs4df2ogpana.jpg?w=1200&ssl=1&quality=75" alt="爱国者拦截导弹。（图：路透社）"></div><p align="center"><em>爱国者拦截导弹。（图：路透社）</em></p>
+
+德国、荷兰、西班牙和瑞典将斥资24亿2000万欧元（约33亿8000万新元），采购爱国者拦截导弹，以加强防空能力。
+
+《路透社》报道，总部设在卢森堡的北大西洋公约组织支援与采购局发表文告说，四国将向一家设在德国的合资企业采购导弹。这家企业由美国雷神公司和欧洲导弹制造商MBDA的德国分公司共同成立。
+
+当局没有透露采购的导弹数量和交付时间表。
+
+北约支援与采购局总经理福尔克斯（Paula Folkes）表示，这份合同不仅能加强北约的防空和导弹防御能力，也体现各方提升欧洲盟国国防工业产能的共同决心。
+
+自俄罗斯2022年入侵乌克兰以来，欧洲多国为加强防御能力、应对俄罗斯威胁，纷纷增加国防开支，带动爱国者导弹和其他防空系统的需求大幅增长。
+
+interceptor missiles
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
+
+標籤：拦截导弹、防空、interceptor missiles
+
+
+---
 ### 让救护车穿过首席部长车队受罚 印度警员上诉被驳回
 
 *2026-12-15 21:17｜8world*
@@ -2821,84 +2925,6 @@ Immigration & Checkpoints Authority
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
 
 標籤：G20 Summit、二十国集团峰会、特朗普、Donald Trump、习近平、Xi Jin Ping、埃尔多安、米莱、伯纳姆
-
-
----
-### 澳洲超市巨头伍尔沃斯遭网攻 多类食品供应中断
-
-*2026-12-15 17:03｜8world*
-
-摘要：澳洲连锁超市巨头伍尔沃斯遭大规模网络攻击后，肉类、水果、蔬菜和牛奶供应中断，部分门市货架空空如也。
-
-昆士兰州及阿德莱德的门市受影响最严重，悉尼和墨尔本也出现食品供应短缺。公司正加紧补货。
-
-伍尔沃斯早前证实，一个储存1400万份顾客记录的数据库遭黑客入侵，这可能是澳洲历来规模最大的数据泄露事件之一。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/2026-12-14t230943z_701207716_rc2b7pay8uus_rtrmadp_3_australia-cyber.jpg?w=1200&ssl=1&quality=75" alt="澳洲超市巨头伍尔沃斯遭大规模网攻，多类食品供应中断。（图：路透社）"></div>
-
-澳洲超市巨头伍尔沃斯遭大规模网攻，多类食品供应中断。（图：路透社）
-
-澳大利亚连锁超市巨头伍尔沃斯（Woolworths）遭大规模网络攻击后，公司正面临肉类、水果、蔬菜和牛奶供应中断的问题。
-
-《法新社》报道，在悉尼部分伍尔沃斯超市，平日摆满新鲜农产品的货架如今空无一物，货架上张贴的告示将缺货归咎于“犯罪分子发动的网络攻击”。
-
-发言人说，旗下门市正面对部分食品杂货供应短缺的问题，其中以位于昆士兰州及南部城市阿德莱德的门市所受到的影响最为严重。
-
-此外，悉尼都会区及大墨尔本地区的水果、蔬菜和牛奶供应也出现短缺。公司正努力补货，但顾客未来几天，在不同门市的购物体验可能会不一致。
-
-伍尔沃斯此前也表示，肉类供应同样受到影响。
-
-伍尔沃斯上星期表示，公司一个储存1400万份顾客记录的数据库遭黑客入侵，外泄的资料包括顾客姓名、地址、出生日期及其他个人信息。
-
-这可能是澳洲历来规模最大的数据泄露事件之一。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/thumbnail.png?w=1200&ssl=1&quality=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797336009-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/36_yzh_effie_lo_thumbnail_short_2_with_title.jpg?w=1200&ssl=1&quality=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797326455-image.jpg?w=1200&ssl=1&quality=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75" alt="经济师上调今年全年经济增长预测到6%"></div><p align="center"><em>经济师上调今年全年经济增长预测到6%</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/6179180255352917588.jpg?w=1200&ssl=1&quality=75" alt="有记录以来同期最热！ 12月上半月平均气温29.1摄氏度"></div><p align="center"><em>有记录以来同期最热！ 12月上半月平均气温29.1摄氏度</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_5.png?w=1200&ssl=1&quality=75" alt="美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞"></div><p align="center"><em>美国黑人地铁站辱骂亚裔退伍军人“滚回国” 反被对方一记回旋踢踹飞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=1200&ssl=1&quality=75" alt="在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月"></div><p align="center"><em>在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_HS_Seg1_Thumb.jpg?w=1200&ssl=1&quality=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
-標籤：伍尔沃斯、网络攻击、食物供应、food supply、cyberattack、Woolworths
 
 
 ---
@@ -4926,7 +4952,7 @@ English Premier League
 
 *2026-12-14 07:09｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-13t175154z_1608416804_up1emcd1dmhrk_rtrmadp_3_soccer-germany-tsg-fcb_1.jpg%3Fitok%3Donku0KmY&q=75" alt="拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/2026-12-13t175154z_1608416804_up1emcd1dmhrk_rtrmadp_3_soccer-germany-tsg-fcb_1.jpg?w=1200&ssl=1&quality=75" alt="拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）"></div>
 
 拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）
 
