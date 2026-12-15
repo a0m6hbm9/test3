@@ -333,3 +333,10 @@
 - CI run `49570451080`（`ec3215ad`）成功落地（feeds commit `d693a7a1`），但生成 feeds 驗證揪到：多個源 100/100 篇仲有 `<html><body>`——清理層（`81d9880c`）剔走 wrapper 之後，`optimize_item_images` 用 `BeautifulSoup(..., "lxml")` 再 `str(soup)` 序列化，lxml 將片段包返做完整文件。
 - 修復：新增 `_soup_html()` 抽返 body 內容做 fragment，套用到全部 4 個序列化點（省流／高清圖片最佳化、`_merge_hd_fallback`、`_xml_img_captions`）。
 - 195 測試 OK（新增 SoupFragmentTests）。state DB 只存 URL 唔存內容，下輪 CI 重新生成即全清，唔使遷移。
+
+### 第八輪追加五（2026-12-16）：CI 落地覆驗＋三個源補跑
+
+- CI run `49570451080`（`ec3215ad`）成功，feeds `d693a7a1`；覆驗揪到 79/82 源已套用全部修正，rri／belta／thecollectivehk 逐字未變——查 CI log：belta 來源 503＋Jina 零連結 exit 2；rri／thecollectivehk 俾 `timeout 600` SIGTERM（Wayback 死圖連環重試），全部保留舊檔（設計行為，唔係碼 bug）。
+- 本機補跑：rri（42 秒，71 篇）、thecollectivehk（489 秒，19 篇）成功，wrapper 清零；belta 本機 DNS＋Jina 零連結 exit 2，保留舊檔等下輪 CI（來源恢復／Jina 恢復時自動清）。
+- CI run `49584240978`（`1b1d452d`）成功，feeds `37dc829b`：328 XML／17370 篇 validator ALL OK、parity 82/82、md-link 0、dialog 0；剩低 wrapper 只係上述三個 exit-2 源。
+- 195 測試 OK。
