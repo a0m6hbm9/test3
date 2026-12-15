@@ -317,3 +317,13 @@
 - rcichinese w_635 相關文章縮圖同一張喺 49/50 篇重複：加入 `CROSSDUP_SLUGS`（模擬 480→431 張，零空殼，文章獨有圖保留）。
 - vovworld `Frame 499 (2).png` 站頭橫額（17/17 篇）：JUNK_IMG 剔除（pattern 容許 %20 編碼）。
 - 190 測試 OK。
+
+### 第八輪追加三（2026-12-15）：markdown 殘留轉換／unnews 前言／tvbrics 標題
+
+- `_sanitize_body` 補轉漏網 markdown 連結／圖片（Jina 合併段落形態）：`[text](url)`／`![alt](url)` 轉返 HTML；段中 `##` heading 標記清除。
+- title 屬性 regex 容許跳脫引號 `\"`（VOA 連結 title 含 `\"說好故事\"` 實證，兩邊檔案同步改）。
+- unnews Jina 全頁前言（歡迎來到聯合國／全球视野／搜索／语言／菜单／訂閱行）入 JUNK_TEXT，72 篇前言清零、正文保留。
+- sggp 報頭頁混入文章流：熱線／编辑部／电子信箱／許可證／版权所有行入 JUNK_TEXT。
+- tvbrics 標題尾綴（`| TV BRICS, 日期 | TV BRICS`）入 `_TITLE_RULES`。
+- 全樹模擬 5438 篇：md-link 殘留 78→0、dialog／wrapper marker 全零。
+- 193 測試 OK。注：呢批改動喺 CI run `49570451080`（`ec3215ad`）完成前唔 push（會令該輪 stale-skip），CI 落地後 rebase 再推並覆驗新 feeds。

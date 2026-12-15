@@ -834,10 +834,10 @@ def _jina_md_to_html(md_text):
             return '<a href="' + link + '"><img src="' + img + '"' + alt_attr + "></a>"
 
         esc = re.sub(
-            r'\[!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)\]\(([^)\s]+)(?:\s+"[^"]*")?\)',
+            r'\[!\[([^\]]*)\]\(([^)\s]+)(?:\s+"(?:\\.|[^"\\])*")?\)\]\(([^)\s]+)(?:\s+"(?:\\.|[^"\\])*")?\)',
             _linked_img_repl, esc)
-        esc = re.sub(r'!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)', _img_repl, esc)
-        esc = re.sub(r'\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)', _link_repl, esc)
+        esc = re.sub(r'!\[([^\]]*)\]\(([^)\s]+)(?:\s+"(?:\\.|[^"\\])*")?\)', _img_repl, esc)
+        esc = re.sub(r'\[([^\]]*)\]\(([^)\s]+)(?:\s+"(?:\\.|[^"\\])*")?\)', _link_repl, esc)
         esc = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", esc)
         if not re.sub(r"<[^>]+>", "", esc).strip() and "<img" not in esc:
             continue

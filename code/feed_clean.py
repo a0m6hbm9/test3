@@ -359,6 +359,21 @@ JUNK_TEXT = {
         r"^(?:中國時間|中国时间)$",
         r"^This item is part of$",
     ),
+    "sggp": (
+        r"^热线:",
+        r"^编辑部:",
+        r"^电子信箱:",
+        r"^由越南新闻与传播部所属报刊局",
+        r"^西贡解放日报版权所有$",
+    ),
+    "unnews": (
+        r"^欢迎来到联合国",
+        r"^全球视野, 常人故事$",
+        r"^(?:搜索|语言|菜单)$",
+        r"^Audio and Subscription$",
+        r"^直接通过您的邮箱接收每日更新",
+        r"^下载适用于您的iOS或Android设备",
+    ),
 }
 
 # 廣告／宣傳文字（屬於廣告，保留但搬到文章末尾）
@@ -621,6 +636,10 @@ _TITLE_RULES = {
     "ctsnews": (
         r"\s*[-–—]\s*(?:綜合|國際|政治|生活|娛樂|藝文|社會|產業|氣象|運動|財經|科技|地方|兩岸|影音|焦點)\s*$",
     ),
+    "tvbrics": (
+        r"\s*\|\s*TV BRICS\s*$",
+        r"\s*\|\s*TV BRICS\s*,\s*\d{2}\.\d{2}\.\d{2}\s*$",
+    ),
 }
 _TITLE_RULES_RE = {
     slug: tuple(re.compile(p, re.I) for p in pats) for slug, pats in _TITLE_RULES.items()
@@ -801,6 +820,19 @@ _SANITIZE_EMPTY_P_RE = re.compile(r"<p\b[^>]*>\s*</p\s*>|<p\b[^>]*>\s*</p-->|</p
 # 來源 CMS 有時將 markdown 粗體標記當文字出（montsame 標題／正文「**…**」，2026-12-15 實證）
 _MD_BOLD_RE = re.compile(r"\*\*([^*<>\n]{1,200})\*\*")
 _SANITIZE_COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
+# Jina 合併段落漏轉嘅 markdown 連結／圖片（unnews／voa 實證）：喺消毒層補轉
+_MD_IMG_CLEAN_RE = re.compile(r"!\[([^\]]*)\]\((https?://[^)\s]+)(?:\s+\"(?:\\.|[^\"\\])*\")?\)")
+_MD_LINK_CLEAN_RE = re.compile(r"\[([^\]]{1,200})\]\((https?://[^)\s]+)(?:\s+\"(?:\\.|[^\"\\])*\")?\)")
+_MD_HASH_P_RE = re.compile(r"(<p\b[^>]*>)\s*#{1,6}\s+")
+
+
+def _md_img_clean_repl(mm):
+    alt = html_mod.escape(mm.group(1), quote=True)
+    return '<img src="' + mm.group(2) + '" alt="' + alt + '">'
+
+
+def _md_link_clean_repl(mm):
+    return '<a href="' + mm.group(2) + '">' + mm.group(1) + "</a>"
 # 來源模板屬性（class/id/data-*/uk-*/loading/尺寸等）對 feed 冇用，仲會帶住站方樣式名
 _SANITIZE_JUNK_ATTR_RE = re.compile(
     r"\s+(?:class|id|data-[\w:-]+|uk-[\w-]+|loading|srcset|sizes|target|rel|"
@@ -886,6 +918,12 @@ def _sanitize_body(body, slug=""):
     body = _SANITIZE_EMPTY_P_RE.sub("", body)
     body = _MD_BOLD_RE.sub(r"\1", body)
     body = _SANITIZE_COMMENT_RE.sub("", body)
+    if "](" in body:
+        body = _MD_IMG_CLEAN_RE.sub(_md_img_clean_repl, body)
+        body = _MD_LINK_CLEAN_RE.sub(_md_link_clean_repl, body)
+    body = _MD_HASH_P_RE.sub(r"\1", body)
+    body = re.sub(r"\s+#{1,6}\s+", " ", body)
+    body = re.sub(r"#{2,6}\s+", " ", body)
     return body
 
 

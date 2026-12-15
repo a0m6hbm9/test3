@@ -3442,3 +3442,36 @@ class RciCrossdupTests(unittest.TestCase):
         from feed_clean import classify
         u = "https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png"
         self.assertEqual(classify("vovworld", "img", u), "junk")
+
+
+class TvbricsTitleTests(unittest.TestCase):
+    def test_tv_brics_suffix_stripped(self):
+        from feed_clean import clean_title
+        self.assertEqual(
+            clean_title("TV BRICS与俄罗斯人民友谊大学签署合作协议 | TV BRICS, 14.12.26 | TV BRICS", "tvbrics"),
+            "TV BRICS与俄罗斯人民友谊大学签署合作协议")
+        self.assertEqual(
+            clean_title("巴西取消六天工作制 | TV BRICS, 23.11.26 | TV BRICS", "tvbrics"),
+            "巴西取消六天工作制")
+
+
+class MarkdownLinkCleanupTests(unittest.TestCase):
+    def test_md_link_with_escaped_quote_title_converted(self):
+        # VOA 實證：title 含跳脫引號 \\\" 嘅 md 連結，舊 regex 喺第一個引號停低漏轉
+        from feed_clean import clean_article_html
+        html = ('<p>前文內容，講述今日發生嘅新聞事件，長度足夠二十個字。'
+                '[海外港人：反擊\\"說好故事\\"謊言](https://www.voacantonese.com/a/1.html '
+                '"海外港人：反擊\\"說好故事\\"謊言 年輕人旅遊")2025年2月26日</p>')
+        out = clean_article_html("voacantonese", html)
+        self.assertNotIn("](", out)
+        self.assertIn('href="https://www.voacantonese.com/a/1.html"', out)
+
+    def test_unnews_preamble_lines_dropped(self):
+        from feed_clean import clean_article_html
+        html = ('<p><a href="https://www.un.org/zh">欢迎来到联合国，您的世界！</a> ## Language</p> '
+                "<p>全球视野, 常人故事 </p> <p>搜索 </p> <h3>语言 </h3> <h3>菜单 </h3> "
+                "<p>联合国儿童基金会发布最新报告指出，拉丁美洲儿童凶杀率是全球平均水平三倍多，内容足够长。</p>")
+        out = clean_article_html("unnews", html)
+        for bad in ("欢迎来到联合国", "全球视野", "搜索", "语言", "菜单", "##"):
+            self.assertNotIn(bad, out)
+        self.assertIn("儿童凶杀率是全球平均水平三倍多", out)
