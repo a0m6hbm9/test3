@@ -3179,3 +3179,29 @@ class TitleOnlyStubTests(unittest.TestCase):
               "content_html": '<p><img src="https://e.com/a.jpg" /></p>',
               "summary": ""}
         self.assertTrue(has_substance(it, "montsame"))
+
+
+class TitleSuffixRuleTests(unittest.TestCase):
+    def test_site_brand_suffixes_stripped(self):
+        # 2026-12-15 全樹掃描揪到嘅殘留尾綴
+        from feed_clean import clean_title
+        cases = [
+            ("rtinews", "川普G20演說力讚關稅政策 - Rti央廣", "川普G20演說力讚關稅政策"),
+            ("redants", "洗髮店秒變產房 - 红蚂蚁", "洗髮店秒變產房"),
+            ("rri", "羅首都工商會推介中國提供的商機 - 罗马尼亚国际广播电台", "羅首都工商會推介中國提供的商機"),
+            ("yna", "2026年12月15日韩国历史上的今天 | 韩联社", "2026年12月15日韩国历史上的今天"),
+            ("rcichinese", "梁傑財命案：17歲疑犯將在成人法庭受審 | RCI", "梁傑財命案：17歲疑犯將在成人法庭受審"),
+            ("ptsnews", "颱風動態 | 公視新聞 PNN", "颱風動態"),
+            ("nhkenglish", "Israel approves inquiry | NHK WORLD-JAPAN News", "Israel approves inquiry"),
+            ("ctsnews", "內線交易案延燒長榮鋼鐵 - 綜合", "內線交易案延燒長榮鋼鐵"),
+        ]
+        for slug, raw, want in cases:
+            self.assertEqual(clean_title(raw, slug), want, slug)
+
+    def test_headline_dash_not_overstripped(self):
+        # 一般含破折號嘅標題唔可以被誤剪
+        from feed_clean import clean_title
+        self.assertEqual(
+            clean_title("美國：紐約地鐵凶殺案再次引發辯論", "rfichinese"),
+            "美國：紐約地鐵凶殺案再次引發辯論",
+        )

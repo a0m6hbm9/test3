@@ -417,7 +417,20 @@ _TITLE_RULES = {
     "hakkanews": (r"\s*-\s*客新聞\s*HakkaNews\s*$",),
     "tvsarawak": (r"\s*-\s*TVS\s*$",),
     "trtchinese": (r"^TRT\s*中文\s*-\s*",),
-    "nhkenglish": (r"^NHK\s+WORLD\s+RADIO\s+JAPAN\s*-\s*",),
+    "nhkenglish": (
+        r"^NHK\s+WORLD\s+RADIO\s+JAPAN\s*-\s*",
+        r"\s*[|｜]\s*NHK\s+WORLD(?:-|\s*)JAPAN(?:\s+News)?\s*$",
+    ),
+    "rtinews": (r"\s*[-–—|｜]\s*Rti\s*央廣\s*$",),
+    "redants": (r"\s*[-–—|｜]\s*[红紅]蚂蚁\s*$",),
+    "rri": (r"\s*[-–—|｜]\s*罗马尼亚国际广播电台\s*$",),
+    "yna": (r"\s*[|｜]\s*韩联社\s*$",),
+    "rcichinese": (r"\s*[|｜]\s*RCI\s*$",),
+    "ptsnews": (r"\s*[|｜]\s*公視新聞\s*PNN\s*$",),
+    # CTS 標題尾帶欄目名（2026-12-15 實證 19/19 篇），欄目唔屬於標題
+    "ctsnews": (
+        r"\s*[-–—]\s*(?:綜合|國際|政治|生活|娛樂|藝文|社會|產業|氣象|運動|財經|科技|地方|兩岸|影音|焦點)\s*$",
+    ),
 }
 _TITLE_RULES_RE = {
     slug: tuple(re.compile(p, re.I) for p in pats) for slug, pats in _TITLE_RULES.items()
