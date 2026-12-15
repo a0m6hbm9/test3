@@ -3042,3 +3042,34 @@ class CtsNewsVideoWidgetTests(unittest.TestCase):
         self.assertNotIn("i.ytimg.com", joined)
         self.assertIn("unique-0.jpg", joined)
         self.assertIn("unique-9.jpg", joined)
+
+
+class BlockPageTests(unittest.TestCase):
+    def test_cloudflare_challenge_detected(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        self.assertTrue(_engine._looks_like_block_page(
+            "Just a moment...", "<p>Enable JavaScript and cookies to continue</p>"))
+        self.assertTrue(_engine._looks_like_block_page(
+            "The request could not be satisfied",
+            "<h1>403 ERROR</h1><p>Request blocked.</p>"))
+        self.assertFalse(_engine._looks_like_block_page(
+            "正常新聞標題", "<p>呢篇係正常文章內容，講述今日發生嘅新聞事件。</p>"))
+
+    def test_parse_article_soup_rejects_challenge_page(self):
+        # thecollectivehk 2026-12-15 實證：Cloudflare 挑戰頁被當文章，出咗
+        # 「Just a moment...」標題＋一句 Enable JavaScript 嘅假文章
+        try:
+            import _engine
+            from bs4 import BeautifulSoup
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        html = ("<html><head><title>Just a moment...</title>"
+                '<meta property="og:title" content="Just a moment..."/></head>'
+                "<body><p>Enable JavaScript and cookies to continue</p></body></html>")
+        ctx = _engine.Ctx(slug="thecollectivehk", source="S", site_name="", source_url="https://e.com",
+                          license="x", log_fn=lambda i, m: None)
+        item = _engine._parse_article_soup(ctx, BeautifulSoup(html, "lxml"), "https://e.com/a")
+        self.assertEqual(item["content_html"], "")

@@ -252,3 +252,9 @@
   - ptstaigi 3 張相關新聞縮圖（39/39 篇）、unescozh small_fixed 相關文章縮圖（94/100 篇）：入 `CROSSDUP_SLUGS`，模擬後 ptstaigi 117 → 0 圖但全部文章文字 ≥257 字、unescozh 757 → 312 圖（unique 圖保留），兩源零空殼。
 - 混合段落（文字＋圖）入面嘅 junk 圖（vovworld「Listen on」分享 icon、首段 logo）而家都會剔；廣告分類不受影響（照保留）。
 - 159 測試 OK。
+
+### 第七輪追加二（2026-12-15）：Cloudflare 挑戰頁假文章
+
+- 內容 sanity 掃描揪到 thecollectivehk 4 篇標題「Just a moment...」、正文一句「Enable JavaScript and cookies to continue」——文章頁回 Cloudflare 挑戰頁，舊邏輯照收貨出假文章。
+- 修復：新增 `_engine._looks_like_block_page`，直連／Wayback 解析（`_parse_article_soup`）同 Jina 後備兩條路都偵測挑戰頁／403 頁（Just a moment、Attention Required、Enable JavaScript and cookies to continue、cf-challenge、Request blocked、短 403 ERROR），一律當抓取失敗，等後備鏈或保留列表內容，唔會出假文章。
+- 161 測試 OK（新增封鎖頁偵測＋ `_parse_article_soup` 拒收挑戰頁 2 個測試）。

@@ -631,6 +631,24 @@ async def _fetch_article_page_direct(ctx, client, url):
     return _parse_article_soup(ctx, BeautifulSoup(resp.content, "lxml"), url)
 
 
+def _looks_like_block_page(title, body):
+    """來源封鎖／Cloudflare 挑戰頁偵測：呢啲頁面唔可以當文章收貨。
+    2026-12-15 thecollectivehk 實證：文章頁回 Cloudflare「Just a moment...」＋
+    「Enable JavaScript and cookies to continue」，舊邏輯出咗 4 篇假文章。"""
+    t = (title or "").lower()
+    b = (body or "").lower()
+    if "just a moment" in t or "attention required" in t:
+        return True
+    if "enable javascript and cookies to continue" in b or "cf-challenge" in b:
+        return True
+    if "the request could not be satisfied" in b or "request blocked" in b:
+        return True
+    # Jina 將 403 頁轉做「## 403 ERROR」短 markdown；正常文章唔會咁短又成篇 403
+    if "403 error" in b and len(re.sub(r"<[^>]+>", " ", b).strip()) < 800:
+        return True
+    return False
+
+
 def _parse_article_soup(ctx, soup, url):
     title = og_text(soup, "og:title")
     if not title:
@@ -667,6 +685,10 @@ def _parse_article_soup(ctx, soup, url):
     if _site_name and title.strip() == _site_name.strip() and published is None \
             and len(re.sub(r"<[^>]+>", "", body)) < 400:
         body = ""
+    if _looks_like_block_page(title, body):
+        # 封鎖／挑戰頁：清空正文令 fetch_article_page 行 Jina／Wayback 後備，
+        # 全部後備都死就由 process_item 保留列表內容（唔好出「Just a moment...」假文章）
+        return make_item(ctx, title, url, published, author, "", "", None)
     return make_item(ctx, title, url, published, author, body, description, extract_updated(ctx, soup, url), tags=extract_tags(ctx, soup))
 
 
@@ -842,6 +864,9 @@ async def _fetch_article_via_jina(ctx, client, url):
     body = _jina_md_to_html(body_md)
     if summary_html:
         body = summary_html + ("\n" + body if body else "")
+    if _looks_like_block_page(title, body):
+        ctx.log("⚠️", f"Jina 取得封鎖／挑戰頁，當抓取失敗：{url}")
+        return None
     if not body:
         return None
     if published is None:
