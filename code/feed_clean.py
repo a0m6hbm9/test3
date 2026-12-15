@@ -17,7 +17,7 @@ from urllib.parse import parse_qs, quote, unquote, urljoin, urlparse
 _ATTR_RE = re.compile(r"src=[\"']([^\"']*)[\"']")
 _TAG_RE = re.compile(r"<[^>]+>")
 _TAGLIKE_RE = re.compile(r"</?[A-Za-z][A-Za-z0-9]*(?:\s[^<>]*)?>")
-_BLOCK_RE = re.compile(r"<p\b[^>]*>.*?</p\s*>|<img\b[^>]*/?>", re.S)
+_BLOCK_RE = re.compile(r"<p\b[^>]*>.*?</p\s*>|<h[1-6]\b[^>]*>.*?</h[1-6]\s*>|<img\b[^>]*/?>", re.S)
 _WSRV_HOSTS = ("wsrv.nl", "images.weserv.nl")
 _SRC_ATTR_RE = re.compile(r"(src\s*=\s*[\"'])([^\"']*)([\"'])", re.I)
 _DOUBLE_SCHEME_RE = re.compile(r"^https?://[^/\s\"']+?(https?://\S+)$")
@@ -183,6 +183,83 @@ JUNK_TEXT = {
         r"^##\s",
         r"^Menu footer",
         r"^版权所有 © VOV5",
+        r"^Viết bình luận\s*$",
+        r"^This site is protected by reCAPTCHA",
+        r"^您的评论将在发布前经过审核",
+        r"^提交评论",
+        r"^Video Player is loading",
+        r"^Play Video$",
+        r"^Play Skip Backward Skip Forward",
+        r"^Mute$",
+        r"^Current Time",
+        r"^Duration-:-:-",
+        r"^Loaded: \d+%$",
+        r"^0:00:00$",
+        r"^Stream Type LIVE",
+        r"^Seek to live",
+        r"^Remaining Time",
+        r"^1x$",
+        r"^Playback Rate",
+        r"^Chapters$",
+        r"^\* Chapters",
+        r"^Descriptions$",
+        r"^\* descriptions off",
+        r"^\* subtitles settings",
+        r"^\* subtitles off",
+        r"^Subtitles$",
+        r"^Audio Track$",
+        r"^\* default, selected",
+        r"^Picture-in-Picture Fullscreen",
+        r"^Fullscreen$",
+        r"^This is a modal window",
+        r"^Beginning of dialog window",
+        r"^Text Color Opacity",
+        r"^Font Size Text Edge Style",
+        r"^Reset restore all settings",
+        r"^Close Modal Dialog End of dialog window",
+        r"^[0-9][0-9]:[0-9][0-9]$",
+        r"^/$",
+        # 冇 alt 嘅圖 Jina 會用「Image N」做圖說文字（em 段）；呢啲唔係真圖說，
+        # 連埋張 junk 圖（bg-audio 呢啲站飾）同佢嘅殘留圖說一齊剔
+        r"^Image \d+$",
+        r"^Image \d+: (?:Facebook Share|Arrow Right|BÁO ĐIỆN TỬ TIẾNG NÓI VIỆT NAM)$",
+        # 站尾分享列／相關列表分隔點／查看全部／頁腳職員名單／Tag 模板行（2026-12-15 實證）
+        r"^Facebook$",
+        r"^●$",
+        r"^查看全部\s*$",
+        r"^Tag:VOV",
+        r"^越南之声对外部\s*$",
+        r"^\[VOVWORLD\] -\s*$",
+        r"^VOV5\s*$",
+        r"^VOVWORLD\s*$",
+        r"^Director: ",
+        r"^Deputy Director: ",
+        r"^\(084\) 38266707",
+    ),
+    "redants": (
+        r"^请电邮[:：]\s*antseditorial@redants\.sg",
+        r"^Red Anthill Ventures Pte\. Ltd\. 版权所有",
+    ),
+    "hkcitycreation": (
+        r"^分享到 (?:Facebook|WhatsApp|Telegram)",
+        r"^以電子郵件將連結傳送給朋友",
+    ),
+    "yna": (
+        r"^【版权归韩联社所有",
+    ),
+    "akp": (
+        r"Address\s*:\s*\u200b?#62, Preah Monivong",
+        r"^© Copyright AKP",
+    ),
+    "twreporter": (
+        r"^© \d{4} All rights reserved\.?$",
+        r"^(?:Spotify|Apple Podcast|Google Podcast|KKBOX)｜",
+    ),
+    "hakkatv": (
+        r"^(?:返回|分享|收藏|APP下載|社群媒體|接受|客家焦點|A)$",
+        r"^本站採用 reCAPTCHA",
+        r"^本網站使用 Cookies",
+        r"^© \d{4} Hakka TV",
     ),
 }
 
@@ -281,6 +358,7 @@ JUNK_IMG = {
     "vovworld": (
         r"vovworld\.vn/themes/custom/[^\"']*\.svg",
         r"vovworld\.vn/sites/default/files/2026-04/logovov5\.png",
+        r"vovworld\.vn/themes/custom/vov_5/images/bg-audio\.png",
     ),
     "kinmennews": (
         r"kmdn\.gov\.tw/media/\d+/fblogo-ss\.jpg",
@@ -489,6 +567,41 @@ def _text_of(fragment):
     return re.sub(r"\s+", " ", text).strip()
 
 
+_RELATED_TAIL_MARKERS = frozenset((
+    "相關新聞", "相关新闻", "相關報導", "相关报道", "相關文章", "相关文章",
+    "延伸閱讀", "延伸阅读", "延伸阅读", "推薦閱讀", "推荐阅读",
+    "往日新闻", "往日新聞", "最新推荐", "最新推薦", "热点新闻", "熱點新聞",
+    "熱門推薦", "热门推荐", "猜你喜歡", "猜你喜欢", "更多新聞", "更多新闻",
+))
+
+
+def _trim_related_tail(body, slug=""):
+    """文章後半出現獨立「相關新聞／延伸閱讀／最新推薦」heading／段落＝站尾推薦列表，
+    連同後面所有連結一齊切走（unnews／kazinform／hakkatv 等實證 2026-12-15）。
+    只認獨立 block（唔係句內出現，例如「論文及相關新聞稿」），並要求喺後 85% 位置，
+    避免剪走文章中段嵌入嘅延伸閱讀盒後面嘅正文。"""
+    markers = _RELATED_TAIL_MARKERS
+    if slug == "akp":
+        markers = markers | {"Social Media"}
+    if slug == "hakkatv":
+        markers = markers | {"分享", "收藏"}
+    if slug == "vovworld":
+        # 舊格式 Jina 輸出冇「最新推荐」heading：相關列表以「●」子彈／「查看全部」結束列
+        # 注意：Facebook 分享列喺標題之後、正文之前（0.32 處實證），唔可以做切尾 marker；
+        # 站尾切點用正文之後嘅 Tag: 行／● 列表／查看全部／Director: 頁腳
+        markers = markers | {"●", "查看全部"}
+    cut = None
+    for m in re.finditer(r"<(p|h[1-6])\b[^>]*>(.*?)</\1\s*>", body, re.S | re.I):
+        inner = re.sub(r"<[^>]+>", "", m.group(2)).strip().strip(":：").strip()
+        hit = inner in markers
+        if slug == "vovworld" and (inner.startswith("Tag:VOV") or inner.startswith("Director:")):
+            hit = True
+        if hit and m.start() >= len(body) * 0.15:
+            cut = m.start()
+            break
+    return body[:cut] if cut is not None else body
+
+
 def classify(slug, kind, value):
     """回傳 'junk'（剔除）／'ad'（搬到文末）／'keep'。kind: 'text' 或 'img'。"""
     if _match_any(_JUNK_TEXT.get(slug, ()), value):
@@ -661,6 +774,13 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     if wrapper:
         prefix, body, suffix = wrapper.group(1), wrapper.group(2), wrapper.group(3)
     body = _sanitize_body(body, slug)
+    if slug == "vovworld":
+        # 舊格式 Jina 全頁：H2 文章標題之前成段導航（語言列／選單／聯絡方式）切走，
+        # 標題之後到 Tag: 頁腳之前先係正文（2026-12-15 實證，nav 佔成頁三成）
+        _h2 = re.search(r"<h2\b", body)
+        if _h2 and _h2.start() > 0:
+            body = body[_h2.start():]
+        body = _trim_related_tail(body, slug)
     body = _SRC_ATTR_RE.sub(
         lambda m: m.group(1) + repair_malformed_url(m.group(2)) + m.group(3), body
     )
@@ -672,7 +792,7 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     for m in _BLOCK_RE.finditer(body):
         out.append(body[pos:m.start()])
         block = m.group(0)
-        if block.startswith("<p"):
+        if block.startswith(("<p", "<h")):
             text = _text_of(block)
             srcs = _img_srcs(block)
             if not text and not srcs:
@@ -764,6 +884,7 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         body,
         flags=re.S,
     )
+    body = _trim_related_tail(body, slug)
     if slug == "8world":
         # 文末相關新聞標題群（實證：正文後接 3+ 行純標題短段，係 8world 相關文章 rail 抽落嚟）：
         # 連續 ≥3 行「短（≤45字）＋無句號收尾」段落喺文末嗰陣成群剔走；得一兩行唔郁

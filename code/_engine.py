@@ -739,6 +739,21 @@ async def _fetch_article_via_archive(ctx, client, url):
     return item if item.get("content_html") else None
 
 
+def _vovworld_jina_prune(md_text):
+    """VOV5 經 Jina 拎到嘅係成頁（語言列、分類選單、最新推薦列表、頁腳）：
+    主文由第一個 H1 標題開始，到第一個站尾 marker（最新推荐／热点新闻／分享按鈕列／
+    Director 頁腳）之前為止（2026-12-15 實證；部份舊格式冇「最新推荐」標題，
+    要用多個 marker 兜住）。"""
+    lines = md_text.splitlines()
+    start = next((i for i, l in enumerate(lines) if l.startswith("# ")), 0)
+    stop_marks = ("最新推荐", "热点新闻", "熱點新聞", "最新推薦",
+                  "查看全部", "Tag:", "关注 VOVworld", "Director:")
+    end = next((i for i in range(start + 1, len(lines))
+                if any(lines[i].lstrip().startswith(mk) or mk in lines[i] for mk in stop_marks)),
+               len(lines))
+    return "\n".join(lines[start:end])
+
+
 def _jina_md_to_html(md_text):
     # Jina Reader markdown 轉簡易 HTML：段落／標題／圖片／連結／粗體；其餘當純文字。
     # 連結要處理空文字 []()、帶 title 嘅 (url "title") 同非 http 目標（javascript: 嗰啲淨返文字）；
@@ -751,13 +766,37 @@ def _jina_md_to_html(md_text):
             continue
         esc = html_mod.escape(" ".join(para.splitlines()), quote=False)
         m_head = re.match(r"^(#{1,6})\s+(.*)$", esc)
+        # hakkatv 實證：Jina 會將「分享 收藏 相關新聞 [標題](link) ![Image](url)」
+        # 連續行冇空行合成一個 heading 段；「#### 分享 #### 收藏 …」經 join 變普通文字。
+        # 剝走 UI 標籤（分享／收藏）之後，如果段內出現站尾 marker 即成個段落截斷。
+        # 淨係 heading 形態段落先算站尾 marker：普通段落句內出現「相關新聞稿」唔可以截斷
+        _stop_tail = False
+        if m_head:
+            for _mk in ("相關新聞", "相關新闻", "相關報導", "相关报道", "延伸閱讀", "延伸阅读",
+                        "相關文章", "相关文章", "推薦閱讀", "推荐阅读", "往日新闻", "最新推荐"):
+                if _mk in esc:
+                    _stop_tail = True
+                    break
+        if _stop_tail:
+            # marker 前如果有正文先保留（同一 heading 段夾住正文＋marker 嗰種）
+            _before = esc
+            for _mk in ("相關新聞", "相關新闻", "相關報導", "相关报道", "延伸閱讀", "延伸阅读",
+                        "相關文章", "相关文章", "推薦閱讀", "推荐阅读", "往日新闻", "最新推荐"):
+                _pos = _before.find(_mk)
+                if _pos > 0:
+                    _before = _before[:_pos]
+            _before_txt = re.sub(r"#{1,6}\s*", "", _before).strip()
+            _before_txt = re.sub(r"\s*(?:分享|收藏|相關新聞|相關新闻)\s*", "", _before_txt).strip()
+            if _before_txt and not re.match(r"^#{1,6}\s*(?:分享|收藏)\s*$", esc[:20]):
+                blocks.append(esc if not m_head else "<p>" + _before_txt + "</p>")
+            break
         if m_head:
             _h = m_head.group(2).strip()
+            if _h in ("分享", "收藏"):
+                continue  # UI 標籤，跳過但唔截斷
             if _h in ("相關新聞", "相關報導", "延伸閱讀", "相關文章"):
                 # 站尾相關新聞列表係頁面 chrome，連同後面嘅連結一齊截走（hakkatv 實證）
                 break
-            if _h in ("分享", "收藏"):
-                continue  # UI 標籤，跳過但唔截斷
             level = min(len(m_head.group(1)) + 1, 4)
             block = "<h%d>%s</h%d>" % (level, m_head.group(2), level)
             if block not in seen_blocks:
@@ -881,6 +920,8 @@ async def _fetch_article_via_jina(ctx, client, url):
     summary_html = ""
     if ctx.slug == "8world":
         body_md, summary_html = _8world_jina_summary(body_md)
+    if ctx.slug == "vovworld":
+        body_md = _vovworld_jina_prune(body_md)
     body = _jina_md_to_html(body_md)
     if summary_html:
         body = summary_html + ("\n" + body if body else "")

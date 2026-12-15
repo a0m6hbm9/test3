@@ -3244,3 +3244,132 @@ class SanitizerAttrTests(unittest.TestCase):
         self.assertNotIn("政經", out)
         self.assertIn("【獨媒報導】", out)
         self.assertIn('src="https://www.inmediahk.net/files/a.png"', out)
+
+
+class RelatedTailTests(unittest.TestCase):
+    def test_related_news_tail_cut(self):
+        # unnews／kazinform 文末「相关新闻」heading 之後全部係推薦連結（2026-12-15 實證）
+        from feed_clean import clean_article_html
+        html = ("<p>" + "正文內容。" * 30 + "</p>"
+                "<h3>相关新闻 </h3><h4><a href='https://e.com/2'>另一篇</a></h4>"
+                "<h3>往日新闻 </h3><h4><a href='https://e.com/3'>舊文</a></h4>")
+        out = clean_article_html("unnews", html)
+        self.assertNotIn("相关新闻", out)
+        self.assertNotIn("另一篇", out)
+        self.assertIn("正文內容", out)
+
+    def test_inline_related_news_not_cut(self):
+        # 句內「相關新聞」唔可以被當站尾列表切走
+        from feed_clean import clean_article_html
+        html = ("<p>論文及相關新聞稿均沒有宣稱太極圖是第一次影像化量子糾纏的結果。</p>"
+                "<p>後文仲有正文內容，長度足夠二十個字，唔應該被剪走。</p>")
+        out = clean_article_html("factchecklab", html)
+        self.assertIn("論文及相關新聞稿", out)
+        self.assertIn("後文仲有正文內容", out)
+
+    def test_redants_footer_lines_dropped(self):
+        from feed_clean import clean_article_html
+        html = ("<p>文章正文內容，講述今日發生嘅新聞事件，長度足夠二十個字。</p>"
+                "<p>请电邮: antseditorial@redants.sg </p>"
+                "<p>Red Anthill Ventures Pte. Ltd. 版权所有 </p>")
+        out = clean_article_html("redants", html)
+        self.assertNotIn("antseditorial", out)
+        self.assertNotIn("版权所有", out)
+        self.assertIn("文章正文內容", out)
+
+    def test_vovworld_jina_prune(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        md = ("## 導航\n\n[選單](https://vovworld.vn/x)\n\n# 文章標題\n\n"
+              "正文第一段。\n\n最新推荐![Image 1](https://vovworld.vn/arrow.svg)\n\n"
+              "[推薦標題](https://vovworld.vn/y)\n\n关注 VOVworld:\n")
+        out = _engine._vovworld_jina_prune(md)
+        self.assertTrue(out.startswith("# 文章標題"))
+        self.assertIn("正文第一段", out)
+        self.assertNotIn("導航", out)
+        self.assertNotIn("最新推荐", out)
+        self.assertNotIn("推薦標題", out)
+
+
+class HeadingBlockTests(unittest.TestCase):
+    def test_hakkatv_ui_headings_dropped_body_kept(self):
+        # hakkatv 經 Jina 抓到「返回／客家焦點／分享／收藏」UI heading（2026-12-15 實證）；
+        # _BLOCK_RE 加入 h1-h6 之後 junk text 分類先至作用到 heading
+        from feed_clean import clean_article_html
+        html = ('<h4>返回 </h4> <h4>客家焦點 </h4> <h3>臺中市府新人事 出任副市長標題</h3> '
+                '<h4>A </h4> <p>【 綜合報導 】 2026-12-14 </p> '
+                '<p>臺中市長當選人公布首波13人小內閣名單，正文內容長度足夠二十個字以上。</p> '
+                '<h4>分享 </h4> <h4>收藏 </h4> '
+                '<h4>本站採用 reCAPTCHA 保護機制 隱私權&條款 </h4>')
+        out = clean_article_html("hakkatv", html)
+        for bad in ("返回", "客家焦點", "分享", "收藏", "reCAPTCHA"):
+            self.assertNotIn(bad, out)
+        self.assertIn("臺中市府新人事", out)
+        self.assertIn("首波13人小內閣", out)
+
+    def test_midarticle_further_reading_link_paragraph_not_cut(self):
+        # dwchinese 實證：文章中段有「延伸閱讀： 標題」連結段，後面仲有成段正文；
+        # 段文字唔係淨係 marker（inner 含標題文字），_trim_related_tail 唔可以切走
+        from feed_clean import clean_article_html
+        html = ("<p>他表示，如果這一趨勢在未來幾年持續下去，可能會有更多工作崗位流失。</p> "
+                "<p>延伸閱讀： 德國工業每月流失1.5萬就業崗位 </p> "
+                "<p>維特邁耶指出，德國工業正面臨嚴峻且日益加劇的挑戰。他呼籲德國政府降低非薪水性勞動力成本。</p> "
+                "<p>此外，維特邁耶還呼籲柏林方面和歐盟為鋼鐵加工企業提供更有力的支持。</p>")
+        out = clean_article_html("dwchinese", html)
+        self.assertIn("延伸閱讀", out)
+        self.assertIn("維特邁耶指出", out)
+        self.assertIn("提供更有力的支持", out)
+
+
+class VovworldOldFormatTests(unittest.TestCase):
+    def test_preamble_and_tail_chrome_dropped_body_kept(self):
+        # 舊格式 Jina 全頁（2026-12-15 實證）：語言列／選單喺 H2 標題之前，
+        # Facebook 分享列喺標題與正文之間，正文後接 Tag 行＋播放器垃圾＋相關列表＋頁腳
+        from feed_clean import clean_article_html
+        html = ("<h3>Menu trang chủ tiếng Trung </h3> <p>1. 新闻 </p> "
+                "<h2>中国甘肃地震造成至少39人死亡 </h2> "
+                '<p align="center"><a href="https://www.facebook.com/sharer/sharer.php?u=x">Facebook</a> </p> '
+                "<p>[VOVWORLD] - 据中国官方媒体报道，12月14日清晨发生5.8级地震，造成至少39人死亡。</p> "
+                "<p>新华社报道称，有关部门全力开展搜救工作，最大限度减少人员伤亡。</p> "
+                "<p>Tag:VOV /VOVWORLD /中国 /甘肃 </p> "
+                "<h4>Viết bình luận </h4> "
+                "<p>This site is protected by reCAPTCHA and the Google Privacy Policy apply. </p> "
+                "<p>Video Player is loading. </p> <p>Remaining Time--:-:- </p> "
+                "<p>Close Modal Dialog End of dialog window. </p> "
+                "<p>●越南领导人就甘肃地震致慰问电 </p> "
+                "<p>越南之声对外部 </p> <p>Director: Pho Cam Hoa </p> "
+                "<p>版权所有 © VOV5。保留所有权利。 </p>")
+        out = clean_article_html("vovworld", html)
+        self.assertIn("据中国官方媒体报道", out)
+        self.assertIn("全力开展搜救工作", out)
+        for bad in ("Menu trang chủ", "Facebook", "Tag:VOV", "reCAPTCHA",
+                    "Video Player", "dialog window", "Director:", "越南之声对外部",
+                    "版权所有", "慰问电"):
+            self.assertNotIn(bad, out)
+
+    def test_text_article_body_after_share_row_survives(self):
+        # Facebook 分享列喺正文之前：唔可以做切尾 marker，否則正文被切走（0.32 處實證）
+        from feed_clean import clean_article_html
+        html = ("<h2>標題文章</h2> "
+                '<p><a href="https://www.facebook.com/sharer/sharer.php?u=x">Facebook</a></p> '
+                "<p>呢段係真正嘅文章正文內容，講述今日發生嘅新聞事件，長度足夠二十個字。</p>")
+        out = clean_article_html("vovworld", html)
+        self.assertIn("真正嘅文章正文內容", out)
+        self.assertNotIn("facebook.com/sharer", out)
+
+
+class JinaInlineMarkerTests(unittest.TestCase):
+    def test_inline_related_news_word_does_not_truncate(self):
+        # 普通段落句內「相關新聞稿」唔可以當站尾 marker 截斷成篇文章（回歸測試）
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        md = ("研究人員表示，論文及相關新聞稿均沒有宣稱太極圖是第一次影像化量子糾纏的結果。\n\n"
+              "後文仲有正文內容，唔應該被截斷，繼續講述事件。\n")
+        out = _engine._jina_md_to_html(md)
+        self.assertIn("相關新聞稿", out)
+        self.assertIn("後文仲有正文內容", out)
+        self.assertIn("<p>", out)

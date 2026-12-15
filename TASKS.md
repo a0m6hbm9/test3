@@ -285,3 +285,17 @@
 - `_sanitize_body` 加：移除 class/id/data-*/uk-*/loading/srcset/sizes/target/rel/width/height/color/face/bgcolor/border/… 屬性；拆走 div/font/big/span 標籤保留內容（唔郁 figure/figcaption、清單、標題）。
 - inmediahk `content:encoded` 帶 Drupal「內容: 政經」「自由標籤: …」taxonomy field（15 篇）：逐源剔走 field-name-taxonomy 區塊，field-image/body wrapper 由 div 拆走保留圖同正文。
 - 174 測試 OK（新增 SanitizerAttrTests 2 個）。
+
+### 第八輪（2026-12-15）：站尾推薦列表／heading 清理／vovworld 全頁清理
+
+- 全樹掃描揪到多個源正文帶站尾「相關新聞」推薦列表同頁腳殘留，逐個處理：
+  - `_trim_related_tail`：獨立 block 文字啱啱等於站尾 marker（相關新聞／延伸閱讀／最新推薦／往日新聞等）即連同後面連結切走；句內出現同款字眼（如「相關新聞稿」）唔切。unnews（42 篇）、kazinform（26 篇）全清。
+  - redants 版權／編輯郵箱行、hkcitycreation 分享列、yna 版權行、akp 地址／Social Media／flagcounter 頁腳、twreporter © 行：JUNK_TEXT／marker 逐源剔。
+- `_BLOCK_RE` 納入 h1–h6：junk text 分類而家作用到 heading（之前只有 `<p>`，heading 嘅 UI 垃圾漏網）；hakkatv「返回／客家焦點／分享／收藏／reCAPTCHA」heading 全清，正文標題保留。
+- hakkatv Jina 合併 heading（「#### 分享 #### 收藏 #### 相關新聞 …」連續行冇空行）：`_jina_md_to_html` 喺 heading 段 detect marker 截斷；普通段落句內「相關新聞稿」加閘門保護（有回歸測試）。
+- vovworld（VOV5）經 Jina 拎到成頁（語言列、選單、播放器控制字、最新推薦列表、Director 頁腳）：
+  - 生成路徑 `_vovworld_jina_prune`：由第一個 H1 到 Tag／最新推荐／Director 等站尾 marker 之前。
+  - 清理層：H2 之前導航前言切走、Tag 行切尾、播放器垃圾（Remaining Time／dialog／字幕設定等 30+ 行）、reCAPTCHA／留言區、站頭 SVG／bg-audio／「Image N」假圖說全剔；Facebook 分享列喺標題與正文之間，確認唔做切尾 marker（唔會切走正文）。
+  - 5 篇音頻節目頁本身冇 mp3 連結入 feed（舊轉換丟失），清完係空殼，會俾 substance 規則剔走，屬正確行為。
+- 全樹模擬：5321 篇入面只有已知空殼會被剔（montsame 6、vovworld 音頻 5、uza 2），冇誤傷。
+- 183 測試 OK（新增 HeadingBlockTests、RelatedTailTests、VovworldOldFormatTests、JinaInlineMarkerTests 等）。
