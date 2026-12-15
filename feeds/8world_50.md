@@ -1,3 +1,59 @@
+### 颜金勇明以总理特使身份出席泰国王太后火化典礼
+
+*2026-12-15 19:58｜8world*
+
+摘要：副总理兼能源、贸易及工业部长（贸易）颜金勇明天（16日）将以总理特使身份，代表我国出席泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化典礼。
+
+《8视界新闻网》早前报道 ，15国的王室成员和政府官员将出席典礼。
+
+泰国王太后诗丽吉于去年10月24日病逝，享耆寿93岁。泰国随后展开一年的哀悼期。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdesign_untitled_24.png%3Fitok%3DegG-u_CW&q=75" alt="美联社在今天（15日）下午开始的线上直播中注明，泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化仪式为期五天。（图：YouTube/美联社）"></div>
+
+美联社在今天（15日）下午开始的线上直播中注明，泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化仪式为期五天。（图：YouTube/美联社）
+
+副总理兼能源、贸易及工业部长（贸易）颜金勇明天（16日）将以总理特使（Special Emissary of the Prime Minister）身份，代表我国出席泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化典礼。，15国的王室成员和政府官员将出席典礼。外交部今天（15日）发表文告说，能源、贸易及工业部和外交部的官员也将随同颜金勇前往泰国。泰国王太后诗丽吉于去年10月24日病逝，享耆寿93岁。泰国随后展开一年的哀悼期。
+
+標籤：颜金勇、总理特使、王太后诗丽吉、火化、cremation、thailand royal family
+
+
+---
+### 在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄
+
+*2026-12-15 20:25｜8world*
+
+马来西亚雇员公积金局正加大力度，鼓励约50万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。马国《星洲日报》报道，雇员公积金局发文告指出，在就业国家没有退休储蓄安排的马国人，可通过自愿缴纳公积金计划（i-Saraan）继续累积退休金。雇员公积金局南马区近日也在柔佛新山为在新加坡工作的马国人举办一场交流会，活动吸引300人参与。这场交流会由大马驻新加坡最高专员拿汀巴杜卡阿妮占开幕，他也在会上向参与者介绍雇员公积金局的产品、福利及服务，并安排现场咨询服务。据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。
+
+摘要：马来西亚雇员公积金局加大力度，鼓励约50万名在新加坡工作的马国人自愿缴纳公积金。
+
+没有就业国退休储蓄安排的马国人，可通过i-Saraan计划继续累积退休金。
+
+雇员公积金局近日在新山举办交流会，吸引300人参与，并将继续接触海外工作的马国人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+
+万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
+
+马国《星洲日报》报道，雇员公积金局发文告指出，在就业国家没有退休储蓄安排的马国人，可通过自愿缴纳公积金计划（
+
+雇员公积金局南马区近日也在柔佛新山为在新加坡工作的马国人举办一场交流会，活动吸引
+
+这场交流会由大马驻新加坡最高专员拿汀巴杜卡阿妮占开幕，他也在会上向参与者介绍雇员公积金局的产品、福利及服务，并安排现场咨询服务。
+
+据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。
+
+標籤：马来西亚、Malaysia、雇员公积金局、EPF、越堤族、退休储蓄、Retirement Savings
+
+
+---
 ### 特斯拉有望在欧盟全境推出辅助驾驶系统
 
 *2026-12-15 19:36｜8world*
@@ -14,7 +70,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/2026-12-04t123454z_1709566531_rc2v8oahy1l3_rtrmadp_3_tesla-autonomous-europe-france.jpg?w=800&ssl=1&quality=75" alt="一名特斯拉车主在斯洛伐克首都布拉迪斯拉发体验全自动驾驶。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F2026-12-04t123454z_1709566531_rc2v8oahy1l3_rtrmadp_3_tesla-autonomous-europe-france.jpg%3Fitok%3Dx6IL9bia&q=75" alt="一名特斯拉车主在斯洛伐克首都布拉迪斯拉发体验全自动驾驶。（图：路透社）"></div>
 
 一名特斯拉车主在斯洛伐克首都布拉迪斯拉发体验全自动驾驶。（图：路透社）
 
@@ -52,7 +108,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=800&ssl=1&quality=70" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -84,7 +140,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/istock-2201919489.jpg?w=800&ssl=1&quality=75" alt="本地一家电子零件供应商为节省成本，擅自更改生产工序，导致戴森四款V系列无线吸尘器的故障率大幅上升。（示意图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fistock-2201919489.jpg%3Fitok%3DuD_OSTqr&q=75" alt="本地一家电子零件供应商为节省成本，擅自更改生产工序，导致戴森四款V系列无线吸尘器的故障率大幅上升。（示意图：iStock）"></div>
 
 本地一家电子零件供应商为节省成本，擅自更改生产工序，导致戴森四款V系列无线吸尘器的故障率大幅上升。（示意图：iStock）
 
@@ -138,7 +194,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -168,7 +224,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=800&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -216,8 +272,6 @@
 
 ---
 
-新加坡炎热天气。（图：CNA/Gaya Chandramohan）
-
 我国迎来有记录以来最热的12月上半月，平均气温达29.1摄氏度，比2024年创下的纪录还要高出1摄氏度。 新加坡气象署今天（15日）回复《8视界新闻网》询问时表示，根据气象观测站的数据，12月1日到14日的平均气温为29.1摄氏度，创下历来12月同期最高纪录。 此前的纪录是在2024年创下的，当时的平均气温为28.1摄氏度。 根据气象署数据，12月的长期平均气温为26.8摄氏度，不过上半个月的天气一般比下半月炎热。 今年12月首14天，有十天的全岛最高气温达到35摄氏度或以上，其中以11日的35.8摄氏度最高。 此外，今年11月也是我国有记录以来第二炎热的11月，平均气温达28.1摄氏度，比长期平均气温高出0.9摄氏度。 气象署表示，虽然目前正出现厄尔尼诺现象，但这一现象在12月份对我国气温的影响较小。 近几个星期季候风风势有时较弱，加上一些日子只有局部地区出现阵雨，可能是我国近期天气较热的原因。 自11月底盛行东北季候风以来，我国大部分日子的午后都出现雷阵雨。今年11月的全岛平均降雨量为280.5毫米，略低于284.3毫米的长期平均水平。 这个月首14天的全岛平均降雨量则为110.7毫米，相当于12月份长期平均降雨量的约35%。 气象署预计，这周接下来几天的每日最高气温介于32到34摄氏度。
 
 標籤：国家环境局、新加坡气象署
@@ -238,7 +292,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/israel_fire.jpg?w=800&ssl=1&quality=75" alt="以色列耶路撒冷高楼失火，53人获救其中23人送院。（图：路透社/X/@ALONM01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fisrael_fire.jpg%3Fitok%3D9mIbqKNo&q=75" alt="以色列耶路撒冷高楼失火，53人获救其中23人送院。（图：路透社/X/@ALONM01）"></div>
 
 以色列耶路撒冷高楼失火，53人获救其中23人送院。（图：路透社/X/@ALONM01）
 
@@ -274,7 +328,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_1.png?w=800&ssl=1&quality=75" alt="法籍Coralie Watanabe-Prosper与其日本伴侣Rei Watanabe-Prosper。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_1.png%3Fitok%3DDHBwhEF9&q=75" alt="法籍Coralie Watanabe-Prosper与其日本伴侣Rei Watanabe-Prosper。（图：路透社）"></div>
 
 法籍Coralie Watanabe-Prosper与其日本伴侣Rei Watanabe-Prosper。（图：路透社）
 
@@ -310,7 +364,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/koh_yeok_hwee.jpg?w=800&ssl=1&quality=75" alt="54岁的新加坡籍男子Koh Yeok Hwee承认一项非礼罪名，被判监六个月，及赔偿受害者1500元。（图：CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fkoh_yeok_hwee.jpg%3Fitok%3DqnHz2t3A&q=75" alt="54岁的新加坡籍男子Koh Yeok Hwee承认一项非礼罪名，被判监六个月，及赔偿受害者1500元。（图：CNA/Syamil Sapari）"></div>
 
 54岁的新加坡籍男子Koh Yeok Hwee承认一项非礼罪名，被判监六个月，及赔偿受害者1500元。（图：CNA/Syamil Sapari）
 
@@ -364,6 +418,8 @@
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Ffdalybinbbnifn3tn5d25p2bpi.jpg%3Fitok%3DYLsScAWB&q=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
+
 泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。
 
 《彭博社》报道，泰国政府发言人表示，这项收费措施今天（15日）获内阁批准，并将在《皇家公报》公布180天后正式生效。
@@ -382,11 +438,7 @@
 
 *2026-12-15 16:07｜许凯菱*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/img_1678.jpg?w=800&ssl=1&quality=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
-
-新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）
-
-<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/83c0ee60-fbf1-4d94-a443-b52100b5b361/image.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F83c0ee60-fbf1-4d94-a443-b52100b5b361%2Fimage.jpg%3Ft%3D1797332552%26size%3DMedium&q=75"></div>
 
 新加坡人道援助行动展开首个联合救援项目，投入超过20万元，为卡萨居民提供冬季救援物资。
 
@@ -398,13 +450,13 @@
 
 “尽管新加坡远在千里之外，我们仍将发出一道光芒，让人们看到，距离绝不应成为我们关怀他人的界限。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/img_1674.jpg?w=800&ssl=1&quality=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimg_1674.jpg%3Fitok%3DvVK8TAr5&q=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div><p align="center"><em>新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/img_1667.jpg?w=800&ssl=1&quality=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimg_1667.jpg%3Fitok%3DIGYwa39E&q=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/img_1677.jpg?w=800&ssl=1&quality=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimg_1677.jpg%3Fitok%3DsyhuG0lG&q=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/img_1666.jpg?w=800&ssl=1&quality=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimg_1666.jpg%3Fitok%3DQgSZdHZX&q=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
 
 在新加坡太平船务的协助下，这批物资将运往埃及，与新加坡人道援助行动在当地采购的其他冬季救援物资汇合，再由埃及红新月会负责完成最后一程的运送，把物资送到卡萨有需要的居民手中。
 
@@ -442,7 +494,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/WhatsApp%20Image%202026-12-15%20at%205.37.53%20PM.jpeg?w=800&ssl=1&quality=75" alt="移民与关卡局人员在兀兰关卡破获一起走私案，从一辆马来西亚注册的租赁汽车内起获漏税香烟、电子烟和相关零件。（图：Facebook/移民关卡局）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2FWhatsApp%2520Image%25202026-12-15%2520at%25205.37.53%2520PM.jpeg%3Fitok%3Djg_cas3Q&q=75" alt="移民与关卡局人员在兀兰关卡破获一起走私案，从一辆马来西亚注册的租赁汽车内起获漏税香烟、电子烟和相关零件。（图：Facebook/移民关卡局）"></div>
 
 移民与关卡局人员在兀兰关卡破获一起走私案，从一辆马来西亚注册的租赁汽车内起获漏税香烟、电子烟和相关零件。（图：Facebook/移民关卡局）
 
@@ -474,19 +526,19 @@ Immigration & Checkpoints Authority
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t125743.154.jpeg?w=800&ssl=1&quality=75" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage_-_2026-12-15t125743.154.jpeg%3Fitok%3DkMnie1Hg&q=75" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
 
 新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）
 
 吃剩的海鲜贝壳也可能成为应对海平面上升的屏障。新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。 新科大气候适应中心（Centre for Climate Adaptation）推出的这项Shellforce计划，目的在于收集牡蛎（俗称生蚝）、贻贝（俗称青口）、蛤蜊和血蛤等贝壳，并将它们制成生态礁。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t125755.875.jpeg?w=800&ssl=1&quality=75" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage_-_2026-12-15t125755.875.jpeg%3Fitok%3Dz4cxDuAR&q=75" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t125753.330.jpeg?w=800&ssl=1&quality=45" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage_-_2026-12-15t125753.330.jpeg%3Fitok%3DFYXN6hrf&q=35" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t125748.061.jpeg?w=800&ssl=1&quality=75" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage_-_2026-12-15t125748.061.jpeg%3Fitok%3DXQCiVKdE&q=75" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t125741.639.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage_-_2026-12-15t125741.639.jpeg%3Fitok%3DsyavmElB&q=75"></div>
 
 这些贝壳经过清洗和晒干后，会被装入特制钢笼，再沿着海岸设置，形成生态防波堤，减弱海浪对海岸线的冲击。 新科大也说，这些富含碳酸钙的贝壳，也能为牡蛎幼体和其他海洋生物提供附着和生长的环境。 研究团队也将采用由太阳能供电的低压直流电技术，促使海水中的矿物质在钢笼表面形成类似石灰岩的保护层，减缓钢笼腐蚀，同时为海洋生物创造有利的生长环境。 我国约有七成的海岸线受到海堤和防波堤等设施保护。研究团队希望通过生态礁，为现有的海岸防护设施提供补充。 团队已获得多家餐饮业者和酒店的支持，至今已收集到一公吨的贝壳。适逢佳节的到来，团队希望有更多餐饮业者响应号召，将废弃贝壳回收再利用。 “公众、学校和社区团体也可报名成为义工，协助收集、清洗和处理贝壳，为应对气候变化尽一份力。”
 
@@ -508,7 +560,7 @@ Immigration & Checkpoints Authority
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/design_untitled_23.png?w=800&ssl=1&quality=75" alt="失踪男子Lim Ang Eng。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdesign_untitled_23.png%3Fitok%3DQPOWUKBM&q=75" alt="失踪男子Lim Ang Eng。（图：新加坡警察部队）"></div>
 
 失踪男子Lim Ang Eng。（图：新加坡警察部队）
 
@@ -533,10 +585,6 @@ appeal for information
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/15/screenshot_2025-10-15_113647.png?w=800&ssl=1&quality=75" alt="外国旅客在鱼尾狮公园拍照打卡。（图：法新社）"></div>
-
-外国旅客在鱼尾狮公园拍照打卡。（图：法新社）
 
 我国今年11月迎来120万人次国际旅客，比去年同期减少7%，其中一个原因是，来自我国最大客源市场中国大陆的访客人次大幅减少。另外，去年11月韩国女团BLACKPINK演唱会的举办，也导致基数较高。
 
@@ -578,7 +626,7 @@ appeal for information
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=800&ssl=1&quality=75" alt="国家法院。（图：亚洲新闻台）"></div><p align="center"><em>国家法院。（图：亚洲新闻台）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DAJ6cahE3&q=75" alt="国家法院。（图：亚洲新闻台）"></div><p align="center"><em>国家法院。（图：亚洲新闻台）</em></p>
 
 五名男子和一家公司因涉嫌贪污、欺骗、转移犯罪所得和妨碍司法公正等罪行，今天（15日）被控上法庭，部分罪行涉及一份政府合同。
 
@@ -626,7 +674,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/17/istock-1300086277.jpg?w=800&ssl=1&quality=65" alt="本地上个月销售的新私宅项目和去年同期相比增加近20%（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F17%2Fistock-1300086277.jpg%3Fitok%3Db_w3zBby&q=70" alt="本地上个月销售的新私宅项目和去年同期相比增加近20%（图：iStock）"></div>
 
 本地上个月销售的新私宅项目和去年同期相比增加近20%（图：iStock）
 
@@ -650,7 +698,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/09/29/online_scam2.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock)"></div><p align="center"><em>示意图。（图：iStock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F29%2Fonline_scam2.jpg%3Fitok%3DzET3In2C&q=75" alt="示意图。（图：iStock)"></div><p align="center"><em>示意图。（图：iStock)</em></p>
 
 我国警方参与国际联合执法行动，打击跨国勒索软件犯罪集团Akira，并扣押设在本地且相信与集团有关的基础设施。
 
@@ -660,7 +708,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 作为联合行动的一部分，我国警方的网络指挥处人员迅速扣押设在本地、相信被用于支持Akira勒索软件犯罪活动的基础设施。这不仅防止有关设施继续被用于犯罪活动，同时也为调查保留潜在证据。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/europol_akira_ransomware_group.jpg?w=800&ssl=1&quality=75" alt="多国执法单位展开联合执法行动。（图：欧洲刑警组织）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Feuropol_akira_ransomware_group.jpg%3Fitok%3DZyXdoCxm&q=75" alt="多国执法单位展开联合执法行动。（图：欧洲刑警组织）"></div>
 
 多国执法单位展开联合执法行动。（图：欧洲刑警组织）
 
@@ -671,28 +719,6 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 警方表示，将继续同国际执法伙伴紧密合作，打击以我国为目标的网络犯罪分子，无论他们身处何地，都将追究他们的法律责任。
 
 標籤：执法行动、勒索软件、跨国犯罪、新加坡警察部队
-
-
----
-### 企业信心连升两季 批发和交通运输业最乐观
-
-*2026-12-15 13:45｜8world*
-
-摘要：本地企业对明年第一季的商业前景更为乐观，商业乐观指数从今年第四季的4.3个百分点升至4.6个百分点，连续两个季度上升。
-
-调查涵盖的六项商业指标中，四个有所改善。当中包括反映销售量、净盈利和新订单的指标。库存和就业指标则放缓。
-
-批发和交通运输业对明年首季的商业前景最为乐观，金融业和制造业表现也相对乐观，服务业的展望则较为平淡。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/istock-476871520.jpg?w=800&ssl=1&quality=75" alt="新加坡街景。（图：iStock）"></div><p align="center"><em>新加坡街景。（图：iStock）</em></p>
-
-本地企业对明年第一季的商业前景更为乐观，商业乐观指数连续两个季度上升。其中，批发和交通运输业最为乐观。 不过，面对全球贸易局势的不确定性，企业在招聘和库存管理方面仍保持谨慎态度。 新加坡商务信贷资料中心（Singapore Commercial Credit Bureau）今天（15日）公布的报告显示，明年第一季的商业乐观指数从今年第四季的4.3个百分点微升到4.6个百分点。 调查涵盖的六项商业指标中，四个有所改善。反映销售量和净盈利的指标从8.89个百分点，上升到9.63个百分点。新订单指标则从0.74个百分点上升到2.96个百分点。 不过，库存和就业指标有所放缓。其中，就业指标从2.96个百分点降到1.48个百分点，库存指标则从2.22个百分点滑落到0.74个百分点。 从各行业来看，批发和交通运输业对明年第一季的商业前景最为乐观，六项指标中有五项处于正值区间。 其中，批发业的商业乐观度明显改善，销售量、净盈利和新订单的指标都达到13.33个百分点。 交通运输业虽然对销售量的乐观程度有所下降，但对售价、新订单和就业前景的乐观程度有所提高。 金融业和制造业的表现也相对乐观，建筑业的商业信心适度改善，服务业的展望则相对平淡，新订单指标仍处于萎缩区间。 商务信贷资料中心总裁谢慧卿说，在批发和运输业者的乐观情绪带动下，本地商业信心连续两个季度上扬。 她说：“尽管区域贸易需求和国内经济展现韧性，提振了整体商业信心，但美国拟议中的关税措施，以及电子产品和人工智能硬件供应链面临更严格的出口管制审查，预计将抑制业者的乐观情绪，尤其是科技产品批发商的短期展望。”
-
-標籤：企业乐观指数、新加坡商务信贷资料中心、经济前景
 
 
 ---
@@ -710,7 +736,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/dcwp3bddnflv5pnno22fkq6mpa.jpg?w=800&ssl=1&quality=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdcwp3bddnflv5pnno22fkq6mpa.jpg%3Fitok%3DDOBUmH7n&q=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
 
 泰国交通部长披帕表示，泰国必须提升机场设施和服务水平，才能同新加坡竞争航空枢纽的地位。
 
@@ -990,32 +1016,6 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 
 ---
-### 新山罗厘沿途掉落泰国香米 民众停车搬走引热议
-
-*2026-12-14 20:33｜8world*
-
-摘要：柔佛新山一辆罗厘14日下午疑沿途掉落多箱泰国香米，白米散落路面。
-
-不少路过民众停车捡拾，甚至搬走整箱白米；画面上网后引发热议。
-
-事故造成一条车道受阻、交通缓慢；起因未明，媒体已向警方查询。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412jb.jpeg%3Fitok%3DoFEYzhpR&q=75" alt="多箱白米散落一地，有路过民众停下车捡拾。（图：网络）"></div>
-
-多箱白米散落一地，有路过民众停下车捡拾。（图：网络）
-
-马来西亚柔佛州新山一辆罗厘运载的泰国香米，据信在行驶途中沿途掉落，多箱白米散落一地。路过民众见状纷纷停车捡拾，甚至有人直接搬走整箱白米，相关画面在网上流传后引发热议。 综合马国《中国报》及《东方日报》报道，这起事件相信于今天（14日）下午约3点，发生在新山内环公路高架桥出口处，靠近新山大钟楼广场。事发路段通往士姑来方向。 根据网上流传的视频，从罗厘掉落的一箱箱泰国香米散布在路面上，部分米袋包装仍然完好，另有一些已经破裂，导致香米散落满地。 事发路段有一条车道通行受阻，导致交通行驶缓慢。 画面也显示，不少路过的驾车人士停车，下车捡走散落的香米，有人甚至直接搬走整箱白米。
-
-网上对事件的起因有不同说法，有指涉事罗厘疑遭警车追逐，导致车上的香米沿途掉落；另有说法指，罗厘车门可能没有拴紧，才造成货物散落。 事件引起网民热议，有网民质疑民众未经允许便拿走香米是否涉及违法行为，并认为货物所属公司有权追究责任。 也有网民认为，捡走散落路面的白米是否构成偷窃，仍有争议。 当地媒体已向新山南区警区查询事件详情。
-
-標籤：白米、散落、新山、捡拾、罗厘
-
-
----
 ### 斐济严重旱灾 部分地区11月降雨量创百年同期新低
 
 *2026-12-15 17:10｜8world*
@@ -1206,7 +1206,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/euro.jpg?w=800&ssl=1&quality=75" alt="欧洲中央银行公布新版欧元纸币设计。（图：欧洲新闻台）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Feuro.jpg%3Fitok%3DasJC-E1d&q=75" alt="欧洲中央银行公布新版欧元纸币设计。（图：欧洲新闻台）"></div>
 
 欧洲中央银行公布新版欧元纸币设计。（图：欧洲新闻台）
 
@@ -1396,7 +1396,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=800&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1430,7 +1430,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=800&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1462,7 +1462,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=800&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -1534,7 +1534,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=800&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
@@ -1558,7 +1558,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=800&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -1590,7 +1590,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image_20261214171315_306_2.jpg?w=800&ssl=1&quality=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214171315_306_2.jpg%3Fitok%3DJMrrzWDc&q=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
 
 中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）
 
@@ -1636,7 +1636,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image-c2a760df.jpg?w=800&ssl=1&quality=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage-c2a760df.jpg%3Fitok%3D6Po8x74c&q=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
 
 中国释放一名被指在当地从事间谍活动的日本公民。
 
@@ -1666,7 +1666,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/china.jpg?w=800&ssl=1&quality=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fchina.jpg%3Fitok%3Dfod2Ja8E&q=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
 
 东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）
 

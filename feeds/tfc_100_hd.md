@@ -618,7 +618,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 國民籍立委徐巧芯也擷取衛福部2025年「六都未滿6歲受虐人數」統計，聲稱高雄市兒虐情況為六都最嚴重。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F202612014.jpg&q=75" alt="藍營立委社群平台發文擷圖"></div><p align="center"><em>藍營立委社群平台發文擷圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F202612014.jpg&q=75" alt="藍營立委社群平台發文擷圖"></div><p align="center"><em>藍營立委社群平台發文擷圖</em></p>
 
 不過，衛福部原始數據並非只有「未滿6歲」族群，而是包括所有未滿18歲的兒少，以3年為區間分別統計「0-未滿3歲」、「3-未滿6歲」、「6-未滿9歲」、「9-未滿12歲」、「12-未滿15歲」以及「15-未滿18歲」的受虐人數。如果加計2025年「6-未滿18歲」區間，則人數最多的不是高雄市（1283人），而是新北市（2147人）。
 
@@ -1166,7 +1166,7 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 美國杜克大學記者實驗室（Duke Reporters’ Lab）的普查亦發現，全球事實查核組織數量近年來雖然不再蓬勃成長，甚至在2025年呈現消退，但整體而言尚稱運作穩定。這項今年中所完成的普查顯示，去年關閉的事實查核計畫數量（超過30個）是新成立計畫數量（10個）的三倍，乃有史以來首次出現的現象。此一趨勢延續至今年上半年，事實查核計畫的總數從2025年底的441個下降到2026年6月1日的437 個。即使如此，絕大多數計畫仍在繼續運作，而且其數量仍然是10 年前的兩倍多。2016 年底大約有180 個事實查核計畫，如今則已接近440 個。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156616-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156616-2.jpg&q=75"></div>
 
 正好就是距今10 年之前的2016 年，尚未誕生的台灣事實查核中心開始有了芻議。為何會在這個時刻出現一個新組織的胎動呢？那一年，全球有兩個重大事件：英國脫歐公投及美國總統選舉。投票前，民調顯示相對多數的英國人不支持脫歐，美國民主黨總統候選人希拉蕊亦獲得較高的支持，但投票結果卻呈現戲劇性逆轉，許多人認為是假新聞（fake news）造成了這項改變。無論是早先習稱的假新聞，或是後來所稱的假訊息（misinformation / disinformation），其實早已受到媒體與學術界的關注，但發生在2016 年的兩個事件確實引發全球性的關注。
 
@@ -1492,7 +1492,7 @@ AI修圖、濾鏡一鍵就能生成完美五官，卻讓越來越多人無法接
 
 《刑法》第185條之3修正案三讀後，社群平台掀起不少討論，尤其台北市長候選人辯論會，沈伯洋被質疑其在毒駕修法是站在加害者立場後，社群開始質疑其缺席表決、不投票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156444_2.jpg&q=75" alt="網路流傳貼文截圖"></div><p align="center"><em>網路流傳貼文截圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156444_2.jpg&q=75" alt="網路流傳貼文截圖"></div><p align="center"><em>網路流傳貼文截圖</em></p>
 
 檢視立法院的提案紀錄，沈伯洋沒有提出該法修正草案，但是有連署同黨立委提案，像是立委 劉建國 、 何欣純 、 陳亭妃 的提案，這三項提案皆未將毒駕刑責提高到死刑，但刑責皆有提升。
 
@@ -2352,7 +2352,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 網路流傳屏東里港投票所，有男性工作人員向民眾建議「不知道怎麼投，公投可以投同意」，並稱已向屏東選委會通報。屏東選委會指出，今日確實也接獲民眾通報，但發生地點不在里港，而是屏東市，且情境也跟網傳內容不太一致。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4417-1.jpg?w=1200&ssl=1&quality=75" alt="新北市福和國中大門關閉是因校方誤會開放投票時間點，經告知後如期開放民眾入內，未耽誤投票流程，也有公開讓民眾看票匭"></div><p align="center"><em>新北市福和國中大門關閉是因校方誤會開放投票時間點，經告知後如期開放民眾入內，未耽誤投票流程，也有公開讓民眾看票匭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4417-1.jpg&q=75" alt="新北市福和國中大門關閉是因校方誤會開放投票時間點，經告知後如期開放民眾入內，未耽誤投票流程，也有公開讓民眾看票匭"></div><p align="center"><em>新北市福和國中大門關閉是因校方誤會開放投票時間點，經告知後如期開放民眾入內，未耽誤投票流程，也有公開讓民眾看票匭</em></p>
 
 今日是九合一選舉投票日，Threads一早流傳，新北市福和國中7時55分仍大門緊閉，不讓民眾入內投票。經查證，校方總務主任誤會開放時間，投票所與區公所即時協調，7點55分後開放民眾入內。
 
@@ -2372,49 +2372,49 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 第63屆金馬獎甫落幕。網路流傳訊息宣稱，今年典禮聲量不如以往，是因立法院刪減文化部媒宣費。經查證，金馬獎自1990年起已改由中華民國電影事業發展基金會籌辦，負責頒獎典禮及系列活動，亦包含宣傳工作，金馬籌辦費用也沒有大幅縮減。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4412-0.jpg?w=1200&ssl=1&quality=75" alt="網傳「超徵破兆」源自錯誤算法，普發現金2萬仍須舉債"></div><p align="center"><em>網傳「超徵破兆」源自錯誤算法，普發現金2萬仍須舉債</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4412-0.jpg&q=75" alt="網傳「超徵破兆」源自錯誤算法，普發現金2萬仍須舉債"></div><p align="center"><em>網傳「超徵破兆」源自錯誤算法，普發現金2萬仍須舉債</em></p>
 
 國民黨提出普發現金2萬法案且11月20日三讀通過，行政院認為須舉債3857億，但國民黨主張今年稅收預估破兆，普發現金不用舉債，相關說法在網路普遍流傳。查證發現，「超徵破兆」算法有誤，要普發現金仍須舉債。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4411-1.jpg?w=1200&ssl=1&quality=75" alt="網傳「確保選務人員沒有在選票上寫字」是美國期中選舉謠言，與台灣九合一選舉無關"></div><p align="center"><em>網傳「確保選務人員沒有在選票上寫字」是美國期中選舉謠言，與台灣九合一選舉無關</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4411-1.jpg&q=75" alt="網傳「確保選務人員沒有在選票上寫字」是美國期中選舉謠言，與台灣九合一選舉無關"></div><p align="center"><em>網傳「確保選務人員沒有在選票上寫字」是美國期中選舉謠言，與台灣九合一選舉無關</em></p>
 
 近期網路流傳訊息，聲稱投票時要注意選票有無被工作人員劃記，否則可能變廢票。經查證，傳言挪用自美國期中選舉期間流傳的不實訊息，與台灣即將進行的九合一選舉無關。針對「選務人員作票」相關傳言，中選會強調，選務人員主要由公教人員、警察、跨政黨監察員組成，過程公開透明可受監督。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4409_5.jpg?w=1200&ssl=1&quality=75" alt="查核報告封面"></div><p align="center"><em>查核報告封面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4409_5.jpg&q=75" alt="查核報告封面"></div><p align="center"><em>查核報告封面</em></p>
 
 網路近期流傳「輝達總部確定不來 松南基地開發變了」的圖卡，貼文附上的文章引用台北市議員許淑華質詢北市產發局的內容，指稱「松南基地」將轉作AI產業聚落。經查證，網傳連結文章出自內容農場，且引用今年4月22日舊新聞，當時已確認輝達總部落址北士科，松南營區變更用途並非受輝達近況影響。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4405-1.jpg?w=1200&ssl=1&quality=75" alt="網傳免費贈送台北安可選舉小物的訊息是假冒詐騙"></div><p align="center"><em>網傳免費贈送台北安可選舉小物的訊息是假冒詐騙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4405-1.jpg&q=75" alt="網傳免費贈送台北安可選舉小物的訊息是假冒詐騙"></div><p align="center"><em>網傳免費贈送台北安可選舉小物的訊息是假冒詐騙</em></p>
 
 市長選戰倒數，近期網路持續出現「競選小物贈送」的貼文，聲稱民眾只要私訊、填寫資料並負擔運費，就可以領到免費的小熊、飄帶、鑰匙圈。小心！對方如果要求「實名認證」，就可能是詐騙，如果按照詐團指示操作，民眾帳戶內的款項可能會被轉出。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4406-1.jpg?w=1200&ssl=1&quality=75" alt="2024年總統大選開票劃記錯誤已當場更正，並非作票"></div><p align="center"><em>2024年總統大選開票劃記錯誤已當場更正，並非作票</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4406-1.jpg&q=75" alt="2024年總統大選開票劃記錯誤已當場更正，並非作票"></div><p align="center"><em>2024年總統大選開票劃記錯誤已當場更正，並非作票</em></p>
 
 近期網路流傳2024年總統大選開票影像，宣稱「唱票柯文哲卻畫記賴清德得票」，認為是作票證據；原始影片攝於桃園一處開票所，當天記票員確實曾劃記錯誤，但經現場指正，隨即修正錯誤才繼續開票，並非作票。
 
 網傳照片顯示蔣萬安、沈伯洋文宣品塞滿公用垃圾桶。查核結果顯示，照片高機率由AI生成。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156806%EF%BC%BF7.jpg?w=1200&ssl=1&quality=75" alt="水庫設光電，誰說要環評？藍綠攻防爭議釐清"></div><p align="center"><em>水庫設光電，誰說要環評？藍綠攻防爭議釐清</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156806%EF%BC%BF7.jpg&q=75" alt="水庫設光電，誰說要環評？藍綠攻防爭議釐清"></div><p align="center"><em>水庫設光電，誰說要環評？藍綠攻防爭議釐清</em></p>
 
 網路流傳台北市長蔣萬安阻擋翡翠水庫設置光電板等言論，引發水面型光電是否須環評、修法誰贊成誰反對等討論。查核中心整理環評標準沿革與2025年修法爭議；目前設有水面型光電板的6座水庫中，烏山頭與阿公店水庫達到新法環評門檻。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/1121-0.jpg?w=1200&ssl=1&quality=75" alt="翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制"></div><p align="center"><em>翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F1121-0.jpg&q=75" alt="翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制"></div><p align="center"><em>翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制</em></p>
 
 「翡翠水庫能否設置光電」成了近期台北選戰焦點，也帶動飲用水安全的討論。查核中心先回顧水庫光電此一政策，還原當時背景，包括如何挑選水庫場址等關鍵議題，再探討翡翠水庫事件核心，檢視法規限制，釐清中央與台北市府的爭執。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/202611204.jpg?w=1200&ssl=1&quality=75" alt="用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真"></div><p align="center"><em>用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611204.jpg&q=75" alt="用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真"></div><p align="center"><em>用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真</em></p>
 
 社群平台Threads內建Meta AI後，不少網友標記AI協助查證，但Meta AI多次錯把AI生成影像判定為真，混淆農藥名稱與標準，甚至把選舉老謠言當成正解。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4395%EF%BC%BF5.jpg?w=1200&ssl=1&quality=75" alt="網路流傳中國宣傳影片，誇大宣稱平潭海峽大橋將直通台灣"></div><p align="center"><em>網路流傳中國宣傳影片，誇大宣稱平潭海峽大橋將直通台灣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4395%EF%BC%BF5.jpg&q=75" alt="網路流傳中國宣傳影片，誇大宣稱平潭海峽大橋將直通台灣"></div><p align="center"><em>網路流傳中國宣傳影片，誇大宣稱平潭海峽大橋將直通台灣</em></p>
 
 網傳影片聲稱，中國建造的「平潭海峽大橋」即將通往台灣，透過高鐵只要30分鐘就可抵達。經查證，中國片面宣稱有連接台灣規劃，但未有實質進展，陸委會也否認稱兩岸未就此議題討論，檢視近期平潭島靠台灣一側的衛星圖也未見到橋體結構或工程。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4396-0.jpg?w=1200&ssl=1&quality=75" alt="網傳「蔣萬安反對前瞻預算」照片，實為2017年杯葛前瞻計畫條例草案，與輝達預算無關"></div><p align="center"><em>網傳「蔣萬安反對前瞻預算」照片，實為2017年杯葛前瞻計畫條例草案，與輝達預算無關</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4396-0.jpg&q=75" alt="網傳「蔣萬安反對前瞻預算」照片，實為2017年杯葛前瞻計畫條例草案，與輝達預算無關"></div><p align="center"><em>網傳「蔣萬安反對前瞻預算」照片，實為2017年杯葛前瞻計畫條例草案，與輝達預算無關</em></p>
 
 近日流傳台北市長蔣萬安站上會議桌影像，聲稱2017年時任立委蔣萬安在立院阻擋給輝達（NVIDIA）的補助預算。經查證，當時蔣萬安杯葛的是前瞻計畫條例草案，不是預算；而且補助輝達預算是2021年才編列。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156444_4.jpg?w=1200&ssl=1&quality=75" alt="曾酒駕、再毒駕致死也可能判死刑？毒駕加重刑責修法爭議一次看"></div><p align="center"><em>曾酒駕、再毒駕致死也可能判死刑？毒駕加重刑責修法爭議一次看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156444_4.jpg&q=75" alt="曾酒駕、再毒駕致死也可能判死刑？毒駕加重刑責修法爭議一次看"></div><p align="center"><em>曾酒駕、再毒駕致死也可能判死刑？毒駕加重刑責修法爭議一次看</em></p>
 
 立法院10月30日三讀通過《刑法》第185條之3修正案，加重毒駕致死再犯可處死刑，引起社群不同立場的廣泛討論，也成為10月31日台北市長辯論會的議題之一。
 
@@ -2436,7 +2436,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 民進黨籍立委賴惠員10月14日因評論台北101董事長賈永婕服裝，引發大眾熱議後，賴惠員拍攝影片致歉並承諾檢討。網路接著流傳一段「立委賴惠員致歉」影片，但畫面中人像臉部帶著濃妝，引發網友討論。經影像鑑識專家分析，網傳影片經過美妝特效後製，並非原始真實畫面。
 
-<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/4354-1.jpg?w=1200&ssl=1&quality=75" alt="網傳免費贈送台北市長候選人洋流選舉小物的訊息是假冒詐騙"></div><p align="center"><em>網傳免費贈送台北市長候選人洋流選舉小物的訊息是假冒詐騙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F4354-1.jpg&q=75" alt="網傳免費贈送台北市長候選人洋流選舉小物的訊息是假冒詐騙"></div><p align="center"><em>網傳免費贈送台北市長候選人洋流選舉小物的訊息是假冒詐騙</em></p>
 
 近期社群出現「洋流選舉小物」詐騙，假借免費贈送競選小物誘導民眾私訊、填寫寄送資料，並以實名認證等話術騙取帳戶款項。
 

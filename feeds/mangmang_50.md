@@ -746,7 +746,7 @@ BS认为，日本对外来居民一直不友好，根源之一在于“它在法
 
 这场源于香港的命名运动，很快跨越了地域的界限。1992年，第29届台湾金马影展破天荒地设立了同志专题，在策展人黄翠华的邀请下，林奕华将“同志”一词正式引介到台湾。那一年的金马影展节目单上，“同志”二字铺天盖地：“同志反攻”、“新同志电影”、“同志！实验！！”、“同志上路”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21RpiM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F16bbc022-9fb4-4c46-abde-b98bcff4e28c_2048x1847.png&q=1" alt="1992年，第29届台北金马影展首次设置同志电影专区，并以“爱在爱滋蔓延时”为专题，引介当时兴起的“新同志电影”（New Queer Cinema）。图为当届影展特刊中的同志电影片单。 / 图源：台湾国家文化记忆库"></div><p align="center"><em>1992年，第29届台北金马影展首次设置同志电影专区，并以“爱在爱滋蔓延时”为专题，引介当时兴起的“新同志电影”（New Queer Cinema）。图为当届影展特刊中的同志电影片单。 / 图源：台湾国家文化记忆库</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21RpiM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F16bbc022-9fb4-4c46-abde-b98bcff4e28c_2048x1847.png&q=30" alt="1992年，第29届台北金马影展首次设置同志电影专区，并以“爱在爱滋蔓延时”为专题，引介当时兴起的“新同志电影”（New Queer Cinema）。图为当届影展特刊中的同志电影片单。 / 图源：台湾国家文化记忆库"></div><p align="center"><em>1992年，第29届台北金马影展首次设置同志电影专区，并以“爱在爱滋蔓延时”为专题，引介当时兴起的“新同志电影”（New Queer Cinema）。图为当届影展特刊中的同志电影片单。 / 图源：台湾国家文化记忆库</em></p>
 
 当时的台湾社会正处于1990年野百合学运后的民主转型期，新的公共空间正在打开，同性恋社群也开始从隐秘的私人网络走向校园、出版与文化现场。祁家威早于1986年便已公开出柜争取平权；1993至1994年间，《爱福好自在报》、《女朋友》等女同志刊物相继出现。在两岸三地频繁的文化互动与港台学者的理论引介下，“同志”一词迅速在台湾社群中落地生根，取代了带有医学病理色彩的“同性恋者”。
 
@@ -2502,7 +2502,7 @@ James看见有人推着手推车，一趟一趟把矿泉水往宏福苑方向送
 
 宏福苑大火触动了许多人。火灾发生后的第一个周末，大批市民前往灾场附近的公园献花悼念。人群安静地汇聚、移动，手里捧着一束白花，排成蜿蜒的人龙，有时一排就是一两公里。有人走了两个小时，从天亮走到天黑，只为在终点放下一束花。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p4vf%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff6112d24-128d-4d66-9fb2-fc555d607a66_4032x3024.heic&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p4vf%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff6112d24-128d-4d66-9fb2-fc555d607a66_4032x3024.heic&q=50"></div>
 
 Marwan是在周日晚十一点，从社交媒体上看到这些画面的。她打开地图，搜索距离最近的派出所办理港澳通行签注，并在当晚订了火车票，第二天一早就动身来香港。「听起来有点突然。」她说，「但如果我可以去现场悼念，是我想做的事情。」
 
@@ -2514,7 +2514,7 @@ Marwan是在周日晚十一点，从社交媒体上看到这些画面的。她�
 
 来到公园，花一束束堆叠成海，空气里弥漫着花香。有人静静地站着，有人眼眶通红。她先是站在人群里，看着那些留言纸条、白花和一张张哭过的脸，像是在确认什么。直到看见烧焦的大楼，她的情绪才终于绷不住了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Z4NV%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb789cb71-110e-497c-8a3c-116ceb662745_3024x4032.heic&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Z4NV%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb789cb71-110e-497c-8a3c-116ceb662745_3024x4032.heic&q=40"></div>
 
 「看见大楼的第一下感觉很深，我就靠在公园的柱子上哭了起来。觉得太伤心了，太愧疚了，太糟糕了。」Marwan说。那是她这一路以来，第一次不用把眼泪藏起来。
 
@@ -2560,7 +2560,7 @@ Marwan是在周日晚十一点，从社交媒体上看到这些画面的。她�
 
 「我是在这里，真正理解了‘守护’这个词的意思。」常念看着宠物纪念区从无到有建立起来，又被迫迁移到第二个位置，也看见义工一次次与政府部门沟通，争取留下彩虹桥，并把整个过程记录、分享出来。「我感受到他们很想守护那份悼念的心，不会说警察不让你做，你就放弃。在内地，行动之前往往先想到风险和后果；但在香港，你会看到守护的成分更多，遇到困难就试着争取。」常念说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21LMy0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2efa1df8-34fd-4d59-b196-8d4c98d63870_1080x810.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21LMy0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2efa1df8-34fd-4d59-b196-8d4c98d63870_1080x810.webp&q=25"></div>
 
 Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还在密集讨论香港火灾与竹棚问题，「像是一种无法评论本地公共事件的代偿」。一周过去，网上声音平静许多，坐在餐厅吃饭时，周围的人谈笑如常，几乎没人再提起这场灾难。打开手机，她看见一位大学同学前几天到香港，在朋友圈晒中环酒吧的夜景，心里忽然觉得烦躁，索性把对方的联系方式删掉。
 
@@ -3110,7 +3110,7 @@ yoyo说：“一个人在台上表演，是要让别人相信他演的是一个�
 
 狃拉从四年前开始为一些摇滚乐领域的性暴力事件做个人助人志愿者，提供情感支持、资源链接等。 在支持当事人的过程中，她深刻体会到想要让实施暴力的人承担后果有多么难；在当事人付出了巨大的精神、财力的成本后，施暴者也很少受到应有的惩罚，很多人都在继续演出。 1
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21aasO%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb66b9b69-29df-4e34-b172-f44fa7aca18d_1313x1641.png&q=1" alt="制图 / 莽莽（事件链接请见文中脚注）"></div><p align="center"><em>制图 / 莽莽（事件链接请见文中脚注）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21aasO%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb66b9b69-29df-4e34-b172-f44fa7aca18d_1313x1641.png&q=75" alt="制图 / 莽莽（事件链接请见文中脚注）"></div><p align="center"><em>制图 / 莽莽（事件链接请见文中脚注）</em></p>
 
 助人者的经历让狃拉不再为男性乐队消费，因为她已经无法在这些男性乐队的现场感到安全，也无法不想到她的当事人们。狃拉曾经目睹台上主唱对乐队成员的暴力行为，感到冲击的她在场外崩溃了；但是与别的观众交谈后却发现很多人都不以为然，认为这是主唱严肃对待音乐的表现。狃拉质疑道：“这和家暴到底有什么差？大家都欠一堂家暴通识课！”
 
@@ -3512,7 +3512,7 @@ Riot grrrl文化之所以能活跃多年、不断更新，是因为其不仅强�
 
 过去十年间，简中网络关于“暴女运动”的内容逐渐增加，各种音乐和文化媒体都开始翻译暴女的历史、搬运暴女乐队的演出视频，出现了更多的本土化暴女创作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UbDF%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F92eda822-9289-4b98-a463-2d6be412d9f5_292x400.jpeg&q=1" alt="ファイル:Guazaihezishang 13.jpg"></div><p align="center"><em>ファイル:Guazaihezishang 13.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UbDF%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F92eda822-9289-4b98-a463-2d6be412d9f5_292x400.jpeg&q=75" alt="ファイル:Guazaihezishang 13.jpg"></div><p align="center"><em>ファイル:Guazaihezishang 13.jpg</em></p>
 
 2001年末的“挂在盒子上”乐队
 
@@ -3614,7 +3614,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kpQQ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F0af04a0f-3880-4ec5-acf3-b51a8bc80a08_3150x3937.jpeg&q=30"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%210T-1%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdbf28fee-d3d1-47b8-867e-062bc219fb6c_3150x3937.jpeg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%210T-1%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdbf28fee-d3d1-47b8-867e-062bc219fb6c_3150x3937.jpeg&q=20"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21VmfZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5032009f-f21d-4256-92e5-10cc1ac67c8d_3150x3937.jpeg&q=25"></div>
 
@@ -3640,11 +3640,11 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 这是一个虚构的故事。小区要拆迁了，但有一位“钉子户”老太太极尽干涉，在居委会门口把邻居和领导骂了个遍，也成为了所有人的眼中钉。时光倒回年轻的妇人时期，她独身抚养自己的儿子，在1988年，她曾送儿子登上火车去北京上大学……
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MMRx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F36b46ad4-4310-40eb-86bd-df81fdcfed52_1080x1350.jpeg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MMRx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F36b46ad4-4310-40eb-86bd-df81fdcfed52_1080x1350.jpeg&q=35"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21uE-i%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F68ce79b8-0e88-4694-98a0-be0364e7b2d9_1080x1350.jpeg&q=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Q9Nz%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8f3efe17-64b7-44b4-91eb-549b9197962e_1080x1350.jpeg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Q9Nz%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8f3efe17-64b7-44b4-91eb-549b9197962e_1080x1350.jpeg&q=30"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212Mb0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe5f61cd8-d979-4baf-83b3-93769ee6485f_1080x1350.jpeg&q=35"></div>
 
@@ -3662,7 +3662,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21tmfL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fefe7df50-7e88-49fb-9327-1bac00dba2e3_1080x1350.jpeg&q=50"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21yETS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9671129e-e485-4ff1-bf8f-8d4b85741078_1080x1350.jpeg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21yETS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9671129e-e485-4ff1-bf8f-8d4b85741078_1080x1350.jpeg&q=40"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215kPk%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6b575d63-737f-470e-93e9-caf452fdac3a_1080x1350.jpeg&q=55"></div>
 
@@ -4296,7 +4296,7 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 
 《酷拉时报》在当时流行的微博和豆瓣上都开设了账号，约到的稿件会发布在这些平台上，开放读者的即时评论留言，也会开设专题。在第一期专题中，就以“拉拉与女权运动”为名，讨论女性和性少数的交叉性身份，以及这种身份在运动里如何应对张力。在年底，酷拉会将年度文章整合成刊物印刷出版，一共有两本，其PDF版仍然在今天的网络上流传。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21184h%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4116c1de-32cf-47cb-9b16-1a0e56a56a35_1649x854.jpeg&q=1" alt="华人拉拉联盟的典典在香港同读文化节网站摆摊展览 / 图源 G點電視G Dot TV"></div><p align="center"><em>华人拉拉联盟的典典在香港同读文化节网站摆摊展览 / 图源 G點電視G Dot TV</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21184h%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4116c1de-32cf-47cb-9b16-1a0e56a56a35_1649x854.jpeg&q=75" alt="华人拉拉联盟的典典在香港同读文化节网站摆摊展览 / 图源 G點電視G Dot TV"></div><p align="center"><em>华人拉拉联盟的典典在香港同读文化节网站摆摊展览 / 图源 G點電視G Dot TV</em></p>
 
 除了同志的自我发声，创自2011年的彩虹媒体奖，用意则在于追踪和鼓舞主流媒体里同志友好的书写。在中国，很难凭民间的力量开展大型社会调查研究，于是媒体研究就成为了一个理解社会的切入口。从事相关研究的柯予提到，在一些性别意识薄弱但有基础人文关怀的媒体从业者那里，跨性别是一个完全陌生的概念，他们不知道怎么去报道，只能使用诸如“一小伙女扮男装站街卖淫”这样的描述，但这样的报道并不是完全负面的，也会提到背后的阶层困境——“为何他的经济这样脆弱？”尽管这样的报道仍然具有性别盲点，但仍然算是正面，更多的是不了解和知识欠缺带来的。而另一类大量存在的媒体报道则是与同志组织的工作相关，可能是一个倡导案件、一个活动热点，那些具有新闻性的行动将会进入媒体的取材范围。在相当一段时间内，媒体成为了同志运动可以借力的对象，对同志运动持比较开放和关注的态度。柯予也提到，对媒体报道内容、报道态度和动力的分析，可以反映出社会舆论的态度；根据舆论，行动者便可以继续考虑做怎样的倡导传播内容，形成了一种良性互动。
 
@@ -4906,7 +4906,7 @@ Lin是团队里年纪最小的成员，在大学里念公民教育学系。他�
 
 所以，团队想要做的是创造一个可以述说的安全空间，存放无声者的话语。无论是做性别暴力事件叙述的表单收集、还是走上街头鼓励人们在现场发言，都是努力打破沉默螺旋，让一个人发声鼓励更多人的发声。那个表单在游行结束后也没有关闭，团队希望保留这个树洞，可以让它接纳那些遭受性别暴力的人们有一个无忧无虑的地方去述说，让任何人有想表达的东西都可以放进来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21lcrA%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd927f974-4f57-40a2-acd2-964f2c27741d_4240x2832.jpeg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21lcrA%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd927f974-4f57-40a2-acd2-964f2c27741d_4240x2832.jpeg&q=75"></div>
 
 这场游行亦试图问责环境和结构为何导致了受害者的脆弱性。台湾已有性平三法，亦有协助和保护的专门热线，但这些法律的适用范围和申诉流程、支持资源的获取途径并不为大多数人所了解。正是因为性别暴力事件的可见度和受关注程度偏低，诸多污名和压力也都封住了受害者的口、束缚了其求助的手脚。
 
@@ -5274,7 +5274,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 
 “X号XXX一票”，下一秒钟，“X号XXX一票”，计票员快速重复着认票员的话，身体面向正前方的观众在计票纸画上一道，整个过程流畅又铿锵有力。我目不转睛盯着被高举的选票，确认其记录结果真的与认票员所认定的选票结果相符。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21S_Er%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F49f37842-5be5-4bc0-8a97-eed7993a2a13_1802x1352.jpeg&q=1" alt="于某投票站/風泰"></div><p align="center"><em>于某投票站/風泰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21S_Er%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F49f37842-5be5-4bc0-8a97-eed7993a2a13_1802x1352.jpeg&q=75" alt="于某投票站/風泰"></div><p align="center"><em>于某投票站/風泰</em></p>
 
 此时此刻，我的目光与其他市民的目光一起聚焦，构成了公民监票。这是我本次观选中唯一能有机会参与民主这件事。不同于在前一晚造势大会上的游离疏远感，这一次，我真真切切地感受到了人生中第一次公民权利实践的滋味，哪怕我做的仅仅是站在这里监督。
 
@@ -5600,7 +5600,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 李昱函，曾经是一名为了儿子维权的母亲，数年前选择踏上更加危险的道路：成为一名人权律师。在代理了709镇压中的王宇案后，她正在面临报复。如今，她已经在看守所里度过了六年，刚刚过完74岁生日。“人民”法院一纸迟来的判决决定了她还要再等待半年时间才能回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dkoq%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dkoq%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=75"></div>
 
 2017年的初夏，一位人权律师从北京出发，乘坐飞机前往吉林省长春市。看起来，她只是去那里办一起平常的案子，这让她并没有引起当局的警觉。
 

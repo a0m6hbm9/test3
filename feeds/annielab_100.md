@@ -1240,7 +1240,7 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 
 此外，据 百度地图 显示，该商场实际位于上城区，而非西湖区，这与通报落款的“西湖区分局”不一致。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-1.png&q=1" alt="百度地图显示杭州湖滨银泰in77位于上城区（右），而通报署名为杭州市公安局西湖分局（左）。"></div><p align="center"><em>百度地图显示杭州湖滨银泰in77位于上城区（右），而通报署名为杭州市公安局西湖分局（左）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-1.png&q=75" alt="百度地图显示杭州湖滨银泰in77位于上城区（右），而通报署名为杭州市公安局西湖分局（左）。"></div><p align="center"><em>百度地图显示杭州湖滨银泰in77位于上城区（右），而通报署名为杭州市公安局西湖分局（左）。</em></p>
 
 我们查阅了杭州市上城区2018年发布的最新 分区规划报告 ，证实该商场位于上城区的管辖范围。上城公安分局的 官方微博账号 “上城警方”也并没有任何涉及大型海报或虐狗事件的相关信息。
 
@@ -2150,7 +2150,7 @@ If they take action and bear the costs of transition that their competitors aren
 
 Only two out of 10 clips in the video depict the Harbin sandstorm on May 31.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_harbin-cover.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_harbin-cover.png&q=75"></div>
 
 Strong gusts and a sandstorm hit Harbin (哈尔滨), the capital of China’s Heilongjiang (黑龙江) province, at around 5 p.m. on May 31, causing damage across the city.
 
@@ -2708,7 +2708,7 @@ Annie Lab分析确认该图片并非真实照片，而是利用谷歌人工智�
 
 谷歌图片搜索在网传AI生成图中检测出SynthID水印，这表明图片是利用谷歌AI生成的。 SynthID水印 会嵌入到所有使用过谷歌AI工具生成的图片、音讯、文字、影像内容中，但人眼无法直接识别。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_3.png&q=1" alt="谷歌搜索中 “关于此图片” 分析结果的截图，显示该图片利用谷歌AI工具生成"></div><p align="center"><em>谷歌搜索中 “关于此图片” 分析结果的截图，显示该图片利用谷歌AI工具生成</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_3.png&q=75" alt="谷歌搜索中 “关于此图片” 分析结果的截图，显示该图片利用谷歌AI工具生成"></div><p align="center"><em>谷歌搜索中 “关于此图片” 分析结果的截图，显示该图片利用谷歌AI工具生成</em></p>
 
 进一步调查显示，网传AI图中郑丽文的着装，可能是利用其2025年10月当选中国国民党主席后的新闻发布会影像所生成。
 
@@ -4630,7 +4630,7 @@ It also reported that security personnel guided the setup of more than 100 tents
 
 影片显示的是 2023 年瑞士伯尔尼市的电车轨道翻修工程，与中欧班列完全无关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_1.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_1.png&q=75"></div>
 
 一则显示挖掘机拆除铁轨的抖音影片截图在网络流传，声称波兰于 9 月 19 日 “暴力拆除中欧铁路”。
 

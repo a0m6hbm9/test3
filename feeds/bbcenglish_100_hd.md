@@ -16,7 +16,7 @@ The government has been urged to implement 'radical reform' within England's soc
 ---
 ### UK stance on Ukraine unchanged, Burnham says after Johnson criticism
 
-*2026-12-15 11:43*
+*2026-12-15 12:17*
 
 Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
 
@@ -48,7 +48,7 @@ A police officer used a stun gun on a 70-year-old woman, causing a fallout that 
 ---
 ### Clare Balding named as new Desert Island Discs presenter
 
-*2026-12-15 12:02*
+*2026-12-15 12:33*
 
 The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
 
@@ -80,9 +80,9 @@ Andy Burnham made the comments after meeting AI bosses on the sidelines of the G
 ---
 ### Man found guilty of murdering friend whose body was found in freezer
 
-*2026-12-15 12:04*
+*2026-12-15 12:34*
 
-A man has been found guilty of murdering his friend and keeping her body in his freezer.
+George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.
 
 
 ---
@@ -102,9 +102,9 @@ Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's als
 
 
 ---
-### Car finance compensation payments explained
+### Car finance compensation scheme axed - how does it affect you?
 
-*2026-12-15 11:07*
+*2026-12-15 12:12*
 
 Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.
 
@@ -134,7 +134,7 @@ Burnham's first meeting with Xi seemed to signal that Britain is ready for a mor
 
 
 ---
-### 'I got a £25 dessert for £2.87': How to save on Christmas dinner with yellow sticker items
+### I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving
 
 *2026-12-15 00:55*
 
@@ -142,11 +142,11 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 
 
 ---
-### Hull's winning streak is longest in Premier League - and sums up its unpredictability
+### The women helping each other to beat addiction
 
-*2026-12-14 23:10*
+*2026-12-15 06:04*
 
-Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
+Women recovering from addiction tell the BBC female-only housing and support can help prevent relapse.
 
 
 ---
@@ -174,11 +174,11 @@ New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new c
 
 
 ---
-### US star Dionne Warwick, 86, announces retirement from performing
+### Man shot by police after he aimed a crossbow at officers is jailed
 
-*2026-12-15 11:08*
+*2026-12-15 12:31*
 
-Warwick wrote on social media that, after an almost 66-year career, her feet were getting "a little tired".
+Ben Bray, 21, was shot by an officer on 11 July when he was armed with a crossbow in Newport.
 
 
 ---
@@ -198,11 +198,11 @@ The Equality and Human Rights Commission say the party has taken steps to preven
 
 
 ---
-### Man charged with murder over Mile End shooting
+### US star Dionne Warwick, 86, announces retirement from performing
 
-*2026-12-15 10:17*
+*2026-12-15 11:08*
 
-Tanhar Ahmed, 23, of Poulett Road, East Ham, is charged with the murder of Shahriyar Rahman, 23.
+Warwick wrote on social media that, after an almost 66-year career, her feet were getting "a little tired".
 
 
 ---
@@ -222,6 +222,22 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
+### Hull's winning streak is longest in Premier League - and sums up its unpredictability
+
+*2026-12-14 23:10*
+
+Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
+
+
+---
+### Big-money Pakistan Super League offers have rocked foundations - Fleming
+
+*2026-12-15 12:06*
+
+England Test coach Stephen Fleming says "the foundations have been rocked" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.
+
+
+---
 ### The weird and wonderful phenomenon of 'positionless' players
 
 *2026-12-15 07:03*
@@ -238,11 +254,11 @@ A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a 
 
 
 ---
-### Pressley resigns as Dundee manager
+### Cushing leading candidate to become Arsenal head coach
 
-*2026-12-15 10:14*
+*2026-12-15 12:29*
 
-Steven Pressley resigns as Dundee head coach with immediate effect, saying a "different voice, fresh energy and a new perspective are required".
+Nick Cushing is the leading candidate to become Arsenal Women head coach.
 
 
 ---
@@ -251,11 +267,3 @@ Steven Pressley resigns as Dundee head coach with immediate effect, saying a "di
 *2026-12-15 07:16*
 
 Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?
-
-
----
-### De Zerbi's January dilemma as Tottenham striker problems laid bare
-
-*2026-12-14 23:43*
-
-Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.

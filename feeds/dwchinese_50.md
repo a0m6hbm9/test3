@@ -200,6 +200,50 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 
 ---
+### 什麼才算「歐洲製造」？歐洲議員支持收緊規定 應對中國競爭
+
+*2026-12-15 12:39｜德聞*
+
+歐盟正在討論如何幫助歐洲工業應對中國競爭，歐洲議會的議員們主張收緊「歐洲製造」規定，防止歐洲公共資金流向中國。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79971632_605.jpg&q=75" alt="圖為德國埃姆登的大眾汽車工廠開始大眾ID.4車型"></div><p align="center"><em>圖為德國埃姆登的大眾汽車工廠開始大眾ID.4車型</em></p>
+
+歐洲議會議員們支持限制在歐洲以外生產的汽車獲得公共合同和補貼的計畫，此舉旨在推進歐盟的「歐洲製造」法案 圖片來源： David Hecker/AFP
+
+（德國之聲中文網）在歐洲議會相關委員會周一晚的投票中，歐洲議會議員投票贊成對公共採購項目和政府補貼提出更嚴格的要求。
+
+歐盟指責北京通過大規模補貼，讓中國企業獲得不公平的競爭優勢。中國企業的報價往往遠低於歐洲競爭對手，因此在歐洲贏得了大量公共採購合同。與此同時，中國通常不允許歐洲企業參與本國的相關招標。
+
+為此，歐盟計畫引入「歐洲製造」比例要求，例如，將其作為獲得德國電動汽車購車補貼的條件之一。根據這一計畫，一輛汽車只有在相當大比例的零件来自歐盟、英國、瑞士、挪威、冰島、韓國、日本的情況下，才有資格獲得補貼。
+
+這意味著，除了歐盟成員國外，歐盟最密切的貿易夥伴也將從新規定中受益。
+
+延伸閱讀： "歐洲製造"政策讓土耳其躺槍
+
+與歐盟委員會最初提出的方案相比，歐洲議會議員希望進一步提高產品中「歐洲製造」部分的最低佔比，並在未來幾年逐步上調這一要求。
+
+根據新提案，除了汽車行業外，學校、橋樑等公共建設項目也將受影響。這些項目使用的部分建築材料，必須來自歐盟或其密切貿易夥伴。
+
+按照議員們的設想，從2029年起，公共建設項目使用的鋼材、鋁材和混凝土中，至少25%必須符合這一來源要求。到2036年，這一比例將提高至40%。
+
+除了歐盟成員國外，屬於歐洲經濟區（EWR）的挪威、冰島和列支敦士登以及瑞士，也將被納入符合條件的來源地。
+
+此外，與歐盟簽署自由貿易協定，並允許歐洲企業以同等條件參與本國公共採購招標的國家，其生產的建築材料也可以計入這一比例。歐盟委員會將負責制定符合條件的國家名單。
+
+雖然 這並未明確針對中國 ，但在相關行業中，中國製造商被視為歐洲企業最具威脅的競爭對手。
+
+有關這項提案的談判將在明年繼續進行，屆時，歐洲議會和27個歐盟成員國組成的歐盟理事會還需要就最終法案達成一致。
+
+中國此前曾表示，如果歐盟推進這一計畫，中方將採取「反制措施」； 北京方面在4月份曾將該計畫形容為「系統性歧視」。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+
+---
 ### 德國5G核心網路已經徹底清除中國設備 華為或面臨更多限制
 
 *2026-12-15 10:27｜德聞*
@@ -314,7 +358,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 國際特赦組織周二發布報告，指控中國在新疆繼續犯下反人類罪：大規模拘禁雖已結束，維吾爾族、哈薩克族等以穆斯林為主的少數民族仍遭系統性迫害、任意拘押和酷刑，語言和宗教受到壓制。該組織呼籲開展獨立國際調查。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/52009808_605.jpg?w=800&ssl=1&quality=75" alt="2018年9月4日，新疆維吾爾自治區達阪城一處官方稱為&quot;職業技能教育培訓中心&quot;的設施，圍牆邊矗立著一座警衛瞭望塔。"></div><p align="center"><em>2018年9月4日，新疆維吾爾自治區達阪城一處官方稱為&quot;職業技能教育培訓中心&quot;的設施，圍牆邊矗立著一座警衛瞭望塔。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F52009808_605.jpg&q=75" alt="2018年9月4日，新疆維吾爾自治區達阪城一處官方稱為&quot;職業技能教育培訓中心&quot;的設施，圍牆邊矗立著一座警衛瞭望塔。"></div><p align="center"><em>2018年9月4日，新疆維吾爾自治區達阪城一處官方稱為&quot;職業技能教育培訓中心&quot;的設施，圍牆邊矗立著一座警衛瞭望塔。</em></p>
 
 國際特赦組織呼籲北京立即釋放所有被任意拘押者，停止壓制少數民族，落實聯合國人權機構的建議，並允許獨立國際觀察員不受限制地進入新疆。 資料圖片 圖片來源： Reuters/T. Peter
 
@@ -562,7 +606,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 華裔廚師梁傑財在美國紐約遭毆打致死，引發全美與歐洲國多地展開聲援亞裔、反對仇恨犯罪的遊行。在訴求聲援亞裔安全、悼念受害者的集會中，也因不同身份認同的表態而出現立場分歧。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80210522_605.jpg?w=800&ssl=1&quality=75" alt="圖為12月12日在紐約的遊行"></div><p align="center"><em>圖為12月12日在紐約的遊行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210522_605.jpg&q=75" alt="圖為12月12日在紐約的遊行"></div><p align="center"><em>圖為12月12日在紐約的遊行</em></p>
 
 週末，全美各地舉行遊行，悼念在紐約遇害的華裔廚師梁傑財，並聲援亞裔安全。 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -594,7 +638,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 德國漢堡中央火車站剛迎來啟用120周年，卻遭遇一場意想不到的鴿糞危機。數十年來堆積的鴿糞竟讓車站天花板面臨坍塌風險。如何在兼顧動物保護的同時有效控制鴿群數量，也是德國許多城市面臨的難題。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80196580_605.jpg?w=800&ssl=1&quality=75" alt="漢堡火車站一處夾層天花板因大量鴿糞重壓受損"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196580_605.jpg&q=75" alt="漢堡火車站一處夾層天花板因大量鴿糞重壓受損"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
 
 漢堡火車站一處夾層天花板因大量鴿子糞便而面臨坍塌風險 圖片來源： Christian Charisius/dpa/picture alliance
 
@@ -608,7 +652,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 德鐵表示，此次修繕是改善車站清潔及旅客使用環境的措施之一，未來將加強清潔，並採取符合動物保護原則的驅鳥措施，盡可能避免類似情況再次發生。相關工程預計於2027年春季完工。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80196594_605.jpg?w=800&ssl=1&quality=75" alt="漢堡火車站內的鴿子"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196594_605.jpg&q=75" alt="漢堡火車站內的鴿子"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
 
 漢堡火車站曾採取架設防鳥網、鋼絲及防鳥刺等措施，但未能有效阻止鴿子筑巢 圖片來源： Christian Charisius/dpa/picture alliance
 
@@ -630,7 +674,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 90後的中國導演周子傑最近發表紀錄片《對不起我錄音了》，公開自己因拍攝「白紙運動」而遭國保警察威脅的過程。因為這部片，他的父母也被警方請去「喝茶」。身在美國的他接受DW專訪，談這些心路歷程。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80198003_605.jpg?w=800&ssl=1&quality=75" alt="圖為周子傑《對不起我錄音了》紀錄片中的畫面。"></div><p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198003_605.jpg&q=75" alt="圖為周子傑《對不起我錄音了》紀錄片中的畫面。"></div><p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
 
 2022年11月27日「白紙運動」期間，當時在美國加州讀書的中國紀錄片工作者周子傑，在校門口拍下了海外華人的抗議。（畫面提供：周子傑） 圖片來源： Zhou Zijie
 
@@ -652,7 +696,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 從周子傑被國保上門搜查到案件結案，歷時大約3個月。他的影片被官方鑑定為「具有嚴重政治不良傾向、具意識形態反動的紀錄片」，不過由於當時沒有公開發表，他「與監獄擦肩而過」，雖然面臨被罰款等行政處分，但沒被判刑。儘管如此，將近一年的時間內，他仍處於被監控狀態，每隔半個月都要跟國保交代行蹤。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80198324_605.jpg?w=800&ssl=1&quality=75" alt="圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198324_605.jpg&q=75" alt="圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
 
 2025年，周子傑遭紀錄片同行舉報曾拍攝「白紙」等敏感政治議題。大約一年的時間，他的行蹤處於國保監控，國保叫他一起吃飯，也不能不去。（畫面提供：周子傑） 圖片來源： Zhou Zijie
 
@@ -730,7 +774,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「出來以後我有很強烈的使命感，我不能夠讓這個苦白受了。」華裔澳洲記者成蕾近日出版回憶錄，詳述她從官媒主播淪為階下囚，在中國被關押1154天的經歷。她接受DW專訪，細談她對女性、身體與自由的獄中覺察。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80186134_605.jpg?w=800&ssl=1&quality=75" alt="成蕾2026年11月底在台北宣傳新書時接受DW專訪。"></div><p align="center"><em>成蕾2026年11月底在台北宣傳新書時接受DW專訪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80186134_605.jpg&q=75" alt="成蕾2026年11月底在台北宣傳新書時接受DW專訪。"></div><p align="center"><em>成蕾2026年11月底在台北宣傳新書時接受DW專訪。</em></p>
 
 成蕾在中國從事新聞工作將近20年，她以央視英語財經節目主播的身份聞名，2020年遭到中國國安抓捕，失去自由1154天。 圖片來源： DW
 
@@ -762,7 +806,7 @@ DW：人怎麼介紹自己是很有意思的觀察。你在國安看守所沒有
 
 當你能夠一點、一點用你找到的這個自我來充實生活的時候，你就找到了與痛苦並存，並帶有悲憫的一種平靜。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80195986_605.jpg?w=800&ssl=1&quality=75" alt="1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。"></div><p align="center"><em>1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195986_605.jpg&q=75" alt="1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。"></div><p align="center"><em>1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。</em></p>
 
 成蕾出生中國，10歲跟家人移居澳洲，千禧年後又回到中國進入新聞業。她認為自己在語言及文化方面，有著「雙重人格」。 圖片來源： Cheng Lei
 
@@ -778,7 +822,7 @@ DW：可不可以解釋一下「指居」的時候，你的作息是什麼？
 
 還有一個我記得眉毛長得很好看的警衛，她說：「我看過你節目。」我說：「那現在你可以看我直播，上廁所睡覺了」（笑）。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/61312332_605.jpg?w=800&ssl=1&quality=75" alt="2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。"></div><p align="center"><em>2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61312332_605.jpg&q=75" alt="2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。"></div><p align="center"><em>2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。</em></p>
 
 成蕾被捕前不久，中澳關係因為澳方呼籲調查新冠疫情起源，正處於歷史谷底。輿論廣泛將成蕾事件視為中國「人質外交」的典型案例，中國則否認這項說法。 圖片來源： Noel Celis/AFP/Getty Images
 
@@ -828,7 +872,7 @@ DW：他們一個班是4個小時，24小時在輪值？
 
 成蕾： 對。他們一天要看我需要6組人，還有攝像頭。所以國安的錢真的很多，我們也是在創造就業（笑）。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80195999_605.jpg?w=800&ssl=1&quality=75" alt="成蕾與女兒合照。"></div><p align="center"><em>成蕾與女兒合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195999_605.jpg&q=75" alt="成蕾與女兒合照。"></div><p align="center"><em>成蕾與女兒合照。</em></p>
 
 「我一定要讓他們看到媽媽沒有垮，媽媽沒有瘋。」成蕾在獄中最牽掛的是她的孩子們。 圖片來源： Cheng Lei
 
@@ -850,7 +894,7 @@ DW：你長期在中國做新聞，CGTN事實上是中國的官媒，你提到�
 
 我所感受到的，更多的是因為貿易戰導致財經領域被政治化。以前我覺得中國企業、外國企業、中國業績、外國業績，經濟數據基本上是客觀的，因為你經濟增長了10%，你說他經濟增長不好嗎？或者是反的也是一樣的。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/67073836_605.jpg?w=800&ssl=1&quality=75" alt="這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。"></div><p align="center"><em>這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67073836_605.jpg&q=75" alt="這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。"></div><p align="center"><em>這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。</em></p>
 
 在失去自由1154天後，成蕾2023年10月獲釋並遭驅逐出境。她回到澳洲，繼續從事新聞工作。 圖片來源： Sarah Hodges/DFAT/AP/picture alliance
 
@@ -892,7 +936,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《法蘭克福匯報》評論指出，國會聽證活動之後，黃仁勳的婚外情正在演變成圍繞白宮的嚴重政治醜聞，甚至有可能會觸發針對川普总統的彈劾程序。《新蘇黎世報》評論稱，G20期間的川習會或許會延長中美貿易休戰期，但英偉達事件卻給兩國貿易關係增添了新的變數。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/75070893_605.jpg?w=800&ssl=1&quality=75" alt="2025年4月30日，川普和黃仁勳在白宮的一次活動上。"></div><p align="center"><em>2025年4月30日，川普和黃仁勳在白宮的一次活動上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75070893_605.jpg&q=75" alt="2025年4月30日，川普和黃仁勳在白宮的一次活動上。"></div><p align="center"><em>2025年4月30日，川普和黃仁勳在白宮的一次活動上。</em></p>
 
 德語媒體：英偉達會成為川普的噩夢嗎？ 圖片來源： Joyce N. Boghosian/White House/ZUMA/picture alliance
 
@@ -908,7 +952,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 G20峰會期間，中美領導人將再度舉行面對面的會晤。《新蘇黎世報》評論指出，這已經是 川普 總統今年第四次會晤中國領導人習近平，會晤次數已經超過了其前任拜登整個總統任期內與習近平會晤的總和，但這一切並不能掩蓋中美關係的緊張程度：
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79987722_605.jpg?w=800&ssl=1&quality=75" alt="中美領導人在深圳亞太經合組織峰會期間。"></div><p align="center"><em>中美領導人在深圳亞太經合組織峰會期間。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79987722_605.jpg&q=75" alt="中美領導人在深圳亞太經合組織峰會期間。"></div><p align="center"><em>中美領導人在深圳亞太經合組織峰會期間。</em></p>
 
 新蘇黎世報：習近平也不希望再度引爆中美貿易戰。 圖片來源： Doug Mills/REUTERS
 
@@ -934,7 +978,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 台灣九合一選舉結束兩天後，國民黨副主席張榮恭赴北京會見國台辦主任宋濤。有評論指出，這是國共的默契：臨近選舉，國民黨收起親中言行；選戰激烈時以認知作戰醜化對手；投完票，再回到「統一大勢不可阻擋」的主旋律。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/76687108_605.jpg?w=800&ssl=1&quality=75" alt="圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76687108_605.jpg&q=75" alt="圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
 
 台灣《鏡報》論壇一篇專欄文章稱，國民黨這張兩岸牌「打得越來越謹慎，算計得更細致」，手法則很簡單——「只要遇到選舉，國民黨就『暫時』不訪中也不表態親中，投完票後，再肆無忌憚的前往北京」。圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手 圖片來源： Lu Chia-jung/Central News Agency/AFP
 
@@ -980,7 +1024,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 華人廚師梁傑財在紐約地鐵遇襲身亡。川普称為此給習近平打了電話，中方不予確認；他罵少年嫌疑人是「禽獸」，北京則操弄此類案件的輿論宣傳。時事評論作家長平指出，兩種反應都是對移民尊嚴的又一次冒犯，同在紐約遇害的按摩女工黃少玲則幾乎無人提起。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80152330_605.jpg?w=800&ssl=1&quality=75" alt="2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。"></div><p align="center"><em>2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80152330_605.jpg&q=75" alt="2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。"></div><p align="center"><em>2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。</em></p>
 
 上周六（12月5日），約一萬人遊行走過布魯克林大橋。梁傑財的表弟吳吉明（Jimmy Wu）在集會上說：「我們不要仇恨。我們要愛。我們要正義。」 圖片來源： Xavier Diaz/AdMedia/picture alliance
 
@@ -1036,7 +1080,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 11月30日， 一名20歲的中國留學生在東京JR馬喰町站把一名素不相識的19歲女大學生推下站台 ，致其被列車撞死。日本檢方考慮作精神鑑定。東京都知事小池百合子表示，「那個國家從早到晚都在播放抗日電影」。12月7日，外交部發言人毛寧回應：日方個別人「以偏概全、操弄輿論、挑動仇恨」。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80125254_605.jpg?w=800&ssl=1&quality=75" alt="11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。"></div><p align="center"><em>11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80125254_605.jpg&q=75" alt="11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。"></div><p align="center"><em>11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。</em></p>
 
 2026年12月2日，東京中央區JR馬喰町站（Bakurocho）入口附近擺放著許多悼念花束。 圖片來源： Tetsu Joko/AP Photo/picture alliance
 
@@ -1076,7 +1120,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 中國加入世界貿易組織25周年之際，《法蘭克福匯報》發表評論寫道，從地緣政治角度來看，當年讓中國「入世」絕對是西方陣營的誤判，但從道義層面而言，這又是一個正確的決定。《維澤信使報》評論稱，歐盟出台的貿易保護措施，或許能為歐洲產業爭取時間，卻無法替代技術創新與自身改革。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/77752911_605.png?w=800&ssl=1&quality=75" alt="中國是歐盟最大的貿易夥伴"></div><p align="center"><em>中國是歐盟最大的貿易夥伴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77752911_605.png&q=75" alt="中國是歐盟最大的貿易夥伴"></div><p align="center"><em>中國是歐盟最大的貿易夥伴</em></p>
 
 德語媒體：入世25周年 - 中國的崛起與西方的衰落 圖片來源： DW
 
@@ -1092,7 +1136,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「進入2020年代以來，全球各地都爆發了地緣政治的衝突和戰爭，歐洲也在被迫擴充軍備。但即便如此，人們也不應忘記這一邏輯和精神：北京和莫斯科的掌權者不是西方的朋友，而是對手。但這並不意味著，在這些國家遭受政治壓迫的民眾，也是我們的敵人。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/76239243_605.jpg?w=800&ssl=1&quality=75" alt="上海陸家嘴的景色。（資料圖）"></div><p align="center"><em>上海陸家嘴的景色。（資料圖）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76239243_605.jpg&q=75" alt="上海陸家嘴的景色。（資料圖）"></div><p align="center"><em>上海陸家嘴的景色。（資料圖）</em></p>
 
 法蘭克福匯報：只要各國以合作取代對抗，國際社會就能取得進步。 圖片來源： Jade Gao/AFP/Getty Images
 
@@ -1122,7 +1166,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 歐盟委員會周三出台了一系列政策工具，以應對中美兩大貿易夥伴隨時可能採取的霸凌行動。《南德意志報》評論稱，為了生存，歐洲必須為同中美展開貿易戰做好準備。《商報》評論稱，布魯塞爾必須證明，即使面對習近平和川普，歐盟也有能力進行自衛。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/62238357_605.jpg?w=800&ssl=1&quality=75" alt="歐盟建議設立「緊急開關」 應對經濟霸凌"></div><p align="center"><em>歐盟建議設立「緊急開關」 應對經濟霸凌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F62238357_605.jpg&q=75" alt="歐盟建議設立「緊急開關」 應對經濟霸凌"></div><p align="center"><em>歐盟建議設立「緊急開關」 應對經濟霸凌</em></p>
 
 德語媒體：面對中美霸凌 歐洲不再忍氣吞聲 圖片來源： Andy Wong/dpa/picture alliance
 
@@ -1144,7 +1188,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「歐洲一體化進程的最初宗旨是：團結起來力量大。但過去幾年當中，歐洲的現實卻恰恰相反。歐盟27個成員國未能將各自的經濟實力匯聚起來，反倒成了相互的羈絆。有鑑於此，歐盟設立『緊急開關』（ Kill Switch）的建議來的恰到好處：利用這一工具，歐盟可以在數小時之內採取關稅和其他貿易限制措施，而不需事先徵得所有成員國政府的同意。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79398755_605.jpg?w=800&ssl=1&quality=75" alt="布魯塞爾歐盟委員會總部"></div><p align="center"><em>布魯塞爾歐盟委員會總部</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79398755_605.jpg&q=75" alt="布魯塞爾歐盟委員會總部"></div><p align="center"><em>布魯塞爾歐盟委員會總部</em></p>
 
 「歐洲一體化進程的最初宗旨是：團結起來力量大」 圖片來源： Elisa Schu/dpa/picture alliance
 
@@ -1168,7 +1212,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 新聞平台《Table.Briefings》分析文章認為，深受習近平信任的國務院副總理張國清接替上海市委書記一職，可能是為其盡快進入權力核心的一個過渡和鋪墊。《法蘭克福匯報》評論稱，加入世貿組織的25年，成就了中國的快速崛起，也加劇了中美地緣政治的爭奪。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80159763_605.jpg?w=800&ssl=1&quality=75" alt="2025年3月政協會議開幕式上，陳吉寧同張國清在一起。（資料圖）"></div><p align="center"><em>2025年3月政協會議開幕式上，陳吉寧同張國清在一起。（資料圖）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159763_605.jpg&q=75" alt="2025年3月政協會議開幕式上，陳吉寧同張國清在一起。（資料圖）"></div><p align="center"><em>2025年3月政協會議開幕式上，陳吉寧同張國清在一起。（資料圖）</em></p>
 
 德語媒體：張國清——從上海走向權力中心？ 圖片來源： Florence Lo/REUTERS
 
@@ -1188,7 +1232,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《法蘭克福匯報》評論寫道，2001年12月11日，中國正式加入世界貿易組織。在隨後的25年當中，中國實現了快速崛起，已經成為同美國平起平坐的世界強國。因此，12月11日是一個極具歷史意義的日子：
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79415923_605.jpg?w=800&ssl=1&quality=75" alt="瑞士日內瓦的世界貿易組織總部"></div><p align="center"><em>瑞士日內瓦的世界貿易組織總部</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79415923_605.jpg&q=75" alt="瑞士日內瓦的世界貿易組織總部"></div><p align="center"><em>瑞士日內瓦的世界貿易組織總部</em></p>
 
 法蘭克福匯報：自由貿易的理念也不會永遠死去 圖片來源： Fabrice Coffrini/AFP
 
@@ -1216,7 +1260,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 因緊抱紅毛猩猩玩偶而萌翻全球的日本小獼猴Punch，12月11日不幸病逝，年僅1歲多。從出生後遭母猴遺棄，到逐漸融入猴群，Punchi的成長故事牽動著無數網友的心。如今，曾給予它溫暖與安全感的玩偶「媽媽」，也陪伴它走完了生命的最後一程。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80199086_605.jpg?w=800&ssl=1&quality=75" alt="日本小獼猴Punch與猩猩玩偶"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199086_605.jpg&q=75" alt="日本小獼猴Punch與猩猩玩偶"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
 
 日本小獼猴Punch被母親遺棄後抱著玩偶長大，虜獲了全球粉絲的心 圖片來源： JIJI PRESS/AFP
 
@@ -1228,7 +1272,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 田中甲表示：「那個一直扮演Punch母親角色的絨毛玩偶，被輕輕地放在它的遺體旁。」
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80199219_605.jpg?w=800&ssl=1&quality=75" alt="飼育員與Punch"></div><p align="center"><em>飼育員與Punch</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199219_605.jpg&q=75" alt="飼育員與Punch"></div><p align="center"><em>飼育員與Punch</em></p>
 
 Punch出生後遭到母猴遺棄，由飼育員以人工方式喂養 圖片來源： Kim Kyung-Hoon/REUTERS
 
@@ -1236,7 +1280,7 @@ Punch於2025年7月出生後遭母親遺棄，由園方人工照料。為了訓�
 
 今年2月，園方開始在社群網站發布Punchi努力融入猴群的影片。它緊抱玩偶的模樣及成長故事打動全球無數網友，也吸引大批海內外遊客前往動物園。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80199100_605.jpg?w=800&ssl=1&quality=75" alt="大批遊客參觀動物園"></div><p align="center"><em>大批遊客參觀動物園</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75" alt="大批遊客參觀動物園"></div><p align="center"><em>大批遊客參觀動物園</em></p>
 
 Punch的故事打動許多民眾，吸引大批遊客前往動物園 圖片來源： Hiro Komae/AP Photo/dpa/picture alliance
 

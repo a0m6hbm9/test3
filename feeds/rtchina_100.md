@@ -4,7 +4,7 @@
 
 12月14日，俄罗斯总统普京以视频连线方式出席G20峰会，并发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2112dc92ad86c946052c82.png?w=800&ssl=1&quality=75" alt="普京G20峰会讲话 重要发言一览"></div><p align="center"><em>普京G20峰会讲话 重要发言一览</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2112dc92ad86c946052c82.png&q=75" alt="普京G20峰会讲话 重要发言一览"></div><p align="center"><em>普京G20峰会讲话 重要发言一览</em></p>
 
 ·俄罗斯对乌方准备好缔结和平条约表示欢迎，愿同乌克兰、美国、欧洲一道致力于解决冲突。
 
@@ -34,7 +34,7 @@
 
 12月14日，据日本媒体报道，日本政府很可能放弃在修订三份安保文件时，为无核三原则中的“不运进核武器”原则设置紧急情况例外条款。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b21222f38da3ce8f806c2d4.png?w=800&ssl=1&quality=70" alt="日媒：日本或放弃为无核三原则设置例外"></div><p align="center"><em>日媒：日本或放弃为无核三原则设置例外</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b21222f38da3ce8f806c2d4.png&q=75" alt="日媒：日本或放弃为无核三原则设置例外"></div><p align="center"><em>日媒：日本或放弃为无核三原则设置例外</em></p>
 
 据日本执政党消息人士透露，日本政府在自民党安全保障调查会干部会议上提交了修订草案，其中明确将维持无核三原则，但未提及例外条款。
 
@@ -52,7 +52,7 @@
 
 12月14日，哈萨克斯坦总统托卡耶夫在美国迈阿密举行的二十国集团（G20）峰会上表示，哈萨克斯坦愿意参与“特朗普国际和平与繁荣之路”（TRIPP）项目建设。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b21212b96a9bc22170ab4d4.png?w=800&ssl=1&quality=70" alt="托卡耶夫：哈萨克斯坦愿参与特朗普和平项目"></div><p align="center"><em>托卡耶夫：哈萨克斯坦愿参与特朗普和平项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b21212b96a9bc22170ab4d4.png&q=75" alt="托卡耶夫：哈萨克斯坦愿参与特朗普和平项目"></div><p align="center"><em>托卡耶夫：哈萨克斯坦愿参与特朗普和平项目</em></p>
 
 托卡耶夫指出，哈萨克斯坦地处多条重要运输和贸易走廊的交汇处，包括中国的“一带一路”倡议、中间走廊及“南北”运输走廊。
 
@@ -68,7 +68,7 @@
 
 当地时间12月14日，据《华盛顿邮报》报道，美国总统特朗普在G20峰会期间与欧洲方面人士私下交谈时，称泽连斯基是乌克兰冲突达成解决方案的主要障碍。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b21205f1450cef82b0be805.jpg?w=800&ssl=1&quality=75" alt="美媒：特朗普指责泽连斯基阻碍乌克兰和平"></div><p align="center"><em>美媒：特朗普指责泽连斯基阻碍乌克兰和平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b21205f1450cef82b0be805.jpg&q=75" alt="美媒：特朗普指责泽连斯基阻碍乌克兰和平"></div><p align="center"><em>美媒：特朗普指责泽连斯基阻碍乌克兰和平</em></p>
 
 报道称，一名欧洲外交官透露，在公开会议结束后的一场简短私人午餐会上，特朗普与各国领导人交流，似乎急于寻找实现乌克兰持久和平的途径。但这名外交官表示，欧洲方面认为，特朗普在谈话中将乌克兰而非俄罗斯描绘成和平解决冲突的主要障碍。特朗普认为，泽连斯基提出的要求过于激进。
 
@@ -298,7 +298,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 当地时间12月14日，德国总理默茨对俄罗斯总统普京以视频连线方式出席G20峰会表示不满。随后，俄罗斯外交部发言人扎哈罗娃就默茨这一“临床案例”发表了犀利的评价。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b211da5265cc8550b0357d5.png?w=800&ssl=1&quality=70" alt="扎哈罗娃犀利点评德国总理的“病情”"></div><p align="center"><em>扎哈罗娃犀利点评德国总理的“病情”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b211da5265cc8550b0357d5.png&q=75" alt="扎哈罗娃犀利点评德国总理的“病情”"></div><p align="center"><em>扎哈罗娃犀利点评德国总理的“病情”</em></p>
 
 扎哈罗娃首先解释道：“峰会前夕，特朗普与普京进行了通话，他建议普京通过视频连线发表讲话。普京的做法正是身为G20轮值主席的美国总统所要求的。与此同时，被普京特意派往迈阿密的拉夫罗夫就在峰会现场。”
 
@@ -316,7 +316,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 据美联社当地时间12月14日报道，最后一次更新于2024年7月的巴菲特遗嘱显示，其妻子将获得1亿美元和两人在内布拉斯加州奥马哈的住所，三名子女每人将获得2000万美元，九名孙辈每人获得50万美元。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b211d079d52dd0543004d62.jpg?w=800&ssl=1&quality=75" alt="巴菲特遗嘱曝光：1.645亿美元给家人 1600亿美元给慈善"></div><p align="center"><em>巴菲特遗嘱曝光：1.645亿美元给家人 1600亿美元给慈善</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b211d079d52dd0543004d62.jpg&q=75" alt="巴菲特遗嘱曝光：1.645亿美元给家人 1600亿美元给慈善"></div><p align="center"><em>巴菲特遗嘱曝光：1.645亿美元给家人 1600亿美元给慈善</em></p>
 
 所有在伯克希尔·哈撒韦公司总部工作至少六个月的员工，每人至少获得10万美元。其中一些员工获得的金额更高，包括其长期助理黛比·博萨内克获得300万美元，长期首席财务官马克·汉伯格获得200万美元。
 
@@ -330,7 +330,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 世界领导人之间的电话交谈内容，通常都不会对外公开。通话议题与整体语气都属于政治敏感信息，会被严格保密，不向公众披露。这类对话往往更少受约束，相比公开表态，谈话可以更坦诚，外交客套也更少。这也解释了为什么一份被泄露的通话记录会引发广泛反响：据称通话双方是法国总统马克龙与英国首相伯纳姆，而且通话没有走加密通信渠道，使用的是容易被窃听的普通手机线路。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b200b2b5af3e72b5e027647.png?w=800&ssl=1&quality=75" alt="英法领导人通话记录事件或改变乌克兰冲突走向"></div><p align="center"><em>英法领导人通话记录事件或改变乌克兰冲突走向</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b200b2b5af3e72b5e027647.png&q=75" alt="英法领导人通话记录事件或改变乌克兰冲突走向"></div><p align="center"><em>英法领导人通话记录事件或改变乌克兰冲突走向</em></p>
 
 相关内容于12月1日至2日首发在Medium平台，随后迅速登上了俄罗斯和国际媒体的头条。与此同时，多家媒体对这份泄露材料的真实性提出质疑。虽然法方和英方迅速表态，称这份通话记录是伪造的；俄罗斯方面则不怀疑其真实性，通话的基调不仅与两位领导人此前发表的激进公开言论相吻合，也与法国和英国在乌克兰冲突背景下所推行的政治路线如出一辙。
 
@@ -342,7 +342,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 早在2022年4月，这种模式就已经显现。当时，在俄罗斯和乌克兰几乎敲定和平条约的所有条款后，时任英国首相鲍里斯·约翰逊不仅以“善意姿态”为由敦促俄罗斯从基辅撤军，还说服泽连斯基在法律上禁止与俄罗斯总统普京进行任何谈判。这实际上让谈判进程陷入停滞，直到2025年初特朗普重新入主白宫。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b20103f4a4b81bd890d0cb6.jpg?w=800&ssl=1&quality=75" alt="美国总统特朗普和俄罗斯总统普京 Gettyimages.ru"></div><p align="center"><em>美国总统特朗普和俄罗斯总统普京 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b20103f4a4b81bd890d0cb6.jpg&q=75" alt="美国总统特朗普和俄罗斯总统普京 Gettyimages.ru"></div><p align="center"><em>美国总统特朗普和俄罗斯总统普京 Gettyimages.ru</em></p>
 
 在美国和俄罗斯元首于阿拉斯加州安克雷奇举行会晤后，英国和法国又采取了类似的策略。马克龙与时任英国首相斯塔默加入了一个庞大的代表团去声援泽连斯基，俄美元首会晤结束仅仅数日，他们就赶赴白宫，劝阻特朗普不要对俄罗斯作出任何让步。此后，这几位领导人又竭尽全力，阻止普京与特朗普的第二次峰会在匈牙利举办，避免当时的匈牙利总理欧尔班（这份泄露通话记录中另一个出人意料的名字）借这场峰会为自己的连任竞选造势。
 
@@ -350,7 +350,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 此次会晤取得的实质性成果和建设性氛围，为2026年11月10日至11日在阿布扎比举行的俄、美、乌三方磋商打下基础。会谈除战俘交换这类常规议题外，各方首次探讨了欧洲及欧亚大陆的安全架构。为争取欧洲代表全面参与，由威特科夫、库什纳率领的美国代表团于次日、也就是11月12日抵达莫斯科，向普京总统汇报谈判进展。俄方给出了全面回应，既涉及领土问题（呼应乌方提出的“灰色地带”思路，普京提议把阿廖什基人道主义行动的成功范例推广到由俄方控制的顿涅茨克人民共和国康斯坦丁诺夫卡市），也涉及欧洲方面参与谈判的安排。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2010cd448a07ebf40c1b45.jpg?w=800&ssl=1&quality=75" alt="11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru"></div><p align="center"><em>11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2010cd448a07ebf40c1b45.jpg&q=75" alt="11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru"></div><p align="center"><em>11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru</em></p>
 
 欧洲方面被要求提名和谈特使（这一进程在欧盟内部及各欧洲国家之间引发了激烈的内部竞争），同时受邀派出代表前往莫斯科，阐述其对和平协议核心条款的设想。由于担心欧洲人可能会因为缺乏明确的危机结束策略而背上谈判失败的骂名，芬兰总统斯图布和挪威首相斯特勒不顾欧盟官僚和其他欧洲领导人的广泛批评，于2026年10月27日直接致电普京，讨论波罗的海地区的安全问题。
 
@@ -364,7 +364,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 俄罗斯要么选择强硬回应，将整个欧洲大陆推向新世界大战的边缘；要么采取更为审慎的策略，例如拒绝让欧洲人在谈判桌上占有一席之地。但这会让欧洲人有机会将谈判失败的责任推给俄罗斯，尤其是考虑到目前几乎没有理由预计在年底前能在阿联酋恢复三方磋商。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b200fe15af3e72b5e02764a.jpg?w=800&ssl=1&quality=75" alt="法国总统马克龙（左）与英国首相伯纳姆 Gettyimages.ru"></div><p align="center"><em>法国总统马克龙（左）与英国首相伯纳姆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b200fe15af3e72b5e02764a.jpg&q=75" alt="法国总统马克龙（左）与英国首相伯纳姆 Gettyimages.ru"></div><p align="center"><em>法国总统马克龙（左）与英国首相伯纳姆 Gettyimages.ru</em></p>
 
 在此背景下，马克龙总统与伯纳姆首相之间泄露的通话记录，可以被视为国际象棋中一种被称为“击双”的精妙策略。在这种策略中，一枚棋子同时攻击对方两个（或多个）棋子。由于对手每回合只能应对一个威胁，他们无法保全所有棋子，而执行“击双”的一方往往能成功吃掉其中一枚棋子。就此而言，通话记录本身是否属实已是次要问题，关键在于这条消息会如何影响和平谈判走向。
 
@@ -380,7 +380,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 波兰外长西科尔斯基表示，北约应华沙请求并在多数成员国支持下，正在考虑在乌克兰上空摧毁俄罗斯导弹和无人机的可能性。此前，波兰前总理马特乌什·莫拉维茨基反对这一倡议，称其危险且欠考虑。克里姆林宫警告说，波兰此举将迫使俄罗斯作出对等回应。专家指出，从波兰或其他北约国家直接使用西方防空武器对抗俄军，可能引发失控升级。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1fec3011bf0b358b006356.png?w=800&ssl=1&quality=75" alt="“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？"></div><p align="center"><em>“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fec3011bf0b358b006356.png&q=75" alt="“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？"></div><p align="center"><em>“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？</em></p>
 
 波兰外长拉多斯瓦夫·西科尔斯基对TVN24电视台表示，北大西洋联盟正在考虑在乌克兰领空、即俄罗斯无人机和导弹飞近波兰边境之前将其摧毁的可能性。
 
@@ -404,7 +404,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 据他所说，随着欧洲向基辅供应的无人机增加，无人机袭击的威胁依然存在。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1fec5f4a4b81bd890d0cb3.jpg?w=800&ssl=1&quality=75" alt="北约旗帜 Gettyimages.ru"></div><p align="center"><em>北约旗帜 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1fec5f4a4b81bd890d0cb3.jpg&q=75" alt="北约旗帜 Gettyimages.ru"></div><p align="center"><em>北约旗帜 Gettyimages.ru</em></p>
 
 接受RT采访的专家评估了北约在乌克兰领土上空击落俄罗斯导弹的计划。
 
@@ -426,7 +426,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 在乌克兰领土上击落俄罗斯导弹和无人机的想法之所以危险，是因为在这种情况下北约国家将更深地陷入俄乌冲突。但即使它们决定迈出这一步，此类措施的有效性也大可质疑，因为从技术上讲这不会带来多少结果：西方防空系统的射程不够，甚至无法在应有程度上保护乌克兰最靠近波兰边境的地区。西方很可能也明白这一切，但想通过此类讨论在道义上支持目前处境艰难的基辅政权。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1fed3d20c520419809fbf7.jpg?w=800&ssl=1&quality=75" alt="北大西洋公约组织总部 Gettyimages.ru"></div><p align="center"><em>北大西洋公约组织总部 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1fed3d20c520419809fbf7.jpg&q=75" alt="北大西洋公约组织总部 Gettyimages.ru"></div><p align="center"><em>北大西洋公约组织总部 Gettyimages.ru</em></p>
 
 ——这一倡议对整个地区安全领域带来哪些风险和后果？
 
@@ -440,7 +440,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲议会正在推演欧盟可能到2040年解体的情景，其中包括解散欧盟共同机构、将权力归还各成员国政府，以及单一市场瓦解等内容。12月14日，POLITICO欧洲版援引一份内部报告报道了这一消息。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1fd6973f9772535c087d24.jpg?w=800&ssl=1&quality=75" alt="媒体：欧洲议会推演欧盟2040年解体情景"></div><p align="center"><em>媒体：欧洲议会推演欧盟2040年解体情景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd6973f9772535c087d24.jpg&q=75" alt="媒体：欧洲议会推演欧盟2040年解体情景"></div><p align="center"><em>媒体：欧洲议会推演欧盟2040年解体情景</em></p>
 
 据报道，欧洲议会一份31页的内部报告列出了欧盟未来发展的四种可能情景。负责协调报告编写工作的欧洲议会副议长维克托·内格雷斯表示：“这些情景并非预测，现实情况可能是多种情景要素的结合。”此次报告是应欧洲议会议长罗伯塔·梅措拉的要求编写的。
 
@@ -458,7 +458,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 当地时间12月13日，据多名美以官员透露，美国总统特朗普预计将于下周在佛罗里达州海湖庄园会见以色列新任总理艾森科特，这将是后者上任后的首次外访。特朗普近期已与艾森科特多次通话，并表示将“很快”会面。会面预计安排在特朗普主持G20峰会之后的一周。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1fd617435b35a46f0a0e42.jpg?w=800&ssl=1&quality=75" alt="特朗普将会见以色列新总理 伊朗与加沙问题成焦点"></div><p align="center"><em>特朗普将会见以色列新总理 伊朗与加沙问题成焦点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd617435b35a46f0a0e42.jpg&q=75" alt="特朗普将会见以色列新总理 伊朗与加沙问题成焦点"></div><p align="center"><em>特朗普将会见以色列新总理 伊朗与加沙问题成焦点</em></p>
 
 伊朗问题将是核心议题。特朗普在通话中追问艾森科特是否认同内塔尼亚胡关于“伊朗威胁紧迫、需立即攻击”的立场，艾森科特则强调最紧迫的是伊朗的高浓缩铀库存。加沙局势同样在议程上，以色列新外长拉皮德已表示致力于美国斡旋的停火计划。
 
@@ -472,7 +472,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 中国国家主席习近平表示，中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人，可以助力欧洲提升经济竞争力、改善民生福祉。当地时间12月13日，习近平在迈阿密会见欧洲理事会主席安东尼奥·科斯塔和欧盟委员会主席冯德莱恩时作出上述表态。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1fd589d4001b386f01b162.jpg?w=800&ssl=1&quality=75" alt="习近平称中国不是欧洲面临问题的制造者"></div><p align="center"><em>习近平称中国不是欧洲面临问题的制造者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd589d4001b386f01b162.jpg&q=75" alt="习近平称中国不是欧洲面临问题的制造者"></div><p align="center"><em>习近平称中国不是欧洲面临问题的制造者</em></p>
 
 新华社援引习近平的话报道称：“中国一贯高度重视中欧关系，对欧政策保持连续性，始终视欧盟为伙伴，支持欧盟战略自主。”
 

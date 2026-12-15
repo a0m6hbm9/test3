@@ -618,7 +618,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 國民籍立委徐巧芯也擷取衛福部2025年「六都未滿6歲受虐人數」統計，聲稱高雄市兒虐情況為六都最嚴重。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F202612014.jpg&q=75" alt="藍營立委社群平台發文擷圖"></div><p align="center"><em>藍營立委社群平台發文擷圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F202612014.jpg&q=75" alt="藍營立委社群平台發文擷圖"></div><p align="center"><em>藍營立委社群平台發文擷圖</em></p>
 
 不過，衛福部原始數據並非只有「未滿6歲」族群，而是包括所有未滿18歲的兒少，以3年為區間分別統計「0-未滿3歲」、「3-未滿6歲」、「6-未滿9歲」、「9-未滿12歲」、「12-未滿15歲」以及「15-未滿18歲」的受虐人數。如果加計2025年「6-未滿18歲」區間，則人數最多的不是高雄市（1283人），而是新北市（2147人）。
 
@@ -1166,7 +1166,7 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 美國杜克大學記者實驗室（Duke Reporters’ Lab）的普查亦發現，全球事實查核組織數量近年來雖然不再蓬勃成長，甚至在2025年呈現消退，但整體而言尚稱運作穩定。這項今年中所完成的普查顯示，去年關閉的事實查核計畫數量（超過30個）是新成立計畫數量（10個）的三倍，乃有史以來首次出現的現象。此一趨勢延續至今年上半年，事實查核計畫的總數從2025年底的441個下降到2026年6月1日的437 個。即使如此，絕大多數計畫仍在繼續運作，而且其數量仍然是10 年前的兩倍多。2016 年底大約有180 個事實查核計畫，如今則已接近440 個。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156616-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156616-2.jpg&q=75"></div>
 
 正好就是距今10 年之前的2016 年，尚未誕生的台灣事實查核中心開始有了芻議。為何會在這個時刻出現一個新組織的胎動呢？那一年，全球有兩個重大事件：英國脫歐公投及美國總統選舉。投票前，民調顯示相對多數的英國人不支持脫歐，美國民主黨總統候選人希拉蕊亦獲得較高的支持，但投票結果卻呈現戲劇性逆轉，許多人認為是假新聞（fake news）造成了這項改變。無論是早先習稱的假新聞，或是後來所稱的假訊息（misinformation / disinformation），其實早已受到媒體與學術界的關注，但發生在2016 年的兩個事件確實引發全球性的關注。
 
@@ -1492,7 +1492,7 @@ AI修圖、濾鏡一鍵就能生成完美五官，卻讓越來越多人無法接
 
 《刑法》第185條之3修正案三讀後，社群平台掀起不少討論，尤其台北市長候選人辯論會，沈伯洋被質疑其在毒駕修法是站在加害者立場後，社群開始質疑其缺席表決、不投票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156444_2.jpg&q=75" alt="網路流傳貼文截圖"></div><p align="center"><em>網路流傳貼文截圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156444_2.jpg&q=75" alt="網路流傳貼文截圖"></div><p align="center"><em>網路流傳貼文截圖</em></p>
 
 檢視立法院的提案紀錄，沈伯洋沒有提出該法修正草案，但是有連署同黨立委提案，像是立委 劉建國 、 何欣純 、 陳亭妃 的提案，這三項提案皆未將毒駕刑責提高到死刑，但刑責皆有提升。
 

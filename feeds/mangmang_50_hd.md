@@ -1272,7 +1272,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 线下声援也随之展开。据 李老师帖文 及社交媒体上流传的多张照片，各地动保行动者与商户投放了以遇害犬只“旺旺”母子为主题的公益海报与平面广告，投放地点包括杭州、郑州、厦门、纽约等地的数字大屏。7月13日， 香港旺角 的广告屏为“旺旺”母子亮起。 根据媒体报道 ，荧屏上用简体中文和英文写着“Stop Animal Abuse 弱小亦有尊严，生命不容伤害”，广告底下则以黑字写上“请持续关注事件，推动动物保护立法”，并配上狗妈妈“旺旺”和幼犬的图像。两日后，台北士林夜市上，也有热心人士为“旺旺”母子投放公益广告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21A0sX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7c1284e5-8f92-473c-b29c-c075d923a6ba_902x1152.png&q=75" alt="香港旺角为旺旺亮起的广告屏 / 图源网络"></div><p align="center"><em>香港旺角为旺旺亮起的广告屏 / 图源网络</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21A0sX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7c1284e5-8f92-473c-b29c-c075d923a6ba_902x1152.png&q=75" alt="香港旺角为旺旺亮起的广告屏 / 图源网络"></div><p align="center"><em>香港旺角为旺旺亮起的广告屏 / 图源网络</em></p>
 
 根据 Asian One 报道 ，有志愿者在Change.org 上发起了一项为受虐小狗伸张正义、敦促当局出台动物保护法的 请愿活动 。请愿书中写道：“旺旺和她的小狗们遭受了巨大的痛苦，但她们的遭遇可以成为持久改变的催化剂。” 截至7月18日，该请愿书已获得超过52000人签署。
 
@@ -2834,7 +2834,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=75" alt="台湾同志游行现场的标语 / 作者提供"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=75" alt="台湾同志游行现场的标语 / 作者提供"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=75" alt="台湾同志游行现场的标语 / 作者提供"></div>
 
 游行开始前，更有人在舞台上的主办单位发言时大喊：“支持跨性别，反跨真丢脸。”再对照今年游行的宣传语“超·连结——跨越标签，理解差异”，不免显得讽刺。
 

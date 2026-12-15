@@ -1804,7 +1804,7 @@ The news outlet found that they were based on a misrepresentation of a video sho
 
 Researchers tied the apparent link to behavioral factors, such as higher UV exposure and insufficient sunscreen use, not sunscreen itself
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1.png&q=75"></div>
 
 In a post published on X on June 10, Nicolas Hulscher, an anti-vaccine commentator with more than 257,900 followers on the platform, claimed that a study using U.K. Biobank data found “sunscreen use linked to dramatically higher risk of multiple skin cancers,” citing specific figures for three types of skin cancer that allegedly range from “+126%” to “+292%.”
 
@@ -2892,7 +2892,7 @@ NewsMeter , an Indian fact-checking outlet, analyzed the clip using Hive Moderat
 
 Google’s SynthID watermarks are embedded into all content made or modified using the company’s AI tools, although they are imperceptible to the human eye.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_2.png&q=75" alt="A screenshot of Gemini indicating that the video contains SynthID"></div><p align="center"><em>A screenshot of Gemini indicating that the video contains SynthID</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_2.png&q=75" alt="A screenshot of Gemini indicating that the video contains SynthID"></div><p align="center"><em>A screenshot of Gemini indicating that the video contains SynthID</em></p>
 
 In the video, a watermark added by the original creator is also visible, which reads “Nanang Kocim.”
 

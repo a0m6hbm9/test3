@@ -2,7 +2,7 @@
 
 *2026-12-15 11:12｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg&q=75"></div>
 
 （古晋15日讯）在本届砂选举中以独立候选人身份赢得牛麻议席的安益查纳，日前表达有意与砂盟会面的意愿，砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，他对此持开放态度，也愿意听取对方想法。
 
@@ -22,7 +22,7 @@
 
 *2026-12-15 11:06｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg&q=75"></div>
 
 （古晋15日讯）刚落幕的第13届砂选举，砂盟赢得82个议席中的77席，较上届增加一席，继续以绝对多数掌握砂议会主导权。
 
@@ -44,7 +44,7 @@
 
 *2026-12-15 10:52｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-5.40.35-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-5.40.35-PM.jpeg&q=75"></div>
 
 （古晋15日讯）明代医药学家李时珍耗时27年编纂的《本草纲目》，不仅是中国传统本草学的重要典籍，也在2011年被列入联合国教科文组织《世界记忆名录》，成为具有国际影响力的医学文献。
 
@@ -72,7 +72,7 @@
 
 *2026-12-15 10:42｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-15T142737.436.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-15T142737.436.png&q=75"></div>
 
 （古晋15日讯）砂放眼将人口增加至500万人，以充分发挥砂经济增长潜力，同时加强人才培育及提升家庭福祉。
 
@@ -104,7 +104,7 @@
 
 *2026-12-15 10:33｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.47-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.47-PM.jpeg&q=75"></div>
 
 （古晋15日讯）砂计划在未来五年推动经济发展模式转型，将市场重心进一步拓展至国际市场，减少对国内经济活动的依赖，积极迈向“外向型”经济发展。
 
@@ -164,7 +164,7 @@ Kes disiasat mengikut Seksyen 379 Kanun Keseksaan kerana mencuri.-TVS
 
 KOTA SAMARAHAN, 14 Dis: Kekayaan seni, budaya dan warisan masyarakat di Borneo berpotensi menjadi sumber inspirasi penting dalam memperkukuh pembangunan industri seni dan kreatif khususnya dalam kalangan generasi muda. Dekan Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), Dr Louis Ringah Kanyan berkata, kepelbagaian ekspresi seni visual serta warisan komuniti di kepulauan Borneo mempunyai nilai tersendiri yang boleh diteroka dan dikembangkan menerusi pendekatan kreatif serta profesional.
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261214_202643.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261214_202643.jpg.jpeg&q=75"></div>
 
 Dekan Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), Dr Louis Ringah Kanyan berkata, kepelbagaian ekspresi seni visual serta warisan komuniti di kepulauan Borneo mempunyai nilai tersendiri yang boleh diteroka dan dikembangkan menerusi pendekatan kreatif serta profesional.
 
@@ -188,7 +188,7 @@ Katanya, pendedahan kepada kepelbagaian budaya serantau mampu membantu pelajar m
 
 BINTULU, 14 Dis: Kedudukan pili bomba kira-kira tiga kilometer dari lokasi kejadian menyukarkan operasi memadam kebakaran di tapak pembuangan tandan sawit di Ladang Suburmas, hari ini. Keadaan itu menyebabkan operasi pemadaman tidak dapat dilakukan secara berterusan, dengan hanya kira-kira 30 peratus kawasan kebakaran berjaya dipadamkan dan dikawal.
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-10-4.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-10-4.png&q=75"></div>
 
 Keadaan itu menyebabkan operasi pemadaman tidak dapat dilakukan secara berterusan, dengan hanya kira-kira 30 peratus kawasan kebakaran berjaya dipadamkan dan dikawal.
 
@@ -214,7 +214,7 @@ Seramai lima anggota BBP Samalaju bersama sebuah jentera Fire Rescue Tender (FRT
 
 *2026-12-14 12:54｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_4254.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_4254.jpg&q=75"></div>
 
 JAKARTA, 14 Dis: Polis Indonesia berjaya menumpaskan dua sindiket pengedaran dadah utama yang mencatatkan transaksi kewangan keseluruhan berjumlah Rp4.52 trilion (kira-kira RM1.02 bilion), selain menahan 30 individu dan merampas pelbagai aset yang dipercayai berkaitan kegiatan pengubahan wang haram.
 
@@ -236,37 +236,31 @@ Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati 
 
 
 ---
-### Bunuh kanak-kanak perempuan, Mahkamah Rayuan perintah pasangan bela diri
+### APMM rampas 1.36 tan minyak masak, dua lelaki ditahan
 
-*2026-12-14 12:05｜Bernama*
+*2026-12-14 13:18｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/10/gavel-on-court-desk-2021-12-09-09-42-59-utc-scaled-e1697452202128.jpg?w=1200&ssl=1&quality=75"></div>
+LAHAD DATU, 14 Dis: Agensi Penguatkuasaan Maritim Malaysia (APMM) berjaya mematahkan cubaan menyeludup 1.36 tan minyak masak paket selepas memintas sebuah bot pam yang dinaiki dua lelaki warga Filipina di perairan Tunku, Felda Sahabat, awal pagi tadi. Pengarah Maritim Zon Lahad Datu, Komander Maritim Dzulfikhar Ali berkata, bot berkenaan dikesan kira-kira jam 4.10 pagi hasil maklumat risikan ketika anggota APMM menjalankan rondaan menerusi Ops Sejahtera 1/2022 dan Ops Tiris 4.0.
 
-PUTRAJAYA, 14 Dis: Mahkamah Rayuan di sini hari ini memerintahkan sepasang suami isteri membela diri terhadap pertuduhan asal membunuh seorang kanak-kanak perempuan berusia tiga tahun.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-84.jpg&q=75"></div>
 
-Panel tiga hakim yang terdiri daripada Datuk Noorin Badaruddin, Datuk Hayatul Akmal Abdul Aziz dan K. Muniandy membenarkan rayuan pihak pendakwaan untuk mengetepikan keputusan Mahkamah Tinggi Muar yang meminda pertuduhan kepada kesalahan mematikan orang dengan salah yang tidak terjumlah kepada kesalahan membunuh, mengikut Seksyen 304(a) Kanun Keseksaan.
+Pengarah Maritim Zon Lahad Datu, Komander Maritim Dzulfikhar Ali berkata, bot berkenaan dikesan kira-kira jam 4.10 pagi hasil maklumat risikan ketika anggota APMM menjalankan rondaan menerusi Ops Sejahtera 1/2022 dan Ops Tiris 4.0.
 
-Timbalan Pendakwa Raya Allan Suman Pillai mengesahkan perkara itu ketika dihubungi Bernama.
+Menurutnya, bot yang dikesan kira-kira 1.24 batu nautika di selatan Kampung Sahabat itu bertindak memecut ke arah daratan sebaik menyedari kehadiran bot ronda APMM.
 
-Beliau berkata Hakim Noorin, yang menyampaikan penghakiman sebulat suara itu, memutuskan bahawa Mahkamah Tinggi terkhilaf kerana gagal mematuhi keputusan Mahkamah Rayuan pada 2025 dalam kes PP lwn Ragunathan Selvamani.
+Bagaimanapun, pasukan penguat kuasa berjaya memintas bot terbabit kira-kira 20 minit kemudian pada kedudukan 1.2 batu nautika di selatan kampung berkenaan.
 
-Mahkamah mengembalikan kes itu ke Mahkamah Tinggi Muar bagi membolehkan Go Boon Sheng, 48, dan Liew Jin Feng, 40, membela diri terhadap pertuduhan membunuh.
+“Pemeriksaan mendapati bot itu membawa muatan sebanyak 1,360 kilogram minyak masak paket seberat satu kilogram berjenama Mawar yang dipercayai cuba diseludup.
 
-Pasangan itu pada asalnya didakwa bersama-sama membunuh Jorene Lim Zi, yang berusia tiga tahun sembilan bulan, di sebuah rumah di Taman Nagaria, Batu Pahat, Johor, antara 27 dan 29 Mac 2020.
+“Dua lelaki warga Filipina berusia 30 dan 39 tahun yang berada di dalam bot turut ditahan selepas gagal mengemukakan dokumen pengenalan diri yang sah,” katanya dalam kenyataan hari ini.
 
-Pada 5 Mac tahun ini, selepas pihak pendakwaan menutup kes, Mahkamah Tinggi meminda pertuduhan itu dan memerintahkan pasangan berkenaan membela diri.
+Dzulfikhar berkata, pemeriksaan lanjut mendapati bot yang dilengkapi dua enjin pam itu tidak mempunyai nombor pendaftaran.
 
-Mereka kemudiannya mengaku tidak bersalah dan minta dibicarakan terhadap pertuduhan yang dipinda itu, namun prosiding ditangguhkan sementara menunggu rayuan pihak pendakwaan di Mahkamah Rayuan.
+Nilai keseluruhan rampasan termasuk bot, dua enjin dan muatan minyak masak dianggarkan berjumlah RM15,000.
 
-Mengikut fakta kes, kanak-kanak perempuan yang berada di bawah jagaan pasangan itu dibawa ke Hospital Sultanah Nora Ismail dalam keadaan tidak sedarkan diri pada 29 Mac 2020 sebelum disahkan meninggal dunia pada 6.24 pagi.
+Kedua-dua suspek bersama barang rampasan kemudian dibawa ke Jeti Pangkalan Maritim Felda Sahabat sebelum diserahkan kepada pegawai penyiasat Maritim Zon Lahad Datu untuk tindakan lanjut.
 
-Bedah siasat mendapati terdapat 63 kecederaan luaran pada tubuh mangsa yang dipercayai berlaku dalam tempoh 48 jam sebelum kanak-kanak itu disahkan meninggal dunia.
-
-Punca kematian ialah kecederaan akibat hentakan objek tumpul pada tisu lembut pada tubuh mangsa.
-
-Polis turut merampas dua batang rotan dari rumah pasangan itu dan DNA mangsa ditemukan pada satu daripada rotan berkenaan.
-
-Pada prosiding di Mahkamah Rayuan, pasangan itu diwakili peguam Tan Cheng Yee. -TVS
+Kes disiasat mengikut Akta Kawalan Bekalan 1961 dan Akta Imigresen 1959/63.-TVS
 
 
 ---
@@ -352,7 +346,7 @@ Pada prosiding di Mahkamah Rayuan, pasangan itu diwakili peguam Tan Cheng Yee. -
 
 *2026-12-15 09:07｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-12-4.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-12-4.png&q=75"></div>
 
 （古晋15日讯）2027年砂跨年庆典将于本月31日在古晋河滨公园盛大举行，届时将在午夜12时呈献长达10分钟的烟花秀及无人机表演，陪伴民众迎接新年的到来。
 
@@ -386,7 +380,7 @@ Pada prosiding di Mahkamah Rayuan, pasangan itu diwakili peguam Tan Cheng Yee. -
 
 *2026-12-15 08:28｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-11-4.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-11-4.png&q=75"></div>
 
 （古晋15日讯）随着砂总理目前正着手遴选新内阁成员，砂新内阁阵容预计将在本月31日前揭晓。
 
@@ -406,31 +400,55 @@ Pada prosiding di Mahkamah Rayuan, pasangan itu diwakili peguam Tan Cheng Yee. -
 
 
 ---
-### APMM rampas 1.36 tan minyak masak, dua lelaki ditahan
+### Rolland berikrar tunaikan amanah rakyat Meluan
 
-*2026-12-14 13:18｜TVS*
+*2026-12-15 01:28｜TVS*
 
-LAHAD DATU, 14 Dis: Agensi Penguatkuasaan Maritim Malaysia (APMM) berjaya mematahkan cubaan menyeludup 1.36 tan minyak masak paket selepas memintas sebuah bot pam yang dinaiki dua lelaki warga Filipina di perairan Tunku, Felda Sahabat, awal pagi tadi. Pengarah Maritim Zon Lahad Datu, Komander Maritim Dzulfikhar Ali berkata, bot berkenaan dikesan kira-kira jam 4.10 pagi hasil maklumat risikan ketika anggota APMM menjalankan rondaan menerusi Ops Sejahtera 1/2022 dan Ops Tiris 4.0.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-5-2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-84.jpg?w=1200&ssl=1&quality=75"></div>
+JULAU, 15 Dis: Mandat baharu yang diberikan rakyat menjadi pemangkin kepada Dato Rolland Duat Jubin untuk terus mempergiat usaha pembangunan dan meningkatkan kesejahteraan penduduk di DUN Meluan.
 
-Pengarah Maritim Zon Lahad Datu, Komander Maritim Dzulfikhar Ali berkata, bot berkenaan dikesan kira-kira jam 4.10 pagi hasil maklumat risikan ketika anggota APMM menjalankan rondaan menerusi Ops Sejahtera 1/2022 dan Ops Tiris 4.0.
+Ahli Dewan Undangan Negeri (ADUN) Meluan itu berkata, kepercayaan yang diberikan itu menjadi dorongan untuk beliau terus memperkukuh agenda pembangunan serta meningkatkan kesejahteraan rakyat.
 
-Menurutnya, bot yang dikesan kira-kira 1.24 batu nautika di selatan Kampung Sahabat itu bertindak memecut ke arah daratan sebaik menyedari kehadiran bot ronda APMM.
+Beliau turut merakamkan penghargaan kepada pengundi N.48 Meluan yang sekali lagi memberikan sokongan kepada beliau dan Gabungan Parti Sarawak (GPS).
 
-Bagaimanapun, pasukan penguat kuasa berjaya memintas bot terbabit kira-kira 20 minit kemudian pada kedudukan 1.2 batu nautika di selatan kampung berkenaan.
+“Saya mewakili GPS dan seluruh keluarga mengucapkan ribuan terima kasih kepada rakyat Meluan kerana sekali lagi memberi kepercayaan dan mandat kepada saya untuk terus menerajui pembangunan kawasan ini.
 
-“Pemeriksaan mendapati bot itu membawa muatan sebanyak 1,360 kilogram minyak masak paket seberat satu kilogram berjenama Mawar yang dipercayai cuba diseludup.
+“Keputusan rakyat memberikan kemenangan kepada GPS membuktikan pilihan dan penilaian mereka terhadap kepimpinan yang dipilih,” katanya ketika dihubungi hari ini.
 
-“Dua lelaki warga Filipina berusia 30 dan 39 tahun yang berada di dalam bot turut ditahan selepas gagal mengemukakan dokumen pengenalan diri yang sah,” katanya dalam kenyataan hari ini.
+Menurutnya, usaha membangunkan Meluan memerlukan komitmen berterusan dan kerjasama semua pihak bagi memastikan manfaat pembangunan dapat dinikmati seluruh penduduk.
 
-Dzulfikhar berkata, pemeriksaan lanjut mendapati bot yang dilengkapi dua enjin pam itu tidak mempunyai nombor pendaftaran.
+Katanya, pelbagai pendekatan dan inisiatif akan terus diperkasakan bagi memastikan perancangan pembangunan kawasan itu dapat dilaksanakan dengan lancar.
 
-Nilai keseluruhan rampasan termasuk bot, dua enjin dan muatan minyak masak dianggarkan berjumlah RM15,000.
+“Saya juga amat menghargai kerjasama semua pihak yang selama ini membantu menjayakan pelbagai agenda pembangunan dan berjanji akan melaksanakan amanah diberikan dengan penuh tanggungjawab,” katanya.
 
-Kedua-dua suspek bersama barang rampasan kemudian dibawa ke Jeti Pangkalan Maritim Felda Sahabat sebelum diserahkan kepada pegawai penyiasat Maritim Zon Lahad Datu untuk tindakan lanjut.
+Pada PRU Sarawak ke-13, Rolland berjaya mempertahankan kerusi DUN Meluan dengan majoriti 1,628 undi. -TVS
 
-Kes disiasat mengikut Akta Kawalan Bekalan 1961 dan Akta Imigresen 1959/63.-TVS
+
+---
+### Dewan Negara: Gaji minimum RM2,000 mulai Jun 2027, lebih 4 juta pekerja terima manfaat
+
+*2026-12-15 05:20｜更新：2026-12-15 06:46｜Ali Toupan Rajalee*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDSC_1664-scaled-e1797311877974.jpg&q=75"></div>
+
+KUALA LUMPUR, 15 Dis: Kerajaan menjangkakan lebih empat juta pekerja mendapat manfaat menerusi kenaikan kadar gaji minimum daripada RM1,700 kepada RM2,000 sebulan yang akan berkuat kuasa mulai Jun 2027.
+
+Timbalan Menteri Sumber Manusia, Datuk Khairul Firdaus Akbar Khan berkata, kajian semula Perintah Gaji Minimum (PGM) 2024 mendapati kos tiga keperluan asas utama isi rumah iaitu makanan, kediaman dan pengangkutan menunjukkan peningkatan.
+
+“Kerajaan komited memperkukuh kuasa beli rakyat menerusi kenaikan gaji minimum ini sebagai langkah proaktif dalam mendepani cabaran kos sara hidup.
+
+“Bagaimanapun, kenaikan harga barangan bukan disebabkan oleh kenaikan gaji semata-mata, sebaliknya turut dipengaruhi faktor global, geopolitik dunia serta nilai mata wang,” katanya di Dewan Negara, hari ini.
+
+Beliau menjawab soalan Senator Datuk Seri Mohamad Zaini Salleh berkaitan keberkesanan pelaksanaan kadar gaji minimum dalam membantu pekerja menghadapi peningkatan kos sara hidup.
+
+Mengulas kebimbangan kenaikan gaji minimum menyebabkan lonjakan harga barang,Khairul Firdaus berkata dapatan kajian menunjukkan struktur makroekonomi negara kekal berdaya tahan dan stabil.
+
+Tambahnya, pelaksanaan Sistem Upah yang Dikaitkan dengan Produktiviti (PLWS) dan Dasar Gaji Progresif (DGP) turut berfungsi sebagai pelengkap kepada dasar gaji minimum sedia ada.
+
+Dalam aspek penguatkuasaan, beliau berkata Jabatan Tenaga Kerja (JTK) akan meneruskan pemeriksaan berkanun di premis pekerjaan.
+
+“Ini bagi memastikan pematuhan majikan, dengan kegagalan berbuat demikian boleh dikenakan denda sehingga RM10,000 bagi setiap pekerja,” katanya. – TVS
 
 
 ---

@@ -1,3 +1,13 @@
+### Australia cannot defend itself without US help, Lowy report warns
+
+*2026-12-15 12:29｜Olivia Caisley*
+
+Australia could use its geography, local industry and upcoming US submarine rotations to leverage secure joint command for its defence, the report argues.
+
+標籤：Defence Forces、Federal Government、Government and Politics、World Politics
+
+
+---
 ### Tech giants still failing to detect child sexual abuse material
 
 *2026-12-15 11:49｜Ewa Staszewska*
@@ -235,13 +245,3 @@ A federal judge dismisses a criminal case accusing former FBI director James Com
 Legal Aid NSW, TAFE and a NSW Police website have become the latest victims of cyber security incidents.
 
 標籤：Cyber Security、Cyber Crime
-
-
----
-### Queensland government spends $49 million on advertising in one year
-
-*2026-12-15 04:57｜Laura Lavelle*
-
-The opposition has called the timing of the figures, which the government has been repeatedly questioned on for months, an "extraordinary manipulation".
-
-標籤：State and Territory Government、LNP

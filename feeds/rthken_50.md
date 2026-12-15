@@ -8,7 +8,7 @@ Tsz Wan Shan gas leak prompts evacuation
 
 2026-12-15 HKT 18:46
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881639_1_20261215182446.jpg?w=800&ssl=1&quality=70" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881639_1_20261215182446.jpg&q=65" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
 
 Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK
 
@@ -26,7 +26,7 @@ Regional media reps to get inside story on HK
 
 2026-12-15 HKT 18:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=800&ssl=1&quality=70" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881634_1_20261215180123.jpg&q=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
 
 John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept
 
@@ -46,7 +46,7 @@ HK, mainland slip amid soft domestic demand, AI fears
 
 2026-12-15 HKT 17:07
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881623_1_20261215164944.jpg?w=800&ssl=1&quality=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881623_1_20261215164944.jpg&q=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
 
 The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK
 
@@ -66,7 +66,7 @@ added by RTHK
 
 2026-12-15 HKT 16:58
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881618_1_20261215165846.jpg?w=800&ssl=1&quality=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881618_1_20261215165846.jpg&q=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
 
 Employers have been urged to pay their workers more to match rising costs. Photo: RTHK
 
@@ -86,7 +86,7 @@ Kwong Kau appeals against murder conviction
 
 2026-12-15 HKT 16:45
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881617_1_20261215162400.jpg?w=800&ssl=1&quality=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881617_1_20261215162400.jpg&q=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
 
 The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK
 
@@ -108,7 +108,7 @@ International commerce chamber set on HK finance hub
 
 2026-12-15 HKT 16:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881616_1_20261215163338.jpg?w=800&ssl=1&quality=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881616_1_20261215163338.jpg&q=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
 
 Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK
 
@@ -128,7 +128,7 @@ Warner Cheuk calls for better cybersecurity awareness
 
 2026-12-15 HKT 16:32
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881615_1_20261215161700.jpg?w=800&ssl=1&quality=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881615_1_20261215161700.jpg&q=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
 
 Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK
 
@@ -162,7 +162,7 @@ Hundreds of flights axed as winter bites in China
 
 2026-12-15 HKT 15:50
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881609_1_20261215153935.jpg?w=800&ssl=1&quality=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881609_1_20261215153935.jpg&q=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
 
 A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters
 
@@ -182,7 +182,7 @@ added by RTHK
 
 2026-12-15 HKT 15:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881599_1_20261215152431.jpg?w=800&ssl=1&quality=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881599_1_20261215152431.jpg&q=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
 
 John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK
 
@@ -202,7 +202,7 @@ eClass system goes offline after 'malicious attack'
 
 2026-12-15 HKT 13:47
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881586_1_20261215121544.jpg?w=800&ssl=1&quality=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881586_1_20261215121544.jpg&q=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
 
 An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
 
@@ -222,7 +222,7 @@ Xi meets leaders of UK, France on G20 sidelines
 
 2026-12-15 HKT 13:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881594_1_20261215132725.jpg?w=800&ssl=1&quality=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881594_1_20261215132725.jpg&q=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
 
 President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters
 
@@ -242,7 +242,7 @@ Parents urged to set clear screen-time limits for kids
 
 2026-12-15 HKT 13:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881590_1_20261215124708.jpg?w=800&ssl=1&quality=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881590_1_20261215124708.jpg&q=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
 
 Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK
 
@@ -262,7 +262,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881591_1_20261215124958.jpg&q=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -282,7 +282,7 @@ Trump hosts G20, tech leaders at Mar-a-Lago dinner
 
 2026-12-15 HKT 12:31
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881585_1_20261215121239.jpg?w=800&ssl=1&quality=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881585_1_20261215121239.jpg&q=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
 
 Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters
 
@@ -318,7 +318,7 @@ Psych help 'key to cutting inmates' reoffending rates'
 
 2026-12-15 HKT 12:22
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881575_1_20261215114634.jpg?w=800&ssl=1&quality=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881575_1_20261215114634.jpg&q=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
 
 Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK
 
@@ -374,7 +374,7 @@ HK and regional markets see red in Oracle reading
 
 2026-12-15 HKT 11:01
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881568_1_20261215104007.jpg?w=800&ssl=1&quality=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881568_1_20261215104007.jpg&q=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
 
 The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters
 
@@ -394,7 +394,7 @@ Man dies in head-on crash and fire on Tai Po Road
 
 2026-12-15 HKT 09:06
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881551_2_20261215123418.jpg?w=800&ssl=1&quality=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881551_2_20261215123418.jpg&q=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
 
 The accident left one person dead, with the driver of the car being investigated for dangerous driving.
 

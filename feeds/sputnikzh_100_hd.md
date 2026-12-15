@@ -180,6 +180,8 @@ https://cdn.sputniknews.cn/img/07e9/07/0d/1066397484_320:0:1280:720_1920x0_80_0_
 
 LiveInternet counter /LiveInternet
 
+【独家】俄安全会议秘书绍伊古：金砖与上合需要自己的资源储备
+
 https://sputniknews.cn/20261215/1074667594.html
 
 俄乌12月15日至16日将在白俄罗斯换俘
@@ -391,8 +393,6 @@ https://cdn.sputniknews.cn/img/07e8/01/1f/1056781943_0:0:1280:960_1920x0_80_0_0_
 *2026-12-15 13:00｜更新：2026-12-15 13:53｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
-
-【独家】俄安全会议秘书绍伊古：金砖与上合需要自己的资源储备
 
 https://sputniknews.cn/20261215/1074664235.html
 
@@ -852,7 +852,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:15:600:465_1920x0_80_0_0_
 
 评论, 中国, 德国, 习近平, 经贸, 欧盟
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:51:600:389_1920x0_80_0_0_4af8005e1d74cff5dceb36fcd807adb5.jpg?w=1200&ssl=1&quality=75" alt="习近平会见德国总理默茨 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>习近平会见德国总理默茨 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074666131_0%3A51%3A600%3A389_1920x0_80_0_0_4af8005e1d74cff5dceb36fcd807adb5.jpg&q=75" alt="习近平会见德国总理默茨 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>习近平会见德国总理默茨 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。习近平在会谈中明确提出，中欧经贸摩擦“是发展中的问题、前进中的矛盾”，希望德方推动欧盟同中方“相向而行”。默茨则回应称，德中、欧中应加强合作，“维护多边主义和自由贸易”。上海外国语大学欧洲研究所执行所长胡春春在接受俄罗斯卫星通讯社采访时表示，德国在对华交往中有其自身利益考量，但欧盟的指导性意见对德国的影响正变得越来越强，默茨政府或正面临一项“很困难的利益平衡工作”。
 
@@ -864,7 +864,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:15:600:465_1920x0_80_0_0_
 
 他对卫星通讯社说：“作为欧盟第一大经济体，也是中国在欧洲最大的贸易伙伴，同时中德两国在世界经济中分别位居第二和第三大经济体，因此德国在对华交往中，无论政治、经济还是社会层面，自然有其自身利益考量。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1c/1071555641_0:94:700:374_1920x0_80_0_0_e3960edd03838f14938ef9a8619139ed.jpg?w=1200&ssl=1&quality=75" alt="中国商务部长：希望中德打造利益融合、相互成就的合作新范式 - 俄罗斯卫星通讯社, 1920, 28.05.2026"></div><p align="center"><em>中国商务部长：希望中德打造利益融合、相互成就的合作新范式 - 俄罗斯卫星通讯社, 1920, 28.05.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1c%2F1071555641_0%3A94%3A700%3A374_1920x0_80_0_0_e3960edd03838f14938ef9a8619139ed.jpg&q=75" alt="中国商务部长：希望中德打造利益融合、相互成就的合作新范式 - 俄罗斯卫星通讯社, 1920, 28.05.2026"></div><p align="center"><em>中国商务部长：希望中德打造利益融合、相互成就的合作新范式 - 俄罗斯卫星通讯社, 1920, 28.05.2026</em></p>
 
 中国商务部长：希望中德打造利益融合、相互成就的合作新范式
 
@@ -878,7 +878,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:15:600:465_1920x0_80_0_0_
 
 今年2月，默茨带领德国最核心的产业支柱和战略支柱的企业。期间，中德双方企业达成了十余项商业协议，涉及汽车、机械、能源、物流、金融等行业。中国商务部称，这充分体现了德方对深化双边经贸关系的强烈意愿。访华前默茨明确表示“与中国脱钩是错误的”，称“没有人可以绕开中国”。由此可见，默茨既需要在对华经贸关系中为德国经济寻找支撑，又难以摆脱欧盟框架与跨大西洋关系的约束。这种平衡能维持多久、能走多远，仍是观察中德关系走向的核心变量。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0a/1f/1073879896_0:185:1180:657_1920x0_80_0_0_803f62ad3e5efe5509d32d3215aeb706.jpg?w=1200&ssl=1&quality=75" alt="习近平同德国总统施泰因迈尔会谈 - 俄罗斯卫星通讯社, 1920, 31.10.2026"></div><p align="center"><em>习近平同德国总统施泰因迈尔会谈 - 俄罗斯卫星通讯社, 1920, 31.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F1f%2F1073879896_0%3A185%3A1180%3A657_1920x0_80_0_0_803f62ad3e5efe5509d32d3215aeb706.jpg&q=75" alt="习近平同德国总统施泰因迈尔会谈 - 俄罗斯卫星通讯社, 1920, 31.10.2026"></div><p align="center"><em>习近平同德国总统施泰因迈尔会谈 - 俄罗斯卫星通讯社, 1920, 31.10.2026</em></p>
 
 习近平呼吁德国坚持务实友好对华政策，强调中欧合作大于竞争
 
@@ -1284,8 +1284,6 @@ https://cdn.sputniknews.cn/img/07ea/0b/0b/1074066487_334:0:3065:2048_1920x0_80_0
 
 LiveInternet counter /LiveInternet
 
-【独家】俄安全会议秘书绍伊古：金砖与上合需要自己的资源储备
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
@@ -1374,7 +1372,7 @@ https://cdn.sputniknews.cn/img/07e9/03/0c/1064481158_102:0:2833:2048_1920x0_80_0
 
 © Sputnik / Sergey Guneev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/0c/1064481158_267:31:2646:1369_1920x0_80_0_0_19fd08d98a747e1bfb7bd45b1194f615.jpg?w=1200&ssl=1&quality=75" alt="俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F0c%2F1064481158_267%3A31%3A2646%3A1369_1920x0_80_0_0_19fd08d98a747e1bfb7bd45b1194f615.jpg&q=75" alt="俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 据俄罗斯外交部官方发言人玛丽亚·扎哈罗娃发布的照片显示，俄罗斯外交部长谢尔盖·拉夫罗夫在海湖庄园的一场招待会上，与美国国务卿马尔科·鲁比奥、企业家埃隆·马斯克、美国副总统万斯以及美国总统特使史蒂文·威特科夫进行了交流。
 
@@ -2778,7 +2776,7 @@ https://cdn.sputniknews.cn/img/102428/18/1024281811_261:0:4593:3249_1920x0_80_0_
 
 © Sputnik / Anton Denisov
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102428/18/1024281811_0:507:4874:3249_1920x0_80_0_0_9a62062e06bdef9f31c08fd80cf245dd.jpg?w=1200&ssl=1&quality=75" alt="国际奥委会 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>国际奥委会 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102428%2F18%2F1024281811_0%3A507%3A4874%3A3249_1920x0_80_0_0_9a62062e06bdef9f31c08fd80cf245dd.jpg&q=75" alt="国际奥委会 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>国际奥委会 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 两届冬季两项奥运冠军德米特里·瓦西里耶夫对俄罗斯卫星通讯社称，若欧盟通过新一轮反俄制裁方案，国际奥委会可能剥夺法国2030年冬季奥运会主办权。
 
@@ -2786,7 +2784,7 @@ https://cdn.sputniknews.cn/img/102428/18/1024281811_261:0:4593:3249_1920x0_80_0_
 
 瓦西里耶夫指出，“我认为，这类赛事将逐步流向那些愿意承办世锦赛的亚洲或拉美国家。如果欧洲通过这样一套反俄制裁方案，国际奥委会也可能收回法国的2030年冬季奥运会主办权。这就是愚蠢到了极点会带来的后果。法国可能会丢掉这届奥运会。而这些蹩脚的官员届时只会一走了之，不担任何责任。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/15/1064606352_0:410:3072:1639_1920x0_80_0_0_bebd1038077b574aa0676c64b9fef439.jpg?w=1200&ssl=1&quality=75" alt="国际奥委会任主席考文垂 - 俄罗斯卫星通讯社, 1920, 08.12.2026"></div><p align="center"><em>国际奥委会任主席考文垂 - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F15%2F1064606352_0%3A410%3A3072%3A1639_1920x0_80_0_0_bebd1038077b574aa0676c64b9fef439.jpg&q=75" alt="国际奥委会任主席考文垂 - 俄罗斯卫星通讯社, 1920, 08.12.2026"></div><p align="center"><em>国际奥委会任主席考文垂 - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
 
 国际奥委会主席考文垂反对抵制和对体育的政治干预
 
@@ -2828,7 +2826,7 @@ https://cdn.sputniknews.cn/img/102600/59/1026005974_11:0:988:733_1920x0_80_0_0_2
 
 俄罗斯, 以色列, 大使, 政府, 乌克兰冲突, 平衡, 立场
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102600/59/1026005974_0:5:1000:568_1920x0_80_0_0_aff009ae721ef458136c5761edbd88b3.jpg?w=1200&ssl=1&quality=75" alt="俄驻以色列大使阿纳托利•维克托罗夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄驻以色列大使阿纳托利•维克托罗夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102600%2F59%2F1026005974_0%3A5%3A1000%3A568_1920x0_80_0_0_aff009ae721ef458136c5761edbd88b3.jpg&q=75" alt="俄驻以色列大使阿纳托利•维克托罗夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄驻以色列大使阿纳托利•维克托罗夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯驻以色列大使阿纳托利·维克托罗夫对俄罗斯卫星通讯社称，俄方希望以色列新政府在乌克兰冲突问题上继续保持平衡、务实的立场。
 
@@ -2840,7 +2838,7 @@ https://cdn.sputniknews.cn/img/102600/59/1026005974_11:0:988:733_1920x0_80_0_0_2
 
 维克托罗夫指出， “当然，以色列的俄语族群在维系人文交流方面也发挥着重要作用——这是前苏联加盟共和国之外规模最大的俄语社群，约200万人，占以色列总人口的20%。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0a/0d/1067868109_0:128:960:512_1920x0_80_0_0_73f13fc4c13d683441b93cbd9184ed99.jpg?w=1200&ssl=1&quality=75" alt="专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0a%2F0d%2F1067868109_0%3A128%3A960%3A512_1920x0_80_0_0_73f13fc4c13d683441b93cbd9184ed99.jpg&q=75" alt="专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段
 
@@ -2882,7 +2880,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_288:0:3019:2048_1920x0_80_0
 
 © AP Photo / Julia Demaree Nikhinson
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_0:320:3072:2048_1920x0_80_0_0_a62a23f5a7a9ea0825e2e25f20607ca2.jpg?w=1200&ssl=1&quality=75" alt="特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074643605_0%3A320%3A3072%3A2048_1920x0_80_0_0_a62a23f5a7a9ea0825e2e25f20607ca2.jpg&q=75" alt="特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密12月15日电 据俄罗斯卫星通讯社记者报道，美国总统特朗普及其夫人梅拉尼娅在镜头前仅亲自迎接了四位前往海湖庄园出席欢迎晚宴的二十国集团峰会参与者，其中包括俄罗斯外交部长拉夫罗夫。
 
@@ -2894,7 +2892,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_288:0:3019:2048_1920x0_80_0
 
 二十国集团领导人峰会于12月14日至15日在美国迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团参加峰会。俄罗斯总统普京12月14日以视频连线方式出席了峰会。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/1f/1064763613_0:104:1280:616_1920x0_80_0_0_2c978c1dc9bc4af08fe6b201d5933056.png?w=1200&ssl=1&quality=75" alt="媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F1f%2F1064763613_0%3A104%3A1280%3A616_1920x0_80_0_0_2c978c1dc9bc4af08fe6b201d5933056.png&q=75" alt="媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2932,7 +2930,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074657214_156:0:1397:931_1920x0_80_0_
 
 © Sputnik / РИА Новости
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657214_0:11:1617:921_1920x0_80_0_0_ece3821904c32702818e799e1f2c4db9.jpg?w=1200&ssl=1&quality=75" alt="俄总统新闻秘书：克宫对普京在G20峰会上发表讲话感到满意 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄总统新闻秘书：克宫对普京在G20峰会上发表讲话感到满意 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657214_0%3A11%3A1617%3A921_1920x0_80_0_0_ece3821904c32702818e799e1f2c4db9.jpg&q=75" alt="俄总统新闻秘书：克宫对普京在G20峰会上发表讲话感到满意 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄总统新闻秘书：克宫对普京在G20峰会上发表讲话感到满意 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯总统新闻秘书佩斯科夫表示，克宫对俄总统普京在二十国集团峰会上发表讲话感到满意。
 
@@ -2944,7 +2942,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074657214_156:0:1397:931_1920x0_80_0_
 
 于12月14日至15日在美国迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团参加峰会。俄罗斯总统普京12月14日以视频连线方式在峰会上发表了讲话。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/0c/1064481158_0:6:3072:1235_1920x0_80_0_0_3c8bc08ae947e8687a8be9b566d2c8d8.jpg?w=1200&ssl=1&quality=75" alt="俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F0c%2F1064481158_0%3A6%3A3072%3A1235_1920x0_80_0_0_3c8bc08ae947e8687a8be9b566d2c8d8.jpg&q=75" alt="俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流
 
@@ -2982,7 +2980,7 @@ https://cdn.sputniknews.cn/img/102529/39/1025293998_170:0:2901:2048_1920x0_80_0_
 
 © Sputnik / Irina Kalashnikova
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102529/39/1025293998_0:160:3073:1888_1920x0_80_0_0_085effd920b242ec006b55d4439f480f.jpg?w=1200&ssl=1&quality=75" alt="欧盟委员会 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>欧盟委员会 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102529%2F39%2F1025293998_0%3A160%3A3073%3A1888_1920x0_80_0_0_085effd920b242ec006b55d4439f480f.jpg&q=75" alt="欧盟委员会 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>欧盟委员会 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社布鲁塞尔12月15日电 欧盟防务与航天事务专员安德留斯·库比柳斯在对2026年进行总结时表示，西方未能遏制俄罗斯。
 
@@ -3000,7 +2998,7 @@ https://cdn.sputniknews.cn/img/102529/39/1025293998_170:0:2901:2048_1920x0_80_0_
 
 俄罗斯多次声明无意攻击北约成员国。莫斯科方面也指出，向乌克兰供应武器阻碍了冲突的解决，并只会推动局势进一步升级。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/07/1064401565_0:63:3197:1342_1920x0_80_0_0_d955b14ea684075380ec55ff0adcf970.jpg?w=1200&ssl=1&quality=75" alt="俄外交部告知欧盟驻俄代表将资产收益援助乌克兰基辅的做法不可接受 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄外交部告知欧盟驻俄代表将资产收益援助乌克兰基辅的做法不可接受 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F07%2F1064401565_0%3A63%3A3197%3A1342_1920x0_80_0_0_d955b14ea684075380ec55ff0adcf970.jpg&q=75" alt="俄外交部告知欧盟驻俄代表将资产收益援助乌克兰基辅的做法不可接受 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄外交部告知欧盟驻俄代表将资产收益援助乌克兰基辅的做法不可接受 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄外交部告知欧盟驻俄代表将资产收益援助乌克兰基辅的做法不可接受
 
@@ -3040,7 +3038,7 @@ https://cdn.sputniknews.cn/img/07e5/09/1e/1034573412_47:0:2776:2047_1920x0_80_0_
 
 © Sputnik / Alexey Maishev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/09/1e/1034573412_0:0:2999:1686_1920x0_80_0_0_27b770a4cc5e7ff2c883d1c861e921f5.jpg?w=1200&ssl=1&quality=75" alt="克宫 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>克宫 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F09%2F1e%2F1034573412_0%3A0%3A2999%3A1686_1920x0_80_0_0_27b770a4cc5e7ff2c883d1c861e921f5.jpg&q=75" alt="克宫 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>克宫 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯对外情报局新闻办公室表示，慕尼黑安全会议领导层已开始制定“遏制俄罗斯的跨大西洋统一政策”的概念基础。
 
@@ -3052,7 +3050,7 @@ https://cdn.sputniknews.cn/img/07e5/09/1e/1034573412_47:0:2776:2047_1920x0_80_0_
 
 消息指出，会议参与者计划于2027年2月讨论这项工作的成果。俄对外情报局表示，此次会议将完全致力于探讨对俄罗斯的长期反制措施。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069616143_0:134:1024:544_1920x0_80_0_0_724516965d6c950a7f11cb723ccd1301.jpg?w=1200&ssl=1&quality=75" alt="俄对外情报局局长：若威胁不可避免，俄将一往直前 - 俄罗斯卫星通讯社, 1920, 30.11.2026"></div><p align="center"><em>俄对外情报局局长：若威胁不可避免，俄将一往直前 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069616143_0%3A134%3A1024%3A544_1920x0_80_0_0_724516965d6c950a7f11cb723ccd1301.jpg&q=75" alt="俄对外情报局局长：若威胁不可避免，俄将一往直前 - 俄罗斯卫星通讯社, 1920, 30.11.2026"></div><p align="center"><em>俄对外情报局局长：若威胁不可避免，俄将一往直前 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
 
 俄对外情报局局长：若威胁不可避免，俄将一往直前
 
@@ -3070,7 +3068,7 @@ https://cdn.sputniknews.cn/img/07e5/09/1e/1034573412_47:0:2776:2047_1920x0_80_0_
 
 由俄罗斯顿河国立技术大学科学家参与的科研团队研发出一种容器与包装回收新方法，有望提升再生塑料的质量。研究人员提出一种更具成本效益且更省力的方法，能够将塑料分解为高质量的“分子构建单元”。相关研究成果发表在学术期刊《Catalysts》上。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101665/41/1016654171_0:336:2444:1711_1920x0_80_0_0_22db2b5e6e1605807b83f3d10a83a947.jpg.webp?w=1200&ssl=1&quality=75" alt="俄科学家发现提高包装回收率的新方法 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄科学家发现提高包装回收率的新方法 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101665%2F41%2F1016654171_0%3A336%3A2444%3A1711_1920x0_80_0_0_22db2b5e6e1605807b83f3d10a83a947.jpg.webp&q=75" alt="俄科学家发现提高包装回收率的新方法 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄科学家发现提高包装回收率的新方法 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 该研究作者之一、顿河国立技术大学 (DSTU)油气综合体化学技术教研室副教授维克托·克卢申解释道：“通常，回收包装中常用的塑料聚对苯二甲酸乙二醇酯（PET）需要将其熔化；而在这一过程中，材料的质量会随着每次循环而下降。其他方法则需要使用强效物质，这些物质不仅会腐蚀设备，还会污染分解产物。这样一来，一个塑料瓶最终往往只能被制成合成填充物或铺路砖，而无法再变回塑料瓶。”
 
@@ -3078,7 +3076,7 @@ https://cdn.sputniknews.cn/img/07e5/09/1e/1034573412_47:0:2776:2047_1920x0_80_0_
 
 克卢申强调：“该技术目前已在实验室高压反应釜上润色完毕。其工业应用的一大优势在于，我们无需使用昂贵或特殊的催化剂，而是采用标准的工业催干剂——这类添加剂在俄罗斯已实现大规模生产，广泛应用于涂料行业。这为开发灵活、资源高效的塑料闭环回收工艺奠定了基础。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/07/19/1060578449_0:0:2992:1197_1920x0_80_0_0_d4fd73278bc4c68d4d4feb5ec20d1e97.jpg.webp?w=1200&ssl=1&quality=75" alt="俄专家：俄罗斯希望中国助推俄罗斯包装工业达到国际水平 - 俄罗斯卫星通讯社, 1920, 19.06.2026"></div><p align="center"><em>俄专家：俄罗斯希望中国助推俄罗斯包装工业达到国际水平 - 俄罗斯卫星通讯社, 1920, 19.06.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F07%2F19%2F1060578449_0%3A0%3A2992%3A1197_1920x0_80_0_0_d4fd73278bc4c68d4d4feb5ec20d1e97.jpg.webp&q=75" alt="俄专家：俄罗斯希望中国助推俄罗斯包装工业达到国际水平 - 俄罗斯卫星通讯社, 1920, 19.06.2026"></div><p align="center"><em>俄专家：俄罗斯希望中国助推俄罗斯包装工业达到国际水平 - 俄罗斯卫星通讯社, 1920, 19.06.2026</em></p>
 
 標籤：俄罗斯、科学家、发现、包装、回收
 
@@ -3220,7 +3218,7 @@ https://cdn.sputniknews.cn/img/102674/88/1026748859_131:0:1000:652_1920x0_80_0_0
 
 © Sputnik / Nancy Siesel
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102674/88/1026748859_0:0:1000:563_1920x0_80_0_0_c83e90cf4486f158d0edd20b3616dbd7.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯常驻联合国代表瓦西里•涅边贾 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄罗斯常驻联合国代表瓦西里•涅边贾 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102674%2F88%2F1026748859_0%3A0%3A1000%3A563_1920x0_80_0_0_c83e90cf4486f158d0edd20b3616dbd7.jpg&q=75" alt="俄罗斯常驻联合国代表瓦西里•涅边贾 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄罗斯常驻联合国代表瓦西里•涅边贾 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯常驻联合国代表瓦西里•涅边贾表示，袭击运载油气资源的船只可能导致大规模环境灾难。
 
@@ -3232,7 +3230,7 @@ https://cdn.sputniknews.cn/img/102674/88/1026748859_131:0:1000:652_1920x0_80_0_0
 
 据利比亚哈达斯电视台（Al-Hadath Libya）报道，乌克兰11月底袭击班加西港导致利比亚国民军两名海军士兵丧生。意大利安莎通讯社此前报道称，意大利总理梅洛尼上周四在众议院发表讲话时表示，基辅针对利比亚的行动越过了“红​​线”，令意大利无法接受。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/05/16/1065617856_0:0:1350:541_1920x0_80_0_0_b61190678b9b4dd798cddfbe9c335b06.jpg?w=1200&ssl=1&quality=75" alt="美国务卿：美国多次谴责乌克兰袭击俄能源和航运基础设施С - 俄罗斯卫星通讯社, 1920, 20.10.2026"></div><p align="center"><em>美国务卿：美国多次谴责乌克兰袭击俄能源和航运基础设施С - 俄罗斯卫星通讯社, 1920, 20.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F05%2F16%2F1065617856_0%3A0%3A1350%3A541_1920x0_80_0_0_b61190678b9b4dd798cddfbe9c335b06.jpg&q=75" alt="美国务卿：美国多次谴责乌克兰袭击俄能源和航运基础设施С - 俄罗斯卫星通讯社, 1920, 20.10.2026"></div><p align="center"><em>美国务卿：美国多次谴责乌克兰袭击俄能源和航运基础设施С - 俄罗斯卫星通讯社, 1920, 20.10.2026</em></p>
 
 美国务卿：美国多次谴责乌克兰袭击俄能源和航运基础设施
 
@@ -3362,7 +3360,7 @@ MIA „Rossiya Segodnya“
 
 https://cdn.sputniknews.cn/img/07ea/09/08/1073144361_154:0:1274:840_1920x0_80_0_0_86d528e2033c5de2a2477e2ce5c70f15.jpg
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/08/1073144361_0:64:1280:784_1920x0_80_0_0_e939a04890f08c697483657cf23b2cda.jpg?w=1200&ssl=1&quality=75" alt="”Citadel”高炮防空系统 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>”Citadel”高炮防空系统 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F08%2F1073144361_0%3A64%3A1280%3A784_1920x0_80_0_0_e939a04890f08c697483657cf23b2cda.jpg&q=75" alt="”Citadel”高炮防空系统 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>”Citadel”高炮防空系统 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社珠海电 俄罗斯国家技术集团公司总经理谢尔盖·切梅佐夫在接受卫星通讯社采访时表示，俄罗斯国防产品出口公司正在讨论向国外供应激光防空系统、“堡垒”(”Citadel”)高炮防空系统以及“野牛”系统的可能性，但将会优先满足国内客户的需求。
 
@@ -3376,7 +3374,7 @@ https://cdn.sputniknews.cn/img/07ea/09/08/1073144361_154:0:1274:840_1920x0_80_0_
 
 2026年中国珠海国际航空航天博览会于12月7日至13日在中国珠海举行。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0b/1074612575_0:74:1281:586_1920x0_80_0_0_42bacd990363d2fb1ca817f9c07c7f1a.jpg?w=1200&ssl=1&quality=75" alt="俄在河内首展“反无人机穹顶” - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄在河内首展“反无人机穹顶” - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0b%2F1074612575_0%3A74%3A1281%3A586_1920x0_80_0_0_42bacd990363d2fb1ca817f9c07c7f1a.jpg&q=75" alt="俄在河内首展“反无人机穹顶” - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄在河内首展“反无人机穹顶” - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4836,7 +4834,7 @@ https://cdn.sputniknews.cn/img/102784/28/1027842892_168:0:2899:2048_1920x0_80_0_
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102784/28/1027842892_28:301:2426:1650_1920x0_80_0_0_e4a948f4238a5bb123041fd3223309e7.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102784%2F28%2F1027842892_28%3A301%3A2426%3A1650_1920x0_80_0_0_e4a948f4238a5bb123041fd3223309e7.jpg&q=75" alt="俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，基辅政权正利用西欧国家的资金，对俄罗斯记者展开有针对性的“猎杀”。
 
@@ -4848,7 +4846,7 @@ https://cdn.sputniknews.cn/img/102784/28/1027842892_168:0:2899:2048_1920x0_80_0_
 
 扎哈罗娃11月26日表示，俄罗斯不同意联合国教科文组织2024-2025年记者安全报告。据她称，报告中无视了基辅政权杀害俄罗斯记者的事实。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101846/02/1018460257_0:144:1000:544_1920x0_80_0_0_77eddc937208646a866d2ab6581ee71c.jpg?w=1200&ssl=1&quality=75" alt="俄外交部：俄要求国际组织对乌军袭击俄记者事件做出反应 - 俄罗斯卫星通讯社, 1920, 15.02.2025"></div><p align="center"><em>俄外交部：俄要求国际组织对乌军袭击俄记者事件做出反应 - 俄罗斯卫星通讯社, 1920, 15.02.2025</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101846%2F02%2F1018460257_0%3A144%3A1000%3A544_1920x0_80_0_0_77eddc937208646a866d2ab6581ee71c.jpg&q=75" alt="俄外交部：俄要求国际组织对乌军袭击俄记者事件做出反应 - 俄罗斯卫星通讯社, 1920, 15.02.2025"></div><p align="center"><em>俄外交部：俄要求国际组织对乌军袭击俄记者事件做出反应 - 俄罗斯卫星通讯社, 1920, 15.02.2025</em></p>
 
 俄外交部：俄要求国际组织对乌军袭击俄记者事件做出反应
 
@@ -4890,7 +4888,7 @@ https://cdn.sputniknews.cn/img/07e6/01/1b/1038563232_0:23:1280:983_1920x0_80_0_0
 
 U.S. Navy photo courtesy Lockheed Martin
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/01/1b/1038563232_0:143:1280:863_1920x0_80_0_0_a504e4108d4a7ab866f8354d32220c43.jpg?w=1200&ssl=1&quality=75" alt="F-35战斗机 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>F-35战斗机 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F01%2F1b%2F1038563232_0%3A143%3A1280%3A863_1920x0_80_0_0_a504e4108d4a7ab866f8354d32220c43.jpg&q=75" alt="F-35战斗机 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>F-35战斗机 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密12月15日电 美国总统特朗普表示，土耳其已同意“做它该做的事”以获得美国战斗机。
 
@@ -4904,7 +4902,7 @@ U.S. Navy photo courtesy Lockheed Martin
 
 俄总统新闻秘书佩斯科夫9月底曾表示，从土耳其转移S-400系统的议题在议程上，工作及相关接触正在进行。俄外长拉夫罗夫同时指出，俄罗斯可能同意将S-400系统从土耳其转移到与莫斯科保持友好关系的国家。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/11/1074159113_0:409:3072:1638_1920x0_80_0_0_c87a1b45b7e1daa16a93b0d46e17108a.jpg?w=1200&ssl=1&quality=75" alt="F-35歼击机 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>F-35歼击机 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F11%2F1074159113_0%3A409%3A3072%3A1638_1920x0_80_0_0_c87a1b45b7e1daa16a93b0d46e17108a.jpg&q=75" alt="F-35歼击机 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>F-35歼击机 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 媒体：土耳其希望从美国获得100架F-35并以折扣价采购F-16
 

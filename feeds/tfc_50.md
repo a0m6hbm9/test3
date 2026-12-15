@@ -1884,7 +1884,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 今年營養午餐招標時程確實較慢，8月底才全數完成招標作業；2025年「生生有鮮乳」的兌換率在計劃後期呈現下降趨勢，弱勢學生的兌換率也低於整體兌換率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F09_%E6%B2%88%E4%BC%AF%E6%B4%8B_%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F09_%E6%B2%88%E4%BC%AF%E6%B4%8B_%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90.jpg&q=75"></div>
 
 沈伯洋提到的「營養午餐頻頻流標、險些斷炊」，是出自於今年7月31日台北市議員闕枚莎的質詢內容（ 影片36:25起 ）。
 

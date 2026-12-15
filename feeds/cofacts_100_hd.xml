@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-15T12:01:37.528000+00:00</updated>
+  <updated>2026-12-15T12:27:10.107000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,45 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/cj61o2ekv9wx</id>
+    <title><![CDATA[🌸 新歌/首發🌸]]></title>
+    <updated>2026-12-15T12:27:10.107000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>🌸 新歌/首發🌸
+</p>
+<p>《借屍還陽》
+</p>
+<p>泰國亡靈
+</p>
+<p>🎵〈安蓬求道記・四小時的遺憾〉
+</p>
+<p>在泰國，七八年前流傳著一段令人感傷的真實求道事件。
+</p>
+<p>安蓬在世時，親戚朋友.曾勸她求道，她卻總說：「我現在沒空，改天再去吧……」沒想到，這句「改天」，竟成了最深的遺憾。
+</p>
+<p>據流傳的事件記載，安蓬歸空後來到地府，看見先她離世的丈夫正在受苦，心痛地懇求鬼差不要傷害他，甚至願意替他承受。
+</p>
+<p>她又看見有人頭頂光明、往上升去，鬼差也對他們禮讓。閻王告訴她，那些是已求道的人，生死簿上已勾了帳，不再歸地府管轄。安蓬這才明白求道的可貴，含淚懇求再給她一次機會。
+</p>
+<p>感動濟公老師慈悲牽引，閻羅王允准她還陽四個小時，回到人間求道。
+</p>
+<p>安蓬還陽後，嘴角已有潰爛，屋內臭氣四溢，親友紛紛摀住口鼻。她無法說話，便向親友要來紙筆，寫下地府所見與求道的心願。親友明白後，趕緊聯絡點傳師。
+</p>
+<p>然而，點傳師最快也要六個小時才能趕到；安蓬的時限卻只有四小時。時間到了，她終究沒能等到點傳師，也未能如願求道。臨別前，她含淚叮嚀世人：活著的人，請珍惜求道的機會。
+</p>
+<p>流傳資料提及，此事曾登上泰國當地報紙；網路也可以查到此還陽的照片，基於對往生者的尊重，MV 以 AI 調整人物形象，呈現這段故事。
+</p>
+<p>三曹普渡之際，多少亡靈與氣天神盼望得聞大道。願有緣人把握今生，尋訪明師指引，莫讓「改天」成為遺憾。
+</p>
+<p>🙏 珍惜生命，苦難不必獨自承擔。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/cj61o2ekv9wx"/>
+    <summary><![CDATA[🌸 新歌/首發🌸]]></summary>
+    <published>2026-12-15T12:27:10.107000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2zgzied7tekkj</id>
     <title><![CDATA[https://www.facebook.com/share/v/1ErS3AU64u/?mibextid=wwXIfr]]></title>
@@ -2294,18 +2333,5 @@
     <link href="https://cofacts.tw/article/zTnXc6IBEY7yIwhpMKee"/>
     <summary><![CDATA[親愛的臺灣鄉親]]></summary>
     <published>2026-12-14T09:16:52.249000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/lc3vvitzgzse</id>
-    <title><![CDATA[https://www.threads.com/share/_1e7nekEg]]></title>
-    <updated>2026-12-14T09:16:51.073000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.threads.com/share/_1e7nekEg
-</p>]]></content>
-    <link href="https://cofacts.tw/article/lc3vvitzgzse"/>
-    <summary><![CDATA[https://www.threads.com/share/_1e7nekEg]]></summary>
-    <published>2026-12-14T09:16:51.073000+00:00</published>
   </entry>
 </feed>

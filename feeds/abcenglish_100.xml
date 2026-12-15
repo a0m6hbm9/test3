@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T11:49:22+00:00</updated>
+  <updated>2026-12-15T12:29:18+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/australia-cannot-defend-itself-without-us-help/107503800</id>
+    <title><![CDATA[Australia cannot defend itself without US help, Lowy report warns]]></title>
+    <updated>2026-12-15T12:29:18+00:00</updated>
+    <author>
+      <name>Olivia Caisley</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australia could use its geography, local industry and upcoming US submarine rotations to leverage secure joint command for its defence, the report argues.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/australia-cannot-defend-itself-without-us-help/107503800"/>
+    <summary><![CDATA[Australia could use its geography, local industry and upcoming US submarine rotations to leverage secure joint command for its defence, the report argues.]]></summary>
+    <category term="Defence Forces"/>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="World Politics"/>
+    <published>2026-12-15T12:29:18+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282</id>
     <title><![CDATA[Tech giants still failing to detect child sexual abuse material]]></title>
@@ -371,20 +388,5 @@
     <category term="Cyber Security"/>
     <category term="Cyber Crime"/>
     <published>2026-12-15T05:01:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/qld-government-advertising-spend/107502184</id>
-    <title><![CDATA[Queensland government spends $49 million on advertising in one year]]></title>
-    <updated>2026-12-15T04:57:04+00:00</updated>
-    <author>
-      <name>Laura Lavelle</name>
-    </author>
-    <content type="html"><![CDATA[<p>The opposition has called the timing of the figures, which the government has been repeatedly questioned on for months, an "extraordinary manipulation".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/qld-government-advertising-spend/107502184"/>
-    <summary><![CDATA[The opposition has called the timing of the figures, which the government has been repeatedly questioned on for months, an "extraordinary manipulation".]]></summary>
-    <category term="State and Territory Government"/>
-    <category term="LNP"/>
-    <published>2026-12-15T04:57:04+00:00</published>
   </entry>
 </feed>

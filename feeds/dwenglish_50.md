@@ -52,7 +52,7 @@ President Abelardo de la Espriella had promised to sever ties with Cuba and Nica
 
 *2026-12-15 09:34*
 
-Germany's far-right Alternative for Germany (AfD) in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster, just days after taking the state premiership.
+Just days after assuming control, the far-right Alternative for Germany government in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster.
 
 標籤：Germany
 
