@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T11:22:03+00:00</updated>
+  <updated>2026-12-15T11:49:22+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,24 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282</id>
+    <title><![CDATA[Tech giants still failing to detect child sexual abuse material]]></title>
+    <updated>2026-12-15T11:49:22+00:00</updated>
+    <author>
+      <name>Ewa Staszewska</name>
+    </author>
+    <content type="html"><![CDATA[<p>Regulator eSafety warns technology giants are failing to address critical safety gaps, with artificial intelligence creating "new pathways of abuse".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282"/>
+    <summary><![CDATA[Regulator eSafety warns technology giants are failing to address critical safety gaps, with artificial intelligence creating "new pathways of abuse".]]></summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <published>2026-12-15T11:49:22+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-15/australians-in-hospital-after-iv-wellness-infusions/107504118</id>
-    <title><![CDATA[Australians hospitalised after IV 'wellness' infusions, prompting investigation]]></title>
+    <title><![CDATA[Six Australians hospitalised after receiving IV 'wellness' infusions]]></title>
     <updated>2026-12-15T11:22:03+00:00</updated>
     <author>
       <name>Stephanie Dalzell</name>
@@ -370,18 +386,5 @@
     <category term="State and Territory Government"/>
     <category term="LNP"/>
     <published>2026-12-15T04:57:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/video-shows-mother-and-child-near-miss-with-train/107502306</id>
-    <title><![CDATA[Video of mother and child's near miss with train prompts warning]]></title>
-    <updated>2026-12-15T04:46:01+00:00</updated>
-    <content type="html"><![CDATA[<p>The South Australian transport minister has slammed unsafe behaviour around railway crossings after a mother and child were nearly hit by an oncoming train.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/video-shows-mother-and-child-near-miss-with-train/107502306"/>
-    <summary><![CDATA[The South Australian transport minister has slammed unsafe behaviour around railway crossings after a mother and child were nearly hit by an oncoming train.]]></summary>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Public Transport"/>
-    <category term="Trains"/>
-    <published>2026-12-15T04:46:01+00:00</published>
   </entry>
 </feed>

@@ -52,7 +52,7 @@ Tom引述電影《玩轉極樂園》說：「直至世上無一人記得你，�
 
 他說：「放低向前行就一定，但問題係如何向前行，係唔係咁易發生咗，就由佢呢，難啲囉。」但見到今日有不少市民悼念，他形容「大家都是一齊捱緊」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FP1030850.jpg&q=75" alt="P1030850"></div><p align="center"><em>P1030850</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FP1030850.jpg&q=75" alt="P1030850"></div><p align="center"><em>P1030850</em></p>
 
 宏仁閣謝先生，形容「大家都是一齊捱緊」。
 
@@ -898,7 +898,7 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 
 他說：「其實這對於伊朗來說，可能都是一套禁片，批判神權政府對宗教的狂熱，摧毀伊朗女性看足球的權利、一個公平正常生活的權利，巴納希透過這一件事，來控訴掌權者和不合時宜的法規。他會告訴我，只要你用心發掘，你還可以找到角度來說故事的，這些前輩給我啟悟就是，你總有方法去寫到你想寫的內容。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F07%2FP1028535.jpg&q=75" alt="P1028535"></div><p align="center"><em>P1028535</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F07%2FP1028535.jpg&q=75" alt="P1028535"></div><p align="center"><em>P1028535</em></p>
 
 他希望觀眾可以舉重若輕，來面對去留的問題、身分的轉變，此心安處就是吾鄉。
 
@@ -1244,7 +1244,7 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 
 繼去年被西九拒租場後，「一點粉紅」Pink Dot HK今年再遇波瀾。原訂下月14日在赤柱廣場和美利樓舉行的Pink Dot HK戶外嘉年華，倒數一個月之際，籌委收到領展通知，稱基於牌照問題，未能租出場地作公眾活動。籌委指，面對現時不確定情況，加上時間緊拙，只能作出艱難決定，取消當天的戶外嘉年華。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F20260518_PINK-DOT.png&q=75" alt="20260518 PINK DOT"></div><p align="center"><em>20260518 PINK DOT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F20260518_PINK-DOT.png&q=75" alt="20260518 PINK DOT"></div><p align="center"><em>20260518 PINK DOT</em></p>
 
 Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓適合場地，重辦年度Pink Dot HK戶外嘉年華，在領展的支持和配合下，落實6月14日於赤柱廣場和美利樓舉行活動。籌委指，已按程序申請有關牌照，但未有收到相關部門審核結果，就在籌備工作進入最後階段，領展稱：「基於牌照問題，未能租出場地作公眾活動。」
 
@@ -1590,7 +1590,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 「拍一些真正心聲的，即使是本地作品，但拍得誠懇，也會變成普世故事，讓全球觀眾得到共鳴」、「大環境不同了，更多小規模製作，希望電影節幫助年輕導演走到外國電影節」、「題材收窄，資金減少，香港電影業正經歷艱難的時候，希望香港導演的眼界開闊多一點，走遠多一點」一個又一個電影人訴說著對香港國際電影節的期盼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FP1005708.jpg&q=75" alt="P1005708"></div><p align="center"><em>P1005708</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FP1005708.jpg&q=75" alt="P1005708"></div><p align="center"><em>P1005708</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FP1005702.jpg&q=75" alt="P1005702"></div><p align="center"><em>P1005702</em></p>
 

@@ -180,11 +180,11 @@
 
 人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8nUhoHayqRxd_sNdktTC0L0upbw9PSdHsBGfNVy7vXYnDk1LGlN8GmpRY2xYIWaKjDI22KRAjvACuQ5T1xI1mEpP-BdTPUDSm7eGr7dVNNDxc85DG1h3o0VY0o-nWNBev8HO0XGNj1JUpeWHLI6n-n1QnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613.jpg.avif?w=1200&ssl=1&quality=75" alt="中国云南农业大学副教授、博士刘莹 图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹 图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+在世界经济和亚太地区经济面临诸多不确定性、全球供应链深度调整重构的背景下，越南于2027年主办亚太经合组织（APEC）会议，具备发挥协调、联通作用，推动区域经济合作的多重优势。这是中国云南农业大学副教授、博士刘莹在接受越通社记者采访时作出的评价。
 
 標籤：越南人才战略、越共十四届四中全会、苏林、人才引进、人才重用、东盟前三、国家战略、HNTW 4
 
@@ -354,7 +354,7 @@
 
 12月15日，顺化市文化体育与旅游局同越南文化、艺术、体育与旅游研究院共同举办了“关于编研顺化市加入联合国教科文组织创意城市网络（美食领域）申报材料的咨询”国际研讨会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
@@ -370,11 +370,11 @@
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8nUhoHayqRxd_sNdktTC0L0upbw9PSdHsBGfNVy7vXYnDk1LGlN8GmpRY2xYIWaKjDI22KRAjvACuQ5T1xI1mEpP-BdTPUDSm7eGr7dVNNDxc85DG1h3o0VY0o-nWNBev8HO0XGNj1JUpeWHLI6n-n1QnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613.jpg.avif?w=1200&ssl=1&quality=75" alt="中国云南农业大学副教授、博士刘莹 图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹 图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+在世界经济和亚太地区经济面临诸多不确定性、全球供应链深度调整重构的背景下，越南于2027年主办亚太经合组织（APEC）会议，具备发挥协调、联通作用，推动区域经济合作的多重优势。这是中国云南农业大学副教授、博士刘莹在接受越通社记者采访时作出的评价。
 
 標籤：第十六届国会、第二次会议、新增、法定带薪节假日、Kỳ họp thứ Hai、Quốc hội khóa XVI
 
@@ -430,11 +430,11 @@
 
 越通社特派记者报道，在中国深圳举行的APEC第33次领导人会议期间，11月19日上午，越共中央总书记、国家主席苏林正式从中共中央总书记、国家主席习近平手中接过2027年APEC东道主接力棒，标志着2027年APEC会议（APEC越南年）的正式启动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8nUhoHayqRxd_sNdktTC0L0upbw9PSdHsBGfNVy7vXYnDk1LGlN8GmpRY2xYIWaKjDI22KRAjvACuQ5T1xI1mEpP-BdTPUDSm7eGr7dVNNDxc85DG1h3o0VY0o-nWNBev8HO0XGNj1JUpeWHLI6n-n1QnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613.jpg.avif?w=1200&ssl=1&quality=75" alt="中国云南农业大学副教授、博士刘莹 图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹 图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+在世界经济和亚太地区经济面临诸多不确定性、全球供应链深度调整重构的背景下，越南于2027年主办亚太经合组织（APEC）会议，具备发挥协调、联通作用，推动区域经济合作的多重优势。这是中国云南农业大学副教授、博士刘莹在接受越通社记者采访时作出的评价。
 
 標籤：越共中央总书记、国家主席苏林、2027年APEC东道主、APEC、东道主、亚太经济合作组织、习近平、CPTPP、NQ 59、HNNG 33_2
 
@@ -522,7 +522,7 @@
 
 如何创建并保持学习型城市的活力；建设智慧、绿色、代际互联的学习型城市；通过学习合作建设具备气候变化适应能力的社区；评估《全球学习型城市建设指标体系》的成效及监督机制等是12月11日上午举行的四场平行互动研讨会重点讨论的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
@@ -668,7 +668,7 @@
 
 越通社驻布鲁塞尔记者报道，越南驻比利时王国大使阮香茶近日前往位于布鲁塞尔市中心的荷兰语社区公共图书馆和信息中心Muntpunt参观并赠书。Muntpunt总经理罗尔·范登西滕霍斯特及图书馆馆藏和阅读文化发展部门代表接待代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
@@ -886,7 +886,7 @@
 
 12月8日，全球塑料污染公约谈判工作组、越南国家塑料行动伙伴关系计划（NPAP）和国家蓝碳行动伙伴关系计划（NBCAP）工作进展评估会议在河内举行。此次会议旨在明确今后一段时期落实上述计划的任务、路线图和资源保障。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif&q=75" alt="广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社"></div><p align="center"><em>广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif?w=1200&ssl=1&quality=75" alt="广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社"></div><p align="center"><em>广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社</em></p>
 
 中部地区多省市遭遇强降雨 多方面不同程度受损
 
@@ -1204,11 +1204,11 @@
 
 值此越南全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行。越共中央总书记、国家主席、中央军委书记苏林出席活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8nUhoHayqRxd_sNdktTC0L0upbw9PSdHsBGfNVy7vXYnDk1LGlN8GmpRY2xYIWaKjDI22KRAjvACuQ5T1xI1mEpP-BdTPUDSm7eGr7dVNNDxc85DG1h3o0VY0o-nWNBev8HO0XGNj1JUpeWHLI6n-n1QnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613.jpg.avif?w=1200&ssl=1&quality=75" alt="中国云南农业大学副教授、博士刘莹 图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹 图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+在世界经济和亚太地区经济面临诸多不确定性、全球供应链深度调整重构的背景下，越南于2027年主办亚太经合组织（APEC）会议，具备发挥协调、联通作用，推动区域经济合作的多重优势。这是中国云南农业大学副教授、博士刘莹在接受越通社记者采访时作出的评价。
 
 標籤：越共中央总书记、国家主席苏林、山河誓言、特别文艺晚会、文艺晚会、VNHP
 
@@ -1236,11 +1236,11 @@
 
 11月19日上午，在陪同越共中央总书记、国家主席苏林出席APEC领导人会议周期间，越共中央总书记、国家主席夫人吴芳璃在深圳出席了专门为APEC各经济体领导人和代表配偶举办的活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8nUhoHayqRxd_sNdktTC0L0upbw9PSdHsBGfNVy7vXYnDk1LGlN8GmpRY2xYIWaKjDI22KRAjvACuQ5T1xI1mEpP-BdTPUDSm7eGr7dVNNDxc85DG1h3o0VY0o-nWNBev8HO0XGNj1JUpeWHLI6n-n1QnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613.jpg.avif?w=1200&ssl=1&quality=75" alt="中国云南农业大学副教授、博士刘莹 图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹 图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+在世界经济和亚太地区经济面临诸多不确定性、全球供应链深度调整重构的背景下，越南于2027年主办亚太经合组织（APEC）会议，具备发挥协调、联通作用，推动区域经济合作的多重优势。这是中国云南农业大学副教授、博士刘莹在接受越通社记者采访时作出的评价。
 
 標籤：越共中央总书记、国家主席、苏林、APEC领导人会议、吴芳璃、彭丽媛、文艺、CPTPP、NQ 59、HNNG 33_2
 
@@ -1444,7 +1444,7 @@
 
 2026年，全国约有8930万人接受定期体检或疾病筛查，占人口总数的87%。2027年，卫生部门力争将这一比例提升至95%以上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
@@ -1460,7 +1460,7 @@
 
 “作为一个中等收入国家，越南在人类发展、性别平等以及多维减贫等相关领域取得了十分优异的成绩。”这是联合国开发计划署（UNDP）日前在世界人权日（12月10日）前夕发布的《2026年人类发展报告》中作出的评价。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
@@ -1522,7 +1522,7 @@
 
 截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 

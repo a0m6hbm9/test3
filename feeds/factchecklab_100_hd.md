@@ -154,7 +154,7 @@
 
 相似影片亦於Instagram和X（前稱Twitter）傳播。Instagram用戶「冰淇淋」12月3日發佈影片並作類似宣稱，獲得241個讚好和20個留言。 [6] X用戶「MR.486」於12月3日宣稱「被推入軌道致死的日本女學生，路人的獻花，又被一個想紅的中國人踐踏」。帖文獲得1,628個回覆、8,514次轉發、逾3.7萬個喜歡及逾469.6萬次查看。 [7]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F1.png&q=75" alt="圖1-5：Threads用戶「Real Moonlight Show🌙」、「Meta AI」、「dan.tw」、Instagram用戶「冰淇淋」和X用戶「MR.486」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F1.png&q=75" alt="圖1-5：Threads用戶「Real Moonlight Show🌙」、「Meta AI」、「dan.tw」、Instagram用戶「冰淇淋」和X用戶「MR.486」帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F2.png&q=75" alt="圖1-5：Threads用戶「Real Moonlight Show🌙」、「Meta AI」、「dan.tw」、Instagram用戶「冰淇淋」和X用戶「MR.486」帖文截圖。"></div>
 
@@ -178,7 +178,7 @@ X用戶「れみ」於留言貼上另一用戶「スーパーマダオ」（@sup
 
 日本講談社雜誌《FRIDAY》於2026年11月發佈對佐藤的未婚夫油井的採訪，文中附有一張油井前往高田馬場案發現場悼念的照片，其中的街道環境及路邊植物與網傳影片中的一致。 [16]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F7.png&q=75" alt="圖7-8：日本雜誌《FRIDAY》配圖和網傳影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F7.png&q=75" alt="圖7-8：日本雜誌《FRIDAY》配圖和網傳影片截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F8.jpg&q=75" alt="圖7-8：日本雜誌《FRIDAY》配圖和網傳影片截圖。"></div>
 
@@ -680,7 +680,7 @@ Factcheck Lab未能找到網傳影片出處。阿科達總統府的官方影片�
 
 在Google搜尋「Poland protest」並限制顯示2026年10月20日至23日的新聞結果，可找到《美聯社》（AP News）、《路透社》（Reuters）等媒體的報導。根據這些報導，2026年10月22日，波蘭女性在華沙抗議，譴責自由派政府未能落實放寬波蘭嚴格墮胎法的承諾，質疑此前通過的草案是表面功夫，面臨被保守派總統否決。 [12,13] 《美聯社》的報導以及《路透社》的影片都顯示當日的活動在雨中進行（見圖7），沒有提及紅色火光或煙霧。 [14]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---9.png&q=75" alt="圖9：《路透社》影片截圖。"></div><p align="center"><em>圖9：《路透社》影片截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---9.png&q=75" alt="圖9：《路透社》影片截圖。"></div><p align="center"><em>圖9：《路透社》影片截圖。</em></p>
 
 綜上所述，網傳影片並非顯示2026年10月22日波蘭抗議的場面，有關影片早在2017年11月12日已在網絡流傳。
 
@@ -716,7 +716,7 @@ Facebook專頁「萬年東海模型玩具」於10月31日發佈相同圖片並�
 
 使用Google逆向搜尋網傳影片截圖，可發現最早結果為Instagram帳號「Vertex Official」（@vertex.cgi）發佈於2026年10月25日的帖文。該帖文包含多段影像，其中第七段影片與「YiFeng Su」第一段影片一致，第六張圖片與「YiFeng Su」第二張圖片一致。 [5] 惟該帖文最後一張圖片註明「Yes, we created this」，表示內容由他們創作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F4.png&q=75" alt="圖4-5：Instagram用戶「Vertex Official」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F4.png&q=75" alt="圖4-5：Instagram用戶「Vertex Official」帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F5.png&q=75" alt="圖4-5：Instagram用戶「Vertex Official」帖文截圖。"></div>
 
@@ -870,7 +870,7 @@ Facebook專頁「8视界新闻新加坡 8world News」影片左上角註明來�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-f34.5777.png&q=75" alt="圖1-3：Threads用戶「G時新聞」、「Tsubasa Asuka」及「Chiu Saki」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-asukaryosuke.png&q=75" alt="圖1-3：Threads用戶「G時新聞」、「Tsubasa Asuka」及「Chiu Saki」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-asukaryosuke.png&q=75" alt="圖1-3：Threads用戶「G時新聞」、「Tsubasa Asuka」及「Chiu Saki」帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Chiu-Saki---------------------------------------.png&q=75" alt="圖1-3：Threads用戶「G時新聞」、「Tsubasa Asuka」及「Chiu Saki」帖文截圖。"></div>
 
@@ -996,7 +996,7 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 
 Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴動在零元購 書店老闆在門口悠閑喝咖啡 看來是沒人要搶書店😂」。 [7] 到10月20日，Threads用戶「莊定勳」及「路人NPC」均發佈該圖。「莊定勳」發佈的圖片經剪裁，裁走了畫面中的按鈕圖像，其帖文為一段對話，討論身處暴動中會否偷竊的問題，並在最後表示「書店 是法國暴動中少數倖存者之一」。 [8] 「路人NPC」則表示「法國暴動中唯一沒被洗劫的店鋪🤣老闆叫他們進去都不進」。 [9] 以上三則Threads帖文共獲得逾6萬個讚好、819個留言、9,385次分享及近145萬次瀏覽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook----------.png&q=75" alt="圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook----------.png&q=75" alt="圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-weiidondon.png&q=75" alt="圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。"></div>
 
@@ -1062,7 +1062,7 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---2-1.png&q=75" alt="圖1-3：Facebook專頁「兩岸時事評論」、Facebook用戶「Jerry Hu」以及Threads用戶「dandan22101」發佈帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---3-1.png&q=75" alt="圖1-3：Facebook專頁「兩岸時事評論」、Facebook用戶「Jerry Hu」以及Threads用戶「dandan22101」發佈帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---3-1.png&q=75" alt="圖1-3：Facebook專頁「兩岸時事評論」、Facebook用戶「Jerry Hu」以及Threads用戶「dandan22101」發佈帖文截圖。"></div>
 
 圖1-3：Facebook專頁「兩岸時事評論」、Facebook用戶「Jerry Hu」以及Threads用戶「dandan22101」發佈帖文截圖。
 
@@ -1574,7 +1574,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-hongyongxian7.png&q=75" alt="圖1-3：Threads用戶「洪詠嫺」帖文及Meta AI回應截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-Meta-AI-1.png&q=75" alt="圖1-3：Threads用戶「洪詠嫺」帖文及Meta AI回應截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-Meta-AI-1.png&q=75" alt="圖1-3：Threads用戶「洪詠嫺」帖文及Meta AI回應截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-Meta-AI-2.png&q=75" alt="圖1-3：Threads用戶「洪詠嫺」帖文及Meta AI回應截圖。"></div>
 
@@ -1644,7 +1644,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fthreads-drk.health.png&q=75" alt="圖1-3：「Dr. K 保健專科」Threads帳戶、Instagram帳戶及Facebook專頁帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-drk.health.png&q=75" alt="圖1-3：「Dr. K 保健專科」Threads帳戶、Instagram帳戶及Facebook專頁帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-drk.health.png&q=75" alt="圖1-3：「Dr. K 保健專科」Threads帳戶、Instagram帳戶及Facebook專頁帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Dr.-K-----.png&q=75" alt="圖1-3：「Dr. K 保健專科」Threads帳戶、Instagram帳戶及Facebook專頁帖文截圖。"></div>
 
@@ -2216,7 +2216,7 @@ MyGoPen的報告提到，被編輯的原始影片為《法新社》（AFP）2022
 
 在網傳影片中，電話響起時顯示的字幕為「but our nuclear weapons cannot be bound to only one mission」，但《法新社》的影片中該處沒有「軍官電話響後急忙拿出電話掛斷」的片段，金正恩繼續發言，並沒有暫停及望向後方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-4-------.jpg&q=75" alt="圖4：網傳影片（左）及《法新社》影片（右）截圖對比，由Factcheck lab合併。"></div><p align="center"><em>圖4：網傳影片（左）及《法新社》影片（右）截圖對比，由Factcheck lab合併。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-4-------.jpg&q=75" alt="圖4：網傳影片（左）及《法新社》影片（右）截圖對比，由Factcheck lab合併。"></div><p align="center"><em>圖4：網傳影片（左）及《法新社》影片（右）截圖對比，由Factcheck lab合併。</em></p>
 
 進一步查看網傳影片，可發現不合理之處，金正恩轉頭時他的臉突然凹陷（見圖5）。
 
@@ -2466,7 +2466,7 @@ Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上
 
 不過，該網站顯示的文章發佈時間為2026年5月12日，該網站的Facebook專頁相關帖文、Instagram帖文亦在同一日發佈，遲於2026年4月在社交媒體流傳的圖片、帖文。 [13,14] 由此可推論 該說法並非源自「Genesius Times」 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-Meta-AI.png&q=75" alt="圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-Meta-AI.png&q=75" alt="圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FGenesius-Times.png&q=75" alt="圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。"></div>
 

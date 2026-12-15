@@ -508,7 +508,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 （北宁报网）北宁市人民委员会主席、市委副书记范黄山日前主持会见并与赴当地了解投资机会的中国台湾企业代表团举行工作会谈。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/chu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fchu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg&q=75"></div>
 
 北宁市人民委员会主席、市委副书记范黄山和北宁市人民委员会副主席范文盛等领导出席会议。
 
@@ -542,7 +542,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 值此机会，北宁市人民委员会主席范黄山向两大企业领导人代表赠送“北宁文化遗产盘”纪念品。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct-copy-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdl.jpg&q=75"></div>
 
@@ -772,7 +772,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 按计划，2026年北宁水果节将于2026年12月4日至7日举行，届时将展示、推广、介绍和销售各种水果产品。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
 
@@ -1328,7 +1328,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 (北宁报网）越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct-copy-1.jpg&q=75"></div>
 
 2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。
 
@@ -1454,7 +1454,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ffu-nuv-jiang.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fchu-kou-erjpg-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/chu-kou-erjpg-1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式
 
@@ -1628,7 +1628,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/gd.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越共中央政治局同意成立隆城经济特区 打造国家发展新动力
 
@@ -1932,7 +1932,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 凭借周密的准备、全面细致的培训以及全体队员的努力，越南代表队取得优异成绩，延续了参赛十多年来的良好传统。2025年，代表首都河内参加在俄罗斯联邦举行的国际青少年科学奥林匹克竞赛的6名学生也全部获得奖牌，其中包括3枚银牌和3枚铜牌。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
 
@@ -2150,7 +2150,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 12月4日至6日，苗村共接待来自河内、海防、谅山、兴安、太原等地的游客3000余人次。这一活动为当地提供了推介自然风光和少数民族文化特色的契机，尤其是将旅游活动与农产品推广、销售相结合，有助于增加当地居民收入。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fct-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fgd.jpg&q=75"></div>
 
@@ -2424,7 +2424,7 @@ TTDI是一套用于评估各项因素和政策的指标体系，旨在衡量这�
 
 由285名运动员和56名教练员组成的北宁市体育代表团在29个比赛项目参加角逐。北宁市体育代表团所制定的目标是夺得90多枚奖牌，其中起码摘下30枚金牌，跻身本届全运会奖牌榜上前十位。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh6.jpg&q=75"></div>
 

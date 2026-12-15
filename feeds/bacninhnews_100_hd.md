@@ -1028,7 +1028,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fgd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
 
@@ -1932,7 +1932,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 凭借周密的准备、全面细致的培训以及全体队员的努力，越南代表队取得优异成绩，延续了参赛十多年来的良好传统。2025年，代表首都河内参加在俄罗斯联邦举行的国际青少年科学奥林匹克竞赛的6名学生也全部获得奖牌，其中包括3枚银牌和3枚铜牌。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
 
@@ -1952,7 +1952,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 （北宁报网）值此第五届全球海外越南人会议之际，杰出侨胞代表团及外交部海外越南人国家委员会干部12月10日前往北宁市参观，了解国家级特殊遗迹都祠（亦叫古法殿）并体验当地传统文化空间。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg&q=75"></div>
 
 各位代表和杰出侨胞在都祠国家特别遗迹敬香。
 
@@ -2022,7 +2022,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 联合国教科及组织驻越南首席代表乔纳森·贝克(Jonathan Baker)先生强调，在越南将科学技术、创新和数字化转型确定为国家发展的重点领域，并贯彻落实第57号决议精神的背景下，女性科学家在提升国家科学能力、推动可持续发展方面发挥着至关重要的作用。 乔纳森·贝克重申，该组织承诺将继续与越南携手合作，建设包容性的科学环境，为女性平等追求科学事业、引领创新创造提供机会。(完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/chu-kou-erjpg-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fchu-kou-erjpg-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl.jpg&q=75"></div>
 

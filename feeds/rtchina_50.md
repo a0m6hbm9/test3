@@ -34,7 +34,7 @@
 
 12月14日，据日本媒体报道，日本政府很可能放弃在修订三份安保文件时，为无核三原则中的“不运进核武器”原则设置紧急情况例外条款。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b21222f38da3ce8f806c2d4.png?w=800&ssl=1&quality=75" alt="日媒：日本或放弃为无核三原则设置例外"></div><p align="center"><em>日媒：日本或放弃为无核三原则设置例外</em></p>
+<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b21222f38da3ce8f806c2d4.png?w=800&ssl=1&quality=70" alt="日媒：日本或放弃为无核三原则设置例外"></div><p align="center"><em>日媒：日本或放弃为无核三原则设置例外</em></p>
 
 据日本执政党消息人士透露，日本政府在自民党安全保障调查会干部会议上提交了修订草案，其中明确将维持无核三原则，但未提及例外条款。
 
@@ -52,7 +52,7 @@
 
 12月14日，哈萨克斯坦总统托卡耶夫在美国迈阿密举行的二十国集团（G20）峰会上表示，哈萨克斯坦愿意参与“特朗普国际和平与繁荣之路”（TRIPP）项目建设。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b21212b96a9bc22170ab4d4.png?w=800&ssl=1&quality=75" alt="托卡耶夫：哈萨克斯坦愿参与特朗普和平项目"></div><p align="center"><em>托卡耶夫：哈萨克斯坦愿参与特朗普和平项目</em></p>
+<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b21212b96a9bc22170ab4d4.png?w=800&ssl=1&quality=70" alt="托卡耶夫：哈萨克斯坦愿参与特朗普和平项目"></div><p align="center"><em>托卡耶夫：哈萨克斯坦愿参与特朗普和平项目</em></p>
 
 托卡耶夫指出，哈萨克斯坦地处多条重要运输和贸易走廊的交汇处，包括中国的“一带一路”倡议、中间走廊及“南北”运输走廊。
 
@@ -298,7 +298,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 当地时间12月14日，德国总理默茨对俄罗斯总统普京以视频连线方式出席G20峰会表示不满。随后，俄罗斯外交部发言人扎哈罗娃就默茨这一“临床案例”发表了犀利的评价。
 
-<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b211da5265cc8550b0357d5.png?w=800&ssl=1&quality=75" alt="扎哈罗娃犀利点评德国总理的“病情”"></div><p align="center"><em>扎哈罗娃犀利点评德国总理的“病情”</em></p>
+<div align="center"><img src="https://i3.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b211da5265cc8550b0357d5.png?w=800&ssl=1&quality=70" alt="扎哈罗娃犀利点评德国总理的“病情”"></div><p align="center"><em>扎哈罗娃犀利点评德国总理的“病情”</em></p>
 
 扎哈罗娃首先解释道：“峰会前夕，特朗普与普京进行了通话，他建议普京通过视频连线发表讲话。普京的做法正是身为G20轮值主席的美国总统所要求的。与此同时，被普京特意派往迈阿密的拉夫罗夫就在峰会现场。”
 

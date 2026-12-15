@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T11:15:07+00:00</updated>
+  <updated>2026-12-15T12:06:41+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
-    <updated>2026-12-15T10:48:53+00:00</updated>
+    <updated>2026-12-15T11:52:01+00:00</updated>
     <content type="html"><![CDATA[<p>An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
-    <published>2026-12-15T10:48:53+00:00</published>
+    <published>2026-12-15T11:52:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[UK stance on Ukraine unchanged, Burnham says after Johnson criticism]]></title>
-    <updated>2026-12-15T11:06:26+00:00</updated>
-    <content type="html"><![CDATA[<p>PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
+    <updated>2026-12-15T11:43:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
-    <published>2026-12-15T11:06:26+00:00</published>
+    <summary><![CDATA[Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
+    <published>2026-12-15T11:43:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss</id>
@@ -61,16 +61,6 @@
     <published>2026-12-15T07:42:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Nurses and midwives warned off snooping patient records]]></title>
-    <updated>2026-12-15T11:00:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.]]></summary>
-    <published>2026-12-15T11:00:43+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Oklahoma town reels after police force quits following violent traffic stop]]></title>
     <updated>2026-12-15T11:00:17+00:00</updated>
@@ -79,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.]]></summary>
     <published>2026-12-15T11:00:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Clare Balding named as new Desert Island Discs presenter]]></title>
+    <updated>2026-12-15T12:02:10+00:00</updated>
+    <content type="html"><![CDATA[<p>The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.]]></summary>
+    <published>2026-12-15T12:02:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -91,14 +91,14 @@
     <published>2026-12-14T18:03:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[UK 2030 electric vehicle sales target to be cut by government]]></title>
-    <updated>2026-12-15T09:31:02+00:00</updated>
-    <content type="html"><![CDATA[<p>New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
+    <id>https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Nurses and midwives warned off snooping patient records]]></title>
+    <updated>2026-12-15T11:00:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
-    <published>2026-12-15T09:31:02+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.]]></summary>
+    <published>2026-12-15T11:00:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -111,24 +111,24 @@
     <published>2026-12-15T10:49:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Pay growth fails to outstrip price rises for first time in more than three years]]></title>
-    <updated>2026-12-15T08:44:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
+    <id>https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Man found guilty of murdering friend whose body was found in freezer]]></title>
+    <updated>2026-12-15T12:04:28+00:00</updated>
+    <content type="html"><![CDATA[<p>A man has been found guilty of murdering his friend and keeping her body in his freezer.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.]]></summary>
-    <published>2026-12-15T08:44:20+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A man has been found guilty of murdering his friend and keeping her body in his freezer.]]></summary>
+    <published>2026-12-15T12:04:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
-    <updated>2026-12-14T23:27:58+00:00</updated>
+    <updated>2026-12-15T12:06:41+00:00</updated>
     <content type="html"><![CDATA[<p>The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></summary>
-    <published>2026-12-14T23:27:58+00:00</published>
+    <published>2026-12-15T12:06:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -139,6 +139,16 @@
     <link href="https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.]]></summary>
     <published>2026-12-15T06:32:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Car finance compensation payments explained]]></title>
+    <updated>2026-12-15T11:07:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.]]></summary>
+    <published>2026-12-15T11:07:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -181,16 +191,6 @@
     <published>2026-12-15T00:55:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Will the Nvidia scandal help rival chip makers?]]></title>
-    <updated>2026-12-15T00:03:13+00:00</updated>
-    <content type="html"><![CDATA[<p>With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?]]></summary>
-    <published>2026-12-15T00:03:13+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Hull's winning streak is longest in Premier League - and sums up its unpredictability]]></title>
     <updated>2026-12-14T23:10:23+00:00</updated>
@@ -201,34 +201,34 @@
     <published>2026-12-14T23:10:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[First major redesign of euro banknotes revealed]]></title>
-    <updated>2026-12-15T02:21:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.
+    <id>https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Watch: Massive search operation for 50 miners after explosion in West Bengal]]></title>
+    <updated>2026-12-15T11:15:07+00:00</updated>
+    <content type="html"><![CDATA[<p>The workers became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.]]></summary>
-    <published>2026-12-15T02:21:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The workers became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.]]></summary>
+    <published>2026-12-15T11:15:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Guterres laments deepening conflict and division in farewell to United Nations]]></title>
-    <updated>2026-12-15T02:18:29+00:00</updated>
-    <content type="html"><![CDATA[<p>There is still no successor for the Secretary General, who leaves the role at the end of this month.
+    <id>https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Pay growth fails to outstrip price rises for first time in more than three years]]></title>
+    <updated>2026-12-15T08:44:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[There is still no successor for the Secretary General, who leaves the role at the end of this month.]]></summary>
-    <published>2026-12-15T02:18:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.]]></summary>
+    <published>2026-12-15T08:44:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Equality body says it will not take action against Greens over 'Zionism is racism' motion]]></title>
-    <updated>2026-12-15T09:32:19+00:00</updated>
-    <content type="html"><![CDATA[<p>The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
+    <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[UK 2030 electric vehicle sales target to be cut by government]]></title>
+    <updated>2026-12-15T09:31:02+00:00</updated>
+    <content type="html"><![CDATA[<p>New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.]]></summary>
-    <published>2026-12-15T09:32:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
+    <published>2026-12-15T09:31:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -241,14 +241,24 @@
     <published>2026-12-15T11:08:09+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Watch: Massive search operation after mine explosion in West Bengal]]></title>
-    <updated>2026-12-15T11:15:07+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.
+    <id>https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[First major redesign of euro banknotes revealed]]></title>
+    <updated>2026-12-15T02:21:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.]]></summary>
-    <published>2026-12-15T11:15:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.]]></summary>
+    <published>2026-12-15T02:21:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Equality body says it will not take action against Greens over 'Zionism is racism' motion]]></title>
+    <updated>2026-12-15T09:32:19+00:00</updated>
+    <content type="html"><![CDATA[<p>The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.]]></summary>
+    <published>2026-12-15T09:32:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm62pywek7lzo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -261,16 +271,6 @@
     <published>2026-12-15T10:17:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94]]></title>
-    <updated>2026-12-15T04:14:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.]]></summary>
-    <published>2026-12-15T04:14:31+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Download now]]></title>
     <updated>2025-04-30T14:04:28+00:00</updated>
@@ -281,14 +281,14 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&amp;at_campaign=Love_Naturally&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0033h1s&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Love_Naturally&amp;at_bbc_team=BBC</id>
-    <title><![CDATA[A Richard Curtis rom-com played out in the animal kingdom]]></title>
-    <updated>2026-11-27T06:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Richard Curtis brings the romcom to the natural world.
+    <id>https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&amp;at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0032v2h&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&amp;at_bbc_team=BBC&amp;at_creation=News</id>
+    <title><![CDATA[How did poison get into the drinks that killed a couple in Vietnam?]]></title>
+    <updated>2026-12-05T06:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&amp;at_campaign=Love_Naturally&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0033h1s&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Love_Naturally&amp;at_bbc_team=BBC"/>
-    <summary><![CDATA[Richard Curtis brings the romcom to the natural world.]]></summary>
-    <published>2026-11-27T06:00:00+00:00</published>
+    <link href="https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&amp;at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0032v2h&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&amp;at_bbc_team=BBC&amp;at_creation=News"/>
+    <summary><![CDATA[How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.]]></summary>
+    <published>2026-12-05T06:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss</id>

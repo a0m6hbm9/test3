@@ -1,3 +1,43 @@
+### 涉转运英伟达芯片 被美起诉商人邵树伟辞去利通电子董事长等职务
+
+*2026-12-15 10:43｜更新：2026-12-15 12:28｜弗林*
+
+江苏利通电子股份有限公司（以下简称利通电子）周二（15日）发布公告称，邵树伟因个人原因，申请辞去公司第四届董事会董事长、董事、董事会战略委员会主任委员、董事会提名委员会委员职务，辞职后，邵树伟不再担任公司及子公司任何职务，仍为公司实际控制人之一。本月8日，美国司法部发布了一份解封的替代起诉书，指控邵树伟、超微电脑联合创办人廖益贤及前驻台销售经理张瑞沧和他人合谋，将集成了英伟达尖端技术的高性能计算机服务器转运至中国，此举违反了美国的出口管制法律。
+
+发表时间： 15/12/2026 - 11:43 更改时间： 15/12/2026 - 13:28
+
+<div align="center"><img src="https://s.rfi.fr/media/display/1bcb27f0-f874-11f1-9e71-833189f0ed14/w:1024/p:16x9/Capture-3832.jpg" alt="美国司法部公布的邵树伟和廖益贤资料图片"></div><p align="center"><em>美国司法部公布的邵树伟和廖益贤资料图片</em></p>
+
+美国司法部公布的邵树伟和廖益贤资料图片 © 网络图片
+
+廖张二人此前已于今年3月在纽约南区联邦地区法院被起诉，被控参与了该非法计划。他们被指控在受雇于超微电脑期间，非法将价值约25亿美元、集成了英伟达图形处理器（GPU）的服务器转运至中国。
+
+利通电子发布的上述公告指出，董事会于近日收到公司董事长邵树伟先生、副总裁（亦称“副总经理”）史旭平先生提交的书面辞职报告。公告提到，史旭平因公司内部工作调整，申请辞去公司副总裁职务，辞职后，史旭平仍为公司实际控制人之一，继续在公司担任相关职务。
+
+公告披露，利通电子“于2026年12月15日召开第四届董事会第十次会议，审议通过《关于补选史旭平先生为第四届董事会非独立董事的议案》，同意提名史旭平先生为公司第四届董事会非独立董事候选人，任期自公司股东会选举通过之日起至第四届董事会届满之日止。上述事项已经公司董事会提名委员会审议通过，该事项尚需提交股东会审议”。
+
+公告指出，截至其披露日，邵树伟直接持有利通电子股份132,848,016股，占公司总股本的36.23%，间接持有公司股份4,486,440股，占公司总股本的1.22%，合计持有137,334,456股，占公司总股本的37.45%。史旭平持有利通电子股份2,744,000股，占公司总股本的0.75%。
+
+公告还提到：“史旭平先生系持股5%以上股东邵秋萍之配偶，公司实际控制人之一邵树伟之妹夫；邵树伟、邵秋萍、邵培生、史旭平为公司实际控制人及一致行动人”。
+
+美国司法部上周二公布的新闻稿称，现年52岁的邵树伟拥有并经营着多家公司，其中包括一家为中国导弹和雷达系统开发组件的企业——与廖益贤及张瑞沧合谋实施了这一阴谋。据指控，邵树伟与总部位于新加坡的Megaspeed International Pte. Ltd.（简称Megaspeed）开展合作；该公司表面上提供合法的云计算服务，实则协助将受美方出口管制的技术转运至中国。
+
+Megaspeed曾于上月表示，英伟达首席执行官黄仁勋的婚外情对象、中国女商人黄乐已于2025年8月30日离职，且“目前在公司内已无任何职务”，但并未明确她此前担任的具体职位。美国调查人员则称黄乐曾任Megaspeed首席执行官。
+
+美国司法部指，在此角色中，邵树伟为Megaspeed及其客户采购配备英伟达图形处理器的服务器提供资金，并协调将这些设备转运至中国，此举违反了美国的出口管制法律。邵树伟利用其名下的公司作为掩护，隐瞒了其所下的服务器订单实际上是代表Megaspeed及中国客户，其中包括一家与中国军方有关联的科技企业集团，即“企业集团-1”进行采购的事实。
+
+美国司法部长布兰奇（Todd Blanche）在新闻稿中表示，过去一年多来，美国司法部在与商务部及联邦调查局（FBI）的协作下，一直在调查本案中涉嫌违反美国出口管制法律的行为。
+
+布兰奇称：“据指控，邵树伟负责协调将英伟达图形处理器运往中国，并利用其名下公司作为掩护，隐瞒了其所下的服务器订单实际上是代表Megaspeed公司及中国客户进行采购的事实。为维护国家安全并保护美国关键技术，美国司法部将对违反出口管制规定的行为展开调查并予以起诉”。
+
+纽约南区联邦检察官麦克唐纳（Jamie McDonald）则称：“根据本替代起诉书，邵树伟代表Megaspeed公司，与美国一家大型服务器制造商的联合创办及一名销售经理相互勾结，采购了大量美国技术产品并将其转运至中国。这些被告采购了集成有英伟达敏感技术的服务器，并代表Megaspeed及其客户——其中包括与中国军方有关联的客户——将这些设备转运至中国。此类非法转运行为对美国国家安全构成了重大威胁，必须予以制止”。
+
+美国司法部发布上述消息的两天后，利通电子于上周四（10日）表示，“目前公司经营正常，包括董事长在内的全体董事、高管都正常履职。后续公司与邵树伟先生会持续关注报导事项的进展，及时履行信披义务。邵树伟先生个人不排除通过法律手段坚 决维护自身合法权益”。利通电子并称，“要澄清的是，公司与公司海外子公司始终坚持合法经营，严格遵守我国及子公司所在国法律、法规，开展经营活动”。
+
+標籤：中国、科技、美国、国际
+
+
+---
 ### 不畏中国报复威胁 欧洲议会议员支持“欧洲制造”等相关规定
 
 *2026-12-15 10:30｜罗拉*
@@ -6,7 +46,7 @@
 
 发表时间： 15/12/2026 - 11:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff057b4d8-d6d9-11f0-b73f-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FUne-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png&q=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
 
 欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
 
@@ -30,7 +70,7 @@
 
 发表时间： 15/12/2026 - 11:18 更改时间： 15/12/2026 - 11:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c5c7ea2-f870-11f1-8444-85715af6f68d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T171524Z-984914927-RC2T7PA2ST23-RTRMADP-3-G20-SUMMIT-1.jpg&q=75" alt="12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。"></div><p align="center"><em>12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/6c5c7ea2-f870-11f1-8444-85715af6f68d/w:1024/p:16x9/2026-12-14T171524Z-984914927-RC2T7PA2ST23-RTRMADP-3-G20-SUMMIT-1.jpg" alt="12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。"></div><p align="center"><em>12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。</em></p>
 
 12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。 © 路透社图片
 
@@ -90,7 +130,7 @@
 
 发表时间： 15/12/2026 - 09:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffa0a8592-ecdb-11f0-b49c-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F2025-12-31T011553Z-827378250-RC2NFGAYZT27-RTRMADP-3-BYTEDANCE-NVIDIA-CHIPS.jpg&q=75" alt="Illustration shows Nvidia logo and Chinese flag"></div><p align="center"><em>Illustration shows Nvidia logo and Chinese flag</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fa0a8592-ecdb-11f0-b49c-005056bf30b7/w:1024/p:16x9/2025-12-31T011553Z-827378250-RC2NFGAYZT27-RTRMADP-3-BYTEDANCE-NVIDIA-CHIPS.jpg?w=1200&ssl=1&quality=75" alt="Illustration shows Nvidia logo and Chinese flag"></div><p align="center"><em>Illustration shows Nvidia logo and Chinese flag</em></p>
 
 Illustration shows Nvidia logo and Chinese flag REUTERS - Dado Ruvic
 
@@ -120,7 +160,7 @@ Illustration shows Nvidia logo and Chinese flag REUTERS - Dado Ruvic
 
 发表时间： 15/12/2026 - 08:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff503d702-f85a-11f1-854a-69cf48cc74da%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026."></div><p align="center"><em>Japan&#x27;s Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China&#x27;s President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders&#x27; Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f503d702-f85a-11f1-854a-69cf48cc74da/w:1024/p:16x9/2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026."></div><p align="center"><em>Japan&#x27;s Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China&#x27;s President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders&#x27; Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026.</em></p>
 
 Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026. via REUTERS - OLI SCARFF
 
@@ -156,7 +196,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 发表时间： 15/12/2026 - 09:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff17a5ff4-f0dd-11f1-9bee-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg&q=75" alt="2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f17a5ff4-f0dd-11f1-9bee-bb901a9e300d/w:1024/p:16x9/2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg?w=1200&ssl=1&quality=75" alt="2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
 
 2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。 © 路透社图片
 
@@ -190,7 +230,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 发表时间： 15/12/2026 - 08:20 更改时间： 15/12/2026 - 09:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff9a0e0ca-f7dd-11f1-a5b2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26348596603417.jpg&q=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f9a0e0ca-f7dd-11f1-a5b2-af8654021c81/w:1024/p:16x9/AP26348596603417.jpg?w=1200&ssl=1&quality=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
 
 12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。 © 美联社图片
 
@@ -210,29 +250,65 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 
 ---
-### 驻港公司三连升 今年升7% 李家超：超出「香港一五」目标
+### 欧盟放行特斯拉辅助驾驶系统　可望全境推出
 
-*2026-12-15 07:15｜香港特约记者 麦燕庭*
+*2026-12-15 12:02｜RFI - 法国国际广播电台*
 
-香港政府公布，今年母公司在中国内地及海外的驻港公司数目达到11810间，按年上升7%，连续三年创新高，亦超出《香港第一个五年规划》订定年增4%至5%的指标。另外，香港初创企业数目亦达到超过 5654间，按年增加8%。当局认为，结果反映全球企业对香港投资意欲增强，对本地的营商前景充满信心。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 15/12/2026 - 08:15
+欧盟放行特斯拉辅助驾驶系统 可望全境推出
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F33377c44-f857-11f1-a93f-81092073cb3d%2Fw%3A1024%2Fp%3A16x9%2F15-12-%25E9%25A9%25BB%25E6%25B8%25AF%25E5%2585%25AC%25E5%258F%25B8%25E6%2595%25B0%25E7%259B%25AE%25E8%25BF%259E%25E7%25BB%25AD%25E4%25B8%2589%25E5%25B9%25B4%25E5%2588%259B%25E6%2596%25B0%25E9%25AB%2598-%25E8%2581%2598%25E7%2594%25A8%25E4%25BA%25BA%25E6%2595%25B0%25E5%25A2%259E%25E5%25B9%2585%25E5%2588%2599%25E4%25B8%258D%25E5%258F%258A%25E4%25BC%2581%25E4%25B8%259A%25E6%2595%25B0%25E7%259B%25AE%25E5%25A2%259E%25E5%25B9%2585-%25E7%25BD%2591%25E4%25B8%258A%25E8%25B5%2584%25E6%2596%2599%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。"></div><p align="center"><em>驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。</em></p>
+（法新社布鲁塞尔15日电） 欧盟执行委员会（European Commission）发言人表示，欧盟各国今天批准美国电动车大厂特斯拉（Tesla）在欧盟各国推出车用辅助驾驶软体。
 
-驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。 © 网上资料图片
+将 RFI 添加到 Google 收藏夹中
 
-香港特首李家超今(15日)早出席香港工商业奖颁奖典礼致词时率先公布上述消息，并指出，在这些驻港公司当中，来自传统经济体和新兴经济体的公司数目均有上升；若以地域划分，来自中东的公司大升 19%丶新加坡和中国内地公司同样增加 14%丶澳洲公司增加近一成丶瑞士公司增加9%丶美国公司增加6%。
+以便在搜索结果中优先显示 RFI 的内容。
 
-但若以数量计算，则中国内地的公司数量最多，今年达到3530间；其次是美国(1640间)丶日本(1550间)丶英国(780间)及新加坡(680间)。
+法新社报导，这套系统目前已在美国数百万辆特斯拉汽车上使用，但此前在欧洲仅有荷兰批准这项技术。
 
-若按业务划分，在首五大行业中，资讯科技服务业(690间)和金融及银行业(2700间)的升幅最高，分别上升 23%和 13%。但纯以数量计算，驻港公司数目最多的，仍是进出口贸易丶批发及零售业，有5310间。
 
-以雇用人口计算，所有驻港公司雇用人数达到52.2万人，按年上升约3%。至於企业升幅更大的初创企业，总雇用人数逾2万人，五年间增长38%，平均年增逾7%。
+---
+### AI投资疑虑再起 亚股收低
 
-李家超认为，数据反映环球投资者对香港的信心有增无减，为「香港一五」下，巩固提升香港国际金融中心地位和加快建设国际创新科技中心的工作，注入强大动力，港府将继续全力引进更多外资企业，促进海内外企业发挥联同效应。
+*2026-12-15 11:32｜RFI - 法国国际广播电台*
 
-標籤：香港、经济、贸易、港台
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社香港15日电） 股市的人工智慧（AI）题材近几个月来笼罩的可靠性疑虑再度浮现，加上投资人预期可能还有更多升息行动，对投资构成压力，亚洲股市今天跟随昨晚美国股市行情走跌。
+
+发表时间： 15/12/2026 - 12:32
+
+科技股昨天卖压暂歇后，今天再度成为投资人脱手目标，因对于业者获利能力及兴建资料中心等关键基础设施的融资成本攀升感到担忧。
+
+市场观察家另指出，即将上任的美国新一届国会在民主党主导下，可能对AI加强监管。这或许可说明，为何兴建资料中心及提供AI算力的美国科技业巨擘甲骨文（Oracle）公布的营收优于预期，却未能支撑股市。
+
+此外，美国通货膨胀率仍远高于美国联邦准备理事会（Fed）的2%目标，联准会上周已采取今年来第2度升息，并暗示明年至少还会再升息2次。
+
+几名联准会官员此后也表明将继续推动升息。这令投资人担心利率走扬恐持续更久，造成企业贷款投资时面临更高成本。
+
+AI题材投资重要指标首尔和台北股市今天收盘皆挫低逾2%，东京股市收跌0.8%，香港股市挫跌0.9%，上海股市收低0.1%，雪梨、新加坡、曼谷和雅加达股市也收跌。
+
+
+---
+### 俄乌将大规模换俘　预计周二与周三进行
+
+*2026-12-15 11:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社莫斯科15日电） 白俄罗斯国营通讯社报导，俄罗斯与乌克兰根据11月最新一轮直接谈判所达成协议，预计今明两天在白俄罗斯进行大规模换俘。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+白俄罗斯通讯社（Belta）今天在通讯软体Telegram表示：「俄罗斯与乌克兰之间最大规模换俘行动，将于12月15日及16日在白俄罗斯进行。」
+
+该通讯社发布的影片显示，俄罗斯人权专员兰特拉托娃（Yana Lantratova）搭机抵达白俄东南部戈麦（Gomel）机场，准备执行换俘。
+
+克里姆林宫（Kremlin）11日指出，俄罗斯总统普丁（Vladimir Putin）与美国总统川普（Donald Trump）通话时，提议于圣诞节前换俘。
+
+川普则在自家社群平台「真实社群」（Truth Social）宣布，俄乌双方将各自释放1702名战俘。
 
 
 ---
@@ -290,77 +366,29 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 
 ---
-### 英相柏南：中国总理访英期间　将获英王邀请访行宫
+### 驻港公司三连升 今年升7% 李家超：超出「香港一五」目标
 
-*2026-12-15 09:01｜RFI - 法国国际广播电台*
+*2026-12-15 07:15｜香港特约记者 麦燕庭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+香港政府公布，今年母公司在中国内地及海外的驻港公司数目达到11810间，按年上升7%，连续三年创新高，亦超出《香港第一个五年规划》订定年增4%至5%的指标。另外，香港初创企业数目亦达到超过 5654间，按年增加8%。当局认为，结果反映全球企业对香港投资意欲增强，对本地的营商前景充满信心。
 
-英相柏南：中国总理访英期间 将获英王邀请访行宫
+发表时间： 15/12/2026 - 08:15
 
-（法新社伦敦14日电） 英国首相柏南今天宣布，英王查尔斯三世（King Charles III）将于中国国务院总理李强下个月访问英国期间，邀请他前往位于苏格兰的王室行宫巴尔莫勒尔堡。
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/33377c44-f857-11f1-a93f-81092073cb3d/w:1024/p:16x9/15-12-%E9%A9%BB%E6%B8%AF%E5%85%AC%E5%8F%B8%E6%95%B0%E7%9B%AE%E8%BF%9E%E7%BB%AD%E4%B8%89%E5%B9%B4%E5%88%9B%E6%96%B0%E9%AB%98-%E8%81%98%E7%94%A8%E4%BA%BA%E6%95%B0%E5%A2%9E%E5%B9%85%E5%88%99%E4%B8%8D%E5%8F%8A%E4%BC%81%E4%B8%9A%E6%95%B0%E7%9B%AE%E5%A2%9E%E5%B9%85-%E7%BD%91%E4%B8%8A%E8%B5%84%E6%96%99%E5%9B%BE%E7%89%87.jpg?w=1200&ssl=1&quality=75" alt="驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。"></div><p align="center"><em>驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。</em></p>
 
-将 RFI 添加到 Google 收藏夹中
+驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。 © 网上资料图片
 
-以便在搜索结果中优先显示 RFI 的内容。
+香港特首李家超今(15日)早出席香港工商业奖颁奖典礼致词时率先公布上述消息，并指出，在这些驻港公司当中，来自传统经济体和新兴经济体的公司数目均有上升；若以地域划分，来自中东的公司大升 19%丶新加坡和中国内地公司同样增加 14%丶澳洲公司增加近一成丶瑞士公司增加9%丶美国公司增加6%。
 
-李强将成为2015年中国国家主席习近平访英以来，访问英国的最高层级中国官员，此举显示双方均有意修复两国关系。
+但若以数量计算，则中国内地的公司数量最多，今年达到3530间；其次是美国(1640间)丶日本(1550间)丶英国(780间)及新加坡(680间)。
 
-柏南（Andy Burnham）在美国佛罗里达州举行的20国集团（G20）领袖峰会场边向习近平表示：「今天这场会晤之后，双方发展关系的下一步，将是明年1月中国国务院总理李强访问英国。我非常高兴今天能亲自与您会面。」
+若按业务划分，在首五大行业中，资讯科技服务业(690间)和金融及银行业(2700间)的升幅最高，分别上升 23%和 13%。但纯以数量计算，驻港公司数目最多的，仍是进出口贸易丶批发及零售业，有5310间。
 
-柏纳姆还告诉习近平，英王将邀请李强总理前往苏格兰的巴尔莫勒尔堡（Balmoral Castle）。
+以雇用人口计算，所有驻港公司雇用人数达到52.2万人，按年上升约3%。至於企业升幅更大的初创企业，总雇用人数逾2万人，五年间增长38%，平均年增逾7%。
 
+李家超认为，数据反映环球投资者对香港的信心有增无减，为「香港一五」下，巩固提升香港国际金融中心地位和加快建设国际创新科技中心的工作，注入强大动力，港府将继续全力引进更多外资企业，促进海内外企业发挥联同效应。
 
----
-### 双城论坛明天登场　上海副市长卢山率团抵台
-
-*2026-12-15 08:31｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-双城论坛明天登场 上海副市长卢山率团抵台
-
-（法新社台北15日电） 台北市政府主办的「双城论坛」明天登场，上海市副市长卢山今天率团抵达松山机场，面对媒体询问均未回应，仅微笑挥手；而机场外有民众抗议。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-法新社报导，「双城论坛」由上海市与台北市轮流主办，台湾禁止上海市台办正副主任入境，引发争议。这是论坛自2010年创办以来首见的情形。
-
-中国国务院台湾事务办公室发言人朱凤莲指控台北「蓄意设置重重障碍」，阻挠论坛举行。
-
-不过，台湾主管中国事务政策的大陆委员会驳斥这项指控，表示已核准约100名代表团成员来台。
-
-
----
-### 英相柏南：AI恐数周内酿重大事故
-
-*2026-12-15 07:01｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社佛州多罗14日电） 英国首相柏南今天表示，英国将把制定全球人工智慧（AI）规范列为「当务之急」；他并警告，世界「可能再过几周」就会发生AI引发的危险事故。
-
-发表时间： 15/12/2026 - 08:01
-
-柏南（Andy Burnham）在美国佛罗里达州举行的20国集团（G20）峰会上重申，英国明年接任G20轮值主席国并争取达成国际协议时，将把AI安全置于施政最优先重心。
-
-柏南今天在峰会场边告诉包括法新社在内的媒体：「我很高兴做了这个决定，因为这件事正变得日益迫切。」
-
-他说：「我昨晚确实与AI产业的领袖人物会面，很明显，我们距离一场相当危险的事故可能只剩几个月、甚至几周。」
-
-「这正是人们的担忧，因此我们确实必须采取行动。」
-
-柏南的看法在G20峰会上获得多位欧洲领袖呼应，包括芬兰总统史塔布（Alexander Stubb）与巴西总统鲁拉（Luiz Inacio Lula da Silva）。
-
-鲁拉警告，目前缺乏AI监管无异于「灾难的温床」。
-
-然而，这使他们与峰会东道主美国总统川普立场相左；川普更倾向让创新业者自律。
-
-柏南稍早致词时警告G20领袖，若在「灾难性事件」发生之际，公众对这项技术失去信任，AI为人类带来的「惊人效益」恐将化为乌有。
-
-他指出：「我们都知道，这是全球许多人日益增长的担忧。因此英国担任轮值主席国期间，将把这件事列为当务之急。」
+標籤：香港、经济、贸易、港台
 
 
 ---
@@ -368,13 +396,13 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 *2026-12-15 00:11｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 01:11
 
 俄罗斯总统普京通过视频方式远程参加G20峰会，欧洲各国领导人团结一致，纷纷呼吁普京结束乌克兰战争。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=1200&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -428,7 +456,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 发表时间： 14/12/2026 - 23:45 更改时间： 15/12/2026 - 00:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0f68f040-f79e-11f1-9318-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26348146042603.jpg&q=75" alt="甘肃会宁县地震已造成6４人死亡。"></div><p align="center"><em>甘肃会宁县地震已造成6４人死亡。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0f68f040-f79e-11f1-9318-79671445f994/w:1024/p:16x9/AP26348146042603.jpg?w=1200&ssl=1&quality=75" alt="甘肃会宁县地震已造成6４人死亡。"></div><p align="center"><em>甘肃会宁县地震已造成6４人死亡。</em></p>
 
 甘肃会宁县地震已造成6４人死亡。 Anonymous/Xinhua via AP - Anonymous
 
@@ -464,7 +492,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 发表时间： 14/12/2026 - 21:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb2d2907c-f7ff-11f1-b828-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2FAP23198721856298-1.jpg&q=75" alt="资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b2d2907c-f7ff-11f1-b828-51ed6efca356/w:1024/p:16x9/AP23198721856298-1.jpg?w=1200&ssl=1&quality=75" alt="资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
 
 资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。 © Mosa'ab Elshamy, AP
 
@@ -486,7 +514,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 发表时间： 14/12/2026 - 21:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe990679c-f6c4-11f1-acd2-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-MEI-USA-WDIM-NYJLD-20261212-001-v1-MidRes-NewYorkJackieLiangDemons.jpg&q=75" alt="美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。"></div><p align="center"><em>美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e990679c-f6c4-11f1-acd2-efe0e62d6892/w:1024/p:16x9/AFP-20261213-MEI-USA-WDIM-NYJLD-20261212-001-v1-MidRes-NewYorkJackieLiangDemons.jpg?w=1200&ssl=1&quality=75" alt="美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。"></div><p align="center"><em>美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。</em></p>
 
 美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。 © WALID IBRAHIM / Middle East Images via AFP
 
@@ -542,7 +570,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 发表时间： 14/12/2026 - 20:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb09dadac-f7f3-11f1-b5b8-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T183923Z-893429012-RC21H2AWB3Q8-RTRMADP-3-PEOPLE-RAONI-METUKTIRE.jpg&q=75" alt="资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。"></div><p align="center"><em>资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b09dadac-f7f3-11f1-b5b8-2dd007c79b74/w:1024/p:16x9/2026-12-14T183923Z-893429012-RC21H2AWB3Q8-RTRMADP-3-PEOPLE-RAONI-METUKTIRE.jpg?w=1200&ssl=1&quality=75" alt="资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。"></div><p align="center"><em>资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。</em></p>
 
 资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。 REUTERS - Ueslei Marcelino
 
@@ -564,7 +592,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 发表时间： 14/12/2026 - 20:19 更改时间： 14/12/2026 - 20:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F05782cb4-f7d9-11f1-bac2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T155939Z-1595292631-RC2R7PAZEY3Y-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026."></div><p align="center"><em>Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d&#x27;autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/05782cb4-f7d9-11f1-bac2-af8654021c81/w:1024/p:16x9/2026-12-14T155939Z-1595292631-RC2R7PAZEY3Y-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026."></div><p align="center"><em>Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d&#x27;autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026.</em></p>
 
 Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026. © Jonathan Ernst / Reuters
 
@@ -594,7 +622,7 @@ Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=1200&ssl=1&quality=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -677,46 +705,6 @@ Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres
 法新社指出，自2017年成立以来，CNews累计已收到12次正式警告和13项罚款，总额达到148万欧元，目前仍有其他案件正在审查中。
 
 標籤：法国
-
-
----
-### 欧盟贸易委员指习近平提“贸易不平衡”是重要政治信号
-
-*2026-12-14 17:41｜弗林*
-
-欧盟委员会贸易和经济安全委员谢夫乔维奇（Maros Sefcovic）周一在受访时表示，中方领导人承认与欧盟之间存在贸易失衡，这是一个积极的信号；在欧中贸易谈判进入关键阶段之际，此举或有助于改善谈判氛围。周日，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见了欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。
-
-发表时间： 14/12/2026 - 18:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F60bf7c1a-3847-11f0-b2b3-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP25135277427612.jpg&q=75" alt="欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片"></div><p align="center"><em>欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片</em></p>
-
-欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片 © 美联社图片
-
-中国外交部就会议发布的新闻稿中提到，习近平就推动中欧关系发展提出3点主张：“一是坚持相互尊重，坚定伙伴定位；二是坚持互利合作，妥处经贸摩擦；三是坚持多边主义，展现责任担当”。
-
-其中，习近平表示：“经贸合作是中欧关系的压舱石、推进剂，中欧经贸关系的本质是优势互补、互利共赢，贸易不平衡是发展中的问题，正确解决办法应当是向上平衡、向前发展，推动中欧经贸关系健康稳定发展。双方要把经贸摩擦放到合适位置，通过对话协商找到双赢解决方案”。
-
-欧盟委员会的新闻稿指出，冯德莱恩和科斯塔重申：“欧盟致力于与中国建立一种基于对等和相互尊重、具有建设性、可持续且互惠的关系。他们对欧中贸易投资磋商机制所取得的具体进展表示欢迎，这些磋商旨在解决现存的经贸失衡问题。他们强调，必须尽快将这些进展转化为切实且持久的成果，特别是在市场准入、公平竞争环境以及可靠的供应链等方面。实现更平衡的伙伴关系符合双方利益，对于欧中关系的长期稳固至关重要”。
-
-彭博社报导指，这是习近平在与欧盟领导人会晤时，首次明确提及“贸易不平衡”这一表述。谢夫乔维奇周一向该媒体说道：“习主席承认我们（欧中）确实存在一个问题，并承认贸易平衡的重要性，这是一个非常重要的政治信号”。他补充道，这将“显然有助于我们以更有效的方式来着手应对这一问题”。
-
-欧盟委员会近期公布了一套全面的经济安全措施。这些措施旨在使欧盟能够减少对外国供应商的依赖，加快设置贸易壁垒，并限制市场准入。尽管这些提案并未专门针对中国，但它们标志着欧方在应对中国商品大量涌入，以及中方将经济依赖关系武器化等问题上，采取了力度显著加大的应对举措。
-
-上周，中国商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问时说道：“欧方发布的方案以增强经济安全、实现供应多元化为由，提出多项经贸限制工具，将干扰正常贸易投资秩序，破坏公平竞争，并影响国际产业链供应链稳定”。
-
-该发言人亦称，“中方将密切关注、持续评估欧方相关工具推进情况及对中方影响，并将坚决维护自身正当权益”。
-
-11月份，欧盟对华贸易逆差扩大至348亿美元，创下历史新高，较上年同期增长39%。今年前11个月，中国在全球范围内的贸易顺差也达到1.16万亿美元，同样创下历史新高；这种日益加剧的不平衡状况，正促使欧方采取行动。
-
-谢夫乔维奇说道：“对于中方领导层而言，现在应该很清楚，我们之间存在一个问题”。大量廉价中国商品涌入，正日益威胁到欧洲的制造商——其影响范围已不仅限于汽车行业，还波及化工和机械等领域。柏林方面多年来一直主张对北京采取更温和的态度，但随着德国工业基础承受的压力与日俱增，德方如今已加入法国的行列，共同推动欧盟建立更有力的贸易工具。
-
-谢夫乔维奇定于明年1月与中国商务部长王文涛举行部长级视频会议，再于3月份参加欧中贸易投资磋商机制第三次例会。欧盟正寻求在今年10月达成的一项协议基础上进一步行动——该协议旨在限制中国混合动力汽车的销售——但中方抵制将此类协议推广至其他领域的做法。
-
-谢夫乔维奇表示，对于机械、化工产品、摩托车或家具等其他面临压力的领域，可能需要采取“不同的方式”。他解释说，混动车的情况仅涉及两类产品，而“这里所涉及的税目可能多达数十甚至上百个；鉴于产品种类极其繁多，很难对所有产品采取相同的方式”。
-
-谢夫乔维奇周一说道：“对我而言，重要的是我们能找到一种解决方案，以调节中国向欧洲的出口”。
-
-標籤：欧洲联盟、中国、贸易、经贸
 
 
 ---
@@ -918,6 +906,46 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 
 ---
+### 欧盟贸易委员指习近平提“贸易不平衡”是重要政治信号
+
+*2026-12-14 17:41｜弗林*
+
+欧盟委员会贸易和经济安全委员谢夫乔维奇（Maros Sefcovic）周一在受访时表示，中方领导人承认与欧盟之间存在贸易失衡，这是一个积极的信号；在欧中贸易谈判进入关键阶段之际，此举或有助于改善谈判氛围。周日，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见了欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。
+
+发表时间： 14/12/2026 - 18:41
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/60bf7c1a-3847-11f0-b2b3-005056bf30b7/w:1024/p:16x9/AP25135277427612.jpg?w=1200&ssl=1&quality=75" alt="欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片"></div><p align="center"><em>欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片</em></p>
+
+欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片 © 美联社图片
+
+中国外交部就会议发布的新闻稿中提到，习近平就推动中欧关系发展提出3点主张：“一是坚持相互尊重，坚定伙伴定位；二是坚持互利合作，妥处经贸摩擦；三是坚持多边主义，展现责任担当”。
+
+其中，习近平表示：“经贸合作是中欧关系的压舱石、推进剂，中欧经贸关系的本质是优势互补、互利共赢，贸易不平衡是发展中的问题，正确解决办法应当是向上平衡、向前发展，推动中欧经贸关系健康稳定发展。双方要把经贸摩擦放到合适位置，通过对话协商找到双赢解决方案”。
+
+欧盟委员会的新闻稿指出，冯德莱恩和科斯塔重申：“欧盟致力于与中国建立一种基于对等和相互尊重、具有建设性、可持续且互惠的关系。他们对欧中贸易投资磋商机制所取得的具体进展表示欢迎，这些磋商旨在解决现存的经贸失衡问题。他们强调，必须尽快将这些进展转化为切实且持久的成果，特别是在市场准入、公平竞争环境以及可靠的供应链等方面。实现更平衡的伙伴关系符合双方利益，对于欧中关系的长期稳固至关重要”。
+
+彭博社报导指，这是习近平在与欧盟领导人会晤时，首次明确提及“贸易不平衡”这一表述。谢夫乔维奇周一向该媒体说道：“习主席承认我们（欧中）确实存在一个问题，并承认贸易平衡的重要性，这是一个非常重要的政治信号”。他补充道，这将“显然有助于我们以更有效的方式来着手应对这一问题”。
+
+欧盟委员会近期公布了一套全面的经济安全措施。这些措施旨在使欧盟能够减少对外国供应商的依赖，加快设置贸易壁垒，并限制市场准入。尽管这些提案并未专门针对中国，但它们标志着欧方在应对中国商品大量涌入，以及中方将经济依赖关系武器化等问题上，采取了力度显著加大的应对举措。
+
+上周，中国商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问时说道：“欧方发布的方案以增强经济安全、实现供应多元化为由，提出多项经贸限制工具，将干扰正常贸易投资秩序，破坏公平竞争，并影响国际产业链供应链稳定”。
+
+该发言人亦称，“中方将密切关注、持续评估欧方相关工具推进情况及对中方影响，并将坚决维护自身正当权益”。
+
+11月份，欧盟对华贸易逆差扩大至348亿美元，创下历史新高，较上年同期增长39%。今年前11个月，中国在全球范围内的贸易顺差也达到1.16万亿美元，同样创下历史新高；这种日益加剧的不平衡状况，正促使欧方采取行动。
+
+谢夫乔维奇说道：“对于中方领导层而言，现在应该很清楚，我们之间存在一个问题”。大量廉价中国商品涌入，正日益威胁到欧洲的制造商——其影响范围已不仅限于汽车行业，还波及化工和机械等领域。柏林方面多年来一直主张对北京采取更温和的态度，但随着德国工业基础承受的压力与日俱增，德方如今已加入法国的行列，共同推动欧盟建立更有力的贸易工具。
+
+谢夫乔维奇定于明年1月与中国商务部长王文涛举行部长级视频会议，再于3月份参加欧中贸易投资磋商机制第三次例会。欧盟正寻求在今年10月达成的一项协议基础上进一步行动——该协议旨在限制中国混合动力汽车的销售——但中方抵制将此类协议推广至其他领域的做法。
+
+谢夫乔维奇表示，对于机械、化工产品、摩托车或家具等其他面临压力的领域，可能需要采取“不同的方式”。他解释说，混动车的情况仅涉及两类产品，而“这里所涉及的税目可能多达数十甚至上百个；鉴于产品种类极其繁多，很难对所有产品采取相同的方式”。
+
+谢夫乔维奇周一说道：“对我而言，重要的是我们能找到一种解决方案，以调节中国向欧洲的出口”。
+
+標籤：欧洲联盟、中国、贸易、经贸
+
+
+---
 ### 特朗普：望就向中国输送原油与中方达成交易
 
 *2026-12-14 16:57｜更新：2026-12-14 17:01｜弗林*
@@ -930,7 +958,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff9a0e0ca-f7dd-11f1-a5b2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26348596603417.jpg&q=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f9a0e0ca-f7dd-11f1-a5b2-af8654021c81/w:1024/p:16x9/AP26348596603417.jpg?w=1200&ssl=1&quality=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
 
 12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。 © 美联社图片
 
@@ -946,7 +974,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 14/12/2026 - 17:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7957c470-f7dc-11f1-a6cb-2733bb4eb9ba%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T163448Z-1963319325-RC2S7PAN7FTB-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="12月14日，中国国家主席习近平与英国首相安迪·伯纳姆在美国佛罗里达州出席二十国集团领导人峰会全体会议。"></div><p align="center"><em>12月14日，中国国家主席习近平与英国首相安迪·伯纳姆在美国佛罗里达州出席二十国集团领导人峰会全体会议。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/7957c470-f7dc-11f1-a6cb-2733bb4eb9ba/w:1024/p:16x9/2026-12-14T163448Z-1963319325-RC2S7PAN7FTB-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="12月14日，中国国家主席习近平与英国首相安迪·伯纳姆在美国佛罗里达州出席二十国集团领导人峰会全体会议。"></div><p align="center"><em>12月14日，中国国家主席习近平与英国首相安迪·伯纳姆在美国佛罗里达州出席二十国集团领导人峰会全体会议。</em></p>
 
 12月14日，中国国家主席习近平与英国首相安迪·伯纳姆在美国佛罗里达州出席二十国集团领导人峰会全体会议。 © 路透社图片
 
@@ -972,7 +1000,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 14/12/2026 - 17:31 更改时间： 14/12/2026 - 17:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcf3932c0-5630-11ef-9f1d-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FAP24221252895205-1.jpg&q=75" alt="在这张取自俄罗斯国防部于2024年8月7日（星期三）发布的视频截图中，一名俄罗斯士兵正在乌克兰某保密地点用D-30榴弹炮向乌克兰阵地开火。（俄罗斯国防部新闻处经美联社发布）"></div><p align="center"><em>在这张取自俄罗斯国防部于2024年8月7日（星期三）发布的视频截图中，一名俄罗斯士兵正在乌克兰某保密地点用D-30榴弹炮向乌克兰阵地开火。（俄罗斯国防部新闻处经美联社发布）</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cf3932c0-5630-11ef-9f1d-005056bfb2b6/w:1024/p:16x9/AP24221252895205-1.jpg?w=1200&ssl=1&quality=75" alt="在这张取自俄罗斯国防部于2024年8月7日（星期三）发布的视频截图中，一名俄罗斯士兵正在乌克兰某保密地点用D-30榴弹炮向乌克兰阵地开火。（俄罗斯国防部新闻处经美联社发布）"></div><p align="center"><em>在这张取自俄罗斯国防部于2024年8月7日（星期三）发布的视频截图中，一名俄罗斯士兵正在乌克兰某保密地点用D-30榴弹炮向乌克兰阵地开火。（俄罗斯国防部新闻处经美联社发布）</em></p>
 
 在这张取自俄罗斯国防部于2024年8月7日（星期三）发布的视频截图中，一名俄罗斯士兵正在乌克兰某保密地点用D-30榴弹炮向乌克兰阵地开火。（俄罗斯国防部新闻处经美联社发布） AP
 
@@ -1012,7 +1040,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 14/12/2026 - 15:38 更改时间： 14/12/2026 - 17:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa2ab00fa-f7cb-11f1-a0e5-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26348287512154.jpg&q=75" alt="12月14日星期一，丹麦外交大臣拉斯·洛克·拉斯穆森抵达布鲁塞尔参加欧盟外长会议，并在抵达时接受了媒体采访。"></div><p align="center"><em>12月14日星期一，丹麦外交大臣拉斯·洛克·拉斯穆森抵达布鲁塞尔参加欧盟外长会议，并在抵达时接受了媒体采访。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a2ab00fa-f7cb-11f1-a0e5-79671445f994/w:1024/p:16x9/AP26348287512154.jpg?w=1200&ssl=1&quality=75" alt="12月14日星期一，丹麦外交大臣拉斯·洛克·拉斯穆森抵达布鲁塞尔参加欧盟外长会议，并在抵达时接受了媒体采访。"></div><p align="center"><em>12月14日星期一，丹麦外交大臣拉斯·洛克·拉斯穆森抵达布鲁塞尔参加欧盟外长会议，并在抵达时接受了媒体采访。</em></p>
 
 12月14日星期一，丹麦外交大臣拉斯·洛克·拉斯穆森抵达布鲁塞尔参加欧盟外长会议，并在抵达时接受了媒体采访。 © 美联社图片
 
@@ -1090,7 +1118,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 14/12/2026 - 17:06 更改时间： 14/12/2026 - 17:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fce4c89e4-431e-11f0-b954-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F32204210.jpg&q=75" alt="中国国旗和元素周期表示意图"></div><p align="center"><em>中国国旗和元素周期表示意图</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ce4c89e4-431e-11f0-b954-005056bf30b7/w:1024/p:16x9/32204210.jpg?w=1200&ssl=1&quality=75" alt="中国国旗和元素周期表示意图"></div><p align="center"><em>中国国旗和元素周期表示意图</em></p>
 
 中国国旗和元素周期表示意图 © 路透社图片
 
@@ -1116,13 +1144,13 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd05a247e-b451-11ee-94f4-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fmain-paris--autre-angle-v3.png&q=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=1200&ssl=1&quality=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
 如今在法国做年轻人更难吗？这是一段时间以来，尤其是法国高中大学生抗议潮以来，媒体高度关注的话题，报道分析的一个焦点集中在Z 世代和婴儿潮一代之间代际冲突。退休、工作、住房等引发 Z 世代和婴儿潮一代之间代际冲突的热门话题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10d7825e-c709-11f1-adf6-e362370cce2e%2Fw%3A1024%2Fp%3A16x9%2F2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/10d7825e-c709-11f1-adf6-e362370cce2e/w:1024/p:16x9/2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75" alt="2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
 
 2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。 REUTERS - Abdul Saboor
 
@@ -1160,13 +1188,13 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-14 12:04｜东京特约记者 楚良一*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2c48bb24-6fe8-11ed-8e84-005056bfb2b6/w:480/p:1x1/carre-3000-%E4%B8%9C%E4%BA%AC%E4%B8%93%E6%A0%8F-relationssinojaponaises.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:04
 
 最近，一起有关一名日本自卫队员疑遭同僚等集体凌虐致死大案浮出水面：一名20多岁的日本陆上自卫队男性三等陆尉，在今年9月参加了于长野县松本市举行的所谓“私下训练”后死亡。据悉，此次“私下训练”由一名陆上自卫队退役人员和现役的自卫队员策划的。至少有7个人参加了这次所谓“私下训练”，其中两名现役自卫队员充当“受训者”的角色，其他人充当所谓“指导者”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0527ed5e-c24f-11f1-96db-73f176a2394c%2Fw%3A1024%2Fp%3A16x9%2FAP26277348834813.jpg&q=75" alt="Les États-Unis comptent environ 54 000 militaires stationnés au Japon, principalement à Okinawa. Ici, l'une de leurs bases militaires dans la ville de Ginowan, le 18 février 2025."></div><p align="center"><em>Les États-Unis comptent environ 54 000 militaires stationnés au Japon, principalement à Okinawa. Ici, l&#x27;une de leurs bases militaires dans la ville de Ginowan, le 18 février 2025.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0527ed5e-c24f-11f1-96db-73f176a2394c/w:1024/p:16x9/AP26277348834813.jpg?w=1200&ssl=1&quality=75" alt="Les États-Unis comptent environ 54 000 militaires stationnés au Japon, principalement à Okinawa. Ici, l'une de leurs bases militaires dans la ville de Ginowan, le 18 février 2025."></div><p align="center"><em>Les États-Unis comptent environ 54 000 militaires stationnés au Japon, principalement à Okinawa. Ici, l&#x27;une de leurs bases militaires dans la ville de Ginowan, le 18 février 2025.</em></p>
 
 Les États-Unis comptent environ 54 000 militaires stationnés au Japon, principalement à Okinawa. Ici, l'une de leurs bases militaires dans la ville de Ginowan, le 18 février 2025. AP Photo/Hiro Komae - Hiro Komae
 
@@ -1230,13 +1258,13 @@ Les États-Unis comptent environ 54 000 militaires stationnés au Japon, princip
 
 *2026-12-14 11:42｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=1200&ssl=1&quality=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 14/12/2026 - 12:42
 
 在为期两天的美国迈阿密20国集团峰会期间，美国总统特朗普预计周一将与越南签署双边贸易协定，美国官员表示，与印度的贸易谈判也已非常接近达成，但美墨、美加之间的贸易议题仍面临分歧与谈判变数。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd8d5fae8-ed05-11f1-8198-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2F2026-11-25T135439Z-1707021412-RC21VOAK4F71-RTRMADP-3-USA-TRUMP-TARIFFS.jpg&q=75" alt="printed miniature model of US President Donald Trump, the Vietnam flag and the word &quot;Tariffs\"></div><p align="center"><em>printed miniature model of US President Donald Trump, the Vietnam flag and the word &quot;Tariffs\</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d8d5fae8-ed05-11f1-8198-1991d4929b54/w:1024/p:16x9/2026-11-25T135439Z-1707021412-RC21VOAK4F71-RTRMADP-3-USA-TRUMP-TARIFFS.jpg?w=1200&ssl=1&quality=75" alt="printed miniature model of US President Donald Trump, the Vietnam flag and the word &quot;Tariffs\"></div><p align="center"><em>printed miniature model of US President Donald Trump, the Vietnam flag and the word &quot;Tariffs\</em></p>
 
 printed miniature model of US President Donald Trump, the Vietnam flag and the word "Tariffs\ REUTERS - Dado Ruvic
 
@@ -1276,13 +1304,13 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 *2026-12-14 09:35｜更新：2026-12-14 09:35｜特约专栏作者:赵越胜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F80653c80-6ffe-11ed-801c-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25AC%25A7%25E6%25B4%25B2%25E6%2580%259D%25E6%2583%25B3%25E6%2596%2587%25E5%258C%2596%25E9%2595%25BF%25E5%25BB%258A-penseesetcultureseuropeennes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/80653c80-6ffe-11ed-801c-005056a90284/w:480/p:1x1/carre-3000-%E6%AC%A7%E6%B4%B2%E6%80%9D%E6%83%B3%E6%96%87%E5%8C%96%E9%95%BF%E5%BB%8A-penseesetcultureseuropeennes.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 10:35
 
 西方政治思想是希腊人首创。政治生活是每一希腊公民必须参与的日常活动，他不仅表明公民身份，还证明一个人的道德品性。只有在希腊，参与政治活动是一种道德要求。 在希腊人眼中，一个逃避政治生活的人是一个有缺陷的人，因为建设和保卫城邦是义务，责 任。正是这样一种认知，产生了政治，因为政治的实质就是处理个人与国家的相互关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F138ab518-760d-11f1-aac3-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FEast-Facade-of-the-Parthenon-on-July-23-2019-%25E4%25BD%258D%25E4%25BA%258E%25E9%259B%2585%25E5%2585%25B8%25E5%258D%25AB%25E5%259F%258E%25E7%259A%2584%25E5%25B8%2595%25E7%2589%25B9%25E5%2586%259C%25E7%25A5%259E%25E5%25BA%2599-%25E6%2598%25AF%25E4%25B8%25BA%25E5%25A5%25B3%25E7%25A5%259E%25E9%259B%2585%25E5%2585%25B8%25E5%25A8%259C%25E8%2580%258C%25E5%25BB%25BA-%25E5%25AE%2583%25E6%2598%25AF%25E5%258F%25A4%25E5%25B8%258C%25E8%2585%258A%25E6%2596%2587%25E6%2598%258E%25E7%259A%2584%25E6%25A0%2587%25E5%25BF%2597%25E6%2580%25A7%25E7%25AC%25A6%25E5%258F%25B7%25E4%25B9%258B%25E4%25B8%2580.jpg&q=75" alt="位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片"></div><p align="center"><em>位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/138ab518-760d-11f1-aac3-005056a97e36/w:1024/p:16x9/East-Facade-of-the-Parthenon-on-July-23-2019-%E4%BD%8D%E4%BA%8E%E9%9B%85%E5%85%B8%E5%8D%AB%E5%9F%8E%E7%9A%84%E5%B8%95%E7%89%B9%E5%86%9C%E7%A5%9E%E5%BA%99-%E6%98%AF%E4%B8%BA%E5%A5%B3%E7%A5%9E%E9%9B%85%E5%85%B8%E5%A8%9C%E8%80%8C%E5%BB%BA-%E5%AE%83%E6%98%AF%E5%8F%A4%E5%B8%8C%E8%85%8A%E6%96%87%E6%98%8E%E7%9A%84%E6%A0%87%E5%BF%97%E6%80%A7%E7%AC%A6%E5%8F%B7%E4%B9%8B%E4%B8%80.jpg?w=1200&ssl=1&quality=75" alt="位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片"></div><p align="center"><em>位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片</em></p>
 
 位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片 © 维基百科 古希腊文明图片
 
@@ -1308,13 +1336,13 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 *2026-12-12 13:40｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1931358e-6ff2-11ed-95fe-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD-microconversations.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 12/12/2026 - 14:40
 
 11月25日一名42岁的中国移民厨师梁杰财（Jacky Jie Cai Liang）在美国纽约布鲁克林下班搭地铁回家途中在列车上遭3名未成年的美国青少年围殴重创，最后重伤不治。对一些亚裔纽约人来说，这起案件激起了他们熟悉的一种恐惧感。虽然美国检方表示，目前尚未发现任何证据显示这些攻击者是因为梁杰财的族裔背景而锁定他。但纽约华人社会已感受到对其自身的威胁，并走上街头高呼：「华人的命也是命」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1fe13e18-f34e-11f1-a908-6f4f4903fd92%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T192422Z-1432698950-RC273PAYFRQW-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75" alt="42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。"></div><p align="center"><em>42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1fe13e18-f34e-11f1-a908-6f4f4903fd92/w:1024/p:16x9/2026-12-07T192422Z-1432698950-RC273PAYFRQW-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=1200&ssl=1&quality=75" alt="42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。"></div><p align="center"><em>42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。</em></p>
 
 42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。 Jiming Wu via REUTERS - Jiming Wu via gofundme
 
@@ -1386,13 +1414,13 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 *2026-12-12 12:40｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F770a47dc-50c4-11ee-a73a-005056a90284%2Fw%3A480%2Fp%3A1x1%2FKINMEN-National-Park-Map-Taiwan-1.png&q=75" alt="台湾海峡"></div><p align="center"><em>台湾海峡</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/770a47dc-50c4-11ee-a73a-005056a90284/w:480/p:1x1/KINMEN-National-Park-Map-Taiwan-1.png?w=1200&ssl=1&quality=75" alt="台湾海峡"></div><p align="center"><em>台湾海峡</em></p>
 
 发表时间： 12/12/2026 - 13:40
 
 黄仁勋风波的真正核心其实是「晶片走私疑云」，在3日的美国国会听证会中，其攻防焦点在于黄仁勋对英伟达高阶晶片流向中国的情况究竟知情多少。而美国晶片走私相关调查是否可能扩大至台湾企业则会是接下来关注重点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F87d673b6-f4e4-11f1-b84b-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/87d673b6-f4e4-11f1-b84b-f7e012e49acf/w:1024/p:16x9/2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg?w=1200&ssl=1&quality=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
 
 2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。 © REUTERS - Evelyn Hockstein摄影
 
@@ -1440,7 +1468,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 13:27 更改时间： 14/12/2026 - 13:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8ec92a26-6658-11f1-a870-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FU-Min-Zin-en-2019.png&q=75" alt="美籍缅甸问题学者敏辛资料图片"></div><p align="center"><em>美籍缅甸问题学者敏辛资料图片</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8ec92a26-6658-11f1-a870-005056a97e36/w:1024/p:16x9/U-Min-Zin-en-2019.png?w=1200&ssl=1&quality=75" alt="美籍缅甸问题学者敏辛资料图片"></div><p align="center"><em>美籍缅甸问题学者敏辛资料图片</em></p>
 
 美籍缅甸问题学者敏辛资料图片 © 网络图片
 
@@ -1484,7 +1512,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 13:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片） REUTERS - Tingshu Wang
 
@@ -1540,7 +1568,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 11:04 更改时间： 14/12/2026 - 14:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0554917c-f79e-11f1-9779-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FCapture-3831.jpg&q=75" alt="12月13日，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。"></div><p align="center"><em>12月13日，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0554917c-f79e-11f1-9779-79671445f994/w:1024/p:16x9/Capture-3831.jpg?w=1200&ssl=1&quality=75" alt="12月13日，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。"></div><p align="center"><em>12月13日，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。</em></p>
 
 12月13日，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。 © 网络图片
 
@@ -1588,13 +1616,13 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 *2026-12-14 12:34｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1210b9e0-6fe9-11ed-80ec-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%259B%25BD%25E9%2599%2585%25E7%25BA%25B5%25E6%25A8%25AA-paysageinternational.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1210b9e0-6fe9-11ed-80ec-005056bf30b7/w:480/p:1x1/carre-3000-%E5%9B%BD%E9%99%85%E7%BA%B5%E6%A8%AA-paysageinternational.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:34
 
 十五年前，金正恩还是一个年仅27岁、缺乏执政经验的年轻继承人。如今，他已经成为国际政治舞台上不可忽视的人物。金正恩究竟是如何做到这一切的？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa174121c-0ec6-11ea-b8a3-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fguo_ji_zong_heng_wb15499-rfi-cn-20100309_cartouche.jpg&q=75" alt="国际纵横"></div><p align="center"><em>国际纵横</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a174121c-0ec6-11ea-b8a3-005056a9aa4d/w:1024/p:16x9/guo_ji_zong_heng_wb15499-rfi-cn-20100309_cartouche.jpg?w=1200&ssl=1&quality=75" alt="国际纵横"></div><p align="center"><em>国际纵横</em></p>
 
 国际纵横 RFI
 
@@ -1690,7 +1718,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 11:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b1bde0e-f7a8-11f1-b233-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T171403Z-74540400-RC2T4PAIVBXY-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg&q=75" alt="2026年12月10日，加沙城，巴勒斯坦人在损毁后又遭暴雨浸泡的坍塌的住宅楼废墟下搜寻失踪者。"></div><p align="center"><em>2026年12月10日，加沙城，巴勒斯坦人在损毁后又遭暴雨浸泡的坍塌的住宅楼废墟下搜寻失踪者。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9b1bde0e-f7a8-11f1-b233-250d84a13695/w:1024/p:16x9/2026-12-10T171403Z-74540400-RC2T4PAIVBXY-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg?w=1200&ssl=1&quality=75" alt="2026年12月10日，加沙城，巴勒斯坦人在损毁后又遭暴雨浸泡的坍塌的住宅楼废墟下搜寻失踪者。"></div><p align="center"><em>2026年12月10日，加沙城，巴勒斯坦人在损毁后又遭暴雨浸泡的坍塌的住宅楼废墟下搜寻失踪者。</em></p>
 
 2026年12月10日，加沙城，巴勒斯坦人在损毁后又遭暴雨浸泡的坍塌的住宅楼废墟下搜寻失踪者。 © REUTERS - Mahmoud Issa摄影
 
@@ -1707,30 +1735,6 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 与此同时，以色列新政府还计划成立调查委员会，对2023年10月7日哈马斯袭击发生前的安全失职展开调查，相关提案需要在14日获得批准。
 
 標籤：加沙地带、巴以冲突、中东、国际
-
-
----
-### 在中国被以间谍罪判刑的日本人刑满释放归国
-
-*2026-12-14 10:09｜东京特约记者 楚良一*
-
-一名因被指控在中国从事“间谍活动”而被判处徒刑的日本安斯泰来制药公司60多岁的日本籍男性员工，14日上午因刑满释放走出北京市内的一所监狱，该男子随后被处以强制离境处分，并于当地时间当天中午过后返回日本。日本驻华大使馆公布了这一消息。
-
-发表时间： 14/12/2026 - 11:09
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2205ecec-2bc2-11f1-bb61-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCHINE-JAPON-DRAPEAUX.jpg&q=75" alt="Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou."></div><p align="center"><em>Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou.</em></p>
-
-Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou. AP - Eugene Hoshiko
-
-据有关人士透露，该男子长期在中国工作，曾担任由在华日资企业组成的经济团体——中国日本商会的副会长。2023年3月，他结束在中国的任期，准备回国时，在北京被负责查处间谍案件的国家安全机关拘留。2024年8月，他因间谍罪被起诉，2025年7月，北京市第二中级人民法院判处其有期徒刑3年6个月，由于他没有提出上诉，徒刑判决生效。刑期中包含了从被拘留到判决期间的部分时间。
-
-日驻华大使金杉宪治2025年7月旁听了宣判，中方主张该男子“参与了间谍活动”，而具体的起诉内容并未公开。公审结束后，金杉大使对媒体表示：“对于此次有罪判决，我们深感遗憾。”
-
-14日，金杉宪治大使针对该男子被释放并回国表示：“结果是，该名日本公民在长达3年9个月的时间里，一直处于极其严峻的环境之中，对此我深感痛心和遗憾。”据金杉大使介绍，已经回国的该男子目前健康状况没有问题。
-
-该男子通过日本驻华大使馆发表声明称：“此次事件给大家带来了极大的担忧，我对此深表歉意。衷心感谢所有一直以来给予我支持和帮助的人们。”
-
-標籤：日本、中国、政治
 
 
 ---
@@ -1818,13 +1822,13 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 *2026-12-12 23:36｜安东尼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 13/12/2026 - 00:36
 
 美国白宫表示，美国总统特朗普将于周二在G20峰会结束后，于迈阿密设晚宴款待中国国家主席习近平，但预计这次会晤不会有重大声明发布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=1200&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 

@@ -24,7 +24,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 19:24 2026年12月15日 星期二
+中国时间 20:04 2026年12月15日 星期二
 
 2026年12月15日 11:09
 
@@ -38,9 +38,11 @@ Video Player is loading.
 
 播放
 
+暂停
+
 Current Time 0:00
 
-Loaded: 0%
+Loaded: 0.00%
 
 0:00
 
@@ -118,15 +120,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 
 ---
@@ -3480,6 +3482,58 @@ Your feedback will be used to help improve Google Translate
 
 
 ---
+### 日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件
+
+*2026-12-11 21:02｜吴心欣*
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212101319im_/https:/gdb.voanews.com/4091ff75-a976-4003-c387-08df3efe370f_w250_r1_s.jpg?w=1200&quality=75" alt="资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)"></div><p align="center"><em>资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
+
+星期五(12月11日)，日本证实已在北海道部署远程导弹“25式高速滑翔弹”。中国和俄罗斯对此部署提出抗议。不过也有分析人士认为，此项部署是东北亚安全的里程碑事件，预计将对东北亚地区安全带来积极影响。
+
+日本防卫大臣小泉进次郎(Shinjiro Koizumi)星期五在内阁会议后的记者会上宣布，日本当天已在北海道的上富良野驻地部署了远程导弹“25式高速滑翔弹”。
+
+该型导弹射程达数百公里，具备高超音速飞行和滑翔变轨能力，且难以被传统防空系统拦截，防卫省此前称其可在紧急情况下作为拥有“反击能力”的装备使用。
+
+上富良野驻地靠近千岛群岛。该群岛南部四个岛屿二战前属于日本，二战末期被苏联占领，此后一直由俄罗斯实际控制。日俄两国几十年来因日本所称的“北方四岛”归属问题长期争议不断。
+
+俄罗斯外交部12月8日发布通报称，12月7日已向日本驻俄大使馆提出抗议。俄方称，上富良野距离“俄罗斯领土”库纳希尔岛只有大约200公里，此举对俄罗斯安全构成直接威胁，若日本付诸实施，俄方将不得不采取反制措施。
+
+日本称库纳希尔岛为国后岛，是“北方四岛”之一。
+
+针对俄罗斯方面提出的抗议，小泉进次郎声称，俄方的担忧没有依据，日本并非出于军事对抗的考虑实施相关部署。
+
+北京方面也在星期五提出抗议。中国外交部发言人毛宁在当天的例行记者会上回答记者提问时，称日本此次部署超出了“专守防卫”范畴，是以“防卫”为名行“军事扩张”之实，暴露日本“再军事化”的动向。
+
+日本秋田国际教养大学(Akita International University)全球研究项目学者陈宥桦告诉美国之音(VOA)，自安倍时代起,日本一直在进行这种“防区外拦截并消灭入侵部队”的规划，目的是增强日本的阻绝式吓阻能力，也就是“透过让对手认知到侵略目的无法达成，而自动放弃侵略”。
+
+陈宥桦表示，日本这一部署是为了“因应战后以来因中国与俄罗斯所造成的严峻安全环境，是个防御性的作为，部署过程与目的都相当透明。”
+
+加拿大曼尼托巴大学(University of Manitoba)防务与安全研究中心学者赖小刚也持类似的观点。 赖小刚告诉美国之音说：“它标志着日本以更为积极的态度承担起自己的安全责任，也标志着日本国防工业的新水平。”
+
+居住在日本秋田的陈宥桦告诉美国之音，虽然日本《读卖新闻》与日本国际问题研究所今年的民调显示，74%的日本人赞成强化日本的防卫能力，但居住在导弹部署地附近的居民还是会有“避邻效应”。
+
+陈宥桦表示，目前上富良野驻地附近有部分居民抗议，担心导弹意外爆炸或者上富良野会成为敌国的攻击目标；不过，陈宥桦强调，该部署对整体印太区域而言，代表着日本“对于承担自身、乃至印太地区的防卫责任与稳定，一直都采取实际作为而非只是口号，不会因它国施压而停止”。
+
+曾是解放军中校的赖小刚指出，“25式高速滑翔弹” 的部署是事关东北亚安全的里程碑事件。他说：“这会有效增强民主国家海上联盟的军事威慑，也会巩固东北亚以及整个西太平洋的安全与稳定”。
+
+11月17日，日本防卫省通报称，两架疑似俄罗斯军机短暂进入了日本西南沿海的领空，日本航空自卫队随即紧急出动战机应对。据日本媒体报道，这是自2013年以来，日方首次确认有飞机沿类似航线进入日本领空。
+
+日本防卫大臣小泉进次郎称此次侵入是对日本主权的严重侵害及安全威胁。内阁官房长官木原稔(Minoru Kihara)也通过外交渠道向俄方提出强烈抗议，并要求采取措施防止此类事件再次发生。
+
+自10月以来，日本《北海道新闻》一位记者在俄罗斯因涉嫌间谍活动被拘留，同时日本烟草公司在俄四家制造实体于11月被俄方“临时管理”，其控制权移交至一家俄罗斯公司，再加上双方长期以来的领土争端，日俄关系持续恶化。
+
+日本防卫省今年3月底在熊本市首次部署了具备“反击能力”的远程导弹“25式陆基反舰导弹”，当时外界普遍认为这是日本防卫政策向“反击能力”转型的重要一步。
+
+根据日本共同社星期五的报道，与“25式陆基反舰导弹”同系列的舰载型预计在2026年末完成研发、2027年度起在护卫舰“照月”号开始运用；机载型则计划2027年度搭载到F-2战机性能提升型。
+
+陈宥桦告诉美国之音，日本在熊本部署不同类型的远程导弹，也暗示了“俄罗斯与中国一直是日本认为的两个潜在对手” 。
+
+美国战争部在回复美国之音请求置评的电邮中，表示对日本部署远程导弹一事“无可置评”。
+
+標籤：印太、军事、每日要闻
+
+
+---
 ### 美太平洋司令部：注意到朝鲜发射导弹，不会对美国或盟友“构成迫在眉睫的威胁”
 
 *2026-12-09 21:28*
@@ -3912,6 +3966,60 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-03 20:51*
 
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/what-message-are-china-and-north-korea-sending-to-us-20261203/8230880.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+金正恩结束访华，中朝借此向美国传达什么信息？
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 20:04 2026年12月15日 星期二
+
+2026年12月4日 04:51
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/1f5ded46-b0d7-4bcd-98dd-08df3efe2be5_cx0_cy9_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)"></div><p align="center"><em>Image 9: 北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)</em></p>
+
+北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)
+
 朝鲜领导人金正恩星期四(12月3日)结束对中国的首次国事访问。中国外交部表示金正恩的访华之行“圆满成功”。金正恩此行究竟从中国得到了什么？中朝两国是否借此向美国传达了什么信息？
 
 中国外交部发言人毛宁星期四在例行记者会上表示，金正恩此行取得了“圆满成功”。毛宁说，习近平和金正恩“进行了长时间的深入交流，共同为中朝关系作出了顶层设计和战略指引”。
@@ -3965,6 +4073,46 @@ Your feedback will be used to help improve Google Translate
 斯奈德强调，金正恩目前对美国的期望值已经提高了，他已不再仅仅局限于解除制裁或获得某种默许的外交承认，而是更倾向于寻求一种全面的认可，即让美国默认朝鲜作为一个核国家的存在。
 
 对此，中国问题资深顾问康达告诉美国之音，金正恩对于美国采取的是“欲擒故纵”的手段，美国应该报以反“欲擒故纵”的手法，让金正恩清楚了解，美国对于他和朝鲜，并不是他们想象的那么有兴趣，美国不会任他拿捏。
+
+打印
+
+曹恩净是美国之音华盛顿特区总部韩语组主播兼记者。她是韩语组每周电视节目“华盛顿谈话”的第一位主持人。
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -7304,7 +7452,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 15:15 2026年12月15日 星期二
+中国时间 20:04 2026年12月15日 星期二
 
 * 美国之音
 
@@ -7362,15 +7510,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 
 ---
@@ -10212,7 +10360,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 15:15 2026年12月15日 星期二
+中国时间 20:04 2026年12月15日 星期二
 
 * 郑裕文
 
@@ -10308,15 +10456,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 
 ---

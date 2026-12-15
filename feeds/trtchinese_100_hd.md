@@ -1,74 +1,104 @@
-### 希腊媒体："土耳其重返F-35计划将增强其在爱琴海的实力"
+### 土耳其等8国就苏丹问题发出呼吁
 
-*2026-12-15 11:24*
+*2026-12-15 11:52*
 
-土耳其重返F-35计划，将以有利于自身的方式影响该地区的空中力量平衡。
+8国表示，对苏丹日益加剧的军事紧张局势，以及有关苏丹东部边境沿线出现军事集结的报道深感担忧。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/19/6a855a4264cc74ecf5f54f82/original/dd99c671-3ec3-4924-894a-8c74b8b08a80-1787124290948.JPG?w=1200&ssl=1&quality=75" alt="希腊媒体：&quot;土耳其重返F-35计划将增强其在爱琴海的实力&quot;"></div><p align="center"><em>希腊媒体：&quot;土耳其重返F-35计划将增强其在爱琴海的实力&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/16/6afa8e132d7fdcd739119879/original/8a5c7f1b-5842-4c53-9691-a6f846c0af7d-1794805267668.jpg?w=1200&ssl=1&quality=75" alt="土耳其等8国就苏丹问题发出呼吁"></div><p align="center"><em>土耳其等8国就苏丹问题发出呼吁</em></p>
 
-希腊媒体：“土耳其重返F-35项目将增强其在爱琴海的实力” / reuters
+包括土耳其在内的8国就苏丹局势发出呼吁 / AP (Wire)
 
-希腊媒体大篇幅报道了美国总统唐纳德·特朗普昨天在二十国集团领导人峰会上就土耳其重返F-35项目所作的表态，并援引分析称，这一进展将进一步增强土耳其在爱琴海地区相对于希腊的实力。
+土耳其、沙特阿拉伯、埃及、科威特、阿曼、巴基斯坦、索马里和卡塔尔表示，对近期苏丹特别是青尼罗河地区军事紧张局势升级，以及有关苏丹东部边境沿线集结兵力的报道深感关切。
 
-二十国集团峰会上有关土耳其重返F-35项目的进展，在希腊媒体上受到广泛关注。
+土耳其、巴基斯坦、埃及、科威特、阿曼、卡塔尔、沙特阿拉伯和索马里外长就苏丹军事紧张局势加剧发表联合声明。
 
-《每日新闻报》报道了土耳其总统雷杰普·塔伊普·埃尔多安对土耳其重返F-35项目相关进展表示满意的言论。
+各国在声明中重申坚定支持苏丹的主权、统一、独立和领土完整。
 
-《第一主题报》称，土耳其的目标除了购买F-35战机，还包括重返F-35生产项目。该报表示：“土耳其重返F-35项目的前景，对希腊而言是一项重要进展。”
+希腊媒体："土耳其重返F-35计划将增强其在爱琴海的实力"
 
-该报强调，以色列也反对土耳其重返F-35项目，并指出以色列希望在该地区保持优势。
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-该报称：“土耳其可能获得的飞机数量、交付时间、协议条款，以及土耳其国防工业是否会全面参与，都是雅典和以色列关注的关键因素。”
+埃尔多安总统抵达美国出席G20领导人峰会
 
-Iefimerida新闻网站指出，特朗普公开作出这一承诺对土耳其极为重要。该网站认为：“这使土耳其方面在谈判中能够要求完成一个已经达成共识的进程，而不是提出一项尚待解决的请求。”
+各国考虑到军事紧张局势进一步升级可能给地区和平与安全带来的严重后果，呼吁各方保持最大限度克制，避免采取任何可能进一步加剧紧张局势的行动，并强调遵守国际法和《联合国宪章》原则的重要性。
 
-CNN Greece新闻网站表示，特朗普的言论增加了土耳其请求的“分量”。
+参与声明的国家还强调了苏丹安全与稳定的重要性，指出有必要协调地区和国际努力，防止冲突进一步升级，维护苏丹统一和领土完整。
 
-Bankingnews新闻网站在题为《风云突变》的报道中称，除了重返F-35项目，土耳其还希望获得经过现代化升级的F-16战机。
+各国重申支持和平解决苏丹冲突，强调保护平民和确保人道主义援助不间断送达的重要性。
 
-报道指出，将S-400系统撤离土耳其只是一个涉及土美关系的问题，并称：“安卡拉获得F-35战机的前景，再次将爱琴海和东地中海的空中力量平衡问题推到了议程前列。”
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
 
-Pronews新闻网站则以特朗普对埃尔多安总统所说的“他是个很棒的人。在北约，所有人都怕他”为标题，强调美国总统对埃尔多安给予了高度评价。
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
-“对雅典而言，安卡拉获得第五代战斗机的可能性是长期国防规划中的一个关键因素。土耳其可能重返该项目，将为两国之间的军备竞赛翻开新的一页，因为安卡拉已经采取措施采购‘欧洲战斗机’和更多美国F-16战机，同时继续研制本国的先进战斗机。”
+埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展，土耳其重返F-35项目将使地区空中力量平衡向有利于土耳其的方向倾斜。
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
+
+土耳其强烈谴责针对美国伊斯兰中心的袭击事件
+
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
+
+Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
+
+日本在紧张局势升级之际于俄附近部署远程导弹
+
+中国已解除对土耳其禽肉及禽制品出口的限制
+
+普京：阿库尤项目正在落实埃尔多安设定的目标
+
+部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+
+土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
 
 ---
-### 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+### 埃尔多安总统与美国总统特朗普会晤
 
-*2026-12-15 06:46*
+*2026-12-15 06:54*
 
-美国总统特朗普还说，“S-400导弹系统将被转移到另一个国家”，并表示自己知道这个国家是哪里，但不会透露。
+在讨论土美双边关系以及地区和全球问题的会谈中，埃尔多安总统表示，他对土耳其重返F-35项目的相关对话朝着积极方向推进感到满意，并指出，土方希望消除障碍，以符合两国盟友身份的方式加强防务合作。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/14/6b201725e59bf2a18a146e0b/original/9075ebaf-dfc1-4d22-92fb-3772a08d5ce0-1797265189225.jpg?w=1200&ssl=1&quality=75" alt="特朗普：“美国与土耳其就F-35问题可以说已达成协议”"></div><p align="center"><em>特朗普：“美国与土耳其就F-35问题可以说已达成协议”</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b209fd2a24536f02a7080c7/original/9ee7d492-6444-4fa1-9341-66e739278234-1797300178031.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与美国总统特朗普会晤"></div><p align="center"><em>埃尔多安总统与美国总统特朗普会晤</em></p>
 
-美国总统特朗普：“（在与土耳其的F-35问题上）可以说我们已经达成了协议” / AFP (Wire)
+埃尔多安总统与美国总统特朗普举行会晤
 
-美国总统唐纳德·特朗普在评价他与土耳其总统雷杰普·塔伊普·埃尔多安在美国迈阿密举行的二十国集团（G20）领导人峰会期间的会晤时，就出售F-35战斗机一事表示：“可以说我们已经达成了一项协议。”
+土耳其总统雷杰普·塔伊普·埃尔多安对美国总统唐纳德·特朗普表示，土方对有关土耳其重返F-35项目的对话朝着积极方向推进感到满意，并希望消除障碍，以符合两国盟友身份的方式加强防务合作。
 
-特朗普是在与越南国家主席苏林共同出席协议签署仪式时，谈及与埃尔多安举行的双边会晤的。
+据土耳其总统府通讯署发布的声明，埃尔多安前往迈阿密出席二十国集团领导人峰会期间，与特朗普举行了会晤。
 
-签署仪式结束后，特朗普回答了记者有关他与埃尔多安闭门会晤的问题。
+双方在会晤中讨论了土美双边关系以及地区和全球问题。
 
-特朗普表示，土耳其希望购买F-35战斗机，并已准备处理掉S-400防空系统。他说：“既然他们现在已经就S-400问题达成协议，我们就可以促成这件事。我们希望与他们（土耳其）做生意。在我看来，土耳其一直是一个很好的伙伴。”
+希腊媒体："土耳其重返F-35计划将增强其在爱琴海的实力"
 
-特朗普说：“他们想购买F-35，同时也想购买F-16，我们现在可以做到这一点。”
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-当被问及就F-35问题是否已与土耳其方达成协议时，特朗普回答说：“是的，仍在商谈中。我想可以说我们已经达成了一项协议。”
+埃尔多安总统抵达美国出席G20领导人峰会
 
-特朗普还表示，S-400系统将被转交给另一个国家，他知道是哪个国家，但不会透露。
+埃尔多安表示，土耳其与美国历史悠久的合作关系即将迈过百年，未来双方可以通过在贸易、能源和投资等领域采取新举措，进一步加强双边关系，双方在推进这些举措方面有着共同意愿。
 
-在回答有关将向土耳其出售多少架F-35的问题时，特朗普说：“他们想购买很多，所以我们正在谈判。不过我不想说具体数量，但数量相当多。”
+埃尔多安在会晤中指出，土方对有关土耳其重返F-35项目的对话取得积极进展感到满意，希望消除障碍，以符合两国盟友关系的方式加强防务合作。
 
-特朗普表示，美国和土耳其一直是很好的盟友，两国也一直相互友好相待。
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
+埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+土耳其强烈谴责针对美国伊斯兰中心的袭击事件
+
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
+
+Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
+
+日本在紧张局势升级之际于俄附近部署远程导弹
+
+中国已解除对土耳其禽肉及禽制品出口的限制
+
+普京：阿库尤项目正在落实埃尔多安设定的目标
+
+部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+
+土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
 
 ---
@@ -228,51 +258,43 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 
 ---
-### 朝鲜宣布有必要更新本国核政策
+### 希腊媒体："土耳其重返F-35计划将增强其在爱琴海的实力"
 
-*2026-12-15 08:46*
+*2026-12-15 11:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F27%2F69eec407f5cf4ce340246f7d%2Foriginal%2F20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg&q=75" alt="朝鲜宣布有必要更新本国核政策"></div><p align="center"><em>朝鲜宣布有必要更新本国核政策</em></p>
+土耳其重返F-35计划，将以有利于自身的方式影响该地区的空中力量平衡。
 
-（资料图）朝鲜表示有必要更新其核政策 / AFP (Wire)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/19/6a855a4264cc74ecf5f54f82/original/dd99c671-3ec3-4924-894a-8c74b8b08a80-1787124290948.JPG?w=1200&ssl=1&quality=75" alt="希腊媒体：&quot;土耳其重返F-35计划将增强其在爱琴海的实力&quot;"></div><p align="center"><em>希腊媒体：&quot;土耳其重返F-35计划将增强其在爱琴海的实力&quot;</em></p>
 
-朝鲜表示，鉴于来自美国、韩国和日本的威胁不断加剧，有必要更新本国的核政策。
+希腊媒体：“土耳其重返F-35项目将增强其在爱琴海的实力” / reuters
 
-据韩联社援引朝鲜官方媒体朝中社报道，朝鲜官员金正植发表了书面声明。
+希腊媒体大篇幅报道了美国总统唐纳德·特朗普昨天在二十国集团领导人峰会上就土耳其重返F-35项目所作的表态，并援引分析称，这一进展将进一步增强土耳其在爱琴海地区相对于希腊的实力。
 
-金正植在声明中称，美国、韩国和日本推行包含核要素在内的“敌对军事政策”，这些国家正构成“日益严重的威胁”。
+二十国集团峰会上有关土耳其重返F-35项目的进展，在希腊媒体上受到广泛关注。
 
-泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
+《每日新闻报》报道了土耳其总统雷杰普·塔伊普·埃尔多安对土耳其重返F-35项目相关进展表示满意的言论。
 
-埃森科特就任三天 以色列对加沙的致命袭击仍在持续
+《第一主题报》称，土耳其的目标除了购买F-35战机，还包括重返F-35生产项目。该报表示：“土耳其重返F-35项目的前景，对希腊而言是一项重要进展。”
 
-特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+该报强调，以色列也反对土耳其重返F-35项目，并指出以色列希望在该地区保持优势。
 
-金正植提及这三个国家近期的行动时表示：“这些行动促使我们重新确定防御态势，也就是各种核保护伞和战争威慑活动的目标。”
+该报称：“土耳其可能获得的飞机数量、交付时间、协议条款，以及土耳其国防工业是否会全面参与，都是雅典和以色列关注的关键因素。”
 
-金正植强调，朝鲜将在这方面采取新的军事行动。他表示，朝鲜需要比以往更强大的核力量，并强调有必要更新核政策。
+Iefimerida新闻网站指出，特朗普公开作出这一承诺对土耳其极为重要。该网站认为：“这使土耳其方面在谈判中能够要求完成一个已经达成共识的进程，而不是提出一项尚待解决的请求。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d961a97c3f49c06dd9519%2Foriginal%2F05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg&q=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+CNN Greece新闻网站表示，特朗普的言论增加了土耳其请求的“分量”。
 
-特朗普称密尔沃基清真寺遭枪击事件“可怕”
+Bankingnews新闻网站在题为《风云突变》的报道中称，除了重返F-35项目，土耳其还希望获得经过现代化升级的F-16战机。
 
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
+报道指出，将S-400系统撤离土耳其只是一个涉及土美关系的问题，并称：“安卡拉获得F-35战机的前景，再次将爱琴海和东地中海的空中力量平衡问题推到了议程前列。”
 
-土耳其强烈谴责针对美国伊斯兰中心的袭击事件
+Pronews新闻网站则以特朗普对埃尔多安总统所说的“他是个很棒的人。在北约，所有人都怕他”为标题，强调美国总统对埃尔多安给予了高度评价。
 
-菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
+“对雅典而言，安卡拉获得第五代战斗机的可能性是长期国防规划中的一个关键因素。土耳其可能重返该项目，将为两国之间的军备竞赛翻开新的一页，因为安卡拉已经采取措施采购‘欧洲战斗机’和更多美国F-16战机，同时继续研制本国的先进战斗机。”
 
-Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
+To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展，土耳其重返F-35项目将使地区空中力量平衡向有利于土耳其的方向倾斜。
 
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-中国已解除对土耳其禽肉及禽制品出口的限制
-
-普京：阿库尤项目正在落实埃尔多安设定的目标
-
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 
 ---
@@ -364,7 +386,13 @@ netanyahu trump / TRT World
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d961a97c3f49c06dd9519%2Foriginal%2F05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg&q=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
 
 
 ---
@@ -556,10 +584,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
@@ -712,13 +736,61 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
+---
+### 朝鲜宣布有必要更新本国核政策
+
+*2026-12-15 08:46*
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/04/27/69eec407f5cf4ce340246f7d/original/20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg?w=1200&ssl=1&quality=75" alt="朝鲜宣布有必要更新本国核政策"></div><p align="center"><em>朝鲜宣布有必要更新本国核政策</em></p>
+
+（资料图）朝鲜表示有必要更新其核政策 / AFP (Wire)
+
+朝鲜表示，鉴于来自美国、韩国和日本的威胁不断加剧，有必要更新本国的核政策。
+
+据韩联社援引朝鲜官方媒体朝中社报道，朝鲜官员金正植发表了书面声明。
+
+金正植在声明中称，美国、韩国和日本推行包含核要素在内的“敌对军事政策”，这些国家正构成“日益严重的威胁”。
+
+泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
+
+埃森科特就任三天 以色列对加沙的致命袭击仍在持续
+
+特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+
+金正植提及这三个国家近期的行动时表示：“这些行动促使我们重新确定防御态势，也就是各种核保护伞和战争威慑活动的目标。”
+
+金正植强调，朝鲜将在这方面采取新的军事行动。他表示，朝鲜需要比以往更强大的核力量，并强调有必要更新核政策。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
+
+埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
+
+土耳其强烈谴责针对美国伊斯兰中心的袭击事件
+
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
+
+Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
+
+日本在紧张局势升级之际于俄附近部署远程导弹
+
+中国已解除对土耳其禽肉及禽制品出口的限制
+
+普京：阿库尤项目正在落实埃尔多安设定的目标
+
+部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+
+土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
 
 ---
@@ -782,55 +854,39 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 据《福布斯》估计，巴菲特一生捐赠了超过720亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d961a97c3f49c06dd9519%2Foriginal%2F05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg&q=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 
 ---
-### 埃尔多安总统与美国总统特朗普会晤
+### 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-*2026-12-15 06:54*
+*2026-12-15 06:46*
 
-在讨论土美双边关系以及地区和全球问题的会谈中，埃尔多安总统表示，他对土耳其重返F-35项目的相关对话朝着积极方向推进感到满意，并指出，土方希望消除障碍，以符合两国盟友身份的方式加强防务合作。
+美国总统特朗普还说，“S-400导弹系统将被转移到另一个国家”，并表示自己知道这个国家是哪里，但不会透露。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b209fd2a24536f02a7080c7/original/9ee7d492-6444-4fa1-9341-66e739278234-1797300178031.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与美国总统特朗普会晤"></div><p align="center"><em>埃尔多安总统与美国总统特朗普会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/14/6b201725e59bf2a18a146e0b/original/9075ebaf-dfc1-4d22-92fb-3772a08d5ce0-1797265189225.jpg?w=1200&ssl=1&quality=75" alt="特朗普：“美国与土耳其就F-35问题可以说已达成协议”"></div><p align="center"><em>特朗普：“美国与土耳其就F-35问题可以说已达成协议”</em></p>
 
-埃尔多安总统与美国总统特朗普举行会晤
+美国总统特朗普：“（在与土耳其的F-35问题上）可以说我们已经达成了协议” / AFP (Wire)
 
-土耳其总统雷杰普·塔伊普·埃尔多安对美国总统唐纳德·特朗普表示，土方对有关土耳其重返F-35项目的对话朝着积极方向推进感到满意，并希望消除障碍，以符合两国盟友身份的方式加强防务合作。
+美国总统唐纳德·特朗普在评价他与土耳其总统雷杰普·塔伊普·埃尔多安在美国迈阿密举行的二十国集团（G20）领导人峰会期间的会晤时，就出售F-35战斗机一事表示：“可以说我们已经达成了一项协议。”
 
-据土耳其总统府通讯署发布的声明，埃尔多安前往迈阿密出席二十国集团领导人峰会期间，与特朗普举行了会晤。
+特朗普是在与越南国家主席苏林共同出席协议签署仪式时，谈及与埃尔多安举行的双边会晤的。
 
-双方在会晤中讨论了土美双边关系以及地区和全球问题。
+签署仪式结束后，特朗普回答了记者有关他与埃尔多安闭门会晤的问题。
 
-希腊媒体："土耳其重返F-35计划将增强其在爱琴海的实力"
+特朗普表示，土耳其希望购买F-35战斗机，并已准备处理掉S-400防空系统。他说：“既然他们现在已经就S-400问题达成协议，我们就可以促成这件事。我们希望与他们（土耳其）做生意。在我看来，土耳其一直是一个很好的伙伴。”
 
-特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+特朗普说：“他们想购买F-35，同时也想购买F-16，我们现在可以做到这一点。”
 
-埃尔多安总统抵达美国出席G20领导人峰会
+当被问及就F-35问题是否已与土耳其方达成协议时，特朗普回答说：“是的，仍在商谈中。我想可以说我们已经达成了一项协议。”
 
-埃尔多安表示，土耳其与美国历史悠久的合作关系即将迈过百年，未来双方可以通过在贸易、能源和投资等领域采取新举措，进一步加强双边关系，双方在推进这些举措方面有着共同意愿。
+特朗普还表示，S-400系统将被转交给另一个国家，他知道是哪个国家，但不会透露。
 
-埃尔多安在会晤中指出，土方对有关土耳其重返F-35项目的对话取得积极进展感到满意，希望消除障碍，以符合两国盟友关系的方式加强防务合作。
+在回答有关将向土耳其出售多少架F-35的问题时，特朗普说：“他们想购买很多，所以我们正在谈判。不过我不想说具体数量，但数量相当多。”
 
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
+特朗普表示，美国和土耳其一直是很好的盟友，两国也一直相互友好相待。
 
-土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-中国已解除对土耳其禽肉及禽制品出口的限制
-
-普京：阿库尤项目正在落实埃尔多安设定的目标
-
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 
 ---
@@ -840,7 +896,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 泽连斯基批评二十国集团对俄罗斯的热情欢迎，指出俄方在严寒天气中企图使乌克兰停电。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F03%2F6a99bb156c151919c552b804%2Foriginal%2F50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg&q=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
 
 泽连斯基未受邀出席峰会。特朗普周六对记者表示，乌克兰总统并非G20成员。 / AFP (Wire)
 
@@ -862,14 +918,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普表示，会议议程将主要聚焦经济问题和人工智能，而非乌克兰冲突。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
 
 ---
 ### 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
@@ -878,7 +926,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普在前往其位于迈阿密附近的多拉尔高尔夫度假村途中发表讲话时表示，他有信心各国领导人会以尊重的态度对待俄罗斯总统。特朗普将在该度假村主办二十国集团峰会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F13%2F6b1df7ebcccce77d9f1fdc2a%2Foriginal%2F8a166f89-f480-471b-b639-1247c68fa9f9-1797126123668.jpg%3Fwidth%3D1440%26format%3Dwebp%26quality%3D80&q=75" alt="特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯"></div><p align="center"><em>特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯</em></p>
+<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/ap/2026/12/13/6b1df7ebcccce77d9f1fdc2a/original/8a166f89-f480-471b-b639-1247c68fa9f9-1797126123668.jpg?width=1440&format=webp&quality=80" alt="特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯"></div><p align="center"><em>特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯</em></p>
 
 唐纳德·特朗普总统抵达佛罗里达州西棕榈滩后向记者发表讲话。 / AP (Wire)
 
@@ -896,8 +944,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 伯纳姆还表示，英国明年在北部城市曼彻斯特主办G20峰会时，不会邀请普京出席。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
@@ -914,7 +960,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 以色列已摧毁加沙90%的民用基础设施，联合国估计重建费用约为700亿美元，与此同时，致命袭击仍在持续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e86e0e59bf2a18a1464e6%2Foriginal%2F316f720c-736d-4855-8258-c09a73462ed3-1797162720719.webp&q=75" alt="埃森科特就任三天 以色列对加沙的致命袭击仍在持续"></div><p align="center"><em>埃森科特就任三天 以色列对加沙的致命袭击仍在持续</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e86e0e59bf2a18a1464e6/original/316f720c-736d-4855-8258-c09a73462ed3-1797162720719.webp?w=1200&ssl=1&quality=75" alt="埃森科特就任三天 以色列对加沙的致命袭击仍在持续"></div><p align="center"><em>埃森科特就任三天 以色列对加沙的致命袭击仍在持续</em></p>
 
 加沙卫生部门表示，自2023年10月以来，已有74,893名巴勒斯坦人在以色列发动的战争中丧生，176,555人受伤。 / AFP (Wire)
 
@@ -940,9 +986,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 根据巴勒斯坦方面的数据，自2023年10月以来，随着以军和非法定居者加紧发动袭击，约旦河西岸已有超过1221名巴勒斯坦人遇难，超过26000人被捕。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
 
@@ -956,7 +1002,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 在搜救工作仍在进行的同时，仍有群众被困或处于废墟中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F10%2F23%2F6adab7c71f3c2ab93121c6c2%2Foriginal%2F4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg&q=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
 
 Çin'de deprem meydana geldi (ARŞİV) / AP (Wire)
 
@@ -973,8 +1019,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 地震震源深度为10公里。初步统计显示，地震造成61人遇难，数十人受伤。
 
 当地搜救工作仍在进行，死亡人数可能进一步上升。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1012,7 +1056,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 埃尔多安将在峰会期间的3场会议中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e6fdc1b0363c0a29ecabd%2Foriginal%2F61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp&q=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
 
 Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
@@ -1028,7 +1072,9 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 预计埃尔多安总统将在峰会期间的“增长与放松管制”、“能源充裕”和“创新”三个议题会议上发言，并与二十国集团成员国及其他受邀国家领导人举行双边会晤。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1056,8 +1102,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
 
 ---
 ### 伊朗：霍尔木兹海峡3艘油轮发生爆炸
@@ -1066,7 +1110,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 伊朗伊斯兰革命卫队宣布，霍尔木兹海峡3艘油轮触雷后发生爆炸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e89735fb7c92fdd7e76c6%2Foriginal%2F62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg&q=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
 
 伊朗：霍尔木兹海峡3艘油轮发生爆炸。（TRT HABER） / TRT Haber
 
@@ -1081,8 +1125,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 美国和以色列2月28日对伊朗发动袭击，战争由此爆发。此后，伊朗限制了霍尔木兹海峡的通行。
 
 6月，德黑兰与华盛顿达成协议后，霍尔木兹海峡重新开放船舶通行。由于协议未能得到落实，美军7月8日开始对伊朗发动袭击后，海峡再次关闭。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1120,7 +1162,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 美国总统唐纳德·特朗普表示，俄罗斯总统弗拉基米尔·普京将通过Zoom视频会议，线上出席下周在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F17%2F6ad2d3dbc15951484910e495%2Foriginal%2F1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg&q=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 美国邀请普京出席12月的G20峰会；可能与特朗普举行会晤。（路透社）（资料图） / Reuters (Wire)
 
@@ -1139,8 +1181,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 对于有说法称，他在与乌克兰总统泽连斯基通电话时因气氛紧张而提高了嗓门，特朗普表示，他只是说必须达成一项协议。
 
 特朗普指出，俄罗斯和乌克兰必须达成协议。他说：“（泽连斯基）必须达成协议。我们说的是泽连斯基和普京。他们需要达成协议。我认为，普京比泽连斯基更愿意达成协议。”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1178,7 +1218,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其总统雷杰普·塔伊普·埃尔多安已动身前往美国，出席二十国集团领导人峰会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F13%2F6b1e52448e7f716d2a6791f2%2Foriginal%2Fd45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg&q=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
 埃尔多安总统赴美出席G20领导人峰会。（AA）（资料图） / Anadolu Agency (Wire)
 
@@ -1190,11 +1230,11 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-埃尔多安总统抵达美国出席G20领导人峰会
-
 预计埃尔多安总统将在峰会上“增长与放松管制”“能源充裕”和“创新”三个议题的会议中发言，并在峰会期间与二十国集团（G20）成员国及其他受邀国家领导人举行双边会谈。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1221,54 +1261,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
-
----
-### 菲丹：土耳其不是一个会被迫接受人为设定选项的国家
-
-*2026-12-13 07:51*
-
-土耳其外长哈坎·菲丹表示：“在一个由争斗和阵营对立所塑造的国际环境中，土耳其不会被迫在人为设定的选项中作出选择。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e3d7efc627b401b30dd6d%2Foriginal%2F17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg&q=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
-
-土耳其共和国外交部长哈坎·菲丹（AA）（资料图） / aa
-
-土耳其共和国外交部长菲丹在土耳其大国民议会全体会议上介绍了外交部2027年度预算。
-
-菲丹表示，过去一年充满不确定性和不可预测性，争端不断蔓延和升级，预计明年这一局面仍将持续。他指出，2026年，国际体系的合法性受到质疑，新技术已成为全球大国竞争的主要因素之一。
-
-菲丹说，关键海上航道的航行安全受到威胁，加剧了脆弱地区面临的风险；大国之间的竞争则扩大了国际体系中的分歧。
-
-菲丹表示，在全球和地区力量格局持续变化的时期，不走出舒适区、试图以自动驾驶模式推行外交政策并不现实。他说：“在一个由纷争和阵营对立塑造的国际环境中，土耳其不是一个注定或被迫在人为设定的选项中作出选择的国家。”
-
-菲丹说，土耳其正在推行多层面外交政策，既进一步深化与现有全球大国的关系，也在健康基础上发展与新兴全球行为体的合作。他表示：“我们的目标是顺应时代潮流，以与土耳其实力和能力相称的方式，通过主动而非被动的外交维护国家利益，进一步提升我们在地区和全球的影响力。因为巩固土耳其的实力和独立性比什么都重要。”
-
-菲丹指出，土耳其地处大国力量竞争激烈地区的中心，是最直接感受到全球不确定性和不断扩大的争端影响的国家之一。他表示，争端加剧的地区是与土耳其有着历史、文化、人文和经济联系的战略区域，因此土耳其无法在这一转型进程中袖手旁观。
-
-菲丹表示，土耳其在交通、通信、国防工业、能源和信息技术等领域与相关机构协调合作，不断扩大自身的影响范围。
-
-菲丹表示，源于地区自身动力的倡议能够解决地区问题。他指出，土耳其将“地区自主”视为外交政策的基本原则之一，并在这一框架下建立地区平台和联盟，扩大合作网络。
-
-菲丹说，土耳其、巴基斯坦和沙特阿拉伯签署的《麦加共同防御协定》在这方面尤为突出。他表示：“通过麦加联盟，我们朝着建立一个向所有遵守国际法基本原则的地区国家开放的安全架构迈出了重要一步。”
-
-菲丹指出，以色列和美国对伊朗发动袭击引发的战争，随着伊朗将该地区国家作为袭击目标而扩大，对全球和平与稳定构成威胁。他表示，土耳其为寻求外交解决方案的所有努力作出了贡献，包括促成《伊斯兰堡谅解备忘录》的进程。
-
-菲丹表示，在总统雷杰普·塔伊普·埃尔多安的坚定领导下，土耳其正努力防止冲突再度爆发。他说：“为此，我们与各方保持接触，奉行平衡的政策，并在必要时毫不犹豫地主动采取行动，以结束乌克兰战争，其中包括恢复黑海航行安全。我们高兴地看到，其他地区和全球行为体也与我国达成共识，认为应为通过外交途径持久解决冲突创造空间。不过，这来得有些晚了。”
-
-菲丹部长谈及对国家利益至关重要、塑造欧洲新安全架构的北约安卡拉峰会时表示：“通过提出具体政策建议并作出贡献，我们表明自己是这一进程中最重要的参与者之一。这里不仅涉及接待和礼宾工作，更重要的是把握这些会议的战略内容。值得庆幸的是，我们也出色地完成了这项工作。”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -1294,7 +1286,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 马德里自治区政府则称，教育行业的罢工具有政治性质。政府提出加薪400欧元，并声称工会的其他要求将导致28万名学生无学可上。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1321,8 +1315,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 
 ---
@@ -1354,7 +1346,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 泽连斯基说：“有些时候，我们两三个月都没有从美国获得导弹。遗憾的是，我们只能在没有这些导弹的情况下生活，也因此失去生命。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -1392,8 +1384,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 阿拉格齐表示，伊朗无意干预伊拉克中央政府与伊拉克库尔德地区政府之间现有的问题，但“如果为实现更大的团结而请求帮助，伊朗愿意提供协助”。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
@@ -1426,7 +1416,49 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 美国总统特朗普也对记者表示：“如果政府停摆，就没有钱给乌克兰或其他任何人了。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
+
+---
+### 菲丹：土耳其不是一个会被迫接受人为设定选项的国家
+
+*2026-12-13 07:51*
+
+土耳其外长哈坎·菲丹表示：“在一个由争斗和阵营对立所塑造的国际环境中，土耳其不会被迫在人为设定的选项中作出选择。”
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
+
+土耳其共和国外交部长哈坎·菲丹（AA）（资料图） / aa
+
+土耳其共和国外交部长菲丹在土耳其大国民议会全体会议上介绍了外交部2027年度预算。
+
+菲丹表示，过去一年充满不确定性和不可预测性，争端不断蔓延和升级，预计明年这一局面仍将持续。他指出，2026年，国际体系的合法性受到质疑，新技术已成为全球大国竞争的主要因素之一。
+
+菲丹说，关键海上航道的航行安全受到威胁，加剧了脆弱地区面临的风险；大国之间的竞争则扩大了国际体系中的分歧。
+
+菲丹表示，在全球和地区力量格局持续变化的时期，不走出舒适区、试图以自动驾驶模式推行外交政策并不现实。他说：“在一个由纷争和阵营对立塑造的国际环境中，土耳其不是一个注定或被迫在人为设定的选项中作出选择的国家。”
+
+菲丹说，土耳其正在推行多层面外交政策，既进一步深化与现有全球大国的关系，也在健康基础上发展与新兴全球行为体的合作。他表示：“我们的目标是顺应时代潮流，以与土耳其实力和能力相称的方式，通过主动而非被动的外交维护国家利益，进一步提升我们在地区和全球的影响力。因为巩固土耳其的实力和独立性比什么都重要。”
+
+菲丹指出，土耳其地处大国力量竞争激烈地区的中心，是最直接感受到全球不确定性和不断扩大的争端影响的国家之一。他表示，争端加剧的地区是与土耳其有着历史、文化、人文和经济联系的战略区域，因此土耳其无法在这一转型进程中袖手旁观。
+
+菲丹表示，土耳其在交通、通信、国防工业、能源和信息技术等领域与相关机构协调合作，不断扩大自身的影响范围。
+
+菲丹表示，源于地区自身动力的倡议能够解决地区问题。他指出，土耳其将“地区自主”视为外交政策的基本原则之一，并在这一框架下建立地区平台和联盟，扩大合作网络。
+
+菲丹说，土耳其、巴基斯坦和沙特阿拉伯签署的《麦加共同防御协定》在这方面尤为突出。他表示：“通过麦加联盟，我们朝着建立一个向所有遵守国际法基本原则的地区国家开放的安全架构迈出了重要一步。”
+
+菲丹指出，以色列和美国对伊朗发动袭击引发的战争，随着伊朗将该地区国家作为袭击目标而扩大，对全球和平与稳定构成威胁。他表示，土耳其为寻求外交解决方案的所有努力作出了贡献，包括促成《伊斯兰堡谅解备忘录》的进程。
+
+菲丹表示，在总统雷杰普·塔伊普·埃尔多安的坚定领导下，土耳其正努力防止冲突再度爆发。他说：“为此，我们与各方保持接触，奉行平衡的政策，并在必要时毫不犹豫地主动采取行动，以结束乌克兰战争，其中包括恢复黑海航行安全。我们高兴地看到，其他地区和全球行为体也与我国达成共识，认为应为通过外交途径持久解决冲突创造空间。不过，这来得有些晚了。”
+
+菲丹部长谈及对国家利益至关重要、塑造欧洲新安全架构的北约安卡拉峰会时表示：“通过提出具体政策建议并作出贡献，我们表明自己是这一进程中最重要的参与者之一。这里不仅涉及接待和礼宾工作，更重要的是把握这些会议的战略内容。值得庆幸的是，我们也出色地完成了这项工作。”
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -1446,7 +1478,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 美国总统唐纳德·特朗普将发生在威斯康星州密尔沃基市一座清真寺的枪击事件称为“可怕”，并称赞制服袭击者者的勇气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d961a97c3f49c06dd9519%2Foriginal%2F05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg&q=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
 
 美国密尔沃基市清真寺遭武装袭击。（AA）（资料图） / Anadolu Agency (Wire)
 
@@ -1463,8 +1495,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 当地穆斯林社区成员此前表示，在袭击中丧生的21岁保安名叫戴维·奥尔斯顿。
 
 密尔沃基警察局长杰弗里·诺曼此前表示，奥尔斯顿出手阻止袭击者，避免了更多人员伤亡。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1492,8 +1522,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
 
 ---
 ### 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
@@ -1504,8 +1532,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其总统雷杰普·塔伊普·埃尔多安与沙特阿拉伯王储穆罕默德·本·萨勒曼通了电话。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
-
 埃尔多安总统与沙特阿拉伯王储萨勒曼举行会晤。（AA）（资料图） / َAA
 
 电话会谈中，双方讨论了土耳其与沙特阿拉伯的双边关系以及地区和全球议题。
@@ -1515,8 +1541,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 希腊媒体："土耳其重返F-35计划将增强其在爱琴海的实力"
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
-
-埃尔多安总统抵达美国出席G20领导人峰会
 
 埃尔多安表示，土耳其正密切关注麦加防御联盟框架下开展的活动，并将继续加大支持力度。
 
@@ -1568,13 +1592,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-埃尔多安总统抵达美国出席G20领导人峰会
-
 “我们祈求真主赐予袭击中的遇难者安息，并祝愿伤者早日康复。我们相信，这起旨在破坏社会安宁与和睦共处文化的袭击将得到全面调查。我们再次强调，国际社会在打击反伊斯兰情绪和仇外心理方面采取共同、坚定且有原则的立场至关重要。”
 
 此前有报道称，美国威斯康星州密尔沃基市一座名为“伊斯兰宣教中心”的清真寺遭到枪击，造成1人死亡、1人受伤。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1620,11 +1640,11 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-埃尔多安总统抵达美国出席G20领导人峰会
-
 预计埃尔多安还将在峰会期间与G20成员国及其他受邀国家的领导人举行双边会谈。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1649,8 +1669,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 
 ---
@@ -1676,7 +1694,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 根据该公司网站上的信息，这座工厂成立于1938年，是世界上少数拥有自主技术生产高破坏力爆炸物的工厂之一。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1702,8 +1722,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
 
 ---
 ### 土耳其向索马里表示慰问
@@ -1722,15 +1740,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-埃尔多安总统抵达美国出席G20领导人峰会
-
 “我们对索马里国民军一架直升机在瓦尔奇绍地区坠毁造成的人员死亡深感悲痛。愿真主慈悯遇难者，向索马里政府和人民表示慰问。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d961a97c3f49c06dd9519%2Foriginal%2F05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg&q=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
-特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1755,6 +1765,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 
 ---
@@ -1788,8 +1800,6 @@ BILGE 旨在让公共服务等领域的敏感数据在封闭的内部系统中�
 
 他说，该模型在土耳其语人工智能应用中的表现将更好。他补充道：“更重要的是，它将属于我们，属于土耳其，而且值得信赖。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
@@ -1815,8 +1825,6 @@ BILGE 旨在让公共服务等领域的敏感数据在封闭的内部系统中�
 中国就南海局势紧张问题对菲律宾发出严厉警告
 
 消防人员扑灭了火灾。火灾造成3人死亡，33名伤者被送往医院。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -1884,8 +1892,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 菲丹表示，埃尔多安的外交政策理念优先考虑和平而非冲突、共同点而非分歧。他补充说，在中东地区运用这一理念，有助于为地区和全球的持久稳定奠定基础。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
@@ -1932,8 +1938,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 阿莫代伊说：“我认为他们（行业领导者）看待这个问题的角度是，如果我们正在开发的东西不安全，那就可以停下来，或者认为这只是一个工程问题。比如，你只需查看系统内部，如果发现漏洞，就把它修复。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
@@ -1976,7 +1980,7 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 今年3月，日本在西南部九州地区的熊本部署了25式高速滑翔弹。这是一种陆基机动打击导弹系统，部署地点靠近中国。日本与北京的关系也处于极度低迷的状态。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2012,7 +2016,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 目前，土耳其和中国官员正在通过中国的“进口食品企业注册系统”简化注册和审批流程，以便尽快恢复对土耳其禽肉及相关产品的出口。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -2037,8 +2043,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 
 ---
@@ -2068,7 +2072,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 普京说，俄罗斯计划提高核能在本国能源结构中的占比。他预计，随着人工智能技术推动电力需求增长，全球核能行业将迎来发展。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2093,8 +2097,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 巴伊拉克塔尔表示，他坚信在尼日尔迈出的这一历史性步伐，也将为今后在其他大洲和友好国家实施的新项目开路。
 
 他说：“尼日尔拥有丰富的地下资源和年轻的人口，不仅是西非，也是整个非洲大陆最具潜力的地区之一。土耳其公共采矿部门的机构实力与尼日尔丰富的自然资源相结合，将产生强大的协同效应。我们建立的这一伙伴关系将直接推动尼日尔的工业化和发展，同时也将把两国战略关系提升到一个全新水平。”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2126,13 +2128,13 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-埃尔多安总统抵达美国出席G20领导人峰会
-
 他说，安卡拉希望通过持续接触，加强与华盛顿之间的互信，并推动解除CAATSA制裁。
 
 关于S-400防空系统，阿克图尔克表示，相关工作仍在继续。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -2157,38 +2159,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
-
----
-### 土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
-*2026-12-10 13:01*
-
-内政部长穆斯塔法·奇夫奇：“我们认为，建立这样一个机制，可能会在打击犯罪和犯罪分子方面发挥更有效的作用。今天，我们也已将这一机制付诸实施。”
-
-奇夫特奇部长在土耳其-阿塞拜疆-格鲁吉亚内政部长三方合作会议上发表讲话 / Anadolu Agency (Wire)
-
-土耳其内政部长穆斯塔法·奇夫特奇表示，他已与阿塞拜疆和格鲁吉亚内政部长就建立类似土耳其、希腊和保加利亚之间三方机制的合作机制进行磋商。为更有效地打击犯罪及犯罪分子，三国于当天启动了这一机制。
-
-“土耳其—阿塞拜疆—格鲁吉亚内政部长三方合作会议”在多尔玛巴赫切办公厅举行。奇夫特奇与阿塞拜疆内政部长维拉亚特·埃伊瓦佐夫、格鲁吉亚内政部长苏尔汗·塔马扎什维利举行双边及三方会谈后，向记者发表了讲话。
-
-奇夫特奇回顾说，他此前访问过阿塞拜疆和格鲁吉亚。他表示：“在访问期间，我与阿塞拜疆和格鲁吉亚内政部长进行了一些会谈和接触，探讨建立类似土耳其、希腊和保加利亚之间三方机制的机制，以更有效地打击犯罪及犯罪分子。经过商议，我们认为建立这样一个机制有助于更有效地开展相关工作。今天，我们正式启动了这一机制。”
-
-奇夫特奇说：“在今天的会谈中，我们分别与阿塞拜疆和格鲁吉亚探讨了在更有效打击有组织犯罪集团、引渡犯罪嫌疑人、打击毒品犯罪以及应对非正常移民等方面的合作可能性。”
-
-奇夫特奇强调，不会让犯罪及犯罪分子有可乘之机。他说：“无论犯罪分子逃往何处、藏身于世界上哪个国家，我都要说，那里已不再是他们的安全港。今后，我们将继续坚定不移地追捕他们，将他们从逃往的国家带回我国，让他们在我们的国旗和人民面前屈膝，并将他们绳之以法。”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2217,8 +2187,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 英国首相伯纳姆表示，为促使俄罗斯总统弗拉基米尔·普京走上谈判桌，乌克兰的伙伴继续加大对俄罗斯的财政压力至关重要。
 
 伯纳姆指出，为此，需要与欧洲伙伴共同推进利用被冻结俄罗斯资产的相关工作。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -2280,7 +2248,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2314,8 +2282,6 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
@@ -2345,8 +2311,6 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 沙拉强调，过去被当作危机讨论的叙利亚问题，如今在国际上被视为一个机遇。他说：“几天前传出了唐纳德·特朗普总统解除针对叙利亚禁令的消息，这是所能达到的最高成果之一。”
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2385,8 +2349,6 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 声明称，异常情况发生后引发火灾，相关人员进行了处置并扑灭火势。
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
@@ -2448,8 +2410,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 虽然文本中未包含任何关于伊朗战争的限制条款，但五角大楼必须在2027年4月1日之前向公众披露该战争的成本。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
@@ -2497,8 +2457,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 耶尔德兹对年轻人说：“相信自己，相信自己的好奇心。”
 
 托帕克苏寄语年轻人：“不要失去好奇心，多提问，勤学习。”切尔奇则呼吁年轻人：“追随自己的好奇心，永不放弃，始终保持提问并寻找答案。”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2578,8 +2536,6 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 国旗的每个角还分别代表着“ 突厥 国家组织”的正式成员国和观察员国。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
@@ -2626,9 +2582,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 然而，《柳叶刀》杂志在2022年12月建议，在“理智的文明”中，社会应对以名称污名化疾病负责，并“严肃谴责这些不可接受的做法”。“采用中性名称是发现病毒及其疾病的第一步，但除非我们改变人类的行为，否则这肯定不会是最终的解决方案。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d961a97c3f49c06dd9519%2Foriginal%2F05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg&q=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2696,7 +2650,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 除了令人惊叹的拍摄场景，土耳其电视剧之所以能引起全球观众的共鸣，还因为它们聚焦于观众能够感同身受的普遍主题。“土耳其剧更像真实生活，而不是单纯的电视剧，”马苏玛说道。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2750,7 +2704,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 当陵墓上的灰尘和蜘蛛网最终被清除后，加扎利的思想将在世界上得到更多的体现。也许世人在生活和工作上将比以往任何时候都更需要加扎利的教诲。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2822,7 +2776,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 人们只是一厢情愿，但认为尽管两极分化如此之大，电影制片人可能会自力更生地从阿玛尔·阿克巴尔·安东尼手中夺回迷人的阿克巴，打乱伊斯兰恐惧症的剧本，尽管目前这种可能性很小。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2858,8 +2812,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 第84届金球奖颁奖典礼将于2027年1月10日举行，届时将揭晓各奖项归属。金球奖是电影界颇具声望的奖项之一。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
@@ -2890,12 +2842,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 这件夹克由黛博拉·纳杜尔曼·兰迪斯设计，旨在让杰克逊的肩膀显得更宽，使其身形呈现明显的V字形。它在20世纪80年代成为全球流行文化的一部分，并在时尚界掀起了一股潮流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d961a97c3f49c06dd9519%2Foriginal%2F05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg&q=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
-特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
-
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
@@ -2921,6 +2867,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 
 ---
@@ -2953,8 +2901,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 马姆达尼表示，纽约是美国文化最多元的大都市，在支持城市多样性的同时，也应加强维系社会不同群体的纽带。
 
 马姆达尼指出，纽约有超过1.7万名突厥裔居民。他表示，很高兴纽约能够举办电影节开幕活动，并对组织者为推广突厥社群的文化遗产和传统所作的努力表示祝贺。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
@@ -2994,10 +2940,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 2013年12月5日，联合国教科文组织将土耳其咖啡文化和传统列入遗产名录。此后，每年都会庆祝世界土耳其咖啡日，以推广土耳其咖啡文化，建立文化纽带。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d961a97c3f49c06dd9519%2Foriginal%2F05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg&q=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
@@ -3023,8 +2965,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
 “有特殊需求的兄弟姐妹中有些人凭借自己的成就为人所知，有些人每天都在面对我们大多数人甚至未曾察觉的困难。他们每个人的存在都弥足珍贵，每个人都是我们的骄傲。我们每个人都有责任消除彼此之间的偏见壁垒，在生活的每一刻陪伴在他们身边。希望12月3日国际残疾人日能够帮助我们跨越思想中的障碍。”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 

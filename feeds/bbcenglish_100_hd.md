@@ -1,6 +1,6 @@
 ### Millions of drivers face possible payment delays after car finance compensation scheme axed
 
-*2026-12-15 10:48*
+*2026-12-15 11:52*
 
 An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 
@@ -16,9 +16,9 @@ The government has been urged to implement 'radical reform' within England's soc
 ---
 ### UK stance on Ukraine unchanged, Burnham says after Johnson criticism
 
-*2026-12-15 11:06*
+*2026-12-15 11:43*
 
-PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
+Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
 
 
 ---
@@ -38,19 +38,19 @@ Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday ni
 
 
 ---
-### Nurses and midwives warned off snooping patient records
-
-*2026-12-15 11:00*
-
-Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
-
-
----
 ### Oklahoma town reels after police force quits following violent traffic stop
 
 *2026-12-15 11:00*
 
 A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
+
+
+---
+### Clare Balding named as new Desert Island Discs presenter
+
+*2026-12-15 12:02*
+
+The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
 
 
 ---
@@ -62,11 +62,11 @@ The two women, brought together in Paris by BBC Newsnight, discuss why they spok
 
 
 ---
-### UK 2030 electric vehicle sales target to be cut by government
+### Nurses and midwives warned off snooping patient records
 
-*2026-12-15 09:31*
+*2026-12-15 11:00*
 
-New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
+Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
 
 
 ---
@@ -78,17 +78,17 @@ Andy Burnham made the comments after meeting AI bosses on the sidelines of the G
 
 
 ---
-### Pay growth fails to outstrip price rises for first time in more than three years
+### Man found guilty of murdering friend whose body was found in freezer
 
-*2026-12-15 08:44*
+*2026-12-15 12:04*
 
-Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
+A man has been found guilty of murdering his friend and keeping her body in his freezer.
 
 
 ---
 ### Billionaire Warren Buffett leaves millions for longtime employees
 
-*2026-12-14 23:27*
+*2026-12-15 12:06*
 
 The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
 
@@ -99,6 +99,14 @@ The legendary philanthropist's wife gets $100m and each of his three children wi
 *2026-12-15 06:32*
 
 Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
+
+
+---
+### Car finance compensation payments explained
+
+*2026-12-15 11:07*
+
+Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.
 
 
 ---
@@ -134,14 +142,6 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 
 
 ---
-### Will the Nvidia scandal help rival chip makers?
-
-*2026-12-15 00:03*
-
-With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?
-
-
----
 ### Hull's winning streak is longest in Premier League - and sums up its unpredictability
 
 *2026-12-14 23:10*
@@ -150,27 +150,27 @@ Taking away Premier League leaders Arsenal, England's top flight has rarely been
 
 
 ---
-### First major redesign of euro banknotes revealed
+### Watch: Massive search operation for 50 miners after explosion in West Bengal
 
-*2026-12-15 02:21*
+*2026-12-15 11:15*
 
-Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.
-
-
----
-### Guterres laments deepening conflict and division in farewell to United Nations
-
-*2026-12-15 02:18*
-
-There is still no successor for the Secretary General, who leaves the role at the end of this month.
+The workers became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.
 
 
 ---
-### Equality body says it will not take action against Greens over 'Zionism is racism' motion
+### Pay growth fails to outstrip price rises for first time in more than three years
 
-*2026-12-15 09:32*
+*2026-12-15 08:44*
 
-The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
+Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
+
+
+---
+### UK 2030 electric vehicle sales target to be cut by government
+
+*2026-12-15 09:31*
+
+New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
 
 
 ---
@@ -182,11 +182,19 @@ Warwick wrote on social media that, after an almost 66-year career, her feet wer
 
 
 ---
-### Watch: Massive search operation after mine explosion in West Bengal
+### First major redesign of euro banknotes revealed
 
-*2026-12-15 11:15*
+*2026-12-15 02:21*
 
-More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.
+Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.
+
+
+---
+### Equality body says it will not take action against Greens over 'Zionism is racism' motion
+
+*2026-12-15 09:32*
+
+The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
 
 
 ---
@@ -198,14 +206,6 @@ Tanhar Ahmed, 23, of Poulett Road, East Ham, is charged with the murder of Shahr
 
 
 ---
-### 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94
-
-*2026-12-15 04:14*
-
-The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.
-
-
----
 ### Download now
 
 *2025-04-30 14:04*
@@ -214,11 +214,11 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### A Richard Curtis rom-com played out in the animal kingdom
+### How did poison get into the drinks that killed a couple in Vietnam?
 
-*2026-11-27 06:00*
+*2026-12-05 06:00*
 
-Richard Curtis brings the romcom to the natural world.
+How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
 
 
 ---

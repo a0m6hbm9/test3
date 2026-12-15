@@ -406,11 +406,39 @@ Pada prosiding di Mahkamah Rayuan, pasangan itu diwakili peguam Tan Cheng Yee. -
 
 
 ---
+### APMM rampas 1.36 tan minyak masak, dua lelaki ditahan
+
+*2026-12-14 13:18｜TVS*
+
+LAHAD DATU, 14 Dis: Agensi Penguatkuasaan Maritim Malaysia (APMM) berjaya mematahkan cubaan menyeludup 1.36 tan minyak masak paket selepas memintas sebuah bot pam yang dinaiki dua lelaki warga Filipina di perairan Tunku, Felda Sahabat, awal pagi tadi. Pengarah Maritim Zon Lahad Datu, Komander Maritim Dzulfikhar Ali berkata, bot berkenaan dikesan kira-kira jam 4.10 pagi hasil maklumat risikan ketika anggota APMM menjalankan rondaan menerusi Ops Sejahtera 1/2022 dan Ops Tiris 4.0.
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-84.jpg?w=1200&ssl=1&quality=75"></div>
+
+Pengarah Maritim Zon Lahad Datu, Komander Maritim Dzulfikhar Ali berkata, bot berkenaan dikesan kira-kira jam 4.10 pagi hasil maklumat risikan ketika anggota APMM menjalankan rondaan menerusi Ops Sejahtera 1/2022 dan Ops Tiris 4.0.
+
+Menurutnya, bot yang dikesan kira-kira 1.24 batu nautika di selatan Kampung Sahabat itu bertindak memecut ke arah daratan sebaik menyedari kehadiran bot ronda APMM.
+
+Bagaimanapun, pasukan penguat kuasa berjaya memintas bot terbabit kira-kira 20 minit kemudian pada kedudukan 1.2 batu nautika di selatan kampung berkenaan.
+
+“Pemeriksaan mendapati bot itu membawa muatan sebanyak 1,360 kilogram minyak masak paket seberat satu kilogram berjenama Mawar yang dipercayai cuba diseludup.
+
+“Dua lelaki warga Filipina berusia 30 dan 39 tahun yang berada di dalam bot turut ditahan selepas gagal mengemukakan dokumen pengenalan diri yang sah,” katanya dalam kenyataan hari ini.
+
+Dzulfikhar berkata, pemeriksaan lanjut mendapati bot yang dilengkapi dua enjin pam itu tidak mempunyai nombor pendaftaran.
+
+Nilai keseluruhan rampasan termasuk bot, dua enjin dan muatan minyak masak dianggarkan berjumlah RM15,000.
+
+Kedua-dua suspek bersama barang rampasan kemudian dibawa ke Jeti Pangkalan Maritim Felda Sahabat sebelum diserahkan kepada pegawai penyiasat Maritim Zon Lahad Datu untuk tindakan lanjut.
+
+Kes disiasat mengikut Akta Kawalan Bekalan 1961 dan Akta Imigresen 1959/63.-TVS
+
+
+---
 ### 砂今年料迎480万游客 古晋跨年酒店订满
 
 *2026-12-15 08:17｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-14-2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-14-2.png&q=75"></div>
 
 （古晋15日讯）受中东冲突及旅游成本上涨影响，砂拉越今年截至年底的游客入境人次预计介于470万至480万，略低于去年。
 
@@ -440,7 +468,7 @@ Pada prosiding di Mahkamah Rayuan, pasangan itu diwakili peguam Tan Cheng Yee. -
 
 *2026-12-15 04:21｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-20.21.50.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-20.21.50.jpeg&q=75"></div>
 
 （八打灵再也15日讯）首相拿督斯里安华呼吁人民秉持相互理解及尊重的精神，尊重不同种族与宗教之间的差异，共同维护社会和谐。
 
@@ -468,7 +496,7 @@ Pada prosiding di Mahkamah Rayuan, pasangan itu diwakili peguam Tan Cheng Yee. -
 
 *2026-12-15 04:11｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg&q=75"></div>
 
 （莫斯科15日讯）俄罗斯国防部周一宣布，俄军将在圣诞节、新年及东正教圣诞节期间，分三个阶段实施停火，每阶段为期48小时。
 
@@ -498,7 +526,7 @@ Pada prosiding di Mahkamah Rayuan, pasangan itu diwakili peguam Tan Cheng Yee. -
 
 *2026-12-15 04:04｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2024/07/PIXX-20240718-ENVATO-PEMANDU.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F07%2FPIXX-20240718-ENVATO-PEMANDU.jpg&q=75"></div>
 
 （古晋15日讯）政府促请大马零工经济理事会（MyGig）在2027年4月前，敲定电召车及外送服务领域最低收费标准的落实方案，获得北马电召车司机协会（NeHDA）的欢迎。
 
@@ -524,7 +552,7 @@ Pada prosiding di Mahkamah Rayuan, pasangan itu diwakili peguam Tan Cheng Yee. -
 
 *2026-12-15 03:55｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-6-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-2.jpg&q=75"></div>
 
 （吉隆坡15日讯）大马零工经济理事会（MyGig）受指示在2027年4月前，审视零工经济从业者的福利诉求，包括电召车司机和外送员，并提出后续行动方案。
 

@@ -22,7 +22,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX-------.png&q=75" alt="圖4-5：X用戶「수냥」帖文及翻譯版本截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX--------translated.png&q=75" alt="圖4-5：X用戶「수냥」帖文及翻譯版本截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX--------translated.png&q=1" alt="圖4-5：X用戶「수냥」帖文及翻譯版本截圖。"></div>
 
 圖4-5：X用戶「수냥」帖文及翻譯版本截圖。
 
@@ -388,7 +388,7 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 《路透社》（Reuters）和《法新社》（AFP）曾查核多段源自「iceman_fox1」的影片，這些片段為數碼合成或遊戲模擬，卻被當作真實片段傳播。 [13,14]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-iceman_fox1-profile.png&q=75" alt="圖5-6：Facebook用戶「iceman_fox1」個人檔案和帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-iceman_fox1-profile.png&q=1" alt="圖5-6：Facebook用戶「iceman_fox1」個人檔案和帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F6-1.png&q=75" alt="圖5-6：Facebook用戶「iceman_fox1」個人檔案和帖文截圖。"></div>
 
@@ -484,7 +484,7 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Kevin-Bass.png&q=75" alt="圖4-5：X用戶「Kevin Bass」帖文截圖及帖文附圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FHWYpOuQXEAARQPq.jpg&q=75" alt="圖4-5：X用戶「Kevin Bass」帖文截圖及帖文附圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FHWYpOuQXEAARQPq.jpg&q=1" alt="圖4-5：X用戶「Kevin Bass」帖文截圖及帖文附圖。"></div>
 
 圖4-5：X用戶「Kevin Bass」帖文截圖及帖文附圖。
 
@@ -724,7 +724,7 @@ Facebook專頁「萬年東海模型玩具」於10月31日發佈相同圖片並�
 
 根據主頁簡介和下方所附網站連結顯示，「Vertex CGI」為一間位於杜拜的創意影像公司，使用電腦合成影像、視覺特效和AI等技術打造眾多品牌的混合現實營銷活動。 [6-8] 「Vertex CGI」多次使用自由神像創作影片，例如2024年與服裝品牌「Aritzia」的合作影片中自由神像穿上橙色外套；2026年網球員阿歷山大·薩維列夫（Alexander Zverev）於美國網球公開賽奪冠後，「Vertex CGI」發佈自由神像舉起球拍的影片。 [9-11]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F6.png&q=75" alt="圖6：Instagram用戶「Vertex Official」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F6.png&q=1" alt="圖6：Instagram用戶「Vertex Official」帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F7.png&q=75" alt="圖6：Instagram用戶「Vertex Official」帖文截圖。"></div>
 
@@ -1002,7 +1002,7 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-marco_zhuang.png&q=75" alt="圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-semiaaallll.png&q=75" alt="圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-semiaaallll.png&q=1" alt="圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。"></div>
 
 圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。
 
@@ -1240,7 +1240,7 @@ Threads用戶「richmond.777」及「signmking」的帖文及影片均沒有提�
 
 查看「romchik0101」影片，第2秒可見機艙內螢幕顯示「BKK→SVO」及「AFL273」的文字。在Google搜尋「AFL273」，可在航班數據服務平台「Flight Aware」找到相關航班訊息。 [15] 航班「AFL273 / SU273」由俄羅斯航空（Aeroflot）營運，從泰國曼谷蘇萬那普機場（機場編號：BKK）飛往俄羅斯莫斯科謝列梅捷沃機場。 [16]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---8.png&q=75" alt="圖8：Instagram用戶「romchik0101」影片截圖局部，由Factcheck Lab剪裁。"></div><p align="center"><em>圖8：Instagram用戶「romchik0101」影片截圖局部，由Factcheck Lab剪裁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---8.png&q=1" alt="圖8：Instagram用戶「romchik0101」影片截圖局部，由Factcheck Lab剪裁。"></div><p align="center"><em>圖8：Instagram用戶「romchik0101」影片截圖局部，由Factcheck Lab剪裁。</em></p>
 
 查看「romchik0101」主頁，可發現在影片發佈前，該用戶曾發佈多則定位在泰國的帖文（見圖9）。參考Instagram翻譯，該用戶於2026年10月1日發佈的帖文提及曼谷麥當勞，所附影片中亦出現泰文（見圖10） [17] ；於10月5日發佈的另一則帖文亦提到在曼谷到莫斯科的飛機上接受了檢查（見圖11）。 [18]
 
@@ -1430,7 +1430,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 以上四則帖文共獲得2,840個讚好（「Lim Conny」的帖文隱藏表情反應數字，未有計算在內）、152個回應及1,052次分享。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F1-1.png&q=75" alt="圖1-4：Facebook用戶「Lầm Vĩnh Phúng」、「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F1-1.png&q=1" alt="圖1-4：Facebook用戶「Lầm Vĩnh Phúng」、「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1" alt="圖1-4：Facebook用戶「Lầm Vĩnh Phúng」、「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」帖文截圖。"></div>
 
@@ -1608,7 +1608,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 進一步檢視「Quizard AI」的Instagram，可見該帳戶亦曾發佈一些學生或教師在課堂上批評使用AI的短片。 [15,16]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-2.png&q=75" alt="圖10-11：「Quizard AI」Instagram影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-2.png&q=1" alt="圖10-11：「Quizard AI」Instagram影片截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-3.png&q=75" alt="圖10-11：「Quizard AI」Instagram影片截圖。"></div>
 
@@ -1860,7 +1860,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35" alt="圖1-3：Facebook專頁「作者」及其Instagram帳戶帖文、Facebook專頁「雪行者2」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40" alt="圖1-3：Facebook專頁「作者」及其Instagram帳戶帖文、Facebook專頁「雪行者2」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=1" alt="圖1-3：Facebook專頁「作者」及其Instagram帳戶帖文、Facebook專頁「雪行者2」帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook----2-1.png&q=75" alt="圖1-3：Facebook專頁「作者」及其Instagram帳戶帖文、Facebook專頁「雪行者2」帖文截圖。"></div>
 
@@ -2268,7 +2268,7 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 在Google搜尋「민주노총 7.15 파업대회」（民主勞總 7月15日 罷工集會）可發現民主勞總的YouTube頻道於2026年7月15日的集會現場直播影片。 [12] 該直播影片第1小時27秒處為韓國金屬工會會長朴相萬（音譯，韓文為박상만）在台上進行演說。 [13] 對比該片段和網傳片段第20秒處右上角的集會現場屏幕畫面，朴相萬的衣著、外觀以及右上角的手語主持均相似。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7.png&q=75" alt="圖7-8：YouTube片段第1小時1分4秒與網傳片段第20秒畫面截圖（紅框為Factcheck Lab所加）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7.png&q=1" alt="圖7-8：YouTube片段第1小時1分4秒與網傳片段第20秒畫面截圖（紅框為Factcheck Lab所加）。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F8.png&q=75" alt="圖7-8：YouTube片段第1小時1分4秒與網傳片段第20秒畫面截圖（紅框為Factcheck Lab所加）。"></div>
 
@@ -3124,7 +3124,7 @@ Facebook專頁「全民起義 改朝換代」圖片下方顯示《ReNews》標�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65" alt="圖5-6：Facebook專頁「全民起義 改朝換代」和「ReNews」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40" alt="圖5-6：Facebook專頁「全民起義 改朝換代」和「ReNews」帖文截圖。"></div>
+<div align="center"><img src="https://i3.wp.com/www-cdn.factchecklab.org/2026/06/6-1.png?w=800&ssl=1&quality=40" alt="圖5-6：Facebook專頁「全民起義 改朝換代」和「ReNews」帖文截圖。"></div>
 
 圖5-6：Facebook專頁「全民起義 改朝換代」和「ReNews」帖文截圖。
 
@@ -3868,7 +3868,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 上述帖文並未提供資訊及圖片來源。在Google逆向搜尋圖片，可追溯的最早圖片發佈者為X（前稱Twitter）用戶「董小姐」，發佈於2026年4月28日。帖文僅一句「有钱人的快乐无法想象！」沒有提及華為或提供圖片來源。 [4]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FX----.png&q=75" alt="圖4：X用戶「董小姐」帖文截圖。"></div><p align="center"><em>圖4：X用戶「董小姐」帖文截圖。</em></p>
+<div align="center"><img src="https://i3.wp.com/www-cdn.factchecklab.org/2026/05/X----.png?w=800&ssl=1&quality=75" alt="圖4：X用戶「董小姐」帖文截圖。"></div><p align="center"><em>圖4：X用戶「董小姐」帖文截圖。</em></p>
 
 在百度識圖搜尋圖片，追溯到的最早發佈者為百度用戶「指尖评论」，其2025年12月12日發佈的帖文附上相似圖片。對比「指尖评论」的帖文附圖與網傳圖片，可發現畫面大致相同，但「指尖评论」的圖片僅顯示右半部分，前方顯示的物品較少（如沒有網傳圖片下方的酒樽、酒杯），而且圖中部分人臉孔並不自然甚至錯亂，存在AI生成痕跡（見圖5及圖6）。 [5] 帖文同樣沒有提及華為或提供圖片來源。
 

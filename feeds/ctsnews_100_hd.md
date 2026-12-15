@@ -1,3 +1,255 @@
+### 綠台南議會假投票！　邱莉莉.余祝青獲正副議長提名 - 政治
+
+*2026-12-15 19:55｜華視新聞網*
+
+綠台南議會假投票！ 邱莉莉.余祝青獲正副議長提名
+
+台南市議會民進黨團今(15)日下午舉行正副議長人選假投票，沒想到，會中爆發嚴重衝突，支持現任副議長林志展的13名妃系人馬，不滿黨中央對無黨籍盟友的投票資格認定標準不一，痛批「程序不正義」，憤而集體離席拒投，並主張此次假投票結果無效，對此黨中央副秘書長強調，程序一切合法合規。
+
+台南市議會正副議長選舉，民進黨團15號進行假投票，最終結果由現任議長邱莉莉16票，以及余祝青同樣拿下16票，獲得正副議長提名。
+
+台南市議會議長邱莉莉說：「我跟祝青會再更努力。」除了26位黨籍議員，無黨籍李宗霖、李美素以及台聯黨楊中成都具有投票權，不過現場卻發生插曲。
+
+台南市議員周嘉韋說：「拒絕投票(我們覺得這投票也是無效)，程序不正義，你沒有解決同樣來支持民進黨正副議的人的資格，我們認為程序就沒有完備，那黨中央我們在質疑，程序不公的過程中，副秘書長他也很直率的，直接要求我要注意我的言行。」
+
+支持副議長林志展的「妃系」13人退出假投票，林志展陣營質疑，投票資格認定及程序不公，認為黨中央選擇性納入部分無黨籍及其他黨籍議員，卻排除過去支持民進黨正副議長的盟友，未能建立公平一致的投票標準。
+
+民進黨黨中央副秘書長何博文說：「假投票的推舉人選過程，一切合法合規，三位黨團，成員的身分，除了正式去函台南市議會做說明，之外今天也特別來台南市議會黨團來進行說明，所以這個過程也沒有任何的疑義。」
+
+立委(民)林俊憲說：「那黨中央已經明確解釋這是合法合規的事情，其實大家應該要遵守。」儘管超過十名黨團成員集體缺席抗議，但民進黨團並未因此中斷議程，這場假投票雖如期完成，但黨團目前兩方壁壘分明，妃系人馬據理力爭，這場黨內角力恐怕還沒落幕。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109872.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112321.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112139.jpg"></div>
+
+標籤：台南市、民進黨團、議會、陳亭妃、議長
+
+
+---
+### 宜議會正副議長藍綠合？　傳綠推張明華搭檔議長張勝德 - 政治
+
+*2026-12-15 19:55｜華視新聞網*
+
+宜議會正副議長藍綠合？ 傳綠推張明華搭檔議長張勝德
+
+宜蘭縣議會下一屆正副議長選舉布局逐漸浮上檯面！九合一選舉後，民進黨以14席成為縣議會最大黨，但是還是未能單獨過半，如果想要角逐議長大位，勢必得尋求他黨支持，但是在尋求合作過程中似乎受到不小挫折，目前民進黨傳出有意「藍綠配」，推舉縣議員張明華與國民黨現任議長張勝德搭檔，爭取擔任下一屆副議長職位。不過對此，藍綠雙方都只說還在協調當中。
+
+親切的來到社區發展協會，和鄉親握手寒暄，他是民進黨宜蘭縣議員張明華，現在傳出民進黨有意推派他，與國民黨現任議長張勝德搭檔，爭取下屆宜蘭縣議會副議長。
+
+宜蘭縣議員(民)張明華說：「有可能很多方案都會在執行，這件事情其實還在協商討論中，因為我們有一些議員，有幾個出國還沒回來，所以還是要經過黨團來共同協商。」
+
+九合一地方選舉落幕，宜蘭縣議會重新洗牌，也牽動下屆正副議長選舉，綜觀宜蘭縣議會共有34席議員，下一屆民進黨佔14席，國民黨12席無黨籍7席，還有親民黨1席，因藍綠兩黨均未過半。
+
+若想角逐議長大位，勢必得尋求他黨支持，也傳出目前最有可能的結果會是藍綠配。民進黨宜蘭縣黨部主委邱嘉進說：「都是可能選項之一，那我們的立場不變，我們希望能夠在正副議長的選舉過程當中，民進黨能夠有相關席次的掌舵。」
+
+身為宜蘭議會最大黨的民進黨，在尋求合作過程中受到不小挫折，目前主要擬出三大方案，一是正、副議長全拿，二是以議長為目標，最差的結果是確保副議長
+
+國民黨宜蘭縣黨部主委林建榮說：「張勝德競選議長，那麼副議長的人選，就由議長全權來處理。」宜蘭縣議長張勝德說：「我們最終的目標，還是希望政局的穩定，這不能講說誰跟誰搭配，我們不排除跟任何黨派有合作嘛，可是現在目前為止，確實還沒有到那個階段。」
+
+面對外界傳言的藍綠配，現任議長張勝德澄清，還在努力中，希望未來副手是能讓議事合協運作的對象，最終藍綠到底合不合備受關注。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612123111370.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112320.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112316.jpg"></div>
+
+標籤：宜蘭縣、議會、議長
+
+
+---
+### 「香蕉界101」果實逾百串垂地　千層蕉奇景吸睛 - 生活
+
+*2026-12-15 19:50｜華視新聞網*
+
+「香蕉界101」果實逾百串垂地 千層蕉奇景吸睛
+
+屏東萬丹出現特殊香蕉樹景觀，迷你香蕉層層堆疊，好像一座香蕉版101，數量更超過一百把，讓民眾嘖嘖稱奇。其實這種香蕉叫做「千層蕉」，原產於東南亞，最大特色就是果實會沿著花序一層層向下生長，甚至能長出上千把。專家表示，千層蕉雖然可以食用，但果肉較少、口感偏澀，大多還是作為觀賞用途。
+
+千層蕉種植者張東清說：「1，2，3。」仔細數一數但根本數不完，一串串綠色迷你香蕉密密麻麻層層堆疊，一路向下延伸幾乎快垂落地面，特殊景象讓民眾嘖嘖稱奇。
+
+民眾說：「沒有看過這種，這個很稀奇，是很稀奇沒錯。」這座迷你香蕉界的101，就位在屏東萬丹鄉，種植者回憶，當初是在一次工作途中，意外發現別人家種了這種特殊香蕉，覺得相當新奇，就向對方討了一株幼苗回來，經過多年嘗試終於成功了。
+
+千層蕉種植者張東清說：「我四五年前做登革熱(防疫)工作的時候，往灣內村去，看到他的庭院就是門前有這種香蕉，我就把他討一棵幼苗回來種。」
+
+這種特殊品種叫做千層蕉，原產於東南亞，最大特色就是花序會持續向下延伸，果實一層層排列，甚至能長出上千把，但到底能不能吃專家也做出回應。
+
+台灣香蕉研究所長李文立說：「主要是做觀賞用，通常可以到1千，甚至最高紀錄有到1500根香蕉，它的香蕉是可以食用的，但是通常果肉比較少。」
+
+專家表示，千層蕉其實可以食用，但果肉比較少，吃起來口感也比較澀，因此大多還是以觀賞用途為主，但這回難得在屏東萬丹成功種出千層蕉，也讓這棵特殊的香蕉樹，成為屏東萬丹的稀奇景觀。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112317.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112316.jpg"></div>
+
+標籤：屏東、景觀、香蕉樹、萬丹、奇景
+
+
+---
+### 哈佛華裔核科學家釋衛星照　中國戈壁沙漠藏秘密核燃料廠！ - 國際
+
+*2026-12-15 19:45｜華視新聞網*
+
+哈佛華裔核科學家釋衛星照 中國戈壁沙漠藏秘密核燃料廠！
+
+美國總統川普在G20峰會上，與中國領導人習近平已經是第四度會面，紐約時報報導，川普在多次與習近平會談時提倡無核化目標，然而哈佛華裔核科學家領導的團隊，近期拍到一組衛星照顯示，中國疑似在戈壁沙漠地區，建造核燃料生產設施，如果消息屬實，這處設施生產的核燃料，足以讓中國製造多達2100枚核彈頭，遠超美國與俄羅斯。
+
+中國甘肅省酒泉市的沙漠中，大量灰色的建築群佇立其中，紐約時報報導，這裡正是美國哈佛大學，華裔核子科學家張會與旗下團隊，拍到北京疑似在當地，建造的核武材料「鈽」生產設施，能大規模純化武器級鈽。
+
+澳洲核能協會會長Mark Ho說：「鈽是一種增殖性材料，實際上得將鈽放進反應爐裡，暴露在中子通量下來生產鈾233，這才是真正的核燃料，這項技術其實是源於60年代美國，後來中國採用在內地生產核能。」
+
+衛星畫面顯示出，在這處生產設施中，從上到下分別為，空氣淨化和通風設施附屬廠房，鈽-239雷射純化設施，加工廠房屋頂和地面型冷卻設備，倉庫以及維安設施。
+
+如果消息屬實，這項設施估計已為中國生產，多達三公噸武器級的「鈽」，等於讓中國目前累積的核燃料，足以製造2100枚核彈頭，比外界估計的中國核武數量，還要多三倍以上。
+
+國防戰略與資源研究所所長蘇紫雲說：「中國軍隊有能從高角度攻擊的，彈道飛彈和巡弋飛彈，所以他們會試著結合兩者，來加強反介入區域拒止能力。」
+
+七月中時美國CNN和財經內幕，也才引述英國每日電訊報，釋出的衛星影像表示，共軍在甘肅戈壁沙漠地區，打造包括台灣總統府在內等，多國主要國家政府建築，和軍事設備的模型，提升模擬攻佔行動逼真度。
+
+面對中國持續擴張核武，美軍當然也要加強威懾力，在11日宣布成立第9艦隊，整合14艘掌握美國超過7成，已部署核武的，俄亥俄級彈道飛彈潛艦，並由俗稱「末日飛機」的，E-6B水星通信機負責，空中指揮支援。
+
+美國海軍作戰部長Daryl Caudle說：「1982年的這天(12/11)，俄亥俄級潛艦從第一趟，由三叉戟級潛艦執行的，戰略嚇阻巡弋任務歸來，在超過40年後，我們的俄亥俄級潛艦和操作員，仍是美國核三位一體中，最具生存能力的支柱。」
+
+幾千里外的美國佛州海湖莊園，G20峰會東道主總統川普，今年已經與中國領導人習近平，四度會面，兩人舉杯交談檯面下，美中角力棋局也正白熱化。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112317.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112316.jpg"></div>
+
+標籤：中國、習近平、川普、核燃料、打開世界之門
+
+
+---
+### 東北季風減弱　清晨各地仍涼　迎風面零星雨 - 氣象
+
+*2026-12-15 19:38｜華視新聞網*
+
+東北季風減弱 清晨各地仍涼 迎風面零星雨
+
+明(16)日東北季風減弱，各地白天氣溫稍回升，不過早晚仍偏涼；中部以北及宜花低溫為15至17度，南部及臺東17至19度，局部有輻射冷卻影響，溫度會再更低一些，而白天高溫在桃園以北及宜花為21至23度，其他地區則可來到25至28度，感受較舒適溫暖，尤其中南部留意日夜溫差較大；天氣方面，各地普遍為多雲到晴，僅基隆北海岸、東半部、恆春半島及大臺北山區雲量較多，偶有零星降雨。
+
+離島天氣：澎湖陰時多雲，20至23度；金門陰時多雲，14至20度；馬祖陰短暫雨，13至15度。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+今中南部逾30度 北.東部晚起變天轉雨降溫
+
+東北季風逐漸減弱 溫度回升 迎風面仍須留意局部大雨
+
+未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
+
+鋒面襲+東北季風增強 北東濕涼沿海強陣風
+
+東北季風減弱高溫飆30度 基.宜花山區防大雨
+
+東北季風續影響 今迎風面濕涼.沿海強陣風
+
+挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
+
+週末回溫!東北季風減弱 北東短暫雨 各地多雲到晴
+
+11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
+
+今雨緩天氣穩定 北台氣溫回升高溫上看30度
+
+北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112321.jpg"></div>
+
+宜議會正副議長藍綠合？ 傳綠推張明華搭檔議長張勝德
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112322.jpg"></div>
+
+綠台南議會假投票！ 邱莉莉.余祝青獲正副議長提名
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112320.jpg"></div>
+
+「香蕉界101」果實逾百串垂地 千層蕉奇景吸睛
+
+標籤：天氣、氣象、華視生活氣象
+
+
+---
+### 台中「網紅休旅車」隨意違停.闖紅燈　警開29罰單 - 生活
+
+*2026-12-15 19:35｜華視新聞網*
+
+台中「網紅休旅車」隨意違停.闖紅燈 警開29罰單
+
+台中街頭近期有一輛休旅車，車頭綁著顯眼的紅花，行經豐原、北屯和西屯等地區，到處違停引發討論，民眾封他為「豐原NPC」，13日晚間，有人直擊這輛休旅車，在好幾個路口闖紅燈，警方統計，今年10月到12月15日，已經對他開出29件違規罰單，罰金超過4萬元，除此之外他還涉嫌偷竊4頂安全帽，15日下午遭警方逮捕移送。
+
+路口已經亮起紅燈，前方這輛休旅車直接無視，打了右轉燈就轉彎，換了一個路口，號誌一樣是紅燈，這輛休旅車又闖紅燈，左轉過路口。
+
+事情就發生在13日晚上，台中北屯區這處路口，民眾目擊誇張違規景象，直呼駕駛各式各樣的違規通通來，還有人前一天，在環中路遇到同輛休旅車，說他紅燈沒停方向燈也沒打。
+
+這輛休旅車被民眾封為「豐原NPC」，顯眼的標誌就是車頭前綁著紅花，他不只在這闖紅燈還被民眾發現，在台中市豐原、北屯、西屯等地區違規停車，甚至直接開上醫院違停在急診室前面。
+
+民眾說：「很危險，我會很討厭，然後閃他遠一點，應該是奇葩中的奇葩吧，大部分的人一罰就怕了。」警方調查，豐原NPC的車主是66歲陳姓男子，在台中市各地到處違規。
+
+警方統計從10月至15日，已經對他開出26件違停2件超速，以及1件汽車發生故障不能行使未依規移車，總共29件違規，29件違規最高罰鍰超過4萬元。而這名車主不止涉及多項交通違規，還涉嫌偷竊4頂安全帽遭到警方逮捕移送。
+
+台中市警局交通警察大隊執法組警務員江柏漢說：「1年內記違規點數每達12點者，吊扣駕照2個月，2年內經吊扣駕照2次，再經記違規點數者，則吊銷駕照。」休旅車車主向警方供稱，想用安全帽才會四處偷拿，不只開車違規成為話題人物，還涉嫌偷竊被移送偵辦。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F93%2Fc9%2F0a%2Fee%2F93c90aeeb4318dc75c70b2bd7d0a7c31.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610043086025.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609263083258.jpg&q=75"></div>
+
+標籤：休旅車、台中、豐原
+
+
+---
 ### 追流星雨！　女大生夜騎上山不熟路況　摔6米深谷 - 社會
 
 *2026-12-15 19:30｜華視新聞網*
@@ -17,6 +269,12 @@
 南投縣中心碑消防分隊隊員林冠儀說：「評估大概是精神不濟，再來是路設道路天氣昏暗，所以最終掉落。」一場浪漫的流星雨之夜，卻釀成意外好險女大生平安無事，也讓難得的星空美景變成驚魂記。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610033085751.jpg"></div>
 
@@ -54,6 +312,12 @@
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112086.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609183080207.jpg"></div>
@@ -87,6 +351,12 @@
 從選後檢討、黨內整合，到黨務財務壓力接連浮現，鄭麗文接下來如何穩住黨內，化解基層不滿，也將成為藍營能否重新凝聚戰力的關鍵。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/5d/53/04/8d/5d53048dc9f74eb139271aec6c5701c5.webp"></div>
 
@@ -122,6 +392,12 @@
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612083109644.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611283106332.jpg"></div>
@@ -129,36 +405,6 @@
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611283106132.jpg"></div>
 
 標籤：民調、市議員、黃國昌、九合一選舉、民眾黨
-
-
----
-### 住戶控「報復」撤車位資格　里長：位不夠撤違規戶 - 生活
-
-*2026-12-15 19:20｜華視新聞網*
-
-住戶控「報復」撤車位資格 里長：位不夠撤違規戶
-
-台中北區一處社區發生停車位糾紛，住戶停了幾十年的車位，今年突然被取消續租資格，住戶指控，現任里長當選後又兼任管委會主委，24名被取消資格的住戶，其中不少人沒有投給他，質疑遭到報復，不過里長反駁說，因為車位不夠，才依新制管理辦法撤銷違規住戶的續租資格，雙方各執一詞，住戶現在組成自救會，透過司法途徑爭取停車權。
-
-住戶和社區主委，在地下停車場爆發激烈爭執，雙方你一言我一語，就是為了社區的停車權，住戶停了幾十年的車位，今年突然沒有續租資格。
-
-住戶說：「因為我沒有投他是這樣嗎。」這是在台中北區一間社區，住戶指控現任里長今年當選後，又兼任管委會的主委，公布車位續租名單，卻有24名住戶被取消續租資格，住戶認為這24名住戶裡面，有不少人當初沒有投給里長，質疑選後遭到報復。
-
-里長說：「你是因為充公用電，你是因為你資料填錯。」面對住戶質疑，里長表示社區有364個車位，但車位不夠仍有24名住戶有停車需求，因此依照新制管理辦法，對有違規行為的住戶撤銷續租資格。
-
-住戶說：「那個沒有經過區權會不合法。」住戶認為，社區還有將近40個空車位，質疑管委會沒有立法權，不該自己決定誰違規誰不能停，住戶也組成自救會，要由司法途徑爭取停車權。
-
-住宅處說：「發生爭議時可依《公寓大廈管理條例》第25條召開區權會決議，並要求管委會執行。」台中市住宅處也說，如果管委會拒絕執行決議，而且影響住戶權益，可依法提出事證報請主關機規處理。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610183091045.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112309.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112310.jpg"></div>
-
-標籤：台中、停車位、糾紛、北區
 
 
 ---
@@ -183,6 +429,12 @@
 不過橋檢對於裁定結果，嚴正表達「深表遺憾無法認同」，認為形成國安破口，不服裁定再度提起抗告，這場司法攻防持續延燒。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/74/f9/79/86/74f97986369aa90790d827e2615dbdbc.webp"></div>
 
@@ -218,6 +470,12 @@
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/images/64/bc/ed/3c/64bced3c867c59f9c2263ef06366faff.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112309.jpg"></div>
@@ -247,6 +505,12 @@
 養鴨業者分析，短期一到兩個月內，供應量仍可能出現波動甚至下滑，但隨著種鴨產蛋量逐漸恢復，供應情況也會慢慢改善，不至於出現斷貨危機。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109822.jpg"></div>
 
@@ -280,6 +544,12 @@
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110047.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112306.jpg"></div>
@@ -287,38 +557,6 @@
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112304.jpg"></div>
 
 標籤：溫差、浴室、玻璃、強化玻璃、爆裂
-
-
----
-### 融資巨頭遭控逼債　公司：抵押權.本票經核可塗銷 - 生活
-
-*2026-12-15 19:05｜華視新聞網*
-
-融資巨頭遭控逼債 公司：抵押權.本票經核可塗銷
-
-有民眾控訴，妹妹替友人向知名融資公司貸款，買一輛曳引車並登記在車行，事後友人搞失蹤，融資公司跳過車行向作保的姊姊要錢。姊姊房子和帳戶一度被聲請假扣押，湊錢還了兩百多萬元，但還款證明上只有車行名字，連抵押權、本票都被塗銷作廢，姊姊求償無門。融資公司回應，抵押權和本票，在結束債權關係時，就經過監理站核可塗銷，事後也會提供清償證明。
-
-公司形象片口白說：「路上所看到的重型車輛，舉凡貨車，遊覽車，或重型機具，超過三分之一，是新鑫的客戶。」主打提供中小企業主，大型車車租借買賣，這家上市融資公司，號稱連續15年，台灣營業車融資市占第一，現在卻被指控護航合作車行，逼保證人還債。
-
-當事保證人弟弟張先生說：「當初是因為妹妹的男朋友，有購車的需求，說要做這個貨運的生意，車子登記在車行的名下，姊姊是擔任保證人，後來車貸沒有繳，然後融資公司那邊，就直接找保證人要款項。」
-
-家人找融資公司借錢買車，怎麼反而貼了兩百多萬，原來2023年張先生的妹妹，買了一輛400多萬的曳引車，登記車行名下，請姊姊當保證人。
-
-2024年突然收到催款通知，姊姊的房子銀行帳戶都被假扣押，她後續支付200萬清償貸款，但車輛抵押權和本票都被塗銷作廢，她求償無門。融資公司的清償證明，上面完全沒寫「保證人」姓名，指控公司連債權憑證也通通沒給，這筆錢要跟誰討。
-
-當事保證人弟弟張先生說：「按理當全部清償，保證人按照民法來講的話，我們有這個代位權的權利，而我們去找融資公司，去請求抵押權移轉給我們，而融資公司這邊就拒絕，我們所清償掉的這200多萬的債權，沒有辦法主張，我們只能夠尋求民事訴訟。」
-
-面對指控當事公司回應，抵押權和本票，在結束債權關係時，就經監理站核可塗銷，而依照法源依據也無法轉讓，不過將提供代位清償證明配合訴訟，曳引車因做非法生意被檢警扣押，無法返還，使用者被羈押貸款沒人繳，保證人莫名成了冤大頭。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112306.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112304.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
-
-標籤：爭議、融資、逼債
 
 
 ---
@@ -348,7 +586,13 @@ G20領袖峰會在美國佛羅里達州登場，對台灣來說，除了美國�
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=1"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103594.jpg"></div>
 
@@ -385,6 +629,12 @@ G20領袖峰會在美國佛羅里達州登場，對台灣來說，除了美國�
 投資人VS.陸龜店負責人說：「(你的電話已轉接到語音)。」透過店家門縫還隱約看的到裡面好幾隻陸龜，究竟錢去哪裡，現在買、賣投資三方已經聲請假扣押並且提告詐欺要來釐清。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063109100.jpg"></div>
 
@@ -424,6 +674,12 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112143.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111729.jpg&q=75"></div>
@@ -453,6 +709,12 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
 
@@ -490,11 +752,17 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112299.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112299.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112292.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=1"></div>
 
 標籤：台北市、國民黨、議員、汪志冰、涉嫌
 
@@ -522,6 +790,12 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：國防部、台積電、改制、教召
 
 
@@ -545,6 +819,12 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 賽事主播VS.球評說：「這一棒，王聖穰打在左半邊，也沒打好，找到羅烈的手套，形成這場比賽的最後一個出局。」高一新秀，U12、U15國手王聖穰，沒能為平鎮創造奇蹟，終場由穀保以4比1拿下勝利。收下隊史第5座高中鋁聯冠軍，也是穀保家商校名的最後1冠。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112266.jpg"></div>
 
@@ -574,6 +854,12 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143112041.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe4%2F76%2F59%2F07%2Fe47659079bb5776c82b906b2b17a9e7a.webp&q=75"></div>
@@ -597,6 +883,12 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103340.jpg&q=75"></div>
 
@@ -638,11 +930,17 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112299.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112299.jpg"></div>
 
 標籤：自來水、台中、停水、儲水
 
@@ -667,6 +965,12 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 案發當時從事物流業的爸爸，才剛下班回家就看到消防車，停在家門口救火沒想到，一場火警一次奪走太太，跟兩個兒子的寶貴生命，警消初步研判是電線走火，但詳細的起火原因，還要等火調科進一步確認。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112114.jpg"></div>
 
@@ -708,6 +1012,12 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8d%2Fb9%2F95%2F6d%2F8db9956dbe53fd6e0cc546504aab5575.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc3%2F40%2Faa%2Fd6%2Fc340aad670160ca6347c4836278e21fd.webp&q=75"></div>
@@ -718,65 +1028,39 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 
 
 ---
-### 台中「網紅休旅車」隨意違停.闖紅燈　警開29罰單 - 生活
+### 住戶控「報復」撤車位資格　里長：位不夠撤違規戶 - 生活
 
-*2026-12-15 19:35｜華視新聞網*
+*2026-12-15 19:20｜華視新聞網*
 
-台中「網紅休旅車」隨意違停.闖紅燈 警開29罰單
+住戶控「報復」撤車位資格 里長：位不夠撤違規戶
 
-台中街頭近期有一輛休旅車，車頭綁著顯眼的紅花，行經豐原、北屯和西屯等地區，到處違停引發討論，民眾封他為「豐原NPC」，13日晚間，有人直擊這輛休旅車，在好幾個路口闖紅燈，警方統計，今年10月到12月15日，已經對他開出29件違規罰單，罰金超過4萬元，除此之外他還涉嫌偷竊4頂安全帽，15日下午遭警方逮捕移送。
+台中北區一處社區發生停車位糾紛，住戶停了幾十年的車位，今年突然被取消續租資格，住戶指控，現任里長當選後又兼任管委會主委，24名被取消資格的住戶，其中不少人沒有投給他，質疑遭到報復，不過里長反駁說，因為車位不夠，才依新制管理辦法撤銷違規住戶的續租資格，雙方各執一詞，住戶現在組成自救會，透過司法途徑爭取停車權。
 
-路口已經亮起紅燈，前方這輛休旅車直接無視，打了右轉燈就轉彎，換了一個路口，號誌一樣是紅燈，這輛休旅車又闖紅燈，左轉過路口。
+住戶和社區主委，在地下停車場爆發激烈爭執，雙方你一言我一語，就是為了社區的停車權，住戶停了幾十年的車位，今年突然沒有續租資格。
 
-事情就發生在13日晚上，台中北屯區這處路口，民眾目擊誇張違規景象，直呼駕駛各式各樣的違規通通來，還有人前一天，在環中路遇到同輛休旅車，說他紅燈沒停方向燈也沒打。
+住戶說：「因為我沒有投他是這樣嗎。」這是在台中北區一間社區，住戶指控現任里長今年當選後，又兼任管委會的主委，公布車位續租名單，卻有24名住戶被取消續租資格，住戶認為這24名住戶裡面，有不少人當初沒有投給里長，質疑選後遭到報復。
 
-這輛休旅車被民眾封為「豐原NPC」，顯眼的標誌就是車頭前綁著紅花，他不只在這闖紅燈還被民眾發現，在台中市豐原、北屯、西屯等地區違規停車，甚至直接開上醫院違停在急診室前面。
+里長說：「你是因為充公用電，你是因為你資料填錯。」面對住戶質疑，里長表示社區有364個車位，但車位不夠仍有24名住戶有停車需求，因此依照新制管理辦法，對有違規行為的住戶撤銷續租資格。
 
-民眾說：「很危險，我會很討厭，然後閃他遠一點，應該是奇葩中的奇葩吧，大部分的人一罰就怕了。」警方調查，豐原NPC的車主是66歲陳姓男子，在台中市各地到處違規。
+住戶說：「那個沒有經過區權會不合法。」住戶認為，社區還有將近40個空車位，質疑管委會沒有立法權，不該自己決定誰違規誰不能停，住戶也組成自救會，要由司法途徑爭取停車權。
 
-警方統計從10月至15日，已經對他開出26件違停2件超速，以及1件汽車發生故障不能行使未依規移車，總共29件違規，29件違規最高罰鍰超過4萬元。而這名車主不止涉及多項交通違規，還涉嫌偷竊4頂安全帽遭到警方逮捕移送。
-
-台中市警局交通警察大隊執法組警務員江柏漢說：「1年內記違規點數每達12點者，吊扣駕照2個月，2年內經吊扣駕照2次，再經記違規點數者，則吊銷駕照。」休旅車車主向警方供稱，想用安全帽才會四處偷拿，不只開車違規成為話題人物，還涉嫌偷竊被移送偵辦。
+住宅處說：「發生爭議時可依《公寓大廈管理條例》第25條召開區權會決議，並要求管委會執行。」台中市住宅處也說，如果管委會拒絕執行決議，而且影響住戶權益，可依法提出事證報請主關機規處理。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/93/c9/0a/ee/93c90aeeb4318dc75c70b2bd7d0a7c31.webp"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610043086025.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609263083258.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：休旅車、台中、豐原
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610183091045.jpg"></div>
 
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112309.jpg"></div>
 
----
-### 吳克群出席文聯會　吳宗憲點名黃安：看看他下場 - 娛樂
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112310.jpg"></div>
 
-*2026-12-15 18:55｜華視新聞網*
-
-吳克群出席文聯會 吳宗憲點名黃安：看看他下場
-
-歌手吳克群，日前出席中國文聯和作協全國代表大會，引發討論。他曾經透過文字高喊愛台，說對一個在台灣生活30年的人來說，付出多少，不用一一證明，如今被質疑立場是否不同。藝人吳宗憲昨(14)日發表看法，他說如果到中國就拚命罵台灣，可以看看黃安的下場，他認為藝人應做好本分，帶給大家歡樂，不要讓政治立場成為彼此攻擊的理由。
-
-披著中華民國國旗，在舞台上高歌，美國女歌手凱蒂佩芮，2015年前曾來台開唱，卻因為上台演出時間，讓藝人吳克群和網友隔空對嗆，當時還有人質問吳克群，敢披國旗站上台嗎。
-
-當時吳克群發文反擊，高喊愛台，直言有些人總喜歡，把事情無限上綱到政治問題，對一個在台灣生活30年的人來說，我愛這片土地付出多少，不用一一證明，如今被翻出來一字一句檢視，就是因為。
-
-歌手吳克群說：「當我走進人民大會堂的那一刻，我很具象化地感受到，做一個文藝工作者的使命感是什麼，我們的使命是傳遞幸福。」
-
-在鏡頭前大談身為藝人使命感，吳克群8日以正式代表身分，出席中國文聯和作協全國代表大會，除了PO出照片還寫下，未來會努力成為打光的人，成為幸福的橋樑，引發兩岸交流和藝人政治表態的討論，對此藝人吳宗憲，14日發聲了。
-
-藝人吳宗憲說：「在那裡跑到(中國)大陸，就拚命罵台灣，你看OK嗎，你看那黃安的下場，戰爭沒有贏家，和平沒有輸家，所以我的主張就是兩岸之間就是要和平，那我也身體力行去做這件事。」
-
-陸委會則表示，若經認定違反《兩岸人民關係條例》，最高恐面臨新台幣50萬元罰鍰，而他表示罰再多都願意。歌手吳克群說：「假如是我自己的損失，或是什麼，那個都是最小的一件事，兩岸之間，我們彼此有那個骨子裡的美好，這也是為什麼需要文化交流，就是你能夠看見彼此，然後擁抱彼此。」
-
-觸動政治敏感神經，吳克群透露，不害怕後續帶來的現實影響，吳宗憲也提到藝人應做好本分，盡可能透過作品帶給大家歡樂，不讓政治立場成為彼此攻擊的理由。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112306.jpg"></div>
-
-標籤：藝人、吳宗憲、兩岸、政治立場、吳克群
+標籤：台中、停車位、糾紛、北區
 
 
 ---
@@ -798,11 +1082,17 @@ CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆�
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104405.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610173090787.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610143089826.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611233104405.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610173090787.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610143089826.jpg"></div>
 
 標籤：漁網、廢棄、首座、處理場
 
@@ -826,6 +1116,12 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/images/cf/4d/b2/6e/cf4db26eedac51192a1030a2b23f2ab0.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/41/3c/89/7f/413c897fd0ccee862878b49c6d569ca1.webp"></div>
@@ -842,23 +1138,23 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 臺灣農產週12月11日登場 在美國加州推廣臺灣漁產
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/0e/aa/c7/5c/0eaac75c965437e6fe0b789bef0b959a.webp" alt="臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產"></div><p align="center"><em>臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0e%2Faa%2Fc7%2F5c%2F0eaac75c965437e6fe0b789bef0b959a.webp&q=75" alt="臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產"></div><p align="center"><em>臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產</em></p>
 
 【加州訊】在臺灣農業部補助下，財團法人台灣優良農產品發展協會攜手iTaiwan Foods，將於2026年12月11日至18日在美國加州五家門市舉辦「臺灣農產週」（Taste Taiwan: Farm Produce Week）。協會透過門市展售、中英文商品資訊及週末免費試吃，讓當地消費者認識來自臺灣的特色漁產，也能把喜歡的海味帶回家料理。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/40/5d/ed/1c/405ded1c8dbd173ba3e9ea7fcc20264c.webp" alt="本次活動主打虱目魚肚、金目鱸魚及小卷"></div><p align="center"><em>本次活動主打虱目魚肚、金目鱸魚及小卷</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F40%2F5d%2Fed%2F1c%2F405ded1c8dbd173ba3e9ea7fcc20264c.webp&q=75" alt="本次活動主打虱目魚肚、金目鱸魚及小卷"></div><p align="center"><em>本次活動主打虱目魚肚、金目鱸魚及小卷</em></p>
 
 本次活動主打虱目魚肚、金目鱸魚及小卷，活動期間指定海味商品享75折優惠。12月12日及13日週末，各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃。想在家做出同樣臺灣家鄉滋味的民眾，也可在門市索取料理卡。
 
 各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/a5/b0/bb/97/a5b0bb9740288bfd3f5e21cd1184e670.webp" alt="各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2Fb0%2Fbb%2F97%2Fa5b0bb9740288bfd3f5e21cd1184e670.webp&q=75" alt="各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃"></div>
 
 台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭。活動期間的銷售情形與試吃回饋，也將作為協會了解當地消費者偏好、規劃後續推廣品項及拓展通路合作的參考。
 
 台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/32/17/e1/a2/3217e1a245f2c3f5501aa1b91d3cb007.webp" alt="台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F32%2F17%2Fe1%2Fa2%2F3217e1a245f2c3f5501aa1b91d3cb007.webp&q=75" alt="台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭"></div>
 
 * 展售日期｜2026年12月11日（五）至12月18日（五）
 
@@ -870,61 +1166,17 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609203081361.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/49/b6/ce/ca/49b6cecab6b413cec4537bd0b786d990.webp"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609203081361.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2Fb6%2Fce%2Fca%2F49b6cecab6b413cec4537bd0b786d990.webp&q=75"></div>
 
 標籤：農產
-
-
----
-### 11縣市颳8級強風！　明回暖雨緩　週末恐探12度 - 氣象
-
-*2026-12-15 13:10｜華視新聞網*
-
-11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
-
-今(15)日持續受東北季風影響，大臺北、宜蘭地區有局部短暫雨，桃園、花東及恆春半島為多雲偶零星雨的天氣，而其他地區則為多雲到晴、可以見到陽光；氣溫方面，中部以北及宜花低溫約17、18度，其他地區為18至20度，白天高溫在北部及宜花僅19到21度，整日仍偏涼，外出請加件外套做好保暖，其他地區則可來到27、28度，感受較舒適溫暖，留意日夜溫差較大。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
-
-東北季風減弱高溫飆30度 基.宜花山區防大雨
-
-東北季風續影響 今迎風面濕涼.沿海強陣風
-
-北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
-
-週末回溫!東北季風減弱 北東短暫雨 各地多雲到晴
-
-今雨緩天氣穩定 北台氣溫回升高溫上看30度
-
-北海岸.宜花蓮大雨!東北季風今明溼涼 週日好天氣
-
-鋒面襲+東北季風增強 北東濕涼沿海強陣風
-
-今中南部逾30度 北.東部晚起變天轉雨降溫
-
-未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
-
-東北季風逐漸減弱 溫度回升 迎風面仍須留意局部大雨
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112144.jpg&q=75"></div>
-
-管委交接糾紛！ 住戶控椅放櫃台遭索70萬清潔費
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112147.jpg&q=75"></div>
-
-北市府拍畢業照！ 蔣萬安預告新任期小內閣重組
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112143.jpg&q=75"></div>
-
-G20風會川普大讚台積電 邀習近平率先發言
-
-標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -964,7 +1216,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110004.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110004.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
 
@@ -978,25 +1236,31 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
@@ -1048,11 +1312,17 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111980.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111977.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111977.jpg&q=75"></div>
 
 標籤：藝人、歌曲、歌手、華視新聞雜誌、演唱會、歌后、經典
 
@@ -1074,13 +1344,75 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111980.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111980.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
+
+
+---
+### 11縣市颳8級強風！　明回暖雨緩　週末恐探12度 - 氣象
+
+*2026-12-15 13:10｜華視新聞網*
+
+11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
+
+今(15)日持續受東北季風影響，大臺北、宜蘭地區有局部短暫雨，桃園、花東及恆春半島為多雲偶零星雨的天氣，而其他地區則為多雲到晴、可以見到陽光；氣溫方面，中部以北及宜花低溫約17、18度，其他地區為18至20度，白天高溫在北部及宜花僅19到21度，整日仍偏涼，外出請加件外套做好保暖，其他地區則可來到27、28度，感受較舒適溫暖，留意日夜溫差較大。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
+
+東北季風減弱高溫飆30度 基.宜花山區防大雨
+
+東北季風續影響 今迎風面濕涼.沿海強陣風
+
+北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
+
+週末回溫!東北季風減弱 北東短暫雨 各地多雲到晴
+
+今雨緩天氣穩定 北台氣溫回升高溫上看30度
+
+北海岸.宜花蓮大雨!東北季風今明溼涼 週日好天氣
+
+鋒面襲+東北季風增強 北東濕涼沿海強陣風
+
+今中南部逾30度 北.東部晚起變天轉雨降溫
+
+未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
+
+東北季風逐漸減弱 溫度回升 迎風面仍須留意局部大雨
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112144.jpg&q=75"></div>
+
+管委交接糾紛！ 住戶控椅放櫃台遭索70萬清潔費
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112147.jpg&q=75"></div>
+
+北市府拍畢業照！ 蔣萬安預告新任期小內閣重組
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112143.jpg&q=75"></div>
+
+G20風會川普大讚台積電 邀習近平率先發言
+
+標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -1122,15 +1454,21 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -1154,10 +1492,16 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112156.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112155.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112156.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112155.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

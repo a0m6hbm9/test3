@@ -1,4 +1,14 @@
-### Australians hospitalised after IV 'wellness' infusions, prompting investigation
+### Tech giants still failing to detect child sexual abuse material
+
+*2026-12-15 11:49｜Ewa Staszewska*
+
+Regulator eSafety warns technology giants are failing to address critical safety gaps, with artificial intelligence creating "new pathways of abuse".
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
+### Six Australians hospitalised after receiving IV 'wellness' infusions
 
 *2026-12-15 11:22｜Stephanie Dalzell*
 
@@ -235,13 +245,3 @@ Legal Aid NSW, TAFE and a NSW Police website have become the latest victims of c
 The opposition has called the timing of the figures, which the government has been repeatedly questioned on for months, an "extraordinary manipulation".
 
 標籤：State and Territory Government、LNP
-
-
----
-### Video of mother and child's near miss with train prompts warning
-
-*2026-12-15 04:46*
-
-The South Australian transport minister has slammed unsafe behaviour around railway crossings after a mother and child were nearly hit by an oncoming train.
-
-標籤：Road Accidents and Incidents、Public Transport、Trains
