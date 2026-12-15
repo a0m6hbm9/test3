@@ -28,8 +28,6 @@
 
 其他优先事项包括涉及高教机构的第二阶段反霸凌法令修正案、2027年验尸官法案、煽动法令相关的法律倡议，以及2027年法律改革委员会法案。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=800&ssl=1&quality=75"></div>
-
 標籤：政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革、news malaysia
 
 
@@ -166,7 +164,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 他在2027年跨年倒计时活动新闻发布会上说，阿邦佐哈里在州选举中获得新委托后，目前仍在筹组新内阁。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓、news malaysia
 
@@ -234,8 +232,6 @@ NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带
 
 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
-
 標籤：空军基地运毒案：主谋料明天押返大马、news malaysia
 
 
@@ -300,8 +296,6 @@ NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带
 
 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
-
 標籤：尤斯尼受委第20任海军司令 · 任期于明年1月18日生效、news malaysia
 
 
@@ -332,8 +326,6 @@ NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带
 
 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
-
 標籤：陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务、news malaysia
 
 
@@ -361,8 +353,6 @@ RelatedNews Recommended
 NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
-
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：安华：基设老化用水需求增加 · 促联邦各州携手加强水务管理、news malaysia
 
@@ -498,8 +488,6 @@ NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带
 
 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
-
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
 
@@ -523,8 +511,6 @@ RelatedNews Recommended
 NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
-
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -654,7 +640,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
 
@@ -898,11 +884,39 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 
 ---
+### 拉希迪月底辞槟行政议员职
+
+*2026-12-15 16:48｜BERNAMA*
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d?w=800&ssl=1&quality=75"></div>
+
+（乔治市15日马新社讯）槟州行政议员拿督拉希迪将于本月31日辞职，以示尊重党领导层的决定。
+
+掌管乡区发展、农业科技与粮食安全及企业发展事务的拉希迪接受马新社访问时证实此事，并表示辞职前仍有数项事务需要处理，包括与首席部长曹观友及巫统主席拿督斯里阿末扎希博士会面。
+
+“若真主应允，我将在12月31日辞职，我会利用剩余时间为人民服务。”
+
+拉希迪也是双溪亚齐州议员兼巫统高渊区部主席。他说，双溪亚齐居民无需担忧，因为即使不再担任行政议员，他帮助当地人民的承诺不变。
+
+上周五，槟州巫统联委会主席拿督慕沙指示拉希迪立即辞去行政议员职务。
+
+这是基于兼任槟州希盟主席的曹观友此前宣布，仅保留巫统在州政府内的唯一行政议员职位至来届州选，以确保州政府行政稳定。
+
+曹观友说，巫统代表担任的其他职位，包括市议员、州选区协调官及官联公司职位，将在12月31日任期届满后不再续任。
+
+在2023年槟州选举中，希盟与国阵竞逐40个州议席并赢得29席，随后组成团结政府。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec-medium?w=800&ssl=1&quality=75"></div>
+
+標籤：拉希迪月底辞槟行政议员职、news malaysia
+
+
+---
 ### 拉赫蒙结束访问离马
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -1130,8 +1144,6 @@ NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带
 
 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
-
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
 
@@ -1171,8 +1183,6 @@ RelatedNews Recommended
 NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
-
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1219,8 +1229,6 @@ RelatedNews Recommended
 NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
-
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：news malaysia
 

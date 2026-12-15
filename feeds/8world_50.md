@@ -1,24 +1,638 @@
-### 国民党据报恐发不出薪水 郑丽文拟抵押房产救急
+### 吃剩的海鲜贝壳先别丢 新科大吁餐馆捐赠造生态礁
 
-*2026-12-15 15:32｜8world*
+*2026-12-15 16:35｜8world*
 
-摘要：台湾国民党据报陷入财务困境，可能无法按时发放本月薪水。党主席郑丽文计划抵押个人房产，贷款2500万新台币（约98万新元）应急。
+摘要：新科大呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，打造长50米的生态礁。
 
-国民党每月人事开销超过1000万新台币，加上地方选举期间仍有逾千万元费用尚未支付，进一步加重财务负担。
+生态礁有助于减弱海浪冲击，保护我国海岸线，同时促进海洋生物多样性。
 
-国民党党务人士证实，郑丽文已向银行询问贷款事宜，并坦言选举结束后，党的资金几乎耗尽。
+研究团队至今已收集到一公吨贝壳，也欢迎公众参与义工活动。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=800&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t125743.154.jpeg?w=800&ssl=1&quality=75" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
+
+新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）
+
+吃剩的海鲜贝壳也可能成为应对海平面上升的屏障。新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。 新科大气候适应中心（Centre for Climate Adaptation）推出的这项Shellforce计划，目的在于收集牡蛎（俗称生蚝）、贻贝（俗称青口）、蛤蜊和血蛤等贝壳，并将它们制成生态礁。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t125755.875.jpeg?w=800&ssl=1&quality=75" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t125753.330.jpeg?w=800&ssl=1&quality=45" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t125748.061.jpeg?w=800&ssl=1&quality=75" alt="新加坡科技设计大学呼吁餐饮业者捐赠十公吨废弃海鲜贝壳，用来打造一道长50米的生态礁，以保护我国海岸线。（图：新科大）"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t125741.639.jpeg?w=800&ssl=1&quality=75"></div>
+
+这些贝壳经过清洗和晒干后，会被装入特制钢笼，再沿着海岸设置，形成生态防波堤，减弱海浪对海岸线的冲击。 新科大也说，这些富含碳酸钙的贝壳，也能为牡蛎幼体和其他海洋生物提供附着和生长的环境。 研究团队也将采用由太阳能供电的低压直流电技术，促使海水中的矿物质在钢笼表面形成类似石灰岩的保护层，减缓钢笼腐蚀，同时为海洋生物创造有利的生长环境。 我国约有七成的海岸线受到海堤和防波堤等设施保护。研究团队希望通过生态礁，为现有的海岸防护设施提供补充。 团队已获得多家餐饮业者和酒店的支持，至今已收集到一公吨的贝壳。适逢佳节的到来，团队希望有更多餐饮业者响应号召，将废弃贝壳回收再利用。 “公众、学校和社区团体也可报名成为义工，协助收集、清洗和处理贝壳，为应对气候变化尽一份力。”
+
+標籤：新科大、贝壳、海鲜、新科大气候适应中心
+
+
+---
+### 泰交长：须提升机场设施和服务 才能同新加坡竞争航空枢纽地位
+
+*2026-12-15 16:24*
+
+摘要：[x] 简体 繁体
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75" alt="Image 7: 8world Telegram"></div><p align="center"><em>Image 7: 8world Telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75" alt="Image 8: 8world Weibo"></div><p align="center"><em>Image 8: 8world Weibo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75" alt="Image 9: 8world Instagram"></div><p align="center"><em>Image 9: 8world Instagram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75" alt="Image 10: 8world Tiktok"></div><p align="center"><em>Image 10: 8world Tiktok</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg" alt="Image 25: Search logo"></div><p align="center"><em>Image 25: Search logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg" alt="Image 26: 8world News Logo"></div><p align="center"><em>Image 26: 8world News Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg" alt="Image 27: 8world Entlife Logo"></div><p align="center"><em>Image 27: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg" alt="Image 28: 8world SoYoung Logo"></div><p align="center"><em>Image 28: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+1:34 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg" alt="Image 29: 词典"></div><p align="center"><em>Image 29: 词典</em></p>
+
+字号
+
+收藏 分享
+
+* 东南亚
+
+* 发布: 15 Dec 2026 16:25 * 更新: 14分钟前
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/dcwp3bddnflv5pnno22fkq6mpa.jpg?w=800&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+泰国机场。（图：路透社）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Video 2
+
+泰交长：须提升机场设施和服务 才能同新加坡竞争航空枢纽地位
+
+2 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+收藏 收藏
+
+分享
+
+Read More
+
+泰国交通部长披帕表示，泰国必须提升机场设施和服务水平，才能同新加坡竞争航空枢纽的地位。
+
+泰国《民族报》报道，披帕（Phiphat Ratchakitprakarn）今天（15日）受访时澄清，机场旅客服务费从每人730泰铢上调到1120泰铢的措施，仅适用于搭乘国际航班离境的旅客。新收费已经在今年6月生效，国内航班旅客在未来十多年内将不受影响。
+
+CONTENT CONTINUES AFTER THIS ADVERTISEMENT
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
+
+他早前在国会不信任动议辩论中解释调高收费的原因时，呼吁泰国民众作出牺牲，协助筹措机场提升工程所需的资金，引发争议。
+
+披帕指出，泰国每年接待约3000万名游客。调高收费可能影响出国度假的泰国民众，但他认为，额外增加的390泰铢，或约15新元并不算高。
+
+披帕说，泰国如果要同新加坡竞争航空货运或客运枢纽地位，就必须投入资金，将机场设施和服务提升到樟宜机场的水平。
+
+他说，素万那普机场的主航站楼已投入运作超过20年，需要投入大量资金进行扩建。其中，南航站楼项目可使机场每年的旅客接待能力增加5000万人次。
+
+此外，廊曼国际机场也有必要展开第三阶段扩建工程，以满足每年额外1000万人次游客的需求。
+
+每日接收头条新闻内容
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+40s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=800&ssl=1&quality=75" alt="Image 39: 20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>Image 39: 20261215_pm_at_g20_dinner_ver2</em></p>
+
+37s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=800&ssl=1&quality=75" alt="Image 40: 20261215 harbin snowman"></div><p align="center"><em>Image 40: 20261215 harbin snowman</em></p>
+
+57s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=800&ssl=1&quality=75" alt="Image 41: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>Image 41: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
+
+1m 7s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=800&ssl=1&quality=75" alt="Image 42: 20261215_pm_plenery_g20"></div><p align="center"><em>Image 42: 20261215_pm_plenery_g20</em></p>
+
+* 新加坡
+
+14/12/2026 20:00
+
+5
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/3733506-20170605-sg-cpf-1.png?w=800&ssl=1&quality=1" alt="Image 43: 【一文看懂】明年CPF缴交率调高 55岁以上至65岁员工到手薪水少多少？"></div><p align="center"><em>Image 43: 【一文看懂】明年CPF缴交率调高 55岁以上至65岁员工到手薪水少多少？</em></p>
+
+14/12/2026 09:36
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/design_untitled_22.png?w=800&ssl=1&quality=75" alt="Image 44: 两女幸运商业中心扯头发扭打 熙攘商场众劝架"></div><p align="center"><em>Image 44: 两女幸运商业中心扯头发扭打 熙攘商场众劝架</em></p>
+
+* 国际
+
+11/12/2026 21:14
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=800&ssl=1&quality=75" alt="Image 45: 纽约13岁少年涉打死华裔厨师 首次表达歉意"></div><p align="center"><em>Image 45: 纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
+
+14/12/2026 19:36
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/buffet.jpg?w=800&ssl=1&quality=75" alt="Image 46: 巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元"></div><p align="center"><em>Image 46: 巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元</em></p>
+
+巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元
+
+13/12/2026 02:18
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/c3ee420d-da26-4d54-9f6b-f93ee9cb4877.png?w=800&ssl=1&quality=75" alt="Image 47: 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网"></div><p align="center"><em>Image 47: 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网</em></p>
+
+* 中港台
+
+13/12/2026 06:01
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hk1.jpg?w=800&ssl=1&quality=75" alt="Image 48: 霍启山娜然大婚 逾800政商名流到贺"></div><p align="center"><em>Image 48: 霍启山娜然大婚 逾800政商名流到贺</em></p>
+
+15/12/2026 12:00
+
+01:10
+
+15/12/2026 12:50
+
+15/12/2026 07:28
+
+13/12/2026 10:00
+
+07:15
+
+15/12/2026 10:00
+
+15/12/2026 11:26
+
+基本保健存款明年调高至8万3000元 公积金首季利率维持不变
+
+14/12/2026 22:23
+
+16:00
+
+狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异
+
+<div align="center"><img src="https://i3.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75" alt="Image 67: Brand logo for 8world"></div><p align="center"><em>Image 67: Brand logo for 8world</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1" alt="Image 71: Screenshots of 8world app interface"></div><p align="center"><em>Image 71: Screenshots of 8world app interface</em></p>
+
+✓
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797324309458&response_time=81&recs=8world-3363511%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3369916%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3367806%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3370061%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3368526%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3368721%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=7fc9e83d-122a-4bba-ab70-42a2521c19b2&iiqpciddate=1797324309338&tsrnd=152_1797324309339&vrref=&jsver=5.082" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=800&ssl=1&quality=75" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+
+
+---
+### 以河流和鸟类为主题 新版欧元纸币设计出炉
+
+*2026-12-15 16:00*
+
+摘要：[x] 简体 繁体
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75" alt="Image 8: 8world Telegram"></div><p align="center"><em>Image 8: 8world Telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75" alt="Image 9: 8world Weibo"></div><p align="center"><em>Image 9: 8world Weibo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75" alt="Image 10: 8world Instagram"></div><p align="center"><em>Image 10: 8world Instagram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75" alt="Image 11: 8world Tiktok"></div><p align="center"><em>Image 11: 8world Tiktok</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg" alt="Image 26: Search logo"></div><p align="center"><em>Image 26: Search logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg" alt="Image 27: 8world News Logo"></div><p align="center"><em>Image 27: 8world News Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg" alt="Image 28: 8world Entlife Logo"></div><p align="center"><em>Image 28: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg" alt="Image 29: 8world SoYoung Logo"></div><p align="center"><em>Image 29: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+3:14 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg" alt="Image 30: 词典"></div><p align="center"><em>Image 30: 词典</em></p>
+
+字号
+
+收藏 分享
+
+* 国际
+
+* 发布: 15 Dec 2026 16:03 * 更新: 17分钟前
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/euro.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+
+欧洲中央银行公布新版欧元纸币设计。（图：欧洲新闻台）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Video 2
+
+以河流和鸟类为主题 新版欧元纸币设计出炉
+
+3 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+收藏 收藏
+
+分享
+
+Read More
+
+欧洲中央银行公布新版欧元纸币设计，以河流和鸟类为主题，取代自2002年欧元现金正式发行以来沿用至今的桥梁、门廊和窗户图案。新版纸币预计在2030年代初期投入流通。
+
+欧洲新闻台（Euronews）报道，欧洲央行星期一（12月14日）宣布，选定由两名常驻德国的设计师戈佩尔（Gisela Goppel）和托彭蓬（Florian Toperngpong）创作的“河流与鸟类”（Rivers and Birds）系列。
+
+CONTENT CONTINUES AFTER THIS ADVERTISEMENT
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg" alt="Image 35: ads-default-brand-logo"></div><p align="center"><em>Image 35: ads-default-brand-logo</em></p>
+
+欧洲央行行长拉加德（Christine Lagarde）说，近1000万人参与设计投票，这个方案在不同年龄层、性别及国家的受访者中都获得压倒性支持。
+
+获选设计以河流从高山源头一路流向大海的过程为主轴，六种面额的纸币各印有不同鸟类，呈现沿途不同的自然景观。
+
+5欧元纸币描绘栖息在山区的红翅旋壁雀；10欧元纸币印有瀑布中的翠鸟；20欧元纸币则是一群栖息在河谷沙岸的蜂虎。
+
+50欧元纸币展示飞越蜿蜒河流的白鹳；100欧元纸币印有掠过河口泥滩的反嘴鹬；200欧元纸币则是翱翔在海浪上空的北方塘鹅。
+
+纸币背面则以欧盟机构为主题，分别呈现欧洲议会、欧洲委员会、欧洲央行、欧盟法院、欧洲理事会、欧盟理事会及欧洲审计院。
+
+拉加德透露，欧洲央行特别展示20欧元纸币的设计，因为这是目前使用频率最高的面额。
+
+这项设计比赛以“欧洲文化”和“河流与鸟类”两大主题征集作品。欧洲央行于2023年选定这两大主题，最终共收到1241份申请。
+
+由21名专家组成的评审团从参赛作品中选出10个入围设计，再由公众参与投票。
+
+拉加德说，年轻人尤其支持“河流与鸟类”系列。欧洲央行数据显示，约三分之二的投票意见来自35岁以下人士。
+
+欧洲央行指出，纸币不只是印刷品，还涉及复杂的高科技设计，因此新版纸币仍需要数年时间准备。
+
+除了设计本身，相关单位还必须加入防伪及无障碍功能，并确保新版纸币从发行当天起就能在自动提款机等设备上正常使用。新版纸币也将更加环保。
+
+拉加德希望新版纸币能在2030年投入使用，但也不排除延至2031年。欧洲央行目前预计，新版纸币将在2030年代初正式流通。
+
+新版纸币推出后，现有欧元纸币不会失效，仍可继续使用，并与新版纸币同时流通。
+
+欧洲央行数据显示，目前全球流通中的欧元纸币超过310亿张，总价值超过1.6万亿欧元。
+
+每日接收头条新闻内容
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+40s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=800&ssl=1&quality=75" alt="Image 41: 20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>Image 41: 20261215_pm_at_g20_dinner_ver2</em></p>
+
+37s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=800&ssl=1&quality=75" alt="Image 42: 20261215 harbin snowman"></div><p align="center"><em>Image 42: 20261215 harbin snowman</em></p>
+
+57s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=800&ssl=1&quality=75" alt="Image 43: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>Image 43: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
+
+1m 7s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=800&ssl=1&quality=75" alt="Image 44: 20261215_pm_plenery_g20"></div><p align="center"><em>Image 44: 20261215_pm_plenery_g20</em></p>
+
+* 新加坡
+
+14/12/2026 20:00
+
+5
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/3733506-20170605-sg-cpf-1.png?w=800&ssl=1&quality=1" alt="Image 45: 【一文看懂】明年CPF缴交率调高 55岁以上至65岁员工到手薪水少多少？"></div><p align="center"><em>Image 45: 【一文看懂】明年CPF缴交率调高 55岁以上至65岁员工到手薪水少多少？</em></p>
+
+14/12/2026 09:36
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/design_untitled_22.png?w=800&ssl=1&quality=75" alt="Image 46: 两女幸运商业中心扯头发扭打 熙攘商场众劝架"></div><p align="center"><em>Image 46: 两女幸运商业中心扯头发扭打 熙攘商场众劝架</em></p>
+
+11/12/2026 21:14
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=800&ssl=1&quality=75" alt="Image 47: 纽约13岁少年涉打死华裔厨师 首次表达歉意"></div><p align="center"><em>Image 47: 纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
+
+14/12/2026 19:36
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/buffet.jpg?w=800&ssl=1&quality=75" alt="Image 48: 巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元"></div><p align="center"><em>Image 48: 巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元</em></p>
+
+巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元
+
+* 东南亚
+
+13/12/2026 02:18
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/c3ee420d-da26-4d54-9f6b-f93ee9cb4877.png?w=800&ssl=1&quality=75" alt="Image 49: 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网"></div><p align="center"><em>Image 49: 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网</em></p>
+
+* 中港台
+
+13/12/2026 06:01
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hk1.jpg?w=800&ssl=1&quality=75" alt="Image 50: 霍启山娜然大婚 逾800政商名流到贺"></div><p align="center"><em>Image 50: 霍启山娜然大婚 逾800政商名流到贺</em></p>
+
+15/12/2026 12:00
+
+01:10
+
+15/12/2026 12:50
+
+15/12/2026 07:28
+
+13/12/2026 10:00
+
+07:15
+
+15/12/2026 10:00
+
+15/12/2026 11:26
+
+基本保健存款明年调高至8万3000元 公积金首季利率维持不变
+
+14/12/2026 22:23
+
+16:00
+
+狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异
+
+<div align="center"><img src="https://i3.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75" alt="Image 69: Brand logo for 8world"></div><p align="center"><em>Image 69: Brand logo for 8world</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1" alt="Image 73: Screenshots of 8world app interface"></div><p align="center"><em>Image 73: Screenshots of 8world app interface</em></p>
+
+✓
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797324309806&response_time=99&recs=8world-3363511%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3369916%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3367806%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3370061%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3368526%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3368721%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=acab9964-3ce7-469d-914b-f86da3e18575&iiqpciddate=1797324309492&tsrnd=532_1797324309492&vrref=&jsver=5.082" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=800&ssl=1&quality=75" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
+
+
+---
+### 八旬老翁失踪 警方发寻人启事
+
+*2026-12-15 15:59｜8world*
+
+摘要：一名80岁老翁从昨天（14日）起下落不明。警方呼吁民众留意，协助寻找男子下落。
+
+警方表示，老翁Lim Ang Eng最后一次现身是在兀兰6道第679座组屋一带。
+
+他当时身穿深蓝色马球衫（polo t-shirt）和蓝色长裤。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/design_untitled_23.png?w=800&ssl=1&quality=75" alt="失踪男子Lim Ang Eng。（图：新加坡警察部队）"></div>
+
+失踪男子Lim Ang Eng。（图：新加坡警察部队）
+
+一名80岁老翁从昨天（14日）起下落不明。警方呼吁民众留意，协助寻找男子下落。警方今天（15日）发文告表示，老翁Lim Ang Eng最后一次现身是在兀兰6道第679座组屋一带。他当时身穿深蓝色马球衫（polo t-shirt）和蓝色长裤。若公众得知老翁所在位置，可通过24小时警方热线1800-255-0000或线上平台 www.police.gov.sg/i-witness 提供线索。
+
+appeal for information
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：寻人启事、失踪、missing person、兀兰6道、Woodlands Avenue 6、appeal for information
+
+
+---
+### 纽约肯尼迪机场两架飞机在滑行道相撞 三人轻伤
+
+*2026-12-15 15:49｜8world*
+
+美国纽约肯尼迪国际机场发生两架飞机在滑行道碰撞的事故，造成三人受轻伤。《美国有线电视新闻网CNN》引述纽约和新泽西港务局的话说，两架飞机的机尾在当地时间今天（15日）凌晨约12点11分，在机场航站楼附近的停机坪发生碰撞。事故造成三人受伤，但没有生命危险。两架飞机上的乘客都已下机，并乘坐巴士返回航站楼。机场目前正常运作。纽约市消防局则表示，当局在凌晨12点45分接到通报后，立即派遣46组救援单位，包括141名消防及紧急医疗服务人员。声明也说，事故现场情况已受到控制。
+
+摘要：美国纽约肯尼迪国际机场发生两架飞机机尾碰撞事故，造成三人受轻伤，没有生命危险。
+
+两架飞机上的乘客均已下机，并乘坐巴士返回航站楼。机场目前正常运作。
+
+当局出动141名消防及紧急医疗服务人员到场救援，现场情况已受到控制。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/2026-11-24t194404z_227054727_rc2guoalg9hf_rtrmadp_3_usa-thanksgiving-travel.jpg?w=800&ssl=1&quality=75" alt="美国纽约肯尼迪国际机场。（图：路透社）"></div><p align="center"><em>美国纽约肯尼迪国际机场。（图：路透社）</em></p>
+
+美国纽约肯尼迪国际机场发生两架飞机在滑行道碰撞的事故，造成三人受轻伤。
+
+《美国有线电视新闻网CNN》引述纽约和新泽西港务局的话说，两架飞机的机尾在当地时间今天（15日）凌晨约12点11分，在机场航站楼附近的停机坪发生碰撞。
+
+事故造成三人受伤，但没有生命危险。两架飞机上的乘客都已下机，并乘坐巴士返回航站楼。机场目前正常运作。
+
+纽约市消防局则表示，当局在凌晨12点45分接到通报后，立即派遣46组救援单位，包括141名消防及紧急医疗服务人员。
+
+標籤：飞机相撞、plane collide、肯尼迪国际机场、New York
+
+
+---
+### 国民党据报恐发不出薪水 郑丽文拟抵押房产救急
+
+*2026-12-15 15:32*
+
+摘要：[x] 简体 繁体
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75" alt="Image 6: 8world Telegram"></div><p align="center"><em>Image 6: 8world Telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75" alt="Image 7: 8world Weibo"></div><p align="center"><em>Image 7: 8world Weibo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75" alt="Image 8: 8world Instagram"></div><p align="center"><em>Image 8: 8world Instagram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75" alt="Image 9: 8world Tiktok"></div><p align="center"><em>Image 9: 8world Tiktok</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg" alt="Image 24: Search logo"></div><p align="center"><em>Image 24: Search logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg" alt="Image 25: 8world News Logo"></div><p align="center"><em>Image 25: 8world News Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg" alt="Image 26: 8world Entlife Logo"></div><p align="center"><em>Image 26: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg" alt="Image 27: 8world SoYoung Logo"></div><p align="center"><em>Image 27: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+1:12 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg" alt="Image 28: 词典"></div><p align="center"><em>Image 28: 词典</em></p>
+
+字号
+
+收藏 分享
+
+* 中港台
+
+* 发布: 15 Dec 2026 15:38 * 更新: 17分钟前
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=800&ssl=1&quality=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Video 2
+
+国民党据报恐发不出薪水 郑丽文拟抵押房产救急
+
+1 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+收藏 收藏
+
+分享
+
+Read More
 
 据报道，台湾在野的国民党陷入财务困境，可能无法按时发放12月份的薪水。党主席郑丽文计划抵押个人房产，向银行贷款新台币2500万元、约相等于98万1000多新元应急。
 
 台湾《TVBS》报道，国民党在九合一地方选举结束后，除了面对选举失利的压力，也面临资金短缺的问题。
+
+CONTENT CONTINUES AFTER THIS ADVERTISEMENT
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg" alt="Image 33: ads-default-brand-logo"></div><p align="center"><em>Image 33: ads-default-brand-logo</em></p>
 
 国民党每个月的人事开销超过新台币1000万元，加上今年选举期间的宣传、广告和造势活动，至今还有超过千万元的费用还没有支付，进一步加重国民党的财务负担。
 
@@ -28,13 +642,97 @@
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+每日接收头条新闻内容
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+一机在手，掌握天下事
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+天天送上精选好内容！
 
-標籤：国民党、财务困境、薪水、郑丽文
+40s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=800&ssl=1&quality=75" alt="Image 37: 20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>Image 37: 20261215_pm_at_g20_dinner_ver2</em></p>
+
+37s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=800&ssl=1&quality=75" alt="Image 38: 20261215 harbin snowman"></div><p align="center"><em>Image 38: 20261215 harbin snowman</em></p>
+
+57s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=800&ssl=1&quality=75" alt="Image 39: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>Image 39: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
+
+1m 7s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=800&ssl=1&quality=75" alt="Image 40: 20261215_pm_plenery_g20"></div><p align="center"><em>Image 40: 20261215_pm_plenery_g20</em></p>
+
+* 新加坡
+
+14/12/2026 20:00
+
+5
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/3733506-20170605-sg-cpf-1.png?w=800&ssl=1&quality=1" alt="Image 41: 【一文看懂】明年CPF缴交率调高 55岁以上至65岁员工到手薪水少多少？"></div><p align="center"><em>Image 41: 【一文看懂】明年CPF缴交率调高 55岁以上至65岁员工到手薪水少多少？</em></p>
+
+14/12/2026 09:36
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/design_untitled_22.png?w=800&ssl=1&quality=75" alt="Image 42: 两女幸运商业中心扯头发扭打 熙攘商场众劝架"></div><p align="center"><em>Image 42: 两女幸运商业中心扯头发扭打 熙攘商场众劝架</em></p>
+
+* 国际
+
+11/12/2026 21:14
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=800&ssl=1&quality=75" alt="Image 43: 纽约13岁少年涉打死华裔厨师 首次表达歉意"></div><p align="center"><em>Image 43: 纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
+
+14/12/2026 19:36
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/buffet.jpg?w=800&ssl=1&quality=75" alt="Image 44: 巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元"></div><p align="center"><em>Image 44: 巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元</em></p>
+
+巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元
+
+* 东南亚
+
+13/12/2026 02:18
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/c3ee420d-da26-4d54-9f6b-f93ee9cb4877.png?w=800&ssl=1&quality=75" alt="Image 45: 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网"></div><p align="center"><em>Image 45: 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网</em></p>
+
+13/12/2026 06:01
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hk1.jpg?w=800&ssl=1&quality=75" alt="Image 46: 霍启山娜然大婚 逾800政商名流到贺"></div><p align="center"><em>Image 46: 霍启山娜然大婚 逾800政商名流到贺</em></p>
+
+15/12/2026 12:00
+
+01:10
+
+15/12/2026 12:50
+
+15/12/2026 07:28
+
+13/12/2026 10:00
+
+07:15
+
+15/12/2026 10:00
+
+15/12/2026 11:26
+
+基本保健存款明年调高至8万3000元 公积金首季利率维持不变
+
+14/12/2026 22:23
+
+16:00
+
+狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异
+
+<div align="center"><img src="https://i3.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75" alt="Image 65: Brand logo for 8world"></div><p align="center"><em>Image 65: Brand logo for 8world</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1" alt="Image 69: Screenshots of 8world app interface"></div><p align="center"><em>Image 69: Screenshots of 8world app interface</em></p>
+
+✓
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797324309904&response_time=79&recs=8world-3363511%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3369916%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3367806%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3370061%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3368526%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3368721%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=a65411be-8d80-4460-837a-3b8bbbe1a735&iiqpciddate=1797324309801&tsrnd=194_1797324309801&vrref=&jsver=5.082" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=800&ssl=1&quality=75" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
 
 
 ---
@@ -78,99 +776,9 @@
 
 下来三个月将登场的大型会展活动还包括：亚细安旅游交流展TRAVEX 2027（2027年1月20日至21日）、新加坡太空峰会（2027年2月25日至26日）以及2027年第42届亚太眼科学会大会（2027年3月18日至21日）。
 
-
----
-### 古特雷斯对当前国际局势深表忧虑 称将怀着沉重心情卸任
-
-*2026-12-15 15:26｜8world*
-
-摘要：即将在本月底卸任的联合国秘书长古特雷斯发表告别演说，对当前国际局势深表忧虑，并表示将怀着沉重的心情卸任。
-
-古特雷斯指出，全球地缘政治分歧加深、冲突增加，国际社会也未能团结应对气候变化及人工智能失控风险。
-
-古特雷斯卸任后将返回祖国葡萄牙。目前，新任联合国秘书长的遴选工作仍陷入僵局，主要候选人均可能面对安理会常任理事国行使否决权的风险。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/ap26337785161736.jpg?w=800&ssl=1&quality=75" alt="即将卸任的联合国秘书长古特雷斯。（图：路透社）"></div>
-
-即将卸任的联合国秘书长古特雷斯。（图：路透社）
-
-即将卸任的联合国秘书长古特雷斯对当前国际局势深表忧虑，表示将怀着沉重的心情卸任。
-
-联合国大会昨天（14日）举行全会，并通过决议，向即将在本月底卸任的古特雷斯致敬。决议肯定他始终坚定维护《联合国宪章》的宗旨和原则，以及他为联合国所服务的人民不懈付出的努力。
-
-古特雷斯随后发表告别演说。他表示，对当前世界局势不抱任何幻想，并将怀着沉重的心情卸任。他形容，当前的地缘政治分歧日益加深，冲突不断增加，有罪不罚的现象横行。
-
-他也指出，国际社会未能团结一致，应对气候乱象和人工智能失控风险。
-
-古特雷斯在2017年出任联合国秘书长。他计划卸任后，返回祖国葡萄牙。
-
-目前，新任联合国秘书长的遴选工作仍陷入僵局，所有领先的候选人都可能面对联合国安全理事会五个常任理事国行使否决权的风险。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：古特雷斯、卸任、联合国、Antonio Guterres
-
-
----
-### 五人和一公司涉贪污等罪被控 当中包括新翔集团前高管
-
-*2026-12-15 09:50｜8world*
-
-摘要：五名男子和一家公司因涉嫌贪污、欺骗、转移犯罪所得和妨碍司法公正等罪行被控上法庭，部分罪行涉及一份政府合同。
-
-新翔集团副总裁洪祯隆涉嫌隐瞒个人利益，促成至少1100万元的冷冻食品交易，并收取至少200万元现金和EMS公司一半的利润作为贿赂。
-
-其他被告涉嫌串谋行贿、转移犯罪所得及妨碍司法公正等罪行，其中苏锦和与梁迪皓被指参与转移涉及犯罪所得的至少130万元款项。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=800&ssl=1&quality=75" alt="国家法院。（图：亚洲新闻台）"></div><p align="center"><em>国家法院。（图：亚洲新闻台）</em></p>
-
-五名男子和一家公司因涉嫌贪污、欺骗、转移犯罪所得和妨碍司法公正等罪行，今天（15日）被控上法庭，部分罪行涉及一份政府合同。
-
-贪污调查局发文告说，五名男子分别是47岁的洪祯隆、48岁的苏锦和、40岁的梁迪皓、56岁的许为栋和33岁的邓伟堂。被控的公司是EMS Global (HK) Ltd（简称“EMS"）。
-
-文告指出，案发时，洪祯隆是新翔集团（SATS）副总裁，同时受雇于集团当时的全资子公司Country Foods。
-
-他被指在2022年到2023年间，隐瞒自己可从EMS公司分得一半利润，欺骗Country Foods以至少1100万元的价格，将冷冻食品卖给EMS公司。
-
-他也涉嫌收取至少200万元现金和EMS公司一半的利润，作为在冷冻食品交易中给予这家公司优待的回报。
-
-另外，洪祯隆也被指收取至少34万5000元贿款，并获免除2万元债务，以协助SLK Logistics公司争取Country Foods的业务。
-
-SLK Logistics公司时任董事苏锦和、EMS公司时任董事梁迪皓，以及SLK Logistics公司时任员工邓伟堂，被指在冷冻食品交易中串谋向洪祯隆行贿。
-
-苏锦和与梁迪皓也涉嫌参与转移涉及犯罪所得的至少130万元款项。
-
-许为栋案发时是Country Foods助理副总裁，被指收取苏锦和与邓伟堂串谋给予的6万5155元贿款，以协助SLK Logistics公司争取业务。
-
-邓伟堂还面对企图行贿和妨碍司法公正的指控。他早前在境外落网，被遣返回国后，已于上个月24日被控，并被还押。
-
-EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至少2600万元转售冷冻食品。
-
-洪祯隆面对18项控状、苏锦和19项、梁迪皓12项、许为栋一项、邓伟堂20项，EMS公司则面对三项控状。
-
-贪污调查局强调，我国对贪污行为采取零容忍态度。任何人一旦贪污罪成，可被判监禁长达五年，或罚款最高10万元，或两者兼施。
-
-如果贪污行为涉及政府或公共机构的事务、合约或分包合约，每项罪名的最高刑期可提高到七年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：贪污调查局、CPIB、贪污、新翔集团、政府合同
+標籤：游客、新加坡旅游局、Singapore Tourism Board
 
 
 ---
@@ -208,37 +816,115 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
 標籤：英伟达、人工智能晶片、暂停交付、中国、NVIDIA
 
 
 ---
 ### 印尼警方瓦解两个贩毒集团 疑与马国毒品供应商有关
 
-*2026-12-15 14:50｜8world*
+*2026-12-15 14:50*
 
-印度尼西亚警方瓦解两个涉嫌同马来西亚毒品供应商有联系的贩毒集团。《亚洲新闻台CNA》报道，印尼全国警察总长苏尤迪表示，这两个贩毒集团分别在东爪哇省和东加里曼丹省活动，涉及总额高达4万5200亿印尼盾，约相等于2亿4540万美元的交易。印尼警方指出，一名代号为G的马国公民，涉嫌向东爪哇贩毒集团供应甲基苯丙胺，也就是冰毒。调查也发现，有印尼警员涉嫌泄露警方的行动计划、协助运送毒品，以及协助在监狱内分销毒品。苏尤迪表示，涉案警员已被拘留，等待纪律处分程序。苏尤迪也说，马来西亚皇家警察即将到访印尼，到时印尼警方将同马国警方讨论这两个贩毒集团的案件，以及另一起涉及毒品的案件。
-
-摘要：印尼警方瓦解两个涉嫌同马来西亚毒品供应商有关的贩毒集团，活动范围在东爪哇和东加里曼丹。
-
-警方指案件涉及约4万5200亿印尼盾交易；一名代号G的马国公民涉嫌向东爪哇集团供应冰毒。
-
-调查发现有印尼警员涉嫌泄露行动、运毒并协助监狱内分销毒品，涉案警员已被拘留。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144958.png?w=800&ssl=1&quality=75" alt="印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）"></div>
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75" alt="Image 6: 8world Telegram"></div><p align="center"><em>Image 6: 8world Telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75" alt="Image 7: 8world Weibo"></div><p align="center"><em>Image 7: 8world Weibo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75" alt="Image 8: 8world Instagram"></div><p align="center"><em>Image 8: 8world Instagram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75" alt="Image 9: 8world Tiktok"></div><p align="center"><em>Image 9: 8world Tiktok</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg" alt="Image 24: Search logo"></div><p align="center"><em>Image 24: Search logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg" alt="Image 25: 8world News Logo"></div><p align="center"><em>Image 25: 8world News Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg" alt="Image 26: 8world Entlife Logo"></div><p align="center"><em>Image 26: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg" alt="Image 27: 8world SoYoung Logo"></div><p align="center"><em>Image 27: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+1:01 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg" alt="Image 28: 词典"></div><p align="center"><em>Image 28: 词典</em></p>
+
+字号
+
+收藏 分享
+
+* 东南亚
+
+* 发布: 15 Dec 2026 14:52 * 更新: 19分钟前
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144958.png?w=800&ssl=1&quality=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
 
 印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Video 2
+
+印尼警方瓦解两个贩毒集团 疑与马国毒品供应商有关
+
+1 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+收藏 收藏
+
+分享
+
+Read More
 
 印度尼西亚警方瓦解两个涉嫌同马来西亚毒品供应商有联系的贩毒集团。
 
 《亚洲新闻台CNA》报道，印尼全国警察总长苏尤迪表示，这两个贩毒集团分别在东爪哇省和东加里曼丹省活动，涉及总额高达4万5200亿印尼盾，约相等于2亿4540万美元的交易。
+
+CONTENT CONTINUES AFTER THIS ADVERTISEMENT
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg" alt="Image 33: ads-default-brand-logo"></div><p align="center"><em>Image 33: ads-default-brand-logo</em></p>
 
 印尼警方指出，一名代号为G的马国公民，涉嫌向东爪哇贩毒集团供应甲基苯丙胺，也就是冰毒。
 
@@ -248,11 +934,97 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 苏尤迪也说，马来西亚皇家警察即将到访印尼，到时印尼警方将同马国警方讨论这两个贩毒集团的案件，以及另一起涉及毒品的案件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+每日接收头条新闻内容
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+一机在手，掌握天下事
 
-標籤：drug trafficking、走私毒品、瓦解、印尼
+天天送上精选好内容！
+
+40s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=800&ssl=1&quality=75" alt="Image 37: 20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>Image 37: 20261215_pm_at_g20_dinner_ver2</em></p>
+
+37s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=800&ssl=1&quality=75" alt="Image 38: 20261215 harbin snowman"></div><p align="center"><em>Image 38: 20261215 harbin snowman</em></p>
+
+57s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=800&ssl=1&quality=75" alt="Image 39: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>Image 39: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
+
+1m 7s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=800&ssl=1&quality=75" alt="Image 40: 20261215_pm_plenery_g20"></div><p align="center"><em>Image 40: 20261215_pm_plenery_g20</em></p>
+
+* 新加坡
+
+14/12/2026 20:00
+
+5
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/3733506-20170605-sg-cpf-1.png?w=800&ssl=1&quality=1" alt="Image 41: 【一文看懂】明年CPF缴交率调高 55岁以上至65岁员工到手薪水少多少？"></div><p align="center"><em>Image 41: 【一文看懂】明年CPF缴交率调高 55岁以上至65岁员工到手薪水少多少？</em></p>
+
+14/12/2026 09:36
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/design_untitled_22.png?w=800&ssl=1&quality=75" alt="Image 42: 两女幸运商业中心扯头发扭打 熙攘商场众劝架"></div><p align="center"><em>Image 42: 两女幸运商业中心扯头发扭打 熙攘商场众劝架</em></p>
+
+* 国际
+
+11/12/2026 21:14
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=800&ssl=1&quality=75" alt="Image 43: 纽约13岁少年涉打死华裔厨师 首次表达歉意"></div><p align="center"><em>Image 43: 纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
+
+14/12/2026 19:36
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/buffet.jpg?w=800&ssl=1&quality=75" alt="Image 44: 巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元"></div><p align="center"><em>Image 44: 巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元</em></p>
+
+巴菲特遗嘱曝光！任职满半年员工每人至少获得10万美元
+
+13/12/2026 02:18
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/c3ee420d-da26-4d54-9f6b-f93ee9cb4877.png?w=800&ssl=1&quality=75" alt="Image 45: 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网"></div><p align="center"><em>Image 45: 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网</em></p>
+
+* 中港台
+
+13/12/2026 06:01
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hk1.jpg?w=800&ssl=1&quality=75" alt="Image 46: 霍启山娜然大婚 逾800政商名流到贺"></div><p align="center"><em>Image 46: 霍启山娜然大婚 逾800政商名流到贺</em></p>
+
+15/12/2026 12:00
+
+01:10
+
+15/12/2026 12:50
+
+15/12/2026 07:28
+
+13/12/2026 10:00
+
+07:15
+
+15/12/2026 10:00
+
+15/12/2026 11:26
+
+基本保健存款明年调高至8万3000元 公积金首季利率维持不变
+
+14/12/2026 22:23
+
+16:00
+
+狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异
+
+<div align="center"><img src="https://i3.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75" alt="Image 65: Brand logo for 8world"></div><p align="center"><em>Image 65: Brand logo for 8world</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1" alt="Image 69: Screenshots of 8world app interface"></div><p align="center"><em>Image 69: Screenshots of 8world app interface</em></p>
+
+✓
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797324313904&response_time=228&recs=8world-3363511%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3369916%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3367806%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3370061%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3368526%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3368721%7C8world_web_article_contextual_ranker_v2_1_cold%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=e3992ed0-ff16-4917-b11e-edae0470391c&iiqpciddate=1797324313376&tsrnd=18_1797324313376&vrref=&jsver=5.082" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=800&ssl=1&quality=75" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
 
 
 ---
@@ -278,95 +1050,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
 標籤：新私宅单位、市区重建局
-
-
----
-### 捐器官遗爱人间咖啡师出殡 母亲瞻仰遗容失声痛哭
-
-*2026-12-15 14:36｜8world*
-
-摘要：槟城29岁咖啡师孙国竣9日车祸重伤不治，15日近百名亲友送他最后一程。
-
-父母决定捐出他的两个肾脏、肝脏、心脏瓣膜及皮肤，成槟城中央医院今年最大宗器官捐献个案。
-
-槟州卫生局透露，孙国竣的哥哥两年前已因中风离世，家属再度承受丧亲之痛。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/penang.jpg?w=800&ssl=1&quality=75" alt="母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）"></div>
-
-母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）
-
-马来西亚槟城一名29岁咖啡师孙国竣日前遭遇车祸伤重不治。 父母强忍丧子之痛，决定捐出爱儿的器官和组织 ，让其他患者重获新生。母亲今天（15日）瞻仰幼子遗容时，悲从中来，忍不住失声痛哭，令人鼻酸。
-
-综合马国媒体《星洲日报》和《中国报》报道，今天上午约10点，近百名亲友、同事及同学齐聚槟城垄尾殡仪馆，送孙国竣最后一程。
-
-众人轮流绕棺瞻仰遗容，不少人难掩悲伤，默默拭泪。
-
-母亲陈爱惜在瞻仰幼子遗容时，情绪一度崩溃，悲恸痛哭。父亲孙文忠则在一旁轻声安慰妻子。
-
-槟城中央医院昨天（14日）亮起绿灯，向孙国竣致敬，并向他的家属表达最深切的慰问。
-
-报道指出，院方提出器官捐献建议后，孙国竣的父母在短短几小时内便作出决定，捐出儿子的两个肾脏、肝脏、心脏瓣膜及皮肤，成为槟城中央医院今年最大宗的器官捐献个案。
-
-槟州卫生局昨天也在Facebook发文透露，孙国竣在家中三兄弟中排行最小，40岁的哥哥已于两年前因中风离世，如今家属再度经历丧亲之痛。
-
-尽管悲痛万分，父母仍决定无私捐出儿子的器官和组织，希望让其他生命得以延续。
-
-孙国竣于本月9日清晨约6点，在关打贺一带与另一辆轿车发生碰撞，身受重伤。尽管送院抢救，最终仍回天乏术。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：槟城、barista、咖啡师、出殡、母亲、痛哭
-
-
----
-### 蔡天凤前家翁邝球不服终身监禁判决 提出上诉
-
-*2026-12-15 14:43｜8world*
-
-摘要：香港名媛蔡天凤碎尸案有新进展：被判谋杀罪成的前家翁邝球不服裁决，已提出上诉。
-
-邝球昨天（14日）向上诉庭申请上诉，案件目前未排期审理。
-
-蔡天凤2023年2月遇害；邝球、前大伯邝港杰和前夫邝港智早前被判终身监禁。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=800&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
-
-被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
-
-香港名媛蔡天凤碎尸案有新进展，被判谋杀罪成、终身监禁的蔡天凤前家翁邝球不服裁决，已提出上诉。
-
-香港《星岛头条》报道，邝球昨天（14日）向上诉庭提出上诉申请。根据司法机构记录，案件目前还没有排期审理。
-
-28岁的蔡天凤在2023年2月遭杀害，遗体被肢解，部分遗骸也被烹煮。
-
-案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
-
-法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
 
 ---
@@ -406,10 +1090,6 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
 標籤：执法行动、勒索软件、跨国犯罪、新加坡警察部队
 
 
@@ -434,11 +1114,161 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
 標籤：企业乐观指数、新加坡商务信贷资料中心、经济前景
+
+
+---
+### 经济师上调今年全年经济增长预测到6%
+
+*2026-12-15 11:52｜8world*
+
+经济师将我国今年全年的经济增长预测，从9月份的5%上调到12月份的6%。金融管理局今天（15日）公布的《经济师调查报告》指出，我国今年第三季的经济同比增长6.1%，高于经济师在上一轮调查中所预测的4.6%中位数。受访的25名经济师在这轮调查中预计，今年第四季度经济将同比增长5.5%，而今年全年的经济增长最有可能介于6%到6.4%之间，比9月份调查的5%到5.4%来得高。经济师预计我国经济明年将增长3.8%。在通货膨胀方面，我国今年第三季的整体通胀率同比达到2.3%，低于上一轮调查所预测的2.5%。核心通胀率则同比达到2.1%，也比预期低0.3个百分点。经济师预测，今年第四季度整体通胀率和核心通胀率将分别达到2.1%和1.7%。经济师也下调今天全年的通胀率预测，预计整体通胀率将达到1.9%，核心通胀率则达1.7%。经济师预测明年的整体通胀率和核心通胀率都将达到1.9%。劳动力市场方面，经济师预测年底的失业率将达2%，比上一轮预测来得低。受访经济师认为，我国经济目前面临的主要下行风险来自人工智能投资热潮泡沫破裂。货币政策方面，10.5%的受访者预计，金融管理局可能在明年1月份收紧货币政策，高于上一轮调查的5.3%。
+
+摘要：金融管理局最新公布的《经济师调查报告》显示，经济师将我国今年全年的经济增长预测，从9月份的5%上调到6%，并预计明年经济将增长3.8%。
+
+经济师预计我国今年第四季经济将同比增长5.5%，全年经济增长最有可能介于6%到6.4%之间，高于上一轮调查的5%到5.4%。
+
+经济师也下调今年全年的通胀率预测，预计整体通胀率和核心通胀率将分别达到1.9%和1.7%，明年的整体通胀率和核心通胀率则预计都将达到1.9%。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+经济师将我国今年全年的经济增长预测，从9月份的5%上调到12月份的6%。
+
+金融管理局今天（15日）公布的《经济师调查报告》指出，我国今年第三季的经济同比增长6.1%，高于经济师在上一轮调查中所预测的4.6%中位数。
+
+受访的25名经济师在这轮调查中预计，今年第四季度经济将同比增长5.5%，而今年全年的经济增长最有可能介于6%到6.4%之间，比9月份调查的5%到5.4%来得高。
+
+在通货膨胀方面，我国今年第三季的整体通胀率同比达到2.3%，低于上一轮调查所预测的2.5%。核心通胀率则同比达到2.1%，也比预期低0.3个百分点。
+
+经济师预测，今年第四季度整体通胀率和核心通胀率将分别达到2.1%和1.7%。
+
+经济师也下调今天全年的通胀率预测，预计整体通胀率将达到1.9%，核心通胀率则达1.7%。
+
+经济师预测明年的整体通胀率和核心通胀率都将达到1.9%。
+
+劳动力市场方面，经济师预测年底的失业率将达2%，比上一轮预测来得低。
+
+受访经济师认为，我国经济目前面临的主要下行风险来自人工智能投资热潮泡沫破裂。
+
+货币政策方面，10.5%的受访者预计，金融管理局可能在明年1月份收紧货币政策，高于上一轮调查的5.3%。
+
+標籤：金融管理局、经济、经济增长、通胀率、劳动力、货币政策、经济师调查报告
+
+
+---
+### 青少年榜鹅盛港成群骑车 滋扰公众遭执法人员取缔
+
+*2026-12-15 11:22｜8world*
+
+摘要：有青少年在榜鹅和盛港一带成群骑脚踏车，对公众造成滋扰，遭执法人员取缔。
+
+部分受查的脚踏车骑士坐在地上，执法人员则在一旁展开检查。地上倒放着多辆相信是固定齿轮脚踏车的脚踏车，部分车把似乎没有安装手刹。
+
+陆交局说，在上个月的这一系列执法行动中，共查获184起违规行为，并扣押84辆代步工具。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t111920.423.jpeg?w=800&ssl=1&quality=75" alt="陆路交通管理局上个月在全岛展开执法行动，共查获184起违规行为，并扣押84辆代步工具。（图：Facebook/ 陆交局）"></div>
+
+陆路交通管理局上个月在全岛展开执法行动，共查获184起违规行为，并扣押84辆代步工具。（图：Facebook/ 陆交局）
+
+有青少年在榜鹅和盛港一带成群骑脚踏车，对公众造成滋扰，遭执法人员取缔。 陆交局今天（15日）在Facebook发文说，当局上个月在全岛展开一系列执法行动，取缔违规行为。 陆交局说，这些行动包括在西海岸弯和西海岸公路一带取缔违规骑行的脚踏车骑士。 “执法人员也在盛港和榜鹅多个热点地区，针对成群骑行、滋扰公众的青少年脚踏车骑士采取行动。” 根据陆交局发布的照片，部分受查的脚踏车骑士坐在地上，执法人员则在一旁展开检查。 地上倒放着多辆相信是固定齿轮脚踏车（fixed-gear bicycles）的脚踏车，部分车把似乎没有安装手刹。 陆交局说，在这一系列执法行动中，共查获184起违规行为，并扣押84辆代步工具。 当局提醒公众，维护公共通道的安全是大家共同的责任，骑士应负责任地骑行，顾及其他通道使用者的安全。 公众如果发现活跃通勤工具使用者违规，可通过政府网站向当局举报。
+
+標籤：陆交局、活跃通勤工具、个人代步工具、改装脚踏车
+
+
+---
+### 基本保健存款明年调高至8万3000元 公积金首季利率维持不变
+
+*2026-12-15 11:23｜8world*
+
+摘要：明年1月1日起，65岁及以下公积金会员的基本保健存款将从7万9000元调高至8万3000元，66岁及以上会员不受影响。
+
+会员即使未达到基本保健存款额，仍可动用保健储蓄支付获准的医疗费用，无须先填补差额。
+
+明年第一季公积金普通户头年利率维持在2.5%，特别、保健储蓄和退休户头年利率维持在4%，建屋局优惠房贷年利率也维持在2.6%。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+新加坡中央公积金局。（图：CNA/Ooi Boon Keong）
+
+明年1月起，65岁以下公积金会员的基本保健存款（Basic Healthcare Sum）将从目前的7万9000元调高到8万3000元。明年第一季的公积金各户头利率和建屋发展局优惠房贷利率则维持不变。 中央公积金局、建屋发展局和保健卫生部发表联合文告说，明年1月1日起，65岁以下公积金会员的基本保健存款将调高到8万3000元。明年年满65岁的会员，基本保健存款将定在8万3000元，之后终身维持不变。66岁及以上的会员则不受这次调整影响，因为他们的基本保健存款额早前已固定。 基本保健存款是会员为年老时应付基本受津贴医疗需求，预计需要存入保健储蓄户头的金额。政府每年调整65岁以下会员的基本保健存款，以应付日益增长的医疗保健需求。会员的保健储蓄如果超过基本保健存款额，超出的部分将自动转入其他公积金户头。 当局表示，如果会员的保健储蓄还未达到基本保健存款额，仍可动用户头里的存款支付获准的医疗费用，无须先填补差额。
+
+明年1月1日至3月31日，公积金普通户头的年利率将维持在2.5%，特别、保健储蓄和退休户头的年利率则维持在4%。 建屋局优惠房屋贷款年利率也维持在2.6%。 为了协助会员增加退休储蓄，政府将继续提供额外利息。 55岁以下会员的公积金综合存款，首6万元可享有额外1%的利息。 55岁及以上会员的综合存款，首3万元可享有额外2%的利息，接下来的3万元则再享有额外1%利息。会员所享有的额外利息的存款中，普通户头存款的顶限为2万元。
+
+標籤：中央公积金局、基本保健存款
+
+
+---
+### 本地骨痛热症病例连续两周上升
+
+*2026-12-15 09:57｜8world*
+
+摘要：[x] 简体 繁体
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/28/screenshot_2025-12-28_at_5.20.05_pm.png?w=800&ssl=1&quality=75" alt="Screenshot 2025-12-28 at 5.20.05 pm"></div><p align="center"><em>Screenshot 2025-12-28 at 5.20.05 pm</em></p>
+
+伊蚊。（图：亚洲新闻台）
+
+本地骨痛热症病例连续两个星期上升，上周共通报113起病例，比前一周增加23起。
+
+今年累计通报3338起骨痛热症病例。全岛目前有16个活跃区，当中包括三个累计出现至少十起病例的黑区。
+
+我国目前没有出现兹卡病毒和基孔肯雅病毒感染群。
+
+本地骨痛热症病例连续两个星期上升。 国家环境局的最新数据显示，上个星期（12月6日到12日），共通报113起骨痛热症病例，比前一个星期的90起多了23起。 截至目前，本地今年已累计通报3338起骨痛热症病例。 全岛共有16个骨痛热症活跃区，当中包括三个累计出现至少十起病例的黑区。 最大黑区为宏茂桥4道和5道一带，累计病例达22起。 其次是宏茂桥2道和西利那德径（Serenade Walk）一带和哈廷敦道（Huddington Avenue）、京士卫道（Kingswear Avenue）和高德礼道（ Cowdray Avenue）一带，分别累计19起和13起病例。 我国目前没有出现兹卡病毒和基孔肯雅病毒感染群。
+
+標籤：骨痛热症、国家环境局
+
+
+---
+### 捐器官遗爱人间咖啡师出殡 母亲瞻仰遗容失声痛哭
+
+*2026-12-15 14:36｜8world*
+
+摘要：槟城29岁咖啡师孙国竣9日车祸重伤不治，15日近百名亲友送他最后一程。
+
+父母决定捐出他的两个肾脏、肝脏、心脏瓣膜及皮肤，成槟城中央医院今年最大宗器官捐献个案。
+
+槟州卫生局透露，孙国竣的哥哥两年前已因中风离世，家属再度承受丧亲之痛。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/penang.jpg?w=800&ssl=1&quality=75" alt="母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）"></div>
+
+母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）
+
+马来西亚槟城一名29岁咖啡师孙国竣日前遭遇车祸伤重不治。 父母强忍丧子之痛，决定捐出爱儿的器官和组织 ，让其他患者重获新生。母亲今天（15日）瞻仰幼子遗容时，悲从中来，忍不住失声痛哭，令人鼻酸。
+
+综合马国媒体《星洲日报》和《中国报》报道，今天上午约10点，近百名亲友、同事及同学齐聚槟城垄尾殡仪馆，送孙国竣最后一程。
+
+众人轮流绕棺瞻仰遗容，不少人难掩悲伤，默默拭泪。
+
+母亲陈爱惜在瞻仰幼子遗容时，情绪一度崩溃，悲恸痛哭。父亲孙文忠则在一旁轻声安慰妻子。
+
+槟城中央医院昨天（14日）亮起绿灯，向孙国竣致敬，并向他的家属表达最深切的慰问。
+
+报道指出，院方提出器官捐献建议后，孙国竣的父母在短短几小时内便作出决定，捐出儿子的两个肾脏、肝脏、心脏瓣膜及皮肤，成为槟城中央医院今年最大宗的器官捐献个案。
+
+槟州卫生局昨天也在Facebook发文透露，孙国竣在家中三兄弟中排行最小，40岁的哥哥已于两年前因中风离世，如今家属再度经历丧亲之痛。
+
+尽管悲痛万分，父母仍决定无私捐出儿子的器官和组织，希望让其他生命得以延续。
+
+孙国竣于本月9日清晨约6点，在关打贺一带与另一辆轿车发生碰撞，身受重伤。尽管送院抢救，最终仍回天乏术。
+
+標籤：槟城、barista、咖啡师、出殡、母亲、痛哭
 
 
 ---
@@ -484,293 +1314,11 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 他痛斥两人的行为如同禽兽，感叹弟弟的善意竟换来杀身之祸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797288018-image.jpg%3Fitok%3DnugugVXQ&q=75" alt="manstolecamera"></div><p align="center"><em>manstolecamera</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t124635.953.jpeg?w=800&ssl=1&quality=75" alt="先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试"></div><p align="center"><em>先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试</em></p>
 
 標籤：genting highland、马来西亚、华裔男子、谋杀案、外籍
-
-
----
-### 先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试
-
-*2026-12-15 12:46｜8world*
-
-摘要：配合明年即将开跑的新柔地铁，陆路交通管理局邀请公众参与兀兰北站的乘客体验活动，以收集他们对出行体验的反馈。
-
-智慧国宣导大使在社交网站发文说，活动将在明年1月9日上午9点到中午12点举行，为期三个小时。
-
-获选参与者将体验部分乘客出行流程，包括安全检查、出入境和海关检查等，也可能受邀完成指定任务。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-新柔地铁将开跑，陆交局邀民众1月参与测试。（图：陆路交通管理局）
-
-配合明年即将开跑的新柔地铁，陆路交通管理局邀请公众参与兀兰北站的乘客体验活动，以收集他们对出行体验的反馈。智慧国宣导大使（）星期一（14日）在社交网站Facebook发文说，活动将在明年1月9日上午9点到中午12点举行，为期三个小时。“获选参与者将体验部分乘客出行流程，包括安全检查、出入境和海关检查等，也可能受邀完成指定任务。”当局说，参与者提供的反馈将严格保密，并仅供研究用途，以协助当局在新柔地铁正式通车前优化乘客出行体验。有兴趣的公众可在这个月20日之前，通过指定报名。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-柔佛展开新柔地铁交通疏散测试 检视武吉查卡站周边转乘安排
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp_image_2026-11-09_at_10.22.04_pm.jpeg?w=800&ssl=1&quality=75" alt="柔佛展开新柔地铁交通疏散测试 检视武吉查卡站周边转乘安排"></div>
-
-柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/5d22fe00-f624-4e2b-abf8-61620b66e805.png?w=800&ssl=1&quality=75" alt="柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚"></div>
-
-陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/loke.jpg?w=800&ssl=1&quality=75" alt="陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：新柔地铁系统 RTS、新柔地铁计划、陆路交通管理局
-
-
----
-### 经济师上调今年全年经济增长预测到6%
-
-*2026-12-15 11:52｜8world*
-
-经济师将我国今年全年的经济增长预测，从9月份的5%上调到12月份的6%。金融管理局今天（15日）公布的《经济师调查报告》指出，我国今年第三季的经济同比增长6.1%，高于经济师在上一轮调查中所预测的4.6%中位数。受访的25名经济师在这轮调查中预计，今年第四季度经济将同比增长5.5%，而今年全年的经济增长最有可能介于6%到6.4%之间，比9月份调查的5%到5.4%来得高。经济师预计我国经济明年将增长3.8%。在通货膨胀方面，我国今年第三季的整体通胀率同比达到2.3%，低于上一轮调查所预测的2.5%。核心通胀率则同比达到2.1%，也比预期低0.3个百分点。经济师预测，今年第四季度整体通胀率和核心通胀率将分别达到2.1%和1.7%。经济师也下调今天全年的通胀率预测，预计整体通胀率将达到1.9%，核心通胀率则达1.7%。经济师预测明年的整体通胀率和核心通胀率都将达到1.9%。劳动力市场方面，经济师预测年底的失业率将达2%，比上一轮预测来得低。受访经济师认为，我国经济目前面临的主要下行风险来自人工智能投资热潮泡沫破裂。货币政策方面，10.5%的受访者预计，金融管理局可能在明年1月份收紧货币政策，高于上一轮调查的5.3%。
-
-摘要：金融管理局最新公布的《经济师调查报告》显示，经济师将我国今年全年的经济增长预测，从9月份的5%上调到6%，并预计明年经济将增长3.8%。
-
-经济师预计我国今年第四季经济将同比增长5.5%，全年经济增长最有可能介于6%到6.4%之间，高于上一轮调查的5%到5.4%。
-
-经济师也下调今年全年的通胀率预测，预计整体通胀率和核心通胀率将分别达到1.9%和1.7%，明年的整体通胀率和核心通胀率则预计都将达到1.9%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-经济师将我国今年全年的经济增长预测，从9月份的5%上调到12月份的6%。
-
-金融管理局今天（15日）公布的《经济师调查报告》指出，我国今年第三季的经济同比增长6.1%，高于经济师在上一轮调查中所预测的4.6%中位数。
-
-受访的25名经济师在这轮调查中预计，今年第四季度经济将同比增长5.5%，而今年全年的经济增长最有可能介于6%到6.4%之间，比9月份调查的5%到5.4%来得高。
-
-在通货膨胀方面，我国今年第三季的整体通胀率同比达到2.3%，低于上一轮调查所预测的2.5%。核心通胀率则同比达到2.1%，也比预期低0.3个百分点。
-
-经济师预测，今年第四季度整体通胀率和核心通胀率将分别达到2.1%和1.7%。
-
-经济师也下调今天全年的通胀率预测，预计整体通胀率将达到1.9%，核心通胀率则达1.7%。
-
-经济师预测明年的整体通胀率和核心通胀率都将达到1.9%。
-
-劳动力市场方面，经济师预测年底的失业率将达2%，比上一轮预测来得低。
-
-受访经济师认为，我国经济目前面临的主要下行风险来自人工智能投资热潮泡沫破裂。
-
-货币政策方面，10.5%的受访者预计，金融管理局可能在明年1月份收紧货币政策，高于上一轮调查的5.3%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：金融管理局、经济、经济增长、通胀率、劳动力、货币政策、经济师调查报告
-
-
----
-### 青少年榜鹅盛港成群骑车 滋扰公众遭执法人员取缔
-
-*2026-12-15 11:22｜8world*
-
-摘要：有青少年在榜鹅和盛港一带成群骑脚踏车，对公众造成滋扰，遭执法人员取缔。
-
-部分受查的脚踏车骑士坐在地上，执法人员则在一旁展开检查。地上倒放着多辆相信是固定齿轮脚踏车的脚踏车，部分车把似乎没有安装手刹。
-
-陆交局说，在上个月的这一系列执法行动中，共查获184起违规行为，并扣押84辆代步工具。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t111920.423.jpeg?w=800&ssl=1&quality=75" alt="陆路交通管理局上个月在全岛展开执法行动，共查获184起违规行为，并扣押84辆代步工具。（图：Facebook/ 陆交局）"></div>
-
-陆路交通管理局上个月在全岛展开执法行动，共查获184起违规行为，并扣押84辆代步工具。（图：Facebook/ 陆交局）
-
-有青少年在榜鹅和盛港一带成群骑脚踏车，对公众造成滋扰，遭执法人员取缔。 陆交局今天（15日）在Facebook发文说，当局上个月在全岛展开一系列执法行动，取缔违规行为。 陆交局说，这些行动包括在西海岸弯和西海岸公路一带取缔违规骑行的脚踏车骑士。 “执法人员也在盛港和榜鹅多个热点地区，针对成群骑行、滋扰公众的青少年脚踏车骑士采取行动。” 根据陆交局发布的照片，部分受查的脚踏车骑士坐在地上，执法人员则在一旁展开检查。 地上倒放着多辆相信是固定齿轮脚踏车（fixed-gear bicycles）的脚踏车，部分车把似乎没有安装手刹。 陆交局说，在这一系列执法行动中，共查获184起违规行为，并扣押84辆代步工具。 当局提醒公众，维护公共通道的安全是大家共同的责任，骑士应负责任地骑行，顾及其他通道使用者的安全。 公众如果发现活跃通勤工具使用者违规，可通过政府网站向当局举报。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：陆交局、活跃通勤工具、个人代步工具、改装脚踏车
-
-
----
-### 基本保健存款明年调高至8万3000元 公积金首季利率维持不变
-
-*2026-12-15 11:23｜8world*
-
-摘要：明年1月1日起，65岁及以下公积金会员的基本保健存款将从7万9000元调高至8万3000元，66岁及以上会员不受影响。
-
-会员即使未达到基本保健存款额，仍可动用保健储蓄支付获准的医疗费用，无须先填补差额。
-
-明年第一季公积金普通户头年利率维持在2.5%，特别、保健储蓄和退休户头年利率维持在4%，建屋局优惠房贷年利率也维持在2.6%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-新加坡中央公积金局。（图：CNA/Ooi Boon Keong）
-
-明年1月起，65岁以下公积金会员的基本保健存款（Basic Healthcare Sum）将从目前的7万9000元调高到8万3000元。明年第一季的公积金各户头利率和建屋发展局优惠房贷利率则维持不变。 中央公积金局、建屋发展局和保健卫生部发表联合文告说，明年1月1日起，65岁以下公积金会员的基本保健存款将调高到8万3000元。明年年满65岁的会员，基本保健存款将定在8万3000元，之后终身维持不变。66岁及以上的会员则不受这次调整影响，因为他们的基本保健存款额早前已固定。 基本保健存款是会员为年老时应付基本受津贴医疗需求，预计需要存入保健储蓄户头的金额。政府每年调整65岁以下会员的基本保健存款，以应付日益增长的医疗保健需求。会员的保健储蓄如果超过基本保健存款额，超出的部分将自动转入其他公积金户头。 当局表示，如果会员的保健储蓄还未达到基本保健存款额，仍可动用户头里的存款支付获准的医疗费用，无须先填补差额。
-
-明年1月1日至3月31日，公积金普通户头的年利率将维持在2.5%，特别、保健储蓄和退休户头的年利率则维持在4%。 建屋局优惠房屋贷款年利率也维持在2.6%。 为了协助会员增加退休储蓄，政府将继续提供额外利息。 55岁以下会员的公积金综合存款，首6万元可享有额外1%的利息。 55岁及以上会员的综合存款，首3万元可享有额外2%的利息，接下来的3万元则再享有额外1%利息。会员所享有的额外利息的存款中，普通户头存款的顶限为2万元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：中央公积金局、基本保健存款
-
-
----
-### 本地骨痛热症病例连续两周上升
-
-*2026-12-15 09:57｜8world*
-
-摘要：[x] 简体 繁体
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F28%2Fscreenshot_2025-12-28_at_5.20.05_pm.png%3Fitok%3D0bJdYvO3&q=75" alt="Screenshot 2025-12-28 at 5.20.05 pm"></div><p align="center"><em>Screenshot 2025-12-28 at 5.20.05 pm</em></p>
-
-伊蚊。（图：亚洲新闻台）
-
-本地骨痛热症病例连续两个星期上升，上周共通报113起病例，比前一周增加23起。
-
-今年累计通报3338起骨痛热症病例。全岛目前有16个活跃区，当中包括三个累计出现至少十起病例的黑区。
-
-我国目前没有出现兹卡病毒和基孔肯雅病毒感染群。
-
-本地骨痛热症病例连续两个星期上升。 国家环境局的最新数据显示，上个星期（12月6日到12日），共通报113起骨痛热症病例，比前一个星期的90起多了23起。 截至目前，本地今年已累计通报3338起骨痛热症病例。 全岛共有16个骨痛热症活跃区，当中包括三个累计出现至少十起病例的黑区。 最大黑区为宏茂桥4道和5道一带，累计病例达22起。 其次是宏茂桥2道和西利那德径（Serenade Walk）一带和哈廷敦道（Huddington Avenue）、京士卫道（Kingswear Avenue）和高德礼道（ Cowdray Avenue）一带，分别累计19起和13起病例。 我国目前没有出现兹卡病毒和基孔肯雅病毒感染群。
-
-標籤：骨痛热症、国家环境局
-
-
----
-### 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情
-
-*2026-12-15 11:03｜8world*
-
-摘要：被指在入境我国当天前往武吉知马私宅破门行窃的34岁中国籍男子Lin Fuping，今早（15日）被警方押回事发现场，协助重组案情。
-
-被告在现场逗留约29分钟，期间指向住宅右侧的围栏，警方随后放置箭头标识牌，并将他带进住宅内助查。
-
-男子昨天（14日）被控一项破门行窃罪，并被令还押一周助查，案件展期到本月21日。一旦罪成，他可被判坐牢最长十年，也可被判罚款。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fhero_image_34suibeigaolin_fuping.tuliuweicong.jpeg%3Fitok%3DDOyJj_d6&q=75" alt="中国籍男子被押回现场重组案情。（图：刘伟聪）"></div>
-
-中国籍男子被押回现场重组案情。（图：刘伟聪）
-
-被指在入境我国当天前往武吉知马私宅破门行窃的34岁中国籍男子，今早（15日）被警方押回事发现场，协助重组案情。
-
-被告Lin Fuping在早上9点56分左右被警方带到青美道，在事发住宅外逗留约五分钟。期间，他指向住宅右侧的围墙，警方随后在他指向的地点放置箭头标识牌。
-
-身穿白色上衣和深色短裤的被告面对媒体时，神情平静。
-
-他随后被带进住宅内助查，并在早上10点25分左右离开，在现场逗留约29分钟。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fphoto3.jpeg%3Fitok%3D-VE12W8F&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fphoto2.jpeg%3Fitok%3DFt3zjZyA&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fphoto1.jpeg%3Fitok%3DgJp3x2IF&q=75"></div>
-
-《8视界新闻网》 早前报道 ，警方上星期六（12日）晚上9点20分左右接获通报，指武吉知马一带青美道的一个住宅单位发生破门行窃案。
-
-警方在一名女公众提供关键目击证词后，于接获通报不到一个半小时内在英娘道一带逮捕涉案男子，并起获现金、外币和首饰等物品。
-
-男子昨天（14日）被控一项破门行窃罪，并被令还押一周助查。案件展期到本月21日。
-
-一旦罪成，被告可被判坐牢最长十年，也可被判罚款。
-
-標籤：偷窃、housebreaking、中国男子、Bukit Timah
-
-
----
-### 【一文看懂】明年CPF缴交率调高 55岁以上至65岁员工到手薪水少多少？
-
-*2026-12-08 16:05｜许凯菱*
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/3733506-20170605-sg-cpf-1.png?w=800&ssl=1&quality=1"></div>
-
-黄循财总理在今年的财政预算案中 宣布 ，从明年起调高55岁以上至65岁员工的公积金缴交率。政府也会继续为雇主承担一半的缴交率增幅，为期一年。
-
-哪些员工会受影响？每月到手的薪水会减少多少？一年又能多存多少公积金？《8视界新闻网》带你一文看懂。
-
-从2027年1月1日起，55岁以上至60岁员工的公积金总缴交率将从34%调高至35.5%，60岁以上至65岁员工的总缴交率则从25%调高至26%。
-
-55岁及以下和65岁以上员工的缴交率维持不变。
-
-政府将通过过渡性公积金抵消计划（CPF Transition Offset），为雇主承担一半的雇主缴交率增幅。
-
-上述缴交率适用于月薪超过750元的新加坡公民，以及取得永久居民身份满两年的员工。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/cpf-26-vs-27-contribution-rates-1.png?w=800&ssl=1&quality=75"></div>
-
-明年，这个年龄层的雇员和雇主缴交率将分别调高至19%和16.5%。
-
-以月薪3000元为例，你每月须缴交570元，雇主则须缴交495元，合计1065元。扣除公积金后，每月到手的薪水为2430元。
-
-在月薪不变的情况下，与今年相比，你每月将少领30元，但公积金缴交额将增加45元，一年下来可多存540元。
-
-如果月薪为5000元，你和雇主每月须分别缴交950元和825元，合计1775元，到手薪水为4050元。
-
-这意味着，你每月将少领50元，但一年可多存900元公积金。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/cpf-26-vs-27-contribution-rates-2.png?w=800&ssl=1&quality=75"></div>
-
-这个年龄层的雇员和雇主缴交率将分别调高至13%。
-
-以月薪3000元为例，你和雇主每月须各缴交390元，合计780元，到手薪水为2610元。与今年相比，你每月将少领15元，但一年可多存360元公积金。
-
-如果月薪为5000元，你和雇主每月须各缴交650元，合计1300元，到手薪水为4350元。你每月将少领25元，但一年可多存600元公积金。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/cpf-26-vs-27-contribution-rates-3.png?w=800&ssl=1&quality=75"></div>
-
-因缴交率上调而增加的公积金款项，将全数存入年长员工的退休户头，直至存足全额退休存款（Full Retirement Sum）。
-
-若已存足全额退休存款，额外缴款则将存入普通户头。
-
-新缴交率将从2027年1月1日起生效。雇主须按照新缴交率计算公积金缴交额，从员工薪水中扣除雇员须缴交的部分，再连同雇主缴交额一并缴交给公积金局。
-
-员工收到明年1月的工资单后，可核对扣除的公积金款项是否正确。
-
-公积金局网站上的 公积金缴交额计算器 已纳入2027年的新缴交率。员工可输入年龄、薪金等资料，计算自己和雇主须缴交的款项。
-
-员工也可通过Singpass登录公积金局网站，查看交易记录，确认雇主是否已缴交公积金。
-
-雇主最迟须在隔月14日缴交公积金。若当天是星期六、星期天或公共假日，期限则顺延至下一个工作日。公积金局收到款项后，会在三个工作日内将款项存入员工的公积金户头。
-
-公积金局建议，员工若发现雇主未按时缴交公积金，或缴交额有误，应立即向雇主查询，以便雇主尽快纠正错误。
-
-若未能获得满意的答复，员工可向公积金局举报，并提交工资单、雇佣合约等证明文件，协助当局调查。
-
-公积金局也提醒员工应尽早举报，因为拖欠或少缴超过一年的公积金款项，追回的可能性较低。
-
-公积金局也提醒员工，应尽早举报，因为拖欠或少缴超过一年的公积金款项，追回的可能性较低。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/08/17/000_GN7M2.jpg?w=800&ssl=1&quality=75" alt="年长员工公积金缴交率明年再调高 政府与雇主分担一半增幅"></div><p align="center"><em>年长员工公积金缴交率明年再调高 政府与雇主分担一半增幅</em></p>
-
-標籤：中央公积金局、Central Provident Fund Board、公积金、CPF、一文看懂
 
 
 ---
@@ -799,6 +1347,8 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 印尼国家研究与创新局局长阿里夫（Arif Satria）表示，这套系统一度停止运作，目前正进行升级。当局会每天向气象、气候和地球物理局，以及林业部提供数据分析，协助监测火灾风险。
 
 除了加强预测技术，当局也开始研究人为纵火的社会因素，包括个人和企业焚烧土地的行为，以减少人为因素引发的火灾。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t124635.953.jpeg?w=800&ssl=1&quality=75" alt="先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试"></div><p align="center"><em>先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试</em></p>
 
 標籤：火灾、fire、forest fire、印尼
 
@@ -1040,32 +1590,6 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 
 ---
-### 纽约肯尼迪机场两架飞机在滑行道相撞 三人轻伤
-
-*2026-12-15 15:49｜8world*
-
-美国纽约肯尼迪国际机场发生两架飞机在滑行道相撞的事故，造成三人受轻伤。《美国有线电视新闻网CNN》报道，纽约市消防局表示，当局在当地时间今天（15日）凌晨12点45分接到事故通报后，立即派遣46组救援单位，包括141名消防及紧急医疗服务人员。声明说，事故现场情况已受到控制。目前还不清楚两架飞机相撞的原因。
-
-摘要：美国纽约肯尼迪国际机场发生两架飞机在滑行道相撞的事故，造成三人受轻伤。
-
-当局接获通报后，立即出动141名消防及紧急医疗服务人员，现场情况已受到控制。
-
-目前尚不清楚两架飞机相撞的原因。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/2026-11-24t194404z_227054727_rc2guoalg9hf_rtrmadp_3_usa-thanksgiving-travel.jpg?w=800&ssl=1&quality=75" alt="美国纽约肯尼迪国际机场。（图：路透社）"></div><p align="center"><em>美国纽约肯尼迪国际机场。（图：路透社）</em></p>
-
-美国纽约肯尼迪国际机场发生两架飞机在滑行道相撞的事故，造成三人受轻伤。
-
-《美国有线电视新闻网CNN》报道，纽约市消防局表示，当局在当地时间今天（15日）凌晨12点45分接到事故通报后，立即派遣46组救援单位，包括141名消防及紧急医疗服务人员。
-
-標籤：飞机相撞、plane collide、肯尼迪国际机场、New York
-
-
----
 ### 曾因贬低新加坡人言论惹议 韩俊镐承诺以实绩证明能力
 
 *2026-12-15 13:11｜8world*
@@ -1202,6 +1726,8 @@ foreign diplomatic ties
 
 artificial intelligence
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image_-_2026-12-15t124635.953.jpeg?w=800&ssl=1&quality=75" alt="先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试"></div><p align="center"><em>先试为快！新柔地铁将开跑 陆交局邀民众1月参与测试</em></p>
+
 標籤：G20 summit、人工智能、artificial intelligence、特朗普
 
 
@@ -1282,7 +1808,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fbuffet.jpg%3Fitok%3DBZIQEfjQ&q=75" alt="巴菲特遗嘱曝光。(图：美联社）"></div><p align="center"><em>巴菲特遗嘱曝光。(图：美联社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/buffet.jpg?w=800&ssl=1&quality=75" alt="巴菲特遗嘱曝光。(图：美联社）"></div><p align="center"><em>巴菲特遗嘱曝光。(图：美联社）</em></p>
 
 美国“股神”巴菲特（Warren Buffett）的遗嘱曝光，伯克希尔哈撒韦（Berkshire Hathaway）总部的员工，只要任职满六个月，每人至少可获得10万美元（约13万新元）遗产。
 
@@ -1306,6 +1832,10 @@ artificial intelligence
 
 值得注意的是，今年1月接任伯克希尔首席执行官的阿贝尔（Greg Abel），并未获得巴菲特的个人遗产。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/hero_image_-_2026-12-15t001022.308.jpg?w=800&ssl=1&quality=75" alt="又一瑜伽馆宣布结束营业 创办人吁学员联系商讨善后"></div><p align="center"><em>又一瑜伽馆宣布结束营业 创办人吁学员联系商讨善后</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/gfx_hdb_carpark.jpeg?w=800&ssl=1&quality=75" alt="建屋局拟核销97万元少收停车费 另发现190起疑违反购屋津贴条件案例"></div><p align="center"><em>建屋局拟核销97万元少收停车费 另发现190起疑违反购屋津贴条件案例</em></p>
+
 標籤：巴菲特逝世、Warren Buffett、遗嘱、曝光、员工
 
 
@@ -1324,6 +1854,10 @@ artificial intelligence
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/2026-12-14t202852z_548970817_rc2w7paia4tf_rtrmadp_3_g20-summit.jpg?w=800&ssl=1&quality=75" alt="习近平和特朗普在G20峰会上交流。（图：路透社）"></div>
+
+习近平和特朗普在G20峰会上交流。（图：路透社）
+
 美国总统特朗普表示，正寻求同中国达成协议，让美国恢复向中国出口原油，供中国提炼。
 
 特朗普在迈阿密举行的二十国集团峰会上说，中国建造了非常出色的炼油厂，他希望同中国国家主席习近平达成这项对双方都有利的协议。
@@ -1340,135 +1874,35 @@ artificial intelligence
 
 
 ---
-### 习近平吁扩大互利合作 解决贸易不平衡问题
+### 蔡天凤前家翁邝球不服终身监禁判决 提出上诉
 
-*2026-12-15 09:02｜8world*
+*2026-12-15 14:43｜8world*
 
-摘要：习近平在美国迈阿密二十国集团峰会发表讲话，呼吁通过互利合作处理贸易不平衡。
+摘要：香港名媛蔡天凤碎尸案有新进展：被判谋杀罪成的前家翁邝球不服裁决，已提出上诉。
 
-他强调保护主义无法带来新产业、新就业和竞争力，二十国集团应为世界经济和全球治理发挥作用。
+邝球昨天（14日）向上诉庭申请上诉，案件目前未排期审理。
 
-习近平主张加强宏观政策协调、防范金融和新兴技术风险，并支持多边贸易体制与贸易投资自由化。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_090229.png?w=800&ssl=1&quality=75" alt="习近平指出，要处理贸易不平衡，应扩大互利合作，推动贸易向上平衡、向优发展。（图：新华网）"></div>
-
-习近平指出，要处理贸易不平衡，应扩大互利合作，推动贸易向上平衡、向优发展。（图：新华网）
-
-中国国家主席习近平指出，要处理贸易不平衡，应扩大互利合作，推动贸易向上平衡、向优发展。
-
-习近平在美国迈阿密举行的二十国集团峰会上，发表题为《建设合作伙伴关系，促进世界经济增长》的讲话时强调，保护主义保护不出新产业、新就业和竞争力。
-
-他指出，二十国集团发挥着世界经济稳定器、国际合作催化器的重要作用。当前，世界经济面临诸多挑战，集团成员应展现应有的担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。
-
-他认为，各方应筑牢稳健强韧的全球增长基础。在相互尊重经济政策主权的基础上，继续加强财政、货币、监管现代化等政策协调。防范化解金融和新兴技术领域风险，让科技创新赋能千行百业，培育经济增长新动能。
-
-此外，应营造开放包容的全球增长环境。本着构建开放型世界经济的政策导向，支持多边贸易体制，加强互联互通，促进贸易和投资自由化、便利化。
-
-標籤：中国国家主席习近平、Chinese President Xi Jinping、G20 summit、二十国集团峰会
-
-
----
-### 朝鲜拟调整扩充核武目标 应对美韩日军事威胁
-
-*2026-12-15 08:33｜8world*
-
-摘要：朝鲜据报计划调整扩充核武目标，以应对美国、韩国和日本日益加剧的军事威胁。
-
-劳动党高级官员金正植说，朝鲜将在年底党内会议提出进一步加强核武力量的措施。
-
-金正植点名日本为重要打击目标，并指美韩核武磋商促使朝鲜加快核武发展。
+蔡天凤2023年2月遇害；邝球、前大伯邝港杰和前夫邝港智早前被判终身监禁。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-据报道，朝鲜计划调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=800&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
-《朝鲜中央通讯社》报道，劳动党高级官员金正植在领导人金正恩昨天（14日）视察一个主要核武基地后表示，当局将在年底召开的党内会议上，提出进一步加强核武力量的措施。
+被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
-金正植也点名日本，指日本已使自己的领土成为朝鲜的重要打击目标。较早前，他也谴责日本在北海道部署高速滑翔导弹。
+香港名媛蔡天凤碎尸案有新进展，被判谋杀罪成、终身监禁的蔡天凤前家翁邝球不服裁决，已提出上诉。
 
-金正植说，美韩近期就核武问题展开磋商，促使朝鲜加快核武发展。他强调，朝鲜将根据安全威胁的变化，调整部分扩充核武的计划，而扩充核武的方针是不可逆转、不会改变的。
+香港《星岛头条》报道，邝球昨天（14日）向上诉庭提出上诉申请。根据司法机构记录，案件目前还没有排期审理。
 
-另外，朝鲜核科学家也驳斥了国际原子能机构总干事格罗西的评估。格罗西上星期表示，朝鲜拥有的核武器已接近100枚，并可能随时进行第七次核试炸。
+28岁的蔡天凤在2023年2月遭杀害，遗体被肢解，部分遗骸也被烹煮。
 
-標籤：核武器、Nuclear weapon、朝鲜、North Korea、金正恩
+案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
+法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
 
----
-### 中国女子不到50公斤仍嫌胖 加倍注射“减肥针”紧急送院
-
-*2026-12-15 11:49｜8world*
-
-摘要：中国26岁女子为控制体重自行注射“减肥针”，还擅自把剂量加倍，结果严重不适送院住院一周。
-
-她注射后出现持续呕吐、心跳加速、胸闷和全身无力，住院期间几乎无法进食喝水。
-
-检查显示，她患上替尔泊肽相关性血糖正常的酮症酸中毒；酮症酸中毒可能危及生命。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=800&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
-
-中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
-
-中国一名体重不到50公斤的女子，为了控制体重，向朋友购买 “减肥针”后自行注射，甚至擅自将剂量加倍，结果出现持续呕吐、心跳加速等症状，紧急送医住院一周。
-
-中国媒体《潇湘晨报》报道，26岁的杜女士昨天（14日）受访时透露，她一直将50公斤设为自己的体重上限。此前从海南旅游回来后，因暴饮暴食，体重增加了2.5公斤，达到49.85公斤。
-
-为了减重，她向朋友购买了一支售价430元人民币（约83.5新元）的“减肥针”，并在房间内自行注射。
-
-杜女士说，此前她曾在三亚一家正规医院注射5毫克的药物，当时没有出现不适，因此这次自行注射时，便直接将剂量增加至10毫克。
-
-没想到，注射当天凌晨2点至3点，她突然被饿醒，吃下半个苹果后便开始不停呕吐。到了清晨5、6点，更出现心跳加速、胸闷及全身无力等症状。
-
-她随即拨打急救电话。由于担心自己可能瘫倒在床上，导致救护人员无法进入屋内，她还强撑着起身开门。
-
-送院后，杜女士接受止吐及护胃治疗，并留院观察。住院的一周内，她甚至连一颗葡萄都无法咽下，喝水后不到五分钟也会呕吐。
-
-经过检查，她最终被诊断患有“替尔泊肽相关性血糖正常的酮症酸中毒”。
-
-酮症酸中毒是一种可能危及生命的代谢性急症。当身体无法获得足够的葡萄糖作为能量，或无法有效利用葡萄糖时，便可能转而分解脂肪供能，过程中产生大量酮体。
-
-当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
-
-標籤：中国、china、女子、减肥、注射、中毒
-
-
----
-### 甘肃5.8级地震伤者增至148人 死亡人数维持62人
-
-*2026-12-15 08:05｜8world*
-
-中国甘肃省5.8级地震的受伤人数增加到148人，遇难者维持在62人。甘肃省消防救援总队昨晚向媒体透露救灾进展时说，救援人员已在灾情最严重的两个城镇，进行两轮搜救，检查了约1000户家庭，营救73人，疏散455人。有关城镇的救援行动基本已结束。当局表示，接下来的工作焦点是救治伤员和运送救援物资，让流离失所的灾民抵御冬季严寒。地震发生在昨天（14日）清晨5点13分左右，震中位于白银市会宁县，震源深度约为10公里，属于浅层地震。正在美国出席二十集团峰会的中国国家主席习近平发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
-
-摘要：中国甘肃省昨天（14日）清晨发生5.8级地震，伤者增至148人，遇难者维持62人。
-
-救援人员已在重灾区两个城镇完成两轮搜救，检查约1000户家庭，营救73人、疏散455人；当地救援行动基本结束。
-
-当局接下来将重点救治伤员、运送救援物资，并协助流离失所灾民抵御冬季严寒。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-中国甘肃省5.8级地震的受伤人数增加到148人，遇难者维持在62人。
-
-甘肃省消防救援总队昨晚向媒体透露救灾进展时说，救援人员已在灾情最严重的两个城镇，进行两轮搜救，检查了约1000户家庭，营救73人，疏散455人。有关城镇的救援行动基本已结束。
-
-当局表示，接下来的工作焦点是救治伤员和运送救援物资，让流离失所的灾民抵御冬季严寒。
-
-地震发生在昨天（14日）清晨5点13分左右，震中位于白银市会宁县，震源深度约为10公里，属于浅层地震。
-
-正在美国出席二十集团峰会的中国国家主席习近平发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
-
-標籤：地震、Earthquake、GanSu、甘肃、中国
+標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
 
 ---
@@ -1493,38 +1927,6 @@ artificial intelligence
 香港葵涌一座工业大厦内的食品工场疑发生炉具爆炸，造成三名女子受伤，其中两人严重烧伤，昏迷送院抢救。 爆炸威力强大，导致大厦多扇玻璃窗爆裂，有冷气机因爆炸而松脱，悬挂在大厦外墙。 《香港01》报道，事故于今天（14日）下午约3点14分，发生在葵涌国瑞路新丰中心一家食品工场。 两名昏迷女伤者分别有88%及14%的皮肤烧伤，面部及四肢多处受伤，伤口以敷料覆盖后送往玛嘉烈医院抢救；另一名女子则脚部受伤，意识清醒，被送往仁济医院治理。 事发时，一辆行驶中的汽车行车记录仪拍下爆炸一刻。画面显示，大厦中层单位突然喷出巨大火球，大量白烟涌出，玻璃碎片及水花随即从高处洒落。 现场照片也显示，事发单位外墙的冷气机疑受爆炸冲击后松脱，悬挂半空；大厦部分玻璃窗、假天花及电梯门也受损。 初步调查怀疑，事发时工场正在煮食，期间电磁炉发生爆炸。煤气公司随后派员到场检测，证实事故不涉及气体泄漏。
 
 標籤：爆炸、严重烧伤、送院抢救、昏迷、香港葵涌
-
-
----
-### 抛妻弃子30年索赡养费 中国法院判三子女每人每月支付800元
-
-*2026-12-14 17:42｜8world*
-
-摘要：中国62岁男子中风瘫痪后起诉3名子女索赡养费，法院判每人每月支付800元人民币。
-
-长子抗辩称父亲年轻时入狱、离婚后30多年未抚养子女，且自己负债并需照顾母亲。
-
-法院认为男子缺乏劳动能力、生活困难，依法有权要求成年子女赡养，不采纳长子抗辩。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=800&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
-
-中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
-
-据中国媒体《羊城晚报》报道，现年62岁的毛某，将三名亲生子女起诉到法院，要求每人每月支付1400元人民币（约259新元）。
-
-不过，长子谷某提出强烈抗议，指父亲在他出生仅六个月，就因偷窃罪入狱，出狱后与母亲离异，他从小由母亲独自抚养，学费、医药费和生活费都由母亲承担。
-
-谷某指出，父亲名下有房产，并非没有财产；自己则投资失败，背负十几万元人民币（约1万8500新元）债务，母亲也因摔伤行动不便，照料母亲已让他吃力。
-
-法院审理后认为，毛某中风瘫痪，无法自理，并获评肢体二级残疾，属于缺乏劳动能力、生活困难的情况，有权依法要求成年子女赡养。
-
-法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
-
-標籤：中国男子、入狱、离婚、中风瘫痪、赡养费、起诉、抗辩
 
 
 ---
@@ -1574,25 +1976,109 @@ artificial intelligence
 ---
 ### 中国释放因间谍罪服刑的日本制药公司高管
 
-*2026-12-14 16:55｜8world*
+*2026-12-14 16:55*
 
-中国释放一名被指在当地从事间谍活动的日本公民。《共同网》报道，获释的是日本安斯泰来制药公司60多岁的日籍男高管。他曾在中国工作了二十年，并在由进驻中国的日资企业组成的中国日本商会担任过要职。根据日本外交部的声明，这名日本公民在2023年3月在北京被捕，2025年7月被判处坐牢三年又六个月。他在今天（14日）刑满出狱，并在同一天回返日本。《日本放送协会NHK》报道，日本驻华大使金杉宪治（Kenji Kanasugi）对这名日本公民被长期置于“严酷的环境”中表示遗憾。《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
-
-摘要：中国释放一名被指从事间谍活动的日本公民；他14日刑满出狱并返日。
-
-获释者是日本安斯泰来制药公司60多岁日籍男高管，曾在中国工作20年。
-
-日本政府称，自中国2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，4人仍在狱中。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image-c2a760df.jpg?w=800&ssl=1&quality=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75" alt="Image 8: 8world Telegram"></div><p align="center"><em>Image 8: 8world Telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75" alt="Image 9: 8world Weibo"></div><p align="center"><em>Image 9: 8world Weibo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75" alt="Image 10: 8world Instagram"></div><p align="center"><em>Image 10: 8world Instagram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75" alt="Image 11: 8world Tiktok"></div><p align="center"><em>Image 11: 8world Tiktok</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg" alt="Image 26: Search logo"></div><p align="center"><em>Image 26: Search logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg" alt="Image 27: 8world News Logo"></div><p align="center"><em>Image 27: 8world News Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg" alt="Image 28: 8world Entlife Logo"></div><p align="center"><em>Image 28: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg" alt="Image 29: 8world SoYoung Logo"></div><p align="center"><em>Image 29: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+0:58 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg" alt="Image 30: 词典"></div><p align="center"><em>Image 30: 词典</em></p>
+
+字号
+
+收藏 分享
+
+* 中港台
+
+* 发布: 14 Dec 2026 16:58 * 更新: 21小时前
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image-c2a760df.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+
+日本安斯泰来制药公司。（图：朝日新闻）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Video 2
+
+中国释放因间谍罪服刑的日本制药公司高管
+
+1 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+收藏 收藏
+
+分享
+
+Read More
 
 中国释放一名被指在当地从事间谍活动的日本公民。
 
 《共同网》报道，获释的是日本安斯泰来制药公司60多岁的日籍男高管。他曾在中国工作了二十年，并在由进驻中国的日资企业组成的中国日本商会担任过要职。
+
+CONTENT CONTINUES AFTER THIS ADVERTISEMENT
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg" alt="Image 35: ads-default-brand-logo"></div><p align="center"><em>Image 35: ads-default-brand-logo</em></p>
 
 根据日本外交部的声明，这名日本公民在2023年3月在北京被捕，2025年7月被判处坐牢三年又六个月。他在今天（14日）刑满出狱，并在同一天回返日本。
 
@@ -1600,119 +2086,583 @@ artificial intelligence
 
 《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
 
-標籤：中国、日本、spy 间谍、中日关系
+每日接收头条新闻内容
 
+一机在手，掌握天下事
 
----
-### 吃蘑菇火锅后出现幻觉 广东女子上吐下泻住院逾两周
+天天送上精选好内容！
 
-*2026-12-14 13:10｜8world*
+40s
 
-摘要：广东东莞一名女子上月27日吃野山菌火锅后疑似中毒，出现幻觉、呕吐腹泻等症状，住院逾两个星期仍未出院。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=800&ssl=1&quality=75" alt="Image 39: 20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>Image 39: 20261215_pm_at_g20_dinner_ver2</em></p>
 
-医院诊断为急性肠炎和急性胃炎；目前尚无权威机构证实她因食用“见手青”中毒。
+37s
 
-市场监管部门称涉事火锅店证照齐全，当天售出21份相关套餐，暂未接获其他食客不适报告，调查仍在进行。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=800&ssl=1&quality=75" alt="Image 40: 20261215 harbin snowman"></div><p align="center"><em>Image 40: 20261215 harbin snowman</em></p>
 
-本摘要由AI辅助生成，仅供参考
+57s
 
----
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=800&ssl=1&quality=75" alt="Image 41: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>Image 41: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/china.jpg?w=800&ssl=1&quality=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
+1m 7s
 
-东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=800&ssl=1&quality=75" alt="Image 42: 20261215_pm_plenery_g20"></div><p align="center"><em>Image 42: 20261215_pm_plenery_g20</em></p>
 
-中国广东东莞一名女子到火锅店享用蘑菇火锅后，疑似出现幻觉，看到有人在眼前跳舞，还持续上吐下泻，至今已住院超过两个星期，仍未出院。
+* 东南亚
 
-中国媒体《潇湘晨报》报道，张姓女子上个月27日晚上与友人到东莞市常平镇一家火锅店用餐，点了一份野山菌拼盘火锅套餐，由服务员负责烹煮多种蘑菇。
+13/12/2026 02:54
 
-张女士怀疑自己吃了未经妥善烹煮的野生菌“见手青”，用餐期间突然感到不适，通知店家后随即被送往医院治疗。
+5
 
-张女士透露，她当时看到模样古怪的人在眼前跳舞。除了出现幻觉，她还出现腹痛、全身乏力及上吐下泻等症状。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_164516.png?w=800&ssl=1&quality=75" alt="Image 43: 菲律宾运钞车劫案疑监守自盗 四人证词漏洞百出反被查"></div><p align="center"><em>Image 43: 菲律宾运钞车劫案疑监守自盗 四人证词漏洞百出反被查</em></p>
 
-事发十多天后，她看东西仍有重影，每天腹泻、浑身无力，尿液甚至呈酱油色。同行友人因吃得不多，并无大碍。
+菲律宾运钞车劫案疑监守自盗 四人证词漏洞百出反被查
 
-东莞市东部中心医院昨天（13日）开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。目前尚无权威机构证实她是因食用见手青而中毒。
+* 新加坡
 
-根据东莞市疾病预防控制中心发布的资料，见手青是指菌肉在切开、碰撞或触碰后，会迅速氧化变成青蓝色的一类牛肝菌。
+14/12/2026 09:36
 
-食用见手青中毒后，初期可能出现恶心、呕吐、腹痛、腹泻及视物模糊等症状，典型症状则包括出现“小人国幻视症”，即看到现实中并不存在的小人等景象。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/design_untitled_22.png?w=800&ssl=1&quality=75" alt="Image 44: 两女幸运商业中心扯头发扭打 熙攘商场众劝架"></div><p align="center"><em>Image 44: 两女幸运商业中心扯头发扭打 熙攘商场众劝架</em></p>
 
-东莞市市场监管局常平分局上星期五（11日）表示，涉事火锅店证照齐全，也能提供菌菇检测合格证明及采购单据。
+14/12/2026 23:32
 
-报道称，涉事火锅店事发当天共售出21份相关套餐，当局暂未接获其他食客身体不适的报告。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/genting.jpg?w=800&ssl=1&quality=75" alt="Image 45: 好心招待两男子却遭杀害 60岁老翁裸毙云顶酒店浴室"></div><p align="center"><em>Image 45: 好心招待两男子却遭杀害 60岁老翁裸毙云顶酒店浴室</em></p>
 
-当局已责令店家加强食品卫生管理，相关调查仍在进行中。
+好心招待两男子却遭杀害 60岁老翁裸毙云顶酒店浴室
 
-店家表示，已垫付部分医疗费，并愿意就赔偿事宜展开协商。
+* 国际
 
-张女士则称，由于无力支付剩余住院费用，截至今天（14日）仍未出院。她希望店家结清医疗费，并赔偿误工费，但双方尚未达成共识。
+14/12/2026 05:03
 
-標籤：中国、Guangdong、女子、野菌菇、幻觉
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_at_6.36.52_pm.png?w=800&ssl=1&quality=75" alt="Image 46: 日本犯罪团伙首领遥控抢劫致死 被判死刑"></div><p align="center"><em>Image 46: 日本犯罪团伙首领遥控抢劫致死 被判死刑</em></p>
 
+13/12/2026 03:26
 
----
-### 中国甘肃5.8级地震死亡人数增至61人
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/appeal_for_info_ronald_htun.png?w=800&ssl=1&quality=75" alt="Image 47: 20岁男子下落不明 最后现身宏茂桥52街"></div><p align="center"><em>Image 47: 20岁男子下落不明 最后现身宏茂桥52街</em></p>
 
-*2026-12-14 13:18｜8world*
+14/12/2026 03:02
 
-摘要：中国甘肃14日清晨发生5.8级地震，死亡人数增至61人。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/DSC_7572.jpg?w=800&ssl=1&quality=75" alt="Image 48: 称“肚子饿”三度偷外卖 67岁男惯犯判监十个月"></div><p align="center"><em>Image 48: 称“肚子饿”三度偷外卖 67岁男惯犯判监十个月</em></p>
 
-死者中59人来自甘肃、2人来自宁夏；甘肃另有116人受伤，搜救仍在持续。
+15/12/2026 12:00
 
-震中位于白银市会宁县，震源深度约10公里；习近平要求全力搜救和救治伤员。
+01:10
 
-本摘要由AI辅助生成，仅供参考
+15/12/2026 12:50
 
----
+15/12/2026 07:28
 
-中国甘肃省发生5.8级地震，死亡人数增加到61人。其中59人来自甘肃；两人来自宁夏。此外，甘肃有116人在地震中受伤。搜救工作仍在持续。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为10公里，属于浅层地震。正在美国出席二十集团领导人峰会的国家主席习近平在地震发生后立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
+13/12/2026 10:00
 
-標籤：中国、甘肃、China、earthquake、地震
+07:15
+
+15/12/2026 10:00
+
+15/12/2026 11:26
+
+基本保健存款明年调高至8万3000元 公积金首季利率维持不变
+
+14/12/2026 22:23
+
+16:00
+
+狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异
+
+<div align="center"><img src="https://i3.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75" alt="Image 67: Brand logo for 8world"></div><p align="center"><em>Image 67: Brand logo for 8world</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1" alt="Image 71: Screenshots of 8world app interface"></div><p align="center"><em>Image 71: Screenshots of 8world app interface</em></p>
+
+✓
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797324321024&response_time=247&recs=8world-3368566%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3369916%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3370226%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3369601%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3368546%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3369446%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=18393934-c8f0-4bd2-bd8e-561b1ec66ec6&iiqpciddate=1797324320908&tsrnd=665_1797324320908&vrref=&jsver=5.082" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=800&ssl=1&quality=75" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
 
 
 ---
 ### 中国甘肃发生5.8级地震 习近平指示全力搜救伤员
 
-*2026-12-14 10:52｜8world*
+*2026-12-14 10:52*
 
-摘要：中国甘肃发生5.8级地震并造成死伤，国家主席习近平要求全力搜救和救治伤员，尽量减少人员伤亡。
-
-习近平要求密切监测震情和天气，防范次生灾害，并调拨救灾物资、安置灾民。
-
-国务院总理李强作出类似批示；副总理刘国中已率队赶赴灾区指导救援。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_105158.png?w=800&ssl=1&quality=75" alt="消防救援人员在甘肃省白银市会宁县老君坡镇疏散群众。（图：新华社）"></div>
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75" alt="Image 5: 8world Telegram"></div><p align="center"><em>Image 5: 8world Telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75" alt="Image 6: 8world Weibo"></div><p align="center"><em>Image 6: 8world Weibo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75" alt="Image 7: 8world Instagram"></div><p align="center"><em>Image 7: 8world Instagram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75" alt="Image 8: 8world Tiktok"></div><p align="center"><em>Image 8: 8world Tiktok</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg" alt="Image 23: Search logo"></div><p align="center"><em>Image 23: Search logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg" alt="Image 24: 8world News Logo"></div><p align="center"><em>Image 24: 8world News Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg" alt="Image 25: 8world Entlife Logo"></div><p align="center"><em>Image 25: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg" alt="Image 26: 8world SoYoung Logo"></div><p align="center"><em>Image 26: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+0:45 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg" alt="Image 27: 词典"></div><p align="center"><em>Image 27: 词典</em></p>
+
+字号
+
+收藏 分享
+
+* 中港台
+
+* 发布: 14 Dec 2026 10:53 * 更新: 14 Dec 2026 10:54
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_105158.png?w=800&ssl=1&quality=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
 
 消防救援人员在甘肃省白银市会宁县老君坡镇疏散群众。（图：新华社）
 
-中国甘肃发生5.8级地震、造成死伤，正在美国出席二十集团领导人峰会的国家主席习近平立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。《新华社》报道，习近平也要求各方密切检测震情和天气变化，防范发生次生灾害，同时尽快调拨救灾物资，安置灾民，确保群众温暖过冬。与此同时，国务院总理李强也作出类似批示。报道说，国务院副总理刘国中已率领有关部门负责人赶赴地震灾区，指导救援工作。
+新功能!
 
-標籤：中国、甘肃、地震、习近平、China、earthquake、Xi Jinping
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Video 2
+
+中国甘肃发生5.8级地震 习近平指示全力搜救伤员
+
+1 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+收藏 收藏
+
+分享
+
+Read More
+
+中国甘肃发生5.8级地震、造成死伤，正在美国出席二十集团领导人峰会的国家主席习近平立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
+
+《新华社》报道，习近平也要求各方密切检测震情和天气变化，防范发生次生灾害，同时尽快调拨救灾物资，安置灾民，确保群众温暖过冬。
+
+与此同时，国务院总理李强也作出类似批示。
+
+报道说，国务院副总理刘国中已率领有关部门负责人赶赴地震灾区，指导救援工作。
+
+每日接收头条新闻内容
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+40s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=800&ssl=1&quality=75" alt="Image 35: 20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>Image 35: 20261215_pm_at_g20_dinner_ver2</em></p>
+
+37s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=800&ssl=1&quality=75" alt="Image 36: 20261215 harbin snowman"></div><p align="center"><em>Image 36: 20261215 harbin snowman</em></p>
+
+57s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=800&ssl=1&quality=75" alt="Image 37: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>Image 37: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
+
+1m 7s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=800&ssl=1&quality=75" alt="Image 38: 20261215_pm_plenery_g20"></div><p align="center"><em>Image 38: 20261215_pm_plenery_g20</em></p>
+
+* 国际
+
+14/12/2026 20:29
+
+5
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/jacky.jpg?w=800&ssl=1&quality=75" alt="Image 39: 监控揭梁杰财遇袭经过 控方：少年主动挑衅 死者是在自卫"></div><p align="center"><em>Image 39: 监控揭梁杰财遇袭经过 控方：少年主动挑衅 死者是在自卫</em></p>
+
+监控揭梁杰财遇袭经过 控方：少年主动挑衅 死者是在自卫
+
+13/12/2026 17:42
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_074009.png?w=800&ssl=1&quality=75" alt="Image 40: 中国甘肃省发生5.8级地震 10多人死亡"></div><p align="center"><em>Image 40: 中国甘肃省发生5.8级地震 10多人死亡</em></p>
+
+* 新加坡
+
+13/12/2026 05:29
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/accident.jpeg?w=800&ssl=1&quality=75" alt="Image 41: 兀兰垃圾车涉致命车祸 72岁女脚踏车骑士身亡"></div><p align="center"><em>Image 41: 兀兰垃圾车涉致命车祸 72岁女脚踏车骑士身亡</em></p>
+
+13/12/2026 21:51
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_11.49.00_am.jpeg?w=800&ssl=1&quality=75" alt="Image 42: 汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过"></div><p align="center"><em>Image 42: 汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过</em></p>
+
+汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过
+
+14/12/2026 16:58
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg?w=800&ssl=1&quality=75" alt="Image 43: 17岁嫌犯将在成人法庭受审 恐面临终身监禁"></div><p align="center"><em>Image 43: 17岁嫌犯将在成人法庭受审 恐面临终身监禁</em></p>
+
+14/12/2026 05:03
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_at_6.36.52_pm.png?w=800&ssl=1&quality=75" alt="Image 44: 日本犯罪团伙首领遥控抢劫致死 被判死刑"></div><p align="center"><em>Image 44: 日本犯罪团伙首领遥控抢劫致死 被判死刑</em></p>
+
+15/12/2026 12:00
+
+01:10
+
+15/12/2026 12:50
+
+15/12/2026 07:28
+
+13/12/2026 10:00
+
+07:15
+
+15/12/2026 10:00
+
+15/12/2026 11:26
+
+基本保健存款明年调高至8万3000元 公积金首季利率维持不变
+
+14/12/2026 22:23
+
+16:00
+
+狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异
+
+<div align="center"><img src="https://i3.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75" alt="Image 63: Brand logo for 8world"></div><p align="center"><em>Image 63: Brand logo for 8world</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1" alt="Image 67: Screenshots of 8world app interface"></div><p align="center"><em>Image 67: Screenshots of 8world app interface</em></p>
+
+✓
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797324323977&response_time=103&recs=8world-3370086%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3369001%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3368636%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3369156%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3369961%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3369601%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=1965bd82-e907-47e7-9380-8c4796188989&iiqpciddate=1797324323892&tsrnd=140_1797324323892&vrref=&jsver=5.082" alt="Image 70"></div><p align="center"><em>Image 70</em></p>
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=800&ssl=1&quality=75" alt="Image 71"></div><p align="center"><em>Image 71</em></p>
 
 
 ---
 ### 中国甘肃5.8级地震死亡人数增至39人
 
-*2026-12-14 10:33｜8world*
+*2026-12-14 10:33*
 
-摘要：中国甘肃省14日清晨发生5.8级浅层地震，甘肃37人死亡、88人受伤、41人被困。
-
-地震震中位于白银市会宁县，震源深度约十公里；宁夏也有两人遇难。
-
-地震造成房屋倒塌、土崩和道路受阻，甘肃已启动三级应急响应，搜救持续进行。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-中国甘肃省发生5.8级地震，造成37人死亡，88人受伤，41人被困。搜救工作正在持续展开。地震也导致宁夏两人遇难。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为十公里，属于浅层地震。报道说，地震导致几所房屋倒塌，有人受困瓦砾下。地震也引发土崩，导致一些通往乡镇的道路受阻。甘肃省抗震救灾指挥部立即启动三级应急响应。
+Edition:
 
-標籤：中国、China、甘肃、地震、earthquake
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75" alt="Image 4: 8world Telegram"></div><p align="center"><em>Image 4: 8world Telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75" alt="Image 5: 8world Weibo"></div><p align="center"><em>Image 5: 8world Weibo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75" alt="Image 6: 8world Instagram"></div><p align="center"><em>Image 6: 8world Instagram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75" alt="Image 7: 8world Tiktok"></div><p align="center"><em>Image 7: 8world Tiktok</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg" alt="Image 22: Search logo"></div><p align="center"><em>Image 22: Search logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg" alt="Image 23: 8world News Logo"></div><p align="center"><em>Image 23: 8world News Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg" alt="Image 24: 8world Entlife Logo"></div><p align="center"><em>Image 24: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg" alt="Image 25: 8world SoYoung Logo"></div><p align="center"><em>Image 25: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+0:42 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg" alt="Image 26: 词典"></div><p align="center"><em>Image 26: 词典</em></p>
+
+字号
+
+收藏 分享
+
+* 中港台
+
+* 发布: 14 Dec 2026 10:40 * 更新: 14 Dec 2026 13:58
+
+Video 9
+
+Video Player is loading.
+
+Play Video
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 1:04
+
+Loaded: 15.47%
+
+0:00
+
+<div align="center"><img src="https://www.8world.com/greater-china/china-gansu-earthquake-death-toll-39-3369101" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-1:04
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* en (Main), selected
+
+Fullscreen Cast to Chromecast
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Transparency Background Color Transparency Window Color Transparency
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+This video is not available in your region.
+
+Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
+
+Duration 0:00
+
+Loaded: 0%
+
+Seek to live, currently playing live LIVE
+
+Remaining Time-0:00
+
+Picture-in-Picture Fullscreen
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Video 12
+
+中国甘肃5.8级地震死亡人数增至39人
+
+1 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+收藏 收藏
+
+分享
+
+Read More
+
+中国甘肃省发生5.8级地震，造成37人死亡，88人受伤，41人被困。搜救工作正在持续展开。
+
+地震也导致宁夏两人遇难。
+
+《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为十公里，属于浅层地震。
+
+报道说，地震导致几所房屋倒塌，有人受困瓦砾下。地震也引发土崩，导致一些通往乡镇的道路受阻。甘肃省抗震救灾指挥部立即启动三级应急响应。
+
+Video 13
+
+Duration 0:58
+
+Loaded: 17.00%
+
+Remaining Time-0:58
+
+每日接收头条新闻内容
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+40s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797312702-image.jpg?w=800&ssl=1&quality=75" alt="Image 34: 20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>Image 34: 20261215_pm_at_g20_dinner_ver2</em></p>
+
+37s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309024-image.jpg?w=800&ssl=1&quality=75" alt="Image 35: 20261215 harbin snowman"></div><p align="center"><em>Image 35: 20261215 harbin snowman</em></p>
+
+57s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797309635-image.jpg?w=800&ssl=1&quality=75" alt="Image 36: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情"></div><p align="center"><em>Image 36: 涉入境当天到武吉知马私宅行窃 中国籍男子被押回现场重组案情</em></p>
+
+1m 7s
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797307526-image.jpg?w=800&ssl=1&quality=75" alt="Image 37: 20261215_pm_plenery_g20"></div><p align="center"><em>Image 37: 20261215_pm_plenery_g20</em></p>
+
+* 新加坡
+
+14/12/2026 09:36
+
+5
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/design_untitled_22.png?w=800&ssl=1&quality=75" alt="Image 38: 两女幸运商业中心扯头发扭打 熙攘商场众劝架"></div><p align="center"><em>Image 38: 两女幸运商业中心扯头发扭打 熙攘商场众劝架</em></p>
+
+* 东南亚
+
+14/12/2026 23:32
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/genting.jpg?w=800&ssl=1&quality=75" alt="Image 39: 好心招待两男子却遭杀害 60岁老翁裸毙云顶酒店浴室"></div><p align="center"><em>Image 39: 好心招待两男子却遭杀害 60岁老翁裸毙云顶酒店浴室</em></p>
+
+好心招待两男子却遭杀害 60岁老翁裸毙云顶酒店浴室
+
+14/12/2026 21:53
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=800&ssl=1&quality=75" alt="Image 40: 中国女子不到50公斤仍嫌胖 加倍注射“减肥针”紧急送院"></div><p align="center"><em>Image 40: 中国女子不到50公斤仍嫌胖 加倍注射“减肥针”紧急送院</em></p>
+
+中国女子不到50公斤仍嫌胖 加倍注射“减肥针”紧急送院
+
+* 国际
+
+14/12/2026 16:58
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg?w=800&ssl=1&quality=75" alt="Image 41: 17岁嫌犯将在成人法庭受审 恐面临终身监禁"></div><p align="center"><em>Image 41: 17岁嫌犯将在成人法庭受审 恐面临终身监禁</em></p>
+
+14/12/2026 20:29
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/jacky.jpg?w=800&ssl=1&quality=75" alt="Image 42: 监控揭梁杰财遇袭经过 控方：少年主动挑衅 死者是在自卫"></div><p align="center"><em>Image 42: 监控揭梁杰财遇袭经过 控方：少年主动挑衅 死者是在自卫</em></p>
+
+监控揭梁杰财遇袭经过 控方：少年主动挑衅 死者是在自卫
+
+14/12/2026 06:46
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/22/photo1703238195.jpeg?w=800&ssl=1&quality=75" alt="Image 43: 黄廷方综合医院急诊部人潮涌现 等候就诊长达五小时"></div><p align="center"><em>Image 43: 黄廷方综合医院急诊部人潮涌现 等候就诊长达五小时</em></p>
+
+15/12/2026 12:00
+
+01:10
+
+15/12/2026 12:50
+
+15/12/2026 07:28
+
+13/12/2026 10:00
+
+07:15
+
+15/12/2026 10:00
+
+15/12/2026 11:26
+
+基本保健存款明年调高至8万3000元 公积金首季利率维持不变
+
+14/12/2026 22:23
+
+16:00
+
+狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异
+
+<div align="center"><img src="https://i3.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75" alt="Image 62: Brand logo for 8world"></div><p align="center"><em>Image 62: Brand logo for 8world</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1" alt="Image 66: Screenshots of 8world app interface"></div><p align="center"><em>Image 66: Screenshots of 8world app interface</em></p>
+
+✓
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797324319662&response_time=215&recs=8world-3369916%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3370226%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3370146%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3369961%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3370086%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3369771%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=d7e95c86-c120-461b-aa4f-78b2b856a767&iiqpciddate=1797324319035&tsrnd=976_1797324319036&vrref=&jsver=5.082" alt="Image 69"></div><p align="center"><em>Image 69</em></p>
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=800&ssl=1&quality=75" alt="Image 70"></div><p align="center"><em>Image 70</em></p>
 
 
 ---
@@ -1731,6 +2681,10 @@ artificial intelligence
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/ap26337572046184.jpg?w=800&ssl=1&quality=75" alt="美国华尔街股市先盛后衰，三大股指跌幅都超过1%。（图：美联社）"></div>
+
+美国华尔街股市先盛后衰，三大股指跌幅都超过1%。（图：美联社）
 
 美国华尔街股市先盛后衰，三大股指跌幅都超过1%。
 
@@ -1787,3 +2741,193 @@ artificial intelligence
 他预计，澳洲央行将在较长一段时间内维持利率不变，直到明年第四季才会启动降息。
 
 標籤：新元、澳元、澳大利亚、SGD、AUD、Australia
+
+
+---
+### 华尔街股市起落参半 半导体指数和英伟达股价反弹
+
+*2026-12-12 06:40｜8world*
+
+美国华尔街股市起落参半。道琼斯工商指数跌155点，报4万8993点；标准与普尔500指数上涨20点，报7066点；反映科技股走势的纳斯达克指数起254点，报2万3588点。交易员说，晶片股回升，费城半导体指数和人工智能晶片巨头英伟达的股价双双反弹，但仍未能收复过去一个星期的失地。另外，获得英伟达支持的人工智能云端服务公司Nscale较早前宣布，暂停在美国西弗吉尼亚州兴建数据中心的计划，引发市场对人工智能项目债务融资的进一步担忧。美国国会议员也正在调查英伟达是否遵守出口管制规定，加剧了市场的不安情绪。
+
+摘要：美国华尔街股市起落参半：道指跌155点，标普500指数涨20点，纳指涨254点。
+
+晶片股回升，费城半导体指数和英伟达股价反弹，但仍未收复过去一周失地。
+
+Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达出口管制合规，加剧市场不安。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/063_1076544194.jpg?w=800&ssl=1&quality=65" alt="纽约证券交易所。（图：法新社）"></div><p align="center"><em>纽约证券交易所。（图：法新社）</em></p>
+
+道琼斯工商指数跌155点，报4万8993点；标准与普尔500指数上涨20点，报7066点；反映科技股走势的纳斯达克指数起254点，报2万3588点。
+
+交易员说，晶片股回升，费城半导体指数和人工智能晶片巨头英伟达的股价双双反弹，但仍未能收复过去一个星期的失地。
+
+另外，获得英伟达支持的人工智能云端服务公司Nscale较早前宣布，暂停在美国西弗吉尼亚州兴建数据中心的计划，引发市场对人工智能项目债务融资的进一步担忧。美国国会议员也正在调查英伟达是否遵守出口管制规定，加剧了市场的不安情绪。
+
+標籤：华尔街股市
+
+
+---
+### 美股暴跌3%拖累亚洲股市 多地股市早盘纷纷下挫
+
+*2026-12-11 09:55｜8world*
+
+美国华尔街股市猛跌3%，拖累多个亚洲股市纷纷下挫。日本东京日经指数下挫2249点，或3.7%，闭市报5万7565点。韩国综合指数也重挫287点，或5.36%，报5064点。其中，三星电子、SK海力士等科技类股猛跌5%到7%之间。台湾加权指数也猛跌超过2000点，或5.3%，闭市报3万6814点。香港恒生指数也一度下跌530点，跌幅过后收窄。我国海峡时报指数下滑2.57%，闭市报4783点。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/20/2026-01-20_17h48_03.png?w=800&ssl=1&quality=75" alt="股市。（图：路透社）"></div><p align="center"><em>股市。（图：路透社）</em></p>
+
+美国华尔街股市猛跌3%，拖累多个亚洲股市纷纷下挫。
+
+日本东京日经指数下挫2249点，或3.7%，闭市报5万7565点。
+
+韩国综合指数也重挫287点，或5.36%，报5064点。其中，三星电子、SK海力士等科技类股猛跌5%到7%之间。
+
+台湾加权指数也猛跌超过2000点，或5.3%，闭市报3万6814点。
+
+香港恒生指数也一度下跌530点，跌幅过后收窄。
+
+我国海峡时报指数下滑2.57%，闭市报4783点。
+
+標籤：美国华尔街股市、亚洲股市、东京日经指数、韩国综合股价指数、台湾加权指数、海峡时报指数、asia stock market
+
+
+---
+### IMF支持美联储持续紧缩政策 聚焦稳定物价
+
+*2026-12-11 07:03｜8world*
+
+摘要：国际货币基金组织认为，美国联邦储备局处于“恰当”的紧缩周期。
+
+组织支持联储局把重点放在稳定价格，并按需要行动降低通胀。
+
+组织称，联储局实现最大就业和稳定物价，将惠及美国和全球经济。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--qvfHHzQP--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/15/w_1.jpg?w=800&ssl=1&quality=75" alt="W 1"></div><p align="center"><em>W 1</em></p>
+
+国际货币基金组织在泰国曼谷举行年会。（图：路透社/Patipat Janthong）
+
+国际货币基金组织认为，美国联邦储备局正“恰当地”处于紧缩周期，并支持作为全球中央银行龙头的联储局，把焦点放在稳定价格上。组织表示，这将对全球经济有利。针对联储局早前宣布加息25个基点，并预料明年将再加息至少50个基点，组织发言人科扎克（Julie Kozack）答复媒体询问时说，组织完全支持联储局关注价格稳定和按需要采取行动降低通胀。她说，组织认为，联储局实现最大就业和稳定物价的双重使命，除了对美国经济有利，也惠及全球。
+
+標籤：国际货币基金组织、IMF、美国联邦储备局、Fed
+
+
+---
+### 美国华尔街股市全面下滑 三大股指跌幅约3%
+
+*2026-12-11 07:31｜8world*
+
+美国华尔街股市全面下滑，三大股指跌幅约3%。道琼斯工商指数狂跌1587点，跌破五万点关口，报4万9149点，创下一个多月来的最大单日跌幅；标准与普尔500指数下滑212点，报7047点，是近三个星期来的最大单日跌幅；反映科技股走势的纳斯达克指数也下挫729点，报2万3334点。交易员说，美国联邦储备局早前暗示，可能进一步加息，以及最新公布的通货膨胀数据加剧了市场的担忧，导致投资人士纷纷抛售人工智能相关科技类股，拖累美股走低。
+
+標籤：美国华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、US stock market
+
+
+---
+### 美国通胀率持续偏高 11月消费物价指数同比升3.7%
+
+*2026-12-11 06:49｜8world*
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/screenshot_2026-11-11_070829.png?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+虽然汽油价格下跌，略微缓解了通货膨胀压力，但美国的通胀率持续偏高，劳动市场则保持稳定。美国劳工部公布，上个月的消费物价指数按月微跌0.1%、年比升高3.7%，符合市场预期。不包括食品和能源在内的核心指数则按月上升0.2%、年比升高2.9%。与此同时，劳工部公布，上星期有19万3000人首次领取失业救济金，比前个星期多1万2000人。持续申领人数则减少5万1000个，到166万1000人，处于与低失业率相符的水平。
+
+標籤：美国、消费物价指数、United States、US economy、Consumer Prices
+
+
+---
+### 美联储加息 本地股市微涨银行股变化不大
+
+*2026-12-10 18:15｜8world*
+
+摘要：美联储加息25个基点后，本地海峡时报指数微升0.06%。
+
+三大银行股闭市时两跌一升；星展微跌0.05%，华侨银行跌1分钱，大华银行微升0.06%。
+
+美元兑新元小幅走强。华侨银行预计美联储2027年再加息两次。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/03/istock-2190015733.jpg?w=800&ssl=1&quality=75" alt="新加坡交易所。（图：iStock）"></div><p align="center"><em>新加坡交易所。（图：iStock）</em></p>
+
+美国联邦储备局加息25个基点，亚洲股市普遍走高，海峡时报指数微升0.06%。三大银行股也一度走高，不过闭市前稍微回落，股价全天变化不大。 理论上，加息有利于银行提高贷款利率，因此银行应该能从中受益。不过本地银行股对于美联储加息的反应相对温和。 三大银行今天（10日）开市不久后普遍走高，不过在闭市时，三大银行股两跌一升。星展集团和华侨银行两只银行股最终小幅收低。 星展集团闭市报64.84元，下跌0.05%，华侨银行闭市报26.05元，下跌0.01元。大华银行最终报35.20元，上涨0.06%。 在外汇市场方面，美联储宣布加息后，美元兑新元小幅走强，截至傍晚6点，美元兑新元上涨0.09%，报1.2926，盘中一度升至1.2934。
+
+有鉴于美国通货膨胀压力持续，加上经济活动保持韧性，华侨银行预计，美联储将在2027年再加息两次。 华侨银行经济师Chester Liaw指出，美联储最新公布的经济预测数据显示，要将通胀率降至2%的目标水平，所需要的时间可能比原本预期的更长。 华侨银行预计，美联储将在明年1月和4月分别加息25个基点，将基准利率上调至4.5%至4.75%的区间。美联储预计将在3月按兵不动，以评估最新经济数据，以及1月加息对经济带来的影响。
+
+標籤：美联储加息、三大银行股、外汇、星展银行、华侨银行、大华银行
+
+
+---
+### 【一文看懂】美联储加息 对新加坡民众的钱包有何影响？
+
+*2026-12-10 15:40｜叶衍娴*
+
+摘要：美联储加息25个基点至4%到4.25%，经济师预计本地短期利率继续承压上行。
+
+大华银行预计美联储明年1月和3月各加息一次；金管局料维持现有货币政策。
+
+本地浮动房贷、存款和短期产品利率或调整；建屋局优惠房贷不受直接影响，除非公积金普通户头利率改变。
+
+美元未来一年或走强，S-REITs可能因融资和再融资成本上升面对下行压力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/02/screenshot_2026-04-11_131535_1.png?w=800&ssl=1&quality=75" alt="美国联邦储备局。（图：路透社）"></div><p align="center"><em>美国联邦储备局。（图：路透社）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/2657b5a4-2285-40b3-a641-b51c008c15f5/image.jpg?w=800&ssl=1&quality=75"></div>
+
+美国联邦储备局宣布加息25个基点，将联邦基金利率目标区间上调至4%到4.25%。受访经济师预计，本地短期利率将继续面对上行压力，房贷及银行存款利率或随之调整。美联储加息会不会导致我国房贷利率上涨？银行存款利息会增加吗？美元及新加坡房地产投资信托（S-REITs）又会受到什么影响？
+
+美国联邦储备局宣布加息25个基点，将联邦基金利率目标区间上调至4%到4.25%。受访经济师预计，本地短期利率将继续面对上行压力，房贷及银行存款利率或随之调整。 美联储加息会不会导致我国房贷利率上涨？银行存款利息会增加吗？美元及新加坡房地产投资信托（S-REITs）又会受到什么影响？《8视界新闻网》带你一文看懂。
+
+美联储今天（10日）凌晨公布最新利率决策， 宣布加息25个基点 ，相当于0.25个百分点。 大华银行环球经济与市场研究主管全德健接受《8视界新闻网》访问时指出，美联储此次加息符合市场预期，但美联储主席的讲话及会议释放的信号比预期更为强硬。 大华银行原本预计，美联储此次加息后，明年第一季度最多再加息一次。不过，该行已调整预测，预计美联储将在明年1月及3月的议息会议上分别加息一次。
+
+全德健认为，目前人工智能（AI）相关需求仍然强劲，我国出口及制造业表现保持正面，加上美联储加息步伐较缓慢，预计不会对我国经济造成太大冲击。 与美国不同，我国金融管理局主要通过管理新元汇率，而非直接调整利率来实施货币政策。 全德健指出，我国通胀压力已明显缓和，除非中东局势恶化等外部因素导致通胀再次升温，否则预计金管局将维持现有货币政策。 星展银行利率策略师廖裕铭受访时也指出，尽管美国与新加坡的货币政策可能存在关联，但仍应独立看待两者的政策决定。 金管局在连续收紧货币政策后，已于最近一次货币政策检讨中暂停进一步收紧。 他认为，市场对人工智能投资热潮的担忧，以及相关发展对实体经济的影响，可能成为政策制定者明年的重要考量。
+
+全德健指出，美联储加息对本地利率和房贷的影响将更为直接。 我国不少银行的浮动利率房贷配套与新加坡隔夜利率（SORA）挂钩。虽然本地与美国利率的调整幅度未必相同，但一般会朝相同方向走动。 全德健透露，本地三个月新元隔夜利率在过去几天已从约1.39%升至1.43%，大华银行预计，明年将进一步升至1.6%至1.7%。 如果美联储加快加息步伐，本地利率的涨幅甚至可能超过目前的预测。 廖裕铭也指出，新元利率与美元利率高度相关，随着美联储维持紧缩货币政策立场，本地短期利率将继续面对上行压力，浮动利率贷款也可能受到影响。 以一笔剩余贷款金额为50万新元、剩余还款期限为25年的房贷为例，根据等额本息还款方式计算：
+
+如果房贷利率从2%升至3%，屋主每月须多支付约252新元，一年下来就须多支付约3000新元。 采用固定利率房贷配套的屋主，在固定利率期限内一般不受影响，但配套到期后可能面对较高的利率。
+
+根据建屋发展局的资料，建屋局优惠房贷利率比中央公积金普通户头利率高0.1个百分点。 目前，公积金普通户头年利率为2.5%，建屋局优惠房贷年利率则为2.6%。 只要公积金普通户头利率维持不变，美联储加息就不会直接导致建屋局优惠房贷利率上涨。
+
+全德健指出，随着市场利率及银行资金成本上升，银行可能调整房贷、储蓄户头及定期存款等金融产品的利率。 不过，各家银行也须考虑自身的流动性、资金成本及市场竞争情况，因此调整利率的时间及幅度可能有所不同。
+
+廖裕铭预计，包括金管局票据（MAS Bills）及新加坡国库券（T-bills）在内的短期新元利率，将继续面对上行压力。 不过，全德健指出，长期债券收益率的涨幅可能相对有限。 我国10年期政府债券收益率从去年底的约2.22%升至目前约2.24%，涨幅相对较小。 他解释，如果更多海外资金流入新加坡，寻求相对安全的投资工具，长期政府债券的需求增加，就可能限制收益率的涨幅。 因此，相较于与长期政府债券收益率挂钩的新加坡储蓄债券（SSB），短期金融产品的收益率可能更快反映利率变化。 根据金管局资料，已发行的储蓄债券利率不会因之后的加息而改变。
+
+全德健表示，由于美联储预计将继续加息，大华银行看好美元未来一年的表现，新元兑美元则可能面对下行压力。 这可能增加以美元计价的进口商品成本，国人到美国旅游、留学的开支也可能增加。 不过，新元兑美元走弱，并不意味着新元兑其他货币也会贬值。 全德健指出，周边国家货币的表现可能不如新元。只要金管局维持现有汇率政策，新元整体仍有望保持相对强势，国人到马来西亚、日本等地旅游时，仍可能享有相对有利的汇率。 持有美元资产的民众也可能从美元升值中获得汇率收益。
+
+全德健指出，新加坡房地产投资信托（S-REITs）可能面对较大的下行压力。 这是因为房地产投资信托一般须通过借贷及发行债券筹集资金。随着利率上升，融资及再融资成本也可能增加，进而影响盈利及可分派收入。 即使美联储明年加息两次后停止加息，较高的利率环境仍可能持续至明年底。 这意味着，需要不断融资或为到期债务再融资的房地产投资信托，可能在较长一段时间内面对成本压力。 不过，全德健也指出，美联储目前是以较缓慢且符合市场预期的步伐加息，而我国经济增长前景仍保持正面，因此也须从整体经济环境评估加息的影响。
+
+全德健认为，民众须适应相对较高的利率环境，在借贷及投资方面保持谨慎，因为“低利率的环境应该是不会再回来了”。 他建议，民众应做好借贷规划，并注重多元化及分散投资，根据自身年龄及财务需求合理配置资产。 “如果我们是超支，或者超过我们的承受能力去借贷，当然压力就很大了。”
+
+標籤：美国联邦储备局、Federal Reserve System、美国、United States、加息、一文看懂
+
+
+---
+### 英伟达赶在最后期限前 向美国证券交易委员会提交季度财报
+
+*2026-12-10 07:23｜8world*
+
+摘要：英伟达赶在9日最后期限前，向美国证券交易委员会提交季度财务报告。
+
+公司此前称财报内部监控机制存在重大缺陷，无法如期提交，但会在五天宽限期内完成。
+
+英伟达披露，美国多个联邦和州级部门正调查其客户往来、出口管制合规、黄仁勋相关事项及公司治理和披露。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+晶片巨头英伟达赶在昨天（9日）的最后期限前，向美国证券交易委员会提交季度财务报告。《彭博社》报道，英伟达上星期五（4日）通知证交会，由于财务报告的内部监控机制存在重大缺陷，公司无法如期提交报告，但会在获准的五天宽限期内提交。英伟达在提交的报告中披露，美国证交会、司法部、商务部和多个州政府部门，正在针对多项事宜展开调查。调查范围包括英伟达同超速国际（Megaspeed）以及其他现有和过去客户的业务往来、公司是否遵守出口管制规定，以及首席执行官黄仁勋的人际关系、决定、行为等。调查也涉及公司的内部监控机制、董事会针对黄仁勋作出的决定、董事会对公司的监督工作，以及公司对外披露的信息。
+
+標籤：英伟达、NVIDIA、美国证券交易委员会

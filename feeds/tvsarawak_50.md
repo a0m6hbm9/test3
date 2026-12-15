@@ -1,3 +1,57 @@
+### 砂新内阁料跨年前宣誓就职
+
+*2026-12-15 08:28｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-11-4.png?w=800&ssl=1&quality=75"></div>
+
+（古晋15日讯）随着砂总理目前正着手遴选新内阁成员，砂新内阁阵容预计将在本月31日前揭晓。
+
+砂盟宣传主任拿督斯里阿都卡林表示，新内阁成员宣誓就职仪式预计将在迎接2027年的跨年庆典前两至三天举行。
+
+“从12月12日至年底，据我所知，砂总理仍在斟酌新内阁人选。”
+
+“我了解到，部长宣誓就职仪式将在跨年倒数活动之前举行，我想应该是在前两至三天。”
+
+阿都卡林今日在古晋举行的2027年砂跨年庆典记者会上，如是表示。
+
+他指出，随着砂盟在本月12日举行的砂选举中取得压倒性胜利，今年的跨年庆典对砂人民而言也别具意义。
+
+“这确实是双喜临门。我们满怀新的希望、乐观与憧憬迎接2027年的到来，同时庆祝人民对砂盟领导层所给予的信心与信任，让砂盟继续引领砂迈向更大的进步与繁荣。”
+
+阿都卡林补充，来临12月31日举行的跨年庆典，也为砂人民提供机会，共同庆祝砂盟获得人民强大委托后，砂行政迈入新篇章。
+
+
+---
+### 砂今年料迎480万游客 古晋跨年酒店订满
+
+*2026-12-15 08:17｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-14-2.png?w=800&ssl=1&quality=75"></div>
+
+（古晋15日讯）受中东冲突及旅游成本上涨影响，砂拉越今年截至年底的游客入境人次预计介于470万至480万，略低于去年。
+
+砂旅游、创意产业及表演艺术部长拿督斯里阿都卡林表示，砂迄今已录得450万游客入境人次，但他对今年能否实现500万人次的目标持保留态度。
+
+“我不太确定今年能否达到500万游客人次的目标，但相信最终数字将介于470万至480万之间，略低于去年。”
+
+“这部分归因于年初的局势发展，包括中东冲突，以及旅游成本上涨，导致部分游客对出游有所顾虑。”
+
+他今日在古晋出席2027年砂跨年庆典记者会时，如是表示。
+
+不过，阿都卡林指出，尽管面对上述挑战，与许多其他旅游目的地相比，砂旅游业依然蓬勃发展。
+
+与此同时，他透露，随着2027年跨年庆典临近，古晋金三角地区及古晋河滨公园沿线的酒店，包括星级酒店及经济型酒店，据悉已全数订满。
+
+他说，每年举办的砂跨年庆典也吸引邻国游客到访，为本地旅游业带来经济溢出效益。
+
+“因此，我们每年在挑选跨年庆典表演艺人时都非常谨慎。除了砂本地艺人及国内歌手，我们也邀请邻国艺人参与演出，因为他们拥有庞大的粉丝群。”
+
+阿都卡林指出，邻国去年落实的节省开支措施，也促使当地部分具备经济能力的民众，选择到砂迎接新年的到来。
+
+“去年，我亲眼目睹许多游客专程前来庆祝跨年，从酒店的住宿情况及道路上的车辆数量便可见一斑。”
+
+
+---
 ### 安华吁人民巩固团结 珍视多元社会价值
 
 *2026-12-15 04:21｜Siaw Yan*
@@ -82,50 +136,6 @@
 
 
 ---
-### 审视零工福利诉求 明年4月前提方案
-
-*2026-12-15 03:55｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-6-2.jpg?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡15日讯）大马零工经济理事会（MyGig）受指示在2027年4月前，审视零工经济从业者的福利诉求，包括电召车司机和外送员，并提出后续行动方案。
-
-副首相拿督斯里阿末扎希表示，这项工作至关重要，旨在通过各相关方的共同参与，确保零工经济从业者的合理诉求能够尽快得到处理。
-
-“希望在这4个半月内，他们能够获得相关反馈，并了解已采取的行动及所作出的决定，以确保措施取得成效。”
-
-“有关措施不仅可由仲裁庭及协商理事会落实，人力资源部、社会保险机构、雇员公积金局及保险公司，也可参与处理他们所提出的各项问题。”
-
-阿末扎希周一在首都出席社区交流活动后，接受媒体采访时如是表示。
-
-与此同时，阿末扎希也建议，为参加技能提升课程的零工经济从业者提供每日不少于100令吉的津贴，以弥补他们在培训期间损失的部分收入。
-
-他说，这项津贴旨在保障零工经济从业者在参与培训或技能提升课程期间的日常收入，减轻他们的经济负担。
-
-阿末扎希强调，提升技能不仅有助于零工经济从业者掌握技术技能，也能为他们拓展更多职业发展机会，让未来的就业更有保障。
-
-
----
-### 国内能源稳供至明年 保障微中小企营运
-
-*2026-12-15 03:51｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-10T112728.183.png?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡15日讯）政府保证，国内能源供应将持续稳定至2027年，以确保国内经济活动，尤其是微型及中小型企业的营运，不受地缘政治局势不明朗及全球关税压力的影响。
-
-经济部长阿克玛表示，政府也通过落实汽油及柴油针对性补贴措施，缓解能源价格，尤其是油价突然上涨所带来的冲击，从而避免企业营运成本进一步攀升。
-
-“地缘政治、关税等方面的压力仍未消除。在能源供应方面，我们保证迈向2027年期间，能源供应将持续保持稳定，以确保经济活动不受干扰。”
-
-他指出，政府采取的上述措施，也有助于我国的通胀率维持在相对较低的水平，低于部分其他国家。
-
-与此同时，阿克玛表示，面对全球经济挑战，微型及中小型企业必须善用科技及推动营运数码化，以提升自身竞争力和生产力，并进一步拓展市场。
-
-他强调，政府将继续从国家层面应对经济挑战，避免国内市场受到冲击，同时为微型及中小型企业持续营运和拓展业务创造有利条件。
-
-
----
 ### 砂元首主持圣诞茶会 各宗教领袖共叙和谐
 
 *2026-12-14 10:37｜Dawson*
@@ -204,32 +214,6 @@ Kes disiasat mengikut Seksyen 379 Kanun Keseksaan kerana mencuri.-TVS
 
 
 ---
-### Dua termasuk pegawai AKPS didakwa seludup migran di KLIA
-
-*2026-12-14 09:05｜Bernama*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1572510_SG05_14122026_AKPS-ppr-e1797239100548.jpg?w=800&ssl=1&quality=75"></div>
-
-KLANG, 14 Dis: Dua lelaki termasuk pegawai Agensi Kawalan dan Perlindungan Sempadan Malaysia (AKPS) dihadapkan ke Mahkamah Sesyen di sini hari ini atas pertuduhan menyeludup masuk migran di Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA) pada November lepas.
-
-Penolong Penguasa Sempadan Arriffuddin Bahanudin, 40, mengangguk faham selepas pertuduhan dibacakan di hadapan Hakim Yasmin Abdul Razak namun tiada pengakuan direkodkan kerana kes itu di bawah bidang kuasa Mahkamah Tinggi.
-
-Arriffuddin sebagai penjawat awam didakwa menyeludup masuk seorang wanita Vietnam berusia 38 tahun di Kaunter Imigresen A2 (Apec/Diplomatik), Balai Ketibaan Antarabangsa, Terminal 2 KLIA pada 11.30 malam 16 Nov.
-
-Pertuduhan dibuat mengikut Seksyen 26(B) (d) Akta Anti Pemerdagangan Orang dan Anti Penyeludupan Migran (ATIPSOM) 2007 yang memperuntukkan hukuman penjara seumur hidup atau tidak kurang lima tahun dan sebatan jika sabit kesalahan.
-
-Sementara itu, petugas syarikat penerbangan Muhammad Ammar Mohamed Mokhtar, 36, didakwa atas pertuduhan dengan niat bersama dengan seorang individu yang masih bebas menyeludup seorang lelaki Bangladesh berusia 31 tahun di Pos Kawalan 1, Terminal 1 KLIA pada 10.10 malam 18 November.
-
-Pertuduhan dikemukakan mengikut Seksyen 26A ATIPSOM 2007 dibaca bersama dengan Seksyen 34 Kanun Keseksaan dan jika disabitkan kesalahan boleh dipenjara tidak lebih 20 tahun dan denda atau kedua-duanya.
-
-Timbalan Pendakwa Raya Nurilya Ellyna Nor Azmal dan Norhidayah Abdullah Sani mencadangkan tiada jaminan diberikan berikutan pertuduhan tersebut termasuk dalam kesalahan tidak boleh diikat jamin.
-
-Arriffuddin dan Muhammad Ammar tidak diwakili peguam.
-
-Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semula kes.-TVS.
-
-
----
 ### 砂新内阁有望换血 青年女性领袖受关注
 
 *2026-12-14 10:28｜Jeeridyne*
@@ -259,6 +243,76 @@ Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semu
 她认为，第13届砂选举结果反映出，选民更加重视政治稳定、领导层延续，以及砂持续发展。
 
 她也指出，相较于挑衅性的政治言论，选民更关注政府的实际施政表现及所取得的发展成果。
+
+
+---
+### Dua termasuk pegawai AKPS didakwa seludup migran di KLIA
+
+*2026-12-14 09:05｜Bernama*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1572510_SG05_14122026_AKPS-ppr-e1797239100548.jpg?w=800&ssl=1&quality=75"></div>
+
+KLANG, 14 Dis: Dua lelaki termasuk pegawai Agensi Kawalan dan Perlindungan Sempadan Malaysia (AKPS) dihadapkan ke Mahkamah Sesyen di sini hari ini atas pertuduhan menyeludup masuk migran di Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA) pada November lepas.
+
+Penolong Penguasa Sempadan Arriffuddin Bahanudin, 40, mengangguk faham selepas pertuduhan dibacakan di hadapan Hakim Yasmin Abdul Razak namun tiada pengakuan direkodkan kerana kes itu di bawah bidang kuasa Mahkamah Tinggi.
+
+Arriffuddin sebagai penjawat awam didakwa menyeludup masuk seorang wanita Vietnam berusia 38 tahun di Kaunter Imigresen A2 (Apec/Diplomatik), Balai Ketibaan Antarabangsa, Terminal 2 KLIA pada 11.30 malam 16 Nov.
+
+Pertuduhan dibuat mengikut Seksyen 26(B) (d) Akta Anti Pemerdagangan Orang dan Anti Penyeludupan Migran (ATIPSOM) 2007 yang memperuntukkan hukuman penjara seumur hidup atau tidak kurang lima tahun dan sebatan jika sabit kesalahan.
+
+Sementara itu, petugas syarikat penerbangan Muhammad Ammar Mohamed Mokhtar, 36, didakwa atas pertuduhan dengan niat bersama dengan seorang individu yang masih bebas menyeludup seorang lelaki Bangladesh berusia 31 tahun di Pos Kawalan 1, Terminal 1 KLIA pada 10.10 malam 18 November.
+
+Pertuduhan dikemukakan mengikut Seksyen 26A ATIPSOM 2007 dibaca bersama dengan Seksyen 34 Kanun Keseksaan dan jika disabitkan kesalahan boleh dipenjara tidak lebih 20 tahun dan denda atau kedua-duanya.
+
+Timbalan Pendakwa Raya Nurilya Ellyna Nor Azmal dan Norhidayah Abdullah Sani mencadangkan tiada jaminan diberikan berikutan pertuduhan tersebut termasuk dalam kesalahan tidak boleh diikat jamin.
+
+Arriffuddin dan Muhammad Ammar tidak diwakili peguam.
+
+Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semula kes.-TVS.
+
+
+---
+### 审视零工福利诉求 明年4月前提方案
+
+*2026-12-15 03:55｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-6-2.jpg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡15日讯）大马零工经济理事会（MyGig）受指示在2027年4月前，审视零工经济从业者的福利诉求，包括电召车司机和外送员，并提出后续行动方案。
+
+副首相拿督斯里阿末扎希表示，这项工作至关重要，旨在通过各相关方的共同参与，确保零工经济从业者的合理诉求能够尽快得到处理。
+
+“希望在这4个半月内，他们能够获得相关反馈，并了解已采取的行动及所作出的决定，以确保措施取得成效。”
+
+“有关措施不仅可由仲裁庭及协商理事会落实，人力资源部、社会保险机构、雇员公积金局及保险公司，也可参与处理他们所提出的各项问题。”
+
+阿末扎希周一在首都出席社区交流活动后，接受媒体采访时如是表示。
+
+与此同时，阿末扎希也建议，为参加技能提升课程的零工经济从业者提供每日不少于100令吉的津贴，以弥补他们在培训期间损失的部分收入。
+
+他说，这项津贴旨在保障零工经济从业者在参与培训或技能提升课程期间的日常收入，减轻他们的经济负担。
+
+阿末扎希强调，提升技能不仅有助于零工经济从业者掌握技术技能，也能为他们拓展更多职业发展机会，让未来的就业更有保障。
+
+
+---
+### 国内能源稳供至明年 保障微中小企营运
+
+*2026-12-15 03:51｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-10T112728.183.png?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡15日讯）政府保证，国内能源供应将持续稳定至2027年，以确保国内经济活动，尤其是微型及中小型企业的营运，不受地缘政治局势不明朗及全球关税压力的影响。
+
+经济部长阿克玛表示，政府也通过落实汽油及柴油针对性补贴措施，缓解能源价格，尤其是油价突然上涨所带来的冲击，从而避免企业营运成本进一步攀升。
+
+“地缘政治、关税等方面的压力仍未消除。在能源供应方面，我们保证迈向2027年期间，能源供应将持续保持稳定，以确保经济活动不受干扰。”
+
+他指出，政府采取的上述措施，也有助于我国的通胀率维持在相对较低的水平，低于部分其他国家。
+
+与此同时，阿克玛表示，面对全球经济挑战，微型及中小型企业必须善用科技及推动营运数码化，以提升自身竞争力和生产力，并进一步拓展市场。
+
+他强调，政府将继续从国家层面应对经济挑战，避免国内市场受到冲击，同时为微型及中小型企业持续营运和拓展业务创造有利条件。
 
 
 ---
@@ -294,7 +348,7 @@ Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semu
 
 *2026-12-14 09:45｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F01%2FWeb-thumbnail-800-x-450-2025-01-17T170658.801.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2025/01/Web-thumbnail-800-x-450-2025-01-17T170658.801.jpg?w=800&ssl=1&quality=75"></div>
 
 （布城14日讯）大马皇家关税局今年1月至11月共侦破6505宗走私及关税与税务违规案件，充公物品连同涉及的关税及税款，总值达27亿3000万令吉。
 
@@ -320,7 +374,7 @@ Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semu
 
 *2026-12-14 09:27｜Dawson*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T074739.479.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T074739.479.png?w=800&ssl=1&quality=75"></div>
 
 （古晋14日讯）随着砂盟在刚落幕的第13届砂选举中取得压倒性胜利，新一届砂内阁阵容成为各界关注焦点。对此，砂总理拿督巴丁宜丹斯里阿邦佐哈里呼吁各界耐心等候，并透露新内阁阵容尚未敲定。
 
@@ -387,47 +441,3 @@ Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semu
 目前，中国国务院副总理刘国中已率领有关部门负责人赶赴灾区指导救援工作，甘肃及宁夏也已组织力量展开抢险救灾。
 
 另据央视新闻报道，中国财政部及应急管理部已紧急拨付1亿4000万元人民币救灾资金，用于人员搜救、灾民转移安置、排除安全隐患及受损民房修复等工作。
-
-
----
-### 潘隆铭：选举虽落幕 服务人民不间断
-
-*2026-12-14 08:19｜更新：2026-12-14 09:33｜Siaw Yan*
-
-（民都鲁14日讯）丹绒峇都区议员潘隆铭表示，亲近民众及服务人民的工作不会随着选举结束而停止，反而将继续成为其首要任务。
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-14T124713.637.png?w=800&ssl=1&quality=75"></div>
-
-（民都鲁14日讯）候任丹绒峇都区议员潘隆铭表示，亲近民众及服务人民的工作不会随着选举结束而停止，反而将继续成为其首要任务。
-
-为感谢选民在第13届砂选举中给予的支持，潘隆铭今日率领团队走访民都鲁中央市场及多家餐饮场所，与商贩及民众亲切交流。
-
-他指出，随着竞选活动落幕，民众生活逐渐恢复常态，但身为人民代议士，服务人民的责任始终不变。
-
-“选举虽然已经结束，但我们服务人民的承诺始终如一。我将珍惜人民给予的信任，并把人民的期盼化为实际行动。”
-
-他强调，民众的诉求与期盼将成为未来五年履行职责的重要指引。
-
-他也呼吁各界继续携手合作，共同推动丹绒峇都区的发展，携手创造更美好的未来。
-
-
----
-### 3名上议员宣誓就职 阿旺比米吁恪守廉正
-
-*2026-12-14 04:49｜Bong Yi Sien*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/micheal.jpg-e1797219921998.jpeg?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡14日讯）首相署（宗教事务）部长祖基菲里哈山和砂土保党姆伦区部主席迈克慕扎今天宣誓续任上议员。
-
-根据马新社报道，两名上议员是在上议员主席拿督阿旺比米面前宣誓就职，正式进入第二届任期。
-
-阿旺比米在致词时说，国家元首再度委任祖基菲里为上议员的任期，是从今年12月12日起至2029年12月11日；至于迈克慕扎的任期，则从今年12月11日起至2029年12月10日。
-
-另外，巫统士基央区部主席拿督巴哈伦宣誓出任上议员，任期从今年11月27日起至2029年11月26日。
-
-阿旺比米说，上议员必须秉持廉正、思维敏锐、独立判断及思想成熟，以维护人民和国家的利益。
-
-他也鼓励三名上议员积极参与遴选委员会的工作，以强化监督与制衡的角色，以及贯彻议会民主。
-
-现年64岁的迈克慕扎持有玛拉工艺大学（UiTM）公共行政文凭，拥有丰富的行政及政治经验。他曾于2016年至2023年担任砂总理政治秘书，并于2023年12月首次受委为上议员。

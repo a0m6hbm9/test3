@@ -1,3 +1,43 @@
+### HK to welcome 2027 with largest-ever fireworks display
+
+*2026-12-15 16:11*
+
+added by RTHK
+
+HK to welcome 2027 with largest-ever fireworks display
+
+2026-12-15 HKT 16:11
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881611_1_20261215161143.jpg?w=800&ssl=1&quality=75" alt="The countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel. Photo: RTHK"></div>
+
+The countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel. Photo: RTHK
+
+The Hong Kong Tourism Board will usher in 2027 with its largest-ever New Year’s Eve fireworks display over Victoria Harbour. The 15-minute show will feature more than 50,000 fireworks across 1.3 kilometres of the harbour, along with a debut robot dance performance and multi-platform live broadcasts. According to the board, the expanded display will be fired from 23 vessels – including additional firing barges and multiple pontoons – arranged in a front-and-rear, double-layer layout. Large high-altitude shells, mid-altitude patterned fireworks, low-altitude fan-shaped bursts and water-surface fireworks will bloom tier by tier over the harbour, set to a newly arranged soundtrack by music producer Chiu Tsang-hei. The display will also highlight “Only in Hong Kong” elements, including Bauhinia fireworks symbolising prosperity and vitality and a debut “Peacock in Full Glory” effect, in which blue and green fireworks unfold in a fan shape. Butterfly-patterned fireworks representing renewal and hope, jellyfish-patterned fireworks and multicoloured bursts will also light up the sky. In addition to the harbour show, countdown light displays will be held at Statue Square in Central and on the façade of the Hong Kong Cultural Centre, while a giant countdown clock will appear on the façade of the Hong Kong Convention and Exhibition Centre. The countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel. Board chairman Peter Lam said the countdown is the end-of-year event that locals and visitors most look forward to. “By combining fireworks, music, lighting and technology, we hope to showcase Hong Kong as a place where East meets West and creativity flourishes,” he said. The board has eight recommended viewing locations on both sides of Victoria Harbour: West Kowloon Cultural District, Hong Kong Cultural Centre piazza, Avenue of Stars, Tsim Sha Tsui promenade, Central Harbourfront, Golden Bauhinia Square, Wan Chai Temporary Promenade and the East Coast Park Precinct.
+
+Edited by Tony Sabine
+
+
+---
+### Hundreds of flights axed as winter bites in China
+
+*2026-12-15 15:50｜Robert Yeap*
+
+added by RTHK
+
+Hundreds of flights axed as winter bites in China
+
+2026-12-15 HKT 15:50
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881609_1_20261215153935.jpg?w=800&ssl=1&quality=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
+
+A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters
+
+Freezing rain, blizzards, strong winds and plunging temperatures have brought parts of central and eastern China to a halt, forcing hundreds of flight cancellations and closing schools, tourist attractions, railways and highways, local authorities said on Tuesday. That came as the National Meteorological Centre issued alerts for freezing conditions, blizzards and low temperatures. It said parts of Hubei, Hunan and Anhui provinces could see exceptionally heavy snowfall, with precipitation up to 29 millimetres and snow more than 15 cm deep in some locations Heavy snow has already blanketed parts of Shaanxi, Henan, Hubei and Anhui provinces, with some areas expected to experience three to four days of snow in a row – which state media called rare for mid-December Along the middle and lower reaches of the Yangtze River, local authorities have suspended classes and halted rail services. Airports including Wuhan's have reported significant flight cancellations and delays. The China Weather Network warned that a second wave of snow and ice would hit the region from Thursday to Sunday. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
 ### 'Strait of Hormuz remains perilous for shipping'
 
 *2026-12-15 15:24*
@@ -1901,39 +1941,3 @@ Wuxia game Phantom Blade Zero wins best action title
 The creators of "Phantom Blade Zero" gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters
 
 A Chinese mainland action role-playing game, rooted in wuxia worldbuilding and authentic martial-arts gameplay, landed a huge win on one of the industry's biggest stages. "Phantom Blade Zero", developed by Beijing-based S-Game, took home the best action game at The Game Awards 2026 in Los Angeles, becoming the nation's second AAA high production values title after "Black Myth: Wukong" to win the award. Beating a field of global contenders like Ace Combat 8, it ends the debate over whether Wukong's success was only a flash in the pan for the global push of China's AAA titles. Developed for over four years on a reported budget of 300 million to 400 million yuan, the game presents an original "kungfupunk" world where traditional Chinese kung fu meets a dark steampunk fantasy. Players control martial arts master "Soul" as he crosses blades with sorcery-altered swordsmen and monsters, wielding more than 30 weapons in action sequences co-developed with global martial arts icon Donnie Yen. The game sold over four million copies across all platforms within its first three days of release. It has also received a score of 88 from 60 global media outlets on the game review website Metacritic, the highest for a Chinese video game, and amassed over 250,000 reviews with 95 percent positive across all languages on Steam. Following "Black Myth: Wukong", "Phantom Blade Zero" also earned a TGA Game of the Year nomination, but ultimately lost to the industrial juggernaut "GTA VI". Still, a nomination in this highly-contested year placed it among the top releases in the global industry. In the first half of 2026, overseas revenue from Chinese homegrown video games stood at US$12.37 billion, up 30.22 percent year on year, according to a report released by Gamma Data, a Chinese research institute specialising in the gaming industry. Observers believe the latest achievement of S-Game marks another milestone for China's rapidly growing video game industry, highlighting the growing global reach of homegrown titles and the industry's ambitions to move up the value chain in game development. (Xinhua)
-
-
----
-### Reckoning looms for Netanyahu on 2023 attack failures
-
-*2026-12-11 14:10*
-
-added by RTHK
-
-Reckoning looms for Netanyahu on 2023 attack failures
-
-2026-12-11 HKT 14:10
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881149_1_20261211123022.jpg?w=800&ssl=1&quality=75" alt="Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters"></div>
-
-Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters
-
-Newly ousted from power in Israel, Benjamin Netanyahu could face a reckoning over the security failures leading to the October 7, 2023, Hamas attack as his successor moves to establish a state commission of inquiry that the former prime minister had sought to avoid. Both he and ex-military chief Gadi Eisenkot, who ousted Netanyahu from office on Thursday, could be called to testify at the commission, which legal experts said can make recommendations about individuals' responsibility for the attack, the deadliest day in Israel's history. Netanyahu has rejected blame and resisted calls from survivors and families of victims for an independent inquiry when he was in office, trying instead to establish a government-backed inquiry, which opposition lawmakers said at the time was an attempt to cover up the truth. Eisenkot, a former general who was an opposition lawmaker when Hamas attacked more than three years ago, has committed, in an agreement with coalition partners, to creating the commission within 14 days of forming government. The agreement says that the commission will examine the actions and policies of political, security and civilian authorities in the decade preceding the attack and throughout the subsequent war in Gaza. A state commission has "quasi-judicial powers" including compelling individuals and government bodies to testify and produce documents, according to Dana Blander, a research fellow at the non-partisan Israel Democracy Institute in Jerusalem. "It has legal powers to investigate," she said. While the government sets the subject and scope of any state commission, the president of the Supreme Court is responsible for selecting its members, including its chair. Eisenkot's coalition agreement suggests the state commission will examine a period of at least 13 years: the 10 years preceding the Hamas attack and the period of the Gaza war. That decade prior to October 7 means that Eisenkot himself could also be called to give evidence given that he was Israel's military chief of staff from 2015 to 2019. Mordechai Kremnitzer, a former dean of law at the Hebrew University of Jerusalem, said if the state inquiry found Netanyahu bore personal responsibility, it was possible it could recommend he be prohibited from serving in a position of power for a certain period of time – such as 10 years. Although the commission's findings and testimony cannot themselves be used as evidence in a criminal trial, he said they could prompt a criminal investigation. Eisenkot's coalition agreement said that his government would implement the commission's conclusions in full. (Reuters)
-
-
----
-### Chip pilot lines 'can help make mass production jump'
-
-*2026-12-11 14:06*
-
-added by RTHK
-
-Chip pilot lines 'can help make mass production jump'
-
-2026-12-11 HKT 14:06
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881163_1_20261211135158.jpg?w=800&ssl=1&quality=75" alt="John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department"></div>
-
-John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department
-
-Chief Executive John Lee said on Friday that third-generation semiconductor pilot lines at Hong Kong Microelectronics Research and Development Institute will help bridge the gulf that lies between research and mass production. He said this in a speech marking the launch and plaque-unveiling ceremony of the institute's two pilot lines at the Microelectronics Centre in Yuen Long InnoPark. Since its establishment in 2024, the institute has been leading cooperative efforts in the research and development of third-generation semiconductor chips in such places as universities, enterprises and research institutions. Lee emphasised the utmost importance that pilot lines hold in helping innovative research projects make the jump to mass production. "With the launch of these two pilot lines today, the Microelectronics R&D Institute will offer strong support to the industry, providing key facilities for the process R&D equipment and materials validation that the sector needs," he said. Lee also thanked the central government for its support in developing the National Manufacturing Innovation Centre in Hong Kong, saying it facilitates the integration of the city into overall national development. He also laid out four expectations for the institute: helping assemble a public, neutral R&D platform for enterprises and universities; encouraging increased cooperation with corporates within the supply chain; promoting the development of talent in the high-tech industry; and expanding all-round connectivity, especially in the Greater Bay Area and with markets in the Belt and Road Initiative. Competition in the semiconductor industry is, Lee said, never a sprint but a marathon, and the launch of the pilot lines will help Hong Kong's determination to develop microelectronics take root.

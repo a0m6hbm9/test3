@@ -20,7 +20,7 @@
 
 值此机会，苏林总书记、国家主席诚挚邀请特朗普总统对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时欢迎美国企业赴越考察，积极寻找投资经营合作机遇。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -42,21 +42,21 @@
 
 2027 APEC“越南年”：彰显越南在重要多边机制中的引领能力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F314-19-49-11.png&q=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/314-19-49-11.png?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div>
 
 越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -64,9 +64,9 @@
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -274,7 +274,7 @@
 
 会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德（Alexander Rasnavad）时，苏林高度评价该公司在国际航空金融领域积累的丰富经验，特别是在融资渠道对接、航空资产管理以及为航空公司提供灵活融资方案等方面的专业优势。 亚历山大·拉斯纳瓦德介绍，越南是Carlyle Aviation Partners的重要市场。该公司已成为Sovico集团旗下Vietjet航空公司的航空金融合作伙伴。此前，双方借越南高层领导人互访之机公布了多项合作文件，旨在为Vietjet机队扩充和现代化建设提供融资支持。 Carlyle Aviation Partners希望进一步探索在越南拓展航空金融产品和业务的机会，包括参与越南国际金融中心建设。 苏林总书记、国家主席指出，越南高度重视吸引资金实力雄厚、管理经验丰富、具有长期合作意愿的投资者，并将航空、物流、金融等现代服务业及相关基础设施列为重点发展领域。随着越南不断加大航空基础设施建设投入，航空机队扩充与现代化、航空发动机、技术服务以及航空产业生态系统建设对长期资金和多元化融资方案的需求也日益增加。 苏林建议Carlyle Aviation Partners与Vietjet进一步加强协作，推动已签署的合作协议落地见效，并及时向越方通报协议执行进展、实施过程中遇到的困难及相应解决方案。他强调，双方合作不能停留在签署文件层面，而应切实转化为具体成果，为航空机队发展、运营能力提升和经营效益改善提供有力支持。 苏林重申，越南欢迎符合越南法律规定、契合市场需求、有助于发展本国金融市场的各类投资合作模式。越南始终重视与能够在越南稳定、长期开展业务的国际投资者合作，并致力于营造便利、透明的营商环境。苏林希望Carlyle Aviation Partners继续深入了解越南市场，积极拓展在越业务，与越南企业建立长期、稳定、可持续的合作关系。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div><p align="center"><em>推动胡志明市与澳大利亚达尔文市企业加强合作对接</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div><p align="center"><em>推动胡志明市与澳大利亚达尔文市企业加强合作对接</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-7-41-5.png&q=75" alt="越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三"></div><p align="center"><em>越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三</em></p>
 
@@ -286,21 +286,21 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F115-7-41-1.jpg&q=75" alt="越南与美国签署联合声明 宣布结束对等贸易协定谈判"></div><p align="center"><em>越南与美国签署联合声明 宣布结束对等贸易协定谈判</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -376,7 +376,7 @@
 
 越共中央总书记、国家主席苏林率领越南高级代表团出席由全球规模最大的20个经济体组成的合作机制——二十国集团（G20）峰会，是越南在新的发展阶段贯彻落实对外路线的重要举措，旨在进一步发挥国家作用、提升国际地位，并为解决国际社会共同关切的问题作出积极、负责任的贡献。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -402,17 +402,17 @@
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -420,9 +420,9 @@
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -666,23 +666,23 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F115-7-41-1.jpg&q=75" alt="越南与美国签署联合声明 宣布结束对等贸易协定谈判"></div><p align="center"><em>越南与美国签署联合声明 宣布结束对等贸易协定谈判</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F314-19-49-11.png&q=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div><p align="center"><em>越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/314-19-49-11.png?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div><p align="center"><em>越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -700,7 +700,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 在闭幕式上，组委会举行第36届世界脑力锦标赛（WMC 2027）主办权交接仪式。东道主越南代表将赛事会旗移交给世界脑力运动理事会（WMSC）主席，随后会旗被正式转交给下一届东道主英国代表。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div><p align="center"><em>推动胡志明市与澳大利亚达尔文市企业加强合作对接</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div><p align="center"><em>推动胡志明市与澳大利亚达尔文市企业加强合作对接</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F215-7-41-2.png&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团领导人峰会"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团领导人峰会</em></p>
 
@@ -710,15 +710,15 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F115-7-41-1.jpg&q=75" alt="越南与美国签署联合声明 宣布结束对等贸易协定谈判"></div><p align="center"><em>越南与美国签署联合声明 宣布结束对等贸易协定谈判</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F314-19-49-11.png&q=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div><p align="center"><em>越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/314-19-49-11.png?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div><p align="center"><em>越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
@@ -752,7 +752,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 作为首位在峰会上发言的受邀国家元首，苏林总书记、国家主席指出，世界经济拥有巨大潜力，但受国际环境不稳定、缺乏监管的人工智能发展风险以及制度性壁垒等因素影响，增长正面临放缓压力。为此，他提出三项战略方向： 一是加强战略谋划，营造有利于发展的国际环境。协调推进经济和金融政策，防止经济增长出现分化；坚持通过建设性对话和负责任的合作妥善处理分歧，共同开创繁荣未来；破除体制机制障碍，充分激发企业活力，更好发挥企业在推动经济增长和创新中的引领作用。 二是以创新发展模式为重点，推动生产率提升、科技进步和创新驱动协同发展。积极培育数字经济、银发经济、太空经济、低空经济等新兴经济形态，充分释放新的经济增长空间和潜力。同时，增强国家自主发展能力，提升经济和供应链抵御风险、应对冲击的能力。 三是充分发挥G20的资源优势和战略影响力，推动国际社会共同破解资源、人才和技术基础设施等方面的瓶颈制约；引导资本流向生产率较高的领域，促进知识开放共享，推动构建安全、多元的新型技术供应链，扩大各发展中国家的参与度，让科技革命成果惠及所有国家，实现共同繁荣。 苏林总书记、国家主席强调，作为2027 APEC年东道主，越南将把提高生产率作为首要优先事项，重点推进结构性改革、改善营商环境、数字化转型和创新，发展人力资源，支持私营部门。越南愿与G20成员国及国际社会一道，加强对话与合作，共同培育新的增长动力和增长周期，为各经济体、人民和企业带来切实利益。 各国领导人高度评价苏林总书记、国家主席的发言，特别是其为新阶段G20合作提出的战略方向。 苏林总书记、国家主席出席2026年G20领导人峰会，彰显了越南积极主动、全面深入融入国际社会的方针，体现了越南在多边机制中的责任担当和积极贡献，为加强国际对话与合作、携手应对全球经济挑战作出贡献。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div><p align="center"><em>推动胡志明市与澳大利亚达尔文市企业加强合作对接</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div><p align="center"><em>推动胡志明市与澳大利亚达尔文市企业加强合作对接</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-7-41-5.png&q=75" alt="越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三"></div><p align="center"><em>越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三</em></p>
 
@@ -762,23 +762,23 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F115-7-41-1.jpg&q=75" alt="越南与美国签署联合声明 宣布结束对等贸易协定谈判"></div><p align="center"><em>越南与美国签署联合声明 宣布结束对等贸易协定谈判</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F314-19-49-11.png&q=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div><p align="center"><em>越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/314-19-49-11.png?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div><p align="center"><em>越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -810,7 +810,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 为期两天的论坛重点围绕全球格局演变、塑造未来趋势、将越南遗产转化为全球力量以及培育未来一代领导者四大主题进行讨论。各场专题讨论致力于在基础设施、科技、创新、经济增长和社会发展等领域寻求务实解决方案，将全球越南智慧资源转化为实现2045年国家发展目标的强劲动力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -832,31 +832,31 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F314-19-49-11.png&q=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/314-19-49-11.png?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div>
 
 越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -890,7 +890,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 文章强调，越南在多边论坛特别是APEC框架内组织筹办、积极参与和提出倡议是老挝推进区域一体化进程和拓展对外关系的宝贵经验教训。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -912,21 +912,21 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F314-19-49-11.png&q=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/314-19-49-11.png?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准"></div>
 
 越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -934,9 +934,9 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -994,9 +994,9 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -1018,7 +1018,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 黎明兴总理还坦率指出了当前仍然存在的局限、困难和挑战，其中包括各地区之间医疗服务质量和可及性仍存在差距；卫生人力资源分布不均；部分乡级医疗站在调整整合后仍缺少人员、设备和基础设施。居家和社区养老服务尚不能满足需求；部分政府下达的指标尚未完成；生育率降至更替水平以下，出生人口性别比失衡问题仍较突出，人口老龄化速度加快；药品采购、招标和供应机制仍存在困难和障碍等。 黎明兴总理认为，2027年具有特别重要的意义，是加速推进、实现突破的一年，旨在落实越南共产党第十四次全国代表大会决议和2026—2030年五年经济社会发展计划确定的目标。卫生部门需要进一步大力革新发展思维，以疾病预防为基础、基层医疗为核心、专业化医疗为动力；提高科学技术、创新和数字化转型水平，以人民健康和满意度作为衡量整个卫生部门工作成效的标准。 大力转向主动预防疾病和全生命周期健康照护 黎明兴总理强调，要集中力量坚决、同步、有效地落实越共中央政治局第72号决议、国会第261号决议和政府第282号决议，推动各项重大方针政策真正落到实处，为人民带来切实利益。卫生部要抓紧准备国会刚刚通过的3部法律的详细实施规定文件；完善《食品安全法》（修订草案），以便提交国会第三次会议审议；继续精简行政手续，加强分级授权后的检查和监督。 黎明兴总理指示全面巩固基层医疗和预防医学体系，大力转向主动预防疾病和全生命周期健康照护，确保经济高速增长成果能够转化为人民更美好的生活；要求各地方政府负责保障人员、基础设施、药品、设备和运营经费；不得因组织机构调整而中断人民健康照护服务；将定期健康检查和免费筛查纳入常态化工作，把检查结果与检查后的管理、跟踪和照护相结合；按照不同对象群体和优先实施路线图，确保每年至少组织一次健康检查。 另一方面，黎明兴总理指出，要重点发展协调统一、现代化、以患者为中心的诊疗体系；关心和发展医疗卫生干部队伍；大力推进院前急救、卫星医院建设、技术转让以及远程诊疗；加强数字化转型，将科学技术应用于诊疗、服务供给以及战略技术和产品开发；提升地方医疗卫生能力，使人民能够在当地医疗机构获得高质量治疗服务，减轻专业化医院的超负荷运行压力。 黎明兴总理要求卫生部门有效开展人口与发展工作，保障社会民生并加快推进卫生领域数字化转型；主动适应人口老龄化，确保生育率达到更替水平，减少出生人口性别比失衡；按照多层次、包容性和现代化方向完善社会保障体系；特别关注儿童、残疾人、贫困人口和少数民族同胞。有关各方要巩固社会救助机构，确保救助对象准确、及时；抓紧完善并投入运行国家医疗卫生数据库；大力推进电子病历、电子健康手册建设，实现健康检查数据、电子病历和医疗保险数据互联互通，并可通过VNeID应用程序查询。 会上，黎明兴总理和各位领导共同举行仪式，正式启用电子健康手册，并在VNeID应用程序上推出面向民众的各项医疗服务功能。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div><p align="center"><em>推动胡志明市与澳大利亚达尔文市企业加强合作对接</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div><p align="center"><em>推动胡志明市与澳大利亚达尔文市企业加强合作对接</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-7-41-5.png&q=75" alt="越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三"></div><p align="center"><em>越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三</em></p>
 
@@ -1030,13 +1030,13 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F115-7-41-1.jpg&q=75" alt="越南与美国签署联合声明 宣布结束对等贸易协定谈判"></div><p align="center"><em>越南与美国签署联合声明 宣布结束对等贸易协定谈判</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
@@ -1072,7 +1072,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 为确保服务于2027年APEC会议的全部21项工程按期竣工，安江省人民委员会主席胡文蒙要求各投资业主和施工承包商按日、按周从严管控关键路径进度。安江省正以高度的责任意识集中调配最优资源，严格把控工程进度与施工质量，切实保障安全生产，严防资产流失与浪费；下定决心圆满完成党、国家和人民交予的重大任务，全力将富国打造成为2027年APEC领导人会议期间现代化、安全且令人印象深刻的举办地。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -1098,17 +1098,17 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -1116,9 +1116,9 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -1140,7 +1140,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 会议上，国会常委会将总结第十六届国会第二次会议，并就第十六届国会第三次会议筹备工作发表意见。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -1166,17 +1166,17 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -1184,9 +1184,9 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -1210,7 +1210,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 此外，以“From Tech to Life——将科技融入生活”为主题的全国创新创业人才选拔赛共吸引近200个项目报名参赛。系列投融资对接活动、论坛、会议及专题研讨会重点聚焦科研成果商业化转化、资金筹措、科技型企业培育、创业导师网络拓展以及深化国际合作等议题。众多部委、地方和相关机构也联合举办了围绕创新创业、数字经济、绿色创业及国际对接的专题论坛。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -1236,17 +1236,17 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -1254,9 +1254,9 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -1272,7 +1272,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 获悉2026年12月12日塞尔维亚共和国巴里奇镇发生爆炸，造成多人死亡和受伤，2026年12月14日，越南政府总理黎明兴向塞尔维亚总理久罗·马楚特致慰问电。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -1298,21 +1298,21 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -1358,7 +1358,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -1384,17 +1384,17 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -1402,9 +1402,9 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -2464,7 +2464,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 明天（2026年10月7日），中央委员会将按照议程继续召开会议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div><p align="center"><em>推动胡志明市与澳大利亚达尔文市企业加强合作对接</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div><p align="center"><em>推动胡志明市与澳大利亚达尔文市企业加强合作对接</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-7-41-5.png&q=75" alt="越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三"></div><p align="center"><em>越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三</em></p>
 
@@ -2476,21 +2476,21 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F115-7-41-1.jpg&q=75" alt="越南与美国签署联合声明 宣布结束对等贸易协定谈判"></div><p align="center"><em>越南与美国签署联合声明 宣布结束对等贸易协定谈判</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -2516,7 +2516,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 论坛还围绕完善政策和数字基础设施、发展战略技术、应用人工智能、保障能源安全及推动电子商务绿色可持续发展等议题展开讨论，提出支持中小企业和地方特色产品拓展数字市场、破解数字化转型瓶颈等建议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -2542,17 +2542,17 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -2560,9 +2560,9 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -2670,7 +2670,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 截至目前，同奈市指导委员会已完成将国内及柬埔寨境内搜寻与归集的全部烈士遗骸运送至烈士陵园的工作。各力量正继续完成安葬仪式的各项准备工作。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -2696,17 +2696,17 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -2714,9 +2714,9 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -2828,7 +2828,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 关于创新教育和建设人力资源服务可持续发展的亚欧会议3月30日和31日在顺化市举行。本次会议是由越南倡议，芬兰、印度、印度尼西亚、日本、韩国共同协办。建设服务可持续发展的人力资源是越南经济社会发展战略的重点内容之一。通过倡议举办本次会议，越南希望交流两大洲的经验和实践，服务融入国际与可持续发展目标。 这是在亚欧会议框架内、越南今年承办的最重要跨地区会议，以落实各国政府总理在第11届亚欧首脑会议上通过的倡议，该倡议也是亚欧会议有关第3个十年教育和人力资源开发的首个倡议。 会议是在各国推动创新教育，发展21世纪技能，以建设高质量人力资源，满足第四次工业革命新需求的背景下召开的。会议有助于推动亚欧合作解决教育、劳动、就业等有关问题，提出亚欧会议教育和人力资源开发愿景、亚欧会议新技能计划，为2030年可持续发展议程的开展做出有效贡献。 教育和人力资源在数字和信息技术纪元发挥的作用 越南融入国际进程正深广推进并取得无可置疑的巨大成就。在教育培训领域，除了帮助越南新科技和先进管理技能，融入国际进程还有助于越南培训专业和管理技能兼备的高水平人才队伍。 但融入国际也给教育带来巨大压力，即不断提高培训质量，以建设具有强大竞争力的人力资源。在培训标准符合国际和地区共同标准的背景下，接受培训的越南劳动力不仅能参与国外劳动市场竞争，也能参与国内竞争。 原越南教育培训部副部长陈文绒表示：“在融入国际的目前背景下，全球公民需要两个技能，即英语和信息技术。这是时代性工具。信息技术融入了我国社会生活的方方面面。尽管越南平均收入不高，但目前计算机的普及、应用和一些公司着手开发并向国外销售软件是可喜迹象”。 认识到这一点，近年来，越南出台了多项涉及提高人力资源质量，满足融入国际要求的政策。 越南教育科学院高等与职业教育研究中心主任黎东方强调：“政府颁布了全国和各部门、各地方人力资源开发规划。上述规划的目的是如何使我国教育培训系统与新阶段人力需求相适应。此外，教育培训部也积极向政府制定教育发展战略提出建议。国会也颁布《高等教育法》，其中强调要投资、提高教育培训质量，达到国际标准”。 加强人力资源开发国际合作 参考并借鉴亚洲和欧洲发达国家及亚欧两大洲在推动创新教育和发展高质量人力资源，特别是在信息技术应用领域的合作典范的实践经验、跨国教育、职业培训、高校自主办学等成为越南的优先方向，以服务提高人力资源质量目标。因此，通过承办本次会议，越南希望传递关于主动、积极融入国际，参与制定亚欧会议在教育和发展人力资源方面的合作方向，同时争取成员国的支持和协助，推动实施越南关心的革新、创新、教育与发展人力资源等领域主张的信息。（来源：越南之声）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -2854,15 +2854,15 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -2870,9 +2870,9 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -2898,7 +2898,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FUpload%2F2019%2F5%2F15%2F15052019104921971-24xichlodl.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -2924,17 +2924,17 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -2942,9 +2942,9 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -2976,7 +2976,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 张又侠强调，双方继续坚定不移走着两党、两国高层领导人已确立的道路，同时加强在各领域的合作，旨在建设具有战略意义的命运共同体，为两国人民带来利益。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -3002,25 +3002,25 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -3036,7 +3036,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 这几天，河内首都大街小巷张灯结彩，庆祝八月革命胜利（1945.8.19~2025.8.19）和九·二国庆80周年（1945.9.2~2025.9.2）。市民沉浸在喜悦和兴奋之中，喜迎这个盛大节日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F315-7-41-4.png&q=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/315-7-41-4.png?w=1200&ssl=1&quality=75" alt="推动胡志明市与澳大利亚达尔文市企业加强合作对接"></div>
 
 推动胡志明市与澳大利亚达尔文市企业加强合作对接
 
@@ -3062,17 +3062,17 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-19-49-9.png&q=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-19-49-9.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人"></div>
 
 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=1200&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -3080,9 +3080,9 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
@@ -3394,7 +3394,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 黎明兴总理在会上发言时表示，日本始终是东盟值得信赖的同行者和重要伙伴，双方拥有诸多共同利益。他建议双方继续创新合作方式，提高合作成效，携手开创发展繁荣新未来。本着这一精神，黎明兴总理提出了今后东盟-日本全面战略伙伴关系的三大优先合作方向。 一是增强集体韧性。黎明兴总理建议双方加强经济安全合作，重点巩固供应链，保障关键矿产和半导体供应，发展数字基础设施。他建议继续扩大可再生能源和民用核能合作，促进东盟电网建设，并继续研究升级《东盟-日本全面经济伙伴关系协定》的可能性。在公共卫生领域，他建议双方继续密切协作，确保东盟公共卫生紧急情况和新出现疾病中心（ACPHEED）顺畅、高效运行。 二是共同打造安全、包容、面向未来的数字经济。黎明兴总理建议东盟和日本优先在完善体制、人工智能治理、数字人才培养、创业生态系统对接以及缩小数字鸿沟等方面建立合作。他欢迎双方在东盟-日本人工智能共同创造倡议、自由开放的印太数字走廊以及《东盟数字经济框架协议》（DEFA）框架下制定并实施相关项目和活动。 三是维护与巩固地区和平与安全环境。黎明兴总理建议东盟和日本继续密切协调，为维护地区和平、稳定、安全、航行和飞越以及东海安全与自由作出贡献，并确保符合国际法，特别是1982年《联合国海洋法公约》（UNCLOS）。同时建议有效发挥湄公河-日本合作框架的作用，并加强与其他次区域合作计划之间的衔接。 会议结束时，各国领导人通过了《关于实现经济韧性的联合声明》，提出了提高经济韧性、巩固能源安全、粮食安全和供应链安全，加强数字化转型、人工智能和创新领域合作的方向与措施。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg&q=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2117-14-46-32.jpg&q=75" alt="第49届东盟峰会：湄公河-日本合作携手创新，坚定适应"></div><p align="center"><em>第49届东盟峰会：湄公河-日本合作携手创新，坚定适应</em></p>
 
@@ -3582,7 +3582,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 文/越南画报 图/越通社 设计/庄绒 译/何芳
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg&q=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2017-14-46-25.jpg&q=75" alt="第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来"></div><p align="center"><em>第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来</em></p>
 
@@ -3636,7 +3636,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 文/越南画报 图/越通社 译/何芳
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg&q=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2017-14-46-25.jpg&q=75" alt="第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来"></div><p align="center"><em>第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来</em></p>
 
@@ -3696,7 +3696,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 自开放与融入国际之初，越南就始终将东盟视为最直接、最重要、意义非凡的多边合作机制。本着新时代的外交方针路线，越南将继续为东盟新的发展征程竭尽全力，贡献力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg&q=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg?w=1200&ssl=1&quality=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2017-14-46-25.jpg&q=75" alt="第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来"></div><p align="center"><em>第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来</em></p>
 
@@ -4508,7 +4508,7 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/02/9-32-15-19-13.jpg?w=1200&ssl=1&quality=75" alt="河内大力推进安全优质农产品供应网络建设"></div><p align="center"><em>河内大力推进安全优质农产品供应网络建设</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2F16-thanh-hoa26-16-42-48.jpg&q=75" alt="顺化让故都遗产迈入数字时代"></div><p align="center"><em>顺化让故都遗产迈入数字时代</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/16-thanh-hoa26-16-42-48.jpg?w=1200&ssl=1&quality=75" alt="顺化让故都遗产迈入数字时代"></div><p align="center"><em>顺化让故都遗产迈入数字时代</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/30/potal-festival-cong-chieng-tuan-le-hoa-da-quy-nui-lua-chu-dang-ya-9121936-130-13-6-24.png?w=1200&ssl=1&quality=75" alt="2027年APEC会议：为嘉莱省开启推介形象、吸引投资的机遇"></div><p align="center"><em>2027年APEC会议：为嘉莱省开启推介形象、吸引投资的机遇</em></p>
 
@@ -4516,7 +4516,7 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/24/potal-lien-hoan-cong-chieng-xoang-tinh-quang-ngai-noi-hoi-tu-van-hoa-di-san-9169000-1-24-20-43-53.png?w=1200&ssl=1&quality=75" alt="广义省锣钲节：文化遗产的汇聚"></div><p align="center"><em>广义省锣钲节：文化遗产的汇聚</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F28%2F128-15-36-40.jpg&q=75" alt="世界最佳旅游乡村的金色丰收季"></div><p align="center"><em>世界最佳旅游乡村的金色丰收季</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/28/128-15-36-40.jpg?w=1200&ssl=1&quality=75" alt="世界最佳旅游乡村的金色丰收季"></div><p align="center"><em>世界最佳旅游乡村的金色丰收季</em></p>
 
 標籤：2026年广治国际热气球节：在和平家乡上空飞翔
 
@@ -4620,7 +4620,7 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/02/9-32-15-19-13.jpg?w=1200&ssl=1&quality=75" alt="河内大力推进安全优质农产品供应网络建设"></div><p align="center"><em>河内大力推进安全优质农产品供应网络建设</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2F16-thanh-hoa26-16-42-48.jpg&q=75" alt="顺化让故都遗产迈入数字时代"></div><p align="center"><em>顺化让故都遗产迈入数字时代</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/16-thanh-hoa26-16-42-48.jpg?w=1200&ssl=1&quality=75" alt="顺化让故都遗产迈入数字时代"></div><p align="center"><em>顺化让故都遗产迈入数字时代</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/30/potal-festival-cong-chieng-tuan-le-hoa-da-quy-nui-lua-chu-dang-ya-9121936-130-13-6-24.png?w=1200&ssl=1&quality=75" alt="2027年APEC会议：为嘉莱省开启推介形象、吸引投资的机遇"></div><p align="center"><em>2027年APEC会议：为嘉莱省开启推介形象、吸引投资的机遇</em></p>
 

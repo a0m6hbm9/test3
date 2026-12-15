@@ -446,6 +446,162 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
+### 2026年越南国际防务展揭幕
+
+*2026-12-10*
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
+
+Chinese Chinese)
+
+1. 新闻
+
+Facebook
+
+2026/12/10, Thứ năm, 10:43
+
+[VOVWORLD] - 2026年越南国际防务展揭幕
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_10.12_fms_2.jpg" alt="Image 71"></div><p align="center"><em>Image 71</em></p>
+
+12月10日上午，2026年越南国际防务展在河内嘉林机场开幕。以“和平、友谊、合作促发展”为主题的本届展会是重要的防务外交活动，旨在彰显越南和平、以自卫为导向的国防政策，同时增进与国际伙伴之间的相互了解和信任。 2026年越南国际防务展总占地面积近12.4万平方米，较2024年增加约2.4万平方米。来自44个国家的80个国际代表团报名参会，其中包括9个由部长级官员率领的代表团。这是越南第三次举办国际防务展。越南人民军总政治局宣训局副局长阮春水少将表示：“本届展会在规模、内容及组织形式上均有诸多创新。除了展示越南及其他国家先进的国防技术与装备外，展会还将举办丰富多彩的活动，包括研讨会、专题讨论、实地演练、现场演示以及企业商务交流对接会。从而促进专业经验交流、深化合作、推动技术交流，并为国内外国防机构、相关单位及企业拓展合作伙伴关系创造机遇”。 2026年越南国际防务展于12月10日至13日在河内嘉林机场举行。其中，12月12日和13日将向公众开放。
+
+Tag:VOV /VOVWORLD /2026年 /越南 /国际 /防务展 /揭幕
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
+
+Video Player is loading.
+
+Play Video
+
+Play Skip Backward Skip Forward
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 0:00
+
+Loaded: 0%
+
+0:00
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-0:00
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+Picture-in-Picture Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+最新推荐
+
+● 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
+
+● 为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
+
+● 越美共同推动可持续互利贸易
+
+● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
+● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
+
+● 2026年越南工贸部门126家卓越和模范企业获表彰
+
+● 越美结束ART协定谈判
+
+● 越南西宁省第11区人民法院通知书
+
+热点新闻
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
 ### 2026/12/05
 
 *2026-12-15 08:02*
@@ -511,168 +667,6 @@ Tag:VOV VOVWORLD
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 2026年越南国际防务展揭幕
-
-*2026-12-10*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
-
-Chinese Chinese)
-
-1. 新闻
-
-Facebook
-
-2026/12/10, Thứ năm, 10:43
-
-[VOVWORLD] - 2026年越南国际防务展揭幕
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_10.12_fms_2.jpg" alt="Image 71"></div><p align="center"><em>Image 71</em></p>
-
-12月10日上午，2026年越南国际防务展在河内嘉林机场开幕。以“和平、友谊、合作促发展”为主题的本届展会是重要的防务外交活动，旨在彰显越南和平、以自卫为导向的国防政策，同时增进与国际伙伴之间的相互了解和信任。 2026年越南国际防务展总占地面积近12.4万平方米，较2024年增加约2.4万平方米。来自44个国家的80个国际代表团报名参会，其中包括9个由部长级官员率领的代表团。这是越南第三次举办国际防务展。越南人民军总政治局宣训局副局长阮春水少将表示：“本届展会在规模、内容及组织形式上均有诸多创新。除了展示越南及其他国家先进的国防技术与装备外，展会还将举办丰富多彩的活动，包括研讨会、专题讨论、实地演练、现场演示以及企业商务交流对接会。从而促进专业经验交流、深化合作、推动技术交流，并为国内外国防机构、相关单位及企业拓展合作伙伴关系创造机遇”。 2026年越南国际防务展于12月10日至13日在河内嘉林机场举行。其中，12月12日和13日将向公众开放。
-
-Tag:VOV /VOVWORLD /2026年 /越南 /国际 /防务展 /揭幕
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在发布前经过审核 提交评论
-
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-Video Player is loading.
-
-Play Video
-
-Play Skip Backward Skip Forward
-
-Mute
-
-Current Time 0:00
-
-/
-
-Duration-:-:-
-
-Loaded: 0%
-
-0:00:00
-
-Stream Type LIVE
-
-Seek to live, currently behind live LIVE
-
-Remaining Time--:-:-
-
-1x
-
-Playback Rate
-
-Chapters
-
-* Chapters
-
-Descriptions
-
-* descriptions off, selected
-
-Subtitles
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-Audio Track
-
-* default, selected
-
-Picture-in-Picture Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset restore all settings to the default values Done
-
-Close Modal Dialog End of dialog window.
-
-最新推荐
-
-● 永旺集团计划在越南追加20亿美元投资
-
-● 甘肃地震：搜救行动结束
-
-● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
-
-● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
-
-● 2026年越南工贸部门126家卓越和模范企业获表彰
-
-● 越美结束ART协定谈判
-
-● 越南西宁省第11区人民法院通知书
-
-● 2026/12/14
-
-● 越方领导人就甘肃地震灾害向中方致慰问电
-
-● 将越南美术中的胡志明主席形象介绍给国际友人
-
-热点新闻
 
 越南之声对外部
 
@@ -770,9 +764,9 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
-### 2026/12/07
+### 2026/12/11
 
-*2026-12-15 06:15*
+*2026-12-11*
 
 English
 
@@ -825,6 +819,98 @@ Facebook
 Tag:VOV VOVWORLD
 
 ●
+
+黎明兴出席2050年岘港总体规划及2075年愿景公布大会
+
+为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
+
+苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+2026年越南工贸部门126家卓越和模范企业获表彰
+
+查看全部
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
+### 2026/12/10
+
+*2026-12-10*
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+Chinese Chinese)
+
+1. 一周音频
+
+Facebook
+
+2026/12/10, Thứ năm, 20:30
+
+Tag:VOV VOVWORLD
+
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+●
+
+黎明兴出席2050年岘港总体规划及2075年愿景公布大会
+
+为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
 
 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
@@ -1492,6 +1578,210 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
+### 构建多层次、现代化、覆盖全民的社会保障体系
+
+*2026-10-15*
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
+
+Chinese Chinese)
+
+1. 越南新纪元
+
+Facebook
+
+2026/10/15, Thứ năm, 16:30
+
+[VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
+
+享有社会保障是人民的基本权利，是国家和全社会的责任，是对人民和国家未来的直接投资。政策的有效性必须通过社会稳定和人民信任得到充分肯定。
+
+减贫政策成效
+
+在岘港昆江山区乡，戈都族占人口的90%以上。通过有效整合国家目标资金和其他综合资金，扶贫工作取得了许多积极成果。岘港市昆江山区乡人委会主席杜友松表示：“昆江乡受益于三大国家重点项目政策，包括基础设施建设、经济发展和经济模式开发。贫困率年均下降超过5%，体现了党和国家对少数民族的关怀。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/15.10-tsct-am-anh1.jpg" alt="Image 71: 岘港市山区人民获得生猪养殖和畜牧业发展支持"></div><p align="center"><em>Image 71: 岘港市山区人民获得生猪养殖和畜牧业发展支持</em></p>
+
+岘港市山区人民获得生猪养殖和畜牧业发展支持
+
+作为纯农边境乡，西宁省宣平乡将减贫列为重点任务。该乡全面落实了对生计、住房和基本生活条件的扶持政策。仅在卡荣村，大多数村民就拥有稳定的住房。村委会副主任陈伯维表示：“目前，村里有5个贫困户，主要从事农业。今年，政府资助为一个贫困户盖了新房，村民们非常高兴。现在大多数贫困户都有了稳定的住所。至于另外2个近贫困户，地方政府正在寻求其他途径提供帮助。”
+
+投资社会保障就是投资未来
+
+越南的社会保障工作取得了显著成就。减贫、信贷、住房、医疗、教育、就业和灾害救助等方面的政策已成为数百万家庭的坚实依靠。根据越南多维贫困标准，2025年，越南的贫困户率降至1.3%左右，比2024年下降1个百分点。目前，越南有超过9900万人参加了医疗保险（覆盖96.9%的人口），约有250万人领取社会退休福利。
+
+然而，越南拥有超过1700万老年人口，预计到2036年，60岁及以上人口将占总人口的20%以上，这将使越南进入人口老龄化阶段，并对收入、医疗保健和长期护理产生迫切需求。自然灾害、流行病、自动化和劳动力市场波动也带来了新的脆弱性。为了保护民众免受上述风险的影响，国家必须制定正确的政策，并且社会保障体系必须具备预测、应对和及时提供支持的能力。
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=1200&ssl=1&quality=75" alt="Image 72: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了"></div><p align="center"><em>Image 72: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
+
+西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了
+
+8月25日下午，在与政府党委会就社会保障政策落实情况举行的工作会议上，苏林总书记、国家主席强调，落实“不让任何人掉队”精神的成果必须是可验证的。苏林强调：“我们必须建立社会保障档案和中央服务联络点。政府必须抓紧建立国家社会保障数据库，将人口、保险、税收、就业、健康、教育、住房和自然灾害等数据纳入，做好安全和隐私保护。每个公民都应拥有伴其一生的社会保障档案，同时全面评估每个家庭的情况和救助需求。我们必须守好社会保障底线，革新社会救助政策。我们必须审查和整合重叠项目，减少服务点数量，规范核心标准，同时保留地方处理具体问题的空间。救助程度必须根据最低生活水平、物价波动和预算能力进行调整，为遭遇突发状况的人提供及时的额外救助。”
+
+落实该指示，越南政府近日发布了实施计划。该计划概述了具体的行动路线图，并设定了两个战略性时间节点：到2030年，基本建立起多层次、包容性和数字化的社会保障体系，确保所有公民享有最低社会保障；到2045年，该体系将达到高收入发达国家的标准，具备优质服务、可持续的财政资源、透明的实施以及快速应对风险的能力。
+
+社会保障并非短期救助政策，而是可持续的社会基础，巩固减贫目标成果，为越南增强自身能力、实现繁荣发展的愿景注入动力。（完）
+
+Tag:VOV /VOVWORLD /构建 /多层次 /现代化 /覆盖 /全民 /社会 /保障 /体系
+
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-10/14.10_tsqt_am.jpg" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+
+[VOVWORLD] - 10月9日，美国政府与俄罗斯达成协议，将从俄罗斯购买柴油，以缓解燃油价格压力。该协议不仅对能源市场产生重大影响，也被视为俄乌冲突中一个至关重要的地缘政治动向。
+
+<div align="center"><img src="https://vovworld.vn/zh-CN/yuenanxinjiyuan/goujianduocengcixiandaihuafugaiquanmindeshehuibaozhangtixi-2472968.vov5" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-10/TSCT%20AM-anh%201.jpg" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+
+[VOVWORLD] - 10月13日是越南企业家日。越南企业家队伍正发挥决定性作用，成为推动国家向两位数增长目标冲刺突破的核心力量。新的使命不仅要求企业扩大规模，更要求企业家群体革新发展模式，自信地为独立自主的国内经济打造强大的竞争力。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium_watermark/public/2026-10/bq-12.10-tsct-am-anh_2.jpg" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
+
+[VOVWORLD] - 10月11日至15日，越南国会主席陈青敏对中国进行正式访问并共同主持越南国会与中国全国人大联合委员会第二次会议。此访延续两党、两国密切的高层交往，将高层共识化为具体计划、项目和切实合作成果。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-10/10.10-tsqt-am-anh_2.jpg" alt="Image 80"></div><p align="center"><em>Image 80</em></p>
+
+[VOVWORLD] - 欧盟（EU）和中国正努力通过对话为贸易紧张降温，其背景是欧洲急于设法解决对华贸易逆差日益扩大问题，同时希望北京在市场开放或出口限制方面作出更具体的承诺。
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 82"></div><p align="center"><em>Image 82</em></p>
+
+Video Player is loading.
+
+Play Video
+
+Play Skip Backward Skip Forward
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration-:-:-
+
+Loaded: 0%
+
+0:00:00
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time--:-:-
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* default, selected
+
+Picture-in-Picture Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+最新推荐
+
+● 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
+
+● 为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
+
+● 越美共同推动可持续互利贸易
+
+● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
+● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
+
+● 2026年越南工贸部门126家卓越和模范企业获表彰
+
+● 越美结束ART协定谈判
+
+● 越南西宁省第11区人民法院通知书
+
+热点新闻
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
 ### 百年领导与引领未来的胆略
 
 *2026-09-17*
@@ -2076,6 +2366,10 @@ Close Modal Dialog End of dialog window.
 
 热点新闻
 
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
 越南之声对外部
 
 Director: Pho Cam Hoa
@@ -2259,6 +2553,202 @@ Close Modal Dialog End of dialog window.
 ● 越方领导人就甘肃地震灾害向中方致慰问电
 
 ● 将越南美术中的胡志明主席形象介绍给国际友人
+
+热点新闻
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
+### 胡志明市-值得体验的城市
+
+*2026-03-12*
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 56"></div><p align="center"><em>Image 56</em></p>
+
+Chinese Chinese)
+
+1. 探索越南
+
+Facebook
+
+2026/03/12, Thứ năm, 17:45
+
+[VOVWORLD] - 胡志明市不仅以充满活力的生活节奏著称，更凭借深厚的文化底蕴和引人入胜的体验，深深吸引每一位游客。
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_6_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
+
+唤醒文化遗产，转化为智力资产：为胡志明市塑造文化产业特色
+
+在现代化的浪潮中，如何让遗迹、才子弹唱、南方生活方式既得到保护又能创造经济价值？胡志明市的答案是将遗产转化为充满活力的知识产权。作为多种文化思潮与多元社群的交汇点，胡志明市的特色恰恰植根于这种多样性。
+
+据越南科学技术与教育发展研究院副院长黄氏清恒介绍，胡志明市拥有极其丰富的文化底蕴，从中央邮局、滨城市场、堤岸市场，到纵横交错的运河网络，以及关于西贡-嘉定的记忆，碎米饭、面包、咖啡等日常饮食到才子弹唱等都是珍贵的原生元素。通过电影、动画、互动展览或体验式旅游等方式，这些元素能够被开发成具有城市鲜明印记的独特文化知识产权。随着城市空间的不断扩张，胡志明市有机会对接从城市、传统手工艺村到沿海地带及自然生态系统等各类资源，以丰富知识产权体系。
+
+黄氏清恒表示：“我认为，胡志明市不应仅仅将自身定位为一座可供观光遗迹丰富的城市。相反，它需要打造知识产权，让游客想看、想听、想体验、想购买，想再次造访。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_qb_tphcm_6_anh_4.jpg" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
+
+胡志明市拥有从史前时代一直延续至1945年的丰富文化遗产，并辅以独具特色的建筑。在此背景下，博物馆发挥着基础纽带的作用——它们如同“情境数据源”，为创意产业提供源源不断的素材。在胡志明市历史博物馆，遗产不再仅仅是文物的简单陈列，而是被转化为互动式的叙事内容。
+
+胡志明市历史博物馆馆长阮克春诗说：“通常，从博物馆的角度，我们侧重于展示文物、相关内容及其背后的故事。然而，若要打造创意知识产权，则需充分利用这些文物及其纹样等元素，与创作者携手开发新产品，基于技术应用，为公众创造价值。”
+
+为了让遗产在市场中保持活力，电影、音乐、时尚、旅游和科技等领域应整合为紧密衔接的价值链。世英28娱乐公司胡志明市办公室总监银江说：“文化产业产品应满足两项要求。一是持续性，即能够维持三到五年，而非仅仅昙花一现，只存在一两个季度。二是，各种表现形式，如图像、视频等应有机整合为统一的整体，共同助力文化知识产权的构建，而不是作为互不关联、孤立存在的元素。例如，一段历史叙事应通过多种形式的组合，涵盖图像、视频、电视剧，乃至由创意社群创作的内容变得鲜活生动，而非仅仅局限于一张发布后便很快被遗忘的精美图片”。
+
+平阳新城世界贸易中心执行董事黄丁泰玲表示：“从遗产到知识产权的转化过程中，首要任务是甄别出哪些遗产资源具备转化为知识产权的潜力。这一过程需要审慎筛选，并非所有遗产都适合转化为知识产权。我们应采取战略性的方法，每年精选特定的遗产元素，将其转化为战略性文化产品，进而进行开发、商业化运作，并提升至国际层面。唯有如此，才能打造出真正具有价值的知识产权”。
+
+随着文化故事走出博物馆的围墙，迈向影视与数字空间，遗产将成为胡志明市未来发展中可持续的创意资源。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_qb_tphcm_6_anh_3.jpg" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+
+岁末造访胡志明市的游客，都在寻求什么样的体验？
+
+临近年底，来到胡志明市的游客往往热衷于寻求地道的本地体验——比如在堤岸品尝滤袋冲泡咖啡，在滨城市场搜罗街头美食，或是亲手尝试制作越南煎饼。
+
+来自美国的游客乔什在其首次越南之行中，花了不少时间探索当地美食，并在滨城市场尽情购物。他说：“这是我们第一次来越南。在滨城市场，我们买了一些运动鞋，尝了各种各样的美食，还打算去逛逛更多的摊位。这里的食物非常美味新鲜；这与我们在美国习惯的口味有所不同，所以我们需要一点时间来适应。这里的果汁也棒极了——比起美国许多地方，这里果汁的普及程度要高得多。”
+
+同样兴致勃勃的还有来自英国的威尔逊和朋友们，他们对当地的香料以及服务质量印象尤为深刻：“这里的美食非常美味，与我们在家乡习惯吃的完全不同，风味和香料丰富多样。我们喜欢辣味，各种汤粉面也非常好吃，而且肉类选择很丰富。”
+
+据各旅行社介绍，在堤岸品尝华人美食、体验街头咖啡，或者学做春卷等正形成吸引游客的独特本土文化魅力。滨城旅游公司市场与信息技术总监陈芳灵说：“企业不一定非要改变行程，因为胡志明市各景点在步入年末节日季时本身就会焕然一新。例如，年末或临近春节的堤岸，总是呈现出与平日截然不同的氛围，从街道的装饰布置、购物活动，到华人社区的生活节奏与日常起居。”
+
+越南旅游传媒股份公司副总经理范英武说：“游客在胡志明市的体验方式正发生明显转变。除了参观著名地标外，游客越来越倾向于深入探索当地美食、文化、街头艺术、购物以及年末的各类活动与节庆。旅游企业可以将这些活动纳入市区游览行程中，从而丰富游客体验并提升其消费水平。”
+
+除散客外，年末也是会奖旅游的旺季，为城市旅游业的增长注入强劲动力。
+
+从将文化遗产提升为创意资产，到年末独具特色的本土体验，胡志明市正不断彰显其作为一座富有文化底蕴城市的独特魅力。今天的节目到这里就结束了。感谢大家的关注与收听。
+
+Tag:VOV /VOVWORLD /胡志明市 /值得 /体验 /城市
+
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+
+Video Player is loading.
+
+Play Video
+
+Play Skip Backward Skip Forward
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 0:00
+
+Loaded: 0%
+
+0:00
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-0:00
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+Picture-in-Picture Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+最新推荐
+
+● 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
+
+● 为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
+
+● 越美共同推动可持续互利贸易
+
+● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
+● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
+
+● 2026年越南工贸部门126家卓越和模范企业获表彰
+
+● 越美结束ART协定谈判
+
+● 越南西宁省第11区人民法院通知书
 
 热点新闻
 

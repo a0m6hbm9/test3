@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T07:30:24+00:00</updated>
+  <updated>2026-12-15T08:41:56+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,70 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/funeral-for-zac-gibson-killed-in-lockyer-valley-car-crash/107498150</id>
+    <title><![CDATA[Funeral service for 'one in a million' teenager killed in Lockyer Valley crash]]></title>
+    <updated>2026-12-15T08:41:56+00:00</updated>
+    <author>
+      <name>Cindy Wockner and Elly Bradfield</name>
+    </author>
+    <content type="html"><![CDATA[<p>Zac Gibson, one of four teenagers killed in a Lockyer Valley car crash, has been farewelled at an emotional funeral service in Toowoomba with family and friends remembering his cheeky nature.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/funeral-for-zac-gibson-killed-in-lockyer-valley-car-crash/107498150"/>
+    <summary><![CDATA[Zac Gibson, one of four teenagers killed in a Lockyer Valley car crash, has been farewelled at an emotional funeral service in Toowoomba with family and friends remembering his cheeky nature.]]></summary>
+    <category term="Grief"/>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Death and Dying"/>
+    <published>2026-12-15T08:41:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/michael-radomiljac-sentenced-for-rape-choking-partner/107502028</id>
+    <title><![CDATA['Sadistic monster' who raped and choked girlfriend jailed for 'depraved' crimes]]></title>
+    <updated>2026-12-15T08:15:13+00:00</updated>
+    <author>
+      <name>Lauren Smith and Georgia Loney</name>
+    </author>
+    <content type="html"><![CDATA[<p>A 48-year-old WA man is jailed for 13 years after repeatedly physically and sexually assaulting his former partner, with the judge describing him as a "dangerous monster".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/michael-radomiljac-sentenced-for-rape-choking-partner/107502028"/>
+    <summary><![CDATA[A 48-year-old WA man is jailed for 13 years after repeatedly physically and sexually assaulting his former partner, with the judge describing him as a "dangerous monster".]]></summary>
+    <category term="Sexual Offences"/>
+    <category term="Courts"/>
+    <category term="Crime"/>
+    <category term="Assault"/>
+    <published>2026-12-15T08:15:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/coronial-inquest-stuart-highway-fatal-truck-crash-mimbi/107499364</id>
+    <title><![CDATA[Police warned group 'you'll die' 90 minutes before fatal crash, inquest hears]]></title>
+    <updated>2026-12-15T08:14:19+00:00</updated>
+    <author>
+      <name>James Elton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Police warned members of a group drinking by the side of the highway to "get off the road" 90 minutes before a young man's death, an inquest has heard.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/coronial-inquest-stuart-highway-fatal-truck-crash-mimbi/107499364"/>
+    <summary><![CDATA[Police warned members of a group drinking by the side of the highway to "get off the road" 90 minutes before a young man's death, an inquest has heard.]]></summary>
+    <category term="Courts"/>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Rural and Remote Communities"/>
+    <published>2026-12-15T08:14:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/city-of-perth-probe-delayed-people-refuse-interviews/107503468</id>
+    <title><![CDATA[Refusal to cooperate stalls probe into trouble-plagued City of Perth]]></title>
+    <updated>2026-12-15T08:04:14+00:00</updated>
+    <author>
+      <name>Rebecca Trigger</name>
+    </author>
+    <content type="html"><![CDATA[<p>A probe into the trouble-plagued City of Perth has stalled after some people refused to be interviewed by the sector's new watchdog, the ABC can reveal.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/city-of-perth-probe-delayed-people-refuse-interviews/107503468"/>
+    <summary><![CDATA[A probe into the trouble-plagued City of Perth has stalled after some people refused to be interviewed by the sector's new watchdog, the ABC can reveal.]]></summary>
+    <category term="Local Government"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-15T08:04:14+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/vic-big-build-royal-commission-final-2026-hearing-bikie-gangs/107501174</id>
     <title><![CDATA[Big Build program a 'pot of honey' for bikie gangs, expert says]]></title>
@@ -26,7 +90,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/pauline-hanson-feeds-reindeer-guinness/107503146</id>
-    <title><![CDATA[Pauline Hanson feeds Guinness to reindeer]]></title>
+    <title><![CDATA[Aussies warned about giving pets alcohol after Pauline Hanson reindeer 'stunt']]></title>
     <updated>2026-12-15T07:27:09+00:00</updated>
     <author>
       <name>Courtney Gould</name>
@@ -318,59 +382,5 @@
     <category term="Fruit Growing"/>
     <category term="Fruit Crops"/>
     <published>2026-12-15T03:49:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/dave-warner-pat-cummins-usman-khawaja-sandpaper/107502148</id>
-    <title><![CDATA[David Warner criticises 'narrative' as he reveals personal toll of Sandpaper saga]]></title>
-    <updated>2026-12-15T03:27:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Speaking for the first time since he was pulled from Fox Cricket's television coverage, David Warner has revealed the personal toll of the recent rehashing of Sandpapergate.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/dave-warner-pat-cummins-usman-khawaja-sandpaper/107502148"/>
-    <summary><![CDATA[Speaking for the first time since he was pulled from Fox Cricket's television coverage, David Warner has revealed the personal toll of the recent rehashing of Sandpapergate.]]></summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-15T03:27:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/ryan-bayldon-lumsden-trial-google-searches-detailed/107496274</id>
-    <title><![CDATA[Ex-councillor's phone had 'self defence case' search before alleged murder]]></title>
-    <updated>2026-12-15T03:24:57+00:00</updated>
-    <author>
-      <name>Nicholas McElroy</name>
-    </author>
-    <content type="html"><![CDATA[<p>Searches on the phone of a former Queensland councillor charged with the murder of his stepfather included asking how investigators detected "when someone is lying" and "domestic violence self defence case" in the weeks before the alleged killing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/ryan-bayldon-lumsden-trial-google-searches-detailed/107496274"/>
-    <summary><![CDATA[Searches on the phone of a former Queensland councillor charged with the murder of his stepfather included asking how investigators detected "when someone is lying" and "domestic violence self defence case" in the weeks before the alleged killing.]]></summary>
-    <category term="Courts"/>
-    <published>2026-12-15T03:24:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/cervical-cancer-home-screening-option/107500974</id>
-    <title><![CDATA[Australians will soon have access to home testing kits for cervical cancer]]></title>
-    <updated>2026-12-15T03:10:38+00:00</updated>
-    <author>
-      <name>Lucy MacDonald</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australian women and people with a cervix will have access to a home testing option for cervical cancer screening from 2028, which the federal government hopes will increase testing rates.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/cervical-cancer-home-screening-option/107500974"/>
-    <summary><![CDATA[Australian women and people with a cervix will have access to a home testing option for cervical cancer screening from 2028, which the federal government hopes will increase testing rates.]]></summary>
-    <category term="Cervical and Vulval Cancers"/>
-    <published>2026-12-15T03:10:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/coroner-report-missing-person-peter-baggenstos/107501166</id>
-    <title><![CDATA[Sailor probably died days after video message to son, coroner finds]]></title>
-    <updated>2026-12-15T03:05:19+00:00</updated>
-    <author>
-      <name>Bec Pridham</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Swiss sailor sent a video message to his son, laughing and saying he was about to cast off; just days later, he was probably dead, a coroner has found in her report.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/coroner-report-missing-person-peter-baggenstos/107501166"/>
-    <summary><![CDATA[A Swiss sailor sent a video message to his son, laughing and saying he was about to cast off; just days later, he was probably dead, a coroner has found in her report.]]></summary>
-    <category term="Missing Person"/>
-    <published>2026-12-15T03:05:19+00:00</published>
   </entry>
 </feed>

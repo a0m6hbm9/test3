@@ -1,3 +1,43 @@
+### HK to welcome 2027 with largest-ever fireworks display
+
+*2026-12-15 16:11*
+
+added by RTHK
+
+HK to welcome 2027 with largest-ever fireworks display
+
+2026-12-15 HKT 16:11
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881611_1_20261215161143.jpg?w=1200&ssl=1&quality=75" alt="The countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel. Photo: RTHK"></div>
+
+The countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel. Photo: RTHK
+
+The Hong Kong Tourism Board will usher in 2027 with its largest-ever New Year’s Eve fireworks display over Victoria Harbour. The 15-minute show will feature more than 50,000 fireworks across 1.3 kilometres of the harbour, along with a debut robot dance performance and multi-platform live broadcasts. According to the board, the expanded display will be fired from 23 vessels – including additional firing barges and multiple pontoons – arranged in a front-and-rear, double-layer layout. Large high-altitude shells, mid-altitude patterned fireworks, low-altitude fan-shaped bursts and water-surface fireworks will bloom tier by tier over the harbour, set to a newly arranged soundtrack by music producer Chiu Tsang-hei. The display will also highlight “Only in Hong Kong” elements, including Bauhinia fireworks symbolising prosperity and vitality and a debut “Peacock in Full Glory” effect, in which blue and green fireworks unfold in a fan shape. Butterfly-patterned fireworks representing renewal and hope, jellyfish-patterned fireworks and multicoloured bursts will also light up the sky. In addition to the harbour show, countdown light displays will be held at Statue Square in Central and on the façade of the Hong Kong Cultural Centre, while a giant countdown clock will appear on the façade of the Hong Kong Convention and Exhibition Centre. The countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel. Board chairman Peter Lam said the countdown is the end-of-year event that locals and visitors most look forward to. “By combining fireworks, music, lighting and technology, we hope to showcase Hong Kong as a place where East meets West and creativity flourishes,” he said. The board has eight recommended viewing locations on both sides of Victoria Harbour: West Kowloon Cultural District, Hong Kong Cultural Centre piazza, Avenue of Stars, Tsim Sha Tsui promenade, Central Harbourfront, Golden Bauhinia Square, Wan Chai Temporary Promenade and the East Coast Park Precinct.
+
+Edited by Tony Sabine
+
+
+---
+### Hundreds of flights axed as winter bites in China
+
+*2026-12-15 15:50｜Robert Yeap*
+
+added by RTHK
+
+Hundreds of flights axed as winter bites in China
+
+2026-12-15 HKT 15:50
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881609_1_20261215153935.jpg?w=1200&ssl=1&quality=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
+
+A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters
+
+Freezing rain, blizzards, strong winds and plunging temperatures have brought parts of central and eastern China to a halt, forcing hundreds of flight cancellations and closing schools, tourist attractions, railways and highways, local authorities said on Tuesday. That came as the National Meteorological Centre issued alerts for freezing conditions, blizzards and low temperatures. It said parts of Hubei, Hunan and Anhui provinces could see exceptionally heavy snowfall, with precipitation up to 29 millimetres and snow more than 15 cm deep in some locations Heavy snow has already blanketed parts of Shaanxi, Henan, Hubei and Anhui provinces, with some areas expected to experience three to four days of snow in a row – which state media called rare for mid-December Along the middle and lower reaches of the Yangtze River, local authorities have suspended classes and halted rail services. Airports including Wuhan's have reported significant flight cancellations and delays. The China Weather Network warned that a second wave of snow and ice would hit the region from Thursday to Sunday. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
 ### 'Strait of Hormuz remains perilous for shipping'
 
 *2026-12-15 15:24*
@@ -961,51 +1001,5 @@ Australians mark one year since Bondi Beach shooting
 Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters
 
 Flags flew at half-mast as rescuers gathered to pay tribute at the world-famous Bondi Beach on Monday, one year since gunmen opened fire at a Hanukkah festival in Australia's worst mass shooting in decades. Last year's attack, allegedly by a father and son, was one of the worst on Jews worldwide since the October 7, 2023, killings by Hamas in Israel. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens were wounded. An elderly woman became the 16th victim last month, dying from complications linked to her wounds. One year on and the shooting still stirs widespread anger over the failure to shield Jewish Australians from harm. "There's still an element of disbelief," Alex Ryvchin of the Executive Council of Australian Jewry said. "In our hearts you still can't quite believe it happened." On Friday, a high-powered royal commission tasked with investigating the shooting will lay down its final report – likely reigniting debate over antisemitism, tolerance and what the security services could have done to prevent the attack. Flags flew at half-mast at dawn Monday on Bondi Beach, where hundreds of surf lifesavers – whose members are credited with rescuing dozens of people in the immediate aftermath of the shooting – gathered in a moment of unity. Lifesavers embraced and stood arm in arm before taking to the sea, oars raised in tribute to those who lost their lives a year ago. Later in the day, "A Moment for Bondi" will see communities hold a minute of silence at 6.42 pm local time – the moment the first shots rang out. The minute of silence is expected to be observed nationally. One year since the shootings, the country's spy agency warned there is a persistent threat to Jewish people in Australia and a risk of "copycat" attacks. One of the alleged gunmen, Sajid Akram, was shot and killed by police during the assault. His son Naveed, an Australian-born citizen who remains in prison, has been charged with terrorism and multiple counts of murder and attempted murder. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Man U misery continues as Arsenal end winless run
-
-*2026-12-14 07:25*
-
-Manchester United's miserable season hit a new low in a 2-1 defeat against relegation rivals Crystal Palace, while...
-
-added by RTHK
-
-Man U misery continues as Arsenal end winless run
-
-2026-12-14 HKT 07:25
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881397_1_20261214072005.jpg?w=1200&ssl=1&quality=75" alt="Manchester United plunged deeper into relegation after falling to Crystal Palace in a bottom of the table clash. Photo: Reuters"></div>
-
-Manchester United plunged deeper into relegation after falling to Crystal Palace in a bottom of the table clash. Photo: Reuters
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881397_2_20261214072005.jpg?w=1200&ssl=1&quality=75" alt="Arsenal ended a six-match winless streak across all competitions with a 4-1 home victory over Bournemouth. Photo: Reuters"></div>
-
-Arsenal ended a six-match winless streak across all competitions with a 4-1 home victory over Bournemouth. Photo: Reuters
-
-Manchester United's miserable season hit a new low in a 2-1 defeat against relegation rivals Crystal Palace, while Premier League leaders Arsenal pummelled Bournemouth 4-1 to end their winless run on Sunday. United were beaten for the fourth time in Mauricio Pochettino's seven games in charge as Palace forward Jean-Philippe Mateta struck twice at Selhurst Park. Last weekend's game against Coventry – United's first league victory since August – was delayed by over 90 minutes after protesting fans refused to let the team bus leave the training ground to travel to Old Trafford. That was embarrassing enough for the 20-time English champions, but losing to bottom-of-the-table Palace is the nadir of United's troubled campaign, which saw Michael Carrick sacked in November. United are languishing in 19th place, two points from safety and above Palace only on goal difference as they struggle to avoid relegation for the first time since 1974. Pochettino's moribund team wasted a series of early chances, with Joshua Zirkzee guilty of an especially bad miss. Palace made United pay in the 35th minute when Yeremy Pino picked out Dario Osorio's run and he crossed for Mateta to poke home on the stretch from six yards. United have conceded in each of their last 18 matches in all competitions, their longest run without a clean sheet since a streak of 22 that ended in February 1964. Their defensive woes surfaced again in the 59th minute as Ayden Heaven made a horrendous mistake, dozing in possession before being robbed by Osorio, who teed up Mateta for a powerful finish from 12 yards. Bryan Mbeumo reduced the deficit with a tap-in after 81 minutes, but it was too late to save crisis-torn United. It doesn't get any easier for United next weekend when they travel to champions Arsenal. "We need to believe. Today we didn't win because we were not clinical enough but I think the team was much better than Palace," Pochettino said. "In football that doesn't count. You need to be clinical and score more goals than the opponent." Arsenal went into their game against Bournemouth without a victory in six games in all competitions, a run that culminated in a sobering 4-2 home defeat by Real Madrid in midweek. But Kai Havertz and captain Martin Odegaard scored penalties and further goals from Bruno Guimaraes and Odegaard underlined Arsenal's dominance. "I think the result is a consequence of what happened in the last few days, the defeat we had against Real Madrid," Gunners boss Mikel Arteta said. "We knew the reason it happened and that's big credit to the players. They took ownership and really wanted to do something." Havertz put Arsenal ahead from the penalty spot in the ninth minute after Christos Tzolis was tripped by Tyler Adams. Bournemouth were level in the 32nd minute, courtesy of a diving header by defender James Hill. Arsenal were handed another penalty early in the second half after a VAR review, with Adams again the culprit, this time for a foul on Riccardo Calafiori. Odegaard slammed the spot-kick low into the bottom corner. Guimaraes poked home from close range for the third and Odegaard fired low past Djordje Petrovic to seal the rout. Arsenal, trying to win successive English titles for the first time since the 1930s, are six points clear of second-placed Manchester City, who drew 3-3 with Chelsea on Saturday. Brighton broke their top-flight scoring drought, seeing off Everton 2-1 at the Amex Stadium to climb above Liverpool to third place. Pascal Gross and Charalampos Kostoulas netted for Brighton and Tyler Dibling's first goal for Everton couldn't stop the Seagulls earning their first league win since November 8. Aston Villa humbled Midlands rivals Coventry 6-0 on their own turf in the late afternoon kick-off. Nicolas Jackson scored a hat-trick, substitute Alysson found the net twice and Johan Manzambi was also on the scoresheet. Sunderland and Nottingham Forest shared a 2-2 draw at the Stadium of Light. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Former Canadian PM Paul Martin dies at 88
-
-*2026-12-14 07:17*
-
-added by RTHK
-
-Former Canadian PM Paul Martin dies at 88
-
-2026-12-14 HKT 07:17
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881395_1_20261214071756.jpg?w=1200&ssl=1&quality=75" alt="Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters"></div>
-
-Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters
-
-Former Canadian Prime Minister Paul Martin, who eliminated the country’s federal deficit as finance minister and helped create the Group of 20, has died. He was 88. Martin died of natural causes at 2.30 pm ET on Sunday, surrounded by his family, said Lucie Santoro, a spokesperson for the Martin Family Initiative, a non-profit organisation founded by the former prime minister. "With deep sadness, we wish to confirm the passing of our father, Canada's twenty-first prime minister," a statement from his family said. "Together, we said our goodbyes as a family alongside our mother Sheila, his loved and loving wife of 61 years," it said. A private ceremony will be held for the family and public arrangements will be shared in due course, the statement said. Martin succeeded fellow Liberal Jean Chrétien in December 2003 after a feud that divided their party. He served just over two years as prime minister, and his government legalised same-sex marriage nationwide in 2005. As finance minister, Martin took on a federal deficit that stood at nearly 6 percent of Canada’s economy in 1993. The country posted its first surplus in nearly three decades in 1997-98. “Much of the fiscal strength Canada relies on today rests on foundations Paul Martin helped lay,” Prime Minister Mark Carney said in a statement. Chrétien defeated Martin for the Liberal leadership in 1990 and later made him finance minister. Their feud divided the party before Martin succeeded Chrétien. Martin ordered a public inquiry into a scandal over federal spending to promote Canadian unity in Quebec. The Liberals lost their parliamentary majority in 2004 and were defeated by Stephen Harper’s Conservatives in 2006. Martin helped launch the G20 in 1999 as a forum for finance ministers and central bankers from industrialised and emerging economies and served as its first chair. The group began meeting at the leaders’ level during the 2008 global financial crisis. Martin ran Canada Steamship Lines before entering Parliament in 1988. He is survived by his wife, Sheila, and their three sons. (Agencies)
 
 Edited by Cecil Wong

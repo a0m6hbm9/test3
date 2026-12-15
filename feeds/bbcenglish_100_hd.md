@@ -46,11 +46,19 @@ BBC Newsnight organised for the two survivors of abuse to meeting and talk in Pa
 
 
 ---
-### Pay growth fails to outstrip price rises for first time in more than three years
+### Dangerous AI incident could be weeks away, warns PM
 
-*2026-12-15 07:42*
+*2026-12-15 08:33*
 
-Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
+Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.
+
+
+---
+### Car finance compensation scheme abandoned after watchdog errors
+
+*2026-12-15 08:29*
+
+Drivers will now have to go to individual lenders to get compensation instead of a central scheme.
 
 
 ---
@@ -62,6 +70,14 @@ The legendary philanthropist's wife gets $100m and each of his three children wi
 
 
 ---
+### Pay growth fails to outstrip price rises for first time in more than three years
+
+*2026-12-15 08:44*
+
+Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
+
+
+---
 ### Some UK defence capabilities will soon be at lowest point, military chief warns
 
 *2026-12-14 19:37*
@@ -70,27 +86,11 @@ Air Chief Marshall Sir Richard Knighton said there would be "gaps" as old equipm
 
 
 ---
-### Equality body says it will not take action against Greens over 'Zionism is racism' motion
-
-*2026-12-15 00:47*
-
-The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
-
-
----
 ### Town's entire police force resigns after 70-year-old woman tasered in traffic stop
 
 *2026-12-15 00:25*
 
 A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.
-
-
----
-### Two men guilty of killing teenage girl in row over boy
-
-*2026-12-14 17:36*
-
-Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
 
 
 ---
@@ -110,7 +110,7 @@ Burnham's first meeting with Xi seemed to signal that Britain is ready for a mor
 
 
 ---
-### 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
+### 'I got a £25 dessert for £2.87': How to save on Christmas dinner with yellow sticker items
 
 *2026-12-15 00:55*
 
@@ -134,19 +134,19 @@ Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stor
 
 
 ---
-### 'I felt cursed': How vocal struggles shaped SOAK's most personal record
+### The teen sprinter whose unusual style went viral
 
-*2026-12-15 01:04*
+*2026-12-15 06:32*
 
-Following their third album in 2022, serious vocal problems left SOAK feeling "cursed" and delayed their next release by two years.
+Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
 
 
 ---
-### A schoolboy killed a girl, then was declared insane. Her mum is suing for answers
+### A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing
 
 *2026-12-14 23:08*
 
-Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.
+Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.
 
 
 ---
@@ -182,27 +182,27 @@ The prominent Brazilian Indigenous leader first took his Amazon advocacy to the 
 
 
 ---
+### Two men guilty of killing teenage girl in row over boy
+
+*2026-12-14 17:36*
+
+Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
+
+
+---
+### Equality body says it will not take action against Greens over 'Zionism is racism' motion
+
+*2026-12-15 00:47*
+
+The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
+
+
+---
 ### Russia confirms Christmas and New Year ceasefires in Ukraine
 
 *2026-12-14 16:23*
 
 If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
-
-
----
-### Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack
-
-*2026-12-14 22:25*
-
-Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.
-
-
----
-### Ukrainian man jailed for Islamophobic attacks on east London mosques
-
-*2026-12-14 16:49*
-
-Illia Bilyk told police a Russian speaker recruited him on Telegram and paid him for spraying graffiti.
 
 
 ---
@@ -230,19 +230,11 @@ Richard Curtis brings the romcom to the natural world.
 
 
 ---
-### A 'weird' and 'chaotic' Premier League - low quality or harder than ever?
+### Is unpredictable Premier League low on quality or harder than ever?
 
 *2026-12-14 23:10*
 
 Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
-
-
----
-### The teen sprinter whose unusual style went viral
-
-*2026-12-15 06:32*
-
-Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
 
 
 ---
@@ -262,7 +254,7 @@ Hull climb to sixth in the Premier League after capitalising on two first-half e
 
 
 ---
-### How positions are losing meaning in modern football
+### The weird and wonderful phenomenon of 'positionless' players
 
 *2026-12-15 07:03*
 
@@ -278,8 +270,8 @@ Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at th
 
 
 ---
-### Who has made Troy's Premier League team of the week?
+### Ex-England batter Trott appointed Bangladesh coach
 
-*2026-12-14 23:05*
+*2026-12-15 08:15*
 
-After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
+Bangladesh name former England batter Jonathan Trott, who left his role with England Lions after three months, as their head coach.

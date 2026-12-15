@@ -146,7 +146,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 14:00 2026年12月15日 星期二
+中国时间 16:40 2026年12月15日 星期二
 
 2026年12月15日 10:00
 
@@ -164,7 +164,7 @@ Video Player is loading.
 
 Current Time 0:00
 
-Loaded: 0.00%
+Loaded: 0.30%
 
 00:00
 
@@ -490,17 +490,21 @@ Your feedback will be used to help improve Google Translate
 
 
 ---
-### 中国入世25年刚过，美国携手多国呼吁世界贸易组织提高透明度
+### 共和党众议员致函美商务部长，要求调查中国金融科技公司百富环球
 
-*2026-12-14 21:47*
+*2026-12-14 22:21*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/a/ustr-calling-for-greater-transparency-at-wto-20261214/8234969.html" alt="Image 3: 16x9 Image"></div><p align="center"><em>Image 3: 16x9 Image</em></p>
+<div align="center"><img src="https://www.voachinese.com/a/moolenaar-and-republican-colleagues-call-for-investigation-of-china-based-fintech-firm-pax-technology-20261212/8234988.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
@@ -518,15 +522,127 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+共和党众议员致函美商务部长，要求调查中国金融科技公司百富环球
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 16:09 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月15日 06:21
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/601e4c14-1b43-494c-0dc9-08df3efe32e2_w1023_r1_s.jpeg?w=1200&ssl=1&quality=75" alt="Image 9: 资料照片：美国国会大厦(2026年12月4日)"></div><p align="center"><em>Image 9: 资料照片：美国国会大厦(2026年12月4日)</em></p>
+
+资料照片：美国国会大厦(2026年12月4日)
+
+众议院中国问题特设委员会主席约翰·穆勒纳尔(John Moolenaar)与另外七名共和党众议员星期一(12月14日)致函美国商务部长霍华德·卢特尼克(Howard Lutnick)，要求对总部在中国的金融科技公司PAX Technology构成的国家安全风险展开调查。
+
+众议员们在信中要求美国商务部对PAX Technology及其关联方的交易启动调查，以确定这些交易是否对美国国家安全或关键基础设施构成过度或不可接受的风险。议员们还要求商务部与财政部、司法部及国土安全部协调，对相关的技术和调查结论进行评估，并确定是否应采取适当的风险缓解措施。
+
+PAX Technology的母公司是百富环球科技有限公司(PAX Global Technology Limited)，这是全球最大的售货点终端支付设备的制造商。
+
+议员们指出，百富环球科技的运营总部位于中国深圳，主要提供销售终端设备及基于云端的终端管理软件，其全球设备出货量已超过1.17亿台。这封信函说，尽管百富环球科技在百慕大注册并于香港联合交易所上市，但其企业架构显示，其最大的最终受益所有人仍是位于中国的母公司--高阳科技(中国)有限公司。信中提到，一份2026年的季度报告显示，该公司因“研发自主开发软件产品”而获得了中华人民共和国的政府补助。此外，根据中国财政部、国家税务总局、国家发展和改革委员会及工业和信息化部联合发布的一份通知，百富环球旗下全资子公司百富计算机技术(深圳)有限公司(Pax Computer Technology (Shenzhen) Co.)在获得“高新技术企业”认定后，得以享受优惠税率。
+
+议员们在信中提到了该公司过去出现的法律问题 ，包括该公司在佛罗里达州的一处设施2021年曾被联邦当局突击搜查，搜查之前美财政部发现该公司设施被用来向中国传输规模不同寻常的数据包。此外，议员们还说，美军基地和国会大厦发现并移除了这些设备，以减缓网络风险。 除了来自密歇根州的穆勒纳尔众议员外，在这封信上签名的共和党众议员还有来自弗吉尼亚州的本·克莱恩(Ben Cline)、来自德克萨斯州的迈克尔·克劳德(Michael Cloud)、来自佐治亚州的克莱·富勒(Clay Fuller)、来自俄亥俄州的沃伦·戴维森(Warren Davidson)、来自北卡罗来纳州的帕特·哈里根(Pat Harrigan)、来自阿拉巴马州的加里·帕默尔(Gary Palmer)以及来自印第安纳州的杰斐逊·施里夫(Jefferson Shreve)。
+
+克莱恩曾联袂穆勒纳尔等共和党众议员在今年5月推出《军人数据隐私与安全法案》(Servicemember Payment Data Privacy and Security Act)，要求战争部进行检查并从军事设施移除所有百富设备。该法案条款被纳入众议院今年9月通过的《国防授权法案》(NDAA)。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+
+---
+### 中国入世25年刚过，美国携手多国呼吁世界贸易组织提高透明度
+
+*2026-12-14 21:47*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/ustr-calling-for-greater-transparency-at-wto-20261214/8234969.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 中国入世25年刚过，美国携手多国呼吁世界贸易组织提高透明度
 
@@ -536,13 +652,13 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 13:58 2026年12月15日 星期二
+中国时间 16:40 2026年12月15日 星期二
 
 * 郑裕文
 
 2026年12月15日 05:47
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6f47b877-bd97-404b-a341-b2524f7ef898_cx0_cy3_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 资料照片：在日内瓦的世界贸易组织(WTO)总部标志。(2024年2月5日)"></div><p align="center"><em>Image 8: 资料照片：在日内瓦的世界贸易组织(WTO)总部标志。(2024年2月5日)</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6f47b877-bd97-404b-a341-b2524f7ef898_cx0_cy3_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 资料照片：在日内瓦的世界贸易组织(WTO)总部标志。(2024年2月5日)"></div><p align="center"><em>Image 9: 资料照片：在日内瓦的世界贸易组织(WTO)总部标志。(2024年2月5日)</em></p>
 
 资料照片：在日内瓦的世界贸易组织(WTO)总部标志。(2024年2月5日)
 
@@ -604,9 +720,17 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -660,7 +784,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 13:57 2026年12月15日 星期二
+中国时间 16:35 2026年12月15日 星期二
 
 * 美国之音
 
@@ -1076,7 +1200,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 13:30 2026年12月15日 星期二
+中国时间 16:40 2026年12月15日 星期二
 
 * 美国之音
 
@@ -1154,6 +1278,62 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-14 18:04*
 
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/a-japanese-man-who-was-jailed-by-china-for-spying-arrives-home-after-serving-his-sentence-20261214/8234867.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+因间谍罪在中国入狱服刑三年半的日本男子刑满获释后回到日本
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 16:40 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月15日 02:04
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/055c2a97-6ea6-4a88-aa3d-fb00abcd1d05_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 资料照片：在中国杭州举行的第19届亚运会闭幕式上，中国和日本的国旗在亚运会主办权交接仪式期间飘扬；日本是下一届亚运会的主办方。(2023年10月8日)"></div><p align="center"><em>Image 9: 资料照片：在中国杭州举行的第19届亚运会闭幕式上，中国和日本的国旗在亚运会主办权交接仪式期间飘扬；日本是下一届亚运会的主办方。(2023年10月8日)</em></p>
+
+资料照片：在中国杭州举行的第19届亚运会闭幕式上，中国和日本的国旗在亚运会主办权交接仪式期间飘扬；日本是下一届亚运会的主办方。(2023年10月8日)
+
 日本驻华大使金杉宪治(Kenji Kanasugi)星期一(12月14日)证实，一名在中国因间谍罪名被定罪的日本男子，在三年半有期徒刑服刑期满后于星期一获释，并立即回到日本。他还表示，对该男子直到刑期届满才获释表示“深感愧疚”
 
 该男子的身份尚未对外公开，但是金杉宪治在星期一举行的记者会上表示，该男子抵达日本时身体状况良好，并表示能平安归来，“由衷地松了一口气”。
@@ -1191,6 +1371,46 @@ Your feedback will be used to help improve Google Translate
 中国外交部发言人郭嘉昆在星期一举行的例行记者会上曾简短回应日本男子刑满获释的相关问题。“中国是法治国家，依法查处违法犯罪活动。”郭嘉昆说。
 
 由于中日政治、经济和外交关系恶化以及在中国因涉嫌间谍罪被捕判刑的风险已经迫使一些日本公司撤资和一些日本商人回国。日本帝国数据银行(Teikoku Databank)9月28日发布的调查显示在华经营的日本企业数量较2012年的峰值减少近30%，仅过去两年就下降了22%。
+
+打印
+
+This item is part of
+
+* #### 日中两国就《联合国宪章》的“敌国条款”再度交锋 * #### 一名在华韩国人因涉嫌间谍罪被捕，成为首位被控触犯新版《反间谍法》的韩国人 * #### 中国证实被捕日企高管已被起诉 罪名是间谍罪 * #### 日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件 * #### 美日英加等13国发表联合声明，对中国人权状况日益恶化和跨境镇压手段升级表示担忧 * #### 东京月台命案激起日本民愤，专家：日中关系或已无改善可能 * #### 日本驳斥中方“侵权挑衅”指控 称紧急出动战机应对中国军机
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -1351,6 +1571,130 @@ VOA快讯
 打印
 
 This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+
+---
+### 以色列新政府表决对10月7日恐怖袭击事件启动调查
+
+*2026-12-14 16:40*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/israel-s-new-govt-votes-to-open-inquiry-into-october-7-terror-attack-20261214/8234814.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+以色列新政府表决对10月7日恐怖袭击事件启动调查
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 16:40 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月15日 00:40
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/70673895-1a91-4341-99ed-08df3efe2be5_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 以色列总理艾森科特抵达以色列议会。(2026年12月14日)"></div><p align="center"><em>Image 9: 以色列总理艾森科特抵达以色列议会。(2026年12月14日)</em></p>
+
+以色列总理艾森科特抵达以色列议会。(2026年12月14日)
+
+以色列新政府经过投票，决定对围绕2023年10月7日哈马斯领导的恐怖袭击事件的安全失误展开独立调查。在那次针对以色列的恐怖袭击事件中，有1200人遭到杀害并有大约251人被劫为人质。
+
+新总理加迪·艾森科特(Gadi Eisenkot)星期一(12月14日)说：“我们无法抹去过去的失败，我们无法抹去战争的痛苦。然而，我们能够对我们的过去和未来负起责任。” 艾森科特于当地时间12月10日晚宣誓就职，取代执政长达19年之久的本雅明·内塔尼亚胡(Benjamin Netanyahu)。
+
+曾任以色列国防军参谋长的艾森科特竞选时主张对10月7日的恐怖袭击启动调查。这是以色列历史上最严重的单次恐怖袭击。这位新总理还在以色列对加沙的军事进攻期间失去了一个儿子。
+
+他在X平台发表声明说：“太长时间以来，我们始终有着问号。太长时间以来，死难者的家人、曾经被囚的幸存者和他们的家人以及全体以色列人民始终有着尚未愈合的伤口。”
+
+将对袭击展开调查的委员会旨在一年之内提供初步结论，并在两年之内作出全面结论。
+
+10月7日袭击事件发生时担任总理的内塔尼亚胡在任期间驳回了反对派提出的建立独立调查委员会的要求。他争辩说，由最高法院院长任命的委员会缺乏广泛的公众支持。2025年11月，内塔尼亚胡政府提议另立委员会，其使命和成员由政治人物决定，不过在他离任前，那项措施尚未落实。
+
+在星期一批准展开调查之前，内塔尼亚胡的利库德集团称这是“带有偏见的政治委员会，其结论事先就已得出。”
+
+艾森科特说：“依法建立一个独立和专业的国家调查委员会是开始提供答案的最佳途径，是学到教训并防止另一次灾难的最可靠途径。”
+
+内塔尼亚胡拒绝接受新的委员会，称其为“结论预先设置好的政治粉饰委员会”。星期一，他在议会的一个利库德派系会议上发言时说，调查应由所有各方都认可的一名法官来领导。
+
+上星期，以色列议会批准了由亚沙尔党领袖艾森科特领导的联盟政府，并为他举行宣誓仪式，出任这个犹太国家的新总理。
+
+有120个成员的议会以58票对50票批准了艾森科特的政府，使其成为以色列政治体系中罕见的少数党政府。他的政府依靠阿拉伯人主导的政党共同名单的11名成员投下弃权票才获得了议会的批准。
+
+打印
+
+This item is part of
+
+* #### 以色列新总理宣布将对2023年哈马斯袭击时以方安全失误展开调查 * #### 贝森特财长：美国对伊朗的封锁切断了其对最大客户中国的石油出口 * #### 以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台 * #### 以色列媒体：中间派亚沙尔党领袖艾森科特与正统派犹太教政党达成协议，出任总理的机会增大
 
 关闭
 
@@ -2280,62 +2624,6 @@ This item is part of
 
 *2026-12-14 20:59*
 
-Powered by Translate
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
-
-下一页
-
-关闭 上一页 下一页
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/a/taiwan-says-us-military-exchanges-form-cornerstone-of-regional-peace-20261214/8234961.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
-
-Print Options:
-
-* - [x] 图片 * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] 评论
-
-取消 打印
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-台湾防长顾立雄：台美军事交流是维护印太和平的“基石”
-
-分享
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-VOA快讯
-
-中国时间 9:03 2026年12月15日 星期二
-
-* 美国之音
-
-2026年12月15日 04:59
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d17837c1-53c0-4813-42d4-08de54e55770_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 2025年7月10日，在台湾举行的实弹演习中，台湾士兵在美国制造的M1A2T艾布拉姆斯坦克前拍照。"></div><p align="center"><em>Image 9: 2025年7月10日，在台湾举行的实弹演习中，台湾士兵在美国制造的M1A2T艾布拉姆斯坦克前拍照。</em></p>
-
-2025年7月10日，在台湾举行的实弹演习中，台湾士兵在美国制造的M1A2T艾布拉姆斯坦克前拍照。
-
 台湾国防部长顾立雄星期一(12月14日)在二十国集团(G20)高峰会开幕之时表示，台美军事交流是维护区域和平的“基石”。
 
 台湾立法院外交及国防委员会星期一开会审查明年度中央政府总预算案国防部主管收支的公开部分，而顾立雄前往立法院备询。
@@ -2373,46 +2661,6 @@ VOA快讯
 但是，历届美国政府也会强调，对台军售是美国法律的要求，而且美国对台军售的质和量部分取决于中国方面对台湾军事威胁程度的大小。特朗普政府一再重申，不支持台独，反对两岸任何一方单方面改变现状，同时呼吁两岸通过对话，和平化解分歧。
 
 台湾总统赖清德执政两年多来多次呼吁与北京进行不预设前提、对等和有尊严的对话。但是北京将他视为“顽固的台独分子”，并对他的对话呼吁始终置之不理。
-
-打印
-
-This item is part of
-
-* #### 立委赴中修法纳管遭挡1447次 台湾国会三党在吵什么？ * #### 迈阿密特习会前瞻：美中或就涉台红线各自表态 * #### 台湾空军首批美制MQ-9B无人机接装，专家：掌握台海周边动态的关键利器 * #### 美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯 * #### 美两党参议员促特朗普政府在G20特习峰会前落实对台安全援助、通报军售案 * #### 台湾抗议南非将台湾列为“中国台湾”，外长强调决不接受“矮化台湾主权地位”行为
-
-关闭
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -3164,7 +3412,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 15:15 2026年12月15日 星期二
+中国时间 16:40 2026年12月15日 星期二
 
 * 斯洋
 
@@ -3224,15 +3472,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 
 ---
@@ -4580,9 +4828,59 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 美台海关执法人员举行研讨会，合作打击跨国犯罪
 
-*2026-11-23 16:17｜美国之音*
+*2026-11-23 16:17*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261205171717im_/https:/gdb.voanews.com/236d7d86-351c-4ab5-e4be-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpeg?w=1200&quality=75" alt="美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。"></div><p align="center"><em>美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。</em></p>
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/us-and-taiwan-customs-enforcement-officers-hold-seminar-to-combat-smuggling-20261123/8226948.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+VOA快讯
+
+中国时间 16:40 2026年12月15日 星期二
+
+* 美国之音
+
+2026年11月24日 00:17
+
+美台海关执法人员举行研讨会，合作打击跨国犯罪
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/236d7d86-351c-4ab5-e4be-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpeg?w=1200&ssl=1&quality=75" alt="Image 8: 美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。"></div><p align="center"><em>Image 8: 美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。</em></p>
+
+美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。
 
 美国国土安全调查局(HSI)证实与台湾关务署共同主办了一次反走私研讨会。国土安全调查局表示，美台正在共同努力打击跨国犯罪并加强地区安全。
 
@@ -4598,7 +4896,33 @@ Your feedback will be used to help improve Google Translate
 
 国土安全调查局在帖文中说：“20年来，美国与台湾共同努力，保护我们的社区并加强地区安全。我们期待在今后的岁月里继续加强这一牢固的伙伴关系！”
 
-標籤：印太、法律、台湾、每日要闻
+打印
+
+This item is part of
+
+* #### 台外长林佳龙访德州会美政要，推Taiwan Tower打造双向投资一站式平台 * #### 美台签署备忘录启动“台湾学人”项目让联邦雇员在台政府部门工作 * #### 台湾国防部高官参加美台国防工业会议，吁美台军工业合作建立印太非红供应链 * #### 台湾海巡署接获美Shield AI首架制垂直起降无人机，加强海域态势感知 * #### 一文看懂：台湾参与阿拉斯加天然气项目 能源交易背后有哪些考量？ * #### 台湾驻美代表处举办“双十酒会”，俞大㵢、蓝莺确认美台牢固关系 * #### 特习会后，台湾驻美代表未见美国对台政策发生变化 * #### 美战争部官员据报将进驻台湾国防部，台防长：美台交流越趋紧密，细节不宜公开
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
 
 
 ---

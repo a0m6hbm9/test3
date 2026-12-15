@@ -1,3 +1,49 @@
+### 2027起教召改每年1召、每次14天 各項實施細節一次看
+
+*2026-12-15 15:38｜更新：2026-12-15 15:38｜洪詩宸*
+
+國防部日前宣布自明（2027）年起實施教召新制，改為連續4年每年召訓1次、每次14天，並於今（15）日召開記者會，進一步說明相關細節。新制教召如何選出召集人員？教召訓練內容與過往有何不同？被教召者會有哪些補償措施？
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304973/conversions/evQP5Cf8UvFL8qiaDO3KSLTng3X5ZWkQH2Kmy5cl-cover_lg.webp?w=800&ssl=1&quality=75" alt="國防部宣布於2027年起推動教召新制。"></div><p align="center"><em>國防部宣布於2027年起推動教召新制。</em></p>
+
+國防部日前宣布，自明年起實施教召新制，改為連續4年每年召訓1次、每次14天，並於15日召開記者會說明教召新制細節。
+
+國防部發言人孫立方中將指出，教召是確保國防安全、維持台海和平的重要基石，並非口水戰的攻防素材，國防部十分重視近期社會上的討論，希望能藉記者會回應民眾相關疑問。
+
+根據國防部說明，2027年起教召將改採固定編組，頻率從原先2年1召改為連續4年每年1召，每次教召演訓期間為14天。
+
+國防部強調，14天教召與實戰化訓練都是經過試行延續的制度，非本次新增制度，但原先每2年施訓1次的頻率，因間隔較長，不易累積訓練成果，因此才在「召訓天數」、「召訓次數」與「召集年限」不改變的情形下進行本次調整。
+
+國防部也說明教召選員標準，是作戰單位提出作戰需求後，由系統根據召員專長、階級、退伍年限與召訓紀錄等進行媒合，並非隨機抽籤選定。
+
+國防部強調，所有選員流程都是由系統處理，動員官不會參與動員編成，並非坊間傳言的「從舊名冊複製貼上」。
+
+全民防衛動員署副署長吳來益則補充後備軍人選員的優先順序，第1優先是指名申請，其次是主戰部隊的編實動員，排序第3為後備部隊的編實動員，最後才是戰耗梯隊，選員補充方式也是依這個優序實施。
+
+固定編組指的是後備軍人依個人專長與部隊需求進行單位編制後，未來就會固定在該單位進行召訓，讓同單位召員能夠培養作戰默契，縮短戰力恢復與訓練的間隔，例如某召員被召訓到269旅，未來4年都會在269旅進行施訓。
+
+而召員完成4次教召訓練後，即會解除選充編管，不會再被召訓第5次，留下的單位空缺次年起即由新召員遞補。
+
+針對固定編組的選充方式，可能會導致部分召員出現跨縣市召集情形，國防部對此表示，會提供召員乘車票證供報到使用。
+
+但吳來益也坦言，目前仍無法提供召員高鐵票證，但已在研議從戰鬥部隊加給等津貼進行補償；此外，若受召人員在本島上班，但被教召至離島，只要提出工作證明，就可以實支實銷方式申報交通費用。
+
+國防部表示，2022年開始實施《後備軍人召集優待條例》，內容除要求雇主在召員教召期間必須給予公假、薪資照給外，也提供企業租稅優惠，即員工在教召期間，雇主原本應給付的薪資，得以薪資金額150%從當年所得稅額中減除，保障後備軍人應召權益與減輕雇主與企業負擔。
+
+吳來益表示，除既有措施外，正研擬依據召員受召單位的不同性質，分別提供第一、二、三類加給津貼。
+
+吳來益說明，各接訓單位的教召訓練流路，是根據各單位年度戰演訓任務排定，由於每年排定的期程未盡相同，因此全動署規劃， 每年12月上網公告 「次年度教育召集訓練流路」供民眾查詢，並在 12月下旬寄發動員召集預告書 ，先行通知預告受召的人員，以利民眾及早規劃召訓期間前後的工作與生活。
+
+若民眾被召訓4次後，系統就會主動解除編管，不會被召訓第5次；若後備軍人對召訓次數有疑義，可向各縣市後備指揮部查詢，若經確認資料有錯誤，將依規定更正處理。
+
+國防部說明，為因應出國或因公參加考試等短期事故，受召人員可申請核免該次教召，但必須在事故原因消失後，自選年度內同類型、同專長的其他召訓梯次參與，被核免的教召也不會列入召訓次數計算。
+
+針對於記者提問，台積電工程師疑似不會被教召，是否有公平性問題？吳來益回應，現行「後備軍人召集規定」中，設有緩召、逐次召集及儘後召集等規範，包含軍需產業與國防相關人員，皆會被優先列入緩召或儘後召集名單。
+
+吳來益強調，戰時動員需求不是只有主戰部隊而已，其他相關的軍需工業、國防科技等，也都要能同步支援，這是國家整體動員準備方案考量。
+
+
+---
 ### 【島在現場】 航空城徵收期限將屆，仍有居民未安置｜2026.12.15
 
 *2026-12-15 14:34｜更新：2026-12-15 14:34｜賴冠丞*
@@ -341,6 +387,8 @@ Meta停權自救會成員TY Wang說：「拿回來之後，美國那邊法院也
 ### 宜蘭啟用全台首座漁網處理場 目標回收8成廢棄網具
 
 *2026-12-15 12:35｜更新：2026-12-15 15:21｜林敬倫*
+
+全國首座廢棄漁網具整備曝曬處理場，中央地方合作，斥資3300多萬元興建，近期在宜蘭縣南方澳漁港落成及試運轉。
 
 廢棄漁網進到機具破碎之後，再予以裝袋，縮小體積之後就能拿到焚化爐焚燒，這些經破碎後的漁網裝袋後除了可以丟焚化爐，後續還可以研發製作成燃燒棒供水泥廠使用。
 
@@ -1119,23 +1167,3 @@ Anh Mai Quốc Khang là lao động di trú đến từ Việt Nam đã làm vi
 ==Tổng thống Lại Thanh Đức== Chính phủ sẽ thông qua các đảm bảo về mặt thể chế từng bước cải thiện quyền và lợi ích của di dân mới trên mọi mặt bao gồm cuộc sống, việc làm, văn hóa và tham gia xã hội.
 
 Ngoài ra, Tổng thống Lại Thanh Đức cũng đề cập rằng, chính phủ sẽ kéo dài thời gian thăm thân của cha mẹ di dân mới từ 6 tháng lên 1 năm, mong rằng có thể cung cấp các điều kiện lao động tốt hơn cho di dân mới. Hiện tại số năm làm việc tích lũy tối đa của lao động di trú tại Đài Loan là 12 năm, đối với khán hộ công có thể đăng ký vào cơ chế đánh giá của Bộ Lao động, nếu phù hợp điều kiện, khán hộ công có thể kéo dài thời gian làm việc tích lũy đến 14 năm, điều này sẽ kết hợp với chính sách giữ chân nhân tài, khuyến khích lao động ở lại làm việc lâu dài hơn.
-
-
----
-### Trợ lý AI Muse vướng nghi vấn rủi ro thông tin
-
-*2026-12-14 18:20｜Minh Hà*
-
-Trợ lý AI có tên Muse do Meta ra mắt mới đây có thể đảm nhận nhiều công việc như sắp xếp email, trả lời tin nhắn, mua sắm trực tuyến và đặt vé. Tuy nhiên, gần đây có thông tin cho rằng một số tài khoản có dấu hiệu bị chiếm quyền sau khi liên kết với tài khoản mạng xã hội, làm dấy lên lo ngại về an ninh. Các chuyên gia cũng cảnh báo người dùng cần thận trọng khi cấp quyền truy cập, tránh để AI tự ý thực hiện các thao tác vượt quá phạm vi cho phép, dẫn đến rò rỉ thông tin cá nhân.
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304862/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
-
-Nhiều người chọn việc sử dụng trợ lý AI để xử lý các tác vụ như lên lịch làm việc, so sánh giá khi mua sắm trực tuyến hoặc đặt chỗ trực tuyến. Gần đây Meta cho ra mắt một hệ thống trợ lý AI Muse, có thể giúp người dùng đọc email và tin nhắn, trả lời email, đăng bài và đặt vé.
-
-==Nhân viên lập kế hoạch tiếp thị của công ty quảng cáo== Vì khi mới ra mắt rất nhanh cho du nhập vào Đài Loan nên tôi đã cấp quyền ngay lập tức. Sau khi được cấp quyền rồi bỗng dưng mình cảm thấy cấp quyền quá nhiều.
-
-Tuy nhiên, theo các báo cáo gần đây cho thấy một số tài khoản Threads của người dùng đã bị hack sau khi liên kết với Muse, làm dấy lên lo ngại về khả năng các tài khoản mạng xã hội được liên kết với cùng một trung tâm quản lý tài khoản Meta.
-
-==Chủ tịch Lưu Ngạn Bá // Hiệp hội Phát triển An ninh Kỹ thuật số Đài Loan== Tin tặc có thể thông qua các trang web lợi dụng một số lỗ hổng có thể phát tán mã độc hoặc các phương thức tấn công khác.
-
-Giới chuyên gia khuyến cáo người dùng nên cấp quyền cho AI một cách phù hợp và xác định rõ ràng các nguyên tắc hành vi, yêu cầu AI phải được sự đồng ý trước khi thực hiện giao dịch hoặc gửi tin nhắn. Đồng thời, tránh để một AI duy nhất xử lý tất cả các nhiệm vụ và ngăn chặn sự chồng chéo nhiệm vụ giữa các AI khác nhau, điều này có thể dẫn đến các đơn đặt hàng hoặc phản hồi trùng lặp. Nền tảng cũng nên tăng cường các cơ chế bảo mật, công khai rõ ràng thông tin mà AI truy cập và lưu giữ hồ sơ hoạt động để theo dõi và xác minh sau này.

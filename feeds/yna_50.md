@@ -1,3 +1,35 @@
+### 2026年12月15日韩联社要闻简报
+
+*2026-12-15 17:00｜朴慧润*
+
+▲李在明G20讲话：以创新与挑战摆脱低增长韩国总统李在明当地时间14日在美国迈阿密出席二十国集团（G20）领导人第二十一次峰会，并发表讲话强调应通过投资创新、鼓励挑战、共享机遇来摆...
+
+▲李在明G20讲话：以创新与挑战摆脱低增长
+
+韩国总统李在明当地时间14日在美国迈阿密出席二十国集团（G20）领导人第二十一次峰会，并发表讲话强调应通过投资创新、鼓励挑战、共享机遇来摆脱低增长局面。
+
+▲朝鲜谈及韩美涉核磋商 称将增强核武力量
+
+朝鲜15日再次提及韩美核咨商小组会议重申“朝鲜无核化”目标一事，声称将持续增强核武力量，并在年底举行的劳动党中央委员会全体会议上具体讨论相关事宜。
+
+▲李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
+
+李在明15日在社交平台X（原推特）发文称，惊悉中国甘肃省发生地震，造成重大人员伤亡，我对此深感痛惜。我谨代表大韩民国政府和国民，向地震遇难者表示深切哀悼，向遇难者家属和受灾居民致以诚挚的慰问。
+
+▲韩联参议长人选：韩美移交战权条件已很成熟
+
+韩国联合参谋本部议长被提名人金圭河15日表示，韩方从美方收回战时作战指挥权（战权）的条件已经很成熟。他表示，韩军一直以来为具备主导执行韩半岛防卫任务的能力而竭尽全力。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121500950001300_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团"></div>
+
+当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div><p align="center"><em>李在明G20讲话：以创新与挑战摆脱低增长</em></p>
+
+
+---
 ### 旅德韩国青年勇救坠轨男子 获当地警方感谢信
 
 *2026-12-15 16:33｜全寅庆*
@@ -18,7 +50,9 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 旅德韩国青年勇救坠轨男子 获当地警方感谢信
 
@@ -44,7 +78,9 @@
 
 韩片《可能的爱》跻身《卫报》年度最佳电影榜单前五
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 韩片《可能的爱》荣膺纽约在线影评人协会奖三冠王
 
@@ -68,7 +104,7 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div><p align="center"><em>李在明G20讲话：以创新与挑战摆脱低增长</em></p>
 
 
 ---
@@ -88,7 +124,7 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div><p align="center"><em>李在明G20讲话：以创新与挑战摆脱低增长</em></p>
 
 
 ---
@@ -100,7 +136,9 @@ KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 
 ---
@@ -112,7 +150,9 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 
 ---
@@ -124,7 +164,9 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 15：30外汇汇率:1美元=1344.4韩元
 
@@ -146,7 +188,9 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -176,7 +220,9 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 韩联参议长人选：韩美移交战权条件已很成熟
 
@@ -204,7 +250,9 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 NewJeans《Super Shy》Spotify播放量破9亿
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 NewJeans《Ditto》Spotify播放量破10亿
 
@@ -228,7 +276,9 @@ IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载�
 
 IU发行新单曲辑《Unknown Planet》
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 
 ---
@@ -254,7 +304,7 @@ IU发行新单曲辑《Unknown Planet》
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div><p align="center"><em>李在明G20讲话：以创新与挑战摆脱低增长</em></p>
 
 
 ---
@@ -276,7 +326,7 @@ IU发行新单曲辑《Unknown Planet》
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div><p align="center"><em>李在明G20讲话：以创新与挑战摆脱低增长</em></p>
 
 
 ---
@@ -298,7 +348,9 @@ IU发行新单曲辑《Unknown Planet》
 
 金正恩向中国和尼泊尔领导人就山洪灾害致慰问电
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 
 ---
@@ -322,7 +374,7 @@ IU发行新单曲辑《Unknown Planet》
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div><p align="center"><em>李在明G20讲话：以创新与挑战摆脱低增长</em></p>
 
 
 ---
@@ -334,7 +386,9 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 
 ---
@@ -346,7 +400,9 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 
 ---
@@ -376,7 +432,9 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 2026年12月10日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div>
+
+李在明G20讲话：以创新与挑战摆脱低增长
 
 2026年12月15日韩国主要报纸头条新闻
 
@@ -428,29 +486,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
-
-
----
-### 韩最高院院长弹劾案首次庭前会议定于29日
-
-*2026-12-14 20:30｜更新：2026-12-14 20:59｜张黎莉*
-
-韩联社首尔12月14日电 韩国大法院（最高法院）院长曹喜大弹劾案的首次庭前会议定于本月29日下午3时举行。负责梳理弹劾案审理争点的两名“ 受命法官 ”已确定为郑亨植和郑桂先。
-
-宪法法院14日下午3时召开会议，首次就曹喜大弹劾案进行讨论，9名宪院法官全员到会。宪院公报官千才玹会后表示，曹喜大弹劾案已被提交至审前准备程序。宪院组建了弹劾案专门研究小组，共约10人组成。每周一将召开法官会议及评议，必要时将随时开会，迅速、公正地审理案件。
-
-对于宪院是否会优先审理曹喜大弹劾案的提问，千才玹未作明确答复。对于有意见指出曹喜大的任期将于明年6月5日届满，千才玹表示，审判庭充分了解这一情况，但同时指出，目前尚未对比以往弹劾案就本案的具体审理方式制定明确方针。
-
-据悉，郑桂先还担任此次弹劾案的主审。主审由电子系统随机指定，按原则不对外公开。郑亨植和郑桂先曾参加前总统尹锡悦弹劾案的审理。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/14/32/PCM20261214000032990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：郑亨植（左）和郑桂先 韩联社"></div><p align="center"><em>资料图片：郑亨植（左）和郑桂先 韩联社</em></p>
-
-zhanglili456@yna.co.kr
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=800&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215013400038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明G20讲话：以创新与挑战摆脱低增长"></div><p align="center"><em>李在明G20讲话：以创新与挑战摆脱低增长</em></p>
 
 
 ---
@@ -631,8 +667,6 @@ lizhengyun@yna.co.kr
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515740088100_P2.jpg?w=800&ssl=1&quality=75" alt="NMIXX试穿易斯达航空新制服"></div><p align="center"><em>NMIXX试穿易斯达航空新制服</em></p>
 
 
 ---
@@ -1017,8 +1051,6 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2019/08/22/77/PCM20190822000177990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515740088100_P2.jpg?w=800&ssl=1&quality=75" alt="NMIXX试穿易斯达航空新制服"></div><p align="center"><em>NMIXX试穿易斯达航空新制服</em></p>
 
 
 ---

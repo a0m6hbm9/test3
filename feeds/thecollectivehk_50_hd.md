@@ -442,68 +442,6 @@
 
 
 ---
-### 圖輯｜寄往天堂的信
-
-*2026-12-06 09:15｜更新：2026-12-06 09:17｜集誌社記者*
-
-2026年11月26日，大埔宏福苑大火一年，曾經窗明几淨的外牆，留有大火焚燒後的斑駁痕跡，在藍天與暮色下靜默；一群飛鳥掠過大廈上空，彷彿替無法言說的思念引路。 入夜後，屋苑周邊的地面漸漸鋪滿白菊、紙鶴、零食與燭光，差不多一星期後仍有市民到場拜祭悼念。年邁老翁、剛下班OL、下課學生們手捧鮮花，低頭默哀、潸然淚下。一張張 memo 紙與手寫信箋，被小心翼翼地壓在花束或石磚上，有市民自發打理以膠紙貼實地面免被風吹走，是寫給168位罹難者、逝去小動物的「寄往天堂的信」。字裡行間，有家人與摯友對日常點滴的深切掛念，有老師對堅守良知的自我期許，有對倖存者與大埔街坊的溫柔寬慰，更有香港人對追尋真相與公義「永不遺忘」的期盼。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-1-1024x683.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-2.jpeg?w=1200&quality=75" alt="致離世家人與愛犬： 「Kiki，梁婆婆，任婆婆，波波： 一年了，你們過得好嗎？ 請繼續快樂地在另一個世界生活，如果有想吃的東西（特別是波波）請一定不要客氣，回到我們的夢中告訴我們，偶爾想念我們的話也可以在上面或者夢中偷偷地看過來喔～ 這年我們都有努力且認真地生活，偶爾想起你們也會藏在心內，勇敢過日子。 跟往年一樣，祝一切安好，我會一直掛念你們的。」"></div><p align="center"><em>致離世家人與愛犬： 「Kiki，梁婆婆，任婆婆，波波： 一年了，你們過得好嗎？ 請繼續快樂地在另一個世界生活，如果有想吃的東西（特別是波波）請一定不要客氣，回到我們的夢中告訴我們，偶爾想念我們的話也可以在上面或者夢中偷偷地看過來喔～ 這年我們都有努力且認真地生活，偶爾想起你們也會藏在心內，勇敢過日子。 跟往年一樣，祝一切安好，我會一直掛念你們的。」</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-3.jpeg?w=1200&quality=75"></div>
-
-致二姨丈： 「二姨丈，請安息，在別的國度盡情享受不用牽掛。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-4.jpeg?w=1200&quality=75" alt="致離世親友KK： 「KK：唔經唔覺，你離開我哋已經一年啦，係另一個世界過得好嗎？記住要開心快樂，早啲投胎呀。呢一年我因為你哋而去咗學殯儀，雖然仲未做到啲咩，但係我真係好想再見你一次，同你講聲再見。咁耐以來我都好掛住你，每一次喺夢見你忍唔住醒咗，雖然我知道唔可以叫你唔好走住，但係我真係好唔捨得你，希望你有收到我哋買俾你嘅蛋撻同埋燒俾你嘅嘢！」"></div><p align="center"><em>致離世親友KK： 「KK：唔經唔覺，你離開我哋已經一年啦，係另一個世界過得好嗎？記住要開心快樂，早啲投胎呀。呢一年我因為你哋而去咗學殯儀，雖然仲未做到啲咩，但係我真係好想再見你一次，同你講聲再見。咁耐以來我都好掛住你，每一次喺夢見你忍唔住醒咗，雖然我知道唔可以叫你唔好走住，但係我真係好唔捨得你，希望你有收到我哋買俾你嘅蛋撻同埋燒俾你嘅嘢！」</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-5.jpeg?w=1200&quality=75"></div>
-
-引用北野武名言的悼念字條： 「引用北野武先生的話：『災難並不是死了168人這樣一件事，而是死了1個人這件事，發生了168次』 人命不只是數字，我們會永遠記住每一個珍貴的靈魂。願公義永不缺席。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-6-1024x683.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-7.jpeg?w=1200&quality=75" alt="致兒時好友： 「鄧恩彤，你記不記得我們小時候還一直說要去迪士尼，我真的很懷念。上中學後我們就沒有再見到你，再收聽到你的消息就是你的死訊，你知不知道有多痛苦，我很想你，可以回來吧，你在另一個世界要開心一點，我會一直想念你的。 你的朋友」"></div><p align="center"><em>致兒時好友： 「鄧恩彤，你記不記得我們小時候還一直說要去迪士尼，我真的很懷念。上中學後我們就沒有再見到你，再收聽到你的消息就是你的死訊，你知不知道有多痛苦，我很想你，可以回來吧，你在另一個世界要開心一點，我會一直想念你的。 你的朋友」</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-8-1.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-9-1024x683.jpeg?w=1200&quality=75" alt="致 Albert：「Albert, 願沉冤得雪」；致大家姐與愛犬迪迪仔：「大家姐 迪迪仔 如果有緣 下世我哋再見」。"></div><p align="center"><em>致 Albert：「Albert, 願沉冤得雪」；致大家姐與愛犬迪迪仔：「大家姐 迪迪仔 如果有緣 下世我哋再見」。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-10-1.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-11.jpeg?w=1200&quality=75" alt="致親愛的 Eliza： 「我親愛的Eliza， 你過好嗎？在天國生活得好嗎？ 我十分掛念你，我看着你的生活，我們以前好開心的，我永遠都會愛着你！ 晚安，可愛的Eliza ^^ Best 愛你的A.」"></div><p align="center"><em>致親愛的 Eliza： 「我親愛的Eliza， 你過好嗎？在天國生活得好嗎？ 我十分掛念你，我看着你的生活，我們以前好開心的，我永遠都會愛着你！ 晚安，可愛的Eliza ^^ Best 愛你的A.」</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-12.jpeg?w=1200&quality=75" alt="「2026年嘅11月26日，天氣比起上一年，沒有迷人的太陽，也沒有乾燥的天氣，反而又有當天般寒冷，卻平靜很多。如果起火當天的天氣不是當時那樣，你們所受的傷害，又是否沒有那麼悲痛？不是的，痛，不痛在天氣，痛更痛在一開始慶幸能與窗外的景色隔開那天，傷在明明曾有無數人表達過問題，卻因我們的弱小，在小人與利益之下成為了犧牲品。更痛在一次又一次的清場，原來只要有人怕公義，我們便不能追尋公義，明明我們才是受害者，168條人命，整座屋苑受損毀的家庭，我們要記住。今日看地圖已變，已從你我手機上彷彿沒有屋苑，上路也是分段封閉，也不知將來這整座大廈是否仍存，將來會否被 wipe out…… 離開的，留下的也望平安，待沉冤得雪」。"></div><p align="center"><em>「2026年嘅11月26日，天氣比起上一年，沒有迷人的太陽，也沒有乾燥的天氣，反而又有當天般寒冷，卻平靜很多。如果起火當天的天氣不是當時那樣，你們所受的傷害，又是否沒有那麼悲痛？不是的，痛，不痛在天氣，痛更痛在一開始慶幸能與窗外的景色隔開那天，傷在明明曾有無數人表達過問題，卻因我們的弱小，在小人與利益之下成為了犧牲品。更痛在一次又一次的清場，原來只要有人怕公義，我們便不能追尋公義，明明我們才是受害者，168條人命，整座屋苑受損毀的家庭，我們要記住。今日看地圖已變，已從你我手機上彷彿沒有屋苑，上路也是分段封閉，也不知將來這整座大廈是否仍存，將來會否被 wipe out…… 離開的，留下的也望平安，待沉冤得雪」。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-13.jpeg?w=1200&quality=75" alt="致何Sir及宏福苑罹難者與小寵物： 「To 何Sir： 你今日又攞獎啦，呢個獎你值得擁有♡ 好想你當日平安返嚟呀，快d報夢比 Kiki 知呀。你𠵱家係咪係天堂照顧緊好多狗狗，多謝你英雄何Sir ♡ 宏福苑火災罹難者與小寵物： 辛苦你地啦，唔敢想像當時嘅你地幾無助恐懼，一年了你們在天堂還好嗎？ 恩怨沒有走遠，有良心的香港人永遠記住你們 ♡」"></div><p align="center"><em>致何Sir及宏福苑罹難者與小寵物： 「To 何Sir： 你今日又攞獎啦，呢個獎你值得擁有♡ 好想你當日平安返嚟呀，快d報夢比 Kiki 知呀。你𠵱家係咪係天堂照顧緊好多狗狗，多謝你英雄何Sir ♡ 宏福苑火災罹難者與小寵物： 辛苦你地啦，唔敢想像當時嘅你地幾無助恐懼，一年了你們在天堂還好嗎？ 恩怨沒有走遠，有良心的香港人永遠記住你們 ♡」</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-14.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-15.jpeg?w=1200&quality=75" alt="一位老師的承諾： 「對唔住，我做唔到啲乜，我只能盡力去教導我嘅學生，去做一個善良嘅人，去明辨是非黑白，唔好去成為怪物。我會繼續去做一個好老師。願你哋安息，我愛你哋，我哋唔會忘記。」"></div><p align="center"><em>一位老師的承諾： 「對唔住，我做唔到啲乜，我只能盡力去教導我嘅學生，去做一個善良嘅人，去明辨是非黑白，唔好去成為怪物。我會繼續去做一個好老師。願你哋安息，我愛你哋，我哋唔會忘記。」</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-16-1.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261209033837im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-17-1024x683.jpeg" alt="手抄北島詩作《一切》： 「一切都是命運／一切都是煙雲／一切都是沒有結局的開始／一切都是稍縱即逝的追尋／一切歡樂都沒有微笑／一切苦難都沒有淚痕／一切語言都是重複／一切交往都是初逢／一切愛情都在心中／一切往事都在夢中／一切希望都帶著注釋／一切信仰都帶著呻吟／一切爆發都有片刻的寧靜／一切死亡都有冗長的回聲。」"></div><p align="center"><em>手抄北島詩作《一切》： 「一切都是命運／一切都是煙雲／一切都是沒有結局的開始／一切都是稍縱即逝的追尋／一切歡樂都沒有微笑／一切苦難都沒有淚痕／一切語言都是重複／一切交往都是初逢／一切愛情都在心中／一切往事都在夢中／一切希望都帶著注釋／一切信仰都帶著呻吟／一切爆發都有片刻的寧靜／一切死亡都有冗長的回聲。」</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-18.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-19-1024x683.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-20.jpeg?w=1200&quality=75"></div>
-
-致留下來的人： 「願 留下來的人 無論係罹難者家屬、大埔人、香港人都好 請 必定要好好接受所有情緒。 唯有好好接納一切情緒 才能繼續前行。」
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
-
-標籤：圖輯、宏福苑、宏福苑大火一年
-
-
----
 ### 圖輯｜青山醫院開放日
 
 *2026-12-06 07:24｜集誌社記者*
@@ -686,114 +624,6 @@
 
 
 ---
-### 蔡天鳳案｜鄺家三父子謀殺罪成囚終身　官斥是殘殺　譚方駿：罪有應得　張燕花：女兒沉冤得雪
-
-*2026-12-04 10:12｜更新：2026-12-04 18:08｜集誌社記者*
-
-譚仔米線創辦人媳婦蔡天鳳被殺及碎屍案，陪審團裁定三人謀殺罪成，一致裁定蔡天鳳前大伯鄺港傑及前家翁鄺球罪成、前夫鄺港智則以 7:1 大比數裁定罪成。暫委法官祁彥輝指案件震驚香港社會，形容「不單是謀殺，是殘殺」，指刑罰只有終身監禁，又指以鄺球年紀，「非常可能在獄中死亡，大部分人會說你罪有應得。」 鄺港傑聞判決扁嘴、眼紅；鄺球、鄺港智則表情平靜。蔡的丈夫譚方駿及多名家屬聞判後激動落淚。蔡母張燕花在庭外表示女兒終沉冤得雪，感謝各界支持；譚方駿則稱鄺家罪有應得，會秉承蔡天鳳遺願，繼續照顧她的四名子女。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-2.jpeg?w=1200&quality=75"></div>
-
-鄺球、鄺港智及鄺港傑被控於 2023 年 2 月 21 日謀殺蔡天鳳，並於其後阻止合法埋葬其屍體。三人都否認謀殺，但先後承認阻止合法埋葬屍體。案件經歷 45 天審訊，陪審團星期四（3日）早上起退庭商議，經過兩日約 11 小時商議後今午約 12 時宣布裁決。陪審團一致裁定鄺港傑及鄺球謀殺罪成，另外以 7:1 大比數裁定鄺港智罪成。鄺港傑聞判決抿唇、眼紅並皺眉；鄺球、鄺港智則表情平靜。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/7%EF%BC%9A1-%E7%BD%AA%E6%88%90.png?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.08.40.jpeg?w=1200&quality=75"></div>
-
-蔡父、譚方駿及多名名家屬聞判激動落淚。散庭後蔡父向陪審團雙手舉起姆指及作揖，又與主控郭莎樂擁抱。譚向郭莎樂道謝，郭稱「我只是做了自己的工作」，著其感謝警方。家屬離開法庭時，公眾席上傳出掌聲。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/C4-819x1024.jpg?w=1200&quality=75"></div>
-
-母親張燕花：女兒沉冤得雪 蔡天鳳母親張燕花離開法庭時表示，最想講感謝香港警方，這幾年不眠不休，為女兒搜集證據。她指女兒今日沉冤得雪，辛苦他們。她也感謝社會各界關心、支持及鼓勵。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.36.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/C-3.jpg?w=1200&quality=75"></div>
-
-丈夫譚方駿：鄺家罪有應得 蔡天鳳丈夫譚方駿離開法庭時表示，多謝香港警方捱更抵夜搜證，他指最後這結果，「我們大家想見到，他們罪有應得，鄺家罪有應得」。譚方駿表示，很滿意這裁決，認為公義追溯到回來，但永遠不會完整，因蔡天鳳已不在。他又說，願意繼續去相信，「人在情還在； 人不在，情還在」。他又指，會繼續秉承蔡天鳳遺願，繼續照顧四個小朋友，「繼續行我們要行的路」。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.08.58-2.jpeg?w=1200&quality=75"></div>
-
-暫委法官祁彥輝讀出裁決，指蔡天鳳被殺害令到四名小朋友失去媽媽，亦震驚香港社會，形容案件「不單係謀殺，係殘殺，Abby 性命被起碼兩個信任嘅人奪走，遺體遭褻瀆。」法官指，肯定鄺球是謀殺計劃的幕後黑手，認為鄺球對蔡的憎恨是根深蒂固，而「發燒事件」是臨界點，蔡在此事之後禁止鄺球回到加多利山單位、禁止鄺球見孫仔孫女，令鄺球非常憤怒。2023 年農曆新年，鄺球瞞著蔡與孫仔女見面，當時在外旅遊的蔡因而未能與孫仔女視像通訊。法官指這是「壓垮駱駝的最後一根稻草」。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.05.35.jpeg?w=1200&quality=75"></div>
-
-法官續指，鄺球是一個傲慢的男人，不能接受被一個比自己年輕 40 年的女子所侮辱，於是計劃殺害蔡，並拉攏兩名兒子參與其中，兩名兒子亦是願意參與的。控方案情指是動手殺人的是鄺港智，「不過喺法庭眼中，邊個落手殺害無分別，你哋全部都有份。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-5.jpeg?w=1200&quality=75"></div>
-
-法官隨即表示謀殺罪只有一個刑罰，就是終身監禁。法官宣判，判處三名被告終身監禁，「你哋幾時會被釋放，由長期監禁刑罰覆核委員會決定，但鄺球，以你年紀，你非常可能喺獄中死亡，大部分人會話你罪有應得。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-4.jpeg?w=1200&quality=75"></div>
-
-阻止合法葬埋屍體罪 官認為鄺球後期認罪無悔意
-
-至於阻止合法葬埋屍體罪，法官指出三人在裁決前均已認罪，監禁式刑罰無可避免，但因為三人已被判處終身監禁，所以此控罪的刑期長短不具意義。法官讀出判刑基礎，指鄺球買入絞肉機、電鋸、詢問碎骨機的事，肯定被告知道蔡被殺後會被肢解，而且有證人指出在蔡死後不久，就聽到鄺球龍尾村單位傳出電鋸聲。法官指，是鄺球計劃肢解、叫鄺港傑買工具，令到肢解計劃付諸實行。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.52.16-2.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/C-1.jpg?w=1200&quality=75"></div>
-
-法官表示，鄺港傑協助鄺球買不同物品，用於肢解或放置屍體，以及掩蓋殘肢被煮時的氣味、清理單位。法官不認為他有親身參與肢解、亦沒有提議肢解，但有做其父鄺球想他做的事，例如在肢解房間鋪帆布及清潔工作。
-
-鄺港智方面，法官認為較少證據顯示他知道蔡會被肢解，但認為無法相信其他兩名被告沒有告知怎樣處理屍體。法官又認為，鄺港智 2 月 11 日到龍尾村單位時一定已經見到某些用於肢解的工具，當蔡的屍體被載往龍尾村單位時，鄺港智亦在車上，搬運屍體期間又曾遮擋他人視線。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.08.58-1.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/C-2-819x1024.jpg?w=1200&quality=75"></div>
-
-法官不接納鄺球在審訊後期才承認控罪，形容：「同你有無悔意係無關，你認罪只係因為意識到證據強而有力，陪審團判你無罪嘅機會微乎其微。」判處鄺球監禁七年，亦即本控罪的最高刑罰。鄺港傑被判監 5 年半、鄺港智被判監 3 月 9 個月。所有刑罰與終身監禁同期執行。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-11.30.54-1.jpeg?w=1200&quality=75"></div>
-
-「非常災難性的悲劇」 官在判決後特別向蔡天鳳的家人致意，對蔡的遭遇表示哀悼，形容蔡天鳳被前夫一家殺害是「非常災難性的悲劇」，而眾被告必然曾明示或暗示其代表律師，讓其抹黑蔡天鳳、譚方駿以及蔡母的品格。官稱希望本案的結果至少可以向蔡的家人提供某程度的安慰，但亦明白他們失去蔡天鳳會令家人餘生的日子都受到無以名狀的影響。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21.jpeg?w=1200&quality=75"></div>
-
-陪審團昨日問到控方所指謀劃（plot）可否只涉及兩名被告，法官今早表示：「簡短答案是可以的」，因為謀劃的意思只是指兩人或以上達成的協議。法官舉例指，在考慮鄺港傑謀殺罪是否成立時，要先回答問題（一），確認謀劃的存在，這不涉及謀劃參與者人數的問題；問題（三）才是確認該被告是否參與在謀劃當中。法官又指，而在鄺港智的情況，則須考慮其他問題以裁定是否涉誤殺。
-
-法官並指，陪審團提問顯示或只有兩名被告參與謀劃，而控方案情指三名被告均參與其中，法官提醒陪審團可以考慮所有證據，不限於控方或辯方案情。陪審團繼續退庭商議。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg?w=1200&quality=75"></div>
-
-蔡天鳳的前家翁鄺球、前夫鄺港智及前大伯鄺港傑被控於 2023 年 2 月 21 日謀殺蔡，並於其後阻止合法埋葬其屍體。三人都否認謀殺，但先後承認阻止合法埋葬屍體。
-
-法官早前向陪審團提供指引，指陪審團應就每名被告考慮：（一）能否確認謀劃（plot）的存在；（二）能否確認該謀劃導致蔡的死亡；（三）能否確認被告是謀劃的一份子；（四）能否確認被告按謀劃做了一些事，導致蔡的死亡。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-11.30.55.jpeg?w=1200&quality=75"></div>
-
-控方結案陳詞時指，三被告各司其職，由鄺港傑駕駛七人車、鄺港智中途上車以鐵鎚襲擊蔡、再由鄺球與鄺港傑一同在龍尾村肢解並烹煮屍體。控方認為只有「鄺港智按計劃殺人」才能解釋他們為何事先購買工具、事前從未在單位留宿等。
-
-控方又指，蔡天鳳與鄺家因登記在鄺球名下、但實際由蔡天鳳出資的加多利山單位業權問題而生嫌隙，指一旦蔡失蹤或離世，作為登記業主的鄺球便可獲益。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-11.30.54.jpeg?w=1200&quality=75"></div>
-
-官指重點在於三人事前是否有殺人計劃，三被告均供稱事前沒有計劃殺害蔡。鄺球於當年2月2日租用龍尾村單位，其後購買電鋸、砧板、湯煲、牛肉刀、碎肉機等，鄺港傑則購買膠箱、清潔用品及鎚仔等。鄺球曾解釋大湯煲是打算用作花盆、碎肉機是替朋友購買；而鄺港傑則聲稱膠箱是為父親新居所買，鎚仔、繩索等則是為父親準備設立的圍欄所用。
-
-鄺港傑在 2022 年 11 月向蔡天鳳的前司機謊稱全家會旅行數月，要求他停薪留職，之後該司機辭職，鄺港傑接任。官昨提醒陪審團需考慮鄺港傑說謊的原因是如他所言，為了避免支付代通知金，或是為了在案發日成為蔡的司機。若為後者，即其在案發前四個月已有計劃。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-3.jpeg?w=1200&quality=75"></div>
-
-至於案發當日情況，鄺港傑、鄺球均聲稱是鄺港智殺害她。其中鄺港傑稱當日他駕車接載胞弟和蔡天鳳前往學校接長女放學，期間蔡在車上不斷責罵鄺港智，後發現蔡天鳳倒地，於是致電鄺球求助，並按其指示駕駛到大尾篤停車場，與鄺球會合；鄺球亦供稱當日接獲鄺港傑電話，並著其到停車場。
-
-鄺港智則供稱，當日自己在車上向蔡天鳳提及鄺球對不能與孫輩見面的不滿，並指鄺球以不配合出售加多利山物業為要脅。鄺港智指蔡天鳳十分憤怒，要求馬上與鄺球見面，於是著鄺港傑將車駛到大尾篤停車場，鄺球上車與蔡對話後，他便發現蔡倒地。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-6.jpeg?w=1200&quality=75"></div>
-
-辯方爭議鄺球作為有 30 年經驗的警務人員，不會愚蠢得在閉路電視拍攝下按計劃購物，又指若鄺球不願出售加多利山單位，他本可以隨時收回授權書，但他沒有這樣做。控方稱若鄺球所言屬實，即一系列事件有「驚人的多處巧合」，包括他在案發前購買了恰好可以作分屍的工具，認為唯一的解釋是他們有預謀犯案，而辯方認為巧合的確存在。
-
-被控方指為殺人武器的鎚仔手柄上驗出鄺港智的 DNA，鎚頭上則有少量無法分析的人類 DNA。代表鄺港智一方質疑，鎚仔上並無蔡天鳳的 DNA；而兩人即使離婚後仍關係密切，加上鄺港智的性格令即使存在有關謀劃，也不會信任他執行。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
-
-標籤：蔡天鳳案
-
-
----
 ### 國家憲法日｜保安局指「潛逃」人士聯繫本地網絡企圖「以災亂港」
 
 *2026-12-04 16:45｜更新：2026-12-04 16:47｜集誌社記者*
@@ -960,7 +790,7 @@
 
 *2026-12-03 13:29｜更新：2026-12-03 19:59｜集誌社記者*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261210192445im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2FDVS03069.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261210192445im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2FDVS03069.jpeg&q=75"></div>
 
 譚仔米線創辦人媳婦蔡天鳳被殺及碎屍案，暫委法官祁彥輝今（3日）完成引導，陪審團開始退庭商議。祁官指陪審團要達至少六比二的大多數裁決，才能構成有效裁決。官提醒若陪審團認為被告有關自身行為的案情可能正確，則應裁定其罪名不成立。法官晚上七時稱接獲陪審團的提問，安排明早解答，休庭期間數十名公眾人士在法庭內等候。
 
@@ -973,6 +803,24 @@
 官再次感謝陪審團願為執行職務而閱覽案中相片，但提醒陪審團勿因相片令人不安而引致對被告不利的裁定。官並著陪審團要遵從其誓言，按照案中證據，在討論、辯論後作真誠裁決。退庭商議期間陪審團需交出手機，不得接觸外界。
 
 標籤：蔡天鳳案
+
+
+---
+### 國安拘捕｜拘 58 歲女子　被指 9.30 被捕保釋後　涉嫌違反「行動限制令」　翻查資料當日李盈姿曾被捕
+
+*2026-12-03 19:49｜更新：2026-12-03 19:54｜集誌社記者*
+
+警方國安處今日（3日）在深水埗拘捕一名 58 歲本地女子，她被指涉嫌在前日及今日，兩次進入法院發出的「行動限制令」的地方。警方指，該女子涉嫌在 8 月 31 日晚，在港鐵太子站外涉嫌干犯「煽動意圖」罪，其後被捕，法院向她發「行動限制令」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261203130831im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F08%2FWhatsApp-Image-2026-08-31-at-19.31.09-1.jpeg&q=75"></div>
+
+警方公布的案情指，該名被捕的 58 歲女子，在今年 8 月 31 日晚，在太子站外涉嫌干犯「出於煽動意圖作出具煽動意圖的作為」，其後在 9 月 30 日被捕。警方指，該女子及後獲准保釋候查，法院發出「行動限制令」，她不得進入若干指名地區或地方。
+
+警方指，調查顯示，她涉嫌在前日（1日）及今日（3日），無合理辯解下，兩次進入「行動限制令」指明不得進入的地方。警方今午採取行動，在深水埗區將她拘捕，指她涉嫌違反《維護國家安全條例》第 86 條「行動限制令」罪。警方指，任何人違反「行動限制令」，一經定罪，可判囚一年。
+
+翻查資料，國安警曾在 9 月 30 日，就 8 月 31 日在太子站外的事件，拘捕一男一女，據悉當日被捕的女子，為李盈姿。李盈姿今年 58 歲。
+
+標籤：8.31、國安拘捕
 
 
 ---
@@ -1268,13 +1116,13 @@ Search
 
 至於粉嶺的蓬瀛仙館，則未見有任何鮮花，記者向職員查詢。職員表示知道有相關安排，「但仲未知幾時開始，仲未收到通知。」
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/news-500x263.png" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/xinjiangcover-500x263.png" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0712-1-e1797251539885-500x263.jpeg?v=1797251543" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/news-500x263.png" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F10%2FDSC06604.jpeg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0712-1-e1797251539885-500x263.jpeg?v=1797251543" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/P2026121400245_photo_1345970-500x263.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/10/DSC06604-500x333.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 Prev Previous 蔡天鳳案第49 日｜官續引導陪審團 鄺球審訊中途才認阻合法埋葬罪 應考慮他購大湯煲、電鋸原因
 
@@ -2251,3 +2099,53 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034330im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
 標籤：台灣九合一選舉、台灣選舉、圖輯
+
+
+---
+### 宏福苑大火一年｜夜悼　哭聲不盡　獻花者不斷
+
+*2026-11-28 14:11*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-11-28 * 2:11 pm * 集誌社記者
+
+分享：
+
+大埔宏福苑一周年，入夜氣氛寂靜，市民悼念方式各有不同，有人舉起白紙，無聲肅立；有人獻上百花，拜三拜；有人互相擁抱，或遞上紙巾。有宏福苑居民咽泣，獻花時顫抖不止；有市民帶上白板，寫下168位遇難者的姓名，寫到最後，淚流着說「香港人、大埔人，不會忘記。」11 月 26 日，一整夜，哭泣聲不盡，獻花者不斷，直至凌晨12時，人群逐漸散去。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/news-500x263.png" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0712-1-e1797251539885-500x263.jpeg?v=1797251543" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/10/DSC06604-500x333.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/P2026121400245_photo_1345970-500x263.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+Prev Previous 宏福苑一年 夜悼 哭聲不盡 獻花者不斷
+
+Next 宏福苑大火一年｜採訪手記 —— 重要的是把事情發出去 Next
+
+深入瞭解
+
+香港新聞報導
+
+宏福苑社區服務
+
+台灣選舉分析
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png" alt="Image 4"></div><p align="center"><em>Image 4</em></p>

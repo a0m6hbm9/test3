@@ -234,6 +234,8 @@ ASTRA电影节是1993年成立的，以民族学纪录片为主题。目前为�
 
 27日星期五晚间题为《艺术漫游》的年度艺术展览会在罗马尼亚首都布加勒斯特拉开了帷幕。来自中国的包括近30名艺术家的代表团以当代艺术作品参加此次展览会，其标题为《中国制造》。中华人民共和国驻罗马尼亚大使姜瑜、《艺术漫游》创始人兼经理Ioana Ciocan以及罗马尼亚文化部、《布加勒斯特中国文化中心》、《罗马尼亚文化中心》的代表出席了开幕式。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/art-safari-2019.png" alt="中国艺术家参加《艺术漫游》"></div><p align="center"><em>中国艺术家参加《艺术漫游》</em></p>
+
 Serban Toader (谢芦宾) , 28.09.2019, 13:31
 
 
@@ -946,6 +948,22 @@ Xuebin Burican (学斌) , 08.11.2026, 11:03
 
 
 ---
+### 2026年12月15日：通胀有所缓和
+
+*2026-12-15 08:05｜Corina Cristea, Roxana Ribu (洛河)*
+
+根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。
+
+Corina Cristea 和 Roxana Ribu (洛河) , 15.12.2026, 10:05
+
+根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。价格涨幅最大的是服务业，年涨幅接近11%，其次是非食品类商品，涨幅超过7%，食品类商品涨幅为3.5%。过去一年，房租上涨了近38%，柴油价格上涨了超过35%，汽油价格上涨了22%，机票价格上涨了近19%。水费、污水处理费和卫生费上涨了近16%，电费上涨了超过7%。食品方面，咖啡、鸡蛋、牛奶和食用油的价格涨幅最大。罗马尼亚金融和银行分析师协会副主席弗拉维乌斯·伊阿库博维奇解释说，11月份通货膨胀率的下降几乎完全是由于燃料价格较上月下降所致。他说： “乍一看，这似乎是个好消息，但应该仔细解读，因为降幅几乎完全来自燃料价格。如果剔除燃料价格，一个月内价格上涨了0.5%。可以说，罗马尼亚的通货膨胀并非源于消费；罗马尼亚人的支出减少了，经济运行低于其潜在水平。我们面临的是成本通胀，包括能源、燃料和政府定价。这种通胀不能仅仅通过利息来解决。”
+
+然而，经济学家们看到了价格上涨放缓的初步迹象，并估计价格增长速度可能从明年春季开始出现更明显的放缓。弗拉维乌斯·雅库博维奇再次表示：“我们预计今年年底年化通胀率将小幅上升至7%左右，但很可能低于国家银行预测的7.4%。我们预计2027年通胀率将明显下降，尤其是在春季之后，届时今年春季的强劲价格上涨将不复存在，我们预计到2027年底通胀率将降至4%左右。”
+
+然而，通缩前景仍受多种因素制约。主要风险包括3月31日后生效的天然气新定价机制、消费税和地方税的变动、汇率稳定以及预算纪律的执行情况。在此背景下，企业界乃至民众最关心的问题之一是，国家银行何时开始降低货币政策利率。分析人士指出，目前年利率为6.5%，到2027年底可能会降至5.5%至5.75%之间。
+
+
+---
 ### 2026年12月11日: 欧洲安全行动计划
 
 *2026-12-11 15:02｜Nora Zainea（小玉）*
@@ -978,7 +996,7 @@ Nora Zainea（小玉） , 11.12.2026, 17:02
 
 罗马尼亚外交部长丹·内库勒耶斯库表示，罗马尼亚与美国的战略伙伴关系至关重要，“稳固的跨大西洋关系比以往任何时候都更加重要”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fdan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg&q=75" alt="(Dan Neculăescu"></div><p align="center"><em>(Dan Neculăescu</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/12/dan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg?w=1200&ssl=1&quality=75" alt="(Dan Neculăescu"></div><p align="center"><em>(Dan Neculăescu</em></p>
 
 Irina Ivașcu （逸雪） , 09.12.2026, 11:58
 
@@ -1030,7 +1048,7 @@ Serban Toader (谢芦宾) , 04.12.2026, 17:00
 
 星期三的开幕式上，罗马尼亚总理卢卡 · 尼库列斯库和文化部长伊娅娜 · 乔坎出席了活动。这是罗马尼亚历史最悠久的图书博览会，由罗马尼亚广播公司主办。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Ffjord-afis_16x9.jpg&q=75" alt="Filmul „Fjord”, regizat de Cristian Mungiu"></div><p align="center"><em>Filmul „Fjord”, regizat de Cristian Mungiu</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/12/fjord-afis_16x9.jpg?w=1200&ssl=1&quality=75" alt="Filmul „Fjord”, regizat de Cristian Mungiu"></div><p align="center"><em>Filmul „Fjord”, regizat de Cristian Mungiu</em></p>
 
 由罗马尼亚导演克里斯蒂安·蒙久执导的电影《峡湾》，近日又获得了多个美国电影奖项的提名，包括2027年独立精神奖、阿斯特拉电影奖，以及2026年堪萨斯城影评人协会奖。
 
@@ -1046,7 +1064,7 @@ Serban Toader (谢芦宾) , 04.12.2026, 17:00
 
 Serban Toader (谢芦宾) , 04.12.2026, 16:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F04%2Fpod-giurgiu-ruse-foto-politia-de-frontiera.jpg&q=75" alt="Podul Prieteniei Giurgiu – Ruse"></div><p align="center"><em>Podul Prieteniei Giurgiu – Ruse</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/04/pod-giurgiu-ruse-foto-politia-de-frontiera.jpg?w=1200&ssl=1&quality=75" alt="Podul Prieteniei Giurgiu – Ruse"></div><p align="center"><em>Podul Prieteniei Giurgiu – Ruse</em></p>
 
 罗马尼亚和保加利亚决定加强在黑海地区的合作。
 
@@ -1110,7 +1128,7 @@ Radio România Internațional , 03.12.2026, 12:11
 
 布加勒斯特将设立国防、安全与韧性银行南翼区域办事处。这家新成立的国际金融机构将支持战略领域的投资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2Falexandru-nazare-foto-gov-ro_16x9.jpg&q=75" alt="Alexandru Nazare"></div><p align="center"><em>Alexandru Nazare</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/11/alexandru-nazare-foto-gov-ro_16x9.jpg?w=1200&ssl=1&quality=75" alt="Alexandru Nazare"></div><p align="center"><em>Alexandru Nazare</em></p>
 
 Daniela Budu 和 Irina Ivașcu （逸雪） , 02.12.2026, 10:18
 
@@ -1150,7 +1168,7 @@ Irina Ivașcu （逸雪） , 26.11.2026, 11:59
 
 罗马尼亚与亚美尼亚周二在布加勒斯特签署有关建立战略伙伴关系的联合声明，标志着两国关系迈入新阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FNicusor-Dan-si-Nikol-Pashinyan-foto-presidency.jpg&q=75" alt="Președintele României, Nicușor Dan, (în partea dreaptă a pozei) cu Prim-ministrul Republicii Armenia, Nikol Pashinyan. Foto: presidency.ro."></div><p align="center"><em>Președintele României, Nicușor Dan, (în partea dreaptă a pozei) cu Prim-ministrul Republicii Armenia, Nikol Pashinyan. Foto: presidency.ro.</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/11/Nicusor-Dan-si-Nikol-Pashinyan-foto-presidency.jpg?w=1200&ssl=1&quality=75" alt="Președintele României, Nicușor Dan, (în partea dreaptă a pozei) cu Prim-ministrul Republicii Armenia, Nikol Pashinyan. Foto: presidency.ro."></div><p align="center"><em>Președintele României, Nicușor Dan, (în partea dreaptă a pozei) cu Prim-ministrul Republicii Armenia, Nikol Pashinyan. Foto: presidency.ro.</em></p>
 
 Corina Cristea 和 Irina Ivașcu （逸雪） , 25.11.2026, 11:59
 
@@ -1194,7 +1212,7 @@ Roxana Ribu (洛河) , 24.11.2026, 13:22
 
 财政部长宣布国家吸引私人投资进入罗马尼亚经济的新机制，以支持企业发展和扩张。财政部长亚历山德鲁·纳扎雷表示：“改变罗马尼亚的发展模式需要更多资金支持那些能够成长、创新并进军国际市场的企业。我们正与投资者共同制定机制，利用公共资源吸引私人融资进入经济领域。” 此番表态正值罗马尼亚必须削减预算赤字、限制公共支出并维持投资者信心之际，政府部门正努力寻找能够使国家资金发挥更大经济效益的解决方案。纳扎雷部长近期宣布的一项举措是利用公共资金吸引私人资本投资罗马尼亚企业。该举措是在与私募股权和风险投资基金经理会面后宣布的，其理念是国家不应再仅仅是项目的直接融资方，而应成为促成更多私人资源投入的合作伙伴。财政部长指出，对于研发新技术或计划进行重大扩张的公司而言，银行信贷并非总能满足所有需求，资本投资是对银行融资的补充。此前，许多希望扩大业务、提高产量、研发新技术或进军国际市场的罗马尼亚公司主要依赖银行贷款，但对于规模较大的投资而言，银行贷款并非总是最佳选择，因为其回收期较长且风险较高。因此，这些公司面临着巨大的风险。在此背景下，财政部正致力于巩固投资与发展银行（IDB），该机构将在新的融资架构中发挥重要作用。据部长介绍，IDB的资本已通过国家农村发展基金（PNRR）获得来自欧洲基金的2.5亿欧元补充，以增强其支持经济发展的能力。另一个具有巨大潜力的工具是RoBOOST，这是一个与欧洲投资基金（EIF）合作设立的基金中基金，旨在调动公共、私人和机构资源，将资金投入到投资于企业的基金中。亚历山德鲁·纳扎雷解释说，国家参与的目标是吸引其他投资者，增加企业可获得的资本规模。他指出，罗马尼亚需要切实有效的机制，包括明确的规则、专业的管理和严格的风险评估。他还表示，将继续与美洲开发银行、罗马尼亚金融监管局（ASF）和行业代表进行技术层面的讨论。这位部长还提到，必须为未来几年做好融资准备，因为目前的资金主要用于投资企业，但为下一代资金​​筹集资源的工作必须尽早启动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FReuniune-dedicata-Strategiei-nationale-pentru-prevenirea-si-combaterea-antisemitismului-foto-www.gov_.ro_.jpg&q=75" alt="Reuniune dedicată Strategiei naţionale pentru prevenirea şi combaterea antisemitismului (foto www.gov.ro)"></div><p align="center"><em>Reuniune dedicată Strategiei naţionale pentru prevenirea şi combaterea antisemitismului (foto www.gov.ro)</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/11/Reuniune-dedicata-Strategiei-nationale-pentru-prevenirea-si-combaterea-antisemitismului-foto-www.gov_.ro_.jpg?w=1200&ssl=1&quality=75" alt="Reuniune dedicată Strategiei naţionale pentru prevenirea şi combaterea antisemitismului (foto www.gov.ro)"></div><p align="center"><em>Reuniune dedicată Strategiei naţionale pentru prevenirea şi combaterea antisemitismului (foto www.gov.ro)</em></p>
 
 Xuebin Burican (学斌) , 23.11.2026, 18:19
 
@@ -1225,22 +1243,6 @@ Radio România Internațional , 19.11.2026, 15:44
 Corina Cristea 和 Roxana Ribu (洛河) , 18.11.2026, 12:54
 
 罗马尼亚民众仍需等待通胀回落至足以减轻生活压力的水平——这是罗马尼亚国家银行行长穆古尔·伊萨雷斯库日前发布的季度通胀报告时所传达的信息。罗马尼亚国家银行大幅上调了价格走势预测，预计今年年底年通胀率将达到7.4%，高于此前报告预测的6.1%。导致通胀预期恶化的主要原因是能源、燃料价格上涨以及列伊汇率波动。 地缘政治紧张局势和国际市场发展导致能源产品价格上涨，其影响正波及整个经济，从交通运输和生产到民众购买的商品和服务价格。罗马尼亚国家银行警告称，在经历了消费萎缩和预算调整期后，罗马尼亚经济复苏将较为缓慢，未来一段时间内通胀将持续上升。然而，尽管面临通胀压力，罗马尼亚国家银行行长穆古尔·伊萨雷斯库表示，预计假期期间不会出现异常的价格上涨。“年度通货膨胀率，即消费价格指数，在年底前将略有上升。请注意，这并不意味着物价会暴涨，正如一些人所暗示的那样。节假日期间，物价可能会保持相对稳定，或与往年一样正常上涨。这并非夸大其词。我们不再预期物价会下降，这主要是由于石油产品和能源价格的走势。” 国家银行预计，通胀率此后将逐步下降，但要恢复到该机构的目标区间, 即低于3.5%，预计要于2028年第一季度才达到。在此之前，物价走势仍主要取决于国际能源市场和中东冲突的走向。另一方面，经济需求疲软也有助于抑制通胀。国家银行观察到，由于购买力下降以及个人和企业借贷减少，第二季度家庭消费有所下降。工资增长较为温和，劳动力市场也不像之前那么紧张。这些发展缓解了物价上涨的压力，但也凸显了当前经济形势的严峻性。报告显示，投资在一定程度上弥补了消费下降的影响，其中最重要的贡献来自欧洲资金。罗马尼亚行长补充说，未来一段时间的主要挑战是确保融资渠道畅通，维持投资者信心，从而使罗马尼亚能够顺利度过这段时期，避免出现新的经济失衡。
-
-
----
-### 2026年11月17日：欧盟可持续旅游战略
-
-*2026-11-17 15:31｜Roxana Ribu (洛河)*
-
-欧盟委员会发布了新的欧盟可持续旅游战略，旨在提升旅游业的竞争力、可持续性和韧性。该战略将帮助企业发展壮大，并促进从业人员技能提升。
-
-Roxana Ribu (洛河) , 17.11.2026, 17:31
-
-欧盟委员会发布了新的欧盟可持续旅游战略，旨在提升旅游业的竞争力、可持续性和韧性。该战略将帮助企业发展壮大，并促进从业人员技能提升。此外，它还将支持旅游目的地打造均衡的旅游产品，改善游客体验，并巩固欧洲作为世界领先旅游目的地的地位。旅游业是欧洲经济的重要组成部分。它贡献了欧盟10%的增加值，提供了超过2000万个就业岗位，并惠及500万家企业，其中99%为中小企业。旅游业不仅支持欧盟各地的本地经济，且又孕育了文化，并塑造了欧洲在全球的影响力。
-
-与此同时，在全球形势下，旅游业面临诸多挑战，包括地缘政治不确定性、技能和人才短缺、气候变化的影响以及游客期望的改变。欧洲旅游业已展现出强大的韧性，欧洲人的旅行兴趣依然高涨，76%的欧洲人计划在未来六个月内出行。共同的挑战需要共同的应对之策。因此，该战略将帮助旅游企业，特别是中小企业和目的地管理机构，获取技能、数字化工具和数据，从而实现创新和可持续增长。欧盟委员会还将研究如何减少不必要的行政障碍。
-
-负责凝聚力和改革的执行副主席拉斐尔·菲托进一步阐述道：“通过这项战略，我们向前迈出了重要一步。我们正从一系列举措转向一个协调一致的欧洲方案。通过这种方式，我们将加强旅游业、竞争力和凝聚力之间的联系。我们的目标不仅仅是吸引更多游客来到欧洲。我们的目标是确保旅游业为那些使欧洲独一无二的社区提高价值，同时创造更多就业机会和更多繁荣。” 该战略旨在促进惠及游客、企业和当地社区的旅游业发展。欧盟委员会将支持旅游目的地更好地管理游客流量，鼓励全年旅游，并提高应对潜在危机的准备能力。欧洲约占全球国际游客入境人数的40%，是世界领先的旅游目的地。
 
 
 ---

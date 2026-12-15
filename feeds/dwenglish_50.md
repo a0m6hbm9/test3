@@ -1,3 +1,13 @@
+### Germany news: Far-right state premier to set out agenda
+
+*2026-12-15 08:32*
+
+Ulrich Siegmund, the first state premier from the far-right AfD, is to present his government's agenda in Saxony-Anhalt. Most people in Germany predict a bad year to come for the country. DW has more.
+
+標籤：News
+
+
+---
 ### India and US sign interim trade deal, eye $500 billion target by 2030
 
 *2026-12-15 06:46*
@@ -183,16 +193,6 @@ Ahead of the G20 summit, the chancellor has urged the Chinese president to use h
 *2026-12-14 06:27*
 
 Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering.
-
-標籤：News
-
-
----
-### Deadly earthquake jolts northwest China
-
-*2026-12-14 06:01*
-
-Snow and blocked roads slow rescue efforts as dozens remain trapped and temperatures stay below freezing. Local authorities put the magnitude at 5.8.
 
 標籤：News
 

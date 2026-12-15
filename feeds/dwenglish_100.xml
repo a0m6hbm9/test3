@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T06:46:00+00:00</updated>
+  <updated>2026-12-15T08:32:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-news-far-right-state-premier-to-set-out-agenda/live-80226710?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Germany news: Far-right state premier to set out agenda]]></title>
+    <updated>2026-12-15T08:32:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Ulrich Siegmund, the first state premier from the far-right AfD, is to present his government's agenda in Saxony-Anhalt. Most people in Germany predict a bad year to come for the country. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-news-far-right-state-premier-to-set-out-agenda/live-80226710?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Ulrich Siegmund, the first state premier from the far-right AfD, is to present his government's agenda in Saxony-Anhalt. Most people in Germany predict a bad year to come for the country. DW has more.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T08:32:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[India and US sign interim trade deal, eye $500 billion target by 2030]]></title>
@@ -218,17 +229,6 @@
     <summary><![CDATA[Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering.]]></summary>
     <category term="News"/>
     <published>2026-12-14T06:27:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Deadly earthquake jolts northwest China]]></title>
-    <updated>2026-12-14T06:01:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Snow and blocked roads slow rescue efforts as dozens remain trapped and temperatures stay below freezing. Local authorities put the magnitude at 5.8.
-</p>]]></content>
-    <link href="https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Snow and blocked roads slow rescue efforts as dozens remain trapped and temperatures stay below freezing. Local authorities put the magnitude at 5.8.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T06:01:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf</id>

@@ -1,3 +1,11 @@
+### SBS 晚間新聞 (2026 年 12 月 15 日)
+
+*2026-12-15 18:58*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【醫家等你Call】選用軟毛牙刷較理想？手動電動刷法各有不同
 
 *2026-12-15 17:32*
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 09:46*
 
 美國聯儲局如市場預期加息 0.25 厘，將聯邦基金利率目標區間上調至 4 厘至 4.25 厘。最新利率點陣圖預示明年可能再加息兩次。相隔短短數年，美國會否再次重上 5 厘息口？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 10 日)
-
-*2026-12-10 09:30*
-
-2026 年 12 月 10 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

@@ -1,3 +1,43 @@
+### Funeral service for 'one in a million' teenager killed in Lockyer Valley crash
+
+*2026-12-15 08:41｜Cindy Wockner and Elly Bradfield*
+
+Zac Gibson, one of four teenagers killed in a Lockyer Valley car crash, has been farewelled at an emotional funeral service in Toowoomba with family and friends remembering his cheeky nature.
+
+標籤：Grief、Road Accidents and Incidents、Death and Dying
+
+
+---
+### 'Sadistic monster' who raped and choked girlfriend jailed for 'depraved' crimes
+
+*2026-12-15 08:15｜Lauren Smith and Georgia Loney*
+
+A 48-year-old WA man is jailed for 13 years after repeatedly physically and sexually assaulting his former partner, with the judge describing him as a "dangerous monster".
+
+標籤：Sexual Offences、Courts、Crime、Assault
+
+
+---
+### Police warned group 'you'll die' 90 minutes before fatal crash, inquest hears
+
+*2026-12-15 08:14｜James Elton*
+
+Police warned members of a group drinking by the side of the highway to "get off the road" 90 minutes before a young man's death, an inquest has heard.
+
+標籤：Courts、Road Accidents and Incidents、Rural and Remote Communities
+
+
+---
+### Refusal to cooperate stalls probe into trouble-plagued City of Perth
+
+*2026-12-15 08:04｜Rebecca Trigger*
+
+A probe into the trouble-plagued City of Perth has stalled after some people refused to be interviewed by the sector's new watchdog, the ABC can reveal.
+
+標籤：Local Government、State and Territory Government
+
+
+---
 ### Big Build program a 'pot of honey' for bikie gangs, expert says
 
 *2026-12-15 07:30｜Costa Haritos and Antonia O'Flaherty*
@@ -8,7 +48,7 @@ Victoria Police's anti-gangs expert told the royal commission that rival outlaw 
 
 
 ---
-### Pauline Hanson feeds Guinness to reindeer
+### Aussies warned about giving pets alcohol after Pauline Hanson reindeer 'stunt'
 
 *2026-12-15 07:27｜Courtney Gould*
 
@@ -205,43 +245,3 @@ Byron Haddow, 23, was found dead at a villa in Canggu following a night of drug-
 Carnarvon mango growers are expecting severe income losses this season, with mango numbers too low to send to market after severe heatwaves and cyclones.
 
 標籤：Fruit Growing、Fruit Crops
-
-
----
-### David Warner criticises 'narrative' as he reveals personal toll of Sandpaper saga
-
-*2026-12-15 03:27*
-
-Speaking for the first time since he was pulled from Fox Cricket's television coverage, David Warner has revealed the personal toll of the recent rehashing of Sandpapergate.
-
-標籤：Cricket、Sport
-
-
----
-### Ex-councillor's phone had 'self defence case' search before alleged murder
-
-*2026-12-15 03:24｜Nicholas McElroy*
-
-Searches on the phone of a former Queensland councillor charged with the murder of his stepfather included asking how investigators detected "when someone is lying" and "domestic violence self defence case" in the weeks before the alleged killing.
-
-標籤：Courts
-
-
----
-### Australians will soon have access to home testing kits for cervical cancer
-
-*2026-12-15 03:10｜Lucy MacDonald*
-
-Australian women and people with a cervix will have access to a home testing option for cervical cancer screening from 2028, which the federal government hopes will increase testing rates.
-
-標籤：Cervical and Vulval Cancers
-
-
----
-### Sailor probably died days after video message to son, coroner finds
-
-*2026-12-15 03:05｜Bec Pridham*
-
-A Swiss sailor sent a video message to his son, laughing and saying he was about to cast off; just days later, he was probably dead, a coroner has found in her report.
-
-標籤：Missing Person

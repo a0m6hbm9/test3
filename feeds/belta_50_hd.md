@@ -566,39 +566,39 @@ Tuesday, 15 December 2026
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1274_result.jpg?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4878_1_result.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4878_1_result.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0569_1_result.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0569_1_result.jpg?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3924_result.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3924_result.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9491_result.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9491_result.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0986_1_result.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0986_1_result.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_7181_result.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_8096_result.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5593_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_5593_result.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0301_result.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0301_result.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0342_result.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0342_result.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0389_result.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0389_result.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0439_result.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0439_result.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0839_result.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0839_result.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0558_result.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0558_result.jpg?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0674_result.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0674_result.jpg?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0817_result.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0817_result.jpg?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0651_result.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0651_result.jpg?w=1200&ssl=1&quality=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
 订阅我们：
 
@@ -1290,37 +1290,37 @@ Monday, 14 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2017_result.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4878_1_result.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4878_1_result.jpg?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0569_1_result.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0569_1_result.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5385_result-1.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3924_result.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3924_result.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9491_result.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9491_result.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0986_1_result.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0986_1_result.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5593_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_5593_result.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0301_result.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0301_result.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0342_result.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0342_result.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0389_result.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0389_result.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0439_result.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0439_result.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0839_result.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0839_result.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0558_result.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0558_result.jpg?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0651_result.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0651_result.jpg?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0817_result.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0817_result.jpg?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0674_result.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0674_result.jpg?w=1200&ssl=1&quality=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
 订阅我们：
 
@@ -2624,135 +2624,135 @@ Monday, 14 December 2026
 
 
 ---
-### 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+### 卢卡舍维奇接受纳米比亚、尼日利亚和黎巴嫩大使国书副本
 
 *2026-12-14 16:25*
 
-Monday, 14 December 2026
+Tuesday, 15 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 9: Flag"></div><p align="center"><em>Image 9: Flag</em></p>
 
 菜单
 
 显示更多
 
-17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+11:37 卢卡申科确认准备在白俄罗斯接待莫桑比克总统访问 总统
 
-17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+11:34 卢卡申科：白俄罗斯和阿曼继续加强高度友好协作 总统
 
-16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+11:31 卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”总统
 
-15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+11:18 卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源 总统
 
-15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+11:11 卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化 总统
 
-[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+10:45 俄罗斯人对新年假期赴白俄罗斯度假的兴趣明显上升 社会/体育
 
-14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+10:11 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助 政治
 
-14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+10:07 科斯捷维奇：人道主义任务帮助人们回归正常生活 政治
 
-[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+10:04 农产品、投资：格罗德诺州与甘肃省合作前景如何 科技/经济
 
-[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+09:35 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么 社会/体育
 
-13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+09:00 议员：海外白俄罗斯人法运行良好，无需修改 社会/体育
 
-[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+08:44 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场 政治
 
-")
+08:21 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换 政治
 
-[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+14.12.26
 
-12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+14.12.26 22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
 
-12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+14.12.26 21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
 
-12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+14.12.26 21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
 
-12:01 共和国院下属青年委员会选出新主席 社会/体育
+14.12.26 21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
 
-11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+14.12.26 20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
 
-11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+14.12.26 20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
 
-11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+14.12.26 19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
 
-11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+14.12.26 19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
 
-11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+14.12.26 18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
 
-10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+14.12.26 18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
 
-10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+14.12.26 17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+14.12.26 17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+14.12.26 17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+14.12.26 16:25 卢卡舍维奇接受纳米比亚、尼日利亚和黎巴嫩大使国书副本 政治
 
-09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+14.12.26 15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
 
-09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
-
-13.12.26
-
-13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+14.12.26 15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
 
 2026 十二月 14, 16:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797254463_50085_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797254463_50085_big.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-白通社明斯克 12 月 14 日电 白通社援引白俄罗斯外交部报道。外交部第一副部长谢尔盖・卢卡舍维奇于 14 日接收纳米比亚、尼日利亚、黎巴嫩三国驻白俄罗斯特命全权大使的国书副本。
+白通社明斯克12月14日电 白通社记者援引白俄罗斯外交部门消息报道，白俄罗斯外交部第一副部长谢尔盖·卢卡舍维奇14日接受纳米比亚、尼日利亚和黎巴嫩大使递交的国书副本。
 
-谢尔盖・卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩特命全权大使的国书副本，上述大使常驻莫斯科、兼驻白俄罗斯：纳米比亚大使莫妮卡・恩迪利亚维凯・纳尚迪、尼日利亚大使约瑟夫・奥卢索拉・伊吉、黎巴嫩大使巴希尔・阿扎姆。
+谢尔盖·卢卡舍维奇接受了纳米比亚特命全权大使莫妮卡·恩迪利阿维凯·纳尚迪、尼日利亚特命全权大使约瑟夫·奥卢索拉·伊吉和黎巴嫩特命全权大使巴希尔·阿扎姆的国书副本，他们兼任驻白俄罗斯大使，常驻莫斯科。
 
-白方同纳米比亚大使探讨了两国友好关系发展前景，重点围绕经贸合作、农业机械化与粮食安全项目、白俄罗斯农业及矿山设备出口等议题交流。双方确认，有意推动政治对话、完善条约法律基础，并在国际平台开展协作。
+与纳米比亚大使讨论了发展友好关系前景，特别关注经贸合作、农业机械化和粮食安全保障项目实施、白俄罗斯农业和矿用设备供应。双方确认有意激活政治对话、完善条约法律基础并在国际平台开展协作。
 
-谢尔盖・卢卡舍维奇向尼日利亚大使履新表示祝贺，表示白方愿意为其推进双边关系的工作提供协助。双方商议了保持常态化政治对话、完善双边法律条约体系的相关事宜。
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/photo_2026-12-14_15-43-22-2_result.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-白方同黎巴嫩大使就加强政治对话、拓展经贸与人文合作、维持常态化工作联络的可能性交换意见。
+谢尔盖·卢卡舍维奇祝贺尼日利亚大使开始在白俄罗斯的使命，并表示愿协助其发展双边关系的工作。双方审议了保持定期政治对话和完善条约法律基础的前景。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/photo_2026-12-14_15-43-23_result.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+与黎巴嫩大使讨论了激活政治对话、扩大经贸和人文合作、保持定期工作接触的可能性。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/photo_2026-12-14_15-43-22_result.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 订阅我们：
 
-[ ](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")[白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797240520_50075_medium.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
 所有新闻
 
-第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换
 
-白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
 
 热门新闻
 
 * 1 * 2 * 3
 
-捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
-
-白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
-
-“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
-
-卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
-
-["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
 
 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
 
 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
-科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
+
+卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
+
+卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
 
 接受
 
 拒绝
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 24: RSS"></div><p align="center"><em>Image 24: RSS</em></p>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
 
 ---
@@ -4493,6 +4493,650 @@ Tuesday, 15 December 2026
 ["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
 
 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 卢卡申科提议助力库尔斯克州推进区域气化工程
+
+*2026-12-14 11:42*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 10: Flag"></div><p align="center"><em>Image 10: Flag</em></p>
+
+菜单
+
+显示更多
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+2026 十二月 14, 11:42
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797242098_50070_big.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+白通社明斯克 12 月 14 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在会见库尔斯克州州长安德烈・欣施泰因时表示，白俄罗斯愿意协助俄罗斯库尔斯克州落实区域气化规划。
+
+国家元首提及该州已出台的气化方案。总统评价道：“这个方向抓得很对，你们看准了这件大事。” 卢卡申科认为，俄罗斯天然气储量巨大，推进气化工作对该国而言极具现实意义。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/GOR_0058-kopija_rezultat0058.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+白俄罗斯领导人强调：“我们具备相关经验能力，能源部负责这类工作。如果你们有需求，我们愿意参与、提供协助。”
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MGUK2162_rezultat2162.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/GOR_3128_rezultat3128.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/GOR_3268_rezultat3268.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+会晤期间双方还探讨了其他领域的合作空间。其中一个合作范例是库尔斯克“电力机组” 企业与明斯克发动机厂的协作，双方已经研制出首批备用电源装置样机。
+
+订阅我们：
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 26: RSS"></div><p align="center"><em>Image 26: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
+
+
+---
+### 白俄罗斯批准电子孕产假病假条使用程序
+
+*2026-12-12 10:19*
+
+Saturday, 12 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+10:19 白俄罗斯批准电子孕产假病假条使用程序 社会/体育
+
+09:46 卢卡申科：白俄罗斯高度重视巩固与肯尼亚的关系 总统
+
+09:20 卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年 总统
+
+09:00 卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展 总统
+
+11.12.26
+
+11.12.26 22:00 卢卡申科签署 2027 年主要预算税收文件 总统
+
+11.12.26 21:42 国防部长说明白俄罗斯特种作战部队改组为空降突击部队的原因 社会/体育
+
+11.12.26 21:21 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换 社会/体育
+
+11.12.26 21:04 卢卡申科批准与俄罗斯关于两国军队后勤和医疗保障的协定草案 总统
+
+11.12.26 20:44 白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作 科技/经济
+
+11.12.26 20:27 卢卡申科签署批准与朝鲜、俄罗斯、独联体和乌兹别克斯坦国际条约的法律 总统
+
+11.12.26 19:58 卢卡申科批准两项独联体国际条约草案 总统
+
+11.12.26 19:35 斯克州 28 名妇女被授予母亲勋章 总统
+
+11.12.26 19:20 联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作 科技/经济
+
+11.12.26 18:37 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 总统
+
+11.12.26 18:25 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器 总统
+
+11.12.26 18:00 东方学家谈伊朗冲突中应顾及哪个“灰衣主教” 社会/体育
+
+11.12.26 17:49 美国想要和平吗？卢卡申科对此表示怀疑，但肯定了特朗普 总统
+
+11.12.26 17:42 我们的政策是同所有人对话：卢卡申科谈白俄罗斯与立陶宛外交部代表接触 总统
+
+11.12.26 17:32 戴牙套前需要拔智齿吗？正畸医生解释 社会/体育
+
+11.12.26 17:01 卢卡申科总统支持国家银行外汇监管提议 科技/经济
+
+11.12.26 17:00 卢卡申科：明斯克外科、移植和血液学科学实用中心的成就闻名世界 总统
+
+11.12.26 16:44 卢卡申科披露未来出访计划：非洲、印度等国在列 总统
+
+11.12.26 16:38 卢卡申科谈是否满意“明斯克迪纳摩”本赛季表现 总统
+
+11.12.26 16:31 国家安全专家：欧洲无意开展和平对话，手中另备“替代方案” 社会/体育
+
+11.12.26 16:00 中白工业园开发公司注册资本将增加5500万美元 科技/经济
+
+11.12.26 15:52 卢卡申科给民众的理财建议：千万别把钱藏起来 总统
+
+11.12.26 15:38 卢卡申科评“马克龙-伯纳姆密谈”文本新意：“问题在于本质，其中有何新鲜内容？” 总统
+
+11.12.26 15:24 卢卡申科谈粮食过境白俄罗斯的可能性：“只要不损害俄罗斯利益，我们会做” 总统
+
+11.12.26 15:14 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制 总统
+
+11.12.26 15:07 卢卡申科谈对南方国家休假的看法：“我是冬天的人” 总统
+
+2026 十二月 12, 10:19
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797059999_50018_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 12 日电 白通社从政府新闻处报道。白俄罗斯批准了电子孕产假病假条的使用程序。总理亚历山大・图尔钦签署了相应决议。
+
+该文件对 2013 年 6 月 28 日政府第 569 号决议批准的《临时丧失劳动能力补助金和孕产补助金发放办法条例》作出修订。
+
+接入电子数据交换的医疗卫生机构，在出具纸质病假条的同时，还将办理电子病假条。雇主将通过居民社会保护基金门户网站的 “缴费人个人账户” 收到电子病假条，还可在该账户查询居民社会保护基金计算的日平均工资，用于核算补助金。传送的电子文件即成为用于支付的完整有效凭证。
+
+该决议自 2027 年 1 月 1 日起生效。
+
+订阅我们：
+
+所有新闻
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+热门新闻
+
+* 1 * 2 * 3
+
+莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 战略多元化：政治学家谈卢卡申科访问远弧国家的意义
+
+*2026-12-13 22:10*
+
+Sunday, 13 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+21:36 白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽 社会/体育
+
+[21:26 "白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口 科技/经济](https://chn.belta.by/economics/view/70-50054-2026/ " \"白俄罗斯林业造纸工业\"康采恩：林业产品平均70%用于出口 ")
+
+[20:58 "白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电 社会/体育](https://chn.belta.by/society/view/-50053-2026/ " \"白俄罗斯能源\"公司介绍电力工作者如何在恶劣天气下消除事故断电 ")
+
+20:38 波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？社会/体育
+
+[18:57 "我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现 社会/体育](https://chn.belta.by/society/view/1991-50051-2026/ " \"我们不各回各的'民族小院'\"：斯皮岑谈1991年别洛韦日协议如何被呈现 ")
+
+[18:01 "家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义 社会/体育](https://chn.belta.by/society/view/-50050-2026/ " \"家庭是最好的教育学校\"：\"布列斯特英雄要塞\"纪念综合体主任谈爱国主义 ")
+
+17:27 莫斯科国际关系学院教授：西方政客如今积极谈论核武器扩散而非裁军 社会/体育
+
+17:00 总统视察与特别嘱托：布列斯特要塞“边境岛”如何向游客敞开大门 社会/体育
+
+16:22 滑雪运动员托鲁巴罗娃在哈萨克斯坦东欧杯分站赛夺得两枚铜牌 社会/体育
+
+16:01 历史学家：乌克兰国家体制的建立始于全面违反法律 社会/体育
+
+15:47 自由式滑雪运动员皮利片科和杰鲁戈在欧洲杯芬兰站获奖 社会/体育
+
+15:12 总统工作周报：水事峰会谋共识，阿联酋合作拓新路，外访文集鉴征程，预算审议定全局 总统
+
+15:00 莫吉廖夫话剧院院长：年接待观众逾6.5万，文化旅游成新增长点 社会/体育
+
+14:31 白俄罗斯女网球选手夺得埃及国际网联双打冠军 社会/体育
+
+14:01 “林间湖泊”疗养院更新医疗基础并开设皮肤病治疗 社会/体育
+
+13:33 伊利亚·普罗塔斯进球并当选“华盛顿”获胜比赛第二明星 社会/体育
+
+13:02 紧急情况部工作人员帮助被困雪路司机 社会/体育
+
+12:30 白俄罗斯组合未进入乌法俄罗斯冬季两项杯单混合接力前十 社会/体育
+
+12:01 巴拉诺维奇将开展弹道鉴定，布列斯特将开展视频技术鉴定 社会/体育
+
+11:26 白俄罗斯诗人波格丹诺维奇诗歌朗诵会在莫斯科举行，公民与爱情主题交相辉映 社会/体育
+
+11:00 白俄罗斯新年旅游列车季启动 社会/体育
+
+10:31 国家标准委员会：超前标准化将保障增材制造技术安全发展 社会/体育
+
+10:14 涅斯维日、维也纳、圣彼得堡和伊斯坦布尔的执业经历：萨洛梅娅·鲁谢茨卡娅的病人都是谁？社会/体育
+
+09:48 从养殖虹鳟鱼到自主发电：切尔诺贝利核事故40年后贝霍夫区如何发展 社会/体育
+
+09:32 门票瞬间售罄：现代戏剧的魅力何在？ 社会/体育
+
+08:52 白俄罗斯冰球队员在第一频道杯负于俄罗斯队 社会/体育
+
+12.12.26
+
+12.12.26 22:00 白俄罗斯选手尼古拉耶娃成为跳棋世界杯总冠军 社会/体育
+
+2026 十二月 13, 22:10
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797188281_50058_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月13日电 白通社报道。白俄罗斯总统亚历山大·卢卡申科访问远弧国家，应被视为白俄罗斯外交政策战略性地理多元化、扩大其经济存在和构建长期国际伙伴关系的一部分。政治学家、中东问题专家（俄罗斯）德米特里·布里杰在"白俄罗斯一台"节目中作出上述表示。
+
+德米特里·布里杰表示："今天我们见证的不仅是国际舞台上力量平衡的变化，而是整个世界秩序架构的根本性转变。21世纪的世界已不能仅用华盛顿、布鲁塞尔、莫斯科或北京作出的决定来解释。今天，世界政治也在世界其他地区形成。我们看到多极世界正在形成。许多进程已不再只在一个首都或一个国家决定，不像以前那样，我们曾看到美国在某个时期向世界和其他国家发号施令。"
+
+这位政治学家指出："重要的是要明白，多极化首先是国际关系哲学本身的改变，是国家选择经济伙伴、组建战略联盟和实施自身国家发展计划的机会扩大。"
+
+德米特里·布里杰继续说："因此，亚历山大·卢卡申科访问阿曼、越南和阿拉伯联合酋长国，必须被视为白俄罗斯外交政策战略性地理多元化、扩大其经济存在和构建长期国际伙伴关系的一部分。"
+
+这位政治学家还表示，在阿拉伯世界，外交不仅是签署国际协议的艺术，更是建立信任、保持关系延续性和履行已达协议的艺术。德米特里·布里杰表示："对阿联酋、沙特阿拉伯王国、阿曼苏丹国和其他海湾国家领导层来说，这非常重要、优先。海湾国家领导人与其国际伙伴之间的个人接触对该地区国家确实意义重大。阿拉伯外交文化特别重视会晤的规律性、尊重民族传统、理解伙伴利益和互动的长期性。亚历山大·卢卡申科多年来一直与海湾国家领导人保持接触。这种延续性有助于保持稳定的外交渠道，并回到此前商定的经济倡议的讨论。"
+
+订阅我们：
+
+所有新闻
+
+面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+
+热门新闻
+
+* 1 * 2 * 3
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+*2026-12-11 15:14*
+
+Friday, 11 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 10: Flag"></div><p align="center"><em>Image 10: Flag</em></p>
+
+菜单
+
+显示更多
+
+18:37 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 总统
+
+18:25 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器 总统
+
+18:00 东方学家谈伊朗冲突中应顾及哪个“灰衣主教” 社会/体育
+
+17:49 美国想要和平吗？卢卡申科对此表示怀疑，但肯定了特朗普 总统
+
+17:42 我们的政策是同所有人对话：卢卡申科谈白俄罗斯与立陶宛外交部代表接触 总统
+
+17:32 戴牙套前需要拔智齿吗？正畸医生解释 社会/体育
+
+17:01 卢卡申科总统支持国家银行外汇监管提议 科技/经济
+
+17:00 卢卡申科：明斯克外科、移植和血液学科学实用中心的成就闻名世界 总统
+
+16:44 卢卡申科披露未来出访计划：非洲、印度等国在列 总统
+
+16:38 卢卡申科谈是否满意“明斯克迪纳摩”本赛季表现 总统
+
+16:31 国家安全专家：欧洲无意开展和平对话，手中另备“替代方案” 社会/体育
+
+16:00 中白工业园开发公司注册资本将增加5500万美元 科技/经济
+
+15:52 卢卡申科给民众的理财建议：千万别把钱藏起来 总统
+
+15:38 卢卡申科评“马克龙-伯纳姆密谈”文本新意：“问题在于本质，其中有何新鲜内容？” 总统
+
+15:24 卢卡申科谈粮食过境白俄罗斯的可能性：“只要不损害俄罗斯利益，我们会做” 总统
+
+15:14 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制 总统
+
+15:07 卢卡申科谈对南方国家休假的看法：“我是冬天的人” 总统
+
+15:00 政治学家格沃尔吉扬解析中东动荡策源地：南高加索局势“极度紧张” 社会/体育
+
+15:00 卢卡申科称关于其海外藏匿个人资产的报道“纯属胡扯”总统
+
+14:42 独联体政府首脑理事会批准约二十份文件一揽子方案 社会/体育
+
+14:26 独联体成员国决定：2027年举办“法律教育年” 社会/体育
+
+14:24 卢卡申科谈白俄罗斯与亚非国家合作发展中的“世界中心” 总统
+
+14:19 雷任科夫：白俄总统访印筹备工作推进中，双方正探寻合作新思路 政治
+
+14:08 白俄安全专家：波兰与波罗的海国家军事准备“须极其严肃对待” 社会/体育
+
+14:03 卢卡申科预测：2026年白俄罗斯GDP将实现可观增长 总统
+
+14:00 战斗、逃跑还是僵住？心理学家解释人在压力情境下为何表现不同 社会/体育
+
+13:58 独联体决定：“共同体”电影节由各成员国轮流承办 社会/体育
+
+13:55 卢卡申科总结大型外访成果：“此行收获百倍于投入” 总统
+
+13:52 图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础 社会/体育
+
+13:33 “强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色 社会/体育
+
+2026 十二月 11, 15:14
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796992884_49989_big.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+白通社明斯克12月11日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在东南亚和波斯湾地区大型出访结束后向记者表示，在长时间海外访问期间，他继续掌控国内局势。
+
+国家元首举例说：“没有副总统，所以没人可以代行职责。因此一切都在掌控中。维捷布斯克那条路塌了（白通社注：指该州中心路段塌陷事件），马上有人向我汇报。我说，那就填上。填好了。今天已经铺上沥青了。”
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_9125-kopija_result-1-2.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+他介绍，每天有人为他准备关于白俄罗斯和世界发生事件的媒体综述：“一切都在我早餐前放在桌上。在这里也一样。我都会看。”
+
+获取国内信息的另一个来源是卫星电视频道“白俄罗斯24”的新闻。总统说：“浓缩形式我全看得到。”
+
+亚历山大·卢卡申科还关注体育赛事，例如“明斯克迪纳摩”的比赛。他介绍：“明斯克迪纳摩真是了不起：7比0、3比0、2比0（白通社注：冰球运动员12月初在KHL最近三场主场比赛中取得这样的比分）。三场零封。一场对我们不利。比赛一结束，马上有人向我汇报。”
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK0940-kopija-1_result.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+强力部门方向的汇报同样如此：总统详细了解事件细节，如果某地发生什么事、某人被拘留。他说：“方案已形成。有罪就戴手铐送进去（白通社注：指羁押场所）。所以保持持续联系。”
+
+总统说：“当然，国家安全委员会、内务部、强力部门，各自方向都活跃起来，干劲十足地工作。可不是吗？国家必须有秩序。每天晚上或早上都有汇报，局势如何。汇报又不是问题。”
+
+同时也有各种不宜通过普通渠道传递的机密信息。亚历山大·卢卡申科回到白俄罗斯后才了解这些。他说：“机密信息、秘密材料等等。我今天来，国家安全委员会送来一箱。里面有十包文件，电话里不能说。我全部读完了。没有任何恐慌。一切都在这种模式下进行。”
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0552-kopija_1.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK1743_1.JPG?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+总统还指出，他不在期间，国内其他领导人也各方向积极工作。例如，总统办公厅主任德米特里·克鲁托夫对俄罗斯各地区进行工作访问，书面向亚历山大·卢卡申科汇报了成果。白俄罗斯领导人还举例说：“图尔钦（白通社注：总理亚历山大·图尔钦）沿政府线处理自己的问题，包括出境。”
+
+总统指出：“这里的人没有休息。连特尔特尔（白通社注：国家安全委员会主席伊万·特尔特尔）请假也没能出去。一直坐镇这里。不然怎么办？想在大职位、佩大肩章上工作，就得转起来。”
+
+至于各种海外访问，不仅是总统层面，亚历山大·卢卡申科再次强调这项工作对发展国家、巩固其国际地位的重要性。他说：“狼靠腿吃饭。”
+
+订阅我们：
+
+卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器
+
+所有新闻
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+在线调查：白俄罗斯人认为第七届全白俄罗斯人民大会第三次会议主要议题应是什么
+
+热门新闻
+
+* 1 * 2 * 3
+
+莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感
+
+“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 25: RSS"></div><p align="center"><em>Image 25: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+
+---
+### 白俄罗斯核电站二号机组开始计划性预防维修
+
+*2026-12-14 12:20*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+13.12.26 21:36 白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽 社会/体育
+
+[13.12.26 21:26 "白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口 科技/经济](https://chn.belta.by/economics/view/70-50054-2026/ " \"白俄罗斯林业造纸工业\"康采恩：林业产品平均70%用于出口 ")
+
+[13.12.26 20:58 "白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电 社会/体育](https://chn.belta.by/society/view/-50053-2026/ " \"白俄罗斯能源\"公司介绍电力工作者如何在恶劣天气下消除事故断电 ")
+
+13.12.26 20:38 波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？社会/体育
+
+[13.12.26 18:57 "我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现 社会/体育](https://chn.belta.by/society/view/1991-50051-2026/ " \"我们不各回各的'民族小院'\"：斯皮岑谈1991年别洛韦日协议如何被呈现 ")
+
+[13.12.26 18:01 "家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义 社会/体育](https://chn.belta.by/society/view/-50050-2026/ " \"家庭是最好的教育学校\"：\"布列斯特英雄要塞\"纪念综合体主任谈爱国主义 ")
+
+13.12.26 17:27 莫斯科国际关系学院教授：西方政客如今积极谈论核武器扩散而非裁军 社会/体育
+
+13.12.26 17:00 总统视察与特别嘱托：布列斯特要塞“边境岛”如何向游客敞开大门 社会/体育
+
+13.12.26 16:22 滑雪运动员托鲁巴罗娃在哈萨克斯坦东欧杯分站赛夺得两枚铜牌 社会/体育
+
+13.12.26 16:01 历史学家：乌克兰国家体制的建立始于全面违反法律 社会/体育
+
+13.12.26 15:47 自由式滑雪运动员皮利片科和杰鲁戈在欧洲杯芬兰站获奖 社会/体育
+
+13.12.26 15:12 总统工作周报：水事峰会谋共识，阿联酋合作拓新路，外访文集鉴征程，预算审议定全局 总统
+
+13.12.26 15:00 莫吉廖夫话剧院院长：年接待观众逾6.5万，文化旅游成新增长点 社会/体育
+
+2026 十二月 14, 12:20
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797237877_50072_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月14日电 白通社从核电站新闻处获悉。白俄罗斯核电站二号机组12月14日开始计划性预防维修，这是核电站运行规程所规定的。
+
+在规程性工作期间，将进行设备和工艺系统的维护、诊断和维修，以及部分核燃料换料，更换约25%的燃料组件。
+
+进行计划性预防维修旨在确保核电站安全可靠运行。
+
+用户供电将按正常模式保障。
+
+订阅我们：
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+
+热门新闻
+
+* 1 * 2 * 3
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
 
 接受
 
