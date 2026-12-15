@@ -503,16 +503,26 @@ def _clean_rss(slug, path):
     return True
 
 
+def _base_slug_of(stem):
+    # <slug>_50／<slug>_100（＋_hd）檔名推返來源 slug（_50 改名後舊推導失效，2026-12-16 belta 實證）
+    s = stem[:-3] if stem.endswith("_hd") else stem
+    for suf in ("_50", "_100"):
+        if s.endswith(suf):
+            s = s[: -len(suf)]
+            break
+    return s
+
+
 def main():
     slugs = set(sys.argv[1:])
     md_files = sorted(glob.glob(os.path.join(FEEDS_DIR, "*.md")))
     if slugs:
-        expanded = slugs | {s + "_hd" for s in slugs}
-        md_files = [p for p in md_files if os.path.splitext(os.path.basename(p))[0] in expanded]
+        md_files = [p for p in md_files
+                    if _base_slug_of(os.path.splitext(os.path.basename(p))[0]) in slugs]
     md_files = [p for p in md_files if os.path.basename(p) != "README.md"]
     for md_path in md_files:
         slug = os.path.splitext(os.path.basename(md_path))[0]
-        base_slug = slug[:-3] if slug.endswith("_hd") else slug
+        base_slug = _base_slug_of(slug)
         xml_path = os.path.join(FEEDS_DIR, slug + ".xml")
         _orig_xml = _orig_md = None
         if os.path.exists(xml_path):

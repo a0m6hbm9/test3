@@ -340,3 +340,10 @@
 - 本機補跑：rri（42 秒，71 篇）、thecollectivehk（489 秒，19 篇）成功，wrapper 清零；belta 本機 DNS＋Jina 零連結 exit 2，保留舊檔等下輪 CI（來源恢復／Jina 恢復時自動清）。
 - CI run `49584240978`（`1b1d452d`）成功，feeds `37dc829b`：328 XML／17370 篇 validator ALL OK、parity 82/82、md-link 0、dialog 0；剩低 wrapper 只係上述三個 exit-2 源。
 - 195 測試 OK。
+
+### 第八輪追加六（2026-12-16）：belta 保留 feeds 遷移＋clean_feeds slug bug
+
+- `clean_feeds.py belta` 遷移前零變化：主程式 slug 匹配仲係 `_50` 改名前嘅 `<slug>.md` 約定，傳 `belta` 根本配唔中任何檔（靜默跳過）。新增 `_base_slug_of()` 統一剝 `_50`／`_100`／`_hd` 後綴，slug 參數同傳入規則嘅 slug 兩邊都啱。
+- 遷移 belta 8 檔（_50／_100×標準+HD）：13/13 篇保留、wrapper 清零、diff 只有 wrapper 行；本機補跑唔到嘅 belta 喺來源恢復前唔會再有 wrapper。
+- 最終樹全量掃描（5327 篇 _100）：wrapper 0、md-link 0、dialog 0、XML 頁尾（原文出處）0、MD 頁尾行 0 檔、廣告分隔線保留（XML 429 篇／MD 全檔 1498 處，來源真廣告搬文末政策不變）。
+- 196 測試 OK（新增 CleanFeedsSlugTests）；validator 328 XML／17410 篇 ALL OK。

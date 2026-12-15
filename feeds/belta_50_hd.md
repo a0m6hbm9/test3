@@ -36,10 +36,8 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797247843_50083_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797333454_50116_small.jpg&q=75"></div>
-
-
 ---
+
 ### 这并非偶然：卢卡申科解释为何任命军人出任白俄罗斯驻朝鲜大使
 
 *2026-12-15 15:30｜更新：2026-12-15 15:31*
@@ -128,8 +126,6 @@ Tuesday, 15 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797332313_50125_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797333454_50116_small.jpg&q=75"></div>
-
 noindex /noindex /noindex
 
 卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
@@ -152,8 +148,8 @@ noindex /noindex /noindex
 
 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
 
-
 ---
+
 ### 数着钟点盼与亲人相见：在白俄罗斯参加交换的乌克兰军人讲述期盼
 
 *2026-12-15 15:18｜更新：2026-12-15 15:18*
@@ -168,18 +164,14 @@ noindex /noindex /noindex
 
 白俄罗斯始终坚持和平立场，奉行和平政策，开辟人道通道，协助家庭团聚、战俘交换、阵亡军人遗体交换等事务。白俄罗斯已举办约 80 场交换行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334236_50138_medium.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334603_50137_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334285_50136_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797332940_50131_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797333454_50116_small.jpg&q=75"></div>
-
-
 ---
+
 ### 好久没吃那么好吃的巧克力，挺想念这味道：乌克兰战俘称赞白俄罗斯巧克力
 
 *2026-12-15 14:51｜更新：2026-12-15 15:26*
@@ -202,16 +194,12 @@ noindex /noindex /noindex
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797337132_50140_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334236_50138_medium.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334603_50137_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334285_50136_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797333454_50116_small.jpg&q=75"></div>
-
-
 ---
+
 ### 乌克兰军人感谢白俄罗斯：“井然有序且大规模的人道主义交换”
 
 *2026-12-15 14:37｜更新：2026-12-15 14:47*
@@ -286,8 +274,6 @@ Tuesday, 15 December 2026
 
 白俄罗斯始终坚持和平立场，奉行维和政策，组织人道主义援助路线，并协助家庭团聚、交换战俘和遣返阵亡军人遗体。白俄罗斯已开展约80次此类交换行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334236_50138_medium.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334603_50137_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334285_50136_medium.jpg&q=75"></div>
@@ -295,8 +281,6 @@ Tuesday, 15 December 2026
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797332940_50131_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797327572_50120_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797333454_50116_small.jpg&q=75"></div>
 
 noindex /noindex /noindex
 
@@ -316,8 +300,8 @@ noindex /noindex /noindex
 
 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
 
-
 ---
+
 ### “愿上帝赐予我们和平！”乌克兰军人在交流期间分享内心感受
 
 *2026-12-15 14:20｜更新：2026-12-15 14:36*
@@ -396,8 +380,6 @@ Tuesday, 15 December 2026
 
 白俄罗斯始终坚持和平立场，奉行维和政策，组织人道主义援助路线，并协助家庭团聚、交换战俘以及交接阵亡军人遗体。白俄罗斯已开展约80次此类交换。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334236_50138_medium.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334285_50136_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797332940_50131_medium.jpg&q=75"></div>
@@ -405,8 +387,6 @@ Tuesday, 15 December 2026
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797327572_50120_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797325758_50115_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797333454_50116_small.jpg&q=75"></div>
 
 noindex /noindex /noindex
 
@@ -426,8 +406,8 @@ noindex /noindex /noindex
 
 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
 
-
 ---
+
 ### 乌克兰战俘在白俄罗斯交换战俘期间给家里打电话：“喂！妈妈，你的儿子回来了。”
 
 *2026-12-15 14:17｜更新：2026-12-15 14:31*
@@ -502,15 +482,11 @@ Tuesday, 15 December 2026
 
 据报道，俄罗斯和乌克兰之间规模最大的战俘交换将于12月15日至16日在戈梅利州举行。白俄罗斯一贯坚持和平立场，奉行维和政策，组织人道主义援助路线，协助家庭团聚、交换战俘以及交接阵亡军人遗体。白俄罗斯已进行了约80次此类交换。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797334236_50138_medium.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797332940_50131_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797327572_50120_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797325758_50115_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797333454_50116_small.jpg&q=75"></div>
 
 noindex /noindex /noindex
 
@@ -530,8 +506,8 @@ noindex /noindex /noindex
 
 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
 
-
 ---
+
 ### 谢尔盖延科：加强技术主权是战略问题，谈电动交通领域发展
 
 *2026-12-15 14:11｜更新：2026-12-15 14:43*
@@ -634,8 +610,6 @@ Tuesday, 15 December 2026
 
 "白俄罗斯石油"今年已开采200万吨石油
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797333454_50116_small.jpg&q=75"></div>
-
 noindex /noindex /noindex
 
 卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
@@ -654,8 +628,8 @@ noindex /noindex /noindex
 
 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
 
-
 ---
+
 ### 卢卡申科指示总统事务管理局：布拉斯拉夫区旅游基础设施须加快建设
 
 *2026-12-15 13:45｜更新：2026-12-15 13:45*
@@ -744,8 +718,8 @@ noindex /noindex /noindex
 
 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
 
-
 ---
+
 ### 载有乌克兰战俘的车队从戈梅利机场驶往边境地区
 
 *2026-12-15 13:38｜更新：2026-12-15 14:09*
@@ -858,8 +832,8 @@ noindex /noindex /noindex
 
 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
 
-
 ---
+
 ### 克鲁托伊披露卢卡申科在全白俄罗斯人民大会上的咨文内容有哪些？
 
 *2026-12-15 13:23｜更新：2026-12-15 13:27*
@@ -964,8 +938,8 @@ noindex /noindex /noindex
 
 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
 
-
 ---
+
 ### 卢卡申科感谢各区执委会主席：“工作成绩超过了去年”
 
 *2026-12-15 13:04｜更新：2026-12-15 13:48*
@@ -1052,8 +1026,8 @@ noindex /noindex /noindex
 
 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
 
-
 ---
+
 ### 卢卡申科要求建立清晰的住房公用事业管理体系：“民众应参与建设自己的家园”
 
 *2026-12-15 13:02｜更新：2026-12-15 14:13*

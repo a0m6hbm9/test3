@@ -3500,3 +3500,17 @@ class SoupFragmentTests(unittest.TestCase):
         out = _engine._xml_img_captions(body)
         self.assertNotIn("<html", out)
         self.assertIn("測試圖說文字", out)
+
+
+class CleanFeedsSlugTests(unittest.TestCase):
+    def test_base_slug_of_strips_version_and_hd_suffixes(self):
+        # _50 改名後 clean_feeds 舊推導失效（belta 2026-12-16 實證：傳 belta 零檔案處理）
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds deps not installed")
+        self.assertEqual(clean_feeds._base_slug_of("belta_50"), "belta")
+        self.assertEqual(clean_feeds._base_slug_of("belta_100_hd"), "belta")
+        self.assertEqual(clean_feeds._base_slug_of("belta_hd"), "belta")
+        self.assertEqual(clean_feeds._base_slug_of("cna"), "cna")
+        self.assertEqual(clean_feeds._base_slug_of("8world_50"), "8world")
