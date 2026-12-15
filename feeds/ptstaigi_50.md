@@ -168,7 +168,7 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 對洪世緯、蘇建和這款的冤獄平反者來講，無罪定案嘛無代表結束，允無頭路、身體出問題等等，過程受著的傷害佮身心的折磨，毋是一般人通想像。平反者嘛向望國家會當閣較完整的恢復平反者的名譽，予in通佇社會好好仔徛起。
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/1797331246237.jpg?w=800&ssl=1&quality=75" alt="公視台語台"></div><p align="center"><em>公視台語台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2F1797331246237.jpg&q=75" alt="公視台語台"></div><p align="center"><em>公視台語台</em></p>
 
 血跡、指模佮客觀證據完全都無，喝冤枉喝十幾年，法官攏無欲相信，謝志宏死刑就按呢去予人判九改。閣有無願意為著毋捌做的代誌去坐監的陳龍綺，走路八個月，法院才宣判伊無罪，毋過伊的人生已經無法度踅翻頭矣。
 

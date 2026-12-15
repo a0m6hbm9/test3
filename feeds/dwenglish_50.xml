@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T17:59:00+00:00</updated>
+  <updated>2026-12-15T19:52:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Israel's new PM Eisenkot stirs hopes, reservations across the region]]></title>
+    <updated>2026-12-15T19:52:00+00:00</updated>
+    <content type="html"><![CDATA[<p>What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties.
+</p>]]></content>
+    <link href="https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties.]]></summary>
+    <category term="World"/>
+    <published>2026-12-15T19:52:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[How Germany wants to attract more people to voluntary service]]></title>
+    <updated>2026-12-15T19:15:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Each year, tens of thousands of young people in Germany participate in voluntary service programs. The number could be higher if conditions were better, but the government's reform plans have met met with skepticism.
+</p>]]></content>
+    <link href="https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Each year, tens of thousands of young people in Germany participate in voluntary service programs. The number could be higher if conditions were better, but the government's reform plans have met met with skepticism.]]></summary>
+    <category term="Germany"/>
+    <published>2026-12-15T19:15:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Police partially clear Berlin anarchist squat, Rigaer Strasse 94]]></title>
@@ -207,28 +229,6 @@
     <summary><![CDATA[India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.]]></summary>
     <category term="News"/>
     <published>2026-12-15T06:46:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Israel's new government approves inquiry into October 7 Hamas attacks]]></title>
-    <updated>2026-12-15T06:26:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well.
-</p>]]></content>
-    <link href="https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well.]]></summary>
-    <category term="News"/>
-    <published>2026-12-15T06:26:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Venezuela grants amnesty to more than 1,000 detainees]]></title>
-    <updated>2026-12-15T04:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Venezuela's interim president, Delcy Rodriguez, pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.
-</p>]]></content>
-    <link href="https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Venezuela's interim president, Delcy Rodriguez, pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.]]></summary>
-    <category term="News"/>
-    <published>2026-12-15T04:16:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf</id>

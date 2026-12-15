@@ -4,7 +4,7 @@
 
 8国表示，对苏丹日益加剧的军事紧张局势，以及有关苏丹东部边境沿线出现军事集结的报道深感担忧。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/16/6afa8e132d7fdcd739119879/original/8a5c7f1b-5842-4c53-9691-a6f846c0af7d-1794805267668.jpg?w=1200&ssl=1&quality=75" alt="土耳其等8国就苏丹问题发出呼吁"></div><p align="center"><em>土耳其等8国就苏丹问题发出呼吁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F16%2F6afa8e132d7fdcd739119879%2Foriginal%2F8a5c7f1b-5842-4c53-9691-a6f846c0af7d-1794805267668.jpg&q=75" alt="土耳其等8国就苏丹问题发出呼吁"></div><p align="center"><em>土耳其等8国就苏丹问题发出呼吁</em></p>
 
 包括土耳其在内的8国就苏丹局势发出呼吁 / AP (Wire)
 
@@ -26,51 +26,23 @@
 
 各国重申支持和平解决苏丹冲突，强调保护平民和确保人道主义援助不间断送达的重要性。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -82,7 +54,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 在讨论土美双边关系以及地区和全球问题的会谈中，埃尔多安总统表示，他对土耳其重返F-35项目的相关对话朝着积极方向推进感到满意，并指出，土方希望消除障碍，以符合两国盟友身份的方式加强防务合作。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b209fd2a24536f02a7080c7/original/9ee7d492-6444-4fa1-9341-66e739278234-1797300178031.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与美国总统特朗普会晤"></div><p align="center"><em>埃尔多安总统与美国总统特朗普会晤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b209fd2a24536f02a7080c7%2Foriginal%2F9ee7d492-6444-4fa1-9341-66e739278234-1797300178031.webp&q=75" alt="埃尔多安总统与美国总统特朗普会晤"></div><p align="center"><em>埃尔多安总统与美国总统特朗普会晤</em></p>
 
 埃尔多安总统与美国总统特朗普举行会晤
 
@@ -102,51 +74,23 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 埃尔多安在会晤中指出，土方对有关土耳其重返F-35项目的对话取得积极进展感到满意，希望消除障碍，以符合两国盟友关系的方式加强防务合作。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -158,7 +102,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 我们将探讨随着特斯拉首款无方向盘、无踏板的自动驾驶汽车在真实路况中投入使用而开启的新时代。在探讨从卡尔·本茨1885年制造的第一辆汽车至今这140年间最激进的变革时，我们将探讨这一变革不仅局限于车辆设计本身，更带来了一场从汽车所有权定义到工厂工人的未来，从方向盘制造商到机器人出租车经济等方方面面的巨大变革。我们将深入探讨从“汽车即产品”到“汽车即服务”这一观念转变的深层含义。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20d89fa24536f02a708206/original/e4f5a711-678e-4315-8d8b-cbdbef6dca10-1797314719643.jpg?w=1200&ssl=1&quality=75" alt="无人驾驶汽车时代即将到来"></div><p align="center"><em>无人驾驶汽车时代即将到来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20d89fa24536f02a708206%2Foriginal%2Fe4f5a711-678e-4315-8d8b-cbdbef6dca10-1797314719643.jpg&q=75" alt="无人驾驶汽车时代即将到来"></div><p align="center"><em>无人驾驶汽车时代即将到来</em></p>
 
 没有方向盘，也没有踏板。只有你和人工智能。
 
@@ -206,34 +150,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 有一点是确定的：这不仅仅是一辆车的更替，而是一时代的更替。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 新一轮太空竞赛：目标是轨道军事优势
@@ -242,7 +158,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 分析人士认为，一些国家似乎决心将外层空间变成战场，这可能会动摇1967年《外层空间条约》的基础。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/03/30/69ca6d9b8af26256386e2e87/original/52ae185a-9ce6-433f-b29f-2e86a2be08ff-1774874011063.jpg?w=1200&ssl=1&quality=75" alt="新一轮太空竞赛：目标是轨道军事优势"></div><p align="center"><em>新一轮太空竞赛：目标是轨道军事优势</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F30%2F69ca6d9b8af26256386e2e87%2Foriginal%2F52ae185a-9ce6-433f-b29f-2e86a2be08ff-1774874011063.jpg&q=75" alt="新一轮太空竞赛：目标是轨道军事优势"></div><p align="center"><em>新一轮太空竞赛：目标是轨道军事优势</em></p>
 
 1967年签署的《外层空间条约》近60年来一直是国际空间治理体系的基础。
 
@@ -334,34 +250,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 桑达尔补充道：“我拒绝这种观点，相反，我呼吁政策制定者采取更强有力的措施，将这个‘恶魔’重新装回瓶中。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 希腊媒体："土耳其重返F-35计划将增强其在爱琴海的实力"
@@ -370,7 +258,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其重返F-35计划，将以有利于自身的方式影响该地区的空中力量平衡。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/19/6a855a4264cc74ecf5f54f82/original/dd99c671-3ec3-4924-894a-8c74b8b08a80-1787124290948.JPG?w=1200&ssl=1&quality=75" alt="希腊媒体：&quot;土耳其重返F-35计划将增强其在爱琴海的实力&quot;"></div><p align="center"><em>希腊媒体：&quot;土耳其重返F-35计划将增强其在爱琴海的实力&quot;</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F19%2F6a855a4264cc74ecf5f54f82%2Foriginal%2Fdd99c671-3ec3-4924-894a-8c74b8b08a80-1787124290948.JPG&q=75" alt="希腊媒体：&quot;土耳其重返F-35计划将增强其在爱琴海的实力&quot;"></div><p align="center"><em>希腊媒体：&quot;土耳其重返F-35计划将增强其在爱琴海的实力&quot;</em></p>
 
 希腊媒体：“土耳其重返F-35项目将增强其在爱琴海的实力” / reuters
 
@@ -400,34 +288,6 @@ Pronews新闻网站则以特朗普对埃尔多安总统所说的“他是个很�
 
 To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展，土耳其重返F-35项目将使地区空中力量平衡向有利于土耳其的方向倾斜。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 从加沙到地区战争：内塔尼亚胡的毁灭遗产
@@ -436,7 +296,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 城市被毁，生命被埋在废墟之下，儿童失去父母，数百万人流离失所……
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/20/6a36497f746ac0031055ed14/original/3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp?w=1200&ssl=1&quality=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div><p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div><p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
 
 netanyahu trump / TRT World
 
@@ -518,34 +378,6 @@ netanyahu trump / TRT World
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战
@@ -554,7 +386,7 @@ netanyahu trump / TRT World
 
 利比亚批准该海洋管辖权协议，一方面巩固了安卡拉在东地中海的地位，另一方面也动摇了希腊的外交战略。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8b02dea3042a685f51a42/original/1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp?w=1200&ssl=1&quality=75" alt="利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战"></div><p align="center"><em>利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75" alt="利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战"></div><p align="center"><em>利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战</em></p>
 
 Tuesday’s vote endorses a memorandum of understanding signed in November 2019 between Türkiye and Libya. / AA Archive
 
@@ -650,34 +482,6 @@ Tuesday’s vote endorses a memorandum of understanding signed in November 2019 
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 从柏林到安塔利亚：全球气候外交31年的历程
@@ -686,7 +490,7 @@ Tuesday’s vote endorses a memorandum of understanding signed in November 2019 
 
 今年将在土耳其以“COP31”之名举行的《联合国气候变化框架公约》缔约方大会，在其31年的历史中，见证了全球气候斗争中的诸多转折点、未能兑现的承诺，以及许多亟待解决的气候问题。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/23/6adafe29b784819b951035a9/original/21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg?w=1200&ssl=1&quality=75" alt="从柏林到安塔利亚：全球气候外交31年的历程"></div><p align="center"><em>从柏林到安塔利亚：全球气候外交31年的历程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adafe29b784819b951035a9%2Foriginal%2F21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg&q=75" alt="从柏林到安塔利亚：全球气候外交31年的历程"></div><p align="center"><em>从柏林到安塔利亚：全球气候外交31年的历程</em></p>
 
 作为应对气候变化框架下每年在不同国家举行的《联合国气候变化框架公约》缔约方大会（COP），其第31届会议将于11月9日至20日在安塔利亚举行。
 
@@ -764,41 +568,13 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 土耳其与利比亚的海上管辖权协议为何重要？
 
 *2026-10-30 07:34*
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7cbb554f01aaf157679d56/original/053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG?w=1200&ssl=1&quality=75" alt="土耳其与利比亚的海上管辖权协议为何重要？"></div><p align="center"><em>土耳其与利比亚的海上管辖权协议为何重要？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7cbb554f01aaf157679d56%2Foriginal%2F053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG&q=75" alt="土耳其与利比亚的海上管辖权协议为何重要？"></div><p align="center"><em>土耳其与利比亚的海上管辖权协议为何重要？</em></p>
 
 Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council of State of Libya, in Tripoli.
 
@@ -862,34 +638,6 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 算法性的“煽动”：人工智能在医疗保健中的隐藏危害
@@ -898,7 +646,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 人工智能有望为医疗保健带来速度和准确性，但它也会自行决定哪些症状才是重要的。而这样做的代价可能是患者对自身身体的信心下降。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/19/6ad606c02022323970b7fc3d/original/55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg?w=1200&ssl=1&quality=75" alt="算法性的“煽动”：人工智能在医疗保健中的隐藏危害"></div><p align="center"><em>算法性的“煽动”：人工智能在医疗保健中的隐藏危害</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75" alt="算法性的“煽动”：人工智能在医疗保健中的隐藏危害"></div><p align="center"><em>算法性的“煽动”：人工智能在医疗保健中的隐藏危害</em></p>
 
 解决之道并非在医疗领域禁用AI，而是停止将患者视作数据来源。 / Reuters
 
@@ -968,41 +716,13 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 朝鲜宣布有必要更新本国核政策
 
 *2026-12-15 08:46*
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/04/27/69eec407f5cf4ce340246f7d/original/20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg?w=1200&ssl=1&quality=75" alt="朝鲜宣布有必要更新本国核政策"></div><p align="center"><em>朝鲜宣布有必要更新本国核政策</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F27%2F69eec407f5cf4ce340246f7d%2Foriginal%2F20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg&q=75" alt="朝鲜宣布有必要更新本国核政策"></div><p align="center"><em>朝鲜宣布有必要更新本国核政策</em></p>
 
 （资料图）朝鲜表示有必要更新其核政策 / AFP (Wire)
 
@@ -1022,51 +742,23 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 金正植强调，朝鲜将在这方面采取新的军事行动。他表示，朝鲜需要比以往更强大的核力量，并强调有必要更新核政策。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -1078,7 +770,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 这位中国领导人鼓励两国企业在能源转型、人工智能、量子技术及其他新兴产业领域探索合作机遇。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20db08fc627b401b30ec7d/original/87cd6b03-1ba4-431f-8eac-57c95db05b65-1797315336818.JPG?w=1200&ssl=1&quality=75" alt="习近平呼吁加强与法国和英国的贸易及全球合作"></div><p align="center"><em>习近平呼吁加强与法国和英国的贸易及全球合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20db08fc627b401b30ec7d%2Foriginal%2F87cd6b03-1ba4-431f-8eac-57c95db05b65-1797315336818.JPG&q=75" alt="习近平呼吁加强与法国和英国的贸易及全球合作"></div><p align="center"><em>习近平呼吁加强与法国和英国的贸易及全球合作</em></p>
 
 2026年12月14日，美国迈阿密，二十国集团（G20）领导人峰会间隙，伯纳姆会见中国国家主席习近平。 / Reuters (Wire)
 
@@ -1104,34 +796,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 他指出，中英作为联合国安理会常任理事国，应承担大国责任，就事关世界和平稳定的重大问题加强战略沟通。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 亿万富翁巴菲特向员工留下数百万美元遗产
@@ -1140,7 +804,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 12月1日在美国去世、享年96岁的亿万富翁投资家沃伦·巴菲特的遗嘱内容曝光。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F01%2F6b0f55aa0db52e6ccb7f054d%2Foriginal%2F9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg&q=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
 （资料图）12月1日在美国去世、享年96岁的亿万富翁投资者沃伦·巴菲特的遗嘱曝光。 / Reuters (Wire)
 
@@ -1160,34 +824,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 据《福布斯》估计，巴菲特一生捐赠了超过720亿美元。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
@@ -1196,7 +832,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 美国总统特朗普还说，“S-400导弹系统将被转移到另一个国家”，并表示自己知道这个国家是哪里，但不会透露。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/14/6b201725e59bf2a18a146e0b/original/9075ebaf-dfc1-4d22-92fb-3772a08d5ce0-1797265189225.jpg?w=1200&ssl=1&quality=75" alt="特朗普：“美国与土耳其就F-35问题可以说已达成协议”"></div><p align="center"><em>特朗普：“美国与土耳其就F-35问题可以说已达成协议”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F14%2F6b201725e59bf2a18a146e0b%2Foriginal%2F9075ebaf-dfc1-4d22-92fb-3772a08d5ce0-1797265189225.jpg&q=75" alt="特朗普：“美国与土耳其就F-35问题可以说已达成协议”"></div><p align="center"><em>特朗普：“美国与土耳其就F-35问题可以说已达成协议”</em></p>
 
 美国总统特朗普：“（在与土耳其的F-35问题上）可以说我们已经达成了协议” / AFP (Wire)
 
@@ -1218,34 +854,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普表示，美国和土耳其一直是很好的盟友，两国也一直相互友好相待。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
@@ -1254,7 +862,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 泽连斯基批评二十国集团对俄罗斯的热情欢迎，指出俄方在严寒天气中企图使乌克兰停电。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F03%2F6a99bb156c151919c552b804%2Foriginal%2F50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg&q=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
 
 泽连斯基未受邀出席峰会。特朗普周六对记者表示，乌克兰总统并非G20成员。 / AFP (Wire)
 
@@ -1276,34 +884,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普表示，会议议程将主要聚焦经济问题和人工智能，而非乌克兰冲突。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
@@ -1312,7 +892,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普在前往其位于迈阿密附近的多拉尔高尔夫度假村途中发表讲话时表示，他有信心各国领导人会以尊重的态度对待俄罗斯总统。特朗普将在该度假村主办二十国集团峰会。
 
-<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/ap/2026/12/13/6b1df7ebcccce77d9f1fdc2a/original/8a166f89-f480-471b-b639-1247c68fa9f9-1797126123668.jpg?width=1440&format=webp&quality=80" alt="特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯"></div><p align="center"><em>特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F13%2F6b1df7ebcccce77d9f1fdc2a%2Foriginal%2F8a166f89-f480-471b-b639-1247c68fa9f9-1797126123668.jpg%3Fwidth%3D1440%26format%3Dwebp%26quality%3D80&q=75" alt="特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯"></div><p align="center"><em>特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯</em></p>
 
 唐纳德·特朗普总统抵达佛罗里达州西棕榈滩后向记者发表讲话。 / AP (Wire)
 
@@ -1330,34 +910,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 伯纳姆还表示，英国明年在北部城市曼彻斯特主办G20峰会时，不会邀请普京出席。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
@@ -1366,7 +918,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 以色列已摧毁加沙90%的民用基础设施，联合国估计重建费用约为700亿美元，与此同时，致命袭击仍在持续。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e86e0e59bf2a18a1464e6/original/316f720c-736d-4855-8258-c09a73462ed3-1797162720719.webp?w=1200&ssl=1&quality=75" alt="埃森科特就任三天 以色列对加沙的致命袭击仍在持续"></div><p align="center"><em>埃森科特就任三天 以色列对加沙的致命袭击仍在持续</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e86e0e59bf2a18a1464e6%2Foriginal%2F316f720c-736d-4855-8258-c09a73462ed3-1797162720719.webp&q=75" alt="埃森科特就任三天 以色列对加沙的致命袭击仍在持续"></div><p align="center"><em>埃森科特就任三天 以色列对加沙的致命袭击仍在持续</em></p>
 
 加沙卫生部门表示，自2023年10月以来，已有74,893名巴勒斯坦人在以色列发动的战争中丧生，176,555人受伤。 / AFP (Wire)
 
@@ -1392,34 +944,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 根据巴勒斯坦方面的数据，自2023年10月以来，随着以军和非法定居者加紧发动袭击，约旦河西岸已有超过1221名巴勒斯坦人遇难，超过26000人被捕。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 中国甘肃省发生5.8级地震 61人遇难
@@ -1428,7 +952,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 在搜救工作仍在进行的同时，仍有群众被困或处于废墟中。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F10%2F23%2F6adab7c71f3c2ab93121c6c2%2Foriginal%2F4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg&q=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
 
 Çin'de deprem meydana geldi (ARŞİV) / AP (Wire)
 
@@ -1446,49 +970,21 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 当地搜救工作仍在进行，死亡人数可能进一步上升。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -1502,7 +998,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 埃尔多安将在峰会期间的3场会议中发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e6fdc1b0363c0a29ecabd%2Foriginal%2F61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp&q=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
 
 Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
@@ -1518,51 +1014,23 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 预计埃尔多安总统将在峰会期间的“增长与放松管制”、“能源充裕”和“创新”三个议题会议上发言，并与二十国集团成员国及其他受邀国家领导人举行双边会晤。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -1574,7 +1042,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 伊朗伊斯兰革命卫队宣布，霍尔木兹海峡3艘油轮触雷后发生爆炸。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e89735fb7c92fdd7e76c6%2Foriginal%2F62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg&q=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
 
 伊朗：霍尔木兹海峡3艘油轮发生爆炸。（TRT HABER） / TRT Haber
 
@@ -1590,51 +1058,23 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 6月，德黑兰与华盛顿达成协议后，霍尔木兹海峡重新开放船舶通行。由于协议未能得到落实，美军7月8日开始对伊朗发动袭击后，海峡再次关闭。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -1646,7 +1086,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 美国总统唐纳德·特朗普表示，俄罗斯总统弗拉基米尔·普京将通过Zoom视频会议，线上出席下周在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F17%2F6ad2d3dbc15951484910e495%2Foriginal%2F1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg&q=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 美国邀请普京出席12月的G20峰会；可能与特朗普举行会晤。（路透社）（资料图） / Reuters (Wire)
 
@@ -1666,51 +1106,23 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普指出，俄罗斯和乌克兰必须达成协议。他说：“（泽连斯基）必须达成协议。我们说的是泽连斯基和普京。他们需要达成协议。我认为，普京比泽连斯基更愿意达成协议。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -1722,7 +1134,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其总统雷杰普·塔伊普·埃尔多安已动身前往美国，出席二十国集团领导人峰会。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F13%2F6b1e52448e7f716d2a6791f2%2Foriginal%2Fd45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg&q=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
 埃尔多安总统赴美出席G20领导人峰会。（AA）（资料图） / Anadolu Agency (Wire)
 
@@ -1736,51 +1148,23 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 预计埃尔多安总统将在峰会上“增长与放松管制”“能源充裕”和“创新”三个议题的会议中发言，并在峰会期间与二十国集团（G20）成员国及其他受邀国家领导人举行双边会谈。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -1792,7 +1176,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 教师们抗议了拒绝接受其诉求的、持右翼立场的人民党（PP）领导的马德里自治区政府。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/16/6ad26b875076801b57407ff5/original/54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg?w=1200&ssl=1&quality=75" alt="马德里教师罢工进入第二个月"></div><p align="center"><em>马德里教师罢工进入第二个月</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F16%2F6ad26b875076801b57407ff5%2Foriginal%2F54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg&q=75" alt="马德里教师罢工进入第二个月"></div><p align="center"><em>马德里教师罢工进入第二个月</em></p>
 
 （资料图）西班牙首都马德里教师罢工仍在继续 / Anadolu Agency (Wire)
 
@@ -1808,51 +1192,23 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 马德里自治区政府则称，教育行业的罢工具有政治性质。政府提出加薪400欧元，并声称工会的其他要求将导致28万名学生无学可上。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -1864,7 +1220,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 泽连斯基表示：“我认为，美国政府认为，给我们赢得这场战争的机会就意味着加剧紧张局势”。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基称特朗普不希望乌克兰赢得战争"></div><p align="center"><em>泽连斯基称特朗普不希望乌克兰赢得战争</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F28%2F6a68ccbc83b21bebf05a0dd3%2Foriginal%2F064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg&q=75" alt="泽连斯基称特朗普不希望乌克兰赢得战争"></div><p align="center"><em>泽连斯基称特朗普不希望乌克兰赢得战争</em></p>
 
 （资料图）乌克兰总统泽连斯基表示，特朗普不希望乌克兰赢得战争 / Anadolu Agency (Wire)
 
@@ -1886,34 +1242,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 泽连斯基说：“有些时候，我们两三个月都没有从美国获得导弹。遗憾的是，我们只能在没有这些导弹的情况下生活，也因此失去生命。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 伊朗外长表示伊拉克安全对整个地区安全具有重要意义
@@ -1922,7 +1250,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=1200&ssl=1&quality=75" alt="伊朗外长表示伊拉克安全对整个地区安全具有重要意义"></div><p align="center"><em>伊朗外长表示伊拉克安全对整个地区安全具有重要意义</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F09%2F6b18f65d12f7315ad49912ce%2Foriginal%2Fe33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg&q=75" alt="伊朗外长表示伊拉克安全对整个地区安全具有重要意义"></div><p align="center"><em>伊朗外长表示伊拉克安全对整个地区安全具有重要意义</em></p>
 
 伊朗外长阿拉格齐在伊拉克 / Anadolu Agency (Wire)
 
@@ -1942,34 +1270,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 阿拉格齐表示，伊朗无意干预伊拉克中央政府与伊拉克库尔德地区政府之间现有的问题，但“如果为实现更大的团结而请求帮助，伊朗愿意提供协助”。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕
@@ -1978,7 +1278,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 爱沙尼亚国防部长马丁·黑雷姆表示，为了延缓可能发生的俄罗斯进攻，约100名英国士兵在该国与俄罗斯接壤的边境地区挖掘了战壕。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabbb5363e595ae5e7052c0/original/d9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg?w=1200&ssl=1&quality=75" alt="英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕"></div><p align="center"><em>英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabbb5363e595ae5e7052c0%2Foriginal%2Fd9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg&q=75" alt="英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕"></div><p align="center"><em>英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕</em></p>
 
 英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕，以防备可能发生的俄罗斯袭击（资料图） / Reuters (Wire)
 
@@ -1994,34 +1294,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 美国总统特朗普也对记者表示：“如果政府停摆，就没有钱给乌克兰或其他任何人了。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 菲丹：土耳其不是一个会被迫接受人为设定选项的国家
@@ -2030,7 +1302,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其外长哈坎·菲丹表示：“在一个由争斗和阵营对立所塑造的国际环境中，土耳其不会被迫在人为设定的选项中作出选择。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e3d7efc627b401b30dd6d%2Foriginal%2F17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg&q=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
 
 土耳其共和国外交部长哈坎·菲丹（AA）（资料图） / aa
 
@@ -2058,34 +1330,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 菲丹部长谈及对国家利益至关重要、塑造欧洲新安全架构的北约安卡拉峰会时表示：“通过提出具体政策建议并作出贡献，我们表明自己是这一进程中最重要的参与者之一。这里不仅涉及接待和礼宾工作，更重要的是把握这些会议的战略内容。值得庆幸的是，我们也出色地完成了这项工作。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 特朗普称密尔沃基清真寺遭枪击事件“可怕”
@@ -2095,8 +1339,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 美国总统唐纳德·特朗普将发生在威斯康星州密尔沃基市一座清真寺的枪击事件称为“可怕”，并称赞制服袭击者者的勇气。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
 
 美国密尔沃基市清真寺遭武装袭击。（AA）（资料图） / Anadolu Agency (Wire)
 
@@ -2114,47 +1356,21 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 密尔沃基警察局长杰弗里·诺曼此前表示，奥尔斯顿出手阻止袭击者，避免了更多人员伤亡。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
-
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
-
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
-
 日本在紧张局势升级之际于俄附近部署远程导弹
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
 
 中国已解除对土耳其禽肉及禽制品出口的限制
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -2168,8 +1384,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其总统雷杰普·塔伊普·埃尔多安与沙特阿拉伯王储穆罕默德·本·萨勒曼通了电话。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
-
 埃尔多安总统与沙特阿拉伯王储萨勒曼举行会晤。（AA）（资料图） / َAA
 
 电话会谈中，双方讨论了土耳其与沙特阿拉伯的双边关系以及地区和全球议题。
@@ -2182,47 +1396,21 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 埃尔多安表示，土耳其正密切关注麦加防御联盟框架下开展的活动，并将继续加大支持力度。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
-
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
-
 日本在紧张局势升级之际于俄附近部署远程导弹
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
 
 中国已解除对土耳其禽肉及禽制品出口的限制
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -2235,8 +1423,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
 土耳其共和国外交部强烈谴责针对美国密尔沃基市伊斯兰中心发动的袭击事件，该中心同时也作为清真寺开展活动。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
 
 土耳其共和国外交部。（TRT新闻） / TRT Haber
 
@@ -2252,47 +1438,21 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 此前有报道称，美国威斯康星州密尔沃基市一座名为“伊斯兰宣教中心”的清真寺遭到枪击，造成1人死亡、1人受伤。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
-
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
-
 日本在紧张局势升级之际于俄附近部署远程导弹
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
 
 中国已解除对土耳其禽肉及禽制品出口的限制
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -2303,8 +1463,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 *2026-12-12 13:32*
 
 土耳其总统雷杰普·塔伊普·埃尔多安将于周一启程前往美国，出席第21届二十国集团（G20）领导人峰会。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 总统雷杰普·塔伊普·埃尔多安 / Anadolu Agency (Wire)
 
@@ -2318,49 +1476,23 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 预计埃尔多安还将在峰会期间与G20成员国及其他受邀国家的领导人举行双边会谈。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -2371,8 +1503,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 *2026-12-12 08:58*
 
 塞尔维亚首都贝尔格莱德以西约30公里的巴里奇镇，一家名为“Prva Iskra”的国防工业工厂凌晨发生剧烈爆炸。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
 
 塞尔维亚发生爆炸。(AFP) / AFP (Wire)
 
@@ -2388,49 +1518,23 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 根据该公司网站上的信息，这座工厂成立于1938年，是世界上少数拥有自主技术生产高破坏力爆炸物的工厂之一。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -2442,8 +1546,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其外交部发表声明称：“对于今天索马里国民军一架直升机在瓦尔奇绍地区坠毁并造成人员伤亡，我们深感悲痛。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
-
 土耳其共和国外交部。（TRT新闻） / TRT Haber
 
 索马里军方一架直升机坠毁，造成13人死亡。
@@ -2454,49 +1556,23 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 “我们对索马里国民军一架直升机在瓦尔奇绍地区坠毁造成的人员死亡深感悲痛。愿真主慈悯遇难者，向索马里政府和人民表示慰问。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
-
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
-
 日本在紧张局势升级之际于俄附近部署远程导弹
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
 
 中国已解除对土耳其禽肉及禽制品出口的限制
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -2507,8 +1583,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 *2026-12-12 07:00*
 
 这款开放权重的土耳其语大语言模型，在支持本土开发者开发人工智能产品的同时，也能确保敏感数据保留在安全的本地系统中。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 BILGE 旨在让公共服务等领域的敏感数据在封闭的内部系统中进行处理。 / Anadolu Agency
 
@@ -2532,39 +1606,11 @@ BILGE 旨在让公共服务等领域的敏感数据在封闭的内部系统中�
 
 他说，该模型在土耳其语人工智能应用中的表现将更好。他补充道：“更重要的是，它将属于我们，属于土耳其，而且值得信赖。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 中国一工厂发生火灾
 
 *2026-12-12 06:46*
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
 
 中国一工厂发生火灾，致3人死亡、33人受伤 / Reuters (Wire)
 
@@ -2580,47 +1626,21 @@ BILGE 旨在让公共服务等领域的敏感数据在封闭的内部系统中�
 
 消防人员扑灭了火灾。火灾造成3人死亡，33名伤者被送往医院。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -2631,8 +1651,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 *2026-12-11 12:05*
 
 土耳其外交部长呼吁地区国家承担起安全责任，并警告称，冲突与大国竞争正在加深全球分歧。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
 
 2026年12月11日星期五，土耳其外交部长哈坎·菲丹在伊斯坦布尔地区安全论坛上发表讲话。 / Anadolu Agency
 
@@ -2666,32 +1684,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 菲丹表示，埃尔多安的外交政策理念优先考虑和平而非冲突、共同点而非分歧。他补充说，在中东地区运用这一理念，有助于为地区和全球的持久稳定奠定基础。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -2699,8 +1691,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 *2026-12-11 09:08*
 
 Anthropic首席执行官达里奥·阿莫代伊（Dario Amodei）据报道表示，英伟达首席执行官黄仁勋（Jensen Huang）和Meta首席执行官马克·扎克伯格（Mark Zuckerberg）等科技领袖并不理解"这些系统的本质"。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
 
 阿莫代上个月表示，公司已将下一代先进AI模型的初期训练推迟至1月，以加强安全措施。 / Reuters Archive
 
@@ -2732,32 +1722,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 阿莫代伊说：“我认为他们（行业领导者）看待这个问题的角度是，如果我们正在开发的东西不安全，那就可以停下来，或者认为这只是一个工程问题。比如，你只需查看系统内部，如果发现漏洞，就把它修复。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 日本在紧张局势升级之际于俄附近部署远程导弹
@@ -2765,8 +1729,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 *2026-12-11 07:56*
 
 此次部署正值东京与莫斯科之间因领土争端和安全担忧而紧张局势不断升级之际。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
 
 资料图片：2026年5月6日，在菲律宾举行的美菲联合军演期间，一辆日本88式导弹发射车正在进行发射。 / Reuters
 
@@ -2794,32 +1756,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 今年3月，日本在西南部九州地区的熊本部署了25式高速滑翔弹。这是一种陆基机动打击导弹系统，部署地点靠近中国。日本与北京的关系也处于极度低迷的状态。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 中国已解除对土耳其禽肉及禽制品出口的限制
@@ -2829,8 +1765,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 土耳其农业和林业部宣布，中国已解除对土耳其禽肉及禽制品出口的限制。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
 
 【资料图】在10月双方代表团互访及设施检查后，中国解除了禁令。 / Reuters (Wire)
 
@@ -2848,47 +1782,21 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 目前，土耳其和中国官员正在通过中国的“进口食品企业注册系统”简化注册和审批流程，以便尽快恢复对土耳其禽肉及相关产品的出口。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -2899,8 +1807,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 *2026-12-10 14:02*
 
 俄罗斯总统弗拉基米尔·普京表示，土耳其总统埃尔多安为阿库尤核电站（NGS）建设设定的目标正在逐步实现。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
 
 埃尔多安总统与俄罗斯总统普京举行会晤。 / Anadolu Agency (Wire)
 
@@ -2922,32 +1828,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 普京说，俄罗斯计划提高核能在本国能源结构中的占比。他预计，随着人工智能技术推动电力需求增长，全球核能行业将迎来发展。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
@@ -2956,8 +1836,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 能源和自然资源部长阿尔帕斯兰·拜拉克塔尔表示，尼日尔的生产将作为土耳其在国外由政府主导实施的首个黄金生产项目载入史册。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
 （资料图）巴伊拉克塔尔部长：“土耳其由官方在海外开展的首次黄金生产位于尼日尔” / Anadolu Agency (Wire)
 
 阿尔帕斯兰·巴伊拉克塔尔在尼日尔一座黄金生产设施的启用仪式上发表讲话。他表示：“作为土耳其，我们致力于在本国及友好和盟友国家全面保障能源与矿产安全。我们希望自己拥有的，也希望所有朋友，包括你们，都能拥有。我们将本国海域和陆地取得的勘探与生产势头，同公共机构和私营部门掌握的高科技、工程知识积累和现场经验相结合，将其拓展到国际领域。今天我们将在这里开展的生产，将作为土耳其首次由公共部门在海外开展黄金生产而载入我国历史。”
@@ -2965,32 +1843,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 巴伊拉克塔尔表示，他坚信在尼日尔迈出的这一历史性步伐，也将为今后在其他大洲和友好国家实施的新项目开路。
 
 他说：“尼日尔拥有丰富的地下资源和年轻的人口，不仅是西非，也是整个非洲大陆最具潜力的地区之一。土耳其公共采矿部门的机构实力与尼日尔丰富的自然资源相结合，将产生强大的协同效应。我们建立的这一伙伴关系将直接推动尼日尔的工业化和发展，同时也将把两国战略关系提升到一个全新水平。”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
 
 
 ---
@@ -3001,8 +1853,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
 土耳其方面表示，在国防部长雅尔恰·谷莱尔访问华盛顿期间，土方已向美方传达了在战斗机采购、《以制裁对抗美国敌人法》（CAATSA）制裁以及S-400问题上取得进展的期望。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 （资料图）国防部发言人泽基·阿克图尔克表示，美国对土耳其的诉求作出了“积极回应”。 / Anadolu Agency
 
@@ -3020,47 +1870,21 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 关于S-400防空系统，阿克图尔克表示，相关工作仍在继续。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -3072,7 +1896,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基强调，乌克兰将实现的和平必须以具体、明确的安全保障作为支撑。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75" alt="英国和乌克兰呼吁俄罗斯认真参与和平谈判"></div><p align="center"><em>英国和乌克兰呼吁俄罗斯认真参与和平谈判</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16c0d7c50a863289a5bce0%2Foriginal%2Fd20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg&q=75" alt="英国和乌克兰呼吁俄罗斯认真参与和平谈判"></div><p align="center"><em>英国和乌克兰呼吁俄罗斯认真参与和平谈判</em></p>
 
 英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基在伦敦举行会晤 / Anadolu Agency (Wire)
 
@@ -3092,51 +1916,23 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 伯纳姆指出，为此，需要与欧洲伙伴共同推进利用被冻结俄罗斯资产的相关工作。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -3148,7 +1944,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 "变革阵营"与Yashar党领袖艾森科特："我们将组建紧急政府，将内塔尼亚胡赶下台"
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/03/6ae94f8ba1f364824caf5b2c/original/118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG?w=1200&ssl=1&quality=75" alt="以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府"></div><p align="center"><em>以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F03%2F6ae94f8ba1f364824caf5b2c%2Foriginal%2F118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG&q=75" alt="以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府"></div><p align="center"><em>以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府</em></p>
 
 （资料图）埃森科特宣布组建将终结内塔尼亚胡时代的联合政府 / Reuters
 
@@ -3172,34 +1968,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 中情局局长称伊朗的石油出口将于12月底停止
@@ -3208,7 +1976,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 美国中情局局长在加利福尼亚州举办的里根国家国防论坛上就该议题发表了看法。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/05/14/6a063f34c1036c76a3352934/original/9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg?w=1200&ssl=1&quality=75" alt="中情局局长称伊朗的石油出口将于12月底停止"></div><p align="center"><em>中情局局长称伊朗的石油出口将于12月底停止</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F05%2F14%2F6a063f34c1036c76a3352934%2Foriginal%2F9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg&q=75" alt="中情局局长称伊朗的石油出口将于12月底停止"></div><p align="center"><em>中情局局长称伊朗的石油出口将于12月底停止</em></p>
 
 CIA局长约翰·拉特克利夫 / AP (Wire)
 
@@ -3224,34 +1992,6 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个
@@ -3260,7 +2000,7 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 叙利亚总统艾哈迈德·沙拉在联合国大会的表决中表示，支持戈兰高地属于叙利亚领土的国家数量已增至138个。戈兰高地目前被以色列占领。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/03/31/69cb959fee9d5514906dc876/original/ddcab1de-ad91-4746-bbf4-54a20f40d58d-1774949791605.jpg?w=1200&ssl=1&quality=75" alt="沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个"></div><p align="center"><em>沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F03%2F31%2F69cb959fee9d5514906dc876%2Foriginal%2Fddcab1de-ad91-4746-bbf4-54a20f40d58d-1774949791605.jpg&q=75" alt="沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个"></div><p align="center"><em>沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个</em></p>
 
 叙利亚总统艾哈迈德·沙拉与英国首相斯塔默会晤后。 / Anadolu Agency (Wire)
 
@@ -3274,34 +2014,6 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 泽连斯基表示乌克兰与俄罗斯核设施火灾无关
@@ -3312,7 +2024,7 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 乌克兰总统弗拉基米尔·泽连斯基表示，乌方袭击了俄罗斯在下诺夫哥罗德州的军事目标，但乌方与该州所属萨罗夫市核设施发生的火灾无关。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/15/6a572e43f326b018019f8553/original/04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG?w=1200&ssl=1&quality=75" alt="泽连斯基表示乌克兰与俄罗斯核设施火灾无关"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F15%2F6a572e43f326b018019f8553%2Foriginal%2F04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG&q=75" alt="泽连斯基表示乌克兰与俄罗斯核设施火灾无关"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基 / reuters
 
@@ -3332,51 +2044,23 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -3388,7 +2072,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 由“杀人犯”内塔尼亚胡支持的、旨在推进美以防务合作的计划已被从美国2027财年国防预算法案中删除。特朗普政府原本希望将这一旨在整合美以防务产业并加强情报共享的计划纳入国防法案。众所周知，内塔尼亚胡曾对此法案坚持不懈地施压。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/04/6aeb75ebd5d418d86d0c2b27/original/f738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg?w=1200&ssl=1&quality=75" alt="美国国会给以色列一记重击"></div><p align="center"><em>美国国会给以色列一记重击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeb75ebd5d418d86d0c2b27%2Foriginal%2Ff738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg&q=75" alt="美国国会给以色列一记重击"></div><p align="center"><em>美国国会给以色列一记重击</em></p>
 
 经国会讨论后，由于民主党人及部分共和党人的阻挠，该条款已从法案文本中删除。 / Anadolu Agency (Wire)
 
@@ -3412,34 +2096,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 虽然文本中未包含任何关于伊朗战争的限制条款，但五角大楼必须在2027年4月1日之前向公众披露该战争的成本。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 四位土耳其物理学家跻身全球百强榜单
@@ -3448,7 +2104,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其高等教育委员会（YÖK）宣布，在AD Scientific Index 2027发布的“2027年全球女性科学家百强榜单”中，土耳其共有4位女性物理学家跻身全球前100名。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a8abba24536f02a705959/original/0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg?w=1200&ssl=1&quality=75" alt="四位土耳其物理学家跻身全球百强榜单"></div><p align="center"><em>四位土耳其物理学家跻身全球百强榜单</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a8abba24536f02a705959%2Foriginal%2F0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg&q=75" alt="四位土耳其物理学家跻身全球百强榜单"></div><p align="center"><em>四位土耳其物理学家跻身全球百强榜单</em></p>
 
 4名土耳其物理学家跻身全球前100名。（TRT HABER） / TRT Haber
 
@@ -3480,41 +2136,13 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 托帕克苏寄语年轻人：“不要失去好奇心，多提问，勤学习。”切尔奇则呼吁年轻人：“追随自己的好奇心，永不放弃，始终保持提问并寻找答案。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 突厥世界的联合组织：突厥国家组织
 
 *2026-10-09 08:49*
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/01/6abe96bfbcb1c019efe1c2f7/original/a29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg?w=1200&ssl=1&quality=75" alt="突厥世界的联合组织：突厥国家组织"></div><p align="center"><em>突厥世界的联合组织：突厥国家组织</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F01%2F6abe96bfbcb1c019efe1c2f7%2Foriginal%2Fa29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg&q=75" alt="突厥世界的联合组织：突厥国家组织"></div><p align="center"><em>突厥世界的联合组织：突厥国家组织</em></p>
 
 "Türk Dünyası Diyalogları: Ortak Gelecek, Ortak Vizyon" paneli Bişkek'te düzenlendi
 
@@ -3578,34 +2206,6 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 国旗的每个角还分别代表着“ 突厥 国家组织”的正式成员国和观察员国。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 从“猴痘”到“M痘”：疾病命名中的种族主义黑暗历史
@@ -3614,7 +2214,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 近年来，公共卫生专家在用地理位置、人群甚至动物来命名疾病时变得更加谨慎。
 
-<div align="center"><img src="https://i3.wp.com/d2udx5iz3h7s4h.cloudfront.net/2024/10/24/66def4ae70d76a8772003aa7/image/AP23144753871232.jpg?w=1200&ssl=1&quality=75" alt="从“猴痘”到“M痘”：疾病命名中的种族主义黑暗历史"></div><p align="center"><em>从“猴痘”到“M痘”：疾病命名中的种族主义黑暗历史</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2024%2F10%2F24%2F66def4ae70d76a8772003aa7%2Fimage%2FAP23144753871232.jpg&q=75" alt="从“猴痘”到“M痘”：疾病命名中的种族主义黑暗历史"></div><p align="center"><em>从“猴痘”到“M痘”：疾病命名中的种族主义黑暗历史</em></p>
 
 病毒显微镜下的天花样病毒 / AP
 
@@ -3644,34 +2244,6 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 然而，《柳叶刀》杂志在2022年12月建议，在“理智的文明”中，社会应对以名称污名化疾病负责，并“严肃谴责这些不可接受的做法”。“采用中性名称是发现病毒及其疾病的第一步，但除非我们改变人类的行为，否则这肯定不会是最终的解决方案。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 土耳其电视剧如何塑造其在全球的形象
@@ -3680,7 +2252,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 土耳其电视剧或"迪兹"独特的文化特色与普遍吸引力,重塑了世界对土耳其的认知。
 
-<div align="center"><img src="https://i3.wp.com/d2udx5iz3h7s4h.cloudfront.net/2025/2/28/AP/image/The_Leopard_53799.jpg?w=1200&ssl=1&quality=75" alt="土耳其电视剧如何塑造其在全球的形象"></div><p align="center"><em>土耳其电视剧如何塑造其在全球的形象</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2025%2F2%2F28%2FAP%2Fimage%2FThe_Leopard_53799.jpg&q=75" alt="土耳其电视剧如何塑造其在全球的形象"></div><p align="center"><em>土耳其电视剧如何塑造其在全球的形象</em></p>
 
 卢贝拉·高纳（Lubella Gauna）最初并未想到，与一部土耳其电视剧的接触会彻底改变她的人生。
 
@@ -3730,41 +2302,13 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 除了令人惊叹的拍摄场景，土耳其电视剧之所以能引起全球观众的共鸣，还因为它们聚焦于观众能够感同身受的普遍主题。“土耳其剧更像真实生活，而不是单纯的电视剧，”马苏玛说道。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 伊玛目加扎利陵墓面临倒塌
 
 *2025-02-28 07:23*
 
-<div align="center"><img src="https://i3.wp.com/d2udx5iz3h7s4h.cloudfront.net/2025/2/27/AP/image/Iraq_Daily_Life_84259.jpg?w=1200&ssl=1&quality=75" alt="伊玛目加扎利陵墓面临倒塌"></div><p align="center"><em>伊玛目加扎利陵墓面临倒塌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2025%2F2%2F27%2FAP%2Fimage%2FIraq_Daily_Life_84259.jpg&q=75" alt="伊玛目加扎利陵墓面临倒塌"></div><p align="center"><em>伊玛目加扎利陵墓面临倒塌</em></p>
 
 伊拉克日常生活 / AP
 
@@ -3802,34 +2346,6 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 当陵墓上的灰尘和蜘蛛网最终被清除后，加扎利的思想将在世界上得到更多的体现。也许世人在生活和工作上将比以往任何时候都更需要加扎利的教诲。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 随着时间的推移，宝莱坞对穆斯林的描绘已经从好变得丑陋。
@@ -3838,7 +2354,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 分裂后，印度电影常常将穆斯林描绘为忠诚和善良的，但是印度教民族主义的崛起却帮助使得对他们的描绘变得不那么友好的刻板印象正常化，一位文化专家解释道。
 
-<div align="center"><img src="https://i3.wp.com/d2udx5iz3h7s4h.cloudfront.net/2024/11/11/66f27a0de1a08f7645b7a823/image/17884483_0-0-1198-675.png?w=1200&ssl=1&quality=75" alt="随着时间的推移，宝莱坞对穆斯林的描绘已经从好变得丑陋。"></div><p align="center"><em>随着时间的推移，宝莱坞对穆斯林的描绘已经从好变得丑陋。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2024%2F11%2F11%2F66f27a0de1a08f7645b7a823%2Fimage%2F17884483_0-0-1198-675.png&q=75" alt="随着时间的推移，宝莱坞对穆斯林的描绘已经从好变得丑陋。"></div><p align="center"><em>随着时间的推移，宝莱坞对穆斯林的描绘已经从好变得丑陋。</em></p>
 
 那年是1959年，备受赞誉的导演亚什·乔普拉才刚刚起步。在他的导演处女作中 Dhool La Phool （尘埃之花），一首经典歌曲的歌词引起共鸣：” 你是印度教徒对穆萨尔曼的回报，但你已经死了 “-你不会成长为印度教徒或穆斯林，你将成长为一个人。
 
@@ -3892,34 +2408,6 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 人们只是一厢情愿，但认为尽管两极分化如此之大，电影制片人可能会自力更生地从阿玛尔·阿克巴尔·安东尼手中夺回迷人的阿克巴，打乱伊斯兰恐惧症的剧本，尽管目前这种可能性很小。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### TRT合拍电影在金球奖中获得六项提名
@@ -3928,7 +2416,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球奖中，共获得六项提名。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/19/6a0c6e69de488d07036c4c51/original/c5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg?w=1200&ssl=1&quality=75" alt="TRT合拍电影在金球奖中获得六项提名"></div><p align="center"><em>TRT合拍电影在金球奖中获得六项提名</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75" alt="TRT合拍电影在金球奖中获得六项提名"></div><p align="center"><em>TRT合拍电影在金球奖中获得六项提名</em></p>
 
 俄罗斯导演安德烈·萨金塞夫与《米诺陶洛斯》剧组在戛纳。 / AFP (Wire)
 
@@ -3946,34 +2434,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 第84届金球奖颁奖典礼将于2027年1月10日举行，届时将揭晓各奖项归属。金球奖是电影界颇具声望的奖项之一。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
@@ -3984,7 +2444,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 这件夹克在一支音乐录影带中穿过之后，成为拍卖会上售价最高的服装。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75" alt="迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F10%2F6af36cff8ce0b2557cd1f18e%2Foriginal%2F68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg&q=75" alt="迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出"></div>
 
 （资料图）迈克尔·杰克逊在《Thriller》MV中穿过的标志性夹克以1330万美元售出 / Reuters (Wire)
 
@@ -3996,51 +2456,23 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 这件夹克由黛博拉·纳杜尔曼·兰迪斯设计，旨在让杰克逊的肩膀显得更宽，使其身形呈现明显的V字形。它在20世纪80年代成为全球流行文化的一部分，并在时尚界掀起了一股潮流。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
@@ -4052,7 +2484,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其语言与遗产电影节（TLFF）以来自8个国家的17部影片作为首届活动，在纽约的土耳其之家正式拉开帷幕。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/06/6b14fe266f649c4aa3fda398/original/90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg?w=1200&ssl=1&quality=75" alt="土耳其语与遗产电影节在纽约开始首映放映"></div><p align="center"><em>土耳其语与遗产电影节在纽约开始首映放映</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75" alt="土耳其语与遗产电影节在纽约开始首映放映"></div><p align="center"><em>土耳其语与遗产电影节在纽约开始首映放映</em></p>
 
 土耳其语言与遗产电影节在纽约开幕。 / TRT Haber
 
@@ -4076,34 +2508,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 马姆达尼指出，纽约有超过1.7万名突厥裔居民。他表示，很高兴纽约能够举办电影节开幕活动，并对组织者为推广突厥社群的文化遗产和传统所作的努力表示祝贺。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### “世界土耳其咖啡日”在世界各地得到庆祝
@@ -4112,7 +2516,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 纽约、维也纳、阿布扎比、雅加达、巴黎、伦敦、罗马和伯尔尼等城市于12月5日举办活动，庆祝世界土耳其咖啡日。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b13aac516a1426db9e5f0b5/original/e5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp?w=1200&ssl=1&quality=75" alt="“世界土耳其咖啡日”在世界各地得到庆祝"></div><p align="center"><em>“世界土耳其咖啡日”在世界各地得到庆祝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75" alt="“世界土耳其咖啡日”在世界各地得到庆祝"></div><p align="center"><em>“世界土耳其咖啡日”在世界各地得到庆祝</em></p>
 
 传统上，土耳其咖啡盛于杯中，并佐以土耳其软糖。X/@TC_MumbaiBK / Others
 
@@ -4134,34 +2538,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 2013年12月5日，联合国教科文组织将土耳其咖啡文化和传统列入遗产名录。此后，每年都会庆祝世界土耳其咖啡日，以推广土耳其咖啡文化，建立文化纽带。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div><p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div><p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div><p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 第一夫人世界残疾人日致辞
@@ -4170,7 +2546,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其总统雷杰普·塔伊普·埃尔多安的夫人埃米娜·埃尔多安在12月3日国际残疾人日来临之际发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/03/6b113727d52c4d84bbfacd3d/original/ae409f38-87c6-4a4b-be13-48393ef9a8a7-1796290343551.jpg?w=1200&ssl=1&quality=75" alt="第一夫人世界残疾人日致辞"></div><p align="center"><em>第一夫人世界残疾人日致辞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b113727d52c4d84bbfacd3d%2Foriginal%2Fae409f38-87c6-4a4b-be13-48393ef9a8a7-1796290343551.jpg&q=75" alt="第一夫人世界残疾人日致辞"></div><p align="center"><em>第一夫人世界残疾人日致辞</em></p>
 
 埃米娜·埃尔多安发表国际残疾人日致辞。（TRT HABER） / TRT Haber
 
@@ -4180,50 +2556,22 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 “有特殊需求的兄弟姐妹中有些人凭借自己的成就为人所知，有些人每天都在面对我们大多数人甚至未曾察觉的困难。他们每个人的存在都弥足珍贵，每个人都是我们的骄傲。我们每个人都有责任消除彼此之间的偏见壁垒，在生活的每一刻陪伴在他们身边。希望12月3日国际残疾人日能够帮助我们跨越思想中的障碍。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
-
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
-
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/11/6b1b9448a24536f02a706135/original/5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG?w=1200&ssl=1&quality=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
 
 日本在紧张局势升级之际于俄附近部署远程导弹
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
 中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"

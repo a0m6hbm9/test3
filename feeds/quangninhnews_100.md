@@ -4,7 +4,7 @@
 
 (本报讯）12月13日，越共中央委员、广宁市委书记、市国会代表团团长管明强率领广宁市代表团抵达德意志联邦共和国，开始对德国和捷克共和国进行工作访问。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -18,7 +18,7 @@
 
 (本报讯）年底这几天，越南广宁市云屯特区万安的橙园满园金黄，吸引着游客前来。漫步在果实累累的橙树间，亲手摘下鲜橙，品尝当地风味，在山野间放松身心，都是这个时节值得体验的乐趣。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -32,7 +32,7 @@
 
 （本报讯）在越南故事片制片厂剧本创作管理与交易部原主任、编剧郑清雅看来，每一部讲述广宁矿区故事的电影，都像是一座用影像留存矿区记忆的“博物馆”。如今，我们还需要更多新“博物馆”，用新的电影作品记录今天的矿区。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8UmBdEK7VR6i2PrB50DTyvic17HsqORIsREKlsqmy3N7A/1d0a0291.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8UmBdEK7VR6i2PrB50DTyvic17HsqORIsREKlsqmy3N7A%2F1d0a0291.jpg.webp&q=75"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -46,7 +46,7 @@
 
 （本报讯）依托区位和旅游资源优势，芒街一坊正统筹推进多项举措，进一步挖掘边境旅游潜力。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -60,7 +60,7 @@
 
 （本报讯）12月11日上午，广宁市人民委员会副主席黎文映会见了由东帝汶驻越南特命全权大使João Pereira率领的东帝汶民主共和国驻越南大使馆代表团。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -74,7 +74,7 @@
 
 (本报讯）12月18日晚，“广宁—广西：欢聚一堂，共放光彩”文艺演出将在广宁市规划会展宫举行。这是越南广宁与中国广西壮族自治区共同举办的一场文化艺术交流活动，旨在增进两地人民之间的相互了解和友谊，深化双方交流合作。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEiskj3A3lQJPb-oDr_9JE5kUhLKJ1UwZ51YRLbo8t0Pu2gw/img-4313-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="越南广宁报暨广播电视同中国广西日报传媒集团开展交流座谈"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEiskj3A3lQJPb-oDr_9JE5kUhLKJ1UwZ51YRLbo8t0Pu2gw%2Fimg-4313-11zon.jpg.avif&q=75" alt="越南广宁报暨广播电视同中国广西日报传媒集团开展交流座谈"></div>
 
 越南广宁报暨广播电视同中国广西日报传媒集团开展交流座谈
 
@@ -88,7 +88,7 @@
 
 （本报讯）越南广宁市云屯特区将海洋经济作为战略支柱产业，把以海水养殖为重点的渔业列为主导产业。2026年，云屯将继续有效落实规划管理工作，并结合海域分配以发展水产养殖；同时减少近岸捕捞，合理发展近岸和远洋捕捞，并加强对鱼港渔获物产量的监管，力争全年水产品总产量达到17万吨。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -102,7 +102,7 @@
 
 （本报讯）谷歌近日发布的《2026年度搜索报告》（Year in Search 2026）显示，在越南搜索热度增长最快的十大旅游目的地中，广宁市的下龙位居第二。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -116,7 +116,7 @@
 
 （本报讯）12月13日，越南广宁市云屯特区人民委员会将举办以“云屯橙香”为主题的2026年云屯橙子节。这项文化旅游活动旨在宣传推广云屯橙子，提升其品牌价值，向橙农致敬，同时推动农业生产与当地旅游业融合发展。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -130,7 +130,7 @@
 
 （本报讯）广宁2027新年倒计时活动（Countdown 2027）将于2026年12月31日21时35分至2027年1月1日零时5分在下龙坊“10·30广场”举行，预计将有约3万人参加。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8V_AhYXzBk4pOu3wyUZyK_uW_HKDSmQYYj1gEib-YokFhgTuzeUgA4c0sj44-ZQSwHEqbIExo4bF2-ccmC5X4DYEHee7f2UEatiAEmiWWtnR0zJWkrmyBzAdgvhhyV2Uhx2v5CBviVYdf1DDUHViore/1796632007766-5409386851978239011-5409386851978239011-e71f0d0706c1cc0b09408bde5117969f-11zon.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8V_AhYXzBk4pOu3wyUZyK_uW_HKDSmQYYj1gEib-YokFhgTuzeUgA4c0sj44-ZQSwHEqbIExo4bF2-ccmC5X4DYEHee7f2UEatiAEmiWWtnR0zJWkrmyBzAdgvhhyV2Uhx2v5CBviVYdf1DDUHViore%2F1796632007766-5409386851978239011-5409386851978239011-e71f0d0706c1cc0b09408bde5117969f-11zon.jpg.webp&q=75"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -144,7 +144,7 @@
 
 （本报讯）12月10日下午，广宁博物馆迎来2026年第100万名游客，标志着博物馆游客接待量实现显著增长，对国内外游客的吸引力日益增强。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -158,7 +158,7 @@
 
 （本报讯）12月10日上午，广宁市新闻工作者协会、广宁报暨广播电视与由泰国地方媒体协会主席诺莉妮率领的泰国地方媒体协会代表团举行工作会谈。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -172,7 +172,7 @@
 
 （本报讯）越南内务部近日发布决定，正式将云屯特区和冒溪坊分别评定为特级特区和特级坊。根据现行规定，这是特区和坊两类乡级行政单位的最高等级。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -186,7 +186,7 @@
 
 （本报讯）越南广宁市第一届人民议会（2026—2031年任期）第二次会议将于12月7日至8日举行，会期两天，审议并通过多项事关全市经济社会发展的重要事项。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -200,7 +200,7 @@
 
 自2026年4月起，广宁市对进口货运车辆实施口岸基础设施使用费“零收费”政策。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -214,7 +214,7 @@
 
 (本报讯）目前，广宁市拥有近250个仍在有效期内的外商直接投资项目，投资者来自20个国家和地区。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -228,7 +228,7 @@
 
 12月7日，在广宁市第十五届人民议会第二次会议（2026年年终例会）上，市人民委员会主席裴文康作了关于2026年经济社会发展情况及市人民委员会2026年指挥调度工作的报告，并提交了2027年经济社会发展计划。据此，广宁市完成了绝大多数主要指标，经济增长率创历史新高。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -242,7 +242,7 @@
 
 （本报讯）12月14日，越南广宁市下龙国际邮轮港继续迎来“Luminara号”和“钻石公主号”两艘国际豪华邮轮，共搭载约3000名来自不同国家和地区的游客抵达广宁。游客主要来自美国、加拿大、英国、澳大利亚、日本以及部分欧洲和亚洲国家。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -256,7 +256,7 @@
 
 （本报讯）不再局限于单纯的观光游览，广宁海岛旅游正朝着纵深化方向发展，重点开发高端度假产品、联线旅游线路以及独具特色的体验项目。通过丰富产品种类、提升产品品质，进一步挖掘旅游资源价值，吸引消费能力较强的游客群体。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -270,7 +270,7 @@
 
 （本报讯）2026年越南广宁市陆魂乡油茶花节将于12月19日在同心村举行。12月18日至20日，当地将举办一系列文化、美食和体育活动。游客可在洁白的油茶花盛开之际，赏花游玩，体验当地风情。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -284,7 +284,7 @@
 
 （本报讯）值此越南陈仁宗佛皇圆寂718周年纪念之际，为方便各地佛教信众和民众前往祖庭进香礼佛，卧云禅村推出免费乘坐缆车上山活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -298,7 +298,7 @@
 
 近日，在中国台湾举办的第13届高雄国际发明暨设计展上，来自广宁市下龙重点高中的阮俊秀（高二英语1班）、邓原光（高二信息技术班）以及鸿基高中的范登英（12A7班）组成的学生团队，凭借发明项目“青蟹自动化养殖系统”荣获金奖。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZeuynzFwR0Jmxua28B68-c9JKkB_0RUUMM5n6ycbjol3Q8sv5XjjqKTwRPO4-jQLzTFi33YHJHZ1QlJQnUldiHl-NzGBTOHmWditXNEcz7ZFxyd0J9uhV1Ork5FQc0Jzg9MAyR4qoHDTL51Gq1SqUTtrw52AVK3xrhHHVmvzj2ghg/1796282875602-7762517721052666697-7762517721052666697-fcf9617284fbc3c9f6af6e59b56d190d-9388-20261208.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZeuynzFwR0Jmxua28B68-c9JKkB_0RUUMM5n6ycbjol3Q8sv5XjjqKTwRPO4-jQLzTFi33YHJHZ1QlJQnUldiHl-NzGBTOHmWditXNEcz7ZFxyd0J9uhV1Ork5FQc0Jzg9MAyR4qoHDTL51Gq1SqUTtrw52AVK3xrhHHVmvzj2ghg%2F1796282875602-7762517721052666697-7762517721052666697-fcf9617284fbc3c9f6af6e59b56d190d-9388-20261208.jpg.webp&q=75"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -312,7 +312,7 @@
 
 （本报讯）12月8日晚，由越南音乐家协会和河内中国文化中心联合主办的2026年中文歌曲演唱大赛总决赛暨颁奖仪式在河内妪姬艺术中心举行。本届大赛以“声入人心，唱响中越情”为主题。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -326,7 +326,7 @@
 
 （本报讯）12月9日（农历丙午年十一月初一）上午，越南佛教协会中央与越南佛教教会广宁市分会在安子山竹林宫联合举行佛皇陈仁宗入涅槃718周年纪念大典。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -340,7 +340,7 @@
 
 （本报讯）近日，越中海关第十二次“两国四方”会谈在中国广西钦州市举行。中国南宁海关与越南第六、第八和第十六区域海关就多项重要议题达成共识，重点推进芒街—东兴、友谊—友谊关两对口岸的智慧口岸建设，并研究将这一模式推广至茶岭—龙邦口岸。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ/screenshot-14-12-2026.jpg.avif?w=800&ssl=1&quality=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ%2Fscreenshot-14-12-2026.jpg.avif&q=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -354,7 +354,7 @@
 
 端午节具有多层源流，曾存在于东亚地区的许多国家。在越南，这一节日被吸收并以独特的方式进行了演变，与季节时令、气候、物产及家庭生活紧密相连。正是这一过程，造就了一个极其“越南特色”、质朴却蕴含丰富文化内涵的端午节。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZfgbhARSbnXXRkkcSUDa4b7PUn6PAC3BKpwLGKRgWIllg/img5175.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZfgbhARSbnXXRkkcSUDa4b7PUn6PAC3BKpwLGKRgWIllg%2Fimg5175.jpg.webp&q=75"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -368,7 +368,7 @@
 
 11月24日至26日，为期三天的2026年第二次中越海警北部湾分界线附近海域联合巡逻圆满完成。在双方高度负责的精神下，本次联合巡逻取得圆满成功，为建设和平、稳定、法治的北部湾海域作出了积极贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ/screenshot-14-12-2026.jpg.avif?w=800&ssl=1&quality=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ%2Fscreenshot-14-12-2026.jpg.avif&q=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -382,7 +382,7 @@
 
 11月25日上午，在横模口岸管理委员会，越南广宁市口岸管理委员会代表团与中国广西防城港市防城区人民政府代表团举行2026年岁末工作会谈，旨在评估双方职能部门间的协同配合成效，梳理2026年4月29日会谈共识的落实情况，并就破解堵点难点问题、促进进出口贸易及推动边境贸易发展达成一系列共识。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ/screenshot-14-12-2026.jpg.avif?w=800&ssl=1&quality=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ%2Fscreenshot-14-12-2026.jpg.avif&q=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -396,7 +396,7 @@
 
 （本报讯）12月6日凌晨，“山巅铜寺迎日出”活动在越南广宁市安子山历史遗迹及风景名胜区铜寺山巅举行。本次活动由安子坊人民委员会、越南佛教教会广宁市分会、下龙湾—安子山世界遗产管理委员会与松林发展股份公司联合举办，旨在庆祝11月24日“越南文化日”，并纪念陈仁宗佛皇涅槃718周年（1308—2026年）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8WKxsAWxAs9RutnrO_DmSFptTuEVlO0AatNDD-Xfi6jWp3iYSA_ghdhuR2W2RI2H5WwcWNARllpVN2bk_Sp3yjMFbLkUlqJWtnwglOm5CXwFA/941123373-1194129179667031-2245368180181771237-n-11zon.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8WKxsAWxAs9RutnrO_DmSFptTuEVlO0AatNDD-Xfi6jWp3iYSA_ghdhuR2W2RI2H5WwcWNARllpVN2bk_Sp3yjMFbLkUlqJWtnwglOm5CXwFA%2F941123373-1194129179667031-2245368180181771237-n-11zon.jpg.webp&q=75"></div>
 
 12月8日0时至11时，游客可免费乘坐缆车前往卧云
 
@@ -410,7 +410,7 @@
 
 今年由于晴朗干燥天气持续时间较长，广宁市东五乡的稻谷似乎比往年成熟得更加饱满均匀，色泽也愈发金黄耀眼。每逢稻熟时节，村里的男女老少便纷纷走出家门，齐聚田间争相收割，互助换工、欢声笑语，洋溢着热闹温馨的乡情村谊。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -424,7 +424,7 @@
 
 （本报讯）传承矿区一代代工人“纪律与同心”的优良传统，如今的矿工们依然日夜坚守井下，征服深层煤炭。在广宁矿区地下深处的巷道里，矿工头盔上的灯光闪烁，宛如夜幕中的点点繁星。每一个生产班次，矿工们辛勤劳作，熟练掌握技术，采出一吨吨煤炭，为祖国繁荣富强作贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8VE4Kh5ecHoSvtMjnNnKp5NXOiroSTVWyArciAGcJQOxQ/0j2a2626-11zon.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8VE4Kh5ecHoSvtMjnNnKp5NXOiroSTVWyArciAGcJQOxQ%2F0j2a2626-11zon.jpg.webp&q=75"></div>
 
 广宁市与越南煤炭矿产工业集团代表团在英雄烈士纪念碑和武文孝同志塑像前敬香
 
@@ -438,7 +438,7 @@
 
 (本报讯）186年前的1840年，越南阮朝时期，安朗山区响起了最初的采煤镐声，标志着越南煤炭开采业的开端。从这一历史起点出发，广宁矿区走过了漫长的发展历程，镌刻着一代代矿工顽强斗争、勤劳奉献和开拓创新的历史印记。这些历史记忆通过各类建筑、实物和革命历史遗迹得以留存，并成为传承矿区工人阶级“纪律与同心”传统、激发自豪感的“红色地标”。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8VscEVTlEOcYtN4Q-jr-bNwwQf8Y3d7yqM7lVhWiDqnU-a57y7iDRC7h6609eV3klmS1iqcjxSJlo2L1QJhiwxn/2aobor5acskpxaask7ywqemgh6o5rliq7lc7s9ri-11zon.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8VscEVTlEOcYtN4Q-jr-bNwwQf8Y3d7yqM7lVhWiDqnU-a57y7iDRC7h6609eV3klmS1iqcjxSJlo2L1QJhiwxn%2F2aobor5acskpxaask7ywqemgh6o5rliq7lc7s9ri-11zon.jpg.webp&q=75"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -452,7 +452,7 @@
 
 每逢深秋时节，位于广宁市横模、陆魂、平辽等乡与谅山省坚木乡交界处的边境巡逻路线，便会迎来大批游客前来体验。屹立于高山深谷之间的1297号边境界碑，不仅庄严捍卫着神圣的领土主权，更凭藉连绵起伏、如雪般洁白盛开的芒草山丘，成为极具吸引力的旅游胜地。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZfzVZ2Z5LoXV4_7nAFehNvv44tppeH1dw04aq1WCuVtvMe4x9uTr93BvCjoja3CPx5aYS2h6Z_fml-Fjzyr4NbBsz5OxpLIBldW6TVt9SPmtufrFbXUJHI9ZjP9tlMbUq3PVHHmH4H3ud9XMkQi6j60/1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZfzVZ2Z5LoXV4_7nAFehNvv44tppeH1dw04aq1WCuVtvMe4x9uTr93BvCjoja3CPx5aYS2h6Z_fml-Fjzyr4NbBsz5OxpLIBldW6TVt9SPmtufrFbXUJHI9ZjP9tlMbUq3PVHHmH4H3ud9XMkQi6j60%2F1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg.webp&q=75"></div>
 
 预计第四季度将有24个国际邮轮航次停靠越南广宁
 
@@ -466,7 +466,7 @@
 
 越南广宁市在每一个时刻都蕴藏着令人惊叹的奇妙之美。无论是在清晨、傍晚，还是当夜幕降临，这里都散发着别具一格的魅力。让我们透过广宁市摄影师杨文全的镜头，一同欣赏这座熠熠生辉的城市。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/0-PVgq8QH6qVDJLjOpyuvi6Br3FlUfpnC1-l47PSBhnZuBcw1VsuEJ9krvlIEvTjNvjHUS3JSQlQ6UySqkDsoQ/2540572_7_22124211.jpg.avif?w=800&ssl=1&quality=75" alt="传递“美丽承载美好使命”（Beauty With A Purpose）理念"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F0-PVgq8QH6qVDJLjOpyuvi6Br3FlUfpnC1-l47PSBhnZuBcw1VsuEJ9krvlIEvTjNvjHUS3JSQlQ6UySqkDsoQ%2F2540572_7_22124211.jpg.avif&q=75" alt="传递“美丽承载美好使命”（Beauty With A Purpose）理念"></div>
 
 传递“美丽承载美好使命”（Beauty With A Purpose）理念
 
@@ -480,7 +480,7 @@
 
 （本报讯）秋日的下龙湾遗产畔，呈现出别具一格的风情。微带秋日凉意的空气，与柔和的金色阳光、碧蓝的海水、悠然飘浮的朵朵白云以及湾畔绚丽的花海相映成趣……沿海滨路漫步的游客、渔民的渔船、结束一天学业后嬉戏玩耍的孩子们……这一切共同勾勒出广宁海滨城市一幅秀美动人的秋日画卷。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8UzCOxEZIc3duZeP67SQKG0IMxQRKUdrFbKh4dtKuuoqA/anh-5234.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8UzCOxEZIc3duZeP67SQKG0IMxQRKUdrFbKh4dtKuuoqA%2Fanh-5234.jpg.webp&q=75"></div>
 
 2026年陆魂“黄金季”文化节开幕之夜色彩绚丽
 
@@ -494,7 +494,7 @@
 
 （本报讯）位于高青 、紧邻水边的海鲜批发市场从午夜起便热闹起来，渔船陆续靠岸，卸下捕捞的海产品。在这里，虾、鱼通过充氧设备保持鲜活，现场分类后便在码头上迅速完成交易。凌晨4时至5时，所有海产品被装上摩托车和专用货车，以便当天及时运往各地的民生市场。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8UXbhs9lJ9qAt_WH16unUO11vGnVdPHHG-f17Z0V-ZaDXnE4ruJhVeP3ICE8N0PyA8/anh-7-dsc00945-11zon.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8UXbhs9lJ9qAt_WH16unUO11vGnVdPHHG-f17Z0V-ZaDXnE4ruJhVeP3ICE8N0PyA8%2Fanh-7-dsc00945-11zon.jpg.webp&q=75"></div>
 
 2026年陆魂“黄金季”文化节开幕之夜色彩绚丽
 
@@ -508,7 +508,7 @@
 
 （本报讯) 近日，越共中央书记处与广宁市委常委会举行工作会议，听取关于贯彻落实越共第十四次全国代表大会决议第一年工作成果，以及广宁下一阶段发展方向和任务的汇报。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -522,7 +522,7 @@
 
 （本报讯）12月4日上午，值越南与古巴建交66周年（1960年12月2日—2026年12月2日）之际，广宁市人民委员会副主席黎文映礼节性会见了由古巴司法部部长罗莎贝尔·加蒙·维尔德（Rosabel Gamón Verde）率领的古巴司法部代表团。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -536,7 +536,7 @@
 
 （本报讯）12月2日下午，下龙大学举行老挝人民民主共和国成立51周年（1975年12月2日—2026年12月2日）纪念活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -550,7 +550,7 @@
 
 （本报讯）广宁市拥有250多公里海岸线、辽阔的海域和数千座岛屿，海港、口岸、高速公路和机场等配套完善的基础设施，具备发展成为全国海洋经济中心的有利条件。依托这些优势，广宁正加快构建绿色、多元的现代化海洋经济发展格局，努力实现靠海致富、向海图强，走海洋经济可持续发展之路。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -564,7 +564,7 @@
 
 11月26日下午，广宁市人民委员会副主席武氏梅英与俄罗斯联邦旅游考察团举行工作会谈，就拓展合作机遇、促进企业对接、开发旅游产品以及推动俄罗斯游客赴广宁旅游等事宜进行交流。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -578,7 +578,7 @@
 
 11月24日下午，广宁市人民委员会主席裴文康礼节性会见了来广宁访问工作的俄罗斯联邦圣彼得堡市市长亚历山大·德米特里耶维奇·别格洛夫（Beglov Alexander Dmitrievich）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -592,7 +592,7 @@
 
 （本报讯）在2027年亚太经合组织（APEC）越南年期间，广宁市将承办两场重要的部长级会议，分别为预计于2027年9月举行的APEC中小企业部长级会议，以及预计于2027年10月举行的APEC财长会。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -606,7 +606,7 @@
 
 （本报讯）除了“社会主义学校”以外，广宁市委常委会近日还作出决定，批准在汪秘越南—瑞典医院试点实施“社会主义医院”模式方案，实施阶段为2026年至2030年。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -620,7 +620,7 @@
 
 （本报讯）11月15日，广宁市委常委会作出决定，批准在全市试点实施“社会主义学校”模式建设方案。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -634,7 +634,7 @@
 
 （本报讯）11月12日，广宁市人民委员会副主席黎文映在广宁与老挝人民民主共和国工作代表团举行工作会谈，就吸引外资和外资管理经验进行交流。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -648,7 +648,7 @@
 
 （本报讯）11月7日晚，广宁市与越南煤炭矿产工业集团在锦普坊“12·11广场”隆重举行矿区工人暨煤炭行业传统日（11月12日）90周年纪念活动（1936—2026年），并举行三等劳动勋章授勋仪式。越共中央总书记、国家主席苏林出席活动并发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -662,7 +662,7 @@
 
 （本报讯）11月7日，越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE8jmMHU1JPThmLDvmUp70oFdB3ySjNuRc3CTWyNUQ4Ep0xr_6IRB9MN7J0Wtkh4K5PsW_8FraD3Weag0C8pL6AYsDIW7We-dmKLTmizewA-enlnlL6w2PS8plfv8qovEYflUmhQQQg9ve7G0ycEaMBVwepIlsSArx30Ez8wlc9k3/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE8jmMHU1JPThmLDvmUp70oFdB3ySjNuRc3CTWyNUQ4Ep0xr_6IRB9MN7J0Wtkh4K5PsW_8FraD3Weag0C8pL6AYsDIW7We-dmKLTmizewA-enlnlL6w2PS8plfv8qovEYflUmhQQQg9ve7G0ycEaMBVwepIlsSArx30Ez8wlc9k3%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.webp&q=75"></div>
 
 广宁市与越南煤炭矿产工业集团代表团在英雄烈士纪念碑和武文孝同志塑像前敬香
 
@@ -676,7 +676,7 @@
 
 （本报讯）为迎接11月12日矿区工人传统日暨煤炭行业传统日90周年（1936—2026），11月7日，广宁市委、市人民议会、市人民委员会、市祖国阵线委员会和越南煤炭矿产工业集团（TKV）代表团前往鸿基坊，在英雄烈士纪念碑和广宁矿区首任特区党委书记武文孝同志塑像前敬献花圈、敬香。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8WsIYibRKQV7vX2-GXfNV2vW8jwF_iu8n9AUPyxs1xzTEWyF9D1dpYqonMMQoOLgMA/dang-huong-1703-11zon.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8WsIYibRKQV7vX2-GXfNV2vW8jwF_iu8n9AUPyxs1xzTEWyF9D1dpYqonMMQoOLgMA%2Fdang-huong-1703-11zon.jpg.webp&q=75"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -690,7 +690,7 @@
 
 （本报讯）11月3日，广宁老年病与康复医院高压氧治疗与康复训练中心正式启用。该中心旨在打造成为广宁医疗领域重点专科之一。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8XQercjxp-Bzl2TyEAsGcp5iYSTn8iYTJt3SMJPil32Z8PwgR-Uj55-5NhciPXQ8HSiYsrULJel1b3UZ3LJeGLO0t8iUtvl1cdc2ovFP_G96lT9vQrklnnNV-13px5pxPZ2v5CBviVYdf1DDUHViore/1793704197947-5707271941080787528-5707271941080787528-62e4fea4ecf2d733c34fc8a5e67a84f8-11zon.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8XQercjxp-Bzl2TyEAsGcp5iYSTn8iYTJt3SMJPil32Z8PwgR-Uj55-5NhciPXQ8HSiYsrULJel1b3UZ3LJeGLO0t8iUtvl1cdc2ovFP_G96lT9vQrklnnNV-13px5pxPZ2v5CBviVYdf1DDUHViore%2F1793704197947-5707271941080787528-5707271941080787528-62e4fea4ecf2d733c34fc8a5e67a84f8-11zon.jpg.webp&q=75"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -704,7 +704,7 @@
 
 （本报讯）11月2日，在赴韩国访问和工作期间，由越南广宁市人民委员会副主席黎文映率领的广宁 市代表团访问韩国清州市（Cheongju），并与清州市政府举行工作会谈，就推动双方在经济、工业、旅游、文化、城市发展和环境等领域的合作交换意见。清州市市长李长燮会见并与代表团举行工作会谈。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -718,7 +718,7 @@
 
 10月30日下午，在广宁市国会代表团与人民议会总部，广宁市委副书记、市人民议会主席郑氏明清与俄罗斯联邦伊尔库茨克州立法议会主席亚历山大·维克托罗维奇·韦杰尔尼科夫（Aleksandr Viktorovich Vedernikov）及伊尔库茨克州工作代表团举行会谈，旨在就推动未来一段时期两地方意代表机关及两地之间的友好合作关系进行交流。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -732,7 +732,7 @@
 
 10月29日，广宁市人民议会副主席严春强迎接了由伊尔库茨克州立法议会主席亚历山大·维克托罗维奇·韦杰尔尼科夫（Aleksandr Viktorovich Vedernikov）率领的俄罗斯联邦伊尔库茨克州立法议会代表团一行来广宁访问并开展工作。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -746,7 +746,7 @@
 
 10月29日，广宁市人民委员会副主席武氏梅英礼节性会见了联合国教科文组织（UNESCO）驻越南代表首席代表乔纳森•华莱士•贝克（Jonathan Wallace Baker）先生。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -760,7 +760,7 @@
 
 10月29日，广宁市委副书记、市人民委员会主席裴文康礼节性会见了印度尼西亚中爪哇省省长阿赫玛德·鲁特菲（Ahmad Luthfi）率领的代表团。该代表团此行是为参加在广宁市举行的“2026年印尼见面会”。印度尼西亚驻越南特命全权大使一同参加会见。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -774,7 +774,7 @@
 
 (本报讯）10月27日，广宁市委副书记、市人民委员会主席裴文康会见了中华人民共和国驻越南特命全权大使何炜。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -788,7 +788,7 @@
 
 （本报讯）12月4日，越南广宁市芒街一坊芒街市场管理委员会举行“4.0市场·数字互联”模式（简称“数字市场”）启动仪式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=800&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -802,7 +802,7 @@
 
 （本报讯）2026年，越南广宁市财政预算收入总额达103.3万亿越南盾，首次突破100万亿越南盾大关。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -816,7 +816,7 @@
 
 （本报讯）在发展战略中，广宁继续将交通基础设施建设作为重点突破方向之一。随着城市规模不断扩大，广宁市持续优先投入资源，建设新的交通线路，在满足群众出行和货物运输需求的同时，为培育新的增长极提供支撑。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -830,7 +830,7 @@
 
 据越南统计局公布的数据显示，广宁市2026年第四季度地区生产总值（GRDP）预计增长15.07%，全年预计增长13.19%，位居全国第一。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -844,7 +844,7 @@
 
 11月28日，在越南广宁市统一乡，隆大胜有限责任公司举行统一工业集群基础设施建设投资项目开工仪式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -858,7 +858,7 @@
 
 当前，广宁市正集中精力破除堵点难点，全面加快各工业园区建设项目进度。这是推动工业用地尽早投入开发利用的关键举措，旨在为承接新一轮投资浪潮创造有利条件，进一步扩大产能规模，为全市经济增长注入强劲动能。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -872,7 +872,7 @@
 
 （本报讯）11月14日，永旺梦乐城越南有限公司在拜寨坊举行下龙永旺梦乐城开业典礼。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -886,7 +886,7 @@
 
 （本报讯）11月12日，中国台湾光宝科技集团（LITE-ON Technology Corporation）在越南广宁市协和坊宋薯安美德工业园举行广宁光宝工厂一期项目竣工仪式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8Xt-Jo8ikAE7YQTqqcwtctFc17HsqORIsREKlsqmy3N7A/picture1.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8Xt-Jo8ikAE7YQTqqcwtctFc17HsqORIsREKlsqmy3N7A%2Fpicture1.jpg.webp&q=75"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -900,7 +900,7 @@
 
 （本报讯）据广宁市下龙湾—安子世界遗产管理委员会统计，2026年前10个月，世界遗产、自然奇观下龙湾共接待游客近300万人次，其中国际游客约占65%，旅游参观门票收入超过7000亿越盾。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -914,7 +914,7 @@
 
 （本报讯）作为庆祝矿区工人传统日暨煤炭行业传统日（1936年11月12日—2026年11月12日）90周年系列活动之一，“2026广宁秋色”OCOP产品展销会暨各地特色产品展览会于11月10日晚在广宁市规划、展销与会展宫举行开幕式。广宁市人民委员会副主席武氏梅英同志出席开幕式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -928,7 +928,7 @@
 
 (本报讯）煤炭行业机械制造业的发展，正通过满足国外合作伙伴需求的产品逐步展现出来。在越南煤炭矿产工业集团机械制造股份公司，来自日本的订单以及与挪威合作伙伴开展的合作项目，正助力企业开拓新的市场，逐步彰显其制造能力。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=800&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -942,7 +942,7 @@
 
 (本报讯）2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日在广宁市规划、展销和与展览宫举行。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -956,7 +956,7 @@
 
 （本报讯）11月6日下午，由广宁市人民委员会副主席黎文映同志率领的广宁市工作代表团在韩国釜山市出席了由越南驻釜山总领事馆举办的投资贸易促进圆桌会议，旨在介绍广宁的发展潜力和优势，同时加强交流对接，拓展投资和经贸合作机会。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=800&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -970,7 +970,7 @@
 
 （本报讯）11月5日，由越南广宁市人委会副主席黎文映 率领的广宁市代表团在韩国釜山市出席水产品出口对接会议。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -984,7 +984,7 @@
 
 （本报讯）姑苏已在居民和游客较为集中的两处区域建成免费无线网络，共安装5台无线接入设备，可同时满足约1000台终端设备的上网需求。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=800&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -998,7 +998,7 @@
 
 （本报讯）11月4日，越南广宁市人民委员会副主席黎文映率领广宁市代表团在韩国首尔出席“越南—韩国地方与企业对接会议”。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -1012,7 +1012,7 @@
 
 （本报讯）2026年10月31日至11月1日，以“Sail into Exceptional”（驶向非凡）为主题的Athena Premium Cruise盛大开业庆典在广宁市下龙国际客运港举行。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=800&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -1026,7 +1026,7 @@
 
 （本报讯）作为广宁市在商贸、服务和旅游领域的重点非财政投资项目之一，下龙永旺梦乐城（Aeon Mall）目前正加快推进最后阶段的收尾工作，计划于2026年11月正式投入运营。该购物中心的开业备受当地居民和到访广宁省的游客关注与期待。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -1040,7 +1040,7 @@
 
 10月29日，越南广宁市—印度尼西亚2026年投资、贸易与旅游促进会议在拜寨坊举行。该活动是在广宁市举行的“遇见印尼”程序框架内的一项重要内容。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -1054,7 +1054,7 @@
 
 10月28日上午，广宁市科学技术应用与创新中心联合ATIN科技创新股份公司、罗宾盛旺有限责任公司，共同举行人工智能研究与应用合作中心暨绿色科技—数字能源产品展示区启用仪式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=800&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -1068,7 +1068,7 @@
 
 （本报讯）在努力实现游客接待量增长目标的同时，广宁市着力提升旅游目的地质量，开发具有国际竞争力的旅游产品。近年来，广宁多个旅游品牌接连荣获国际权威奖项，充分彰显了广宁旅游目的地的品质和地位，同时为广宁旅游品牌在国际市场上的推广创造了更多优势。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1082,7 +1082,7 @@
 
 在11月25日至27日于宣光省举行的2026年首届北部美食精华节上，广宁旅游协会凭借《九层海鲜火锅》作品荣获特等奖。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1096,7 +1096,7 @@
 
 据广宁市人民委员会报告显示，2026年前11个月，广宁市共接待游客近2200万人次，同比增长10.44%。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1110,7 +1110,7 @@
 
 11月24日至25日，广宁市旅游协会组织开展旅游踩线活动，吸引了来自全国各地的90余家旅行社代表参加。此次活动旨在推介特色旅游产品与精品目的地、搭建企业对接合作桥梁，全力拓展岁末广宁旅游客源市场。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1124,7 +1124,7 @@
 
 在广宁市继续开展旅游产品考察行程之际，11月25日，由俄罗斯乌拉尔旅游协会及俄罗斯旅行社组成的踩线团赴云屯特区和光亨坊开展旅游考察活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=800&ssl=1&quality=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
 
 下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
 
@@ -1138,7 +1138,7 @@
 
 11月21日至28日在广宁市开展旅游实地考察期间，俄罗斯联邦踩线团对当地的历史文化底蕴及本土人文风情表现出浓厚兴趣。除海岛休闲度假外，这些深度文化体验项目也有望成为未来进一步拉近俄罗斯游客与广宁距离的重要纽带。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1152,7 +1152,7 @@
 
 12月6日，广宁市安子坊将在安子历史遗迹及名胜区举办“铜寺之巅迎曙光”活动，届时将开展越南吉尼斯纪录认证活动，预计参与人数超过1万人。值此之际，松林发展股份公司推出索道票价五折优惠，为民众和游客参与活动提供便利。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=800&ssl=1&quality=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
 
 下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
 
@@ -1166,7 +1166,7 @@
 
 在锚定游客量增长目标的同时，广宁市正着力提升目的地品质，大力培育具备国际竞争力的旅游产品。市内多个旅游品牌接连斩获国际权威大奖，不仅有力印证了目的地的卓越品质与行业地位，更为拓展广宁旅游在国际市场上的宣传推介及品牌知名度增添了重要砝码。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1180,7 +1180,7 @@
 
 在迎接11月24日“越南文化日”的热烈氛围中，数千名民众、僧尼、佛教信众和游客纷纷前往世界文化遗产安子山，开展朝圣、礼佛和观光活动。凌晨时分便开始大幅增长的客流，充分彰显了这片佛教圣地的独特魅力，也体现出这一遗产地在越南人民文化和精神生活中的特殊地位。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1194,7 +1194,7 @@
 
 进入年末，广宁迎来大批前来观光、度假和体验的旅游团，旅游市场一片火热。丰富的旅游产品、优质的服务质量以及深度的文化体验，不断提升着广宁旅游的竞争力。截至目前，广宁已接待国际游客超500万人次。这一积极信号彰显了广宁在拓展客源市场、提升产品品质方面取得的显著成效，为实现2026年全年接待600万人次国际游客的目标奠定了坚实基础。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1208,7 +1208,7 @@
 
 11月21日至28日，广宁迎来俄罗斯旅游考察团。考察团由41名代表组成，成员来自俄罗斯联邦各大旅游协会、旅行社及主流媒体机构，此行旨在实地考察广宁的旅游产品。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=800&ssl=1&quality=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
 
 下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
 
@@ -1222,7 +1222,7 @@
 
 数字化转型正逐步重塑广宁市旅游业的新面貌。一系列智慧科技举措落地应用，不仅为游客带来更加便捷的出行体验，赋能文旅企业提质增效，更让当地深厚的历史文化与遗产价值在数字空间得以广泛传播。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1236,7 +1236,7 @@
 
 （本报讯）依托丰富的遗产资源、完善的度假设施和多样化的旅游产品，越南广宁正加大旅游推广力度，推动企业对接，拓展与韩国合作伙伴的合作。这是广宁进一步挖掘潜力国际客源市场、吸引消费能力强且对服务品质要求较高的游客的重要举措。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1250,7 +1250,7 @@
 
 (本报讯）英国知名报纸《每日电讯报》（The Telegraph）近日将越南广宁市下龙湾推荐为2026年东南亚冬季度假的理想目的地之一。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=800&ssl=1&quality=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
 
 下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
 
@@ -1264,7 +1264,7 @@
 
 （本报讯）周末，比起前往人潮拥挤的游乐场，不少家庭更愿意走进田园、鱼塘，让孩子尽情探索，让大人在绿意盎然、宁静舒适的环境中放松身心。农场旅游正成为周末休闲、“换换环境”、放松心情的热门选择。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=800&ssl=1&quality=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
 
 下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
 
@@ -1278,7 +1278,7 @@
 
 （本报讯）11月14日上午，广宁市文化体育和旅游局联合Saigontourist集团旗下的Saigontourist旅行服务一成员有限公司举行2026年到访广宁的第500万名国际游客欢迎仪式。广宁市人民委员会副主席武氏梅英出席仪式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -1292,7 +1292,7 @@
 
 （本报讯）12月6日凌晨，“山巅铜寺迎日出”活动在安子山历史遗迹及风景名胜区铜寺山巅举行。本次活动由安子坊人民委员会、越南佛教教会广宁市分会、下龙湾—安子山世界遗产管理委员会与松林发展股份公司联合举办，旨在庆祝11月24日“越南文化日”，并迎接陈仁宗佛皇涅槃718周年（1308—2026年）纪念活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8XZ9a-urptnx6vsT6JvocktqEAzpnY--QUejh20648aV-Agq9dlo117ixkfStTdPsI1SewXpB_DpMgSZ7pggxg5daFKQ2BcEdXLCxP-mFs-wuOZO5uGJCWtiqg7X1pZag12v5CBviVYdf1DDUHViore/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8XZ9a-urptnx6vsT6JvocktqEAzpnY--QUejh20648aV-Agq9dlo117ixkfStTdPsI1SewXpB_DpMgSZ7pggxg5daFKQ2BcEdXLCxP-mFs-wuOZO5uGJCWtiqg7X1pZag12v5CBviVYdf1DDUHViore%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.webp&q=75"></div>
 
 越南广宁拟举办规模达3万人次的2027新年倒计时活动
 
@@ -1306,7 +1306,7 @@
 
 12月8日至19日，2026年卧云文化遗产周将在卧云庵、卧云寺举行，期间将推出一系列纪念、文化与艺术活动，助力推介和弘扬遗产价值。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -1320,7 +1320,7 @@
 
 （本报讯）如果说广宁是一个缩小版的越南，那么这里的饮食文化也是如此，宛如一幅色彩、风味和体验丰富多样的画卷。从盛产虾、蟹、鱼、鱿鱼的沿海地区，到拥有质朴农家菜的平原地区，再到孕育着独特村寨和清澈溪涧风味的山区；从香气浓郁、滋味醇厚的菜肴，到各式各样供人闲暇时享用的小吃，广宁美食足以令四方食客倾心。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -1334,7 +1334,7 @@
 
 （本报讯）12月4日晚，2026年广宁市美食节在拜寨坊Vui Fest夜市开幕。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -1348,7 +1348,7 @@
 
 （本报讯）在2026年高雄国际发明暨设计展上，越南广宁市3名学生研发的集成人工智能技术的青蟹自动化养殖模式，从来自30多个国家的参展作品中脱颖而出，荣获金奖。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -1362,7 +1362,7 @@
 
 新糯米的清香交织着姜叶的芬芳，敬奉祖先的祭祀供桌与秋收后的团圆家宴，共同勾勒出陆魂乡新米节的独特韵味。代代相传间，这一传统习俗时刻提醒着岱依族人珍惜每一粒稻米、铭记饮水思源之恩，并悉心守护村寨邻里的深厚情谊。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -1376,7 +1376,7 @@
 
 据越南音乐家协会消息，2026年中文歌曲大赛已正式评选出17名优秀选手晋级全国总决赛，其中广宁共有2名代表入围。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZe93I-_CZCsm7yUy_p66wSK248kqmORQB5-OodisjuDrg/cp1.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZe93I-_CZCsm7yUy_p66wSK248kqmORQB5-OodisjuDrg%2Fcp1.jpg.webp&q=75"></div>
 
 1200多名妇女参加“下龙妇女——世界遗产畔舞动风采”活动
 
@@ -1390,7 +1390,7 @@
 
 11月29日上午，在广宁市安子坊安子名胜古迹区，2026年安子遗产马拉松赛正式鸣枪开跑。这是该项赛事连续第三年在圣山安子这片文化热土上举办。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 

@@ -1,3 +1,11 @@
+### #125 Returning or exchanging an item (Med) - 【SBS學英語】第 125 集：貨品唔啱心水點算好？
+
+*2026-12-16 07:00*
+
+Learn everyday English useful for taking an item back to a shop. Practise explaining why an item isn't right for you, and asking about a refund, exchange or store credit. - 學習日常實用英語，掌握到商店退貨時常用的表達方式，包括如何解釋貨品不適合自己，以及如何查詢退款、換貨或換取購物額。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbslearnenglish
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 15 日)
 
 *2026-12-15 18:58*
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 10:00*
 
 加拿大冬天向來以冰天雪地見稱，今年踏入 12 月，多個地區仍未迎來初雪，降雪量亦較往年同期少。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重上5厘？
-
-*2026-12-10 09:46*
-
-美國聯儲局如市場預期加息 0.25 厘，將聯邦基金利率目標區間上調至 4 厘至 4.25 厘。最新利率點陣圖預示明年可能再加息兩次。相隔短短數年，美國會否再次重上 5 厘息口？ #sbsaudiopodcast #sbscantonese #cantonese

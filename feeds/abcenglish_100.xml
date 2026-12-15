@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T18:30:42+00:00</updated>
+  <updated>2026-12-15T20:06:44+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,187 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198</id>
+    <title><![CDATA[Live: PM to discuss cyber attacks at national cabinet meeting]]></title>
+    <updated>2026-12-15T20:06:44+00:00</updated>
+    <author>
+      <name>Joshua Boscaini</name>
+    </author>
+    <content type="html"><![CDATA[<p>Anthony Albanese will convene a national cabinet meeting next week to discuss artificial intelligence and cyber attacks. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198"/>
+    <summary><![CDATA[Anthony Albanese will convene a national cabinet meeting next week to discuss artificial intelligence and cyber attacks. Follow live.]]></summary>
+    <category term="Government and Politics"/>
+    <category term="Federal Government"/>
+    <category term="Parliament"/>
+    <published>2026-12-15T20:06:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/murray-darling-basin-wetlands-health-study/107447432</id>
+    <title><![CDATA[Murray-Darling wetlands at risk of becoming 'drylands', study finds]]></title>
+    <updated>2026-12-15T20:03:26+00:00</updated>
+    <author>
+      <name>Joanna Woodburn</name>
+    </author>
+    <content type="html"><![CDATA[<p>Scientists warn some Murray-Darling Basin wetlands are transitioning to drylands due to a lack of water.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/murray-darling-basin-wetlands-health-study/107447432"/>
+    <summary><![CDATA[Scientists warn some Murray-Darling Basin wetlands are transitioning to drylands due to a lack of water.]]></summary>
+    <category term="Wetlands"/>
+    <category term="Murray-Darling Basin"/>
+    <category term="Water Resources"/>
+    <category term="Irrigated Farming"/>
+    <published>2026-12-15T20:03:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/act-portable-long-service-leave-scheme-expanded/107500954</id>
+    <title><![CDATA[ACT leave scheme to include hospitality, accommodation and beauty workers]]></title>
+    <updated>2026-12-15T19:40:44+00:00</updated>
+    <author>
+      <name>Charlie Gore</name>
+    </author>
+    <content type="html"><![CDATA[<p>From next year, the ACT's portable long service leave scheme, which allows workers to access entitlement even if they switch employers, will be expanded to include accommodation, food, and beauty services.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/act-portable-long-service-leave-scheme-expanded/107500954"/>
+    <summary><![CDATA[From next year, the ACT's portable long service leave scheme, which allows workers to access entitlement even if they switch employers, will be expanded to include accommodation, food, and beauty services.]]></summary>
+    <category term="State and Territory Government"/>
+    <category term="Small Businesses"/>
+    <category term="Hospitality Industry"/>
+    <published>2026-12-15T19:40:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/queenslands-worst-speeding-fine-locations/107495898</id>
+    <title><![CDATA[Top locations for speeding and red light offences in Queensland]]></title>
+    <updated>2026-12-15T19:39:31+00:00</updated>
+    <author>
+      <name>Liana Walker</name>
+    </author>
+    <content type="html"><![CDATA[<p>One camera was responsible for more than 20,000 speeding fines in the state.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/queenslands-worst-speeding-fine-locations/107495898"/>
+    <summary><![CDATA[One camera was responsible for more than 20,000 speeding fines in the state.]]></summary>
+    <category term="Traffic Offences"/>
+    <category term="Road Transport Industry"/>
+    <published>2026-12-15T19:39:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/cricket-australia-defeats-sri-lanka-odi-tahlia-mcgrath/107504634</id>
+    <title><![CDATA[McGrath stars in Aussie ODI win over Sri Lanka]]></title>
+    <updated>2026-12-15T19:33:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Tahlia McGrath claims her first international five-wicket haul, spearheading Australia's dominant ODI win over Sri Lanka.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/cricket-australia-defeats-sri-lanka-odi-tahlia-mcgrath/107504634"/>
+    <summary><![CDATA[Tahlia McGrath claims her first international five-wicket haul, spearheading Australia's dominant ODI win over Sri Lanka.]]></summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-15T19:33:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/victoria-big-build-royal-commission-major-moments/107502574</id>
+    <title><![CDATA[Royal commission that sealed historic Labor loss wraps for 2026]]></title>
+    <updated>2026-12-15T19:33:36+00:00</updated>
+    <content type="html"><![CDATA[<p>The final Big Build royal commission hearings of 2026 have now been held, bringing weeks of testimony and revelations to a close.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/victoria-big-build-royal-commission-major-moments/107502574"/>
+    <summary><![CDATA[The final Big Build royal commission hearings of 2026 have now been held, bringing weeks of testimony and revelations to a close.]]></summary>
+    <category term="Royal Commissions"/>
+    <category term="Corruption"/>
+    <category term="Construction and Real Estate Industry"/>
+    <published>2026-12-15T19:33:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/first-in-course-student-recipients-honoured-in-nsw-hsc-2026/107501824</id>
+    <title><![CDATA[Father surprises his son with flowers after first in course HSC result]]></title>
+    <updated>2026-12-15T19:31:22+00:00</updated>
+    <author>
+      <name>Shannon Corvo and Nandini Dhir</name>
+    </author>
+    <content type="html"><![CDATA[<p>City and regional students, including one who dedicated her Textiles and Design project to environmental activism, have been celebrated for their first in course HSC results at a ceremony in Sydney.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/first-in-course-student-recipients-honoured-in-nsw-hsc-2026/107501824"/>
+    <summary><![CDATA[City and regional students, including one who dedicated her Textiles and Design project to environmental activism, have been celebrated for their first in course HSC results at a ceremony in Sydney.]]></summary>
+    <category term="Secondary Education"/>
+    <category term="Awards and Prizes"/>
+    <published>2026-12-15T19:31:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/uk-ambassador-trump-memo-leak-andy-burnham/107504594</id>
+    <title><![CDATA[UK ambassador called Trump 'more angry bird than lame duck' in memo to PM]]></title>
+    <updated>2026-12-15T19:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Downing Street launches an inquiry into the leaking of Christian Turner's briefing note for UK PM Andy Burnham.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/uk-ambassador-trump-memo-leak-andy-burnham/107504594"/>
+    <summary><![CDATA[Downing Street launches an inquiry into the leaking of Christian Turner's briefing note for UK PM Andy Burnham.]]></summary>
+    <published>2026-12-15T19:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/population-growth-causes-traffic-issues-in-warragul-drouin/107479252</id>
+    <title><![CDATA[Regional centre in Victoria booms but residents are feeling the squeeze]]></title>
+    <updated>2026-12-15T19:26:22+00:00</updated>
+    <author>
+      <name>Danielle Kutchel</name>
+    </author>
+    <content type="html"><![CDATA[<p>The regional Victorian shire of Baw Baw is growing significantly, but residents say the roads are not keeping up.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/population-growth-causes-traffic-issues-in-warragul-drouin/107479252"/>
+    <summary><![CDATA[The regional Victorian shire of Baw Baw is growing significantly, but residents say the roads are not keeping up.]]></summary>
+    <category term="Regional Development and Planning"/>
+    <category term="Regional Communities"/>
+    <category term="Local Government"/>
+    <published>2026-12-15T19:26:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376</id>
+    <title><![CDATA['Disgusting' dog food ad tops 2026 complaints list]]></title>
+    <updated>2026-12-15T19:23:17+00:00</updated>
+    <content type="html"><![CDATA[<p>A "disgusting" ad about cleaning up messy dog poo was the most complained-about ad this year, with viewers questioning why they had to see dog poo at dinner time.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376"/>
+    <summary><![CDATA[A "disgusting" ad about cleaning up messy dog poo was the most complained-about ad this year, with viewers questioning why they had to see dog poo at dinner time.]]></summary>
+    <category term="Advertising"/>
+    <category term="Social Media"/>
+    <category term="Information and Communication"/>
+    <category term="Consumer Protection"/>
+    <published>2026-12-15T19:23:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974</id>
+    <title><![CDATA[SA businesses hunt savings with 'cheaper serviettes' and offshoring]]></title>
+    <updated>2026-12-15T19:08:54+00:00</updated>
+    <author>
+      <name>Leah MacLennan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Small South Australian business owners say they are under increasing pressure to save every dollar they can with people spending less and a "mountain of red tape" to deal with.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974"/>
+    <summary><![CDATA[Small South Australian business owners say they are under increasing pressure to save every dollar they can with people spending less and a "mountain of red tape" to deal with.]]></summary>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Small Businesses"/>
+    <category term="Business, Economics and Finance"/>
+    <category term="Employment Statistics"/>
+    <published>2026-12-15T19:08:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/sheikh-hasina-vow-to-return-from-exile-bangladesh-death-penalty/107500134</id>
+    <title><![CDATA[Why Sheikh Hasina is risking execution to return to Bangladesh]]></title>
+    <updated>2026-12-15T18:56:42+00:00</updated>
+    <author>
+      <name>Erin Handley and Rachel Clayton</name>
+    </author>
+    <content type="html"><![CDATA[<p>The former leader of Bangladesh has vowed to return from exile. But will she?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/sheikh-hasina-vow-to-return-from-exile-bangladesh-death-penalty/107500134"/>
+    <summary><![CDATA[The former leader of Bangladesh has vowed to return from exile. But will she?]]></summary>
+    <category term="World Politics"/>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Human Rights"/>
+    <category term="Law, Crime and Justice"/>
+    <category term="Foreign Affairs"/>
+    <published>2026-12-15T18:56:42+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-16/bom-adds-temperature-scale-for-tas-marine-warming-forecast/107503570</id>
-    <title><![CDATA[BOM forced to expand temperature scale for warming forecast]]></title>
+    <title><![CDATA[Tasmania's ocean heat forecast outgrows BOM scale]]></title>
     <updated>2026-12-15T18:30:42+00:00</updated>
     <author>
       <name>Monty Jacka</name>
@@ -25,17 +204,6 @@
     <category term="Weather Forecasts"/>
     <category term="Heatwaves"/>
     <published>2026-12-15T18:30:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876</id>
-    <title><![CDATA[Quiz: Can you conquer our trip around the world?]]></title>
-    <updated>2026-12-15T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876"/>
-    <summary><![CDATA[The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?]]></summary>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-15T18:30:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/best-books-2026-half-his-age-jennette-mccurdy-kin-tayari-jones/107442950</id>
@@ -89,21 +257,47 @@
     <published>2026-12-15T18:30:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876</id>
+    <title><![CDATA[Quiz: Can you conquer our trip around the world?]]></title>
+    <updated>2026-12-15T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876"/>
+    <summary><![CDATA[The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?]]></summary>
+    <category term="Travel and Tourism"/>
+    <published>2026-12-15T18:30:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-16/victoria-scraps-vni-west-prioritising-gas-exploration-energy/107497364</id>
-    <title><![CDATA['Open for business': Why this state is betting on gas]]></title>
+    <title><![CDATA[Victoria set to turn back to gas for energy mix]]></title>
     <updated>2026-12-15T18:00:00+00:00</updated>
     <author>
       <name>Norman Hermant</name>
     </author>
-    <content type="html"><![CDATA[<p>Victoria's Labor government was all about electrification, the Coalition is now betting it all on gas.
+    <content type="html"><![CDATA[<p>Victoria's Labor government was all about electrification but the Coalition is now betting on gas.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/victoria-scraps-vni-west-prioritising-gas-exploration-energy/107497364"/>
-    <summary><![CDATA[Victoria's Labor government was all about electrification, the Coalition is now betting it all on gas.]]></summary>
+    <summary><![CDATA[Victoria's Labor government was all about electrification but the Coalition is now betting on gas.]]></summary>
     <category term="Energy Industry"/>
     <category term="Energy Policy"/>
     <category term="Renewable Energy"/>
     <category term="Oil and Gas"/>
     <category term="Batteries"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-15T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/how-australians-travelled-domestically-and-internationally/107495650</id>
+    <title><![CDATA[Australians travelled more in 2026 despite airfare hikes]]></title>
+    <updated>2026-12-15T18:00:00+00:00</updated>
+    <author>
+      <name>Zena Chamas</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australians travelled overseas in 2026 more than last year, despite airfare prices spiking across the board, according to the latest figures from the Australian Bureau of Statistics.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/how-australians-travelled-domestically-and-internationally/107495650"/>
+    <summary><![CDATA[Australians travelled overseas in 2026 more than last year, despite airfare prices spiking across the board, according to the latest figures from the Australian Bureau of Statistics.]]></summary>
+    <category term="Travel and Tourism"/>
     <published>2026-12-15T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -120,20 +314,6 @@
     <category term="Federal Government"/>
     <category term="Government and Politics"/>
     <category term="Federal Parliament"/>
-    <published>2026-12-15T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/how-australians-travelled-domestically-and-internationally/107495650</id>
-    <title><![CDATA[Australians travelled more in 2026 despite airfare hikes]]></title>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <author>
-      <name>Zena Chamas</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australians travelled overseas in 2026 more than last year, despite airfare prices spiking across the board, according to the latest figures from the Australian Bureau of Statistics.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/how-australians-travelled-domestically-and-internationally/107495650"/>
-    <summary><![CDATA[Australians travelled overseas in 2026 more than last year, despite airfare prices spiking across the board, according to the latest figures from the Australian Bureau of Statistics.]]></summary>
-    <category term="Travel and Tourism"/>
     <published>2026-12-15T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -212,189 +392,5 @@
     <category term="Government and Politics"/>
     <category term="World Politics"/>
     <published>2026-12-15T12:29:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282</id>
-    <title><![CDATA[Tech giants still failing to detect child sexual abuse material]]></title>
-    <updated>2026-12-15T11:49:22+00:00</updated>
-    <author>
-      <name>Ewa Staszewska</name>
-    </author>
-    <content type="html"><![CDATA[<p>Regulator eSafety warns technology giants are failing to address critical safety gaps, with artificial intelligence creating "new pathways of abuse".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282"/>
-    <summary><![CDATA[Regulator eSafety warns technology giants are failing to address critical safety gaps, with artificial intelligence creating "new pathways of abuse".]]></summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-15T11:49:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/australians-in-hospital-after-iv-wellness-infusions/107504118</id>
-    <title><![CDATA[Six Australians hospitalised after receiving IV 'wellness' infusions]]></title>
-    <updated>2026-12-15T11:22:03+00:00</updated>
-    <author>
-      <name>Stephanie Dalzell</name>
-    </author>
-    <content type="html"><![CDATA[<p>At least six Australians have been hospitalised after receiving compounded IV "wellness" infusions, prompting health authorities to warn that the products can cause serious harm.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/australians-in-hospital-after-iv-wellness-infusions/107504118"/>
-    <summary><![CDATA[At least six Australians have been hospitalised after receiving compounded IV "wellness" infusions, prompting health authorities to warn that the products can cause serious harm.]]></summary>
-    <category term="Health"/>
-    <category term="Doctors and Medical Professionals"/>
-    <category term="Medical Procedures"/>
-    <category term="Social Media"/>
-    <published>2026-12-15T11:22:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/gis%C3%A8le-pelicot-joanne-young-meet-bbc-interview/107503876</id>
-    <title><![CDATA[Gisèle Pelicot 'counting on' Joanne Young to continue fight for justice]]></title>
-    <updated>2026-12-15T09:52:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Brought together by trauma and betrayal, Gisèle Pelicot and Joanne Young discuss their hopes for the future.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/gis%C3%A8le-pelicot-joanne-young-meet-bbc-interview/107503876"/>
-    <summary><![CDATA[Brought together by trauma and betrayal, Gisèle Pelicot and Joanne Young discuss their hopes for the future.]]></summary>
-    <category term="Sexual Offences"/>
-    <category term="Human Interest"/>
-    <published>2026-12-15T09:52:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/offensive-nazi-boat-imagery-sentence-swansea/107502174</id>
-    <title><![CDATA[Woman gets intensive corrections order over Nazi imagery on boat]]></title>
-    <updated>2026-12-15T09:06:37+00:00</updated>
-    <author>
-      <name>Bridget Murphy</name>
-    </author>
-    <content type="html"><![CDATA[<p>A NSW woman was sentenced after a boat with an image of Hitler painted on it was spotted outside a home in the Newcastle suburb of Swansea.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/offensive-nazi-boat-imagery-sentence-swansea/107502174"/>
-    <summary><![CDATA[A NSW woman was sentenced after a boat with an image of Hitler painted on it was spotted outside a home in the Newcastle suburb of Swansea.]]></summary>
-    <category term="Courts"/>
-    <category term="Racism"/>
-    <published>2026-12-15T09:06:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834</id>
-    <title><![CDATA[Coroner finds SES failed to manage risks of flood evacuation that killed woman]]></title>
-    <updated>2026-12-15T08:42:47+00:00</updated>
-    <author>
-      <name>Christopher Testa</name>
-    </author>
-    <content type="html"><![CDATA[<p>A coroner finds Jessie Billy's death may not have occurred if the Queensland SES had appropriately managed operational risks during a flood evacuation in Ingham last year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834"/>
-    <summary><![CDATA[A coroner finds Jessie Billy's death may not have occurred if the Queensland SES had appropriately managed operational risks during a flood evacuation in Ingham last year.]]></summary>
-    <category term="Disaster and Emergency Response"/>
-    <category term="Floods"/>
-    <category term="Courts"/>
-    <published>2026-12-15T08:42:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/funeral-for-zac-gibson-killed-in-lockyer-valley-car-crash/107498150</id>
-    <title><![CDATA[Funeral service for 'one in a million' teenager killed in Lockyer Valley crash]]></title>
-    <updated>2026-12-15T08:41:56+00:00</updated>
-    <author>
-      <name>Cindy Wockner and Elly Bradfield</name>
-    </author>
-    <content type="html"><![CDATA[<p>Zac Gibson, one of four teenagers killed in a Lockyer Valley car crash, has been farewelled at an emotional funeral service in Toowoomba with family and friends remembering his cheeky nature.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/funeral-for-zac-gibson-killed-in-lockyer-valley-car-crash/107498150"/>
-    <summary><![CDATA[Zac Gibson, one of four teenagers killed in a Lockyer Valley car crash, has been farewelled at an emotional funeral service in Toowoomba with family and friends remembering his cheeky nature.]]></summary>
-    <category term="Grief"/>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Death and Dying"/>
-    <published>2026-12-15T08:41:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/michael-radomiljac-sentenced-for-rape-choking-partner/107502028</id>
-    <title><![CDATA['Sadistic monster' who raped and choked girlfriend jailed for 'depraved' crimes]]></title>
-    <updated>2026-12-15T08:15:13+00:00</updated>
-    <author>
-      <name>Lauren Smith and Georgia Loney</name>
-    </author>
-    <content type="html"><![CDATA[<p>A 48-year-old WA man is jailed for 13 years after repeatedly physically and sexually assaulting his former partner, with the judge describing him as a "dangerous monster".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/michael-radomiljac-sentenced-for-rape-choking-partner/107502028"/>
-    <summary><![CDATA[A 48-year-old WA man is jailed for 13 years after repeatedly physically and sexually assaulting his former partner, with the judge describing him as a "dangerous monster".]]></summary>
-    <category term="Sexual Offences"/>
-    <category term="Courts"/>
-    <category term="Crime"/>
-    <category term="Assault"/>
-    <published>2026-12-15T08:15:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/coronial-inquest-stuart-highway-fatal-truck-crash-mimbi/107499364</id>
-    <title><![CDATA[Police warned group 'you'll die' 90 minutes before fatal crash, inquest hears]]></title>
-    <updated>2026-12-15T08:14:19+00:00</updated>
-    <author>
-      <name>James Elton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Police warned members of a group drinking by the side of the highway to "get off the road" 90 minutes before a young man's death, an inquest has heard.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/coronial-inquest-stuart-highway-fatal-truck-crash-mimbi/107499364"/>
-    <summary><![CDATA[Police warned members of a group drinking by the side of the highway to "get off the road" 90 minutes before a young man's death, an inquest has heard.]]></summary>
-    <category term="Courts"/>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Rural and Remote Communities"/>
-    <published>2026-12-15T08:14:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/city-of-perth-probe-delayed-people-refuse-interviews/107503468</id>
-    <title><![CDATA[Refusal to cooperate stalls probe into trouble-plagued City of Perth]]></title>
-    <updated>2026-12-15T08:04:14+00:00</updated>
-    <author>
-      <name>Rebecca Trigger</name>
-    </author>
-    <content type="html"><![CDATA[<p>A probe into the trouble-plagued City of Perth has stalled after some people refused to be interviewed by the sector's new watchdog, the ABC can reveal.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/city-of-perth-probe-delayed-people-refuse-interviews/107503468"/>
-    <summary><![CDATA[A probe into the trouble-plagued City of Perth has stalled after some people refused to be interviewed by the sector's new watchdog, the ABC can reveal.]]></summary>
-    <category term="Local Government"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-15T08:04:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/vic-big-build-royal-commission-final-2026-hearing-bikie-gangs/107501174</id>
-    <title><![CDATA[Big Build program a 'pot of honey' for bikie gangs, expert says]]></title>
-    <updated>2026-12-15T07:30:24+00:00</updated>
-    <author>
-      <name>Costa Haritos and Antonia O'Flaherty</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victoria Police's anti-gangs expert told the royal commission that rival outlaw motorcycle gangs made an unlikely peace on Big Build construction projects to rake in "decent money".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/vic-big-build-royal-commission-final-2026-hearing-bikie-gangs/107501174"/>
-    <summary><![CDATA[Victoria Police's anti-gangs expert told the royal commission that rival outlaw motorcycle gangs made an unlikely peace on Big Build construction projects to rake in "decent money".]]></summary>
-    <category term="Royal Commissions"/>
-    <published>2026-12-15T07:30:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/pauline-hanson-feeds-reindeer-guinness/107503146</id>
-    <title><![CDATA[Aussies warned about giving pets alcohol after Pauline Hanson reindeer 'stunt']]></title>
-    <updated>2026-12-15T07:27:09+00:00</updated>
-    <author>
-      <name>Courtney Gould</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australians are being reminded not to give their animals alcohol this holiday season after Pauline Hanson fed a reindeer a pint of Guinness.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/pauline-hanson-feeds-reindeer-guinness/107503146"/>
-    <summary><![CDATA[Australians are being reminded not to give their animals alcohol this holiday season after Pauline Hanson fed a reindeer a pint of Guinness.]]></summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-15T07:27:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/indonesian-worker-killed-in-serbia-explosion/107498132</id>
-    <title><![CDATA[Deadly blast in Serbia sends shock waves through Indonesian migrant workforce]]></title>
-    <updated>2026-12-15T07:05:03+00:00</updated>
-    <author>
-      <name>Natasya Salim</name>
-    </author>
-    <content type="html"><![CDATA[<p>Economic pressure in Indonesia has forced many to look for work abroad. That has led some to Serbia, where they were caught up in a devastating explosion.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/indonesian-worker-killed-in-serbia-explosion/107498132"/>
-    <summary><![CDATA[Economic pressure in Indonesia has forced many to look for work abroad. That has led some to Serbia, where they were caught up in a devastating explosion.]]></summary>
-    <category term="Industrial Accidents and Incidents"/>
-    <published>2026-12-15T07:05:03+00:00</published>
   </entry>
 </feed>

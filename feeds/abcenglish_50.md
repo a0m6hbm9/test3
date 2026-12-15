@@ -1,20 +1,128 @@
-### BOM forced to expand temperature scale for warming forecast
+### Live: PM to discuss cyber attacks at national cabinet meeting
+
+*2026-12-15 20:06｜Joshua Boscaini*
+
+Anthony Albanese will convene a national cabinet meeting next week to discuss artificial intelligence and cyber attacks. Follow live.
+
+標籤：Government and Politics、Federal Government、Parliament
+
+
+---
+### Murray-Darling wetlands at risk of becoming 'drylands', study finds
+
+*2026-12-15 20:03｜Joanna Woodburn*
+
+Scientists warn some Murray-Darling Basin wetlands are transitioning to drylands due to a lack of water.
+
+標籤：Wetlands、Murray-Darling Basin、Water Resources、Irrigated Farming
+
+
+---
+### ACT leave scheme to include hospitality, accommodation and beauty workers
+
+*2026-12-15 19:40｜Charlie Gore*
+
+From next year, the ACT's portable long service leave scheme, which allows workers to access entitlement even if they switch employers, will be expanded to include accommodation, food, and beauty services.
+
+標籤：State and Territory Government、Small Businesses、Hospitality Industry
+
+
+---
+### Top locations for speeding and red light offences in Queensland
+
+*2026-12-15 19:39｜Liana Walker*
+
+One camera was responsible for more than 20,000 speeding fines in the state.
+
+標籤：Traffic Offences、Road Transport Industry
+
+
+---
+### McGrath stars in Aussie ODI win over Sri Lanka
+
+*2026-12-15 19:33*
+
+Tahlia McGrath claims her first international five-wicket haul, spearheading Australia's dominant ODI win over Sri Lanka.
+
+標籤：Cricket、Sport
+
+
+---
+### Royal commission that sealed historic Labor loss wraps for 2026
+
+*2026-12-15 19:33*
+
+The final Big Build royal commission hearings of 2026 have now been held, bringing weeks of testimony and revelations to a close.
+
+標籤：Royal Commissions、Corruption、Construction and Real Estate Industry
+
+
+---
+### Father surprises his son with flowers after first in course HSC result
+
+*2026-12-15 19:31｜Shannon Corvo and Nandini Dhir*
+
+City and regional students, including one who dedicated her Textiles and Design project to environmental activism, have been celebrated for their first in course HSC results at a ceremony in Sydney.
+
+標籤：Secondary Education、Awards and Prizes
+
+
+---
+### UK ambassador called Trump 'more angry bird than lame duck' in memo to PM
+
+*2026-12-15 19:30*
+
+Downing Street launches an inquiry into the leaking of Christian Turner's briefing note for UK PM Andy Burnham.
+
+
+---
+### Regional centre in Victoria booms but residents are feeling the squeeze
+
+*2026-12-15 19:26｜Danielle Kutchel*
+
+The regional Victorian shire of Baw Baw is growing significantly, but residents say the roads are not keeping up.
+
+標籤：Regional Development and Planning、Regional Communities、Local Government
+
+
+---
+### 'Disgusting' dog food ad tops 2026 complaints list
+
+*2026-12-15 19:23*
+
+A "disgusting" ad about cleaning up messy dog poo was the most complained-about ad this year, with viewers questioning why they had to see dog poo at dinner time.
+
+標籤：Advertising、Social Media、Information and Communication、Consumer Protection
+
+
+---
+### SA businesses hunt savings with 'cheaper serviettes' and offshoring
+
+*2026-12-15 19:08｜Leah MacLennan*
+
+Small South Australian business owners say they are under increasing pressure to save every dollar they can with people spending less and a "mountain of red tape" to deal with.
+
+標籤：Economic Trends and Indicators、Small Businesses、Business, Economics and Finance、Employment Statistics
+
+
+---
+### Why Sheikh Hasina is risking execution to return to Bangladesh
+
+*2026-12-15 18:56｜Erin Handley and Rachel Clayton*
+
+The former leader of Bangladesh has vowed to return from exile. But will she?
+
+標籤：World Politics、Unrest, Conflict and War、Human Rights、Law, Crime and Justice、Foreign Affairs
+
+
+---
+### Tasmania's ocean heat forecast outgrows BOM scale
 
 *2026-12-15 18:30｜Monty Jacka*
 
 The Bureau of Meteorology had to extend the upper limit of one of its scales from 4 degrees to 7 degrees Celsius in a bid to capture the full extent of how much the water off Tasmania's east coast is forecast to rise this summer.
 
 標籤：Climate Change、Weather Forecasts、Heatwaves
-
-
----
-### Quiz: Can you conquer our trip around the world?
-
-*2026-12-15 18:30*
-
-The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?
-
-標籤：Travel and Tourism
 
 
 ---
@@ -48,23 +156,23 @@ The conclusion to Denis Villeneuve's Dune trilogy is bombastic, broad and beauti
 
 
 ---
-### 'Open for business': Why this state is betting on gas
+### Quiz: Can you conquer our trip around the world?
 
-*2026-12-15 18:00｜Norman Hermant*
+*2026-12-15 18:30*
 
-Victoria's Labor government was all about electrification, the Coalition is now betting it all on gas.
+The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?
 
-標籤：Energy Industry、Energy Policy、Renewable Energy、Oil and Gas、Batteries
+標籤：Travel and Tourism
 
 
 ---
-### Inside the failed push to reform national gun laws after Bondi
+### Victoria set to turn back to gas for energy mix
 
-*2026-12-15 18:00｜Tom Lowrey*
+*2026-12-15 18:00｜Norman Hermant*
 
-After the Bondi terror attack, the nation's leaders agreed to gun reforms. It quickly fell apart.
+Victoria's Labor government was all about electrification but the Coalition is now betting on gas.
 
-標籤：Federal Government、Government and Politics、Federal Parliament
+標籤：Energy Industry、Energy Policy、Renewable Energy、Oil and Gas、Batteries、State and Territory Government
 
 
 ---
@@ -75,6 +183,16 @@ After the Bondi terror attack, the nation's leaders agreed to gun reforms. It qu
 Australians travelled overseas in 2026 more than last year, despite airfare prices spiking across the board, according to the latest figures from the Australian Bureau of Statistics.
 
 標籤：Travel and Tourism
+
+
+---
+### Inside the failed push to reform national gun laws after Bondi
+
+*2026-12-15 18:00｜Tom Lowrey*
+
+After the Bondi terror attack, the nation's leaders agreed to gun reforms. It quickly fell apart.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
 
 
 ---
@@ -125,123 +243,3 @@ The total value of residential real estate fell from $12.2 trillion to $11.7 tri
 Australia could use its geography, local industry and upcoming US submarine rotations to leverage secure joint command for its defence, the report argues.
 
 標籤：Defence Forces、Federal Government、Government and Politics、World Politics
-
-
----
-### Tech giants still failing to detect child sexual abuse material
-
-*2026-12-15 11:49｜Ewa Staszewska*
-
-Regulator eSafety warns technology giants are failing to address critical safety gaps, with artificial intelligence creating "new pathways of abuse".
-
-標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Six Australians hospitalised after receiving IV 'wellness' infusions
-
-*2026-12-15 11:22｜Stephanie Dalzell*
-
-At least six Australians have been hospitalised after receiving compounded IV "wellness" infusions, prompting health authorities to warn that the products can cause serious harm.
-
-標籤：Health、Doctors and Medical Professionals、Medical Procedures、Social Media
-
-
----
-### Gisèle Pelicot 'counting on' Joanne Young to continue fight for justice
-
-*2026-12-15 09:52*
-
-Brought together by trauma and betrayal, Gisèle Pelicot and Joanne Young discuss their hopes for the future.
-
-標籤：Sexual Offences、Human Interest
-
-
----
-### Woman gets intensive corrections order over Nazi imagery on boat
-
-*2026-12-15 09:06｜Bridget Murphy*
-
-A NSW woman was sentenced after a boat with an image of Hitler painted on it was spotted outside a home in the Newcastle suburb of Swansea.
-
-標籤：Courts、Racism
-
-
----
-### Coroner finds SES failed to manage risks of flood evacuation that killed woman
-
-*2026-12-15 08:42｜Christopher Testa*
-
-A coroner finds Jessie Billy's death may not have occurred if the Queensland SES had appropriately managed operational risks during a flood evacuation in Ingham last year.
-
-標籤：Disaster and Emergency Response、Floods、Courts
-
-
----
-### Funeral service for 'one in a million' teenager killed in Lockyer Valley crash
-
-*2026-12-15 08:41｜Cindy Wockner and Elly Bradfield*
-
-Zac Gibson, one of four teenagers killed in a Lockyer Valley car crash, has been farewelled at an emotional funeral service in Toowoomba with family and friends remembering his cheeky nature.
-
-標籤：Grief、Road Accidents and Incidents、Death and Dying
-
-
----
-### 'Sadistic monster' who raped and choked girlfriend jailed for 'depraved' crimes
-
-*2026-12-15 08:15｜Lauren Smith and Georgia Loney*
-
-A 48-year-old WA man is jailed for 13 years after repeatedly physically and sexually assaulting his former partner, with the judge describing him as a "dangerous monster".
-
-標籤：Sexual Offences、Courts、Crime、Assault
-
-
----
-### Police warned group 'you'll die' 90 minutes before fatal crash, inquest hears
-
-*2026-12-15 08:14｜James Elton*
-
-Police warned members of a group drinking by the side of the highway to "get off the road" 90 minutes before a young man's death, an inquest has heard.
-
-標籤：Courts、Road Accidents and Incidents、Rural and Remote Communities
-
-
----
-### Refusal to cooperate stalls probe into trouble-plagued City of Perth
-
-*2026-12-15 08:04｜Rebecca Trigger*
-
-A probe into the trouble-plagued City of Perth has stalled after some people refused to be interviewed by the sector's new watchdog, the ABC can reveal.
-
-標籤：Local Government、State and Territory Government
-
-
----
-### Big Build program a 'pot of honey' for bikie gangs, expert says
-
-*2026-12-15 07:30｜Costa Haritos and Antonia O'Flaherty*
-
-Victoria Police's anti-gangs expert told the royal commission that rival outlaw motorcycle gangs made an unlikely peace on Big Build construction projects to rake in "decent money".
-
-標籤：Royal Commissions
-
-
----
-### Aussies warned about giving pets alcohol after Pauline Hanson reindeer 'stunt'
-
-*2026-12-15 07:27｜Courtney Gould*
-
-Australians are being reminded not to give their animals alcohol this holiday season after Pauline Hanson fed a reindeer a pint of Guinness.
-
-標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Deadly blast in Serbia sends shock waves through Indonesian migrant workforce
-
-*2026-12-15 07:05｜Natasya Salim*
-
-Economic pressure in Indonesia has forced many to look for work abroad. That has led some to Serbia, where they were caught up in a devastating explosion.
-
-標籤：Industrial Accidents and Incidents

@@ -1,3 +1,11 @@
+### #125 Returning or exchanging an item (Med) - 【SBS學英語】第 125 集：貨品唔啱心水點算好？
+
+*2026-12-16 07:00*
+
+Learn everyday English useful for taking an item back to a shop. Practise explaining why an item isn't right for you, and asking about a refund, exchange or store credit. - 學習日常實用英語，掌握到商店退貨時常用的表達方式，包括如何解釋貨品不適合自己，以及如何查詢退款、換貨或換取購物額。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbslearnenglish
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 15 日)
 
 *2026-12-15 18:58*
@@ -787,11 +795,3 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 *2026-12-03 16:13*
 
 香港前銀行及地產從業員 Stephen (化名) 為追求理想生活舉家移澳，卻因學生簽證家庭團聚政策突變，以及生活成本重擔回流香港，走過這段無奈經歷，他如何評價當中的「得與失」？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 分析：減淨海外移民數字或令澳洲財政惡化
-
-*2026-12-03 13:04*
-
-有獨立財政監察機構警告，如果大幅削減移民人數，可能令澳洲聯邦政府未來 10 年財政預算損失數以百億元。 #sbsaudiopodcast #sbscantonese #cantonese

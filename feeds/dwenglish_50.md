@@ -1,3 +1,23 @@
+### Israel's new PM Eisenkot stirs hopes, reservations across the region
+
+*2026-12-15 19:52*
+
+What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties.
+
+標籤：World
+
+
+---
+### How Germany wants to attract more people to voluntary service
+
+*2026-12-15 19:15*
+
+Each year, tens of thousands of young people in Germany participate in voluntary service programs. The number could be higher if conditions were better, but the government's reform plans have met met with skepticism.
+
+標籤：Germany
+
+
+---
 ### Police partially clear Berlin anarchist squat, Rigaer Strasse 94
 
 *2026-12-15 17:59*
@@ -173,26 +193,6 @@ Ulrich Siegmund, the first state premier from the far-right AfD, has presented h
 *2026-12-15 06:46*
 
 India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.
-
-標籤：News
-
-
----
-### Israel's new government approves inquiry into October 7 Hamas attacks
-
-*2026-12-15 06:26*
-
-Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well.
-
-標籤：News
-
-
----
-### Venezuela grants amnesty to more than 1,000 detainees
-
-*2026-12-15 04:16*
-
-Venezuela's interim president, Delcy Rodriguez, pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.
 
 標籤：News
 

@@ -30,19 +30,19 @@ Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming d
 
 
 ---
-### Millions of drivers face possible payment delays after car finance compensation scheme axed
-
-*2026-12-15 16:46*
-
-An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
-
-
----
 ### Point at which humans can no longer keep pace with AI has begun, Anthropic says
 
 *2026-12-15 18:02*
 
 Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
+
+
+---
+### Millions of drivers face possible payment delays after car finance compensation scheme axed
+
+*2026-12-15 16:46*
+
+An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 
 
 ---
@@ -54,11 +54,11 @@ Names, phone numbers, email and home addresses are thought to have been infiltra
 
 
 ---
-### Clare Balding named as new Desert Island Discs presenter
+### Pre-Christmas Tube strikes called off after talks
 
-*2026-12-15 13:04*
+*2026-12-15 19:15*
 
-The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
+Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
 
 
 ---
@@ -70,19 +70,11 @@ A grooming gang victim says she was "raped more times than she can count"
 
 
 ---
-### AfD premier plans office to organise 'remigration' from eastern German state
+### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
 
-*2026-12-15 17:02*
+*2026-12-15 19:11*
 
-Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.
-
-
----
-### Europe votes to develop independent astronaut programme
-
-*2026-12-15 16:49*
-
-European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.
+King Charles says too many people will feel isolated and lonely at Christmas.
 
 
 ---
@@ -134,51 +126,51 @@ Former PM Boris Johnson has criticised Burnham for saying Britain does not seek 
 
 
 ---
-### Three people injured after planes clip tails at JFK airport in New York
+### Europe votes for programme to send astronauts to space without Nasa or SpaceX
 
-*2026-12-15 12:51*
+*2026-12-15 16:49*
 
-Authorities say three people received minor injuries and that the airport is running as normal.
-
-
----
-### 'Pretty brutal' social care system needs radical reform, says Baroness Casey
-
-*2026-12-15 10:02*
-
-The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
+European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.
 
 
 ---
-### Mother and children's arson deaths probably preventable, says coroner
+### AfD premier plans office to organise 'remigration' from eastern German state
 
-*2026-12-15 18:24*
+*2026-12-15 17:02*
 
-Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.
-
-
----
-### Patient had three brain surgeries after terminal cancer misdiagnosis
-
-*2026-12-15 15:10*
-
-A second consultant later told Sine Stirling she had a benign lump in her head and was not dying.
+Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.
 
 
 ---
-### Man found guilty of murdering friend whose body was found in freezer
+### Clare Balding named as new Desert Island Discs presenter
 
-*2026-12-15 13:13*
+*2026-12-15 13:04*
 
-George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.
+The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
 
 
 ---
-### Nurses and midwives warned against snooping on patient records
+### Hockey and equestrian miss out on automatic 2032 Olympics spots
 
-*2026-12-15 11:00*
+*2026-12-15 20:03*
 
-Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
+Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.
+
+
+---
+### Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'
+
+*2026-12-15 18:51*
+
+Channel 4 said it was "conscious of the potential impact" of the film on sexual abuse victims.
+
+
+---
+### Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive
+
+*2026-12-15 19:32*
+
+The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
 
 
 ---
@@ -198,27 +190,11 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-### Is Man City appeal the beginning of the end or just the end of the beginning?
-
-*2026-12-15 14:48*
-
-It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?
-
-
----
 ### 'Liability' Fernandes among those who should not be at Man Utd - Rooney
 
 *2026-12-15 12:55*
 
 Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
-
-
----
-### Big-money Pakistan Super League offers have rocked foundations - Fleming
-
-*2026-12-15 12:06*
-
-England Test coach Stephen Fleming says "the foundations have been rocked" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.
 
 
 ---
@@ -238,16 +214,16 @@ Justin Hood starts his second PDC World Championship campaign with a comfortable
 
 
 ---
+### Is Man City appeal the beginning of the end or just the end of the beginning?
+
+*2026-12-15 14:48*
+
+It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?
+
+
+---
 ### Fury-Joshua watched by 21m - fewer than Paul-Joshua fight
 
 *2026-12-15 13:19*
 
 Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.
-
-
----
-### Why Liverpool and Iraola must restore Anfield fear factor
-
-*2026-12-15 16:58*
-
-Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.
