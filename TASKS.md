@@ -278,3 +278,10 @@
 
 - 全樹掃描 545 個標題仍帶站名／欄目尾綴：ptsnews「｜公視新聞 PNN」100、rtinews「- Rti央廣」100、redants「- 红蚂蚁」97、rri「- 罗马尼亚国际广播电台」71、yna「| 韩联社」66、rcichinese「| RCI」51、nhkenglish「| NHK WORLD-JAPAN News」41、ctsnews「- 綜合/國際/政治…」19。
 - `_TITLE_RULES` 逐源加精準尾綴 regex（保留一般破折號標題），172 測試 OK（新增 TitleSuffixRuleTests 2 個）。
+
+### 第七輪追加六（2026-12-15）：正文模板屬性／inmediahk field 殘留
+
+- 全樹標籤屬性統計：`class` 1556、`div` 601、`font` 84、`big` 16、`span` 13、`video` 13、`loading`/`width`/`height` 大量——來源模板樣式名同過時容器標籤入晒 feed。
+- `_sanitize_body` 加：移除 class/id/data-*/uk-*/loading/srcset/sizes/target/rel/width/height/color/face/bgcolor/border/… 屬性；拆走 div/font/big/span 標籤保留內容（唔郁 figure/figcaption、清單、標題）。
+- inmediahk `content:encoded` 帶 Drupal「內容: 政經」「自由標籤: …」taxonomy field（15 篇）：逐源剔走 field-name-taxonomy 區塊，field-image/body wrapper 由 div 拆走保留圖同正文。
+- 174 測試 OK（新增 SanitizerAttrTests 2 個）。

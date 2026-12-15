@@ -523,6 +523,13 @@ _SANITIZE_VIDEO_RE = re.compile(r"<video\b[^>]*>.*?</video\s*>|<video\b[^>]*/?>|
 _SANITIZE_EMPTY_P_RE = re.compile(r"<p\b[^>]*>\s*</p\s*>|<p\b[^>]*>\s*</p-->|</p-->", re.I)
 # 來源 CMS 有時將 markdown 粗體標記當文字出（montsame 標題／正文「**…**」，2026-12-15 實證）
 _MD_BOLD_RE = re.compile(r"\*\*([^*<>\n]{1,200})\*\*")
+# 來源模板屬性（class/id/data-*/uk-*/loading/尺寸等）對 feed 冇用，仲會帶住站方樣式名
+_SANITIZE_JUNK_ATTR_RE = re.compile(
+    r"\s+(?:class|id|data-[\w:-]+|uk-[\w-]+|loading|srcset|sizes|target|rel|"
+    r"width|height|color|face|bgcolor|border|cellpadding|cellspacing|decoding|fetchpriority)"
+    r"\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", re.I)
+# 過時／純排版容器：拆標籤保留內容（div／font／big／span）
+_SANITIZE_UNWRAP_RE = re.compile(r"</?(?:div|font|big|span)\b[^>]*>", re.I)
 _SANITIZE_UNCLOSED_RE = re.compile(r"<(script|style)\b[^>]*>.*$", re.I | re.S)
 _SANITIZE_ATTR_URL_RE = re.compile(r"\b(href|src|xlink:href)\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", re.I)
 # 相對連結喺 feed 入面解析唔到（會對住 feed 檔自身解析）：保留連結文字、移除 href。
@@ -570,7 +577,7 @@ def _is_ad_widget_block(block, text):
     return len(hrefs) == 1 and text.endswith(_AD_CTA_SUFFIXES)
 
 
-def _sanitize_body(body):
+def _sanitize_body(body, slug=""):
     # ammonia 等價嘅基本消毒（Python 版）：剝走可執行/廣告嵌入標籤、事件屬性、style 屬性，javascript: 連結中和
     # paired 標籤迭代剝到定點（巢狀 script 剩低孤兒 </script> 嗰種），
     # 未閉合嘅 script/style 當截斷佐料成段吞到尾（跟瀏覽器 script-data 行為），
@@ -587,6 +594,14 @@ def _sanitize_body(body):
     body = _SANITIZE_STYLE_ATTR_RE.sub("", body)
     body = _SANITIZE_ATTR_URL_RE.sub(_neutralise_dangerous_url, body)
     body = _REL_HREF_RE.sub("", body)
+    if slug == "inmediahk":
+        # Drupal 分類／自由標籤 field（「內容: 政經」「自由標籤: …」）係 metadata，
+        # 唔屬於正文；連 field wrapper 一齊剔（2026-12-15 實證 15 篇）
+        body = re.sub(
+            r'<div class="field field-name-taxonomy[^"]*"[^>]*>.*?'
+            r'(?=<div class="field field-name-(?:field-image|body)\b)', "", body, flags=re.S)
+    body = _SANITIZE_JUNK_ATTR_RE.sub("", body)
+    body = _SANITIZE_UNWRAP_RE.sub("", body)
     body = _SANITIZE_IE_COND_RE.sub("", body)
     body = _SANITIZE_IE_LEFTOVER_RE.sub("", body)
     body = _SANITIZE_VIDEO_RE.sub("", body)
@@ -645,7 +660,7 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     prefix = suffix = ""
     if wrapper:
         prefix, body, suffix = wrapper.group(1), wrapper.group(2), wrapper.group(3)
-    body = _sanitize_body(body)
+    body = _sanitize_body(body, slug)
     body = _SRC_ATTR_RE.sub(
         lambda m: m.group(1) + repair_malformed_url(m.group(2)) + m.group(3), body
     )

@@ -3205,3 +3205,42 @@ class TitleSuffixRuleTests(unittest.TestCase):
             clean_title("美國：紐約地鐵凶殺案再次引發辯論", "rfichinese"),
             "美國：紐約地鐵凶殺案再次引發辯論",
         )
+
+
+class SanitizerAttrTests(unittest.TestCase):
+    def test_class_id_data_and_legacy_tags_cleaned(self):
+        from feed_clean import clean_article_html
+        html = ('<div class="wrapper" data-x="1"><font color="#f00">'
+                '<span class="hl" uk-grid>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字。</span>'
+                '</font><img loading="lazy" width="640" height="480" class="pic" '
+                'src="https://e.com/a.jpg" alt="圖說" /></div>')
+        out = clean_article_html("demo", html)
+        for bad in ("class=", "data-x", "<font", "<span", "<div", "loading=", "width=", "height="):
+            self.assertNotIn(bad, out)
+        self.assertIn("正文內容", out)
+        self.assertIn('src="https://e.com/a.jpg"', out)
+        self.assertIn('alt="圖說"', out)
+
+    def test_inmediahk_taxonomy_fields_dropped(self):
+        from feed_clean import clean_article_html
+        html = ('<html><body> '
+                '<div class="field field-name-taxonomy-vocabulary-18 field-type-taxonomy-term-reference field-label-above">'
+                '<div class="field-label">內容: </div><div class="field-items">'
+                '<div class="field-item even"><a href="/taxonomy/term/5030">政經</a></div></div></div> '
+                '<div class="field field-name-field-image field-type-image field-label-hidden">'
+                '<div class="field-items"><div class="field-item even">'
+                '<div align="center"><img alt="" height="492" src="https://www.inmediahk.net/files/a.png" width="940"/></div>'
+                '</div></div></div> '
+                '<div class="field field-name-taxonomy-vocabulary-19 field-type-taxonomy-term-reference field-label-above">'
+                '<div class="field-label">自由標籤: </div><div class="field-items">'
+                '<div class="field-item even"><a href="/taxonomy/term/534932">立法會</a></div></div></div> '
+                '<div class="field field-name-body field-type-text-with-summary field-label-hidden">'
+                '<div class="field-items"><div class="field-item even">'
+                '<p>【獨媒報導】呢段係文章正文內容，長度足夠二十個字。</p>'
+                '</div></div></div> </body></html>')
+        out = clean_article_html("inmediahk", html)
+        self.assertNotIn("內容:", out)
+        self.assertNotIn("自由標籤", out)
+        self.assertNotIn("政經", out)
+        self.assertIn("【獨媒報導】", out)
+        self.assertIn('src="https://www.inmediahk.net/files/a.png"', out)
