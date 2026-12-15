@@ -354,7 +354,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 在触及近4个月来的最低水平后，由于中东地区紧张局势持续升级迫使交易商重新评估供应源中断风险，国际原油价格在12月14日下午盘交易中出现小幅反弹。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -508,7 +508,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=800&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
@@ -536,7 +536,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 敬请读者关注招聘信息，欢迎有意者查询及应征。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=800&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
@@ -718,7 +718,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/yqdxlbjwq/2026_12_05/a0c68e1e008080ded991-4282-5714-340-8962.jpg?w=800&ssl=1&quality=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
 
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 
@@ -774,7 +774,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=800&ssl=1&quality=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
 越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
@@ -1034,7 +1034,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，即将卸任的联合国秘书长古特雷斯12月14日在联大发表告别演说时表示，自己怀着沉重的心情离开联合国。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1048,7 +1048,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社12月15日报道，巴黎公共交通纸质车票于15日走入历史。自当天起，纸质车票正式停用。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1076,7 +1076,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据越通社报道，当地时间12月14日下午，值二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1090,7 +1090,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 12月14日下午，中国官方表示，发生在该国西北部地区的5.8级地震已造成61人死亡，另有120多人受伤，数千栋房屋倒塌或受损。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1104,7 +1104,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 12月14日凌晨，中国西北部发生地震，至少14人遇难。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1118,7 +1118,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据中新网援引菲律宾媒体12月13日报道，一架直升机当天在菲律宾首都地区蒙廷卢帕市起飞后不久坠毁，机上5人受伤并被送医治疗。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1132,7 +1132,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据中新网报道， 菲律宾火山地震研究所12月13日表示，坎拉翁火山当天清晨连续发生两次中等强度爆发式喷发，前后历时17分钟。西内格罗斯省两地出现火山灰飘落。目前，该火山维持2级警戒。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1146,7 +1146,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据新华社消息，据菲律宾媒体13日报道，该国甲米地省日前发生一起运钞车劫案，7名武装人员劫持运钞车并抢走大约2亿菲律宾比索（约合312万美元）的现金，目前案件正在调查中。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1160,7 +1160,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 军工厂爆炸致11死1772伤，爆炸时天空腾起巨大蘑菇云，塞尔维亚宣布全国哀悼三天，两地进入紧急状态，最新情况汇总
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1174,7 +1174,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据新华社报道，塞尔维亚内务部应急管理部门负责人12月12日说，当天凌晨，首都贝尔格莱德郊区一家军工厂发生剧烈爆炸，已造成人员死亡，另有约700人受伤。目前具体死亡人数尚未公布。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1188,7 +1188,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据新华社报道，乌克兰总统泽连斯基12月11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1202,7 +1202,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据新华社报道，美国多个州的政府网站近期遭到网络攻击，美国马里兰州州长韦斯·穆尔12月11日宣布该州进入紧急状态。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1216,7 +1216,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据新华社报道，塞尔维亚媒体报道，当地时间12月12日凌晨，塞首都贝尔格莱德西南郊区巴里奇地区发生多次爆炸，暂不清楚事故原因。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1230,7 +1230,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据越通社报道，12月11日，在越南国会主席陈青敏对俄罗斯进行正式访问期间，越南国会副主席、越俄友好议员小组主席阮克定在俄罗斯联邦委员会驻地会见了俄罗斯联邦委员会第一副主席、俄越国会合作工作组主席安德烈·亚茨金（A.V. Yatskin）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1244,7 +1244,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据新华社12月12日援引日本共同社报道，日本一架载有3人的小型飞机12月11日在爱媛县附近海域坠毁，机上3人下落不明。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1258,7 +1258,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 当地时间12月11日，英国政府宣布正紧急调查本国公民个人数据从6个国家出入境管理系统中泄露的风险。在面临信息泄露风险的数百万名人员中，有多位是知名政要、英国王室成员以及各大科技集团领导。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1272,7 +1272,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 当地时间12月11日，美国总统唐纳德·特朗普表示，他已与俄罗斯总统弗拉基米尔·普京通电话，俄罗斯领导人同意在节日期间于乌克兰境内实施两阶段停火协议，同时双方还敲定了将于下周交换数千名俄乌战俘的相关协议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1286,7 +1286,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 莫斯科时间12月11日中午，越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科（Valentina Matviyenko）举行会谈。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1300,7 +1300,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据越通社报道，当地时间12月11日晚，正在俄罗斯进行正式访问的越南国会主席陈青敏与夫人阮氏清娥率越南高级代表团会见了越南驻俄罗斯大使馆馆员及旅俄越南人代表。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1314,7 +1314,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据越通社报道，当地时间12月11日上午，越南国会主席陈青敏同俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）在莫斯科共同主持越南国会与俄罗斯国家杜马议会合作委员会第五次会议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1328,7 +1328,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 当地时间12月10日，多国领导人和高级官员陆续抵达美国佛罗里达州，出席二十国集团（G20）领导人峰会。与此同时，美国有关部门展开大规模安保行动。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1356,7 +1356,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 12月9日上午，在也门胡塞武装威胁袭击沙特阿拉伯首都利雅得的王国中心大厦后，该大厦区域发生剧烈爆炸。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_10/2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg?w=800&ssl=1&quality=75" alt="游客在新加坡樟宜机场值机柜台前排队。"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_10%2F2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg&q=75" alt="游客在新加坡樟宜机场值机柜台前排队。"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
 
 新加坡樟宜机场集团网络安全事件致百万护照信息外泄
 
@@ -1370,7 +1370,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 12月4日，印度东部奥里萨邦政府确认，巴拉索尔县疑似酒精中毒事件的死亡人数为25人，并通报开展打击非法生产与经营酒类团伙的行动。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_10/2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg?w=800&ssl=1&quality=75" alt="游客在新加坡樟宜机场值机柜台前排队。"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_10%2F2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg&q=75" alt="游客在新加坡樟宜机场值机柜台前排队。"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
 
 新加坡樟宜机场集团网络安全事件致百万护照信息外泄
 
@@ -1398,7 +1398,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 10月28日上午，国际时事出现美国中期选举的最新动态。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1412,7 +1412,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 据俄罗斯国际新闻通讯社（RIA Novosti）当地时间10月20日报道，俄罗斯外长谢尔盖·拉夫罗夫宣布，俄罗斯愿意与美国谈判，但不会作出政治让步。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1426,7 +1426,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 美国白宫刚公布中国国家主席习近平访美日程，包括在军事基地举行迎接仪式、峰会会谈、国宴以及茶叙等一系列外交活动。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=800&ssl=1&quality=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 標籤：特朗普、习近平、美国、中国、白宫、峰会会谈、双边会谈、正式迎接仪式、国宴、茶叙
 
@@ -1438,7 +1438,7 @@ G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
 
 当地时间9月8日晚上，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，商讨解决乌克兰冲突的措施和恢复双边关系的前景。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=800&ssl=1&quality=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 標籤：弗拉基米尔·普京、唐纳德·特朗普、俄美总统、乌克兰冲突、双边关系、外交接触渠道、史蒂夫·维特科夫、贾里德·库什纳、斡旋努力、人道问题
 

@@ -1,3 +1,99 @@
+### 加拿大、巴西與墨西哥合作應對美國貿易攻勢
+
+*2026-12-15 22:15*
+
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fassets%2F16x9%2Flula-carney-sheinbaum-reunion-g20-florida.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
+
+在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。 照片：The Canadian Press / Adrian Wyld
+
+在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。
+
+照片：The Canadian Press / Adrian Wyld
+
+總理卡尼周二宣布，與巴西和墨西哥建立新的伙伴關系，聯合起來共同抵制美國的貿易攻勢。
+
+三國承諾加強經濟一體化，減少對美國的集體依賴。
+
+三國在聯合聲明中表示： 巴西、加拿大和墨西哥將共同努力，建設一個更具韌性、競爭力、可持續性和繁榮的美洲地區，為我們的人民帶來切實利益，并為美洲更強大的未來作出貢獻。
+
+除了加強全球貿易規則外，三國亦希望打擊跨國犯罪。
+
+在與巴西總統盧拉（Luiz Inácio Lula da Silva）舉行雙邊會晤時，卡尼表示與這位左翼總統在貿易、關鍵礦產、氣候變化和人權方面的合作，是他參加此次二十國集團（G20）峰會的 最大亮點 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fmark-carney.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
+
+總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。 照片：The Canadian Press / Adrian Wyld
+
+總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。
+
+卡尼說： 我們有共同的愿景，我們都堅信合作能帶來更有力的行動。 卡西更不按以姓示（Da Silva )稱呼別國領導人的傳統，而沿用巴西國民常用的暱稱 盧拉 （Lula）稱呼巴西總統。
+
+卡尼表示，過去一個月，加美談判幾乎沒有取得進展。
+
+此前，加拿大一直在積極尋求與南方共同市場（Mercosur）——包括阿根廷、玻利維亞、巴西、巴拉圭和烏拉圭在內的南美貿易集團——達成自由貿易協定。但卡尼表示，與該多邊集團的談判進展過于緩慢，他現在決定單獨與巴西推進談判。
+
+卡尼宣布自由貿易談判將立即啟動，此舉有望向加拿大開放巴西約2.15億人口的龐大消費市場。他表示： 盧拉和我已同意我們將加快進程。 這將成為加拿大近幾周與印度、菲律賓以及東南亞國家聯盟（ASEAN）簽署貿易協定之外的又一新進展。
+
+根據總理辦公室發布的會議紀要，三國領導人討論了包括關鍵礦產、負責任的資源開發、創新以及供應鏈韌性的三邊合作的機會。
+
+討論還涉及化肥等關鍵農業用品的問題，以及三國加強農業合作、改善糧食安全和建立更具韌性的全球糧食體系的意愿；以及推進共同的環境優先事項，例如森林保護、生物多樣性保護和海洋環境保護。
+
+盧拉明確表示，與加拿大和墨西哥——即美國外美洲的三大經濟體——達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
+盧拉表示，特朗普以 極其粗暴的方式 顛覆了世界貿易體系，基于 謊言和缺乏事實 的程序，對三國的商品加征繁重關稅。
+
+正如卡尼所言，加拿大與美國關系的 破裂 使其突然意識到貿易關系多元化的必要性；盧拉也表示，巴西 發現了與更多國家對話的必要性 。
+
+盧拉說： 我們不只是在為失去的東西哭泣。不，我們正在尋找新的機遇。
+
+但在建立制衡美國的新聯盟之余，卡尼在峰會期間有時也向東道主示好。
+
+盡管加美兩國領導人在G20峰會上并未舉行正式雙邊會晤，但在活動接近尾聲時，卡尼主動上前與特朗普交談，兩人進行了一番看來友好的交流。
+
+通訊社攝影師捕捉到卡尼開玩笑地從峰會領導人桌上拿走了特朗普的名牌，特朗普因而開懷大笑的瞬間。
+
+周一峰會致開幕詞時，盧拉在關于保護主義構成危害的長篇講話中，對特朗普進行了含蓄的抨擊。
+
+經濟增長取決于穩定、可預測性和信任。沒有什么比戰爭和全面加征關稅更違背這些目標的了。
+
+在同一場合中，卡尼也含沙射影地提到了特朗普的貿易戰。在加美貿易關系岌岌可危之際，他列舉了加拿大近期與其他國家簽署的一系列貿易協定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-trump-statue-or.jpg&q=75" alt="一座總統特朗普的金色雕像。"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
+
+在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。 照片：Getty Images / MANDEL NGAN
+
+在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。
+
+照片：Getty Images / MANDEL NGAN
+
+周一晚，特朗普在其私人的海湖莊園內舉行了盛大晚宴，款待盧拉、卡尼及其他世界領導人。
+
+就著自己與部分與會嘉賓的緊張關系，特朗普表示，大多數與會者都 很棒 。
+
+老實說，有幾個人我不喜歡。還有幾個人我甚至一點也不尊重。
+
+特朗普此前利用 高額關稅懲罰盧拉 ，原因是巴西政府起訴了盧拉的極右翼前任博索納羅（Jair Bolsonaro），原因是后者在2022年總統大選落敗后涉嫌策劃政變。
+
+特朗普與博索納羅在各自執政期間保持著密切關系。特朗普對巴西商品加征了高達50%的關稅，部分原因正是為了抗議這位前領導人所受到的對待。
+
+博索納羅的兒子弗拉維奧（Flávio Bolsonaro）近期在總統大選中同樣敗給了盧拉。今年在面臨欺詐和洗錢刑事起訴之際，他逃往特朗普居住的佛羅里達州。
+
+John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par Donna Chan.
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
+
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+
+---
 ### 零售業巨頭韋斯頓家族斥資1.2億，助加拿大運動員為國爭光
 
 *2026-12-15 18:42*
@@ -64,7 +160,7 @@ Loblaws及其名下零售店之多，在加拿大為人所知。
 
 Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fimmobilier-construction-saskatchewan.jpg&q=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -73,8 +169,6 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -118,7 +212,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
@@ -127,8 +221,6 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -202,6 +294,8 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -209,8 +303,6 @@ Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation e
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -259,8 +351,6 @@ Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation e
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 The Associated Press, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
 
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
@@ -332,8 +422,6 @@ The Associated Press, adaptation en chinois par Donna Chan.
 
 Radio-Canada et Benjamin Lopez Steven de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
-
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -390,7 +478,7 @@ Radio-Canada et Benjamin Lopez Steven de CBC News, adaptation en chinois par Don
 
 Emily Chung de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
@@ -399,104 +487,6 @@ Emily Chung de CBC News, adaptation en chinois par Donna Chan.
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-
----
-### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
-
-*2026-12-13 04:37*
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-發起人稱，約4000人參加了游行。人們高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
-
-蒙特利爾聲援紐約梁杰財活動現場。 照片：Radio-Canada / Steven Shi
-
-照片：Radio-Canada / Steven Shi
-
-本周六（12月12日），加拿大多個城市華裔社區牽頭，舉行聲援梁杰財游行集會。
-
-在魁北克省最大城市蒙特利爾，集會者從康卡尼亞大學白求恩紀念碑前起步，一直游行至唐人街。
-
-發起人Camille Lee告訴記者，有大約四千人參加了下午的游行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftwo-organizers.JPG&q=75" alt="two girls"></div><p align="center"><em>two girls</em></p>
-
-蒙特利爾紀念活動的兩位00后發起人：Camille Lee（右）以及Xiyue在現場發言。 照片：Radio-Canada / Yan Liang / RCI
-
-蒙特利爾紀念活動的兩位00后發起人：Camille Lee（右）以及Xiyue在現場發言。
-
-照片：Radio-Canada / Yan Liang / RCI
-
-Camille Lee和Xiyue是兩位00后。她們原本只是希望組織一個小型的活動，悼念梁杰財 —— 沒想到，一下子來了那么多人，可見事件在華裔社區引發的廣泛共鳴。
-
-Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并不是靠 political opportunism（政治投機），或者在議會里多一兩個華裔議員就能夠解決的。政治代表性固然重要，但它并不是解決所有社會問題的萬能鑰匙。
-
-【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
-
-人人都有安全回家的權利 蒙城大游行最前面的標語上寫著：人人都有安全回家的權利。
-
-記者在現場看到的口號還包括：我們都是梁杰財、為梁杰財聲張正義、停止亞裔仇恨、刻板印象等于歧視等。
-
-游行開始前，現場一位藍先生告訴記者，他為Jacky而來，最重要的訴求是希望政府出臺立法，阻止街頭犯罪和青少年犯罪。
-
-一位陸小姐手舉 為梁杰財討回公道 的牌子靜靜站在路邊。
-
-她表示，聽到了紐約梁杰財事件，非常傷心憤怒。作為一名學生，她曾在中餐館兼職打工。他的故事讓她想到了一起工作的廚師叔叔阿姨們，他們非常辛苦的勞作，也不過是為了維持最基本的生活。他們也非常善良。
-
-陸小姐告訴我，自己是廣東人，大家遠渡重洋，只是為了一份生活，卻遭到如此不人道的對待。
-
-她還擔心，殺死梁杰財的人可能僅得到很輕的懲罰，她希望全世界都能聽到我們的聲音。自己要求的公正就是應該以成年人來審判三名肇事者，因為他們犯下的罪行已經和年齡無關。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
-
-一名女生手持“為梁杰財討回公道的牌子”。
-
-她身邊的蔣小姐表示，自己來到現場是為了華人群體發聲。亞裔群體平時太沉默了，黑人群體就不斷發聲，他們受到的不公正待遇就有政治人物為他們發聲，但我們華裔群體還是沒有被看見。
-
-她感慨說，自己也曾在餐館打過工，同樣遇到不公正，她的感覺是，其他族裔的人會堅定站出來說，這是不對的 —— 但如果是華裔群體的話，有些人就只會保持沉默。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-protest.jpeg&q=75" alt="protest"></div><p align="center"><em>protest</em></p>
-
-蒙特利爾聲援梁杰財游行標語“人人都有安全回家的權力”。 照片：Radio-Canada / Yan Liang / RCI
-
-蒙特利爾聲援梁杰財游行標語“人人都有安全回家的權力”。
-
-為亞裔女性發聲 在梁杰財不幸遇害前，有兩位華裔女性也在紐約唐人街遇害。
-
-她們是37歲的黃少靈（Shaoling Huang)在工作的按摩院被強奸殺害，身中77刀。另一位是62歲的余錦花（音譯：Jinhua Yu）在自己家中遭到殺害。
-
-在現場，爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注這兩位女性死難者。
-
-事實上，她倆之前得到的關注比較少，但隨著越來越多人的呼吁，在GoFundMe為她們捐款的人數逐漸增加，包括冬奧會自由式滑雪金牌獲得者谷愛凌。
-
-該組織的發言人表示，華裔女性遭遇非常不公正對待，刻板印象的歧視，以致成為暴力受害者，她們站出來，希望女性跨越族裔展現團結。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-mtl.jpeg&q=75" alt="a group of women"></div><p align="center"><em>a group of women</em></p>
-
-爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注紐約唐人街的兩位女性死難者。 照片：Radio-Canada / Yan Liang / RCI
-
-爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注紐約唐人街的兩位女性死難者。
-
-集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
-
-Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
-
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
-
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
-
-梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -640,6 +630,8 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -647,8 +639,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -962,6 +952,8 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -969,8 +961,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -2338,6 +2328,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -2345,8 +2337,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -2758,6 +2748,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -2765,8 +2757,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -3154,6 +3144,8 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -3162,7 +3154,101 @@ Le navire Concience (Photo d'archives)
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+---
+### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
+
+*2026-12-13 04:37*
+
+游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
+
+發起人稱，約4000人參加了游行。人們高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”等口號，從白求恩塑像一直到達唐人街。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+
+蒙特利爾聲援紐約梁杰財活動現場。 照片：Radio-Canada / Steven Shi
+
+照片：Radio-Canada / Steven Shi
+
+本周六（12月12日），加拿大多個城市華裔社區牽頭，舉行聲援梁杰財游行集會。
+
+在魁北克省最大城市蒙特利爾，集會者從康卡尼亞大學白求恩紀念碑前起步，一直游行至唐人街。
+
+發起人Camille Lee告訴記者，有大約四千人參加了下午的游行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftwo-organizers.JPG&q=75" alt="two girls"></div><p align="center"><em>two girls</em></p>
+
+蒙特利爾紀念活動的兩位00后發起人：Camille Lee（右）以及Xiyue在現場發言。 照片：Radio-Canada / Yan Liang / RCI
+
+蒙特利爾紀念活動的兩位00后發起人：Camille Lee（右）以及Xiyue在現場發言。
+
+照片：Radio-Canada / Yan Liang / RCI
+
+Camille Lee和Xiyue是兩位00后。她們原本只是希望組織一個小型的活動，悼念梁杰財 —— 沒想到，一下子來了那么多人，可見事件在華裔社區引發的廣泛共鳴。
+
+Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并不是靠 political opportunism（政治投機），或者在議會里多一兩個華裔議員就能夠解決的。政治代表性固然重要，但它并不是解決所有社會問題的萬能鑰匙。
+
+【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
+
+人人都有安全回家的權利 蒙城大游行最前面的標語上寫著：人人都有安全回家的權利。
+
+記者在現場看到的口號還包括：我們都是梁杰財、為梁杰財聲張正義、停止亞裔仇恨、刻板印象等于歧視等。
+
+游行開始前，現場一位藍先生告訴記者，他為Jacky而來，最重要的訴求是希望政府出臺立法，阻止街頭犯罪和青少年犯罪。
+
+一位陸小姐手舉 為梁杰財討回公道 的牌子靜靜站在路邊。
+
+她表示，聽到了紐約梁杰財事件，非常傷心憤怒。作為一名學生，她曾在中餐館兼職打工。他的故事讓她想到了一起工作的廚師叔叔阿姨們，他們非常辛苦的勞作，也不過是為了維持最基本的生活。他們也非常善良。
+
+陸小姐告訴我，自己是廣東人，大家遠渡重洋，只是為了一份生活，卻遭到如此不人道的對待。
+
+她還擔心，殺死梁杰財的人可能僅得到很輕的懲罰，她希望全世界都能聽到我們的聲音。自己要求的公正就是應該以成年人來審判三名肇事者，因為他們犯下的罪行已經和年齡無關。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
+
+一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
+
+一名女生手持“為梁杰財討回公道的牌子”。
+
+她身邊的蔣小姐表示，自己來到現場是為了華人群體發聲。亞裔群體平時太沉默了，黑人群體就不斷發聲，他們受到的不公正待遇就有政治人物為他們發聲，但我們華裔群體還是沒有被看見。
+
+她感慨說，自己也曾在餐館打過工，同樣遇到不公正，她的感覺是，其他族裔的人會堅定站出來說，這是不對的 —— 但如果是華裔群體的話，有些人就只會保持沉默。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-protest.jpeg&q=75" alt="protest"></div><p align="center"><em>protest</em></p>
+
+蒙特利爾聲援梁杰財游行標語“人人都有安全回家的權力”。 照片：Radio-Canada / Yan Liang / RCI
+
+蒙特利爾聲援梁杰財游行標語“人人都有安全回家的權力”。
+
+為亞裔女性發聲 在梁杰財不幸遇害前，有兩位華裔女性也在紐約唐人街遇害。
+
+她們是37歲的黃少靈（Shaoling Huang)在工作的按摩院被強奸殺害，身中77刀。另一位是62歲的余錦花（音譯：Jinhua Yu）在自己家中遭到殺害。
+
+在現場，爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注這兩位女性死難者。
+
+事實上，她倆之前得到的關注比較少，但隨著越來越多人的呼吁，在GoFundMe為她們捐款的人數逐漸增加，包括冬奧會自由式滑雪金牌獲得者谷愛凌。
+
+該組織的發言人表示，華裔女性遭遇非常不公正對待，刻板印象的歧視，以致成為暴力受害者，她們站出來，希望女性跨越族裔展現團結。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-mtl.jpeg&q=75" alt="a group of women"></div><p align="center"><em>a group of women</em></p>
+
+爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注紐約唐人街的兩位女性死難者。 照片：Radio-Canada / Yan Liang / RCI
+
+爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注紐約唐人街的兩位女性死難者。
+
+集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
+
+Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
+
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
+
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 
 ---
@@ -3252,7 +3338,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
@@ -3261,8 +3347,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -3340,7 +3424,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
@@ -3349,8 +3433,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -3474,8 +3556,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
-
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -3576,130 +3656,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
-
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
-
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
-
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
-
-梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-
----
-### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
-
-*2026-12-01 22:47*
-
-平權會主席陳緯安：歸根結底，我們最擔憂是它帶來的影響，這項法案制造了“二等公民”身份。如果將第 33 條但書條款視為絕對的擋箭牌，少數族裔和宗教群體將再次面臨國家層面合法化歧視的風險。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fbill-21-court-challenge.png&q=75" alt="People take part in a demonstration following a Superior Court ruling on Bill 21, Quebec's secularism law, in Montreal on Tuesday, April 20, 2021."></div><p align="center"><em>People take part in a demonstration following a Superior Court ruling on Bill 21, Quebec&#x27;s secularism law, in Montreal on Tuesday, April 20, 2021.</em></p>
-
-2021年四月，蒙特利爾有人聚集，抗議第21號法案，也稱”世俗主義法案“。 照片：(Paul Chiasson/The Canadian Press)
-
-2021年四月，蒙特利爾有人聚集，抗議第21號法案，也稱”世俗主義法案“。
-
-照片：(Paul Chiasson/The Canadian Press)
-
-上周五，加拿大最高法院就魁北克通過的“國家世俗主義法案，Bill21“做出裁定，認定這項2019年通過的極具爭議性的法案，絕大部分有效。
-
-援引人權憲章第33條但書條款（Notwithstanding）通過的世俗主義法案，禁止魁省權威崗位公職人員在工作時穿戴象征和彰顯宗教信仰的可見服飾，包括十字架、穆斯林頭巾、猶太男子的圓帽和錫克族男子的包頭及佩劍。而權威崗位包括警察等攜帶武器人員，法官等司法機構人員，消防員，公立中小學的教職員等。
-
-最高法裁決公布后，加拿大華裔人權機構平權會（CCNC-SJ）以及華越柬寮法律援助中心（CSALC）隨即共同發表了一份聲明，表示對加拿大最高法院這項裁定 深感憂慮 ，認為是 加拿大少數族裔權利遭遇倒退 。
-
-平權會會長陳緯安（Ryan Chan）接受加廣專訪時表示，在最高法院就這項法案辯論時，他曾作為這兩間機構的法律代表在最高法院法官面前陳詞，表達對這一法案侵害少數族裔權益的擔心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fryan-chan.jpg&q=75" alt="a man"></div><p align="center"><em>a man</em></p>
-
-加拿大華裔人權會（CCNC-SJ）會長陳緯安（Ryan Chan)。 照片：Radio-Canada / 本人提供
-
-加拿大華裔人權會（CCNC-SJ）會長陳緯安（Ryan Chan)。
-
-照片：Radio-Canada / 本人提供
-
-兩間機構的聲明表示，作為介入方（interveners）參與此案，為的是傳遞亞裔加拿大人社區的觀點。
-
-聲明強調，歷史上針對華人人頭稅及隨后的排華措施，被認定為加拿大嚴重侵犯民主權利歷史的一部分，而它們都是由民選政府在多數支持下頒布的。這段歷史凸顯了對少數族裔權利進行強有力憲法保護以及對國家權力行使加以實質性限制的重要性。
-
-對法院處理但書條款擔憂 兩家華裔中心認為，通過允許政府先發制人使用第33條來使立法免受實質性的是否符合憲法的審查，最高法的這項裁決，使基本權利在每次 但書條款 被援引時都處于脆弱境地。
-
-兩家中心在最高法院提交的介入方陳詞中，核心論點就是，魁北克上訴法院在解釋憲法第 33 條時孤立地看待該條款，而未將其與《加拿大權利與自由憲章》第 27 條結合起來進行協調解讀——第 27 條規定，對憲章的解釋必須符合維護和弘揚加拿大多元文化遺產的精神。
-
-他們的陳詞也援引了《權利與自由憲章》頒布前的歧視性立法作為前車之鑒比如，安大略省就華裔人頭稅的 Mack v. Canada 案（2002年）裁定，并警告說，如果將第 33 條視為絕對的 擋箭牌 ，族裔和宗教少數群體將再次面臨國家層面合法化歧視的風險。
-
-《加拿大權利與自由憲章》第33條但書條款，允許加拿大聯邦議會或各省（及地區）立法機關，在特定條件下讓某項法律或條款 不受人權憲章部分規定的約束 而生效。
-
-但書條款也規定了適用范圍：僅適用于《憲章》第2條（基本自由，如信仰、表達、集會、結社自由）以及第7至第14條，涵蓋生命、自由和人身安全，及法律權利，以及第15條，涵蓋法律平等權。
-
-但它不適用于民主權利（第3–5條）、遷徙與居留權（第6條）、官方語言以及少數族裔語言權利（第16–23條）及性別平等保障（第28條）等條款。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbill-21.jpg&q=75" alt="Bill 21"></div><p align="center"><em>Bill 21</em></p>
-
-魁北克省世俗化法禁止的部分宗教服飾。（Radio-Canada） 照片：Radio-Canada
-
-魁北克省世俗化法禁止的部分宗教服飾。（Radio-Canada）
-
-所以，反對這項第21法案的團體提到，禁止穆斯林頭巾是否涉及侵害性別平等，而英語少數族裔教育權涉及憲章第23條，是否豁免英語教育局 。但最高法在這項裁定中都維持了世俗主義法案的規定。
-
-但書條款每次生效最長 5年，期滿后如立法機關重新通過，可再次續期。
-
-這項裁定中，就法院是否有權作出 不具約束力的違憲聲明 部分，四位大法官確認即使政府使用了 但書條款 ，法院原則上仍有權發布聲明，指出法律與憲章權利相抵觸。不過在本案中，最高法院以四比三通過，不在本案中正式發布此類聲明。
-
-陳緯安表示，自己的理解是，裁定進一步明確了法院在政府援引 但書條款 后仍保有發布 違憲聲明 的司法管轄權，且第33條不能用來永久性剝奪受保護的基本權利。
-
-他表示，有兩位大法官在裁決中提到，不斷地使用第33條，最終可能會違背第33條本身的憲法目的。
-
-五年后，當這項法案期滿需要續期時，看看是否還有機會再次提起訴訟。
-
-陳緯安批評說，盡管最高法院的裁決存在分歧，但它向各省政府傳遞的信息是：他們有機會更多地使用第33條來做任何事——從某種意義上說，這讓人覺得只要涉及言論自由或平權等議題，他們就可以隨心所欲。現在我們看到，第33條本質上成了一個 后門 ，只需大筆一揮，一項侵犯權利的法律就能生效。
-
-他認為。這非常成問題，因為作為一個以《權利與自由憲章》為榮的國家，突然之間法院卻說，只要覺得方便，就可以決定憲章不適用？
-
-他還特別提醒，明年，最高法院將審理 薩斯喀徹溫省政府（由教育廳長代表）訴UR性與性別多元中心（UR Pride Centre for Sexuality and Gender Diversity） 一案的上訴。
-
-這項審議也涉及但書條款。從理論上講，法院必須遵循既有先例。但最終是否會再次出現意見嚴重分歧的判決，是否有機會對第33條進行重新考量，我們拭目以待。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpaul-st-pierre-plamondon-pspp-45701.JPG&q=75" alt="Paul St-Pierre Plamondon parle en conférence de presse devant deux drapeaux du Québec."></div><p align="center"><em>Paul St-Pierre Plamondon parle en conférence de presse devant deux drapeaux du Québec.</em></p>
-
-魁北克省長帕拉蒙東（Paul St-Pierre Plamondon）稱，最高法院針對魁省第21號法案的裁定是”世俗主義的勝利“。 照片：The Canadian Press / Jacques Boissinot
-
-魁北克省長帕拉蒙東（Paul St-Pierre Plamondon）稱，最高法院針對魁省第21號法案的裁定是”世俗主義的勝利“。
-
-照片：The Canadian Press / Jacques Boissinot
-
-裁決再次引發意見分裂 最高法裁決宣布之后，魁北克省政府對此表示歡迎，省長普拉蒙東（Paul St-Pierre Plamondon）表示，這是世俗主義的一場勝利。
-
-支持這項法案的人歡呼，這是魁北克的勝利，是世俗主義的勝利。他們支持維護國家世俗化與政教分離，公職履職的宗教中立，在工作期間不應通過佩戴宗教標志來表達個人信仰。
-
-在過去幾年中，魁北克省的工會，教師工會，少數族裔人權團體不斷抗爭，認為世俗主義法案侵犯了宗教自由權利以及女性權利等，他們對最高法院這項判決極端失望。
-
-在加拿大其他省份，曼尼托巴省省長瓦布·基紐（Wab Kinew）公開批評該法案為 立法種族主義 。
-
-在記者會上，他直言《第21號法案》 從設計上就是為了歧視穆斯林，同時也波及錫克教徒和其他宗教少數群體 。之后，在曼省議會上，他進一步稱，該法案和但書條款是 加拿大頭號道德議題 ，既涉及種族歧視也涉及性別歧視。
-
-對此，魁省省長普拉蒙東強烈譴責基紐言論 無禮且不寬容 ，并要求其撤回發言。
-
-陳緯安表示，我認為這項法案的起草方式，就是打著世俗主義旗號，歧視宗教和族裔少數群體。
-
-他分析說，魁省政府最初推行過類似立法的，但沒有動用但書條款 —— 直到面臨法庭挑戰時，才突然又把但書條款加了進來。
-
-他認為，魁省政府應該很清楚世俗主義法案嚴重侵犯權利。從設計上來說，聲稱 世俗主義 只是一個借口。
-
-華裔社區爭議話題 在華裔社交媒體上，不少人表達對這一裁定的支持，稱贊魁北克推進世俗主義的做法。
-
-陳緯安表示，首先，最重要的一點是，有人的權利遭到了侵犯——這些是影響他們生計、影響他們在一個省份生活能力的嚴重權利，這應該是最核心的問題。
-
-其次，這種做法是通過動用 但書條款 實現的。其后果是，政府可以開始采取許多嚴重侵犯權利的行動，而這些行動最終也可能會影響到那些在當前情況下支持這一結果的人。
-
-陳緯安稱，當年，華裔在要求平反人頭稅的過程中，得到了很多其他族裔的支持，比如日裔。所以，當其他少數族裔的權利被削弱甚至剝奪的時候，華裔理應伸出援手。
-
-最后，他表示，平權會與華越柬寮法律援助中心會繼續與加拿大穆斯林全國委員會以及社區伙伴合作。此外，如果公眾有任何需求或咨詢，或者亞裔和華人社區希望通過我們發聲、討論公共議題，我們肯定會繼續合作。
-
-他說，只要我們能繼續抗爭，我們絕對會堅持下去。
-
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -3796,6 +3752,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -3803,8 +3761,6 @@ Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -3856,6 +3812,8 @@ Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 
 Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -3863,8 +3821,6 @@ Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -4216,6 +4172,8 @@ CBC News, adaptation en chinois par Donna Chan.
 
 Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -4223,8 +4181,6 @@ Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -4303,6 +4259,128 @@ Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+
+---
+### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
+
+*2026-12-01 22:47*
+
+平權會主席陳緯安：歸根結底，我們最擔憂是它帶來的影響，這項法案制造了“二等公民”身份。如果將第 33 條但書條款視為絕對的擋箭牌，少數族裔和宗教群體將再次面臨國家層面合法化歧視的風險。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fbill-21-court-challenge.png&q=75" alt="People take part in a demonstration following a Superior Court ruling on Bill 21, Quebec's secularism law, in Montreal on Tuesday, April 20, 2021."></div><p align="center"><em>People take part in a demonstration following a Superior Court ruling on Bill 21, Quebec&#x27;s secularism law, in Montreal on Tuesday, April 20, 2021.</em></p>
+
+2021年四月，蒙特利爾有人聚集，抗議第21號法案，也稱”世俗主義法案“。 照片：(Paul Chiasson/The Canadian Press)
+
+2021年四月，蒙特利爾有人聚集，抗議第21號法案，也稱”世俗主義法案“。
+
+照片：(Paul Chiasson/The Canadian Press)
+
+上周五，加拿大最高法院就魁北克通過的“國家世俗主義法案，Bill21“做出裁定，認定這項2019年通過的極具爭議性的法案，絕大部分有效。
+
+援引人權憲章第33條但書條款（Notwithstanding）通過的世俗主義法案，禁止魁省權威崗位公職人員在工作時穿戴象征和彰顯宗教信仰的可見服飾，包括十字架、穆斯林頭巾、猶太男子的圓帽和錫克族男子的包頭及佩劍。而權威崗位包括警察等攜帶武器人員，法官等司法機構人員，消防員，公立中小學的教職員等。
+
+最高法裁決公布后，加拿大華裔人權機構平權會（CCNC-SJ）以及華越柬寮法律援助中心（CSALC）隨即共同發表了一份聲明，表示對加拿大最高法院這項裁定 深感憂慮 ，認為是 加拿大少數族裔權利遭遇倒退 。
+
+平權會會長陳緯安（Ryan Chan）接受加廣專訪時表示，在最高法院就這項法案辯論時，他曾作為這兩間機構的法律代表在最高法院法官面前陳詞，表達對這一法案侵害少數族裔權益的擔心。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fryan-chan.jpg&q=75" alt="a man"></div><p align="center"><em>a man</em></p>
+
+加拿大華裔人權會（CCNC-SJ）會長陳緯安（Ryan Chan)。 照片：Radio-Canada / 本人提供
+
+加拿大華裔人權會（CCNC-SJ）會長陳緯安（Ryan Chan)。
+
+照片：Radio-Canada / 本人提供
+
+兩間機構的聲明表示，作為介入方（interveners）參與此案，為的是傳遞亞裔加拿大人社區的觀點。
+
+聲明強調，歷史上針對華人人頭稅及隨后的排華措施，被認定為加拿大嚴重侵犯民主權利歷史的一部分，而它們都是由民選政府在多數支持下頒布的。這段歷史凸顯了對少數族裔權利進行強有力憲法保護以及對國家權力行使加以實質性限制的重要性。
+
+對法院處理但書條款擔憂 兩家華裔中心認為，通過允許政府先發制人使用第33條來使立法免受實質性的是否符合憲法的審查，最高法的這項裁決，使基本權利在每次 但書條款 被援引時都處于脆弱境地。
+
+兩家中心在最高法院提交的介入方陳詞中，核心論點就是，魁北克上訴法院在解釋憲法第 33 條時孤立地看待該條款，而未將其與《加拿大權利與自由憲章》第 27 條結合起來進行協調解讀——第 27 條規定，對憲章的解釋必須符合維護和弘揚加拿大多元文化遺產的精神。
+
+他們的陳詞也援引了《權利與自由憲章》頒布前的歧視性立法作為前車之鑒比如，安大略省就華裔人頭稅的 Mack v. Canada 案（2002年）裁定，并警告說，如果將第 33 條視為絕對的 擋箭牌 ，族裔和宗教少數群體將再次面臨國家層面合法化歧視的風險。
+
+《加拿大權利與自由憲章》第33條但書條款，允許加拿大聯邦議會或各省（及地區）立法機關，在特定條件下讓某項法律或條款 不受人權憲章部分規定的約束 而生效。
+
+但書條款也規定了適用范圍：僅適用于《憲章》第2條（基本自由，如信仰、表達、集會、結社自由）以及第7至第14條，涵蓋生命、自由和人身安全，及法律權利，以及第15條，涵蓋法律平等權。
+
+但它不適用于民主權利（第3–5條）、遷徙與居留權（第6條）、官方語言以及少數族裔語言權利（第16–23條）及性別平等保障（第28條）等條款。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbill-21.jpg&q=75" alt="Bill 21"></div><p align="center"><em>Bill 21</em></p>
+
+魁北克省世俗化法禁止的部分宗教服飾。（Radio-Canada） 照片：Radio-Canada
+
+魁北克省世俗化法禁止的部分宗教服飾。（Radio-Canada）
+
+所以，反對這項第21法案的團體提到，禁止穆斯林頭巾是否涉及侵害性別平等，而英語少數族裔教育權涉及憲章第23條，是否豁免英語教育局 。但最高法在這項裁定中都維持了世俗主義法案的規定。
+
+但書條款每次生效最長 5年，期滿后如立法機關重新通過，可再次續期。
+
+這項裁定中，就法院是否有權作出 不具約束力的違憲聲明 部分，四位大法官確認即使政府使用了 但書條款 ，法院原則上仍有權發布聲明，指出法律與憲章權利相抵觸。不過在本案中，最高法院以四比三通過，不在本案中正式發布此類聲明。
+
+陳緯安表示，自己的理解是，裁定進一步明確了法院在政府援引 但書條款 后仍保有發布 違憲聲明 的司法管轄權，且第33條不能用來永久性剝奪受保護的基本權利。
+
+他表示，有兩位大法官在裁決中提到，不斷地使用第33條，最終可能會違背第33條本身的憲法目的。
+
+五年后，當這項法案期滿需要續期時，看看是否還有機會再次提起訴訟。
+
+陳緯安批評說，盡管最高法院的裁決存在分歧，但它向各省政府傳遞的信息是：他們有機會更多地使用第33條來做任何事——從某種意義上說，這讓人覺得只要涉及言論自由或平權等議題，他們就可以隨心所欲。現在我們看到，第33條本質上成了一個 后門 ，只需大筆一揮，一項侵犯權利的法律就能生效。
+
+他認為。這非常成問題，因為作為一個以《權利與自由憲章》為榮的國家，突然之間法院卻說，只要覺得方便，就可以決定憲章不適用？
+
+他還特別提醒，明年，最高法院將審理 薩斯喀徹溫省政府（由教育廳長代表）訴UR性與性別多元中心（UR Pride Centre for Sexuality and Gender Diversity） 一案的上訴。
+
+這項審議也涉及但書條款。從理論上講，法院必須遵循既有先例。但最終是否會再次出現意見嚴重分歧的判決，是否有機會對第33條進行重新考量，我們拭目以待。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpaul-st-pierre-plamondon-pspp-45701.JPG&q=75" alt="Paul St-Pierre Plamondon parle en conférence de presse devant deux drapeaux du Québec."></div><p align="center"><em>Paul St-Pierre Plamondon parle en conférence de presse devant deux drapeaux du Québec.</em></p>
+
+魁北克省長帕拉蒙東（Paul St-Pierre Plamondon）稱，最高法院針對魁省第21號法案的裁定是”世俗主義的勝利“。 照片：The Canadian Press / Jacques Boissinot
+
+魁北克省長帕拉蒙東（Paul St-Pierre Plamondon）稱，最高法院針對魁省第21號法案的裁定是”世俗主義的勝利“。
+
+照片：The Canadian Press / Jacques Boissinot
+
+裁決再次引發意見分裂 最高法裁決宣布之后，魁北克省政府對此表示歡迎，省長普拉蒙東（Paul St-Pierre Plamondon）表示，這是世俗主義的一場勝利。
+
+支持這項法案的人歡呼，這是魁北克的勝利，是世俗主義的勝利。他們支持維護國家世俗化與政教分離，公職履職的宗教中立，在工作期間不應通過佩戴宗教標志來表達個人信仰。
+
+在過去幾年中，魁北克省的工會，教師工會，少數族裔人權團體不斷抗爭，認為世俗主義法案侵犯了宗教自由權利以及女性權利等，他們對最高法院這項判決極端失望。
+
+在加拿大其他省份，曼尼托巴省省長瓦布·基紐（Wab Kinew）公開批評該法案為 立法種族主義 。
+
+在記者會上，他直言《第21號法案》 從設計上就是為了歧視穆斯林，同時也波及錫克教徒和其他宗教少數群體 。之后，在曼省議會上，他進一步稱，該法案和但書條款是 加拿大頭號道德議題 ，既涉及種族歧視也涉及性別歧視。
+
+對此，魁省省長普拉蒙東強烈譴責基紐言論 無禮且不寬容 ，并要求其撤回發言。
+
+陳緯安表示，我認為這項法案的起草方式，就是打著世俗主義旗號，歧視宗教和族裔少數群體。
+
+他分析說，魁省政府最初推行過類似立法的，但沒有動用但書條款 —— 直到面臨法庭挑戰時，才突然又把但書條款加了進來。
+
+他認為，魁省政府應該很清楚世俗主義法案嚴重侵犯權利。從設計上來說，聲稱 世俗主義 只是一個借口。
+
+華裔社區爭議話題 在華裔社交媒體上，不少人表達對這一裁定的支持，稱贊魁北克推進世俗主義的做法。
+
+陳緯安表示，首先，最重要的一點是，有人的權利遭到了侵犯——這些是影響他們生計、影響他們在一個省份生活能力的嚴重權利，這應該是最核心的問題。
+
+其次，這種做法是通過動用 但書條款 實現的。其后果是，政府可以開始采取許多嚴重侵犯權利的行動，而這些行動最終也可能會影響到那些在當前情況下支持這一結果的人。
+
+陳緯安稱，當年，華裔在要求平反人頭稅的過程中，得到了很多其他族裔的支持，比如日裔。所以，當其他少數族裔的權利被削弱甚至剝奪的時候，華裔理應伸出援手。
+
+最后，他表示，平權會與華越柬寮法律援助中心會繼續與加拿大穆斯林全國委員會以及社區伙伴合作。此外，如果公眾有任何需求或咨詢，或者亞裔和華人社區希望通過我們發聲、討論公共議題，我們肯定會繼續合作。
+
+他說，只要我們能繼續抗爭，我們絕對會堅持下去。
+
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
+
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 
 ---
@@ -4410,96 +4488,6 @@ Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 
 
 ---
-### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
-
-*2026-11-28 18:00*
-
-因為巨大的不確定性，大批申請者再次陷入焦慮。下周六（12月五日），他們將在省移民部抗議，希望省政府盡快恢復這一項目，也呼吁聯邦政府協助。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fpeq-may-22-3.JPG&q=75" alt="PEQ May 22"></div><p align="center"><em>PEQ May 22</em></p>
-
-魁北克省政府在6月12日期限前公布了重啟PEQ項目的細則，移民顧問稱，幾家歡樂幾家愁。 照片：Radio-Canada / 憨憨攝影
-
-魁北克省政府在6月12日期限前公布了重啟PEQ項目的細則，移民顧問稱，幾家歡樂幾家愁。
-
-照片：Radio-Canada / 憨憨攝影
-
-魁北克省前未來聯盟黨（CAQ）政府在七月重啟了經驗類移民項目（PEQ），第一波申請在10月31日結束，而整個項目計劃到2028年止。
-
-但新上任的魁人黨（PQ）政府遲遲沒有宣布重啟第二波申請的日期，引發了眾多翹首等待的項目申請人士焦慮和不滿。
-
-PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民部前舉行集會，呼吁省政府盡快宣布重啟日期，并要求聯邦政府介入。
-
-蒙特利爾華人 MIFI集體訴訟 微信維權群群主憨憨（Han Han)告訴加廣記者，他們希望魁人黨信守承諾，按照前政府的同樣標準和條件，盡快開放第二波申請。
-
-倡議組織 我們也是魁北克一員 表示，他們也在和聯邦政府交涉，要求加拿大聯邦政府為那些在 PEQ 項目暫停期間陷入進退兩難境地的人延長工作許可。
-
-加拿大執牌移民顧問（RCIC）、魁北克注冊移民顧問楊峰（Yannick Yang）接受加廣采訪時表示，因為重啟的決定是上一屆政府時期做出的，新的政府或許還沒有顧及到這件事情。
-
-他擔憂的是，上屆政府已經說明，這一項目恢復至 2028 年為止，那么，還要等待多長時間才能等到第二輪申請？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fyannick-yang.png&q=75" alt="a man"></div><p align="center"><em>a man</em></p>
-
-加拿大以及魁北克省執牌移民顧問楊峰（Yannick Yang).(本人提供） 照片：Radio-Canada
-
-加拿大以及魁北克省執牌移民顧問楊峰（Yannick Yang).(本人提供）
-
-他介紹說，還有一點是，重新開放的第一輪申請四個月中，總共遞交了14,000 多份申請，但據他了解，到目前為止，獲得批準的人數大約只有10%。
-
-楊鋒表示，一方面，申請大量積壓，另一方面，省政府看似也沒有更多人手處理積壓，因為他們表示正在 開源節流 —— 這可能導致重啟第二輪PEQ申請更加緩慢，這令申請人根本無法做任何規劃。
-
-魁北克經驗類別移民（Programme de l'expérience québécoise，PEQ）是一個快速移民通道，包括了魁北克法語畢業生和經驗勞工兩類人士。自省自由黨在2010年設立這個項目以來，一直頗受歡迎。
-
-魁北克省政府應該信守承諾 加拿大廣播公司CBC新聞就PEQ項目狀況向魁北克移民部提出相關問題。
-
-新任移民部長凱瑟琳·讓蒂爾科爾（Catherine Gentilcore）的發言人埃利·杜布瓦（Éli Dubois）回應道： 對 PEQ 項目的處理還必須考慮到我們的接納能力，以及本省在移民、融入和法語化方面設定的目標 ，并表示，沒有重啟日期。
-
-楊峰認為，魁人黨競選時就表示，要把移民人數從 45,000 降到 35,000 ，減少 22% 。而目前第一輪申請者積壓，會把這個戰線拉長了，也就自動符合他們削減移民配額的目標了。
-
-加廣中文過往采訪到的來自中國PEQ項目申請者曾吐苦水，幾年來，他們放棄了在國內的生活，來到魁北克，學習法語，尋找工作，孩子們在這里長大 —— 現在，不知道下一步怎么辦，完全是在兩難境地。
-
-楊峰呼吁，魁省政府能夠看到這些人的困境，遵守承諾，這涉及魁省政府的誠信、公信力、和一致性，而不是出爾反爾。
-
-更重要的是，數據統計顯示，2025年，魁北克死亡人數多于出生人數，正面臨人口增速急劇放緩、老齡化加劇，這給魁省的人口結構帶來挑戰，人口增長幾乎完全依賴移民。
-
-憨憨表示，魁省的工會和商會很多站在他們一邊，因為他們缺乏勞動力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-catherine-gentilcore-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0139.jpg&q=75" alt="assnat0139"></div><p align="center"><em>assnat0139</em></p>
-
-魁北克政府的新任移民部長凱瑟琳·讓蒂爾科爾（Catherine Gentilcore）。 照片：Radio-Canada / Sylvain Roy Roussel
-
-魁北克政府的新任移民部長凱瑟琳·讓蒂爾科爾（Catherine Gentilcore）。
-
-照片：Radio-Canada / Sylvain Roy Roussel
-
-等待者還能做什么？ 楊鋒表示， 他會告訴自己的客戶，首先，肯定不要放棄 PEQ，因為這是省政府做出的承諾。但是，從目前政府行政效率上來看，他也強烈建議大家，不要把 PEQ 當作唯一的目標，不要把家庭、移民規劃、未來全都壓在這一個項目上。其實，加拿大聯邦法語快速通道（Express Entry French-language category，法語 EE 類別）非常穩定 — 這是一個魁北克之外的法語快速移民通道。
-
-他舉例說，本周三，EE類別就邀請了一輪，一次就邀請了 6,000 人，語言要求也有所下降。所以，在魁省生活的人，他們的魁省工作經驗、法語程度在這個項目上其實都是很有用的。
-
-楊峰表示，盡管受到聯邦EE項目邀請的人必須離開魁北克，這意味著很多人才會流失去其他省份。但作為移民顧問，他必須把客戶利益放在首位，做出最切實的建議。
-
-提及下周的抗議，楊峰感慨道，PEQ項目的倡議組織和領導人始終沒有放棄，為能讓更多PEQ項目申請人達成目標做了大量的工作，而且，一些記者、媒體、甚至有些律師會注意到他們，也會把他們的觀點傳達到給政府，我對他們是非常支持和敬佩的。
-
-他稱，現在最模糊的地方就是政府不承諾什么時候重開，而是說，那是上一屆政府的承諾，這就有點在踢皮球了。如果拖到 2028 年，那很多人就不符合要求了。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpeq-quebec-immigration-etudiants-travailleurs-60418.JPG&q=75" alt="Des personnes tenant des pancartes dans la rue."></div><p align="center"><em>Des personnes tenant des pancartes dans la rue.</em></p>
-
-PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
-
-照片：Radio Canada International / Samir Bendjafer
-
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
-
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
-
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
-
-梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-
----
 ### 美國中期選舉中，原住民女性創造歷史
 
 *2026-11-05 20:45*
@@ -4588,6 +4576,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 Sis'moqon · CBC News， adaptation en chinois par Yan Liang
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -4595,8 +4585,6 @@ Sis'moqon · CBC News， adaptation en chinois par Yan Liang
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -4664,6 +4652,8 @@ Sis'moqon · CBC News， adaptation en chinois par Yan Liang
 
 Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -4671,8 +4661,6 @@ Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -4730,6 +4718,8 @@ Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en
 
 Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -4737,8 +4727,6 @@ Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en ch
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -4872,6 +4860,8 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -4879,8 +4869,6 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -4952,6 +4940,8 @@ Megaspeed稱公司是 合法合規經營業務 ，正在進行內部調查。又
 
 The Associated Press, adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -4959,8 +4949,6 @@ The Associated Press, adaptation en chinois par Donna Chan.
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -5068,6 +5056,8 @@ Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Do
 
 Simon Bérubé et Maggie Wilcox de de Radio-Canada, adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -5075,8 +5065,6 @@ Simon Bérubé et Maggie Wilcox de de Radio-Canada, adaptation en chinois par Do
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -5172,6 +5160,8 @@ You Want It Darker：父子間的最后一次合作
 
 La Presse canadienne，adaptation en chinois par Yan Liang
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -5179,8 +5169,6 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -5270,6 +5258,8 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 CBC News, adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -5277,8 +5267,6 @@ CBC News, adaptation en chinois par Donna Chan.
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -5402,6 +5390,8 @@ Murray Brewster & Catharine Tunney de CBC News. Adaptation en chinois par Donna 
 
 Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -5409,8 +5399,6 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -5470,6 +5458,8 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Donna Chan.
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -5478,47 +5468,85 @@ Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Do
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
 
 ---
-### 加拿大央行連續第二次加息，基準利率上調至2.75%
+### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
 
-*2026-12-09 15:34*
+*2026-11-28 18:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fepargne-atm-retrait-banque-finances-argent.jpg&q=75" alt="一位女士將卡插入自動取款機。"></div><p align="center"><em>一位女士將卡插入自動取款機。</em></p>
+因為巨大的不確定性，大批申請者再次陷入焦慮。下周六（12月五日），他們將在省移民部抗議，希望省政府盡快恢復這一項目，也呼吁聯邦政府協助。
 
-加息對借款人而言將立即推高浮動利率按揭貸款及信用額度的借貸成本。 照片：Getty Images / zamrznutitonovi
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fpeq-may-22-3.JPG&q=75" alt="PEQ May 22"></div><p align="center"><em>PEQ May 22</em></p>
 
-加息對借款人而言將立即推高浮動利率按揭貸款及信用額度的借貸成本。
+魁北克省政府在6月12日期限前公布了重啟PEQ項目的細則，移民顧問稱，幾家歡樂幾家愁。 照片：Radio-Canada / 憨憨攝影
 
-照片：Getty Images / zamrznutitonovi
+魁北克省政府在6月12日期限前公布了重啟PEQ項目的細則，移民顧問稱，幾家歡樂幾家愁。
 
-一如市場預期，加拿大央行（Bank of Canada）今日加息25個基點，將利率上調至2.75%。
+照片：Radio-Canada / 憨憨攝影
 
-央行 十月將基準借貸利率上調25個基點 ，是自2023年年中以來的首次，今日是第二度加息。
+魁北克省前未來聯盟黨（CAQ）政府在七月重啟了經驗類移民項目（PEQ），第一波申請在10月31日結束，而整個項目計劃到2028年止。
 
-央行表示，2026年前三個季度加拿大經濟增長率為2.4%，遠高于此前預期。預計2026年最后三個月，經濟有所放緩。
+但新上任的魁人黨（PQ）政府遲遲沒有宣布重啟第二波申請的日期，引發了眾多翹首等待的項目申請人士焦慮和不滿。
 
-央行行長麥克勒姆（Tiff Macklem）表示，今日的加息使的基準利率進入了 中性區間 ，即既不會刺激經濟，也不會抑制經濟增長的水平。卻使貨幣政策處于有利位置應對未來的風險。
+PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民部前舉行集會，呼吁省政府盡快宣布重啟日期，并要求聯邦政府介入。
 
-十月初次加息時，他曾表示，主要擔憂全球局勢動蕩導致能源價格高企，推高各類商品與服務的整體價格，造成通脹。
+蒙特利爾華人 MIFI集體訴訟 微信維權群群主憨憨（Han Han)告訴加廣記者，他們希望魁人黨信守承諾，按照前政府的同樣標準和條件，盡快開放第二波申請。
 
-對借款人而言，加息將立即推高浮動利率按揭貸款及信用額度的借貸成本；對于固定還款額的浮動利率按揭貸款，每月還款中用于支付利息的比例將進一步上升，償還本金的比例則相應減少。
+倡議組織 我們也是魁北克一員 表示，他們也在和聯邦政府交涉，要求加拿大聯邦政府為那些在 PEQ 項目暫停期間陷入進退兩難境地的人延長工作許可。
 
-對儲戶而言，加息將略微提高高息儲蓄賬戶和短期擔保投資證（Guaranteed Investment Certificates, GIC）的利息回報。
+加拿大執牌移民顧問（RCIC）、魁北克注冊移民顧問楊峰（Yannick Yang）接受加廣采訪時表示，因為重啟的決定是上一屆政府時期做出的，新的政府或許還沒有顧及到這件事情。
 
-這是加拿大央行2026年的最后一次利率決議。下一次利率決議定于1月27日公布。
+他擔憂的是，上屆政府已經說明，這一項目恢復至 2028 年為止，那么，還要等待多長時間才能等到第二輪申請？
 
-盡管外界普遍預計央行今日將上調借貸成本，且2027年仍可能繼續加息，但按揭貸款經紀人表示，消費者在做出選擇時，不應只盯著最低利率。即將續約的房主及潛在購房者，在鎖定多年期按揭合約前，應對家庭預算進行壓力測試。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fyannick-yang.png&q=75" alt="a man"></div><p align="center"><em>a man</em></p>
 
-持牌按揭貸款經紀人兼LowestRates.ca專家茲拉特金（Leah Zlatkin）指出，雖然眼下的利率折扣頗具誘惑力，但浮動利率按揭貸款的賬目可以急速改變。
+加拿大以及魁北克省執牌移民顧問楊峰（Yannick Yang).(本人提供） 照片：Radio-Canada
 
-她表示，對采用浮動利率按揭貸款的房主而言，利率每上調25個基點，每10萬元按揭貸款的月供就會增加約14至15元。以80萬加元的按揭貸款計算，這意味著每月多支出約112至120元，每年增加約1340至1440元。
+加拿大以及魁北克省執牌移民顧問楊峰（Yannick Yang).(本人提供）
 
-茲拉特金說： 起初每月多付100加元左右似乎還能承受，但如果利率持續上升，按時還貸的壓力就會越來越大。
+他介紹說，還有一點是，重新開放的第一輪申請四個月中，總共遞交了14,000 多份申請，但據他了解，到目前為止，獲得批準的人數大約只有10%。
 
-Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna Chan.
+楊鋒表示，一方面，申請大量積壓，另一方面，省政府看似也沒有更多人手處理積壓，因為他們表示正在 開源節流 —— 這可能導致重啟第二輪PEQ申請更加緩慢，這令申請人根本無法做任何規劃。
+
+魁北克經驗類別移民（Programme de l'expérience québécoise，PEQ）是一個快速移民通道，包括了魁北克法語畢業生和經驗勞工兩類人士。自省自由黨在2010年設立這個項目以來，一直頗受歡迎。
+
+魁北克省政府應該信守承諾 加拿大廣播公司CBC新聞就PEQ項目狀況向魁北克移民部提出相關問題。
+
+新任移民部長凱瑟琳·讓蒂爾科爾（Catherine Gentilcore）的發言人埃利·杜布瓦（Éli Dubois）回應道： 對 PEQ 項目的處理還必須考慮到我們的接納能力，以及本省在移民、融入和法語化方面設定的目標 ，并表示，沒有重啟日期。
+
+楊峰認為，魁人黨競選時就表示，要把移民人數從 45,000 降到 35,000 ，減少 22% 。而目前第一輪申請者積壓，會把這個戰線拉長了，也就自動符合他們削減移民配額的目標了。
+
+加廣中文過往采訪到的來自中國PEQ項目申請者曾吐苦水，幾年來，他們放棄了在國內的生活，來到魁北克，學習法語，尋找工作，孩子們在這里長大 —— 現在，不知道下一步怎么辦，完全是在兩難境地。
+
+楊峰呼吁，魁省政府能夠看到這些人的困境，遵守承諾，這涉及魁省政府的誠信、公信力、和一致性，而不是出爾反爾。
+
+更重要的是，數據統計顯示，2025年，魁北克死亡人數多于出生人數，正面臨人口增速急劇放緩、老齡化加劇，這給魁省的人口結構帶來挑戰，人口增長幾乎完全依賴移民。
+
+憨憨表示，魁省的工會和商會很多站在他們一邊，因為他們缺乏勞動力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-catherine-gentilcore-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0139.jpg&q=75" alt="assnat0139"></div><p align="center"><em>assnat0139</em></p>
+
+魁北克政府的新任移民部長凱瑟琳·讓蒂爾科爾（Catherine Gentilcore）。 照片：Radio-Canada / Sylvain Roy Roussel
+
+魁北克政府的新任移民部長凱瑟琳·讓蒂爾科爾（Catherine Gentilcore）。
+
+照片：Radio-Canada / Sylvain Roy Roussel
+
+等待者還能做什么？ 楊鋒表示， 他會告訴自己的客戶，首先，肯定不要放棄 PEQ，因為這是省政府做出的承諾。但是，從目前政府行政效率上來看，他也強烈建議大家，不要把 PEQ 當作唯一的目標，不要把家庭、移民規劃、未來全都壓在這一個項目上。其實，加拿大聯邦法語快速通道（Express Entry French-language category，法語 EE 類別）非常穩定 — 這是一個魁北克之外的法語快速移民通道。
+
+他舉例說，本周三，EE類別就邀請了一輪，一次就邀請了 6,000 人，語言要求也有所下降。所以，在魁省生活的人，他們的魁省工作經驗、法語程度在這個項目上其實都是很有用的。
+
+楊峰表示，盡管受到聯邦EE項目邀請的人必須離開魁北克，這意味著很多人才會流失去其他省份。但作為移民顧問，他必須把客戶利益放在首位，做出最切實的建議。
+
+提及下周的抗議，楊峰感慨道，PEQ項目的倡議組織和領導人始終沒有放棄，為能讓更多PEQ項目申請人達成目標做了大量的工作，而且，一些記者、媒體、甚至有些律師會注意到他們，也會把他們的觀點傳達到給政府，我對他們是非常支持和敬佩的。
+
+他稱，現在最模糊的地方就是政府不承諾什么時候重開，而是說，那是上一屆政府的承諾，這就有點在踢皮球了。如果拖到 2028 年，那很多人就不符合要求了。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpeq-quebec-immigration-etudiants-travailleurs-60418.JPG&q=75" alt="Des personnes tenant des pancartes dans la rue."></div><p align="center"><em>Des personnes tenant des pancartes dans la rue.</em></p>
+
+PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
+
+照片：Radio Canada International / Samir Bendjafer
 
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
@@ -5718,6 +5746,8 @@ Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna C
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -5725,8 +5755,6 @@ Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna C
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -5840,6 +5868,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -5847,8 +5877,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -5944,6 +5972,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -5951,8 +5981,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -6190,6 +6218,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -6197,8 +6227,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -6282,6 +6310,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -6289,8 +6319,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -6374,6 +6402,8 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -6381,8 +6411,6 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -6506,6 +6534,8 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -6513,8 +6543,6 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -6618,6 +6646,8 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -6625,8 +6655,6 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 
 ---
@@ -6736,6 +6764,8 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：The Canadian Press / Jack Farrell
 
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
@@ -6743,5 +6773,3 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"

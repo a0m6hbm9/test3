@@ -1,3 +1,11 @@
+### https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS
+
+*2026-12-15 22:12｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS
+
+
+---
 ### https://www.setn.com/news/1950741
 
 *2026-12-15 20:16｜Cofacts 真的假的（社群查核資料）*
@@ -1511,11 +1519,3 @@ Line)上遭到威脅和嘲笑——兩個年輕孩子面前。
 *2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
 
 關於梁傑財事件，這就是某些黑人的水準！😱😱😱
-
-
----
-### https://youtu.be/gZTW9x-hGEE?si=HNPyOy6owjpRyJbm
-
-*2026-12-14 21:18｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/gZTW9x-hGEE?si=HNPyOy6owjpRyJbm

@@ -1,3 +1,29 @@
+### Fed官员估2027年将再次升息
+
+*2026-12-15 21:05｜更新：2026-12-15 21:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92548953.jpg%3Fver%3D8a12199a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社纽约15日电） 美国纽约联邦准备银行总裁威廉斯（John Williams）今天表示，他预估联准会2027年将进一步调高基准利率，以应对居高不下的通膨。
+
+威廉斯在彭博（Bloomberg）主办的一场活动中提出他对2027年的展望，谈到明年经济成长将高于趋势，更指「明年进一步紧缩政策立场将是适当之举」。
+
+威廉斯说：「我坚定致力使通膨及时且持续回落至我们设定的2%目标。这是我们的职责所在」，并强调未来的政策决策也将把最新经济数据纳入考量。
+
+联准会于美东时间9日决议升息1码（0.25个百分点），使联邦资金利率目标区间来到4.00%至4.25%，理由是通膨「位居高档」。美国通膨率已持续近6年高于Fed设定的2%目标。
+
+Fed发布的预测也显示，官员预估2027年至少还会升息2次。
+
+威廉斯在演说中观察到，2026年经济成长优于预期，主要受人工智慧（AI）投资热潮带动。
+
+美国失业率出乎预料下滑，但物价压力远比预期来得严峻，部分归因于AI基础设施建设使供应链承压，以及中东战争导致能源价格飙涨。
+
+威廉斯说道：「我预估关税和能源价格对通膨的影响最终消退。然而，AI热潮引发的定价压力，明显成为持续推动通膨的因素。AI供应链若要恢复供需平衡，可能还需要一段相当长的时间。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 川普G20峰会谈AI　称美国拒绝全球监管
 
 *2026-12-15 18:20｜更新：2026-12-15 18:35｜SWI swissinfo.ch*
@@ -1409,81 +1435,3 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 伊拉克总理柴迪（Ali al-Zaidi）多次表示，政府正努力在2030年前将石油日产量提高至1000万桶。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 欧盟执委会主席：准备好与以色列重启双边关系
-
-*2026-12-13 22:20｜更新：2026-12-13 23:05｜SWI swissinfo.ch*
-
-欧盟执委会主席：准备好与以色列重启双边关系
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535668.jpg%3Fver%3Da6ad3254&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社布鲁塞尔13日电） 欧盟执行委员会主席范德赖恩今天向以色列新任总理艾森科特（Gadi Eisenkot）表示，欧洲已准备好「重启」双边关系，并赞扬以色列新政府正着手采取的措施。
-
-范德赖恩（Ursula von der Leyen）说：「欧洲也已准备好开启新篇章，重启欧盟与以色列的关系，目标是将双边关系提升至新高度。」
-
-此外，约旦外交部指出，约旦外长沙法迪（Ayman Safadi）今天与拉皮德通话，这是2023年以哈战争爆发以来两国外长首次通话。
-
-根据约旦外交部的声明，沙法迪在通话中说，约旦将积极回应任何旨在消除紧张关系与局势升级根源、结束巴勒斯坦人民苦难的务实计画。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 中国官媒：习近平为G20峰会抵达迈阿密
-
-*2026-12-13 22:05｜更新：2026-12-13 22:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535636.jpg%3Fver%3Dd583d97a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社迈阿密13日电） 中国中央电视台报导，中国国家主席习近平今天已抵达美国佛罗里达州，准备出席明后天将在迈阿密举行的20国集团（G20）领袖峰会，并与美国总统川普（Donald Trump）会晤。
-
-全球两大经济体的领袖预计在G20峰会场边举行会谈。中国官方媒体稍早报导，习近平本次出访美国，是由外交部长王毅与国务院副总理何立峰等高层官员陪同。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 以色列宣布与西班牙爱尔兰修复关系　新总理拟赴美会川普
-
-*2026-12-13 22:05｜更新：2026-12-13 22:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535622.jpg%3Fver%3Df9184e5a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷13日电） 一名知情人士今天透露，以色列新任总理艾森科特正计划下周前往佛罗里达州，与美国总统川普举行首次会晤。同时，以色列新任外交部长宣布，将与爱尔兰和西班牙恢复全面外交关系。
-
-这名消息人士向法新社透露，本月10日就任的艾森科特（Gadi Eisenkot）正安排于耶诞节前一周前往海湖俱乐部（Mar-a-Lago），和川普（Donald Trump）会面。
-
-就外界所知，艾森科特近几周已与川普通话两次，尽管川普先前曾表态支持他的竞争对手、以色列前总理尼坦雅胡（Benjamin Netanyahu）。
-
-另一方面，以色列新外交部长拉皮德（Yair Lapid）宣布，新政府将重新开设以色列驻都柏林大使馆，并重新向马德里派驻大使，撤销尼坦雅胡执政时期做出的决定。
-
-西班牙与爱尔兰政府都曾指控以色列，在加萨走廊透过毁灭性攻势实施种族灭绝，且两国均于2024年承认巴勒斯坦国。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 白宫：越南将对多项美农工产品取消关税
-
-*2026-12-13 22:05｜更新：2026-12-13 22:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535650.jpg%3Fver%3D40524abe&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿13日电） 美国贸易代表葛里尔今天宣布，根据一项美国与越南预计在20国集团（G20）峰会场边签署的协议，越南将取消对美国多项工业与农产品的关税。
-
-葛里尔（Jamieson Greer）告诉福斯新闻（Fox News）：「越南对美国工业产品课徵的关税将全部降至零，对农产品也将几乎全部降为零关税。」
-
-他表示，这项协议将为美国创造「一个庞大的新市场」，但并未具体说明华府将做出哪些让步作为回报。
-
-美国总统川普（Donald Trump）预计明天在佛罗里达州多罗（Doral）主持G20峰会期间签署这项协议。越南并非G20成员国，但受邀出席本次峰会。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。

@@ -1,3 +1,13 @@
+### Germany: Success of AfD puts democracy to the test
+
+*2026-12-15 22:06*
+
+Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.
+
+標籤：World
+
+
+---
 ### Israel's new PM Eisenkot stirs hopes, reservations across the region
 
 *2026-12-15 19:52*
@@ -183,16 +193,6 @@ Walt Disney died 65 years later. An urban legend claims he was cryogenically pre
 *2026-12-15 09:11*
 
 Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.
-
-標籤：News
-
-
----
-### India and US sign interim trade deal, eye $500 billion target by 2030
-
-*2026-12-15 06:46*
-
-India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.
 
 標籤：News
 

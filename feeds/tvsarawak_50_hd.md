@@ -226,7 +226,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 09:15｜Dawson*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/DSC_1752-scaled-e1797321284588.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDSC_1752-scaled-e1797321284588.jpg&q=75"></div>
 
 （布城15日讯）卫生部放眼在2028年之前，全面落实在基层医疗诊所及牙科诊所的数码化，而医院则定于2030年全面数码化。
 
@@ -250,7 +250,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 09:12｜Dawson*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PUDIN.UDIN_.JPG-e1797317023450.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPUDIN.UDIN_.JPG-e1797317023450.jpeg&q=75"></div>
 
 （吉隆坡15日讯）武吉阿曼毒品罪案调查组团队，目前已抵达印尼，以敲定将涉嫌利用军事资产走私毒品集团主谋德维乌丁带回国程序。
 
@@ -278,7 +278,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 （古晋15日讯）砂拉越在2025年马来西亚家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-16-3.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-16-3.png&q=75"></div>
 
 （古晋15日讯）砂拉越在2025年全马家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
 
@@ -338,7 +338,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 08:28｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-11-4.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-11-4.png&q=75"></div>
 
 （古晋15日讯）随着砂总理目前正着手遴选新内阁成员，砂新内阁阵容预计将在本月31日前揭晓。
 
@@ -362,7 +362,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 08:17｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-14-2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-14-2.png&q=75"></div>
 
 （古晋15日讯）受中东冲突及旅游成本上涨影响，砂拉越今年截至年底的游客入境人次预计介于470万至480万，略低于去年。
 
@@ -392,7 +392,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 04:21｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-20.21.50.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-20.21.50.jpeg&q=75"></div>
 
 （八打灵再也15日讯）首相拿督斯里安华呼吁人民秉持相互理解及尊重的精神，尊重不同种族与宗教之间的差异，共同维护社会和谐。
 
@@ -420,7 +420,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 04:11｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg&q=75"></div>
 
 （莫斯科15日讯）俄罗斯国防部周一宣布，俄军将在圣诞节、新年及东正教圣诞节期间，分三个阶段实施停火，每阶段为期48小时。
 

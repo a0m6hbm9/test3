@@ -1,6 +1,14 @@
+### West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
+
+*2026-12-15 22:00*
+
+The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.
+
+
+---
 ### No 10 launches inquiry after leak of UK ambassador's Trump memo
 
-*2026-12-15 18:31*
+*2026-12-15 22:17*
 
 The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
 
@@ -51,14 +59,6 @@ Co-founder Jack Clark says the so-called "singularity" - which has long been pre
 *2026-12-15 17:24*
 
 A grooming gang victim says she was "raped more times than she can count"
-
-
----
-### Sainsbury's hit by data breach as spate of cyber incidents continues
-
-*2026-12-15 13:07*
-
-Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
 
 
 ---
@@ -142,19 +142,19 @@ Former PM Boris Johnson has criticised Burnham for saying Britain does not seek 
 
 
 ---
-### Europe votes for programme to send astronauts to space without Nasa or SpaceX
+### Sainsbury's hit by data breach as spate of cyber incidents continues
 
-*2026-12-15 16:49*
+*2026-12-15 13:07*
 
-European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.
+Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
 
 
 ---
-### Hockey and equestrian miss out on automatic 2032 Olympics spots
+### Harry and Meghan share Christmas card with Archie and Lilibet at their home
 
-*2026-12-15 20:03*
+*2026-12-15 22:01*
 
-Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.
+The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
 
 
 ---
@@ -190,19 +190,19 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-### 'Liability' Fernandes among those who should not be at Man Utd - Rooney
-
-*2026-12-15 12:55*
-
-Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
-
-
----
 ### Root 'grateful' for grandfather's influence
 
 *2026-12-15 17:43*
 
 England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.
+
+
+---
+### 'Liability' Fernandes among those who should not be at Man Utd - Rooney
+
+*2026-12-15 12:55*
+
+Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
 
 
 ---

@@ -4,7 +4,7 @@
 
 2026年12月14日，TV BRICS与俄罗斯人民友谊大学在第三届国际教育论坛上签署合作发展协议，双方将共同构建统一金砖国家教育空间，拓展社会经济潜力分析轨道。友谊大学拥有来自170个国家的约5万名国际学生，是俄罗斯国际化程度最高的高校。
 
-<div align="center"><img src="https://i3.wp.com/tvbrics.com/upload/resize_cache/iblock/c67/300_300_1/mcarxgx3o40o47i5turlh5bhp64eacbl.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftvbrics.com%2Fupload%2Fresize_cache%2Fiblock%2Fc67%2F300_300_1%2Fmcarxgx3o40o47i5turlh5bhp64eacbl.webp&q=75"></div>
 
 TV BRICS和俄罗斯人民友谊大学将合作打造金砖国家教育空间
 

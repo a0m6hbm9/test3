@@ -1,4 +1,54 @@
-### Calls for more clarity on data centres after WA government releases new guidance
+### Two planes clip tails on the ground at New York Airport
+
+*2026-12-15 22:25*
+
+The Federal Aviation Authority is investigating if misty and rainy weather was a factor.
+
+標籤：Air Incidents
+
+
+---
+### Pro-Palestinian protesters block exit ramp of Melbourne's West Gate
+
+*2026-12-15 22:13*
+
+One person glued themselves to the roof of a truck which blocked the Montague Street exit ramp, leading to delays and detours for commuters.
+
+標籤：Protests and Demonstrations
+
+
+---
+### ICE officer charged with second-degree murder over death of Alex Pretti
+
+*2026-12-15 22:12*
+
+Prosecutors allege the officers shot the intensive care nurse eight times in a five-second span while he was restrained by at least two other officers.
+
+標籤：Immigration、Crime、Law, Crime and Justice
+
+
+---
+### Care service fears closure after NDIS price reductions
+
+*2026-12-15 21:55｜Ruby Littler*
+
+Disability service providers fear an NDIS pricing model set to roll out on January 1 will result in the closure of businesses and less personalised care for clients.
+
+標籤：Disability Access、Disabilities
+
+
+---
+### No traffic lights between Victoria and Queensland with bypass set to open
+
+*2026-12-15 21:54｜Samuel O'Brien, Claire Simmonds, and Nakita Jager*
+
+The completion of a $2.2 billion project makes Coffs Harbour the final place between Brisbane and Melbourne to be bypassed by a major highway.
+
+標籤：Roads、Infrastructure、Road Trips
+
+
+---
+### Calls for more clarity on data centres as WA government releases new guidance
 
 *2026-12-15 21:19｜Keane Bourke*
 
@@ -18,7 +68,7 @@ The first 38 of 47 IOC-proposed disciplines are being recommended to the IOC Ses
 
 
 ---
-### NT government accused of cherrypicking advice on child protection laws
+### NT accused of being 'frightened' of 'genuine dialogue' on child protection
 
 *2026-12-15 20:52｜Roxanne Fitzgerald*
 
@@ -28,11 +78,11 @@ Australia's National Indigenous Children's Commissioner is among leading experts
 
 
 ---
-### Parts of SA continue to sizzle in severe heatwave
+### More people with heat-related illness in SA hospitals
 
 *2026-12-15 20:32｜Natarsha Kallios*
 
-Most of the northern parts of South Australia continue to swelter through a severe heatwave, as authorities remind residents about health risks when overnight temperatures remain elevated.
+South Australian hospitals has seen almost doubled the number of patients struck down by heat in recent weeks as parts of the state continues to swelter through a severe heatwave.
 
 標籤：Heatwaves、Weather
 
@@ -58,11 +108,11 @@ It took two days, but the WSL confirms Mary Fowler's goal drought is officially 
 
 
 ---
-### Live: PM to discuss cyber attacks at national cabinet meeting
+### Live: US will introduce AI guardrails if China does, Trump says
 
 *2026-12-15 20:06｜Joshua Boscaini*
 
-Anthony Albanese will convene a national cabinet meeting next week to discuss artificial intelligence and cyber attacks. Follow live.
+Donald Trump tells the G20 ahead of a dinner with Xi Jinping that if China implements AI guardrails, the US will as well. Follow live.
 
 標籤：Government and Politics、Federal Government、Parliament
 
@@ -78,7 +128,7 @@ Scientists warn some Murray-Darling Basin wetlands are transitioning to drylands
 
 
 ---
-### ACT leave scheme to include hospitality, accommodation and beauty workers
+### ACT government rejects 'cruel Christmas present', moves to expand leave scheme
 
 *2026-12-15 19:40｜Charlie Gore*
 
@@ -146,7 +196,7 @@ The regional Victorian shire of Baw Baw is growing significantly, but residents 
 
 
 ---
-### 'Disgusting' dog food ad tops 2026 complaints list
+### Lyka and Dettol ads top complaints list for 2026
 
 *2026-12-15 19:23｜Liana Walker*
 
@@ -156,7 +206,7 @@ A "disgusting" ad about cleaning up messy dog poo was the most complained-about 
 
 
 ---
-### SA businesses hunt savings with 'cheaper serviettes' and offshoring
+### 'Handwashing videos' example of red tape burden, publican says
 
 *2026-12-15 19:08｜Leah MacLennan*
 
@@ -176,7 +226,7 @@ The former leader of Bangladesh has vowed to return from exile. But will she?
 
 
 ---
-### Tasmania's ocean heat forecast outgrows BOM scale
+### Tasmania's ocean heat forecast outgrows BOM's colour scale
 
 *2026-12-15 18:30｜Monty Jacka*
 
@@ -193,53 +243,3 @@ The Bureau of Meteorology had to extend the upper limit of one of its scales fro
 ABC Arts critics share their favourite reads of the year, including the latest releases from Jennette McCurdy, Tayari Jones and Ben Lerner.
 
 標籤：Books、Arts, Culture and Entertainment、Authors、Novels、Fiction、Non Fiction
-
-
----
-### Quiz: Can you conquer our trip around the world?
-
-*2026-12-15 18:30*
-
-The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?
-
-標籤：Travel and Tourism
-
-
----
-### Confusing marketing makes toddler milk seem essential, experts say
-
-*2026-12-15 18:30｜Lauren Roberts and Ellen Phiddian*
-
-Australian parents struggle to tell the difference between advertising for baby formula and toddler milk, study suggests.
-
-標籤：Infant Health、Diet and Nutrition、Health、Children's Health
-
-
----
-### Dune: Part Three doesn't know what to do with its women
-
-*2026-12-15 18:30｜Silvi Vann-Wall*
-
-The conclusion to Denis Villeneuve's Dune trilogy is bombastic, broad and beautiful but it can't compare to its predecessors.
-
-標籤：Movies、Arts, Culture and Entertainment
-
-
----
-### Australians travelled more in 2026 despite airfare hikes
-
-*2026-12-15 18:00｜Zena Chamas*
-
-Australians travelled overseas in 2026 more than last year, despite airfare prices spiking across the board, according to the latest figures from the Australian Bureau of Statistics.
-
-標籤：Travel and Tourism
-
-
----
-### Inside the failed push to reform national gun laws after Bondi
-
-*2026-12-15 18:00｜Tom Lowrey*
-
-After the Bondi terror attack, the nation's leaders agreed to gun reforms. It quickly fell apart.
-
-標籤：Federal Government、Government and Politics、Federal Parliament

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T20:44:32+00:00</updated>
+  <updated>2026-12-15T22:17:57+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,24 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women]]></title>
+    <updated>2026-12-15T22:00:03+00:00</updated>
+    <content type="html"><![CDATA[<p>The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.]]></summary>
+    <published>2026-12-15T22:00:03+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[No 10 launches inquiry after leak of UK ambassador's Trump memo]]></title>
-    <updated>2026-12-15T18:31:57+00:00</updated>
+    <updated>2026-12-15T22:17:57+00:00</updated>
     <content type="html"><![CDATA[<p>The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.]]></summary>
-    <published>2026-12-15T18:31:57+00:00</published>
+    <published>2026-12-15T22:17:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -79,16 +89,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[A grooming gang victim says she was "raped more times than she can count"]]></summary>
     <published>2026-12-15T17:24:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Sainsbury's hit by data breach as spate of cyber incidents continues]]></title>
-    <updated>2026-12-15T13:07:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.]]></summary>
-    <published>2026-12-15T13:07:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -191,24 +191,24 @@
     <published>2026-12-15T17:00:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Europe votes for programme to send astronauts to space without Nasa or SpaceX]]></title>
-    <updated>2026-12-15T16:49:01+00:00</updated>
-    <content type="html"><![CDATA[<p>European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.
+    <id>https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Sainsbury's hit by data breach as spate of cyber incidents continues]]></title>
+    <updated>2026-12-15T13:07:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.]]></summary>
-    <published>2026-12-15T16:49:01+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.]]></summary>
+    <published>2026-12-15T13:07:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Hockey and equestrian miss out on automatic 2032 Olympics spots]]></title>
-    <updated>2026-12-15T20:03:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.
+    <id>https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Harry and Meghan share Christmas card with Archie and Lilibet at their home]]></title>
+    <updated>2026-12-15T22:01:19+00:00</updated>
+    <content type="html"><![CDATA[<p>The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.]]></summary>
-    <published>2026-12-15T20:03:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.]]></summary>
+    <published>2026-12-15T22:01:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -251,16 +251,6 @@
     <published>2026-12-05T06:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Liability' Fernandes among those who should not be at Man Utd - Rooney]]></title>
-    <updated>2026-12-15T12:55:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.]]></summary>
-    <published>2026-12-15T12:55:52+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Root 'grateful' for grandfather's influence]]></title>
     <updated>2026-12-15T17:43:09+00:00</updated>
@@ -269,6 +259,16 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.]]></summary>
     <published>2026-12-15T17:43:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['Liability' Fernandes among those who should not be at Man Utd - Rooney]]></title>
+    <updated>2026-12-15T12:55:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.]]></summary>
+    <published>2026-12-15T12:55:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss</id>

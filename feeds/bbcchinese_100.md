@@ -22,7 +22,7 @@
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac58%2Flive%2Fc605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc7e9%2Flive%2F2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp&q=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
@@ -121,8 +121,6 @@
 此外，在英偉達（Nvidia；輝達）間諜醜聞後，美國國會兩黨要求對北京採取更強硬立場的壓力日益增加。有關先進美國晶片在出口限制下仍被走私至中國的指控，再次引發加強審查的呼聲。當局已宣布新規定。
 
 此外，雙方仍有一連串尚未解決的分歧，涉及關稅、關鍵礦產，以至台灣問題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac58%2Flive%2Fc605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
 
 兩名領導人或許已找到融洽相處的方式，但兩國之間的關係卻是另一回事。
 
@@ -304,8 +302,6 @@
 
 他的一名鄰居亦被列為受益人，將獲得10萬美元。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqylbd.jpg.webp&q=75" alt="音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）"></div><p align="center"><em>音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）</em></p>
 
 20年前，巴菲特承諾逐步將絕大部分財富捐作慈善用途。他後來表示，對這項決定「再滿意不過了」。
@@ -456,7 +452,7 @@
 
 據稱，兩名男孩其後追趕梁傑財至地鐵月台，控方指他們在月台上毆打梁傑財。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac58%2Flive%2Fc605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc7e9%2Flive%2F2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp&q=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 控方表示，17歲少年將梁傑財擊倒在地，並拳打其頭部；較年幼的男孩則涉嫌「用全身的力量」跳到他的頸部。
 
@@ -541,8 +537,6 @@
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac58%2Flive%2Fc605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -918,8 +912,6 @@
 
 美國總統與佛羅里達州的關係可追溯至四十多年前。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac58%2Flive%2Fc605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
-
 1985年，特朗普買下位於棕櫚灘島的豪華豪宅馬阿拉歌，距離多拉爾約一小時車程。「佛羅里達對特朗普一直很重要。但最初，他的焦點在馬阿拉歌，自第一任期以來，他就把它當作『冬季白宮』。」《邁阿密先驅報》記者克萊爾·赫德爾斯（Claire Heddles）今年3月告訴BBC西語部。
 
 1990年代初，特朗普試圖把廣大莊園分割成較小地塊，但因產權契約限制而未能如願，該契約將其保護為歷史地標。這促使他把物業轉為僅限會員的私人俱樂部。
@@ -1049,8 +1041,6 @@
 圖像加註文字， 圖為大衛羅蘭出席2018年尤金妮公主的婚禮
 
 電郵也顯示，2019年9月，宮方將指控轉交給當時的盧森堡總理澤維爾·貝特爾（Xavier Bettel），而羅蘭父子的私人銀行哈維蘭銀行（Banque Havilland）總部設於該國。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac58%2Flive%2Fc605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
 
 貝特爾向BBC確認收到宮方警告。他表示已轉交盧森堡銀行監管機構CSSF，該機構寫信給原始舉報人要求查看證據。
 
@@ -1217,8 +1207,6 @@
 香港大學哲學系助理教授黃裕舜（Brian Wong）向BBC中文表示，不應過度解讀特朗普沒有親自到機場迎接習近平的安排。
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac58%2Flive%2Fc605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
 
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
@@ -1798,8 +1786,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 本週，各國領袖在土耳其安塔利亞（Antalya）出席聯合國氣候峰會COP31之際，全球各地都在面對同樣的矛盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac58%2Flive%2Fc605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
-
 能源和氣候政策已成為兩大能源超級大國競爭的前線，而其他國家則夾在其中。
 
 美國押注於化石燃料，持續開採創紀錄數量的石油和天然氣，並推動盟友購買相關能源產品。
@@ -2257,8 +2243,6 @@ Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目
 Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27國在12月7日開放使用。
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac58%2Flive%2Fc605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -2860,8 +2844,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
-
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
 中國海關上一次錄得直接從伊朗進口原油是在2022年，儘管船舶追蹤公司此後仍持續錄得大量伊朗石油運抵中國。
@@ -2996,8 +2978,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
-
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3124,8 +3104,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
-
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
@@ -3184,7 +3162,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc7e9%2Flive%2F2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp&q=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
@@ -3344,8 +3322,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
-
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3421,8 +3397,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 
@@ -3519,8 +3493,6 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 

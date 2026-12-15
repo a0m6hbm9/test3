@@ -340,6 +340,148 @@
 
 
 ---
+### 輝達股價續弱較10月高點腰斬　市值蒸發近2.9兆美元
+
+*2026-12-16 06:21｜洪啓原*
+
+（中央社紐約15日綜合外電報導）人工智慧（AI）晶片巨頭輝達（NVIDIA）今天股價收盤下挫3.56%，收在119.22美元，較10月6日觸及的高點下殺50%，市值蒸發近2.9兆美元（約新台幣96兆元）。
+
+法新社報導，值此之際，美國國會將再度舉行針對輝達相關醜聞的聽證會。
+
+華爾街股市早盤一度反彈，隨後氣勢大減，主要是市場對AI基礎設施的發展及利率走向感到不確定，從而壓抑投資情緒。
+
+財經頻道CNBC報導，輝達昨天股價跌破該公司宣布黃仁勳回任前最後一個交易日、也就是11月20日的收盤價125.53美元。輝達11月23日宣布黃仁勳回任，當天股價暴漲31%。當時距離董事會接受黃仁勳的辭呈不到2週。
+
+金融服務公司StoneX分析師艾克里（Cody Acree）在11日發布的報告中，將輝達目標價從270美元下修至200美元，但維持「買進」評等。
+
+根據倫敦證券交易所集團（LSEG）追蹤的分析師評等，52位分析師給予輝達「買進」或「強力買進」評等，10位給予「持有」，另有2位給予「賣出」或「強力賣出」；目標價中位數為230美元。（編譯： 洪啓原 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國會、輝達、黃仁勳
+
+
+---
+### AI發展與利率走向籠罩不確定性　美股收盤盡墨
+
+*2026-12-16 06:18｜洪啓原*
+
+AI發展與利率走向籠罩不確定性 美股收盤盡墨
+
+（中央社紐約15日綜合外電報導）華爾街股市早盤一度反彈，隨後氣勢消退，籠罩人工智慧（AI）發展布局和未來利率走向的不確定性，拖累美股今天收盤盡墨。
+
+道瓊工業指數大跌786.04點或1.62%，收報47713.51點。
+
+標普500指數下挫91.12點或1.30%，收在6893.46點。
+
+那斯達克指數滑落202.32點或0.87%，收23106.43點。
+
+費城半導體指數下跌45.90點或0.52%，收8840.19點。（編譯：）1151216
+
+美聯準會官員估2027年將再次升息 因應高通膨
+
+紐時擴大與Google合作 授權AI產品使用新聞內容
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：標普500指數、費城半導體指數、那斯達克指數、道瓊工業指數、人工智慧
+
+
+---
+### 澤倫斯基：若俄羅斯同意停戰　願卸任且不再參選
+
+*2026-12-16 06:08｜張曉雯*
+
+（中央社基輔15日綜合外電報導）烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天表示，如果俄羅斯同意停止戰爭，他已準備好卸下職務，且不參加未來的選舉。
+
+澤倫斯基接受路透社專訪時，駁斥俄羅斯總統普丁（Vladimir Putin）指稱烏克蘭政府不具合法性的說法，稱這是莫斯科當局拖延衝突的藉口。普丁昨天在20國集團（G20）峰會上再次提出這些說法。
+
+澤倫斯基表示，美國總統川普上週曾要求他前往莫斯科與普丁會談，但他已排除這個選項，並表示願意在任何中立地點舉行會談。
+
+他今天接受路透社專訪時還說，俄羅斯今年在烏克蘭前線的攻勢均未取得成功，且過去幾個月俄軍的傷亡人數也有所增加。
+
+澤倫斯基指出，奪取烏克蘭東部頓內茨克州（Donetsk）仍是俄軍的主要目標，而他交付烏軍總司令的2027年首要任務，就是守住這片土地。他坦言，頓內茨克前線部分地區的情勢艱困。
+
+針對莫斯科聲稱俄軍距離烏克蘭東南部札波羅熱市（Zaporizhzhia）僅2公里，澤倫斯基予以否認，表示俄軍實際上距離該市約23公里。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：頓內茨克州、普丁、澤倫斯基、烏克蘭、俄羅斯、俄烏戰爭、川普、20國集團
+
+
+---
+### 原油供應維持強勁　國際油價跌至4個月低點
+
+*2026-12-16 05:21｜張曉雯*
+
+原油供應維持強勁 國際油價跌至4個月低點
+
+（中央社紐約15日綜合外電報導）儘管油輪持續遭受攻擊，但更多跡象顯示，經由荷莫茲海峽（Strait of Hormuz）運輸的原油流量仍依舊穩健，國際油價因此跌至4個月以來低點。
+
+紐約商品交易所西德州中級原油1月交割價下滑1.9%，收報每桶76.08美元。
+
+倫敦北海布倫特原油2月交割價下跌1.9%，收在每桶83.17美元。（編譯：）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：倫敦北海布倫特原油、荷莫茲海峽、西德州中級原油、國際油價、紐約商品交易所
+
+
+---
 ### 美聯準會官員估2027年將再次升息　因應高通膨
 
 *2026-12-16 05:08｜洪啓原*
@@ -457,172 +599,6 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：梅爾茨、貝森特、伊朗、華盛頓、莫迪、習近平、高市早苗、美國財政部、川普、日本
-
-
----
-### 金融時報：輝達售亞馬遜AI晶片　給予最長一年付款期
-
-*2026-12-16 03:41｜張曉雯*
-
-（中央社舊金山15日綜合外電報導）英國「金融時報」（Financial Times）今天引述多名知情人士說法報導，輝達（Nvidia）給予亞馬遜（Amazon）最長一年時間，支付價值數百億美元的人工智慧（AI）晶片貨款。
-
-報導指出，輝達今年稍早與亞馬遜簽署合約，給予亞馬遜364天的付款期限，以支付輝達最先進繪圖處理器（GPU）的交付款項。金融時報還報導，在另一筆交易中，Meta獲得90天的付款期限來支付輝達的晶片款項。
-
-路透社無法立即證實這篇報導。輝達、亞馬遜與Meta未立即回應非上班時間提出的置評請求。
-
-這些交易達成之際，投資人正更密切關注科技巨擘將如何支應不斷膨脹的AI支出。路透社分析倫敦證券交易所集團（LSEG）彙整的市場共識預估後指出，到了2027年，微軟（Microsoft）、Alphabet、亞馬遜、Meta與甲骨文（Oracle）的合計資本支出，預計將超過他們創造的自由現金流。
-
-從2025年到2027年，這些公司的資本支出預計將增加約5340億美元，超過營運現金流約3400億美元的增幅。投資人擔憂，在支出持續攀升的同時，AI帶來的現金收入可能枯竭。
-
-輝達的季度申報文件指出，客戶通常在交貨不久後付款。然而，自今年7月以來，申報文件指出，為了協助興建大型資料中心，輝達已向部分投資等級客戶提供90天到一年的付款期限，未來也可能再度提供。
-
-金融時報表示，這些合約仍允許輝達將相關銷售列為2026曆年的營收，並補充指出，從1月底到10月底，輝達的應收帳款增加逾一倍，應收帳款週轉天數則從51天增至64天。
-
-應收帳款週轉天數是用來衡量一家公司在完成銷售後，平均需要多久時間才能收回款項。（編譯： 張曉雯 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：倫敦證券交易所集團、人工智慧、AI晶片、微軟、輝達、金融時報、亞馬遜、Meta
-
-
----
-### 加拿大總理卡尼：不會與美國達成劣質協議
-
-*2026-12-16 03:27｜洪啓原*
-
-（中央社華盛頓15日綜合外電報導）加拿大總理卡尼今天表示，他不會與美國簽署一項僅僅旨在保護美國汽車產業的貿易協議。
-
-路透社報導，卡尼（Mark Carney）在佛羅里達州舉行的20國集團（G20）峰會中告訴記者：「我們不會為了避免美國汽車產業面臨更糟的結果，就簽署一項劣質協議。」
-
-美國總統川普（Donald Trump）曾表示，若美加未能達成協議，他打算自明年元旦起將加拿大輸美汽車及零組件關稅調高至50%。本田汽車（Honda Motor）警告說，此舉對汽車產業將是一場「災難」。
-
-美國貿易代表葛里爾（Jamieson Greer）表示，川普仍對美加達成協議持開放態度。
-
-葛里爾接受彭博電視（Bloomberg Television）採訪時說：「只要能跨越汽車、鋼鐵和鋁材方面的一些障礙，隨時都有可能達成協議。」
-
-汽車製造商正緊盯美國、墨西哥與加拿大之間的談判，盼能延續這項行之有年的「美墨加協定」（USMCA）。美墨加的汽車產業緊密交織，若調高關稅恐怕推升成本，甚至對本田等車廠未來設廠選址造成影響。（編譯： 洪啓原 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美墨加協定、葛里爾、卡尼、華盛頓、川普、加拿大、20國集團
-
-
----
-### 川普G20峰會談AI稱拒絕全球監管　擬與習近平商議潛在護欄
-
-*2026-12-16 02:41｜洪啓原*
-
-（中央社邁阿密15日綜合外電報導）20國集團（G20）峰會領袖設法應付人工智慧（AI）技術迅速發展帶來的潛在危害之際，美國總統川普今天稱拒絕任何建立「全球主義體制」監管AI的企圖，但表示將與中國國家主席習近平商議潛在AI防護措施。
-
-綜合法新社與路透社報導，川普（Donald Trump）在峰會中開啟AI與能源議題的討論時告訴各國領袖：「美國完全拒絕任何建立全球主義體制，以限制或過度監管『超級智慧』（SI）的企圖。」
-
-他表示，美國將與習近平及其他世界領袖商議潛在AI防護措施。「我將與習主席商討此事，因為我們兩國在這個領域遙遙領先，我們想看看是否有必要設立『護欄』」。
-
-美中是全球領先的AI強權，兩國正爭相開發日益精密的技術。川普與習近平2026年來已會晤3次，但針對如何治理AI幾乎未達成任何共識。川普表示美中可攜手合作監管AI，也可以各自採取行動。
-
-川普傾向對他稱為「超級智慧」的AI採取輕度監管。不過他的立場與G20其他經濟體領袖及一般民眾的疑慮產生衝突，外界憂心AI技術發展速度已超過人類能掌控的範圍。
-
-川普今天告訴G20領袖：「我們可以各自採取行動，也可以團體行動。或者我們能和一、兩個真正具備領導地位的國家合作。」
-
-英國首相柏南（Andy Burnham）昨天表示，倫敦當局把制定全球AI規則視為當務之急；英國預計明年接任G20輪值主席國。
-
-柏南示警說，全球「可能再過幾週」就會發生AI引發的危險事故。
-
-其他領袖也附和柏南的看法，巴西總統魯拉（Luiz Inacio Lula da Silva）警告說，目前缺乏監管的現狀簡直是「災難的溫床」。
-
-法國總統馬克宏（Emmanuel Macron）指出，擁有「值得我們信賴的安全AI」至關重要，這需要建立國際監管標準。
-
-柏南稍早坦言，要使川普同意設立任何防護機制「絕對是一大挑戰」。（編譯： 洪啓原 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：柏南、人工智慧、魯拉、邁阿密、習近平、馬克宏、川普、中國、G20峰會、20國集團
-
-
----
-### 俄烏大規模換俘首日　雙方各釋500名戰俘
-
-*2026-12-16 02:35｜張曉雯*
-
-（中央社基輔15日綜合外電報導）俄羅斯與烏克蘭表示，兩國今天共交換了1000名戰俘，這是美國居中斡旋的換俘行動第一階段，預計將是這場持續近5年衝突以來規模最大的換俘。
-
-路透社報導，俄羅斯國防部表示，阿拉伯聯合大公國與美國均在這次換俘行動中扮演斡旋角色，雙方各自交換了500名戰俘。
-
-這次換俘是美國斡旋俄烏和平談判以來，取得的少數具體成果之一。雙方也已同意在即將到來的耶誕節停火，儘管美國總統川普力促結束戰爭，俄烏在領土等關鍵議題上仍存在重大歧見。
-
-川普11日表示，本週俄烏雙方將各自交換約1702名戰俘；這些換俘行動進行之際，他正在邁阿密接待20國集團（G20）主要經濟體領袖。
-
-俄羅斯國家通訊社塔斯社（TASS）報導，俄羅斯人權專員蘭特拉托娃（Yana Lantratova）表示，換俘最終人數將於明天，也就是換俘行動第2天公布。蘭特拉托娃還表示，莫斯科也正規畫更多換俘行動。
-
-烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）在社群媒體發文指出，今天獲釋返國的烏克蘭戰俘中，有些人自2022年俄羅斯發動全面入侵以來便一直遭到監禁。
-
-他的幕僚長布達諾夫（Kyrylo Budanov）表示，最年輕的戰俘為27歲，最年長的為62歲。
-
-一長排的遊覽車載著戰俘抵達，許多人紛紛向圍觀民眾揮手。部分戰俘走下車、踏入寒冷的夜色中時，身上披著烏克蘭國旗。現場還有一名神父向他們灑聖水。
-
-50歲的戰俘塞梅紐克（Andrii Semenyuk）淚流滿面地說：「我以為這永遠不會發生。」他表示，拘押他的俄方人員曾欺凌他，讓他以為自己會被送回戰場。
-
-澤倫斯基也對美國斡旋的3項臨時停火計畫表示歡迎，停火期間涵蓋西方耶誕節、新年與明年1月初的東正教耶誕節。（編譯： 張曉雯 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：澤倫斯基、美國、塔斯社、烏克蘭、俄羅斯、俄烏戰爭、阿拉伯聯合大公國、川普、20國集團
 
 
 ---
@@ -972,6 +948,172 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 
 ---
+### 金融時報：輝達售亞馬遜AI晶片　給予最長一年付款期
+
+*2026-12-16 03:41｜張曉雯*
+
+（中央社舊金山15日綜合外電報導）英國「金融時報」（Financial Times）今天引述多名知情人士說法報導，輝達（Nvidia）給予亞馬遜（Amazon）最長一年時間，支付價值數百億美元的人工智慧（AI）晶片貨款。
+
+報導指出，輝達今年稍早與亞馬遜簽署合約，給予亞馬遜364天的付款期限，以支付輝達最先進繪圖處理器（GPU）的交付款項。金融時報還報導，在另一筆交易中，Meta獲得90天的付款期限來支付輝達的晶片款項。
+
+路透社無法立即證實這篇報導。輝達、亞馬遜與Meta未立即回應非上班時間提出的置評請求。
+
+這些交易達成之際，投資人正更密切關注科技巨擘將如何支應不斷膨脹的AI支出。路透社分析倫敦證券交易所集團（LSEG）彙整的市場共識預估後指出，到了2027年，微軟（Microsoft）、Alphabet、亞馬遜、Meta與甲骨文（Oracle）的合計資本支出，預計將超過他們創造的自由現金流。
+
+從2025年到2027年，這些公司的資本支出預計將增加約5340億美元，超過營運現金流約3400億美元的增幅。投資人擔憂，在支出持續攀升的同時，AI帶來的現金收入可能枯竭。
+
+輝達的季度申報文件指出，客戶通常在交貨不久後付款。然而，自今年7月以來，申報文件指出，為了協助興建大型資料中心，輝達已向部分投資等級客戶提供90天到一年的付款期限，未來也可能再度提供。
+
+金融時報表示，這些合約仍允許輝達將相關銷售列為2026曆年的營收，並補充指出，從1月底到10月底，輝達的應收帳款增加逾一倍，應收帳款週轉天數則從51天增至64天。
+
+應收帳款週轉天數是用來衡量一家公司在完成銷售後，平均需要多久時間才能收回款項。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：倫敦證券交易所集團、人工智慧、AI晶片、微軟、輝達、金融時報、亞馬遜、Meta
+
+
+---
+### 加拿大總理卡尼：不會與美國達成劣質協議
+
+*2026-12-16 03:27｜洪啓原*
+
+（中央社華盛頓15日綜合外電報導）加拿大總理卡尼今天表示，他不會與美國簽署一項僅僅旨在保護美國汽車產業的貿易協議。
+
+路透社報導，卡尼（Mark Carney）在佛羅里達州舉行的20國集團（G20）峰會中告訴記者：「我們不會為了避免美國汽車產業面臨更糟的結果，就簽署一項劣質協議。」
+
+美國總統川普（Donald Trump）曾表示，若美加未能達成協議，他打算自明年元旦起將加拿大輸美汽車及零組件關稅調高至50%。本田汽車（Honda Motor）警告說，此舉對汽車產業將是一場「災難」。
+
+美國貿易代表葛里爾（Jamieson Greer）表示，川普仍對美加達成協議持開放態度。
+
+葛里爾接受彭博電視（Bloomberg Television）採訪時說：「只要能跨越汽車、鋼鐵和鋁材方面的一些障礙，隨時都有可能達成協議。」
+
+汽車製造商正緊盯美國、墨西哥與加拿大之間的談判，盼能延續這項行之有年的「美墨加協定」（USMCA）。美墨加的汽車產業緊密交織，若調高關稅恐怕推升成本，甚至對本田等車廠未來設廠選址造成影響。（編譯： 洪啓原 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美墨加協定、葛里爾、卡尼、華盛頓、川普、加拿大、20國集團
+
+
+---
+### 川普G20峰會談AI稱拒絕全球監管　擬與習近平商議潛在護欄
+
+*2026-12-16 02:41｜洪啓原*
+
+（中央社邁阿密15日綜合外電報導）20國集團（G20）峰會領袖設法應付人工智慧（AI）技術迅速發展帶來的潛在危害之際，美國總統川普今天稱拒絕任何建立「全球主義體制」監管AI的企圖，但表示將與中國國家主席習近平商議潛在AI防護措施。
+
+綜合法新社與路透社報導，川普（Donald Trump）在峰會中開啟AI與能源議題的討論時告訴各國領袖：「美國完全拒絕任何建立全球主義體制，以限制或過度監管『超級智慧』（SI）的企圖。」
+
+他表示，美國將與習近平及其他世界領袖商議潛在AI防護措施。「我將與習主席商討此事，因為我們兩國在這個領域遙遙領先，我們想看看是否有必要設立『護欄』」。
+
+美中是全球領先的AI強權，兩國正爭相開發日益精密的技術。川普與習近平2026年來已會晤3次，但針對如何治理AI幾乎未達成任何共識。川普表示美中可攜手合作監管AI，也可以各自採取行動。
+
+川普傾向對他稱為「超級智慧」的AI採取輕度監管。不過他的立場與G20其他經濟體領袖及一般民眾的疑慮產生衝突，外界憂心AI技術發展速度已超過人類能掌控的範圍。
+
+川普今天告訴G20領袖：「我們可以各自採取行動，也可以團體行動。或者我們能和一、兩個真正具備領導地位的國家合作。」
+
+英國首相柏南（Andy Burnham）昨天表示，倫敦當局把制定全球AI規則視為當務之急；英國預計明年接任G20輪值主席國。
+
+柏南示警說，全球「可能再過幾週」就會發生AI引發的危險事故。
+
+其他領袖也附和柏南的看法，巴西總統魯拉（Luiz Inacio Lula da Silva）警告說，目前缺乏監管的現狀簡直是「災難的溫床」。
+
+法國總統馬克宏（Emmanuel Macron）指出，擁有「值得我們信賴的安全AI」至關重要，這需要建立國際監管標準。
+
+柏南稍早坦言，要使川普同意設立任何防護機制「絕對是一大挑戰」。（編譯： 洪啓原 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：柏南、人工智慧、魯拉、邁阿密、習近平、馬克宏、川普、中國、G20峰會、20國集團
+
+
+---
+### 俄烏大規模換俘首日　雙方各釋500名戰俘
+
+*2026-12-16 02:35｜張曉雯*
+
+（中央社基輔15日綜合外電報導）俄羅斯與烏克蘭表示，兩國今天共交換了1000名戰俘，這是美國居中斡旋的換俘行動第一階段，預計將是這場持續近5年衝突以來規模最大的換俘。
+
+路透社報導，俄羅斯國防部表示，阿拉伯聯合大公國與美國均在這次換俘行動中扮演斡旋角色，雙方各自交換了500名戰俘。
+
+這次換俘是美國斡旋俄烏和平談判以來，取得的少數具體成果之一。雙方也已同意在即將到來的耶誕節停火，儘管美國總統川普力促結束戰爭，俄烏在領土等關鍵議題上仍存在重大歧見。
+
+川普11日表示，本週俄烏雙方將各自交換約1702名戰俘；這些換俘行動進行之際，他正在邁阿密接待20國集團（G20）主要經濟體領袖。
+
+俄羅斯國家通訊社塔斯社（TASS）報導，俄羅斯人權專員蘭特拉托娃（Yana Lantratova）表示，換俘最終人數將於明天，也就是換俘行動第2天公布。蘭特拉托娃還表示，莫斯科也正規畫更多換俘行動。
+
+烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）在社群媒體發文指出，今天獲釋返國的烏克蘭戰俘中，有些人自2022年俄羅斯發動全面入侵以來便一直遭到監禁。
+
+他的幕僚長布達諾夫（Kyrylo Budanov）表示，最年輕的戰俘為27歲，最年長的為62歲。
+
+一長排的遊覽車載著戰俘抵達，許多人紛紛向圍觀民眾揮手。部分戰俘走下車、踏入寒冷的夜色中時，身上披著烏克蘭國旗。現場還有一名神父向他們灑聖水。
+
+50歲的戰俘塞梅紐克（Andrii Semenyuk）淚流滿面地說：「我以為這永遠不會發生。」他表示，拘押他的俄方人員曾欺凌他，讓他以為自己會被送回戰場。
+
+澤倫斯基也對美國斡旋的3項臨時停火計畫表示歡迎，停火期間涵蓋西方耶誕節、新年與明年1月初的東正教耶誕節。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：澤倫斯基、美國、塔斯社、烏克蘭、俄羅斯、俄烏戰爭、阿拉伯聯合大公國、川普、20國集團
+
+
+---
 ### 土耳其移除俄防空系統　川普：很快將獲得F-35戰機
 
 *2026-12-16 00:54｜張曉雯*
@@ -1011,48 +1153,6 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國國會、以色列、美國有線電視新聞網、艾爾段、尼坦雅胡、川普、土耳其、F-35戰機、20國集團
-
-
----
-### 國際刑事法院獲沙卡洛夫獎　歐洲議會重申捍衛法治
-
-*2026-12-15 22:44｜吳柏緯*
-
-（中央社記者 吳柏緯 布魯塞爾15日專電）歐洲議會今天將「沙卡洛夫獎」頒給國際刑事法院（ICC），表彰其在國際司法事務的貢獻。歐洲議會也關切ICC相關人員持續受到威脅與制裁的情形，呼籲制定歐洲戰略以維護法治、避免脅迫。
-
-沙卡洛夫獎（Sakharov Prize for Freedom of Thought）以蘇聯異議人士沙卡洛夫（Andrei Sakharov）命名，是由歐洲議會設立的重要人權獎項，旨在表彰為捍衛人權、思想自由、民主法治而努力的個人或組織。
-
-今年的頒獎典禮於15日中午在史特拉斯堡舉行，獲獎者為位在荷蘭海牙的國際刑事法院。在獲獎之前，美國於10月初對國際刑事法院實施制裁。
-
-歐洲議會議長梅特索拉（Roberta Metsola）在頒獎典禮上表示，透過這個獎項，歐洲議會重申對國際法與法治的長期承諾，將持續致力於加強對國際司法體系的保護，並共同為歐盟賴以建立的原則發聲。
-
-國際刑事法院第一副院長艾塔拉（Rosario Salvatore Aitala）向歐洲議會發表演說時表示，要將這個獎項獻給遭受人為惡行侵害的受害者以及公民社會組織，沒有他們，就不會有國際刑事法院。
-
-他說，當權者或許會藉由屠殺、監禁、迫害等方式讓無辜的人噤聲、抹去他們的名字，但唯有當所有旁觀者都選擇視而不見時，當權者才算取得最後的勝利。今天，歐洲議會發出強而有力的聲音，打破了這份沉默。
-
-艾塔拉並呼籲歐盟提供有效的法律與監管保護，將美國針對國際刑事法院的制裁納入歐盟「阻斷機制」的適用範圍。
-
-歐洲議會議員多次關切國際刑事法院相關人員所面臨的威脅與制裁，認為這些行動是對國際司法體系的嚴重攻擊。
-
-在今年11月的全體會議期間，歐洲議會表示需要制定一項歐洲戰略，以支持國際司法和問責機制。歐洲議會議員強調國際司法在維護法治、確保罪行得到追究以及保護全球受害者方面發揮著至關重要的作用，國際司法也是歐洲戰略自主的支柱之一。（編輯：陳承功）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：梅特索拉、歐洲議會、國際刑事法院、美國
 
 
 ---
@@ -1742,52 +1842,6 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 
 ---
-### 台灣智慧國家方案　吳誠文：10年擬編列3000億預算
-
-*2026-12-15 20:46｜更新：2026-12-15 21:57｜趙敏雅*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1248x900_wmky_0_C20261215000190.jpg&q=75" alt="行政院政委兼國科會主委吳誠文（右）15日說明「台灣智慧國家行動方案」細節，國科會科技辦公室執行秘書呂佩融（左）一同出席。中央社記者趙敏雅攝 115年12月15日"></div><p align="center"><em>行政院政委兼國科會主委吳誠文（右）15日說明「台灣智慧國家行動方案」細節，國科會科技辦公室執行秘書呂佩融（左）一同出席。中央社記者趙敏雅攝 115年12月15日</em></p>
-
-（中央社記者 趙敏雅 台北15日電）行政院政委兼國科會主委吳誠文今天表示，政府推動「台灣智慧國家行動方案」，未來10年透過公私協力，帶動1000億美元（約新台幣3.3兆元）投資，建置至少2GW的算力基礎建設；其中，政府投入約10%資金，10年約新台幣3000億元，規劃自民國117年起，每年編列約300億元預算。
-
-總統賴清德11日宣布推出「台灣智慧國家行動方案」，以建構主權AI基礎建設、強化核心關鍵技術及促進產業轉型升級等3大支柱，將台灣的科技製造優勢，進一步延伸到關鍵技術與智慧系統的開發，讓台灣成為全球創新應用的重要樞紐。
-
-吳誠文今天向媒體說明，近期全球對人工智慧（AI）進展有很大疑慮，但台灣對AI發展深具信心，因為人類對AI的需求尚未被滿足。他認為，近兩年AI發展衝得確實有點快，但「AI不是現在就泡沫化」，科技產業看見機會難得，不斷投資，現階段只是稍微調整成長步調。
-
-吳誠文表示，台灣要把握AI發展契機，目前半導體產業已率先受惠，未來希望將AI應用擴及傳統產業及服務業，包括金融、醫療、交通、住宿餐飲等領域，運用科技產業優勢帶動其他產業轉型升級，打造全民智慧生活圈，讓各行各業及民眾都能享受到AI帶來的好處。
-
-吳誠文指出，「台灣智慧國家行動方案」由國科會規劃，並協調國發會、經濟部及數發部等相關部會共同研擬，方案預算屬額外加碼，以目前政府財政狀況來看，在可負擔範圍內；「台灣要加深領先優勢，把競爭對手愈拋愈遠」。
-
-根據方案規劃，未來10年內透過公私協力，帶動1000億美元投資，建構至少2GW規模的先進算力基礎設施，同步也要發展主權AI模型、資料治理機制及應用開發平台。
-
-在投資與營運模式方面，政府規劃投入約10%資金，優先支持國內學術研究、關鍵技術研發及公共服務所需的算力與基礎設施，並透過公共投資及內需市場建立發揮引導作用，吸引民間及國際資金投入至少90%的整體投資規模，滿足公私部門商業營運的需求。
-
-吳誠文說明，政府預計投入約10%資金，約新台幣3000億元，規劃自117年起，每年編列約300億元預算；政府不會與民爭利，主要是在協助研發、補助，也創造內需市場。
-
-他舉例，旅宿餐飲要導入AI，中國相關服務或設備價格可能較低，業者可能因此轉向淘寶購買；政府希望通過補助與相關措施，鼓勵與引導業者採用台灣開發的解決方案。
-
-吳誠文透露，已跟投資算力與相關設備的幾大業者討論過，業者會願意投資，主要是認為投資算力至少能有10倍收益。（編輯：張良知）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、吳誠文、賴清德、國科會
-
-
----
 ### 台股跌926點投信賣超擴大　法人：因應ETF贖回變現
 
 *2026-12-15 19:17｜更新：2026-12-15 19:31｜潘智義*
@@ -1846,7 +1900,7 @@ AI建設與利率不確定性籠罩市場 歐股收跌
 
 巴黎CAC 40指數下挫92.06點或1.12%，收8124.02點。（編譯：）1151216
 
-美聯準會官員估2027年將再次升息 因應高通膨
+AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 紐時擴大與Google合作 授權AI產品使用新聞內容
 
@@ -2040,97 +2094,11 @@ AI題材投資重要指標首爾和台北股市今天收盤皆挫低逾2%，東�
 
 
 ---
-### 明昌國際17日每股42元登錄興櫃　擴無人機AI機櫃商機
-
-*2026-12-15 16:03｜更新：2026-12-15 16:11｜鍾榮峰*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000104.jpg?w=1200&ssl=1&quality=75" alt="明昌國際15日下午舉行興櫃前法人說明會，規劃17日每股42元登錄興櫃，擴大無人機和AI機櫃商機。圖左3為明昌國際董事長張庭維、右2為總經理陳琮仁，右3為創辦人張秋龍。 中央社記者鍾榮峰攝 115年12月15日"></div><p align="center"><em>明昌國際15日下午舉行興櫃前法人說明會，規劃17日每股42元登錄興櫃，擴大無人機和AI機櫃商機。圖左3為明昌國際董事長張庭維、右2為總經理陳琮仁，右3為創辦人張秋龍。 中央社記者鍾榮峰攝 115年12月15日</em></p>
-
-（中央社記者 鍾榮峰 台北15日電）金屬櫃體廠商明昌國際將於17日以每股參考價新台幣42元登錄興櫃，董事長張庭維指出，產品應用切入商用無人機充（換）電櫃、Rack機櫃及Chassis機殼等領域，搶攻AI算力基礎建設、無人化設備及新能源產業商機。
-
-明昌國際下午舉行興櫃前法人說明會，張庭維表示，明昌國際布局專業工具收納市場，產品應用在汽車維修、工業製造、航空維修及專業工作站等領域，客戶包括美沃奇（Milwaukee tool）、固安捷（Grainger）、史丹利（STANLEY）等國際品牌，自有品牌BOXO行銷全球37國。
-
-明昌國際說明，專業工具櫃具備高承重、高耐用度、模組化及客製化等特性，加上汽車與工業設備維修需求長期穩定，奠定明昌國際穩健獲利，今年完成英國通路商SERENCO UK股權收購，掌握當地超過400家代理商通路，持續深化與國際品牌合作。
-
-在新應用布局，張庭維表示，看好商用無人機營運發展，明昌國際已切入無人機充（換）電櫃領域。他說明，地面充換電及設備保護系統成為支撐無人機持續運作的重要基礎設施，相關櫃體兼顧戶外環境耐候性、結構強度、散熱、安全防護及自動化設備整合等要求，具備較高的客製化與技術門檻。
-
-此外AI伺服器朝高功率、高密度及整櫃式架構發展，Rack機櫃與Chassis機殼角色，從設備容器轉變為攸關系統穩定運作的重要機構件。
-
-張庭維表示，明昌國際已布局伺服器與儲能Rack機櫃，以及電池模組、配電盒等Chassis機殼，產品受惠AI基礎建設及能源系統升級所帶動的高階機構件需求。
-
-明昌國際說明，Rack機櫃須符合高承重、散熱、配電及模組化配置需求，Chassis機殼須兼顧加工精度、結構強度、熱管理及電氣安全等特性。明昌國際擁有超過170項專利，每年開發超過400項新產品，量產產品品項逾8000項。
-
-法人指出，明昌國際今年與連接器線廠信邦（3023）合作商用無人機充（換）電櫃，目前已出貨400到500個單位，預期2027年相關出貨可持續提升。
-
-根據資料，明昌國際成立於1976年，2024年與2025年合併營收分別為新台幣22.74億元及24.99億元，每股純益分別為2.51元及2.04元；今年前11月自結合併營收27.85億元，年成長23.28%，毛利率由2024年的24.82%、2025年的25.16%，提升至今年前10月合併毛利率約27.77%。
-
-明昌國際說明，今年併購子公司及新廠投產初期折舊費用上升影響，前10月自結每股純益1.09元，隨新興市場開拓效益顯現，未來獲利表現穩健回升。
-
-在產品布局，根據資料，工具櫃及工作站營收占比，從2025年的73.3%調整至今年前10月占比57.5%，醫療推車及設備占11%；包含電子櫃體及手工具在內的其他產品項目，營收占比從2025年的14.85%，今年前10月大幅拉升至31.5%，成為推升明昌國際營運成長與獲利改善的新引擎。（編輯：楊蘭軒）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：信邦
-
-
----
-### 華南永昌：2027年台股走慢牛行情　先守後攻高點在第4季
-
-*2026-12-15 16:01｜更新：2026-12-15 17:31｜曾仁凱*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000113.jpg?w=1200&ssl=1&quality=75" alt="華南永昌證券舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑（圖）認為，近期包括輝達風波、美國升息，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。中央社記者曾仁凱攝 115年12月15日"></div><p align="center"><em>華南永昌證券舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑（圖）認為，近期包括輝達風波、美國升息，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。中央社記者曾仁凱攝 115年12月15日</em></p>
-
-（中央社記者 曾仁凱 台北15日電）華南永昌證券今天舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑認為，近期輝達（NVIDIA）風波，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。
-
-呂仁傑今天分析，近期台股回檔，不見得是景氣變壞，而是投資人擔心各種不確定性。其中，輝達風波對台股影響相當大，因為輝達執行長黃仁勳懂技術、又懂市場，率領AI產業這幾年高速成長，台灣成為主要受惠者；而歷經最近一連串風波，黃仁勳又回任執行長，但綁手綁腳，加上美國升息，產業速度也會變慢。
-
-呂仁傑認為2027年台股將從快牛轉為慢牛，投資節奏建議「上半年防守、下半年進攻」。上半年先等AI發展方向釐清，觀察重點包括美國4大CSP（雲端服務供應商）與台積電的指引。
-
-至於2027年下半年，呂仁傑看好台股企業明年獲利展望還是相當好，合計獲利有機會上看10兆元；如果搭配通膨降溫、聯準會可望降息，資金轉趨寬鬆，看好台股明年高點落在第4季，有機會向上挑戰55000點大關；他點名太空產業、AI應用、網安等題材具表現空間。
-
-資深科技產業專家陳子昂認為，台灣以不到全球0.3%的人口，貢獻近2%全球股市市值，關鍵在於台積電領軍的半導體與AI供應鏈。
-
-針對AI市場近期雜音頻傳，陳子昂認為，這是「去風險」而非「泡沫化」，今年全球半導體產值將突破1.6兆美元，估計2030年有機會達到3.2兆美元，等於再翻倍，台灣不只靠輝達GPU，接下來算力朝GPU與ASIC雙軌並行發展，台灣可通吃兩大陣營。（編輯：張良知）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：陳子昂、台積電、台股、輝達、黃仁勳、AI
-
-
----
 ### 韓國3企業「全民AI」上線　李在明：重要里程碑
 
 *2026-12-15 18:55｜更新：2026-12-15 19:16｜楊啟芳*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/829x1200_wmky_0_C20261215000159.jpg?w=1200&ssl=1&quality=75" alt="韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日"></div><p align="center"><em>韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F829x1200_wmky_0_C20261215000159.jpg&q=75" alt="韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日"></div><p align="center"><em>韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日</em></p>
 
 （中央社記者 楊啟芳 首爾15日專電）韓國政府攜手3家民間企業打造的「全民AI」今天正式上線，由SKT、Kakao及KT分別提供服務，能協助處理訂購車票、申請證明文件等日常事務。總統李在明也表示，這是韓國AI重要里程碑。
 
@@ -2322,7 +2290,7 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 *2026-12-15 08:57｜更新：2026-12-15 09:53｜林尚縈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/720x480_wmkn_955726459435_0.jpg?w=1200&ssl=1&quality=75" alt="德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）"></div><p align="center"><em>德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F720x480_wmkn_955726459435_0.jpg&q=75" alt="德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）"></div><p align="center"><em>德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）</em></p>
 
 （中央社記者 林尚縈 柏林14日專電）德國汽車大廠福斯位於德勒斯登的「透明工廠」，停止整車生產近1年後迎來新任務。福斯宣布，將在當地設立車用晶片設計中心，集結數百名研發人員，開發智慧駕駛及人工智慧（AI）應用所需晶片。
 
@@ -2374,7 +2342,7 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 *2026-12-15 08:46｜更新：2026-12-15 09:06｜吳家豪*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1112x1470_wmkn_674135183782_0.jpg?w=1200&ssl=1&quality=75" alt="蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）"></div><p align="center"><em>蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1112x1470_wmkn_674135183782_0.jpg&q=75" alt="蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）"></div><p align="center"><em>蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）</em></p>
 
 （中央社記者 吳家豪 台北15日電）蘋果公司（Apple）今天推出27.3版軟體更新，新一代數位助理Siri AI新增支援繁體中文、挪威文、土耳其文和越南文4種語言，能協助使用者在各種Apple App中處理更複雜的任務；這次更新也為iPhone和iPad提供重新設計的「健康」App，為Safari和iPhone Duo增加新功能，並推出Fitness+「健身房肌力訓練」。
 
@@ -2412,7 +2380,7 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 *2026-12-14 19:11｜更新：2026-12-14 19:16｜吳家豪*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/960x630_wmkn_123324245575_0.jpg?w=1200&ssl=1&quality=75" alt="Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）"></div><p align="center"><em>Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x630_wmkn_123324245575_0.jpg&q=75" alt="Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）"></div><p align="center"><em>Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）</em></p>
 
 （中央社記者 吳家豪 台北14日電）Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp今天在美國發生故障，大批用戶受到影響。Meta晚間發布聲明表示，今天稍早Meta部分服務因技術問題而中斷，已儘速完成修復，並對造成的不便深感抱歉。
 

@@ -422,7 +422,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-16 05:00｜杨丹旭*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62e80bd0fb89eabcda4ee334047aff130ea7640c76180b97a69ec1c03ea69f82?w=800&ssl=1&quality=75" alt="美国总统特朗普（右）当地时间星期一（12月14日）在佛罗里达州棕榈滩海湖庄园举行的G20峰会领导人晚宴上迎接宾客时，与中国国家主席习近平站在一起。 （法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62e80bd0fb89eabcda4ee334047aff130ea7640c76180b97a69ec1c03ea69f82%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普（右）当地时间星期一（12月14日）在佛罗里达州棕榈滩海湖庄园举行的G20峰会领导人晚宴上迎接宾客时，与中国国家主席习近平站在一起。 （法新社）"></div>
 
 美国总统特朗普（右）当地时间星期一（12月14日）在佛罗里达州棕榈滩海湖庄园举行的G20峰会领导人晚宴上迎接宾客时，与中国国家主席习近平站在一起。 （法新社）
 
@@ -442,7 +442,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 23:32｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/34345fad52bbab6e717c75a1abe57f4c7f5a3d6ec701e0db8cbfdd0697ca9c95?w=800&ssl=1&quality=75" alt="台北上海双城论坛将在星期三（12月16日）上午登场，据报台湾知名艺人陶晶莹将担任主论坛主持人。陶晶莹身兼歌手及节目主持人，曾多次主持金马奖、金曲奖等大型颁奖典礼。 （陶晶莹脸书）"></div><p align="center"><em>台北上海双城论坛将在星期三（12月16日）上午登场，据报台湾知名艺人陶晶莹将担任主论坛主持人。陶晶莹身兼歌手及节目主持人，曾多次主持金马奖、金曲奖等大型颁奖典礼。 （陶晶莹脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34345fad52bbab6e717c75a1abe57f4c7f5a3d6ec701e0db8cbfdd0697ca9c95%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台北上海双城论坛将在星期三（12月16日）上午登场，据报台湾知名艺人陶晶莹将担任主论坛主持人。陶晶莹身兼歌手及节目主持人，曾多次主持金马奖、金曲奖等大型颁奖典礼。 （陶晶莹脸书）"></div><p align="center"><em>台北上海双城论坛将在星期三（12月16日）上午登场，据报台湾知名艺人陶晶莹将担任主论坛主持人。陶晶莹身兼歌手及节目主持人，曾多次主持金马奖、金曲奖等大型颁奖典礼。 （陶晶莹脸书）</em></p>
 
 台北上海双城论坛将在星期三（12月16日）上午登场，据报台湾知名艺人陶晶莹将担任主论坛主持人。根据历届论坛的公开纪录，这将是双城论坛首次由艺人担任主论坛主持人。
 
@@ -454,7 +454,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 本届主论坛以“城市的未来：前瞻创新、永续发展”为主题，双方预计签署两项有关时尚产业及交通经验交流的合作备忘录。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3?w=800&ssl=1&quality=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3&q=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a&q=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
 
@@ -470,7 +470,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 22:42｜吕爱丽*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9def54ac6bbd96ad95ae9499449db1f1f941b7e2a40fb28180038c813f0cfd06?w=800&ssl=1&quality=75" alt="台北市长蒋万安（右）与上海市副市长卢山（左）星期二（12月15日）在台北圆山大饭店举行的双城论坛欢迎晚宴上互相举杯祝酒致意。 （路透社）"></div><p align="center"><em>台北市长蒋万安（右）与上海市副市长卢山（左）星期二（12月15日）在台北圆山大饭店举行的双城论坛欢迎晚宴上互相举杯祝酒致意。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9def54ac6bbd96ad95ae9499449db1f1f941b7e2a40fb28180038c813f0cfd06%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台北市长蒋万安（右）与上海市副市长卢山（左）星期二（12月15日）在台北圆山大饭店举行的双城论坛欢迎晚宴上互相举杯祝酒致意。 （路透社）"></div><p align="center"><em>台北市长蒋万安（右）与上海市副市长卢山（左）星期二（12月15日）在台北圆山大饭店举行的双城论坛欢迎晚宴上互相举杯祝酒致意。 （路透社）</em></p>
 
 刚赢得连任的台北市长蒋万安 在台北上海双城论坛欢迎晚宴上，将双方得以再次相聚归功于市府团队过去四年的施政成绩及市民的支持，并称自己坚信“双城好、两岸好”。上海副市长卢山则以“亲近、亲切、亲情”三个“亲”，阐述两岸同根同源的历史文化联系，强调“两岸一家亲”。
 
@@ -482,9 +482,9 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 他感谢17年来两市历届市府团队开启这条对话之路，并承诺自己一定会坚定地走下去，也特别向“这一次没有办法前来，但一直始终做出贡献的朋友”致谢。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a?w=800&ssl=1&quality=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a&q=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1fd45674bdcc6a2d1dc253832848820aa86497acbae42e506c8375c725a51159?w=800&ssl=1&quality=75" alt="台湾政府同意上海团访台参加双城论坛"></div><p align="center"><em>台湾政府同意上海团访台参加双城论坛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1fd45674bdcc6a2d1dc253832848820aa86497acbae42e506c8375c725a51159&q=75" alt="台湾政府同意上海团访台参加双城论坛"></div><p align="center"><em>台湾政府同意上海团访台参加双城论坛</em></p>
 
 卢山则以三个“亲”阐述上海与台北的紧密联系。他说，两座城市不仅距离近，还有不少相同的街道名称，在上海可以吃到台湾卤肉饭，在台北夜市则能找到上海大馄饨。双方早已把对方写在自己的地名和菜单上，印刻在各自的城市记忆中。这并非巧合，而是两岸同根同源的历史和文化联系。
 
@@ -494,9 +494,9 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 双方随后互赠礼品、举杯致意，并合影留念。蒋万安送上以台湾蓝鹊及蝴蝶兰为主题的法蓝瓷摆饰，卢山则回赠名为“上海之门”的手绘珐琅釉面砖拼贴画，象征两座城市持续敞开交流大门。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/05d9a4dbf4251ae8d80e7df363984a6f07be64f17134cead562fed752f5be311?w=800&ssl=1&quality=75" alt="台北市长蒋万安（右）与上海副市长卢山星期二（12月15日）在台北上海双城论坛欢迎晚宴上举杯致意。（台北市政府提供）"></div><p align="center"><em>台北市长蒋万安（右）与上海副市长卢山星期二（12月15日）在台北上海双城论坛欢迎晚宴上举杯致意。（台北市政府提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05d9a4dbf4251ae8d80e7df363984a6f07be64f17134cead562fed752f5be311&q=75" alt="台北市长蒋万安（右）与上海副市长卢山星期二（12月15日）在台北上海双城论坛欢迎晚宴上举杯致意。（台北市政府提供）"></div><p align="center"><em>台北市长蒋万安（右）与上海副市长卢山星期二（12月15日）在台北上海双城论坛欢迎晚宴上举杯致意。（台北市政府提供）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a840316fd7ee702715e38765abe2ef84dbe09a672792b5a144b3516c4286cda?w=800&ssl=1&quality=75" alt="台北市长蒋万安在双城论坛欢迎晚宴上，向上海副市长卢山赠送以台湾蓝鹊及蝴蝶兰为主题的法蓝瓷摆饰。（台北市政府提供）"></div><p align="center"><em>台北市长蒋万安在双城论坛欢迎晚宴上，向上海副市长卢山赠送以台湾蓝鹊及蝴蝶兰为主题的法蓝瓷摆饰。（台北市政府提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a840316fd7ee702715e38765abe2ef84dbe09a672792b5a144b3516c4286cda&q=75" alt="台北市长蒋万安在双城论坛欢迎晚宴上，向上海副市长卢山赠送以台湾蓝鹊及蝴蝶兰为主题的法蓝瓷摆饰。（台北市政府提供）"></div><p align="center"><em>台北市长蒋万安在双城论坛欢迎晚宴上，向上海副市长卢山赠送以台湾蓝鹊及蝴蝶兰为主题的法蓝瓷摆饰。（台北市政府提供）</em></p>
 
 记者在现场看到，晚宴菜单上的10道菜肴大量选用台湾各地食材，包括屏东东港乌鱼子、澎湖大明虾、宜兰三星葱及金门高粱酒等。餐后甜点则是蒋介石夫人宋美龄生前喜爱的圆山大饭店招牌红豆松糕。
 
@@ -512,7 +512,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 22:01｜孟丹丹*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/369fcf20d3e7c1f3abdd7af8994e84c4dbfa32e28303150662531dac7ccd2dd4?w=800&ssl=1&quality=75" alt="11月中国社会消费品零售总额同比增长0.5%，较10月的0.4%略有改善。图为茶饮品牌霸王茶姬在北京环球度假区开设的全球首家“茶小象”IP主题店，吸引游客前去打卡。 （中新社）"></div><p align="center"><em>11月中国社会消费品零售总额同比增长0.5%，较10月的0.4%略有改善。图为茶饮品牌霸王茶姬在北京环球度假区开设的全球首家“茶小象”IP主题店，吸引游客前去打卡。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F369fcf20d3e7c1f3abdd7af8994e84c4dbfa32e28303150662531dac7ccd2dd4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="11月中国社会消费品零售总额同比增长0.5%，较10月的0.4%略有改善。图为茶饮品牌霸王茶姬在北京环球度假区开设的全球首家“茶小象”IP主题店，吸引游客前去打卡。 （中新社）"></div><p align="center"><em>11月中国社会消费品零售总额同比增长0.5%，较10月的0.4%略有改善。图为茶饮品牌霸王茶姬在北京环球度假区开设的全球首家“茶小象”IP主题店，吸引游客前去打卡。 （中新社）</em></p>
 
 中国11月经济持续放缓，除出口保持强劲增长外，生产、消费及投资表现均不及预期。分析认为，北京明年是否会加码刺激措施，取决于外需的强弱。
 
@@ -524,9 +524,9 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 今年首11个月，固定资产投资同比降幅从前10个月的8.1%扩大至8.9%，逊于市场预期的8.3%；其中房地产投资同比下降22.1%，录得2022年该指标转负以来的最大降幅。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf?w=800&ssl=1&quality=75" alt="今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅"></div><p align="center"><em>今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf&q=75" alt="今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅"></div><p align="center"><em>今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/508c922a0cad191ff2691554d89778bae520469f7caf06cce1643b48eee8e73b?w=800&ssl=1&quality=65" alt="中国首11个月贸易顺差创历史新高 分析师：明年出口增速或将显著下行"></div><p align="center"><em>中国首11个月贸易顺差创历史新高 分析师：明年出口增速或将显著下行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F508c922a0cad191ff2691554d89778bae520469f7caf06cce1643b48eee8e73b&q=70" alt="中国首11个月贸易顺差创历史新高 分析师：明年出口增速或将显著下行"></div><p align="center"><em>中国首11个月贸易顺差创历史新高 分析师：明年出口增速或将显著下行</em></p>
 
 国家统计局新闻发言人付凌晖星期二在记者会上指出，11月中国经济运行总体平稳，“但也要看到，国际环境依然复杂严峻，经济转型发展仍面临不少困难”。
 
@@ -560,7 +560,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 21:45｜缪宗翰*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6697c24ccdde4e70d1ccd5d908b7809a4a32803c31b908e9e72444f208e9d85?w=800&ssl=1&quality=75" alt="中国国家主席习近平（左）与美国总统特朗普，12月14日在佛罗里达州迈阿密郊区举行的二十国集团（G20）领导人峰会首次全体会议期间，握手致意。 （法新社）"></div><p align="center"><em>中国国家主席习近平（左）与美国总统特朗普，12月14日在佛罗里达州迈阿密郊区举行的二十国集团（G20）领导人峰会首次全体会议期间，握手致意。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6697c24ccdde4e70d1ccd5d908b7809a4a32803c31b908e9e72444f208e9d85%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（左）与美国总统特朗普，12月14日在佛罗里达州迈阿密郊区举行的二十国集团（G20）领导人峰会首次全体会议期间，握手致意。 （法新社）"></div><p align="center"><em>中国国家主席习近平（左）与美国总统特朗普，12月14日在佛罗里达州迈阿密郊区举行的二十国集团（G20）领导人峰会首次全体会议期间，握手致意。 （法新社）</em></p>
 
 中美元首今年第四次会晤前夕，双方在二十国集团（G20）峰会上就关税政策针锋相对，但受访学者分析，美国总统特朗普面对日益加重的内政制约，可能转向外交寻求突破；中国国家主席习近平则力求在明年中共二十一大前稳住中美关系，双方都有动力维持密切互动。
 
@@ -572,9 +572,9 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 据新华社报道，紧接着发言的习近平虽未点名批评美国，但强调：“ 保护主义保护不出新产业、新就业，也保护不出竞争力。 ”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/425cfcb12223654a239a945ec66f1acaf6ab17d38f271fbd6129c6268dbc06d0?w=800&ssl=1&quality=75" alt="王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈"></div><p align="center"><em>王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F425cfcb12223654a239a945ec66f1acaf6ab17d38f271fbd6129c6268dbc06d0&q=75" alt="王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈"></div><p align="center"><em>王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44?w=800&ssl=1&quality=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44&q=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
 
 他说：“处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作，推动贸易向上平衡、向优发展。”
 
@@ -616,7 +616,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 下午察：“燕子”挂帅2028年挑战赖清德？
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/534cdb26d3719e891c61a525abc69ba3d0a4f60a6403a6b0bbcf9fc7d637ed5a?w=800&ssl=1&quality=75" alt="“秃子”立法院长韩国瑜（左四）、“汉子”新北市长侯友宜（左一）、“燕子”台中市长卢秀燕（左三）今年首次同台，10月在台中为国民党籍的台中市长参选人江启臣（左二）站台。 （卢秀燕脸书）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F534cdb26d3719e891c61a525abc69ba3d0a4f60a6403a6b0bbcf9fc7d637ed5a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="“秃子”立法院长韩国瑜（左四）、“汉子”新北市长侯友宜（左一）、“燕子”台中市长卢秀燕（左三）今年首次同台，10月在台中为国民党籍的台中市长参选人江启臣（左二）站台。 （卢秀燕脸书）"></div>
 
 “秃子”立法院长韩国瑜（左四）、“汉子”新北市长侯友宜（左一）、“燕子”台中市长卢秀燕（左三）今年首次同台，10月在台中为国民党籍的台中市长参选人江启臣（左二）站台。 （卢秀燕脸书）
 
@@ -648,7 +648,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 【视频】中国中东部遭遇雨雪冰冻天气 河南湖北出现暴雪
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f29cfd975673240655e5c42c8c28ca24797f14b85328971b4f5aaca08c5ad87b?w=800&ssl=1&quality=75" alt="【视频】中国中东部遭遇雨雪冰冻天气 河南湖北出现暴雪"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff29cfd975673240655e5c42c8c28ca24797f14b85328971b4f5aaca08c5ad87b&q=75" alt="【视频】中国中东部遭遇雨雪冰冻天气 河南湖北出现暴雪"></div>
 
 李家超：驻港公司达1万1810家 连续三年创新高
 
@@ -662,7 +662,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 20:14｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/167d479f73c07a9e2d326ac6c53e93d634a8afa88f2361f4397c44e264d92c8d?w=800&ssl=1&quality=75" alt="香港行政长官李家超说，母公司在中国大陆及海外的驻港公司数目连续三年创下新高，今年达到1万1810家。 （互联网）"></div><p align="center"><em>香港行政长官李家超说，母公司在中国大陆及海外的驻港公司数目连续三年创下新高，今年达到1万1810家。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F167d479f73c07a9e2d326ac6c53e93d634a8afa88f2361f4397c44e264d92c8d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港行政长官李家超说，母公司在中国大陆及海外的驻港公司数目连续三年创下新高，今年达到1万1810家。 （互联网）"></div><p align="center"><em>香港行政长官李家超说，母公司在中国大陆及海外的驻港公司数目连续三年创下新高，今年达到1万1810家。 （互联网）</em></p>
 
 （香港综合讯）中国大陆及海外企业驻香港公司的数目连续三年创下新高，今年达到1万1810家。
 
@@ -674,9 +674,9 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 “这反映环球投资者继续扩大在香港投资，对香港的信心有增无减。”李家超说，香港在“一国两制”下拥有内联外通的优势，是环球资金安全港，既能支持国际投资者把握中国经济快速增长、坚韧安全的发展机遇，又可助力大陆企业开拓全球市场。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4eb75a21433c916f995c0fc934d36caf755c430fcaa2cecb389a4bdb92920ad9?w=800&ssl=1&quality=75" alt="李家超：去年驻港企业同比增11%创历史新高"></div><p align="center"><em>李家超：去年驻港企业同比增11%创历史新高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4eb75a21433c916f995c0fc934d36caf755c430fcaa2cecb389a4bdb92920ad9&q=75" alt="李家超：去年驻港企业同比增11%创历史新高"></div><p align="center"><em>李家超：去年驻港企业同比增11%创历史新高</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5244e0bfa3c7c919ca78fbcb39cdc52e72fd654bcf1bc162d4e6fda4836675d2?w=800&ssl=1&quality=75" alt="香港发布首个五年规划 推进“四中心一高地”建设"></div><p align="center"><em>香港发布首个五年规划 推进“四中心一高地”建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5244e0bfa3c7c919ca78fbcb39cdc52e72fd654bcf1bc162d4e6fda4836675d2&q=75" alt="香港发布首个五年规划 推进“四中心一高地”建设"></div><p align="center"><em>香港发布首个五年规划 推进“四中心一高地”建设</em></p>
 
 港府星期二公布数据显示，按母公司所在地来看，中国大陆驻港公司数目最多，达3530家，其次是美国1640家、日本1550家、英国780家，以及新加坡680家。
 
@@ -692,7 +692,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 19:45｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 曾任中国驻比利时大使的费胜潮，已出任中国外交部翻译司司长。
 
@@ -716,7 +716,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 19:28｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/335c93839f220e1a8f4c1b97f20861f6e433108502b65fea005dbdd4ca9df653?w=800&ssl=1&quality=75" alt="今年首11个月，中国房地产开发投资金额同比下降22.1%，录得2022年房地产投资增幅由正转负以来的最大降幅。图为北京市一个在建楼盘。 （中新社）"></div><p align="center"><em>今年首11个月，中国房地产开发投资金额同比下降22.1%，录得2022年房地产投资增幅由正转负以来的最大降幅。图为北京市一个在建楼盘。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F335c93839f220e1a8f4c1b97f20861f6e433108502b65fea005dbdd4ca9df653%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="今年首11个月，中国房地产开发投资金额同比下降22.1%，录得2022年房地产投资增幅由正转负以来的最大降幅。图为北京市一个在建楼盘。 （中新社）"></div><p align="center"><em>今年首11个月，中国房地产开发投资金额同比下降22.1%，录得2022年房地产投资增幅由正转负以来的最大降幅。图为北京市一个在建楼盘。 （中新社）</em></p>
 
 （北京/杭州综合讯）官方采取多种提振措施之下， 中国房地产市场仍持续萎缩 。今年首11个月，中国房地产开发投资金额同比下降22.1%，录得2022年房地产投资增幅由正转负以来的最大降幅。
 
@@ -728,7 +728,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 官方数据也显示，今年1至11月，新建商品房销售面积同比下降14.6%，其中住宅销售面积下降15%；新建商品房销售金额下降14.7%，其中住宅销售金额下降14.3%。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e4ae026554bab983d6e7fef9a21550f411b8b5e6a8ee4762fd5f3e109a523fc?w=800&ssl=1&quality=75" alt="人民日报：中国主动调控楼市避免重蹈美日经济衰退覆辙"></div><p align="center"><em>人民日报：中国主动调控楼市避免重蹈美日经济衰退覆辙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e4ae026554bab983d6e7fef9a21550f411b8b5e6a8ee4762fd5f3e109a523fc&q=75" alt="人民日报：中国主动调控楼市避免重蹈美日经济衰退覆辙"></div><p align="center"><em>人民日报：中国主动调控楼市避免重蹈美日经济衰退覆辙</em></p>
 
 财闻网引述广东省住房政策研究中心首席研究员李宇嘉称，开发投资和新开工的下滑，既有市场选择的结果，也是政府从更长远的视角出发，主动为之。
 

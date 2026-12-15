@@ -1,3 +1,11 @@
+### https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS
+
+*2026-12-15 22:12｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS
+
+
+---
 ### https://www.setn.com/news/1950741
 
 *2026-12-15 20:16｜Cofacts 真的假的（社群查核資料）*
@@ -985,11 +993,3 @@ LINE ID：
 *2026-12-15 06:35｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1EGQHFbTkJ/
-
-
----
-### https://youtu.be/yobisg_Mr9g
-
-*2026-12-15 06:02｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/yobisg_Mr9g

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-15T20:16:47.889000+00:00</updated>
+  <updated>2026-12-15T22:12:43.445000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3dzfzb0ntdf9z</id>
+    <title><![CDATA[https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS]]></title>
+    <updated>2026-12-15T22:12:43.445000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3dzfzb0ntdf9z"/>
+    <summary><![CDATA[https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS]]></summary>
+    <published>2026-12-15T22:12:43.445000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2yl8v8s2o9844</id>
     <title><![CDATA[https://www.setn.com/news/1950741]]></title>
@@ -1247,18 +1260,5 @@
     <link href="https://cofacts.tw/article/1s1vcg2xpg7of"/>
     <summary><![CDATA[https://www.facebook.com/share/r/1EGQHFbTkJ/]]></summary>
     <published>2026-12-15T06:35:06.584000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/36dyhvgjj1yx9</id>
-    <title><![CDATA[https://youtu.be/yobisg_Mr9g]]></title>
-    <updated>2026-12-15T06:02:20.328000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtu.be/yobisg_Mr9g
-</p>]]></content>
-    <link href="https://cofacts.tw/article/36dyhvgjj1yx9"/>
-    <summary><![CDATA[https://youtu.be/yobisg_Mr9g]]></summary>
-    <published>2026-12-15T06:02:20.328000+00:00</published>
   </entry>
 </feed>

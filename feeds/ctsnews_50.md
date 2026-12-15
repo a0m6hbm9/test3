@@ -524,7 +524,7 @@ G20峰會焦點之一，包括歐洲各國圍剿俄羅斯總統普丁。普丁�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112086.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609183080207.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609183080207.jpg&q=75"></div>
 
 標籤：馬祖、質詢、卓榮泰、陳雪生、財劃法
 
@@ -708,34 +708,6 @@ G20峰會焦點之一，包括歐洲各國圍剿俄羅斯總統普丁。普丁�
 
 
 ---
-### 奇美《埃及之王》宣布展期延長至明年3/1　全展期票券同步順延 - 生活
-
-*2026-12-15 15:40｜華視新聞網*
-
-累計觀展人次近75萬 奇美《埃及之王》宣布延展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F35%2F25%2Ff8%2Fac3525f80c769a8c187ac936dcae24c8.webp&q=1" alt="(圖/奇美博物館 提供)"></div><p align="center"><em>(圖/奇美博物館 提供)</em></p>
-
-奇美博物館2026年度特展《埃及之王：法老》開展以來廣受矚目，參觀人次截至目前已逼近75萬。為回應民眾熱烈迴響，館方積極與英國大英博物館洽談，經雙方確認，《埃及之王：法老》展期將延長至2027年3月1日，期待能讓更多民眾感受古埃及文明魅力。
-
-奇美博物館表示，感謝大眾對《埃及之王：法老》特展的支持，展期確定將延長至2027年3月1日，無論是尚未看展或想重溫展覽的民眾，擁有更彈性充裕的時間來參觀。此外，館方也特別感謝大英博物館同意延展；大英博物館十分樂見臺灣觀眾對古埃及文物的喜愛與探索熱忱。
-
-奇美博物館表示，即日起，官網與指定通路皆可購買至3月1日的特展票券。目前持有「全展期票」者（如早鳥票），票券使用期限將同步順延至3月1日；購買「指定日期票」者（如全票、優惠票）則請依原購票日期參觀。館方亦貼心提醒，近期觀展人潮多，建議已購票民眾多加利用「快速入場預約」服務，事先安排參觀時段，縮短進場時間。
-
-配合延展規劃，大小朋友最喜愛的親子主題導覽「法老探險隊」，也將於寒假期間（1月21日至2月9日）加場推出，透過任務型學習單與互動，在趣味中解開王室密碼。
-
-另外，館內人氣VR體驗《消失的法老》也將持續開放至2027年8月31日，民眾可於《埃及之王：法老》特展3月1日閉展前，一併安排看展與VR體驗，感受實體文物與虛擬實境的一站式古埃及之旅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112170.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609163079269.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0e%2Faa%2Fc7%2F5c%2F0eaac75c965437e6fe0b789bef0b959a.webp&q=75"></div>
-
-標籤：埃及、大英博物館、特展、奇美博物館
-
-
----
 ### 高市G20強硬發言　重申不容武力改變現狀 - 國際
 
 *2026-12-15 18:40｜華視新聞網*
@@ -762,9 +734,9 @@ G20領袖峰會在美國佛羅里達州登場，對台灣來說，除了美國�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103594.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103594.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103562.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103562.jpg&q=75"></div>
 
 標籤：強硬、發言、高市、G20、峰會
 
@@ -908,7 +880,7 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112283.jpg&q=75"></div>
 

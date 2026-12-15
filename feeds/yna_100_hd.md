@@ -112,7 +112,7 @@ zhanglili456@yna.co.kr
 
 当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215015400038_P1.jpg?w=1200&ssl=1&quality=75" alt="在韩出生双胞胎大熊猫欢送仪式举行"></div><p align="center"><em>在韩出生双胞胎大熊猫欢送仪式举行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F15%2FMYH20261215015400038_P1.jpg&q=75" alt="在韩出生双胞胎大熊猫欢送仪式举行"></div><p align="center"><em>在韩出生双胞胎大熊猫欢送仪式举行</em></p>
 
 
 ---

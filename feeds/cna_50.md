@@ -340,6 +340,148 @@
 
 
 ---
+### 輝達股價續弱較10月高點腰斬　市值蒸發近2.9兆美元
+
+*2026-12-16 06:21｜洪啓原*
+
+（中央社紐約15日綜合外電報導）人工智慧（AI）晶片巨頭輝達（NVIDIA）今天股價收盤下挫3.56%，收在119.22美元，較10月6日觸及的高點下殺50%，市值蒸發近2.9兆美元（約新台幣96兆元）。
+
+法新社報導，值此之際，美國國會將再度舉行針對輝達相關醜聞的聽證會。
+
+華爾街股市早盤一度反彈，隨後氣勢大減，主要是市場對AI基礎設施的發展及利率走向感到不確定，從而壓抑投資情緒。
+
+財經頻道CNBC報導，輝達昨天股價跌破該公司宣布黃仁勳回任前最後一個交易日、也就是11月20日的收盤價125.53美元。輝達11月23日宣布黃仁勳回任，當天股價暴漲31%。當時距離董事會接受黃仁勳的辭呈不到2週。
+
+金融服務公司StoneX分析師艾克里（Cody Acree）在11日發布的報告中，將輝達目標價從270美元下修至200美元，但維持「買進」評等。
+
+根據倫敦證券交易所集團（LSEG）追蹤的分析師評等，52位分析師給予輝達「買進」或「強力買進」評等，10位給予「持有」，另有2位給予「賣出」或「強力賣出」；目標價中位數為230美元。（編譯： 洪啓原 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國會、輝達、黃仁勳
+
+
+---
+### AI發展與利率走向籠罩不確定性　美股收盤盡墨
+
+*2026-12-16 06:18｜洪啓原*
+
+AI發展與利率走向籠罩不確定性 美股收盤盡墨
+
+（中央社紐約15日綜合外電報導）華爾街股市早盤一度反彈，隨後氣勢消退，籠罩人工智慧（AI）發展布局和未來利率走向的不確定性，拖累美股今天收盤盡墨。
+
+道瓊工業指數大跌786.04點或1.62%，收報47713.51點。
+
+標普500指數下挫91.12點或1.30%，收在6893.46點。
+
+那斯達克指數滑落202.32點或0.87%，收23106.43點。
+
+費城半導體指數下跌45.90點或0.52%，收8840.19點。（編譯：）1151216
+
+美聯準會官員估2027年將再次升息 因應高通膨
+
+紐時擴大與Google合作 授權AI產品使用新聞內容
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：標普500指數、費城半導體指數、那斯達克指數、道瓊工業指數、人工智慧
+
+
+---
+### 澤倫斯基：若俄羅斯同意停戰　願卸任且不再參選
+
+*2026-12-16 06:08｜張曉雯*
+
+（中央社基輔15日綜合外電報導）烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天表示，如果俄羅斯同意停止戰爭，他已準備好卸下職務，且不參加未來的選舉。
+
+澤倫斯基接受路透社專訪時，駁斥俄羅斯總統普丁（Vladimir Putin）指稱烏克蘭政府不具合法性的說法，稱這是莫斯科當局拖延衝突的藉口。普丁昨天在20國集團（G20）峰會上再次提出這些說法。
+
+澤倫斯基表示，美國總統川普上週曾要求他前往莫斯科與普丁會談，但他已排除這個選項，並表示願意在任何中立地點舉行會談。
+
+他今天接受路透社專訪時還說，俄羅斯今年在烏克蘭前線的攻勢均未取得成功，且過去幾個月俄軍的傷亡人數也有所增加。
+
+澤倫斯基指出，奪取烏克蘭東部頓內茨克州（Donetsk）仍是俄軍的主要目標，而他交付烏軍總司令的2027年首要任務，就是守住這片土地。他坦言，頓內茨克前線部分地區的情勢艱困。
+
+針對莫斯科聲稱俄軍距離烏克蘭東南部札波羅熱市（Zaporizhzhia）僅2公里，澤倫斯基予以否認，表示俄軍實際上距離該市約23公里。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：頓內茨克州、普丁、澤倫斯基、烏克蘭、俄羅斯、俄烏戰爭、川普、20國集團
+
+
+---
+### 原油供應維持強勁　國際油價跌至4個月低點
+
+*2026-12-16 05:21｜張曉雯*
+
+原油供應維持強勁 國際油價跌至4個月低點
+
+（中央社紐約15日綜合外電報導）儘管油輪持續遭受攻擊，但更多跡象顯示，經由荷莫茲海峽（Strait of Hormuz）運輸的原油流量仍依舊穩健，國際油價因此跌至4個月以來低點。
+
+紐約商品交易所西德州中級原油1月交割價下滑1.9%，收報每桶76.08美元。
+
+倫敦北海布倫特原油2月交割價下跌1.9%，收在每桶83.17美元。（編譯：）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：倫敦北海布倫特原油、荷莫茲海峽、西德州中級原油、國際油價、紐約商品交易所
+
+
+---
 ### 美聯準會官員估2027年將再次升息　因應高通膨
 
 *2026-12-16 05:08｜洪啓原*
@@ -404,7 +546,7 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -412,9 +554,9 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Grok、人工智慧、紐時、紐約時報、美國有線電視新聞網、谷歌、太空探索科技公司
 
@@ -457,172 +599,6 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：梅爾茨、貝森特、伊朗、華盛頓、莫迪、習近平、高市早苗、美國財政部、川普、日本
-
-
----
-### 金融時報：輝達售亞馬遜AI晶片　給予最長一年付款期
-
-*2026-12-16 03:41｜張曉雯*
-
-（中央社舊金山15日綜合外電報導）英國「金融時報」（Financial Times）今天引述多名知情人士說法報導，輝達（Nvidia）給予亞馬遜（Amazon）最長一年時間，支付價值數百億美元的人工智慧（AI）晶片貨款。
-
-報導指出，輝達今年稍早與亞馬遜簽署合約，給予亞馬遜364天的付款期限，以支付輝達最先進繪圖處理器（GPU）的交付款項。金融時報還報導，在另一筆交易中，Meta獲得90天的付款期限來支付輝達的晶片款項。
-
-路透社無法立即證實這篇報導。輝達、亞馬遜與Meta未立即回應非上班時間提出的置評請求。
-
-這些交易達成之際，投資人正更密切關注科技巨擘將如何支應不斷膨脹的AI支出。路透社分析倫敦證券交易所集團（LSEG）彙整的市場共識預估後指出，到了2027年，微軟（Microsoft）、Alphabet、亞馬遜、Meta與甲骨文（Oracle）的合計資本支出，預計將超過他們創造的自由現金流。
-
-從2025年到2027年，這些公司的資本支出預計將增加約5340億美元，超過營運現金流約3400億美元的增幅。投資人擔憂，在支出持續攀升的同時，AI帶來的現金收入可能枯竭。
-
-輝達的季度申報文件指出，客戶通常在交貨不久後付款。然而，自今年7月以來，申報文件指出，為了協助興建大型資料中心，輝達已向部分投資等級客戶提供90天到一年的付款期限，未來也可能再度提供。
-
-金融時報表示，這些合約仍允許輝達將相關銷售列為2026曆年的營收，並補充指出，從1月底到10月底，輝達的應收帳款增加逾一倍，應收帳款週轉天數則從51天增至64天。
-
-應收帳款週轉天數是用來衡量一家公司在完成銷售後，平均需要多久時間才能收回款項。（編譯： 張曉雯 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：倫敦證券交易所集團、人工智慧、AI晶片、微軟、輝達、金融時報、亞馬遜、Meta
-
-
----
-### 加拿大總理卡尼：不會與美國達成劣質協議
-
-*2026-12-16 03:27｜洪啓原*
-
-（中央社華盛頓15日綜合外電報導）加拿大總理卡尼今天表示，他不會與美國簽署一項僅僅旨在保護美國汽車產業的貿易協議。
-
-路透社報導，卡尼（Mark Carney）在佛羅里達州舉行的20國集團（G20）峰會中告訴記者：「我們不會為了避免美國汽車產業面臨更糟的結果，就簽署一項劣質協議。」
-
-美國總統川普（Donald Trump）曾表示，若美加未能達成協議，他打算自明年元旦起將加拿大輸美汽車及零組件關稅調高至50%。本田汽車（Honda Motor）警告說，此舉對汽車產業將是一場「災難」。
-
-美國貿易代表葛里爾（Jamieson Greer）表示，川普仍對美加達成協議持開放態度。
-
-葛里爾接受彭博電視（Bloomberg Television）採訪時說：「只要能跨越汽車、鋼鐵和鋁材方面的一些障礙，隨時都有可能達成協議。」
-
-汽車製造商正緊盯美國、墨西哥與加拿大之間的談判，盼能延續這項行之有年的「美墨加協定」（USMCA）。美墨加的汽車產業緊密交織，若調高關稅恐怕推升成本，甚至對本田等車廠未來設廠選址造成影響。（編譯： 洪啓原 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美墨加協定、葛里爾、卡尼、華盛頓、川普、加拿大、20國集團
-
-
----
-### 川普G20峰會談AI稱拒絕全球監管　擬與習近平商議潛在護欄
-
-*2026-12-16 02:41｜洪啓原*
-
-（中央社邁阿密15日綜合外電報導）20國集團（G20）峰會領袖設法應付人工智慧（AI）技術迅速發展帶來的潛在危害之際，美國總統川普今天稱拒絕任何建立「全球主義體制」監管AI的企圖，但表示將與中國國家主席習近平商議潛在AI防護措施。
-
-綜合法新社與路透社報導，川普（Donald Trump）在峰會中開啟AI與能源議題的討論時告訴各國領袖：「美國完全拒絕任何建立全球主義體制，以限制或過度監管『超級智慧』（SI）的企圖。」
-
-他表示，美國將與習近平及其他世界領袖商議潛在AI防護措施。「我將與習主席商討此事，因為我們兩國在這個領域遙遙領先，我們想看看是否有必要設立『護欄』」。
-
-美中是全球領先的AI強權，兩國正爭相開發日益精密的技術。川普與習近平2026年來已會晤3次，但針對如何治理AI幾乎未達成任何共識。川普表示美中可攜手合作監管AI，也可以各自採取行動。
-
-川普傾向對他稱為「超級智慧」的AI採取輕度監管。不過他的立場與G20其他經濟體領袖及一般民眾的疑慮產生衝突，外界憂心AI技術發展速度已超過人類能掌控的範圍。
-
-川普今天告訴G20領袖：「我們可以各自採取行動，也可以團體行動。或者我們能和一、兩個真正具備領導地位的國家合作。」
-
-英國首相柏南（Andy Burnham）昨天表示，倫敦當局把制定全球AI規則視為當務之急；英國預計明年接任G20輪值主席國。
-
-柏南示警說，全球「可能再過幾週」就會發生AI引發的危險事故。
-
-其他領袖也附和柏南的看法，巴西總統魯拉（Luiz Inacio Lula da Silva）警告說，目前缺乏監管的現狀簡直是「災難的溫床」。
-
-法國總統馬克宏（Emmanuel Macron）指出，擁有「值得我們信賴的安全AI」至關重要，這需要建立國際監管標準。
-
-柏南稍早坦言，要使川普同意設立任何防護機制「絕對是一大挑戰」。（編譯： 洪啓原 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：柏南、人工智慧、魯拉、邁阿密、習近平、馬克宏、川普、中國、G20峰會、20國集團
-
-
----
-### 俄烏大規模換俘首日　雙方各釋500名戰俘
-
-*2026-12-16 02:35｜張曉雯*
-
-（中央社基輔15日綜合外電報導）俄羅斯與烏克蘭表示，兩國今天共交換了1000名戰俘，這是美國居中斡旋的換俘行動第一階段，預計將是這場持續近5年衝突以來規模最大的換俘。
-
-路透社報導，俄羅斯國防部表示，阿拉伯聯合大公國與美國均在這次換俘行動中扮演斡旋角色，雙方各自交換了500名戰俘。
-
-這次換俘是美國斡旋俄烏和平談判以來，取得的少數具體成果之一。雙方也已同意在即將到來的耶誕節停火，儘管美國總統川普力促結束戰爭，俄烏在領土等關鍵議題上仍存在重大歧見。
-
-川普11日表示，本週俄烏雙方將各自交換約1702名戰俘；這些換俘行動進行之際，他正在邁阿密接待20國集團（G20）主要經濟體領袖。
-
-俄羅斯國家通訊社塔斯社（TASS）報導，俄羅斯人權專員蘭特拉托娃（Yana Lantratova）表示，換俘最終人數將於明天，也就是換俘行動第2天公布。蘭特拉托娃還表示，莫斯科也正規畫更多換俘行動。
-
-烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）在社群媒體發文指出，今天獲釋返國的烏克蘭戰俘中，有些人自2022年俄羅斯發動全面入侵以來便一直遭到監禁。
-
-他的幕僚長布達諾夫（Kyrylo Budanov）表示，最年輕的戰俘為27歲，最年長的為62歲。
-
-一長排的遊覽車載著戰俘抵達，許多人紛紛向圍觀民眾揮手。部分戰俘走下車、踏入寒冷的夜色中時，身上披著烏克蘭國旗。現場還有一名神父向他們灑聖水。
-
-50歲的戰俘塞梅紐克（Andrii Semenyuk）淚流滿面地說：「我以為這永遠不會發生。」他表示，拘押他的俄方人員曾欺凌他，讓他以為自己會被送回戰場。
-
-澤倫斯基也對美國斡旋的3項臨時停火計畫表示歡迎，停火期間涵蓋西方耶誕節、新年與明年1月初的東正教耶誕節。（編譯： 張曉雯 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：澤倫斯基、美國、塔斯社、烏克蘭、俄羅斯、俄烏戰爭、阿拉伯聯合大公國、川普、20國集團
 
 
 ---
@@ -884,7 +860,7 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -892,9 +868,9 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：長照3.0、衛福部、卓榮泰、沈伯洋、行政院會、立法院、教育部、少子女化
 
@@ -972,6 +948,172 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 
 ---
+### 金融時報：輝達售亞馬遜AI晶片　給予最長一年付款期
+
+*2026-12-16 03:41｜張曉雯*
+
+（中央社舊金山15日綜合外電報導）英國「金融時報」（Financial Times）今天引述多名知情人士說法報導，輝達（Nvidia）給予亞馬遜（Amazon）最長一年時間，支付價值數百億美元的人工智慧（AI）晶片貨款。
+
+報導指出，輝達今年稍早與亞馬遜簽署合約，給予亞馬遜364天的付款期限，以支付輝達最先進繪圖處理器（GPU）的交付款項。金融時報還報導，在另一筆交易中，Meta獲得90天的付款期限來支付輝達的晶片款項。
+
+路透社無法立即證實這篇報導。輝達、亞馬遜與Meta未立即回應非上班時間提出的置評請求。
+
+這些交易達成之際，投資人正更密切關注科技巨擘將如何支應不斷膨脹的AI支出。路透社分析倫敦證券交易所集團（LSEG）彙整的市場共識預估後指出，到了2027年，微軟（Microsoft）、Alphabet、亞馬遜、Meta與甲骨文（Oracle）的合計資本支出，預計將超過他們創造的自由現金流。
+
+從2025年到2027年，這些公司的資本支出預計將增加約5340億美元，超過營運現金流約3400億美元的增幅。投資人擔憂，在支出持續攀升的同時，AI帶來的現金收入可能枯竭。
+
+輝達的季度申報文件指出，客戶通常在交貨不久後付款。然而，自今年7月以來，申報文件指出，為了協助興建大型資料中心，輝達已向部分投資等級客戶提供90天到一年的付款期限，未來也可能再度提供。
+
+金融時報表示，這些合約仍允許輝達將相關銷售列為2026曆年的營收，並補充指出，從1月底到10月底，輝達的應收帳款增加逾一倍，應收帳款週轉天數則從51天增至64天。
+
+應收帳款週轉天數是用來衡量一家公司在完成銷售後，平均需要多久時間才能收回款項。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：倫敦證券交易所集團、人工智慧、AI晶片、微軟、輝達、金融時報、亞馬遜、Meta
+
+
+---
+### 加拿大總理卡尼：不會與美國達成劣質協議
+
+*2026-12-16 03:27｜洪啓原*
+
+（中央社華盛頓15日綜合外電報導）加拿大總理卡尼今天表示，他不會與美國簽署一項僅僅旨在保護美國汽車產業的貿易協議。
+
+路透社報導，卡尼（Mark Carney）在佛羅里達州舉行的20國集團（G20）峰會中告訴記者：「我們不會為了避免美國汽車產業面臨更糟的結果，就簽署一項劣質協議。」
+
+美國總統川普（Donald Trump）曾表示，若美加未能達成協議，他打算自明年元旦起將加拿大輸美汽車及零組件關稅調高至50%。本田汽車（Honda Motor）警告說，此舉對汽車產業將是一場「災難」。
+
+美國貿易代表葛里爾（Jamieson Greer）表示，川普仍對美加達成協議持開放態度。
+
+葛里爾接受彭博電視（Bloomberg Television）採訪時說：「只要能跨越汽車、鋼鐵和鋁材方面的一些障礙，隨時都有可能達成協議。」
+
+汽車製造商正緊盯美國、墨西哥與加拿大之間的談判，盼能延續這項行之有年的「美墨加協定」（USMCA）。美墨加的汽車產業緊密交織，若調高關稅恐怕推升成本，甚至對本田等車廠未來設廠選址造成影響。（編譯： 洪啓原 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美墨加協定、葛里爾、卡尼、華盛頓、川普、加拿大、20國集團
+
+
+---
+### 川普G20峰會談AI稱拒絕全球監管　擬與習近平商議潛在護欄
+
+*2026-12-16 02:41｜洪啓原*
+
+（中央社邁阿密15日綜合外電報導）20國集團（G20）峰會領袖設法應付人工智慧（AI）技術迅速發展帶來的潛在危害之際，美國總統川普今天稱拒絕任何建立「全球主義體制」監管AI的企圖，但表示將與中國國家主席習近平商議潛在AI防護措施。
+
+綜合法新社與路透社報導，川普（Donald Trump）在峰會中開啟AI與能源議題的討論時告訴各國領袖：「美國完全拒絕任何建立全球主義體制，以限制或過度監管『超級智慧』（SI）的企圖。」
+
+他表示，美國將與習近平及其他世界領袖商議潛在AI防護措施。「我將與習主席商討此事，因為我們兩國在這個領域遙遙領先，我們想看看是否有必要設立『護欄』」。
+
+美中是全球領先的AI強權，兩國正爭相開發日益精密的技術。川普與習近平2026年來已會晤3次，但針對如何治理AI幾乎未達成任何共識。川普表示美中可攜手合作監管AI，也可以各自採取行動。
+
+川普傾向對他稱為「超級智慧」的AI採取輕度監管。不過他的立場與G20其他經濟體領袖及一般民眾的疑慮產生衝突，外界憂心AI技術發展速度已超過人類能掌控的範圍。
+
+川普今天告訴G20領袖：「我們可以各自採取行動，也可以團體行動。或者我們能和一、兩個真正具備領導地位的國家合作。」
+
+英國首相柏南（Andy Burnham）昨天表示，倫敦當局把制定全球AI規則視為當務之急；英國預計明年接任G20輪值主席國。
+
+柏南示警說，全球「可能再過幾週」就會發生AI引發的危險事故。
+
+其他領袖也附和柏南的看法，巴西總統魯拉（Luiz Inacio Lula da Silva）警告說，目前缺乏監管的現狀簡直是「災難的溫床」。
+
+法國總統馬克宏（Emmanuel Macron）指出，擁有「值得我們信賴的安全AI」至關重要，這需要建立國際監管標準。
+
+柏南稍早坦言，要使川普同意設立任何防護機制「絕對是一大挑戰」。（編譯： 洪啓原 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：柏南、人工智慧、魯拉、邁阿密、習近平、馬克宏、川普、中國、G20峰會、20國集團
+
+
+---
+### 俄烏大規模換俘首日　雙方各釋500名戰俘
+
+*2026-12-16 02:35｜張曉雯*
+
+（中央社基輔15日綜合外電報導）俄羅斯與烏克蘭表示，兩國今天共交換了1000名戰俘，這是美國居中斡旋的換俘行動第一階段，預計將是這場持續近5年衝突以來規模最大的換俘。
+
+路透社報導，俄羅斯國防部表示，阿拉伯聯合大公國與美國均在這次換俘行動中扮演斡旋角色，雙方各自交換了500名戰俘。
+
+這次換俘是美國斡旋俄烏和平談判以來，取得的少數具體成果之一。雙方也已同意在即將到來的耶誕節停火，儘管美國總統川普力促結束戰爭，俄烏在領土等關鍵議題上仍存在重大歧見。
+
+川普11日表示，本週俄烏雙方將各自交換約1702名戰俘；這些換俘行動進行之際，他正在邁阿密接待20國集團（G20）主要經濟體領袖。
+
+俄羅斯國家通訊社塔斯社（TASS）報導，俄羅斯人權專員蘭特拉托娃（Yana Lantratova）表示，換俘最終人數將於明天，也就是換俘行動第2天公布。蘭特拉托娃還表示，莫斯科也正規畫更多換俘行動。
+
+烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）在社群媒體發文指出，今天獲釋返國的烏克蘭戰俘中，有些人自2022年俄羅斯發動全面入侵以來便一直遭到監禁。
+
+他的幕僚長布達諾夫（Kyrylo Budanov）表示，最年輕的戰俘為27歲，最年長的為62歲。
+
+一長排的遊覽車載著戰俘抵達，許多人紛紛向圍觀民眾揮手。部分戰俘走下車、踏入寒冷的夜色中時，身上披著烏克蘭國旗。現場還有一名神父向他們灑聖水。
+
+50歲的戰俘塞梅紐克（Andrii Semenyuk）淚流滿面地說：「我以為這永遠不會發生。」他表示，拘押他的俄方人員曾欺凌他，讓他以為自己會被送回戰場。
+
+澤倫斯基也對美國斡旋的3項臨時停火計畫表示歡迎，停火期間涵蓋西方耶誕節、新年與明年1月初的東正教耶誕節。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：澤倫斯基、美國、塔斯社、烏克蘭、俄羅斯、俄烏戰爭、阿拉伯聯合大公國、川普、20國集團
+
+
+---
 ### 土耳其移除俄防空系統　川普：很快將獲得F-35戰機
 
 *2026-12-16 00:54｜張曉雯*
@@ -1011,48 +1153,6 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國國會、以色列、美國有線電視新聞網、艾爾段、尼坦雅胡、川普、土耳其、F-35戰機、20國集團
-
-
----
-### 國際刑事法院獲沙卡洛夫獎　歐洲議會重申捍衛法治
-
-*2026-12-15 22:44｜吳柏緯*
-
-（中央社記者 吳柏緯 布魯塞爾15日專電）歐洲議會今天將「沙卡洛夫獎」頒給國際刑事法院（ICC），表彰其在國際司法事務的貢獻。歐洲議會也關切ICC相關人員持續受到威脅與制裁的情形，呼籲制定歐洲戰略以維護法治、避免脅迫。
-
-沙卡洛夫獎（Sakharov Prize for Freedom of Thought）以蘇聯異議人士沙卡洛夫（Andrei Sakharov）命名，是由歐洲議會設立的重要人權獎項，旨在表彰為捍衛人權、思想自由、民主法治而努力的個人或組織。
-
-今年的頒獎典禮於15日中午在史特拉斯堡舉行，獲獎者為位在荷蘭海牙的國際刑事法院。在獲獎之前，美國於10月初對國際刑事法院實施制裁。
-
-歐洲議會議長梅特索拉（Roberta Metsola）在頒獎典禮上表示，透過這個獎項，歐洲議會重申對國際法與法治的長期承諾，將持續致力於加強對國際司法體系的保護，並共同為歐盟賴以建立的原則發聲。
-
-國際刑事法院第一副院長艾塔拉（Rosario Salvatore Aitala）向歐洲議會發表演說時表示，要將這個獎項獻給遭受人為惡行侵害的受害者以及公民社會組織，沒有他們，就不會有國際刑事法院。
-
-他說，當權者或許會藉由屠殺、監禁、迫害等方式讓無辜的人噤聲、抹去他們的名字，但唯有當所有旁觀者都選擇視而不見時，當權者才算取得最後的勝利。今天，歐洲議會發出強而有力的聲音，打破了這份沉默。
-
-艾塔拉並呼籲歐盟提供有效的法律與監管保護，將美國針對國際刑事法院的制裁納入歐盟「阻斷機制」的適用範圍。
-
-歐洲議會議員多次關切國際刑事法院相關人員所面臨的威脅與制裁，認為這些行動是對國際司法體系的嚴重攻擊。
-
-在今年11月的全體會議期間，歐洲議會表示需要制定一項歐洲戰略，以支持國際司法和問責機制。歐洲議會議員強調國際司法在維護法治、確保罪行得到追究以及保護全球受害者方面發揮著至關重要的作用，國際司法也是歐洲戰略自主的支柱之一。（編輯：陳承功）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：梅特索拉、歐洲議會、國際刑事法院、美國
 
 
 ---
@@ -1212,7 +1312,7 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1220,9 +1320,9 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：日本經濟團體聯合會、日中經濟協會、招募、中日關係、何立峰、高市早苗、中國
 
@@ -1330,7 +1430,7 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1338,9 +1438,9 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：盧山、台北市政府、雙城論壇、台灣基進、中華統一促進黨、上海市
 
@@ -1366,7 +1466,7 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1374,9 +1474,9 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：深度求索、人工智慧、華為、輝達
 
@@ -1406,7 +1506,7 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1414,9 +1514,9 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：社會消費品零售總額、中國汽車、中國國家統計局
 
@@ -1536,7 +1636,7 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -1544,9 +1644,9 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國期中選舉、AI科技、美元、凱基銀行、美國聯準會、升息、升值、人民幣
 
@@ -1570,7 +1670,7 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1578,9 +1678,9 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：科學園區、經濟部、外籍移工、台糖
 
@@ -1620,7 +1720,7 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1658,9 +1758,9 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：河川、世界先進、水利署
 
@@ -1692,7 +1792,7 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1700,9 +1800,9 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：哥本哈根基礎建設基金、淨零台灣、減碳、離岸風電、綠電、經濟部、沃旭能源
 
@@ -1726,52 +1826,6 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：鴻海、綠電、人工智慧
-
-
----
-### 台灣智慧國家方案　吳誠文：10年擬編列3000億預算
-
-*2026-12-15 20:46｜更新：2026-12-15 21:57｜趙敏雅*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1248x900_wmky_0_C20261215000190.jpg&q=75" alt="行政院政委兼國科會主委吳誠文（右）15日說明「台灣智慧國家行動方案」細節，國科會科技辦公室執行秘書呂佩融（左）一同出席。中央社記者趙敏雅攝 115年12月15日"></div><p align="center"><em>行政院政委兼國科會主委吳誠文（右）15日說明「台灣智慧國家行動方案」細節，國科會科技辦公室執行秘書呂佩融（左）一同出席。中央社記者趙敏雅攝 115年12月15日</em></p>
-
-（中央社記者 趙敏雅 台北15日電）行政院政委兼國科會主委吳誠文今天表示，政府推動「台灣智慧國家行動方案」，未來10年透過公私協力，帶動1000億美元（約新台幣3.3兆元）投資，建置至少2GW的算力基礎建設；其中，政府投入約10%資金，10年約新台幣3000億元，規劃自民國117年起，每年編列約300億元預算。
-
-總統賴清德11日宣布推出「台灣智慧國家行動方案」，以建構主權AI基礎建設、強化核心關鍵技術及促進產業轉型升級等3大支柱，將台灣的科技製造優勢，進一步延伸到關鍵技術與智慧系統的開發，讓台灣成為全球創新應用的重要樞紐。
-
-吳誠文今天向媒體說明，近期全球對人工智慧（AI）進展有很大疑慮，但台灣對AI發展深具信心，因為人類對AI的需求尚未被滿足。他認為，近兩年AI發展衝得確實有點快，但「AI不是現在就泡沫化」，科技產業看見機會難得，不斷投資，現階段只是稍微調整成長步調。
-
-吳誠文表示，台灣要把握AI發展契機，目前半導體產業已率先受惠，未來希望將AI應用擴及傳統產業及服務業，包括金融、醫療、交通、住宿餐飲等領域，運用科技產業優勢帶動其他產業轉型升級，打造全民智慧生活圈，讓各行各業及民眾都能享受到AI帶來的好處。
-
-吳誠文指出，「台灣智慧國家行動方案」由國科會規劃，並協調國發會、經濟部及數發部等相關部會共同研擬，方案預算屬額外加碼，以目前政府財政狀況來看，在可負擔範圍內；「台灣要加深領先優勢，把競爭對手愈拋愈遠」。
-
-根據方案規劃，未來10年內透過公私協力，帶動1000億美元投資，建構至少2GW規模的先進算力基礎設施，同步也要發展主權AI模型、資料治理機制及應用開發平台。
-
-在投資與營運模式方面，政府規劃投入約10%資金，優先支持國內學術研究、關鍵技術研發及公共服務所需的算力與基礎設施，並透過公共投資及內需市場建立發揮引導作用，吸引民間及國際資金投入至少90%的整體投資規模，滿足公私部門商業營運的需求。
-
-吳誠文說明，政府預計投入約10%資金，約新台幣3000億元，規劃自117年起，每年編列約300億元預算；政府不會與民爭利，主要是在協助研發、補助，也創造內需市場。
-
-他舉例，旅宿餐飲要導入AI，中國相關服務或設備價格可能較低，業者可能因此轉向淘寶購買；政府希望通過補助與相關措施，鼓勵與引導業者採用台灣開發的解決方案。
-
-吳誠文透露，已跟投資算力與相關設備的幾大業者討論過，業者會願意投資，主要是認為投資算力至少能有10倍收益。（編輯：張良知）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
@@ -1780,11 +1834,11 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：人工智慧、吳誠文、賴清德、國科會
+標籤：鴻海、綠電、人工智慧
 
 
 ---
@@ -1814,7 +1868,7 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -1822,9 +1876,9 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：黃國偉、投信、兆豐國際投顧、台股、ETF
 
@@ -1846,7 +1900,7 @@ AI建設與利率不確定性籠罩市場 歐股收跌
 
 巴黎CAC 40指數下挫92.06點或1.12%，收8124.02點。（編譯：）1151216
 
-美聯準會官員估2027年將再次升息 因應高通膨
+AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 紐時擴大與Google合作 授權AI產品使用新聞內容
 
@@ -1860,7 +1914,7 @@ Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -1868,9 +1922,9 @@ Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、歐洲中央銀行、華爾街、法蘭克福、倫敦、英格蘭銀行、巴黎
 
@@ -1890,15 +1944,15 @@ Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：主動中信台灣收益、證交所
 
@@ -1931,71 +1985,3 @@ Siliconware Precision Malaysia Sdn. Bhd.是日月光投控旗下子公司矽品�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：矽品精密、日月光投控
-
-
----
-### AI投資疑慮加升息隱憂　亞股收低台韓股挫逾2%
-
-*2026-12-15 18:49｜張正芊*
-
-（中央社香港15日綜合外電報導）股市的人工智慧（AI）題材近幾個月來籠罩的可靠性疑慮再度浮現，加上投資人預期可能還有更多升息行動，對投資構成壓力，亞洲股市今天跟隨昨晚美國股市行情走跌。
-
-法新社報導，科技股昨天賣壓暫歇後，今天再度成為投資人脫手目標，因對於業者獲利能力及興建資料中心等關鍵基礎設施的融資成本攀升感到擔憂。
-
-市場觀察家另指出，即將上任的美國新一屆國會在民主黨主導下，可能對AI加強監管。這或許可說明，為何興建資料中心及提供AI算力的美國科技業巨擘甲骨文（Oracle）公布的營收優於預期，卻未能支撐股市。
-
-此外，美國通貨膨脹率仍遠高於美國聯邦準備理事會（Fed）的2%目標，聯準會上週已採取今年來第2度升息，並暗示明年至少還會再升息2次。
-
-幾名聯準會官員此後也表明將繼續推動升息。這令投資人擔心利率走揚恐持續更久，造成企業貸款投資時面臨更高成本。
-
-AI題材投資重要指標首爾和台北股市今天收盤皆挫低逾2%，東京股市收跌0.8%，香港股市挫跌0.9%，上海股市收低0.1%，雪梨、新加坡、曼谷和雅加達股市也收跌。（編譯： 張正芊 ）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：甲骨文、美國聯邦準備理事會、人工智慧、首爾
-
-
----
-### 今國光遭列注意股　自結11月每股盈餘0.07元
-
-*2026-12-15 18:28｜趙敏雅*
-
-（中央社記者 趙敏雅 台北15日電）光學元件廠今國光昨天遭證交所列入注意股，原因為最近6個營業日累積收盤價跌幅達33.06%。今國光今天公告，自結11月歸屬母公司業主淨利新台幣1299萬元，年減63%，每股盈餘0.07元。
-
-今國光表示，11月集團合併營收為3.64億元，年減11%，主要是部分客戶調整庫存所致。
-
-今國光第3季合併營收近17.50億元，年增93%，歸屬母公司業主淨利1.84億元，年增175%，單季每股盈餘1.02元，與11月單月獲利表現明顯不同。
-
-今國光董事長陳慶棋於11月下旬法說會上表示，2027年紅外熱成像鏡頭需求有望持續成長，也持續耕耘車載、AR（擴增實境）眼鏡等領域，CPO（共同封裝光學）業務預計2028年逐步發酵，後市營運動能正向。（編輯：林淑媛）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：陳慶棋、今國光

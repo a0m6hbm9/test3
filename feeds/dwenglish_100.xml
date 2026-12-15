@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T19:52:00+00:00</updated>
+  <updated>2026-12-15T22:06:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Germany: Success of AfD puts democracy to the test]]></title>
+    <updated>2026-12-15T22:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.]]></summary>
+    <category term="World"/>
+    <published>2026-12-15T22:06:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Israel's new PM Eisenkot stirs hopes, reservations across the region]]></title>
@@ -218,17 +229,6 @@
     <summary><![CDATA[Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.]]></summary>
     <category term="News"/>
     <published>2026-12-15T09:11:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[India and US sign interim trade deal, eye $500 billion target by 2030]]></title>
-    <updated>2026-12-15T06:46:00+00:00</updated>
-    <content type="html"><![CDATA[<p>India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.]]></summary>
-    <category term="News"/>
-    <published>2026-12-15T06:46:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf</id>

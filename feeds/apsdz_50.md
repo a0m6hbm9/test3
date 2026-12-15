@@ -30,7 +30,7 @@
 
 *2026-12-10*
 
-<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/6097b8ad0421fa3ac4cb3ffca61c7b96.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&q=75"></div>
 
 1960年12月11日示威游行：对殖民者荒谬论调的有力回击
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T21:19:44+00:00</updated>
+  <updated>2026-12-15T22:25:41+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,74 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/planes-clip-tails-new-york-jfk-airport-on-ground/107504658</id>
+    <title><![CDATA[Two planes clip tails on the ground at New York Airport]]></title>
+    <updated>2026-12-15T22:25:41+00:00</updated>
+    <content type="html"><![CDATA[<p>The Federal Aviation Authority is investigating if misty and rainy weather was a factor.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/planes-clip-tails-new-york-jfk-airport-on-ground/107504658"/>
+    <summary><![CDATA[The Federal Aviation Authority is investigating if misty and rainy weather was a factor.]]></summary>
+    <category term="Air Incidents"/>
+    <published>2026-12-15T22:25:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/vic-protesters-block-west-gate-bridge/107504968</id>
+    <title><![CDATA[Pro-Palestinian protesters block exit ramp of Melbourne's West Gate]]></title>
+    <updated>2026-12-15T22:13:23+00:00</updated>
+    <content type="html"><![CDATA[<p>One person glued themselves to the roof of a truck which blocked the Montague Street exit ramp, leading to delays and detours for commuters.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/vic-protesters-block-west-gate-bridge/107504968"/>
+    <summary><![CDATA[One person glued themselves to the roof of a truck which blocked the Montague Street exit ramp, leading to delays and detours for commuters.]]></summary>
+    <category term="Protests and Demonstrations"/>
+    <published>2026-12-15T22:13:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/ice-officer-charged-with-murder-in-the-death-of-alex-pretti/107504848</id>
+    <title><![CDATA[ICE officer charged with second-degree murder over death of Alex Pretti]]></title>
+    <updated>2026-12-15T22:12:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Prosecutors allege the officers shot the intensive care nurse eight times in a five-second span while he was restrained by at least two other officers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/ice-officer-charged-with-murder-in-the-death-of-alex-pretti/107504848"/>
+    <summary><![CDATA[Prosecutors allege the officers shot the intensive care nurse eight times in a five-second span while he was restrained by at least two other officers.]]></summary>
+    <category term="Immigration"/>
+    <category term="Crime"/>
+    <category term="Law, Crime and Justice"/>
+    <published>2026-12-15T22:12:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/ndis-pricing-model-shock-unregistered-disability-providers-wa/107502048</id>
+    <title><![CDATA[Care service fears closure after NDIS price reductions]]></title>
+    <updated>2026-12-15T21:55:50+00:00</updated>
+    <author>
+      <name>Ruby Littler</name>
+    </author>
+    <content type="html"><![CDATA[<p>Disability service providers fear an NDIS pricing model set to roll out on January 1 will result in the closure of businesses and less personalised care for clients.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/ndis-pricing-model-shock-unregistered-disability-providers-wa/107502048"/>
+    <summary><![CDATA[Disability service providers fear an NDIS pricing model set to roll out on January 1 will result in the closure of businesses and less personalised care for clients.]]></summary>
+    <category term="Disability Access"/>
+    <category term="Disabilities"/>
+    <published>2026-12-15T21:55:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/last-pacific-highway-bypass-opens-coffs-harbour/107498588</id>
+    <title><![CDATA[No traffic lights between Victoria and Queensland with bypass set to open]]></title>
+    <updated>2026-12-15T21:54:20+00:00</updated>
+    <author>
+      <name>Samuel O'Brien, Claire Simmonds, and Nakita Jager</name>
+    </author>
+    <content type="html"><![CDATA[<p>The completion of a $2.2 billion project makes Coffs Harbour the final place between Brisbane and Melbourne to be bypassed by a major highway.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/last-pacific-highway-bypass-opens-coffs-harbour/107498588"/>
+    <summary><![CDATA[The completion of a $2.2 billion project makes Coffs Harbour the final place between Brisbane and Melbourne to be bypassed by a major highway.]]></summary>
+    <category term="Roads"/>
+    <category term="Infrastructure"/>
+    <category term="Road Trips"/>
+    <published>2026-12-15T21:54:20+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536</id>
-    <title><![CDATA[Calls for more clarity on data centres after WA government releases new guidance]]></title>
+    <title><![CDATA[Calls for more clarity on data centres as WA government releases new guidance]]></title>
     <updated>2026-12-15T21:19:44+00:00</updated>
     <author>
       <name>Keane Bourke</name>
@@ -46,7 +112,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/nt-government-rejects-national-commissioner-child-protection-sub/107501452</id>
-    <title><![CDATA[NT government accused of cherrypicking advice on child protection laws]]></title>
+    <title><![CDATA[NT accused of being 'frightened' of 'genuine dialogue' on child protection]]></title>
     <updated>2026-12-15T20:52:29+00:00</updated>
     <author>
       <name>Roxanne Fitzgerald</name>
@@ -62,15 +128,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048</id>
-    <title><![CDATA[Parts of SA continue to sizzle in severe heatwave]]></title>
+    <title><![CDATA[More people with heat-related illness in SA hospitals]]></title>
     <updated>2026-12-15T20:32:17+00:00</updated>
     <author>
       <name>Natarsha Kallios</name>
     </author>
-    <content type="html"><![CDATA[<p>Most of the northern parts of South Australia continue to swelter through a severe heatwave, as authorities remind residents about health risks when overnight temperatures remain elevated.
+    <content type="html"><![CDATA[<p>South Australian hospitals has seen almost doubled the number of patients struck down by heat in recent weeks as parts of the state continues to swelter through a severe heatwave.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048"/>
-    <summary><![CDATA[Most of the northern parts of South Australia continue to swelter through a severe heatwave, as authorities remind residents about health risks when overnight temperatures remain elevated.]]></summary>
+    <summary><![CDATA[South Australian hospitals has seen almost doubled the number of patients struck down by heat in recent weeks as parts of the state continues to swelter through a severe heatwave.]]></summary>
     <category term="Heatwaves"/>
     <category term="Weather"/>
     <published>2026-12-15T20:32:17+00:00</published>
@@ -108,15 +174,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198</id>
-    <title><![CDATA[Live: PM to discuss cyber attacks at national cabinet meeting]]></title>
+    <title><![CDATA[Live: US will introduce AI guardrails if China does, Trump says]]></title>
     <updated>2026-12-15T20:06:44+00:00</updated>
     <author>
       <name>Joshua Boscaini</name>
     </author>
-    <content type="html"><![CDATA[<p>Anthony Albanese will convene a national cabinet meeting next week to discuss artificial intelligence and cyber attacks. Follow live.
+    <content type="html"><![CDATA[<p>Donald Trump tells the G20 ahead of a dinner with Xi Jinping that if China implements AI guardrails, the US will as well. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198"/>
-    <summary><![CDATA[Anthony Albanese will convene a national cabinet meeting next week to discuss artificial intelligence and cyber attacks. Follow live.]]></summary>
+    <summary><![CDATA[Donald Trump tells the G20 ahead of a dinner with Xi Jinping that if China implements AI guardrails, the US will as well. Follow live.]]></summary>
     <category term="Government and Politics"/>
     <category term="Federal Government"/>
     <category term="Parliament"/>
@@ -141,7 +207,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/act-portable-long-service-leave-scheme-expanded/107500954</id>
-    <title><![CDATA[ACT leave scheme to include hospitality, accommodation and beauty workers]]></title>
+    <title><![CDATA[ACT government rejects 'cruel Christmas present', moves to expand leave scheme]]></title>
     <updated>2026-12-15T19:40:44+00:00</updated>
     <author>
       <name>Charlie Gore</name>
@@ -241,7 +307,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376</id>
-    <title><![CDATA['Disgusting' dog food ad tops 2026 complaints list]]></title>
+    <title><![CDATA[Lyka and Dettol ads top complaints list for 2026]]></title>
     <updated>2026-12-15T19:23:17+00:00</updated>
     <author>
       <name>Liana Walker</name>
@@ -258,7 +324,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974</id>
-    <title><![CDATA[SA businesses hunt savings with 'cheaper serviettes' and offshoring]]></title>
+    <title><![CDATA['Handwashing videos' example of red tape burden, publican says]]></title>
     <updated>2026-12-15T19:08:54+00:00</updated>
     <author>
       <name>Leah MacLennan</name>
@@ -293,7 +359,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/bom-adds-temperature-scale-for-tas-marine-warming-forecast/107503570</id>
-    <title><![CDATA[Tasmania's ocean heat forecast outgrows BOM scale]]></title>
+    <title><![CDATA[Tasmania's ocean heat forecast outgrows BOM's colour scale]]></title>
     <updated>2026-12-15T18:30:42+00:00</updated>
     <author>
       <name>Monty Jacka</name>
@@ -325,78 +391,5 @@
     <category term="Fiction"/>
     <category term="Non Fiction"/>
     <published>2026-12-15T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876</id>
-    <title><![CDATA[Quiz: Can you conquer our trip around the world?]]></title>
-    <updated>2026-12-15T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876"/>
-    <summary><![CDATA[The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?]]></summary>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-15T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/health/2026-12-16/toddler-milk-formula-advertising/107469896</id>
-    <title><![CDATA[Confusing marketing makes toddler milk seem essential, experts say]]></title>
-    <updated>2026-12-15T18:30:00+00:00</updated>
-    <author>
-      <name>Lauren Roberts and Ellen Phiddian</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australian parents struggle to tell the difference between advertising for baby formula and toddler milk, study suggests.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/health/2026-12-16/toddler-milk-formula-advertising/107469896"/>
-    <summary><![CDATA[Australian parents struggle to tell the difference between advertising for baby formula and toddler milk, study suggests.]]></summary>
-    <category term="Infant Health"/>
-    <category term="Diet and Nutrition"/>
-    <category term="Health"/>
-    <category term="Children's Health"/>
-    <published>2026-12-15T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282</id>
-    <title><![CDATA[Dune: Part Three doesn't know what to do with its women]]></title>
-    <updated>2026-12-15T18:30:00+00:00</updated>
-    <author>
-      <name>Silvi Vann-Wall</name>
-    </author>
-    <content type="html"><![CDATA[<p>The conclusion to Denis Villeneuve's Dune trilogy is bombastic, broad and beautiful but it can't compare to its predecessors.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282"/>
-    <summary><![CDATA[The conclusion to Denis Villeneuve's Dune trilogy is bombastic, broad and beautiful but it can't compare to its predecessors.]]></summary>
-    <category term="Movies"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-15T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/how-australians-travelled-domestically-and-internationally/107495650</id>
-    <title><![CDATA[Australians travelled more in 2026 despite airfare hikes]]></title>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <author>
-      <name>Zena Chamas</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australians travelled overseas in 2026 more than last year, despite airfare prices spiking across the board, according to the latest figures from the Australian Bureau of Statistics.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/how-australians-travelled-domestically-and-internationally/107495650"/>
-    <summary><![CDATA[Australians travelled overseas in 2026 more than last year, despite airfare prices spiking across the board, according to the latest figures from the Australian Bureau of Statistics.]]></summary>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-15T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/inside-the-failed-push-to-reform-national-gun-laws-after-bondi/107502472</id>
-    <title><![CDATA[Inside the failed push to reform national gun laws after Bondi]]></title>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <author>
-      <name>Tom Lowrey</name>
-    </author>
-    <content type="html"><![CDATA[<p>After the Bondi terror attack, the nation's leaders agreed to gun reforms. It quickly fell apart.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/inside-the-failed-push-to-reform-national-gun-laws-after-bondi/107502472"/>
-    <summary><![CDATA[After the Bondi terror attack, the nation's leaders agreed to gun reforms. It quickly fell apart.]]></summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-15T18:00:00+00:00</published>
   </entry>
 </feed>

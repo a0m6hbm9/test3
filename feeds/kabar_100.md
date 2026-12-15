@@ -584,45 +584,21 @@
 
 
 ---
-### 萨德尔·扎帕罗夫就中国地震表示哀悼
+### 吉尔吉斯斯坦总统萨德尔·扎帕罗夫向塞尔维亚总统表示哀悼
 
-*2026-12-15 08:24*
+*2026-12-14 13:45*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__KaVshIw.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
-
-据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯斯坦总统萨德尔·扎帕罗夫就破坏性地震造成大量人员伤亡，向中华人民共和国主席习近平致慰问电。
-
-（比什凯克，12月14日，卡巴尔通讯社）
-
-国家元首表示：“我怀着深切悲痛获悉甘肃省白银市会宁县发生地震造成人员遇难的消息。我谨代表吉尔吉斯共和国人民并以我个人名义，向遇难者亲属表示诚挚哀悼，分担他们的悲痛，并祝愿所有伤者早日康复。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__StKIFLb.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦总统萨德尔·扎帕罗夫向塞尔维亚总统表示哀悼
 
-扎帕罗夫总统向奥什和新波克罗夫卡事故遇难者家属表示哀悼
+据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯斯坦总统萨德尔·扎帕罗夫就塞尔维亚巴里奇市悲剧事件造成人员伤亡，向塞尔维亚共和国代总统亚历山大·丘皮奇致慰问电。
 
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫就印度客机失事向印度总理致慰问电
+（比什凯克，12月13日，卡巴尔通讯社）
 
+国家元首在慰问电中表示：“我怀着深切悲痛获悉2026年12月12日塞尔维亚共和国巴里奇市发生系列爆炸、造成人员伤亡的悲痛消息。我谨代表吉尔吉斯共和国人民并以我个人名义，向您及遇难者亲属表示诚挚哀悼，分担这一不可弥补损失带来的悲痛。”
 
----
-### 扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
-
-*2026-12-14 15:33*
-
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__YlWKx5q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
-
-扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
-
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月14日在卡拉-克钦热电厂建设奠基胶囊安放仪式上表示，2026年吉尔吉斯斯坦电力短缺达40亿千瓦时。
-
-（比什凯克，12月14日，卡巴尔通讯社）
-
-据他介绍，为弥补电力缺口，国家不得不从邻国购电。
-
-扎帕罗夫解释说：“但必须考虑，邻国也在发展：那里在建设新企业、人口增长、电力需求上升。它们冬季用电也达到峰值，给能源系统造成负荷。高峰时段它们不仅无法向我们供电，自己还在大城市实施限制。因此在我们电力需求特别高的时段，无法从邻国进口电力。因此能源部门不得不在用电高峰时段临时限制消费功率。”
-
-然而，他指出，靠进口电力和实施临时限制永远无法解决这个问题。
-
-国家元首强调：“因此我们竭尽全力并开展具体工作，消除短缺原因并增加额外发电。希望未来几年我们将从能源进口国转变为能源出口国，而且出口绿色能源。”
+吉尔吉斯斯坦选手出战塞尔维亚U23摔跤世锦赛
 
 
 ---
@@ -630,7 +606,7 @@
 
 *2026-12-11 13:35*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__42zx2fm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__42zx2fm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 卡瑟马利耶夫：欧亚经济联盟成员国海外务工公民数量减少6.3%
 
@@ -650,7 +626,7 @@
 
 *2026-12-10 07:29*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__anHMdRW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__anHMdRW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉总理阿德尔别克·卡瑟马利耶夫抵达莫斯科进行工作访问
 
@@ -668,7 +644,7 @@
 
 *2026-12-03 12:21*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月3日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会新闻处消息，12月2日，最高议会议长马尔伦·马马塔利耶夫在莫斯科会见了俄罗斯联邦总统弗拉基米尔·普京。集体安全条约组织（集安组织）成员国议会议长也参加了会见。
 
