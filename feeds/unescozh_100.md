@@ -2168,9 +2168,53 @@ UNESCO Office in Beijing
 
 *2026-03-07 22:53*
 
+UNESCO
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg" alt="Image 8: 主页"></div><p align="center"><em>Image 8: 主页</em></p>
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg" alt="Image 9: 主页"></div><p align="center"><em>Image 9: 主页</em></p>
+
+* 会员国门户
+
+中文
+
+* 我们是谁
+
+* 我们的工作
+
+* 资源
+
+* 新闻
+
+搜索
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-03/story_womens-day_ai.png.webp?w=800&ssl=1&quality=75" alt="Image 29: story_womens-day"></div><p align="center"><em>Image 29: story_womens-day</em></p>
+
+© UNESCO - Ai movement (C2C) - Fondation OCP
+
+故事
+
+在非洲各地，女性正在重塑技术的未来。她们不仅创办企业，更致力于设计解决方案，应对这片大陆最紧迫的挑战。国际妇女日彰显着权利、正义、行动的重要性，这些故事也提醒我们：创新领域的平等须全年持续践行。
+
+7 March 2026
+
 从司法系统中的人工智能应用，到塑造公共舆论的数字平台，技术系统正日益影响着人们获取权利与正义的途径。然而，这些领域的女性创业者仍面临重重障碍——包括资金有限、专利相关指导不足，以及数字技能缺口。
 
 通过"非洲妇女参与技术和人工智能"（AWITAI）倡议，联合国教科文组织正为女性提供培训、指导与资助，支持她们突破壁垒，参与日新月异的科技世界。
+
+* © UNESCO - Ai movement (C2C) - Fondation OCP * © UNESCO - Ai movement (C2C) - Fondation OCP * © UNESCO - Ai movement (C2C) - Fondation OCP * © UNESCO - Ai movement (C2C) - Fondation OCP
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-03/awitaiactivities-24.jpg.webp?w=800&ssl=1&quality=75" alt="Image 30: txt-media_womens-day_awitai"></div><p align="center"><em>Image 30: txt-media_womens-day_awitai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-03/awitaiactivities-21.jpg.webp?w=800&ssl=1&quality=75" alt="Image 31: txt-media_womens-day_awitai"></div><p align="center"><em>Image 31: txt-media_womens-day_awitai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-03/IMG-20250625-WA0011.jpg.webp?w=800&ssl=1&quality=75" alt="Image 32: txt-media_womens-day_awitai"></div><p align="center"><em>Image 32: txt-media_womens-day_awitai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-03/DSC03859.jpg.webp?w=800&ssl=1&quality=75" alt="Image 33: txt-media_womens-day_awitai"></div><p align="center"><em>Image 33: txt-media_womens-day_awitai</em></p>
+
+1/
+
+Previous _chevron\_left_ Next _chevron\_right_
 
 教科文组织携手穆罕默德六世理工大学的人工智能运动及OCP基金会，共同启动了" 非洲妇女参与技术和人工智能 "项目。项目旨在为150名非洲女性创业者提供人工智能和数据科学技能培训，量身打造孵化机会，并构建泛非女性科技变革者网络。专家组从参与女性中遴选出15位杰出创业者，授予约1-3万美元不等的资金资助，并提供战略指导、筹资辅导及定制化技术支持。
 
@@ -2180,19 +2224,59 @@ UNESCO Office in Beijing
 
 我出生于一个阿马齐格（柏柏尔）家庭，在那里，稳定的水资源获取长期难以保障。在成长过程中，我领悟到，水并非理所当然的存在，而是需要守护的平衡。
 
+乌赫茹
+
+* © Jihane Ouhejjou * © Jihane Ouhejjou * © Jihane Ouhejjou
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-03/PHOTO-2026-03-03-11-27-32.jpg.webp?w=800&ssl=1&quality=75" alt="Image 34: txt-media_jihane_AWITAI"></div><p align="center"><em>Image 34: txt-media_jihane_AWITAI</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-03/txt-media_jihane_AWITAI.png.webp?w=800&ssl=1&quality=75" alt="Image 35: txt-media_jihane_AWITAI"></div><p align="center"><em>Image 35: txt-media_jihane_AWITAI</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-03/PHOTO-2026-03-03-11-27-32_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 36: txt-media_jihane_AWITAI"></div><p align="center"><em>Image 36: txt-media_jihane_AWITAI</em></p>
+
 如今，乌赫茹正与配备专业传感器的摩洛哥硬件伙伴合作开发产品。这些传感器可测量压力、流量、振动及环境数据。人工智能算法对采集的数据进行分析，以检测供水网络运行状态偏离正常水平的情况，并在问题升级为重大故障之前尽早识别异常。
 
 在摩洛哥乃至全非洲，水关乎尊严、稳定与主权。作为在科技领域工作的摩洛哥和阿马齐格女性，我坚信数据与人工智能必须服务于我们关键资源的保护。通过MAEIA项目，我们让技术赋能水资源，推动管理模式从被动应对转向预测性可持续发展。
 
 教科文组织对非洲10国女性企业家的一项调查揭示了她们进入数字世界的重重障碍：70%的人难以获得启动资金，许多人缺乏专利与正规注册指导，导致发展局限于本土市场。随着各行业加速数字化，性别鸿沟日益凸显，在人工智能领域尤为严重。女性和女童使用数字工具开展基本活动的概率比男性低25%，编程技能掌握度低4倍，信息通信技术专利注册率更是相差13倍。因此，保障女性全面参与不仅是经济要务，更关乎其人权保障、机会平等，以及在日益塑造社会主流技术中的公平话语权。这关乎所有人的正义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+Copied to clipboard
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 37: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 37: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75" alt="Image 38: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>Image 38: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+
+文章 2026IYF南京篇——青年主导的文化遗产与人工智能创新 6 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75" alt="Image 39: 2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>Image 39: 2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
+
+文章 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达 6 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC_8286-opq5214672346_0.jpg.webp%3Fitok%3DzsHCeLIq%26width%3D289%26height%3D192&q=75" alt="Image 40: 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>Image 40: 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
+
+故事 在教育中选择使用科技前，需要思考的四个问题 12 November 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="Image 41: 在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>Image 41: 在教育中选择使用科技前，需要思考的四个问题</em></p>
+
+故事 教育领导层中的性别差距有多大？ 12 November 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="Image 42: 教育领导层中的性别差距有多大？"></div><p align="center"><em>Image 42: 教育领导层中的性别差距有多大？</em></p>
+
+故事 信息就是生命线：支持灾区记者 15 October 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="Image 43: 信息就是生命线：支持灾区记者"></div><p align="center"><em>Image 43: 信息就是生命线：支持灾区记者</em></p>
+
+故事 守护国家记忆之声 31 August 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="Image 44: 守护国家记忆之声"></div><p align="center"><em>Image 44: 守护国家记忆之声</em></p>
+
+我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+
+close
 
 
 ---
@@ -3189,8 +3273,6 @@ Thumbnail _play\_arrow_
 在人工智能重塑我们的信息格局之际，确保女记者人身安全对于捍卫所有人的表达自由至关重要。加入教科文组织，发声反对人工智能助长的性别暴力，观看活动内容并分享。
 
 让我们为女性声音按下 _“解除禁言”_ 键。
-
-Copied to clipboard
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 

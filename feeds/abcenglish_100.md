@@ -1,3 +1,23 @@
+### Family waits for answers 14 years after Victorian teen vanishes in bush
+
+*2026-12-15 04:40｜Laura Mayers*
+
+A Coroners Court hearing has heard about the night when Donny Govan, 16, ran into bushland near Echuca, in Victoria's north, and was never seen again.
+
+標籤：Missing Person、Courts
+
+
+---
+### Teenager charged with kidnapping 82-year-old in carjacking faces court
+
+*2026-12-15 04:21｜Rosie Barnett*
+
+A rising teenage basketball star charged with kidnapping over an alleged carjacking gone wrong will remain behind bars.
+
+標籤：Crime、Police
+
+
+---
 ### Inquest hears woman urged friend to leave Bali villa after man found dead in pool
 
 *2026-12-15 04:00｜Jordan Bissell*
@@ -225,23 +245,3 @@ Police say 60 per cent of retail crime in Victoria is committed by just 10 per c
 The deal would make the Australian T20 captain the highest-paid player in PSL history.
 
 標籤：Cricket、Sport
-
-
----
-### Live: PM joins world leaders at Trump's Mar-a-Lago residence
-
-*2026-12-14 22:16｜Joshua Boscaini*
-
-Prime Minister Anthony Albanese arrives at the G20 Leaders' dinner at Mar-A-Lago. Follow live.
-
-標籤：Government and Politics、Federal Government、Parliament
-
-
----
-### Road to garden village used in The Great Gatsby set to reopen
-
-*2026-12-14 22:16｜Lani Oataway*
-
-Eight months after it was closed to tourists due to significant instability, the road to garden estates and nut farms has been deemed safe enough to reopen.
-
-標籤：Roads、Regional Communities、Travel and Tourism

@@ -70,7 +70,7 @@
 
 (北宁报网）12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt.jpg?w=800&ssl=1&quality=75"></div>
 
 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁表演舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。
 
@@ -98,7 +98,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 (北宁报网）截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/sk.jpg?w=800&ssl=1&quality=75"></div>
 
 在越南卫生部12月14日上午召开的2027年卫生工作部署会议上，医疗就诊管理局局长何英德博士表示，截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
 
@@ -1472,7 +1472,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越南国会主席陈青敏与哈萨克斯坦议会议长艾别克·达杰拜举行会谈
 
@@ -1562,9 +1562,9 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fbi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg&q=75"></div>
 
 標籤：越南电子商务规模将突破370亿美元大关
 
@@ -1630,7 +1630,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fguo-hui-zhu-xi.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt.jpg&q=75"></div>
 
@@ -2012,7 +2012,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 联合国教科及组织驻越南首席代表乔纳森·贝克(Jonathan Baker)先生强调，在越南将科学技术、创新和数字化转型确定为国家发展的重点领域，并贯彻落实第57号决议精神的背景下，女性科学家在提升国家科学能力、推动可持续发展方面发挥着至关重要的作用。 乔纳森·贝克重申，该组织承诺将继续与越南携手合作，建设包容性的科学环境，为女性平等追求科学事业、引领创新创造提供机会。(完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fchu-kou-erjpg-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/chu-kou-erjpg-1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl.jpg&q=75"></div>
 
@@ -2074,7 +2074,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct1.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -2120,7 +2120,7 @@ Viettel集团董事长兼总经理曹德胜在活动中发表讲话 。
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh.jpg&q=75"></div>
 
 標籤：Viettel启用两座AI专用数据中心、进一步完善数字基础设施
 
@@ -2625,33 +2625,3 @@ G组小组赛结束，以三战皆胜的马里队和三战两胜一负的比利�
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/xh.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越中加强体育合作 拓展人才培养与地方交流
-
-
----
-### 第十届全国运动会在胡志明市拉开帷幕
-
-*2026-11-23*
-
-(北宁报网）题为“渴望光荣”的第十届全国运动会开幕式11月21日晚在胡志明市西贡河河岸公园举办。
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/23/tt.jpg?w=800&ssl=1&quality=75"></div>
-
-第十届全国运动会开幕式在胡志明市西贡河河岸公园举行。
-
-越共中央书记处书记、政府副总理范氏清茶，越共中央委员、文化体育与旅游部部长林氏芳青，越共中央委员、胡志明市委副书记、市人民委员会主席黎国峰出席开幕式。
-
-第十届全运会自11月14日至12月12日在胡志明市和一些地方举行。这是全国运动会开幕式在西贡河河岸公园——开放型空间举办，取而代之过去的体育场举办。
-
-第十届全运会是全国规模最大的顶级体育盛会，汇聚34个省市和公安、军队共36支体育代表团参赛。运动员们在48个比赛项目中争夺973套奖牌。除了传统比赛项目以外，匹克球首次成为全国运动会的比赛项目。
-
-开幕式的亮点之一是题为“圣火顺着河道”的火炬传递仪式。火炬传递整个路线约1.5公里，首站为胡志明博物馆-龙屋港。优秀运动员们举着火炬，沿着首语旗柱、首添步行桥、白腾港路线传递，最终抵达河岸公园。
-
-第十届全运会不仅是运动员大显身手、征服比赛挑战的顶级赛事，而且也是对全国各地体育运动全面发展、运动员集训质量的契机，从而为国家集训队运动员选拔工作提供参考，面向本地区乃至国际赛事。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/23/ct.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/22/ct4.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/22/kt4.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：第十届全国运动会在胡志明市拉开帷幕

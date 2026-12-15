@@ -714,7 +714,7 @@ lizhengyun@yna.co.kr
 
 朝鲜射弹后，韩国总统府青瓦台国家安保室紧急召开会议，与国防部、联参等有关部门研判朝鲜射弹动向，检查韩军应对情况。国家安保室指出，朝鲜发射弹道导弹违反联合国安理会决议，也阻碍韩半岛局势稳定，并敦促朝方立即停止此类行径。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409060001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔站候车室，电视播放有关朝鲜射弹的新闻节目。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409060001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：11月4日，在首尔站候车室，电视播放有关朝鲜射弹的新闻节目。 韩联社"></div>
 
 资料图片：11月4日，在首尔站候车室，电视播放有关朝鲜射弹的新闻节目。 韩联社
 

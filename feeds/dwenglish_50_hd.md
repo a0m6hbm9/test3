@@ -1,3 +1,13 @@
+### Venezuela grants amnesty to more than 1,000 detainees
+
+*2026-12-15 04:16*
+
+Venezuela's interim President Delcy Rodriguez pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.
+
+標籤：News
+
+
+---
 ### Brazil: Indigenous Amazonian leader Raoni Metuktire dies
 
 *2026-12-14 21:34*
@@ -12,7 +22,7 @@ The Amazonian leader resisted deforestation and encroachment on Indigenous lands
 
 *2026-12-14 20:58*
 
-European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war against Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine.
+European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war on Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine.
 
 標籤：News
 
@@ -185,16 +195,6 @@ As ever more satellites and debris clutter outer space, calls for stricter rules
 Why does Germany prohibit organ donation after circulatory death? Countries like the UK, Italy, France and Spain allow it, resulting in higher organ donation rates.
 
 標籤：World
-
-
----
-### Former Canadian Prime Minister Paul Martin dies at 88
-
-*2026-12-14 02:54*
-
-Paul Martin, who was one of Canada's most important finance ministers, has died at the age of 88. Martin helped establish the Group of 20 (G20) forum in 1999.
-
-標籤：News
 
 
 ---

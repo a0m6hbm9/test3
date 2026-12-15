@@ -16,6 +16,128 @@
 
 
 ---
+### G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
+*2025-03-15 13:24*
+
+前進
+
+關閉 後退 前進
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
+
+G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
+
+七國集團(G7)外交部長星期五(3月14日)發表的聯合聲明增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國” 政策的言論，對中國採取了更為強硬的立場。中國稱該聲明粗暴干涉中國內政，對此強烈不滿、堅決反對。
+
+此加拿大會議的聯合聲明說，這七個民主與工業化國家外長 “強調維護跨台灣海峽和平與穩定的重要性。我們鼓勵和平解決兩岸問題，並重申反對任何單方面通過武力或脅迫改變現狀的企圖”。
+
+聲明譴責中國對台灣的 “脅迫” 措辭與2月日美聯合聲明相近似。在中國加大對台灣軍事壓力的背景下，美國總統唐納德·特朗普(Donald Trump)和日本首相石破茂上個月在華盛頓的峰會上，提出了 “脅迫” 的說法。
+
+此外，聲明表示，七國集團外長“也對台灣有意義地參與適當的國際組織，表達支持”。
+
+台灣外交部星期五在發布的一份聲明中表示，對七國集團成員持續以具體行動展現對台海和平穩定的堅定支持，表達 “高度歡迎與誠摯感謝”。
+
+值得注意的是，此聲明刪除了 “一中政策” 的表述。去年11月的聲明提及，“七國集團成員國對台灣的基本立場沒有改變，包括已表明的一個中國政策”。
+
+“一中政策” 指的是國際承認北京代表中國政府，並確保與台灣維持非官方的關係。幾十年來，該政策一直是許多西方國家與中國、台灣往來的基礎。
+
+國際上“一中政策” 的內涵不同於中國政府宣稱的 “一中原則”。
+
+中國官方對“一中原則” 的標準表述為：“世界上只有一個中國，中華人民共和國政府是中國唯一合法代表，台灣是中國不可分割的一部分。”
+
+星期五，中國駐加拿大大使館發言人在一份聲明中表示，七國集團的聲明 “無視客觀事實和中方嚴正立場，粗暴干涉中國內政，惡意污蔑抹黑中國”，並說中方“對此強烈不滿、堅決反對，已向加方提出嚴正交涉”。
+
+該發言人還說，中方“堅決反對七國集團損害中國主權的錯誤行徑”，堅定維護自身領土主權和海洋權益，並稱 “維護台海和平穩定的關鍵在於堅持一個中國原則，堅決反對台獨分裂。台灣地區參與國際組織活動，必須也只能按照一個中國原則處理”。
+
+最新七國集團外長聯合聲明也不再包括過去聲明中的一些和解性言論。例如去年11月的聲明表示，七國集團 “不會脫鉤或閉關鎖國”，並承認中國在全球貿易中的重要性。
+
+(本文部分依據了路透社的報道。)
+
+Follow us
+
+打印
+
+This item is part of
+
+* #### 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系 * #### 美跨黨派國會議員提案將“駐美國台北經濟文化代表處”更名為“台灣代表處” * #### 賴清德定義中國為"境外敵對勢力"台灣恢復軍審制度嚴懲共諜 * #### 賴清德發表國安演說全面闡述應對中共併吞統戰滲透威脅 * #### 台灣退役軍官再爆洩密案中共滲透觸角延伸至低階軍官 * #### 北京加劇對台威脅 美國在台協會處長：努力加速交付台灣軍備
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
+
+
+---
 ### 參議院通過臨時支出法案 避免政府停擺
 
 *2025-03-15 11:57*
@@ -2242,15 +2364,15 @@ This item is part of
 ---
 ### 美跨黨派國會議員提案將“駐美國台北經濟文化代表處”更名為“台灣代表處”
 
-*2025-03-14 10:21｜鍾辰芳*
+*2025-03-14 10:21*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260516210251im_/https:/gdb.voanews.com/b6bc9ee5-2b08-4385-0882-08dd5c8b1668_w250_r1_s.jpg?w=1200&quality=75" alt="駐美國台北經濟文化代表處。 (2018年3月4日，美國之音鍾辰芳拍攝)"></div><p align="center"><em>駐美國台北經濟文化代表處。 (2018年3月4日，美國之音鍾辰芳拍攝)</em></p>
-
-No media source currently available
+華盛頓 —
 
 一項旨在確認美國對台灣民主治理和國際參與承諾的國會立法本週由兩位美國聯邦參議員共同提出。該法案要求美國國務卿與“實際上是台灣駐美國大使館”的台灣駐美代表處協商，將其正式名稱“駐美國台北經濟文化代表處”更改為“台灣代表處”。
 
 這項名為《台灣代表處法案》(Taiwan Representative Office Act)的立法由新任猶他州共和黨籍參議員匡希恆(John Curtis)和奧勒岡州民主黨參議員傑夫·默克利（Jeff Merkley）聯合提出。法案核心內容是推動台灣在美國的實際大使館名稱變更，從“駐美國台北經濟文化代表處”(Taipei Economic and Cultural Representative Office, TECRO)更改為“台灣代表處”(Taiwan Representative Office, TRO),以更準確反映台灣的身份及其與美國的關係。
+
+美國須強力支持台灣民主體制
 
 默克利星期四(3月13日)在國會山接受美國之音採訪時說，提出法案的目的就是要展現美國對台灣民主的堅定支持，因為他在2000年台灣舉行第二次總統直選期間到台灣觀察選舉，看到台灣人民當時對民主體制的興奮感受，他覺得台灣民主的持續需要美國的強力支持。
 
@@ -2258,7 +2380,11 @@ No media source currently available
 
 至於他是否擔心這個立法會引起中國的憤怒，默克利說：“我們與中國的協議一直都是建立在一個前提上，那就是通過和平方式去協商未來的一個中國。只要中國威脅要採取軍事行動，我們就必須確保我們支持台灣的人民。”
 
+> New: Senators John Curtis and Jeff Merkley introduced legislation this week renaming Taiwan’s de facto embassy to include the country’s name, from the current one that appeases the Chinese government’s sensitivities. @NRO https://t.co/qxUuQExRJF > > — Jimmy Quinn (@james_t_quinn) March 12, 2025
+
 兩位參議員前一天在一個聲明中說，此一法案“強調了美國對台灣民主的承諾並強化美台關係的清晰度。”
+
+台灣代表處應代表民眾而非台北市
 
 “美國不應該容忍中國以壓力去削弱台灣人民。相反的，它應該與它在全世界面對威權政權壓力和脅迫的民主盟友站在一起。”參議員匡希恆說：“通過將TECRO改名為台灣代表處，我們的法案體認到的現實是，這個代表處代表的是台灣人民，而不僅僅是台北這個城市的利益。”
 
@@ -2266,11 +2392,15 @@ No media source currently available
 
 聲明在介紹該項立法的背景時說，美國自1979年以來所實施的《台灣關係法》是為了維持與台灣的實質關係，此一法律強調了美國對台灣的安全與自主的承諾，這是TECRO成立的基礎，“TECRO的作用即為台灣在美國實際上的大使館。”
 
+用台北命名為避免冒犯中國
+
 “在TECRO命名時選擇使用『台北』而不是『台灣'，是為了避免冒犯中國，因為其立場認為台灣是中國不可分割的一部分，並堅持台灣的主權屬於北京。中國從未排除使用武力來取得對台灣的控制。”聲明說。
 
 聲明中也提到，美國的北大西洋公約組織(NATO)盟友之一立陶宛在2021年11月允許台灣使用「台灣」的名稱，而不是中國偏好的「中華台北」(Chinese Taipei)開設非官方大使館。北京以報復行動做出回應，但立陶宛忍受了中國的經濟戰並保持該代表處持續運作。拜登政府據報考慮讓台灣駐美代表處更名，但最後沒有採取行動。
 
 “《台灣代表處法案》提升美國與台灣的關係，同時也維持美國的『一個中國政策』，這不應被與中國的『一個中國原則』混淆在一起。”聲明說。
+
+美國政策給予台灣與其他國家同等外交待遇
 
 《台灣代表處法案》的內容指出，美國的政策應與《台灣關係法》和1982年由雷根總統最初向台灣傳達的“六項保證”保持一致，為台灣人民提供相當於外國、國家、政府或類似實體的事實上的外交待遇。在此政策下，法案要求美國國務卿與駐美國台北經濟文化代表處協商，將其名稱更改為台灣代表處。
 
@@ -2282,9 +2412,9 @@ No media source currently available
 
 此案提出後還須經過參、眾兩院委員會和兩院各自的審議和表決，再經過協調出一致文本並通過院會各自表決後才能送交總統簽署成法。
 
-(美國之音記者李逸華對本篇報導亦有貢獻。)
+_(美國之音記者李逸華對本篇報導亦有貢獻。)_
 
-標籤：美國、台灣、編輯推薦、台灣關係法、駐美國台北經濟文化代表處、台灣代表處
+This item is part of
 
 
 ---
@@ -4072,33 +4202,125 @@ LG
 ---
 ### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-*2025-01-05 22:54*
+*2025-01-05*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260122073438/https:/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&quality=75" alt="海外港人"></div><p align="center"><em>海外港人</em></p>
+Link has been copied to clipboard
 
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
+關注我們
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260122073438im_/https:/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w250_r1.png?w=1200&quality=75" alt="《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。"></div><p align="center"><em>《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。</em></p>
+檢索
 
-The URL has been copied to your clipboard
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+突發新聞
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+
+2025年1月5日
+
+* * *
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w250_r1.png?w=1200&ssl=1&quality=75" alt="Image 8: 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。"></div><p align="center"><em>Image 8: 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代碼已複製到剪貼板。
 
 No media source currently available
 
+下載
+
+* 64 kbps | MP3
+
 鄧婉姍是一位在英國劍橋區任教的中學數學老師，來自香港的她能說一口流利粵語。在近年來大量香港父母選擇永久離開香港的背景下，英國全國各地接收了不少這些香港學生。這些學生在課堂學習與生活上的適應能力，也為各學校帶來挑戰。
 
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
+彈出播放器
 
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
+分享
 
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
+* Copy link * Facebook * Twitter "Twitter") * WhatsApp * Line * Line * WhatsApp * Email "Email")
 
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
+* [ ](https://www.voacantonese.com/a/7988769.html "海外港人：反擊\"說好故事\"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)")2025年2月26日#### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * [ ](https://www.voacantonese.com/a/7988764.html "海外港人：反擊\"說好故事\"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)")2025年2月26日#### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日#### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日#### 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日#### 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日#### 海外港人：移英港人推動粵語文化創新 (第二集)
 
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-海外港人：移英港人推動粵語文化創新 (第二集)
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-標籤：海外港人
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 
 ---

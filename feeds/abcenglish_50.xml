@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T04:00:09+00:00</updated>
+  <updated>2026-12-15T04:40:33+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/coroners-court-16-year-old-boy-donny-govan-vanish-victorian-bush/107500564</id>
+    <title><![CDATA[Family waits for answers 14 years after Victorian teen vanishes in bush]]></title>
+    <updated>2026-12-15T04:40:33+00:00</updated>
+    <author>
+      <name>Laura Mayers</name>
+    </author>
+    <content type="html"><![CDATA[<p>A Coroners Court hearing has heard about the night when Donny Govan, 16, ran into bushland near Echuca, in Victoria's north, and was never seen again.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/coroners-court-16-year-old-boy-donny-govan-vanish-victorian-bush/107500564"/>
+    <summary><![CDATA[A Coroners Court hearing has heard about the night when Donny Govan, 16, ran into bushland near Echuca, in Victoria's north, and was never seen again.]]></summary>
+    <category term="Missing Person"/>
+    <category term="Courts"/>
+    <published>2026-12-15T04:40:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/teenage-basketball-prodigy-charged-with-kidnapping-82-year-old/107500390</id>
+    <title><![CDATA[Teenager charged with kidnapping 82-year-old in carjacking faces court]]></title>
+    <updated>2026-12-15T04:21:31+00:00</updated>
+    <author>
+      <name>Rosie Barnett</name>
+    </author>
+    <content type="html"><![CDATA[<p>A rising teenage basketball star charged with kidnapping over an alleged carjacking gone wrong will remain behind bars.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/teenage-basketball-prodigy-charged-with-kidnapping-82-year-old/107500390"/>
+    <summary><![CDATA[A rising teenage basketball star charged with kidnapping over an alleged carjacking gone wrong will remain behind bars.]]></summary>
+    <category term="Crime"/>
+    <category term="Police"/>
+    <published>2026-12-15T04:21:31+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/byron-haddow-inquest-bali-villa-death/107502040</id>
     <title><![CDATA[Inquest hears woman urged friend to leave Bali villa after man found dead in pool]]></title>
@@ -342,37 +372,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-14T22:24:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/federal-politics-live-blog-albanese-trump/107500250</id>
-    <title><![CDATA[Live: PM joins world leaders at Trump's Mar-a-Lago residence]]></title>
-    <updated>2026-12-14T22:16:20+00:00</updated>
-    <author>
-      <name>Joshua Boscaini</name>
-    </author>
-    <content type="html"><![CDATA[<p>Prime Minister Anthony Albanese arrives at the G20 Leaders' dinner at Mar-A-Lago. Follow live.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/federal-politics-live-blog-albanese-trump/107500250"/>
-    <summary><![CDATA[Prime Minister Anthony Albanese arrives at the G20 Leaders' dinner at Mar-A-Lago. Follow live.]]></summary>
-    <category term="Government and Politics"/>
-    <category term="Federal Government"/>
-    <category term="Parliament"/>
-    <published>2026-12-14T22:16:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/blue-mountains-mount-wilson-road-reopening/107488168</id>
-    <title><![CDATA[Road to garden village used in The Great Gatsby set to reopen]]></title>
-    <updated>2026-12-14T22:16:02+00:00</updated>
-    <author>
-      <name>Lani Oataway</name>
-    </author>
-    <content type="html"><![CDATA[<p>Eight months after it was closed to tourists due to significant instability, the road to garden estates and nut farms has been deemed safe enough to reopen.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/blue-mountains-mount-wilson-road-reopening/107488168"/>
-    <summary><![CDATA[Eight months after it was closed to tourists due to significant instability, the road to garden estates and nut farms has been deemed safe enough to reopen.]]></summary>
-    <category term="Roads"/>
-    <category term="Regional Communities"/>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-14T22:16:02+00:00</published>
   </entry>
 </feed>

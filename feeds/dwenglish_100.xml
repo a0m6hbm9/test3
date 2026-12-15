@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-14T21:34:00+00:00</updated>
+  <updated>2026-12-15T04:16:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Venezuela grants amnesty to more than 1,000 detainees]]></title>
+    <updated>2026-12-15T04:16:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Venezuela's interim President Delcy Rodriguez pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Venezuela's interim President Delcy Rodriguez pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T04:16:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Brazil: Indigenous Amazonian leader Raoni Metuktire dies]]></title>
@@ -25,10 +36,10 @@
     <id>https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[G20 Summit: Germany's Merz calls out Russia over Ukraine war]]></title>
     <updated>2026-12-14T20:58:00+00:00</updated>
-    <content type="html"><![CDATA[<p>European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war against Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine.
+    <content type="html"><![CDATA[<p>European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war on Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine.
 </p>]]></content>
     <link href="https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war against Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine.]]></summary>
+    <summary><![CDATA[European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war on Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine.]]></summary>
     <category term="News"/>
     <published>2026-12-14T20:58:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary><![CDATA[Why does Germany prohibit organ donation after circulatory death? Countries like the UK, Italy, France and Spain allow it, resulting in higher organ donation rates.]]></summary>
     <category term="World"/>
     <published>2026-12-14T05:25:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Former Canadian Prime Minister Paul Martin dies at 88]]></title>
-    <updated>2026-12-14T02:54:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Paul Martin, who was one of Canada's most important finance ministers, has died at the age of 88. Martin helped establish the Group of 20 (G20) forum in 1999.
-</p>]]></content>
-    <link href="https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Paul Martin, who was one of Canada's most important finance ministers, has died at the age of 88. Martin helped establish the Group of 20 (G20) forum in 1999.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T02:54:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf</id>

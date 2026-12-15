@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-15T03:49:30.069000+00:00</updated>
+  <updated>2026-12-15T04:40:30.588000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,29 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/h0xc6k2c5nvp</id>
+    <title><![CDATA[🔗 大家怎麼還沒報名呀～ 👀]]></title>
+    <updated>2026-12-15T04:40:30.588000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>🔗 大家怎麼還沒報名呀～ 👀
+</p>
+<p>是找不到報名連結嗎？還是沒發現海報上的 QR Code？🤣
+</p>
+<p>好啦！直接送上報名連結，別再說找不到囉！
+</p>
+<p>👉 線上報名： https://reurl.cc/0QOlx9
+</p>
+<p>📱 海報上也有 QR Code，掃一下就能報名！
+</p>
+<p>🎄 名額有限，手腳快一點，期待大家一起來出任務！🚔
+</p>]]></content>
+    <link href="https://cofacts.tw/article/h0xc6k2c5nvp"/>
+    <summary><![CDATA[🔗 大家怎麼還沒報名呀～ 👀]]></summary>
+    <published>2026-12-15T04:40:30.588000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/10mun8riah5pe</id>
     <title><![CDATA[https://today.line.me/tw/v3/article/GgNPaaL]]></title>
@@ -2368,18 +2391,5 @@
     <link href="https://cofacts.tw/article/1w2076lkso5m7"/>
     <summary><![CDATA[【人間觀察報告：打開白左潘朵拉盒子的始作俑者，在華人血淚前悠然聽歌】]]></summary>
     <published>2026-12-13T22:51:25.097000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/hsrp1ckjov5n</id>
-    <title><![CDATA[https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv]]></title>
-    <updated>2026-12-13T22:46:24.049000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv
-</p>]]></content>
-    <link href="https://cofacts.tw/article/hsrp1ckjov5n"/>
-    <summary><![CDATA[https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv]]></summary>
-    <published>2026-12-13T22:46:24.049000+00:00</published>
   </entry>
 </feed>

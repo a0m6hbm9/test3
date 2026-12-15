@@ -1,3 +1,45 @@
+### 北韓官員表態擴張核武軍備 點名日本領土為重要目標
+
+*2026-12-15 12:07｜更新：2026-12-15 12:07｜吳思嬋*
+
+北韓官媒《朝中社》今（15）日報導，北韓官員金正植發表聲明，宣布將調整核擴充計畫，以因應美日韓三方日益增長的軍事威脅，同時特別點名日本，稱已將其領土列為朝鮮重要目標。金正植並表示，將在年底召開的勞動黨中央委員會全體會議中，提出強化核武力量的追加措施。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304923/conversions/DVp3nrgnimJ17RRfUyFQDqeNCiAmKebwvkWqJh3I-cover_lg.webp?w=1200&ssl=1&quality=75" alt="金正恩今年6月視察北韓境內核彈燃料生產設施。（圖／美聯社資料照）"></div><p align="center"><em>金正恩今年6月視察北韓境內核彈燃料生產設施。（圖／美聯社資料照）</em></p>
+
+北韓官媒《朝中社》今日報導 ，北韓執政勞動黨高階官員金正植發表聲明，批評近期 美國與南韓在核協商小組會議 中重申「北韓無核化」目標，稱此舉反而凸顯強化核武的必要性與迫切性、加速北韓擴張核活動。金正植並表示，將在年底召開的勞動黨中央委員會全體會議中，提出強化核武力量的追加措施。
+
+聲明指出，北韓領導人金正恩於14日視察重要核武基地，在與專家會面並聽取報告後，認為提升核戰力不僅有助於維護國家安全，也能對區域及全球穩定作出重大貢獻。金正植也提及，「我們的對手將見證難以想像的劇變」，強調北韓核武力量持續擴張，是無法逆轉、無法改變的現實。
+
+金正植同時批評美國、南韓及日本等國，實施包含核要素在內的敵對軍事政策，正逐漸演變為嚴重威脅，促使北韓重新設定自衛防衛態勢，包括核盾牌與戰爭嚇阻力等作戰目標，部分核武強化任務將進行修正與補充，軍事層面也會制定額外計畫。
+
+該聲明並特別點名日本，聲稱日本已使自身領土成為北韓的重要目標。路透社報導指出，金正植曾批評 日本在北海道部署高速滑翔彈 威脅區域安全，並表示會將該地點列入戰略武器的目標座標中。
+
+國際原子能總署（IAEA）署長日前示警，北韓核武庫規模可能已接近100枚，且隨時可能進行第7次核試驗。金正植在聲明中則引述北韓核領域專家康慶浩（音譯）的說法，反批IAEA掌握的情報嚴重不足，且對相關活動判斷失誤，顯示北韓相關核活動的保密工作已獲得高度保障。
+
+
+---
+### 藏海外指揮日本7搶案釀1死 犯罪集團首腦「魯夫」遭判死刑
+
+*2026-12-15 11:50｜更新：2026-12-15 11:50｜姜筑*
+
+東京地院14日宣布，判處以「魯夫」為代號的犯罪集團首腦渡邊優樹死刑，成為日本首起在僅造成1名被害者死亡的強盜致死案中，判處被告死刑案例。判決指出，渡邊招募經濟困難的青年當成棋子，自己躲在菲律賓遠端指揮犯案，行為極度卑劣，已超出既有強盜致死、強盜致傷罪範疇，「判處極刑實屬不得已」。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304922/conversions/x8C0MJA1WwEeK20ZiXuNGuanaLtuPvMcUDGsJOFk-cover_lg.webp?w=1200&ssl=1&quality=75" alt="以「魯夫」為代號的犯罪集團首腦渡邊優樹，14日遭日本法院宣判死刑。（圖／法新社）"></div><p align="center"><em>以「魯夫」為代號的犯罪集團首腦渡邊優樹，14日遭日本法院宣判死刑。（圖／法新社）</em></p>
+
+以「魯夫」為代號的日本犯罪集團首腦、42歲的渡邊優樹，被控2022年起在菲律賓成立犯罪組織，並以遠端策劃方式，指揮集團成員在日本境內犯下7起大規模搶劫案，以及12起特殊詐欺等案件，相關犯罪共造成1死6傷，13名被害者財損合計超過1億日圓（約新台幣2044萬元）。
+
+東京地方法院14日依據日本最高法院於1983年提出的「永山基準」， 判處渡邊優樹死刑 。NHK報導指出，這是日本首度在僅造成1名被害者死亡的強盜致死案中，判處被告死刑。
+
+日本最高法院於1983年「永山則夫連續殺人案」判決中，確立死刑量刑判斷標準，用來評估是否已到「不得不判處死刑」的程度。
+
+判決指出，渡邊優樹透過黑工招募超過20名實際犯罪執行者，將經濟陷入困境的年輕人當成犯罪棋子，自己躲在警方難以追查的安全地帶，再利用Telegram下達犯罪指令。法院認定，渡邊參與犯罪的程度及主導性，已足以將這些犯罪視為他本人的行為。
+
+審判長表示， 渡邊優樹的行為極度卑劣、重大且漠視生命 ，從公平性觀點來看，已超出既有強盜致死、強盜致傷罪範疇，也不能與過去已有大量判例的強盜致死案件相提並論，「判處極刑實屬不得已」。
+
+判決也指出，此種「匿名、流動型犯罪組織」（簡稱「匿流」犯罪）的新型態犯罪手法，至今仍是社會問題。這類犯罪組織透過高度匿名方式，遠端操控實際執行犯罪者，使年輕人輕易捲入犯罪，從防止類似犯罪再次發生的角度來看，對社會的影響也應納入充分考量。
+
+
+---
 ### 印度煤礦氣爆已釀2死 逾50名工人受困32層深礦井下
 
 *2026-12-15 08:18｜更新：2026-12-15 09:29｜鄭惟仁*
@@ -26,7 +68,7 @@
 
 中國甘肅省白銀市會寧縣，昨（14）日清晨發生規模5.8的淺層地震，目前最新統計已經造成62人罹難、100多人受傷、還有數千間房屋受損，尤其目前災區又持續降雪、道路結冰，大大增加了救援難度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304915%2Fconversions%2FGbDPbhOBSdhTQt1X2a2CBUdJi4YqSX59pa6XwGqI-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304915/conversions/GbDPbhOBSdhTQt1X2a2CBUdJi4YqSX59pa6XwGqI-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 天還沒亮，監視器拍下地震發生瞬間，屋內燈具劇烈搖晃。天亮後，村落裡多棟民宅倒塌，水泥路面也裂開一道長縫。
 
@@ -54,7 +96,7 @@
 
 教召流動浴廁編列5.7億預算 顧立雄允減5千萬、凍結4千萬
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304917%2Fconversions%2FDt6PVLnUu1DO2kRlTbH5rDJSoDk5bSRzV3qdXi9S-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304917/conversions/Dt6PVLnUu1DO2kRlTbH5rDJSoDk5bSRzV3qdXi9S-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 立法院外交及國防委員會，昨（14）日進行明（2027）年度國防預算的第2輪審查，總計631項提案，全數審議完畢，其中仍有40案未達共識，保留送交朝野協商。
 
@@ -122,7 +164,7 @@
 
 日本2026年度漢字出爐 「嵐」奪冠呼應男團終止活動
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304900%2Fconversions%2Fw62OJAVhpOSaoW4qqfxKE4M75tG2QhOBjlfqDD4j-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304900/conversions/w62OJAVhpOSaoW4qqfxKE4M75tG2QhOBjlfqDD4j-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 日本今（14）日公布，民眾票選出的年度漢字，是山嵐的「嵐」。
 
@@ -190,7 +232,7 @@ AI編曲，再由樂手演奏錄音，人機合作完成新專輯中的一首歌
 
 中國甘肅省今（14）日清晨，發生規模5.8的強震，震源深度10公里，災情波及鄰近的寧夏，至少造成61人死亡、121人受傷。目前已知有超過6000棟房屋倒塌或受損，由於災區持續降雪，不只增加搜救難度，在寒冷天氣裡，如何妥善安置災民，也是一大考驗，我陸委會則代表政府，向中方表達慰問和關懷，也提醒在當地的國人留意自身安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304874%2Fconversions%2FeDwq8ydgy1hLfqyPBhhrYfYa28H79elmOvjLx04A-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304874/conversions/eDwq8ydgy1hLfqyPBhhrYfYa28H79elmOvjLx04A-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 天還沒亮，監視器拍下地震發生瞬間，屋內燈具劇烈搖晃。天亮後，村落裡多棟民宅倒塌，水泥路面也裂開一道長縫。這起規模5.8的極淺層地震發生在14日清晨5時13分，震央位於中國甘肅省 白銀市會寧縣，震源深度10公里。除了甘肅蘭州和定西等地，鄰近的寧夏、青海和陝西都能感受到明顯搖晃。
 
@@ -254,7 +296,7 @@ AI編曲，再由樂手演奏錄音，人機合作完成新專輯中的一首歌
 
 有境外業者在網路招募國內民眾，在自家屋頂架設「RTK衛星定位基準站」，並以每年500美元為報酬，由於這項設備能將衛星定位精準度提升到公分等級，引發立委和部份單位憂心，可能成為對岸情蒐，甚至戰時無人機導航的破口。國防部長顧立雄則回應，國防部和國安單位密切掌握這訊息，並呼籲民眾不要裝設此類不合法的裝備以免觸法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304871%2Fconversions%2FRAhEhzZleo3d6cehXTZghin0QSy05eBlDQ2c9pNh-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304871/conversions/RAhEhzZleo3d6cehXTZghin0QSy05eBlDQ2c9pNh-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 這個放置在屋頂的裝置，是GNSS全球衛星導航系統的RTK基準站，業者打出招募廣告，強調這可以幫助提高GPS的精準度，從公尺等級降到公分等級，國內軍事粉專Taiwan ADIZ發現，這個境外業者以每年500元美金報酬及免費高精度定位服務，招募我國民眾在屋頂架設這類設備，並點出潛在風險，這可能成為對岸情蒐我國地理環境資訊，或是戰時無人機的導航工具。
 
@@ -494,7 +536,7 @@ AI熱潮帶動台韓出口及經濟成長，也引發產業過度集中的疑慮
 
 少子化以及高齡人口比例大增，影響之一就是遺產無人繼承的狀況相當明顯。日本無人繼承的遺產扣除醫療與稅金等費用之後，納入國庫的金額屢創新高，2024與2025年度連續突破1200億日圓。儘管對國家的歲入不無小補，卻也顯示相關問題需要及早應對。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304876%2Fconversions%2FKiA10gTv4nbYiRx6vC23MfQLcBppN0vFsngIKOrL-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304876/conversions/KiA10gTv4nbYiRx6vC23MfQLcBppN0vFsngIKOrL-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 住在埼玉縣的高橋悠莉，因為父親高橋清行曾經提過，想捐贈遺產幫助有志成為運動選手的孩子們，因此向日本遺產捐贈協會申請加入調查計畫，父女倆人定期在家中討論相關的話題。
 
@@ -540,7 +582,7 @@ AI熱潮帶動台韓出口及經濟成長，也引發產業過度集中的疑慮
 
 台灣棒球再度揚名國際，我代表隊在五人制棒球世界盃賽事，一路殺進冠軍戰，今（14）日對上尋求三連霸的強敵古巴，靠著靈活的戰術轉換，終場就以2比1，逆轉勝擊退對手，奪下我國在五人制棒球世界盃隊史首座冠軍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304893%2Fconversions%2FZEDiaAeLliKHrrLdVo6keczITi7Hj1WRybEm8Hpm-cover_lg.webp&q=75" alt="（圖／WBSC）"></div><p align="center"><em>（圖／WBSC）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304893/conversions/ZEDiaAeLliKHrrLdVo6keczITi7Hj1WRybEm8Hpm-cover_lg.webp?w=1200&ssl=1&quality=75" alt="（圖／WBSC）"></div><p align="center"><em>（圖／WBSC）</em></p>
 
 面對實力堅強的衛冕軍古巴隊，我代表隊一開賽，就遭遇亂流，首盤進攻遭到封鎖，只拿下1分，以1比7落敗。
 
@@ -564,7 +606,7 @@ AI熱潮帶動台韓出口及經濟成長，也引發產業過度集中的疑慮
 
 健保署日前公告，與「瘦瘦針」同為GLP-1類藥物的胰妥讚，將從明（2027）年元旦起放寬健保給付門檻，從現行糖化血色素大於8.5%以上，下修為8.0%，估計全台將有2600名糖尿病患者受惠。此外，為因應本次擴大給付，健保署也同步調降藥價，從每支3585元調降為3283元、減少302元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304848%2FecWaL5pYyrKGp6ig81TcGcJGXLBpjLLblCYIvKeV.webp&q=75" alt="健保署日前公告，將於明年元旦起，放寬胰妥讚的健保給付門檻。（圖／資料照）"></div><p align="center"><em>健保署日前公告，將於明年元旦起，放寬胰妥讚的健保給付門檻。（圖／資料照）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304848/ecWaL5pYyrKGp6ig81TcGcJGXLBpjLLblCYIvKeV.webp?w=1200&ssl=1&quality=75" alt="健保署日前公告，將於明年元旦起，放寬胰妥讚的健保給付門檻。（圖／資料照）"></div><p align="center"><em>健保署日前公告，將於明年元旦起，放寬胰妥讚的健保給付門檻。（圖／資料照）</em></p>
 
 健保署日前公告，將於明年元旦起放寬胰妥讚健保給付門檻，從現行第二型糖尿病患者「接受指定藥物治療6個月後，糖化血色素仍大於8.5%以上」，下修為8.0%，估計全台將有2600名糖尿病患者受惠。
 
@@ -584,7 +626,7 @@ AI熱潮帶動台韓出口及經濟成長，也引發產業過度集中的疑慮
 
 花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304847%2FF9hAlHOuPMbcO1SULwhXyiUdyD1UG0HEuKMI54yL.webp&q=75" alt="花蓮地院公布花蓮縣長選舉驗票結果，仍維持由游淑貞當選。（圖／資料照）"></div><p align="center"><em>花蓮地院公布花蓮縣長選舉驗票結果，仍維持由游淑貞當選。（圖／資料照）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304847/F9hAlHOuPMbcO1SULwhXyiUdyD1UG0HEuKMI54yL.webp?w=1200&ssl=1&quality=75" alt="花蓮地院公布花蓮縣長選舉驗票結果，仍維持由游淑貞當選。（圖／資料照）"></div><p align="center"><em>花蓮地院公布花蓮縣長選舉驗票結果，仍維持由游淑貞當選。（圖／資料照）</em></p>
 
 花蓮地院今（14）日下午公布花蓮縣長選舉驗票結果，無黨籍張峻最終得票數為6萬2548票、國民黨游淑貞則為6萬2786票，兩人差距雖由357票縮減為238票但仍未出現翻盤，仍維持由游淑貞當選。由於驗票作業實際已於11日完成，張峻委任律師當日即表示，因驗票過程發現諸多選務違法疏失，將再提出選舉無效之訴。
 
@@ -622,7 +664,7 @@ Ngoài ra, Tổng thống Lại Thanh Đức cũng đề cập rằng, chính ph
 
 Trợ lý AI có tên Muse do Meta ra mắt mới đây có thể đảm nhận nhiều công việc như sắp xếp email, trả lời tin nhắn, mua sắm trực tuyến và đặt vé. Tuy nhiên, gần đây có thông tin cho rằng một số tài khoản có dấu hiệu bị chiếm quyền sau khi liên kết với tài khoản mạng xã hội, làm dấy lên lo ngại về an ninh. Các chuyên gia cũng cảnh báo người dùng cần thận trọng khi cấp quyền truy cập, tránh để AI tự ý thực hiện các thao tác vượt quá phạm vi cho phép, dẫn đến rò rỉ thông tin cá nhân.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304862%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304862/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Nhiều người chọn việc sử dụng trợ lý AI để xử lý các tác vụ như lên lịch làm việc, so sánh giá khi mua sắm trực tuyến hoặc đặt chỗ trực tuyến. Gần đây Meta cho ra mắt một hệ thống trợ lý AI Muse, có thể giúp người dùng đọc email và tin nhắn, trả lời email, đăng bài và đặt vé.
 
@@ -642,7 +684,7 @@ Giới chuyên gia khuyến cáo người dùng nên cấp quyền cho AI một 
 
 Gần đây liên tục ghi nhận những sự cố nguy hiểm do người đi bộ xâm nhập vào làn xe cơ giới. Rạng sáng thứ Bảy tuần trước, tại Tân Bắc, một cô gái bất ngờ chạy ra đường chặn xe, sau đó nằm xuống mặt đường, bị nhiều ô tô cán qua và tử vong tại chỗ. Trước đó một ngày, trên Cao tốc số 3 đoạn qua địa phận Nam Đầu, một người đàn ông thản nhiên đi bộ giữa dòng xe đang chạy với tốc độ cao, may mắn được người dân kịp thời kéo ra khỏi khu vực nguy hiểm.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304861%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304861/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Trưa ngày 11, trên cao tốc số 3 đoạn qua Nam Đầu, một người đàn ông bất ngờ lao vào làn xe, trèo qua dải phân cách giữa đường rồi liên tục di chuyển qua lại giữa các dòng phương tiện lưu thông theo hai chiều, thậm chí còn bị ô tô va quệt. May mắn, người dân đã kịp thời đưa người này ra khỏi khu vực nguy hiểm. Sau khi nhận được tin báo, cảnh sát đã đưa người đàn ông về trụ sở, lập biên bản xử lý vi phạm theo quy định pháp luật và chuyển hồ sơ để xử lý.
 
@@ -656,7 +698,7 @@ Trong khi đó, vào rạng sáng ngày 12, tại khu Trung Hòa, thành phố T
 
 Tháp Songling Star tại Nam Đầu đã lần đầu mở cửa đón khách vào thứ 7 tuần trước. Ở độ cao 50m trên thân tháp, có lối đi bằng kính trong suốt trên không, thử thách lòng can đảm của du khách. Đứng trên đỉnh tháp, du khách còn có thể phóng tầm mắt bao quát toàn cảnh đồng bằng Chương Hóa, và dãy núi Ngọc Sơn; tuy nhiên hiện điểm du lịch này vẫn đang trong quá trình đấu thầu ủy thác vận hành nên chưa mở cửa toàn bộ các hạng mục.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304860%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304860/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Du khách cẩn thận bước lên lối đi bằng kính trong suốt, nơi họ có thể chiêm ngưỡng toàn cảnh núi non xanh tươi và những đồn trà bên dưới, nhưng đây cũng là một thử thách lớn đối với lòng can đảm. Khi leo lên đỉnh tháp, du khách không chỉ được ngắm nhìn phong cảnh đồng bằng Chương Hóa mà còn có thể nhìn thấy dãy núi Ngọc Sơn ở phía xa vào những ngày trời quang đãng, khiến những người tới trải nghiệm đầu tiên phải thốt lên rằng thật đáng giá.
 
@@ -678,7 +720,7 @@ Trước mắt, công viên vẫn trong giai đoạn thu hút đầu tư, ngày 
 
 Trước thềm hội nghị G20 diễn ra tại Miami (Mỹ) vào ngày 14, Đại diện Thương mại Mỹ Jamieson Greer cho biết Việt Nam đã đồng ý xóa bỏ thuế quan đối với một số mặt hàng công nghiệp và nông sản của Mỹ. Hai bên dự kiến ký kết thỏa thuận thương mại trong khuôn khổ hội nghị. Việt Nam kỳ vọng thỏa thuận này sẽ giúp Mỹ giảm thuế nhập khẩu đối với hàng hóa Việt Nam, tránh tác động từ mức thuế có thể lên tới 35%.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304859%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304859/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Đại diện Thương mại Mỹ, ông Jamieson Greer tiết lộ, Việt Nam đã đồng ý xóa bỏ thuế quan đối với hàng hóa công nghiệp của Mỹ và miễn thuế đối với gần như toàn bộ nông sản Mỹ. Đổi lại, Mỹ sẽ giảm thuế nhập khẩu đối với hàng hóa Việt Nam, qua đó giảm áp lực từ mức thuế có thể lên tới 35%. Mỹ là một trong những thị trường xuất khẩu quan trọng của Việt Nam. Các mặt hàng xuất khẩu chủ lực sang Mỹ gồm sản phẩm điện tử, quần áo, giày dép và đồ nội thất. Năm 2025, Mỹ nhập khẩu khoảng 193,9 tỷ USD hàng hóa từ Việt Nam, trong khi xuất khẩu sang Việt Nam chỉ đạt 15,6 tỷ USD, khiến mức thâm hụt thương mại với Việt Nam lên tới 178,3 tỷ USD.
 
@@ -708,7 +750,7 @@ Mai Quốc Khang แรงงานจากเวียดนามรายน
 
 ช่วงเร็วๆ นี้ Meta ได้เปิดตัว “Muse” ผู้ช่วย AI ที่สามารถจัดการงานแทนผู้ใช้ได้ ตั้งแต่จัดการอีเมล ตอบข้อความ ซื้อสินค้าออนไลน์และจองตั๋ว แต่ล่าสุดกลับพบว่าบัญชีโซเชียลมีเดียถูกแฮ็กหลังเชื่อมต่อกับ AI ซึ่งสร้างความกังวลด้านความปลอดภัย ผู้เชี่ยวชาญเตือนว่า ควรระมัดระวังการให้สิทธิ์การเข้าถึงเพื่อป้องกันการทำงานเกินขอบเขตจนทำให้ข้อมูลรั่วไหล
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304857%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304857/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 หลายคนเลือกใช้ AI ช่วยในการจัดตารางงาน เปรียบเทียบราคาสินค้า หรือแม้แต่จองร้านอาหาร ล่าสุด Meta เปิดตัว Muse ผู้ช่วย AI ที่สามารถอ่านและตอบกลับอีเมลหรือข้อความ โพสต์โซเชียลมีเดีย รวมถึงแย่งซื้อตั๋วต่างๆด้วย
 
@@ -728,7 +770,7 @@ Mai Quốc Khang แรงงานจากเวียดนามรายน
 
 เกิดเหตุคนเดินเท้ารุกล้ำช่องทางจราจรบนทางด่วนต่อเนื่อง เมื่อช่วงเช้ามืดวันที่ 12 ธ.ค. ที่เขตจงเหอ นครนิวไทเป หญิงรายหนึ่งเข้าไปขวางรถก่อนนอนลงกลางถนน ถูกรถยนต์หลายคันขับทับจนเสียชีวิต ขณะที่ช่วงเที่ยงของวันก่อนหน้า มีชายรายหนึ่งเข้าไปในช่องทางจราจรบนทางด่วนหมายเลข 3 ช่วงเมืองหนานโถว โชคดีที่ประชาชนช่วยพาตัวออกมาได้ทัน
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304856%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304856/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 เมื่อช่วงเที่ยงวันที่ 11 ธ.ค.พบชายรายหนึ่งรุกล้ำช่องทางจราจรบนทางด่วนหมายเลข 3 ช่วงหนานโถว ปีนข้ามเกาะกลางถนนและเดินฝ่าฝูงรถทั้งสองฝั่ง จนถูกรถยนต์เฉี่ยวชน โชคดีที่ประชาชนช่วยพาตัวออกมาได้ทัน ก่อนที่ตำรวจจะนำตัวไปดำเนินคดีตามกฎหมาย
 
@@ -742,7 +784,7 @@ Mai Quốc Khang แรงงานจากเวียดนามรายน
 
 หอชมวิวซงหลิ่งจือซิง หรือ Songling Star หอชมวิวแลนด์มาร์กแห่งใหม่ในตำบลหมิงเจียน เมืองหนานโถว ได้เปิดให้ประชาชนเข้าชมเป็นครั้งแรกเมื่อวันเสาร์ที่ผ่านมา (12 ธ.ค.) โดยไฮไลท์อยู่ที่ทางเดินกระจกใสลอยฟ้าความสูง 50 เมตร นักท่องเที่ยวสามารถท้าทายความกล้าและชมทัศนียภาพด้านล่างได้ ในส่วนของยอดหอคอยก็สามารถชมวิวที่ราบจางฮั่ว แม่น้ำจั๋วสุ่ย และเทือกเขาอวี้ซานได้ อย่างไรก็ตามพื้นที่โครงการยังอยู่ในระหว่างสรรหาผู้เข้ามาบริหารจัดการ จึงยังไม่ได้เปิดให้บริการเต็มรูปแบบ
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304855%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304855/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 นักท่องเที่ยวค่อยๆเดินบน skywalk กระจกใสอย่างระมัดระวัง พร้อมชมวิวภูเขาเขียวขจีและไร่ชาที่อยู่เบื้องล่าง เมื่อขึ้นไปถึงยอดหอชมวิว จะได้สัมผัสทัศนียภาพของที่ราบจางฮว่าแบบสุดลูกหูลูกตา ยิ่งในวันที่ฟ้าเปิด ยังสามารถมองเห็นได้ไกลถึงเทือกเขาอวี้ซาน ทำเอานักท่องเที่ยวที่ได้มาสัมผัสบรรยากาศก่อนใครต่างบอกเป็นเสียงเดียวกันว่าคุ้มค่าแก่การมาเยือน
 
@@ -764,7 +806,7 @@ Mai Quốc Khang แรงงานจากเวียดนามรายน
 
 เมื่อวันที่ 12 ธ.ค.ที่ผ่านมา เกิดเหตุระเบิดที่โรงงานผลิตวัตถุระเบิดใกล้กรุงเบลเกรด เมืองหลวงของเซอร์เบีย ส่งผลให้มีผู้เสียชีวิต 14 ราย บาดเจ็บกว่า 1,770 ราย และประชาชนกว่า 6,000 คนต้องอพยพออกจากพื้นที่ นอกจากนี้ทางการยังไม่ตัดความเป็นไปได้ว่าเหตุระเบิดอาจเกิดจากการก่อวินาศกรรม พร้อมสั่งยกระดับมาตรการรักษาความปลอดภัยในสถานที่ทางทหารทั่วประเทศ
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304854%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304854/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 เซอร์เบียประกาศไว้อาลัยทั่วประเทศ 3 วัน ตั้งแต่วันที่ 13 ธ.ค.เพื่อรำลึกถึงผู้เสียชีวิตจากเหตุระเบิดที่โรงงานผลิตอาวุธวัตถุระเบิด ซึ่งสร้างความเสียหายเป็นวงกว้าง มีผู้เสียชีวิต 14 ราย บาดเจ็บกว่า 1,770 ราย และประชาชน 6,000 คนต้องไร้ที่อยู่อาศัย แรงระเบิดเทียบเท่าแผ่นดินไหวขนาด 2.8 บ้านเรือนส่วนใหญ่ในเมืองบาริช ซึ่งเป็นที่ตั้งของโรงงาน ได้รับความเสียหายอย่างหนัก ส่วนสาเหตุการระเบิดยังอยู่ระหว่างสอบสวน โดยทางการยังไม่ตัดความเป็นไปได้ว่าเหตุระเบิดอาจเกิดจากการก่อวินาศกรรม
 
@@ -794,7 +836,7 @@ Presiden Lai menyampaikan masa kunjungan orang tua imigran baru diperpanjang dar
 
 Platform Meta belum lama lalu meluncurkan agen AI bernama "Muse" yang mampu menangani tugas mulai dari membalas e-mail hingga memesan tiket. Namun, laporan terkait penyalahgunaan akun medsos setelah terhubung oleh Muse juga dilaporkan akhir-akhir ini. Pakar menyarankan pengguna untuk berhati-hati saat memberikan izin akses kepada teknologi AI guna mencegah kebocoran data pribadi.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304852%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304852/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Meta merilis agen AI bernama “Muse” yang mampu membantu tugas harian, mulai dari penjadwalan, belanja hingga reservasi daring. Teknologi AI ini juga dapat membaca dan membalas email, mengunggah artikel hingga membantu pengguna merebut tiket.
 
@@ -814,7 +856,7 @@ Pakar mengimbau agar pengguna membuat batasan jelas bagi agen AI, seperti mewaji
 
 Seorang wanita menerobos jalan tol di Distrik Zhonghe, Kota New Taipei tanggal 12 dini hari, lalu berbaring di atas jalan dan tewas dilindas kendaraan. Sehari sebelumnya, seorang pria juga melintas di ruas Jalan Bebas Hambatan No. 3, Kabupaten Nantou. Untungnya, ia sempat dituntun keluar oleh warga setempat.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304851%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304851/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Tanggal 11 siang, seorang pria tiba-tiba menerobos jalur kendaraan di Jalan Bebas Hambatan No.3, Kabupaten Nantou, lalu memanjat partisi dan berseliweran di tengah arus kendaraan dua arah hingga terserempet mobil. Untungnya, ia sempat dituntun keluar oleh warga. Kini, ia telah diamankan polisi guna didakwa sesuai hukum.
 
@@ -828,7 +870,7 @@ Sementara tanggal 12 dini hari, seorang wanita tewas terlindas usai menghentikan
 
 Menara wisata "Songling Star" di Desa Mingjian, Kabupaten Nantou diresmikan untuk pertama kalinya pada Sabtu lalu. Lewat wahana jembatan kaca transparan yang berada di atas ketinggian 58 meter, pengunjung dapat menikmati pemandangan sungai dan pegunungan di sekitarnya. Namun, untuk sementara ini, area taman wisata masih belum terbuka untuk publik.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304850%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304850/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Wisatawan melangkah hati-hati di atas jembatan kaca transparan berlatar pegunungan hijau dan perkebunan teh, yang menguji adrenalin mereka yang takut ketinggian. Dari menara puncak, pengunjung dapat menikmati panorama dataran Changhua hingga Pegunungan Yushan saat cuaca cerah, membuat pengalaman ini terasa sangat berharga.
 
@@ -850,7 +892,7 @@ Kawasan wisata ini masih mencari mitra pengelola dengan jadwal pembukaan dan har
 
 Ledakan dahsyat terjadi di sebuah pabrik bahan peledak di Serbia tanggal 12, mengakibatkan 14 orang tewas, 1.770 korban cedera dan memaksa lebih dari 6.000 warga untuk mengungsi. Pejabat Serbia tidak mengesampingkan adanya sabotase yang disengaja, sehingga telah mengeluarkan perintah status siaga pada fasilitas militer di seluruh negeri.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304849%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304849/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Sejak tanggal 13, Serbia menetapkan masa berkabung nasional selama tiga hari untuk mengenang korban ledakan pada pabrik militer yang menewaskan 14 orang, melukai 1.770 korban dan mengakibatkan 6.000 warga kehilangan tempat tinggal. Peristiwa yang terjadi tanggal 12 dini hari ini diwarnai dengan 10 kali ledakan beruntun dalam kurun setengah jam, setara dengan intensitas gempa bermagnitudo 2,8. Mayoritas permukiman di sekitar pabrik dekat Kota Baric hancur lebur hingga tak dapat dihuni dalam waktu singkat. Penyebab ledakan masih dalam penyelidikan. Otoritas juga tidak menutup kemungkinan adanya sabotase yang disengaja.
 
@@ -862,13 +904,13 @@ Sejak tanggal 13, Serbia menetapkan masa berkabung nasional selama tiga hari unt
 
 中國甘肅地區今（14）日清晨發生規模5.8地震，造成當地農村多處建築物倒塌，根據中國官媒報導，截至今日下午13時，已造成61人死亡、100多人受傷，當地政府已派遣救援人員與民兵前往災區，但由於當地氣溫已降至0℃以下，降雪與路面結冰，均造成救災難度增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304845%2Fconversions%2FbN5zWhS7Z6b2rqU32pKGDxJ8LHPswHfgVodmOCqE-cover_lg.webp&q=75" alt="中國甘肅地區14日清晨發生規模5.8地震，釀61人死亡。（圖／法新社）"></div><p align="center"><em>中國甘肅地區14日清晨發生規模5.8地震，釀61人死亡。（圖／法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304845/conversions/bN5zWhS7Z6b2rqU32pKGDxJ8LHPswHfgVodmOCqE-cover_lg.webp?w=1200&ssl=1&quality=75" alt="中國甘肅地區14日清晨發生規模5.8地震，釀61人死亡。（圖／法新社）"></div><p align="center"><em>中國甘肅地區14日清晨發生規模5.8地震，釀61人死亡。（圖／法新社）</em></p>
 
 根據 中國國家地震中心報告 ，中國西北部甘肅省會寧縣今日清晨5時許發生規模5.8地震，震源深度10公里， 美國地質調查局測得的規模則為5.4 、震源深度10公里。
 
 中國官媒新華社報導指出，當地農村地區多處建築物倒塌，估計逾6300棟房屋受損，已知 造成61人死亡 ，分別為59名甘肅及2名寧夏居民，另有100多人受傷，由於當地氣溫已降至0℃以下，降雪及結冰的道路均增添搜救難度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304846%2Fconversions%2F01M9SV5K3NCZY8KCMADBD55FBS-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304846/conversions/01M9SV5K3NCZY8KCMADBD55FBS-webp.webp?w=1200&ssl=1&quality=75"></div>
 
 英國衛報報導指出， 中國政府已派出工作小組前往災區 ，包含921名救援人員、202輛救援車輛和26隻救援犬，另外還有1萬4000件救災物資，包括帳篷、爐灶、保暖衣物和臨時住所等。 新華社報導則提及 ，會寧縣人民武裝部隊共派出百名民兵前往震央，協助疏散人員、險情處置及道路疏通等工作。
 
@@ -884,7 +926,7 @@ Sejak tanggal 13, Serbia menetapkan masa berkabung nasional selama tiga hari unt
 
 由中山大學精準醫學研究所助理教授于松桓率領的研究團隊，近期開發出一套名為「SPROTify」的AI機器學習模型，能夠精準辨識出人體內的小型蛋白質，有望用於診斷特定癌症，或是發展為癌症標靶治療，相關研究成果除發表於國際生物技術期刊《新生物技術》（New Biotechnology）外，研究團隊也將模型程式碼及相關資料開源，供全球研究者免費使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304844%2Fconversions%2FPvdlYzmBSdihgyS02lZZfDz4cbflhNI9BH2BzGjx-cover_lg.webp&q=75" alt="中山大學研究團隊，開發出一套可精準辨識出小型蛋白質的AI機器學習模型。（圖／中山大學）"></div><p align="center"><em>中山大學研究團隊，開發出一套可精準辨識出小型蛋白質的AI機器學習模型。（圖／中山大學）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304844/conversions/PvdlYzmBSdihgyS02lZZfDz4cbflhNI9BH2BzGjx-cover_lg.webp?w=1200&ssl=1&quality=75" alt="中山大學研究團隊，開發出一套可精準辨識出小型蛋白質的AI機器學習模型。（圖／中山大學）"></div><p align="center"><em>中山大學研究團隊，開發出一套可精準辨識出小型蛋白質的AI機器學習模型。（圖／中山大學）</em></p>
 
 由中山大學精準醫學研究所助理教授于松桓率領的研究團隊，近期成功開發出能精準辨識人體內小型蛋白質（Small Proteins）的AI機器學習模型，並將其命名為「SPROTify」，相關研究成果除登上國際生物技術期刊《新生物技術》（New Biotechnology）外，研究團隊也將SPROTify模型程式碼及相關資料開源，供全球研究者免費使用。
 
@@ -904,7 +946,7 @@ Sejak tanggal 13, Serbia menetapkan masa berkabung nasional selama tiga hari unt
 
 世衛組織青年理事會9日公布《2026年全民健康覆蓋青年夥伴關係政策指南》，內容彙整全球24個國家及地區青年的意見，並提出青年參與健康政策的6大建議。其中台灣年輕病友協會提供的4項政策建議獲得採納，且WHO的官方文件中對於協會名稱與受訪者來自何處，也均直接以「Taiwan」名稱進行記載。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304843%2FN6HfWEGZTcbKgpGN9EWE3IbX7SCcIR4UjqCnpe2x.webp&q=75" alt="WHO青年理事會公布《2026年全民健康覆蓋青年夥伴關係政策指南》文件。（圖／資料照）"></div><p align="center"><em>WHO青年理事會公布《2026年全民健康覆蓋青年夥伴關係政策指南》文件。（圖／資料照）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304843/N6HfWEGZTcbKgpGN9EWE3IbX7SCcIR4UjqCnpe2x.webp?w=1200&ssl=1&quality=75" alt="WHO青年理事會公布《2026年全民健康覆蓋青年夥伴關係政策指南》文件。（圖／資料照）"></div><p align="center"><em>WHO青年理事會公布《2026年全民健康覆蓋青年夥伴關係政策指南》文件。（圖／資料照）</em></p>
 
 世界衛生組織（WHO）所屬的青年理事會，9日公布 《2026年全民健康覆蓋青年夥伴關係政策指南》 （UHC Youth Partnership Toolkit 2026），共提出6大政策方向，包含青年參與制度化、支持青年主導健康倡議、強化跨世代及社區參與、提升健康資訊可近性、回應青年特殊健康需求，以及建立青年參與問責機制等。
 
@@ -924,7 +966,7 @@ WHO青年理事會代表團是自2025年11月起，開始調查各國青年健�
 
 為了解民眾對AI的看法，Anthropic近期向全球近50萬人進行訪談，調查結果發現，受訪者普遍希望能透過AI改善教育、工作與政府運作等問題，非洲、南亞等地區受訪者更加重視教育、西歐地區希望提升政府運作、北美及東亞等地則期望能改善工作。此次台灣也有3614人參與調查，其中有35%受訪者表示，希望AI能夠改善工作；而在希望AI不要改變的事情上，選擇社交生活與藝術者均各佔13%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304842%2Fconversions%2FtbDph8BuggoWHgckkLNidZP4JWOdXoy6KophIAWO-cover_lg.webp&q=75" alt="為了解民眾對AI的看法，Anthropic訪談了近50萬人。（資料照／法新社）"></div><p align="center"><em>為了解民眾對AI的看法，Anthropic訪談了近50萬人。（資料照／法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304842/conversions/tbDph8BuggoWHgckkLNidZP4JWOdXoy6KophIAWO-cover_lg.webp?w=1200&ssl=1&quality=75" alt="為了解民眾對AI的看法，Anthropic訪談了近50萬人。（資料照／法新社）"></div><p align="center"><em>為了解民眾對AI的看法，Anthropic訪談了近50萬人。（資料照／法新社）</em></p>
 
 Anthropic旗下的「Anthropic研究院」，近期向全球超過180國、共49萬74名Claude使用者進行訪談，訪談內容為9道題目，包含最近如何使用AI、AI的正面及負面影響、對AI的疑慮，以及希望AI改變或不要改變哪些事情等。
 
@@ -954,17 +996,17 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 彰化縣衛生局今（14）日公布手搖飲含糖量抽驗結果，第一波抽驗32家業者中，有29家業者、38件飲品實際含糖量與標示不符，其中34件標示「半糖」飲品，有30件實際含糖量為全糖的60%至95%，比例高達88.2％，已涉及廣告不實，將依《食安法》裁處4萬元至400萬元罰鍰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304839%2Fconversions%2FsInWWCl1uLcgtTIOPQn49gO10mWcjC0LOkKFXImM-cover_lg.webp&q=75" alt="（圖／彰化縣衛生局）"></div><p align="center"><em>（圖／彰化縣衛生局）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304839/conversions/sInWWCl1uLcgtTIOPQn49gO10mWcjC0LOkKFXImM-cover_lg.webp?w=1200&ssl=1&quality=75" alt="（圖／彰化縣衛生局）"></div><p align="center"><em>（圖／彰化縣衛生局）</em></p>
 
 彰化縣衛生局今日公布手搖飲料含糖量抽驗結果，此次第一波共抽驗32家業者，其中包含30個連鎖體系與2家非連鎖業者。檢驗結果共有29家業者、38件飲料實際含糖量與廣告宣稱不符，涉及廣告不實，已違反《食品安全衛生管理法》第28條規定，將依法處4萬元以上，400萬元以下罰鍰。
 
 彰化縣衛生局指出，本次抽驗的飲品中，有34件為標示「半糖」飲料，但其中有30件檢出的實際含糖量，為全糖（正常糖）飲料的60%至95%，相當於市面慣用甜度表示方式的6分糖至9分糖，標示不符比例高達88.2％。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304840%2Fconversions%2F01M9SQVKQNFJQFB09Y88E96M26-webp.webp&q=75" alt="（圖／彰化縣衛生局）"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304840/conversions/01M9SQVKQNFJQFB09Y88E96M26-webp.webp?w=1200&ssl=1&quality=75" alt="（圖／彰化縣衛生局）"></div>
 
 此次抽驗對象還包含3件宣稱「3分糖」飲料，檢出含糖量範圍為全糖的44%至83%；4件宣稱「1分糖」飲料，檢出含糖量範圍為全糖的33%至75%，7件標示全數與實際含糖量不符；另外還有29件宣稱「無糖」之飲料，其中1件檢出含糖量為全糖29%，檢出之糖量係來自乳酸菌飲料原料。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304841%2Fconversions%2F01M9SQVKYMQERGFX55GEQQ7XVG-webp.webp&q=75" alt="（圖／彰化縣衛生局）"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304841/conversions/01M9SQVKYMQERGFX55GEQQ7XVG-webp.webp?w=1200&ssl=1&quality=75" alt="（圖／彰化縣衛生局）"></div>
 
 彰化縣衛生局呼籲，飲料業者應全面檢視各飲品之調製配方，將原料本身或烹煮過程加入的糖份，以及現場調製添加之蔗糖液、高果糖糖漿等含量一併納入計算，並如實進行標示及廣告，以提供消費者正確的含糖量資訊，避免民眾因相信所購買的是減糖飲品，而降低對糖分攝取警覺。
 
@@ -976,7 +1018,7 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 第三屆五人制棒球世界盃冠軍戰今（14）日於波多黎各登場，由台灣迎戰世界排名第一的衛冕軍古巴，但台灣靠著成功策略應用，以及把握對手防守不穩機會，終場以盤數2比1逆轉獲勝，拿下隊史上首座五人制棒球世界盃冠軍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304832%2Fconversions%2FjazQCa71frKlW1BA4TWCXX6Rr3MJ4W37IFdGoFiG-cover_lg.webp&q=75" alt="台灣首度拿下五人制棒球世界盃冠軍。（圖／WBSC提供）"></div><p align="center"><em>台灣首度拿下五人制棒球世界盃冠軍。（圖／WBSC提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304832/conversions/jazQCa71frKlW1BA4TWCXX6Rr3MJ4W37IFdGoFiG-cover_lg.webp?w=1200&ssl=1&quality=75" alt="台灣首度拿下五人制棒球世界盃冠軍。（圖／WBSC提供）"></div><p align="center"><em>台灣首度拿下五人制棒球世界盃冠軍。（圖／WBSC提供）</em></p>
 
 在波多黎各開打的第三屆五人制棒球世界盃（WBSC Baseball5 World Cup 2026），冠軍戰台灣時間14日上午登場，由台灣代表隊碰上前兩屆均奪冠、世界排名高居第1的強敵古巴。
 
@@ -990,7 +1032,7 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 五人制棒球源自古巴街頭流行的「四角遊戲」（Four Corners），世界棒壘球總會（WBSC）於2017年 啟動推廣計畫 ，主打「只需要一顆球就能開打」，以降低參與門檻，賽事採5對5形式進行，選手只能用手擊球和接球。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304833%2Fconversions%2F01M9SMXT8JM4DBX0QFTQSY02PZ-webp.webp&q=75" alt="五人制棒球比賽規定，每盤派出5名球員上場，選手只能用手擊球和接球。（圖／WBSC提供）"></div><p align="center"><em>五人制棒球比賽規定，每盤派出5名球員上場，選手只能用手擊球和接球。（圖／WBSC提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304833/conversions/01M9SMXT8JM4DBX0QFTQSY02PZ-webp.webp?w=1200&ssl=1&quality=75" alt="五人制棒球比賽規定，每盤派出5名球員上場，選手只能用手擊球和接球。（圖／WBSC提供）"></div><p align="center"><em>五人制棒球比賽規定，每盤派出5名球員上場，選手只能用手擊球和接球。（圖／WBSC提供）</em></p>
 
 
 ---
@@ -1000,7 +1042,7 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 海巡署今（14）日公布偵破國內業者企圖走私中國禽流感疫苗入境案，共查獲160瓶、4萬毫升的未經許可輸入非法疫苗，估計可供12萬5千隻家禽施打。全案經移送後，已由桃園地檢署於11月時偵結，並依違反《動物用藥品管理法》起訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304799%2Fconversions%2FCh47Np5GB1xKAUbkroIcqqknXudRIhQzopOpAwK8-cover_lg.webp&q=75" alt="檢方查獲自中國走私來台的禽流感疫苗，估計可供約12萬5千隻家禽施打。（圖／海巡署）"></div><p align="center"><em>檢方查獲自中國走私來台的禽流感疫苗，估計可供約12萬5千隻家禽施打。（圖／海巡署）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304799/conversions/Ch47Np5GB1xKAUbkroIcqqknXudRIhQzopOpAwK8-cover_lg.webp?w=1200&ssl=1&quality=75" alt="檢方查獲自中國走私來台的禽流感疫苗，估計可供約12萬5千隻家禽施打。（圖／海巡署）"></div><p align="center"><em>檢方查獲自中國走私來台的禽流感疫苗，估計可供約12萬5千隻家禽施打。（圖／海巡署）</em></p>
 
 海巡署今日公布 偵破非法走私動物疫苗案，由薛姓主嫌為首的走私集團，藉國內禽流感疫情爆發之際，從中國訂購未經許可的禽流感疫苗企圖闖關，全案經移送桃園地檢署偵辦後，已於11月依違反《動物用藥品管理法》偵結起訴。
 
@@ -1008,7 +1050,7 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 由海巡署、關務署與農業部防檢局等單位組成的專案小組掌握相關情資後，於今（2026）年2月24日趁薛姓嫌犯簽收、搬運貨物時，當場查獲4箱瓶身以簡體字標示「重組禽流感病毒疫苗」的非法疫苗，合計共160瓶、4萬毫升，若流入國內養殖業，估計約可供12萬5000隻家禽施打。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304800%2Fconversions%2F01M9SDPYB7N276CBCBZC3GZCCQ-webp.webp&q=75" alt="海巡署查獲瓶身以簡體字標示的走私禽流感疫苗。（圖／海巡署）"></div><p align="center"><em>海巡署查獲瓶身以簡體字標示的走私禽流感疫苗。（圖／海巡署）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304800/conversions/01M9SDPYB7N276CBCBZC3GZCCQ-webp.webp?w=1200&ssl=1&quality=75" alt="海巡署查獲瓶身以簡體字標示的走私禽流感疫苗。（圖／海巡署）"></div><p align="center"><em>海巡署查獲瓶身以簡體字標示的走私禽流感疫苗。（圖／海巡署）</em></p>
 
 海巡署表示，該批遭查扣的疫苗成分不明，也未經檢驗，若流入國內恐危害動物防疫體系及肉類食品安全；呼籲業者及民眾切勿私自進口或使用來路不明的動物用藥，以免造成防疫破口。
 
@@ -1360,7 +1402,7 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 *2026-12-15 10:37｜更新：2026-12-15 10:54｜整理／林燕如；資料協力／陳彥蓉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304911%2FsNgmJ52dC2PcfaeA0Ji9DMWsX1jgNQEhQavmRCkj.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304911/sNgmJ52dC2PcfaeA0Ji9DMWsX1jgNQEhQavmRCkj.jpg?w=1200&ssl=1&quality=75"></div>
 
 想收到最新推播，加入我們的島line社群
 
@@ -1370,7 +1412,7 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 但是PFAS家族成員眾多，除了已依國際公約列管的物質之外，國內產業仍可能使用其他尚未列管的 PFAS。為了事先掌握產業使用情形與流向、避免出現管理空隙，環境部在2025年8月5日發布預告「列管全氟及多氟烷基物質及其運作管理事項」草案，依照運作風險，規劃把269種 PFAS納入關注化學物質進行管理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304906%2Fconversions%2F01M9TP3DCJEJCDQPY65QPVM40J-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304906/conversions/01M9TP3DCJEJCDQPY65QPVM40J-webp.webp?w=1200&ssl=1&quality=75"></div>
 
 草案預告後，環境部經過多次研商會議，邀請專家、學者、相關產業、環保團體以及利害關係人進行溝通討論。環境部表示，經過務實評估後重新檢視，調整管制清單。
 
@@ -1400,7 +1442,7 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 在飲用水方面，環境部在2024年11月25日公告修正 《飲用水水質標準》 ，新增 PFAS 限值，明定飲用水中，PFOA＋PFOS的總和不得超過 50 ng/L，PFOS＋PFHxS的總和不得超過 70 ng/L。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304907%2Fconversions%2F01M9TQT16SJ57X9W3WQH5GY65R-webp.webp&q=75" alt="飲用水水質PFAS標準說明。圖片來源/ 環境部"></div><p align="center"><em>飲用水水質PFAS標準說明。圖片來源/ 環境部</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304907/conversions/01M9TQT16SJ57X9W3WQH5GY65R-webp.webp?w=1200&ssl=1&quality=75" alt="飲用水水質PFAS標準說明。圖片來源/ 環境部"></div><p align="center"><em>飲用水水質PFAS標準說明。圖片來源/ 環境部</em></p>
 
 2025 年起，淨水處理設備相關單位已啟動自主檢測管理，若是超標須通報並提出飲用水水質管理計畫備查，預計在 2027 年 7 月 1 日正式施行，抽驗水質不合格者最高可處 60 萬元罰鍰，未完成改善者可按日連罰。
 
@@ -1410,7 +1452,7 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 另外，對於管制濃度從0.1%放寬至1%，也認為許多物質尚未經過科學界充分檢視，危害性的科學證據雖然不足，但是從學理上和公告都可看出毒性化學物質上有類似的毒害。 看守台灣協會指出 ，業者可以透過多種PFAS的混合，每一種都不超過管制濃度的量，來規避管制濃度的限制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304913%2Fconversions%2F01M9TSGT74EW7SG1SE999WY0BQ-webp.webp&q=75" alt="圖片來源/看守台灣協會"></div><p align="center"><em>圖片來源/看守台灣協會</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304913/conversions/01M9TSGT74EW7SG1SE999WY0BQ-webp.webp?w=1200&ssl=1&quality=75" alt="圖片來源/看守台灣協會"></div><p align="center"><em>圖片來源/看守台灣協會</em></p>
 
 看守台灣協會秘書長謝和霖以半導體的光阻劑為例，將管制濃度調升到1%的話，加上半導體產業近年來大幅擴張，PFAS的量就會越來越多，因此應比照毒性化學物質的PFAS，以全濃度管理來做考量。他也強調，台灣是半導體的重要基地，產業使用的PFAS種類多，應該趁著建立管理制度的機會，採取更完整的家族式管理，而不是只針對個別化學物質逐一列管。若是只管理已知物質，對於其他尚未列管的PFAS，政府仍可能無法掌握其使用情形及環境風險。
 
@@ -1428,7 +1470,7 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 謝和霖指出半導體產業雖然號稱是「 無煙囪工業」 ，但實際上仍有空污排放問題。他以台積電晶圓十八廠為例，有318根煙囪，每個煙囪高度都很低，可能排放出強酸的化學氣體、氯氣、氨氣、硫氧化物，還有揮發性有機化合物等。另外，台積電晶圓十二廠的 空污排放 ，也含有管制六價鉻和砷化合物，呼籲地方政府在歡迎半導體業者前來設廠之際，也別忽視對周邊地區居民帶來的健康風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304908%2Fconversions%2F01M9TQZJK3Q5Q9N7XPGWYECAW8-webp.webp&q=75" alt="資料來源/台灣積體電路(股)公司十二廠固定污染源操作許可證(取自固定污染源管理資訊公開平台)"></div><p align="center"><em>資料來源/台灣積體電路(股)公司十二廠固定污染源操作許可證(取自固定污染源管理資訊公開平台)</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304908/conversions/01M9TQZJK3Q5Q9N7XPGWYECAW8-webp.webp?w=1200&ssl=1&quality=75" alt="資料來源/台灣積體電路(股)公司十二廠固定污染源操作許可證(取自固定污染源管理資訊公開平台)"></div><p align="center"><em>資料來源/台灣積體電路(股)公司十二廠固定污染源操作許可證(取自固定污染源管理資訊公開平台)</em></p>
 
 半導體產業有著許多未被揭露的健康風險，在中科台中園區擴建二期開發計畫「 健康風險評估報告」 可以看到，以半導體廠排放為考量的情況下，篩選出相關製程的危害物質清單共有185種，但經過危害確認，納入健康風險評估的只有48種，大約是四分之一。其中，多氟烷基酸衍生物，就以「無完整毒理資料」未被納入評估。
 
@@ -1440,9 +1482,9 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 關注化學物質：指毒性化學物質以外之化學物質，基於其物質特性或國內外關注之民生消費議題，經中央主管機關認定有污染環境或危害人體健康之虞，並公告者。 在管理上，毒性化學物質依毒性分類，採取不同程度的管制措施。第一至第三類毒性化學物質，製造、輸入及販賣須取得許可，使用及貯存辦理登記，主管機關也可進一步限制或禁止其運作；第四類運作前則須事先申報並取得核可。關注化學物質則以運作核可、紀錄申報、容器及場所標示等管理措施為主，達一定分級運作量者，另須遵守事故預防及緊急應變規定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304864%2F8cQ73b1eEqZTWvTPALDi7wgQ05mrMxjZ7HLTZsjd.jpg&q=75" alt="半導體製程也有PFAS？被忽視的環境風險【我們的島】 ｜ 公視新聞 PNN"></div><p align="center"><em>半導體製程也有PFAS？被忽視的環境風險【我們的島】 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304864/8cQ73b1eEqZTWvTPALDi7wgQ05mrMxjZ7HLTZsjd.jpg?w=1200&ssl=1&quality=75" alt="半導體製程也有PFAS？被忽視的環境風險【我們的島】 ｜ 公視新聞 PNN"></div><p align="center"><em>半導體製程也有PFAS？被忽視的環境風險【我們的島】 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1452,23 +1494,23 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 PFAS（全氟及多氟烷基物質）因具有耐熱、耐酸鹼及降低表面張力等特性，被廣泛應用於半導體、電子、紡織及食品包裝等產業。其中，半導體產業也會使用PFAS作為光阻劑中的成分，讓光阻劑可以均勻塗布在晶圓上，以維持精密製程的穩定性。然而，PFAS不容易在自然環境中分解，部分物質還具有生物累積性及毒性，長期暴露可能帶來健康風險，也引起重視。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304864%2Fconversions%2F8cQ73b1eEqZTWvTPALDi7wgQ05mrMxjZ7HLTZsjd-cover_lg.webp&q=75" alt="半導體產業資料畫面。畫面來源/公視新聞"></div><p align="center"><em>半導體產業資料畫面。畫面來源/公視新聞</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304864/conversions/8cQ73b1eEqZTWvTPALDi7wgQ05mrMxjZ7HLTZsjd-cover_lg.webp?w=1200&ssl=1&quality=75" alt="半導體產業資料畫面。畫面來源/公視新聞"></div><p align="center"><em>半導體產業資料畫面。畫面來源/公視新聞</em></p>
 
 環境部在2025年提出「列管全氟及多氟烷基物質與其運作管理事項」 的草案，但原先預告的269種物質，經過多次研商後，2026年11月第二次草案研商會議後，規劃納入的關注化學物質調整為169種。管制範圍與濃度門檻的變動，引發環保團體質疑政府是否因產業壓力而放寬管理。究竟半導體產業對PFAS的需求與環境風險之間，如何取得平衡，成為台灣化學物質管理的重要課題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304865%2Fconversions%2F01M9T28HA5X2N8H0YZDT2CXC4N-webp.webp&q=75" alt="影像來源／《PFAS是什麼？幾乎人人體內都有的「永久化學物質」會造成那些危害？》－觀點同不同（AI生成圖）"></div><p align="center"><em>影像來源／《PFAS是什麼？幾乎人人體內都有的「永久化學物質」會造成那些危害？》－觀點同不同（AI生成圖）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304865/conversions/01M9T28HA5X2N8H0YZDT2CXC4N-webp.webp?w=1200&ssl=1&quality=75" alt="影像來源／《PFAS是什麼？幾乎人人體內都有的「永久化學物質」會造成那些危害？》－觀點同不同（AI生成圖）"></div><p align="center"><em>影像來源／《PFAS是什麼？幾乎人人體內都有的「永久化學物質」會造成那些危害？》－觀點同不同（AI生成圖）</em></p>
 
 PFAS是全氟及多氟烷基物質（Per- and Polyfluoroalkyl Substances）的統稱，它並非單一化學物質，而是一大群含有碳氟鍵（C-F鍵）人工合成化合物的大家族，目前已知種類超過萬種。由於碳氟鍵結構相當穩定，使得許多PFAS具有耐熱、耐酸鹼、耐腐蝕、防水及防油等特性，被大量應用在各種產品及工業製程。由於PFAS進入環境後，不容易自然分解，因此常被稱為「永久化學物質」（Forever Chemicals）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fissues.ptsplus.tv%2Fwp-content%2Fuploads%2F2026%2F12%2FPFAS%25E6%2598%25AF%25E4%25BB%2580%25E9%25BA%25BC%25EF%25BC%259F%25E5%25B9%25BE%25E4%25B9%258E%25E4%25BA%25BA%25E4%25BA%25BA%25E9%25AB%2594%25E5%2585%25A7%25E9%2583%25BD%25E6%259C%2589%25E7%259A%2584%25E3%2580%258C%25E6%25B0%25B8%25E4%25B9%2585%25E5%258C%2596%25E5%25AD%25B8%25E7%2589%25A9%25E8%25B3%25AA%25E3%2580%258D%25E6%259C%2583%25E9%2580%25A0%25E6%2588%2590%25E9%2582%25A3%25E4%25BA%259B%25E5%258D%25B1%25E5%25AE%25B3%25EF%25BC%259F.jpg&q=75" alt="PFAS是什麼？幾乎人人體內都有的「永久化學物質」會造成那些危害？"></div><p align="center"><em>PFAS是什麼？幾乎人人體內都有的「永久化學物質」會造成那些危害？</em></p>
+<div align="center"><img src="https://i3.wp.com/issues.ptsplus.tv/wp-content/uploads/2026/12/PFAS%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E5%B9%BE%E4%B9%8E%E4%BA%BA%E4%BA%BA%E9%AB%94%E5%85%A7%E9%83%BD%E6%9C%89%E7%9A%84%E3%80%8C%E6%B0%B8%E4%B9%85%E5%8C%96%E5%AD%B8%E7%89%A9%E8%B3%AA%E3%80%8D%E6%9C%83%E9%80%A0%E6%88%90%E9%82%A3%E4%BA%9B%E5%8D%B1%E5%AE%B3%EF%BC%9F.jpg?w=1200&ssl=1&quality=75" alt="PFAS是什麼？幾乎人人體內都有的「永久化學物質」會造成那些危害？"></div><p align="center"><em>PFAS是什麼？幾乎人人體內都有的「永久化學物質」會造成那些危害？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fissues.ptsplus.tv%2Fwp-content%2Fuploads%2F2024%2F01%2Fcropped-issues-fav.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/issues.ptsplus.tv/wp-content/uploads/2024/01/cropped-issues-fav.png?w=1200&ssl=1&quality=75"></div>
 
 PFAS可透過工業廢水、廢棄物處理及其他排放途徑到環境中，污染河川、地下水及土壤。2022年有研究指出，全球多處雨水的PFAS濃度，已高於美國飲用水安全標準。台灣也在地下水及河川等水體環境驗出PFAS。2012年，台大公衛學院特聘教授陳保中研究團隊， 分析429對母嬰的臍帶血 ，在樣本中檢出PFOS及PFOA，其中PFOS濃度與早產、出生體重及部分發育指標有所關聯。美國疾病管制與預防中心(CDC)的調查也顯示， 超過97% (1999-2000年)美國人的血液中，都可檢測出PFAS的存在。
 
 目前已有研究顯示，某些特定的PFAS物質與特定癌症風險增加有關。2023年 國際癌症研究機構（IARC） 將全氟辛酸（PFOA）列為第1類致癌物，即對人類具有致癌性；全氟辛烷磺酸（PFOS）則被列為第2B類，代表可能對人類致癌，雖然目前的證據仍有限，但還是有潛在的健康風險。此外，相關流行病學研究也發現， 部分PFAS暴露 可能與代謝功能、血中膽固醇升高、免疫功能、肝功能、甲狀腺功能、生殖及發育等健康影響有關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304866%2Fconversions%2F01M9T2N3HTTT4V02D7FA9N7Z49-webp.webp&q=75" alt="半導體資料畫面。畫面來源/ 公視新聞"></div><p align="center"><em>半導體資料畫面。畫面來源/ 公視新聞</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304866/conversions/01M9T2N3HTTT4V02D7FA9N7Z49-webp.webp?w=1200&ssl=1&quality=75" alt="半導體資料畫面。畫面來源/ 公視新聞"></div><p align="center"><em>半導體資料畫面。畫面來源/ 公視新聞</em></p>
 
 不只是日常生活的防水、防油產品中出現PFAS，PFAS也被廣泛應用在半導體產業及電子產業。
 
@@ -1482,17 +1524,17 @@ PFAS可透過工業廢水、廢棄物處理及其他排放途徑到環境中，�
 
 在 「全氟及多氟烷基物質(PFAS)管理行動計畫2024 年執行成果 」 中，國家環境研究院綜合2006至2023年環境水體調查，2006 年針對大漢溪、基隆河、客雅溪（含三姓公溪）及將軍溪的採樣中，便已檢出全氟辛烷磺酸 (PFOS) 最高達到 7.74 µg/L；2007 年在南崁溪、淡水河等 7 條河川的調查中，最高更曾測得 17.3 µg/L。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304867%2Fconversions%2F01M9T2RXH3CXK6KXK8TE6EV5Y7-webp.webp&q=75" alt="資料來源/全氟及多氟烷基物質(PFAS)管理行動計畫2024 年執行成果(2025.12版)"></div><p align="center"><em>資料來源/全氟及多氟烷基物質(PFAS)管理行動計畫2024 年執行成果(2025.12版)</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304867/conversions/01M9T2RXH3CXK6KXK8TE6EV5Y7-webp.webp?w=1200&ssl=1&quality=75" alt="資料來源/全氟及多氟烷基物質(PFAS)管理行動計畫2024 年執行成果(2025.12版)"></div><p align="center"><em>資料來源/全氟及多氟烷基物質(PFAS)管理行動計畫2024 年執行成果(2025.12版)</em></p>
 
 到了2023年，在桃園市灌溉渠道進行PFOA、PFOS及 PFHxS的檢測，分別測得最高濃度0.0146 μg/L、0.00647 μg/L和0.00597 μg/L。
 
 2024 年環管署也針對三處產業園區以及四處科學園區周邊進行地下水全氟化合物的監測，三處產業園區PFOA 平均濃度最高為754.9 ng/L、四處科學園區PFOS平均濃度最高598 ng/L。另外，在監測20組基本化學材料製造業及半導體製造業的地下水中，PFOA 最高濃度為4230 ng/L、PFOS 最高濃度為7330 ng/L、PFHxS最高濃度為336 ng/L。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304869%2Fconversions%2F01M9T399RBDKKZ3VPR35889T5Z-webp.webp&q=75" alt="資料來源/全氟及多氟烷基物質(PFAS)管理行動計畫2024 年執行成果(2025.12版)"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304869/conversions/01M9T399RBDKKZ3VPR35889T5Z-webp.webp?w=1200&ssl=1&quality=75" alt="資料來源/全氟及多氟烷基物質(PFAS)管理行動計畫2024 年執行成果(2025.12版)"></div>
 
 2017年，在三處有使用全氟化合物的晶圓及半導體製造廠的科學園區，園區內土壤驗出PFOS平均1.92 μg/Kg和 PFOA 0.25 μg/Kg，到了2024 年則是針對七處潛在污染源土壤驗出PFOS平均4.42 μg/kg和PFOA 0.24 μg/Kg。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304870%2Fconversions%2F01M9T39A5Z4SCTYC3QGMCPD46T-webp.webp&q=75" alt="資料來源/全氟及多氟烷基物質(PFAS)管理行動計畫2024 年執行成果(2025.12版)"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304870/conversions/01M9T39A5Z4SCTYC3QGMCPD46T-webp.webp?w=1200&ssl=1&quality=75" alt="資料來源/全氟及多氟烷基物質(PFAS)管理行動計畫2024 年執行成果(2025.12版)"></div>
 
 從這幾份調查數據顯示，傳統長鏈 PFAS 仍廣泛殘留於台灣環境中。
 
@@ -1508,9 +1550,9 @@ PFAS可透過工業廢水、廢棄物處理及其他排放途徑到環境中，�
 
 👉推薦到公視+免費收看紀錄片(收看期限至12/26 ) 《 PFAS ：無所不在的致癌物》 https://reurl.cc/27xD1v
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304911%2FsNgmJ52dC2PcfaeA0Ji9DMWsX1jgNQEhQavmRCkj.jpg&q=75" alt="台灣是如何管理PFAS的？關於那些沒有被管到的化學物質【我們的島】 ｜ 公視新聞 PNN"></div><p align="center"><em>台灣是如何管理PFAS的？關於那些沒有被管到的化學物質【我們的島】 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304911/sNgmJ52dC2PcfaeA0Ji9DMWsX1jgNQEhQavmRCkj.jpg?w=1200&ssl=1&quality=75" alt="台灣是如何管理PFAS的？關於那些沒有被管到的化學物質【我們的島】 ｜ 公視新聞 PNN"></div><p align="center"><em>台灣是如何管理PFAS的？關於那些沒有被管到的化學物質【我們的島】 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1538,7 +1580,7 @@ PFAS可透過工業廢水、廢棄物處理及其他排放途徑到環境中，�
 
 塞爾維亞首都貝爾格勒近郊的炸藥工廠發生大爆炸，死亡人數從昨（13）日報導的11人，已經上升到了14人，還有超過1770人受傷，超過6千人被迫撤離。塞國官方表示，不排除有蓄意破壞的可能性，並下令全國軍事設施全面提升戒備。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304788%2Fconversions%2FGp010KkyIUB06IwhHu9tDlH3s74tQtlSR449PuQD-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304788/conversions/Gp010KkyIUB06IwhHu9tDlH3s74tQtlSR449PuQD-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 塞爾維亞13日起，進入為期3天的全國哀悼日，悼念這次大爆炸的罹難者。塞爾維亞紅十字會已安置超過300名流離失所的居民，並發放超過4公噸的緊急物資，多國援助物資也陸續湧入。災區目前面臨斷水斷電跟沒暖氣的困境，自來水也無法飲用。民眾回憶起爆炸發生時，仍心有餘悸。
 
@@ -1594,7 +1636,7 @@ PFAS可透過工業廢水、廢棄物處理及其他排放途徑到環境中，�
 
 台灣羽球與桌球好手，在年終賽場都有精彩表現。桌球混雙搭檔林昀儒與鄭怡靜，在WTT香港年終總決賽，一路過關斬將、闖進決賽；只是面對中國強敵王楚欽與孫穎莎組合，卻先盛後衰以1比3的局數惜敗，奪下亞軍。另外台灣羽球一哥周天成，則在BWF世界巡迴賽年終總決賽四強戰，苦戰3局落敗；雖然止步四強，但仍追平個人在年終賽最佳成績，並寫下賽史男單最年長四強球員紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304790%2Fconversions%2F7TzdyiMseTi1ytbWSv68zdanNYQgLei1Jz6pRENf-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304790/conversions/7TzdyiMseTi1ytbWSv68zdanNYQgLei1Jz6pRENf-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 精彩的大角度調動，讓對手無法回擊，取得6比4領先，WTT香港年終總決賽，林昀儒和鄭怡靜搭檔，在混雙決賽開賽就有不錯發揮，以11比9先搶首局。
 
@@ -1730,7 +1772,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 老牌末梢血液循環用藥「優庫利暖」，近期在基層藥局傳出缺貨狀況，食藥署已經發出開會通知單，將於下週針對藥品供應進行討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304771%2Fconversions%2FAR1zSei3X8noGKTDlKmLK67o0TullKYHwTuJStYx-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304771/conversions/AR1zSei3X8noGKTDlKmLK67o0TullKYHwTuJStYx-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 一片片綠色糖衣錠排開，這是國內老牌末梢血液循環用藥「優庫利暖」，過去基層藥局大約每個月就要叫貨一整盒，如今則傳出供貨亮紅燈，有藥局從10月開始就叫不到貨，也有藥局緊急向盤商訂貨，但也已經是最後庫存。
 
@@ -1800,31 +1842,31 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 《公視新聞網》為您精選一週國內外大事，關注焦點包括：梁傑財身亡引發抗議潮、雲林花蓮驗票結果出爐、中國仲介誘國人赴中辦身分證、2027年教召改1年1召、內政部擬修《政治獻金法》、以色列新總理艾森科特上任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304786%2Fconversions%2FIMyRSoPYZbVGLpoKlXh9TQL7h7CyRzrTQN4gQ6A9-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304786/conversions/IMyRSoPYZbVGLpoKlXh9TQL7h7CyRzrTQN4gQ6A9-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304762%2Fconversions%2F01M9QABK4063QCYM2X4X35DRBW-webp.webp&q=75" alt="（圖／募款平台GoFundMe ）"></div><p align="center"><em>（圖／募款平台GoFundMe ）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304762/conversions/01M9QABK4063QCYM2X4X35DRBW-webp.webp?w=1200&ssl=1&quality=75" alt="（圖／募款平台GoFundMe ）"></div><p align="center"><em>（圖／募款平台GoFundMe ）</em></p>
 
 紐約華裔廚師梁傑財在11月底搭地鐵返家途中，遭3名未成年嫌犯圍毆，送醫後仍傷重不治，引發亞裔社群示威，要求司法究責外，也呼籲改善地鐵治安。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304763%2Fconversions%2F01M9QABK88DHKPRHA9DQ37Q3K2-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304763/conversions/01M9QABK88DHKPRHA9DQ37Q3K2-webp.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年九合一大選結束， 花蓮 與 雲林 等2地縣長選戰縣市的驗票結果出爐，均維持原本結果並未翻盤。雲林縣長候選人張嘉郡表示，坦然接受敗選結果，不會提出選舉無效訴訟。花蓮縣長候選人張峻則說，因驗票過程發現多項選務違法疏失，將提出選舉無效之訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304764%2Fconversions%2F01M9QABKCERZPFWYMHDD9G24K4-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304764/conversions/01M9QABKCERZPFWYMHDD9G24K4-webp.webp?w=1200&ssl=1&quality=75"></div>
 
 近期有網紅以紀錄片形式，指控有台灣仲介聯手中國代辦業者，誘騙國人赴中辦身分證。陸委會指出，檢警已展開調查，並透露近2年來，已有132人因持有中國身分證，而被取消台灣身分。
 
 仲介如何誘台人到中國辦身分證？此舉違反哪些規範？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304765%2Fconversions%2F01M9QABKGHWNQ0B1CCX98EB2MP-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304765/conversions/01M9QABKGHWNQ0B1CCX98EB2MP-webp.webp?w=1200&ssl=1&quality=75"></div>
 
 國防部宣布自2027起，將教召頻率由現行「2年1召」縮短為「1年1召」，每次天數維持14天、總次數維持4次不變。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304766%2Fconversions%2F01M9QABKMRW8H6VFC1DENDVCEA-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304766/conversions/01M9QABKMRW8H6VFC1DENDVCEA-webp.webp?w=1200&ssl=1&quality=75"></div>
 
 針對朝野立委在網路直播時，接受觀眾「抖內（贊助）」的情況，內政部表示，考量境外資金的疑慮及金流查核困難，擬朝禁止的方向修法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304767%2Fconversions%2F01M9QABKRY36HZJGN2R1J7DQTZ-webp.webp&q=75" alt="（圖／以色列政府新聞辦公室）"></div><p align="center"><em>（圖／以色列政府新聞辦公室）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304767/conversions/01M9QABKRY36HZJGN2R1J7DQTZ-webp.webp?w=1200&ssl=1&quality=75" alt="（圖／以色列政府新聞辦公室）"></div><p align="center"><em>（圖／以色列政府新聞辦公室）</em></p>
 
 以色列前國防軍參謀總長艾森科特宣誓就任以色列新總理，終結納坦雅胡長達19年的執政。美國總統川普看好艾森科特表現，法國總統馬克宏也發文祝賀，但納坦雅胡痛批新政府欺騙選民，誓言全力推翻。
 
@@ -2162,7 +2204,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 一名男子日前逛全聯時，拿起冷藏架上的飲料，直接喝一口後再放回架上。這段畫面在網路上掀起熱烈討論，儘管當事男子隨後刪除影片，但仍遭其他網友備份轉傳。男子道歉並且澄清，影片拍完就馬上拿走飲料並結帳，沒放留在架上或影響其他商品。全聯回應，已留存相關事證交由法務單位處理，將依法採取必要行動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304728%2Fconversions%2Fuq89O4NJ4p4znNh5DyR2VyTg7EueyFVfW2c9Xk4Z-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304728/conversions/uq89O4NJ4p4znNh5DyR2VyTg7EueyFVfW2c9Xk4Z-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 影片中的男子正在逛全聯門市，不過下一秒，卻直接拿起冷藏架上的飲料打開就喝，影片標題還寫下，當你逛賣場逛到一半口渴時，這段影片在網路曝光後，立刻掀起網友熱議。
 
@@ -2244,7 +2286,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 衛福部今（12）日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。衛福部說明，考量不同層級醫院及區域護理人力資源差異，將自明（2027）年5月起分階段實施，由醫學中心先上路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304724%2Fconversions%2FDHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp&q=75" alt="衛福部12日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。（圖／資料照）"></div><p align="center"><em>衛福部12日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。（圖／資料照）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304724/conversions/DHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp?w=1200&ssl=1&quality=75" alt="衛福部12日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。（圖／資料照）"></div><p align="center"><em>衛福部12日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。（圖／資料照）</em></p>
 
 衛福部今日表示，已於11日發布修正《醫療機構設置標準》第12條之1及第23條，將2024年3月起推動的各層級醫院急性一般病床 「三班護病比」標準正式納入法規 ，以提升護理人員執業環境及維護醫療品質。
 
@@ -2255,43 +2297,3 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 護理全聯會對此表示 ，衛福部應說明，為何正式發布的時程與5月5日部長同意的期限有所落差，且訂出標準不代表問題就此解決，政府除了應要求醫院達標外，也應協助醫院補足人力，透過健保支付、合理薪資及留任等措施，改善護理人員工作環境。
 
 此外，護理全聯會也提及，此次修法，精神科醫院的急性一般病床仍採全日平均護病比，無法真實反映各班人力缺口，呼籲儘速盤點人力配置與照護需求，讓精神科也有分班標準。
-
-
----
-### 雲林縣長選舉驗票進度達88% 地院：已尋獲用餘票
-
-*2026-12-12 12:41｜更新：2026-12-12 13:24｜王威雄*
-
-雲林縣長選舉重新計票今（12）日進入第6天，目前剩下最後74個票匭，預計中午過後完成。而之前遺失的一袋用餘票，昨（11）日也在對應的投開票所尋獲。劉建國陣營表示，目前雙方總票數可能下修，但對驗票結果有信心。至於張嘉郡陣營則說，希望把爭議選票集中，留待合議庭法官認定，反映真實投票結果。
-
-11日傍晚5時許，雙方陣營驗票代表、法院工作人員陸續走出雲林縣選委會，完成雲林縣長選舉重新計票第5天作業，而全縣638個投開票所中，已累計完成564個票匭驗票，進度達88%，也尋獲日前備受矚目還未找到的一袋用餘票。
-
-張嘉郡委任律師朱啓仁表示，「有關之前541投票所不見的用餘票，11日在有效票袋內找到該用餘票，我們有主張多張爭議票，主要是在於因為多張選票上有指紋，但每組法官就指紋認定不一致，所以我們才會將大指紋面積的都主張為爭議票，希望將來由同一個法官進行認定。」
-
-朱啓仁表示，把爭議選票集中，留待合議庭法官認定，希望能如實反映投票結果。而劉建國驗票小組代表劉厚承則說，剩餘74個票匭大約在中午後就可完成，對最終驗票結果充滿信心。
-
-民進黨組織部主任劉厚承表示，「我們自行統計的數據，基本上我們還是維持穩定領先當中，預計12日應該會完成驗票，我們對驗票結果其實充滿信心，而且也相當穩定都在領先當中，那我想張家應該是花了200萬，驗了一個寂寞。」
-
-雲林地方法院表示，之前未尋獲的541號投開票所一袋用餘票，經過勘驗並不是獨立置放，而是隨同放入有效票總包袋內，經開啟驗票後順利尋獲。12日持續進行剩餘74投開票所重新計票工作，會在法定時程內完成全部重新計票。
-
-
----
-### 台股本週累計重挫4149點 金管會：非單一市場異常波動
-
-*2026-12-12 12:44｜更新：2026-12-12 13:23｜郭俊麟*
-
-因美國聯準會利率動向、和AI基礎建設融資疑慮等因素，本週台股累計重挫4149點，創單週第2大跌點，上市公司總市值，較上週蒸發超過13兆。金管會表示，台股跌幅仍介於亞洲主要股市區間內，不是單一市場的異常波動。另外，財政部週五公布11月稅收統計，其中，因台股走勢震盪，11月證交稅實徵淨額511億元，連續5個月下滑，但較上年同期增加181億元，寫下歷年同月新高。
-
-台股加權指數，週五收盤狂瀉2065點，創史上收盤第6大跌點。據證交所統計，台股大盤本週重挫4149點，寫下單週第2大跌點。上市公司總市值120兆7040億元，較上週蒸發超過13兆。
-
-對於台股跌幅，金管會表示，亞洲主要股市全面走跌，台股跌幅介於亞洲主要股市之間，不是單一市場的異常波動。
-
-統一投顧資深分析師陳立委分析，「油價的部分昨天是大幅的下跌，所以台股這邊已經具備了一個反彈的條件，那預估禮拜一，指數應該是會在3萬7至3萬8之間小幅度的反彈。」
-
-面對外資連續6個交易日賣超，八大公股行庫同步擴大護盤力道，達到259.3億元。由於，近期利空消息衝擊台股走勢偏弱， 許多個股股價修正，因股價回到合理水位，加上政策鼓勵公司買回庫藏股，包含欣興、信驊等公司，宣布陸續買回庫藏股，預計從下週開始到2月底，研擬最高準備4956.2億元，進場護盤。
-
-財政部則將在17日舉行國安基金公聽會，研擬將規模擴大到2兆。另外，財政部公布11月稅收統計，在證交稅部分，11月實徵淨額511億元，呈現連續5個月下滑，不過，單月仍創歷年同月新高。
-
-台大財務金融學系教授張森林分析，「11月的這個證交稅，雖然跟上個月比減少2.2%，但是我們的市值可能下滑了20%，所以如果以這個成交的張數來講，量來講，其實不但沒有下降，還微幅的上升，投資人交易還是非常熱絡 。」
-
-分析師表示，如果接下來外資期貨空單能減少，加上國安基金如果能確定擴大規模，有助市場信心恢復，加權指數可望反攻，重返4萬點。學者則提醒，投資人切勿以融資進場，避免股市波動，影響自身財務狀況。

@@ -1364,29 +1364,13 @@ Koyama Shoko NHK World Correspondent
 
 
 ---
-### BOJ likely to raise key rate next week
+### エラー｜NHKオンライン
 
-*2026-12-11 21:26*
+*2026-12-11*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261213075209/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261211de90452_E0000268340_L.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/error3/img/footer.png?w=1200&ssl=1&quality=75" alt="Image 1: 日本放送協会"></div><p align="center"><em>Image 1: 日本放送協会</em></p>
 
-Sources say the Bank of Japan is likely to raise its key interest rate at a policy meeting next week.
-
-BOJ officials appear to believe the current easy monetary conditions are putting upward pressure on prices.
-
-The sources say the bank plans to discuss hiking the rate to 1.5 percent. It now stands at around 1.25 percent.
-
-A weaker yen has been pushing up consumer prices, including for food and oil-related products. Prices of corporate goods have also risen.
-
-The bank raised its key rate at both its June and September meetings.
-
-Another increase would make it the first time in 37 years the rate has gone up three times in a year.
-
-The bank will likely discuss the impact of higher rates on the economy, with consumption seen as being hit by rising prices.
-
-The BOJ's two-day meeting starts on Thursday.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+Copyright NHK(Japan Broadcasting Corporation) All rights reserved. 許可なく転載することを禁じます。
 
 
 ---
@@ -1818,37 +1802,13 @@ Oikawa Jun NHK World Senior Political Correspondent
 
 
 ---
-### Heisei-era nostalgia drives spending among women
+### エラー｜NHKオンライン
 
-*2026-11-25 18:21｜NHK (Japan Broadcasting Corporation)*
+*2026-11-24*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/error3/img/footer.png?w=1200&ssl=1&quality=75" alt="Image 1: 日本放送協会"></div><p align="center"><em>Image 1: 日本放送協会</em></p>
 
-Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
-
-Pendant accessories sold in sets with chocolate came out at the end of the 1970s. The joy of opening the box and finding which design you got thrilled young girls across Japan. With a stone in the middle of plastic and sold for less than two dollars, these "candy store jewels" are charming women once again.
-
-Sebon Star's swan design was especially popular in the 2000s. It has returned as fine jewelry with real gemstones like topaz and amethyst. The most expensive one goes for about 1,200 dollars.
-
-Many visitors to a pop-up store in Tokyo were fans as children. Some shared their memories of the products. One said, "I loved toy necklaces when I was a child." Another remarked, "I liked the key-shaped designs." One 32-year-old woman claimed to have collected every item in the series. She added: "I'm wearing a piece from the first collection. Sometimes shop staff who like Heisei-era items recognize it right away and ask, 'Is that Sebon Star jewelry?'"
-
-The fine jewelry collection was created through a collaboration between confectionery maker Kabaya Foods and jewelry maker Karatz. According to the creators, the collection was designed to bring childhood memories to life and allow women to reconnect with the excitement they once felt as young girls. Shiono Miwa at Karatz, who came up with the project, was also a fan of Sebon Star. She says the response has been stronger than expected. She adds: "We started this project just before the 'Heisei Girl' trend became popular. The timing was perfect, and it got a lot of attention."
-
-Another item from the Heisei era that is enjoying a resurgence is the egg-shaped handheld electronic toy game Tamagotchi. Initially released in 1996, the game was a hit by giving kids the opportunity to raise virtual pets. Players were tasked with feeding and caring for their pet, which was represented by a few black dots. For office worker Takahashi Ayaka, a character from the game has become a source of comfort during a stressful time. After recently changing jobs, she says the character she loved as a child has helped her through the transition. She explains: "This goofy face relaxes me after work. It warms my heart." She is now hooked on capsule toys featuring the character. She visits stores about once a week searching for new releases.
-
-Nostalgia-driven consumption is helping fuel Japan's capsule toy market. Collectors are chasing new releases to relive the excitement they felt as children. The market reached approximately 196 billion yen in fiscal 2025, marking a record high and an increase of about 40 percent from the previous year.
-
-The number of specialty capsule toy stores nationwide has also surpassed 920, up by more than 200 from a year earlier. One devoted fan is Kai Azusa, a homemaker raising two children. Her collection room contains more than 1,000 capsule toys and other items. She is particularly fond of food-themed items and has been collecting them since childhood. Kai enjoys browsing capsule toy machines while shopping at supermarkets. She sometimes spends tens of thousands of yen in a single month.
-
-Kai says: "These are my treasures. When I was in elementary school, my allowance was limited, so my mother could only buy me a few of them. Now that I'm an adult, I have more money. I can get the same sparkle I felt as a child. Nostalgia is a big part of it."
-
-Experts say nostalgia-driven spending is becoming increasingly common as consumers seek comfort and emotional satisfaction in uncertain times. Hirose Ryo of the NLI Research Institute specializes in youth culture and consumer trends. He says many people are looking for purchases that provide joy today and motivation for the future.
-
-He says: "Many consumers are looking for purchases that make them happy today and energize them for tomorrow. I think nostalgia-driven consumption will continue to drive a trend in which older products are revived and their value is rediscovered.” From affordable items costing only a few hundred yen to premium collectibles and jewelry, childhood memories are being transformed into products for adult consumers. For many women, nostalgia has become more than a feeling. It has become a powerful reason to buy.
-
-Moritani Hinako NHK World Correspondent
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+Copyright NHK(Japan Broadcasting Corporation) All rights reserved. 許可なく転載することを禁じます。
 
 
 ---
@@ -2062,31 +2022,13 @@ Endo Yuka NHK World Correspondent
 
 
 ---
-### Takaichi gets different welcome at APEC in China
+### エラー｜NHKオンライン
 
-*2026-11-19 10:08｜NHK (Japan Broadcasting Corporation)*
+*2026-11-19*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78158_E0000190937_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/error3/img/footer.png?w=1200&ssl=1&quality=75" alt="Image 1: 日本放送協会"></div><p align="center"><em>Image 1: 日本放送協会</em></p>
 
-Asia-Pacific Economic Cooperation summit is underway in the Chinese tech hub of Shenzhen, and China warmly welcomed world leaders. But it gave a different reception to the Japanese Prime Minister Takaichi Sanae.
-
-Chinese President Xi Jinping personally greeted his US counterpart Donald Trump at the airport on Wednesday, where he received the red carpet treatment. It is rare for Xi to welcome a leader in this way. Other leaders were also greeted with pageantry and cheering crowds, but Takaichi did not receive the same treatment when she arrived. The Chinese leader hosted a banquet in the evening. He and his wife Peng Liyuan welcomed Takaichi and shook hands. Takaichi appeared to say a few words, but Xi apparently did not reply. It was her first contact with the Chinese leader since she commented last year on a possible contingency over Taiwan. Ties between Tokyo and Beijing have been strained since then. Global attention is focused on the first ever trilateral meeting between the United States, China and Russia set for Thursday. At an earlier photo session, Xi and his wife stood in between Trump and Russian President Vladimir Putin. Putin says that he expects significant, potentially far-reaching benefits from the meeting. A spokesperson for China's Foreign Ministry says they are expected to discuss important issues related to global peace. But he did not mention an agenda or expected outcomes.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Ukrainian minister issues warning ahead of 3-way summit
-
-*2026-11-19 10:05｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78156_E0000191004_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-A summit scheduled for Thursday between the leaders of the US, China and Russia has drawn a response from officials in Ukraine. They say no decision about the conflict in their country can be made without them.
-
-The talks are expected to take place on the sidelines of the APEC forum in Shenzhen, China. US President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping will attend. On Wednesday, Ukrainian Foreign Minister Andrii Sybiha expressed concern about any security guarantees that may be decided. He said, "Whatever topics are discussed at this meeting, all sides must understand that no decisions can be made without Ukraine." Sybiha also urged Trump and Xi to use their influence on Putin. He said: "The tone should be different: pressure. Pressure on Putin. And they have the leverage to apply this pressure so that this war ends. Because that is in the global interest and in the interest of these countries: restoring stability, restoring a just and lasting peace on the European continent." He added that Trump and Xi should make sure Putin is not left with the "false impression" that major powers are once again dividing the world into "spheres of influence."
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+Copyright NHK(Japan Broadcasting Corporation) All rights reserved. 許可なく転載することを禁じます。
 
 
 ---

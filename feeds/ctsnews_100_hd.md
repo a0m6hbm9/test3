@@ -1,3 +1,369 @@
+### 蕭亞軒復出沒下文公司先徵才　專屬司機4萬起跳 - 綜合
+
+*2026-12-15 12:45｜華視新聞網*
+
+蕭亞軒復出沒下文公司先徵才 專屬司機4萬起跳
+
+藝人蕭亞軒近期較少公開露面，讓粉絲苦等多時的新專輯，目前也還沒問世。而她所屬的經紀公司近期開出職缺招募，要找專屬司機，也讓她私下的生活重心再度受到關注。司機的工作除了接送主管，還要接送和陪伴狗狗、配合採買和具備英文能力。待遇方面，雖然是面議，但也標示經常性薪資「4萬元起跳」。不過專家認為，類似工作的薪資，大約在5到6萬元左右是合理範圍。
+
+亞洲時尚舞后蕭亞軒，登上2026跨年舞台，勁歌熱舞也讓粉絲滿心期待何時正式復出，可是如今等了快一年，還沒有新作品問世，但她所屬的經紀公司，近期刊登新職缺，掀起關注。
+
+蕭亞軒所屬的娛樂公司，公開招募「董事長專屬司機及家庭司機」，經常性薪資達4萬元起跳待遇面議，至於工作內容跟愛犬密切相關，還說怕狗者請勿投遞。
+
+因為日常需載送主管外，要負責接送狗洗澡看醫生還要陪散步，要保密公司業務機密，主管個人隱私，還需配合庶務採買，語文條件，英文聽說讀寫，都要求略懂。
+
+職業駕駛說：「我不想被綁住啦，不想說在那邊固定，我想說沒事的時候，再出來繞一繞就好了啦。」、職業駕駛說：「固定的(司機工作)，你就要卡時間啊，那卡時間，其實算下來，不會比這個(專屬司機)時間短，譬如說固定8個小時，你要卡時間，是不是你要提早出門，下了班你再回家，前前後後十個小時，你開計程車出門就做生意，一樣也是十個小時，收入絕對不會比那個(專屬司機)低。」
+
+工作時間彈性，是不少計程車司機的首要考量，至於薪資符合行情嗎，根據人力銀行統計，雙北約是4.2萬到6萬元，均薪5.3萬元，人力銀行發言人楊宗斌說：「隨時待命，而且同時可能要兼負一些，像寵物保母的工作，再加上本職司機的一個工作，那大概我想超過五到六萬(元)的月薪，是比較合理的範圍的。」
+
+從工作內容到薪資待遇，就看雇主和求職者怎麼談，雙方需求能否契合，才能找到對的人。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611133100871.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/82/02/a1/42/8202a142b0664d21454f53ea7c56e638.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112115.jpg"></div>
+
+標籤：蕭亞軒、司機、徵才、公司
+
+
+---
+### 波士頓亞裔男遭非裔挑釁　地鐵站大打出手 - 國際
+
+*2026-12-15 12:40｜華視新聞網*
+
+日前紐約亞裔廚師梁傑財遇害，再次挑動美國敏感的族群議題，麻州波士頓也在梁傑財案爆發後，發生一起類似衝突。美國媒體報導，這個月7日波士頓一處地鐵站，一名亞裔男子遭非裔男挑釁，一度演變成肢體衝突，而且全被拍下來。
+
+非裔男子說：「我才不管，滾回你的XX國家。」穿連帽外套的非裔男子，在地鐵站月台對一名亞裔男大吼大叫，這場口角隨後演變成全武行。非裔男子VS.拍攝影片女子說：「XX的不要拍我，(那你就走開)，不要拍，(你真的懂我在說什麼嗎)。」非裔男逼近一旁拍攝影片的女子，亞裔男隨後將他一腳踢開，兩人過了幾招後，非裔男便轉身離開。
+
+美國媒體報導，這起事件7號在美國波士頓發生，當事亞裔男維亞塔是南韓與古巴混血，打過伊拉克與阿富汗戰爭，根據維亞塔的說法，他在地鐵站樓梯擠過該名非裔男身旁，之後便遭對方辱罵並尾隨挑釁。類似衝突在美國，原本就層出不窮，但如今正逢紐約亞裔廚師梁傑財遇害，可說挑動族群敏感神經。
+
+而梁傑財事件又有新畫面曝光，顯示梁傑財原本在列車上伸展，但之後被三名嫌犯逼近挑釁。三人中途一度離開，但過一陣子又走回來，繼續挑釁梁傑財，直到當時12歲的嫌犯羅德里格斯，惡意摘下他的帽子，雙方才爆發肢體衝突。梁傑財家屬律師莫虎說：「他，(梁傑財)，從沒想過那位17歲嫌犯，會追著他跑並對他拳打腳踢，將他打昏。」
+
+美國總統川普日前發文批評，如果不改革未成年相關司法制度，美國將被全世界嘲笑。而17歲嫌犯蓋迪斯特，儘管不承認謀殺罪名，法官仍裁定，他將持續以成人身分受審。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112119.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112115.jpg"></div>
+
+標籤：衝突、挑釁、地鐵、非裔、梁傑財
+
+
+---
+### 父子鬧翻？　英國YTR「突發聲切割老父」：個人言行無關本人及團隊 - 娛樂
+
+*2026-12-15 12:32｜華視新聞網*
+
+父子鬧翻？ 英國YTR「突發聲切割老父」：個人言行無關本人及團隊
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/82/02/a1/42/8202a142b0664d21454f53ea7c56e638.webp" alt="圖／翻攝大豐大哥大臉書"></div><p align="center"><em>圖／翻攝大豐大哥大臉書</em></p>
+
+YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時常拍片分享台灣生活及文化，之前也曾合體70歲父親拍片，怎料，他昨天(14日)突然透過律師發布聲明切割父親，強調父親個人的言行均無關他和頻道團隊，喊話廠商如有合作邀約，一律透過官方聯絡信箱，引發網友熱議。
+
+李大豐曾多次和父母同框拍片，9月時父親在墾丁旅遊期間出意外，不慎在飯店洗澡時摔倒，緊急送醫發現脊椎骨折，後續完成治療便出院，當時可見父子互動正常，沒想到才過3個月，李大豐就丟出一封聲明切割老父，疑似雙方鬧翻。
+
+李大豐在聲明中表示，最近有一些合作夥伴詢問合作事宜，為了讓大家清楚了解，也避免不必要的混淆，想藉此機會說明，「爸爸以個人身分在網路上或日常生活中的言論、行為及活動，均與本人及頻道無關，也不代表本人或頻道團隊。」
+
+聲明強調，如果有關頻道或李大豐本人的商業合作或活動邀約，請一律透過官方聯絡信箱與團隊聯繫，最後也祝福父親一切順利，感謝外界的關心與理解。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/cf/4d/b2/6e/cf4db26eedac51192a1030a2b23f2ab0.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/41/3c/89/7f/413c897fd0ccee862878b49c6d569ca1.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/6f/4b/ae/aa/6f4baeaaf20a06d63805323973cb2332.webp"></div>
+
+標籤：聲明、英國、網紅、YouTuber、李大豐
+
+
+---
+### 國民黨主席鄭麗文南下高雄檢討　基層開轟喊換主席 - 政治
+
+*2026-12-15 12:30｜華視新聞網*
+
+國民黨主席鄭麗文南下高雄檢討 基層開轟喊換主席
+
+國民黨九合一選後檢討，黨內卻不平靜！黨主席鄭麗文南下高雄舉辦感恩茶會，卻傳出基層輔選幹部當面開砲，甚至喊話要換黨主席，讓黨內焦慮浮上檯面。如今鄭麗文又傳出將與台中市長盧秀燕會面，除了台中市的立委補選人選，是否觸及2028大選布局，也備受關注。
+
+面對媒體追問國民黨黨主席鄭麗文，一切笑而不答，和記者們上演你追我跑，國民黨主席鄭麗文VS.記者(12.14)說：「(立委補選會找蔡武宏嗎)。」
+
+14日下午鄭麗文南下到國民黨高雄市黨部，舉行九合一選後感恩茶會一切不對外公開，但會議中基層輔選幹部對主席砲聲隆隆，甚至還有在地里長當面嗆聲，把主席換掉，全國都會當選。
+
+高雄市大樹區興田里里長曾金益說：「像是凌濤啊，在那邊忿忿不平，你(鄭麗文)現在是太上皇，，你現在是武則天嗎，主席的論調，主席的做法也好，讓我們很難選啦。」
+
+眼看接下來2028也是一場硬仗，基層焦慮爆棚而網路媒體也爆料，鄭麗文、台中市長盧秀燕，2人已正式相約近日會面，雙方除了討論台中第七選區立委補選外，也希望彼此能透過當面溝通、對話，避免擴大黨內對立。
+
+至於是否觸及2028人選布局也備受矚目，據了解雙方幕僚已正式相約近日會面，不過時間地點等細節仍待做最終確認，台中市長盧秀燕VS.記者說：「(市長，會跟鄭主席見面嗎)。」
+
+立委(國)牛喣庭說：「這個藍營裡面哦，天王天后都非常的多，這個彼此之間的哦，早日的見面，確定方向，都有助於平息基層的焦慮，早日把節奏跟陣型確定出來，這樣就可以安撫大家焦慮。」
+
+近期挺鄭、拱盧兩派人馬隔空交火，從黨主席路線到未來大選布局，歧見始終難解。這場鄭盧會能否化解黨內分歧，穩住基層不安，也成為藍營接下來的觀察焦點。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110036.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109971.jpg"></div>
+
+標籤：國民黨、盧秀燕、鄭麗文、會面、檢討
+
+
+---
+### 黃爆「找網軍洗訊息」　鄭：網路經營有SOP教戰手冊 - 政治
+
+*2026-12-15 12:30｜華視新聞網*
+
+黃爆「找網軍洗訊息」 鄭：網路經營有SOP教戰手冊
+
+大選落幕，國民黨內針對黨主席鄭麗文的檢討聲浪不斷，甚至民眾黨主席黃國昌更爆料，鄭麗文在選後忙著找網軍幫她洗訊息，與此同時，鄭麗文透過臉書表示「關於網路經營，黨中央會有一個SOP教戰手冊，提供給所有黨公職人員」，如今週刊分析，民眾黨打算祭出總統綁國會策略，但國民黨內認為還是先顧好立委補選更重要。
+
+主持人尹乃菁vs.民眾黨主席黃國昌(12/14)說：「對於國民黨來講好像是一種比較文雅的說法，那比較實際的說法就是，我沒有要理你啊。」心心念念立委補選，但「友黨」窗口，卻形同停擺。
+
+民眾黨黃國昌，在節目上砲火全開，更點名國民黨鄭麗文，在選後忙著操盤、網路風向，主持人尹乃菁vs.民眾黨主席 黃國昌(12/14)說：「我看你們主席最忙的事情是，選完以後趕快去找一些KOL跟網軍，怎麼樣在網路上面去洗她要的訊息。」
+
+巧的是，鄭麗文隨即也在社群上PO文，談及如何接觸年輕世代選民，她透露黨中央會有一個「教戰手冊」SOP，提供給所有幹部以及公職人員，只是選後不光藍營「究責聲浪」發酵，周刊更爆料，有部分民眾黨「小草」社群也掀起罵聲，將鄭麗文、新竹縣選戰失利的徐欣瑩，還有「台中分裂」視為「藍白合」三大戰犯。
+
+立院民眾黨團總召陳清龍說：「每一個個案可能都會有不同的一個情況，那在這個主體框架之下大家還是要，有這樣的一個共同的價值共同的目標來進行。」
+
+立委(國)賴士葆說：「組發會主委請辭待命那有副主委啊，我們總是可以找到人嘛，鄭主席要談我覺得都可以指派，或者她另外指派一位副主席來跟這個白營談。」
+
+儘管「在野互信」面臨考驗，但放眼2028民眾黨開始精打細算，週刊進一步分析，民眾黨拋出「總統綁國會」策略，不挑戰現任國民黨立委，來交換政黨生存空間，最終目標要將地方議員席次，轉化為布局國會的養分。
+
+立委(國)魯明哲說：「接下來的最重要的事情，就是補選立委的這個區塊，我覺得現在再講更遠的事情，比較沒有意義，我覺得一次用力處理好一件事，我覺得不要去橫生枝節。」畢竟立委補選是當務之急，面對2028不急著接招，「藍白合」怎麼走，似乎還在拔河。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110202.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110046.jpg"></div>
+
+標籤：立委、鄭麗文、補選、黃國昌、藍白合
+
+
+---
+### 南港中研市場試營運　民讚明亮！攤商盼外牆「拉皮」 - 綜合
+
+*2026-12-15 12:30｜華視新聞網*
+
+南港中研市場試營運 民讚明亮！攤商盼外牆「拉皮」
+
+台北市南港區的中研市場花了一年的時間，投入超過四千萬元整修，今(15)日試營運，預計明年元宵節後開幕。今天一早，民眾陸續湧進採買、用餐，並表示環境確實更加明亮乾淨，有攤商點出管線、外牆磁磚剝落問題，台北市市場處表示，還會再處理。
+
+攤商忙著備料迎接顧客的到來，台北市南港中研市場，耗時一年投入超過四千萬元整修，15日試營運，一早陸續有民眾來到市場走走逛逛，體驗新感受，民眾說：「比較明亮，更乾淨，然後動線也很好，生食區跟熟食區有分開，我覺得整個潔淨度提升很多。」民眾說：「比以前好很多，明顯乾淨很多，進來感覺也明亮，然後也多了一些座位區。」
+
+等了一年終於又能就近吃美食，而攤商也要熟悉新攤位，期待未來更多顧客到來，攤商說：「吃的地方環境比較好，會不會看以後人越來越多，瓦斯管也一樣，初步都要先裝上去，才不會彎彎曲曲，風管的話，也不用做那個小的給我們，我們直接拉上去就好了，管理員是說，如果不行的話，以後再來改。」攤商侯先生說：「像這個地板，水溝都很好，外牆的磁磚，人家過去就說，你們市場到底有沒有整修，我說你們可以進來看(裡面)。」
+
+從外頭看牆上部分區域磁磚剝落，也被點出乍看還是有老舊痕跡，還有民眾反映無障礙廁所設在男廁內，對女性使用者來說不方便，而女廁的門一推開，其中一個出入口會被擋住一部分，動線難免受影響。
+
+台北市市場處市場科二股股長湯順明說：「(如果)磁磚有再脫落，或是說有會掉落的部分，然後我們後續的話市政府就會，再補一個預算來把這個磁磚，來做一個全面的整修，(無障礙廁所)男女會混在一起的部分，我們再來處理這個事情，因為目前還是用現有的這個設備，去做一個符合現代的需求來改善。」
+
+針對外牆磁磚廁所設計，北市市場處表示後續會再處理，市場有好環境才能吸引顧客上門，也能讓民眾採買吃美食更方便安心。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/05/03/4a/81/05034a818faf47331fb394c439b6b042.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112116.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112115.jpg"></div>
+
+標籤：市場、試營運、整修、中研市場
+
+
+---
+### 前女警「賓利姐」涉索賄.偷查個資　二審仍判12年 - 綜合
+
+*2026-12-15 12:30｜華視新聞網*
+
+前女警「賓利姐」涉索賄.偷查個資 二審仍判12年
+
+台北市中山分局一名邱姓前女警，曾因開賓利車上班，被封為警界「賓利姐」。她2023年涉嫌以警用系統偷查民眾個資，並勾結詐騙集團成員，欲製作不實筆錄索賄，一審被判12年。今天高院二審維持原判，全案仍可上訴。
+
+穿黑衣戴黑帽快步走進法院，她就是被稱為賓利姐的邱姓前女警，涉嫌幫詐團查個資，製作不實筆錄索賄等，一審被判12年有期徒刑，高院二審宣判，維持原判全案仍可上訴。
+
+記者 vs. 邱姓前女警說：「要不要講一下妳現在的想法是什麼啊。」過往幾次出庭，邱姓前女警都相當低調，郭姓詐團幹部和她搭上線後，表示計畫侵占詐團1000萬贓款，請求幫忙製作不實筆錄，邱姓前女警回應可以幫忙但要73分帳。
+
+不過她在法庭上自稱沒有索賄，只有幫男友查個資而已，希望法官輕判，而郭姓詐團幹部早已逃亡遭到通緝，也使得二審耗費近2年時間，才終結辯論。
+
+一頭俏麗短髮，秀出長腿光著腳ㄚ自拍，邱姓前女警，曾一口氣買下三個高鐵座位拍照，也因開賓利上班，高調炫富行徑引發爭議，邱姓前女警說：「不像網友說的那樣，只是跟一些好友出去遊玩。」
+
+員警知法犯法嚴重影響警譽，台北市警局也在事發後，對邱姓前女警記2大過免職，不過她不服懲處提起行政訴訟，還在力爭她的工作權。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112115.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112114.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/da/63/49/31/da634931c20a88ba1b1ba8a5cc5a366c.webp"></div>
+
+標籤：詐騙、警察、索賄、個資、賓利
+
+
+---
+### 精舍再爆囚虐！女信徒失明.跛腳　王薀等7人遭起訴 - 社會
+
+*2026-12-15 12:30｜華視新聞網*
+
+精舍再爆囚虐！女信徒失明.跛腳 王薀等7人遭起訴
+
+台北精舍命案再牽出另名受害者！王薀等人被控囚禁、凌虐蔣姓女信徒，除了被施以暴行，強迫餵食，還逼簽千萬元本票。蔣姓女信徒左眼失明、髖關節完全毀壞，王薀等7人再被起訴。北院15日首開庭，三大護法之一的梁姓女子否認犯行，表示一切行為皆出於蔣女自願。
+
+戴著口罩走下囚車，精舍領袖王薀，涉及蔡姓女信徒死亡案，一審遭判12年，王薀資料帶，曾是受人推崇的作家，如今因案羈押，甚至再爆還有女信徒受害。
+
+起訴書指出，2004年加入的蔣姓女信徒，負責管理王薀新店的住處，但管理不慎漏水發霉，之後惡夢開始，不但行動遭限制，還被施以暴行，甚至強迫餵食，再簽下千萬本票，直到前年蔡女命案曝光，她才得以對外求援就醫。
+
+口罩馬尾紅圍巾，她是王薀三大護法之一，的梁姓女信徒，15日北院開庭，法官針對蔣女打電話給家人，為何要有人配合，梁女表示是宗教內部習慣，辯稱自己之前就是這樣，遭法官抨擊你不是她。
+
+而梁女也堅持無罪答辯，簽本票切結書，是宗教內的認錯儀式，傷勢與團體沒有因果關係，否認重傷蔣女，從如廁方式到對外聯繫，梁女都推說自願，但死裡逃生的蔣姓女信徒，左眼失明髖關節完全毀敗重傷害，這樣的對待又該如何解釋。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612123111234.jpg"></div>
+
+標籤：精舍、起訴、命案、囚虐
+
+
+---
+### 妻才交代下班買東西...　火燒屋母子3死「4口僅剩夫」 - 社會
+
+*2026-12-15 12:25｜華視新聞網*
+
+妻才交代下班買東西... 火燒屋母子3死「4口僅剩夫」
+
+持續關心桃園新屋這場民宅火警，重新回到案發現場，還能看到門口掛著孩子來不及再穿上的衣服，屋外的玩具、腳踏車也都被灰燼覆蓋。鄰居說，這一家四口為了孩子的教育，一兩年前才從雲林搬到桃園。而校方表示孩子的媽媽平時除了要工作，還會親自接送，甚至陪伴孩子上課，對小孩的教育相當用心。沒想到如今因為一場惡火，讓一家四口從此天人永隔，只獨留爸爸一人。
+
+門口還掛著一件件小孩的衣服，還來不及收進屋內，再也等不到小主人穿上，因為原本熟悉的家，被一場突如其來的火警，燒得面目全非，屋外的兒童玩具，如今也覆蓋著一層灰燼。
+
+鄰居透露，住在這裡的一家四口，一兩年前才搬到桃園新屋，住進岳母位在埔頂路的透天厝，沒想到一場無情惡火，奪走媽媽和兩名孩子的性命，校方說：「平日都由母親親自接送，除了接送之外，偶爾也會進入班級，其實是非常用心。」
+
+根據了解，這對夫妻為了孩子的教育，帶著3歲和7歲的兒子，舉家從雲林搬到桃園，案發當時，媽媽獨自在家照顧兩名幼童，爸爸則在外從事物流工作，14日晚間下班返家，映入眼簾的竟是消防車，正在灌救陷入火海的家園。
+
+鄰居說：「那個小孩子他那個孫子有沒有，昨天丟垃圾之前，每次看到我都叫我阿公阿公，在那邊嘉義經濟也不是很好，可能是做零工之類的就叫她回來這邊住。」、學校警衛說：「我看她天天在陪小孩子很辛苦嘛，我就問她說妳有沒有上班，她說有啊，她說沒辦法，她說很累。」
+
+媽媽平時不只要工作，還得親自接送孩子陪伴上課，爸爸也在外辛苦工作，夫妻倆各自扛起家庭責任，努力為生活打拚，沒想到一場突如其來的火警，讓原本幸福的家庭瞬間破碎，母子三人不幸喪命，只留下爸爸獨自面對天人永隔的痛。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/da/63/49/31/da634931c20a88ba1b1ba8a5cc5a366c.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112091.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112092.jpg"></div>
+
+標籤：民宅、火警、惡火
+
+
+---
+### T-ARA安可演唱會明年1月登桃園巨蛋　售票資訊一次看 - 娛樂
+
+*2026-12-15 12:10｜華視新聞網*
+
+T-ARA安可演唱會明年1月登桃園巨蛋 售票資訊一次看
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/da/63/49/31/da634931c20a88ba1b1ba8a5cc5a366c.webp" alt="圖／和協整合行銷"></div><p align="center"><em>圖／和協整合行銷</em></p>
+
+韓國傳奇女團 T-ARA 今年 10 月才在高雄開唱，相隔短短 3 個月，宣布明年 1 月 16 日又要來台，這次將帶著安可演唱會登上桃園巨蛋！4 位成員至今難忘上次看到歌迷準備的驚喜應援影片，當場感動落淚，直呼那一刻就像做夢一樣。這次安可場會有哪些不同的演出？她們則賣關子笑說：「一切都是祕密喔！請大家當天來現場揭曉。」
+
+出道 17 年的 T-ARA 唱紅不少 K-POP 經典舞曲，4 位成員心中最能代表團體的歌曲也各不相同。〈Bo Peep Bo Peep〉是讓她們首度拿下音樂節目冠軍的作品，至今仍有歌手重新演繹；〈Roly-Poly〉不僅拿下年度排行榜冠軍，更讓她們獲得「復古女王」封號。
+
+從可愛轉為暗黑風格的〈為你瘋狂〉，讓 T-ARA 有了「概念偶像」的稱號，而當年掀起 Shuffle Dance 風潮的〈Lovey-Dovey〉，也是成員推薦大家一起大合唱的歌曲。看到現在還有年輕人模仿她們的舞蹈，4 人直呼不可思議，也很感謝大家將這些歌曲視為經典。
+
+平時各自忙於個人工作的成員們，最近為了準備年末音樂頒獎典禮及桃園演出，經常聚在一起，除了聊聊彼此近況，討論最多的就是安可場的服裝及選曲。出道 17 年，恩靜還不忘拿自己的髮型開玩笑，從出道時的長髮、後來的俐落短髮，到現在的中長髮。T-ARA 也希望 2027 年能有更多團體活動，尤其想去見見那些已經很久沒碰面的歌迷，和大家一起留下更多快樂的回憶。
+
+「T-ARA ENCORE FAN-CON TOUR IN TAIPEI」將於 2027 年 1 月 16 日下午 5 點在桃園巨蛋登場，票價為 6280 元、5980 元、5680 元、4680 元及 3680 元，身障席2990 元。
+
+除了 4 對 1 合照、簽名海報及簽名拍立得等抽選福利，6280 元票區歌迷皆可參加彩排及歡送，所有票區皆可獲得紀念小卡及官方海報。門票將於 12 月 18 日中午 12 點透過年代售票系統開賣，更多詳情請鎖定主辦單位官方社群專頁。
+
+T-ARA ENCORE FAN-CON TOUR IN TAIPEI 節目資訊：
+
+入場時間：16:00（依現場實際情況而定）
+
+演出時間：17:00（依現場實際情況而定）
+
+演出地點： 桃園市立綜合體育館( 桃園市桃園區萬壽里三民路一段1號)
+
+售票時間：2026年12月18日（五） 上午12:00
+
+購票網址： https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IWY82L#
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112091.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112092.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ff/ad/20/53/ffad20537d6367b674081a016aadaecc.webp"></div>
+
+標籤：演唱會、T-ARA
+
+
+---
 ### 搖滾女王土屋安娜2027世界巡迴演唱會　台北站12/19正式售票 - 娛樂
 
 *2026-12-15 12:00｜華視新聞網*
@@ -90,7 +456,7 @@
 
 *2026-12-15 12:00｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112092.jpg" alt="50萬交保檢抗告成功 「馬德」低調現身羈押庭"></div><p align="center"><em>50萬交保檢抗告成功 「馬德」低調現身羈押庭</em></p>
+50萬交保檢抗告成功 「馬德」低調現身羈押庭
 
 前主播「馬德」林宸佑，涉入共諜案遭到橋頭地檢署起訴，歷經將近11個月羈押後，橋頭地方法院認為檢警已經蒐集一定證據，馬德的勾串、滅證風險降低，因此在這個月初，裁定他以50萬元交保，不過只限制住居及出境出海，馬德不用配戴電子腳鐐，也不用到派出所報到，法院輕放引發爭議。檢方不服火速提起抗告成功，橋頭地方法院15日上午重啟羈押庭，馬德一早8點，法院才剛開門，就在律師陪同下，為了避開媒體，低調進入法警室。
 
@@ -116,7 +482,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/02/07/78/06/02077806babcfa9cf867c62e98dc7514.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112091.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112116.jpg"></div>
 
 標籤：交保、共諜案、抗告、林宸佑、馬德
 
@@ -126,7 +492,7 @@
 
 *2026-12-15 12:00｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112091.jpg" alt="桃園惡火3死！「疑鐵門電線短路」 29歲母2幼子亡"></div><p align="center"><em>桃園惡火3死！「疑鐵門電線短路」 29歲母2幼子亡</em></p>
+桃園惡火3死！「疑鐵門電線短路」 29歲母2幼子亡
 
 一場火警奪走三條人命，一家四口天人永隔！昨(14)日晚上8點多，桃園新屋一棟透天厝，發生火警，鄰居沒聽到呼救聲，但濃煙竄出來，嚇得趕緊報案！警消在現場，先在樓梯間發現7歲的男童，全身燒傷相當嚴重，上二樓又發現29歲的媽媽和3歲的小兒子，被濃煙嗆暈！雖然三人都緊急送醫，還是回天乏術，目前初步研判，疑似是一樓鐵門電線短路起火。
 
@@ -148,11 +514,11 @@
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112114.jpg"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610043086106.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112092.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/6c/06/b1/d8/6c06b1d8e7172887fd0f93369ec2db5c.webp"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/da/63/49/31/da634931c20a88ba1b1ba8a5cc5a366c.webp"></div>
 
 標籤：火警、鐵門、電線、惡火
 
@@ -202,41 +568,21 @@
 
 
 ---
-### 被中國控從事間諜行動　日製藥公司員工刑滿獲釋 - 國際
+### 台南市首推午餐執秘專職化　黃偉哲核定5校央廚試辦專職人力 - 生活
 
-*2026-12-14 21:30｜華視新聞網*
+*2026-12-15 11:42｜華視新聞網*
 
-被中國控從事間諜行動 日製藥公司員工刑滿獲釋
+台南市首推午餐執秘專職化 黃偉哲核定5校央廚試辦專職人力
 
-日本製藥公司「安斯泰來」一名男性員工，在中國涉嫌從事間諜活動而遭判刑，這名男子近日已經獲得中方釋放。
+<div align="center"><img src="https://www.cts.com.tw/data/images/b8/c1/31/64/b8c13164e95bbf17f67314d0523106d9.webp" alt="圖 / 台南市政府"></div><p align="center"><em>圖 / 台南市政府</em></p>
 
-根據路透社報導，這名男子2023年3月時因為涉嫌從事間諜活動，而被中國政府拘留，男子2024年被起訴，2025年7月遭到判刑。日本內閣官房長官木原稔今天表示，男子健康狀況無虞，並呼籲目前仍遭中國拘留的其他公民，所受到的相關司法程序應保持透明。對此，中國外交部發言人郭嘉昆回應，北京當局是依法調查並處理違法犯罪活動。
+為讓教師回歸教學、減輕中央廚房營養師工作負擔，並強化學校午餐食品衛生安全管理，台南市長黃偉哲核定自116年度起，由東區復興國小、崇明國小、麻豆國小、六甲國小及公誠國小等5所設有中央廚房的學校，率先試辦午餐執行秘書專職化。每校配置1名專任食品衛生管理人員，承接原由教師兼辦的午餐行政業務，並與營養師分工辦理廚房衛生管理，透過專業分工，提升午餐行政效能及供餐品質。
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+黃偉哲表示，學校午餐是守護孩子健康成長的重要政策。台南市目前設有57處中央廚房，學校午餐自辦供餐比率達94.5%，透過「大校帶小校、區域資源共享」的供餐模式，讓城鄉學生都能享有優質的學校午餐。隨著聯合供餐規模擴大，食品衛生安全管理要求日益提高，充實專業人力與改善廚房設施設備同等重要。市府近年持續增聘營養師，目前全市已有78名營養師，此次進一步增置專任食品衛生管理人員，逐步健全中央廚房人力配置，為學生的飲食品質與安全提供更完善的保障。
 
-荷莫茲海峽東部4油輪起火 伊朗稱水雷所致
+教育局長鄭新輝表示，長期以來，學校午餐執行秘書均由教師兼任，除了教學工作，還須處理食材採購、經費核銷及跨校協調等行政事務。尤其中央廚房肩負多校供餐任務，營養師也須兼顧菜單設計、食材驗收、供餐作業督導及食品衛生安全管理，工作負擔相當繁重。此次試辦將由專任食品衛生管理人員接手午餐行政，並分擔廚房日常衛生管理工作，讓教師專注教學，也讓營養師有更多時間投入膳食營養管理、供餐品質督導及健康飲食教育。
 
-華郵：美參議員擬要求商務部長 撤銷輝達對中出口許可
-
-中國2027年經濟政策 中財辦：財政支出只增不減
-
-德車評試駕中國車落淚 嘆西方車業走向終結
-
-菲律賓副總統彈劾案表決在即 防長重申軍隊不應干預政治
-
-哥倫比亞無人機攻擊猖獗 黑幫運毒.掛砲彈作案
-
-中國A股震盪 人民幣千元股票只剩貴州茅台
-
-楊立微率團征戰義大利達人秀 高喊「我來自台灣」
-
-陳吉寧落馬不只因貪腐？ 美媒：上海AI發展悖離中央
-
-中共官方：2026年經濟成長估4.6% 2027年重政策連續
-
-感動！ 在台日籍髮型師 「髮絲作畫」悼小猴Panchi
-
-梁傑財事件暴露治安問題 美精品茶品牌憤而遷出紐約
+教育局表示，本次優先選定供餐規模較大、聯合供餐校數較多的5所中央廚房學校試辦，後續將依程序辦理專任食品衛生管理人員進用，並從午餐行政效率、營養師工作負擔及廚房食品衛生安全管理等面向，檢視試辦成效，作為未來調整人力配置及評估擴大辦理的依據。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -246,275 +592,9 @@
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111964.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fd/75/38/32/fd7538325807dfa27b167da9732df647.webp"></div>
 
-新北議會藍綠爭正副議長 民眾黨團：不預設立場
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111961.jpg"></div>
-
-律師告張國華涉內線交易 盼北檢儘速搜索扣押
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111960.jpg"></div>
-
-境外勢力威脅加劇 最高檢：國安案件新收139件超越去年
-
-標籤：日本、中國、間諜、釋放、製藥公司
-
-
----
-### 陳亭妃首波小內閣人事公布　葉澤山回鍋接掌文化局 - 政治
-
-*2026-12-14 19:55｜華視新聞網*
-
-陳亭妃首波小內閣人事公布 葉澤山回鍋接掌文化局
-
-台南市長當選人陳亭妃今(14)日公布小內閣首波人事，文化局長將由曾任台南市文化局長、副市長的現任副祕書長葉澤山回鍋接任，至於副市長人選，陳亭妃曾說未來的副市長中有兩位具有城市發展和社會福利專業，傳出預計23日壓軸公布3位副市長。
-
-開心握手，台南市長當選人陳亭妃公布首波小內閣人事，邀請現任副祕書長葉澤山，回鍋接任文化局長，準台南市文化局長葉澤山說：「公務生涯當中有20年的時間，一直是在文化工作的領域當中。」
-
-陳亭妃認為台南底氣就是文化，葉澤山具20年文化工作歷練，曾任台南市文化局長、副局長、副市長，因此相當看重他，只是當時致電給曾任副市長的葉澤山拜託時，相當不好意思。
-
-台南市長當選人陳亭妃說：「真的比較不好意思，從副市長到副祕書長，我相信他的歷練非常非常的深，我就打了電話拜託了葉副市長，我真的沒有想到說，他說為文化一起打拚不論什麼樣的位置他都願意。」
-
-至於小內閣其他人事，陳亭妃採1天公布1名局處首長方式，預計23日壓軸公布3位副市長，而日前陳亭妃參加活動時曾透露，未來的副市長中有兩位具有城市發展和社會福利專業，目前現任社會局長郭乃文確定卸任，到底誰會接下重要左右手之位，外界持續關注。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111887.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111740.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106595.jpg"></div>
-
-標籤：台南、陳亭妃、葉澤山、小內閣
-
-
----
-### 綠營轟盧將10名首長轉任「卡位」　人事處：均依法辦理 - 政治
-
-*2026-12-14 19:50｜華視新聞網*
-
-綠營轟盧將10名首長轉任「卡位」 人事處：均依法辦理
-
-台中市政府即將要進行政權交接，不過民進黨市議員抨擊，現任市長盧秀燕卸任前，將10位一級主管轉任參事和參議等職務，再代理局處首長，質疑是提前替卸任首長卡位，對此台中市人事處強調，首長職務調整與人事任用都依相關法規辦理，而市長當選人何欣純則說，會來和10位一級主管詳談，了解他們能為市政提供的專長，希望適材適用。
-
-穿著白上衣黑色裙子，走在台中市長盧秀燕後面的，是現在擔任參議的前秘書處長顏迺倫，綠營抨擊盧秀燕卸任前，將10位市府一級主管轉任參事及參議再代理局處首長，除了跟著盧秀燕入府顏迺倫現在擔任參議，因為非洲豬瘟下台的前環保局長陳宏益擔任技監，經發局長張峯源出任顧問。
-
-另外還有，運動局長游志祥，都發局長李正偉，農業局長李逸安，文化局長陳佳君，和原民會主委楊馨怡都出任參事，水利局長范世億出任顧問，還有建設局長陳大田出任技監。
-
-綠營抨擊，這10位一級主管，轉任參事或參議還是以代理的方式，卡首長職務，卸任首長後他們在市府裡還是有幕僚職位，台中市議員(民)周永鴻說：「(這些局處首長)要知所進退，卡了人家的位子，領了那樣的薪水，用了那樣的特支費，然後還要繼續卡在那樣的位置。」
-
-綠營批盧秀燕把市府人事，卡好卡滿，對此人事處說，人事任用和職務調整都依相關法令辦理，台中市長當選人(民)何欣純說：「會一一的跟他們詳談，可以提供他們過去的專長也好，或者是他們未來的展望。」
-
-何欣純即將上任，強調適才適用，首波小內閣名單也出爐，兩位副市長分別由，教育部政務次長張廖萬堅，以及前行政院國土安全辦公室主任林傑出任，中華職棒副秘書長蔡克斯接掌運動局，曾擔任何欣純競總發言人的林俊裕出任新聞局長，年僅28歲是這波名單中最年輕首長，另外現任地方稅務局沈政安則是獲得留任。
-
-台中市長當選人(民)何欣純說：「我說我要組成最強的台中隊，延攬的還有不分黨派的人才。」何欣純首波小內閣，跨縣市攬才也啟用年輕世代，她也預告第二波局處名單，將在下週陸續公布。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611283106363.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111940.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111938.jpg"></div>
-
-標籤：台中、民進黨、盧秀燕、卸任
-
-
----
-### 陳吉寧落馬不只因貪腐？　美媒：上海AI發展悖離中央 - 國際
-
-*2026-12-14 19:50｜華視新聞網*
-
-陳吉寧落馬不只因貪腐？ 美媒：上海AI發展悖離中央
-
-前上海市委書記陳吉寧在11月下旬落馬，引發國際媒體熱烈討論，這起事件一般認為，又是一起中國國家主席習近平整肅大官的案件，不過華爾街日報報導，背後疑似和上海的AI產業發展也有關係，因為陳吉寧在上海主政期間，大力扶植當地的AI企業，而且還引進外資，這個做法被認為，和中共中央偏好的，由上而下統一布局路線背道而馳。
-
-中國官媒報導(2026.7.17)說：「對上海居民和訪客而言，WAIC城市漫步是看見AI的表現，我們設置8個特色打卡點，提供各有不同的未來體驗。」中國上海今年7月，舉行世界人工智能大會，官媒報導大力將上海，捧成AI科技之城，但在中國國家主席，習近平的眼中，上海的AI成就，似乎沒那麼讓他滿意。
-
-今年11月下旬，前上海市委書記陳吉寧，被中共官宣落馬，理由是接受反腐調查，但華爾街日報中國記者，魏玲靈刊出獨家報導，指出陳吉寧落馬，背後與上海的，AI發展路線有關。
-
-報導指出習近平，出席世界人工智能大會時，認為上海的表現，比DeepSeek等新創企業，所在的杭州遜色，同時他又擔心，上海的AI產業，未來可能發展到，足以擺脫中共監管，關鍵就是陳吉寧，推動相關政策的路線。
-
-時任上海市委書記陳吉寧(2023.10.7)說：「上海作為一個地方政府，它也是一個美資企業，高度聚集的一個重鎮，我們有5640家美資企業。」陳吉寧在上海主政期間，積極推動與西方開放交流，並大力扶植上海AI企業，不僅尋求創投資金，甚至引進外資，而這條路線似乎和，習近平的偏好背道而馳，報導稱陳吉寧曾為此，和中國國務院副總理，丁薛祥發生衝突。
-
-中國國務院副總理丁薛祥說：「科技進步是世界性時代性問題，唯有開放合作才是正道。」相較陳吉寧的作法，丁薛祥主張從中共中央，由上而下統一布局的路線，也就是所謂的，「全國一盤棋」模式，更接近習近平想要的，華爾街日報還透露，負責調查陳吉寧案的人員，已經陸續約談上海，代表性AI企業的高層，同時檢視陳吉寧任內，關於AI的施政，有部分分析認為，這可能是中國準備，整頓AI產業的開端。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610153090231.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610133089482.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/d2/b8/a9/21/d2b8a92137fcf127e5d568f64eb48809.webp"></div>
-
-標籤：中國、貪腐、AI、落馬、陳吉寧
-
-
----
-### 桃園滯洪池結構宏偉如「地下宮殿」　湧萬人朝聖祕境 - 生活
-
-*2026-12-13 12:50｜華視新聞網*
-
-桃園滯洪池結構宏偉如「地下宮殿」 湧萬人朝聖祕境
-
-桃園有「千塘之鄉」的美名，不僅地面上遍布上千口埤塘，您知道地底下也有神秘宮殿嗎？位在桃園區的龍山埤塘生態公園地下滯洪池，因結構宏偉，被民眾喻為「地下宮殿」，截至今年11月底，就吸引超過1萬1千人次參觀。
-
-遊客摸牆緩緩走下台階，木棧道上水還不斷湧現，只見眼前上百根巨型圓柱，還有大面積「生態水」相當壯觀，遊客嘖嘖稱奇不斷拿手機拍攝，想一睹這神秘景觀，還要先向下走，前進地底下。
-
-遊客驚呼這根本是水泥迷宮，就像科幻電影場景，廊道似乎看不見盡頭，水流聲從四面八方傳來，原來這是被喻為「地下宮殿」的桃園「龍山埤塘生態公園」地下滯洪池，因為地下結構規模宏偉，吸引不少遊客到訪，根據統計到2026年11月底，已經超過1萬1千人次參觀，。
-
-桃園3大地下滯洪池，包含龍山埤塘生態公園，主打防洪減災生態保育，同被稱為「地下宮殿」的大樹林滯洪池，可以了解地下抽排水及溢流原理，八德區大湳滯洪池，則兼具滯洪灌溉功能並設有環湖步道，三處合計蓄水量約達180座標準游泳池。
-
-桃園市水務局水利防災科長蕭至雄說：「我們的參訪是採取線上的方式，今年的汛期期間因為有開放導覽，所以今年的開放的人次以及場數，都比以往來講是倍增的情況。」
-
-有「千塘之鄉」美名的桃園，不僅地面上遍布上千口埤塘，地面下還有滯洪池打造的「地下宮殿」，不僅讓人驚嘆這「地下奇景」，也看見城市防洪的另一種面貌。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/n5UrBPW2JbE/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/z4ZvDVqcwBQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/IpI-NGxWhUk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_kComYyCjmI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/6c/06/b1/d8/6c06b1d8e7172887fd0f93369ec2db5c.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/b8/c1/31/64/b8c13164e95bbf17f67314d0523106d9.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/26/65/fe/4f/2665fe4fc4afde0e17e8ec35a725f73d.webp"></div>
-
-標籤：桃園、滯洪池、埤塘、龍山埤塘生態公園
-
-
----
-### 蔡依林演唱會開搶爆災情　主辦公布重新釋票時間 - 娛樂
-
-*2026-12-14 17:01｜華視新聞網*
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ac/86/e8/78/ac86e878d093b4c737c5eb19c2761ff6.webp" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
-
-天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
-
-遠大售票系統表示，JOLIN 蔡依林 PLEASURE 世界巡迴演唱會 TAIPEI 2027今日售票時，有部分訂單未順利完成付款。已用簡訊及 Email 個別通知受影響的消費者。付款期限延長至今日 12/14（一）18:00。
-
-遠大售票系統指出，請登入遠大售票「會員專區＞我的訂單」，重新刷卡完成付款。逾時未付款，訂單將自動取消。實際付款結果，請以訂單頁面顯示為主。遠大售票同時也提醒，他們不會以電話或私訊要求提供信用卡資料，請小心詐騙。不過該則貼文曝光後隨即湧入不少網友留言，質疑搶票當下已經刷卡成功，但後續出現被刷退、票被取消、付款失敗等情形。
-
-而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103340.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/84/a4/64/9a/84a4649a2a519814ce58cf030f197623.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/2b/e8/38/1c2be8389fe332f7551458028e5dbd05.webp"></div>
-
-標籤：蔡依林、演唱會、搶票
-
-
----
-### 台中12/15起「停水46小時」！　停水時間、影響範圍一次看 - 生活
-
-*2026-12-02 10:40｜華視新聞網*
-
-台中12/15起「停水46小時」！ 停水時間、影響範圍一次看
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp" alt="(圖/台中市政府)"></div><p align="center"><em>(圖/台中市政府)</em></p>
-
-台灣自來水公司辦理「115年台中市第三供水區備援管線改接五合一工程」聯合停水工程，預計自12月15日（週二）0時至16日（週三） 22時停水，共計46小時。停水區域包含台中市北屯區、北區、東區、中區、南區、大里區、太平區、烏日區以及大肚區等9區，停水戶數29萬8,771戶，呼籲市民儘早儲水備用。
-
-台灣自來水公司第四區管理處為強化大台中地區供水備援能力，提升供水系統調度彈性、供水韌性及穩定性，辦理備援管線建置及相關閥類更新工程，為避免重複停水，辦理「115年台中市第三供水區備援管線改接五合一工程」聯合停水工程。
-
-停水時間自12月15日0時至16日22時，共計46小時，自來水公司建議民眾，預先於停水前12小時完成儲水，避免於開始停水前大量儲水，導致管線末端用戶無水可用。
-
-因應此次停水，自來水公司將派遣14台水車巡迴補水，並設置140處臨時取水站，民眾可於停水期間洽詢1910免付費服務專線，查詢停、復水狀況，另歡迎市民加入自來水公司LINE官方帳號，即時接收停水通知。
-
-台中市政府經發局提醒，停水期間市民應關閉抽水機電源，避免馬達空轉而損壞或導致火災，復水後請將抽水機「排氣閥打開排氣｣，避免空氣阻塞無法進水。此外，水量運送過程及復水調配水量須分段排氣，於恢復供水時，大樓或用戶配水池及水塔須補滿水量，故管線末端或巷弄區域，將延後恢復供水，呼籲市民儘早儲水備用。
-
-(一)北屯區： 軍功里、水景里、三和里、廍子里、民政里、東山里、和平里、民德里、大坑里、北興里、北京里、北屯里、三光里、平昌里、平安里、平德里、舊社里(部分)、東光里(部分)、松勇里(部分)、松茂里(部分)。
-
-(二)北區： 建成里、錦洲里、建德里、錦村里(部分)、金華里(部分)。
-
-(五)南區： 新榮里、長榮里、工學里、永和里、長春里、和平里、福順里、南和里、國光里、城隍里、福興里、永興里、平和里、樹義里、江川里、南門里、積善里、德義里、崇倫里(部分)、樹德里(部分)、福平里(部分)。
-
-(八)大肚區： 中和里、王田里、福山里、社腳里、營埔里。
-
-(九)烏日區： 榮泉里、湖日里、九德里、五光里、前竹里、仁德里、光明里、烏日里(部分)、三和里(部分)、東園里(部分)。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/n5UrBPW2JbE/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/z4ZvDVqcwBQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/IpI-NGxWhUk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_kComYyCjmI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/63/a8/38/5663a83842659eeee66363990407ac58.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111829.jpg"></div>
-
-標籤：自來水、台中、停水、儲水
-
-
----
-### 打翻水壺害誠品書浸溼！她霸氣花1.4萬買下還要免費送　網讚：太有品！ - 生活
-
-*2026-12-14 09:53｜華視新聞網*
-
-打翻水壺害誠品書浸溼！她霸氣花1.4萬買下還要免費送 網讚：太有品！
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ad/4f/c6/a7/ad4fc6a773ef2d80ebdb558887b3f49b.webp" alt="圖／資料照"></div><p align="center"><em>圖／資料照</em></p>
-
-實在太有品了！一名女網友昨天(13日)發文分享，自己去逛台中勤美誠品，因不慎打翻水壺，導致架上整排書全被浸溼，事後她負責任買下這些書，花費高達1萬4124元，並宣布要免費送給需要的人。貼文一出，立刻在threads掀起熱議。
-
-原PO表示，事發後，她當場決定買下書以示負責，但更令人意外的是，她買下後並沒有打算丟棄，反而想免費贈與需要的人，而這些被浸溼的書均為日檢書籍，從原PO分享的照片可見，從N1到N5都有，至於刷卡總額則高達1萬4124元。
-
-貼文曝光後，至今已累積17萬人按讚，儘管書本的頁面因受潮變形，留有波浪狀痕跡，但原PO負責任的態度，加上後續以公益方式處理書籍，也讓不少網友大讚，實在太有品，甚至還有曾在書店工作的網友也留言大讚，並分享曾遇過好幾起類似事件，但兇手都跑掉，如今看到這篇貼文也相當有感。
-
-後續貼文也受到網友熱烈回響，原PO則表示，因為書太多，所以請店員幫忙寄回家，可能需要等待幾天，強調到時候會再拍書況跟目前有的書給大家領取。怎料，網上熱度持續，也讓原PO又再度發文表示，訊息回不完，透露收到上百則陌生訊息，自己會盡量回覆，目前書也不在身邊。
-
-不過，原PO說，有先依照明細把書單整理出來，如果她有私訊回應的話，請詢問人告訴她要哪一本。另外，她沒有開賣貨便和轉帳，所以希望盡量以台中北區面交為主。其他網友則留言提醒，已經有詐騙集團來盜圖，大家務必小心堤坊。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033107923.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111988.jpg"></div>
-
-標籤：網友、誠品、水壺、書籍、消費、贈送
+標籤：學生、營養午餐、黃偉哲、台南
 
 
 ---
@@ -554,27 +634,177 @@
 
 
 ---
+### 蔡依林演唱會開搶爆災情　主辦公布重新釋票時間 - 娛樂
+
+*2026-12-14 17:01｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/86/e8/78/ac86e878d093b4c737c5eb19c2761ff6.webp" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
+
+天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
+
+遠大售票系統表示，JOLIN 蔡依林 PLEASURE 世界巡迴演唱會 TAIPEI 2027今日售票時，有部分訂單未順利完成付款。已用簡訊及 Email 個別通知受影響的消費者。付款期限延長至今日 12/14（一）18:00。
+
+遠大售票系統指出，請登入遠大售票「會員專區＞我的訂單」，重新刷卡完成付款。逾時未付款，訂單將自動取消。實際付款結果，請以訂單頁面顯示為主。遠大售票同時也提醒，他們不會以電話或私訊要求提供信用卡資料，請小心詐騙。不過該則貼文曝光後隨即湧入不少網友留言，質疑搶票當下已經刷卡成功，但後續出現被刷退、票被取消、付款失敗等情形。
+
+而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103340.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/a4/64/9a/84a4649a2a519814ce58cf030f197623.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
+
+標籤：蔡依林、演唱會、搶票
+
+
+---
+### 台中12/15起「停水46小時」！　停水時間、影響範圍一次看 - 生活
+
+*2026-12-02 10:40｜華視新聞網*
+
+台中12/15起「停水46小時」！ 停水時間、影響範圍一次看
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp" alt="(圖/台中市政府)"></div><p align="center"><em>(圖/台中市政府)</em></p>
+
+台灣自來水公司辦理「115年台中市第三供水區備援管線改接五合一工程」聯合停水工程，預計自12月15日（週二）0時至16日（週三） 22時停水，共計46小時。停水區域包含台中市北屯區、北區、東區、中區、南區、大里區、太平區、烏日區以及大肚區等9區，停水戶數29萬8,771戶，呼籲市民儘早儲水備用。
+
+台灣自來水公司第四區管理處為強化大台中地區供水備援能力，提升供水系統調度彈性、供水韌性及穩定性，辦理備援管線建置及相關閥類更新工程，為避免重複停水，辦理「115年台中市第三供水區備援管線改接五合一工程」聯合停水工程。
+
+停水時間自12月15日0時至16日22時，共計46小時，自來水公司建議民眾，預先於停水前12小時完成儲水，避免於開始停水前大量儲水，導致管線末端用戶無水可用。
+
+因應此次停水，自來水公司將派遣14台水車巡迴補水，並設置140處臨時取水站，民眾可於停水期間洽詢1910免付費服務專線，查詢停、復水狀況，另歡迎市民加入自來水公司LINE官方帳號，即時接收停水通知。
+
+台中市政府經發局提醒，停水期間市民應關閉抽水機電源，避免馬達空轉而損壞或導致火災，復水後請將抽水機「排氣閥打開排氣｣，避免空氣阻塞無法進水。此外，水量運送過程及復水調配水量須分段排氣，於恢復供水時，大樓或用戶配水池及水塔須補滿水量，故管線末端或巷弄區域，將延後恢復供水，呼籲市民儘早儲水備用。
+
+(一)北屯區： 軍功里、水景里、三和里、廍子里、民政里、東山里、和平里、民德里、大坑里、北興里、北京里、北屯里、三光里、平昌里、平安里、平德里、舊社里(部分)、東光里(部分)、松勇里(部分)、松茂里(部分)。
+
+(二)北區： 建成里、錦洲里、建德里、錦村里(部分)、金華里(部分)。
+
+(五)南區： 新榮里、長榮里、工學里、永和里、長春里、和平里、福順里、南和里、國光里、城隍里、福興里、永興里、平和里、樹義里、江川里、南門里、積善里、德義里、崇倫里(部分)、樹德里(部分)、福平里(部分)。
+
+(八)大肚區： 中和里、王田里、福山里、社腳里、營埔里。
+
+(九)烏日區： 榮泉里、湖日里、九德里、五光里、前竹里、仁德里、光明里、烏日里(部分)、三和里(部分)、東園里(部分)。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/63/a8/38/5663a83842659eeee66363990407ac58.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111829.jpg"></div>
+
+標籤：自來水、台中、停水、儲水
+
+
+---
+### 打翻水壺害誠品書浸溼！她霸氣花1.4萬買下還要免費送　網讚：太有品！ - 生活
+
+*2026-12-14 09:53｜華視新聞網*
+
+打翻水壺害誠品書浸溼！她霸氣花1.4萬買下還要免費送 網讚：太有品！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fad%2F4f%2Fc6%2Fa7%2Fad4fc6a773ef2d80ebdb558887b3f49b.webp&q=75" alt="圖／資料照"></div><p align="center"><em>圖／資料照</em></p>
+
+實在太有品了！一名女網友昨天(13日)發文分享，自己去逛台中勤美誠品，因不慎打翻水壺，導致架上整排書全被浸溼，事後她負責任買下這些書，花費高達1萬4124元，並宣布要免費送給需要的人。貼文一出，立刻在threads掀起熱議。
+
+原PO表示，事發後，她當場決定買下書以示負責，但更令人意外的是，她買下後並沒有打算丟棄，反而想免費贈與需要的人，而這些被浸溼的書均為日檢書籍，從原PO分享的照片可見，從N1到N5都有，至於刷卡總額則高達1萬4124元。
+
+貼文曝光後，至今已累積17萬人按讚，儘管書本的頁面因受潮變形，留有波浪狀痕跡，但原PO負責任的態度，加上後續以公益方式處理書籍，也讓不少網友大讚，實在太有品，甚至還有曾在書店工作的網友也留言大讚，並分享曾遇過好幾起類似事件，但兇手都跑掉，如今看到這篇貼文也相當有感。
+
+後續貼文也受到網友熱烈回響，原PO則表示，因為書太多，所以請店員幫忙寄回家，可能需要等待幾天，強調到時候會再拍書況跟目前有的書給大家領取。怎料，網上熱度持續，也讓原PO又再度發文表示，訊息回不完，透露收到上百則陌生訊息，自己會盡量回覆，目前書也不在身邊。
+
+不過，原PO說，有先依照明細把書單整理出來，如果她有私訊回應的話，請詢問人告訴她要哪一本。另外，她沒有開賣貨便和轉帳，所以希望盡量以台中北區面交為主。其他網友則留言提醒，已經有詐騙集團來盜圖，大家務必小心堤坊。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033107923.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
+
+標籤：網友、誠品、水壺、書籍、消費、贈送
+
+
+---
+### 劍指2028？　傳盧秀燕密會韓國瑜　探詢選總統意願 - 政治
+
+*2026-12-14 18:00｜華視新聞網*
+
+劍指2028？ 傳盧秀燕密會韓國瑜 探詢選總統意願
+
+台中市長盧秀燕任期進入最後倒數，但她的政治能量沒有消退，外界更盛傳她早已把觸角伸向全台，近期密集拜會藍營多位要角，像是立法院長韓國瑜、桃園市長張善政與準新北市長李四川等人。根據了解，盧秀燕拜會韓國瑜時，還直球探詢選總統意願、尋求結盟！對此盧秀燕沒有多做回應；李四川則透露自己和盧秀燕的確有談到2028。而同黨的立委賴士葆也示警，黨中央如果不趕快訂提名規則的話，沒有和民進黨一拚的本錢。
+
+論壇主持人說：「韌性台中，鏈結全球。」一襲白色西裝出席論壇台中市長盧秀燕即將卸任，市政行程依舊馬不停蹄現在傳出她在九合一選後，政治觸角悄悄跨出中台灣。
+
+台中市長盧秀燕說：「(有沒有意願來參選總統的部分)，我們希望大家今天Focus在這裡。」低調不願多談盧秀燕卻早已鴨子划水，傳出她近期已拜會藍營多位諸侯，包含立法院長韓國瑜，桃園市長張善政，以及新北市長當選人李四川等黨內要角，會中針對國政還有黨內事務交換意見外，根據了解盧秀燕還直率詢問韓國瑜，有沒有意願參選總統，同時表達自己有意願要尋求結盟。
+
+國民黨新北市長當選人李四川說：「盧市長當然來台北，她來看我，不管是2028，或是國民黨的這一些，我們本身的一些選舉的事務，我們也做了意見的交換，那在這裡我也希望國民黨能夠團結，打贏2028的這一個選戰。」
+
+證實盧秀燕有北上拜會，但李四川一句「希望國民黨能團結」似乎有弦外之音，尤其同黨立委賴士葆就示警，不趕快宣布要參選總統，黨中央又「慢半拍」訂「遊戲規則」的話，沒有和民進黨一拚的本錢。
+
+立委(國)賴士葆說：「黨中央有關於總統的產生，總統候選人的產生辦法，要盡快出來，否則如果你要等到立委補選完畢再來，就完蛋了，到3月，再加3個月，等於6個月，啊就不用選了。」
+
+盧秀燕要不要參選總統大位，檯面上沒有鬆口，檯面下卻展開布局，國民黨提名總統規則未明，盧秀燕似乎已提前就位。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111897.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111895.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111896.jpg"></div>
+
+標籤：台中、總統、盧秀燕
+
+
+---
 ### 「蓬萊米百年特展暨市集活動」11/28-29華山盛大登場 - 產業
 
 *2026-12-14 11:36｜華視新聞網*
 
 「蓬萊米百年特展暨市集活動」11/28-29華山盛大登場
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F52%2F0b%2F62%2F89520b628c0b337376a3cf5b00a22a9c.webp&q=75" alt="蓬萊米百年特展暨市集活動"></div><p align="center"><em>蓬萊米百年特展暨市集活動</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/52/0b/62/89520b628c0b337376a3cf5b00a22a9c.webp" alt="蓬萊米百年特展暨市集活動"></div><p align="center"><em>蓬萊米百年特展暨市集活動</em></p>
 
 從1926年育成的第一粒蓬萊米，到如今餐桌上不可或缺的熱飯，蓬萊米在今年迎來百年里程碑。農業部特別以「一粒米的時代行旅」為題，於11月28日至29日在臺北華山1914文創園區東2C及東2D館推出「蓬萊米百年特展暨市集活動」。農業部胡忠一次長指出，臺灣稻米已從提升量產，蛻變為追求極致口感，近年來更積極導入AI科技，以因應氣候變遷；臺灣米風味口感同時也深受日本消費者的喜愛，114年更外銷逾萬噸支援日本缺糧危機。胡次長表示，本次特展除展現稻米世紀育種脈絡，現場更規劃食米教育互動體驗、「精饌米獎」品牌米試吃，並集結優質米糧業者舉辦市集活動，誠摯邀請國人於週末投完票後，前往共同見證臺灣米食百年的傳承與榮耀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff3%2F45%2Ffb%2F33%2Ff345fb334b882271c21e7c71d147b120.webp&q=75" alt="光影長廊探索百年蓬萊米的演進"></div><p align="center"><em>光影長廊探索百年蓬萊米的演進</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f3/45/fb/33/f345fb334b882271c21e7c71d147b120.webp" alt="光影長廊探索百年蓬萊米的演進"></div><p align="center"><em>光影長廊探索百年蓬萊米的演進</em></p>
 
 農業部說明，本次特展在華山園區精心規劃四大核心展區與寓教於樂的互動體驗，非常適合全家大小及親子一同前來探索學習。展覽首先引領民眾穿越第一展區「時代的演進」，回顧蓬萊米自1926年定名，見證從以前「能吃飽」就好，到現在追求「香Q好吃」，看似平常的白飯，藏著無數人的智慧與汗水；第二展區「土地、農民與生活」透過傳統農耕機具實體展示，重現早期鄰舍互助與順應節氣的農村生活記憶；第三展區「從田裡到餐桌」則呈現稻穀蛻變為米飯的過程，現場打造古早「割稻飯」打卡場景，並規劃精饌米獎好米試吃活動，外食族民眾在外用餐時認明「臺灣米標章」，即可輕鬆吃到品質新鮮的優質國產米，為日常飲食健康把關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F80%2F32%2F2a%2F8c%2F80322a8ca429cd0d7819135d4f4b25c7.webp&q=75" alt="現場有親子共學互動闖關任務"></div><p align="center"><em>現場有親子共學互動闖關任務</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/80/32/2a/8c/80322a8ca429cd0d7819135d4f4b25c7.webp" alt="現場有親子共學互動闖關任務"></div><p align="center"><em>現場有親子共學互動闖關任務</em></p>
 
 至於第四展區「蓬萊米科技發展區」，則呈現全國農業試驗所及七大農業改良場以現代科技守護稻米的成果，讓每一口飯更好吃、更友善環境，包括面對極端氣候，育出更耐熱、節水的新品種，利用無人機、AI智慧監測與智慧水門落實精準控水，達到省水減碳；以及推出義式燉飯米、清酒專用米與多元米烘焙製品等，讓米食成為您我飲食日常。為了吸引更多親子共學，現場將推出「時空米粒集章護照」闖關任務，只要在展區完成農業趣味問答集滿印章，或參加「蓬萊米大搜查」化身米糧偵探尋找指定打卡線索並拍照上傳Facebook，即可至服務台兌換精美限量米禮，讓小朋友玩得開心、滿載而歸！
 
 除了四大主題展區外，米糧市集更是本次百年盛會不容錯過的焦點。全臺各地優質好米、純米製成的米蛋糕、米漢堡、米鳳梨酥、米蛋捲及各式米點心伴手禮，提供消費者一站式購足在地好米的絕佳機會。為實質回饋支持國產優質好米的民眾，農業部特別規劃「市集消費滿額贈」超值優惠活動，凡於市集各攤位消費累積達到指定門檻，憑消費憑證即可兌換限量好禮！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F10%2F17%2F35%2F24%2F10173524ab5079c7211f8d0bea4578dd.webp&q=75" alt="米糧市集"></div><p align="center"><em>米糧市集</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/10/17/35/24/10173524ab5079c7211f8d0bea4578dd.webp" alt="米糧市集"></div><p align="center"><em>米糧市集</em></p>
 
 11月28日至29日適逢週末假期，民眾在投下神聖一票、履行公民權利之餘，歡迎攜家帶眷相約華山1914文創園區，共同見證蓬萊米走過百年的璀璨歷程，親身感受臺灣稻作一路走來的科技進程與豐碩研發成果，並力挺在地辛勤耕耘的稻農與優質品牌，把產地直送的優質米糧與安心美味打包帶回家！
 
@@ -586,9 +816,9 @@
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611253105022.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611253105022.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610223092826.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610223092826.jpg"></div>
 
 標籤：蓬萊米
 
@@ -720,7 +950,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110004.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/2b/e8/38/1c2be8389fe332f7551458028e5dbd05.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
 
 挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
 
@@ -758,7 +988,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111988.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -814,7 +1044,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111988.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111980.jpg"></div>
 
@@ -848,123 +1078,11 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111988.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111980.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 黃仁勳不出席G20晚宴　輝達拒絕發表評論 - 國際
-
-*2026-12-15 10:20｜華視新聞網*
-
-黃仁勳不出席G20晚宴 輝達拒絕發表評論
-
-G20峰會在美國佛州邁阿密登場，美國總統川普
-
-的海湖莊園要舉行晚宴，預計有多國領袖會出席，彭博報導，輝達執行長黃仁勳也有獲邀，但他已婉拒出席。
-
-對於記者詢問黃仁勳會不會出席？川普也沒把話說清楚。彭博稍早一度稱黃仁勳會出席，但隨後便做出更正報導，知情人士指出，黃仁勳在最後一刻決定不出席，要留在加州的輝達總部上班，輝達公司方面拒絕發表評論。
-
-美國總統川普VS.記者說：「(總統先生，關於海湖莊園的晚宴)，(各國領袖之外還有誰會來)，所有人都會來，商界大咖，妳等著看，到時媒體可以進去看一下，(馬斯克會去嗎)，大家都會去，(黃仁勳會來嗎)，大家都會來。」
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-華郵：美軍方曾議援國防生產法 施壓輝達讓黃仁勳復任
-
-川普稱必要時願特赦黃仁勳 盼下週國會作證說實話
-
-紐時：黃樂涉中國國安部情報疑雲 成長背景與軍工交織
-
-CBS：黃仁勳捲國安疑雲仍持安全許可 美政府曾討論撤銷
-
-美司法部長稱輝達是良好企業公民 避談黃仁勳復職爭議
-
-台股重摔逾3000點創盤中第2大跌點 上市櫃逾1800家下跌
-
-黃仁勳重掌輝達 開放權重AI模型之爭再度成華府焦點
-
-范斯：未見黃仁勳犯罪證據 輝達晶片對AI領先至關重要
-
-美前大使：輝達醜聞衝擊美中和緩局勢 籲川普推進對台軍售
-
-黃仁勳大位恐二度遭換？ 國會下週聽證 川普擬特赦
-
-美媒：盧比歐憂輝達不利對中政策 向川普示警國安威脅
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110391.jpg"></div>
-
-美國會質詢黃仁勳前夕 川普與范斯罕見同場打高球
-
-黃仁勳赴國會聽證前夕 川普力挺並稱超強晶片將登場
-
-標籤：G20、川普、輝達、黃仁勳
-
-
----
-### 東北季風續影響　今迎風面濕涼.沿海強陣風 - 氣象
-
-*2026-12-15 08:55｜華視新聞網*
-
-東北季風續影響 今迎風面濕涼.沿海強陣風
-
-今(15)日持續受東北季風影響，基隆北海岸、大臺北地區、東半部及恆春半島有局部短暫雨，桃園亦有零星降雨機率，其他地區為多雲到晴；氣溫方面，夜晚清晨中部以北及宜花低溫約17、18度，其他地區為18至20度，白天高溫在北部及宜花僅19到21度，整日仍偏涼，外出請加件外套做好保暖，其他地區則可來到27、28度，感受較舒適溫暖，留意日夜溫差較大。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
-
-北海岸.宜花蓮大雨!東北季風今明溼涼 週日好天氣
-
-東北季風減弱高溫飆30度 基.宜花山區防大雨
-
-北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
-
-東北季風襲！迎風面大雨 北部濕涼南北溫差大
-
-鋒面襲+東北季風增強 北東濕涼沿海強陣風
-
-今雨緩天氣穩定 北台氣溫回升高溫上看30度
-
-今中南部逾30度 北.東部晚起變天轉雨降溫
-
-週末回溫!東北季風減弱 北東短暫雨 各地多雲到晴
-
-東北季風逐漸減弱 溫度回升 迎風面仍須留意局部大雨
-
-北部上空現「明顯雨帶」 鄭明典曝：結構上很有「春雨」特徵
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mqjWAzS9ELY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RhfOf9eAksg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112010.jpg"></div>
-
-搶Jolin門票 阿本刷卡成功卻顯示「付款失敗」
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112011.jpg"></div>
-
-川普G20峰會開幕致詞 稱將與習近平討論AI
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112012.jpg"></div>
-
-G20開幕 高市：不容任何人武力單方改變現狀
-
-標籤：天氣、氣象、華視生活氣象
 
 
 ---

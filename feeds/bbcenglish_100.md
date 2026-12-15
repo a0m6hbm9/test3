@@ -1,24 +1,8 @@
-### 'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time
+### Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20
 
-*2026-12-14 18:03*
+*2026-12-15 04:15*
 
-The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
-
-
----
-### A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter
-
-*2026-12-14 18:00*
-
-BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
-
-
----
-### Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'
-
-*2026-12-15 00:57*
-
-Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.
+Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.
 
 
 ---
@@ -38,6 +22,38 @@ Interim report from Casey Commission reveals devastating failures in England's c
 
 
 ---
+### UK electric vehicle sales target to be cut by government
+
+*2026-12-14 22:02*
+
+New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
+
+
+---
+### 'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time
+
+*2026-12-14 18:03*
+
+The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
+
+
+---
+### A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter
+
+*2026-12-14 18:00*
+
+BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
+
+
+---
+### Billionaire Warren Buffett leaves millions for longtime employees
+
+*2026-12-14 23:27*
+
+The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
+
+
+---
 ### Some UK defence capabilities will soon be at lowest point, military chief warns
 
 *2026-12-14 19:37*
@@ -54,22 +70,6 @@ Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chl
 
 
 ---
-### UK electric vehicle sales target to be cut by government
-
-*2026-12-14 22:02*
-
-New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
-
-
----
-### Investment firm AJ Bell latest to be hit by suspected cyber-attack
-
-*2026-12-14 17:52*
-
-The firm says it has "identified a security incident" and is contacting affected customers.
-
-
----
 ### Equality body says it will not take action against Greens over 'Zionism is racism' motion
 
 *2026-12-15 00:47*
@@ -78,11 +78,11 @@ The Equality and Human Rights Commission say the party has taken steps to preven
 
 
 ---
-### Billionaire Warren Buffett leaves millions for longtime employees
+### Investment firm AJ Bell latest to be hit by suspected cyber-attack
 
-*2026-12-14 23:27*
+*2026-12-14 17:52*
 
-The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
+The firm says it has "identified a security incident" and is contacting affected customers.
 
 
 ---
@@ -166,6 +166,14 @@ There is still no successor for the Secretary General, who leaves the role at th
 
 
 ---
+### 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94
+
+*2026-12-15 04:14*
+
+The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.
+
+
+---
 ### Russia confirms Christmas and New Year ceasefires in Ukraine
 
 *2026-12-14 16:23*
@@ -179,14 +187,6 @@ If the December and January ceasefires are observed, Ukraine will have a total o
 *2026-12-14 16:37*
 
 Baroness Anne Longfield warns that similar abuse is "still happening now" as the inquiry holds its first hearing.
-
-
----
-### Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral
-
-*2026-12-14 18:53*
-
-The TV presenter passed away on 10 December at the age of 67, after a career spanning decades
 
 
 ---

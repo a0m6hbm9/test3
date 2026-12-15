@@ -1,3 +1,53 @@
+### 警員涉隱瞞銀行將物業放租　認欺詐按揭貸款　判240小時社服令
+
+*2026-12-15 04:10｜The Witness*
+
+32 歲男警買入私樓單位後，獲中銀及按證公司批出約 420 萬元的按揭貸款，他申報自住但涉私下將單位以月租 1.2 萬元放租。他承認兩項欺詐罪，周二（15 日）在沙田裁判法院被判處 240 小時社會服務令。 辯方求情指感化報告正面，希望法庭採納報告建議判社服令。裁判官黃國輝指，考慮案情、辯方求情，被告過往紀錄良好、報告內容良好，就兩罪各判處 240 小時社服令，同期執行。
+
+被告劉正熙（32 歲，報稱公務員），承認兩項欺詐罪。承認案情指，2024 年 3 月，廉署收到匿名信指控被告取得貸款價值比（loan-to-value ratio）較高的按揭貸款，但他違反條款，將物業出租。
+
+警方調查揭露被告在 2021 年 3 月 11 日申請按揭貸款，涉及粉嶺御庭軒的一個單位，被告在申請表報稱單位用作「自住」。同年 6 月 1 日，被告簽署按揭貸款信，取得 4,173,521.10 元貸款購買物業，並報稱該物業是他「自住」，而他是唯一業主。
+
+2021 年 6 月 27 日，被告將單位出租予他人，租約為期兩年，至 2022 年 5 月 30 日終止，月租 1.2 萬元。根據稅務紀錄，被告 2022 年 7 月 1 日再將單位出租。
+
+男警在警誡下稱，曾短時間自住，惟之後因父親無力工作、母親患病而遷回父母的家，並將私樓改為出租；他稱自己首次買樓，而銀行職員沒有清楚解釋按揭的條款，他沒留意「自住」條款、不記得簽過聲明書，又指自己有向稅局申報租金收入，無意圖隱瞞銀行。
+
+被告劉正熙（32 歲，報稱公務員）被控於 2021 年 7 月 1 日與 2023 年 7 月 31 日之間，藉欺騙手段，即分別虛假地向中國銀行（香港）有限公司及香港按證保險有限公司表示，他居住於粉嶺御庭軒 8 座 7 樓 A 室，並向中銀及香港按證保險有限公司隱瞞或未有披露他已將上述物業出租的事實，且意圖欺詐，誘使上述公司作出不作為，即不對被告就上述物業獲批的按揭貸款及按揭保險採取任何行動，導致被告獲得利益，或導致上述兩間公司蒙受不利或承受實質的不利風險。
+
+警方早前回覆《法庭線》指，該名男警務人員隸屬葵青警區，已被停職。
+
+標籤：法庭、焦點、按揭、欺詐、社會、社會服務令、社服令、認罪、警員
+
+
+---
+### 蔡天鳳案　被陪審團一致裁定謀殺罪成　鄺球提定罪上訴
+
+*2026-12-15 03:56｜The Witness*
+
+蔡天鳳遭殺害碎屍案，8 人陪審團經過 52 天審訊，一致裁定前家翁鄺球謀殺罪成，法官當庭判處 3 人終身監禁，又指 3 名被告「不止謀殺蔡天鳳，而是殘殺」，而鄺球無疑推動整件事，向他稱「考慮到你的年齡，你很大機會死於監獄，但大部分人都會說你罪有應得」。 鄺球不服定罪，周一（14日）自行提出定罪上訴。根據司法機構網頁，案件暫未排期聆訊。 法律101｜甚麼是「刑事上訴」？何時需要「上訴許可」？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0323_01_sq_03-copy.jpg&q=75" alt="鄺港智 鄺港傑 鄺球（繪圖：@wongyukkkshan）"></div><p align="center"><em>鄺港智 鄺港傑 鄺球（繪圖：@wongyukkkshan）</em></p>
+
+法官 2026 年 12 月 4 日判刑時指，陪審團的裁決意味着蔡因為 3 名被告的計劃而身亡。官指，他亳不猶豫認為，鄺球是整個計劃的「推手」（driving force），指鄺球非常討厭蔡，否則不會罵自己孫兒的母親「臭閪」及「生仔機器」。
+
+官又形容，鄺球為人傲慢，習慣為所欲為，當受到比他年輕 40 歲的女子侮辱時，他不會就此罷休，鄺球於是連同兩名兒子計劃殺死蔡天鳳，而兩名兒子則願意參與計劃。
+
+官最後依例判 3 被告終身監禁，並向鄺球指，「考慮到你的年齡，你很大機會死於監獄，但大部分人都會說你罪有應得」。就鄺球在審訊期間改認罪的阻埋屍罪，官指本案是罕見且極端的案例，判處 7 年監禁達到法例上限。
+
+鄺球3父子謀殺罪成 官指不止謀殺是殘殺 遺屬：沉冤得雪
+
+被告依次為鄺港傑（31 歲，司機）、鄺球（65 歲，退休人士）及鄺港智（28 歲，無業）。鄺港傑由大狀 Trevor Beel、劉奕勤、李宣儀代表；鄺球由大狀戴偉奧（Oliver Davies）及羅天祺代表；鄺港智由大狀安華暉（Andrew J. Raffell）、劉皚淇及鄧樂齊代表。
+
+控方由外聘資深大狀郭莎樂（Charlotte Draycott）、高級助理刑事檢控專員梁育珩、高級檢控官林曉敏、吳希樂與檢控官尹培軒代表。案件由暫委法官祁彥輝（Brian Keith）審理。
+
+3 人承認阻止合法埋葬屍體罪，否認謀殺罪。阻止合法埋葬屍體指，3 人於 2 月 21 日至 23 日期間，在香港阻止蔡天鳳的屍體被合法埋葬；謀殺罪指，3 人在 2023 年 2 月 21 日，在大埔龍尾村 56B 地下謀殺蔡天鳳。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0269_01_content_02-copy-2.jpg&q=75" alt="蔡天鳳"></div><p align="center"><em>蔡天鳳</em></p>
+
+標籤：法庭、焦點、上訴、社會、蔡天鳳、蔡天鳳案、蔡天鳳案追蹤、鄺球
+
+
+---
 ### 律師行文員涉向法院提交冒簽客戶委託書　事主：因新冠隔離令沒出門沒簽名
 
 *2026-12-14 13:22｜The Witness*
@@ -341,81 +391,3 @@
 以日薪 2,500 元計算，鄭偉強工作 42.5 日，遭欠 106,250 元；楊志添工作 40.5 日，遭欠 101,250 元；楊家聖工作 35.5 日，遭欠 88,750 元；吳家騏工作 37 日，遭欠 92,500 元；陳志明工作 15 日，遭欠 37,500 元；黃國培工作 20 日，遭欠 50,000 元；呂大輝工作 23 日，遭欠 57,500 元。
 
 標籤：法庭、焦點、宏業、宏福苑、宏福苑五級火、宏福苑五級火追蹤、拖欠薪金、棚工、欠薪、社會
-
-
----
-### 高級督察涉2023年執勤時撞傷男童　事主母親入稟區院向警務處索償
-
-*2026-12-14 05:37｜The Witness*
-
-一名高級督察涉於 2023 年平安夜駕駛警察電單車時，在紅磡撞傷一名正橫過行人過路處的男童。事主母親上周五（11 日）入稟區域法院向警務處索償。案件排期明年 5 月 28 日進行核對列表審核聆訊。
-
-原告為未成年的梁姓事主，由其母親 CHEN YUEJUN 代表入稟，被告為香港警務處。
-
-入稟狀指，事發於 2023 年 12 月 24 日下午約 4 時，原告在紅磡衛環里橫過行人過路處，前往大環道時，被高級督察雲錦鋒所駕駛的警察電單車撞倒。原告指，雲當時是在警務處聘用之下執勤，事故是在雲的疏忽、違反一般謹慎責任及法定職責下發生，而警務處作為僱主須承擔轉承責任，現向警務處追討事故對原告造成的人身傷害、損失、所衍生的支出。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-訂閱／贊助／購物 ，支持《法庭線》 報道香港，記錄香港。
-
-標籤：法庭、焦點、社會、索償、轉承責任、高級督察
-
-
----
-### 《法庭線》焦點報道　2026.12.6-12.12
-
-*2026-12-13 02:36｜The Witness*
-
-宏福苑大火一年 哀傷的模樣
-
-47人案終極上訴許可申請 官押後頒決定
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F16.png&q=75" alt="47人案 終極上訴許可 隧道（Nasha Chan 攝）"></div><p align="center"><em>47人案 終極上訴許可 隧道（Nasha Chan 攝）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-1.jpg&q=75" alt="47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）"></div><p align="center"><em>47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75" alt="47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）"></div><p align="center"><em>47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）</em></p>
-
-警不展示編號被裁違人權法 政府上訴
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-08-1.png&q=75" alt="防暴警 LINK"></div><p align="center"><em>防暴警 LINK</em></p>
-
-運輸署收緊傳媒查車牌 記協提司法覆核敗訴 官接納涉公眾利益豁免付訟費
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_02_link_01-copy.jpg&q=75" alt="運輸署收緊傳媒查車牌 記協提司法覆核敗訴 官接納涉公眾利益 豁免付政府一方訟費"></div><p align="center"><em>運輸署收緊傳媒查車牌 記協提司法覆核敗訴 官接納涉公眾利益 豁免付政府一方訟費</em></p>
-
-宏福苑業主周年大會 多名業主手持票紙離場 批合安未有列出業權份數
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-22.png&q=75" alt="宏福苑業主周年大會 LINK"></div><p align="center"><em>宏福苑業主周年大會 LINK</em></p>
-
-宏福大火一年專題 結語：怎樣面對哀傷？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage.png&q=75"></div>
-
-其他宏福苑相關報道
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-1.png&q=75"></div>
-
-內地生被控假冒公安串謀詐騙
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-2.png&q=75"></div>
-
-維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_05_link_01-copy.jpg&q=75" alt="維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊"></div>
-
-總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_06_link_01-copy.jpg&q=75" alt="總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解"></div>
-
-石牆花遭票控未交公司文件 代表指已申結業但未獲批 官接納非牟利性質罰6500元
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-28-04.png&q=75" alt="石牆花"></div><p align="center"><em>石牆花</em></p>
-
-為撞車傷者追認207天病假 外科醫生梁金豐被裁專業失當 罰停牌6月、暫緩兩年
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F02%2FIMG_4956-4.jpg&q=75" alt="醫委會 醫務委員會"></div><p align="center"><em>醫委會 醫務委員會</em></p>
-
-標籤：法庭、焦點、47人案、一周焦點、宏福苑、查車牌、石牆花、記協、警員編號

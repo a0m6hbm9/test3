@@ -1,44 +1,60 @@
-### 34岁中国男入境同晚破门行窃 被押回现场重组案情
+### 女子组屋附近遭陌生男非礼 警方凭电眼同日捕37岁男
+
+*2026-12-15 12:45｜董柏汝*
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+
+女子组屋附近遭陌生男非礼 警方凭电眼同日捕37岁男
+
+女子在兀兰组屋遭陌生男子非礼，警方凭电眼影像迅速锁定37岁男子身份，当晚将他逮捕。
+
+新加坡警察部队星期一（12月14日）发文告说，当局于星期天（13日）晚上上约8时30分接获求助电话，指坎贝拉通道（Canberra Drive）第376C座附近发生非礼案。初步调查显示，一名女子在上述组屋附近遭一名陌生男子非礼。
+
+兀兰警署与警察行动指挥中心人员展开跟进调查，并借助警方电眼影像确认37岁男子的身份，于同日将他逮捕。
+
+男子面对一项非礼控状，于星期二（15日）面控。一旦罪成可被判监禁最长三年、罚款、鞭刑，或上述刑罚的任何组合。
+
+警方强调，对威胁社区人身安全的性罪犯零容忍，违法者将依法严惩。公众应保持警惕，若目击非礼事件，或知道有人可能成为受害者，应立即报警。
+
+34岁中国男入境同晚破门行窃 被押回现场重组案情
+
+
+---
+### 下午入境晚上破门 34岁中国籍男子押回现场重组
 
 *2026-12-15 12:01｜董柏汝*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ed6f8ba392857d0ae59d35ae44772d8ffc192589aa283b93be5e737c59a91d2?w=800&ssl=1&quality=75" alt="34岁的中国籍男子林福平（译音）因犯下破门行窃被控上庭。他于星期二（15日）早上9时56分由一组警员押回武吉知马青美道，协助警方重组案情和厘清细节。 （邬福梁摄）"></div><p align="center"><em>34岁的中国籍男子林福平（译音）因犯下破门行窃被控上庭。他于星期二（15日）早上9时56分由一组警员押回武吉知马青美道，协助警方重组案情和厘清细节。 （邬福梁摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ed6f8ba392857d0ae59d35ae44772d8ffc192589aa283b93be5e737c59a91d2?w=800&ssl=1&quality=75" alt="34岁的中国籍男子林福平（译音）因犯下破门行窃罪被控上庭。他于星期二（15日）早上9时56分由一组警员押回武吉知马青美道，协助警方重组案情和厘清细节。 （邬福梁摄）"></div><p align="center"><em>34岁的中国籍男子林福平（译音）因犯下破门行窃罪被控上庭。他于星期二（15日）早上9时56分由一组警员押回武吉知马青美道，协助警方重组案情和厘清细节。 （邬福梁摄）</em></p>
 
-一名34岁中国籍男子持社交访问准证入境新加坡后，同晚便到私宅区 破门行窃 。附近一名女佣发现男子形迹可疑，协助警方在接获报案后90分钟内破案。被告于星期二（12月15日）早上被警方押回武吉知马青美道的一间私宅，协助重组案情。
+一名34岁中国籍男子下午才持社交访问准证入境，晚上就到武吉知马私宅区 破门行窃 。附近一名女佣察觉他形迹可疑，通知雇主并记下逃跑方向，助警方在接报后90分钟内逮捕这名34岁中国籍男子。星期二（12月15日）早上，被告被押回青美道私宅，协助重组案情。
 
-《联合早报》早前报道 ，这起破门行窃案发生在上星期六（14日）晚上9时20分左右，地点在青美道（Greenmead Avenue）一间有地住宅。
+《联合早报》早前报道 ，这起破门行窃案发生在上星期六（12日）晚上9时20分左右，地点在青美道（Greenmead Avenue）一间有地住宅。
 
 男子干案时，屋内一名女住户刚好回家，她听到二楼传来异响后报警；一名在附近工作的女佣觉得他形迹可疑，便通知其雇主，并在事后向警方提供嫌犯逃跑的方向。警方因此得以在同一天晚上10时40分在英娘道（Eng Neo Avenue）逮捕这名34岁的中国籍男子林福平（译音）。
 
-被告是于案发当天下午入境我国，调查显示他是单独行动。
+被告案发当天下午入境，调查显示他单独行动。警方过后从他身上起获超过900新元，以及总值约700新元的多国货币。
 
-警方过后从林福平身上起获超过900新元，以及总值约700新元的多国货币。警员事后也进入附近丛林展开搜索，起获一把螺丝起子、珠宝、超过600新元现金，以及总值约600新元的多国货币。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b94d45780f824a58f598d7b6098d3359ab5a066354240544de81e696a3adc6f4?w=800&ssl=1&quality=75" alt="中国籍男子下午入境晚上私宅干案 警方接报90分钟内逮人"></div><p align="center"><em>中国籍男子下午入境晚上私宅干案 警方接报90分钟内逮人</em></p>
+警员也进入附近丛林搜索，起获一把螺丝起子、珠宝、超过600新元现金，以及总值约600新元的多国货币。
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1a07220263cff52f4babe1cdf6628102f4515a29678e1eb33fa837ceec63b45?w=800&ssl=1&quality=75" alt="涉入境当天前往私宅行窃 中国男子面控后被令还押一周助查"></div><p align="center"><em>涉入境当天前往私宅行窃 中国男子面控后被令还押一周助查</em></p>
 
-星期二（15日）早上9时56分，林福平由一组警员押回青美道，协助警方重组案情和厘清细节。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b94d45780f824a58f598d7b6098d3359ab5a066354240544de81e696a3adc6f4?w=800&ssl=1&quality=75" alt="中国籍男子下午入境晚上私宅干案 警方接报90分钟内逮人"></div><p align="center"><em>中国籍男子下午入境晚上私宅干案 警方接报90分钟内逮人</em></p>
 
-据观察，他下车时戴着口罩，身材匀称、头发茂密且染成橙红色。林福平手脚被铐，身穿白色短袖和黑色短裤。他不时皱眉，全程平视并打量媒体，并未躲避镜头和眼神接触。
+星期二早上9时56分，林福平由一组警员押回青美道。他下车时戴着口罩，身材匀称，头发茂密并染成橙红色；手脚被铐，身穿白色短袖和黑色短裤。据观察，他不时皱眉，全程平视并打量媒体，并未回避镜头。
+
+警方带他重走破门路线，以记录干案过程；有警员在涉事住宅门口摆放箭头标识，相信是为了标示被告破门而入的路线。林福平面对警员问话时始终低声细语，不时用手指向地面。
+
+被告被带到私宅外时，有邻居开门围观，并拿出手机拍摄警方盘问过程。
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f1431e45eec02939a14d51d6afd59374c9372a767201aec30342146835fd0bd?w=800&ssl=1&quality=75" alt="林福平下车时戴着口罩，头发茂密且染成橙红色。他不时皱眉，全程平视并打量媒体，并未躲避镜头和眼神接触。（邬福梁摄）"></div><p align="center"><em>林福平下车时戴着口罩，头发茂密且染成橙红色。他不时皱眉，全程平视并打量媒体，并未躲避镜头和眼神接触。（邬福梁摄）</em></p>
 
-林福平面对警员问话时，始终低声细语，不时用手指向地面。有警员在涉事住宅门口摆放箭头标识，相信是为了记录被告破门而入的路线。
+上午10时01分，林福平被带回涉事私宅。他在大门前逗留约三分钟，随后被警员押入屋内；约25分钟后被带出，口罩已摘下。他于上午约10时25分被押上警车离开。
 
-被告被带到私宅外时，也有邻居开门围观，并拿出手机拍摄警方的盘问过程。
+林福平已于星期一（14日）在国家法院被控一项破门行窃罪。控方申请把被告还押在兀兰警署一周，案展12月21日再度过堂。破门行窃罪名一旦成立，可被判坐牢最长10年，另加罚款。
 
-林福平于上午10时01分再次被带回涉事私宅。他先在入户门口逗留约三分钟，随后被警员押入屋内。
+在案发时为警方提供关键线索的40岁女佣西蒂马萨罗（Siti Maisaroh），获警方颁发感谢状，以表彰她与警方的社区合作。
 
-约25分钟后，林福平被带出住宅，期间口罩已被摘下。他于上午约10时25分被押上警车离开。
-
-林福平已于星期一（12月14日）在国家法院被控一项破门行窃罪。控方申请把被告还押在兀兰警署一周，案展12月21日再度过堂。
-
-破门行窃罪名一旦成立，可被判坐牢最长10年，另加罚款。
-
-此外，在案发时为警方提供关键线索的40岁女佣西蒂马萨罗（Siti Maisaroh），也获警方颁发感谢状，以表彰她与警方的社区合作。
-
-警方提醒，社区保持警惕是确保邻里安全与治安的关键。若发现有可疑人物在住宅区徘徊，应提高警惕并立即拨打999热线报案。
+警方提醒，社区保持警惕是确保邻里安全与治安的关键；若发现可疑人物在住宅区徘徊，应提高警惕并立即拨打999热线报案。
 
 標籤：民生民声、破门行窃、新加坡警察部队、私宅、武吉知马
 
@@ -48,23 +64,37 @@
 
 *2026-12-15 11:54｜联合早报*
 
+新柔地铁预计明年2月通车，有兴趣在通车前先体验并“考察”通车过程的公众，可向当局报名。
+
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb40862f97c7c4d3d66e218b7f2987845b8e5e5b45c5b0589064dbb8d31cd946?w=800&ssl=1&quality=75" alt="陆交局正公开招募公众，在明年1月9日（星期六）上午9时至中午12时，亲自体验新柔地铁通行流程，包括安检、出入境及关卡检查程序。 （陈斌勤摄）"></div>
 
 陆交局正公开招募公众，在明年1月9日（星期六）上午9时至中午12时，亲自体验新柔地铁通行流程，包括安检、出入境及关卡检查程序。 （陈斌勤摄）
 
-新柔地铁预计明年2月通车，有兴趣在通车前先体验并“考察”通车过程的公众，可向当局报名。
+预计明年2月通车，有兴趣在通车前先体验并“考察”通车过程的公众，可向当局报名。
 
-陆路交通管理局正公开招募公众，在明年1月9日（星期六）上午9时至中午12时，亲自体验通行流程，包括安检、出入境及关卡检查程序。
+正公开招募公众，在明年1月9日（星期六）上午9时至中午12时，亲自体验通行流程，包括安检、出入境及关卡检查程序。
 
 陆交局工作人员会在旁观察参与者是否能顺利完成指定的动线，以及在哪些环节遇到困难，以进一步优化乘客体验。
 
-参与者须是满18岁的新加坡公民，并持有有效期至少6个月的护照。他们需在地铁站内的不同区域走动，体验各个环节。
+参与者须是满18岁的新加坡公民，并持有有效期至少六个月的护照。他们需在地铁站内的不同区域走动，体验各个环节。
 
-智慧国宣导大使星期二（12月15日）在，邀请有兴趣的公众，可通过https://go.gov.sg/sna-engagement-068报名参加，报名截止日期是12月20日。
+智慧国宣导大使星期二（12月15日）在，邀请有兴趣的公众，可通过链接（）报名参加，报名截止日期是12月20日。
 
-陆交局说，获选参加活动的公众，须提供个人及护照资料，让移民与关卡局进行必要审查。由于部分设施可能尚未全面投入运作，现场摄影可能受限。
+https://go.gov.sg/sna-engagement-068
+
+新柔地铁兀兰北站及关卡面积约一般地铁站10倍 一地两检通关便捷
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e440dfbd8a6b15f555d28035f586c1bb65e0119f8f4c9042bc3ef01970a429e2?w=800&ssl=1&quality=75" alt="新柔地铁兀兰北站及关卡面积约一般地铁站10倍 一地两检通关便捷"></div>
+
+新柔地铁料明年春节后通车 关键是测试与安全认证须过关
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/78f06f9a8fde83339d068a107952b8d244c608bb2ee8a0d0c18e654c318029d5?w=800&ssl=1&quality=75" alt="新柔地铁料明年春节后通车 关键是测试与安全认证须过关"></div>
+
+陆交局说，获选参加活动的公众，须提供个人及护照资料，让进行必要审查。由于部分设施可能尚未全面投入运作，现场摄影可能受限。
 
 明年首季公积金利率维持不变 基本保健存款调高至8万3000元
+
+34岁中国男入境同晚破门行窃 被押回现场重组案情
 
 標籤：陆路交通管理局、新柔地铁
 
@@ -112,7 +142,7 @@
 
 *2026-12-15 10:21｜何家炜*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/506c2be7a762ca3e2b46214290919b137ff03ac916ad41e02f10658fedbcc735?w=800&ssl=1&quality=75" alt="谢镇荣（右）与执行总监陈演馨（左）为陈美珍的家庭送慰问金和干粮等补给品。 （邬福梁摄）"></div><p align="center"><em>谢镇荣（右）与执行总监陈演馨（左）为陈美珍的家庭送慰问金和干粮等补给品。 （邬福梁摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F506c2be7a762ca3e2b46214290919b137ff03ac916ad41e02f10658fedbcc735%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="谢镇荣（右）与执行总监陈演馨（左）为陈美珍的家庭送慰问金和干粮等补给品。 （邬福梁摄）"></div><p align="center"><em>谢镇荣（右）与执行总监陈演馨（左）为陈美珍的家庭送慰问金和干粮等补给品。 （邬福梁摄）</em></p>
 
 25岁孝女骤然离世，留下父母多病、五名兄弟姐妹无法工作的大家庭。尽管失去妹妹让一家人的生活倍感压力，排行老五的哥哥已开始为家人的未来做规划，思考如何照顾好一家大小，撑起这个家。
 
@@ -124,9 +154,9 @@
 
 他透露，在上星期四的探访中，陈美珍的哥哥黄顺永（26岁，诊所行政人员）向协会反映目前的家庭状况。由于家中成员众多，父母和多名兄弟姐妹各自面对不同的健康问题，陈美珍的离世无疑给一家人的生活带来不小的压力。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/488f834d589dcd471261eae172aee7c22bb5308e980eed3cdfba2012965cdd59?w=800&ssl=1&quality=75" alt="刚升餐厅经理且婚期已定 25岁女子等车遭酒驾撞亡 家属斥“太不公”"></div><p align="center"><em>刚升餐厅经理且婚期已定 25岁女子等车遭酒驾撞亡 家属斥“太不公”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F488f834d589dcd471261eae172aee7c22bb5308e980eed3cdfba2012965cdd59&q=75" alt="刚升餐厅经理且婚期已定 25岁女子等车遭酒驾撞亡 家属斥“太不公”"></div><p align="center"><em>刚升餐厅经理且婚期已定 25岁女子等车遭酒驾撞亡 家属斥“太不公”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c65b2bdec70224d9eb3e05b751945e8231d1dd33d08ed0a1813285514a2c373?w=800&ssl=1&quality=75" alt="九手足五人因病无法工作 顾家孝女遭酒驾撞亡家属众筹求援"></div><p align="center"><em>九手足五人因病无法工作 顾家孝女遭酒驾撞亡家属众筹求援</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c65b2bdec70224d9eb3e05b751945e8231d1dd33d08ed0a1813285514a2c373&q=75" alt="九手足五人因病无法工作 顾家孝女遭酒驾撞亡家属众筹求援"></div><p align="center"><em>九手足五人因病无法工作 顾家孝女遭酒驾撞亡家属众筹求援</em></p>
 
 令谢镇荣印象深刻的是，黄顺永已在为一家人今后的生活做规划。除了年迈多病的父母，家中还有多名需要照顾的兄弟姐妹，如何兼顾每个人的需求、妥善照顾一家大小，都是他目前需要考虑的问题。
 
@@ -148,7 +178,7 @@
 
 *2026-12-15 10:02｜周岳翔*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0132c0b394a19738cebf7c7ede2b4af291b2c8eeb4934df5f346dd0469392109?w=800&ssl=1&quality=75" alt="樟宜机场集团已向警方报案，并正与新加坡网络安全局、个人资料保护委员会，以及新加坡民航局等相关机构密切合作，共同展开调查。 （档案照片）"></div><p align="center"><em>樟宜机场集团已向警方报案，并正与新加坡网络安全局、个人资料保护委员会，以及新加坡民航局等相关机构密切合作，共同展开调查。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0132c0b394a19738cebf7c7ede2b4af291b2c8eeb4934df5f346dd0469392109%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="樟宜机场集团已向警方报案，并正与新加坡网络安全局、个人资料保护委员会，以及新加坡民航局等相关机构密切合作，共同展开调查。 （档案照片）"></div><p align="center"><em>樟宜机场集团已向警方报案，并正与新加坡网络安全局、个人资料保护委员会，以及新加坡民航局等相关机构密切合作，共同展开调查。 （档案照片）</em></p>
 
 针对近期发生的网络安全事件， 樟宜机场集团 的最新调查结果显示，此次被窃取的个人资料涉及在今年8月1日之前完成的部分航班。8月1日及之后完成的航班信息均未受到影响。此外，被盗数据中不包含任何图像文件。
 
@@ -160,9 +190,9 @@
 
 对于此次事件引发的担忧，樟宜机场集团表示理解，并向所有受影响的人致以歉意。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b048a9044c4cf68b0a9dfeb674ef423b5ccd0e7ed56a7c059031fbe96140f876?w=800&ssl=1&quality=75" alt="樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护"></div><p align="center"><em>樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb048a9044c4cf68b0a9dfeb674ef423b5ccd0e7ed56a7c059031fbe96140f876&q=75" alt="樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护"></div><p align="center"><em>樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e54195b56a9dcfb58a865197de3bc672252638b06949436c34dd88b654ad492?w=800&ssl=1&quality=75" alt="樟宜机场乘客资料外泄 民航局指示航空业加强网安防护"></div><p align="center"><em>樟宜机场乘客资料外泄 民航局指示航空业加强网安防护</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e54195b56a9dcfb58a865197de3bc672252638b06949436c34dd88b654ad492&q=75" alt="樟宜机场乘客资料外泄 民航局指示航空业加强网安防护"></div><p align="center"><em>樟宜机场乘客资料外泄 民航局指示航空业加强网安防护</em></p>
 
 樟宜机场集团12月6日发现这起网络安全事件，并在上星期四（10日）向外界通报，云端计算环境遭未经授权访问， 约170万名乘客的护照资料被窃取 ，但信用卡或银行账户资料并未外泄。
 
@@ -174,7 +204,7 @@
 
 *2026-12-15 09:29｜邝瑜慧*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e977ff019bc1d530a0c9eee4b97e76de846427152585319c33f23d763f643df6?w=800&ssl=1&quality=75" alt="喜爱历史与老物件的李宝卿自1989年起断续兼职或全职从事口述历史访问工作，惯于通过采访唤起受访者记忆的她，将这份经验融入追忆堂的工作，用她丰富的历史储备和访问技巧，希望唤起失智长者尘封的记忆。 （受访者提供）"></div><p align="center"><em>喜爱历史与老物件的李宝卿自1989年起断续兼职或全职从事口述历史访问工作，惯于通过采访唤起受访者记忆的她，将这份经验融入追忆堂的工作，用她丰富的历史储备和访问技巧，希望唤起失智长者尘封的记忆。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe977ff019bc1d530a0c9eee4b97e76de846427152585319c33f23d763f643df6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="喜爱历史与老物件的李宝卿自1989年起断续兼职或全职从事口述历史访问工作，惯于通过采访唤起受访者记忆的她，将这份经验融入追忆堂的工作，用她丰富的历史储备和访问技巧，希望唤起失智长者尘封的记忆。 （受访者提供）"></div><p align="center"><em>喜爱历史与老物件的李宝卿自1989年起断续兼职或全职从事口述历史访问工作，惯于通过采访唤起受访者记忆的她，将这份经验融入追忆堂的工作，用她丰富的历史储备和访问技巧，希望唤起失智长者尘封的记忆。 （受访者提供）</em></p>
 
 一张上个世纪的旧身份证，不只记录了一个少女的年龄、住址、种族、籍贯和出生日，几十年后还成为引导失智老人寻回失落记忆的珍贵工具。
 
@@ -186,21 +216,21 @@
 
 受此触动的她远赴英国进修回忆追溯课程，并在本地完成社区实践后取得认证。为纪念母亲，她与丈夫创立非营利组织“追忆堂”（Reminisce Connect），不定期到疗养院等机构，义务为失智患者举办回忆引导活动，希望减轻记忆流失对家庭生活的影响。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6886ab375fa8ff4f5b5f9b6cc2618331a6627ed8b136497176e0e161daedcd49?w=800&ssl=1&quality=75" alt="长者教踢毽子玩五石子 重温童年也传承童趣"></div><p align="center"><em>长者教踢毽子玩五石子 重温童年也传承童趣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6886ab375fa8ff4f5b5f9b6cc2618331a6627ed8b136497176e0e161daedcd49&q=75" alt="长者教踢毽子玩五石子 重温童年也传承童趣"></div><p align="center"><em>长者教踢毽子玩五石子 重温童年也传承童趣</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dbfc792893ad9ed17a63489e822c3789f973c50b7a3cfbf004bf2165fb98258d?w=800&ssl=1&quality=75" alt="昔日师生如今成同事 工教院校友返母校传承育人精神"></div><p align="center"><em>昔日师生如今成同事 工教院校友返母校传承育人精神</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdbfc792893ad9ed17a63489e822c3789f973c50b7a3cfbf004bf2165fb98258d&q=75" alt="昔日师生如今成同事 工教院校友返母校传承育人精神"></div><p align="center"><em>昔日师生如今成同事 工教院校友返母校传承育人精神</em></p>
 
 后来，癫痫不再发作的丈夫也取得资格，并正式接手追忆堂，提供低收费的定期服务。至今，夫妻俩已与新加坡失智症机构（Dementia Singapore）等26个机构合作，通过旧物件、经典老歌、电影，以及人生各阶段如求学、工作、结婚、育儿等主题为切入点，带领失智的长者回忆美好时光，刺激记忆。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c3ec3ff16c2ac561de7e42ec1c124d7399bc59aaf2df3b755ac14052bf907ba?w=800&ssl=1&quality=75" alt="李宝卿（左）与丈夫王国驹今年在其中一堂以旧学堂和校园为主题的追忆课程，为了更好地引导老人们回溯旧日时光，特地做校服打扮。从小对历史感兴趣的她，喜欢收集老物件，婚前和丈夫拍拖时，就常逛结霜桥旧货市场，或到林厝港海边挖掘寻宝。（受访者提供）"></div><p align="center"><em>李宝卿（左）与丈夫王国驹今年在其中一堂以旧学堂和校园为主题的追忆课程，为了更好地引导老人们回溯旧日时光，特地做校服打扮。从小对历史感兴趣的她，喜欢收集老物件，婚前和丈夫拍拖时，就常逛结霜桥旧货市场，或到林厝港海边挖掘寻宝。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4f8ee53eb6df52fde507670bdb0b2ee09ead56af2319b29e42f7f07609a4b47?w=800&ssl=1&quality=75" alt="李宝卿（左）与丈夫王国驹今年在其中一堂以旧学堂和校园为主题的追忆课程，为了更好地引导老人们回溯旧日时光，特地做校服打扮。从小对历史感兴趣的她，喜欢收集老物件，婚前和丈夫拍拖时，就常逛结霜桥旧货市场，或到林厝港海边挖掘寻宝。（受访者提供）"></div><p align="center"><em>李宝卿（左）与丈夫王国驹今年在其中一堂以旧学堂和校园为主题的追忆课程，为了更好地引导老人们回溯旧日时光，特地做校服打扮。从小对历史感兴趣的她，喜欢收集老物件，婚前和丈夫拍拖时，就常逛结霜桥旧货市场，或到林厝港海边挖掘寻宝。（受访者提供）</em></p>
 
 李宝卿也将口述历史访问经验融入课程。一次以二战生活为主题的活动中，课堂上摆放的番薯、木薯和草叶等，却意外触动一名长者的痛苦回忆，对方当场大发雷霆。她意识到，活动前必须先向家属或看护人员了解长者背景，避免勾起痛苦的回忆。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba02688c7b2923043b211219f7215170ed49bec0486ff5ba01a147b04e27f2ef?w=800&ssl=1&quality=75" alt="李宝卿的旧身份证（最上）以及她所珍藏的父母在新加坡独立前于1959年举行的立法议会选举收到的投票卡。投票卡上显示，两人的选区为Cairnhill， 投票站是纽顿温士德路的蒙克士禧英文中学（Monk’s Hill Secondary）。学校在2007年并入当时的博理中学（Balestier Hill Secondary），2017年关闭后再与培德中学（Beatty Secondary）合并，成为现在的博理中学（Beatty Secondary）。蒙克士禧英文中学原址为现在的英华学校（附小）（Anglo-Chinese School Junior）。（邝瑜慧摄）"></div><p align="center"><em>李宝卿的旧身份证（最上）以及她所珍藏的父母在新加坡独立前于1959年举行的立法议会选举收到的投票卡。投票卡上显示，两人的选区为Cairnhill， 投票站是纽顿温士德路的蒙克士禧英文中学（Monk’s Hill Secondary）。学校在2007年并入当时的博理中学（Balestier Hill Secondary），2017年关闭后再与培德中学（Beatty Secondary）合并，成为现在的博理中学（Beatty Secondary）。蒙克士禧英文中学原址为现在的英华学校（附小）（Anglo-Chinese School Junior）。（邝瑜慧摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba02688c7b2923043b211219f7215170ed49bec0486ff5ba01a147b04e27f2ef&q=75" alt="李宝卿的旧身份证（最上）以及她所珍藏的父母在新加坡独立前于1959年举行的立法议会选举收到的投票卡。投票卡上显示，两人的选区为Cairnhill， 投票站是纽顿温士德路的蒙克士禧英文中学（Monk’s Hill Secondary）。学校在2007年并入当时的博理中学（Balestier Hill Secondary），2017年关闭后再与培德中学（Beatty Secondary）合并，成为现在的博理中学（Beatty Secondary）。蒙克士禧英文中学原址为现在的英华学校（附小）（Anglo-Chinese School Junior）。（邝瑜慧摄）"></div><p align="center"><em>李宝卿的旧身份证（最上）以及她所珍藏的父母在新加坡独立前于1959年举行的立法议会选举收到的投票卡。投票卡上显示，两人的选区为Cairnhill， 投票站是纽顿温士德路的蒙克士禧英文中学（Monk’s Hill Secondary）。学校在2007年并入当时的博理中学（Balestier Hill Secondary），2017年关闭后再与培德中学（Beatty Secondary）合并，成为现在的博理中学（Beatty Secondary）。蒙克士禧英文中学原址为现在的英华学校（附小）（Anglo-Chinese School Junior）。（邝瑜慧摄）</em></p>
 
 她展示家中储藏室时，架上摆满按12节课程分类的收藏品，包括自小收藏的母亲的结婚证书和旧车票等。夫妻俩每年还花费上千元租用储物空间存放这些旧物。她从没想过，多年来的收藏，有一天会变成培训志工及引导老人们追忆往事的道具，更想不到自己的兴趣最终发展成帮助他人的事业。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/52fcdf0ec329daebd107a09fcd5adb424dd3eadd50363eb0723ec79fd8edf2e3?w=800&ssl=1&quality=75" alt="在一次回忆追溯活动中，其中一名义工看到“红登记”也被触发回忆的按键，分享儿时在莫罕默苏丹路长大的旧事，甚至把家里收藏的几张日据时期“昭南特别市米谷糖盐购买券”，转赠给她。日军当年把新加坡改名为昭南岛， 推行生活必需品配给制度。由于战争导致供应链中断及物资极度匮乏，当局通过此类票证严格限制平民采购基本口粮与调味品。（邝瑜慧摄）"></div><p align="center"><em>在一次回忆追溯活动中，其中一名义工看到“红登记”也被触发回忆的按键，分享儿时在莫罕默苏丹路长大的旧事，甚至把家里收藏的几张日据时期“昭南特别市米谷糖盐购买券”，转赠给她。日军当年把新加坡改名为昭南岛， 推行生活必需品配给制度。由于战争导致供应链中断及物资极度匮乏，当局通过此类票证严格限制平民采购基本口粮与调味品。（邝瑜慧摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52fcdf0ec329daebd107a09fcd5adb424dd3eadd50363eb0723ec79fd8edf2e3&q=75" alt="在一次回忆追溯活动中，其中一名义工看到“红登记”也被触发回忆的按键，分享儿时在莫罕默苏丹路长大的旧事，甚至把家里收藏的几张日据时期“昭南特别市米谷糖盐购买券”，转赠给她。日军当年把新加坡改名为昭南岛， 推行生活必需品配给制度。由于战争导致供应链中断及物资极度匮乏，当局通过此类票证严格限制平民采购基本口粮与调味品。（邝瑜慧摄）"></div><p align="center"><em>在一次回忆追溯活动中，其中一名义工看到“红登记”也被触发回忆的按键，分享儿时在莫罕默苏丹路长大的旧事，甚至把家里收藏的几张日据时期“昭南特别市米谷糖盐购买券”，转赠给她。日军当年把新加坡改名为昭南岛， 推行生活必需品配给制度。由于战争导致供应链中断及物资极度匮乏，当局通过此类票证严格限制平民采购基本口粮与调味品。（邝瑜慧摄）</em></p>
 
 两年前，丈夫因癫痫确诊患有轻度认知障碍，脑部逐步萎缩，影响思考和解决问题的能力。习惯与记忆打交道的她说：“看着他积极运动锻炼平衡，甚至为了和年长者沟通而重学华文，还亲自做课程简报，我相信他很长时间内还能陪我一起活动、生活。”
 
@@ -214,7 +244,7 @@
 
 受中东局势影响，新加坡航空公司再次延长往返新加坡与迪拜的航班停飞期限，从原定的2027年2月28日延至3月27日。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/427a100eb0f703341f14997a9a825f30d3ec6cb9c5c3bc173a9d3d30529fe1dc?w=800&ssl=1&quality=75" alt="新航星期一（12月14日）在官网发文宣布相关安排时指出，中东局势仍存在变数，不排除其他航班也受到影响。 （李冠卫摄）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F427a100eb0f703341f14997a9a825f30d3ec6cb9c5c3bc173a9d3d30529fe1dc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新航星期一（12月14日）在官网发文宣布相关安排时指出，中东局势仍存在变数，不排除其他航班也受到影响。 （李冠卫摄）"></div>
 
 新航星期一（12月14日）在官网发文宣布相关安排时指出，中东局势仍存在变数，不排除其他航班也受到影响。 （李冠卫摄）
 
@@ -232,9 +262,9 @@
 
 新航延长新加坡迪拜航班停飞期限 至明年2月底
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3fc715dd8ed0cef38f990f2a3082e9f271a75cefd91c90254a92033e167cfafb?w=800&ssl=1&quality=75" alt="新航延长新加坡迪拜航班停飞期限 至明年2月底"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3fc715dd8ed0cef38f990f2a3082e9f271a75cefd91c90254a92033e167cfafb&q=75" alt="新航延长新加坡迪拜航班停飞期限 至明年2月底"></div>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1054ed896823c574164b2bc8f09fa4145281620ea5e37509e4e593ff76b5a9e7?w=800&ssl=1&quality=75" alt="新航取消往返迪拜航班 延长至3月15日"></div><p align="center"><em>新航取消往返迪拜航班 延长至3月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1054ed896823c574164b2bc8f09fa4145281620ea5e37509e4e593ff76b5a9e7&q=75" alt="新航取消往返迪拜航班 延长至3月15日"></div><p align="center"><em>新航取消往返迪拜航班 延长至3月15日</em></p>
 
 新航也建议乘客通过官网的“管理预订”功能更新联系方式，或订阅手机通知服务，以便及时掌握航班动态。
 
@@ -250,7 +280,7 @@
 
 *2026-12-15 08:22｜陈可扬*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/093eda72aded3554c5009b6c9250f3c2e4a7a067684104dfb024b32a29f57229?w=800&ssl=1&quality=75" alt="黄循财总理（左三）美东时间星期一（12月14日）在美国佛罗里达州迈阿密举行的第21届二十国集团领导人峰会第一场全体会议上发言，与他并排就坐的是荷兰首相耶滕（Rob Jetten，右一起）、芬兰总统斯图布（Alexander Stubb），以及肯尼亚总统鲁托（William Samoei Ruto）。 （林明顺摄）"></div><p align="center"><em>黄循财总理（左三）美东时间星期一（12月14日）在美国佛罗里达州迈阿密举行的第21届二十国集团领导人峰会第一场全体会议上发言，与他并排就坐的是荷兰首相耶滕（Rob Jetten，右一起）、芬兰总统斯图布（Alexander Stubb），以及肯尼亚总统鲁托（William Samoei Ruto）。 （林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F093eda72aded3554c5009b6c9250f3c2e4a7a067684104dfb024b32a29f57229%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄循财总理（左三）美东时间星期一（12月14日）在美国佛罗里达州迈阿密举行的第21届二十国集团领导人峰会第一场全体会议上发言，与他并排就坐的是荷兰首相耶滕（Rob Jetten，右一起）、芬兰总统斯图布（Alexander Stubb），以及肯尼亚总统鲁托（William Samoei Ruto）。 （林明顺摄）"></div><p align="center"><em>黄循财总理（左三）美东时间星期一（12月14日）在美国佛罗里达州迈阿密举行的第21届二十国集团领导人峰会第一场全体会议上发言，与他并排就坐的是荷兰首相耶滕（Rob Jetten，右一起）、芬兰总统斯图布（Alexander Stubb），以及肯尼亚总统鲁托（William Samoei Ruto）。 （林明顺摄）</em></p>
 
 各国在应对市场扭曲问题时，不应筑起新的贸易和投资壁垒，以免损害全球经济增长；同时也应定期检讨法规、精简程序，减少不必要的合规成本，为企业创造清晰、一致且可预期的经营环境。
 
@@ -262,9 +292,9 @@
 
 为此，黄总理提出三项具体建议，首先是确保国际环境开放、稳定和可预期。他指出，人们应认识到，各界对于扭曲市场竞争导致全球经济失衡的相关政策和做法，有合理的关切，但并非所有的失衡都源自于市场扭曲。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ac889cfd59806af6465727ca4787d73b2ba3ed97e6fba93bd8b51a76c2376e7?w=800&ssl=1&quality=75" alt="黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题"></div><p align="center"><em>黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ac889cfd59806af6465727ca4787d73b2ba3ed97e6fba93bd8b51a76c2376e7&q=75" alt="黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题"></div><p align="center"><em>黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/07b36f095627f421ab9b7ee6ae43b5214d92986268ee4469ef0efcb2d382c5d1?w=800&ssl=1&quality=75" alt="黄循财总理赴美出席G20峰会 将参与推动经济增长议题讨论"></div><p align="center"><em>黄循财总理赴美出席G20峰会 将参与推动经济增长议题讨论</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07b36f095627f421ab9b7ee6ae43b5214d92986268ee4469ef0efcb2d382c5d1&q=75" alt="黄循财总理赴美出席G20峰会 将参与推动经济增长议题讨论"></div><p align="center"><em>黄循财总理赴美出席G20峰会 将参与推动经济增长议题讨论</em></p>
 
 他说：“它们同时反映了各国在经济结构、人口结构与发展阶段上的差异。与此同时，我们还应当分清楚，哪些政策的宗旨是为了提高生产力和建立新的能力，还有哪些扭曲了竞争和市场信号。”
 
@@ -290,39 +320,25 @@
 
 
 ---
-### Parking.sg内部门户网站遭入侵 逾4万7000停车记录外泄
+### 中方关注歪曲侵略及殖民历史倾向 强调防止军国主义卷土重来
 
-*2026-12-15 00:21｜林伟杰*
+*2026-12-15 12:34｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2dde7fbbe5cb13bcaf5516e3ca9c91ec2df9145eaabe8944f3acde68c9ed5c3e?w=800&ssl=1&quality=75" alt="这起事件没影响Parking.sg应用的运作，公众可照常使用这款应用，无须采取额外行动来保护账户或付款信息。 （档案照片）"></div><p align="center"><em>这起事件没影响Parking.sg应用的运作，公众可照常使用这款应用，无须采取额外行动来保护账户或付款信息。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
 
-一个政府机构人员用来管理停车记录的内部门户网站遭到未经授权访问，超过4万7000份停车记录的相关车牌号码、停车地点和时间，及缴付的停车费金额被外泄。
+中方关注歪曲侵略及殖民历史倾向 强调防止军国主义卷土重来
 
-停车的驾驶员的个人资料，包括姓名、电话号码、电邮地址和身份证号码，以及信用卡信息和支付凭证，并没有外泄。
+中国常驻联合国副代表孙磊星期一（12月14日）强调，必须正视侵略和殖民历史，当今歪曲和淡化侵略及殖民历史的倾向仍值得高度警惕，以防止军国主义卷土重来。
 
-政府开源科技部（Open Government Products，简称OGP）星期一（12月14日）晚上 在官方网站上发文 透露，遭入侵的是停车应用Parking.sg的内部门户网站（internal portal），事件发生在上星期六（12日）晚上的7时47分和8时之间。
+据中国央视新闻报道，孙磊在联大纪念“反对一切形式和表现的殖民主义国际日”非正式全体会议上说，传统殖民体系虽已基本瓦解，但以强权定是非的思维并未退出历史舞台。将自身意志强加于他国，将自身利益凌驾于他国正当权益之上，与殖民主义的逻辑如出一辙。
 
-这起事件没影响Parking.sg应用的运作，公众可照常使用这款应用，无须采取额外行动来保护账户或付款信息。当局也强调，停车记录仅限查看，无法更改或删除。Parking.sg的数据库或服务器没在事件中被入侵。
+孙磊说，任何企图垄断国际事务主导权的做法，都与时代潮流背道而驰。国际社会应坚决抵制殖民主义思维，恪守联合国宪章宗旨和原则，真正把主权平等落到实处，推动国际关系民主化、法治化。
 
-入侵行为于上星期六晚上8时零4分被发现，当局在8时53分拦截后续访问。
+他强调，摒弃殖民主义思维，必须正视侵略和殖民历史。“今天，歪曲和淡化侵略及殖民历史的倾向仍值得高度警惕。国际社会应坚持正确二战史观，坚定捍卫世界反法西斯战争胜利成果和战后国际秩序，防止军国主义卷土重来，决不让历史悲剧重演。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4de00dfdfcc7aab372bac3ea300ef27ea03e7be3aa883ae25449de0b8ec4a73?w=800&ssl=1&quality=75" alt="Sgcarmart及汽车论坛遭网侵 会员住址车牌号码等外泄"></div><p align="center"><em>Sgcarmart及汽车论坛遭网侵 会员住址车牌号码等外泄</em></p>
+中国11月工业增值连续两月同比下降 零售总额同比微升
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1efb5d091a445af840d0d8f4cd383bf1d685d74089820c89da294330a1200eb?w=800&ssl=1&quality=75" alt="口福EAT应用用户资料半年多前外泄 不涉银行卡信息"></div><p align="center"><em>口福EAT应用用户资料半年多前外泄 不涉银行卡信息</em></p>
-
-政府开源科技部在文中写道：“我们在设置第三方登录服务时出现错误，目前已修复导致未经授权访问的问题。这次事件原本是可避免的，我们对此深表歉意。”
-
-外泄的是上星期六的4万7820份停车记录。此外，某一个车牌号码的过往停车记录也被人窃取。
-
-如果驾驶员曾在上星期六的午夜零时至晚上7时59分之间停车，就受到这起事件影响，在启动Parking.sg应用时会看见黄色横幅（banner），和有关个人资料遭未经授权访问的信息。
-
-启动应用时若看见蓝色横幅，代表驾驶员不受影响。当局提醒，如果没看见任何横幅，驾驶员就应更新应用。
-
-当局正在审查相关流程，并采取额外保护措施，以降低类似事件发生的风险。当局将在未来几天内发布事件的完整技术报告。
-
-本地近来有多家本地机构与企业证实发生网安事件，有大量客户与个人的资料遭读取或窃取，当中包括汽车买卖平台Sgcarmart及旗下汽车论坛MyCarForum、樟宜机场集团、电子支付服务公司iChange、证券行大华继显和护联局等。
-
-標籤：网络安全、网络袭击、停车场、应用、个人资料
+標籤：联合国、殖民主义
 
 
 ---
@@ -332,7 +348,7 @@
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ecab17f824b383306b76a7737a96c4d6b6667eca04fb9a31cea262ae037724aa?w=800&ssl=1&quality=75" alt="官方数据显示，中国11月工业增值连续两月同比下降，零售总额同比微升。图为位于安徽省合肥市的福耀玻璃集团汽车玻璃制造厂的自动化生产线，摄于今年5月。 （路透社档案照）"></div><p align="center"><em>官方数据显示，中国11月工业增值连续两月同比下降，零售总额同比微升。图为位于安徽省合肥市的福耀玻璃集团汽车玻璃制造厂的自动化生产线，摄于今年5月。 （路透社档案照）</em></p>
 
-官方数据显示，中国11月工业增值连续两月同比下降，零售总额同比微升。
+官方数据显示，中国11月工业增值连续两个月同比下降，零售总额同比微升。
 
 中国国家统计局星期二（12月15日）发布的最新数据显示，中国11月规模以上工业增加值同比实际增长4.6%，低于10月同比增长4.8%，也低于彭博社和路透社调查预估的5%。中国1至11月规模以上工业增加值同比增长5.2%。
 
@@ -368,7 +384,7 @@
 
 报道称，伯纳姆在落座前与习近平握手，随后高市探身同习近平搭话，“画面显示习近平似乎伸出了手”。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8d4cfc881a2133ae88b0c90dd4eb4246150921ce31159382d85efd2c36451ea?w=800&ssl=1&quality=75" alt="【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”"></div><p align="center"><em>【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8d4cfc881a2133ae88b0c90dd4eb4246150921ce31159382d85efd2c36451ea&q=75" alt="【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”"></div><p align="center"><em>【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”</em></p>
 
 此外，在星期一的二十国集团领导人峰会全体会议上，高市早苗被安排的座位，与习近平之间只隔着伯纳姆。
 
@@ -406,7 +422,7 @@
 
 习近平续称，双方要共同维护以联合国为核心的国际体系，加强在G20等多边机制内的沟通和协调，相互支持对方提出的重大倡议，共同应对人工智能治理、能源安全、气候变化等全球性挑战。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303?w=800&ssl=1&quality=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303&q=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
 
 至于中欧关系，习近平强调，发展好中欧关系不仅有利于双方，也对构建平等有序的世界多极化、维护世界和平稳定意义重大。双方要锚定伙伴定位，坚持坦诚对话、平等协商，在新的产业分工格局中开辟新的合作空间，做大合作蛋糕，推动中欧经贸关系不断向前发展。
 
@@ -494,7 +510,7 @@
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303?w=800&ssl=1&quality=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf98df41bef914fb19f72e7130fb212fb3e9141a14b4ccc58f0327eb3de669f?w=800&ssl=1&quality=75" alt="习近平：处理贸易不平衡办法是扩大互利合作"></div><p align="center"><em>习近平：处理贸易不平衡办法是扩大互利合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf98df41bef914fb19f72e7130fb212fb3e9141a14b4ccc58f0327eb3de669f&q=75" alt="习近平：处理贸易不平衡办法是扩大互利合作"></div><p align="center"><em>习近平：处理贸易不平衡办法是扩大互利合作</em></p>
 
 据路透社报道，在与习近平的首次面对面会晤中，伯纳姆在开场时说，他将对华采取与他在英格兰西北部担任大曼彻斯特市长时相同的“一贯”态度。
 
@@ -581,38 +597,6 @@
 负责人也说，当前很多地区经济社会发展中面临不同的困难挑战，及时研究解决重大问题既是做好经济工作的内在要求，也是在经济工作中检验党性、锤炼党性的实践考场。各地区各部门要切实扛牢责任，深入研究经济社会发展重大问题，拿出切实可行的办法。
 
 標籤：财经看点、中国经济增长、经济增长
-
-
----
-### 习近平：处理贸易不平衡办法是扩大互利合作
-
-*2026-12-15 07:13｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ab00090edfd4eacb8c56ada16a7983f48445d58ff2b575c80f471e85a66ce1f?w=800&ssl=1&quality=75" alt="中国国家主席习近平星期一（12月14日）在美国迈阿密二十国集团（G20）领导人峰会上强调，处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作。 （法新社）"></div><p align="center"><em>中国国家主席习近平星期一（12月14日）在美国迈阿密二十国集团（G20）领导人峰会上强调，处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作。 （法新社）</em></p>
-
-中国国家主席习近平在美国迈阿密二十国集团（G20）领导人峰会上强调，保护主义保护不出新产业、新就业，也保护不出竞争力。处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作。
-
-习近平在当地时间星期一（12月14日）在峰会发表讲话，提及上述立场。路透社报道，这与美国总统特朗普在G20峰会上，为关税措施辩护的态度形成了鲜明对比。特朗普认为，关税能够推动投资与增长。
-
-据央视新闻报道，习近平说，二十国集团发挥着世界经济稳定器、国际合作催化器的重要作用。当前，世界经济面临诸多挑战，二十国集团成员应该展现应有担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。
-
-他提出，要筑牢稳健强韧的全球增长基础。在相互尊重经济政策主权的基础上，继续加强财政、货币、监管现代化等政策协调。防范化解金融和新兴技术领域风险，让科技创新赋能千行百业，培育经济增长新动能。
-
-习近平也说，要营造开放包容的全球增长环境。本着构建开放型世界经济的政策导向，支持多边贸易体制，加强互联互通，促进贸易和投资自由化便利化。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6e0e8489dbc35e9a64db61f423f418aee2eb44fa805b958383685453ddac581?w=800&ssl=1&quality=75" alt="中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制"></div><p align="center"><em>中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303?w=800&ssl=1&quality=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
-
-他说：“保护主义保护不出新产业、新就业，也保护不出竞争力。贸易畅通对全球经济‘肌体’健康至关重要。处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作，推动贸易向上平衡、向优发展。”
-
-习近平强调，中国致力于实现中华民族伟大复兴，特朗普致力于“让美国再次伟大”，二十国集团其他成员也有各自的发展蓝图，这些都可以相互对接、并行不悖，在互利共赢中共同成就。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e59c6f432e5a92a216a7f66b66438a44ac5b4eff708339cf5a16c2e1987a7ece?w=800&ssl=1&quality=75" alt="中国国家主席习近平与美国总统特朗普星期一（12月14日）出席在特朗普国家多拉尔迈阿密高尔夫俱乐部举行二十国集团领导人峰会全体会议。习近平被安排坐在特朗普旁边，两人在会议期间查看皮质文件夹。（法新社）"></div><p align="center"><em>中国国家主席习近平与美国总统特朗普星期一（12月14日）出席在特朗普国家多拉尔迈阿密高尔夫俱乐部举行二十国集团领导人峰会全体会议。习近平被安排坐在特朗普旁边，两人在会议期间查看皮质文件夹。（法新社）</em></p>
-
-习近平也说，中国经济向新向优向好发展，“十五五”（2026年至2030年）实现良好开局，为世界提供越来越多投资机遇、市场机遇、合作机遇。
-
-標籤：二十国集团（G20）、二十国集团（G20）峰会、习近平、贸易
 
 
 ---
@@ -780,7 +764,7 @@
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6e0e8489dbc35e9a64db61f423f418aee2eb44fa805b958383685453ddac581?w=800&ssl=1&quality=75" alt="中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制"></div><p align="center"><em>中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc8e28c78915c535d802def1145c5b485cb227e9702cfda6be015a9c3f4cf084&q=75" alt="G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力"></div><p align="center"><em>G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc8e28c78915c535d802def1145c5b485cb227e9702cfda6be015a9c3f4cf084?w=800&ssl=1&quality=75" alt="G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力"></div><p align="center"><em>G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力</em></p>
 
 峰会晚宴同样安排在特朗普名下物业，他计划当晚安排各国领导人前往海湖庄园，当地为此须暂时封闭一条繁忙公路，预计影响数千名驾车人士。
 
@@ -926,7 +910,7 @@
 
 *2026-12-15 12:01｜李涛*
 
-<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5bcd3a902af2b42e279483da495a47353f062fbf47d9e7622264588e25887b29?w=800&ssl=1&quality=75" alt="受美国科技股全面走弱拖累，台湾股市近期不断走低，星期二（12月15日）开盘继续猛降。 （路透社档案照片）"></div><p align="center"><em>受美国科技股全面走弱拖累，台湾股市近期不断走低，星期二（12月15日）开盘继续猛降。 （路透社档案照片）</em></p>
 
 美国进一步收紧先进半导体和人工智能（AI）技术出口管制，加剧台湾股市波动。星展集团研究指出，新一轮出口管制对台湾整体经济增长影响预计有限，但个别制造商及其供应链合作伙伴可能面临更大的冲击。
 
@@ -937,6 +921,8 @@
 美国商务部11月19日推出新规定， 收紧对部分第三国的先进半导体出口管制 ，并限制远程使用先进计算资源。台湾制造商据传已暂停或推迟向多个亚细安市场交付受管制的AI服务器，以等待出口准证申请要求进一步明确，以及更严格的最终用户审查。
 
 与此同时，美国国会正考虑采取进一步立法措施，限制中国获取先进AI晶片和半导体技术。三项相关法案已纳入美国2027财年《国防授权法案》立法方案。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcf27b6bee20f217bac4af2be442a8407179ec4842f10980074bb5673627e4b3?w=800&ssl=1&quality=75" alt="八家台湾上市公司来新争取机构资金 两地探讨资管合作"></div><p align="center"><em>八家台湾上市公司来新争取机构资金 两地探讨资管合作</em></p>
 
 台湾也正加强出口管制执法力度，使监管框架与美国的要求接轨。 台湾拟修订《贸易法》 ，对非法出口和转运行为实施更严厉的处罚，包括监禁和罚款。
 
@@ -952,13 +938,13 @@
 
 
 ---
-### 金管局经济师调查：2027年经济增长预测从3%升至3.8%
+### 金管局经济师调查：2027年经济增长预测从3.1%升至3.8%
 
 *2026-12-15 12:00｜黄丽芳*
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b0578149a126ec080aced009a345743cd5b57ef8bfdbf0e4e61146888f4de0?w=800&ssl=1&quality=75" alt="经济师预计，新加坡经济2026年全年将增长6.0%，高于此前调查预期的5.0%。 （档案照片）"></div><p align="center"><em>经济师预计，新加坡经济2026年全年将增长6.0%，高于此前调查预期的5.0%。 （档案照片）</em></p>
 
-经济师预计，新加坡经济2026年全年增长6.0%，高于 此前调查预期的5.0% ，同时预计2027年增长为3.8%，也高于此前调查预期的3.0%。
+经济师预计，新加坡经济2026年全年增长6.0%，高于 此前调查预期的5.0% ，同时预计2027年增长为3.8%，也高于此前调查预期的3.1%。
 
 新加坡金融管理局（MAS）星期二（12月15日）发布2026年12月的经济师调查报告。这项对25名经济师与分析师的调查在11月24日展开得到20份反馈。金管局上一次发布经济师调查报告是在今年9月。
 
@@ -1430,7 +1416,7 @@ Monzo成立于2015年，提供个人和企业银行户头，以及信用卡和�
 
 据《马新社》报道，法米在双方会谈后告诉记者：“有些（新加坡政府的）观点，与我们计划在马国实施的方案相符，一些则更适合新加坡的实际情况。不过，在许多议题上，我们的立场是一致的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb18ddfecfcf339e96bda3818feafdf87a17cb99fa1257b353f5ced72b55a165&q=75" alt="马通讯部长将访新 连同印尼共商区域网安"></div><p align="center"><em>马通讯部长将访新 连同印尼共商区域网安</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb18ddfecfcf339e96bda3818feafdf87a17cb99fa1257b353f5ced72b55a165&q=75" alt="马通讯部长将访新商网安"></div><p align="center"><em>马通讯部长将访新商网安</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a89c35005bffb91c3a2b2e8ce9f2d74b4a0b8d3bcd3e4c1efdbffaad5719726&q=75" alt="网安局和新工大加强协作 助新加坡提升网安能力与培养专才"></div><p align="center"><em>网安局和新工大加强协作 助新加坡提升网安能力与培养专才</em></p>
 

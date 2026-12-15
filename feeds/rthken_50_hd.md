@@ -1,3 +1,65 @@
+### Local appliances donation system hacked: EPD
+
+*2026-12-15 12:25*
+
+added by RTHK
+
+Local appliances donation system hacked: EPD
+
+2026-12-15 HKT 12:25
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881580_1_20261215113020.jpg?w=1200&ssl=1&quality=75" alt="Officials said thousands potentially had their personal data accessed by hackers in the incident. Photo courtesy of WEEE·PARK website"></div>
+
+Officials said thousands potentially had their personal data accessed by hackers in the incident. Photo courtesy of WEEE·PARK website
+
+The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected. The department said the WEEE·PARK contractor reported the incident on Monday. On discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data. The donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need. The department said the system had been developed and was owned by the contractor at its own cost, which is currently under internal testing and not yet available for use. Preliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications. The department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days. The contractor was making arrangements to inform the affected persons. The department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.
+
+Edited by Tony Sabine
+
+
+---
+### Psych help 'key to cutting inmates' reoffending rates'
+
+*2026-12-15 12:22*
+
+added by RTHK
+
+Psych help 'key to cutting inmates' reoffending rates'
+
+2026-12-15 HKT 12:22
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881575_1_20261215114634.jpg?w=1200&ssl=1&quality=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
+
+Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK
+
+Psychological services of the Correctional Services Department have played an "instrumental role" in reducing reoffending, Secretary of Security Chris Tang said on Tuesday. His remarks came at the opening ceremony in Tsuen Wan of the department's 50th anniversary conference of psychological services section, the theme of which was "Science of transforming life, 50 years of correctional psychology". Building a safer and more inclusive society is a shared aspiration in the field of correctional services, Tang said, and the establishment of the psychological services section in the department 50 years ago had proven to be "transformative". Over the years, he added, the department had developed a range of specialised treatment programmes to address the diverse needs of people in custody, including counselling and therapy sessions, with the arts, sports and virtual reality technology also being utilised. The psychological services improved institutional adjustment and general mental health, as well as brought down re-offending rates, he pointed out. "The recidivism rates of local rehabilitated persons have dropped significantly from 37 percent for those discharged in 2003 to 22 percent in 2023," Tang said. The conference brings together over 300 correctional experts, scholars and stakeholders from the mainland, Hong Kong, Macao, the Asia-Pacific region, and Belt and Road countries or regions, to explore pioneering research findings on rehabilitation.
+
+Edited by Tony Sabine
+
+
+---
+### China's industrial output maintains growth for 2026
+
+*2026-12-15 12:21｜Tony Sabine*
+
+China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showe...
+
+added by RTHK
+
+China's industrial output maintains growth for 2026
+
+2026-12-15 HKT 12:21
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881583_1_20261215115317.jpg?w=1200&ssl=1&quality=75" alt="Industrial output increased by more than five percent in the first 11 months of 2026, showcasing the nation's manufacturing capacity in value added goods such as solar panels. File photo: Reuters"></div>
+
+Industrial output increased by more than five percent in the first 11 months of 2026, showcasing the nation's manufacturing capacity in value added goods such as solar panels. File photo: Reuters
+
+China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showed on Tuesday. Industrial output expanded 4.6 percent in November year on year, or 0.31 percent month on month, National Bureau of Statistics (NBS) data showed. The NBS also said the country's total retail sales of goods and services increased by 2.5 percent year-on-year in the first 11 months of 2026. On a monthly basis, retail sales grew 0.5 percent year-on-year in November, missing analysts' forecasts of 0.8 percent. Declines in fixed-asset investments – a key gauge of capital spending on projects including property development, factory construction and state-funded infrastructure – deepened. The NBS report showed an 8.9 percent year-on-year drop in the January-November period, following an 8.1 percent fall in the year to October. Still, the NBS said the economy "remained stable" in November. "However, it should be noted that the international environment remains complex and severe, and the country's economic transformation and development still face significant challenges," it added. The bureau said "it is essential to prioritise the strategy of expanding domestic demand" and called for "proactive and effective macroeconomic policies". Despite headwinds from geopolitical complexities and trade tensions, the country's economy is expected to grow "around 4.6 percent" this year, according to officials, meeting Beijing's target of a range between 4.5 and five percent growth for the whole of 2026. (Xinhua/AFP)
+
+Edited by Edmond Fong
+
+
+---
 ### John Lee hails record number of non-local firms in HK
 
 *2026-12-15 11:24*
@@ -50,9 +112,9 @@ Man dies in head-on crash and fire on Tai Po Road
 
 2026-12-15 HKT 09:06
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881551_1_20261215090700.jpg?w=1200&ssl=1&quality=75" alt="The accident happened on Tai Po Road and left one person dead. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881551_2_20261215123418.jpg?w=1200&ssl=1&quality=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
 
-The accident happened on Tai Po Road and left one person dead. File photo: RTHK
+The accident left one person dead, with the driver of the car being investigated for dangerous driving.
 
 Police are investigating a fatal traffic accident in Cheung Sha Wan in which a man died. Officers received a report at about 10.10pm on Monday that a private car reportedly crossed into the opposite lane on Tai Po Road and collided with a light goods vehicle when approaching Kowloon Reservoir. Both vehicles subsequently caught fire. A 20-year-old male passenger in the private car was trapped inside the car compartment and was certified dead at the scene. The 20-year-old male private car driver sustained a pelvic injury and was sent to Princess Margaret Hospital in a semi-conscious state. The 66-year-old LGV driver sustained no injuries and required no hospital treatment. The private car driver was arrested on suspicion of dangerous driving causing grievous bodily harm and is being detained for further enquiries.
 
@@ -945,57 +1007,3 @@ Evening News on TV32 - Dec 13
 - President Xi Jinping heads to Miami for the G20 summit. - John Lee joins a ceremony to mark Nanjing Massacre National Memorial Day. - And Serbia begins three days of mourning for the victims of a massive factory blast.
 
 Top stories for Sunday, Dec 13, 2026
-
-
----
-### More space missions for HKers in future: tech chief
-
-*2026-12-13 16:33*
-
-added by RTHK
-
-More space missions for HKers in future: tech chief
-
-2026-12-13 HKT 16:33
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881352_1_20261213163323.jpg?w=1200&ssl=1&quality=75" alt="Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File photo: RTHK"></div>
-
-Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File photo: RTHK
-
-Technology minister Sun Dong on Sunday said more astronauts from the two SARs could have the opportunity to join the nation's space missions, as the aerospace industry advances and strengthens international cooperation. Sun's comments came after Hong Kong astronaut Lai Ka-ying completed her mission on the nation's Tiangong space station in late November. Speaking on a television programme, Sun said that Lai is currently undergoing quarantine medical checks and health recovery. He noted that authorities are maintaining close contact with the mainland, and did not rule out the possibility of Lai returning to Hong Kong next year. "I believe that in the future, as our nation's space programme continues to advance – especially as it becomes more open and places greater emphasis on international cooperation – there will definitely be opportunities for the nation to select astronauts from the Hong Kong and Macau regions again," he said. "I also hope that many of our young people in Hong Kong will get ready to join our nation's space industry in the future." Meanwhile, Sun pointed out on his online blog that two pilot production lines had successfully launched at the Hong Kong Microelectronics Research and Development Institute over the past week. He said the institute's pilot lines are expected to handle over 50 project trial production requests annually, covering research and development, small-scale trials, pilot runs, and low-volume production. Sun also said that prior to the launch of the pilot lines, the institute had already secured industry cooperation agreements worth tens of millions of dollars, demonstrating market demand for pilot services. He said that the launch of the pilot lines will enable a new collaborative model that leverages Hong Kong’s alignment with international markets and standards alongside the Greater Bay Area's comprehensive supply chain. The minister said this would allow the two regions to achieve coordinated development in the semiconductor sector.
-
-
----
-### President Xi Jinping leaves for G20 summit in Miami
-
-*2026-12-13 16:18｜Aaron Tam*
-
-added by RTHK
-
-President Xi Jinping leaves for G20 summit in Miami
-
-2026-12-13 HKT 16:18
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881354_1_20261213161821.jpg?w=1200&ssl=1&quality=75" alt="Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters"></div>
-
-Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters
-
-President Xi Jinping left Beijing on Sunday to attend the G20 summit in Miami and meet his US counterpart Donald Trump. It would be the fourth meeting in 2026 between the leaders of the world's two biggest economies. Xi's entourage includes Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee, Foreign Minister Wang Yi, and Vice Premier He Lifeng. The two leaders will have dinner together on Tuesday night. In an editorial published soon after Xi took off from the capital, Xinhua News Agency wrote that the upcoming Miami summit provides the leaders with a precious opportunity to reinvigorate the spirit of solidarity and cooperation. Trump, meanwhile, has said that Russian president Vladimir Putin would join the G20 summit via video link. "President Putin will be working, will be going through Zoom," Trump said. (Xinhua/AFP)
-
-
----
-### FS vows financial support for blueprint policies
-
-*2026-12-13 15:32*
-
-added by RTHK
-
-FS vows financial support for blueprint policies
-
-2026-12-13 HKT 15:32
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881349_1_20261213150522.jpg?w=1200&ssl=1&quality=75" alt="Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog"></div>
-
-Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog
-
-Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started. Writing in his weekly blog, Chan said the government would make sure that policies set out in the city's first five-year plan and the Policy Address are matched with corresponding financial resources. The Budget, to be delivered on February 24, would invest in infrastructure and industries to boost long-term competitiveness, while also addressing livelihood needs such as healthcare, education and social services, he said. Chan said technological change was driving industrial transformation, changing every aspect of life. The government would think about how to use public resources precisely and promote technological innovation to facilitate people’s daily lives and create better job opportunities, he said. The finance chief said the national 15th Five-Year Plan and the city’s five-year blueprint had offered important guidance to the preparation of the Budget. The Central Economic Work Conference held in Beijing earlier had also provided the city with the latest national-level development direction of boosting domestic demand and employment, which is of great significance to the SAR’s high-quality development, he added. Chan noted that Hong Kong’s economy had expanded by 5.1 percent year-on-year in the first three quarters, and growth for the year as a whole is expected to be the fastest in five years. However, he said the pace and extent of growth vary across sectors, with some industries facing rising costs and keener competition. He added that the rapid growth of AI had also brought new opportunities as well as challenges to the job market. Against this backdrop, authorities should consider how to assist various sectors in transforming and seizing business opportunities, enabling more small and medium-sized enterprises to make good use of AI and digital tools, and strengthening support for the working population, Chan said. He went on to say that Hong Kong must manage its finances prudently given a complex and volatile external environment.

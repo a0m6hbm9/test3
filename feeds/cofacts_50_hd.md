@@ -1,3 +1,21 @@
+### 🔗 大家怎麼還沒報名呀～ 👀
+
+*2026-12-15 04:40｜Cofacts 真的假的（社群查核資料）*
+
+🔗 大家怎麼還沒報名呀～ 👀
+
+是找不到報名連結嗎？還是沒發現海報上的 QR Code？🤣
+
+好啦！直接送上報名連結，別再說找不到囉！
+
+👉 線上報名： https://reurl.cc/0QOlx9
+
+📱 海報上也有 QR Code，掃一下就能報名！
+
+🎄 名額有限，手腳快一點，期待大家一起來出任務！🚔
+
+
+---
 ### https://today.line.me/tw/v3/article/GgNPaaL
 
 *2026-12-15 03:49｜Cofacts 真的假的（社群查核資料）*
@@ -929,11 +947,3 @@ https://www.facebook.com/share/v/1A1LgrRDBq/?mibextid=wwXIfr
 不少台灣民眾赴日旅遊時，習慣到藥妝店採買合力他命EX PLUS，作為平時補充維生素B群的選擇。一名網友近日逛日本藥妝店時，才得知這款人氣商品其實是藥品，貼文吸引逾114萬次瀏覽。家醫科醫師温梓言也提醒，由於產品劑量較高，不建議一般人長期自行補充，否則恐增加神經病變風險。
 
 https://search.app/3rr5JcbRKHT1uosx8
-
-
----
-### https://www.threads.com/share/_vdKIDeh0
-
-*2026-12-14 09:30｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/_vdKIDeh0

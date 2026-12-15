@@ -1,3 +1,21 @@
+### 🔗 大家怎麼還沒報名呀～ 👀
+
+*2026-12-15 04:40｜Cofacts 真的假的（社群查核資料）*
+
+🔗 大家怎麼還沒報名呀～ 👀
+
+是找不到報名連結嗎？還是沒發現海報上的 QR Code？🤣
+
+好啦！直接送上報名連結，別再說找不到囉！
+
+👉 線上報名： https://reurl.cc/0QOlx9
+
+📱 海報上也有 QR Code，掃一下就能報名！
+
+🎄 名額有限，手腳快一點，期待大家一起來出任務！🚔
+
+
+---
 ### https://today.line.me/tw/v3/article/GgNPaaL
 
 *2026-12-15 03:49｜Cofacts 真的假的（社群查核資料）*
@@ -1879,11 +1897,3 @@ Change「改變」。
 \#人間觀察報告 #奧巴馬 #梁杰財 #陳果仁 #白左雙標 #亞裔的命也是命
 
 https://www.facebook.com/share/p/1A4EgqSQWC/?mibextid=wwXIfr
-
-
----
-### https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv
-
-*2026-12-13 22:46｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/z7pBtFK7tts?si=QYjvA-EOXJBkq4Hv

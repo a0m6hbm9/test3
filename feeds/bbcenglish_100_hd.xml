@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T02:21:05+00:00</updated>
+  <updated>2026-12-15T04:15:13+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,34 +11,14 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time]]></title>
-    <updated>2026-12-14T18:03:33+00:00</updated>
-    <content type="html"><![CDATA[<p>The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
+    <id>https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20]]></title>
+    <updated>2026-12-15T04:15:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.]]></summary>
-    <published>2026-12-14T18:03:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter]]></title>
-    <updated>2026-12-14T18:00:56+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.]]></summary>
-    <published>2026-12-14T18:00:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now']]></title>
-    <updated>2026-12-15T00:57:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.]]></summary>
-    <published>2026-12-15T00:57:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.]]></summary>
+    <published>2026-12-15T04:15:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&amp;at_campaign=rss</id>
@@ -61,6 +41,46 @@
     <published>2026-12-15T00:41:44+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[UK electric vehicle sales target to be cut by government]]></title>
+    <updated>2026-12-14T22:02:39+00:00</updated>
+    <content type="html"><![CDATA[<p>New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
+    <published>2026-12-14T22:02:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time]]></title>
+    <updated>2026-12-14T18:03:33+00:00</updated>
+    <content type="html"><![CDATA[<p>The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.]]></summary>
+    <published>2026-12-14T18:03:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter]]></title>
+    <updated>2026-12-14T18:00:56+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.]]></summary>
+    <published>2026-12-14T18:00:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
+    <updated>2026-12-14T23:27:58+00:00</updated>
+    <content type="html"><![CDATA[<p>The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></summary>
+    <published>2026-12-14T23:27:58+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Some UK defence capabilities will soon be at lowest point, military chief warns]]></title>
     <updated>2026-12-14T19:37:42+00:00</updated>
@@ -81,26 +101,6 @@
     <published>2026-12-14T17:36:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[UK electric vehicle sales target to be cut by government]]></title>
-    <updated>2026-12-14T22:02:39+00:00</updated>
-    <content type="html"><![CDATA[<p>New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
-    <published>2026-12-14T22:02:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
-    <updated>2026-12-14T17:52:09+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
-    <published>2026-12-14T17:52:09+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Equality body says it will not take action against Greens over 'Zionism is racism' motion]]></title>
     <updated>2026-12-15T00:47:19+00:00</updated>
@@ -111,14 +111,14 @@
     <published>2026-12-15T00:47:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
-    <updated>2026-12-14T23:27:58+00:00</updated>
-    <content type="html"><![CDATA[<p>The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
+    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
+    <updated>2026-12-14T17:52:09+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></summary>
-    <published>2026-12-14T23:27:58+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
+    <published>2026-12-14T17:52:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -221,6 +221,16 @@
     <published>2026-12-15T02:18:29+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94]]></title>
+    <updated>2026-12-15T04:14:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.]]></summary>
+    <published>2026-12-15T04:14:31+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Russia confirms Christmas and New Year ceasefires in Ukraine]]></title>
     <updated>2026-12-14T16:23:19+00:00</updated>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Baroness Anne Longfield warns that similar abuse is "still happening now" as the inquiry holds its first hearing.]]></summary>
     <published>2026-12-14T16:37:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral]]></title>
-    <updated>2026-12-14T18:53:26+00:00</updated>
-    <content type="html"><![CDATA[<p>The TV presenter passed away on 10 December at the age of 67, after a career spanning decades
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The TV presenter passed away on 10 December at the age of 67, after a career spanning decades]]></summary>
-    <published>2026-12-14T18:53:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss</id>

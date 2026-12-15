@@ -18,7 +18,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -26,7 +26,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：介選、卓榮泰、立法院、中國、九合一大選
 
@@ -96,7 +96,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -144,7 +144,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -194,7 +194,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -278,7 +278,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -332,25 +332,99 @@
 
 
 ---
-### 健保署長遭疑公帑請化妝師　石崇良：目前沒查到違法
+### 教召116年起改為1年1次　選員方式、交通補助一次看
 
-*2026-12-15 11:53｜更新：2026-12-15 12:06｜沈佩瑤*
+*2026-12-15 12:23｜更新：2026-12-15 12:34｜游凱翔*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000027.jpg?w=800&ssl=1&quality=75" alt="衛生福利部長石崇良（中）15日上午出席台灣病友聯盟十週年病友權利國際研討會，並和出席貴賓一同合影。中央社記者沈佩瑤攝 115年12月15日"></div><p align="center"><em>衛生福利部長石崇良（中）15日上午出席台灣病友聯盟十週年病友權利國際研討會，並和出席貴賓一同合影。中央社記者沈佩瑤攝 115年12月15日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1333_wmky_5992541772663_202507090063000000.jpg?w=800&ssl=1&quality=75" alt="圖為召員在教官引導下熟悉各項武器性能及操作要領。（中央社檔案照片）"></div><p align="center"><em>圖為召員在教官引導下熟悉各項武器性能及操作要領。（中央社檔案照片）</em></p>
 
-（中央社記者 沈佩瑤 台北15日電）健保署長陳亮妤遭爆疑用公帑聘專屬妝造師，衛福部長石崇良今天說，完整調查報告尚未出爐，但據了解，目前沒有查到逾越法律行為。同場的陳亮妤則取消致詞與上台大合照。
+（中央社記者 游凱翔 台北15日電）國軍教召明年起調整為「1年1次、每次14天」，國防部全民防衛動員署今天針對6大常見疑義進行說明，包括選員為電腦媒合、跨縣市召集將提供交通費用、每年12月公布隔年教召期程、4次召滿不會再被徵集第5次等。
 
-根據媒體披露的內容，一名「被逼不能具名的人」指出，其任職於企劃組的友人轉述，在辦活動時就是在等，還有什麼妝造師「隨身」服務，「每次看到我們家陳署長濃妝豔抹，心裡就很氣，這些錢來自於媒體宣導費，任何場合只要看到美美的署長或照片都是我們納稅的錢，錢真的可以這樣花嗎？難怪藍白要砍宣導費」。
+國防部全民防衛動員署副署長吳來益少將今天在記者會說明，為延續及累積訓練成果，將部隊召訓頻率調整為年年施訓，也就是若被教召則連續4年被徵集，但會維持「三不變」，分別是維持現行天數、次數及年限不變。
 
-陳亮妤11月19日在立法院社會福利及衛生環境委員會強調，自己沒有專用的隨行化妝師，沒有化妝師報公帳這件事情，媒體宣傳費都是公務使用，也公布在網路上，沒有挪用公款的情事。
+國防部為此整理6大常見疑義，進一步說明。
 
-石崇良今天上午出席台灣病友聯盟10週年病友權利國際研討會，他會前接受媒體聯訪時表示，完整調查報告尚未出爐，但據他了解，「沒有查到陳署長有任何逾越法律行為」。
+吳來益表示，教育召集是依各部隊任務需求辦理選充，並非所有後備軍人均於退伍後的第1年即接受召訓；召訓次數累計達4次後，電腦系統即解除教育召集選充編管，不會再被召訓第5次。
 
-陳亮妤原定上台合影、大會致詞等，但流程全都取消，僅上台報告「健康台灣與病權願景」。這並非事發後陳亮妤首次臨時變更行程，上週六（12月12日）原本受邀出席台灣精神醫學會的活動致詞，當天主辦單位才通知改由健保署主任秘書劉林義代打。（編輯：李錫璋）1151215
+吳來益表示，選員是依各部隊的需求實施選充，並依後備軍人階級、軍職專長、退伍年限及召訓紀錄等條件，由電腦媒合適合人員，並非隨機抽籤選定。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000032.jpg?w=800&ssl=1&quality=75" alt="台灣病友聯盟15日舉辦十週年病友權利國際研討會，健保署長陳亮妤（前排右1）取消致詞與上台大合照。中央社記者沈佩瑤攝 115年12月15日"></div><p align="center"><em>台灣病友聯盟15日舉辦十週年病友權利國際研討會，健保署長陳亮妤（前排右1）取消致詞與上台大合照。中央社記者沈佩瑤攝 115年12月15日</em></p>
+吳來益指出，因應固定編組及原兵歸原位選充方式，部分召員會有跨縣市召集情形，因此發放召集令時會一併提供乘車票證，供召員報到運用，但目前並無規劃發給高鐵票證；另外，若受召人員平時在台灣本島上班，但召集地點位於外離島，可提供上班等證明，並實報實銷機票等交通費用。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000033.jpg?w=800&ssl=1&quality=75" alt="健保署長陳亮妤（圖）15日台灣病友聯盟十週年病友權利國際研討會上，報告「健康台灣與病權願景」。中央社記者沈佩瑤攝 115年12月15日"></div><p align="center"><em>健保署長陳亮妤（圖）15日台灣病友聯盟十週年病友權利國際研討會上，報告「健康台灣與病權願景」。中央社記者沈佩瑤攝 115年12月15日</em></p>
+吳來益說，接訓單位教育召集訓練流路是依單位年度各項演訓及任務排訂，每年排訂期程未盡相同，因此國防部規劃每年12月上網公告「次年度教育召集訓練流路」提供民眾查詢；另於每年12月下旬寄發「動員召集預告書」先行通知受召人員，以利及早準備，妥善規劃召訓前後的工作與生活。
+
+吳來益指出，後備軍人對個人召訓次數有疑義，可向各縣市後備指揮部查詢，經核實確認如有資料錯誤，依規定更正處理。
+
+吳來益表示，短期事故核免教召人員，於事故原因消滅後，自選年度內同類型、同專長的其他召訓梯次實施再召集並完成訓練；核免當次不列計召訓次數。（編輯：謝佳珍）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：教育召集、教召、國防部全民防衛動員署、後備軍人
+
+
+---
+### 台南5校試辦午餐執行秘書專職化　提升行政效能
+
+*2026-12-15 12:32｜張榮祥*
+
+（中央社記者 張榮祥 台南15日電）台南市政府教育局今天宣布，東區復興國小、崇明國小、麻豆國小、六甲國小及公誠國小等5所設有中央廚房學校，116年度起試辦午餐執行秘書專職化，提升行政效能及供餐品質。
+
+教育局今天告訴中央社記者，午餐執行秘書專職化，就是試辦學校每校配置1名專任食品衛生管理人員，承接原由教師兼辦的午餐行政業務，且和營養師分工辦理廚房衛生管理。
+
+目前台南市設有57處中央廚房，學校午餐自辦供餐比率94.5%，也聘任78名營養師，如今增置專任食品衛生管理人員，將逐步健全中央廚房人力配置。
+
+教育局說明，以往學校午餐執行秘書由教師兼任，工作負擔繁重。此次試辦專任食品衛生管理人員接手午餐行政，分擔廚房日常衛生管理，讓教師專注教學，也讓營養師有更多時間投入膳食營養管理、供餐品質督導及健康飲食教育。
+
+教育局表示，後續將依程序辦理專任食品衛生管理人員進用，並從午餐行政效率、營養師工作負擔及廚房食品衛生安全管理等面向，檢視試辦成效，作為未來調整人力配置及評估擴大辦理依據。（編輯：張銘坤）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台南市政府教育局、台南市
+
+
+---
+### 北市府小內閣總辭　蔣萬安感謝首長付出盼未來創更大福祉
+
+*2026-12-15 12:25｜葉蓁芸*
+
+（中央社記者 葉蓁芸 台北15日電）台北市副市長林奕華今天率市府團隊總辭，林奕華說，祝福北市在既有基礎上持續進步。市長蔣萬安表示，感謝局處首長率領團隊，期勉未來持續朝同一目標邁進，為民眾創造更大福祉。
+
+台北市政府今天舉行副市長及一級機關政務首長總辭儀式，由林奕華代表宣讀總辭報告。蔣萬安致詞表示，上任時第1場市政會議，他就和首長說，接下來4年台北隊全力以赴，「該做的勇敢去做，對的事情我們就堅持。」
+
+他接著細數YouBike前30分鐘免費、布建捷運路網、推動好孕專車、提供幸福住宅等施政成果，並點名文化局長蔡詩萍指出，文化局推動「台北戲劇獎」等多項政策，得到戲劇界肯定。
+
+蔣萬安說，感謝局處首長率領團隊往前邁進、勇於突破，期勉所有首長朝同一目標繼續邁進，為民眾創造更大福祉的決心絕不改變，讓台北不斷進步的腳步也絕不停下。
+
+林奕華致詞時說，市府團隊4年來秉持「台北隊」精神，以市民需求為核心，跨局處合作並累積許多成果。推動重大建設及跨機關政策時，蔣萬安給予團隊明確方向，也充分授權各局處發揮專業，讓大家在各自專業領域中積極任事、解決問題。
+
+林奕華表示，身為市府團隊一員，深知市政工作非一蹴可幾，許多政策需要長時間規劃、協調與執行，也需要不同世代與團隊接續努力。她最後感謝蔣萬安的信任與支持，讓團隊有機會參與台北的建設與發展，也祝福台北市在既有基礎上持續進步。（編輯：張銘坤）1151215
 
 ---
 
@@ -368,7 +442,235 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：衛福部、健保署、石崇良、陳亮妤
+標籤：林奕華、台北市政府、蔣萬安、台北市
+
+
+---
+### 中國房地產寒風　1至11月投資金額創同期最大跌幅
+
+*2026-12-15 12:24｜李雅雯*
+
+（中央社記者 李雅雯 上海15日電）中國國家統計局最新統計資料顯示，今年1至11月全國房地產開發投資金額年減22.1%，該數據創下2022年開發投資金額年增率由正轉負以來最大跌幅。
+
+中國國家統計局今天發布今年1至11月全國房地產市場基本情況統計資料。
+
+最新統計資料顯示，今年1至11月全國房地產開發投資金額年減22.1%；其中住宅投資金額年減21.9%。
+
+今年1至11月，新建商品房銷售面積年減14.6%；其中住宅銷售面積下滑15.0%。新建商品房銷售金額年減14.7%；其中住宅銷售金額下滑14.3%。
+
+查閱過往數據資料可發現，今年1至11月全國房地產開發投資金額年減22.1%，該數據創下2022年開發投資金額年增率由正轉負以來同期最大跌幅。
+
+房地產開發投資金額反映房企在一段時間用於房屋建設、土地開發等投資額，可視作行業景氣與房企投資意願的觀察指標之一。
+
+北京將穩住房地產市場列為明年經濟工作重點之一。
+
+中央經濟工作會議於9至10日在北京召開。會議提到，構建房地產發展新模式是推動經濟轉型發展的一項重要舉措，要堅定不移控增量、分類施策去庫存，完善住房需求支持政策，鼓勵地方積極探索城市更新可持續發展模式。
+
+中央財辦14日強調，今年1至11月中古屋交易占比超越新房，顯示市場轉向存量交易為主階段。房地產市場供需關係和交易結構發生重大變化，原有「高負債、高槓桿、高周轉」模式難以為繼，構建房地產發展新模式勢在必行。
+
+上海易居房地產研究院副院長嚴躍進此前對媒體表示，明年穩住房地產市場的核心工作還是要回到需求上，如果房地產市場需求獲得提振，也會進一步帶動市場去化，有利於新模式建構。近兩年各地提振房地產市場政策「應出盡出」，如何將既有政策落實好也是明年工作重點之一。（編輯：朱建陵）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：房地產市場、上海易居房地產研究院、北京、嚴躍進、中國國家統計局、中央經濟工作會議
+
+
+---
+### 宜蘭礁溪村長候選人涉賄選　在押落選遭訴後20萬交保
+
+*2026-12-15 12:24｜王朝鈺*
+
+（中央社記者 王朝鈺 宜蘭15日電）宜蘭縣礁溪鄉黃姓村長候選人涉嫌以每票新台幣1000元賄選遭羈押禁見，選舉結果最終落選，檢方偵查後起訴黃男；全案經移審法院，法官裁定黃男20萬元交保，並限制出境、出海。
+
+宜蘭地檢署今天發布新聞稿表示，檢察官11月26日指揮法務部調查局宜蘭縣調查站、北部地區機動工作站、宜蘭縣政府警察局、礁溪警分局，查獲黃男涉嫌以現金賄選，並向宜蘭地方法院聲請羈押禁見獲准。
+
+檢方指出，黃男為求順利當選，以每票1000元對價，向具有投票權的選民尋求支持，涉犯公職人員選舉罷免法對有投票權人交付賄賂罪嫌，依法提起公訴。在押中的黃男移審法院後，法官裁定20萬元交保，並限制出境、出海。
+
+宜蘭地檢署指出，接下來尚有議長、副議長及代表會主席選舉，民眾如有賄選情資，請勇敢向檢方檢舉，檢舉身分絕對保密，檢舉獎金最高可達500萬元；呼籲民眾攜手維護公平公正的選舉，共同捍衛民主價值。（編輯：吳素柔）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：交保、礁溪鄉、宜蘭地方法院、賄選、宜蘭地檢署、公職人員選舉罷免法
+
+
+---
+### 竹北推動公園改造　為樹木保留空間
+
+*2026-12-15 12:20｜更新：2026-12-15 12:36｜郭宣彣*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1350x900_wmkn_0_C20261215000045.jpg?w=800&ssl=1&quality=65" alt="新竹縣竹北市公所推動公園及公共空間改造，為保留既有樹木，調整設施與步道設計；竹北市長鄭朝方15日表示，盼讓枝幹能自然生長，同時兼顧運動空間與生態環境。（竹北市公所提供）中央社記者郭宣彣傳真 115年12月15日"></div><p align="center"><em>新竹縣竹北市公所推動公園及公共空間改造，為保留既有樹木，調整設施與步道設計；竹北市長鄭朝方15日表示，盼讓枝幹能自然生長，同時兼顧運動空間與生態環境。（竹北市公所提供）中央社記者郭宣彣傳真 115年12月15日</em></p>
+
+（中央社記者 郭宣彣 新竹縣15日電）新竹縣竹北市公所推動公園及公共空間改造，為保留既有樹木，調整設施與步道設計；竹北市長鄭朝方今天說，盼讓枝幹能自然生長，同時兼顧運動空間與生態環境。
+
+竹北市公所今天發布新聞稿表示，市東公園「十字星球場」施工時，發現1棵水黃皮位於圍籬設置位置，經樹木專業人員評估生長狀況良好，決定不移植或砍除，而是調整圍籬設計，保留樹木生長空間，也讓樹冠提供球場遮蔭。
+
+鄭朝方說，市西公園也保留1棵橫向生長的紅花風鈴木，透過擴大樹穴及設置休憩座椅，打造天然遮蔭空間；蓮花公園則依既有喬木位置調整遊具及步道，並在觀景平台地板保留樹木生長開口。
+
+他說，在新社樹網公園部分，以大型樹網讓民眾親近樹冠，觀察樹木生態；縣福公園則在鳳凰木下設置枯山水造景，結合自然景觀與休憩功能。
+
+鄭朝方強調，公共建設不應只考量設施配置，也須尊重原有自然環境，未來將持續透過設計保留樹木生長空間，讓公園兼具休憩、生態及景觀功能。（編輯：林恕暉）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新竹縣竹北市公所、鄭朝方
+
+
+---
+### 北市抽驗25件油脂產品 1件反式脂肪違規標示不含
+
+*2026-12-15 12:16｜楊淑閔*
+
+（中央社記者 楊淑閔 台北15日電）台北市衛生局今天表示，10月中旬在早餐店、賣場等處隨機採樣25件油脂類產品進行抽驗，並查核反式脂肪標示，結果有1件「瑞美沙拉醬」反式脂肪含量超出規定仍宣稱不含，不合格。
+
+衛生局透過新聞稿發布115年油脂類產品反式脂肪酸標示查核結果，共抽驗25件，1件違規，不合格率4%。
+
+衛生局說明，於今年10月中旬到北市早餐店、咖啡店、超市、賣場及一般商店等處抽驗25件油脂類產品，包含沙拉7件、抹醬3件、巧克力糖1件、餅乾4件、奶油5件、奶精1件、乳酪4件，檢驗反式脂肪酸 （15項）含量，並進行標示符合性查核。
+
+衛生局說，結果其中1件名為「瑞美沙拉醬」，外包裝標示反式脂肪含量均為「每份：0公克/每100公克：0公克」；但是檢出每100公克反式脂肪含量為0.47公克，已超過每100公克固體（半固體）0.3公克，依法不得宣稱不含反式脂肪的標準，違反「包裝食品營養標示應遵行事項」及食品安全衛生管理法相關規定。
+
+衛生局說，經追查不符規定產品來源為新北市，已移請新北市衛生局依法行政辦理，而標示違反食安法相關規定，可處分負責廠商新台幣3萬元以上、300萬元以下罰鍰，並可命業者對違規產品限期改正，改正前不得繼續販賣。
+
+此外，衛生局補充，攝取反式脂肪與罹患心血管疾病風險增加具相關性。世界衛生組織建議成年人對反式脂肪攝取量控管在總熱量的1%以下。（編輯：張銘坤）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：食品安全衛生管理法、台北市衛生局、新北市衛生局
+
+
+---
+### 民進黨團：敵人已進化成新型病毒　國軍不能只用舊藥
+
+*2026-12-15 12:15｜許維庭*
+
+（中央社記者 許維庭 台北15日電）國民黨立委馬文君刪凍國防創新處的預算，主張既有感冒藥已經很多，為何要試用新藥。民進黨團書記長范雲表示，戰場上的敵人早就進化成「新型的病毒」，若國軍吃的是10幾年前的感冒藥，該如何保護台灣；立委應合理監督預算，但大量刪減、拔掉國防創新幼苗，大家並不樂見。
+
+馬文君針對有關國防創新處（DIO）的預算，提出刪減或凍結，僅保留新台幣50萬元。馬文君以「新藥」比喻，感冒要用藥物治療，成熟的感冒藥已經非常多，為何還要冒險吃新藥。
+
+民進黨立法院黨團幹事長莊瑞雄上午在黨團輿情回應記者會表示，現在的戰爭與過去不同，過去著重在刺槍術，以及大砲、坦克等傳統作戰方式，但現在戰爭天空上充滿無人機，且台灣要提升不對稱戰力能力，研發更精進的武器，有其必要性。
+
+至於馬文君以新藥做類比，莊瑞雄表示，新藥的研發對於醫學界及人類健康福祉有貢獻，同樣對於國家安全而言，國防創新對於整個國家安全有其必要性，值得國人一起支持。他也說，期待朝野政黨在審預算時必須要去審認、支持國家安全的預算。
+
+范雲表示，從俄烏戰爭可見，戰場上的敵人早就進化成「新型的病毒」，面對新型病毒，如果國軍吃的是10幾年前的感冒藥，該如何保護國軍與台灣。她說，立委合理監督預算，國防部都可以說明，但大量刪減預算，把台灣國防創新的幼苗拔掉，這不是大家樂見的。
+
+針對貝里斯大使館宿舍新建工程，未編列預算還公開招標。莊瑞雄表示，在邦交國蓋大使館，代表兩國關係更加緊密，這是好事、值得支持，外交部將預算列為機密，但最後又公開招標「這個看起來就有一點反差」，外交部也認為應該改進預算編列方式。
+
+莊瑞雄也說，國人理解在外交上會有機密或保密的問題，但機密預算有其審查機制，外交部對外可以保密，但涉及到預算就不能糊塗，對於立法院的監督，應進一步說明清楚。（編輯：蘇龍麒）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：范雲、立法院、莊瑞雄、馬文君、俄烏戰爭、貝里斯
+
+
+---
+### 國軍教召明年起1年1次連續4年　國防部：維持三不變
+
+*2026-12-15 12:05｜更新：2026-12-15 12:37｜游凱翔*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250613/1200x800_wmky_261038498501_202506050099000000.jpg?w=800&ssl=1&quality=75" alt="國軍教育召集明年起調整為「1年1次、每次14天」。圖為國防部大樓視覺標誌。（中央社檔案照片）"></div><p align="center"><em>國軍教育召集明年起調整為「1年1次、每次14天」。圖為國防部大樓視覺標誌。（中央社檔案照片）</em></p>
+
+（中央社記者 游凱翔 台北15日電）國軍教育召集明年起調整為「1年1次、每次14天」，國防部全民防衛動員署副署長吳來益少將今天表示，為延續及累積訓練成果，部隊召訓頻率調整為年年施訓，若被教召將連續4年被徵集，但會維持「三不變」，即現行天數、次數及年限不變。
+
+國軍教育召集自明年起調整為「1年1次、每次14天、連續4年」，國防部上午舉行「民國116年教育召集訓練政策說明」記者會。
+
+吳來益指出，後備戰力是聯合作戰計畫關鍵戰力組成，因應敵情威脅、戰爭型態轉變及國軍新式武器裝備陸續接裝，國軍持續精進後備部隊實戰化訓練，強化常、後部隊戰力銜接，縮短戰時動員後的戰力恢復時間。
+
+國軍自111年起經逐年驗證及檢討精進、114年完成14天課程及訓練方式驗證、今年全面實施14天教育召集訓練（已無5至7天的教召），明年進一步調整召訓頻率及編組方式（1年1次、每次14天）。
+
+吳來益提到，國軍經過這幾年驗證跟檢討，目前已刪除行軍訓練、災害防救等訓練項目，新增步槍快速反應射擊、機動部署、接敵運動及戰力整補等「聯合作戰計畫」演練，課程著重軍職專長複訓、編制武器射擊、作戰計畫演練等，以達實戰化目標。
+
+吳來益說明，教育召集的訓練項目包含一般課程（1天），含作戰計畫說明；專長複訓（2天），含新式武器操作；實彈射擊（3天），含步槍快速反應射擊；作戰計畫演練（7天），含2小時的無人機基礎訓練；裝備保養解召（1天），一共14天。
+
+針對教召調整為1年1次的原因，吳來益指出，為延續及累積訓練成果，將部隊召訓頻率由每2年施訓1次調整為每年施訓，但會維持「三不變」，分別是維持現行召訓天數、召訓次數及召集年限不變。全球許多國家均面臨安全威脅或採行「全民防衛」體制之國家，以色列、新加坡及瑞士等國家後備軍人兵役制度，在召集年限、召集頻率或訓練天數等方面，均納為參考依據。
+
+至於未來是否增加教召天數、次數，吳來益指出，他可以肯定，國防部目前沒有規劃增加天數、次數。（編輯：萬淑彰）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國軍、教召、國防部全民防衛動員署
 
 
 ---
@@ -396,7 +698,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -407,276 +709,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：陳世凱、桃機、桃園機場、卓榮泰、立法院、魯明哲、桃園機場公司、王國材
-
-
----
-### Google升級Gemini Live　變身代理人邊聊邊辦事
-
-*2026-12-15 11:53｜吳家豪*
-
-（中央社記者 吳家豪 台北15日電）繼Meta在台灣推出人工智慧（AI）代理工具Muse後，Google今天宣布為多模態AI助理Gemini Live帶來史上最大幅度的升級，從過去「回答問題的好幫手」變成「幫你把事情辦妥的代理人」，不僅能預先設想用戶需求、同時處理多項任務，甚至能在用戶結束通話後繼續執行，並在有新進度時主動回報。
-
-Google在官方部落格發文說明，過去半年來，每天使用Gemini Live的人數已經翻倍，Google也進一步將語音回應速度提升超過30%。Gemini Live新功能可以讓用戶一邊自然地用不同語言聊天構思，一邊透過鏡頭或螢幕分享畫面直接交辦任務。
-
-舉例來說，過去要請語音助理幫忙做事，往往須中斷對話、等上一個步驟跑完，才能繼續給它更多指令。Gemini Live現在可以在用戶說話的同時同步作業、一次處理多項指令，並在有進度時隨時回報。
-
-如果講到一半臨時想改細節，隨時打斷也沒問題，Gemini會在不影響其他進度的情況下，立刻幫忙安插新任務，並在對話空檔自然地回報最新狀況。
-
-此外，有些事情更適合用視覺或畫面來理解，透過Gemini Live內建的相機與螢幕分享功能，只要把手機鏡頭對準眼前的事物，就能立刻派Gemini上場幫忙。例如整理衣櫃或儲藏室時，用鏡頭對著眼前成堆的物品，一邊說出哪些東西需要斷捨離，Gemini就能幫忙在Google試算表裡自動整理出捐贈或物品清單。
-
-Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交給Gemini，就可以結束對話、鎖定手機螢幕或去處理其他事情。它會在背景透過用戶連結的Google應用程式如Gmail、日曆、雲端硬碟、文件與試算表，或搜尋網路上的資訊，並在任務完成後發送通知。（編輯：潘羿菁）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Muse、人工智慧、Meta、Google
-
-
----
-### 統聯客運國道追撞聯結車13傷 公路局：將前往查核
-
-*2026-12-15 11:52｜余曉涵*
-
-（中央社記者 余曉涵 台北15日電）統聯客運今天清晨在國道上追撞聯結車，造成13人受傷。公路局今天表示，該名駕駛的駕籍正常，亦未有違規未結紀錄，監理所今天將前往公司進行查核。
-
-國道1號南下高雄路竹路段，今天清晨發生統聯客運追撞聯結車事故，造成13人受傷。
-
-交通部公路局表示，經查該車輛的下次定檢日為明年3月1日，並未有公路養管費、違規未繳費的紀錄。
-
-駕駛方面，公路局說，駕駛駕照有效日到明年9月，定期訓練有效日亦到2029年的1月，並未有違規未結案件。
-
-公路局指出，監理所今天將會赴統聯客運進行查核。
-
-統聯客運表示，目前細節還在了解中，駕駛的腳被夾住受傷，意識清醒，部分乘客有擦傷，已經送醫。
-
-統聯客運說，已派員前往各醫院探視並致慰問金及協助辦理出院。（編輯：張銘坤）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：交通部公路局、國道1號、統聯客運
-
-
----
-### 斐濟小鎮百年首度11月無雨　聖嬰肆虐多處嚴重乾旱
-
-*2026-12-15 11:48｜屈享平*
-
-（中央社雪梨15日綜合外電報導）聖嬰現象在南太平洋島國造成嚴重乾旱，斐濟部分地區11月創下百年最低雨量紀錄，其中巴鎮（Ba）自1914年後首次出現11月滴雨未降的情況，當局已宣布全國進入災難狀態。
-
-法新社報導，隨著聖嬰現象（El Nino）惡化，斐濟面臨嚴重考驗，乾旱讓這座太平洋島國部分地區11月降水巨減，總雨量寫下百年來最低紀錄。
-
-聖嬰現象助長的乾燥天氣正籠罩南太平洋，不僅趕走雨季，還在昔日草木茂盛的熱帶地區助長野火。
-
-由於河川乾涸，斐濟數十個村落的水位已降至危急水準，全國宣布進入災難狀態。
-
-斐濟氣象局（Fiji Meteorological Service）局長富納基（Misaele Funaki）指出，巴鎮整個11月滴雨未降，「這是自1914年以來，首次在地面完全沒有測得任何雨量。」
-
-富納基補充表示，斐濟主島維提島（Viti Levu）的熱門景點門戶納迪（Nadi），也創下1917年以來的11月最低雨量紀錄。
-
-「我們目前面臨雨量減少，預計未來幾個月仍將持續。」
-
-斐濟乾旱嚴峻，官員甚至呼籲民眾減少傳統飲品「卡瓦」（kava）的飲用，以節約用水。
-
-乾旱正影響多個太平洋島國，這些國家對聖嬰現象帶來的風向、氣溫與降雨改變，調節能力格外脆弱。
-
-巴布亞紐幾內亞的災難管理團隊9月警告，全國22個省分中，有15個正面臨糧食與飲水短缺等極端衝擊。
-
-東加王國也為旱象所苦，已下令禁止洗車與燃放鞭炮；索羅門群島最大醫院則受到間歇性缺水衝擊。
-
-專家警告，這波聖嬰現象預計將成為有紀錄以來最強烈之一。（編譯： 屈享平 ）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聖嬰現象、斐濟
-
-
----
-### 高雄會考寫作順位升至第5 教育局推學力提升3策略
-
-*2026-12-15 11:45｜更新：2026-12-15 11:56｜林巧璉*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmkn_0_C20261215000028.jpg?w=800&ssl=1&quality=70" alt="高雄區國中教育會考寫作測驗將提升至比序第5順位，高雄市教育局推動學力提升3大策略，從學習診斷、閱讀扎根到評量引導。（教育局提供）中央社記者林巧璉傳真 115年12月15日"></div><p align="center"><em>高雄區國中教育會考寫作測驗將提升至比序第5順位，高雄市教育局推動學力提升3大策略，從學習診斷、閱讀扎根到評量引導。（教育局提供）中央社記者林巧璉傳真 115年12月15日</em></p>
-
-（中央社記者 林巧璉 高雄15日電）高雄區國中教育會考寫作測驗將提升至比序第5順位，高雄市教育局推動學力提升3大策略，從學習診斷、閱讀扎根到評量引導，115學年度全面實施國小學力檢測。
-
-教育局今天發布新聞稿表示，因應AI世代人才培育需求，推動學力提升3大策略；此外，國中教育會考寫作測驗成績在高雄區免試入學超額比序順位，將由第16順位提前至第5順位，117學年度正式適用。
-
-教育局長吳立森表示，教育核心是培養學生面對未來的關鍵素養，115年度起全面推動國小學力檢測，透過標準化及科技化評量，掌握學生各領域學習狀況，協助教師診斷學習落差、調整教學策略，作為學校規劃課程及推動差異化學習扶助的依據。
-
-為協助教師運用檢測結果，教育局自114學年度起結合國教輔導團，辦理數據與試題分析、素養導向命題及審題工作坊，並針對通過率較低的學習主題，透過研習、公開授課及入校輔導，協助教師精進教學。
-
-閱讀教育方面，教育局整合HyRead、Hami書城、國語日報及天下雜誌群知識庫，115學年度升級幼兒園「幼愛閱」、國小「喜閱網」、國中「愛閱網」及高中職「知識海」四大數位閱讀平台，目前總註冊人數突破20萬人。平台依不同學齡設計分級閱讀、線上闖關、AI客服及跨校心得投稿等功能，培養學生閱讀興趣與自主學習能力。
-
-此外，教育局輔導團研發國中小寫作課程地圖，建立國小至國中連貫的寫作學習路徑，並導入AI協作審題系統，協助教師精進評量設計，提升學生閱讀理解、分析及邏輯表達能力。
-
-吳立森表示，透過學力檢測找出學習起點、數位閱讀厚植知識底蘊，再以評量制度引導素養發展，3大策略相互配合，未來將持續整合教育資源，支持教師教學及學生適性發展，培養具備自主學習與思辨能力的未來人才。（編輯：張銘坤）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：吳立森、高雄市教育局
-
-
----
-### 宜蘭員山枕山村供水延管完工　114戶居民將受惠
-
-*2026-12-15 11:45｜更新：2026-12-15 12:06｜王朝鈺*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1199x900_wmkn_0_C20261215000037.jpg?w=800&ssl=1&quality=75" alt="台灣自來水公司第8區管理處完成宜蘭縣員山鄉枕山村供水延管工程，埋設管線逾4000公尺，待機電工程完工試車後，員山鄉坡城路兩側即可供水。圖為大礁溪橋附掛自來水管線。（台灣自來水公司第8區管理處提供）中央社記者王朝鈺傳真 115年12月15日"></div><p align="center"><em>台灣自來水公司第8區管理處完成宜蘭縣員山鄉枕山村供水延管工程，埋設管線逾4000公尺，待機電工程完工試車後，員山鄉坡城路兩側即可供水。圖為大礁溪橋附掛自來水管線。（台灣自來水公司第8區管理處提供）中央社記者王朝鈺傳真 115年12月15日</em></p>
-
-（中央社記者 王朝鈺 宜蘭15日電）台灣自來水公司第8區管理處完成宜蘭縣員山鄉枕山村供水延管工程，埋設管線逾4000公尺，待機電工程完工試車後，員山鄉坡城路兩側即可供水，將有114戶受益。
-
-台水公司第8區管理處今天發布新聞稿表示，員山鄉枕山村與礁溪鄉二結村因遠離市區且部分地勢較高，居民長期仰賴簡易自來水，台水公司辦理「宜蘭縣礁溪二結村員山枕山村供水延管（一）」工程，已完成枕山村管線埋設。
-
-工程總經費新台幣4999萬元，除興建一座淨水場，另埋設口徑200毫米延性鑄鐵管4057公尺及100毫米延性鑄鐵管239公尺，完工後也將穩定枕山高地區水壓。
-
-第8區管理處指出，工程由民進黨籍立法委員陳俊宇向水利署爭取「無自來水地區供水改善計畫（第5期）」經費補助，並獲宜蘭縣政府「用戶設備外線補助」，鄉長、村長及地方各級民意代表也協調同意「免收路面修復費」，促成工程成案並完成管線埋設。
-
-第8區管理處表示，將接續增辦第2期工程（礁溪鄉二結村），預計年底動工，明年底前完工，總工程費4160萬元，預計52戶受益。施工團隊將落實交通維持措施，籲請民眾行經施工路段多加留意，並感謝礁溪鄉公所配合。（編輯：林恕暉）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：陳俊宇
-
-
----
-### 證實將卸任北市民政局長　陳永德：可能會接國民黨市黨部主委
-
-*2026-12-15 11:42｜更新：2026-12-15 12:06｜葉蓁芸*
-
-證實將卸任北市民政局長 陳永德：可能會接國民黨市黨部主委
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1199x900_wmky_0_C20261215000031.jpg?w=800&ssl=1&quality=75" alt="台北市政府副市長及一級機關政務首長15日上午總辭前，民政局長陳永德（前）被媒體堵訪問時表示，有被徵詢，且證實將卸任，「可能會接任市黨部主委」。中央社記者葉蓁芸攝 115年12月15日"></div><p align="center"><em>台北市政府副市長及一級機關政務首長15日上午總辭前，民政局長陳永德（前）被媒體堵訪問時表示，有被徵詢，且證實將卸任，「可能會接任市黨部主委」。中央社記者葉蓁芸攝 115年12月15日</em></p>
-
-（中央社記者台北15日電）台北市政府團隊總辭，媒體報導台北市民政局長陳永德將卸任，轉任國民黨台北市黨部主委。陳永德今天表示有被徵詢，且證實將卸任，「可能會接任市黨部主委」。
-
-台北市政府副市長及一級機關政務首長上午總辭前，陳永德被媒體堵訪問及轉任國民黨市黨部主委一事時說，有被徵詢，還有幾天時間思考。媒體追問是否卸任，他說「對，可能會接任市黨部主委」。
-
-至於台北市長蔣萬安有無慰留，陳永德說，這是個人選擇，並笑稱媒體消息「怎麼比我還靈通」。（編輯：張銘坤）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國民黨台北市黨部、台北市政府、蔣萬安、陳永德
-
-
----
-### 民團籲災防修法應與民間溝通　災前災後需配套
-
-*2026-12-15 11:00｜更新：2026-12-15 11:11｜黎婧*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1200x900_wmky_0_C20261215000014.jpg&q=75" alt="立法院內政委員會16日將審查災害防救法修正草案，媽媽氣候行動聯盟、地球公民基金會等民間團體15日召開記者會，呼籲修法要與民間溝通，災前、災後也要有配套。中央社記者黎婧攝 115年12月15日"></div><p align="center"><em>立法院內政委員會16日將審查災害防救法修正草案，媽媽氣候行動聯盟、地球公民基金會等民間團體15日召開記者會，呼籲修法要與民間溝通，災前、災後也要有配套。中央社記者黎婧攝 115年12月15日</em></p>
-
-（中央社記者 黎婧 台北15日電）立法院內政委員會明天將審查災害防救法修正草案，媽媽氣候行動聯盟、地球公民基金會等民間團體今天召開記者會，呼籲修法要與民間溝通，災前、災後也要有配套。
-
-行政院在去年馬太鞍溪堰塞湖溢流事件後檢討災防組織架構與人力配置，今年8月6日院會提出修法草案，加上立委與黨團提出的30案，內政委員會明天將併案審查共31案。
-
-媽媽氣候行動聯盟秘書長黃品涵表示，極端天氣事件增加，複合性災害更容易發生。她也指出，災害管理分為減災、整備、應變、重建四階段，其中減災與重建都可與氣候變遷調適匯流。
-
-對於草案新設「專責機關」，地球公民基金會花東辦公室專員梁聖岳說，團體樂見強化災防組織量能，但修法前缺乏與民間溝通。他說，專責機關的權責、人事與預算，以及與各業務主管機關如何協作，都需要行政院說明。
-
-對於草案要求鄉鎮市區公所設置專職人員，媽媽氣候行動聯盟氣候政策專員吳昀芳肯定修法方向，但指出修法應同步規劃員額來源、專業條件，並釐清不同規模災害由哪一層級因應；「消防及災害防救」職系至今未招考，專業人力從何而來，也應在修法前更細緻討論。
-
-青年思潮常務理事蔡璟鴻則建議，參考馬太鞍條例的重建內容，增補到災防法第37條，並普遍設置重建推動委員會、保障災民代表參與。
-
-黃品涵最後呼籲，立法院應召開公聽會，與民間團體及專家學者共同釐清哪些工作需要法律授權。（編輯：蘇龍麒）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：青年思潮、媽媽氣候行動聯盟、災害防救法、行政院、立法院、地球公民基金會
 
 
 ---
@@ -722,11 +754,51 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 
 ---
+### 民團籲災防修法應與民間溝通　災前災後需配套
+
+*2026-12-15 11:00｜更新：2026-12-15 11:11｜黎婧*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000014.jpg?w=800&ssl=1&quality=75" alt="立法院內政委員會16日將審查災害防救法修正草案，媽媽氣候行動聯盟、地球公民基金會等民間團體15日召開記者會，呼籲修法要與民間溝通，災前、災後也要有配套。中央社記者黎婧攝 115年12月15日"></div><p align="center"><em>立法院內政委員會16日將審查災害防救法修正草案，媽媽氣候行動聯盟、地球公民基金會等民間團體15日召開記者會，呼籲修法要與民間溝通，災前、災後也要有配套。中央社記者黎婧攝 115年12月15日</em></p>
+
+（中央社記者 黎婧 台北15日電）立法院內政委員會明天將審查災害防救法修正草案，媽媽氣候行動聯盟、地球公民基金會等民間團體今天召開記者會，呼籲修法要與民間溝通，災前、災後也要有配套。
+
+行政院在去年馬太鞍溪堰塞湖溢流事件後檢討災防組織架構與人力配置，今年8月6日院會提出修法草案，加上立委與黨團提出的30案，內政委員會明天將併案審查共31案。
+
+媽媽氣候行動聯盟秘書長黃品涵表示，極端天氣事件增加，複合性災害更容易發生。她也指出，災害管理分為減災、整備、應變、重建四階段，其中減災與重建都可與氣候變遷調適匯流。
+
+對於草案新設「專責機關」，地球公民基金會花東辦公室專員梁聖岳說，團體樂見強化災防組織量能，但修法前缺乏與民間溝通。他說，專責機關的權責、人事與預算，以及與各業務主管機關如何協作，都需要行政院說明。
+
+對於草案要求鄉鎮市區公所設置專職人員，媽媽氣候行動聯盟氣候政策專員吳昀芳肯定修法方向，但指出修法應同步規劃員額來源、專業條件，並釐清不同規模災害由哪一層級因應；「消防及災害防救」職系至今未招考，專業人力從何而來，也應在修法前更細緻討論。
+
+青年思潮常務理事蔡璟鴻則建議，參考馬太鞍條例的重建內容，增補到災防法第37條，並普遍設置重建推動委員會、保障災民代表參與。
+
+黃品涵最後呼籲，立法院應召開公聽會，與民間團體及專家學者共同釐清哪些工作需要法律授權。（編輯：蘇龍麒）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：青年思潮、媽媽氣候行動聯盟、災害防救法、行政院、立法院、地球公民基金會
+
+
+---
 ### 國軍321億採購5型無人機　全機零組件禁用中國製
 
 *2026-12-15 10:11｜更新：2026-12-15 10:49｜游凱翔*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1787x1217_wmky_847646208407_202608080033000000.jpg?w=800&ssl=1&quality=75" alt="國防部軍備局公告總額新台幣321億9381萬元、共5型的無人機採購案，並明定全機零組件不得使用中國製造或中國廠牌產品。圖為中型自殺無人機執行任務。（中央社檔案照片）"></div><p align="center"><em>國防部軍備局公告總額新台幣321億9381萬元、共5型的無人機採購案，並明定全機零組件不得使用中國製造或中國廠牌產品。圖為中型自殺無人機執行任務。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1787x1217_wmky_847646208407_202608080033000000.jpg&q=75" alt="國防部軍備局公告總額新台幣321億9381萬元、共5型的無人機採購案，並明定全機零組件不得使用中國製造或中國廠牌產品。圖為中型自殺無人機執行任務。（中央社檔案照片）"></div><p align="center"><em>國防部軍備局公告總額新台幣321億9381萬元、共5型的無人機採購案，並明定全機零組件不得使用中國製造或中國廠牌產品。圖為中型自殺無人機執行任務。（中央社檔案照片）</em></p>
 
 （中央社記者 游凱翔 台北15日電）為強化戰力，國防部軍備局公告總額新台幣321億9381萬元、共5型的無人機採購案，規劃採購沉浸式無人機、投彈式無人機、中程自殺式無人機、小型自殺式無人機及濱海監偵型無人機等5型，並明定全機零組件不得使用中國製造或中國廠牌產品，以確保供應鏈安全。
 
@@ -740,7 +812,7 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 國防部去年7月也曾發布招標公告，規劃籌獲4萬8750「架」多軸旋翼起降、定翼、垂直起降無人機等5型無人機，而這次招標以「套」為單位，因此實際籌獲架數與項目是否與原規劃相同，仍待進一步觀察。（編輯：謝佳珍）1151215
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x800_wmky_513858091532_202609200014000000.jpg?w=800&ssl=1&quality=75" alt="圖為官兵操作ALTIUS 600M無人機。（中央社檔案照片）"></div><p align="center"><em>圖為官兵操作ALTIUS 600M無人機。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1200x800_wmky_513858091532_202609200014000000.jpg&q=75" alt="圖為官兵操作ALTIUS 600M無人機。（中央社檔案照片）"></div><p align="center"><em>圖為官兵操作ALTIUS 600M無人機。（中央社檔案照片）</em></p>
 
 ---
 
@@ -756,7 +828,7 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國防部軍備局
 
@@ -764,9 +836,9 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 ---
 ### 教召新制　卓榮泰：召集對象應公平隨機、不要偏頗
 
-*2026-12-15 09:54｜更新：2026-12-15 11:44｜林敬殷*
+*2026-12-15 09:54｜更新：2026-12-15 12:36｜林敬殷*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1333_wmky_75105781444743_202512020015000000.jpg?w=800&ssl=1&quality=75" alt="行政院長卓榮泰15日表示，整個教召新制的研議，國防部會再繼續、詳細的對外說明。（中央社檔案照片）"></div><p align="center"><em>行政院長卓榮泰15日表示，整個教召新制的研議，國防部會再繼續、詳細的對外說明。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F2000x1333_wmky_75105781444743_202512020015000000.jpg&q=75" alt="行政院長卓榮泰15日表示，整個教召新制的研議，國防部會再繼續、詳細的對外說明。（中央社檔案照片）"></div><p align="center"><em>行政院長卓榮泰15日表示，整個教召新制的研議，國防部會再繼續、詳細的對外說明。（中央社檔案照片）</em></p>
 
 （中央社記者 林敬殷 台北15日電）國軍教育召集自明年起調整為「1年1次、每次14天」，新制公布後引起不少議論。行政院長卓榮泰今天表示，國防部會詳細的對外說明，他也要求國防部，對於應該受到召集的各種對象，應該在公平隨機的機制上，讓大家有均等公平的機會，不要偏頗。
 
@@ -780,7 +852,7 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 卓榮泰表示，教召新制應在任務執行允許的範圍內，能夠提前、預先來告知，讓每個國民在接受教召的時候，能夠有辦法對生活、工作、家庭做比較合理的規劃。至於進一步的詳細辦法，國防部會再向外界說明。（編輯：蘇龍麒）1151215
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1172x900_wmky_0_C20261215000009.jpg?w=800&ssl=1&quality=75" alt="行政院長卓榮泰（右）15日上午赴立法院進行施政報告並備質詢，會前回應教召新制議題。中央社記者郭日曉攝 115年12月15日"></div><p align="center"><em>行政院長卓榮泰（右）15日上午赴立法院進行施政報告並備質詢，會前回應教召新制議題。中央社記者郭日曉攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1172x900_wmky_0_C20261215000009.jpg&q=75" alt="行政院長卓榮泰（右）15日上午赴立法院進行施政報告並備質詢，會前回應教召新制議題。中央社記者郭日曉攝 115年12月15日"></div><p align="center"><em>行政院長卓榮泰（右）15日上午赴立法院進行施政報告並備質詢，會前回應教召新制議題。中央社記者郭日曉攝 115年12月15日</em></p>
 
 ---
 
@@ -802,21 +874,33 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 
 ---
-### 內閣改組傳聞　卓榮泰：目前沒談論相關議題
+### G20晚宴 川普親迎習近平、科技巨擘雲集
 
-*2026-12-15 09:32｜更新：2026-12-15 11:01*
+*2026-12-15 12:02｜更新：2026-12-15 12:34｜蔡佳敏*
 
-內閣改組傳聞 卓榮泰：目前沒談論相關議題
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1024x682_wmkn_608926742657_0.jpg?w=800&ssl=1&quality=75" alt="G20晚宴美國總統川普（中）親自迎接中國國家主席習近平（左）。（美聯社）"></div><p align="center"><em>G20晚宴美國總統川普（中）親自迎接中國國家主席習近平（左）。（美聯社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1177x900_wmky_0_C20261215000011.jpg?w=800&ssl=1&quality=75" alt="九合一選舉落幕，內閣改組傳聞不斷，行政院長卓榮泰（右2）15日在立法院回應媒體時僅表示，目前都沒有談論相關的議題。中央社記者郭日曉攝 115年12月15日"></div><p align="center"><em>九合一選舉落幕，內閣改組傳聞不斷，行政院長卓榮泰（右2）15日在立法院回應媒體時僅表示，目前都沒有談論相關的議題。中央社記者郭日曉攝 115年12月15日</em></p>
+（中央社佛州棕櫚灘14日綜合外電報導）各國領袖與美國科技業巨擘踏上海湖俱樂部紅毯，出席20國集團（G20）峰會正式晚宴，美國總統川普親自迎接中國國家主席習近平等人。多名科技業領袖也應邀出席，包括SpaceX執行長馬斯克、OpenAI執行長阿特曼及Anthropic執行長阿莫戴。
 
-（中央社記者林敬殷台北15日電）九合一選舉落幕，內閣改組傳聞不斷，包括高雄市長陳其邁卸任後接任行政院長，及行政院副院長鄭麗君轉任駐美代表等。行政院長卓榮泰今天受訪時表示，目前都沒有談論相關的議題。
+法新社和路透社報導，川普（Donald Trump）與習近平一同走進賓客聚集的廳室，與內閣部長及科技界人士交談，之後各國元首與政府首長集合拍攝團體照。
 
-卓榮泰上午率領行政院相關部會首長赴立法院進行施政報告並備質詢，卓榮泰於會前受訪時作上述表示。
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1024x682_wmkn_130324541337_0.jpg?w=800&ssl=1&quality=75" alt="多名科技業領袖應邀出席G20峰會正式晚宴，包括SpaceX執行長馬斯克（中）。（美聯社）"></div><p align="center"><em>多名科技業領袖應邀出席G20峰會正式晚宴，包括SpaceX執行長馬斯克（中）。（美聯社）</em></p>
 
-為備戰2028年總統及立委選舉，外傳府院高層醞釀在選後重新整隊，於明年立法院新會期前完成內閣改組，其中又以陳其邁卸任後的動向，備受矚目。媒體近日報導，陳其邁可能接任行政院長，鄭麗君可能轉任駐美代表，維繫台美關係。
+除了馬斯克（Elon Musk）、阿特曼（Sam Altman）與阿莫戴（Dario Amodei），今天抵達海湖俱樂部（Mar-a-Lago）出席晚宴的科技界要角，還包括Google共同創辦人布林（Sergey Brin）、蘋果公司（Apple）執行長庫克（Tim Cook）及大數據公司帕蘭泰爾（Palantir）執行長卡普（Alex Karp）。輝達（Nvidia）執行長黃仁勳則並未出席。
 
-卓榮泰今天回應媒體時僅表示，目前都沒有談論相關的議題。（編輯：蘇龍麒）1151215
+川普在晚宴致詞時表示，他大致上喜歡且尊重在場領袖，但隨即補充：「其中有幾位，我一點也不尊重。」他接著舉杯祝酒，並對賓客說：「各位是全世界最有權勢的人，我要向各位致敬。」
+
+在場賓客包括俄羅斯外交部長拉夫羅夫（Sergei Lavrov）；儘管俄羅斯仍在烏克蘭發動戰爭，他依然受邀出席。
+
+晚宴當天稍早，出席G20峰會的歐洲領袖猛烈抨擊俄羅斯總統普丁（Vladimir Putin）。川普拒絕邀請烏克蘭總統澤倫斯基（Volodymyr Zelenskyy），卻邀請普丁透過視訊發表談話。
+
+川普反駁外界對普丁的批評，但在晚宴開場致詞時也拿此事開玩笑。他對德國總理梅爾茨（Friedrich Merz）說：「德國的發言比其他人都強硬…你今天真的狠狠批評了某個人，對吧？」
+
+梅爾茨稍早在G20峰會上嚴詞抨擊拉夫羅夫，質問他：「你們還願意為這場戰爭犧牲多少俄羅斯士兵？」
+
+川普預計明天在多羅市（Doral）與習近平舉行晚餐會，討論貿易、人工智慧（AI）及地緣政治。
+
+他先前表示，預期將延長美中貿易休兵安排，把他第2任期內對中國加徵的關稅限制在20%以內。（編譯： 蔡佳敏 ）1151215
 
 ---
 
@@ -824,7 +908,7 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -834,79 +918,37 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：鄭麗君、陳其邁、卓榮泰、內閣改組
+標籤：阿莫戴、普丁、人工智慧、阿特曼、蘋果公司、澤倫斯基、輝達、黃仁勳、習近平、馬斯克
 
 
 ---
-### 美國國會分析：中共對台跨國鎮壓超越單一選舉、波及在美個人
+### 斐濟小鎮百年首度11月無雨　聖嬰肆虐多處嚴重乾旱
 
-*2026-12-15 08:43｜更新：2026-12-15 09:50｜侯姿瑩*
+*2026-12-15 11:48｜屈享平*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250307/1024x641_wmkn_109839212014_0.jpg?w=800&ssl=1&quality=75" alt="示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>示意圖。（圖取自Pixabay圖庫）</em></p>
+（中央社雪梨15日綜合外電報導）聖嬰現象在南太平洋島國造成嚴重乾旱，斐濟部分地區11月創下百年最低雨量紀錄，其中巴鎮（Ba）自1914年後首次出現11月滴雨未降的情況，當局已宣布全國進入災難狀態。
 
-（中央社記者 侯姿瑩 華盛頓14日專電）美國國會及行政部門中國問題委員會（CECC）今天在最新一期刊物中指出，台灣九合一選舉前夕，中國企圖影響選民的行動有所增加，但中共跨國鎮壓的威脅不僅超越單一選舉週期，更跨越台灣邊界，甚至波及在美國的個人。
+法新社報導，隨著聖嬰現象（El Nino）惡化，斐濟面臨嚴重考驗，乾旱讓這座太平洋島國部分地區11月降水巨減，總雨量寫下百年來最低紀錄。
 
-CECC是美國國會2000年10月依法成立的獨立委員會，負責監察中國人權狀況及法治發展，成員由美國聯邦參、眾議員與官員組成。
+聖嬰現象助長的乾燥天氣正籠罩南太平洋，不僅趕走雨季，還在昔日草木茂盛的熱帶地區助長野火。
 
-CECC今天發布最新一期的「 中國監測 」（China Monitor）刊物，涵蓋中國跨國鎮壓行徑，包括中國在台灣選舉前夕的「長臂」手段。
+由於河川乾涸，斐濟數十個村落的水位已降至危急水準，全國宣布進入災難狀態。
 
-台灣於11月28日舉行九合一地方選舉。「中國監測」內容寫道，據報在台灣這場選舉前夕，中國企圖影響選民、壓制批評聲音的行動有所增加；假訊息、非法競選資金、監控與暴力行為威脅台灣的民主自由。
+斐濟氣象局（Fiji Meteorological Service）局長富納基（Misaele Funaki）指出，巴鎮整個11月滴雨未降，「這是自1914年以來，首次在地面完全沒有測得任何雨量。」
 
-台灣國家安全局10月指出，2026年前9個月源自中國的爭議或不實訊息量較去年同期增加約48%，同時伴隨著網路攻擊加劇等手段。國安局還說，中共也對批評中華人民共和國的台灣人採取監控、恐嚇與暴力手段。
+富納基補充表示，斐濟主島維提島（Viti Levu）的熱門景點門戶納迪（Nadi），也創下1917年以來的11月最低雨量紀錄。
 
-近期案例包括相聲演員黃逸豪9月演出前在新北市遭車撞受傷，新北地檢署查出，中共涉及跨國鎮壓教唆國內人士阻止黃逸豪演出，已起訴5名嫌犯。新北地檢署指出，被告5人涉嫌接受暱稱「K」的大陸地區人士指示及資金挹注。
+「我們目前面臨雨量減少，預計未來幾個月仍將持續。」
 
-CECC指出，此類恐嚇和暴力行為會提高政治言論的個人代價，並降低民主參與的意願。台灣官員也示警，現行法律尚不足以應對國家主導的跨國鎮壓，目前正研議強化法律工具，以識別海外策劃者、保護潛在受害者並瓦解在地網絡，特別是有鑒於中國今年稍早實施「民族團結進步促進法」。
+斐濟乾旱嚴峻，官員甚至呼籲民眾減少傳統飲品「卡瓦」（kava）的飲用，以節約用水。
 
-中國7月1日起實施「民族團結進步促進法」，主張民族團結的事業堅持由中國共產黨領導，且可究責境外組織與個人等。外界批評，中國企圖透過國內立法將政治壓力延伸至境外，進行政治恫嚇與思想箝制。
+乾旱正影響多個太平洋島國，這些國家對聖嬰現象帶來的風向、氣溫與降雨改變，調節能力格外脆弱。
 
-CECC在刊物中寫道，近期報導也顯示中國對台灣的挑釁行為已延伸至美國，今年10月，美國當局逮捕張婉瑩，指控其未經登記充當中國代理人。張婉瑩涉嫌受中國官員指使，在美國境內監視台灣總統賴清德之子賴廷與及其家人。
+巴布亞紐幾內亞的災難管理團隊9月警告，全國22個省分中，有15個正面臨糧食與飲水短缺等極端衝擊。
 
-CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕民主選舉，以及讓批評中共成為危及人身安全的行為，來影響台灣的政治生活。「這項威脅超越單一選舉週期，跨越台灣邊界，甚至波及在美國的個人」。
+東加王國也為旱象所苦，已下令禁止洗車與燃放鞭炮；索羅門群島最大醫院則受到間歇性缺水衝擊。
 
-「中國監測」主要是讓美國國會議員及民眾了解中國重大人權與法律發展動態的刊物。（編輯：田瑞華）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：跨國鎮壓、九合一地方選舉、民族團結進步促進法、賴清德、中國
-
-
----
-### 駐巴西代表處攜僑界歲末送暖　捐物資助弱勢家庭過節
-
-*2026-12-15 08:19｜更新：2026-12-15 10:01｜唐雅陵*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/900x1200_wmkn_0_C20261215003001.jpg?w=800&ssl=1&quality=75" alt="駐巴西代表廖志賢（右2）12日在巴西參加「耶誕無飢餓」慈善活動，代表台灣與世界華人工商婦女企管協會巴西利亞分會共同捐贈食物籃等生活物資，協助弱勢家庭度過耶誕佳節。（駐巴西代表處提供）中央社記者唐雅陵聖保羅傳真 115年12月15日"></div><p align="center"><em>駐巴西代表廖志賢（右2）12日在巴西參加「耶誕無飢餓」慈善活動，代表台灣與世界華人工商婦女企管協會巴西利亞分會共同捐贈食物籃等生活物資，協助弱勢家庭度過耶誕佳節。（駐巴西代表處提供）中央社記者唐雅陵聖保羅傳真 115年12月15日</em></p>
-
-（中央社記者 唐雅陵 聖保羅14日專電）駐巴西代表處與世界華人工商婦女企管協會巴西利亞分會，12日在巴西首都巴西利亞聯邦區衛星城市埃斯特魯圖拉爾（Estrutural）舉辦「耶誕無飢餓」（Natal Sem Fome）歲末慈善活動，捐贈150份基本食物籃及兒童書包等物資，協助弱勢家庭度過耶誕佳節。
-
-駐巴西代表處發布新聞稿，駐巴西代表廖志賢應邀與副參事許秋煌於當天前往Primeira Igreja Batista教堂參加活動。這項公益計畫由世界華人工商婦女企管協會巴西利亞分會會長蔡慈慧發起，並獲駐巴西代表處持續支持與合作，約百餘名當地居民參與。
-
-活動首先由教會信眾齊唱耶誕歌曲揭開序幕，蔡慈慧感謝教會團隊協助籌辦活動。教會牧師艾梅達（Adnoel Almeida）及西薩（Paulo Cesar）則感謝駐巴西代表處支持及參與活動，並向在場民眾表達耶誕祝福。
-
-廖志賢致詞表示，很高興再次參與「耶誕無飢餓」活動，見證社會各界攜手關懷弱勢、向有需要者伸出援手的精神。他指出，透過支持僑界發起的公益活動，不僅能幫助弱勢家庭獲得實際援助，也有助促進社會互助與關懷。
-
-廖志賢並回顧台灣近年在巴西推動的人道援助計畫，包括2024年巴西南大河州（Rio Grande do Sul）發生洪災後，台灣捐助100萬巴西幣（約新台幣600萬元）協助災民重建；以及今年透過「包容之輪」計畫捐贈巴西扶輪社100輛輪椅，協助行動不便人士改善生活品質。
-
-他表示，相關援助行動展現台灣與巴西對人道關懷與社會福祉的共同重視，也體現雙方對維護人類尊嚴及保障弱勢族群權益的重視。
-
-活動期間，主辦單位也安排在非營利戒癮機構「生活使命」（Missão da Vida）成功戒除毒癮的青年，分享個人經歷與重返社會的過程，鼓勵有相似處境者重建人生，獲得現場民眾熱烈迴響。
-
-活動最後由主辦單位發放兒童書包及生活物資，廖志賢與蔡慈慧共同將捐贈品送交民眾手中，在溫馨氣氛中為活動畫下句點。（編輯：韋樞）1151215
+專家警告，這波聖嬰現象預計將成為有紀錄以來最強烈之一。（編譯： 屈享平 ）1151215
 
 ---
 
@@ -914,7 +956,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -922,55 +964,9 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：駐巴西代表處、弱勢家庭
-
-
----
-### 川普自家球場辦G20峰會　金像迎賓瓶裝水也不忘掛名
-
-*2026-12-15 11:15｜更新：2026-12-15 11:32｜張茗喧*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1024x682_wmkn_823440851700_0.jpg?w=800&ssl=1&quality=75" alt="美國總統川普14日在自家高爾夫度假村舉辦G20峰會，迎賓處附近，矗立著1座高4.6公尺、貼滿金箔的川普銅像。（美聯社）"></div><p align="center"><em>美國總統川普14日在自家高爾夫度假村舉辦G20峰會，迎賓處附近，矗立著1座高4.6公尺、貼滿金箔的川普銅像。（美聯社）</em></p>
-
-（中央社佛州多羅14日綜合外電報導）從閃閃發亮的金色雕像到印有川普品牌的瓶裝水，美國總統川普今天在自家高爾夫度假村舉辦20國集團（G20）峰會，讓各國領袖清楚知道該感謝誰的盛情款待。
-
-法新社報導，川普邀集來自世界各國的領袖齊聚他位於邁阿密、綠意盎然的「多羅高爾夫度假村」（Doral National golf resort），這是17年來首度在美國本土舉行的G20峰會。
-
-川普在自家度假村舉辦峰會的安排面臨愈來愈多批評，外界指控他持續模糊家族事業利益與美國總統職權之間的界線。
-
-白宮堅稱，川普是以成本價出借這座占地廣闊的高爾夫俱樂部，並未從中賺取任何利潤。這裡的普通客房每晚500美元（約新台幣1.7萬元）起跳，套房更超過1000美元（約新台幣3.3萬元）。
-
-不過，川普看來更在意的，只是在這場峰會當中烙下他個人印記。
-
-川普在美國期中選舉慘敗，國內威望嚴重受挫，如今召集G20成員國和另外約15個受邀國家的領袖齊聚，無疑是在國際舞台上大秀肌肉。
-
-在各國領袖走上紅毯的迎賓處附近，矗立著1座高15英尺（4.6公尺）、貼滿金箔的銅像，主角正是東道主川普本人，川普今年稍早將它安置在此，巨型雕像描繪他在2024年遇刺倖存後，神情堅毅高舉拳頭的模樣。
-
-川普在漫長的職業生涯中，曾把自己的名字掛上摩天大樓、實境秀節目，甚至聖經上，這次在多羅高爾夫度假村也不例外。每瓶要價3美元（約新台幣99元）的瓶裝水上印著「川普泉水」（Trump Spring Water），連餐巾紙上也印有川普家徽。
-
-川普今天晚間還將安排巴士載送各國領袖到112公里外的海湖俱樂部（Mar-a-Lago）享用晚宴，他表示，傳奇男高音波伽利（Andrea Bocelli）將在現場獻唱助興。
-
-川普坦言，這趟車程將讓全美最繁忙的公路之一封閉一晚，影響數千名駕駛人。他對各國領袖說：「這不太愉快。不過，一下子就會過去了。」（編譯： 張茗喧 ）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：張茗喧、海湖俱樂部、川普、20國集團
+標籤：聖嬰現象、斐濟
 
 
 ---
@@ -1010,7 +1006,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1018,9 +1014,55 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：柏南、希利、人工智慧、阿特曼、蘋果公司、魯拉、英國、米勒、金融時報、20國集團
+
+
+---
+### 川普自家球場辦G20峰會　金像迎賓瓶裝水也不忘掛名
+
+*2026-12-15 11:15｜更新：2026-12-15 12:14｜張茗喧*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1024x682_wmkn_823440851700_0.jpg?w=800&ssl=1&quality=75" alt="美國總統川普14日在自家高爾夫度假村舉辦G20峰會，迎賓處附近，矗立著1座高4.6公尺、貼滿金箔的川普銅像。（美聯社）"></div><p align="center"><em>美國總統川普14日在自家高爾夫度假村舉辦G20峰會，迎賓處附近，矗立著1座高4.6公尺、貼滿金箔的川普銅像。（美聯社）</em></p>
+
+（中央社佛州多羅14日綜合外電報導）從閃閃發亮的金色雕像到印有川普品牌的瓶裝水，美國總統川普今天在自家高爾夫度假村舉辦20國集團（G20）峰會，讓各國領袖清楚知道該感謝誰的盛情款待。
+
+法新社報導，川普邀集來自世界各國的領袖齊聚他位於邁阿密、綠意盎然的「多羅高爾夫度假村」（Doral National golf resort），這是17年來首度在美國本土舉行的G20峰會。
+
+川普在自家度假村舉辦峰會的安排面臨愈來愈多批評，外界指控他持續模糊家族事業利益與美國總統職權之間的界線。
+
+白宮堅稱，川普是以成本價出借這座占地廣闊的高爾夫俱樂部，並未從中賺取任何利潤。這裡的普通客房每晚500美元（約新台幣1.7萬元）起跳，套房更超過1000美元（約新台幣3.3萬元）。
+
+不過，川普看來更在意的，只是在這場峰會當中烙下他個人印記。
+
+川普在美國期中選舉慘敗，國內威望嚴重受挫，如今召集G20成員國和另外約15個受邀國家的領袖齊聚，無疑是在國際舞台上大秀肌肉。
+
+在各國領袖走上紅毯的迎賓處附近，矗立著1座高15英尺（4.6公尺）、貼滿金箔的銅像，主角正是東道主川普本人，川普今年稍早將它安置在此，巨型雕像描繪他在2024年遇刺倖存後，神情堅毅高舉拳頭的模樣。
+
+川普在漫長的職業生涯中，曾把自己的名字掛上摩天大樓、實境秀節目，甚至聖經上，這次在多羅高爾夫度假村也不例外。每瓶要價3美元（約新台幣99元）的瓶裝水上印著「川普泉水」（Trump Spring Water），連餐巾紙上也印有川普家徽。
+
+川普今天晚間還將安排巴士載送各國領袖到112公里外的海湖俱樂部（Mar-a-Lago）享用晚宴，他表示，傳奇男高音波伽利（Andrea Bocelli）將在現場獻唱助興。
+
+川普坦言，這趟車程將讓全美最繁忙的公路之一封閉一晚，影響數千名駕駛人。他對各國領袖說：「這不太愉快。不過，一下子就會過去了。」（編譯： 張茗喧 ）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：張茗喧、海湖俱樂部、川普、20國集團
 
 
 ---
@@ -1054,7 +1096,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：日中關係、習近平、高市早苗、川普、G20峰會、20國集團
 
@@ -1096,7 +1138,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：阿莫戴、Anthropic、卡尼、人工智慧、歐洲聯盟、加拿大、20國集團
 
@@ -1168,7 +1210,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1184,11 +1226,11 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 ---
 ### 德國總理梅爾茨G20質問俄外長　還要犧牲多少俄國士兵
 
-*2026-12-15 10:10｜更新：2026-12-15 12:03｜林尚縈*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1024x683_wmkn_915726567523_0.jpg?w=800&ssl=1&quality=75" alt="德國總理梅爾茨14日出席G20峰會。（美聯社）"></div><p align="center"><em>德國總理梅爾茨14日出席G20峰會。（美聯社）</em></p>
+*2026-12-15 10:10｜更新：2026-12-15 12:14｜林尚縈*
 
 （中央社記者 林尚縈 柏林15日專電）德國總理梅爾茨昨天在20國集團（G20）峰會上，當面質問俄羅斯外長拉夫羅夫，為了俄烏這場毫無意義的戰爭，俄羅斯究竟還要犧牲多少士兵，強調歐洲隨時準備展開和平談判。
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1024x683_wmkn_915726567523_0.jpg?w=800&ssl=1&quality=75" alt="德國總理梅爾茨14日出席G20峰會。（美聯社）"></div><p align="center"><em>德國總理梅爾茨14日出席G20峰會。（美聯社）</em></p>
 
 為期兩天的G20峰會14日在美國佛羅里達州邁阿密登場，儘管美國總統川普（Donald Trump）原先希望峰會聚焦經濟成長、人工智慧（AI）及能源等議題，俄烏戰爭仍成為首場工作會議焦點。
 
@@ -1234,48 +1276,6 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 
 ---
-### 土耳其同意處置俄製S-400飛彈　川普：為售F-35鋪路
-
-*2026-12-15 09:54｜更新：2026-12-15 10:00｜張茗喧*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x696_wmkn_205532796145_0.jpg?w=800&ssl=1&quality=75" alt="S-400防空飛彈系統。（路透社）"></div><p align="center"><em>S-400防空飛彈系統。（路透社）</em></p>
-
-（中央社佛羅里達州多羅14日綜合外電報導）美國總統川普今天表示，土耳其已達成協議，將處置向俄羅斯購買的S-400防空飛彈系統，為美國可能對土耳其出售外界期待已久的F-35戰機鋪路。
-
-路透社報導，川普（Donald Trump）今天在佛州多羅（Doral）舉行的20國集團（G20）峰會場邊向記者表示，土耳其希望採購大批F-35匿蹤戰機，華府與安卡拉正就此進行談判。
-
-川普說：「你知道的，他們想要F-35戰機，而且他們也已同意採取必要行動來達成目標，也就是處置S-400…既然他們已經就S-400達成協議，我們就能推動這件事（軍售）。」
-
-針對川普這番說法，土耳其外交部未立即回應路透社的置評請求。土耳其總統艾爾段（Tayyip Erdogan）辦公室會後發布的會談摘要指出，艾爾段告訴川普，他對安卡拉重返F-35戰機計畫的談判取得正面進展感到滿意。
-
-土耳其當初採購俄製S-400飛彈防禦系統時，曾引發美國不滿，進而對土耳其祭出制裁，華府也將安卡拉逐出F-35匿蹤戰機研發與採購計畫。
-
-美國國會2019年曾通過一項法律，禁止在土耳其仍持有S-400期間向其出售任何F-35戰機；華府認為S-400對美製戰機構成安全風險。
-
-川普不願透露土耳其要把S-400轉交給哪個國家；2名知情人士7月間告訴路透社，土耳其可能把這套系統轉送第3國。
-
-土耳其2019年向俄羅斯採購這套防空飛彈系統。川普12月1日曾表示，安卡拉同意處置S-400，但當時並未提到已達成具體協議。（編譯： 張茗喧 ）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：張茗喧、美國、艾爾段、川普、土耳其、S-400防空飛彈系統、F-35戰機、20國集團
-
-
----
 ### 雙城論壇16日登場　陸委會：入出境許可是主權行為不需對外說明
 
 *2026-12-15 11:29｜更新：2026-12-15 11:49｜呂佳蓉*
@@ -1308,13 +1308,13 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：台北上海雙城論壇、台灣國、陸委會、陳宥丞、台灣基進、上海市台辦
+標籤：盧山、台北上海雙城論壇、台灣國、陸委會、陳宥丞、台灣基進、上海市台辦
 
 
 ---
 ### 中國11月新房價格走勢分化　一線城市漲、二三線跌
 
-*2026-12-15 11:13｜更新：2026-12-15 11:21｜李雅雯*
+*2026-12-15 11:13｜更新：2026-12-15 12:25｜李雅雯*
 
 <div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000017.jpg?w=800&ssl=1&quality=75" alt="中國國家統計局15日發布統計資料顯示，上海11月新建商品住宅銷售價格年增3.1%。圖為上海一處施工中建案，攝於7日。中央社記者李雅雯上海攝 115年12月15日"></div><p align="center"><em>中國國家統計局15日發布統計資料顯示，上海11月新建商品住宅銷售價格年增3.1%。圖為上海一處施工中建案，攝於7日。中央社記者李雅雯上海攝 115年12月15日</em></p>
 
@@ -1346,7 +1346,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：廣州、北京、深圳、中國國家統計局、上海
 
@@ -1382,7 +1382,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：盧比歐、習近平、川普、王毅
 
@@ -1406,7 +1406,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1442,7 +1442,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1478,7 +1478,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1522,7 +1522,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：中共中央財經委員會辦公室、中共21大、新華社、中共中央經濟工作會議
 
@@ -1562,7 +1562,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1573,40 +1573,6 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：中共中央財經委員會辦公室、中國房地產市場、內需、就業、房市、中共中央經濟工作會議、中國、人工智慧、人民幣
-
-
----
-### 中國A股震盪　人民幣千元股票只剩貴州茅台
-
-*2026-12-14 19:01｜馮昭*
-
-（中央社台北14日電）近期中國A股持續震盪，今天4大股指收盤漲跌不一。由於科創板第一高價股寒武紀收盤價重回人民幣1000元（新台幣4940元）以下，使得A股千元股只剩下貴州茅台。
-
-中國A股4大股指今天僅科創綜指收跌。上證指數報收3632.59點，漲0.1%；深成指報收10748.88點，漲0.6%；創業板指報收2322.64點，漲0.25%；科創綜指報收1524.44點，跌0.51%。
-
-第一財經報導，上海、深圳兩市成交額1.49兆元，較上一個交易日縮量2247億元。全市場超過3700支個股上漲。
-
-根據21世紀經濟報導旗下「21財經雷達」，科創板第一高價股寒武紀今天開高走低，跌近3%，收盤價973.77元，時隔12個交易日重回1000元下方。
-
-當前A股千元股再度僅剩貴州茅台一支。貴州茅台今天收盤價1539.80元，較上一個交易日跌0.14%。（編輯： 馮昭 /陳慧萍）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：中國A股、科創板、寒武紀、貴州茅台、陸股
 
 
 ---
@@ -1642,7 +1608,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1653,6 +1619,34 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：全球合作暨訓練架構、全社會防衛韌性委員會、人工智慧、海底電纜、蕭美琴、數位發展部
+
+
+---
+### 新台幣午盤重貶1.24角　暫收33.164元
+
+*2026-12-15 12:06*
+
+新台幣午盤重貶1.24角 暫收33.164元
+
+（中央社台北15日電）台北外匯市場新台幣兌美元今天中午暫收33.164元，重貶1.24角，成交金額11.15億美元。
+
+新台幣兌美元今天開盤價為33.06元，早盤最高33.06元、最低33.18元。1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新台幣兌美元、貶值、美元、新台幣匯率、台北外匯市場、午盤
 
 
 ---
@@ -1684,7 +1678,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：全國商業總會、許舒博、商總
 
@@ -1770,7 +1764,7 @@ CECC指出，這些行徑顯示，中國試圖透過操縱公共辯論、腐蝕�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1882,7 +1876,7 @@ Google新的代理工具可在Gemini應用程式新增的「代理」（Agent）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：新台幣兌美元、貶值、美元、新台幣匯率、開盤、台北外匯市場
 
@@ -1916,7 +1910,7 @@ SK海力士並未立即回應置評請求。（編譯： 屈享平 ）1151215
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1960,68 +1954,6 @@ SK海力士並未立即回應置評請求。（編譯： 屈享平 ）1151215
 
 
 ---
-### CNN：美國難以複製台灣晶片製造文化
-
-*2026-12-14 22:09｜更新：2026-12-15 07:28｜洪啓原*
-
-（中央社華盛頓13日綜合外電報導）美國總統川普屢稱台灣「竊取」美國晶片產業，不過， 美國有線電視新聞網（CNN）報導，台灣晶片製造從晶圓廠設廠的行政流程、人才培育到工作文化，美國難以複製。
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/2000x1125_wmky_246129337327_0.jpg?w=800&ssl=1&quality=75" alt="台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）"></div><p align="center"><em>台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）</em></p>
-
-CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Donald Trump）執著於奪回晶片產業，但事實是美國正設法追趕台灣。他舉新竹科學工業園區為例表示，台灣晶片供應鏈高度集中於這片約6.5平方公里的區域，從設計、製造到封裝三階段，各環節業者彼此僅相距幾分鐘車程，合作快速又方便。他指出，這個產業聚落的核心就是台積電。
-
-曾在台積電任職近20年的前研發處長楊光磊表示：「一旦主生產線設備出現問題，台積電設備工程師只需致電供應商，他們10分鐘內就會趕到。」
-
-黎普利說，台灣還有另外17座像竹科一樣的科學園區，有助吸引科技業最頂尖的巨頭。這個生態系不只供應晶片，還供應全球絕大多數的硬體、AI伺服器及資料中心。
-
-台灣於1979年立法加快高科技製造業發展，科學園區提供一站式服務，包括土地租賃、水電供應與申請許可證，甚至對業者所需設備提供租稅減免，這使台積電可在全台興建近24座晶圓廠。
-
-然而，台積電赴亞利桑那州建新廠遭遇重大挑戰，正好凸顯為何美國無法直接複製台灣模式。
-
-在台積電宣布亞利桑那州擴廠時擔任美國商務部高階官員的威爾森（Patrick Wilson）表示：「我必須向亞利桑那州郡政府、州政府以及聯邦環境保護署（EPA）分別申請環評和許可證，每一項都是依序進行，並非同步執行。」
-
-展開設廠作業包含必須勘查沙漠陸龜、重新移植受保護的本地植物，以及應對當地屋主的反對聲浪。威爾森指出，在台灣只需幾個月就能完成非常徹底的環境評估，在亞利桑那州得耗時多達2年半。
-
-儘管如此，台積電已允諾投入2650億美元，計劃在亞利桑那州興建合計10座晶圓廠。威爾森強調，亞利桑那州打算直接複製竹科的成功模式，但5年內恐怕仍難以匹敵竹科，因為新竹不會停下腳步，會持續提升對投資人的吸引力。
-
-要填滿所有這些晶圓廠需要人才，尤其是工程師。新竹有2所世界級大學與這些晶圓廠相距不遠，正源源不絕培育相關人才。2024年，台灣每100萬人口約有6000人從事半導體製造業，相較下美國僅約600人。
-
-黎普利詢問：「台灣晶片製造文化幾乎就像軍隊一樣，對吧？」威爾森回答說：「這是一種使命，力拚世界第一是全國上下的抱負。」
-
-楊光磊表示：「我看見很多工程師犧牲自己的生活。」黎普利追問說這是否指工時極長，楊光磊說：「工時極長，有時甚至對健康造成傷害。」
-
-美國過去選擇淡出半導體製造業，學生轉往華爾街、社群媒體或石油業公司。然而，半導體製造必須從非常初期的階段就開始發展。
-
-威爾森坦言，要消除這種文化鴻溝是最困難之處。他曾多次建議白宮設立「川普獎學金」加速培育人才，在數年內培育一批畢業生投入工作並建立美國生態系，同時須做好所有這些事，美國的表現才能從他認為目前的「B減」水準提升到「A」。
-
-美國晶片製造商早年的營運模式，如今成為他們最頭痛的問題之一。他們過去採用整合元件製造（IDM）模式，自行設計與製造晶片。台積電則採用專業晶圓代工模式，製造其他公司設計的晶片。
-
-隨著晶片尺寸日益縮小和益發先進，建廠與製造成本急遽攀升，台積電得以將龐大製造成本分攤給眾多客戶。
-
-然而，美國晶片業者英特爾（Intel）不僅要研發技術和摸索製造方式，還得負擔相關成本，台積電只需製造和負擔生產成本。
-
-美國商務部長盧特尼克（Howard Lutnick）曾提出遠大目標，在川普任內將台灣整個半導體供應鏈產能的40%轉移至美國，但根據估算，美國市占率在2030年底前僅會增加至22%，台灣仍將主導這個市場。（編譯： 洪啓原 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：晶片、英特爾、美國、台積電、川普
-
-
----
 ### 美科技股重挫拖累　台積電一度破2000元台股跌逾千點
 
 *2026-12-15 11:06｜更新：2026-12-15 11:11｜潘智義*
@@ -2054,6 +1986,38 @@ CNN記者黎普利（Will Ripley）在一項專題報導中表示，川普（Don
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：費城半導體指數、人工智慧、國防部、台積電、台股、雷虎
+
+
+---
+### 國泰證券拓展美股交易時段　台美股可同步操作
+
+*2026-12-15 10:10｜曾仁凱*
+
+（中央社記者 曾仁凱 台北15日電）配合美股延長交易時間，目前在台灣複委託市場占有率名列前茅的國泰證券今天宣布，14日起已進一步拓展美股交易時段，以冬令時間為例，投資人自台灣時間上午10時起可透過國泰證券APP買賣美股，實現白天同時操作台、美股的無縫投資體驗。
+
+除延長交易時間，國泰證券同步升級APP介面，整合各時段行情資訊，協助投資人清楚掌握不同盤別的價格動態；投資人只需搜尋美股標的，於下單畫面選擇適用盤別，並輸入委託價格及數量，即可完成委託。國泰證券表示，希望透過清楚的盤別標示及一站式介面，一個APP滿足台、美股行情查詢、交易下單與帳務管理等需求。
+
+國泰證券指出，隨著美股投資日益普及，投資人對交易服務的期待已從基本下單買賣，延伸至交易效率、即時行情及跨時段操作便利性。過去受限台美時差，投資人往往須犧牲睡眠時間才能參與美股交易，這次透過延長交易時間，投資人無需再配合美股開盤時間調整作息。
+
+此外，國泰證券表示，面對美國大型科技企業公布財報、聯準會（Fed）政策動向或國際重大政經事件，投資人也能在台灣白天第一時間掌握價格變化，更靈活調整布局。（編輯：林家嫻）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：聯準會、國泰證券、美股

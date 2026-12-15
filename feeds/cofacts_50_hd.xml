@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-15T03:49:30.069000+00:00</updated>
+  <updated>2026-12-15T04:40:30.588000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,29 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/h0xc6k2c5nvp</id>
+    <title><![CDATA[🔗 大家怎麼還沒報名呀～ 👀]]></title>
+    <updated>2026-12-15T04:40:30.588000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>🔗 大家怎麼還沒報名呀～ 👀
+</p>
+<p>是找不到報名連結嗎？還是沒發現海報上的 QR Code？🤣
+</p>
+<p>好啦！直接送上報名連結，別再說找不到囉！
+</p>
+<p>👉 線上報名： https://reurl.cc/0QOlx9
+</p>
+<p>📱 海報上也有 QR Code，掃一下就能報名！
+</p>
+<p>🎄 名額有限，手腳快一點，期待大家一起來出任務！🚔
+</p>]]></content>
+    <link href="https://cofacts.tw/article/h0xc6k2c5nvp"/>
+    <summary><![CDATA[🔗 大家怎麼還沒報名呀～ 👀]]></summary>
+    <published>2026-12-15T04:40:30.588000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/10mun8riah5pe</id>
     <title><![CDATA[https://today.line.me/tw/v3/article/GgNPaaL]]></title>
@@ -1188,18 +1211,5 @@
     <link href="https://cofacts.tw/article/1bpykd8sejdg7"/>
     <summary><![CDATA[來源：聯合新聞網]]></summary>
     <published>2026-12-14T09:34:30.299000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3lvsurq8a9fxv</id>
-    <title><![CDATA[https://www.threads.com/share/_vdKIDeh0]]></title>
-    <updated>2026-12-14T09:30:47.779000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.threads.com/share/_vdKIDeh0
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3lvsurq8a9fxv"/>
-    <summary><![CDATA[https://www.threads.com/share/_vdKIDeh0]]></summary>
-    <published>2026-12-14T09:30:47.779000+00:00</published>
   </entry>
 </feed>
