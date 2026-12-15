@@ -1285,7 +1285,7 @@ def build_feed(ctx, items, hd=False):
         body = it.get("content_hd") if hd and it.get("content_hd") is not None else it["content_html"]
         # summary 只喺正文實質空（文字 <20 字）嗰陣先頂上：以前 HTML <100 字就換首行 summary，
         # 會截斷 Cofacts 嗰種多行短文（2026-12-14 實證：35 字原文變返 8 字首行）
-        if len(re.sub(r"<[^>]+>", " ", body or "").strip()) < 20 and it["summary"]:
+        if len(re.sub(r"<[^>]+>", " ", body or "").strip()) < 20 and "<img" not in (body or "") and it["summary"]:
             body = "<p>" + it["summary"] + "</p>"
         if not body:
             body = "<p>請到原文閱讀全文。</p>"
@@ -1325,7 +1325,7 @@ def build_markdown(ctx, items, hd=False):
             lines.append("*" + "｜".join(meta) + "*")
         body = it.get("content_hd") if hd and it.get("content_hd") is not None else it["content_html"]
         # 同 build_feed 一致：summary 淨喺正文文字 <20 字嗰陣先頂上，費事截斷多行短文
-        if len(re.sub(r"<[^>]+>", " ", body or "").strip()) < 20 and it["summary"]:
+        if len(re.sub(r"<[^>]+>", " ", body or "").strip()) < 20 and "<img" not in (body or "") and it["summary"]:
             body = "<p>" + it["summary"] + "</p>"
         if body:
             soup = BeautifulSoup(body, "lxml")

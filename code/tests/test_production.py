@@ -2994,6 +2994,25 @@ class PostCleanSubstanceTests(unittest.TestCase):
         md = generated.build_markdown([item])
         self.assertIn("摘要全文內容超過二十個字用來頂上空正文位置。", md)
 
+    def test_photo_only_body_keeps_images_not_replaced_by_short_summary(self):
+        # 純相片文（2026-12-15 montsame/uza live 實證）：正文 0 字但有圖，
+        # 以前「文字 <20 就換 summary」會成個 body 換走、圖片全消，變 EMPTY-BODY
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        item = {"title": "COP 17 时装秀", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": '<p><img src="https://wsrv.nl/?url=a.jpg" alt=""/></p><p><img src="https://wsrv.nl/?url=b.jpg" alt=""/></p>',
+                "summary": "COP 17 时装秀", "tags": []}
+        md = generated.build_markdown([item])
+        self.assertIn("a.jpg", md)
+        self.assertIn("b.jpg", md)
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", log_fn=lambda i, m: None)
+        atom = _engine.build_feed(ctx, [dict(item)]).atom_str(pretty=True).decode("utf-8")
+        self.assertIn("a.jpg", atom)
+        self.assertIn("b.jpg", atom)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

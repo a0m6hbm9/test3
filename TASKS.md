@@ -234,3 +234,10 @@
 - 全樹頁尾標記：MD `^> 原文出處` = 0 檔、XML `<p>原文出處：` = 0 檔（328 XML 全掃）。Hakkatv 最後 4 檔因 CI 連續幾輪 Jina 401 保留舊檔，改為本機補跑生成（15 篇有日期、頁尾 0）直接提交；CI 下個成功 round 會覆寫補齊。
 - 廣告保留：AD_DIVIDER 全樹 808 處（XML）。
 - validator ALL OK、157 測試 OK；audit 淨返 montsame/uza EMPTY-BODY（相片文／短電訊，retained-feedback 滯留，屬已知類別）同 pictorial DUP-PARA 1 篇。
+
+## 第七輪深層審計（2026-12-15）：純相片文 regression
+
+- 症狀：全樹 audit 剩 26 個 EMPTY-BODY，集中喺 montsame（6 篇×4 檔）同 uza（2+1 篇）——entry body 只剩標題字、零圖，但來源頁明明係相片報道（montsame「COP 17 时装秀」14 張圖、uza「照片报道」）。
+- 根因：第六輪「summary 截斷」修復條件用「正文**文字** <20 字就換 summary」，純相片文文字長度 = 0，中招後成個 body（連 14 張圖）俾首行 summary 換走。屬我哋自己引入嘅 regression。
+- 修復：`build_feed`／`build_markdown` 條件加 `"<img" not in body`——只有「文字 <20 字 **兼完全冇圖**」先用 summary 頂上；純圖片文保留全部圖。
+- 驗證：本機重跑 montsame（50/100 版 EMPTY-BODY 6/6 → 0/0）、uza（1/2 → 0/0）；全樹 audit 由 26 issues → **0 issues**；validator ALL OK；158 測試 OK（新增純圖片文回歸測試）。

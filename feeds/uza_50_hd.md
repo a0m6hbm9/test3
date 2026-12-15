@@ -314,18 +314,6 @@
 
 
 ---
-### 在布哈拉地区，与会者讨论了改革的成效和未来的优先事项
-
-*2026-04-02 16:36｜Sherzod Isayev*
-
-沙夫卡特·米尔济约耶夫总统召开会议，讨论布哈拉地区正在实施的改革的成效、该地区经济潜力的有效利用以及未来的优先事项。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
-
-在安集延，确保经济增长和人民福祉的优先任务已经确定
-
-
----
 ### 共同努力，变革咸海地区的水资源治理
 
 *2026-03-02 14:05｜Sherzod Isayev*
@@ -338,11 +326,23 @@
 
 
 ---
+### 在布哈拉地区，与会者讨论了改革的成效和未来的优先事项
+
+*2026-04-02 16:36｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统召开会议，讨论布哈拉地区正在实施的改革的成效、该地区经济潜力的有效利用以及未来的优先事项。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
+
+在安集延，确保经济增长和人民福祉的优先任务已经确定
+
+
+---
 ### 乌兹别克斯坦和世界足球中的重要事件
 
 *2026-11-19 14:55｜Sherzod Isayev*
 
-足球界重要事件简述。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F17%2F14%2F22%2FaHdc7YADD6Tbe8IwinNjFW3APZam21Gw_low.jpg&q=75" alt="足球界新闻"></div><p align="center"><em>足球界新闻</em></p>
 
 
 ---
